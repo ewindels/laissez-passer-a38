@@ -63,7 +63,6 @@ La LFI pour 2014 prévoyait un rendement des recettes fiscales de 284,4 Md€. C
 En exécution, le rendement des recettes fiscales a été sensiblement inférieur à la prévision de la LFI 2014 (-10,0 Md€). A l’exécution 2013 en retrait de 3,5 Md€ s’est ajoutée une moins-value significative sur l’évolution spontanée, de 9,0 Md€, conséquence d’une hypothèse initiale très optimiste. Ces pertes ont été en partie compensées par des plus-values sur l’impact des mesures antérieures (+5,7 Md€), avec notamment un moindre coût du CICE (+3,4 Md€) et une moindre progression du coût des contentieux communautaires (+1,1 Md€). Les mesures nouvelles ont eu un rendement un peu inférieur à la prévision initiale, de 3,2 Md€, en partie dû à la réduction d’impôt sur le revenu votée dans la loi de finances rectificative du mois d’août 2014, dont le coût a été de 1,3 Md€. Enfin, le renforcement de la lutte contre la fraude fiscale a eu un rendement supérieur à la prévision de la LFI, mais pour un gain limité à 0,3 Md€. Ce gain n’a pas compensé le coût de 1,3 Md€ de la réduction d’impôt sur le revenu votée dans la LFR1 2014.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le constat d’une évolution spontanée en exécution inférieure à la prévision retenue en LFI 2014 n’est pas surprenant. L’hypothèse d’une élasticité de 1,3 retenue dans la LFI était très optimiste1. La Cour l’avait souligné dans son analyse du rapport public annuel de février 2014. Compte tenu de la croissance économique supposée dans la LFI 2014 (0,9 % en volume), il aurait été plus prudent de retenir une hypothèse d’élasticité inférieure à sa moyenne de long terme, c’est-à-dire inférieure à 1.
 
@@ -98,7 +97,6 @@ La Cour rappelle une autre recommandation relative aux recettes fiscales, formul
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’Etat les seuls remboursements et dégrèvements relatifs à des impôts d’Etat pour la détermination des recettes fiscales nettes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -125,7 +123,6 @@ Modifier la présentation du tableau d’équilibre des ressources et des dépen
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LES RECETTES FISCALES 7 -->
 
 ## Introduction
 
@@ -140,7 +137,6 @@ Le rendement des recettes fiscales en 2014 est également très inférieur (de 1
 L’analyse par impôt (partie III) détaille ces différents effets pour chacun d’eux.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### I - Des recettes fiscales en baisse de 9,7 Md€ pour la première fois depuis 2009
 
@@ -203,7 +199,6 @@ Deux facteurs expliquent l’évolution des recettes fiscales nettes au cours d�
 La baisse des recettes fiscales entre 2013 et 2014 est la conséquence d’une évolution spontanée légèrement négative (-0,35 Md€) à laquelle se sont ajoutés les effets des mesures (antérieures, nouvelles et de périmètre) dont le rendement global a été très négatif (-9,35 Md€). 2 Outre les effets des mesures fiscales adoptées en lois de finances, les « mesures nouvelles » peuvent inclure d’autres effets, essentiellement le coût pour l’Etat de décisions de justice rendues dans le cadre de contentieux.
 
 <!-- p. 9 -->
-<!-- entete-page: LES RECETTES FISCALES 9 -->
 
 Avec cette baisse des recettes fiscales en 2014 et après une progression en 2013 inférieure à ce qui était attendu, le montant des recettes fiscales s’est sensiblement écarté de la trajectoire prévu dans la loi de programmation pour les années 2012 à 2017.
 
@@ -236,7 +231,6 @@ croissance du PIB en valeur croissance spontanée des recettes fiscales
 source : direction du budget ; INSEE – comptes nationaux
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux de croissance spontanée des recettes fiscales au taux de croissance du PIB en valeur, enregistre des valeurs faibles (et négatives) depuis 2012, très inférieures à celles des années antérieures.
 
@@ -261,7 +255,6 @@ Au cours des trois années 2012 à 2014, la croissance du PIB en valeur a été 
 Mais d’autres effets ont pu intervenir. Pour une croissance donnée du PIB en valeur, la composition de cette croissance selon les assiettes 3 L’élasticité de 4,5 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante. 4 INSEE, Les comptes de la Nation en 2014 – INSEE Première n° 1549 – mai 2015 des différents impôts peut être plus ou moins favorable à la croissance des recettes fiscales. Par ailleurs, pour chaque impôt, des effets de structure d’assiette ont pu influencer leur rendement. A croissance des revenus donnée, si croissance des bas revenus est plus forte que celle des hauts revenus, alors la croissance de l’IR s’en trouve diminuée compte tenu de la progressivité du barème. De même, au sein de la consommation, l’augmentation de la part des produits soumis à un taux réduit de TVA diminue, toutes choses égales par ailleurs, le rendement de la TVA.
 
 <!-- p. 11 -->
-<!-- entete-page: LES RECETTES FISCALES 11 -->
 
 De même, l’importance des mesures nouvelles peut aussi en partie expliquer la faiblesse de la croissance spontanée, dans la mesure où elles ont un impact sur l’assiette de leur impôt et donc sur son rendement.
 
@@ -288,7 +281,6 @@ De nombreuses mesures ont contribué à diminuer les recettes fiscales de l’Et
 -1,3 Md€ : adoption en cours d’année, dans la LFR1 2014, d’une réduction de l’impôt sur le revenu au bénéfice des ménages modestes ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 -5,3 Md€ : perte nette d’IS (hors CICE), en raison de contrecoups5 de mesures antérieures pour -7,2 Md€, en partie compensés par des mesures nouvelles pour 1,9 Md€.
 
@@ -315,7 +307,6 @@ Enfin, une opération neutre pour les recettes fiscales de l’Etat a consisté 
 -2,0 Md€ : augmentation de la fraction de TVA affectée à la sécurité sociale8. 5 Un contrecoup est une baisse des recettes par rapport à l’année antérieure, en raison de la réduction, voire de l’annulation, de l’effet d’une mesure. 6 Les dépenses résultant de contentieux sont déduites des « autres recettes fiscales ». 7 Cette affectation est classée par l’administration en mesure nouvelle et non pas en mesure de transfert.
 
 <!-- p. 13 -->
-<!-- entete-page: LES RECETTES FISCALES 13 -->
 
 C’est la première fois depuis 2009 que l’impact total des mesures est négatif sur le rendement des recettes.
 
@@ -346,7 +337,6 @@ La loi de finances initiale pour 2014 prévoyait un montant de recettes fiscales
 La loi de finances initiale pour 2014 reposait sur une prévision de recettes fiscales de 284,35 Md€, soit un montant inférieur de 3,15 Md€ au montant prévu pour 2013 à cette même date, 287,50 Md€. Cette baisse s’expliquait par plusieurs mesures ayant un impact négatif sur les recettes fiscales, notamment l’entrée en vigueur du crédit d’impôt en faveur de la 8 Cette affectation est, comme la précédente, classée par l’administration en mesure nouvelle.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 compétitivité et de l’emploi, qui devait diminuer les recettes fiscales de 9,76 Md€ en 2014.
 
@@ -376,7 +366,6 @@ D’une part, l’analyse de la croissance des recettes au cours de la période 
 D’autre part, cette hypothèse supposait un redressement significatif des recettes fiscales en 2014 par rapport à l’année 2013 au cours de laquelle la croissance spontanée des recettes fiscales était supposée négative (-0,8%). L’importance de ce redressement était d’autant plus optimiste que la croissance du PIB en valeur ne s’améliorait que de 0,5 point entre les deux années, passant de 1,8 % à 2,3%.
 
 <!-- p. 15 -->
-<!-- entete-page: LES RECETTES FISCALES 15 -->
 
 <!-- tableau id=p015-t203 pages=15 -->
 - **Titre** : Hypothèses de croissance du PIB en valeur et de croissance spontanée des recettes fiscales dans le PLF pour 2014
@@ -403,7 +392,6 @@ Tous ces éléments rendaient peu réaliste l’hypothèse retenue dans la LFI 2
 Les mesures adoptées dans des textes antérieurs à la LFI 2014 devaient réduire de 14,8 Md€ le rendement des recettes fiscales en 2014.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La principale mesure était le crédit d’impôt pour la compétitivité et l’emploi institué par la LFR3 2012. Calculé pour la première fois sur les rémunérations 2013, ce crédit d’impôt pouvait s’imputer sur l’IR et l’IS payé en 2014. Son coût était estimé à 9,8 Md€, dont 9,4 Md€ sur l’IS et 0,4 Md€ sur l’IR.
 
@@ -430,7 +418,6 @@ Les mesures nouvelles de la LFI 2014 devaient augmenter les recettes fiscales de
 [^9]: 9 Un contrecoup est une baisse des recettes par rapport à l’année antérieure, en raison de la réduction, voire de l’annulation, de l’effet d’une mesure. 10 - la réforme du 5ème acompte (-1,0 Md€) ; - la limitation de la déductibilité des charges financières (-1,3 Md€) ; - l’impôt minimum par limitation de l’imputation des déficits (-0,5 Md€) ; - l’application de la quote-part pour frais et charges sur les plus valeurs de long terme à la plus-value brute et non nette, ainsi que l’augmentation de son taux de 10 à 12 % (-1,4 Md€)
 
 <!-- p. 17 -->
-<!-- entete-page: LES RECETTES FISCALES 17 -->
 
 Pour l’impôt sur le revenu, la LFI 2014 comportait plusieurs mesures pour un rendement global de 2,8 Md€. Il s’agissait notamment :
 
@@ -459,7 +446,6 @@ Pour la TVA, les mesures nouvelles avaient un impact de -3,2 Md€, qui correspo
 - le transfert aux régimes de sécurité sociale des recettes perçues par l’Etat à la suite de l’abaissement du plafond du quotient familial (- 1,0 Md€) et de la suppression de l’exonération d’impôt sur le revenu de la contribution des employeurs au financement des contrats d’assurance complémentaire pour la partie frais de santé (-1,0 Md€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Enfin, s’agissant des autres recettes fiscales, les mesures de la LFI 2014 avaient un impact positif de 1,9 Md€, dont 0,6 Md€ au titre du renforcement de la lutte contre la fraude.
 
@@ -488,7 +474,6 @@ Cette évolution résultait de trois facteurs principaux :
 - la révision de l’évolution spontanée à la baisse de 2 Md€ ;
 
 <!-- p. 19 -->
-<!-- entete-page: LES RECETTES FISCALES 19 -->
 
 - une réduction de 1,6 Md€ de l’accroissement du coût des contentieux communautaires (1,1 Md€ au lieu de 2,7 Md€), en raison du retard des traitements des dossiers.
 
@@ -513,7 +498,6 @@ Cette baisse était principalement due à :
 [^11]: 11 L’analyse portait sur les prévisions du Programme de stabilité d’avril 2014, mais qui ont été reprises presque à l’identique dans la première loi de finances rectificative.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### C - Une exécution 2014 en retrait de 10 Md€ par rapport à la LFI
 
@@ -542,7 +526,6 @@ Mais l’écart à la LFI 2014 est en revanche très négatif, puisque les recet
 Par ailleurs, la dégradation par rapport à la LFI est enregistrée malgré quelques gains importants : le moindre coût du CICE (3,4 Md€), de moindres dépenses au titre des contentieux (2,0 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: LES RECETTES FISCALES 21 -->
 
 ##### 1 - La base 2013 en retrait par rapport à la prévision révisée de la LFI
 
@@ -561,7 +544,6 @@ S’agissant de la TVA, l’évolution spontanée a été de 0,58 Md€ (+0,4 %)
 [^12]: 12 prévision de la LFR 2013 13 notamment une moindre croissance des hauts revenus, un moindre rendement du prélèvement forfaitaire obligatoire (PFO), un prélèvement de 0,5 Md€ pour assurer le versement aux organismes sociaux des prélèvements sociaux émis dans le cadre de l’exit-tax
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin sur les autres recettes fiscales, l’évolution spontanée a été inférieure de 1,1 Md€ à la prévision initiale, dont 0,5 Md€ sur les successions.
 
@@ -582,7 +564,6 @@ Le coût du CICE en 2014 était estimé en PLF 2014 à 9,8 Md€. En exécution,
 [^14]: 14 Une partie de l’écart s’explique également par le taux de croissance du PIB en valeur, de 0,8 % au lieu de 2,3 % en LFI. La réduction de 9,0 Md€ de l’évolution peut ainsi s’expliquer pour environ la moitié par la moindre croissance économique et pour l’autre moitié par la moindre valeur de l’élasticité. 15 Le PFO est traité comme un crédit d’impôt qui est restitué aux contribuables.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RECETTES FISCALES 23 -->
 
 La montée en charge du CICE a fait l’objet d’une analyse approfondie dans le rapport publié au mois de septembre 2014 par le Comité de suivi du Crédit d'impôt pour la compétitivité et l'emploi, rattaché à France Stratégie. Le rapport proposait plusieurs explications à la montée en charge moins rapide que prévu.
 
@@ -601,7 +582,6 @@ Cette différence entre le taux prévu et celui constaté peut relever de plusie
 Les autres écarts sont de moindre ampleur. S’agissant de la TVA, le rendement des mesures antérieures est inférieur de 0,3 Md€, cet écart concerne le relèvement des taux de TVA (+4,9 Md€ au lieu de 5,2 Md€ attendu). Quant aux « autres recettes fiscales », le rendement des mesures antérieures est au contraire plus élevé de 0,68 Md€, en raison principalement d’une moindre augmentation du coût des contentieux communautaires (1,1 Md€) et, en sens inverse, de l’arrêt de la perception de la retenue à la source16 sur les OPCVM étrangers (-0,8 Md€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t258 pages=24 -->
 - **Titre** : Coût des contentieux de série en 2013 et 2014 (Md€)
@@ -626,7 +606,6 @@ Pour l’IS, les mesures nouvelles ont eu un rendement inférieur de 1,45 Md€ 
 [^16]: 16 Cette retenue à la source a été perçue à tort en 2013 alors qu’elle avait été supprimée.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RECETTES FISCALES 25 -->
 
 Enfin sur les autres recettes fiscales, le rendement des mesures nouvelles a été supérieur de 0,16 Md€ à la prévision initiale, avec un gain de 0,8 Md€ au titre de la lutte contre la fraude fiscale mais divers écarts négatifs jouent en sens inverse.
 
@@ -645,7 +624,6 @@ La LFI pour 2014 ne précisait pas la nature des mesures dont un rendement total
 [^17]: 17 Source : site Internet du gouvernement, http://www.gouvernement.fr/action/la-lutte-contre-la-fraude-et-l-evasion-fiscales
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Lors de la présentation en juin 2013 du projet de loi relatif à la lutte contre la fraude fiscale et la grande délinquance financière, le Gouvernement a appelé les contribuables détenant des avoirs non déclarés à l'étranger à se mettre en conformité avec le droit. Le traitement des dossiers a été confié au Service de traitement des déclarations rectificatives (STDR) rattaché à la direction nationale des vérifications de situations fiscales (DNVSF).
 
@@ -660,7 +638,6 @@ Pour l’année 2014, les recettes effectivement encaissées ont atteint 1,9 Md�
 [^18]: 18 Lorsque les contribuables ne sont pas en mesure de rassembler toutes les pièces nécessaires à la production d’un dossier complet de régularisation, ils ont la possibilité d’informer l’administration de leur intention de régulariser leur situation, par une « lettre d’intention », en indiquant la liste des avoirs qu’ils comptent régulariser.
 
 <!-- p. 27 -->
-<!-- entete-page: LES RECETTES FISCALES 27 -->
 
 Pour l’IS, le renforcement de la lutte contre la fraude a eu un rendement nul en 2014, alors qu’un gain de 0,4 Md€ était prévu en LFI.
 
@@ -677,7 +654,6 @@ Le rendement des recettes fiscales en 2014 a été sensiblement inférieur à la
 La loi de programmation des finances publiques pour les années 2012-2017 présentait une trajectoire pluri-annuelle de dépenses et de recettes des administrations publiques et en particulier une trajectoire pour les dépenses et les recettes de l’Etat. Avec une prévision de recettes fiscales de 284,4 Md€, la loi de finances initiale pour 2014 n’était plus en ligne avec prévision inscrite dans la loi de programmation (309,4 Md€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’exécution 2014 étant en retrait de 10 Md€ par rapport à la LFI 2014, la divergence avec la trajectoire de la loi de programmation s’est accentuée, les recettes fiscales effectivement constatées étant inférieures de 35,1 Md€ à celles qui étaient prévues selon la loi de programmation.
 
@@ -711,7 +687,6 @@ Si la loi de programmation ne pouvait pas anticiper toutes les mesures de la LFI
 [^19]: 19 INSEE, Les comptes de la Nation en 2014 – INSEE Première n° 1549 – mai 2015
 
 <!-- p. 29 -->
-<!-- entete-page: LES RECETTES FISCALES 29 -->
 
 ### III - L’examen par impôt
 
@@ -751,7 +726,6 @@ A partir d’un rendement pour 2013 estimé à 68,79 Md€, la prévision initia
 Cette prévision s’appuyait sur des hypothèses de croissance des revenus en hausse par rapport à 2013, notamment les revenus de capitaux mobiliers, la stabilisation du marché de l’immobilier en 2014 et le retour à une évolution des revenus catégoriels plus proche des tendances constatées par le passé. Compte tenu de l’indexation des tranches du barème de l’impôt sur le revenu à l’inflation entre 2012 et 2013, après deux années de gel du barème, l’évolution spontanée de l’IR était estimée à 3,8 %. La Cour, dans son rapport public annuel de février 2014, avait jugé ces hypothèses optimistes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La prévision initiale intégrait le rendement de mesures antérieures à la LFI 2014, qui majorait le produit de l’impôt sur le revenu de 0,2 Md€. Les principales mesures impactant l’IR net étaient les suivantes :
 
@@ -778,7 +752,6 @@ A noter que la réduction d’impôt pour frais de scolarité, dont le PLF 2014 
 [^20]: 20 le prélèvement forfaitaire obligatoire
 
 <!-- p. 31 -->
-<!-- entete-page: LES RECETTES FISCALES 31 -->
 
 ##### 2 - Les lois de finances rectificative
 
@@ -801,7 +774,6 @@ Enfin, s’agissant des mesures nouvelles, le surcoût de 1,77 Md€ s’expliqu
 [^21]: 21 Le PFO est traité comme un crédit d’impôt qui est restitué aux contribuables.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans le cadre du renforcement de la lutte contre la fraude, des recettes d’IR ont été perçues en provenance du STDR. Ces recettes, d’un montant de 0,3 Md€, sont légèrement inférieures au rendement de 0,4 Md€ qui était attendu en LFI 2014 au titre de la lutte contre la fraude.
 
@@ -822,7 +794,6 @@ Le rendement de l’impôt sur les sociétés en 2014 a été de 35,33 Md€, in
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: LES RECETTES FISCALES 33 -->
 
 <!-- tableau id=p033-t203 pages=33 -->
 - **Titre** : Décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution 2014 (Md€)
@@ -856,7 +827,6 @@ La prévision intégrait des mesures votées avant la LFI 2014, avec un impact t
 - le contrecoup (-2,2 Md€) du recouvrement en 2013 d’un contentieux exceptionnel de 2,2 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les mesures nouvelles de la LFI 2014 permettaient au total d’accroître le rendement de l’impôt de 3,4 Md€. Il s’agissait notamment :
 
@@ -883,7 +853,6 @@ L’évolution spontanée a été négative, de -0,36 Md€ (-0,8%), inférieure
 Le coût des mesures antérieures a été inférieur à la prévision, de 4,28 Md€. C’est principalement le CICE qui explique ce moindre coût, puisqu’il n’a pesé que pour 6,0 Md€ sur l’IS alors que la prévision supposait un coût de 9,4 Md€. Par ailleurs, la réforme du cinquième acompte de l’IS qui moins rapporté que prévu en 2013 se traduit par un moindre contrecoup en 2014 (0,8 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: LES RECETTES FISCALES 35 -->
 
 Les mesures nouvelles ont eu un rendement inférieur de 1,45 Md€ à la prévision, cet écart provenant notamment d’un moindre rendement de la majoration de la contribution exceptionnelle sur l’IS (-0,7 Md€), de l’absence de gain de la lutte contre la fraude (-0,4 Md€) et du coût d’un contentieux non prévu dans la LFI 2014 (-0,4 Md€).
 
@@ -919,7 +888,6 @@ Le rendement de la TICPE en 2014 a été de 13,23 Md€, conforme à la prévisi
 La prévision initiale de TICPE était de 13,3 Md€. Elle reposait sur une hypothèse de croissance spontanée nulle. Elle intégrait des mesures pour un rendement global de -0,34 Md€, dont -0,46 Md€ pour les mesures de transfert qui incluaient notamment le transfert aux régions 0,3 Md€ de TICPE dans la cadre du remplacement de la dotation générale de décentralisation de la formation professionnelle par des taxes affectées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les lois de finances rectificatives ont très peu modifié la prévision de TICPE et l’exécution est en ligne avec la prévision initiale.
 
@@ -961,7 +929,6 @@ A partir d’une prévision révisée pour 2013 de 135,62 Md€, la prévision p
 Le rendement des mesures antérieures était estimé à 5,2 Md€, essentiellement en raison du relèvement des taux de TVA de 7% et de 19,6% à respectivement 10% et 20% à compter du 1er janvier 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: LES RECETTES FISCALES 37 -->
 
 Les mesures nouvelles de la LFI 2014 avaient un impact de -3,2 Md€, qui correspondait pour l’essentiel à des transferts de TVA à la sécurité sociale, pour deux motifs :
 
@@ -988,7 +955,6 @@ Le rendement des mesures a été inférieur de 0,50 Md€ à la prévision initi
 Le rendement des autres recettes fiscales en 2014 a atteint 18,2 Md€, soit 0,2 Md€ de moins que la prévision initiale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t203 pages=38 -->
 - **Titre** : Prévisions et exécution du rendement des autres recettes fiscales en 2014 (Md€)
@@ -1026,7 +992,6 @@ Le montant des autres recettes fiscales prévu par la loi de finances initiale �
 Cette prévision reposait sur une croissance spontanée de 0,75 Md€.
 
 <!-- p. 39 -->
-<!-- entete-page: LES RECETTES FISCALES 39 -->
 
 La prévision initiale intégrait l’impact de mesures antérieures à la LFI 2014, de -2,6 Md€. Ce montant résultait notamment des facteurs suivants :
 
@@ -1057,7 +1022,6 @@ o 0,6 Md€ transférés aux régions dans le cadre du remplacement de la dotati
 Les lois de finances rectificatives ont très peu modifié la prévision de rendement total des autres recettes fiscale, même si des révisions ont pu concerner certaines des lignes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 3 - L’exécution en 2014
 
@@ -1076,7 +1040,6 @@ Le montant total des autres recettes fiscales en exécution (18,2 Md€) est tr�
 [^22]: 22 En 2014, un remboursement de 0,1 Md€ en faveur des contribuables a été comptabilisé.
 
 <!-- p. 41 -->
-<!-- entete-page: LES RECETTES FISCALES 41 -->
 
 <!-- tableau id=p041-t191 pages=41 -->
 - **Titre** : Montants des autres recettes fiscales (Md€)
@@ -1113,7 +1076,6 @@ Les principaux écarts sont les suivants :
 - perte de 0,2 Md€ sur la taxe générale sur les activités polluantes..
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Remboursement et dégrèvements d'impôt d'État hors IR, IS et TVA
 
@@ -1143,7 +1105,6 @@ La Cour avait formulé quatre recommandations au titre de 2013. Deux n’ont pas
 De telles informations ont été fournies à la Cour dans le cadre de cette instruction, mais elles ne sont pas disponibles dans les documents publics. 23 Toutes les admissions en non-valeur d’impôts d’Etat sont enregistrées dans une unique sous-action de la mission Remboursements et dégrèvements. Elles ont pour contrepartie l’enregistrement d’une recette pour ordre sur la ligne de recette brute de l’impôt concerné. Les deux écritures comptables, en recettes brutes et en remboursements et dégrèvements, se compensent.
 
 <!-- p. 43 -->
-<!-- entete-page: LES RECETTES FISCALES 43 -->
 
 \2. Dans la prévision et l’analyse de l’exécution des recettes fiscales, ne faire apparaître en mesures nouvelles que les mesures se rattachant aux dispositions législatives contenues dans les lois de finances.
 
@@ -1164,7 +1125,6 @@ Les quatre recommandations de l’année 2013 sont reconduites.
 \1. Publier dans les documents budgétaires des informations détaillées (évolution spontanée, mesures nouvelles, mesures de périmètre et de transfert…) sur le champ des recettes fiscales nettes des seuls remboursements et dégrèvements d’impôts d’Etat (recommandation reconduite).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \2. Dans la prévision et l’analyse de l’exécution des recettes fiscales, ne faire apparaître en mesures nouvelles que les mesures se rattachant aux dispositions législatives contenues dans les lois de finances (recommandation reconduite).
 

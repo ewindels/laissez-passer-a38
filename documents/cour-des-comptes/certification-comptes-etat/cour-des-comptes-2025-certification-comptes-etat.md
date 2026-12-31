@@ -100,7 +100,6 @@ Ont été entendus :
 Mme Hamayon, procureure générale, accompagnée de M. Véronneau, avocat général.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En application de l’article L. 120-12 du code des juridictions financières, Mme de Montchalin, Première présidente, n’a pas participé au délibéré.
 
@@ -135,7 +134,6 @@ Au regard de la nature et de la portée des anomalies et insuffisances d’élé
 Elle observe que les améliorations apportées aux comptes de l’exercice 2025 n’ont permis de supprimer qu’une des cinq anomalies significatives et une des onze insuffisances d’éléments probants qu’elle avait précédemment relevées, alors que deux nouvelles insuffisances d’éléments probants ont été identifiées. Un effort renouvelé de l’État apparaît nécessaire pour améliorer de manière significative la qualité de ses comptes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les observations faites par la Cour sont détaillées dans la section « Fondement de l’opinion avec réserve » du présent Acte.
 
@@ -168,7 +166,6 @@ Une anomalie est un écart entre :
 - et le montant, le classement, la présentation ou les informations exigés pour cet élément selon les normes comptables applicables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -217,7 +214,6 @@ Le contrôle exercé par l’État sur la section générale de la CDC devrait c
 [^1]: 1 Le fonds d’épargne, mentionné à l’article L. 221-7 du code monétaire et financier, est un fonds sans personnalité juridique centralisant une partie de l’épargne réglementée.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) Le classement de la section du fonds d’épargne
 
@@ -276,7 +272,6 @@ S’agissant des comptes de l’État pour 2025, les situations dans lesquelles 
 [^2]: 2 Pièces comptables, documents justificatifs, informations provenant d’autres sources internes ou externes à l’entité auditée, notamment.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 1 - La valeur du patrimoine immobilier
 
@@ -325,7 +320,6 @@ La valeur des matériels militaires et des coûts de développement des programm
 [^3]: 3 - La valeur des actifs liés aux programmes d’armement
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Dans le cas des matériels militaires dont la production est confiée à un établissement public, l’évaluation des biens livrés ne prend pas en compte certains coûts engagés en vue de leur fabrication et de leur mise en service et financés par la subvention versée par l’État, contrairement à ce que prévoient les normes comptables. Une grande partie de la subvention versée par l’État (environ 21 Md€ au total depuis 2006) devrait être intégrée à la valeur des matériels produits.
 
@@ -376,7 +370,6 @@ Les stocks militaires représentent une valeur nette de 30,3 Md€ dans les comp
 [^4]: 4 Parmi lesquelles la Société de gestion de participations aéronautiques (3,8 Md€) et GIAT Industries (2,4 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, dans la mesure où l’état physique des stocks du ministère des armées ne fait pas l’objet d’une évaluation régulière, il existe une incertitude sur la fiabilité des dépréciations comptabilisées à ce titre.
 
@@ -423,7 +416,6 @@ En outre, la fiabilité des montants des exonérations de cotisations ciblées e
 [^5]: 5 Compte tenu de la taille de l’échantillon, le taux d’incidence financière des anomalies est compris entre 8,4 % et 11,3 % du montant des prestations versées, soit respectivement 3,2 Md€ et 4,3 Md€, avec une probabilité de 95 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Des insuffisances similaires sont aussi susceptibles d’affecter les montants pris en charge par l’État au titre de dispositifs d’intervention gérés pour son compte par d’autres organismes publics. Pour les dix plus importants d’entre eux, qui ont été à l’origine de 11,3 Md€ de dépenses prises en charge par l’État en 2025, aucune mesure du risque résiduel d’erreur n’est disponible.
 
@@ -494,7 +486,6 @@ Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 d�
 [^8]: 8 Conformément à la norme ISA 200 « Objectifs généraux de l’auditeur indépendant et conduite d’un audit selon les normes internationales d’audit ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Conformément à l’arrêté du Premier président n° 24-205 du 25 mars 2024 portant sur les normes professionnelles de la Cour des comptes et des chambres régionales et territoriales des comptes, pris en application de l’article L. 120-4 du code des juridictions financières (CJF), la Cour des comptes applique les normes ISA et la norme ISQM 1 dans la mesure de leur compatibilité avec la nature particulière de ses missions de certification ainsi qu’avec les dispositions du CJF.
 
@@ -543,7 +534,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 [^9]: 9 Norme ISA 320 Caractère significatif lors de la planification et de la réalisation d’un audit.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le référé du 1er octobre 2024 sur la mise en œuvre
 
@@ -600,7 +590,6 @@ L’absence d’approbation parlementaire des comptes de ces quatre exercices ne
 Dans les comptes de l’exercice 2025, les soldes des opérations des exercices 2021 à 2024 sont présentés au bilan, dans la situation nette, sur une ligne distincte du report à nouveau des exercices antérieurs. Ces soldes sont également présentés sur une ligne distincte dans le tableau qui introduit la note n° 17 Situation nette de l’annexe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 2 - Responsabilité de l’administration à l’égard des comptes
 
@@ -645,7 +634,6 @@ Par ailleurs, la Cour a poursuivi en 2025 l’audit de l’application fiscale M
 [^11]: 11 Soit 1,5 % du nombre total des enregistrements, mais 9 % des montants des mouvements comptables qu’ils entraînent.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 2 - Les dispositifs ministériels de maîtrise des risques
 
@@ -686,7 +674,6 @@ La Cour a examiné la correcte intégration des comptes des Pouvoirs publics à 
 [^14]: 14 Les assertions – ou critères – sont précisées par la norme ISA 315 Identification et évaluation des risques d’anomalies significatives pour les flux d’opérations (réalité, exhaustivité, exactitude, séparation des périodes, classification, présentation) et les soldes des comptes (existence, droits et obligations, exhaustivité, exactitude, classement, présentation). 15 Dans les conditions fixées par des conventions signées le 23 juillet 2013 par le Premier président de la Cour avec les présidents de l’Assemblée nationale et du Sénat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Afin d’apprécier l’organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l’État, la Cour s’est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission « risques et audits » de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -737,7 +724,6 @@ Enfin, pour d’autres sujets, l’administration a indiqué mener des travaux q
 - l’intégration des dépenses de personnel dans la valeur des actifs liés aux programmes d’armement ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - la dépréciation des équipements militaires précités ;
 
@@ -798,7 +784,6 @@ CDC ............. Caisse des dépôts et consignations CFP .............. Cadre 
 Annexe n° 1 : résumé du CGE pour 2025 ......................................................42 Annexe n° 2 : suivi des observations de la Cour ............................................46
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## Annexe n° 1 : résumé du CGE pour 2025
 
@@ -813,7 +798,6 @@ ANNEXES
 Tableau n° 2 : compte de résultat
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Tableau n° 3 : principaux engagements hors bilan
 
@@ -826,7 +810,6 @@ ANNEXES
 Source : compte général de l’État pour 2025
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t207 pages=46 -->
 - **Titre** : Annexe n° 2 : suivi des observations de la Cour

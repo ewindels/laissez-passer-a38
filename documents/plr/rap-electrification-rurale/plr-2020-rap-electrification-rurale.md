@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -141,7 +139,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelo
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 Financement des aides aux collectivités pour l'électrification rurale BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -166,7 +163,6 @@ Le décret n° 2020-1561 du 10 décembre 2020 définit de nouvelles modalités r
 Ce décret, opposable à partir du 1er janvier 2021 (à l’exception des dispositions visant à définir les communes rurales qui sont applicables dès sa publication), sera prochainement complété par un arrêté ministériel venant en préciser les dispositions et d’un arrêté barème reflétant les priorités d’action du FACE en matière d’accompagnement des investissements.Par ailleurs, la plate-forme de dématérialisation des demandes de subvention et de paiement devrait être très prochainement mise en production. Cette base de données intègre également la situation des dossiers historiques en lien avec les années de programmation 2016 à 2020. Elle permettra une gestion différentiée des dossiers avant et après l’année de programmation 2021, compte tenu des évolutions des règles de gestion et intégrera également le traitement des demandes effectuées au titre du plan de relance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -198,7 +194,6 @@ Pour les mêmes raisons, la part des départements disposant d’un stock de sub
 Si le contexte de crise sanitaire explique largement le résultat de l’objectif en 2020, il est néanmoins prévu de mettre en place un dispositif réglementaire qui définira une pénalité applicable aux départements dont le stock de subventions non décaissées excéderait un seuil déterminé.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -229,7 +224,6 @@ Pour le programme spécial 794, la consommation est grandement liée au programm
 Le faible niveau de consommation des CP, à hauteur respectivement de 296 M€ et 664 k€ pour les programmes principal et spécial, s’explique principalement par l’impact du premier confinement mis en place dans le contexte de la crise sanitaire de 2020. Il a engendré d’importants retards dans la réalisation des opérations, la plupart des chantiers ayant été arrêtés durant trois mois et a donné lieu à un report du mois de mars au mois de juin, des élections municipales, ce qui a décalé de plusieurs mois le travail de programmation des travaux des AODE.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -252,7 +246,6 @@ Les principaux contributeurs au CAS FACE sont soumis au régime normal mensuel d
 L’écart entre les recettes perçues en 2020 et le montant prévu en LFI (+ 15,52 M€) a pour objet de combler le déficit de recettes lié à l’ouverture d’AE techniques lors de la création du CAS FACE en 2012 sans CP associés transférés au CAS. L’écart positif entre recettes et dépenses devrait contribuer à résorber à terme le déficit cumulé du CAS, en assurant la couverture de l’ensemble des engagements réalisés sur le CAS.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -286,7 +279,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -322,7 +314,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -357,7 +348,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## ÉLECTRIFICATION RURALE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -386,7 +376,6 @@ En 2020, ce programme fait état une sous-exécution substantielle (particulièr
 ### INDICATEUR 1.2 Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -433,14 +422,12 @@ Le soutien aux autorités organisatrices assurant la maîtrise d’ouvrage sur l
 L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils nus déposés grâce aux aides du CAS FACE, l’autre ciblé sur l’évolution des départs mal alimentés (DMA) résorbé grâce aux subventions du CAS. La part d'amélioration du réseau issue des travaux réalisés par les AODE sans l'aide du CAS est également renseignée à des fins de comparaison.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 S'agissant du premier indicateur, le nombre de départs mal alimentés a subi une hausse importante lors de l’inventaire 2019 qui explique la légère dégradation de l’indicateur. La méthode statistique mise en œuvre a en effet évolué afin de prendre en compte l’impact des producteurs sur le réseau électrique. Ainsi le nombre de départ en contrainte a notoirement évolué à la hausse ce qui explique que le ratio de résorption ait diminué.
 
 S'agissant du second indicateur, la proportion de kilomètre de fils nus sécurisée grâce au soutien du CAS FACE est 20 fois supérieure à la résorption des fils sans cette aide, ce qui témoigne de l’utilité de telles ressources pour les territoires ruraux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -475,7 +462,6 @@ S'agissant du second indicateur, la proportion de kilomètre de fils nus sécuri
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p022-t192 pages=22 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -506,7 +492,6 @@ S'agissant du second indicateur, la proportion de kilomètre de fils nus sécuri
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -561,7 +546,6 @@ S'agissant du second indicateur, la proportion de kilomètre de fils nus sécuri
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p024-t225 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -600,7 +584,6 @@ S'agissant du second indicateur, la proportion de kilomètre de fils nus sécuri
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -645,7 +628,6 @@ S’agissant des AE, l’exécution 2020 représente 96 % des crédits ouverts e
 S’agissant des CP, les montants consommés en 2020 sont en net retrait par rapport aux années antérieures du fait de l’impact du premier confinement mis en œuvre dans le cadre de la crise sanitaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p026-t178 pages=26 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -658,7 +640,6 @@ S’agissant des CP, les montants consommés en 2020 sont en net retrait par rap
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -695,7 +676,6 @@ S’agissant des CP, les montants consommés en 2020 sont en net retrait par rap
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant estimé de 378,9 M€ de CP 2021 qui serviront à couvrir des engagements de 2020 et d’années antérieures, comprend :
 
@@ -716,7 +696,6 @@ Le montant estimé de 378,9 M€ de CP 2021 qui serviront à couvrir des engagem
 - 0,2 M€ pour le développement du nouveau système d’information.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -753,7 +732,6 @@ L’écart en AE (après traitement des retraits d’engagement) entre la LFI et
 L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI. Cette chute de consommation s’explique essentiellement par l’effet du premier confinement mis en place dans le contexte de la crise sanitaire (impact à la fois sur le bon déroulé des chantiers et sur la capacité des AODE à définir la programmation annuelle des travaux dans les délais habituels).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -802,7 +780,6 @@ Cette action a pour objet d'aider les travaux réalisés pour des raisons esthé
 L’écart en AE (après traitement des retraits d’engagement) entre la LFI et l’exécution provient de l’engagement des demandes de subventions non traitées sur ce sous-programme en fin d’année 2019 qui ont été reportés sur 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 31 -->
 
 L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI. Cette chute de consommation s’explique essentiellement par l’effet du premier confinement mis en place dans le contexte de la crise sanitaire.
 
@@ -848,7 +825,6 @@ L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -894,7 +870,6 @@ L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 316 548€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 33 -->
 
 Les frais de fonctionnement du CAS intègrent les dépenses issues du développement d’un système d’information rénové ainsi que les frais de logistique liés aux actions de contrôle.
 
@@ -930,7 +905,6 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 Le service de gestion du CAS FACE n’a enregistré aucune demande au titre de ce sous-programme en 2020, mais a procédé au versement de subventions d’opérations validées antérieurement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p034-t145 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -988,7 +962,6 @@ Les besoins très importants ont excédé la dotation initialement votée en LFI
 ## OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D'ÉLECTRICITÉ, DE PRODUCTION D'ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1009,7 +982,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (particulièrement en crédits de paiement (CP)) qui s’explique par l’effet des mesures de confinement qui ont eu un impact sur la réalisation des chantiers et par le report de trois mois des élections municipales (ce qui a retardé la programmation des travaux et la soumission des dossiers aux autorités instructrices).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 37 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1060,7 +1032,6 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1097,7 +1068,6 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1134,7 +1104,6 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1175,7 +1144,6 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1212,7 +1180,6 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant estimé de 3,4 M€ de CP 2021 qui serviront à couvrir des engagements de 2020 et d’années antérieures, comprend :
 
@@ -1223,7 +1190,6 @@ Le montant estimé de 3,4 M€ de CP 2021 qui serviront à couvrir des engagemen
 - 0,2M€ sur l’action Maîtrise de la demande d’énergie.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1253,7 +1219,6 @@ La justification économique de chaque opération de production décentralisée 
 La sous-exécution constatée en 2020 est liée au faible nombre de nombre de projets présentés par les AODE avec un montant moyen de subvention par projet aux alentours des 45 k€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p044-t145 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1292,7 +1257,6 @@ Il est à noter qu’en fin d’année le département de la Corse du Sud a dép
 Concernant les CP, les montants consommés en 2020 sont inférieurs à la LFI du fait d’une sous-consommation des AE relatives aux engagements pris les années antérieures (principalement liés aux opérations d’électrification du cirque de Mafate).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 45 -->
 
 <!-- tableau id=p045-t168 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1331,7 +1295,6 @@ S’agissant des AE en 2020, les financements visent principalement l’installa
 Ce sous-programme est actuellement en sous-consommation chronique et devra faire l’objet d’une évolution dans le cadre de la révision des textes encadrant les aides du FACE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Concernant les CP, la sous-exécution est également constatée en 2020. Elle est liée au faible volume des dossiers engagés préalablement. Les versements de 2020 ont porté principalement sur le solde d’opérations de faible montant.
 

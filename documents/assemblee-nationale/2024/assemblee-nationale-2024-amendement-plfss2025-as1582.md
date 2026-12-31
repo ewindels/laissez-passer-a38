@@ -62,7 +62,6 @@ Après l’article 1613 quater du code général des impôts, il est inséré un
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° AS1582 -->
 
 « Pour le calcul de la quantité en kilogrammes de sucres ajoutés, celle-ci est arrondie à l’entier le plus proche. La fraction de sucre ajouté égale à 0,5 est comptée pour 1.
 

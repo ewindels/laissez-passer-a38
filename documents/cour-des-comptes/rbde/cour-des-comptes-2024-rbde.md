@@ -61,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Les dépenses de l’État — p. 81
@@ -101,7 +100,6 @@ Prévu par le 4° de l’article 58 de la loi organique relative aux lois de fin
 - le (ou les) rapport(s) sur les ouvertures de crédits par décret d’avance en cours d’exercice (6° de l’article 58 de la LOLF), qui accompagne(nt) le projet de loi de finances comportant la demande de leur ratification.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Ces rapports ainsi que l’acte de certification des comptes de l’État
 
@@ -138,7 +136,6 @@ Le présent rapport repose notamment sur 61 notes d’exécution budgétaire (NE
 Ces documents contiennent une analyse approfondie de l’exécution budgétaire par grande politique publique. Ils sont assortis de recommandations et complètent le diagnostic global.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ces 61 notes sont consultables sur le site internet de la Cour des
 
@@ -167,7 +164,6 @@ Ont été entendus :
 - en son rapport, M. Hayez, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Vareille, conseiller maître, rapporteur devant la formation interchambres chargée de le préparer et de M. Giannesini, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -196,7 +192,6 @@ Le déficit budgétaire de l’État a atteint 155,9 Md€ en 2024, supérieur d
 Le résultat budgétaire est en amélioration de 17,1 Md€ par rapport à 2023 (- 173,0 Md€), mais il s’agit là d’un effort minimal qui repose sur l’extinction, en 2024, de mesures de soutien massives – et notamment les boucliers tarifaires – décidées en 2022 pour faire face à l’augmentation des prix de l’énergie. À cet égard, il est significatif que le résultat en comptabilité générale, à 123,7 Md€, soit quant à lui quasiment stable par rapport à 2023, étant moins sensible aux éléments exceptionnels et aux reports de dépenses sur l’exercice suivant que ne l’est le solde budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ce niveau toujours très élevé de déficit tient d’abord et principalement à des faiblesses imputables à la loi de finances initiale pour 2024.
 
@@ -231,7 +226,6 @@ Dans ce contexte, l’encours de dette continue d’augmenter du fait de la perm
 Cette dégradation de la situation financière de l’État intervient dans un contexte de taux élevés, notamment au second semestre de l’année qui a vu l’instabilité gouvernementale sanctionnée par une prime de risque facturée par les acheteurs de titres français. À cet égard, l’évolution de la charge de la dette doit être lue avec précision : si la charge totale a atteint 50,1 Md€ en 2024, en baisse de 4,8 Md€ par rapport à 2023, le volume des intérêts payés est fortement croissant puisqu’il est passé de 41,5 Md€ à 46,5 Md€ en 2024. C’est la diminution de la provision d’indexation des titres indexés sur l’inflation, passée de 15,8 Md€ en 2023 à 6,9 Md€ en 2024 du fait d’un ralentissement rapide de l’inflation, qui explique la baisse de la charge de la dette totale, étant rappelé que, contrairement aux intérêts, cette provision ne représente pas une charge décaissée et n’a donc pas d’impact direct sur le besoin de financement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### Des recettes fiscales en légère augmentation par rapport à 2023 du fait de hausses d’impôts mais très inférieures aux prévisions
 
@@ -268,7 +262,6 @@ Une attention particulière doit être portée à l’augmentation marquée des 
 L’année 2024 a en outre été caractérisée par une gestion serrée des crédits des ministères, marquée par des annulations et des surgels successifs, arbitrés sans analyse des marges de manœuvre réellement disponibles et au prix de décisions parfois contradictoires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ce pilotage de la dépense erratique et peu lisible avait pour objectif, faute de loi de finances rectificative, de mettre sous tension les dépenses de l’État en réaction aux moins-values de recettes fiscales constatées dès le début de l’exercice. Il a permis d’annuler un total de 17,8 Md€ de crédits sur l’année et de couvrir ainsi des dépassements sur plusieurs postes de dépenses, à hauteur de 8,0 Md€. La différence, soit près de 9,8 Md€, a permis de limiter la dégradation du déficit budgétaire.
 
@@ -321,7 +314,6 @@ Le deuxième chapitre présente les recettes fiscales et non fiscales du budget 
 [^1]: 1 L’analyse d’ensemble des finances publiques au début de l’année 2025 a fait l’objet d’un rapport publié le 13 février 2025 (Cour des comptes, La situation des finances publiques début 2025). Elle sera de nouveau l’objet du rapport sur la situation et les perspectives des finances publiques prévu par l’article 58-3° de la Lolf en juin 2025.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le troisième chapitre analyse les dépenses du budget général. En baisse par rapport à 2023 sous l’effet de facteurs conjoncturels, de « bonnes surprises » sur les dépenses non pilotables et d’une gestion serrée des crédits en cours d’année à défaut de véritables économies pérennes, leur niveau demeure très élevé, et n’a pas permis d’éviter le dérapage du solde budgétaire. Ce chapitre comporte également une analyse de la rigidification du budget de l’État pour l’année 2025 et les suivantes, du fait de l’accumulation d’engagements pluriannuels de natures diverses, qui représentent d’ores et déjà près de trois années de dépenses ministérielles hors masse salariale pour les seuls restes à payer déjà comptabilisés.
 
@@ -350,7 +342,6 @@ Le présent chapitre examine successivement le déficit budgétaire de 2024 et l
 Le déficit budgétaire constaté en exécution s’élève à - 155,9 Md€ en 2024. Bien qu’en diminution par rapport à 2023 (- 173,0 Md€), il est supérieur à la prévision de la loi de finances initiale pour 2024 (- 146,9 Md€). Ce déficit reste très éloigné du niveau constaté avant la crise sanitaire (- 92,7 Md€ en 2019) et est même supérieur à celui de l’année 2022 (- 151,4 Md€), marquée par le déclenchement de la guerre en Ukraine et la montée de l’inflation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En comptabilité nationale, le déficit de l’État s’établit à 152,3 Md€2, soit l’équivalent de 5,2 points de produit intérieur brut. Il est quasiment inchangé en euros courants par rapport à 2023, où il avait atteint 151,9 Md€.
 
@@ -383,7 +374,6 @@ Analyser le niveau atteint par le déficit budgétaire implique cependant de rev
 [^3]: 3 Avis n° 2023-8 du 22 septembre 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 De plus, il convient de relever le paradoxe qui a vu le Gouvernement réviser sa prévision de croissance à 1,0 % dès le mois de février 2024 sans déposer pour autant de projet de loi de finances rectificative (PLFR), qui seul aurait permis d’actualiser les prévisions de recettes et les plafonds de dépenses. La moins-value de recettes fiscales héritée de l’exercice 2023, elle aussi connue en début d’année, aurait déjà dû justifier à elle seule un tel PLFR eu égard à son impact par « effet de base » sur l’exécution 2024.
 
@@ -432,7 +422,6 @@ Le volume total de la charge de la dette est en effet inférieur de 2,1 Md€ à
 Le solde des comptes spéciaux (hors opérations avec le Fonds monétaire international) s’est établi à - 2,4 Md€, en amélioration de 2,8 Md€ par rapport à l’exécution de 2023 et de 3,4 Md€ par rapport à la prévision de la LFI 2024. Ce résultat est surtout le fait des comptes de concours financiers.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t210 pages=28 -->
 - **Titre** : Tableau n° 2 : solde détaillé des comptes d’affectation spéciale et des comptes de concours financiers
@@ -487,7 +476,6 @@ En 2024, les recettes fiscales nettes de l’État se sont élevées à 325,7 Md
 Cette légère hausse, qui fait suite à une nette baisse en 2023 (- 7,4 Md€, soit - 2,2 %), est due à l’évolution positive des recettes d’impôt sur les sociétés (+ 0,6 Md€, soit + 1,1 %), de la TVA (+ 1,6 Md€, soit + 1,7 %) et surtout des autres recettes fiscales (+ 2 Md€, soit + 3,1 %). En revanche, les recettes d’impôt sur le revenu (- 0,6 Md€, soit - 0,7 %) et de la fraction « produits énergétiques » de l’accise sur les énergies (- 0,8 Md€, soit - 4,8 %) sont en baisse.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t210 pages=30 -->
 - **Titre** : Tableau n° 3 : prévision et exécution des recettes fiscales nettes de l’État en 2024, Md€
@@ -538,7 +526,6 @@ La tenue des dépenses par rapport à la LFI 2024 correspond d’abord à une ba
 [^4]: 4 Les dépenses non pilotables sont composées des crédits évaluatifs : les appels en garantie de l'État, la charge de la dette et trésorerie de l'État, la charge de la dette de SNCF Réseau reprise par l'État, les remboursements et dégrèvements d'impôts locaux.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 1 - Une LFI 2024 qui manquait d’ambition en matière de dépense
 
@@ -589,7 +576,6 @@ Cette réduction des dépenses a reposé essentiellement sur des économies conj
 En premier lieu, le Gouvernement a bénéficié en cours de gestion de plusieurs événements extérieurs, qui ont contribué à diminuer les dépenses de l’État d’au moins 3,4 Md€ : la charge de la dette en comptabilité budgétaire a été inférieure de 2,1 Md€ à la prévision initiale, notamment grâce à la baisse de l’inflation, qui a minoré la charge d’indexation des titres indexés ; l’appel à projets « hydrogène décarboné »6 a été reporté à 2025 faute de maturité de la filière (0,7 Md€) ; le dispositif « aide au carburant », budgété à hauteur de 0,6 Md€, n’a pas été déployé du fait du recul des prix à la pompe. Les crédits correspondants ont donc pu être annulés en 2024 sans impact sur les politiques concernées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Par ailleurs, le Gouvernement a opéré plusieurs prélèvements sur la trésorerie de ses opérateurs, pour un montant total de 2,7 Md€7. Il a également mobilisé le solde comptable du compte d’affectation spéciale Participations financières de l’État pour 1,5 Md€. Ce type d’opération réduit de manière ponctuelle les dépenses du budget général de l’État, mais ne peut être réalisé qu’une seule fois.
 
@@ -620,7 +606,6 @@ L’écart entre le solde budgétaire et le résultat comptable s’explique par
 Source : Cour des comptes d’après le compte général de l’État
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En premier lieu, certaines opérations d’investissement ont un impact en comptabilité budgétaire mais n’en ont pas sur le solde en comptabilité générale, car elles sont directement inscrites au bilan (acquisitions d’actifs, dépenses relatives aux participations financières de l’État). Ces opérations représentent un montant cumulé de 16,2 Md€, qui allège d’autant le solde en comptabilité générale. En sens inverse, les dotations aux amortissements (7,3 Md€) pèsent sur le résultat en compatibilité générale, mais pas sur le solde budgétaire puisqu’elles ne correspondent pas à des décaissements.
 
@@ -655,7 +640,6 @@ S’il est impossible de rapprocher en toute rigueur les montants eux-mêmes, ce
 [^10]: 10 Sauf précision contraire, le montant des charges est présenté en net après déduction des produits y afférant (produits de fonctionnement déduits des charges de fonctionnement par exemple).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## III - Une situation financière de l’État qui se détériore, marquée par un endettement toujours croissant
 
@@ -694,7 +678,6 @@ En 2024, le besoin de financement de l’État mesuré en comptabilité budgéta
 Source : Cour des comptes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le besoin de financement constaté en 2024 est supérieur de près de 8,5 Md€ aux prévisions de la LFI pour 2024 (297,2 Md€). Cette dégradation s’explique principalement par l’augmentation du déficit à financer (+ 9,0 Md€).
 
@@ -746,7 +729,6 @@ Pour faire face à ses besoins de trésorerie de court terme entre deux émissio
 [^12]: 12 Le différentiel avec les –8,5 Md€ s’explique la gestion du supplément d’indexation sur les coupons courus des OAT indexées émises dans l’année. 13 Tires de maturité inférieure à un an et dont les intérêts sont versés à l’émission.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 b) … et destiné majoritairement au fonctionnement
 
@@ -805,7 +787,6 @@ Source : Agence France Trésor (AFT)
 [^14]: 14 La réforme du système ferroviaire décidée en 2018 s’est accompagnée de la décision de l’État de reprendre 35 Md€ de dette de SNCF Réseau, dont 25 Md€ en 2020 et 10 Md€ en 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Alors que se sont amenuisées les sources annexes de financement (primes nettes, dépôts des correspondants), le besoin de financement de l’État repose désormais quasi exclusivement sur l’endettement de marché, y compris à court terme. Cette dépendance se renforce dans un contexte de double vulnérabilité. En premier lieu, la moindre capacité à utiliser les ressources de financement alternatives à l’endettement intervient alors que les émissions nettes de dette – qui sont donc le volume de titres que les investisseurs doivent acheter chaque année – sont à un pic historique.
 
@@ -838,7 +819,6 @@ Sur ce total, le changement le plus notable est le renforcement progressif des i
 [^15]: 15 Les taux allemands sont considérés comme un actif « sans risque » à l’échelle européenne, à l’aune duquel sont comparés les autres taux. 16 Après l’adoption du budget pour 2025, une détente des taux français est intervenue. 17 En 2023, la charge de la dette de l’État au sens du programme 117 atteignait 53,87 Md€ et celle de la dette de la SNCF 0,91 Md€. 18 Montant des intérêts bruts, sur OAT et BTF, hors recettes liées aux coupons courus.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La baisse de la charge budgétaire de la dette totale s’explique uniquement par celle de la charge d’indexation des titres indexés, de 15,8 Md€ en 2023 à 6,9 Md€ en 202419, qui, contrairement aux intérêts, ne représente pas une charge décaissée. La cause de la diminution de la charge de la dette n’est donc pas à rechercher dans une amélioration de la situation financière de l’État, au contraire, mais dans la donnée exogène que constitue la baisse de l’inflation en 2024, qui a permis de diminuer la charge relative aux titres indexés.
 
@@ -869,7 +849,6 @@ En 2024, l’augmentation de la provision liée à l’évolution de l’inflati
 [^20]: 20 D’après l’article 125 de la LFI pour 2000, la charge d’indexation budgétaire est calculée par rapport aux dates de coupon alors qu’en comptabilité générale, la clôture de l’exercice est la date prise en compte.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -910,7 +889,6 @@ En 2024, les recettes nettes du budget général de l’État se sont élevées 
 Les recettes nettes du budget général ont augmenté de 3,1 Md€ par rapport à 2023 et sont inférieures de 22,5 Md€ à la prévision de la loi de finances initiale. Cet écart à la prévision provient pour l’essentiel des recettes fiscales (- 22,8 Md€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t198 pages=52 -->
 - **Titre** : Tableau n° 9 : recettes du budget général de l’État en 2024, Md€
@@ -957,7 +935,6 @@ Les produits dits « régaliens »23 s’établissent à 345,6 Md€ en 2024, co
 [^22]: 22 Les recettes fiscales nettes, non fiscales et les fonds de concours et attributions de produits s’élèvent à 357, 2 Md€ en comptabilité budgétaire fin 2024. Les retraitements pour passer aux produits en comptabilité générale s’élèvent à 44,1 Md€ en 2024. 23 Ils sont présentés en net des remboursements et dégrèvements. 24 Ces sanctions sont comptabilisées en recettes non fiscales dans le budget général. En 2024, elles sont plus importantes en comptabilité générale car elles intègrent 1,1 Md€ de sanctions relatives à des décisions de décembre 2024 pour lesquelles l’encaissement n’interviendra qu’en septembre 2025.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les produits d’intervention correspondent aux contributions reçues de
 
@@ -986,7 +963,6 @@ Ce léger ressaut est nourri par l’évolution positive des recettes d’impôt
 [^25]: 25 Issu de l’ordonnance n° 2021-1843 du 22 décembre 2021, le code des impositions sur les biens et services prévoit, en son article L. 312-1, une accise sur les énergies, due pour les usages, en tant que carburant et en tant que combustible, de l’électricité, du gaz naturel, des charbons, et des produits énergétiques autres que le gaz naturel et les charbons. En application de cet article, les taxes intérieures de consommation sur l’électricité (taxe intérieure de consommation finale sur l’électricité, TICFE), sur les gaz naturels (taxe intérieure de consommation sur les gaz naturels, TICGN), sur les charbons (taxe intérieure de consommation sur les houilles, lignites et coques, TICC), et sur les produits énergétiques (taxe intérieure de consommation sur les produits énergétiques, TICPE) sont remplacées par les quatre fractions de l’accise sur les énergies, respectivement sur l’électricité, les gaz naturels, les charbons et les produits énergétiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t198 pages=56 -->
 - **Titre** : Tableau n° 11 : recettes fiscales nettes de l’État, Md€
@@ -1028,7 +1004,6 @@ Note de lecture : l’élasticité élevée en 2009 et en 2020 ne traduit pas un
 [^26]: 26 L’évolution spontanée désigne l’évolution des recettes fiscales à législation constante, en neutralisant les effets des changements de législation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le repli spontané des recettes fiscales nettes résulte notamment de celui de l’impôt sur le revenu et de l’impôt sur les sociétés, ainsi que de la faible progression spontanée de la TVA nette.
 
@@ -1066,7 +1041,6 @@ La TVA ne progresse que faiblement à législation inchangée en 2024 (+ 0,9 %).
 28 La hausse de l’excédent brut d’exploitation (EBE) des sociétés non financières est estimée à 14,8 % en 2023. 29 Sur la base des comptes trimestriels détaillés publiés par l’Insee le 28 février 2025, l’EBE des SNF a reculé de 0,8 % en 2024. 30 L. Bach, Faibles recettes de l’impôt sur les sociétés : qui aurait pu prédire ?, Institut des politiques publiques, novembre 2024. 31 L’indice des prix à la consommation des produits pétroliers a reculé de 4,7 % en moyenne annuelle en 2024. 32 L’indice des prix à la consommation a augmenté de 2,0 % en 2024, après 4,9 % en 2023 (données Insee). 33 La notion d’emplois taxables renvoie à l’assiette macroéconomique simulée de la TVA, reconstituée à partir des prévisions de consommation des ménages, de consommations intermédiaires et d’investissement hors taxe. 34 Entre 2023 et 2024, les remboursements de crédits de TVA ont crû de 74,0 Md€ à 75,2 Md€ (+ 1,7 %). Cette évolution est très inférieure à celle des demandes de remboursements de crédits de TVA déposées par les entreprises (+ 7,4 % selon les dernières données disponibles), du fait de l’analyse, par les services de la DGFiP, de leur conformité à la législation fiscale qui peut conduire à une réduction des montants effectivement remboursés, liée au rejet partiel ou total de certaines demandes ou à un différé de traitement budgétaire. Voir sur ce point la note d’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements (Cour des comptes, avril 2025). 35 Entre 2023 et 2024, les recettes brutes de TVA, tous bénéficiaires confondus (y compris les montants transférés aux collectivités territoriales, à la sécurité sociale et à l’audiovisuel public) ont augmenté de 286 à 289,2 Md€ (+ 1,1 %).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 dans un contexte de rebond à la fois de la croissance et de l’inflation, a conduit à une augmentation du stock de créances de TVA. Dans un contexte de hausse des charges d’intérêts des entreprises36, ces créances de TVA ont été mobilisées par les entreprises pour soutenir leur trésorerie, au détriment de celle de l’État. D’après le Gouvernement, des effets de composition entre les trois taux de TVA ont également pu jouer. Les données qui permettront une analyse précise des effets de structure37 ne sont pas encore disponibles.
 
@@ -1106,7 +1080,6 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 [^39]: 39 Le montant de 0,5 Md€ correspond intégralement à un ajustement technique qui vise à conserver des évolutions spontanées de TVA par sous-secteur équivalentes. En effet, les transferts de TVA étant des fractions, et les mesures nouvelles étant affectées en première approche à l’État, un ajustement de la répartition de l’effet des mesures nouvelles par sous-secteur est opéré. 40 Ce transfert remplace des dotations antérieures si bien que son impact sur le solde du budget de l’État est neutre. 41 Agence de financement des infrastructures de transport en France.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Après les importantes affectations de fiscalité intervenues, à compter de 2018, au bénéfice des organismes de protection sociale42, des collectivités territoriales43 et des entreprises de l’audiovisuel public44, les mesures de transfert de TVA subissent peu d’évolutions et se maintiennent donc à un niveau très élevé. Le montant de TVA affecté à l’audiovisuel public a connu cependant une augmentation de 0,2 Md€, qui l’a porté à hauteur de 4 Md€. Cette affectation avait été critiquée, dès 2023, tant par la Cour45, que par le Conseil des prélèvements obligatoires (CPO), lequel recommandait « d’éviter les affectations de TVA en dehors du champ des organismes de protection sociale et des collectivités territoriales » 46. Si l’article 2 de la LOLF a été modifié, en 202447, afin de consolider la base juridique de ce mécanisme d’affectation d’une fraction de la TVA au secteur de l’audiovisuel public, il n’en constitue pas moins une singularité en Europe.
 
@@ -1133,7 +1106,6 @@ Les modifications des règles d’assiette ou de calcul de l’impôt ont entra�
 [^48]: 48 L’une d’entre elles, l’augmentation du tarif du gazole non routier agricole de 3,86 € à 6,71 € par mégawattheure, n’a pas été appliquée, l’administration mettant en œuvre par anticipation dès 2024 la baisse annoncée par le Premier ministre en janvier 2024 mais actée rétroactivement dans la LFI 2025. 49 Ces effets sont liés aux modifications de l’assiette de certains impôts du fait des changements de taux affectant d’autres impositions. Par exemple, l’augmentation des tarifs de la composante « électricité » de l’accise sur les énergies engendre un effet retour négatif sur les recettes d’impôt sur les sociétés, dès lors qu’elle se répercute sur les charges des entreprises, et donc sur leur bénéfice fiscal.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 - les mesures issues des lois de finances antérieures à la loi de finances pour 2024, qui ont continué à produire des effets en 2024 (+ 1,3 Md€) ;
 
@@ -1160,7 +1132,6 @@ Source : Cour des comptes
 Cet écart de - 22,8 Md€ par rapport à la loi de finances initiale dépasse celui observé en 2023, qui avait atteint - 5,3 Md€. Depuis cinq ans, dans l’ensemble, les écarts entre l’exécution et la prévision des recettes fiscales nettes en loi de finances sont importants, sans toutefois de biais systématique, à la hausse ou à la baisse, dans les prévisions. Après la chute observée en 2020, l’exécution s’est révélée très supérieure aux prévisions en 2021 et 2022, puis inférieure au cours des deux dernières années, particulièrement en 2024. Une partie de cet écart est liée au caractère exceptionnel de la période récente, marquée par la crise sanitaire, le rebond post-confinements, la crise inflationniste et la forte hausse des taux d’intérêt. Un élément peut toutefois être souligné : alors qu’en 2023, la prévision s’était dégradée au fil des mois, affichant un écart très important par rapport à l’exécution en loi de fin de gestion (LFG), elle s’est améliorée au cours de l’année 2024, renouant ainsi pour la première fois depuis 2020 avec les précisions constatées en amont de la crise sanitaire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : écarts entre l’exécution et les prévisions (LFI, LFR de fin d’année et LFG) pour les recettes fiscales nettes (en %)
 
@@ -1196,7 +1167,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### 1 - Un effet de base défavorable du fait des résultats de l’année 2023
 
@@ -1250,7 +1220,6 @@ Source : Cour des comptes
 [^53]: 53 L’élasticité des recettes fiscales correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB. 54 L’élasticité était alors attendue à 0,2 en 2023. Elle a finalement atteint - 0,1 en exécution.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Le détail par impôt montre que l’effet de la révision spontanée se concentre sur trois grands prélèvements.
 
@@ -1283,7 +1252,6 @@ Les principales révisions concernent la contribution sur la rente infra-margina
 [^57]: 57 Cour des Comptes, La prévision des recettes fiscales de l’État entre 2014 et 2023, décembre 2024. 58 Deux phénomènes se sont conjugués s’agissant de la CRI : d’une part, son maintien, voté lors du débat parlementaire, en loi de finances initiale pour 2024 ; d’autre part, une erreur de prévision sur le solde des versements au titre de 2023 dus en juillet 2024. 59 La loi de finances initiale pour 2024 prévoyait la faculté pour le Gouvernement d’augmenter le taux de la TICFE en 2024, mais aucune hypothèse de hausse n’avait été intégrée dans les chiffres de recettes et de solde de l’article liminaire. Le Gouvernement a finalement relevé le taux de la TICFE au 1er février 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En matière de recettes, l’exercice 2024 présente deux traits saillants qui appellent à la vigilance.
 
@@ -1314,7 +1282,6 @@ Ces recettes se distinguent des recettes de fonds de concours, qui désignent le
 Enfin, la procédure des attributions de produits correspond aux recettes tirées de la rémunération des prestations régulièrement fournies par certains services de l’État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 #### A - Des versements de l’Union européenne au titre du plan de relance en diminution
 
@@ -1361,7 +1328,6 @@ Cette progression s’explique essentiellement par trois facteurs : l’évoluti
 [^60]: 60 Le coût définitif des dépenses fiscales d’une année N est donné par le PLF de l’année N+2.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Surtout, l’ampleur de l’impact des changements de méthode illustre la difficulté à suivre dans le temps et évaluer avec précision le coût des dépenses fiscales (classements dans la notion même de « dépense fiscale », méthodes d’évaluation des coûts). Elle étaye également un constat sans appel : les dépenses fiscales sont globalement sous-évaluées et, à chaque fois que les méthodes d’évaluation progressent et s’affinent, elles révèlent un coût plus élevé qu’attendu.
 
@@ -1384,7 +1350,6 @@ Source/note : PLF 2024 et 2025, retraitement Cour des comptes * Dépenses fiscal
 Le volume des dépenses fiscales, s’il croît à un rythme modéré, semble néanmoins s’inscrire dans une dynamique continue que rien ne vient interrompre, d’autant que les modestes tentatives de plafonnement ou de modération introduites par les lois de programmation des finances publiques successives se sont non seulement révélées inopérantes mais ont de surcroît été affaiblies par les deux dernières de ces lois. La Cour en a établi un bilan détaillé dans sa note thématique Piloter et évaluer les dépenses fiscales publiée en juillet 2023.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t210 pages=78 -->
 - **Titre** : Tableau n° 16 : dépenses fiscales de 2023 à 2024 et dépenses fiscales rapportées aux recettes fiscales nettes et au produit intérieur brut
@@ -1427,7 +1392,6 @@ L’évaluation du coût des dépenses fiscales et de leur évolution dans le te
 S’agissant de la convention de calcul du montant des dépenses fiscales associées à la TVA, la Cour réitère sa recommandation de réintégrer l’ensemble des dépenses fiscales relatives à la TVA dans le total des dépenses fiscales présenté dans le PLF.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -1452,7 +1416,6 @@ Les dépenses nettes y compris sur fonds de concours61 du budget général se so
 [^61]: 61 Le périmètre retenu pour l’ensemble du chapitre III est celui des dépenses du budget général, nettes des remboursements et dégrèvements d’impôts d’État. À l’issue de la réforme de la Lolf opérée par la loi de modernisation des finances publiques du 18 décembre 2021, ce périmètre intègre désormais les remboursements et dégrèvements d’impôts locaux. 62 Par convention, c’est l’évolution du déflateur du PIB, plus pertinent pour l’analyse de la soutenabilité des finances publiques, qui est prise en compte pour calculer les évolutions de la dépense en volume. Ce déflateur est appliqué à la totalité des dépenses de l’État même si celles-ci ne sont pas toutes soumises à l’inflation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### Graphique n° 20 : dépenses nettes de l’État, Md€ courants
 
@@ -1467,7 +1430,6 @@ Le pilotage de la dépense au cours de l’année 2024 a été serré mais il a 
 Les décisions prises en début de gestion 2024 apparaissent insuffisamment prudentes et, à tout le moins, peu étayées par une analyse fine des sur- et sous-budgétisations. La répartition des annulations et surgels entre ministères a manqué de transparence.
 
 <!-- p. 83 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 83 -->
 
 Les arbitrages rendus à partir de juin pour préparer la fin de gestion 2024 ont entretenu un pilotage des dépenses de l’État à coups de « rabot », alors qu’il était désormais trop tard pour rattraper l’absence de réformes structurelles en LFI. Cette méconnaissance des marges de manœuvre réellement disponibles sur le budget de l’État a permis de maîtriser pour partie la dépense mais n’a pas débouché sur une contribution durable de la dépense à la réduction du déficit.
 
@@ -1484,7 +1446,6 @@ L’article 14 de la LOLF prévoit que « Afin de prévenir une détérioration 
 [^63]: 63 Cf. rapport accompagnant le décret du 21 février 2024. 64 Le montant cumulé des annulations réalisées par voie règlementaire ne peut dépasser 1,5 % des crédits ouverts en lois de finances initiale et rectificative afférentes à l’année en cours, plafond incluant les annulations prises par décret d'avance, c’est-à-dire en cas d’urgence. 65 Le gel correspond à la réserve de précaution effectuée en début d’année : une partie des crédits est « gelée », c’est-à-dire rendue inutilisable sans une décision explicite du ministère des finances. Le surgel correspond à un gel supplémentaire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Par ailleurs, aux termes de l’article 34 de la LOLF, les « crédits
 
@@ -1505,7 +1466,6 @@ Le deuxième facteur est lié à la contrainte tirée du choix de ne pas recouri
 [^66]: 66 Les programmes 381 - Allègements du coût du travail en agriculture ; 149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt ; 177 - Hébergement, parcours vers le logement et insertion des personnes vulnérables ont été dispensés d’annulations, tandis que seul le programme 101 - Accès au droit et à la justice a été exonéré de surgel.
 
 <!-- p. 85 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 85 -->
 
 Enfin, le troisième facteur, tiré de ce que la LFI ne comportait aucune mesure structurelle, est qu’une maîtrise de la dépense par « rabot » budgétaire transversal s’est imposée de fait, en lieu et place d’une stratégie de réduction de la dépense publique fondée sur des économies pérennes ciblées. Dans cette optique, plus la mise sous tension était forte en début d’année et plus les dépenses de l’État pouvaient être contenues.
 
@@ -1524,7 +1484,6 @@ Les crédits « surgelés » n’étaient en réalité pas tous annulables : 8,6
 Dans ces conditions, il n’est pas possible de reconstituer la chronologie des décisions, entre juillet et novembre, qui ont conduit au point d’atterrissage en dépenses et donc du solde budgétaire de 2024.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 En fin d’année, les annulations de crédits gelés par la loi de fin de gestion (LFG), soit 6,5 Md€, ont essentiellement permis de couvrir les divers surcoûts budgétaires (4,6 Md€) intervenus en cours d’année et qui n’avaient pu être couverts par des redéploiements internes67. Au total, la LFG a contribué à hauteur de 1,8 Md€ à la réduction du déficit. Ce chiffre ne représente que 10 % des crédits gelés au cours du second semestre. Si le surgel massif qui a caractérisé la gestion de la deuxième moitié de l’année a pu contribuer à ralentir la dépense, in fine son impact sur le déficit budgétaire est resté modeste.
 
@@ -1535,7 +1494,6 @@ Source : Cour des comptes sur données Chorus
 [^67]: 67 La somme des redéploiements réalisés par des décrets de transfert et de virement s’est élevée à 1,4 Md€ en 2024.
 
 <!-- p. 87 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 87 -->
 
 ##### 3 - Sur l’ensemble de l’année, des arbitrages parfois contradictoires, un traitement différencié des ministères
 
@@ -1563,7 +1521,6 @@ Pour sept de ces programmes, les ouvertures en fin de gestion ont même été su
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Autre incohérence relevée : parmi les 31 programmes ayant fait l’objet d’annulations en cours de gestion puis ayant bénéficié d’une ouverture de crédits en LFG, cinq ont finalement massivement sous-exécuté les crédits disponibles68. Pour ces programmes, la somme des crédits non consommés en fin d’année (2,1 Md€) est supérieure de 1 Md€ aux crédits ouverts en loi de fin de gestion. Soit la LFG reposait sur une prévision d’exécution erronée, soit les ouvertures sont arrivées trop tardivement. À l’inverse, sur les 84 programmes dont les crédits ont été en partie annulés en LFG (pour un total de 6,5 Md€), 70 avaient bénéficié de reports de 2023 pour un montant de 7,2 Md€.
 
@@ -1574,7 +1531,6 @@ Il en ressort des taux d’exécution extrêmement différenciés d’une missio
 [^68]: 68 Prévention, sécurité sanitaire et offre de soins ; Accompagnement des mutations économiques et développement de l'emploi ; Emploi Outre-mer ; Immigration et asile ; Préparation et emploi des forces. 69 Voir la note d’analyse de l’exécution budgétaire de la mission Solidarité, insertion et égalité des chances.
 
 <!-- p. 89 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 89 -->
 
 <!-- tableau id=p089-t210 pages=89 -->
 - **Titre** : Tableau n° 18 : taux d’exécution des crédits des missions du budget général par rapport à la LFI (hors FDC)
@@ -1619,7 +1575,6 @@ Il en ressort des taux d’exécution extrêmement différenciés d’une missio
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### B - Une gestion sous tension, qui n’a pas permis d’amorcer une réduction des dépenses de l’État
 
@@ -1649,7 +1604,6 @@ Comme en 2023, mais de façon beaucoup plus massive, le montant des crédits gel
 [^70]: 70 Les crédits évaluatifs ; les programmes de France 2030 et du plan de relance ; les crédits de la mission Crédits non répartis et de la mission Pouvoirs publics.
 
 <!-- p. 91 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 91 -->
 
 Une telle mobilisation de la réserve de précaution n’avait jamais été réalisée sur la période récente.
 
@@ -1662,7 +1616,6 @@ Ce recours massif à la réserve de précaution a permis de respecter la norme d
 D’une part, les déterminants de la répartition des efforts entre ministères sont inconnus. Alors que la réserve initiale a été appliquée de manière comparable sur l’ensemble des missions budgétaires, les surgels réalisés en février et juillet ont reposé sur une répartition nettement plus différenciée entre ministères, laissée à la discrétion des cabinets ministériels sans formalisation explicite des arbitrages. Le taux de surgel par mission s’inscrit dans une très large fourchette de 0 à 51 %.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : évolution en 2024 du taux appliqué à chacune des 34 missions entre la mise en réserve initiale et les surgels (février et juillet)
 
@@ -1673,7 +1626,6 @@ D’autre part, la répartition opérationnelle des annulations par programme, n
 [^71]: 71 Seuls deux dispositifs avaient explicitement été identifiés comme pouvant et devant faire l’objet d’économies par le gouvernement lors des annulations de février (MaPrimeRénov et l’aide publique au développement). Pour le reste, la répartition des annulations a été renvoyée aux responsables de programmes. 72 Dans son courrier du 18 mars 2024 adressé à la direction générale des collectivités locales (DGCL) et relative à la programmation initiale des crédits de la mission Relations avec les collectivités territoriales, le contrôleur budgétaire et comptable ministériel (CBCM) conclut que « la programmation des dépenses du programme [122 Concours spécifiques et administration] intègre, à ce stade, un dégel de la réserve de précaution rendant votre programmation insoutenable au regard des crédits présentés comme disponibles. Aussi votre programmation ne peut recueillir qu’un avis défavorable ». Il en va de même pour le programme 119 - Concours financiers aux collectivités territoriales et à leurs groupements. 73 Dans son avis sur le document de programmation unique (DPU) de la mission Immigration, asile et intégration, rendu le 28 juin 2024, le CBCM « note que le choix du positionnement de la provision LOPMI sur des dépenses non pilotables ne respecte pas la lettre plafond [et] fait peser des risques d’exécution et de trésorerie surtout au regard de la situation du conflit ukrainien, des conséquences budgétaires de la loi immigration non budgétées et des ressources incertaines des fonds européens ».
 
 <!-- p. 93 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 93 -->
 
 ##### 2 - Un calendrier des annulations et ouvertures de crédits qui a compliqué la gestion des dépenses
 
@@ -1690,7 +1642,6 @@ La modification de certains dispositifs sous contrainte d’annulation des créd
 [^74]: 74 Le décret d’annulation représentait 2,3 % des crédits inscrits en LFI, mais 6 % de l’assiette effectivement retenue pour sa répartition puisque des dépenses en étaient exonérées. 75 Cf. note d’analyse de l’exécution budgétaire de la mission Enseignement scolaire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Les décisions successives relatives au leasing « social » constituent
 
@@ -1705,7 +1656,6 @@ Le Gouvernement, face aux risques de dérapage du déficit 2024 devenus évident
 La complexité de la gestion 2024, les tensions en trésorerie apparues sur certains programmes et, in fine, l’exécution des dépenses de l’État près de 10 Md€ en-deçà de l’autorisation en LFI ne permettent pas pour autant de parler de « rigueur budgétaire » eu égard à la dynamique des différentes catégories de dépenses.
 
 <!-- p. 95 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 95 -->
 
 #### A - Une augmentation des dépenses de l’État, hors repli des dispositifs exceptionnels et des dépenses non pilotables
 
@@ -1730,7 +1680,6 @@ Hors repli de dispositifs exceptionnels et diminution opportune de dépenses non
 Par rapport à l’exécution 2023, les deux différences notables constatées en 2024 sont l’absence de mesures nouvelles significatives en dépense et la diminution des dépenses non pilotables, notamment de la charge de la dette.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### La méthode retenue pour calculer l’évolution tendancielle de la dépense
 
@@ -1751,7 +1700,6 @@ La gestion 2024 repose donc sur un paradoxe : le pilotage de la dépense a mis l
 Une baisse des dépenses est constatée en 2024 par rapport à l’année 2023, à hauteur de 2,4 % même si elle ne concerne pas toutes les catégories des « natures » listées dans la nomenclature budgétaire : on relève ainsi une augmentation de la masse salariale de l’État (+ 8,0 Md€ à périmètre constant), des dépenses de fonctionnement (+ 2,6 Md€) et d’investissement (+ 1 Md€) mais surtout une forte baisse des dépenses d’intervention (- 16,6 Md€) et une charge d’intérêt allégée (- 4,7 Md€).
 
 <!-- p. 97 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 97 -->
 
 <!-- tableau id=p097-t198 pages=97 -->
 - **Titre** : Tableau n° 21 : dépenses du budget général par nature, Md€
@@ -1779,7 +1727,6 @@ Portée par la hausse des dépenses des programmes 178 – Préparation et emplo
 Parmi les six missions qui voient leurs dépenses de fonctionnement se contracter en 2024, la mission Investir pour la France de 2030 affiche une baisse d’un milliard d’euros, suivie par les missions Travail et Emploi (- 0,19 Md€), Engagements financiers de l’État (- 0,15 Md€) et Plan de relance (- 0,14 Md€ soit une baisse de 59 % des crédits consommés sur un an).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### 2 - Une diminution des dépenses d’intervention
 
@@ -1798,7 +1745,6 @@ Il convient de relever que la nomenclature budgétaire par nature de dépenses n
 L’analyse de l’évolution des charges constatées dans la comptabilité générale de l’État complète d’autant plus utilement celle des dépenses enregistrées en comptabilité budgétaire qu’elle rend directement compte de la rétraction des dépenses de soutien héritées des crises sanitaire puis énergétique, et, parallèlement, de la croissance ininterrompue des autres catégories de dépenses.
 
 <!-- p. 99 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 99 -->
 
 Nettes des produits qui leur sont rattachés, les charges de l’État ont
 
@@ -1817,7 +1763,6 @@ Les charges de fonctionnement s’établissent à 236,8 Md€ fin 2024, soit une
 [^76]: 76 Sauf précision contraire, le montant des charges est présenté en net après déduction des produits y afférant (produits de fonctionnement déduits des charges de fonctionnement par exemple). 77 Si l’État a une obligation vis-à-vis d’un tiers, qu’il est au moins probable que l’extinction de celle-ci passera par une sortie de ressources et même si le montant ou l’échéance de cette sortie ne peuvent pas être fixés, une provision est enregistrée.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Les charges de personnel augmentent en comptabilité générale de
 
@@ -1842,7 +1787,6 @@ Enfin, les interventions en faveur des collectivités et des autres organisation
 [^78]: 78 Incluant, comme dans le reste du paragraphe, les dotations nettes de reprises à destination des collectivités. Ces charges n’intègrent pas les ressources fiscales des collectivités collectées par l’État pour leur compte. Elles comprennent en revanche les prélèvements sur recettes en faveur des collectivités, dont la dotation globale de fonctionnement.
 
 <!-- p. 101 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 101 -->
 
 #### B - La poursuite de la hausse de la masse salariale en raison des mesures de revalorisation décidées en 2023
 
@@ -1871,7 +1815,6 @@ En effet, la progression des effectifs de l’État se poursuit, avec 1 954 921 
 [^79]: 79 ETPT : équivalent temps plein travaillé, soit une personne qui travaille à temps plein toute l’année.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### 1 - Des difficultés à contenir la dynamique plus importante que prévue des dépenses de masse salariale
 
@@ -1886,7 +1829,6 @@ Une faible partie de cette augmentation (6 %) s’explique par le solde du gliss
 [^80]: 80 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2007 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009).
 
 <!-- p. 103 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 103 -->
 
 La dynamique de la masse salariale est principalement liée au coût des mesures salariales décidées en juin 2023, qui explique 53 % de la hausse globale de 8,0 Md€ : l’effet en année pleine de l’augmentation de 1,5 % de la valeur du point d’indice entrée en vigueur au 1er juillet 2023 (+ 0,7 Md€) et surtout le coût des mesures catégorielles décidées en 2023 (+ 3,6 Md€), comprenant l’attribution de 5 points d’indice à tous les agents à partir de janvier 2024 (+ 0,7 Md€).
 
@@ -1897,7 +1839,6 @@ Le reste de l’évolution de la masse salariale s’explique par des mesures di
 Source : Cour des comptes, données direction du budget
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Par rapport à la LFI, les crédits de rémunération consommés (hors contribution au CAS Pensions) ont été très légèrement supérieurs aux crédits prévus (+ 0,03 Md€). Ce dépassement est principalement imputable au ministère de l’intérieur et des outre-mer sur la mission Sécurités dont l’augmentation structurelle des dépenses de personnel reflète une hausse tendancielle des primes pour les forces de sécurité intérieure. Le poids des mesures indemnitaires a de surcroît été amplifié par les mesures exceptionnelles prises dans le cadre des Jeux olympiques et paralympiques et des événements survenus en Nouvelle-Calédonie. Pour permettre la liquidation de la paie en décembre, un abondement de 356 M€ sur le programme Police nationale et 48,8 M€ sur le programme Gendarmerie, complété par un transfert de crédits de CAS Pensions, ont été nécessaires.
 
@@ -1910,7 +1851,6 @@ Les difficultés constatées proviennent notamment d’une insuffisante prise en
 [^81]: 81 Cf. note d’analyse de l’exécution budgétaire de la mission Crédits non répartis.
 
 <!-- p. 105 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 105 -->
 
 ##### 2 - Une poursuite de la hausse des effectifs nécessitant une plus grande vigilance sur le respect des schémas d’emplois
 
@@ -1927,7 +1867,6 @@ L’exécution des schémas d’emplois aboutit à une croissance globale de 6 7
 [^82]: 82 La trajectoire croissante en effectifs est inscrite dans la loi du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur pour 2023-2027 ; dans la loi de programmation militaire du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 ; et dans la loi du 20 novembre 2023 d’orientation et de programmation du ministère de la justice pour les années 2023 à 2027. 83 Dont 3 000 ETP d’AESH, - 631 ETP dans l’enseignement public primaire et + 615 ETP dans l’enseignement public secondaire.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 <!-- tableau id=p106-t210 pages=106 -->
 - **Titre** : Tableau n° 23 : évolution des schémas d’emplois des ministères (ETP)
@@ -1959,7 +1898,6 @@ Les cibles de créations d’emplois ont été respectées par le ministère de 
 Six ministères ont dépassé le schéma d’emplois prévu en LFI 2024 : le ministère de la justice (+ 146 ETP), le ministère des armées (+ 23 ETP), le ministère de l’intérieur (+ 42 ETP), le ministère de l’enseignement supérieur (+ 33 ETP) et le ministère de l’économie et des finances. Celui-ci n’a pas réussi à réduire ses effectifs : la suppression de 127,6 ETP (soit 83,6 ETP au-delà de la cible prévue en LFI) sur la mission Gestion des finances publiques a été compensée par des recrutements plus importants que prévus sur la mission Économie (+ 135 ETP au lieu de + 11 ETP), dont une partie s’explique par un effet conjoncturel (avancement du recrutement de 60 superviseurs pour la campagne de recensement à décembre 2024 au lieu de janvier 2025).
 
 <!-- p. 107 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 107 -->
 
 À l’inverse, quatre ministères n’ont pas procédé aux recrutements prévus. Pour certains, ce décalage entre l’exécution et la prévision reflète des problèmes récurrents d’attractivité. Ainsi, le ministère de l’éducation nationale affiche un écart entre le schéma d’emplois cible et celui exécuté de - 485 ETP hors accompagnants d’élèves en situation de handicap (AESH) et de - 2 221 ETP y compris AESH.
 
@@ -1970,7 +1908,6 @@ Pour d’autres, le ralentissement du volume des recrutements s’explique par d
 Le CAS Pensions retrace l’ensemble des recettes et des dépenses des régimes de retraite et d’invalidité dont l’État a la charge. L’augmentation des dépenses du CAS Pensions (+ 5,6 %), qui se sont élevées à 67,9 Md€ en 2024, n’a pas été compensée par la dynamique des recettes (64,7 Md€ en 2024), les cotisations de l’État employeur ayant été inférieures de 579 M€ aux prévisions de la LFI. Ce décalage s’explique en partie par une sous-réalisation des schémas d’emplois de certains ministères mais aussi par un problème d’ajustement des outils de prévision des cotisations employeurs pour certains ministères (notamment le ministère de l’éducation nationale et le ministère de la transition écologique) dont les projections ne tiennent pas suffisamment compte de l’augmentation de la part des contractuels.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Le CAS présente pour la troisième année consécutive un solde déficitaire de 3,2 Md€ qui vient s’imputer sur le solde cumulé, permettant de respecter l’obligation d’équilibre imposée par la loi organique. Le solde cumulé reste positif à hauteur de 4,6 Md€ au 31 décembre 2024 (7,8 Md€ l’année précédente), ce qui équivaut à 0,81 mois de dépenses contre 1,45 en 2023.
 
@@ -1983,7 +1920,6 @@ Source : Cour des comptes, données direction du budget
 Dans ce contexte, la Cour renouvelle, dans la note d’analyse de l’exécution budgétaire concernée, sa recommandation de présenter une trajectoire d’évolution à dix ans des dépenses, des recettes et du solde du CAS Pensions ainsi que les conditions permettant de respecter l’obligation d’équilibre du compte.
 
 <!-- p. 109 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 109 -->
 
 #### C - Des investissements qui restent faibles en 2024 et orientés vers l’armement
 
@@ -2004,7 +1940,6 @@ L’actif immobilisé de l’État est passé de 1 063 Md€ fin 2023 à 1 076 M
 [^84]: 84 Certaines prérogatives de l’État peuvent difficilement être évaluées et ne sont pas retracées dans les comptes, comme la capacité de lever l’impôt. Certains actifs sont évalués par ailleurs à l’euro symbolique (biens historiques et culturels).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### Graphique n° 27 : actif immobilisé de l’État au 31 décembre 2024, Md€
 
@@ -2019,7 +1954,6 @@ Ces évolutions s’expliquent notamment par la place importante de l’armement
 La publication de la loi de finances pour 2025 le 15 février 2025 a mis fin à une situation risquée, comme en témoigne la courbe des taux d’intérêt français depuis six mois, le spread croissant avec les taux allemands constaté en fin d’année 2024 et la détente observée immédiatement après l’adoption du texte.
 
 <!-- p. 111 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 111 -->
 
 Pour autant, l’alerte lancée par la Cour dans son rapport sur la situation d’ensemble des finances publiques en février quant au caractère déterminant de l’exercice 2025 s’applique au budget de l’État. Alors que les circonstances politiques ont conduit à l’adoption d’une loi de finances moins ambitieuse en termes de réduction du déficit qu’il n’était proposé à l’automne 2024, que les prévisions de croissance pour 2025 s’assombrissent et que le contexte géopolitique pourrait exiger la programmation d’investissements de défense supplémentaires, l’inflexion des dépenses courantes de l’État apparaît encore peu marquée, d’autant que certains des reports de charge opérés de 2024 sur 2025 viendront en tout ou partie annuler l’effet des quelques économies programmées.
 
@@ -2036,7 +1970,6 @@ Le Gouvernement a par ailleurs prévu de prélever 2,6 Md€ sur la trésorerie 
 Parmi les solutions identifiées pour matérialiser une baisse de la dépense en 2025, on peut relever la diminution de 0,3 Md€ de la mission Crédits non répartis ; le recours à un financement extrabudgétaire pour financer les aides aux véhicules propres et notamment le leasing social85 ; ou encore la disparition de l’amortissement budgétaire de la dette covid, qui était encore prévu lors du dépôt du PLF 2025, mais a finalement été supprimé par amendement au Sénat, conformément à la recommandation de la Cour. Cette disparition ne peut cependant pas être considérée comme une économie, mais uniquement comme une mesure de périmètre.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Quelques dispositifs ont bien été identifiés par le Gouvernement comme pouvant faire l’objet d’économies (baisse des aides à l'apprentissage, de l’aide publique au développement, révision des modalités de soutien à l’acquisition de véhicules électriques, économies sur le service national universel, possible fusion d’opérateurs). Mais dans son avis sur le budget 2025, le HCFP a estimé que l’essentiel des économies allait être réalisé par « rabot »86.
 
@@ -2049,7 +1982,6 @@ Un ensemble de textes règlementaires a été publié pour mettre en place la ge
 [^85]: 85 Les crédits inscrits dans le PLF 2025 pour financer le leasing social ont été réduits à 970 M€85, soit une baisse de 530 M€ par rapport aux crédits ouverts en LFI 2024 (1 500 M€) qui s’étaient révélés insuffisants. Selon la direction du budget, cette diminution de crédits pourrait être compensée par un financement extrabudgétaire du leasing par les certificats d’économies d’énergie (CEE). Voir note d’analyse de l’exécution budgétaire Écologie, développement et mobilité durables. 86 HCFP, avis du 29 janvier 2025 sur le projet de loi de finances pour 2025 modifié : « Les économies, partiellement documentées à ce jour, reposent pour partie sur des mesures ciblées mais essentiellement sur des coupes uniformes de crédits (ce qu’on appelle communément un « coup de rabot ») qui compenseraient par ailleurs des hausses de dépenses survenues depuis les prévisions d’octobre, notamment des dépenses circonstancielles pour l’Outre-mer et une révision à la hausse des dépenses liées à l’énergie. Ces économies comporteraient notamment des objectifs de baisse de 10 % du coût des achats publics (- 3 Md€) et des mesures d’économie ciblées notamment sur la politique de l’emploi et la fin du « quoi qu’il en coûte » (- 2 Md€). L’atteinte de ces objectifs est possible, mais exigeante : elle laisse très peu de marges pour financer des dépenses imprévues qui s’avéreraient nécessaires en cours d’année. ».
 
 <!-- p. 113 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 113 -->
 
 La circulaire du 12 décembre 2024 a notamment précisé que ce
 
@@ -2068,7 +2000,6 @@ Ces dispositions constituent le fondement organique du principe de l’annualit�
 [^87]: 87 L’article 15 de la Lolf autorise le report de crédits non consommés en fin d’année sur l’année suivante dans la limite de 3 % des crédits initiaux du programme concerné (sauf dérogation dûment motivée en loi de finances) avec la condition que le total des reports n’excède pas 5 % des crédits ouverts par la loi de finances de l’année. Il peut être dérogé à ce second plafond par une disposition en loi de finances en cas de nécessité impérieuse d’intérêt national.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ##### 1 - Des sous-consommations de crédits massives depuis 2020
 
@@ -2087,7 +2018,6 @@ Le même procédé a été utilisé sur l’exercice 2024 : 16,1 Md€ (13,5 Md�
 [^88]: 88 Y compris fonds de concours. 89 Sur de nombreux programmes, les reports dépassent le plafond de droit commun de 3 % des crédits initiaux, sur la base d’une disposition spécifique de la loi de finances pour 2024 (article 176). Une disposition comparable existe dans la LFI pour 2025 (article 148).
 
 <!-- p. 115 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 115 -->
 
 Sur un périmètre plus large intégrant les reports sur budgets annexes et comptes spéciaux, le volume total des crédits reportés suit la même tendance, partant de 28,9 Md€ de 2022 sur 2023 pour décroître à 23,5 Md€ de 2023 à 2024 et à 16,8 Md€ de 2024 à 2025.
 
@@ -2117,7 +2047,6 @@ Ces choix ont aussi eu pour conséquence de présenter dans les tableaux d’éq
 [^90]: 90 Autorisations d’engagements affectées non engagées. 91 Dans les lois de finances rectificatives et de fin de gestion, les tableaux d’équilibre présentent les variations par rapport à la précédente loi de finances.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Sur les années 2021, 2022, 2023 et 2024, compte tenu du montant très élevé de reports, les crédits ouverts dans les lois de finances de l’année (LFI, LFR et LFG) ne reflétaient qu’imparfaitement la prévision de dépenses de l’année, même si les exposés des motifs des LFR pour 2021 et 2022 présentaient des prévisions tenant compte des reports de crédit et mentionnaient donc des montants de dépenses plus élevés et des soldes plus dégradés.
 
@@ -2136,7 +2065,6 @@ Les restes à payer (A) correspondent en effet aux dépenses qui ont déjà ét�
 [^92]: 92 Ce qui revient implicitement à supposer que les consommations de reports de crédits de l’année antérieure seront compensées par des sous-consommations de crédits de l’année.
 
 <!-- p. 117 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 117 -->
 
 À ces deux premiers cercles de dépenses futures déjà précisément quantifiées s’ajoute un troisième ensemble aux contours plus flous qui correspond à divers plans, programmes ou contrats pluriannuels (C), dont la portée juridique est variable mais qui obèrent d’ores et déjà les marges de manœuvre futures si l’État honore les engagements correspondants.
 
@@ -2147,7 +2075,6 @@ Source : Cour des comptes. Les restes à payer sont comptabilisés hors amortiss
 [^93]: 93 Les charges à payer correspondent aux dépenses dont le service a été fait mais sans décaissement, généralement du fait des délais induits par la chaîne de paiement. Cette dépense certaine et exigible est soldée au début de l’exercice suivant. Les reports de charge sont constitués des dettes envers les fournisseurs, notamment les factures non parvenues, et des charges à payer.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 En 2024, les obligations financières de l’État, inscrites ou non dans la comptabilité, s’échelonneraient ainsi entre 479 Md€ et 534 Md€, indépendamment des provisions et des autres engagements hors bilan de la comptabilité générale94.
 
@@ -2166,7 +2093,6 @@ Ces engagements hors bilan, qui s’élèvent à 3 900 Md€ en 2024, sont de pl
 [^94]: 94 Les provisions pour risques et charges s’élèvent à 161,5 Md€, dont par exemple celle de 8,2 Md€ induite par le contentieux engagé par EDF. 95 Suivant les articles 27 et 54 de la LOLF. 96 Le classement en hors bilan venant de l’incertitude sur le montant du décaissement, de sa probabilité de survenance et de sa temporalité.
 
 <!-- p. 119 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 119 -->
 
 ##### 1 - Des restes à payer portés par sept missions
 
@@ -2181,7 +2107,6 @@ La mission Défense porte près de la moitié des restes à payer (99 Md€) du 
 [^97]: 97 Cour des comptes, note d’analyse de l’exécution budgétaire Défense, avril 2025.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Concernant les autres lois de programmation, la mission Justice comprend 11,4 Md€ de restes à payer, soit 4,8 Md€ de plus depuis 2018, du fait des opérations immobilières et du renouvellement de contrats de longue durée pour l’entretien, l’hébergement et la restauration des prisons98 jusqu’en 2031. La mission Aide publique au développement voit ses restes à payer stabilisés, à 14 Md€, après un doublement depuis 2018 des aides économiques et financières bilatérales99, dont 6,3 Md€ seront payées au-delà de 2027. La mission Sécurités comprend 5,9 Md€ de restes à payer, au titre de ses programmes immobiliers (Issy-les-Moulineaux, Levallois, etc.), des marchés pluriannuels de fonctionnement ou des équipements, notamment aéronautiques100.
 
@@ -2192,7 +2117,6 @@ La mission Écologie, développement et mobilité durables affiche 13,9 Md€ de
 [^98]: 98 Cf. note d’analyse de l’exécution budgétaire Justice, avril 2025. 99 Cf. note d’analyse de l’exécution budgétaire Aide publique au développement, avril 2025. 100 Cf. note d’analyse de l’exécution budgétaire Sécurités, avril 2025. 101 Cf. note d’analyse de l’exécution budgétaire Investir pour la France en 2030, avril 2025. 102 Cf. note d’analyse de l’exécution budgétaire Écologie, développement et mobilité durables, avril 2025. 103 Cf. Cour des comptes, L’agence de financement des infrastructures de transport de France, observations définitives, mars 2023.
 
 <!-- p. 121 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 121 -->
 
 Classiquement, la mission Travail et emploi est concernée par 9 Md€ de restes à payer, notamment pour les aides à l’apprentissage et les pactes régionaux d’investissement dans les compétences. Ce niveau relativement stable, en dépit d’une légère réduction de 0,6 Md€ par rapport à 2023, traduit le « soclage » de dépenses qui devraient être normalement corrélées à la situation du marché de l’emploi104.
 
@@ -2209,7 +2133,6 @@ En tenant compte des échéanciers actuels, le paiement des restes à payer vena
 [^104]: 104 Cf. note d’analyse de l’exécution budgétaire Travail et emploi, avril 2025. 105 Cour des comptes, note d’analyse de l’exécution budgétaire Plan de relance, avril 2025. 106 Les crédits ministériels sont les crédits ouverts dans les missions du budget général, à l’exception des engagements financiers de l’État ainsi que des remboursements et dégrèvements. 107 Les dépenses de personnel ne peuvent donner lieu, sauf exceptions (27 629 € en 2024), à des restes à payer, en vertu de l’article 128 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Graphique n° 30 : échéancier de paiements des restes à payer, Md€
 
@@ -2226,7 +2149,6 @@ Les autorisations d’engagement qui « constituent la limite supérieure des d�
 [^108]: 108 Ce montant tient compte du « taux de chute » des crédits, qui ne seront pas mobilisés, notamment pour les missions Plan de relance et Travail et emploi.
 
 <!-- p. 123 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 123 -->
 
 Sauf annulation, les autorisations d’engagement affectées non engagées constituent des dépenses futures, non encore retracées dans les restes à payer. La mission Défense est principalement concernée du fait du rythme d’ouverture des tranches fonctionnelles des plus grosses opérations d’armement. Ses autorisations d’engagement affectées non engagées, constituant à moyen terme de futurs restes à payer en sus des 99 Md€ comptabilisés en 2024, s’élèvent à 32,6 Md€.
 
@@ -2247,7 +2169,6 @@ La contractualisation avec des tiers, opérateurs, sociétés ou collectivités 
 [^109]: 109 Tous les opérateurs disposent d’un contrat d’objectif et de performance. Cependant, pour 190 d’entre eux, principalement des établissements d’enseignement supérieur, le contrat est arrivé à échéance fin 2024, voire avant. Ce constat est sans incidence sur l’engagement pluriannuel de l’État envers ces opérateurs.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 - les projets de contrats d’objectifs et de moyens de l’audiovisuel public pour 2024 à 2028, qui concernent quatre sociétés (France Télévisions, Radio France, France Médias Monde et l’Institut national de l’audiovisuel), s’élèvent à 16,7 Md€, soit 4,1 Md€ par an ;
 
@@ -2274,7 +2195,6 @@ Le deuxième sous-ensemble de ces quasi-engagements est constitué des lois de p
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 125 -->
 
 Les trajectoires prévues dans les lois de programmation correspondent à une hausse des dépenses de 5,1 Md€ en 2024, soit 5,4 %, du fait des missions Défense (3,3 Md€), Sécurités et Immigration, asile et intégration (1,5 Md€), et Justice (0,8 Md€), avec une légère réduction de 0,5 Md€ pour la mission Recherche et enseignement supérieur. Par comparaison, les crédits du budget général ont été réduits de 2,5 %.
 
@@ -2291,12 +2211,10 @@ Au total, les trois « cercles » d’engagements pluriannuels identifiés par l
 [^110]: 110 Stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale, octobre 2024. 111 Avis du comité de gestion des charges de service public de l’électricité sur l’étude budgétaire de l’étude d’impact de la Programmation pluriannuelle de l’Énergie, janvier 2025.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 C’est moins le niveau total de cette dépense qui inspire l’inquiétude que la difficulté qui en résulte pour dégager chaque année des économies nettes sur le budget de l’État. Même sans nouveaux projets et en mobilisant la totalité des moyens ministériels, hors dépenses de personnel et reports, il faudrait trois ans et demi pour honorer les engagements budgétaires déjà souscrits ; en tenant compte des trajectoires prévues dans les contractualisations et autres programmations pluriannuelles, qui peuvent cependant être amendées, il faudrait plus de six ans et demi.
 
 <!-- p. 127 -->
-<!-- entete-page: LES DÉPENSES DE L’ÉTAT 127 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2311,7 +2229,6 @@ Ce pilotage des crédits avait pour objectif de mettre sous tension les dépense
 Les économies réalisées correspondent en majorité à des solutions ponctuelles, peu ou pas reproductibles sur les années suivantes. Le Gouvernement a ainsi prélevé 2,7 Md€ sur la trésorerie de ses opérateurs ou réduit de 1,5 Md€ le solde comptable du CAS Participations financières de l’État. Le montant des dettes de l’État envers ses fournisseurs augmente de 1,5 Md€ par rapport à 2023, essentiellement sur la mission Défense, et celui des charges à payer progresse de 2,1 Md€, soit un total de 3,6 Md€.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 L’année 2025 sera une nouvelle année tendue si aucune réforme structurelle n’est mise en œuvre pour freiner la progression tendancielle des dépenses. Au-delà, l’importance des restes à payer, l’évolution spontanée des dépenses de pensions des fonctionnaires, ou encore de la charge de la dette vont représenter des facteurs de hausse significative de la dépense.
 
@@ -2350,7 +2267,6 @@ La direction du budget indique partager cette recommandation, et ajoute que les 
 La Cour relève néanmoins que la loi de finances de fin de gestion a ouvert près de 5 Md€ de crédits supplémentaires, nets des annulations prévues par le même texte, et que l’exercice 2023 s’est terminé avec une sous-consommation de crédits de près de 20 Md€ et des reports de crédits à nouveau très importants (16,1 Md€). Elle ne renouvelle cependant pas cette recommandation, de manière à renforcer celle sur les reports (cf. ci-après), qui lui est associée.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 La recommandation n° 3 reprend la seconde partie de la recommandation n°1 du précédent rapport. Elle invite, conformément au principe d’annualité budgétaire, à limiter strictement les reports de crédits sur l’exercice suivant.
 
@@ -2385,7 +2301,6 @@ La direction du budget indique que, conformément à la loi organique du 28 déc
 La Cour considère que cette recommandation a été partiellement mise en œuvre et la reformule pour la recentrer sur la trajectoire d’évolution à long terme.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 <!-- tableau id=p132-t176 pages=132 -->
 | Numéro | Recommandation | Appréciation du degré de mise en œuvre |
@@ -2431,7 +2346,6 @@ La recommandation n° 3 invitait la direction du budget à apurer les autorisati
 La direction du budget indique partager cette recommandation et indique que les autorisations d’engagement restant affectées et non engagées sur tranche fonctionnelle (TF) ne sont pas reportées sur l’exercice suivant lorsqu’aucune consommation n’a eu lieu au cours des deux exercices précédant celui au titre duquel l’ouverture de crédits de report est demandée, sauf dérogation accordée par le ministre chargé du budget après avis du contrôleur budgétaire, en vertu des dispositions de l’article 158 du décret relatif à la gestion budgétaire et comptable (GBCP).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 La Cour appelle toutefois la direction du budget à adopter une position plus ferme vis-à-vis des ministères concernés en vue de la fermeture effective de toute tranche fonctionnelle devenue sans objet.
 
@@ -2468,7 +2382,6 @@ Si la recommandation n’est pas reconduite dans le présent rapport, elle l’e
 Enfin, s’agissant de la recommandation n° 7, qui appelait à mettre fin à la budgétisation de l’amortissement de la dette covid, la direction du budget indique avoir satisfait à la demande de la Cour en procédant à la suppression du programme 369 « Amortissement de la dette de l'État liée à la covid 19 » via l’amendement n°II-35 adopté en première lecture du PLF 2025 au Sénat. La Cour lève cette recommandation.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 <!-- tableau id=p136-t176 pages=136 -->
 | Numéro | Recommandation | Appréciation du degré de mise en œuvre |
@@ -2511,7 +2424,6 @@ SUIVI DES RECOMMANDATIONS
 AE ....................... Autorisation d'engagement AFD ..................... Agence française de développement AFT ..................... Agence France Trésor Asso ..................... Administrations publiques de sécurité sociale BA ....................... Budget annexe BG ....................... Budget général BTF ..................... Bons du Trésor à taux fixe et à intérêts précomptés CAF ..................... Caisse d’allocations familiales CAS ..................... Compte d’affectation spéciale CCF ..................... Compte de concours financiers CDC .................... Caisse des dépôts et consignations CDP ..................... Caisse de la dette publique CE ....................... Crédits d’engagement CFP ..................... Cadre financier pluriannuel CICE ................... Crédit d'impôt pour la compétitivité et l'emploi CITS .................... Crédit d’impôt de taxe sur les salaires CP ........................ Crédit de paiement CPO ..................... Conseil des prélèvements obligatoires CS ........................ Compte spécial CSG ..................... Contribution sociale généralisée DGEFP .................. Délégation générale à l’emploi et à la formation professionnelle DGF ..................... Dotation globale de fonctionnement DGFiP ................. Direction générale des finances publiques EDF ..................... Électricité de France ETP ..................... Équivalent temps plein ETPT ................... Équivalent temps plein travaillé FCTVA ............... Fonds de compensation de la taxe sur la valeur ajoutée FNAL .................. Fonds national d’aide au logement FSPJ .................... Fonds sans personnalité juridique GVT .................... Glissement vieillesse-technicité HCFP ................... Haut conseil des finances publiques IR......................... Impôt sur le revenu
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 IS ......................... Impôt sur les sociétés LFI....................... Loi de finances initiale LFR ..................... Loi de finances rectificative LFSS ................... Loi de financement de la sécurité sociale LOLF ................... Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances LPFP ................... Loi de programmation des finances publiques NEB ..................... Note d’analyse de l’exécution budgétaire (Cour des comptes) OAT .................... Obligations assimilables du Trésor Odete ................... Objectif de dépenses totales de l’État Ondam ................. Objectif national de dépenses d’assurance maladie OPAS .................. Offre publique d’achat simplifiée PAP ..................... Projet annuel de performances PGE ..................... Prêt garanti par l’État PIA ...................... Programme d’investissements d’avenir PIB ...................... Produit intérieur brut PLF ...................... Projet de loi de finances PLFSS ................. Projet de loi de financement de la sécurité sociale PLPFP ................. projet de loi de programmation des finances publiques PSR ..................... Prélèvements sur recettes Ralfss ................... Rapport annuel de la Cour des comptes sur l’application des lois de financement de la sécurité sociale RAP ..................... Rapport annuel de performance RBDE ..................... Rapport annuel de la Cour des comptes sur le budget de l’État prévu par le 4° de l’article 58 de la LOLF (présent rapport) RNB .................... Revenu national brut RSPFP ................. Rapport annuel de la Cour des comptes sur la situation et les perspectives des finances publiques, prévu par le 3° de l’article 58 de la LOLF SIRS .................... Syndicat intercommunal de regroupement scolaire SIVOS ................. Syndicat intercommunal à vocation scolaire T2 ........................ Titre 2 (dépenses de personnel) TICPE ................. Taxe intérieure de consommation sur les produits énergétiques TICFE ................. Taxe intérieure sur la consommation finale d’électricité SIVOM ................ Syndicat intercommunal à vocation multiple SIVU ................... Syndicat intercommunal à vocation unique SMGF .................. Syndicat mixte de gestion forestière UE ....................... Union européenne TVA .................... Taxe sur la valeur ajoutée
 
@@ -2526,7 +2438,6 @@ IS ......................... Impôt sur les sociétés LFI......................
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -2635,7 +2546,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Le champ des subventions exceptionnelles a été étendu aux communes forestières, pour lesquelles des circonstances anormales affectent les conditions de gestion des forêts et entraînent des difficultés financières particulières112.
 
@@ -2737,7 +2647,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 <!-- p. 147 -->
 
@@ -2831,7 +2740,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 <!-- p. 149 -->
 
@@ -2930,7 +2838,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 <!-- p. 151 -->
 
@@ -2983,7 +2890,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ### Annexe n° 2 : les engagements hors bilan
 

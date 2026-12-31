@@ -63,7 +63,6 @@ MINISTÈRE DES SOLIDARITÉS ET DE LA SANTÉ SECRÉTARIAT D'ÉTAT AUPRÈS DU MINI
 ### -JUILLET 2021-
 
 <!-- p. 5 -->
-<!-- entete-page: Rapport -->
 
 ## SYNTHÈSE
 
@@ -78,7 +77,6 @@ Dans la durée, le poids et l’ancienneté de la politique familiale française
 [^2]: 2 Plus large que celui de la mission, le périmètre OCDE inclut notamment l’école maternelle et l’aide sociale à l’enfance.
 
 <!-- p. 6 -->
-<!-- entete-page: Rapport -->
 
 familles nombreuses et les familles monoparentales : le niveau de vie médian d’un couple avec un enfant représente 83% de celui d’un couple sans enfant et 86% après redistribution, celui d’un couple avec trois enfants et plus en représente 51% avant redistribution et 64% après impôts et prestations3. Parallèlement, l’objectif de soutien aux familles vulnérables s’est renforcé. Les réformes depuis 2013 sur le plafonnement du quotient familial ainsi que le renforcement des conditions de ressources et la modulation des prestations familiales ont aplani la courbe en « U » qui caractérisait le niveau d’aide en fonction des revenus. Ces réformes ont réduit les aides pour les familles les plus aisées et ont revalorisé certaines aides pour les familles les plus modestes. Malgré cette évolution, près de 2,8 millions d’enfants, soit 20% d’entre eux, vivent sous le seuil de pauvreté : en particulier, les familles nombreuses et les familles monoparentales sont fortement exposées à la pauvreté.
 
@@ -93,7 +91,6 @@ La mission a cependant identifié de manière très sélective les évolutions p
 [^3]: 3 D’après la Drees, Insee ; Rapport d’évaluation des politiques de sécurité sociale (REPSS) 2021.
 
 <!-- p. 7 -->
-<!-- entete-page: Rapport -->
 
 Enfin, la mission considère que le renforcement de l’offre de service aux familles, en tout premier lieu l’offre d’accueil du jeune enfant doit être considéré comme la priorité de la politique de la famille. L’action en faveur de la conciliation entre vie familiale et vie professionnelle repose sur les dispositifs de développement de l’offre d’accueil du jeune enfant (fonds national d’action sociale, effort des communes…), de soutien financier aux familles (complément de mode de garde CMG, crédit d’impôt de garde à domicile) et de congé parental (Prépare). Après un net développement jusqu’en 2015, la capacité d’accueil en mode de garde formel du jeune enfant baisse depuis 2015 : l’augmentation du nombre de places en accueil collectif, portée principalement par le secteur privé, ne compense plus la baisse de l’accueil par les assistantes maternelles, qui reste le premier mode d’accueil, ce qui constitue une spécificité française. Ces dispositifs permettent aux mères d’assurer, en moyenne, une assez bonne conciliation de la vie privée avec la vie professionnelle : la France affiche une capacité théorique d’accueil des jeunes enfants de 59%, une participation des mères au marché du travail de près de 70%, un recours des femmes au temps partiel peu dépendant du fait qu’elles aient des enfants. Les performances de la France sont meilleures que la moyenne de l’UE mais moins bonnes que celles des pays scandinaves.
 
@@ -112,7 +109,6 @@ Enfin, la mission considère que le renforcement de l’offre de service aux fam
 - faire du maintien, voire du retour à l’emploi des familles monoparentales une priorité stratégique pour la CNAF et Pôle emploi, en développant une offre globale de services d’accueil du jeune enfant et d’accompagnement socio-professionnel.
 
 <!-- p. 8 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p008-t077 pages=8 -->
 - **Titre** : Synthèse des propositions
@@ -214,7 +210,6 @@ Enfin, la mission considère que le renforcement de l’offre de service aux fam
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport -->
 
 ## INTRODUCTION
 
@@ -239,7 +234,6 @@ La mission a conduit ses travaux entre fin mars et mi-juillet 2021. Malgré le c
 - dresser des perspectives sur l’opportunité de faire évoluer ces objectifs au regard des évolutions sociétales et démographiques à l’œuvre et proposer des pistes d’évolution de cette politique publique.
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport -->
 
 La mission a par ailleurs inscrit ses travaux en lien avec ceux en cours pouvant avoir un impact sur la politique de la famille. D’abord, la mission a échangé très régulièrement avec celle réalisée concomitamment sur le crédit impôt famille. En outre, elle a pris en compte :
 
@@ -278,7 +272,6 @@ La lettre de mission complète le rapport.
 Le rapport de synthèse repose sur quatre volets. Le premier volet présente les objectifs de la politique de la famille, les dispositifs socio-fiscaux et les moyens financiers qui y sont consacrés ainsi que sa gouvernance stratégique et opérationnelle. Le deuxième volet traite des liens entre natalité et politique de la famille en mettant en exergue les tendances à l’œuvre en matière de fécondité. Le troisième volet vise à évaluer les impacts redistributifs de la politique de la famille. Enfin, le quatrième volet s’intéresse aux enjeux de conciliation de la vie privée avec la vie professionnelle et de l’accueil du jeune enfant.
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport -->
 
 ### 1. La politique familiale poursuit une pluralité d’objectifs à travers une grande diversité de dispositifs socio-fiscaux et d’offres de services qui ensemble représentent un effort financier d’au moins 63 Mds €
 
@@ -295,7 +288,6 @@ Depuis sa création, la politique familiale a accompagné une dynamique démogra
 Le premier objectif de la politique de la famille est de « contribuer à la compensation financière des charges de famille et accompagner tous les parents ». Cette compensation constitue la redistribution horizontale visant à réduire l’écart de niveaux de vie entre les familles avec enfants et celles sans enfant. Cet accompagnement de tous les parents ayant des enfants vient, de manière sous-jacente, en soutien de la natalité. Il est à noter que l’objectif de soutien à la natalité qui était adjoint à la politique de la famille n’est pas explicitement mentionné dans le REPSS. En pratique, cet objectif demeure sous-jacent puisque certains dispositifs socio-fiscaux assurent une aide croissante en fonction du rang de l’enfant et bénéficient davantage aux familles nombreuses (cf. infra).
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport -->
 
 Le deuxième objectif est d’ « aider davantage les familles vulnérables ». L’aide aux familles vulnérables afin de réduire la pauvreté des enfants s’est progressivement affirmée comme un des objectifs majeurs de la politique de la famille. Cela s’est traduit par le développement des prestations sous conditions de ressources (accès et/ou montant), depuis les années 1970 et est allé de pair avec la prise en compte de la composition familiale dans le calcul des prestations de solidarité (allocations logement, RSA, prime d’activité …). La mission relève que la plupart des représentants du conseil d’administration de la CNAF rencontrés soulignent que la politique de la famille n’a pas vocation à s’assimiler à une politique sociale de redistribution.
 
@@ -322,7 +314,6 @@ Le quatrième objectif de nature financière est de « garantir la viabilité fi
 [^7]: 7 Cet impact est notamment appréhendé dans la littérature par la probabilité de transition vers une « position adéquate » (calculée comme la position d’emploi moyen observée dans la population en fonction du niveau de formation et de l’expérience professionnelle d’un individu. Cette probabilité est d’autant plus faible pour les femmes ayant eu un enfant et qu’elles sont peu diplômées : les inégalités d’emploi entre hommes et femmes sont aggravées pour les femmes par le fait d’avoir un enfant tôt (avant 23 ou 26 ans), quel que soit le niveau de diplôme, et ne se rattrapent pas. (À quels moments les inégalités professionnelles entre les femmes et les hommes se forment-elles ?, DARES, 2018).
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport -->
 
 #### 1.2. Ces objectifs sont mis en œuvre par un continuum de dispositifs financiers de nature socio-fiscale et d’offre de services
 
@@ -347,7 +338,6 @@ Plusieurs informations budgétaires sont manquantes :
 Proposition n° 1 : Pour renforcer la lisibilité de la politique de la famille, produire effectivement le « jaune budgétaire » retraçant l’ensemble de l’effort socio-fiscal de l’État et des collectivités locales en faveur de la politique de la famille prévu par l’article L112-1 du Code de l’action sociale et des familles.
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p018-t072 pages=18 -->
 | Quotient Crédit | d’impôt 6 d’impôt d’impôt concernés ce | Dispositifs familial pour | Dispositifs familial pour | Dispositifs familial pour | frais de | frais de | frais de | frais de | étant | étant | à | à | sa charge, | sa charge, | sa charge, | ou de sa situation personnelle | ou de sa situation personnelle | ou de sa situation personnelle | ou de sa situation personnelle | ou de sa situation personnelle | ou de sa situation personnelle | ou de sa situation personnelle | (isolement par exemple). |
@@ -388,7 +378,6 @@ Quel que soit leur niveau de revenus, tous les contribuables bénéficient d’u
 - 6 -
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p019-t072 pages=19 -->
 |  | Bourses Allocation (ARS) Allocation familiale Prime l’adoption | Allocations | Allocations | collèges de de (ASF) de de garde logement | Dispositifs et lycées12 familiales (AF) | Dispositifs et lycées12 familiales (AF) | Dispositifs et lycées12 familiales (AF) | Dispositifs et lycées12 familiales (AF) |  |  | de trois | de trois | lycée de tranches13. | lycée de tranches13. | lycée de tranches13. | pour cas durée ou | l’enseignement Elles sont | l’enseignement Elles sont | l’enseignement Elles sont | Dépenses | Dépenses | public majorées | public majorées | public majorées | d’intervention Prestations lorsque | d’intervention Prestations lorsque | alimentaire d’accueil en d’enfants. la | -l’enfant | enseignement secondaire d’entretien atteint l’âge de 14 ans, à l’exception de l’aîné d’une |
@@ -428,7 +417,6 @@ Le CMG permet de prendre en charge une partie du coût de garde de l’enfant14 
 Les AL sont destinées à réduire le montant de loyer des ménages et prennent en compte dans leurs barèmes 4,0
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p020-t071 pages=20 -->
 |  |
@@ -455,7 +443,6 @@ La mission a pris en compte les dépenses des DROM dans son périmètre, mais sa
 - 8 -
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport -->
 
 ##### 1.2.2. Résultant de déterminants structurels (inflation, démographie) et des réformes adoptées, l’effort global en faveur de la politique de la famille a connu une très légère baisse en euros constants au cours des dix dernières années
 
@@ -500,7 +487,6 @@ Source : Mission.
 [^20]: 20 Crédit d'impôt pour frais de garde, crédit d’impôt d’emploi à domicile, crédit d’impôt famille, effort réalisé à travers le quotient familial, estimation de l’abattement sur la taxe d’habitation, prestations familiales légales, fonds national d’action sociale, dépenses des communes et EPCI de plus de 10 000 habitants.
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport -->
 
 L’analyse de ces dépenses en euros courants montre une stabilité entre 2012 et 2019 à près de 30 Mds €. En corrigeant de l’inflation, on observe une baisse des dépenses des prestations familiales légales21 en euros constants de l’ordre de 7%. Sur la période, des réformes d’ampleur ont été adoptées22:
 
@@ -529,7 +515,6 @@ En euros courants, l’effort fiscal augmente légèrement hauteur de 16 à 17 M
 [^26]: 26 4,3 Md€ à champ constant CNAF et MSA, car les dépenses d’action sociale de la MSA ont été intégrées financièrement au FNAS depuis 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport -->
 
 Encadré 1 : Le Fonds national d’action sociale (FNAS)
 
@@ -563,7 +548,6 @@ En 2020, les dispositifs de la politique de la famille ont été mobilisés dans
 [^33]: 33 Les lois de financement de la sécurité sociale ont fixé certaines années (2019 et 2020 pour les plus récentes) une indexation plus faible que résultant depuis 2016 de l’article L161-25 du Code de la sécurité sociale (CSS). Par ailleurs, les dates et fréquences de revalorisation ont pu changer sur la période. Depuis 2016, l’article L161-25 du CSS prévoit une revalorisation unique au 1er avril.
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport -->
 
 - les paramètres des dispositifs fiscaux sont indexés sur la prévision d’inflation pour l’année postérieure N+1.
 
@@ -592,7 +576,6 @@ Forfaitaire pour un temps plein de garde, le CMG est actuellement indexé sur un
 [^38]: 38 Voir panorama 2021 du HCFEA, l’effet d’éviction d’une indexation des conditions de ressources sur les prix n’a pas été celui attendu en 2013 par le Haut Conseil qui craignait que la condition de ressources la plus stricte, celle de l’ARS, ne dégrade fortement son accès et la proportion de familles éligibles. En effet, la proportion de familles éligibles n’a pas bougé entre 2010 et 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport -->
 
 prestataires et micro-crèches PAJE). La mission met en évidence ci-après les réformes du CMG actuellement à l’étude qui pourraient en partie répondre à ces difficultés.
 
@@ -633,7 +616,6 @@ Entre 2012 et 2019, on observe une stabilité des prestations légales en euros 
 [^39]: 39 À l’instar des avantages familiaux de retraite.
 
 <!-- p. 26 -->
-<!-- entete-page: Rapport -->
 
 La modération des dépenses a eu pour corollaire une amélioration de la soutenabilité financière de la branche famille. La branche famille affiche un excédent annuel en 2018 et 2019 de 0,5 et 1,5 Md€ respectivement. Avec un déficit40 à hauteur -1,8 Mds € en 2020, on observe une dégradation de l’équilibre de la branche liée au contexte économique et sanitaire avec un effet ciseau de baisse des recettes et d’augmentation des prestations. Ce trou d’air devrait être passager puisque les prévisions du PLFSS 2021 tablent sur un retour à l’équilibre en 2021 (+1,1 Md€), avec des excédents de 1,6 Mds en 2022, 2,6 Mds en 2023 et 3,4 Md€ en 2024. En tout état de cause, les perspectives de la branche famille restent plus favorables que les branches maladie et retraite.
 
@@ -660,7 +642,6 @@ Sur longue durée, l’effort financier réalisé par la France a augmenté en p
 [^42]: 42 Le périmètre de l’OCDE couvre un large spectre de dépenses consacrées au soutien des familles. Pour la France, ce périmètre recouvre (i) la grande majorité des dispositifs fiscaux (quotient familial, crédit d’impôt garde d’enfants, réduction d’impôt pour frais de scolarité, régime spécial d’imposition des assistants maternels), (ii) des prestations légales (prestations familiales et composantes familiales des prestations de solidarité), (iii) d’offres de services (dépenses publiques centrales et décentralisées dans la limite des données disponibles et l’école maternelle) ainsi que le supplément familial de traitement des fonctionnaires, les indemnités journalières versées aux femmes enceintes, les bourses du collège et lycée et une partie de l’aide sociale à l’enfance.
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport -->
 
 Graphique 2 : Évolution des dépenses publiques familiales (agrégat OCDE) en % du PIB43
 
@@ -709,7 +690,6 @@ La France se singularise par un recours important aux dispositifs fiscaux. Elle 
 [^44]: 44 En Europe, seuls le Luxembourg et le Portugal appliquent une modalité de calcul de l’impôt sur le revenu proche du quotient familial français.
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport -->
 
 Graphique 3 : Ventilation des dépenses publiques familiales par pays en pourcentage du PIB, 2017
 
@@ -772,7 +752,6 @@ Source : Mission d’après les données OCDE.
 [^45]: 45 Transferts sociaux et fiscaux et services en nature (accueil des jeunes enfants et école maternelle), hors dépenses d’éducation (cf. note de bas de page n°34 pour le périmètre de l’agrégat OCDE).
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport -->
 
 #### 1.4. Au niveau national, la gouvernance de la politique de la famille n’inclut pas suffisamment la dimension fiscale, tandis qu’au niveau local, elle souffre d’un manque de chef de file
 
@@ -797,7 +776,6 @@ La double nature fiscale et sociale de la politique de la famille fait que sa co
 [^46]: 46 Aux termes de l’article L142-1 CASF, le HCFEA « 1° Formule des propositions et des avis et réalise ou fait réaliser des travaux d'évaluation et de prospective sur les politiques de son champ de compétences, au regard des évolutions démographiques, sociales, sanitaires et économiques ; 2° Formule des recommandations sur les objectifs prioritaires des politiques de la famille, de l'enfance, des personnes âgées et des personnes retraitées et de la prévention et de l'accompagnement de la perte d'autonomie, au regard notamment des engagements internationaux de la France (…) ; 3° Formule toute proposition de nature à garantir, à tous les âges de la vie, le respect des droits et la bientraitance des personnes vulnérables ainsi que la bonne prise en compte des questions éthiques ; 4° Mène des réflexions sur le financement des politiques mises en œuvre dans son champ de compétences ; 5° Donne un avis, dans le cadre des formations spécialisées compétentes en matière d'enfance, d'avancée en âge des personnes âgées et des personnes retraitées, d'adaptation de la société au vieillissement et de la bientraitance, sur tout projet de loi ou d'ordonnance les concernant et peut en assurer le suivi ; 6° Favorise les échanges d'expérience et d'informations entre les différentes instances territoriales sur les politiques qui le concernent. »
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport -->
 
 Cet éclatement ne facilite pas l’émergence au sein de l’État d’une vision stratégique et partagée sur les objectifs et les perspectives à donner à la politique de la famille.
 
@@ -822,7 +800,6 @@ Le taux de non-recours aux prestations familiales est réputé peu élevé mais 
 [^48]: 48 Il s’agit d’un rapport d’analyses et de propositions réalisées sur la branche maladie remis au gouvernement et au Parlement au début de l’été par la CNAM, en application de la loi de 2004 relative à l’assurance-maladie
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport -->
 
 Ciblée sur les familles monoparentales, l’ASF fait l’objet d’une attention particulière sur la question du non recours. Les enseignements tirés de l’initiative des « rendez-vous des droits » de la CAF52 confirment un moindre recours à l’allocation de soutien familial. Parmi les bénéficiaires du rendez-vous, 18 % des familles monoparentales ouvrent un droit à l’ASF à la suite de l’entretien. L’étude de data mining menée à Bordeaux sur un échantillon de 10 000 allocataires montre que l’ASF concerne un quart du non-recours identifié sur l’ensemble des prestations servies par les CAF.
 
@@ -849,7 +826,6 @@ Il est à noter que les interlocuteurs rencontrés par la mission lors des visit
 [^53]: 53 Hors Mayotte dont le délai moyen des démarches légales est de 25,6 jours.
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 ##### Proposition n° 2 : Sur le plan de la gouvernance et du suivi de la politique de la famille, la mission préconise :
 
@@ -880,7 +856,6 @@ Au total, la gouvernance locale repose sur une pluralité d’acteurs aux compé
 [^56]: 56 Protection de l’enfance (non traitée dans ce rapport) et en matière d’accompagnement social à travers les services sociaux polyvalents et le RSA.
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 ### 2. Le contexte de baisse tendancielle de la fécondité observée depuis 2010 invite à s’interroger sur le rôle que peut et doit jouer la politique familiale sur la natalité
 
@@ -909,7 +884,6 @@ Sur le plan méthodologique, les chercheurs rencontrés par la mission insistent
 [^62]: 62 Notamment d’après Laurent Toulemon (INED).
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport -->
 
 Les experts et chercheurs rencontrés par la mission estiment que la politique familiale a un effet réel mais limité sur la natalité. Pour ce faire, ils se basent sur les travaux économétriques et l’analyse des comparaisons internationales. La mission retrace ci-dessous la corrélation, entre dépenses publiques en faveur de la famille et taux de natalité au sein de l’OCDE.
 
@@ -1000,7 +974,6 @@ Source : Mission d’après les données OCDE, Eurostat.
 [^66]: 66 Anne Gauthier et Jan Hatzius (1997) associent un accroissement des allocations familiales de 25 % une hausse moyenne de 0,07 enfant par femme après analyse de 22 pays de l’OCDE. Sur la base de micro-simulations, DesGuy Laroque et Bernard Salanié (2005 et 2008) estiment qu’une diminution de 25% du coût de l’enfant permettrait d’augmenter la fécondité de 5%.
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport -->
 
 #### 2.2. Par plusieurs de ses aspects, la politique familiale française porte l’héritage de son orientation nataliste originelle
 
@@ -1023,7 +996,6 @@ Quel que soit le niveau de revenu des parents, le montant d’aide associé à c
 [^70]: 70 Ces chiffres de 2019 proviennent d’Eurostat mais ne sont par ailleurs pas publiés par l’INSEE.
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport -->
 
 Graphique 6 : Supplément mensuel de revenu disponible lié à la présence d’enfant, en fonction des
 
@@ -1048,7 +1020,6 @@ une année)
 Source : INSEE.
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport -->
 
 Au cours des 20 dernières années, on relève d’abord une tendance haussière entre 1995 et 2010 où le point le plus haut est de 2,03 avant de refluer à hauteur de 1,86 en 2019 et à 1,84 en 2020. La baisse enregistrée dans le taux de fécondité s’est traduite par une chute du nombre de naissance de 840 000 en 2010 à 740 000 en 2020 soit une baisse de 100 000 naissances. La baisse du taux de fécondité de 10% (en 10 ans) relevée en France (cf. tableau 3) :
 
@@ -1100,7 +1071,6 @@ Tableau 3 : Évolution des indices conjoncturels de fécondité des pays de l’
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: Rapport -->
 
 Par ailleurs, le nombre d’enfants par femme et leur évolution sont différenciés selon le niveau de revenus. Les enfants sont plus nombreux parmi le premier et le dernier quartiles de revenus et sont moins nombreux dans le deuxième quartile de revenus. Par ailleurs, pour l’ensemble des déciles de revenu on observe une baisse de la fécondité depuis 2011.
 
@@ -1143,7 +1113,6 @@ Il est difficile de prévoir l’évolution de la tendance en matière de fécon
 [^71]: 71 En 2016, l’INSEE avait ainsi établi une projection de population de 2013 à l’horizon 2070 sur la base d’hypothèse d’indices de fécondité à 1,8, 1,95 et 2,1 et un âge moyen à la maternité de 32 ans.
 
 <!-- p. 39 -->
-<!-- entete-page: Rapport -->
 
 Cependant, le scénario de la poursuite de la baisse de la fécondité paraît être, à ce stade, privilégié par les experts. En avril 2021, le conseil d’orientation des retraites au vu des observations faites depuis 2016 a, d’ores et déjà, décidé72 de retenir une hypothèse de 1,80 et non plus l’hypothèse centrale de l’INSEE de 1,95. Si ce changement d’hypothèse centrale est retenu par l’INSEE, son hypothèse basse pourrait se fixer à 1,65 soit en-deçà du point historique le plus bas atteint en France en 1994. Les comparaisons des tendances démographiques au sein de l’UE suggèrent qu’aucune situation ne peut être considérée comme acquise en matière de taux de fécondité et qu’au long terme celui-ci peut connaître des tendances fortement baissières.
 
@@ -1162,7 +1131,6 @@ Cette baisse de la fécondité, si elle se poursuit, pourrait emporter des cons�
 [^73]: 73 La descendance finale pour les femmes nées en 1969 (calculée en 2019) est de 2 (source INSEE).
 
 <!-- p. 40 -->
-<!-- entete-page: Rapport -->
 
 ##### Dans ce contexte, si les comportements de natalité relèvent d’abord de choix intimes et multifactoriels, la question de la place du soutien à la natalité dans la politique de la famille pourrait être posée pour deux raisons :
 
@@ -1179,7 +1147,6 @@ Proposition n° 3 : dans un contexte de baisse de la fécondité depuis 10 ans, 
 - le développement de l’offre de service et l’accompagnement des familles en particulier dans le champ de l’accueil du jeune enfant (cf. partie IV). La mission invite le COR et le HCFEA à réaliser des travaux communs sur les enjeux de la natalité compte tenu des problématiques croisées avec le financement des retraites.
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport -->
 
 \3. Devenue un instrument de redistribution verticale plutôt efficace en faveur des familles les plus pauvres, la politique de la famille, qui reste un puissant outil de redistribution horizontale, n’appréhende en revanche qu’imparfaitement l’évolution des configurations familiales et se caractérise par une extrême complexité
 
@@ -1210,7 +1177,6 @@ Ainsi, pour un couple locataire :
 [^74]: 74 Le quotient familial représente un montant de 12,2 Mds d’euros pour 6,8 millions de foyers, soit en moyenne 1800 euros par foyer. Les familles d’un enfant (3,1 millions de foyers) représentent 29% du total soit 3,5 Mds d’euros et celles de deux enfants (2,7 millions) représentent 44% du montant soit 5,4 Mds d’euros. Celles avec trois enfants ou plus représentent 27% du total (soit 3,3 Mds d’euros) pour environ 1 million de foyers.
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport -->
 
 Graphique 10 : Supplément mensuel de revenu disponible lié à la présence d’enfant, en fonction
 
@@ -1227,7 +1193,6 @@ d’activité :
 Source : calculs DG Trésor, sur législation applicable fin 2021. Les enfants sont âgés de 6 ans en présence d’un seul enfant, de 6 et 8 ans en présence de deux enfants, de 6, 8 et 9 ans en présence de trois enfants, et de 6, 8, 9 et 10 ans en présence de quatre enfants.
 
 <!-- p. 43 -->
-<!-- entete-page: Rapport -->
 
 Compensant une partie des coûts associés à la charge de l’enfant, la redistribution horizontale permet de réduire les écarts de niveau de vie entre ménages avec et sans enfant. L’application de l’ensemble du système socio-fiscal75 permet de réduire l’écart de niveau de vie médian entre familles avec enfants et celles sans enfants :
 
@@ -1262,7 +1227,6 @@ Si plusieurs prestations familiales sous conditions de ressources sont créées 
 [^80]: 80 Majoration de 25 % de l’ARS, et de l’ASF ou encore la création d’un CF majoré pour les familles de plus de trois enfants.
 
 <!-- p. 44 -->
-<!-- entete-page: Rapport -->
 
 Concomitamment, les familles les plus modestes ont bénéficié, comme tous les allocataires, de la création de la prime d’activité en 2016 et de la revalorisation de 25 % sur 5 ans du RSA décidée en 2013.
 
@@ -1279,7 +1243,6 @@ Source : DG Trésor, note Trésor-Eco, « Enfants, politique familiale et fiscal
 [^83]: 83 Notes : « Les enfants ont entre 6 et 10 ans. Le second conjoint est supposé travailler au Smic à temps plein. Les pointillés correspondent aux suppléments de transferts publics liés au nombre d'enfants tels qu'ils auraient été si l'abaissement du plafond du quotient familial, la revalorisation de l'allocation de rentrée scolaire en 2013 et l'introduction d'une majoration du complément familial en 2014 n'avaient pas eu lieu. Les traits pleins présentent la situation après ces réformes, y compris après montée en charge de la majoration du complément familial. Ils prennent aussi en compte la modulation des allocations familiales en fonction du revenu (le mécanisme de lissage n'est pas représenté, et les seuils utilisés sont uniquement à titre d'exemple) qui prend effet en 2015 ».
 
 <!-- p. 45 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.2.1.2. Grâce au mix prestations de solidarité et prestations familiales, les transferts monétaires vers les familles les plus modestes sont aujourd’hui significatifs et se comparent favorablement aux autres pays
 
@@ -1321,7 +1284,6 @@ Les prestations familiales jouent un rôle essentiel dans la baisse du taux de p
 [^86]: 86 RSA, PPA et allocations logement.
 
 <!-- p. 46 -->
-<!-- entete-page: Rapport -->
 
 monoparentales de 2 enfants et plus (baisse de 12 points) et des familles nombreuses (baisse de 13 points). Pour mémoire, le taux de pauvreté après redistribution de la population générale qui s’élève à 14,5%, celui des couples sans enfants étant de 6% et celui les personnes seules de l’ordre de 17%.
 
@@ -1353,7 +1315,6 @@ La politique familiale contribue à réduire sensiblement les écarts de niveau 
 [^88]: 88 Source : Drees, Insee ; Rapport d’évaluation des politiques de sécurité sociale (REPSS) 2021. 89 Champ : ménages avec enfants de moins de 21 ans vivant dans un logement ordinaire en France métropolitaine, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans, hors ménages « complexes ». Source : Rapport d’évaluation des politiques de sécurité sociale (REPSS) 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: Rapport -->
 
 - pour les couples avec trois enfants ou plus, ce rapport est ramené, à partir d’une situation de revenus particulièrement inégalitaire, de 8,5 à 3,2. Les prestations familiales contribuent ici à hauteur de 3,6 points.
 
@@ -1378,7 +1339,6 @@ Au-delà des enjeux de redistributions horizontale et verticale, le développeme
 [^91]: 91 L’Insee définit une famille « traditionnelle » comme une famille où tous les enfants du logement sont ceux du couple.
 
 <!-- p. 48 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.2.3. Si les familles dites « traditionnelles » avec enfants vivant avec leurs deux parents demeurent le modèle majoritaire en France, le développement d’autres configurations familiales est une tendance forte des dernières décennies
 
@@ -1399,7 +1359,6 @@ Sans être en résidence alternée, 25% des enfants vivent régulièrement chez 
 [^94]: 94 D’après Eurostat en 2019, la part d’enfants de moins de 25 ans vivant en famille monoparentale est de 15% en moyenne UE alors qu’il est de 21% en France, 25% en Lituanie, 26% en Suède, 29% au Danemark et 30% en Estonie. 95 1,6 contre 1,8 en moyenne d’après l’Insee (Tableaux de l’économie française, édition 2020). 96 Insee : un enfant « est en résidence alternée s’il passe autant de temps dans le logement de chacun de ses deux parents ». 97 Enquête Famille logement Insee, Ined, 2011.
 
 <!-- p. 49 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.2.4. Les familles monoparentales font l’objet d’un soutien monétaire significatif qui ne parvient cependant pas à éviter leur surexposition massive à la précarité
 
@@ -1442,7 +1401,6 @@ Tableau 5 : Part des familles monoparentales dans les allocataires de la CAF sel
 [^99]: 99 En dehors de ces situations, le RSA est calculé en fonction du nombre de personnes dans le ménage sans prise en compte spécifique de la monoparentalité : les familles monoparentales avec un enfant perçoivent ainsi le même montant qu’un couple au RSA sans enfant et les familles monoparentales avec deux enfants qu’un couple avec un enfant.
 
 <!-- p. 50 -->
-<!-- entete-page: Rapport -->
 
 Tableau 6 : Estimation des coûts des dispositifs socio-fiscaux en faveur des familles
 
@@ -1480,7 +1438,6 @@ Surreprésentées parmi les familles à bas revenus, les familles monoparentales
 [^103]: 103 Champ : France métropolitaine. Source : Insee, enquête Emploi 2014.
 
 <!-- p. 51 -->
-<!-- entete-page: Rapport -->
 
 Cette situation s’explique par le fait que :
 
@@ -1516,7 +1473,6 @@ La montée en puissance de l’ARIPA dans ses missions (de conseil, de recouvrem
 [^104]: 104 Source : Insee. Taux de chômage en moyenne annuelle 2020 s’élevant à 8% pour la France hors Mayotte.
 
 <!-- p. 52 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.2.5.1. Le traitement socio-fiscal des séparations et des familles monoparentales génère des incohérences, complexes à traiter à moindre coût ou sans dégrader la situation de familles déjà fragiles
 
@@ -1533,7 +1489,6 @@ Un second sujet porte sur la logique poursuivie par l’allocation de soutien fa
 [^106]: 106 Le Canada ne considère pas la pension alimentaire comme un transfert de revenu mais comme une dépense interne au ménage de chaque parent, au titre de son obligation d’entretien, non prise en compte dans le calcul de l’IR. 107 En cas de résidence alternée, les parts fiscales sont partagées entre parents et la CEEE versée par l’un des parents (1/4 des cas) est considérée comme une participation aux dépenses, donc ne donne pas lieu à déduction fiscale.
 
 <!-- p. 53 -->
-<!-- entete-page: Rapport -->
 
 ##### Ainsi, au sein de l’ASF, trois logiques peuvent aujourd’hui être distinguées :
 
@@ -1570,7 +1525,6 @@ Les difficultés associées à ces modalités et différences de traitement entr
 [^108]: 108 Les ruptures de couples avec enfants mineurs, synthèse et propositions, HCFEA, janvier 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: Rapport -->
 
 Dans ces conditions, la mission considère qu’une réforme de l’ASF, quels que soient ses défauts et l’importance du sujet, ne constitue pas une priorité à court terme.
 
@@ -1593,7 +1547,6 @@ L’adaptation des prestations familiales à la garde alternée pose la question
 [^112]: 112 Cette adaptation doit prendre en compte les déséconomies d’échelle et dépenses fixes dans chaque foyer liées à l’enfant et les règles de partage doivent être ajustées à la nature de chaque prestation, en particulier les allocations logement qui couvrent les frais fixes les plus importants. 113 Ceci est d’autant plus délicat que le degré de fongibilité des revenus des deux membres d’un couple recomposé pour l’entretien des enfants d’une précédente union est très variable. Par exemple, au Québec, la reconnaissance de « pseudo-foyers » (foyers théoriques reconstitués à partir des membres de l’ancien foyer désormais séparés) demeure une solution complexe dans la logique familialisée de la fiscalité et des minima sociaux français.
 
 <!-- p. 55 -->
-<!-- entete-page: Rapport -->
 
 - la mise en place d’une logique de partage des prestations familiales à travers ces évolutions paramétriques générerait de l’instabilité dans les dispositifs de la politique familiale et par ailleurs des coûts de gestion pour les CAF ;
 
@@ -1620,7 +1573,6 @@ Fruit de la construction d’une politique familiale par sédimentation et par l
 [^114]: 114 Les allocations familiales, le complément familial, l’allocation de rentrée scolaire, l’allocation de soutien familial et l’allocation de base de la prestation d’accueil du jeune enfant.
 
 <!-- p. 56 -->
-<!-- entete-page: Rapport -->
 
 À l’inverse, la France se distingue par des prestations poursuivant à la fois des objectifs pluriels (aides aux familles modestes, aide renforcée aux familles nombreuses, aide spécifique au jeune enfant, aide aux familles monoparentales …). Sur le champ fiscal, on retrouve au moins quatre instruments en France (quotient familial, crédit d’impôt pour les salariés à domicile, crédit d’impôt garde d’enfant et crédit d’impôt famille), qui se cumulent avec les prestations financières, mais avec des règles et des cibles différentes, contre zéro à deux au plus dans le reste des pays européens, où ils constituent parfois une alternative aux prestations financières.
 
@@ -1647,7 +1599,6 @@ Ces effets de seuil sont souvent plus importants pour les familles nombreuses de
 [^118]: 118 À l’origine de plus de seuils : plafonds de complément familial qui ne concernent que les ménages de 3 enfants ou plus et plafonds d’allocation familiale dont le montant est plus élevé à compter du troisième enfant que pour le second.
 
 <!-- p. 57 -->
-<!-- entete-page: Rapport -->
 
 Graphique 13 : Supplément mensuel de revenu disponible lié à la présence d’enfant, en fonction
 
@@ -1684,7 +1635,6 @@ Source : Mission à partir des données CNAF.
 [^119]: 119 Données sur le barème en vigueur au 1er avril 2021.
 
 <!-- p. 58 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.3.2.2. Par ailleurs, on relève une forte hétérogénéité dans le paramétrage des dispositifs qui pèse sur leur lisibilité par les bénéficiaires
 
@@ -1724,7 +1674,6 @@ Source : Mission à partir des données CNAF.
 [^122]: 122 C’est le cas de la revalorisation de l’allocation de soutien familial et du complément familial intervenue en 2013 dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale (PPPIS) afin d’éviter de minorer le montant perçu du RSA et de PPA.
 
 <!-- p. 59 -->
-<!-- entete-page: Rapport -->
 
 Ces hétérogénéités emportent des conséquences directes sur la lisibilité et l’accès aux aides pour les bénéficiaires. Ainsi la grande majorité des interlocuteurs rencontrés ont mis l’accent sur la faible lisibilité du système socio-fiscal pour les ménages. L’enquête CREDOC indique qu’en 2020 84% des Français considèrent qu’il est difficile de savoir comment les prestations familiales sont calculées. Cette faible lisibilité est susceptible de peser sur la confiance dans le système socio-fiscal, et en pratique, génère pour les prestations sociales un risque accru de non-recours et/ ou la constitution d’indus et créances123 liés à la génération d’erreurs de renseignement et de traitement. Ces complexités de gestion mobilisent fortement les 30 000 agents des CAF qui pourraient utilement être davantage investis sur l’accompagnement renforcé dans l’accès aux droits, sur l’action sociale territoriale et sur le développement de l’offre de services en appui aux collectivités locales.
 
@@ -1745,7 +1694,6 @@ Elle permet aussi, comme pour toutes les politiques sociales, de consolider l’
 [^124]: 124 Olivier Thévenon, 2014, Évaluer l’impact des politiques familiales sur la fécondité CNAF Informations sociales.
 
 <!-- p. 60 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.4.2. Dans ce contexte les diverses réformes de simplification partielle consistant à fusionner les prestations d’entretien existantes présentent peu d’avantages réels au regard de leurs effets déstabilisants
 
@@ -1774,7 +1722,6 @@ Motivée par le fait que les allocations familiales ne sont pas versées à part
 [^129]: 129 11,8 % des couples avec un enfant appartiennent aux deux premiers déciles de revenu, 38 % des familles monoparentales de un enfant.
 
 <!-- p. 61 -->
-<!-- entete-page: Rapport -->
 
 En tout état de cause, la mission estime que le renforcement de l’appui au premier enfant devrait plutôt relever soit d’une prestation familiale ciblée, comme dans les DROM, soit d’une adaptation du barème des prestations de solidarité (RSA et prime d’activité et, le cas échéant RUA).
 
@@ -1811,7 +1758,6 @@ Cette réforme d’ampleur consisterait en l’instauration d’une aide forfait
 [^130]: 130 Ce scénario fait l’objet de travaux préliminaires réalisés par la direction du budget.
 
 <!-- p. 62 -->
-<!-- entete-page: Rapport -->
 
 Un tel système trouverait toute sa cohérence avec la mise en place d’un dispositif de type revenu universel d’activité. Il exigerait d’une part une articulation avec le système de solidarité et d’autre part impliquerait que celui-ci prennent pleinement en compte l’objectif de réduction du taux de pauvreté et des inégalités de revenus. Cela conduirait à spécialiser chaque dispositif sur son champ – politique de solidarité d’une part ; politique familiale d’autre part – et en permettant ainsi le pilotage indépendant de chacun d’entre eux au regard de ses objectifs propres.
 
@@ -1844,7 +1790,6 @@ Au total, la mission estime que ce scénario de réforme de refonte totale de la
 [^131]: 131 CC, décision n° 99-424 DC du 29 décembre 1999 ; CC, décision n° 2012-662 DC du 29 décembre 2012, Loi de finances pour 2013. Si jusqu’ici le Conseil constitutionnel s’est prononcé sur la constitutionnalité du plafonnement du quotient familial, il n’a pas été amené à se prononcer sur les formes que peut prendre la prise en charge des charges de famille dans l’impôt sur le revenu.
 
 <!-- p. 63 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.4.4. Des optimisations ciblées devraient être envisagées afin d’améliorer l’articulation de certains dispositifs et de rationnaliser l’architecture des prestations monétaires en minimisant les facteurs d’instabilité
 
@@ -1865,7 +1810,6 @@ Il doit être noté que cette réforme ne saurait être guidée par un objectif 
 [^132]: 132 Un rapport IGAS-IGF de juillet 2013 estime que ces indus représentaient un montant de 2 milliards d’euros en 2012, qu’il faut rapprocher des rappels à verser aux allocataires, d’un ordre de grandeur relativement proche.
 
 <!-- p. 64 -->
-<!-- entete-page: Rapport -->
 
 ##### 3.4.4.2. Mieux articuler l’AB de la Paje et le CF majoré
 
@@ -1892,7 +1836,6 @@ La simplification de l’architecture du quotient familial peut également être
 [^135]: 135 Article 194-II du code général des impôts. Numéro de dépense fiscale 110110.
 
 <!-- p. 65 -->
-<!-- entete-page: Rapport -->
 
 Par ailleurs, la mission s’est intéressée au dispositif de réduction d’impôt pour frais de scolarité pour l’enseignement secondaire. La réduction d'impôt136 sur le revenu aux ménages est accordée au titre des frais de scolarité des enfants poursuivant des études secondaires (collège, lycée) ou supérieures. Elle est de 61 euros pour un enfant au collège et de 153 euros au lycée. Elle estime opportun de supprimer ce dispositif. En effet, au regard des montants engagés ce dispositif n’emporte pas d’effets redistributifs utiles ni, a fortiori, incitatifs sur les ménages qui en bénéficient. La suppression de ce dispositif sur le champ des études secondaires permettrait un gain budgétaire de 170 millions d’euros137.
 
@@ -1928,7 +1871,6 @@ L’IGF a simulé les perspectives d’évolution suivantes : (i) la meilleure a
 [^140]: 140 Montant proposé/ hypothèses de calcul sur la base de l’estimation du coût réel de rentrée des associations. Pour la maternelle, voir notamment la note d’information « Les dépenses des familles pour la scolarisation des enfants » (septembre, 2015).
 
 <!-- p. 66 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p066-t071 pages=66 -->
 | En étendant aux 3 à 5 ans | En étendant aux 3 à 5 ans | En étendant aux 3 à 5 ans | En étendant aux 3 à 5 ans |
@@ -1972,7 +1914,6 @@ En tout état de cause, l’IGF et l’IGAS ne préconisent pas de transformer l
 [^144]: 144 « Les allocations logement, comment les réformer ? », Bozio et alii, CEPREMAP 2015.
 
 <!-- p. 67 -->
-<!-- entete-page: Rapport -->
 
 \4. Le renforcement de l’offre de services doit être la priorité de la politique familiale, ce qui justifie notamment des changements forts en termes de gouvernance locale, et à plus court terme des mesures pour réduire les inégalités d’accès à l’offre d’accueil du jeune enfant
 
@@ -1998,7 +1939,6 @@ Pour accompagner le développement et le recours aux modes de garde formels du j
 [^146]: 146 Via les instruments de la PSU et des financements complémentaires et bonus
 
 <!-- p. 68 -->
-<!-- entete-page: Rapport -->
 
 - les collectivités financent directement les modes d’accueil formels (principalement collectifs) du jeune enfant.
 
@@ -2031,7 +1971,6 @@ La progression observée du taux d’accueil formel de 56,6% en 2015 à 59,3% en
 [^147]: 147 Parmi les places de crèches gérées par le secteur marchand, le segment des micro-crèches PAJE, apparue en 2010, est le plus dynamique puisqu’au cours des années 2017 et 2018, il a contribué à la création de près de la moitié des places de crèches.
 
 <!-- p. 69 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p069-t089 pages=69 -->
 - **Titre** : Tableau 12 : Évolution de la capacité théorique d’accueil de jeunes enfants
@@ -2070,7 +2009,6 @@ Depuis les années 2000, le secteur marchand des crèches privées s’est déve
 Source : Mission.
 
 <!-- p. 70 -->
-<!-- entete-page: Rapport -->
 
 Au total, les dispositifs en place148 font que les restes à charge pour les familles varient selon les revenus et le mode de garde choisi. Des travaux de la CNAF149 portant sur des cas-types, il ressort que :
 
@@ -2115,7 +2053,6 @@ La France obtient un taux d’emploi des mères dans la moyenne de l’UE tout e
 [^149]: 149 Sur la base de cas-type qui permettent d’approcher les niveaux de reste à charge pour des gardes à temps plein (9 heures par jour et 18 jours par mois) d’un enfant unique de moins de 3 ans dont les deux parents travaillent en fonction de niveaux de revenus variant de 0,5 à 6 SMIC.
 
 <!-- p. 71 -->
-<!-- entete-page: Rapport -->
 
 Plus précisément :
 
@@ -2169,7 +2106,6 @@ En France, le recours au temps partiel pour les femmes dépend relativement moin
 [^150]: 150 L’offre de garde permettrait d’expliquer un tiers de la hausse du taux d’emploi observée entre le début des années 1980 et 2010. (Drivers of Female Labour Force Participation in the OECD, Olivier Thévenon, OECD, 2013).
 
 <!-- p. 72 -->
-<!-- entete-page: Rapport -->
 
 Graphique 16 : Part des femmes (25-49 ans) occupant un emploi à temps-partiel selon la présence
 
@@ -2222,7 +2158,6 @@ En conséquence, ces éléments suggèrent qu’en France, les dispositifs mis e
 [^151]: 151 L’indicateur de mode de garde formalisé de l’OCDE recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 73 -->
-<!-- entete-page: Rapport -->
 
 L’analyse de ces performances moyennes cache néanmoins d’importantes lacunes et de très fortes différences sociales et territoriales.
 
@@ -2249,7 +2184,6 @@ Source : OCDE à partir des données EU-SILC.
 [^152]: 152 L’indicateur de mode de garde formalisé de l’OCDE recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 74 -->
-<!-- entete-page: Rapport -->
 
 Les dernières données nationales disponibles sont anciennes mais confirment l’inégalité d’accès aux modes formels d’accueil selon les revenus. L’analyse des modes de garde formels selon les revenus procède au niveau national principalement de l’enquête mode de garde menée par la DREES tous les 7 ans et qui a été mise à jour en 2013. Les données sont donc relativement anciennes153. Elles montrent que plus les ménages sont modestes, plus l’enfant est gardé à la maison, tant en mode de garde principal en semaine, qu’en recours ponctuel : seuls 5% et 16% des enfants issus des familles du premier quintile bénéficient respectivement au moins une fois par semaine, d’un accueil auprès d’une assistante maternelle et d’un accueil collectif (contre 10 et 2 fois plus pour les enfants issus du dernier quintile).
 
@@ -2270,7 +2204,6 @@ Il est à noter que les mécanismes de financement de la PSU qui visent à compe
 [^154]: 154 Les enfants issus de familles actives, qu’elles soient mono ou biparentales, bénéficient d’une place de crèche à hauteur de 26%, d’un mode de garde formel à hauteur de 93% pour les familles biparentales et de 74% pour les familles monoparentales.
 
 <!-- p. 75 -->
-<!-- entete-page: Rapport -->
 
 ##### 4.2.1.2. Le recours aux différents modes de garde varie fortement selon les territoires
 
@@ -2293,7 +2226,6 @@ Plusieurs éléments expliquent ces écarts dans le recours aux modes de garde f
 D’abord, l’intensité du recours aux différents modes de garde dépend des caractéristiques démographiques propres à chaque territoire (densité de population, dynamique …) et du niveau de revenus des parents.
 
 <!-- p. 76 -->
-<!-- entete-page: Rapport -->
 
 Ensuite, le métier d’assistante maternelle connaît une forte tension en raison d’une répartition géographique inadéquate, d’une faible attractivité et d’une baisse de leur nombre. L’indicateur de tension de la DARES155 est passé de 3 en 2011 à 5 en 2019 sur ce métier qui fait partie du cinquième quintile des métiers les plus en tension. Cette tension s’explique principalement :
 
@@ -2326,7 +2258,6 @@ Pays-Bas
 Autriche
 
 <!-- p. 77 -->
-<!-- entete-page: Rapport -->
 
 ##### 4.2.2. Cette situation a des conséquences à la fois pour le développement des jeunes enfants et pour l’intégration et/ ou le maintien des mères dans l’emploi en particulier pour celles qui sont isolées
 
@@ -2351,7 +2282,6 @@ En tout état de cause, les difficultés d’accès à l’offre de garde formel
 [^159]: 159 The Impact of Center-Based Childcare Attendance on Early Child Development: Evidence from the French Elfe Cohort, 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: Rapport -->
 
 - Ne dépendant pas des revenus antérieurs, le montant de la Prépare est de 400 euros (et dégressif selon la quotité du travail à temps partiel). Il peut être versé pour une durée allant jusqu’à trois ans. Le paramétrage forfaitaire de ce dispositif se révèle principalement attractif pour les femmes à bas revenus, même si elle touche des bénéficiaires de tous revenus160et la durée potentiellement longue peut peser sur le retour à l’emploi quand la cessation d’activité dépasse les deux ans161 .
 
@@ -2378,7 +2308,6 @@ Enfin, au-delà de l’offre d’accueil du jeune enfant et de la Prépare, ces 
 [^163]: 163 Villaume, 2015 ; Boyer et Villaume, 2016.
 
 <!-- p. 79 -->
-<!-- entete-page: Rapport -->
 
 Pour autant, la situation de monoparentalité demeure associée à une insertion moindre dans l’emploi. Selon les données INSEE en 2018, le taux d’activité des femmes en situation de monoparentalité est de 65% (contre 71 % pour les femmes en couple avec un enfant et 74% pour celles avec deux enfants. Aussi, le taux de chômage des mères en situation de monoparentalité est plus élevé atteignant plus de 15% soit presque le double de celui enregistré pour les femmes. Lorsqu’elles sont actives, ces mères sont davantage susceptibles d’occuper des emplois précaires.
 
@@ -2399,7 +2328,6 @@ D’un autre côté, le coût associé à la garde formelle peut les conduire à
 [^166]: 166 L’essentiel CNAF n°190 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: Rapport -->
 
 #### 4.3. Les résultats insatisfaisants rencontrés jusqu’à présent justifient à moyen terme de viser des changements profonds en termes de gouvernance ainsi que dans l’immédiat des mesures fortes pour contribuer à la réduction des inégalités territoriales et sociales
 
@@ -2430,7 +2358,6 @@ Comme évoqué plus haut, la gouvernance actuelle de la politique publique d’o
 [^169]: 169 En application de l’article L. 214-5 du code de l’action sociale et des familles, il doit assurer le pilotage et encourager la mutualisation des leviers dédiés à l'accueil des enfants de moins de trois ans et ce quel que soit le type de structure où ils sont accueillis.
 
 <!-- p. 81 -->
-<!-- entete-page: Rapport -->
 
 Les résultats de ces évolutions ne pourront être appréciés que dans la durée. Toutefois le modèle actuel est arrivé à ses limites. La mission estime donc pertinent de faire évoluer significativement la gouvernance de l’accueil formel du jeune enfant, par la création d’une compétence obligatoire attribuée au niveau communal (communes ou EPCI). Plusieurs raisons peuvent être avancées en faveur de la création de cette compétence obligatoire communale :
 
@@ -2455,7 +2382,6 @@ Si à ce stade l’AMF n’apparaît pas favorable à cette mesure, cela peut s�
 [^171]: 171 La mission a, à ce titre, interagi avec la direction générale des collectivités locales qui précise que le fait de rendre obligatoire une compétence auparavant facultative s’analyse, pour le Conseil Constitutionnel comme une création de compétence au sens de l’article 72-2 de la Constitution, comme il a eu l’occasion de l’analyser à propos de l’obligation communale de proposer un accueil périscolaire en cas de grève des enseignants, dans son commentaire sous la décision n° 2008-569 DC du 7 août 2008 relative à la loi instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire.
 
 <!-- p. 82 -->
-<!-- entete-page: Rapport -->
 
 En tout état de cause, des scénarios devront être travaillés pour préciser :
 
@@ -2478,7 +2404,6 @@ Dans le but d’apporter des réponses dans le court terme aux inégalités terr
 - les mécanismes de financement de l’offre d’accueil aujourd’hui éclatés entre la CNAF et les collectivités pourraient également être clarifiés et une évolution du mode de calcul de la PSU pourrait être engagée pour favoriser une plus grande flexibilité de l’offre (à travers une réflexion sur les impacts de la PSU horaire notamment). S’agissant de l’ingénierie et des moyens opérationnels :
 
 <!-- p. 83 -->
-<!-- entete-page: Rapport -->
 
 - les outils et portails de service et d’information doivent continuer à être développés pour rassembler en une même base de données l’ensemble des places d’accueil disponibles sur un territoire donné172 ; les systèmes d’information en matière de services aux familles pourraient faire l’objet d’une maitrise d’ouvrage renforcée en lien avec les collectivités concernées ;
 
@@ -2503,7 +2428,6 @@ Comme évoqué plus haut, le maintien et/ ou le retour à l’emploi des famille
 [^173]: 173 La monoparentalité n’étant pas évoquée comme un critère à part entière d’attribution des places par le vade-mecum de l’association des maires de France à destination des communes.
 
 <!-- p. 84 -->
-<!-- entete-page: Rapport -->
 
 - le développement des crèches à vocation d’insertion professionnelle (AVIP) et de dispositifs articulant modes de garde, accompagnement social, soutien à la parentalité et aide à l’insertion, pour les personnes les plus éloignées de l’emploi, à travers des prestations exercées sur place ou par mise en réseau et suivi174 ;
 
@@ -2532,7 +2456,6 @@ Plus qu’une évolution des paramètres de la Prépare, une refonte de l’acco
 [^175]: 175 Ainsi que proposé par le rapport sur les 1000 premiers jours. Le rapport IGAS de 2019 relatif au congé parental d’éducation et à la Prepare proposait quant à lui comme perspective de moyen long terme, un congé de 8 mois, allongé en cas de temps partiel, et bien rémunéré sur une base contributive.
 
 <!-- p. 85 -->
-<!-- entete-page: Rapport -->
 
 - à partir d’un an, le recours à l’offre de garde formalisée serait ouvert à tous les enfants ; en lien avec le développement si possible de la pré-scolarisation à deux ans, et en généralisant, selon la proposition du HCFEA, une seconde rentrée en janvier pour les enfants ayant attient 3 ans. La mission invite ainsi à envisager à terme de refondre la Prépare en une aide pour une durée d’un an et présentant les caractéristiques d’un revenu de remplacement, articulée avec un renforcement de l’offre de garde après 1 an.
 
@@ -2551,14 +2474,12 @@ Proposition 11 : La mission invite à renforcer et conforter les efforts en fave
 L’harmonisation des restes à charge et les taux d’effort entre assistantes maternelles et crèches par la réforme dite du « CMG pour tous » est une piste en cours d’étude par la direction de la sécurité sociale. Sans se prononcer sur son calibrage précis, la mission estime que cet exercice est très opportun au regard des montants de restes à charge encore élevé pour le recours aux assistantes maternelles pour les personnes à faibles revenus (pour des revenus égaux à 0,5 SMIC 160 euros/ mois contre 35 euros/ mois en EAJE).
 
 <!-- p. 86 -->
-<!-- entete-page: Rapport -->
 
 Le principe avancé est d’étendre au CMG emploi direct et sans avance de frais d’une assistante maternelle le barème PSU de participation familiale, avec un taux d’effort horaire identique à celui appliqué en crèche PSU, pour réduire le reste à charge des familles, notamment monoparentales. Cette réforme a été chiffrée en juin 2021 par la DSS avec différentes options, d’alignement total ou partiel sur le barème du reste à charge dans les crèches. Dans l’hypothèse d’un alignement total sur le barème des crèches, le coût budgétaire serait d’environ 260 M€ (soit 5 % de la dépense du CMG qui représente près de 6 Mds en 2019) et pourrait avoir pour effet de diminuer le recours à la Prépare pour les femmes qui y recourent faute d’alternative. Cette mesure permettrait de faciliter l’accès des familles modestes aux assistantes maternelles.
 
 ##### Proposition 12 : La mission préconise de mener à bien les travaux sur l’alignement du reste à charge du CMG assistantes maternelles sur celui des EAJE en PSU, afin d’élargir l’accès pour les familles modestes.
 
 <!-- p. 87 -->
-<!-- entete-page: Rapport -->
 
 À Paris, le 26 juillet 2021
 
@@ -2578,7 +2499,6 @@ Le principe avancé est d’étendre au CMG emploi direct et sans avance de frai
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: Rapport -->
 
 ## GLOSSAIRE
 
@@ -2643,7 +2563,6 @@ Le principe avancé est d’étendre au CMG emploi direct et sans avance de frai
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: Rapport -->
 
 <!-- p. 91 -->
 
@@ -2695,7 +2614,6 @@ Le principe avancé est d’étendre au CMG emploi direct et sans avance de frai
 <!-- /sommaire -->
 
 <!-- p. 99 -->
-<!-- entete-page: 1 Annexe I -->
 
 ### 1. Périmètre et méthodologie
 
@@ -2716,7 +2634,6 @@ Cinq pays ont été principalement retenus dans la comparaison de la politique f
 [^1]: 1 L’OCDE intègre les dépenses des collectivités locales pour l’accueil du jeune enfant mais souligne leur faible précision.
 
 <!-- p. 100 -->
-<!-- entete-page: Annexe I 2 -->
 
 Graphique 1 : Évolution du taux de fécondité entre 1960 et 2019
 
@@ -2757,7 +2674,6 @@ Les cinq pays retenus dans la présente analyse disposent de politiques familial
 - le soutien à la natalité en particulier dans les pays d’Europe centrale.
 
 <!-- p. 101 -->
-<!-- entete-page: 3 Annexe I -->
 
 Ces objectifs de la politique familiale ont pu connaître des évolutions au cours du temps. À titre d’exemple, la politique familiale au Royaume-Uni demeure marquée par un principe d’universalité hérité du modèle « beveridgien » mais s’est également concentrée sur le soutien monétaire aux familles les plus modestes. Les allocations familiales ne sont pas sous conditions de ressources mais une nouvelle taxe intitulée « High Income Child Benefit Tax » a été instaurée en 2013 sur les ménages bénéficiaires des allocations familiales et dont les revenus dépassent 50 000 livres (environ 57 580 euros). Les familles au-dessus de ce seuil peuvent dès lors choisir entre recevoir l’allocation familiale et s’acquitter de cette taxe ou renoncer au bénéfice de l’allocation familiale. Entre 2013 et 2019, le nombre de bénéficiaires de l’allocation familiale britannique (Child Benefit) est passé de 7,7 millions à 7,3 millions de familles.
 
@@ -2808,7 +2724,6 @@ Source : OCDE.
 [^2]: 2 Subsiste une allocation pour les naissances ou adoptions multiples.
 
 <!-- p. 102 -->
-<!-- entete-page: Annexe I 4 -->
 
 Graphique 3 : Dépenses publiques familiales (agrégat OCDE) rapportées au nombre d’enfants
 
@@ -2895,7 +2810,6 @@ Prestations monétaires Services Avantages fiscaux
 * Pour le Royaume-Uni, les données fiscales n’étant pas disponibles pour l’année 2017, les données 2015 ont été retenues. Source: OCDE.
 
 <!-- p. 103 -->
-<!-- entete-page: 5 Annexe I -->
 
 La France est un des pays de l’OCDE où les dispositifs fiscaux pèsent le plus dans les dépenses publiques familiales (0,72% du PIB en 2017), derrière la République Tchèque (0,94% du PIB), l’Allemagne (0,84%) et la Hongrie (0,74%), principalement du fait de l’importance du quotient familial qui représente une diminution d’impôt de 12,2Md€ en 20193.
 
@@ -2928,12 +2842,10 @@ Sur le champ fiscal, on retrouve au moins 3 instruments en France (quotient fami
 [^7]: 7 Les allocations familiales, le complément familial, l’allocation de rentrée scolaire, l’allocation de soutien familial et l’allocation de base de la prestation d’accueil du jeune enfant.
 
 <!-- p. 104 -->
-<!-- entete-page: Annexe I 6 -->
 
 Le tableau 1 présente les prestations monétaires dans les pays étudiés ainsi que leurs principales caractéristiques. Les paramètres tant d’éligibilité que de calcul du montant varient entre les pays. Dans certains pays, les prestations familiales sont modulées en fonction de l’âge ou du nombre d’enfants et sont pour la plupart ouvertes jusqu’à 18 ans. Celles-ci ne sont pas toujours sous conditions de ressources et sont, pour la quasi-totalité des pays étudiés, exclues de l’assiette fiscale d’imposition.
 
 <!-- p. 105 -->
-<!-- entete-page: 7 Annexe I -->
 
 <!-- tableau id=p105-t115 pages=105 -->
 - **Titre** : Tableau 1 : Comparaison des prestations familiales d’entretien et de leurs paramètres en 2019.
@@ -2947,7 +2859,6 @@ Le tableau 1 présente les prestations monétaires dans les pays étudiés ainsi
 - 7 -
 
 <!-- p. 106 -->
-<!-- entete-page: Annexe I 8 -->
 
 <!-- tableau id=p106-t085 pages=106 -->
 | Pays | Prestation et description | Condition de ressources (O/N) | Imposition (O/N) | Interaction avec d’autres composantes du système socio-fiscal | Indexation/ Revalorisation |
@@ -2960,7 +2871,6 @@ Le tableau 1 présente les prestations monétaires dans les pays étudiés ainsi
 - 8 -
 
 <!-- p. 107 -->
-<!-- entete-page: 9 Annexe I -->
 
 <!-- tableau id=p107-t085 pages=107 -->
 | Pays | Prestation et description | Condition de ressources (O/N) | Imposition (O/N) | Interaction avec d’autres composantes du système socio-fiscal | Indexation/ Revalorisation |
@@ -2974,7 +2884,6 @@ Le tableau 1 présente les prestations monétaires dans les pays étudiés ainsi
 - 9 -
 
 <!-- p. 108 -->
-<!-- entete-page: Annexe I 10 -->
 
 <!-- tableau id=p108-t071 pages=108 -->
 | Pays 2. Cette | + | Prestation et description Avance sur pension prestation a vocation à | alimentaire (Underhållsstöd) pallier l’absence de pension alimentaire, |
@@ -3005,7 +2914,6 @@ Uni
 - 10 -
 
 <!-- p. 109 -->
-<!-- entete-page: 11 Annexe I -->
 
 En tout état de cause, la France est marquée par un foisonnement et un empilement de prestations familiales monétaires. Dans les pays étudiés, deux ou trois types d’allocations peuvent en général être observées : des allocations familiales générales reposant sur une logique universelle et une aide spécifique aux familles modestes et/ou aux familles monoparentales. À l’inverse, en France, chaque outil poursuit plusieurs objectifs simultanément comme la redistribution verticale et la compensation de la charge d’enfant.
 
@@ -3018,7 +2926,6 @@ Une fois réalisé ce panorama d’objectifs et des dispositifs mobilisés pour 
 [^9]: 9 En Finlande par exemple les prestations familiales sont indexées sur l’index des pensions nationales lui-même lié à l’IPC.
 
 <!-- p. 110 -->
-<!-- entete-page: Annexe I 12 -->
 
 ### 3. Natalité et politique familiale
 
@@ -3097,7 +3004,6 @@ Malte
 Source : Eurostat, 2020.
 
 <!-- p. 111 -->
-<!-- entete-page: 13 Annexe I -->
 
 Tableau 2 : Évolution des indices conjoncturels de fécondité des pays de l’Union européenne
 
@@ -3145,7 +3051,6 @@ La France compte parmi ses naissances une proportion plus forte d’enfants de r
 À l’inverse, après l’Irlande, la France est le pays où la part des premières naissances est la plus faible du groupe de pays étudiés : 39% en Irlande, 42% en France et 46% en moyenne dans l’UE.
 
 <!-- p. 112 -->
-<!-- entete-page: Annexe I 14 -->
 
 Graphique 6 : Part des naissances vivantes par rang en 2019 (en %)
 
@@ -3188,7 +3093,6 @@ Sur le champ des pays européens appartenant à l’OCDE, la mission a étudié 
 [^10]: 10 Insee, Mesurer et étudier la fécondité selon le rang de naissance : élaborer une statistique de nombre de naissances et d’âge à l’accouchement par rang, 2012.
 
 <!-- p. 113 -->
-<!-- entete-page: 15 Annexe I -->
 
 Graphique 7 : Dépenses publiques familiales (en % du PIB – OCDE) et taux de natalité11
 
@@ -3241,7 +3145,6 @@ Si l’on restreint l’analyse aux dépenses publiques familiales (incluant l�
 [^13]: 13 Cela correspond donc d’une part à l’agrégat OCDE dépenses publiques familiales (prestations monétaires, dispositifs fiscaux et services incluant l’école maternelle) et d’autre part les dépenses liées à l’école primaire et secondaire.
 
 <!-- p. 114 -->
-<!-- entete-page: Annexe I 16 -->
 
 Entre 6 et 18 ans, la dépense hors éducation primaire et secondaire s’établit à un niveau plus bas en France qu’au Royaume-Uni ou qu’en Allemagne, d’après l’agrégat OCDE. La France se caractérise également par le maintien d’un faible reliquat de dépenses publiques hors éducation après les 19 ans de l’enfant, qui en première analyse pourrait correspondre à des dispositifs fiscaux.
 
@@ -3280,7 +3183,6 @@ Source : Mission à partir des données OCDE.
 [^14]: 14 Transferts sociaux et fiscaux et services en nature (accueil des jeunes enfants et école maternelle), hors dépenses d’éducation (cf. partie 1 pour le périmètre de l’agrégat OCDE).
 
 <!-- p. 115 -->
-<!-- entete-page: 17 Annexe I -->
 
 Graphique 9 : Dépenses publiques familiales et dépenses d’éducation estimées par âge de
 
@@ -3325,7 +3227,6 @@ Depuis 2000 le taux de pauvreté des couples avec un enfant et des couples avec 
 [^15]: 15 Taux de pauvreté avec un seuil à 60% du revenu équivalent médian après transferts sociaux.
 
 <!-- p. 116 -->
-<!-- entete-page: Annexe I 18 -->
 
 Graphique 10 : Taux de pauvreté (seuil à 60% du revenu médian) par type de ménage, 2019 ou
 
@@ -3384,7 +3285,6 @@ Graphique 11 : Part des enfants de moins de 16 ans sous le seuil de pauvreté (2
 Source : Eurostat, 2020.
 
 <!-- p. 117 -->
-<!-- entete-page: 19 Annexe I -->
 
 Dans les pays étudiés, les allocations familiales générales sont le plus souvent universelles et les allocations spécifiques à destination des familles monoparentales ou précaires sont sous condition de ressources (cf. tableau 1).
 
@@ -3433,7 +3333,6 @@ France Allemagne Irlande Espagne Suède Royaume-Uni
 [^16]: 16 Allocations familiales, complément familial, allocation de soutien familial, allocation de base de la Paje, ARS,
 
 <!-- p. 118 -->
-<!-- entete-page: Annexe I 20 -->
 
 Couple avec deux enfants (3 et 6 ans)
 
@@ -3502,7 +3401,6 @@ Source : Mission à partir du modèle OCDE « Tax-Benefit » version 2.3.0.
 En Allemagne, les prestations monétaires prennent une part plus importante qu’en France dans le revenu net des ménages les moins aisés, notamment pour les familles nombreuses, ce qui peut s’expliquer par le fait que les autres transferts sociaux et fiscaux en dehors de la politique familiale sont moins élevés qu’en France.
 
 <!-- p. 119 -->
-<!-- entete-page: 21 Annexe I -->
 
 Encadré 1 : les allocations de rentrée scolaire au sein de l’OCDE
 
@@ -3543,7 +3441,6 @@ Les recherches sur les effets bénéfiques de l’éducation et l’accueil des 
 [^17]: 17 Sources : Rapport de la commission des 1 000 premiers jours, 2020 ; OCDE, 2018 ; Browne et Neumann, 2017, OCDE 2015 ; OCDE, 2011.
 
 <!-- p. 120 -->
-<!-- entete-page: Annexe I 22 -->
 
 Ainsi, la part des dépenses publiques liées aux services d’accueil au sens large de l’agrégat OCDE a augmenté dans tous les pays étudiés depuis 2006, notamment en Suède qui présentait déjà un niveau élevé (1,77% du PIB en 2006 contre 2,15% du PIB en 2017). En particulier, l’effort consenti en France en la matière est passé de 1,18% du PIB en 2006 à 1,46% en 2017, un niveau nettement plus élevé que la moyenne de l’OCDE qui s’établit à 0,95% (cf. graphique 13).
 
@@ -3592,7 +3489,6 @@ Le taux de couverture des enfants de moins de 3 ans par un mode de garde formali
 [^18]: 18 L’indicateur de mode de garde formalisé recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 121 -->
-<!-- entete-page: 23 Annexe I -->
 
 Graphique 14 : Part des enfants de moins de 3 ans bénéficiant d’un mode de garde formalisé,
 
@@ -3631,7 +3527,6 @@ L’OCDE montre par ailleurs que le taux de participation à un mode de garde fo
 [^19]: 19 OCDE, Base de données de la famille, indicateur PF3.2 « Fréquentation des services de garde et d’éducation préscolaire ».
 
 <!-- p. 122 -->
-<!-- entete-page: Annexe I 24 -->
 
 Graphique 15 : Taux de participation à un mode de garde formalisé20 des enfants de moins
 
@@ -3654,7 +3549,6 @@ Source : France stratégie, note d’analyse n° 56, mai 2017.
 [^20]: 20 L’indicateur de mode de garde formalisé recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 123 -->
-<!-- entete-page: 25 Annexe I -->
 
 Encadré 2 : Le droit opposable à l’accueil du jeune enfant
 
@@ -3679,7 +3573,6 @@ Emploi à temps plein Emploi à temps partiel Sans information sur la durée d'e
 Source : OCDE.
 
 <!-- p. 124 -->
-<!-- entete-page: Annexe I 26 -->
 
 La présence d’enfants dans le foyer ainsi que leur nombre et leurs âges affectent la participation des femmes au marché du travail dans des proportions différentes au sein des pays européens.
 
@@ -3708,7 +3601,6 @@ L’âge du plus jeune enfant du foyer influence également le taux d’emploi d
 [^1]: 1 enfant ou plus Pas d'enfant
 
 <!-- p. 125 -->
-<!-- entete-page: 27 Annexe I -->
 
 Graphique 19 : Part des mères (25-49 ans) occupant un emploi à temps-partiel en fonction de
 
@@ -3783,7 +3675,6 @@ En matière d’accueil du jeune enfant, la France se caractérise par un niveau
 <!-- /sommaire -->
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe II -->
 
 Aux termes de la lettre de mission, il est demandé d’analyser les liens entre natalité et politique de la famille. En ce sens, la présente annexe met en évidence les tendances démographiques à l’œuvre en France et les principaux enseignements à tirer de la littérature sur l’impact de la politique de la famille sur la natalité.
 
@@ -3808,7 +3699,6 @@ Depuis 1945, la population française a augmenté à un rythme soutenu, passant 
 [^1]: 1 « La France a été prématurément surpeuplée » comme l’écrit Fernand Braudel. Ainsi, en 1500, elle compte 16 millions d’habitants, devant l’Espagne 8 millions, le Saint-Empire 7 millions, l’Italie et la Russie 6 millions chacun et les îles britanniques 2 millions. En 1800, elle compte 29 millions d’habitants devant 22 en Allemagne, 17 en Italie, 11 en Espagne et 10 au Royaume-Uni.
 
 <!-- p. 132 -->
-<!-- entete-page: Annexe II -->
 
 Encadré 1 : les différents indicateurs de natalité et fécondité
 
@@ -3823,7 +3713,6 @@ Le nombre de naissances dépend du nombre de femmes en âge de procréer (entre 
 Si la CNAF ne réalise aucune prévision des naissances, les démographes et la CNAF s’attendent à une hausse des naissances à partir de 2026, lié au léger rebond des naissances à partir de 1994 (+12 % entre 2010 et 1994), ces générations atteignant à leur tour l’âge de la maternité, à condition bien sûr qu’une chute équivalente de la fécondité ne vienne pas l’effacer.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 1 : Fécondité et naissances depuis 1946
 
@@ -3838,7 +3727,6 @@ Graphique 2 : Taux d’activité des femmes selon l’âge et le sexe
 Source : Insee France portrait social 2020, page 239.
 
 <!-- p. 134 -->
-<!-- entete-page: Annexe II -->
 
 Par ailleurs, depuis 1985 la proportion de bacheliers dans une génération s’est élevée de 30 % à plus de 80 % par la réussite croissante au du baccalauréat (général, technologique et professionnel) et au développement du baccalauréat technologique et surtout professionnel. L’accès à l’enseignement supérieur s’est considérablement développé, et particulièrement pour les femmes : chez les 25 à 34 ans en 2019, les jeunes femmes sont diplômées du supérieur à 52,2 % et les jeunes hommes à 43,5 % ; ces taux sont le double de ceux de la génération précédente.
 
@@ -3853,7 +3741,6 @@ La France compte au 1er janvier 2020 67 millions d’habitants2. En 2019, la pop
 [^2]: 2 Selon l’INSEE Tableaux de l’économie française 2020 3.1 l’évolution de la population : il s’agit de la population métropolitaine 64,9 millions et pour l’outre-mer 2,17 millions pour les 5 DROM, dont Mayotte, hors autres collectivités d’outre-mer.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 4 : Croissance de la population entre 2008 et 2015 et ses composantes
 
@@ -3868,7 +3755,6 @@ Le taux de fécondité est relativement stable depuis 40 ans.
 Le nombre d’enfants par femme qui était compris entre 2,5 et 3 entre 1945 et 1965 a reculé jusqu’à 1,8 entre 1965 et 1975 et oscille depuis entre 1,7 et 2. Il a d’abord connu un mouvement de recul entre 1975 et 1995, point bas à 1,67, avant de progresser entre 1995 et 2010, point haut à 2,03 et de reculer depuis.
 
 <!-- p. 136 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 5 : Évolution de la fécondité conjoncturelle
 
@@ -3879,7 +3765,6 @@ Il reste plus élevé que dans d’autres pays. Il fluctue là encore comme dans
 Carte 1 : Variations de l’indicateur conjoncturel de fécondité en Europe (2018)
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe II -->
 
 Source : Mission d’après Gilles Pinson Population et sociétés n° 375 mars 2020. La France a la fécondité la plus élevée d’Europe.
 
@@ -3888,7 +3773,6 @@ Source : Mission d’après Gilles Pinson Population et sociétés n° 375 mars 
 On observe également des différences prononcées en fonction du niveau social et du niveau d’études des femmes. Le nombre d’enfants par femme est ainsi plus élevée chez les plus aisées et chez les plus modestes et plus basse dans le second quartile de revenus.
 
 <!-- p. 138 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 6 : Évolution de l’indicateur conjoncturel de fécondité selon le niveau de vie
 
@@ -3927,7 +3811,6 @@ On peut identifier des cycles dans la dynamique de la natalité en France métro
 - il a ensuite nettement augmenté de 711 000 naissances en 1994 à 802 000 naissances en 2010. Au cours de cette période, la hausse de la fécondité (+20%, l’ICF progressant de 1,69 à 2,03) a plus que compensé la baisse du nombre de mères en âge de procréer (-9%).
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe II -->
 
 Il est intéressant de relever que ces cycles se retrouvent assez largement dans la plupart des pays d’Europe occidentale, les économistes attribuant aux cycles économiques et sociaux, et en particulier à la crise économique internationale de 2008, un effet durable sur l’environnement social de confiance perçu par les familles. La France se caractérise par des fluctuations moins fortes que chez ses voisins. Depuis 2010, la baisse de la fécondité et du nombre de femmes en âge de procréer se conjuguent et le nombre de naissances a ainsi reculé en France métropolitaine de 802 000 en 2010 à 714 000 en 2019 ; la baisse France entière est comparable, de 834.000 à 754.000 naissances, ou -10 %, avec un ICF en baisse de -8 %, de 2,03 à 1,87, et une baisse d’environ 2 % des femmes entre 20 et 40 ans. Pour autant, l’indicateur conjoncturel de fécondité traduit aussi le décalage temporel des projets parentaux sans que soit nécessairement affectée la descendance finale par femme, indicateur plus tardif mais plus stable. Selon l’INSEE3, depuis 2010 la part des naissances précoces, avant les 20 ans de la mère, est inférieure à 2%, atteignant 1,5 % en 2018 et 1,2 % en métropole. Inversement les naissances tardives, après les 40 ans de la mère représentaient 1,9 % des naissances en 2006, 2,3 % en 2010 et 2,7 % en 2015 : elles sont donc plus nombreuses que les naissances précoces depuis plus de dix ans4.
 
@@ -3942,7 +3825,6 @@ La descendance finale des femmes nées en 1959 2,12 enfants par femme, est un pe
 [^4]: 4 Insee première 1642 mars 2017 Un premier enfant à 2,5 ans en 2015, 4,5 ans plus tard qu’en 1974.
 
 <!-- p. 140 -->
-<!-- entete-page: Annexe II -->
 
 ##### 1.1.5. Le taux de fécondité est plus homogène géographiquement que le taux de natalité lequel est principalement déterminé par la répartition géographique des femmes en âge de procréer
 
@@ -3963,7 +3845,6 @@ Carte 1 : Indice conjoncturel de fécondité en France 2020
 Source : Mission d’après INSEE.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe II -->
 
 ##### Pour autant, le taux de natalité5 connaît toutefois des variations importantes au plan territorial.
 
@@ -3980,7 +3861,6 @@ Ces différences s’expliquent moins par des différences de fécondité que pa
 [^5]: 5 Le taux de natalité diffère de l’ICF, c’est le ratio entre naissance et population totale.
 
 <!-- p. 142 -->
-<!-- entete-page: Annexe II -->
 
 Les naissances sont donc concentrées dans les métropoles et départements urbains.
 
@@ -4003,7 +3883,6 @@ Les femmes les plus fécondes sont celles ayant entre 25 et 34 ans. Or, le taux 
 [^7]: 7 L’INSEE et Eurostat donne des données complètes sur les 28 pays de l’union européenne entre 2011 et 2018, avec ICF et âge moyen à la maternité. Les pays membres d’Europe centrale et orientale n’ont rejoint qu’en 2004 et le Royaume-Uni n’a quitté l’UE qu’en 2021.
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe II -->
 
 Des différences sociales sont également à noter. Les femmes de milieu modeste ont leurs enfants relativement plus jeunes que les femmes plus aisées. Ces différences se traduisent au plan territorial avec des taux de fécondité par âge très différents entre départements : ainsi le taux de fécondité des femmes de 15 à 24 ans est de 43% dans l’Aisne contre seulement 8% à Paris tandis que celui des femmes de plus de 35 ans est de 25% dans la Creuse mais de 72% à Paris.
 
@@ -4020,7 +3899,6 @@ La France se caractérise par un nombre de familles nombreuses (3 enfants et plu
 [^8]: 8 Insee première 1642 mars 2017 déjà cité.
 
 <!-- p. 144 -->
-<!-- entete-page: Annexe II -->
 
 Parmi les pays de l’UE, elle est un des quatre pays où les naissances de rang 3 ou plus restent importantes, 22 % en 2017 pour une moyenne UE 28 de 18,5 %, derrière le Royaume-Uni (23 %), la Finlande (25,3 %) et l’Irlande (27 %)9. Les proportions de naissances de rang 1 et 2 en France étaient en 2017 de 42,7 % et 35,3 % respectivement. Ces proportions sont mal suivies par l’État civil annuel, et corrigées10 par l’INSEE à partir des recensements quinquennaux afin d’alimenter les statistiques européennes (Eurostat) et restent globalement stables depuis le recensement de 1975.
 
@@ -4067,7 +3945,6 @@ Source : Mission d’après REPSS, 2021.
 [^10]: 10 Voir le graphique 1 du dossier de travail INSEE F1205 octobre 2012 Emma Davie et Xavier Niel Mesurer et étudier la fécondité selon le rang de naissance : élaborer une statistique de nombre de naissances et d’âge à l’accouchement par rang. Le REPSS 2021 et les PQE suivent annuellement l’indicateur d’âge à l’accouchement par rang.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 8 : Répartition en % des familles selon le nombre d’enfants de moins de 25 ans
 
@@ -4125,7 +4002,6 @@ Le nombre de naissances recule en France depuis 2010, avec une baisse cumulée a
 [^11]: 11 Et 32 % des familles avec enfant de moins de 25 ans, cf. graphiques précédents.
 
 <!-- p. 146 -->
-<!-- entete-page: Annexe II -->
 
 Les analyses des chercheurs rencontrés par la mission suggèrent qu’il est difficile d’expliquer les raisons de cette baisse de l’ICF, déjà observée dans les années 90, mais l’attribuent principalement aux effets retardés de la crise économique de 2008/2009 (et plus généralement de la dégradation des perspectives économiques) et possiblement à l’instabilité découlant de réformes de la politique de la famille. Olivier Thévenon12 qui note que « évaluer l’effet des politiques sur la fécondité est un exercice difficile », souligne que « la stabilité des politiques familiales est certainement un paramètre essentiel pour la confiance des ménages » et les projets de parentalité ».
 
@@ -4146,7 +4022,6 @@ Au début de l’année 2021, ce recul des naissances en glissement sur 12 mois 
 [^12]: 12 Olivier Thevenon 2014 Évaluer l’impact des politiques familiales sur la fécondité CNAF Informations sociales.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe II -->
 
 À ce stade, on ne peut exclure ni un recul fort des naissances en 2021 avec un indice de fécondité inférieur à 1,8, ni un rebond fin 2021 ou surtout en 2022. Le traitement des déclarations de grossesse avant le troisième mois, dont les CPAM, CAF et services départementaux de PMI sont destinataires afin d’initier la prise en charge des femmes ne permet pas à ce jour à la CNAF de contribuer à une prévision des naissances six mois plus tard, d’autant que les cinétiques de déclaration par les professionnels de santé13 ou d’exploitation par les caisses destinataires ont pu être affectées par la crise sanitaire. Un important chantier de modernisation des systèmes d’informations entre la CNAM et la CNAF, en lien avec le ministère concernant les professionnels hospitaliers et salariés permettrait de fiabiliser dans un avenir lointain, un éventuel indicateur avancé des naissances, mais il n’a pas à ce jour été considéré comme prioritaire.
 
@@ -4181,7 +4056,6 @@ D’ores et déjà, en avril 2021, le conseil d’orientation des retraites au v
 [^14]: 14 Séance du 15 avril 2021, voir document n°3 retour sur les hypothèses démographiques en ligne sur son site.
 
 <!-- p. 148 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 9 : Indicateur conjoncturel de fécondité réalisé et projeté
 
@@ -4194,7 +4068,6 @@ Une baisse de la fécondité a un impact à terme sur l’équilibre financier d
 Sur la courbe ci-dessous, la baisse de la fécondité ne commence à avoir un impact qu’au bout de 20 ans, c’est-à-dire à partir de 2040. A contrario, la hausse de la mortalité a un impact positif immédiat sur le financement du régime des retraites.
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe II -->
 
 Figure 1 : Sensibilité de la part des dépenses de retraites projetés dans le PIB aux hypothèses
 
@@ -4203,7 +4076,6 @@ démographiques
 Source : Mission d’après rapport du COR retraites de novembre 2020.
 
 <!-- p. 150 -->
-<!-- entete-page: Annexe II -->
 
 ### 2. Revue de littérature sur les effets de la politique de la famille sur la natalité
 
@@ -4236,7 +4108,6 @@ L’ICF reste par ailleurs en France plus élevé que dans tous les autres pays 
 [^18]: 18 France : la fécondité la plus élevée d’Europe, INED, Gilles Pison, 2020.
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe II -->
 
 Ce désir d’enfant n’est cependant pas uniformément partagé et des évolutions sont aujourd’hui à l’œuvre. Si en 2020, 25% des femmes estiment qu’avoir des enfants est « une évidence », d’autres analyses d’opinions montrent que 6% des hommes et 4,5% des femmes n’en désirent pas. De multiples raisons sont avancées pour expliquer cette non-désirabilité : auto-exclusion sous l’effet du célibat, refus d’avoir une famille ou encore de ne pas « répondre aux schémas classiques »19. Par ailleurs, l’affirmation des enjeux environnementaux conduit, selon des études internationales, certaines femmes ou couples à refuser d’avoir des enfants par « conviction écologique ». 20 Au-delà du désir d’avoir un ou des enfants, divers facteurs pèsent sur le choix effectif d’en avoir ou non. Parmi ces facteurs influençant la décision de ne pas avoir d’enfants, les sondages d’opinion mettent en avant : l’état du monde actuel et futur, les revenus du ménage, le contexte de crise économique, financière ou environnementale ou encore le coût de la crèche.
 
@@ -4257,7 +4128,6 @@ La contribution en part relative des différents groupes d’âge des femmes à 
 [^21]: 21 Van Nimwegen et Beets, 2008 ; Prioux, 2007.
 
 <!-- p. 152 -->
-<!-- entete-page: Annexe II -->
 
 - différenciée selon les milieux sociaux : l'âge moyen au premier enfant est de 25 ans pour les non-diplômées vs. 30 ans pour les diplômées du supérieur (qui concentrent leur vie reproductive autour de 31 ans, tandis que les non-diplômées l’étalent sur une période plus longue).22
 
@@ -4284,7 +4154,6 @@ Ils mettent en avant (i) les estimations économétriques menées et (ii) l’an
 [^22]: 22 Fécondité et niveau d'études des femmes en France à partir des enquêtes annuelles de recensement, Emma Davie and Magali Mazuy.
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe II -->
 
 Graphique 12 : Dépenses publiques familiales (en % du PIB – OCDE) et taux de natalité23
 
@@ -4339,7 +4208,6 @@ Parmi les mesures de compensation financière figurent le dispositif du quotient
 [^24]: 24 Pays européens de l’OCDE hors Irlande.
 
 <!-- p. 154 -->
-<!-- entete-page: Annexe II -->
 
 L’effet des aides financières sur la fécondité est globalement avéré mais limité (Thévenon et Gauthier (2010)). En particulier, il est estimé que :
 
@@ -4359,7 +4227,6 @@ Globalement, ces dispositifs semblent constituer des déterminants explicatifs p
 [^25]: 25 Thomas Piketty 2005 Impact de l’APE sur l’activité féminine et la fécondité en France.
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe II -->
 
 L’analyse du recul de la fécondité en Allemagne de l’Est puis en Europe de l’Est après la chute du mur de Berlin met en avant l’effet négatif de la suppression des dispositifs de garde des jeunes enfants et l’érosion de la valeur réelle des allocations en raison de l’inflation26. Par ailleurs, la carte de la fécondité en Europe montre que les pays qui affichent les plus hauts taux de fécondité sont ceux qui ont le plus développé les modes de garde pour les jeunes enfants. Des analyses de causalité suggèrent un effet positif de l’existence des dispositifs de mode de garde sur la fécondité :
 
@@ -4397,7 +4264,6 @@ L’analyse du recul de la fécondité en Allemagne de l’Est puis en Europe de
 <!-- /sommaire -->
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe III 1 -->
 
 La politique familiale poursuit en matière de redistribution un double objectif :
 
@@ -4430,7 +4296,6 @@ Historiquement, la politique familiale s’est développée pour aider financiè
 Les principes initiaux du risque « famille » reposaient sur l’universalité des prestations, leur aspect forfaitaire et leur majoration selon le rang de l’enfant (allocations familiales à compter du second enfant et majoration du montant à compter du troisième). Sont apparues à compter des années 70, des aides renforcées au jeune enfant (de 0 à 3 ans) ouvertes dès le premier enfant. Ces principes continuent de structurer fortement le système socio-redistributif en faveur des familles dans une logique de redistribution horizontale, en dépit de l’extension progressive de conditions de ressources en termes de modulation des prestations familiales, plus encore que d’accès.
 
 <!-- p. 162 -->
-<!-- entete-page: 2 Annexe III -->
 
 Le quotient familial qui répond au principe constitutionnel de prise en compte des facultés contributives des ménages face à l’impôt et à l’obligation pour la Nation d’assurer à l’individu et à la famille les conditions de leur développement1, constitue l’autre levier majeur de redistribution horizontale en faveur des familles, d’autant plus puissant qu’il intervient dès le premier enfant, est encore largement proportionnel aux revenus et qu’il est amplifié à compter du troisième enfant (une part au lieu d’une demi-part par enfant jusqu’à deux enfants).
 
@@ -4443,7 +4308,6 @@ Les efforts de redistribution horizontale, tous dispositifs confondus, se tradui
 [^1]: 1 Article 13 de la constitution de 1789 et 10ème alinéa du préambule de la constitution de 1946, mentionnés dans la décision n°2012-662 DC du 29 décembre 2012 du Conseil constitutionnel qui déclare confirme à la constitution le plafonnement du quotient familial.
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe III 3 -->
 
 Graphique 1 : Impact de l’impôt et des prestations sociales sur le niveau de vie médian, selon la
 
@@ -4458,7 +4322,6 @@ Selon les configurations familiales, la contribution propre des prestations fami
 Ce dernier a un effet sensible dans le registre fiscal sur le niveau de vie des familles : il annule l’impact de l’impôt sur le revenu (IR) sur le niveau de vie (médian) des familles de 3 enfants et plus, le réduit de près des 3/4 pour les couples avec 2 enfants et de 62 % pour les couples avec un enfant (cf. tableaux ci-dessous).
 
 <!-- p. 164 -->
-<!-- entete-page: 4 Annexe III -->
 
 <!-- tableau id=p164-t101 pages=164 -->
 - **Titre** : Tableau 1 : Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de leur configuration familiale.
@@ -4480,7 +4343,6 @@ Indice 100 = 29 210 euros. Champ : ménages ordinaires vivant en France métropo
 [^2]: 2 Indice 100 = 29 210 euros.
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe III 5 -->
 
 <!-- tableau id=p165-t101 pages=165 -->
 - **Titre** : Tableau 2 : Répartition du coût budgétaire du quotient familial par nombre d’enfants (2019 sur les revenus 2018)
@@ -4510,7 +4372,6 @@ Lecture : les transferts socio-fiscaux versés à un ménage locataire composé 
 Source : calculs DG Trésor, sur législation applicable fin 2021. Les enfants sont âgés de 6 ans en présence d’un seul enfant, de 6 et 8 ans en présence de deux enfants, de 6, 8 et 9 ans en présence de trois enfants, et de 6, 8, 9 et 10 ans en présence de quatre enfants. Le ménage bénéficie des allocations logement (zone 2 ; loyer égal au loyer-plafond).
 
 <!-- p. 166 -->
-<!-- entete-page: 6 Annexe III -->
 
 Graphique 3 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants
 
@@ -4531,7 +4392,6 @@ De manière générale, la politique familiale réduit le « coût » de l’enf
 [^4]: 4 Cet écart se compose de : 6 189€ d’allocation de base de la Paje (172 € sur 36 mois), 4 755 € d’allocations familiales (132 € sur 36 mois), 4 068 € au titre du quotient familial (1 356 € sur 3 ans), 45 000 € de crèche à prix coûtant (18 000 € sur 2,5 ans).
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe III 7 -->
 
 #### 1.3. L’objectif d’aide aux familles vulnérables et de réduction de la pauvreté des enfants s’est fortement renforcé dans la politique familiale
 
@@ -4556,7 +4416,6 @@ Si les prestations familiales sans conditions de ressources représentent en ter
 [^6]: 6 Montants des aides sous conditions de ressources (pour l’accès) : 8 607 M€ dont 5 485 M€ d’aides modulées ; montants des aides sans conditions de ressources (pour l’accès) : 21 290 M€ dont 18 628 M€ modulées.
 
 <!-- p. 168 -->
-<!-- entete-page: 8 Annexe III -->
 
 Tableau 3 : Répartition des aides en fonction de l’existence de critères de ressources (entre
 
@@ -4610,7 +4469,6 @@ Les critères de ressources et donc les taux d’exclusion varient également se
 [^7]: 7 Taux de couverture parmi les familles éligibles à la prestation avant application de la condition de ressources.
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe III 9 -->
 
 Graphique 4 : Évolution du niveau des plafonds de ressources des prestations familiales pour
 
@@ -4627,7 +4485,6 @@ Au total, de 2008 à 2018 des transferts de grande ampleur se sont produits au s
 - les réformes des dispositifs à la frontière de la politique sociale et familiale (RSA, PPA) ont généré des suppléments de prestations au titre des enfants (+2,2 Md€).
 
 <!-- p. 170 -->
-<!-- entete-page: 10 Annexe III -->
 
 Tableau 5 : Impact des mesures socio-fiscales nouvelles entre 2008 et 2018 sur les dépenses
 
@@ -4660,7 +4517,6 @@ Tableau 5 : Impact des mesures socio-fiscales nouvelles entre 2008 et 2018 sur l
 En moyenne les familles avec enfants appartenant aux 60 % des ménages les plus modestes sont gagnantes (plus particulièrement celles situées en dessous du 3ème décile de niveau de vie) (cf. graphique 5). Les familles appartenant aux 30 % des ménages les plus aisées sont perdantes. Ceci a aplanit la courbe en U du profil redistributif du dispositif socio-fiscal (cf. graphique 6).
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe III 11 -->
 
 Graphique 5 : Décomposition de l’effet des réformes entre 2008 et 2018 sur le niveau de vie des
 
@@ -4677,7 +4533,6 @@ fonction du revenu du 1er conjoint (en parts de Smic), avant et après les réfo
 Notes : Les enfants ont entre 6 et 10 ans. Le second conjoint est supposé travailler au Smic à temps plein. Les pointillés correspondent aux suppléments de transferts publics liés au nombre d'enfants tels qu'ils auraient été si l'abaissement du plafond du quotient familial, la revalorisation de l'allocation de rentrée scolaire en 2013 et l'introduction d'une majoration du complément familial en 2014 n'avaient pas eu lieu. Les traits pleins présentent la situation après ces réformes, y compris après montée en charge de la majoration du complément familial. Ils prennent aussi en compte la modulation des allocations familiales en fonction du revenu (le mécanisme de lissage n'est pas représenté, et les seuils utilisés sont uniquement à titre d'exemple) qui prend effet en 2015. Source : DG Trésor, note Trésor-Eco, « Enfants, politique familiale et fiscalité : les transferts du système socio-fiscal aux familles en 2014 », janvier 2015.
 
 <!-- p. 172 -->
-<!-- entete-page: 12 Annexe III -->
 
 Graphique 7 : Montant mensuel (en euros8) par enfant des dépenses socio-fiscales consacrées
 
@@ -4698,7 +4553,6 @@ Le taux de pauvreté monétaire des enfants, avant prestations familiales et pre
 [^8]: 8 Euros constants de janvier 2020.
 
 <!-- p. 173 -->
-<!-- entete-page: Annexe III 13 -->
 
 Comme l’indique le tableau 6, les prestations familiales contribuent à elles seules à baisser ce taux de 8 points, et plus encore s’agissant des familles monoparentales de 2 enfants et plus (baisse de 12 points) et des familles nombreuses (baisse de 13 points). Pour les familles monoparentales avec un enfant, la contribution la plus forte provient des allocations logement (AL) et de la PPA. Les minima sociaux ont pour leur part un effet limité sur le taux de pauvreté des enfants, car le RSA reste sous le seuil de pauvreté.
 
@@ -4726,7 +4580,6 @@ En termes de comparaison internationale, le système socio-fiscal de redistribut
 [^9]: 9 Seuil de pauvreté défini à 60% du revenu médian national.
 
 <!-- p. 174 -->
-<!-- entete-page: 14 Annexe III -->
 
 Graphique 8 : Taux de pauvreté10 des enfants de moins de 18 ans avant et après transferts
 
@@ -4743,7 +4596,6 @@ Le dispositif socio-fiscal de redistribution contribue également à réduire se
 [^10]: 10 Seuil de pauvreté défini à 60% du revenu médian national.
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe III 15 -->
 
 Graphique 9 : Rapport inter-déciles (D9/D1) des distributions de niveaux de vie avant et après
 
@@ -4818,7 +4670,6 @@ En plus de la politique familiale assurée par l’État, les collectivités ter
 Le caractère parcellaire des données disponibles et leur relative fiabilité empêche toutefois d’estimer précisément l’effort des collectivités territoriales en faveur des familles.
 
 <!-- p. 176 -->
-<!-- entete-page: 16 Annexe III -->
 
 ### 2. Problématiques soulevées par l’analyse d’impact
 
@@ -4835,7 +4686,6 @@ Par ailleurs la redistribution horizontale par le QF repose sur l’hypothèse q
 [^12]: 12 Insee, Les dispositifs conjugaux et familiaux réduisent l’impôt sur le revenu de 29,7 milliards d’euros, juin 2020.
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe III 17 -->
 
 <!-- tableau id=p177-t101 pages=177 -->
 - **Titre** : Tableau 7 : Répartition du quotient familial par décile de revenu fiscal de référence (RFR), revenus 2018.
@@ -4878,7 +4728,6 @@ Tableau 8 : Répartition des montants de prestations familiales, par déciles de
 Les incohérences et éléments de distorsion présents dans le système de redistribution sont mis en exergue et traités dans l’annexe V relative aux incohérences et effets de bord.
 
 <!-- p. 178 -->
-<!-- entete-page: 18 Annexe III -->
 
 #### 2.2. Malgré un effort financier important, les familles monoparentales et les familles nombreuses demeurent particulièrement exposées à la pauvreté
 
@@ -4893,7 +4742,6 @@ Source : Mission d’après données INSEE.
 [^14]: 14 HCFEA La pauvreté des enfants et des familles, constat statistique sur la situation française ; 2018.
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe III 19 -->
 
 Tableau 9 : Répartition des ménages par décile de niveau de vie, selon la configuration familiale
 
@@ -4923,7 +4771,6 @@ L’OFCE qui a mesuré, dans une étude commandée par l’UNAF, les effets comb
 [^16]: 16 Madec P, Sampogaro R, 2020, « Évolution du niveau de vie des ménages selon leur nombre d’enfants entre 2008 et 2018 : impact des évolutions du marché du travail et de la législation socio-fiscale » Enquête thématique, note de synthèse n°2 UNAF et OFCE juillet.
 
 <!-- p. 180 -->
-<!-- entete-page: 20 Annexe III -->
 
 Graphique 11 : Cumul des effets « activité » (évolutions sur le marché du travail) et
 
@@ -4942,7 +4789,6 @@ Parmi les familles les plus pauvres, une part échappe par ailleurs au système 
 [^18]: 18 « Lutter contre la pauvreté des familles et des enfants – note 1.1 La pauvreté des enfants et des familles, constat statistique de la situation française ». HCFEA 2018.
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe III 21 -->
 
 #### 2.3. Les familles des classes moyennes sont-elles en partie oubliées par le système socio-redistributif ?
 
@@ -4957,7 +4803,6 @@ Note : les déciles sont calculés pour chaque année. Ils sont ainsi différent
 Source : Mission d’après Insee.
 
 <!-- p. 182 -->
-<!-- entete-page: 22 Annexe III -->
 
 Graphique 13 : Part des ménages avec enfants par quintile de niveau de vie (hors personnes
 
@@ -5020,7 +4865,6 @@ Nombre moyen d'enfants Total (Nombre moyen d'enfants)
 Source : U.S. Census Bureau, Current Population Survey, 2020 Annual Social and Economic Supplement (CPS ASEC).
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe III 23 -->
 
 La notion de « classes moyennes » prête à débats, car elle est « ouverte » vers le haut et le bas des revenus, en termes de perception ou de « vécu » par les ménages intéressés. On peut s’appuyer sur différentes approches pour les cerner en termes de revenus : l’INSEE définit des « ménages médians » comme situés entre 90 et 110 % du niveau de vie médian19 . La DREES considère comme « modestes » les ménages ayant un niveau de vie inférieur au 4ème décile (25,1 millions de ménages avec ou sans enfants dont 8,8 millions sous le seuil de pauvreté)20 ; a contrario, les ménages situés entre les 4ème et 6ème (voire 7ème) déciles de niveau de vie, semblent donc pouvoir être considérés comme « moyens ».
 
@@ -5060,7 +4904,6 @@ Source : Insee, enquête Revenus fiscaux et sociaux 2017 (actualisée 2019) ; mo
 [^20]: 20 « Minima sociaux et prestations sociales – édition 2020», DREES
 
 <!-- p. 184 -->
-<!-- entete-page: 24 Annexe III -->
 
 Graphique 16 : Répartition par configuration familiale des masses de prestations versées
 
@@ -5115,7 +4958,6 @@ Les analyses en cas-type de la direction générale du trésor (cf. graphique 17
 Cela semble moins net dans le cas des ménages avec jeunes enfants, notamment bi-actifs, le caractère peu sélectif des critères de ressources applicables à l’AB de la PAJE et du CMG (pour la modulation), le jeu du crédit d’impôt modes de garde, jouant en leur faveur (cf. graphique 18).
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe III 25 -->
 
 Graphique 17 : Supplément mensuel de revenu disponible lié à la présence d’enfant, en fonction
 
@@ -5130,7 +4972,6 @@ familiales sans jeunes enfants en janvier 2020.
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total du ménage est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les graphiques ont été estimés à partir de l’ERFS 2016 sur le champ des familles sans enfant de moins de 3 ans ayant déclaré un salaire positif. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge (les deux catégories de couples biactifs n’ont pu être distinguées). Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, la dépense socio-fiscale par enfant est de 197 € par mois, soit au total 394 € pour les deux enfants. Cette dépense se compose de 97 € de prestations familiales et 100 € de supplément enfant de prime d’activité. Source : calculs M. Pucci (OFCE) pour le HCFEA et ERFS 2016.
 
 <!-- p. 186 -->
-<!-- entete-page: 26 Annexe III -->
 
 #### 2.4. L’augmentation de l’aide selon le rang et l’âge de l’enfant répond-elle efficacement aux objectifs de redistribution verticale et horizontale ?
 
@@ -5143,7 +4984,6 @@ Les modulations existantes au sein des prestations familiales selon l’âge de 
 [^21]: 21 Martin et Périvier, 2015.
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe III 27 -->
 
 Graphique 19 : Montant mensuel (en euros) par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire total des parents (en part de Smic) pour différentes configurations
 
@@ -5160,7 +5000,6 @@ Les familles avec jeunes enfants semblent, d’après le baromètre Enfance Fami
 Une part croissante des enfants vivent dans une famille monoparentale (21%) ou recomposées (11 %), souvent après séparations conjugales. Si le code civil régit ces situations (organisation des droits de visite et d’hébergement, contribution du parent non gardien au dépenses d’entretien et d’éducation), le système socio-redistributif les prend également en compte, mais d’une façon qui semble encore imparfaite. Ces enjeux sont détaillés dans l’annexe VII du présent rapport, consacrée aux nouvelles configurations familiales.
 
 <!-- p. 188 -->
-<!-- entete-page: 28 Annexe III -->
 
 Un point fort des adaptations porte sur la prise en compte de la monoparentalité. Si les AF ne tiennent pas compte spécifiquement de la situation de monoparentalité, les prestations familiales sous conditions de ressources prennent en compte la situation de façon favorable en retenant pour les familles monoparentales les mêmes plafonds que pour les couples bi-actifs ; par ailleurs ces familles peuvent bénéficier de l’ASF en l’absence de soutien de l’autre parent. Le quotient familial prend en compte également de façon favorable ces familles en attribuant une demi-part supplémentaire pour isolement dès le 1er enfant.  Le barème familialisé du RSA et de la prime d’activité accorde également un « bonus » de 0,2 unités de consommation aux familles monoparentales ; les allocations logement traitent également le 1er enfant comme un second adulte au foyer (cf. tableau 10).
 
@@ -5173,7 +5012,6 @@ En tout état de cause, l’adaptation du caractère redistributif de la politiq
 [^22]: 22 Martin et Périvier, 2018, par exemple.
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe III 29 -->
 
 <!-- tableau id=p189-t095 pages=189 -->
 - **Titre** : Tableau 10 : Échelles d’équivalence des prestations sociales
@@ -5248,7 +5086,6 @@ En tout état de cause, l’adaptation du caractère redistributif de la politiq
 <!-- /sommaire -->
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe IV -->
 
 Aux termes de la lettre de mission, il est demandé d’analyser la capacité de la politique familiale à remplir ses objectifs compte tenu des moyens engagés. Parmi ces objectifs figurent la conciliation de la vie privée et de la vie professionnelle pour les jeunes parents et l’accueil du jeune enfant.
 
@@ -5273,7 +5110,6 @@ La part des dépenses publiques liées aux services d’accueil au sens large a 
 Le périmètre retenu par l’OCDE pour qualifier les services d’accueil recouvre l’ensemble des dépenses (monétaires ou en nature) à destination des différents modes de garde formels (crèches et dispositifs d’accueil collectifs, garde individuelle effectuée par des professionnels du secteur) et de l’école maternelle jusqu’à 5 ans.
 
 <!-- p. 196 -->
-<!-- entete-page: Annexe IV -->
 
 L’augmentation des dépenses publiques en faveur des services d’accueil des jeunes enfants s’accompagne de choix de politiques publiques et de priorités différents selon les pays. En France, près de la moitié des dépenses publiques consacrées à l’accueil du jeune enfant concerne l’école maternelle. Quand la Suède a fait le choix d’un continuum entre 0 et 6 ans, l’école primaire commençant à 7 ans, la France distingue bien, en termes de nature d’offre, de financements et de compétences les modes de garde de 0 à 3 ans et l’école maternelle obligatoire pour les 3-6 ans.
 
@@ -5304,7 +5140,6 @@ Ensuite, le temps partiel apparaît être un autre moyen de conciliation de la v
 [^2]: 2 Cette enquête mode de garde n’a pas été mise à jour depuis par la DREES. Elle devait être mise à jour en 2020 mais la crise sanitaire a eu pour effet de ralentir la réalisation de ces travaux.
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe IV -->
 
 Enfin, la situation des femmes seules paraît singulière plusieurs égards. Les mères de familles monoparentales recourent davantage à des tiers pour assurer la garde de leurs enfants : « 63% des enfants de moins de trois ans vivant uniquement avec leur mère en emploi passent plus de temps avec une autre personne contre 58 % des enfants dont les deux parents sont en emploi » d’après l’article précité. En pratique, elles recourent donc davantage aux services de garde formelle notamment grâce aux aides dont elles disposent (dont la tarification des lieux de garde collectifs)3. Lorsqu’elles arrêtent de travailler, elles évoquent l’inadaptation des modes de garde et des horaires proposés avec leur activité professionnelle dans 14% des cas contre 9% pour les femmes en couple.
 
@@ -5325,7 +5160,6 @@ La situation des femmes sur le marché de l’emploi apparaît nettement moins f
 [^4]: 4 Rapports de risques, modèle de Cox.
 
 <!-- p. 198 -->
-<!-- entete-page: Annexe IV -->
 
 Pour ce faire, la mission s’est basée notamment sur les travaux réalisés par la DARES en 20185 et l’OCDE6. Une multitude de facteurs sont de nature à peser sur les inégalités dans les parcours professionnels entre homme et femme dans la mesure où les femmes s’occupent davantage des jeunes enfants que les hommes : recours plus fort au temps partiel, moindre mobilité professionnelle en particulier en début de carrière….
 
@@ -5350,7 +5184,6 @@ Une maternité tardive constituerait un facteur favorable au parcours profession
 [^9]: 9 Ibid.
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe IV -->
 
 Graphique 2 : Proportion d’individus ayant déjà occupé une « position » adéquate selon l’âge au
 
@@ -5373,7 +5206,6 @@ Graphique 3 : Proportion d’hommes et de femmes ayant suivi une formation d’a
 Source : Mission d’après DARES.
 
 <!-- p. 200 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 1.2.3. Les contraintes familiales en particulier la garde d’enfant sont de nature à peser sur la réussite d’une recherche d’emploi
 
@@ -5400,7 +5232,6 @@ L’aide à la garde d’enfants pour parents isolés (AGEPI) L’AGEPI permet d
 [^11]: 11 A plus de 70% autour de la trentaine, sexe féminin à 80%, niveau de scolarisation relativement plus élevé et moindre niveau d’ancienneté au chômage que dans l’ensemble de la population des demandeurs d’emploi.
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe IV -->
 
 Le recours aux crèches AVIP Une charte lie la Caisse nationale des Allocations familiales (Cnaf) et Pôle emploi portant sur les crèches à vocation d'insertion professionnelle (Avip). Ces crèches offrent des places aux jeunes enfants dont les parents sont en recherche d’emploi. En 2019, 104 crèches ont été agréées dans 24 départements pour 1 650 places. En 2020, 300 nouvelles crèches ont été identifiées pour 3 000 places supplémentaires, ce qui porterait le nombre de places de crèche AVIP à 4 650, soit moins de 1 % du total des places de crèches.
 
@@ -5427,7 +5258,6 @@ La mise en lumière des taux d’activité et d’emploi des femmes avec ou sans
 La mission a repris la majorité de ces indicateurs et y a ajouté diverses autres données tirées notamment de l’OCDE et des comparaisons internationales.
 
 <!-- p. 202 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 1.3.1. La France affiche un taux d’emploi des mères de 73% similaire à celui de l’UE et supérieur à celui de l’OCDE (71%).
 
@@ -5450,7 +5280,6 @@ Il est à noter, qu’avec un taux de fécondité relativement proche (autour de
 [^12]: 12 Drivers of Female Labour Force Participation in the OECD, Olivier Thévenon, OECD, 2013.
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe IV -->
 
 Graphique 5 : Taux d’emploi des mères de 15 à 64 ans en fonction du nombre d’enfant par femme
 
@@ -5502,7 +5331,6 @@ En France, la part de femmes travaillant à temps partiel est de 30,7 % lorsqu�
 Cela suggère que la maternité n’entraîne pas de basculement de manière significative vers le temps partiel. Cette situation suggère que les différents dispositifs mis en place en France (congés parentaux, CMG, dispositifs d’accueil du jeune enfant…) ont un effet positif sur la participation des femmes au marché du travail. En revanche, le système scandinave (garde de l’enfant par les parents jusqu’à un an puis garantie de place en crèche au-delà) semble encore plus efficace de ce point de vue.
 
 <!-- p. 204 -->
-<!-- entete-page: Annexe IV -->
 
 Graphique 6 : Part des femmes (25-49 ans) occupant un emploi à temps-partiel selon la présence
 
@@ -5537,7 +5365,6 @@ Moins de 6 ans Entre 6 et 11 ans 12 ans et plus
 Source : Eurostat, 2020.
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe IV -->
 
 ### 2. Fondée sur le principe du libre choix à la fois pour la décision de retour à l’emploi et entre les différents modes de garde de l’enfant, la politique familiale française n’est pas pleinement satisfaisante ni pour les parents ni pour les enfants
 
@@ -5556,7 +5383,6 @@ Plus récemment, le congé de paternité vise à renforcer les liens père-enfan
 [^14]: 14 Décret 2021-574 du 10 mai 2021 relatif à l’allongement et à l‘obligation de prise d’une partie du congé de paternité et d’accueil de l’enfant.
 
 <!-- p. 206 -->
-<!-- entete-page: Annexe IV -->
 
 La Prestation partagée d’éducation de l’enfant (PreParE) permet au parent de cesser son activité professionnelle ou de la réduire afin de s'occuper de son enfant de moins de 3 ans ou moins de 20 ans en cas d'adoption. Elle est versée pour toute naissance intervenue après le 1er janvier 2015 (auparavant complément de libre choix d’activité – Clca) selon les modalités suivantes :
 
@@ -5595,7 +5421,6 @@ Ainsi que le note la Cour des Comptes17, la politique d’accueil des jeunes enf
 [^17]: 17 Cour des comptes, L’accueil des enfants de moins de trois ans : une politique ambitieuse, des priorités à mieux cibler, 2013.
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe IV -->
 
 Le premier mode de garde à titre principal pendant la semaine des enfants de moins de 3 ans était en 2013 les parents (61%), devant l’assistante maternelle (19 %) et l’accueil formel en EAJE (13 %), selon l’enquête DREES18.
 
@@ -5624,7 +5449,6 @@ L’assistante maternelle dont le métier a été réformé par le législateur 
 [^18]: 18 Enquête DREES modes d’accueil et de garde du jeune enfant en 2013, voir notamment DREES études et résultats n°896 octobre 2014. Mais, sur la durée de la semaine soit 5 jours de 8h à 19h ou 55 heures par semaine, le second mode de garde est fréquent est important. Ainsi, sur les 61 % d’enfants gardés principalement chez leurs parents, 32% n’ont pas d’autre mode de garde, mais l’autre moitié recourt à un mode de garde secondaire, assistante maternelle (9 %) pour environ 19 h en moyenne, EAJE (8 %) pour environ 14 h, grands-parents (7 %) pour 9h30 environ, et l’école (3 %) pour 15 h. Ainsi la préscolarisation à 2 ans n’apparait jamais comme mode de garde principal, et concerne 3 % des enfants de moins de 3 ans, donc 9 % des enfants de 2 ans. Les enfants dont le mode de garde principal est l’assistante maternelle ou l’EAJE ne connaissent que ce mode de garde (à 77 % et 70 % respectivement), mais l’EAJE est le mode de garde secondaire notamment pour 14h par semaine de 8 % des enfants.
 
 <!-- p. 208 -->
-<!-- entete-page: Annexe IV -->
 
 Premier mode d’accueil formel du jeune enfant de moins de 3 ans, l’assistante maternelle accueille également des enfants de 3 à 6 ans, voire exceptionnellement au-delà, dans une proportion d’environ 40%19. La CNAF et la DREES en tiennent compte dans le suivi de l’offre d’accueil formel jusqu’à 3 ans.
 
@@ -5646,7 +5470,6 @@ Cette loi réaffirme la nécessité d’obtention d'un agrément préalable pour
 [^22]: 22 Rapport d’évaluation de mise en œuvre de la loi de 2005 relative aux assistants maternels et aux assistants familiaux, DGCS août 2012.
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe IV -->
 
 Le CAP petite enfance, rénové en 2017 sous l’appellation de CAP accompagnant éducatif de la petite enfance (AEPE), demeure le premier niveau de formation pour accéder aux métiers de la petite enfance, en EAJE et à l’éducation nationale (AESH) ou en collectivité locale (ATSEM), notamment, ou exercer comme assistante maternelle, même si ce CAP n’est pas une condition d’exercice. Il s’obtient en un an après le bac, ou un BEP ou un autre CAP, ou en deux ans en lycée professionnel après la troisième, le cas échéant en apprentissage, par la VAE ou en candidat libre. Avec 28 073 diplômes délivrés en 2019 et un taux de réussite de 82 %, le CAP AEPE représente un tiers des CAP des services et 15% de l’ensemble des CAP délivrés en formation initiale. C’est aussi la première certification demandée en VAE, avec une baisse transitoire en 2019 liée au changement de CAP, et environ 2 011 candidats examinés (-45 %), pour 1 448 validations totales et 385 validations partielles23.
 
@@ -5663,7 +5486,6 @@ S’agissant de la formation des assistantes maternelles, le rapport Giampino no
 [^25]: 25 Le rapport indique page 171 que « En 2009, il a été fait obligation aux assistant-e-s maternel-le-s de suivre l'enseignement de l’unité 1 du CAP Petite enfance pour valider leur agrément (sans que la validation ne soit obligatoire). L’objectif était d’inciter les assistant-e-s maternel-le-s à acquérir, en fait, la certification dans sa totalité ; d’encourager la montée en compétence et d’établir une passerelle vers d’autres professions de la petite enfance. Si la proportion des assistant-e-s maternel-le-s qui, s’étant présentés à l'examen, l'obtiennent est élevé (de l’ordre de 80 %), reste que la proportion globale des assistant-e-s maternel-le-s qui suivent l'ensemble de la formation du CAP Petite Enfance et le valident n’est pas connue. On connaît le nombre de personnes se présentant à l’examen global (32 000 en 2013) et admises (27 600 la même année). Il y a 8,6% de candidats scolaires et 4,3% en apprentissage, ce qui est faible. »
 
 <!-- p. 210 -->
-<!-- entete-page: Annexe IV -->
 
 Il donne la répartition suivante des personnels en EAJE, selon une enquête 2011 CREDOC-DGCS, qui établit que les auxiliaires de puériculture sont la première qualification en EAJE, à hauteur de 36 % de l’ensemble des personnels, devant les EJE (16 %) et les titulaires du CAP petite enfance. « Les auxiliaires de puériculture (niveau III ex-V) accompagnent, dans les maternités, les centres de PMI et les crèches, les apprentissages des nourrissons et des jeunes enfants jusqu'à 3 ans, tout en veillant à leur hygiène et à leur confort. Ils sont 60 000 en exercice dont 99% de femmes, dont près de 40 000 en EAJE (chiffre 2010). »
 
@@ -5684,7 +5506,6 @@ En 2019, le titre « assistant maternel/garde à domicile » délivré par la br
 [^27]: 27 Rapport 2019 de Sylviane Giampino sur le pilotage de la qualité affective, éducative et sociale de l’accueil du jeune enfant
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe IV -->
 
 Enfin, la branche professionnelle s’est structurée et sera dotée en 2021 d’un comité de filière, chargé « de travailler à la mise en place de passerelles pour construire des parcours professionnels et d’aborder la question de la rémunération des professionnels » et le secrétaire d’État aux familles a annoncé la tenue d’une conférence de la famille en septembre 2021, les conférences annuelles de la famille ayant été réunies à partir de 1982 et interrompues en 2007.
 
@@ -5701,7 +5522,6 @@ Plus récemment, entre 2008 et 201829, l’effort s’intensifie en EAJE avec pr
 [^29]: 29 Dernière année couverte par le rapport annuel de l’Observatoire national de l’accueil de la petite enfance (ONAPE rapport 2020),
 
 <!-- p. 212 -->
-<!-- entete-page: Annexe IV -->
 
 La première date, 1993, correspond au début de l’enquête annuelle DREES auprès des services de PMI sur l’offre d’accueil des enfants de moins de 3 ans, et coïncide par ailleurs avec le creux historique des naissances en France en 1994 (708 000 naissances). Pour sa part, la revue de dépenses 2017 sur l’accueil du jeune enfant avait comparé l’offre globale et l’effort public, notamment entre 2008 et 2015. Les deux COG précédentes portaient sur les périodes de 2009 à 2012 et de 2013 à 2017. Enfin, les dernières données publiées par l’ONAPE concernent l’année 2018, première de la COG en cours, sur la période 2018-2022.
 
@@ -5812,7 +5632,6 @@ Ass mat Garde à dom EAJE Préscolarisation
 Source : Mission d’après données collectées.
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe IV -->
 
 ##### Les grandes tendances peuvent être résumées sur ces différentes périodes :
 
@@ -5839,7 +5658,6 @@ Les gestionnaires du secteur marchand gèrent environ 80 000 places, réparties 
 [^30]: 30 Rapport HCFEA 2018 l’accueil des enfants de moins de 3 ans tome 2 annexe A.
 
 <!-- p. 214 -->
-<!-- entete-page: Annexe IV -->
 
 La croissance du nombre de places gérées par le secteur marchand a pris le relais du ralentissement de la création de places de crèches dans le secteur public et associatif comme le montre le graphique ci-dessous :
 
@@ -5892,7 +5710,6 @@ EAJE PSU géré par le secteur marchand Micro-crèches PAJE secteur marchand
 Source : CNAF, ONAPE et repris par le rapport E&Y de 2018.
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe IV -->
 
 Le développement des établissements de crèches du secteur marchand repose sur le modèle économique qu’ils ont su construire. En dépit de coûts plus élevés que leurs concurrents publics (immobilier, taxation), les EAJE du secteur marchand ont des coûts horaires équivalents à ceux du secteur public, et légèrement supérieurs à ceux des crèches associatives grâce à un taux d’occupation budgétaire31 supérieur à celui observé dans le secteur public ou associatif. En particulier, ils ont des coûts de main d’œuvre mieux maitrisés que leurs concurrents, notamment publics, même si le recours à des prestations de services est plus élevé.
 
@@ -5909,7 +5726,6 @@ Comme leurs homologues publics ou associatifs, les EAJE du secteur marchand à l
 [^31]: 31 Le taux d’occupation budgétaire rapporte le nombre d’actes payés par les usagers au nombre d’actes théoriques. Le nombre d’actes théoriques représente le nombre total d’heures d’accueil qui pourrait être effectuée si toutes les places disponibles dans l’établissement étaient occupées pendant l’intégralité du temps d’ouverture proposée dans l’année.
 
 <!-- p. 216 -->
-<!-- entete-page: Annexe IV -->
 
 Graphique 13 : Le subventionnement des différents types de gestionnaire pour des crèches
 
@@ -5934,7 +5750,6 @@ Carte 1 : Les EAJE gérés par le secteur marchand en France
 Source : Données CNAF 2016, calculs Pôle science des données de l’IGF.
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe IV -->
 
 Au total :
 
@@ -5957,7 +5772,6 @@ Source : Observatoire nationale de la petite enfance.
 Ainsi, au cours des dernières années, le nombre d’enfants de moins de 3 ans accueillis dans chacun de ces modes de garde a connu les évolutions suivantes (cf. tableau 1).
 
 <!-- p. 218 -->
-<!-- entete-page: Annexe IV -->
 
 <!-- tableau id=p218-t089 pages=218 -->
 - **Titre** : Tableau 1 : Évolution de l’accueil des jeunes enfants selon le mode de garde
@@ -5985,7 +5799,6 @@ Allemagne : objectifs et réalisation, 2006-2015
 Source : France stratégie, note d’analyse n° 56, mai 2017.
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe IV -->
 
 #### 2.3. Des moyens financiers importants consacrés aux modes d’accueil formels des très jeunes enfants
 
@@ -6002,7 +5815,6 @@ Estimé par l’Observatoire national de la petite enfance de la CNAF, l’effor
 ##### Le montant moyen par enfant de moins de 3 ans représente ainsi près de 7 000 €. Il varie entre 15 000 € pour un enfant en crèche, 6 000 € pour un enfant gardé par un assistant maternel ou en préscolarisation et beaucoup moins pour un enfant gardé par ses parents.
 
 <!-- p. 220 -->
-<!-- entete-page: Annexe IV -->
 
 Tableau 2 : Les dépenses d’accueil du jeune enfant 2018 (moins de 3 ans) (ONAPE/CNAF 2020,
 
@@ -6011,7 +5823,6 @@ p88)
 Source : Rapport ONAPE/CNAF 2020 (les notes du tableau donnent de nombreuses précautions de lecture ou d’interprétation).
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 2.3.2. Les différents modes de garde bénéficient de soutiens financiers très différents de la part des pouvoirs publics
 
@@ -6030,7 +5841,6 @@ Le REPSS famille donne chaque année les simulations de reste à charge en fonct
 [^33]: 33 Une micro-crèche est un EAJE de 10 places au plus, répondant à des normes plus souples, et financé soit par la PSU (14 % des places ou 7.000 en 2018 selon le rapport ONAPE 2019 page 35) soit par la famille qui reçoit le CMG structure (micro-crèche dite PAJE 41.900 places théoriques pour les moins de 3 ans selon le rapport ONAPE).
 
 <!-- p. 222 -->
-<!-- entete-page: Annexe IV -->
 
 Encadré 4 : Prélèvement à la source - le service Pajemploi
 
@@ -6081,7 +5891,6 @@ Les synthèses effectuées par la CNAF sur les dépenses d’accueil du jeune en
 Ces chiffres, dont le périmètre est propre à celui de l’ONAPE, donnent des ordres de grandeur des dépenses par enfant et par mode de garde et montrent l’importance de l’effort fait par la Nation en faveur de l’accueil du jeune enfant : 0,72% PIB en 2005 et 0,65% en 2018, soit une baisse en ligne avec la baisse de 6 % sur la période du nombre d’enfants de moins de 3 ans. L’effort par enfant en % du PIB est ainsi resté stable sur la période.
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe IV -->
 
 ##### On peut observer que les coûts d’accueil du jeune enfant se hiérarchisent ainsi :
 
@@ -6104,7 +5913,6 @@ Les données relatives aux collectivités locales, qui gèrent 60 % des places d
 - elle ne prend pas en compte, par convention depuis 2005, les dépenses des autres strates de collectivités (communes de 3 500 à 10 000 habitants, dont les données ventilées sont pourtant disponibles, ainsi que celles des métropoles, communautés d’agglomérations, et communautés de communes supérieures à 10 000 habitants).
 
 <!-- p. 224 -->
-<!-- entete-page: Annexe IV -->
 
 Comme indiqué par la CNAF, les données des départements, qui sont exceptionnellement gestionnaires (essentiellement dans le 94 avec 77 EAJE et le 93 avec 22 EAJE à ce jour) ne permettent pas de distinguer les EAJE des dépenses plus importantes d’aide sociale à l’enfance, mais cet écart reste marginal. Ce choix statistique compense la difficulté à déterminer les dépenses des gestionnaires du bloc communal, qui selon les choix politiques locaux sont portées soit par un EPCI, soit par un CCAS ou un CIAS, s’il en existe et si cette compétence leur a été confiée, soit directement par la commune. Les données CNAF indiquent que 10 % des places du bloc communal sont gérées par les CCAS ou CIAS.
 
@@ -6139,7 +5947,6 @@ L’effort des communes en fonctionnement et en investissement, net des financem
 Ils montrent également que les communes et les collectivités continuent d’investir en faveur de l’accueil du jeune enfant alors même que ce n’est pas une compétence obligatoire. Toutefois on peut noter des écarts sensibles entre départements : en 2018, les dépenses d’action sociale au titre de l’accueil du jeune enfant par enfant varient dans un rapport de 1 à 8 entre la Mayenne et Paris (352 contre 2 808 €/enfant de moins de 3 ans) comme le montre la carte ci-dessous établie par la Cour des comptes.
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe IV -->
 
 Carte 2 : Dépenses d’action sociale au titre du jeune enfant
 
@@ -6162,7 +5969,6 @@ Source : Mission à partir des données Eurostat 2020.
 [^34]: 34 L’indicateur de mode de garde formel de l’OCDE recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 226 -->
-<!-- entete-page: Annexe IV -->
 
 #### 2.5. Une offre d’accueil du jeune enfant qui reste néanmoins insatisfaisante tant au regard des besoins exprimés par les familles qu’au vu des objectifs de développement de l’enfant et d’égalité des chances
 
@@ -6181,7 +5987,6 @@ Lecture : lorsque l’enfant est âgé de moins de 6 mois, 61% des familles esti
 [^35]: 35 L’essentiel n°190 CNAF mai 2020.
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 2.5.2. Au sein de l’offre formelle de garde, la littérature suggère que c’est l’offre de garde collective qui contribue le plus au développement du jeune enfant
 
@@ -6210,7 +6015,6 @@ Or, comme dans la plupart des pays de l’OCDE, l’accès des enfants de moins 
 [^40]: 40 Invest in Early Childhood Development: Reduce Deficits, Strengthen the Economy, 2012.
 
 <!-- p. 228 -->
-<!-- entete-page: Annexe IV -->
 
 ### 3. Un dispositif complexe et inégalitaire pour des raisons qui tiennent à la fois à la structure du système de prestations monétaires et à la nature de l’offre de services
 
@@ -6233,7 +6037,6 @@ Si le rapport ONAPE 2019 estime que « l’écart s’est réduit » entre quint
 [^42]: 42 Voir le tableau page 50 du rapport ONAPE 2019 comparant les taux de recours des trois enquêtes DREES modes de garde. Ces enquêtes trop rares et indispensables ne rendent pas suffisamment compte d’un continuum entre le mode de garde principal déclaré (sur 55 heures de garde par semaine) et le recours « au moins une fois par semaine » aux modes de garde ; ainsi pour le seul premier quintile, les modes de garde principaux assistants maternels et EAJE sont de 3% et 5 % en 2013 et les taux de recours respectifs de 5 % et 16 %.
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe IV -->
 
 De surcroît, le baromètre « petite enfance » de la CNAF montre que pour les familles monoparentales ou les couples, c’est davantage le statut d’emploi qui détermine le recours que le seul niveau de vie. Ainsi en 2019, les familles monoparentales inactives ou les couples monoactifs ont un recours deux fois plus faible que les mêmes familles en situation d’activité (familles monoparentales actives ou couples bi-actifs) pour la crèche collective ou la micro-crèche (12 % et 2% au lieu de 25-26% et 5-6%) et quatre fois moins important ou plus pour l’assistant maternel ou la garde à domicile (11% et 0% au lieu de 40 à 58% et 4 ou 3 % respectivement43).
 
@@ -6264,7 +6067,6 @@ Tableau 5 : Reste à charge en 2019 pour une famille biactive selon le mode d’
 [^43]: 43 L’essentiel CNAF n°190 2020.
 
 <!-- p. 230 -->
-<!-- entete-page: Annexe IV -->
 
 Graphique 20 : Taux d’effort net en 2019 pour une famille biactive selon le mode d’accueil choisi
 
@@ -6287,7 +6089,6 @@ Source : CNAF, DSS.
 - au-delà de 3 SMIC, le taux d’effort demandé aux familles est très proche (entre 6 et 8% du revenu) quel que soit le mode de garde : EAJE/micro-crèche PAJE/ assistant maternel et garde partagée. Les familles vont arbitrer en fonction de la praticité, de la qualité et surtout de l’accès aux différents modes de garde.
 
 <!-- p. 231 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 3.1.2. Par ailleurs, on observe des différences de taux d’activité principalement pour les femmes en situation de monoparentalité ou avec trois enfants ou plus
 
@@ -6324,7 +6125,6 @@ Par ailleurs, pour les femmes, le recours au temps partiel augmente avec le nomb
 Ces chiffres « statiques » ne permettent pas de savoir si la parentalité a un effet direct sur le taux d’activité des femmes en situation de monoparentalité ou avec trois enfants. Ils permettent seulement de dire que les femmes en situation de monoparentalité ou avec trois enfants ont des taux d’activité nettement plus faibles que celles sans enfants ou avec un ou deux enfants en couple. L’effet de la monoparentalité sur le taux d’activité est étudié davantage en détail dans l’annexe consacrée aux évolutions des configurations familiales.
 
 <!-- p. 232 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 3.1.3. Malgré divers dispositifs de soutien, l’inégalité d’accès aux modes de garde est particulièrement forte en France en comparaison internationale
 
@@ -6353,7 +6153,6 @@ Source : OCDE à partir des données EU-SILC.
 [^44]: 44 L’indicateur de mode de garde formel de l’OCDE recouvre tous les services organisés tels que les crèches ou les maternelles publiques ou privées et les services de garde fournis par des professionnels rémunérés.
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 3.1.3.2. Des recours aux différents modes de garde très différents en fonction des régions et des territoires
 
@@ -6374,7 +6173,6 @@ Source : ONAPE.
 Les capacités d’accueil en crèche sont comprises entre 6,3 et 49,5 (Paris) pour 100 enfants de moins de 3 ans pour une moyenne nationale de 20,1. En particulier dans la partie septentrionale de la France, 28 départements ruraux ont des capacités inférieures à 13 places pour 100 enfants de moins de 3 ans. A contrario, certains départements franciliens (94, 78, 92 et 75) ont des taux nettement supérieurs à la moyenne nationale (entre 28,9 et 49,5). Enfin, la région Provence-Alpes-Côte d’Azur est la seule région avec les DOM dont tous les départements sont au-dessus de la moyenne nationale.
 
 <!-- p. 234 -->
-<!-- entete-page: Annexe IV -->
 
 Carte 4 : Capacité d’accueil en crèches
 
@@ -6389,7 +6187,6 @@ Source : MENJ-DEPP.
 Ces éléments expliquent la très forte hétérogénéité d’accueil des enfants de moins de 3 ans en mode de garde formel.
 
 <!-- p. 235 -->
-<!-- entete-page: Annexe IV -->
 
 Carte 6 : Capacité théorique d’accueil en modes formels pour 100 enfants de moins de 3 ans
 
@@ -6410,7 +6207,6 @@ Les enfants issus de familles actives, qu’elles soient mono ou biparentales, b
 Enfin, 79% des enfants dans des familles monoparentales inactives ou biparentales ayant au moins un parent inactif sont gardés par leurs parents contre 25% en mode de garde formel.
 
 <!-- p. 236 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 3.1.3.3. La politique publique de l’accueil de la petite enfance est au niveau local partagée entre les communes et les départements avec le concours de l’initiative privée
 
@@ -6439,7 +6235,6 @@ Dans ces classes et ces écoles, les enfants de moins de trois ans sont comptabi
 [^48]: 48 « Le Gouvernement présente chaque année au Parlement un rapport récapitulant les dépenses de l'État, des collectivités territoriales, de la branche Famille de la sécurité sociale et d'assurance maternité, ainsi que les dépenses fiscales et les allègements de cotisations et de contributions, concourant à la politique de la famille. Ce rapport comporte également une présentation consolidée de ces dépenses par catégories d'objectifs. Il évalue l'impact et la cohérence d'ensemble des financements apportés par les différents contributeurs. Il est annexé au projet de loi de finances et au projet de loi de financement de la sécurité sociale de l'année ».
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe IV -->
 
 La rédaction en vigueur de l’article L. 113-1 est issue de la loi du 26 juillet 2019 qui a abaissé à 3 ans l’obligation scolaire et fait référence à un plan départemental qui a été renommé schéma départemental de services aux familles par l’ordonnance de mai 202149.
 
@@ -6459,7 +6254,6 @@ Source : Code de l’action sociale et des familles.
 [^49]: 49 « Dans les classes enfantines ou les écoles maternelles, les enfants peuvent être accueillis dès l'âge de deux ans révolus dans des conditions éducatives et pédagogiques adaptées à leur âge visant leur développement moteur, sensoriel et cognitif, précisées par le ministre chargé de l'éducation nationale. Cet accueil donne lieu à un dialogue avec les familles. Il est organisé en priorité dans les écoles situées dans un environnement social défavorisé, que ce soit dans les zones urbaines, rurales ou de montagne et dans les régions d'outre-mer ».
 
 <!-- p. 238 -->
-<!-- entete-page: Annexe IV -->
 
 L’offre de crèche procède d’une multitude d’acteurs : initiative privée, communes, départements et monde associatif. En pratique, la répartition des rôles entre collectivités s’articule comme suit :
 
@@ -6482,7 +6276,6 @@ La CNAF a donc utilisé ses marges de manœuvre dans le cadre du FNAS pour conso
 [^51]: 51 Le Val de Marne gère en 2021 77 EAJE et la Seine-Saint-Denis 22 EAJE.
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe IV -->
 
 Un bilan du plan d’investissement accueil du jeune enfant (PIAJE) a été présenté en commission d’action sociale de la CNAF le 16 mars 2021. Il fait état de « décisions de financement au plus bas depuis 7 ans en 2020 », à hauteur de 5 599 nouvelles places en EAJE et 70 M€ au lieu de 7 577 et 101 M€ en 2019, soit 12 500 € et 13 330 € respectivement la subvention par place créée et un taux de subvention de l’ordre de 40%.
 
@@ -6497,7 +6290,6 @@ Une dernière enveloppe de 15 M€ est ouverte pour favoriser la création de ma
 Les mesures du plan rebond sécurisent au total l’atteinte de 40 % de l’objectif COG 2022 de 30 000 créations de places PSU sur la période de la COG 2018-22, sous réserve d’instruction favorable d’ici la fin de l’année 2021 des projets déposés avant le début de l’été. Financées en mobilisant les marges de manœuvre au sein du FNAS, en sous exécution de 4,8 % en 2020 (soit 276 M€), année marquée par la crise sanitaire, elles préfigurent la poursuite de la trajectoire du FNAS d’ici la fin de la COG en 2022, avec une croissance prévue de l’ordre de 2 % par an, toutes actions confondues, l’accueil du jeune enfant représentant environ 60 % de l’ensemble du FNAS (5,6 à 5,9 Md€), et 80 % avec les financements enfance et jeunesse.
 
 <!-- p. 240 -->
-<!-- entete-page: Annexe IV -->
 
 La volonté et l’engagement des différents acteurs, pouvoirs publics, CNAF et CAF ou MSA, collectivités et professionnels se heurtent à ce jour aux grandes inégalités territoriales, d’offre, de ressources humaines et de financement, qu’accentuent leur complexité et leur opacité. La deuxième génération de schémas départementaux de services aux familles va se déployer dans le nouveau cadre posé par l’ordonnance de mai 2021, parallèlement au remplacement progressif des CEJ entre communes et CAF par les CTG. Cependant les termes mêmes de la circulaire de 2020 et la réalité des territoires conduisent souvent les CAF à privilégier la contractualisation (CTG à signer d’ici fin 2022) avec les communes et pas avec les intercommunalités, la libre administration des collectivités conduisant le plus souvent à laisser au niveau communal la gestion des EAJE même quand les communes ont choisi de confier une compétence sociale à l’EPCI.
 
@@ -6514,7 +6306,6 @@ Sans préjudice d’évolutions plus structurantes (comme la mise en place d’u
 [^52]: 52 Tome 2 annexe D page 203-206.
 
 <!-- p. 241 -->
-<!-- entete-page: Annexe IV -->
 
 En pratique, cela pourrait se traduire par un appui plus fort de la CNAF et des CAF à l’assistance à la maîtrise d’ouvrage aux collectivités. Cet appui de nature technique et opérationnelle pourrait passer par le renforcement des systèmes d’information, la simplification des canaux de financement et la consolidation/centralisation des informations sur les modes d’accueil en une plate-forme unique. Bien qu’historiquement certaines CAF aient géré des EAJE, et qu’il en reste encore 52 dans la branche selon l’enquête DREES 2018 la mission exclut la gestion directe, et estime que cette mission d’ingénierie et maitrise d’ouvrage pourrait être mise en œuvre par les CAF dans le cadre des schémas départementaux53 .
 
@@ -6535,7 +6326,6 @@ Les données précédemment présentées mettent en évidence les inégalités d
 [^53]: 53 Qu’elle est chargée d’assurer, des systèmes d’information sans équivalent qu’elle gère, et des expérimentations qui démarrent en application de l’article 9 de l’ordonnance de mai 2021.
 
 <!-- p. 242 -->
-<!-- entete-page: Annexe IV -->
 
 ### 4. Quelles perspectives d’orientations pour la politique familiale dans le champ de l’offre de services ?
 
@@ -6561,7 +6351,6 @@ La mission avait formulé 19 recommandations :
 - Les 4 premières visaient à mieux réguler le modèle économique des structures privées, en plafonnant à 10.000 € par place d’EAJE les dépenses éligibles au crédit d’impôt famille (CIFAM), (R1, plafond actuel de 500.000 € par entreprise), systématiser le contrôle par les CAF du respect de 30 % d’enfants extérieurs par les employeurs réservataires et informer les communes des places disponibles (R2), transformer les micro-crèches PAJE avec entreprise réservataire en micro-crèches PSU (R3), baisser le plafond d’éligibilité au CMG structure de 10€ à 9€/heure pour ces micro-crèches (R4, le D531-23 n’a pas été modifié sur ce point) : aucune de ces propositions n’a été mise en œuvre ;
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe IV -->
 
 - Les 3 propositions suivantes visaient à renforcer la progressivité des restes à charge des familles et à limiter les écarts entre modes d’accueil : réforme du barème PSU (R5) en revalorisant le plafond de revenus selon les salaires et en portant le taux d’effort de 0,06 à 0,075% (familles de un enfant) et étendre (R6) le barème PSU aux assistants maternels, et en linéarisant le CMG (R7). La première proposition a été mise en œuvre, mais les deux suivantes sont toujours à l’étude, et constituent selon la DSS, la CNAF, la DIPLP et le HCFEA une réforme prioritaire d’équité pour poursuivre le développement des modes de garde formels en répondant aux inégalités sociales et territoriales actuellement constatées : les études menées depuis 2017 permettent à la DSS de proposer une mesure dite « CMG pour tous » soutenue par le HCFEA et la CNAF en PLFSS 2022 dont le coût reste modéré (0,2 Md€) ;
 - Les 7 propositions suivantes visaient à renforcer les leviers de pilotage inscrits dans la COG CNAF (R8 orientations stratégiques sur les maisons d’assistants maternels et les micro-crèches PAJE, R9 rendre obligatoire l’information de CAF sur toute modification de l’offre d’accueil et R10 simplifier les financements complémentaires à la PSU en les réservant à des besoins spécifiques) et en renforçant la gouvernance nationale et locale en inscrivant dans la loi les commissions départementales des services aux familles (R11 habilitation à procéder par ordonnance dans les 6 mois intégrée dans la loi ASAP du 7/12/2020 article 99, DGCS), en plaçant les CAF comme responsables opérationnels des schémas départementaux de service aux familles (R12), en instaurant un pilotage national stratégique des services aux familles MSS-CNAF-CCMSA-ADF-AMF-MEN (R13), et en substituant la compétence d’agrément des PMI sur les EAJE par un contrôle des CAF (R14) : toutes ces propositions sont en discussion dans le plan d’action du SE Famille (et de la DGCS) et intégrée à l’ordonnance publiée en mai 2021 (Norma) ;
@@ -6578,7 +6367,6 @@ Comme évoqué plus haut, l’ordonnance de mai 2021 donne un nouveau cadre aux 
 [^54]: 54 Le projet de décret à paraitre prévoit que les schémas départementaux des services aux familles sont, en régime de croisière, adoptés par les comités départementaux dans les douze mois suivant les élections municipales : les préfets devant mettre en place les nouveaux CDSF jusqu’au 1er septembre 2021, et les comités disposeront d’un délai au 1er juillet 2022 pour adopter la première génération de schémas issus de l’ordonnance.
 
 <!-- p. 244 -->
-<!-- entete-page: Annexe IV -->
 
 #### 4.2. Une priorité par la mission : le développement qualitatif et quantitatif de l’offre d’accueil formalisée du jeune enfant notamment à destination des foyers les plus modestes
 
@@ -6597,7 +6385,6 @@ L’harmonisation des restes à charge et les taux d’effort entre assistants m
 [^56]: 56 Le taux d’effort horaire est fixé en fonction du nombre d’enfants et décroit de 6,2 % pour un enfant à 5,2 % pour deux enfants, 4,1 % pour 3 enfants, à 3,1 %partir de 3 enfants et 2,1 % à partir de 8 enfants. Les familles monoparentales bénéficient d’une majoration de 40 % de la condition de ressources modulant le taux du CMG (3 taux), d’une majoration de 30 % du montant du CMG, et d’un barème de taux plus favorable, identique à celui d’une famille bénéficiant de l’AEEH. La condition actuelle, défavorable aux familles modestes, imposant un reste à charge d’au moins 15 % et d’un salaire plancher de 705€ serait supprimée.
 
 <!-- p. 245 -->
-<!-- entete-page: Annexe IV -->
 
 La mission note que :
 
@@ -6622,7 +6409,6 @@ En tout état de cause, l’évolution de la PreParE pourrait s’articuler auto
 [^59]: 59 Qui couvre en 2021 31 nouveaux territoires, départementaux pour l’essentiel
 
 <!-- p. 246 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 4.2.2. Réfléchir à une évolution de la gouvernance permettant de mettre en place dans les territoires de responsabiliser davantage les acteurs et préparer à terme un droit opposable à l’accueil du jeune enfant
 
@@ -6647,7 +6433,6 @@ La mission considère que jusqu’ici les actions mises en œuvre pour réduire 
 [^62]: 62 Voir le rapport conjoint IGESR-IGAS juillet 2020 mission d’expertise sur les jardins d’enfants.
 
 <!-- p. 247 -->
-<!-- entete-page: Annexe IV -->
 
 ##### 4.2.2.2. Aller plus loin en mettant en place une gouvernance force d’impulsion pour le développement d’une offre quantitative et qualitative d’accueil formel du très jeune enfant
 
@@ -6703,7 +6488,6 @@ Il est à noter que cette réflexion, proposée par de nombreux rapports suscite
 <!-- /sommaire -->
 
 <!-- p. 253 -->
-<!-- entete-page: 1 Annexe V -->
 
 La politique familiale française repose sur un système socio-fiscal complexe : ses nombreux dispositifs engendrent, dans l’appréciation des ressources et les barèmes des prestations, des effets non désirés qui sont présentés dans cette annexe.
 
@@ -6724,7 +6508,6 @@ Sans prétendre traiter l’ensemble des questions ouvertes par le chantier du R
 [^1]: 1 Les autres minima sociaux (ASS, ASPA, ASI) ne sont pas pris en compte dans les travaux de la mission, mais le seront dans les travaux du RUA et sont détaillés par la DREES (panorama des minima sociaux).
 
 <!-- p. 254 -->
-<!-- entete-page: Annexe V 2 -->
 
 ### 1. La prise en compte des ressources des ménages n’est pas harmonisée entre les différents dispositifs et engendre des effets de seuil
 
@@ -6765,12 +6548,10 @@ Le constat de complexité, partagé par tous les acteurs et experts, et par la p
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: 3 Annexe V -->
 
 la référence du tableau 1 au net catégoriel équivaut au caractère imposable, net selon le cas des 10 % de déduction pour les revenus d’activité ou de remplacement, ou des frais déductibles réels. pour l’ensemble de la colonne allocations logement, et pour la base ressources des prestations familiales, les revenus pris en compte sont donc toujours les revenus imposables auxquels sont appliqués le barème d’ir (nets et non bruts pour les revenus d’activité et de remplacement).
 
 <!-- p. 256 -->
-<!-- entete-page: Annexe V 4 -->
 
 tableau 2 : montant mensuel forfaitaire du rsa et montant mensuel réellement versé pour un
 
@@ -6797,7 +6578,6 @@ Des échanges de données entre CNAF et DGFIP au service d’une plus grande aut
 [^3]: 3 Selon le rapport IGAS-IGF 2017 sur la COG Famille, « pour les déclarations annuelles de ressources, le taux de dématérialisation, déjà élevé, a peu progressé : il est passé de 86,7 % en 2013 à 92,5 % en 2015 » et « les travaux menés en commun entre la Cnaf et la DGFIP pour l’amélioration des échanges sur les ressources des allocataires ont de leur côté permis de diminuer légèrement la part des allocataires non trouvés dans les échanges avec la DGFIP, qui est passé de 15,2 % en 2014 à 12,8 % en 2016. » (Annexe V bilan de la dématérialisation pages 111-114).
 
 <!-- p. 257 -->
-<!-- entete-page: 5 Annexe V -->
 
 En particulier, l’intégration des allocations familiales dans la base ressources du RSA minore la prise en compte par cette prestation de la composition du ménage. En effet, le supplément forfaitaire du RSA lié à la présence d’un enfant ne se répercute qu’en partie sur le montant du RSA réellement versé car la hausse en parallèle des prestations familiales augmente les ressources du ménage prises en compte dans le calcul du RSA et donc minore le montant versé.
 
@@ -6821,17 +6601,14 @@ Tableau 1 : Prise en compte des différentes ressources dans les bases ressource
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: Annexe V 6 -->
 
 <!-- p. 257 -->
-<!-- entete-page: 5 Annexe V -->
 
 [^4]: 4 Source : DREES.
 
 [^5]: 5 Compte tenu notamment de l’ASF de 116€, dont 80% est dans la base ressources et 20 % ne l’est pas. Dans le barème RSA le premier enfant de plus de 3 ans pour un parent isolé représente 282 € et les suivants 226 €, en montant forfaitaire avant déduction du forfait logement (68 € supplémentaires déduits). Voir le détail des prestations (logement, ARS) dans le tableau 3 du panorama DREES des minimas sociaux.
 
 <!-- p. 258 -->
-<!-- entete-page: Annexe V 6 -->
 
 Source : Mission à partir du panorama des minima sociaux et prestations sociales de la DREES, édition 2020 et d’après la fiche périmètre concertation RUA novembre 2019 phase 3 page 72.
 
@@ -6856,7 +6633,6 @@ L’analyse de la minoration du montant effectif de RSA ne traduit toutefois pas
 [^6]: 6 Voir le tableau 3 page 53 du panorama DREES des minimas sociaux qui donne le détail des prestations reçues pour chaque cas-type.
 
 <!-- p. 259 -->
-<!-- entete-page: 7 Annexe V -->
 
 ##### 1.1.2. L’hétérogénéité de ces barèmes est de nature à générer des difficultés pour les allocataires
 
@@ -6871,7 +6647,6 @@ Sur le champ fiscal, on retrouve au moins 3 instruments en France (quotient fami
 [^7]: 7 Les allocations familiales, le complément familial, l’allocation de rentrée scolaire, l’allocation de soutien familial et l’allocation de base de la prestation d’accueil du jeune enfant.
 
 <!-- p. 260 -->
-<!-- entete-page: Annexe V 8 -->
 
 <!-- tableau id=p260-t071 pages=260 -->
 | Tableau 3 Prestation › selon le | Tableau 3 Prestation › 1. de selon le | Tableau 3 Prestation › L’allocation possibilité forfaitaire, selon le | Tableau 3 Prestation › Allocation remboursement selon le | : Comparaison des prestations monétaires à caractère général et description familiale (Kindergeld) familiale (Kindergeld) est versée d’impôt et est ouverte jusqu’à d’une prolongation à 25 ans. Il s’agit sans condition de ressources, dont le nombre d’enfants. › Elle est ouverte dès le premier enfant et s’élève mensuellement à : | servies aux familles et de leurs paramètres en 2019 mensuellement sous forme 18 ans avec la d’une prestation montant est échelonné |
@@ -6908,7 +6683,6 @@ N Ce complément ne peut être cumulé avec l’allocation chômage.
 Les revenus et le patrimoine sont pris en compte dans le barème.
 
 <!-- p. 261 -->
-<!-- entete-page: 9 Annexe V -->
 
 <!-- tableau id=p261-t085 pages=261 -->
 | Pays | Prestation et description | Condition de ressources (O/N) | Imposition (O/N) | Interaction avec d’autres composantes du système socio-fiscal | Indexation/ Revalorisation |
@@ -6921,7 +6695,6 @@ Les revenus et le patrimoine sont pris en compte dans le barème.
 - 9 -
 
 <!-- p. 262 -->
-<!-- entete-page: Annexe V 10 -->
 
 <!-- tableau id=p262-t071 pages=262 -->
 | Pays 2. | Pays 2. | Pays 2. | Prestation et description Allocation pour | naissances ou adoptions multiples | naissances ou adoptions multiples |
@@ -6958,7 +6731,6 @@ Le montant versé est modulé selon les ressources.
 O Le complément familial (hors majoration) entre dans la base ressources du RSA et de la prime d’activité.
 
 <!-- p. 263 -->
-<!-- entete-page: 11 Annexe V -->
 
 <!-- tableau id=p263-t071 pages=263 -->
 | Pays 3. | Pays 3. | Pays 3. | Prestation et description Allocation de rentrée scolaire | Prestation et description Allocation de rentrée scolaire |
@@ -6985,7 +6757,6 @@ O Aucune.
 N L’ASF entre dans la base ressources du RSA et de la prime d’activité.
 
 <!-- p. 264 -->
-<!-- entete-page: Annexe V 12 -->
 
 <!-- tableau id=p264-t085 pages=264 -->
 | Pays | Prestation et description | Condition de ressources (O/N) | Imposition (O/N) | Interaction avec d’autres composantes du système socio-fiscal | Indexation/ Revalorisation |
@@ -6999,7 +6770,6 @@ N L’ASF entre dans la base ressources du RSA et de la prime d’activité.
 - 12 -
 
 <!-- p. 265 -->
-<!-- entete-page: 13 Annexe V -->
 
 <!-- tableau id=p265-t085 pages=265 -->
 | Pays | Prestation et description | Condition de ressources (O/N) | Imposition (O/N) | Interaction avec d’autres composantes du système socio-fiscal | Indexation/ Revalorisation |
@@ -7014,7 +6784,6 @@ N L’ASF entre dans la base ressources du RSA et de la prime d’activité.
 - 13 -
 
 <!-- p. 266 -->
-<!-- entete-page: Annexe V 14 -->
 
 ##### 1.1.3. En particulier, le traitement socio-fiscal des pensions alimentaires et de l’allocation de soutien familial (ASF) est différent et engendre des incohérences
 
@@ -7035,7 +6804,6 @@ La définition stricte de l’isolement du parent et la perte de l’ASF en cas 
 [^10]: 10 Les ruptures de couples avec enfants mineurs, HCFEA, janvier 2020.
 
 <!-- p. 267 -->
-<!-- entete-page: 15 Annexe V -->
 
 La mise en place en 2016 d’une ASF « différentielle » a permis de corriger certains biais de cette allocation notamment le fait qu’il était préférable pour les juges de ne pas fixer de pension alimentaire si celle-ci, au regard des revenus du conjoint, était inférieure à l’ASF. L’allocation différentielle versée permet de compléter la pension alimentaire à hauteur de l’ASF11.
 
@@ -7058,7 +6826,6 @@ Il a été demandé à la mission de réfléchir à « la rationalisation des p�
 [^11]: 11 LFSS 2016 article 44, décret n°2016-842 du 24 juin 2016 et arrêté du 27 octobre 2016.
 
 <!-- p. 268 -->
-<!-- entete-page: Annexe V 16 -->
 
 La concertation dans le cadre du revenu universel d’activité (RUA) a abouti notamment à un constat de différences liées aux objectifs et à l’histoire de chaque catégorie de prestations, sans cohérence d’ensemble et avec parfois des effets contradictoires liés à la complexité des dispositifs.
 
@@ -7093,7 +6860,6 @@ La mission a donc centré son attention sur la façon dont les prestations famil
 Ce constat ne peut être reproduit pour la prime d’activité, le RSA, ou l’AAH, minimas sociaux qui ont pour principe de porter le revenu à un minimum cible : différentes prestations sociales (ASPA, ASI) et les prestations familiales, non imposables, sont prises en compte et entrent dans la base ressources du RSA-prime d’activité notamment.
 
 <!-- p. 269 -->
-<!-- entete-page: 17 Annexe V -->
 
 Les prestations familiales, les allocations logement et la prime d’activité ne sont soumises ni à l’IR, ni à l’impôt qu’est la CSG (part déductible de l’IR et part non déductible), mais sont soumises à l’imposition de toute nature que constitue la CRDS de 0,5 %. La CRDS est précomptée par les CAF et caisses de MSA lors du versement des prestations, et reversée directement à l’ACOSS. C’est la raison pour laquelle les CAF donnent aux allocataires dans leurs documents d’information les montants des prestations familiales nets de CRDS. Il n’est pas certain que ce choix du législateur soit parfaitement cohérent et la mission note que la base ressources RSA-prime d’activité prend en compte le montant des prestations familiales avant CRDS (cf. tableau 1), autre choix qui sera sans doute interrogé par le Conseil d’État et le chantier RUA. Si les allocations logement sont à ce jour prises en compte dans la base ressources RSA-PPA par un forfait, et si la prime d’activité, par construction, ne l’est pas, l’harmonisation éventuelle des bases ressources devra prendre en compte cette différence de traitement.
 
@@ -7108,7 +6874,6 @@ La base ressources des principales prestations sociales gagnerait à être commu
 [^12]: 12 Ainsi, comme évoqué, pour un parent isolé, le premier enfant représente 282 € dans le montant forfaitaire du RSA montant plus élevé que pour les enfants suivants 226 €. Augmenter le premier montant de 23 € aurait eu le même effet pour les bénéficiaires du RSA que de sortir de la base ressources du RSA les 23 € de revalorisation de l’ASF. Mais les allocataires de l’ASF sont un peu plus nombreux (800 000) que les parents isolés au RSA (630 000).
 
 <!-- p. 270 -->
-<!-- entete-page: Annexe V 18 -->
 
 La base ressources des principales prestations sociales gagnerait à être harmonisée ou commune, au moins pour celles où cette convergence est possible, aussi simple que possible et proche de celle de l’impôt sur le revenu, soit l’année civile n-1, au statut conjugal près, avec prise en compte des seuls revenus imposables à l’IR pour la base ressources des prestations familiales.
 
@@ -7127,7 +6892,6 @@ Jusque fin 2020 pour les prestations familiales et allocations logement, les rev
 Ainsi les aides au logement restent en 2021 versées le 5 de chaque mois et, à titre d’exemple, les allocations de janvier à mars 2021 ont été calculées automatiquement sur les ressources de décembre 2019 à novembre 2020, puis celles d’avril à juin 2021 calculées sur les ressources de mars 2020 à février 2021, etc.
 
 <!-- p. 271 -->
-<!-- entete-page: 19 Annexe V -->
 
 Cette automatisation de la récupération des revenus est, par ailleurs, susceptible d’être étendue au RSA et à la prime d’activité, indépendamment de la réforme du RUA. Pour le RSA et la prime d’activité, l’automatisation devrait être une simplification considérable pour l’assuré, puisqu’à ce jour les ressources sont appréciées sur le trimestre précédant la demande, puis révisées trimestriellement, selon des données complexes déclarées chaque trimestre par l’allocataire. Un message lui est adressé sur mon compte caf (mobile ou caf.fr) lui rappelant qu’il doit fournir sa déclaration trimestrielle de ressources. La CNAF estime que 61 % des déclarations RSA-prime d’activité sont erronées. La simplification et l’harmonisation des bases ressources, le remplacement des déclarations trimestrielles par une récupération mensuelle à la source, permettent aux caisses de renforcer un accompagnement 100 % personnalisé et devraient simplifier les démarches des allocataires, réduire les erreurs et indus pour les allocataires et les caisses. Pour le RSA et la prime d’activité, déjà soumises à déclaration et révision trimestrielle, la simplification par la suppression de la déclaration trimestrielle et la récupération automatique d’informations estimées plus fiables, devraient l’emporter sur l’ajustement d’un mois du trimestre de référence : mieux vaut, semble-t-il, des données fiables sur trois mois M-1 à M-3 qu’une déclaration moins fiable sur M à M-2, et le mois de délai de disponibilité des données du DRM joue en sens inverse du changement de période des allocations logement (passées de N-2 année civile à M-2 à M-13 pour les revenus connus par le DRM).
 
@@ -7142,7 +6906,6 @@ Pour les prestations familiales, l’enjeu est celui de la récupération de res
 - une autre logique, moins contemporaine mais plus stable, identique à celle de la complémentaire santé solidaire (C2S), consiste à maintenir pour un an le droit à prestation familiale, et à le réviser non pas chaque trimestre, mais annuellement, soit à date fixe soit à date d’anniversaire de l’évènement.
 
 <!-- p. 272 -->
-<!-- entete-page: Annexe V 20 -->
 
 L’année 2021 est, dans la charge administrative de la CNAF et de ses services informatiques, consacrée à la montée en charge et au rodage du nouveau dispositif de ressources mensuelles (DRM), créé par la LFSS pour 2019. Le prélèvement à la source a en effet conduit à généraliser progressivement une déclaration sociale nominative mensuelle pour tous les employeurs et tous les organismes sociaux, alimentant une base de données unique facilitant tant le recouvrement social et fiscal, pour l’impôt sur le revenu, la CSG et la CRDS, et l’ensemble des cotisations sociales, que la récupération automatisée et mensuelle des ressources de toutes nature. Seuls les revenus des travailleurs indépendants échappent à ce jour à cette déclaration mensuelle et ne sont connus que plus tardivement par la déclaration fiscale, ainsi que certaines ressources (pensions alimentaires reçues et versées, tutelle).
 
@@ -7155,7 +6918,6 @@ La LFSS 2019 a ainsi complété l’article L.133-5-3 du code de la sécurité s
 Source : Code de la sécurité sociale.
 
 <!-- p. 273 -->
-<!-- entete-page: 21 Annexe V -->
 
 Cette base de données alimentée par les déclarations sociales nominatives (DSN) a été utilisée en 2019 pour le répertoire national commun de la protection sociale (RNCPS) et le portail numérique des droits sociaux (PNDS), et son utilisation pour les allocations logement a été décalée au 1er janvier 2021 en raison de la crise sanitaire.
 
@@ -7187,7 +6949,6 @@ La contemporanéisation des bases ressources a également pour avantage de rédu
 [^13]: 13 Un rapport IGAS IGF de juillet 2013 estime que ces indus représentent un montant de 2 milliards d’euros en 2012.
 
 <!-- p. 274 -->
-<!-- entete-page: Annexe V 22 -->
 
 Pour les revenus des indépendants, en l’attente d’une réforme de l’assiette de leurs cotisations sociales, prévue dans la réforme des retraites, car la DSN et son extension couplent déclaration et informations sur les cotisations et ressources, les ressources appréciées restent celles de l’année civile n-2 connues et transmises par la DGFiP. Leur contemporanéisation reste donc spécifique pour l’ensemble des prestations familiales, et de solidarité.
 
@@ -7206,7 +6967,6 @@ Pour le RSA et la prime d’activité, et l’AAH, d’autres barèmes, échelle
 Sans préjuger des réformes éventuelles proposées dans le cadre du RUA, la mission note que ces parts de prestations tenant compte de la taille du ménage obéissent à des objectifs spécifiques (taille du logement, incitation à l’activité, handicap) dont la cohérence avec la politique familiale est difficilement appréciable. Elles représentent une part limitée de l’effort public en faveur des familles, soit sur les 80 Md€ et 3,6 points de PIB selon le périmètre OCDE 5 % pour les allocations logement et 2% pour les autres prestations (activité et handicap).
 
 <!-- p. 275 -->
-<!-- entete-page: 23 Annexe V -->
 
 #### 1.2. La variabilité des aides aux familles en fonction des revenus crée des effets de seuil
 
@@ -7245,7 +7005,6 @@ Pour les prestations sous condition de ressources, le bénéfice de la prestatio
 [^16]: 16 Seul le CF prévoit un différentiel dans ce cas. En revanche, une AF forfaitaire est accordée à 96 000 familles pour un an, lorsque l’ainé de 3 enfants atteint 20 ans, compensant environ un tiers de la perte d’allocation (20,2 % de forfait au lieu de 41 % de BMAF pour le troisième enfant et 16 % de majoration soit 57 %).
 
 <!-- p. 276 -->
-<!-- entete-page: Annexe V 24 -->
 
 Deux prestations comportent à la fois une condition de ressources et une condition de modulation : l’allocation de base de la PAJE pour enfant de moins de 3 ans, et le complément familial versé aux familles de 3 enfants d’au moins 3 ans. Ces deux prestations ont depuis le 1er avril 2021, le même montant et en théorie la même condition de ressources pour une famille de 3 enfants, bien que les deux prestations s’excluent mutuellement17.
 
@@ -7262,7 +7021,6 @@ Les prestations sans condition de ressources sont l’ASF, l’AEEH, l’AJPP, l
 [^17]: 17 Identité de montant (41,65% de la BMAF ou 171,91 € au 1/4/2021) pour l’AB à taux plein et le CF non majoré, l’AB à taux partiel étant de moitié (20,825 % BMAF) et le CF majoré de moitié supérieur au CF non majoré (62,475 % BMAF). Une famille de 3 enfants bénéficiant du CF (entre 3 et 21 ans) qui voit l’arrivée d’un quatrième enfant repasse à l’AB pour 3 ans, ce qui pose la question abordée plus loin de la perte en cas de CF majoré.
 
 <!-- p. 277 -->
-<!-- entete-page: 25 Annexe V -->
 
 <!-- tableau id=p277-t089 pages=277 -->
 - **Titre** : Tableau 8 : Taux d’exclusion des prestations familiales sous condition de ressources
@@ -7283,7 +7041,6 @@ Ces taux d’exclusion19 diffèrent aussi de manière importante selon la config
 [^19]: 19 Le taux d’exclusion correspond à la part des familles ne bénéficiant pas de la prestation du fait de revenus dépassant le plafond de ressources.
 
 <!-- p. 278 -->
-<!-- entete-page: Annexe V 26 -->
 
 Tableau 9 : Taux d'éviction des prestations du fait des ressources par configuration familiale
 
@@ -7310,7 +7067,6 @@ Le graphique 1 présente les taux marginaux de prélèvement c’est-à-dire les
 Certaines prestations ont des dispositifs de lissage mais qui ne permettent pas toutefois de réduire suffisamment ces effets de seuil. À titre d’exemple, le barème du complément familial a un dispositif de lissage permettant que chaque euro supplémentaire de revenu n’entraîne qu’une baisse d’un euro de la prestation.
 
 <!-- p. 279 -->
-<!-- entete-page: 27 Annexe V -->
 
 Graphique 1 : Taux marginaux de prélèvement20 en fonction des revenus du parent, pour un
 
@@ -7339,7 +7095,6 @@ La proposition de linéariser le CMG est dans le débat public depuis plusieurs 
 [^21]: 21 Données CNAF au 30/6/2019 58 % pour le CMG emploi direct dont 61 % pour l’emploi direct assistances maternelles et 23,5 % pour l’emploi direct à domicile.
 
 <!-- p. 280 -->
-<!-- entete-page: Annexe V 28 -->
 
 <!-- tableau id=p280-t089 pages=280 -->
 - **Titre** : Tableau 10 : Montant du CMG applicables en 2020, selon le niveau de ressources
@@ -7389,7 +7144,6 @@ Hypothèses : 162 heures de garde (18 jours de 9 heures), 1 seul enfant à charg
 [^615]: 615 € 1 231 € 1 846 € 2 461 € 3 692 € 4 922 € 6 176 € 7 440 €
 
 <!-- p. 281 -->
-<!-- entete-page: 29 Annexe V -->
 
 L’articulation entre l’allocation de base de la Paje et le complément familial majoré est très complexe. Le montant du complément familial majoré est supérieur à celui de l’allocation de base à taux plein de la Paje. Or, lors de l’arrivée au foyer d’un enfant de moins de trois ans, les familles bénéficiaires du complément familial majoré (56 % des familles bénéficiant du CF) voient cette prestation remplacée par l’allocation de base à taux plein, qui est pourtant d’un montant plus faible. À titre d’illustration, une famille avec trois enfants qui bénéficie du complément familial majoré touche environ 258 € pour cette prestation. À l’arrivée d’un quatrième enfant, cette prestation est remplacée par un droit à l’AB à taux plein pour un montant de 172 €23.
 
@@ -7404,7 +7158,6 @@ Dans ces situations où la PréPare peut être versée au-delà des trois ans de
 [^24]: 24 Par rapport à la situation actuelle, 15.000 familles par an conservent pendant 3 ans la différence de 86€ entre CF majoré et AB, soit 3100 € sur 36 mois et 15.000x3.100€=46,5 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: Annexe V 30 -->
 
 ##### 1.2.3. Un raisonnement en « équilibre général » montre que l’évolution d’aides aux familles selon leurs niveaux de revenu ne paraît pas suivre de logique cohérente
 
@@ -7431,7 +7184,6 @@ Les « soubresauts » de gains liés à la présence d’enfant s’observent é
 Ces effets de seuil sont d’autant plus importants pour les familles nombreuses de plus de trois enfants. Pour ces familles, les suppléments d’aides liés à la présence d’enfant décroissent d’abord jusqu’à 3 Smic de revenus, puis croissent jusqu’à 6 Smic avant de décroître à nouveau. Compte tenu de l’ensemble des effets à l’œuvre il est difficile d’identifier précisément les raisons, toutefois, ces soubresauts plus marqués pour les familles nombreuses peuvent s’expliquer par la plus forte amplitude des aides dont elles bénéficient, engendrant potentiellement davantage de seuils (plafonds de complément familial qui ne concernent que les ménages de 3 enfants ou plus et plafonds d’allocation familiale dont le montant est plus élevé à compter du troisième enfant que pour le second).
 
 <!-- p. 283 -->
-<!-- entete-page: 31 Annexe V -->
 
 Les vibrations de revenus disponibles observées viennent également du fait que la politique familiale française repose sur un levier social et un levier fiscal sans que l’articulation entre ces deux leviers ne soit toujours assurée.
 
@@ -7456,7 +7208,6 @@ Modulation des allocations familiales
 Lecture : les transferts socio-fiscaux versés à un ménage locataire composé d’un conjoint inactif (abscisse à 0) en couple avec un conjoint rémunéré au Smic (soit un revenu total du ménage s’élevant également au Smic) sont majorés d’environ 940€ (respectivement 240€) en présence de trois enfants (resp. d’un seul enfant) de 6 à 10 ans, par rapport à un couple sans enfant (graphique de gauche). Dans le détail (graphique de droite), la majoration de transferts socio-fiscaux induite par la présence de trois enfants de 6 à 10 ans se décompose en un supplément de prestations sociales d’environ 280€, un supplément de prestations familiales sous conditions de ressources d’environ 350€ et un supplément de prestations familiales sans conditions de ressources d’environ 300€. Source : calculs DGTrésor, sur législation applicable fin 2021. Les enfants sont âgés de 6 ans en présence d’un seul enfant, de 6 et 8 ans en présence de deux enfants, de 6, 8 et 9 ans en présence de trois enfants, et de 6, 8, 9 et 10 ans en présence de quatre enfants. Le ménage bénéficie des allocations logement (zone 2 ; loyer égal au loyer-plafond).
 
 <!-- p. 284 -->
-<!-- entete-page: Annexe V 32 -->
 
 Cette situation montre que la complexité du système affecte sa pilotabilité en « équilibre général » et sa lisibilité. Cette complexité et l’imbrication des dispositifs socio-fiscaux de la politique familiale rend également plus difficile l’anticipation d’éventuels effets de bord d’une réforme systémique ou paramétrique.
 
@@ -7477,7 +7228,6 @@ La mesure du coût de l’enfant est nécessaire dès lors que la politique fami
 Les échelles d’équivalence permettent de mesurer et comparer les niveaux de vie et servent de base au calcul de certains prélèvements et certaines prestations. Elles attribuent à chaque membre du ménage un nombre d’unités de consommation (UC), représentant la consommation de cet individu par rapport à celle du premier adulte du ménage. Elles permettent notamment de tenir compte des économies d’échelle liées au fait de vivre à plusieurs, de certains effets de seuil à la venue d’un nouvel enfant (nécessitant un nouveau logement ou une nouvelle voiture) et des différences de dépenses pour un enfant par rapport à celle d’un adulte. Le « coût » de l’enfant peut dès lors être calculé comme les sommes supplémentaires nécessaires à un ménage pour maintenir son niveau de vie après l’arrivée d’un enfant.
 
 <!-- p. 285 -->
-<!-- entete-page: 33 Annexe V -->
 
 Ces échelles d’équivalence font l’objet de discussions académiques sans qu’un consensus clair ne puisse être dégagé. Deux grandes approches existent pour estimer les coûts engendrés par la présence d’un enfant :
 
@@ -7512,7 +7262,6 @@ De plus, ces échelles d’équivalence reposent sur l’idée que le coût de l
 [^25]: 25 À titre d’exemple, Ekert et Trognon (1991) montrent que ce coût est décroissant avec le revenu, et à l’inverse, Wittwer (1993) conclut qu’il est fortement croissant.
 
 <!-- p. 286 -->
-<!-- entete-page: Annexe V 34 -->
 
 Les échelles d’équivalence les plus partagées n’appréhendent pas toujours correctement les surcoûts liés à la présence d’enfant. L’Insee utilise l’échelle d’équivalence dite de l’OCDE modifiée dans laquelle le coût de l’enfant ne dépend pas de son rang ni de la composition de la famille. L’échelle d’équivalence de l’OCDE modifiée prend uniquement en compte l’âge de l’enfant et pondère son coût en conséquence : un enfant représente 0,3 UC lorsqu’il a moins de 14 ans et 0,5 UC au-delà (contre 1 UC pour un adulte).
 
@@ -7548,7 +7297,6 @@ La majoration de l’unité de consommation attribuée aux enfants de plus de 14
 [^29]: 29 Hourriez et Olier, 1997 et Martin, 2015.
 
 <!-- p. 287 -->
-<!-- entete-page: 35 Annexe V -->
 
 Les échelles d’équivalence classiques n’apparaissent pas adaptées aux évolutions du fait familial. L’échelle d’équivalence de l’OCDE modifiée par exemple ne fait pas de distinction en fonction de la configuration familiale. En effet, un enfant représente le même niveau d’UC selon qu’il soit dans une famille monoparentale ou non. Par conséquent, elle ne prend pas suffisamment en compte les « déséconomies » d’échelle liées aux séparations ni le fait que les foyers monoparentaux doivent davantage externaliser certaines activités comme la garde d’enfant et tend donc à surestimer le niveau de vie des familles monoparentales.30 La mesure de la pauvreté par les échelles d’équivalence classiques apparait déconnectée du « ressenti » de celle-ci pour les foyers monoparentaux qui se déclarent, toutes choses égales par ailleurs, davantage en difficulté financière que les couples31.
 
@@ -7575,7 +7323,6 @@ Dans un raisonnement en « équilibre général », l’échelle d’équivalenc
 [^32]: 32 Martin, 2017 ; Badji, 2016.
 
 <!-- p. 288 -->
-<!-- entete-page: Annexe V 36 -->
 
 L’échelle d’équivalence implicite sur laquelle repose le quotient familial diffère de celle de l’OCDE modifiée (cf. tableau 14). Au regard de l’échelle d’équivalence OCDE modifiée, les demi-parts supplémentaires de quotient familial attribuées à partir du troisième enfant ou aux parents isolés ne semblent pas justifiées dans la mesure où elles ne correspondent pas à un nombre supplémentaire d’UC.
 
@@ -7592,7 +7339,6 @@ Les demi-parts supplémentaires pour les parents isolés et les familles nombreu
 L’échelle d’équivalence implicite au système du quotient familial ne distingue pas les unités de consommation en fonction de l’âge de l’enfant, contrairement aux allocations familiales qui reprennent la majoration aux 14 ans de l’enfant de l’échelle d’équivalence OCDE modifiée. Le système du quotient familial semble donc plus favorable, en proportion, aux familles avec de jeunes enfants puisqu’il surestime leur coût en l’alignant sur celui de l’ensemble des enfants.
 
 <!-- p. 289 -->
-<!-- entete-page: 37 Annexe V -->
 
 Tableau 14 : Comparaison du nombre de parts du quotient familial et du nombre d’UC dans
 
@@ -7630,7 +7376,6 @@ Un rapprochement des parts de quotient familial des unités de consommation tell
 [^36]: 36 Il s’agit par exemple de la France, de l’Allemagne ou encore de l’Espagne.
 
 <!-- p. 290 -->
-<!-- entete-page: Annexe V 38 -->
 
 #### 2.2. L’évolution des transferts socio-fiscaux selon le rang et l’âge de l’enfant ne traduisent pas toujours les variations de coûts pour les familles
 
@@ -7649,7 +7394,6 @@ L’agrégat retenu pour le graphique 4 correspond à l’agrégat OCDE de la po
 [^37]: 37 Source : Périvier et Martin (2015). D’autres travaux montrent qu’au milieu des années 1990, les économies d’échelle augmentaient avec la taille de la famille, conduisant même à un coût de l’enfant décroissant avec le nombre d’enfants (Hourriez et Olier, 1998).
 
 <!-- p. 291 -->
-<!-- entete-page: 39 Annexe V -->
 
 Graphique 4 : Dépenses publiques familiales (agrégat OCDE y compris école maternelle)38 par
 
@@ -7690,7 +7434,6 @@ L’interaction des dispositifs d’aide, complexe et peu lisible, ne garantit p
 [^39]: 39 HCFEA, Les aides aux familles, 2013.
 
 <!-- p. 292 -->
-<!-- entete-page: Annexe V 40 -->
 
 ##### De plus, l’âge de « sortie » des prestations est variable entre les différents dispositifs du système socio-fiscal de la politique familiale. Elle intervient à :
 
@@ -7733,7 +7476,6 @@ Pour les familles de 2 enfants, la majoration des allocations familiales au titr
 Source : calculs DGTrésor, sur législation applicable fin 2021. Le ménage bénéficie des allocations logement (zone 2 ; loyer égal au loyer-plafond). Ce graphique tient compte des bourses scolaires du collège et du lycée. Les éventuelles indemnités de congé parental (PrePare) et les prestations et crédits d’impôt destinés à compenser les dépenses de garde d’enfant sont en revanche exclues.
 
 <!-- p. 293 -->
-<!-- entete-page: 41 Annexe V -->
 
 Graphique 6 : supplément mensuel de revenu disponible liée à l’âge du jeune enfant (sans tenir
 
@@ -7756,7 +7498,6 @@ Pour les ménages les plus modestes, les aides aux familles tendent à décroît
 Afin de préserver un gain monétaire à l’activité et éviter les désincitations au retour au travail, il est nécessaire de raisonner en « équilibre général » des prestations afin de prendre en compte les effets de bord que les dispositifs peuvent avoir les uns sur les autres. En effet, si un dispositif de lissage des plafonds est mis en place sur une prestation, l’insertion de celle-ci dans un système complexe risque d’en annuler les effets.
 
 <!-- p. 294 -->
-<!-- entete-page: Annexe V 42 -->
 
 Graphique 7 : Gain monétaire à l’activité40 d’un parent rémunéré au Smic, en fonction des revenus de l’autre parent et du nombre d’enfants, pour un couple locataire (sans tenir compte
 
@@ -7767,7 +7508,6 @@ Lecture : pour un couple locataire biactif avec deux enfants de 6 et 8 ans (le c
 [^40]: 40 Variation de revenu disponible du ménage, rapportée à la variation de rémunération (nette de cotisations sociales) liée à la reprise d’activité ou l’augmentation de la quotité travaillée (sans tenir compte des effets d’inertie liés aux délais d’actualisation des ressources retenues pour le calcul des aides).
 
 <!-- p. 295 -->
-<!-- entete-page: 43 Annexe V -->
 
 Les incohérences et effets de seuil provoqués par le système socio-fiscal de soutien aux familles nuisent à son efficacité et sa lisibilité par les bénéficiaires.
 
@@ -7829,7 +7569,6 @@ Dans ce contexte, la stabilité présente toutefois des avantages en matière d�
 <!-- /sommaire -->
 
 <!-- p. 301 -->
-<!-- entete-page: Annexe VI 1 -->
 
 Pour mémoire, la politique familiale française poursuit plusieurs objectifs, explicites ou implicites :
 
@@ -7858,7 +7597,6 @@ Dès lors peut se poser la question de l’opportunité d’engager une simplifi
 [^2]: 2 Outre les impacts massifs en termes de systèmes d’information et de gestion, une gestion en « stock /flux » consistant à n’appliquer les nouvelles règles qu’en cas de primo ouverture des droits ou réouverture en cas d’interruption permet d’amortir les perdants mais fait perdurer un double système dans la phase de transition.
 
 <!-- p. 302 -->
-<!-- entete-page: 2 Annexe VI -->
 
 ##### En tout état de cause, une telle réflexion sur la simplification du dispositif socio-fiscal actuel doit prendre en compte au moins deux éléments de contexte majeurs :
 
@@ -7889,7 +7627,6 @@ Cette allocation unique pourrait être ouverte dès le premier enfant, ce qui n�
 [^4]: 4 Olivier Thévenon 2014 Évaluer l’impact des politiques familiales sur la fécondité CNAF Informations sociales.
 
 <!-- p. 303 -->
-<!-- entete-page: Annexe VI 3 -->
 
 Pour rappel, l’Insee5 estime, en 2017, à 3,7 millions le nombre de familles avec un enfant de moins de 18 ans, soit 45% du total des familles avec enfant(s) de moins de 18 ans. En matière de descendance finale estimée, parmi les 10% de femmes les moins aisées (inférieur au premier décile de niveau de vie de l’Insee), 23% auraient seulement un enfant contre 17% parmi les 10% de femmes les plus aisées (au-delà du neuvième décile de niveau de vie) (cf. tableau 1).
 
@@ -7937,7 +7674,6 @@ Pour rappel, l’Insee5 estime, en 2017, à 3,7 millions le nombre de familles a
 [^6]: 6 NB : Les déciles de revenus ont été construits en répartissant l’ensemble des familles avec enfant, quelle que soit leur composition, en parties d’effectifs quasiment égaux autour de 10 seuils de revenus. Les unités de consommation au sein des différentes configurations familiales ne sont pas prises en compte.
 
 <!-- p. 304 -->
-<!-- entete-page: 4 Annexe VI -->
 
 Si en moyenne, le taux de pauvreté des couples avec un enfant est inférieur (9,1%) à la moyenne nationale (14,8%), celui des familles monoparentales avec un enfant est lui bien supérieur (22,7%) même s’il demeure inférieur à celui des familles monoparentales avec deux enfants ou plus (41,8%)7.
 
@@ -7971,7 +7707,6 @@ Plusieurs scénarios d’allocations versées dès le premier enfant pourraient 
 [^9]: 9 Ensemble des prestations familiales (hors aides à la garde) et avantage lié au quotient familial.
 
 <!-- p. 305 -->
-<!-- entete-page: Annexe VI 5 -->
 
 Une première catégorie d’option consisterait à conserver l’universalité des allocations familiales : une allocation de 66 euros (à taux plein) serait versée au premier enfant et modulées à 50% et 25% selon trois tranches de revenus. Ce montant pourrait ou non être majoré à 14 ans (majoration à 99 euros à taux plein). Dans le système actuel, les allocations familiales sont majorées à 14 ans mais seulement pour le deuxième enfant, l’aîné d’une fratrie de deux enfants ne peut donc en bénéficier. En cas d’ouverture des allocations familiales dès le premier enfant il donc possible d’imaginer un scénario où la majoration pour âge serait appliquée à tous les enfants ou un scénario où elle ne le serait qu’à partir du deuxième enfant en cohérence avec la règle actuelle.
 
@@ -7990,7 +7725,6 @@ Dans cette option, l’AB versée aux enfants de moins de trois ans dès le prem
 À titre d’exemple, le graphique 2 présente les effets de cette option n°1 de remplacement de l’AB par une allocation de 66€, majorée à 14 ans, pour une famille d’un enfant. Dans cette configuration, sur les 20 ans pendant lesquelles l’enfant serait à la charge des parents, la famille avec un enfant recevrait 18 612 € d’allocations familiales cumulées contre 6 192 € d’AB dans le système actuel, soit un gain total de près de 12 500 €.
 
 <!-- p. 306 -->
-<!-- entete-page: 6 Annexe VI -->
 
 Graphique 2 : Effets cumulés de la mesure pour une famille avec un enfant (option 1)
 
@@ -8031,7 +7765,6 @@ majoration pour âge (option 3)
 Source : Direction de la sécurité sociale.
 
 <!-- p. 307 -->
-<!-- entete-page: Annexe VI 7 -->
 
 Tableau 5 : Ménages « perdants » à la réforme (option 3)
 
@@ -8040,7 +7773,6 @@ Source : Direction de la sécurité sociale.
 Au total, quel que soit le scénario retenu, la création d’une allocation au premier enfant dans le cadre d’une suppression de l’allocation de base entraîne, à coût constant, d’importants transferts entre ménages au détriment notamment des familles nombreuses, et de celles aux revenus faibles et moyens, en particulier dans le scenario qui attribue l’allocation au 1er enfant selon les critères actuels de modulation des allocations familiales, moins sélectifs que ceux de l’allocation de base.
 
 <!-- p. 308 -->
-<!-- entete-page: 8 Annexe VI -->
 
 Graphique 4 : Impacts macroéconomiques des scénarios d’AF au premier enfant (année de mise
 
@@ -8055,7 +7787,6 @@ Option 3 :
 Source : Direction de la sécurité sociale.
 
 <!-- p. 309 -->
-<!-- entete-page: Annexe VI 9 -->
 
 ##### 1.1.2. La création d’une « allocation familiale unique à points » présente l’avantage de la lisibilité et de la pilotabilité mais génère des risques importants d’effets de bord et de perte de confiance dans le système
 
@@ -8085,7 +7816,6 @@ La valeur forfaitaire du point pourrait être modulée, des simulations à haute
 Ce scénario d’AFUP, tel que calibré à ce stade, présente l’avantage de simplifier l’architecture des prestations familiales et d’en améliorer la pilotabilité mais entraîne des transferts des familles nombreuses et monoparentales vers les familles d’un enfant. La valeur du point pourrait être fixée de manière discrétionnaire et selon la valeur retenue, cette réforme pourrait générer différents montants d’économies voire aucune. Pour une valeur forfaitaire du point à 60 euros, la Direction du budget estime que cette réforme pourrait générer environ 2,5Md€ d’économies si elle était appliquée aux bénéficiaires actuels. Cette réforme, dans les hypothèses présentées en tableau 6, conserve la « prime » actuelle au troisième enfant. Elle instaure une progressivité linéaire de l’aide en fonction de l’âge de l’enfant (0,25 point de plus par tranche d’âge).
 
 <!-- p. 310 -->
-<!-- entete-page: 10 Annexe VI -->
 
 Pour autant, en première analyse, ce scénario de réforme radicale des prestations familiales paraît présenter divers inconvénients à ce stade. Dans le scenario faisant 2,5 Md€ d’économies, elle créerait de nombreux « perdants », du fait de l’abaissement de l’âge limite de versement des allocations familiales de 20 ans à 18 ans par exemple : une majorité de jeunes de 18 à 20 ans dépendent de l’aide financière de leurs parents ; cette modification supposerait donc que soit traitée la question des jeunes de plus de 18 ans. Au 1er janvier 2021, près de 2,4 millions de jeunes ont entre 18 et 20 ans10. De nombreux transferts entre ménages sont, par ailleurs, à prévoir et demeurent difficiles à anticiper, notamment des familles nombreuses vers les familles à un enfant. Des scenarios alternatifs, à dépenses constantes, permettraient probablement pour partie, d’atténuer certains effets négatifs en termes de redistribution.
 
@@ -8118,7 +7848,6 @@ Ces scénarios constituent des réformes radicales du système actuel qui n’on
 [^10]: 10 Entre 18 ans et 20 ans révolus. Champ : France métropolitaine. Source : Insee, estimations de population (résultats provisoires à fin février 2021).
 
 <!-- p. 311 -->
-<!-- entete-page: Annexe VI 11 -->
 
 Cette allocation forfaitaire unique (qui pourrait prendre la forme d’une allocation versée par les CAF ou celle d’un crédit d’impôt), par enfant, serait neutre au regard de son rang (une variante est présentée ci-après) et de la configuration familiale dans laquelle il évolue. Elle serait ainsi également plus à même de s’adapter au développement des configurations familiales multiples. Dès lors que l’allocation est forfaitaire et associée à l’enfant, sans prise en compte des revenus des parents, elle serait plus simple à gérer dans les cas de séparations ou de familles recomposées.
 
@@ -8135,7 +7864,6 @@ Par ailleurs, ce schéma ne prend pas en compte les problématiques de redistrib
 Ces deux modulations (selon la configuration familiale et les ressources) pourraient rendre ce scénario de rupture plus réaliste.
 
 <!-- p. 312 -->
-<!-- entete-page: 12 Annexe VI -->
 
 Graphique 5 : Supplément mensuel de revenu disponible lié à la présence d’enfant, en fonction
 
@@ -8152,7 +7880,6 @@ d’activité :
 Source : calculs DGTrésor, sur législation applicable fin 2021. Les enfants sont âgés de 6 ans en présence d’un seul enfant, de 6 et 8 ans en présence de deux enfants, de 6, 8 et 9 ans en présence de trois enfants, et de 6, 8, 9 et 10 ans en présence de quatre enfants.
 
 <!-- p. 313 -->
-<!-- entete-page: Annexe VI 13 -->
 
 ##### 1.2.2. Un scénario de remplacement des allocations familiales et du quotient familial par une aide à l’enfant et une réduction d’impôt, étudié par la DREES, se rapproche de ce scénario de base
 
@@ -8171,7 +7898,6 @@ En l’absence de micro-simulations effectuées par la mission, le chiffrage de 
 [^11]: 11 Ce scénario a été exploré par la DREES dans le cadre de la mission conduite par Olivier Noblecourt sur la lutte contre la pauvreté des enfants.
 
 <!-- p. 314 -->
-<!-- entete-page: 14 Annexe VI -->
 
 ##### 1.2.3. Une réforme de grande ampleur du quotient familial nécessiterait une refonte du mode de calcul de l’impôt sur le revenu sans qu’une simplification de l’ensemble du dispositif socio-fiscal ne soit assurée
 
@@ -8204,7 +7930,6 @@ Le quotient familial bénéficie principalement à des familles avec deux enfant
 [^12]: 12 CC, décision n° 99-424 DC du 29 décembre 1999 ; CC, décision n° 2012-662 DC du 29 décembre 2012, Loi de finances pour 2013.
 
 <!-- p. 315 -->
-<!-- entete-page: Annexe VI 15 -->
 
 <!-- tableau id=p315-t089 pages=315 -->
 - **Titre** : Tableau 9 : Répartition du quotient familial par nombre d’enfants à charge, revenus 2018
@@ -8238,7 +7963,6 @@ Le remplacement du quotient familial (hors part isolement) par un crédit d’im
 [^16]: 16 L’indice de Gini avant transfert n’a pas sensiblement évolué en France entre 2011 et 2021.
 
 <!-- p. 316 -->
-<!-- entete-page: 16 Annexe VI -->
 
 Dans cette hypothèse d’un crédit d’impôt fixé à 635 euros par an, l’OFCE estime que les ménages du premier décile gagneraient en moyenne 400€ par an et ceux du dernier décile perdraient environ 800€/ an. Ces transferts représenteraient toutefois une faible proportion du revenu des ménages du dernier décile (moins de 2%).
 
@@ -8257,7 +7981,6 @@ Le remplacement du QF par un crédit d’impôt génère toutefois un risque de 
 Le quotient familial étant aujourd’hui une modalité de calcul de l’impôt sur le revenu n’est modifiable dans ses paramètres que par la loi, ce qui a l’avantage de le rendre stable et prévisible pour les contribuables. Par contre les montants correspondants sont inconnus des bénéficiaires, d’où une perception partielle chez beaucoup de citoyens sur la manière dont les ménages sont aidés, car centrée sur les prestations sociales. Une ligne supplémentaire dans l’avis d’imposition retraçant le montant de la réduction associée en euro avant et après quotient familial, permettrait de rendre plus visible l’impact de ce dernier.
 
 <!-- p. 317 -->
-<!-- entete-page: Annexe VI 17 -->
 
 Tableau 10 : Évaluation d’un scénario de fusion des dispositifs sociaux et fiscaux de la politique
 
@@ -8294,7 +8017,6 @@ Pour mémoire, en matière de politique de la famille, la stabilité a une valeu
 [^19]: 19 Laurent Toulemon par exemple.
 
 <!-- p. 318 -->
-<!-- entete-page: 18 Annexe VI -->
 
 #### 2.1. Une optimisation locale de certaines prestations et de leur articulation est nécessaire
 
@@ -8319,7 +8041,6 @@ Le maintien au CF majoré augmente de 86 € mensuels pendant 3 ans les prestati
 [^21]: 21 Par rapport à la situation actuelle, 15.000 familles par an conservent pendant 3 ans la différence de 86€ entre CF majoré et AB, soit 3100 € sur 36 mois et 15.000x3.100€=46,5 M€.
 
 <!-- p. 319 -->
-<!-- entete-page: Annexe VI 19 -->
 
 ##### 2.1.2. Faire évoluer la PréPare
 
@@ -8354,7 +8075,6 @@ La proposition de linéariser le CMG est dans le débat public depuis plusieurs 
 [^22]: 22 Données CNAF au 30/6/2019 58 % pour le CMG emploi direct dont 61 % pour l’emploi direct assistances maternelles et 23,5 % pour l’emploi direct à domicile.
 
 <!-- p. 320 -->
-<!-- entete-page: 20 Annexe VI -->
 
 Tableau 12 : Mesure des effets de seuil dans le barème du CMG pour un couple avec un enfant
 
@@ -8394,7 +8114,6 @@ Hypothèses : 162 heures de garde (18 jours de 9 heures), 1 seul enfant à charg
 De plus, le CMG laisse des restes à charge importants aux foyers modestes, notamment dans le recours à un assistant maternel alors même qu’il s’agit de l’offre d’accueil la plus développée. La Direction de la sécurité sociale étudie un scénario d’alignement du taux d’effort des familles recourant à un assistant maternel sur ceux observés en crèche. Ce scénario, présenté plus en détail dans l’annexe III relative à l’accueil du jeune enfant, est estimé à 260M€ pour la branche famille.
 
 <!-- p. 321 -->
-<!-- entete-page: Annexe VI 21 -->
 
 #### 2.2. La rationalisation paramétrique de l’architecture des dispositifs fiscaux
 
@@ -8428,7 +8147,6 @@ Par ailleurs, afin de visibiliser l’apport du quotient familial pour les ména
 [^24]: 24 Cette échelle d’équivalence est d’ailleurs pointée par des chercheurs et par la CNAF comme prenant mal en compte les déséconomies d’échelle pesant sur les familles monoparentales, d’où des ajustements de barème apportés à certaines prestations familiales.
 
 <!-- p. 322 -->
-<!-- entete-page: 22 Annexe VI -->
 
 Une simplification de l’architecture du quotient familial est toutefois possible par une rationalisation des majorations qui ne sont pas accordées au titre des charges de famille courantes.
 
@@ -8464,7 +8182,6 @@ L’ensemble de ces difficultés sont de nature à générer des indus et moindr
 [^26]: 26 Article 194-II du code général des impôts. Numéro de dépense 110110.
 
 <!-- p. 323 -->
-<!-- entete-page: Annexe VI 23 -->
 
 Pour répondre à ces difficultés, plusieurs solutions peuvent être envisagées :
 
@@ -8524,7 +8241,6 @@ Pour répondre à ces difficultés, plusieurs solutions peuvent être envisagée
 <!-- /sommaire -->
 
 <!-- p. 329 -->
-<!-- entete-page: Annexe VII 1 -->
 
 ### 1. L’évolution des configurations familiales : présentation
 
@@ -8547,7 +8263,6 @@ En 20132, 65% des jeunes adultes de 18 à 24 ans habitent chez leurs parents tou
 [^2]: 2 Dernière Enquête logement de l’Insee disponible.
 
 <!-- p. 330 -->
-<!-- entete-page: 2 Annexe VII -->
 
 #### 1.1. État des lieux des configurations familiales
 
@@ -8596,7 +8311,6 @@ Les causes de la monoparentalité ont également évolué : alors que le veuvage
 [^3]: 3 Source : Insee.
 
 <!-- p. 331 -->
-<!-- entete-page: Annexe VII 3 -->
 
 Ces familles comptent en France moins d’enfants que la moyenne (1,8 en moyenne). Dans 48 % d’entre elles, seul un enfant vit au domicile, contre 36 % de l’ensemble des familles, et un tiers des familles monoparentales comptent 2 enfants, contre la moitié des autres familles. Par ailleurs 200 000 d’entre elles vivent avec d’autres adultes (un ascendant comme un grand parent le plus souvent) dans des ménages dits « complexes ».
 
@@ -8613,7 +8327,6 @@ en 2019 dans les pays de l’UE-28
 Source : Eurostat.
 
 <!-- p. 332 -->
-<!-- entete-page: 4 Annexe VII -->
 
 La France fait partie d’un groupe de pays (pays scandinaves, Belgique, Pays-Bas) caractérisé par un niveau relativement élevé de monoparentalité (de 15% à 25%) et une expansion des unions libres et des naissances hors mariages (cf. figure 1). Ce groupe se distingue notamment de celui de la Grande Bretagne et de l’Irlande, marqué également par un taux élevé de monoparentalité, mais concernant des mères plus jeunes et des familles plus nombreuses.
 
@@ -8630,7 +8343,6 @@ La part des enfants vivant dans une famille recomposée (couple avec au moins un
 Ainsi, en 2020, 480 000 enfants mineurs vivent en résidence alternée soit plus un dixième des enfants dont les parents sont séparés. Par ailleurs sans être en résidence alternée, un nombre significatif d’enfants vivent régulièrement chez leur autre parent (25 % selon l’enquête Famille logement INSEE INED 2011).
 
 <!-- p. 333 -->
-<!-- entete-page: Annexe VII 5 -->
 
 Les situations de résidence alternée concernent davantage des cadres ou professions intermédiaires (57%) et les taux d’emploi des mères d’enfants en garde alternée (89%) sont supérieurs à celui des mères vivant dans une famille dite « traditionnelle » (77%). Le taux de chômage des parents d’enfants alternants est moindre (8 % des mères, 5 % des pères) que celui des autres parents de familles monoparentales ou recomposées (respectivement 18 % et 11 %). Les mères d’enfants alternants sont toutefois plus susceptibles d’être à temps partiel que les pères de ces mêmes enfants (19% contre 5%).
 
@@ -8653,7 +8365,6 @@ Source : Insee, enquête annuelle de recensement, 2018. Champ : France hors Mayo
 [^4]: 4 Insee Première, mars 2021.
 
 <!-- p. 334 -->
-<!-- entete-page: 6 Annexe VII -->
 
 Encadré 2 : Les familles monoparentales issues de l’immigration
 
@@ -8676,7 +8387,6 @@ Des données plus anciennes de l’INSEE, de 2011, apportent plus de détails en
 [^7]: 7 INSEE Première mars 2015.
 
 <!-- p. 335 -->
-<!-- entete-page: Annexe VII 7 -->
 
 Graphique 3 : Ancienneté de la monoparentalité des mères séparées ou n’ayant jamais été en
 
@@ -8703,7 +8413,6 @@ En 2019, selon l’INSEE, 35,4 % des enfants vivant en famille monoparentale app
 [^9]: 9 Couples et familles, édition 2015 - Insee Références.
 
 <!-- p. 336 -->
-<!-- entete-page: 8 Annexe VII -->
 
 Les mères isolées actives sont aussi plus susceptibles d’occuper des emplois précaires. Les mères isolées travaillent plus souvent en temps partiel subi (42 %), deux fois plus que les femmes en couple. En 2018, 13% des mères isolées sont en sous-emploi au sens de l’Insee10 alors qu’elles ne sont que 8% pour les mères en couple. Enfin, les femmes seules sont sur-représentées dans les catégories socioprofessionnelles d’ouvrières (9 % enquête emploi 2012) et employées (52 % contre 42 % pour les mères en couple) ; 23 % relèvent des professions intermédiaires (29 % mères en couple) et 13 % des cadres (19 % mères en couple)11.
 
@@ -8737,7 +8446,6 @@ Pour expliquer la situation dégradée des familles monoparentales sur le march�
 [^12]: 12 OCDE, Base de données Famille, indicateur LMF1.3 Activité des mères selon la situation de famille.
 
 <!-- p. 337 -->
-<!-- entete-page: Annexe VII 9 -->
 
 On peut donc en déduire que les familles monoparentales sont pénalisées, d’abord par leurs caractéristiques vis-à-vis du marché de l’emploi aggravées par leur situation de monoparentalité, ce qui appelle des actions sur les deux registres : les aider à une meilleure conciliation entre vie professionnelle et responsabilités familiales d’une part, améliorer leur employabilité de l‘autre.
 
@@ -8762,7 +8470,6 @@ En proportion, les familles monoparentales et recomposées connaissent égalemen
 [^16]: 16 Source : Insee Première, En 2018, 4 millions d’enfants mineurs vivent avec un seul de leurs parents au domicile, janvier 2020.
 
 <!-- p. 338 -->
-<!-- entete-page: 10 Annexe VII -->
 
 ### 2. Un effort financier croissant et conséquent en faveur des familles monoparentales, dans le cadre des dispositifs spécifiques et de droit commun
 
@@ -8775,7 +8482,6 @@ On note notamment que les familles monoparentales représentent presque la moiti
 [^17]: 17 Le complément familial est versé, sous condition de ressources, aux familles de trois enfants et plus.
 
 <!-- p. 339 -->
-<!-- entete-page: Annexe VII 11 -->
 
 <!-- tableau id=p339-t127 pages=339 -->
 - **Titre** : Tableau 2 : Familles allocataires des CAF selon leur nombre d’enfants, entre 2000 et 2019 (effectifs en milliers).
@@ -8808,7 +8514,6 @@ On note notamment que les familles monoparentales représentent presque la moiti
 - 11 -
 
 <!-- p. 340 -->
-<!-- entete-page: 12 Annexe VII -->
 
 Les familles monoparentales représentent en 2019 21% des bénéficiaires de la prime d’activité et 31 % des allocataires du RSA dont 23,5 % des allocataires du RSA non majoré (soit 400 000 allocataires du RSA non majoré et 211 000 du RSA majoré). Du fait de leur plus grande précarité, les familles monoparentales, représentent la majorité des familles allocataires du RSA.
 
@@ -8840,7 +8545,6 @@ La durée de versement des prestations peut aussi être allongée, c’est le ca
 [^18]: 18 Direction du budget.
 
 <!-- p. 341 -->
-<!-- entete-page: Annexe VII 13 -->
 
 ##### En matière fiscale, deux dispositifs fiscaux prennent en compte l’isolement dans le calcul du quotient familial :
 
@@ -8853,7 +8557,6 @@ Ces deux mesures fiscales représentent un coût budgétaire en 2019 de 1,3Md€
 [^19]: 19 Dépense fiscale n°110102.
 
 <!-- p. 342 -->
-<!-- entete-page: 14 Annexe VII -->
 
 <!-- tableau id=p342-t101 pages=342 -->
 - **Titre** : Tableau 4 : Évolution du coût budgétaire de la dépense fiscale liée à la demi-part supplémentaire accordée aux parents isolés (numéro de dépense fiscale 110110)
@@ -8904,7 +8607,6 @@ Tableau 5 : Décomposition de la dépense fiscale n°110110 en fonction de la na
 [^22]: 22 La différence entre la somme des deux types de foyers et le nombre total de bénéficiaires provient d’erreurs déclaratives : 283 000 contribuables célibataires ou divorcés ont coché la case T sans avoir d’enfant ou de personne autre à charge.
 
 <!-- p. 343 -->
-<!-- entete-page: Annexe VII 15 -->
 
 #### 2.2. La création de dispositifs spécifiques aux familles monoparentales
 
@@ -8949,7 +8651,6 @@ L’ASF a fait l’objet d’une revalorisation exceptionnelle de +25% entre 201
 En 2020, 804 000 familles monoparentales (1,3 millions d’enfants) bénéficient de l’ASF, en augmentation de 5,7% entre 2009 et 2019. Les dépenses au titre de cette prestation sont en constante progression depuis le début des années 2000 et représentent en 2020 1 790M€ (+63% depuis 2006) (cf. graphique 4). L’ASF bénéficie à 40% des familles monoparentales allocataires de la CAF.
 
 <!-- p. 344 -->
-<!-- entete-page: 16 Annexe VII -->
 
 Elle demeure caractérisée par un taux de non-recours relativement élevé. Selon le rapport de Christine Cloarec-Le Navour et Julien Damon23, l’ASF seule représenterait 27% des cas de non recours dans les 11 CAF engagées dans l’expérimentation de data mining en termes de repérage du non recours soit la deuxième allocation de la CAF concernée après la prime d’activité. Dans le cadre d’une enquête menée à l’échelle de la CAF de la Gironde sur le non-recours aux prestations sociales en 2018, l’ASF est estimée être la troisième prestation la plus concernée par ce phénomène. La problématique du non-recours à l’ASF est toutefois difficile à appréhender car le bénéfice de l’ASF suppose de prouver que l’ex-conjoint soit n’est pas en situation de verser une pension alimentaire soit n’assure pas le versement de la pension prévue, ce qui peut être de nature à générer des contentieux entre les conjoints et expliquer une part de non recours délibéré.
 
@@ -8986,7 +8687,6 @@ De plus, certaines collectivités territoriales mettent en place des dispositifs
 [^23]: 23 Rapport au Premier ministre de Christine Cloarec-Le Nabour et Julien Damon, La juste prestation pour des prestations et accompagnement ajustés, septembre 2018.
 
 <!-- p. 345 -->
-<!-- entete-page: Annexe VII 17 -->
 
 Au total, l’effort socio-fiscal en faveur des familles monoparentales est significatif et peut être estimé à près de 3,3 Mds d’euros (cf. tableau 6). Il convient de noter qu’il s’agit d’une estimation basse car elle n’inclut pas le coût des majorations de RSA et de prime d’activité, les majorations d’aides versées au titre du handicap de l’enfant ainsi que l’ensemble des aides versées par les collectivités territoriales et les aides versées par Pôle emploi (AGEPI).
 
@@ -9018,7 +8718,6 @@ La monoparentalité est donc prise en compte par l’ensemble du système socio-
 [^26]: 26 « La prise en compte de la monoparentalité dans les systèmes socio-fiscaux européens », Comptes de la sécurité sociale, septembre 2020.
 
 <!-- p. 346 -->
-<!-- entete-page: 18 Annexe VII -->
 
 Graphique 5 : Part des familles en risque de pauvreté selon la situation parentale
 
@@ -9031,7 +8730,6 @@ Source : EU-SILC, 2018.
 - les familles monoparentales à ressources modestes ayant un seul enfant, de plus de 3 ans (qui correspondent à la configuration la plus fréquente) ne bénéficient en termes de prestations familiales que de l’ARS (de l’ordre de 400 € par an) et le cas échéant de l’ASF (115€ par mois), en l’absence de pension alimentaire. S’ajoutent, comme pour tous les ménages modestes, la prime d’activité et/ou le RSA. Avec l’AF dès le 1er enfant et CF pour l’enfant unique de 3 à 6 ans, les DOM sont dans une situation un peu différente. Ce constat peut interroger sur l’opportunité d’une AF au 1er enfant sous conditions de ressources, bénéficiant aux familles monoparentales et couples modestes, au-delà des 3 ans de l’enfant.
 
 <!-- p. 347 -->
-<!-- entete-page: Annexe VII 19 -->
 
 #### 2.3. Un soutien efficace apporté aux familles monoparentales accru depuis dix ans qui a permis d’améliorer leurs conditions de vie
 
@@ -9110,7 +8808,6 @@ Famille monoparentale avec 1 enfant Famille monoparentale avec 2 enfants
 Note de lecture : le niveau de vie médian des personnes au sein de chaque configuration familiale est rapporté à un référentiel 100 qui est le niveau de vie médian de référence au sein des couples sans enfant (29 210 € par UC, après cotisations et contributions sociales mais avant impôts et prestations, correspond ici à 100). Source : Rapport d’évaluation des politiques de sécurité sociale (REPSS) 2021, Insee et Drees.
 
 <!-- p. 348 -->
-<!-- entete-page: 20 Annexe VII -->
 
 Les familles monoparentales sont celles qui entre 2008 et 2018 ont vu les effets totaux du système socio-redistributif le plus s’accentuer en leur faveur (cf. graphique 7). Toutefois, compte tenu de la baisse relative du niveau de vie avant transfert de ces familles, cet effort supplémentaire a surtout compensé cette dernière. Le revenu médian d’une famille monoparentale de 2 enfants représentait, avant transfert, de l’ordre de 35 % de celui d’un couple sans enfant en 2008 et 31 % en 2018, et après transfert de l’ordre de 50 %. Pour atteindre ce même niveau les effets totaux des prestations et des impôts sont passés de 19 à 21 points sur la période.
 
@@ -9127,7 +8824,6 @@ Tant la précarité économique à laquelle sont exposées les familles monopare
 D’après les estimations de l’OFCE pour l’UNAF, le niveau de vie annuel des familles monoparentales avec un enfant a augmenté de 525 euros par an entre 2008 et 2018 sous l’effet de mesures socio-fiscales au premier rang desquelles la création de la prime d’activité qui a représenté un supplément de revenu de 460 euros par an par unité de consommation pour ces familles. Ce supplément de revenu dont ont bénéficié les familles monoparentales sur la période est croissant avec le nombre d’enfant puisqu’il représente 470 euros par an pour les familles monoparentales avec deux enfants et 985 euros par an et par unité de consommation pour celles avec trois enfants ou plus. Pour cette dernière catégorie, la revalorisation sur 5 ans de 25 % l’allocation de soutien familial et 50 % du complément familial pour les familles nombreuses sous le seuil de pauvreté a représenté un supplément de revenu de 460 euros (cf. graphique 8).
 
 <!-- p. 349 -->
-<!-- entete-page: Annexe VII 21 -->
 
 Selon l’étude de l’OFCE pour l’UNAF, ce supplément de revenus pour les familles monoparentales a plus que compensé les effets négatifs qu’elles ont connu sur marché du travail entre 2008 et 2018. Au total sur la période les familles monoparentales avec un enfant ont connu un gain de niveau de vie de 255€, 45€ pour celles avec deux enfants et 895 € pour celles avec trois enfants et plus (graphique 9). Le système redistributif a donc dû être encore plus fortement mobilisé pour compenser la dégradation de la situation de ces familles avant redistribution, et tenter de réduire davantage les écarts entre ces dernières et les autres ménages. Cela renforce l’importance de l’enjeu d’accès à l’emploi des familles monoparentales pour une amélioration durable de leur situation.
 
@@ -9136,7 +8832,6 @@ Graphique 8 : Effets des mesures socio fiscales intervenues entre 2008 et 2018.
 Lecture : Les ménages composés d’une personne seule ont vu leur niveau de vie s’accroitre en moyenne de 10 euros sous l’effet des mesures socio fiscales mises en œuvre entre 2008 et 2018. Les largeurs des barres sont proportionnelles au poids démographique des individus vivant dans la catégorie de ménages considérés. Champ : France métropolitaine, personnes vivant dans un ménage ordinaire dont le revenu est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Enquête OFCE pour l’UNAF, 2020 ; Insee, Enquête Revenus fiscaux et sociaux 2006 et 2016 (actualisée 2008 et 2018), Enquête Patrimoine 2014-2015, Enquête Budget de famille 2011 ; DGFiP, ISF 2017, Pote 2017 ; Insee-Drees-Cnaf, modèle Ines 2018.
 
 <!-- p. 350 -->
-<!-- entete-page: 22 Annexe VII -->
 
 Graphique 9 : Cumul des effets « activité » (évolutions sur le marché du travail) et « législation »
 
@@ -9153,7 +8848,6 @@ Des efforts significatifs sont donc faits en termes d’appui financier en faveu
 Si le système redistributif a un impact important sur le niveau de pauvreté des familles monoparentales, il ne peut compenser à lui seul les conséquences d’un accès dégradé à l’emploi (chômage et/ou sous-emploi). Par ailleurs, il convient d’éviter des effets pervers conduisant à un trop faible gain à l’emploi.
 
 <!-- p. 351 -->
-<!-- entete-page: Annexe VII 23 -->
 
 Selon la DG Trésor, le système socio-fiscal, à revenus donnés, semble garantir des incitations à l’activité relativement homogènes selon les configurations familiales et la prime d’activité, qui prend en compte la composition familiale, a également renforcé l’incitation à l’emploi. La DG Trésor précise toutefois que les familles monoparentales font face à des taux marginaux de prélèvements27 plus élevés en moyenne que les couples avec enfant, notamment en raison du fait qu’elles sont davantage touchées par le chômage et la pauvreté et bénéficient donc plus souvent des prestations sociales.
 
@@ -9168,7 +8862,6 @@ Note : le gain à l’activité correspond à la variation de revenu disponible 
 [^27]: 27 Variation de revenu disponible rapportée à la variation de rémunération (nette de cotisations sociales), pour un prélèvement à la source de 0,05 Smic de rémunération brute (sans tenir compte des effets d’inertie liés aux délais d’actualisation des ressources retenues pour le calcul des aides).
 
 <!-- p. 352 -->
-<!-- entete-page: 24 Annexe VII -->
 
 Le principal enjeu d’un accès amélioré des familles monoparentales à l’emploi et d’une amélioration durable de leur situation, passe par un accompagnement efficace. Cela suppose des réponses articulées, susceptibles de prendre en compte les différentes dimensions nécessaires : accompagnement social pour lever les freins sociaux (accès aux droits, au logement, aux soins si nécessaires), accès à un mode de garde (y compris pour les enfants d’âge scolaire non autonomes), démarches de recherche d’emploi assorties d’un accès à la formation en tant que de besoin.
 
@@ -9195,7 +8888,6 @@ Des expériences et dispositifs incitatifs existent pour progresser dans cette v
 [^28]: 28 Minima sociaux et prestations sociales, édition 2020, DREES.
 
 <!-- p. 353 -->
-<!-- entete-page: Annexe VII 25 -->
 
 Ces initiatives restent toutefois insuffisamment développées, et de façon très inégale selon les territoires. Leur changement d’échelle suppose des priorités encore plus clairement affichées au niveau national pour les opérateurs tête de réseau (Pôle emploi et CNAF) et des partenariats encore plus affirmés avec les départements sur ce registre, dans le cadre du SPIE, afin de donner des points d’appui solides aux coopérations entre professionnels de terrain. Un appel à projet thématique dans le cadre du SPIE axé sur les familles en PréPare peu qualifiées et les familles monoparentales allocataires du RSA pourrait venir soutenir et capitaliser des initiatives en ce domaine.
 
@@ -9223,7 +8915,6 @@ Les restes à charge qui demeurent élevés pour les assistantes maternelles ou 
 [^29]: 29 Le total est supérieur à 100% car les familles peuvent donner plusieurs réponses si elles recourent à plusieurs modes d’accueil.
 
 <!-- p. 354 -->
-<!-- entete-page: 26 Annexe VII -->
 
 Les modes de garde collectifs, qui sont les plus accessibles financièrement aux familles monoparentales, sont globalement peu adaptés aux contraintes horaires qui pèsent sur les mères isolées (horaires atypiques notamment). L’adaptation des modes de gardes formels à ces situations suppose un travail fin conduit territorialement pour développer des solutions mixtes (EAJE/assistantes maternelles, crèches familiales, multi-accueil…), encore embryonnaires. Les contraintes familiales posées par ces horaires dépassent par ailleurs les seuls enfants de moins de 3 ans, mais aussi ceux d’âge scolaire trop jeunes pour être laissés seuls. Les problèmes de garde pour les familles monoparentales se posent au-delà des 3 ans de l’enfant, jusqu’aux 10 ans de l’enfant, et peut là encore obérer les conditions d’emploi des parents isolés. Cela interroge sur l’opportunité d’une adaptation du CMG dans le cas de familles monoparentales pour réduire les coûts de garde pour les 6-10 ans aussi.
 
@@ -9242,7 +8933,6 @@ Si des nouvelles réponses émergent, comme l’agence de recouvrement des impay
 - La question du partage des prestations en cas de garde partagée et en particulier de garde alternée.
 
 <!-- p. 355 -->
-<!-- entete-page: Annexe VII 27 -->
 
 #### 4.1. L’accompagnement à l’accès aux droits des familles séparées : un renforcement en cours, notamment en ce qui concerne les pensions alimentaires
 
@@ -9259,7 +8949,6 @@ L’article 371-2 du Code Civil qui s’applique quel que soit statut du couple 
 Toutefois toutes les séparations ne s’accompagnent pas d’une CEEE soit du fait d’un accord pour s’en passer (contribution en nature par exemple) soit d’une insolvabilité du parent non gardien, soit en raison d’une conflictualité de la séparation qui dissuade le parent gardien de la demander. La CEEE peut être fixée dans le cadre d’une procédure judiciaire, ou devant notaire ou rendue exécutoire par la CAF.
 
 <!-- p. 356 -->
-<!-- entete-page: 28 Annexe VII -->
 
 Lorsqu’elle existe, la CEEE, de 190 € en moyenne30, représente en moyenne 18 % du revenu fiscal du parent bénéficiaire. Toutefois selon 20 % des débiteurs et 40 % des créanciers, le versement de la CEEE est non systématique, fragilisant ainsi encore davantage la situation du parent gardien. Il y a donc un enjeu majeur à inciter au versement d’une CEEE en cas de séparation, à s’assurer de son bon versement et à apporter une aide financière aux familles qui en sont dépourvues. Sur ces trois volets, les CAF apportent leur soutien via l’ASF d’une part et l’ARIPA de l’autre.
 
@@ -9290,7 +8979,6 @@ Pour plus de lisibilité pour les familles, il conviendrait que le barème indic
 [^30]: 30 Etudes et résultats n° 1179 janvier 2021, DREES.
 
 <!-- p. 357 -->
-<!-- entete-page: Annexe VII 29 -->
 
 Les évolutions en cours vers un paiement plus systématique des CEEE et un traitement plus efficace des impayés vont dans le bon sens. Toutefois, avec des CEEE de 190€ en moyenne, l’amélioration du recouvrement des pensions est nécessaire mais pas suffisante, pas plus que l’ASF fixée à 116 € par enfant, pour compenser l’impact structurel des séparations sur le niveau de vie des familles monoparentales et la fragilisation de certaines.
 
@@ -9321,7 +9009,6 @@ Source : Mission.
 [^32]: 32 Les aides aux familles monoparentales S2021-1148.
 
 <!-- p. 358 -->
-<!-- entete-page: 30 Annexe VII -->
 
 S’agissant du quotient familial, les contribuables ayant la garde principale ou exclusive d’un enfant bénéficient de 0,5 part de quotient familial supplémentaire (ou 0,25 pour chacun des parents en cas de garde alternée) qui s’ajoute aux parts de droit commun au titre d’enfants à charge (0,5 par enfant jusqu’à deux enfants et 1 part supplémentaire par enfant à compter du 3eme enfant).
 
@@ -9344,7 +9031,6 @@ S’agissant des CEEE qui sont considérées comme un transfert monétaire, les 
 [^36]: 36 Différence entre 1,8 Md€ d’avantage fiscal lié au versement d’une CEEE et 0,3 M€ de recettes générées par la perception d’une pension alimentaire).
 
 <!-- p. 359 -->
-<!-- entete-page: Annexe VII 31 -->
 
 - Par ailleurs, lorsque la CEEE prend la forme d’une contribution directe à la participation à certaines dépenses elle n’est ni rajoutée ni déduite des ressources des parents et en cas de résidence alternée, si une CEEE est versée par l’un des parents, elle est considérée comme une participation aux dépenses, et donc ne donne pas lieu à déduction fiscale. Ces particularités de traitement, même si elles sont d’une portée relativement limitée, interrogent sur leur cohérence.
 
@@ -9381,7 +9067,6 @@ La CEEE est considérée comme un transfert de revenus du parent non gardien ver
 [^38]: 38 Le Canada ne considère pas la pension alimentaire comme un transfert de revenu mais comme une dépense interne au ménage de chaque parent, au titre de son obligation d’entretien, non prise en compte dans le calcul de l’IR.
 
 <!-- p. 360 -->
-<!-- entete-page: 32 Annexe VII -->
 
 AL et des PF dont il pourrait être allocataire mais pas de la base du RSA et de PPA, ce qui constitue une asymétrie de traitement difficilement compréhensible et qui produit une réduction du montant du RSA et de l’AL à la fois pour le parent gardien et pour le parent débiteur.
 
@@ -9415,7 +9100,6 @@ Source : Les ruptures de couples avec enfants mineurs, HCFEA 2020. L’ASF, nota
 [^39]: 39 Hélène Périvier et Muriel Pucci, Soutenir le niveau de vie des parents isolés ou séparés en adaptation le système socio-fiscal, OFCE Policy brief n° 91, 14 juin 2021.
 
 <!-- p. 361 -->
-<!-- entete-page: Annexe VII 33 -->
 
 À revenus identiques et montant équivalent, la perception d’une CEEE s’avère moins favorable sur le niveau de vie du foyer du parent gardien que l’ASF du fait de ce traitement socio-fiscal différencié.
 
@@ -9445,7 +9129,6 @@ Le dispositif actuel présente donc de nombreuses différences de traitement voi
 [^40]: 40 Les ruptures de couples avec enfants mineurs, synthèse et propositions. HCFEA janvier 2020.
 
 <!-- p. 362 -->
-<!-- entete-page: 34 Annexe VII -->
 
 ##### Certains effets sont particulièrement défavorables aux parents ayant des revenus modestes :
 
@@ -9468,7 +9151,6 @@ En l’attente d’une telle « révolution », l’un des scenarios étudiés p
 [^42]: 42 L’OFCE dans le policy brief n° 91 précité propose un scenario proche : d’une part neutraliser l’ASF dans la base ressources du RSA et de la PPA, ce qui est évalué à un coût de 475 M€ et d’autre part appliquer un abattement à hauteur de l’ASF sur la CEEE dans les bases de prestations sociales, ce qui est évalué à 490 M€. Ce scenario réduirait le taux de pauvreté des familles monoparentales 4,5 points et de sortir de la pauvreté 140 000 enfants.
 
 <!-- p. 363 -->
-<!-- entete-page: Annexe VII 35 -->
 
 Ce scenario ne ferait aucun perdant et 640 000 parents gagnants, dont 600 000 appartenant aux 40 % de ménages les plus modestes et réduirait le taux de pauvreté des familles monoparentales. Il représente un effort budgétaire de 910 M€. La mission suggère que son financement pourrait être gagé en partie par un ajustement du cadre fiscal applicable aux ex-familles monoparentales et par un plafonnement du montant de CEEE déductible. Le montant de la réforme pourrait également être réduit en abattant la CEEE et l’ASF déductible des bases ressources des prestations de solidarité d’un montant inférieur à celui de l’ASF (92€ ou 60€ si l’on veut réduire de moitié le coût) ; la réforme perdrait en cohérence mais gagnerait en faisabilité financière.
 
@@ -9485,7 +9167,6 @@ Des ajustements dans les conditions de versement de la prestation pourraient êt
 [^43]: 43 Une ouverture de droits automatique existe déjà au bénéfice des allocataires du RSA, pour 4 mois, le temps d’engager la procédure de fixation d’une CEEE ou d’obtenir une dispense du conseil départemental.
 
 <!-- p. 364 -->
-<!-- entete-page: 36 Annexe VII -->
 
 ##### Les mesures préconisées par la mission sont, notamment dans la perspective de création éventuelle du RUA :
 
@@ -9518,7 +9199,6 @@ Des études tendent à montrer que la somme des dépenses pour un enfant présen
 [^45]: 45 Martin H. et Périvier H. Les échelles d’équivalence à l’épreuve des nouvelles configurations familiales revue éco 2018/2 ; France stratégie document de travail Comment partager équitablement le coût des enfants après la séparation ? N° 2015/03 /juin Mahdi Ben Jelloul et Pierre –Yves Cusset.
 
 <!-- p. 365 -->
-<!-- entete-page: Annexe VII 37 -->
 
 Or à ce stade, le partage de droit des prestations est très limité : il ne s’applique qu’en cas de garde alternée pour les seules allocations familiales en cas de garde alternée (depuis 2007) et son extension aux allocations logement (AL), introduite par ordonnance en 2019 n’est pas encore effectivement appliquée46. Les AL font en effet encore l’objet d’un partage au cas par cas, sur demande exprès de l’un des deux parents.
 
@@ -9541,7 +9221,6 @@ L’évolution des configurations familiales pose la question de l’adaptation 
 [^46]: 46 Ordonnance n°2019-770 du 17 juillet 2019 et décret n° 2019-772 du 24 juillet 2019.
 
 <!-- p. 366 -->
-<!-- entete-page: 38 Annexe VII -->
 
 ##### Cette adaptation, si elle devait se faire, devrait compte de plusieurs principes :
 
@@ -9610,7 +9289,6 @@ Les allocations logement appellent par ailleurs un traitement spécifique, compt
 <!-- /sommaire -->
 
 <!-- p. 371 -->
-<!-- entete-page: Annexe VIII -->
 
 Aux termes de la lettre de mission, il est demandé d’analyser les enjeux associés à l’allocation de rentrée scolaire (ARS). La mission doit notamment mesurer « l’adéquation de l’ARS à son objectif de compensation des frais liés à la scolarisation de l’enfant, et plus globalement au pic de dépenses auquel sont confrontées les familles avec enfants au moment de la rentrée, au regard des coûts constatés en fonction de l’âge de l’enfant. »
 
@@ -9646,7 +9324,6 @@ La condition de ressources de l’ARS dépend à la fois des ressources du ména
 [^3]: 3 Données enquête revus fiscaux et sociaux 2017 actualisée pour 2019, données de micro-simulation INES 2019 communiquées par la CNAF.
 
 <!-- p. 372 -->
-<!-- entete-page: Annexe VIII -->
 
 Par ailleurs, afin d’éviter les effets de seuil, il a été créé un dispositif de lissage. En pratique, dans le cas où les ressources d’un ménage sont légèrement supérieures aux plafonds de ressources, il est possible de bénéficier d’une ARS dite différentielle4.
 
@@ -9691,7 +9368,6 @@ Par ailleurs, dans le cas où l’enfant est confié par le juge des enfants à 
 [^7]: 7 Avant la rentrée 2014, le versement de l'ARS était conditionné à la justification de cette scolarisation ; pour les 16-18 ans une simple déclaration en ligne de scolarisation est désormais requise.
 
 <!-- p. 373 -->
-<!-- entete-page: Annexe VIII -->
 
 L’évolution du plafond de ressources est indexée sur l'évolution des prix à la consommation des ménages hors les prix du tabac. La Confédération syndicale des familles observe que le coût réel de la rentrée scolaire est susceptible d’évoluer d’une année sur l’autre par exemple de l’ordre de 6% entre 2020 et 2019. Pour autant, cette évolution est davantage due à un changement du panier de biens qu’à une augmentation naturelle des prix des biens scolaires plus forte que celle de l’inflation. La CSF estime au regard des chiffres de l’INSEE que le panier de la rentrée scolaire suit globalement l’évolution des prix de l’inflation.
 
@@ -9714,7 +9390,6 @@ Source : Dossier statistique des prestations familiales, 2020.
 - le nombre d’enfants bénéficiaires est passé de 4,854 millions en 2012 à 5,155 en 2018.
 
 <!-- p. 374 -->
-<!-- entete-page: Annexe VIII -->
 
 Tableau 4 : Évolution des bénéficiaires de l’ARS
 
@@ -9735,7 +9410,6 @@ Les montants consacrés ont augmenté significativement de 1,3 Mds d’euros en 
 Cette tendance croissante de l’ARS s’explique, outre les revalorisations annuelles depuis 2002, d’une part par deux réformes successives en 2008 et 2012 et d’autre part une revalorisation exceptionnelle en 2020 et par la stagnation des dépenses de la branche famille ; la réforme de 2008 a introduit la modulation de l’ARS selon trois taux et trois classes d’âge, à enveloppe faiblement augmentée (+106 M€ ou +8%) ; la décision de l’été 2012 a augmenté l’ARS de 25 %, soit +380 M€, modification pérenne.  La majoration exceptionnelle de 100 € en 2020 est analysée plus loin.
 
 <!-- p. 375 -->
-<!-- entete-page: Annexe VIII -->
 
 Graphique 2 : Évolution de l’ARS (millions d’euros)
 
@@ -9792,7 +9466,6 @@ Graphique 3 : Proportion de l’ARS dans les prestations « d’entretien »
 Source : Mission d’après les données CNAF.
 
 <!-- p. 376 -->
-<!-- entete-page: Annexe VIII -->
 
 #### 1.5. Un dispositif revalorisé ponctuellement notamment en contexte de crise
 
@@ -9840,7 +9513,6 @@ En Israël, une « Study Grant » est versée en une fois à la rentrée pour le
 [^8]: 8 Décret n° 2020-985 du 5 août 2020 relatif à la majoration exceptionnelle de l'allocation de rentrée scolaire en 2020.
 
 <!-- p. 377 -->
-<!-- entete-page: Annexe VIII -->
 
 Au Luxembourg, une allocation de rentrée scolaire est versée à partir de 6 ans et au-delà dans l’enseignement primaire ou secondaire aux enfants des familles bénéficiaires des allocations familiales. Le montant est relativement plus faible qu’en France puisqu’il se situe à 115 euros/ an entre 6 et 12 ans puis à 235 euros/an pour les enfants de plus de 12 ans. Le versement s’effectue en une fois ou à rythme mensuel.
 
@@ -9865,7 +9537,6 @@ Au total, ces études concluaient donc que dans les dépenses liées à l’ARS 
 [^9]: 9 La prise en compte de la scolarisation des enfants dans les prestations versées aux familles : comparaison européenne (note CNAF, 2021).
 
 <!-- p. 378 -->
-<!-- entete-page: Annexe VIII -->
 
 Graphique 4 : Ventilation des postes de dépenses liées à l’ARS
 
@@ -9890,7 +9561,6 @@ Les montants, nets de CRDS, versés au titre de l’ARS sont très peu différen
 [^10]: 10 D’après la note d’information « Les dépenses des familles pour la scolarisation des enfants » (septembre, 2015).
 
 <!-- p. 379 -->
-<!-- entete-page: Annexe VIII -->
 
 Les écarts sont donc respectivement de 20 € entre un enfant du primaire et un enfant du collège et 14 € entre un enfant du collège et un enfant du lycée soit une modulation de l’aide de seulement 10% entre un élève du CP et du lycée.
 
@@ -9925,7 +9595,6 @@ Il est à noter qu’une prime d'équipement de 340 euros a été mis en place �
 [^12]: 12 Enquête rentrée scolaire en 6ème 2018 – 2019 (2018, Familles de France).
 
 <!-- p. 380 -->
-<!-- entete-page: Annexe VIII -->
 
 #### 2.6. D’autres instruments permettent d’accompagner les familles dans les dépenses associées à la scolarisation des enfants
 
@@ -9976,7 +9645,6 @@ Parallèlement à l’allocation de rentrée scolaire, il existe un dispositif d
 Il s’agit de la réduction d'impôt accordée au titre des frais de scolarité des enfants poursuivant des études secondaires ou supérieures, définie par l’article 199 quater F du CGI (Code général des impôts) et créée en 2002.
 
 <!-- p. 381 -->
-<!-- entete-page: Annexe VIII -->
 
 Forfaitaire, le montant de la réduction d’impôt forfaitaire ne tient pas compte des dépenses associées aux frais de scolarité (dépenses d’inscription, achat de matériel...) et est fonction de la nature de l’établissement fréquenté par l’enfant (collège, lycée ou établissement d’enseignement supérieur…).
 
@@ -10005,7 +9673,6 @@ Les familles qui bénéficient de cette aide sont celles qui paient l’impôt s
 En tout état de cause, la suppression de cette réduction d’impôt forfaitaire pourrait dégager des marges de manœuvre budgétaires pour financer une réforme de l’ARS en l’étendant aux enfants de 3 à 6 ans.
 
 <!-- p. 382 -->
-<!-- entete-page: Annexe VIII -->
 
 ### 3. Les perspectives d’évolution pourraient concerner l’élargissement du champ des bénéficiaires et la meilleure adaptation des montants aux coûts réels de la rentrée scolaire
 
@@ -10038,7 +9705,6 @@ Les deux scénarios d’évolution de l’allocation de rentrée scolaire - l’
 [^14]: 14 Une étude sur le cout de la rentrée scolaire pour les familles par âge, par niveau et par type de filières pourrait opportunément être commandée par les ministères concernés, pour compléter les analyses de la CSF.
 
 <!-- p. 383 -->
-<!-- entete-page: Annexe VIII -->
 
 L’IGF a simulé les perspectives d’évolution suivantes : (i) la meilleure adaptation des montants aux coûts réels de la rentrée scolaire compte tenu du fait que les montants actuels ne paraissent pas refléter ceux observés réellement dans les dépenses des familles  et (ii) l’élargissement de l’ARS aux enfants de 3 à 5 ans qui pourrait être justifié compte tenu du fait que la scolarisation est devenue obligatoire pour les enfants à partir de 3 ans. Ces scénarios auraient pour effet une baisse de la dépense de 300 à 400 millions d’euros, par rapport à la dépense 2019 de 2Md€.
 
@@ -10089,7 +9755,6 @@ Les surcoûts s'entendent par rapport au montant 2021 théorique (2 Md€ en 201
 [^17]: 17 59,5 % des bénéficiaires de l’ARS appartiennent aux 2 1ers déciles de revenus, 77,8 % aux trois 1ers déciles.
 
 <!-- p. 384 -->
-<!-- entete-page: Annexe VIII -->
 
 ### 4. Des évolutions touchant aux modalités de versement n’apparaissent pas opportunes
 
@@ -10116,7 +9781,6 @@ Au regard de l’objectif recherché par la prestation de compensation des coût
 [^20]: 20 « Les allocations logement, comment les réformer ? », Bozio et alii, CEPREMAP 2015.
 
 <!-- p. 385 -->
-<!-- entete-page: Annexe VIII -->
 
 En outre, le transfert de la compétence de versement aux collectivités s’accompagnerait d’un transfert opérationnel de la fonction de guichet aujourd’hui assurée par les CAF et les caisses de la MSA. Or, la bonne connaissance du dispositif par les équipes de ces structures et l’investissement dédié à l’automatisation du versement permettent d’en assurer une bonne gestion et lisibilité auprès des familles bénéficiaires. Les collectivités ne disposent d’ailleurs pas des données leur permettant d’identifier au préalable les publics éligibles ce qui générerait pour ces derniers des démarches administratives.
 
@@ -10148,7 +9812,6 @@ En outre, le transfert de la compétence de versement aux collectivités s’acc
 <!-- /sommaire -->
 
 <!-- p. 391 -->
-<!-- entete-page: Annexe IX -->
 
 ### 1. Les prestations familiales, des dispositifs perçus comme complexes et moins bien connus qu’auparavant par les Français
 
@@ -10169,7 +9832,6 @@ Le système des prestations familiales et de logement est perçu comme étant op
 [^2]: 2 Dès 1996, le responsable du bureau de la prévision de la CNAF, dénonçait la complexité des dispositifs de prestations familiales : « Les prestations familiales sont d'une rare complexité. Dotées de multiples objectifs, elles ont des impacts, pas toujours aisément repérables, sur des domaines éloignés du fait familial. Par ailleurs, leur nombre, leurs règles d'attribution et de calcul, opaques à force de foisonnement, rendent le système illisible. Les familles ne le comprennent plus, ce qui risque à terme d'avoir des effets dévastateurs sur la cohésion sociale. »
 
 <!-- p. 392 -->
-<!-- entete-page: Annexe IX -->
 
 Les Français formulent une demande de simplification : 70% pensent qu’il est bon de les simplifier et moins d’un quart considèrent comme utile l’existence d’un foisonnement de dispositifs. Certains publics de bénéficiaires sont plus favorables à l’existence de dispositifs différenciés : travailleurs indépendants, (45%), jeunes et étudiants qui sont respectivement 42% et 45%, parents de famille nombreuse (39%).
 
@@ -10178,7 +9840,6 @@ Le baromètre annuel d’opinion de la DREES montrait qu’en 2014, 71 % des Fra
 [^3]: 3 Études et résultats DREES n°1126 octobre 2019 Pour un français sur deux la politique familiale devrait aider en priorité les familles modestes.
 
 <!-- p. 393 -->
-<!-- entete-page: Annexe IX -->
 
 ### 2. L’accès aux aides est un enjeu majeur pour la CNAF
 
@@ -10215,7 +9876,6 @@ La fiche n°12 « faciliter les démarches de l’allocataire en renforçant les
 - la participation de la Cnaf aux travaux conduits par la DSS avec le Ministère de la Justice et l’Agence nationale des titres sécurisés (ANTS) pour l’accès des organismes de sécurité sociale aux données d’état civil, dans le cadre du projet Comedec (action 1) ;
 
 <!-- p. 394 -->
-<!-- entete-page: Annexe IX -->
 
 - le recueil dématérialisé des déclarations de grossesse auprès de l’assurance maladie (action 2 identique à l’action n°1 de la fiche 11) ;
 - la transmission dématérialisée aux services départementaux de PMI des informations relatives à la grossesse (action 3) ;
@@ -10242,7 +9902,6 @@ Au cours de la COG 2013-17, on observe un progrès très net de la dématériali
 Ainsi, s’agissant des allocations logement qui représentent la moitié des allocataires de la branche famille, toutes prestations confondues (6,5 millions sur 12,5 millions de personnes bénéficiant d’au moins une prestation servie par les CAF), la contemporanéisation de son mode de calcul a été mise en place. Ainsi, la déclaration annuelle de ressources n-2, initialement adressée sous forme papier ou dématérialisée avec le formulaire Cerfa commun « prestations familiales et allocations logement », a été remplacée pour la plupart des allocataires par une transmission directe d’informations entre la DGFIP et la CNAF pour l’ensemble de ses allocataires dans le cadre du Centre national de transfert de données fiscales (CNTDF).
 
 <!-- p. 395 -->
-<!-- entete-page: Annexe IX -->
 
 Ces deux mouvements de dématérialisation et de transfert de données entre partenaires sont complémentaires, le CNTDF fournissant les éléments de vérification et de lutte contre la fraude, massivement appliqués par la CNAF. Dans le cadre du récent principe « dites-le nous une fois », la déclaration, même dématérialisée, n’est pas nécessaire lorsque les caisses récupèrent les informations souhaitées auprès de la DGFIP. De même la lecture automatique ou optique de documents (LAD), massivement déployée dans la branche famille, s’applique aux « pièces papier » transmises comme aux pièces dématérialisées. Les télé-procédures récupérant une information d’emblée numérique alimentent en revanche directement les outils de liquidation automatique, quand ils existent.
 
@@ -10264,7 +9923,6 @@ S’agissant des « travaux menés en commun entre la Cnaf et la DGFIP pour l’
 [^4]: 4 Et ce alors que la réduction des indus est un enjeu majeur pour la CNAF. Ces derniers représentent 2 à 3 Mds d’euros/ an – la contemporanéisation devrait permettre de réduire le montant des indus tout en facilitant leur détection.
 
 <!-- p. 396 -->
-<!-- entete-page: Annexe IX -->
 
 ##### Au global, la transformation ou « la révolution numérique » en cours a un effet puissant sur la gestion de la branche famille :
 
@@ -10297,7 +9955,6 @@ La fédération des associations de solidarité (FAS) comme le Secours catholiqu
 [^6]: 6 « Non-recours : une dette sociale qui nous oblige », Secours catholique, Caritas France et ODENORE, 2021.
 
 <!-- p. 397 -->
-<!-- entete-page: Annexe IX -->
 
 <!-- tableau id=p397-t071 pages=397 -->
 |  | Nature | Nature | Nature | Nature |  | Tableau de | pièces | 2 : |  | Évolution |  | des |  | taux | de Pièces arrivées |  |  | dématérialisation | 2018 › Taux dématéri alisation | de | et Taux | de › liquidati on automati que | de | liquidation |  | Pièces arrivées | automatique selon la nature des pièces |
@@ -10344,7 +10001,6 @@ que 90,6% 75,7% 11 090 817 95,5% 76,6% 93,8% 1,6% 17 634 930 94,2% 4,4% 96,2% 86
 que
 
 <!-- p. 398 -->
-<!-- entete-page: Annexe IX -->
 
 #### 2.2. La mise en place des rendez-vous des droits de la CNAF et de parcours dits « attentionnés » montre la voie dans l’amélioration de l’accès aux droits et la lutte contre le non-recours
 
@@ -10369,7 +10025,6 @@ Les rendez-vous des droits ont été créés en 20147 dans le cadre de la COG, s
 [^7]: 7 Définis par circulaire CNAF du 30 avril 2014. 8 En 2017 dans sa revue l’essentiel (n° 168). 9 Études et résultats DREES n°1058 intitulée : « Lutte contre le non-recours : 63 % des personnes pouvant bénéficier d’une prestation sociale y accèdent après un rendez-vous des droits ».
 
 <!-- p. 399 -->
-<!-- entete-page: Annexe IX -->
 
 - Le rapport IGAS-IGF de 2017 sur la COG famille saluait par ailleurs la mise en place du rendez-vous des droits et montrait que les objectifs de 100 000 rendez-vous ont été atteints et dépassés pour atteindre environ 287 000 rendez-vous en 2016. On observe par ailleurs que le « point d’entrée » dans le dispositif du rendez-vous des droits se fait à 40% par le biais de la demande de RSA.
 
@@ -10390,7 +10045,6 @@ Il semble difficile, au vu des éléments communiqués, d’estimer dans quelle 
 Les rendez-vous des droits visent à informer les bénéficiaires potentiels et à faciliter leur accès aux dispositifs. En pratique, ils permettent aux agents de la CAF d’étudier l’éligibilité des personnes – notamment après une demande de RSA – à d’autres dispositifs et à ses droits connexes. En particulier, ces derniers concernent particulièrement les prestations familiales notamment pour des familles monoparentales. Sont évoqués les dispositifs de l’allocation de soutien familial, la prestation d’accueil du jeune enfant (prime à la naissance, allocation de base et complément de libre choix du mode de garde, prestation partagée d’éducation de l’enfant).
 
 <!-- p. 400 -->
-<!-- entete-page: Annexe IX -->
 
 Le dossier DREES sur le non-recours n°57 de juin 2020 reprend les conclusions de la publication DREES de 2018 sans y ajouter de nouveaux éléments, hormis l’expérimentation droits élargis en lien avec Pôle emploi (dossier DREES n°47 de janvier 2020). Il n’indique pas les actions décidées à la suite de cette expérimentation, si le contexte sanitaire l’a permis en-dehors des études de data-mining accès au droit qui se poursuivent comme prévu par la COG 2018-22 (fiche n°8 accès aux droits, action 1.1 développer le data mining, action 1.2 consolider le RV des droits)10.
 
@@ -10401,7 +10055,6 @@ Le taux d’ouverture de droits auprès de la branche famille apparaît néanmoi
 [^10]: 10 « Une enquête spécifique a été réalisée en 2016 à la demande de la Cnaf pour étudier l’incidence de ces rendez-vous pour les bénéficiaires, que ce soit en matière d’information, d’accompagnement ou d’ouverture de droits. D’après cette enquête, en moyenne, en mars 2016, 63 % des personnes informées qu’elles pouvaient bénéficier d’au moins un droit lors du rendez-vous en ont ouvert un dans les trois mois. Parmi l’ensemble des rendez-vous, quatre personnes sur dix ont ouvert un droit à la suite de l’entretien. C’est le cas de trois quarts de celles dont la demande de RSA était en cours d’instruction, d’un tiers de celles reçues après un événement difficile et de moins d’un quart des personnes dans d’autres situations. En revanche, pour une personne sur cinq, au moins une des démarches administratives évoquées pendant le rendez-vous n’a pas été poursuivie. »
 
 <!-- p. 401 -->
-<!-- entete-page: Annexe IX -->
 
 Graphique 3 : Les demandes des prestations des personnes ayant bénéficié du rendez-vous des
 
@@ -10410,7 +10063,6 @@ droits
 Source : DREES 2018, études et résultats 1058.
 
 <!-- p. 402 -->
-<!-- entete-page: Annexe IX -->
 
 Encadré 3 : Le recours à la complémentaire santé solidaire, un droit mal connu à faire progresser
 
@@ -10433,7 +10085,6 @@ Le rapport 2021 du comité d’évaluation de la stratégie pauvreté présidé 
 [^12]: 12 Les études sur le non-recours publiées sur le site du fonds CSS, notamment Odenore 2016 et Credoc 2018, montrent que jouent les facteurs d’illettrisme, d’expérience antérieure de la CMU-c, de crainte de la discrimination, le renoncement devant une démarche jugée complexe, la méconnaissance de la possibilité de suspendre une complémentaire d’entreprise ou de garder pendant un an la CSS en cas de sortie du RSA ou du plafond de ressources. 13 L’article L. 861-5 du code de la sécurité sociale, applicable à compter du 1er novembre 2019, indique in fine : « Le droit à la protection complémentaire en matière de santé mentionnée à l'article L. 861-3 est renouvelé automatiquement à l'issue d'une période d'un an pour les bénéficiaires du revenu de solidarité active, de l'allocation
 
 <!-- p. 403 -->
-<!-- entete-page: Annexe IX -->
 
 Cette dernière a été adaptée14 avec la crise du coronavirus via la prolongation automatique des contrats de CSS pour prévenir la rupture de droits. » L’objectif défini pour la CSS était d’améliorer le taux de recours de 3 points en 2019 « pour les anciens éligibles à l’ACS », 6 points en 2020 et 9 points « au global » en 2021, avec un impact budgétaire prévu à 145 M€ en 2020. 175 M€ en 2021 et 205 M€ en 2022 (cumul 2019-22 de 525 M€). Pour le renouvellement, la DIPLP a indiqué au comité d’évaluation (rapport 2020) que « le non recours concerne tout particulièrement l’accès aux droits en matière de santé : la complexité des démarches décourage les allocataires potentiels, au risque qu’ils renoncent aux soins. Dès 2019, la CMU-c et l’ACS pourront être demandées de manière dématérialisée et les allocataires du RSA dont la situation n’a pas évolué verront leurs droits à la CMU-c renouvelés automatiquement (objectif quantitatif : 669 000 foyers concernés).
 
@@ -10446,7 +10097,6 @@ mentionnée à l'article L. 815-1 ou d'une des allocations mentionnées à l'art
 [^14]: 14 En sus de la disposition précédemment citée (RSA, ASPA), l’adaptation et le renouvellement automatique pour 3 mois porte sur tous les bénéficiaires de la CSS. L’article 1 de l’ordonnance n° 2020-312 du 25 mars 2020 prévoit les modalités de prolongation des contrats ACS et de la CSS (sans ou avec participation financière) : « (i) - Les contrats ACS en cours au 12 mars 2020 et expirant avant le 31 juillet 2020 sont prorogés jusqu’au 31 juillet, sans modification de leurs conditions tarifaires. Ces contrats restent éligibles au bénéfice du crédit d’impôt accordé aux organismes complémentaires gestionnaires du dispositif (...) (ii)- Les personnes dont le droit à la CSS (sans ou avec participation financière) arrive à expiration entre le 12 mars et le 31 juillet 2020 bénéficient d’une prolongation de leur droit de trois mois à compter de sa date d’échéance. Ces règles visent à éviter toute rupture de droit. Ainsi, dès que cela est possible, l’ouverture d’un droit à la Complémentaire santé solidaire pour douze mois, dans les conditions de droit commun, doit être privilégiée. (…). » (lettre références n°79 fonds CSS). 15 Actuellement, si la demande RSA et CSS est conjointe, le RSA est attribué pour 3 mois sous condition des ressources des 3 derniers mois, et révisé trimestriellement, la CSS étant attribuée pour 12 mois sous condition des ressources des 12 derniers mois. L’extension du DRM (nouveau dispositif utilisé en 2021 pour les seules allocations logement) au RSA, prime d’activité, à la CSS et aux prestations familiales serait cohérent et simplifierait demandes et instructions, automatisées, la CSS restant attribuée pour un an, indépendamment de prestations révisées trimestriellement.
 
 <!-- p. 404 -->
-<!-- entete-page: Annexe IX -->
 
 #### 2.3. Au global, le niveau de recours aux prestations familiales, réputé élevé sauf exceptions (ASF, Prepare), reste peu documenté
 
@@ -10465,7 +10115,6 @@ Il est à noter que d’autres études menées par des associations caritatives 
 [^16]: 16 Rapport annuel du secours catholique la pauvreté en France, et plus récemment « Non-recours : une dette sociale qui nous oblige », Secours catholique, Caritas France et ODENORE, 2021.
 
 <!-- p. 405 -->
-<!-- entete-page: Annexe IX -->
 
 ##### En tout état de cause, il n’existe pas d’études exhaustives permettant d’analyser et d’estimer le taux de non recours des prestations familiales stricto sensu (hors ASF), réputé peu élevé donc non prioritaire sur d’autres prestations sociales, dont l’ASF :
 
@@ -10492,7 +10141,6 @@ Les enseignements tirés de l’initiative des « rendez-vous des droits » de l
 [^20]: 20 DREES études et résultats 1058, avril 2018 : Lutte contre le non-recours : 63% des personnes pouvant bénéficier d’une prestation y accèdent après un rendez-vous des droits. Cette évaluation porte sur les 250 000 rendez-vous des droits effectués en 2016, nettement au-dessus de l’objectif fixé par la COG 2013-17.
 
 <!-- p. 406 -->
-<!-- entete-page: Annexe IX -->
 
 L’étude de data mining précédemment évoquée a permis de mettre en évidence un niveau de non-recours estimé à environ 8 % de l’ensemble des allocataires, et 10 % de ces dossiers, avec des problématiques identifiées prioritairement sur la prime pour l’activité (6% des dossiers soit la moitié du non recours des allocataires), l’allocation de soutien familial (3 % des dossiers soit un quart du non-recours identifié), le RSA et les allocations logement (2 % des dossiers) et d’autres allocations non précisées (1% des dossiers). Sur la base de cette étude, la CNAF estime « qu’entre 7,5 % et 8,2 % des allocataires de la branche Famille ne recouraient pas à tous leurs droits21 », mais ce taux concerne majoritairement les prestations d’activité et les allocations logement servies par les CAF, l’ASF dont le contexte de séparation et de litige potentiel avec l’autre parent est spécifique, et très minoritairement les prestations familiales hors ASF (moins de 1% des allocataires), bien que la CNAF mène ses études sur sa base d’allocataires, et minorant sans doute le non-recours de personnes éligibles qu’elle n’identife pas comme allocataires.
 
@@ -10507,7 +10155,6 @@ Ces actions sont complémentaires et permettent à la CNAF d’affiner ses modes
 [^22]: 22 Les rendez-vous des droits des CAF : quels effets sur le non-recours ? janvier 2020, dossiers DREES n°47.
 
 <!-- p. 407 -->
-<!-- entete-page: Annexe IX -->
 
 La crise sanitaire de 2020-21 est venue profondément modifier et perturber la relation de service des CAF, avec des adaptations fortes qui ont permis des réponses proactives des CAF et des indicateurs COG améliorés malgré les difficultés d’accès ou de contact :
 
@@ -10524,7 +10171,6 @@ Tableau 3 : Approche du niveau de non recours à la PreParE
 Source : Rapport HCFEA (2019, février). Voies de réforme des congés parentaux dans une stratégie globale d’accueil de la petite enfance.
 
 <!-- p. 408 -->
-<!-- entete-page: Annexe IX -->
 
 #### 2.6. Au-delà du recours aux droits, la garantie d’un accès et d’un traitement des droits rapide et de qualité sur le territoire est un enjeu important pour la CNAF et son réseau
 
@@ -10547,7 +10193,6 @@ Au total, la mission recommande que les indicateurs de qualité de service par C
 [^24]: 24 Nombre de réclamations traitées dans les délais / nombre total de réclamations reçues
 
 <!-- p. 409 -->
-<!-- entete-page: Annexe IX -->
 
 ### 3. Enjeux associés à la gouvernance de la politique de la famille
 
@@ -10568,7 +10213,6 @@ Encadré 4 : Missions du HCFEA aux termes de l’article L142-1 CASF
 [^25]: 25 À la suite de la loi d’adaptation de la société au vieillissement, qui a modifié en 2015 l’article L142-1 du CASF et fusionné plusieurs instances spécialisées antérieures.
 
 <!-- p. 410 -->
-<!-- entete-page: Annexe IX -->
 
 Les interlocuteurs institutionnels et associatifs rencontrés par la mission ont souligné l’apport des travaux conduits par la HCFEA. Au vu des enjeux politiques et sociaux associés à la politique familiale, et de la densité des travaux techniques et scientifiques menés par la CNAF, les administrations et différents organismes d’études ou de recherche nationaux ou internationaux, il apparait à la mission souhaitable que le HCFEA unique organisme consultatif indépendant en matière de politique familiale puisse poursuivre et renforcer encore le travail de documentation, réflexion et de débat public qu’il est chargé d’animer.
 
@@ -10589,7 +10233,6 @@ Encadré 5 : L’article LO 111-4 du code de sécurité sociale
 « III. Sont jointes au projet de loi de financement de la sécurité sociale de l'année des annexes : 1° Présentant, pour les années à venir, les programmes de qualité et d'efficience relatifs aux dépenses et aux recettes de chaque branche de la sécurité sociale ; ces programmes comportent un diagnostic de situation appuyé notamment sur les données sanitaires et sociales de la population, des objectifs retracés au moyen d'indicateurs précis dont le choix est justifié, une présentation des moyens mis en œuvre pour réaliser ces objectifs et l'exposé des résultats atteints lors des deux derniers exercices clos et, le cas échéant, lors de l'année en cours. Cette annexe comprend également un programme de qualité et d'efficience relatif aux dépenses et aux recettes des organismes qui financent et gèrent des dépenses relevant de l'objectif national de dépenses d'assurance maladie ; 2° Présentant, pour les années à venir, les objectifs pluriannuels de gestion et les moyens de fonctionnement dont les organismes des régimes obligatoires de base disposent pour les atteindre, tels qu'ils sont déterminés conjointement entre l'État et les organismes nationaux des régimes obligatoires de base et indiquant, pour le dernier exercice clos, les résultats atteints au regard des moyens de fonctionnement effectivement utilisés ; 3° Rendant compte de la mise en œuvre des dispositions de la loi de financement de la sécurité sociale de l'année en cours et des mesures de simplification en matière de recouvrement des recettes et de gestion des prestations de la sécurité sociale mises en œuvre au cours de cette même année ».
 
 <!-- p. 411 -->
-<!-- entete-page: Annexe IX -->
 
 Cette documentation budgétaire est relativement riche. Néanmoins :
 
@@ -10610,7 +10253,6 @@ La CNAF pourrait avoir pour mission de rendre public chaque année un rapport de
 [^26]: 26 La rédaction de l’article L112-1 CASF est issue de la loi n°2007-1824 du 25/12/2007 : parallèlement, à compter du PLFSS 2008 et pour les PLFSS suivants le programme qualité efficience famille documentait de façon détaillé les objectifs de la politique familiale et ses indicateurs de suivi. Cependant le PQE 2009 ne fait pas référence à l’article L112-1 du CASF dans sa dernière version mais détaille les dépenses État et collectivités locales estimées par la CNAF (cf. rapport ONAPE) et donne les indications suivies annuellement sur l’effet redistributif de l’impôt sur le revenu et certaines dépenses fiscales. Il n’est pas précisé si cette annexe très substantielle au PLFSS est également considérée comme annexée au PLF et répondant en totalité aux objectifs d’information du parlement prévus par l’article L112-1.
 
 <!-- p. 412 -->
-<!-- entete-page: Annexe IX -->
 
 Encadré 6 : Le rapport Charges et produits de l’Assurance Maladie
 
@@ -10625,7 +10267,6 @@ Encadré 7 : Mandat donné à l’UNCAM depuis la loi assurance maladie de 2004 
 [^27]: 27 Cette intégration financière, ancienne s’agissant des prestations légales, est plus récente (2016) s’agissant de l’action sociale, et elle est totale, contrairement aux dépenses maladie dont seul le solde des gestions techniques remonte à la CNAM : aucune dépense famille n’est prise en charge par la CCMSA, qui verse les prestations familiales légales et extra-légales pour le compte de la CNAF, qui consolide dépenses et recettes dans ses comptes.
 
 <!-- p. 413 -->
-<!-- entete-page: Annexe IX -->
 
 #### 3.4. La gouvernance famille reste inaboutie entre la CNAF et la CCMSA malgré le caractère universel de la branche et l’intégration financière totale des régimes agricoles
 
@@ -10703,7 +10344,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: 1 Annexe X -->
 
 ### 1. Cabinets
 
@@ -10750,7 +10390,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 - M. Pierre Pérard, attaché social, ambassade de France à Copenhague.
 
 <!-- p. 420 -->
-<!-- entete-page: Annexe X 2 -->
 
 ### 3. Caisse nationale des allocations familiales (CNAF)
 
@@ -10807,7 +10446,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 - Mme Gwenaëlle Robichon manager de production.
 
 <!-- p. 421 -->
-<!-- entete-page: 3 Annexe X -->
 
 ##### 3.4.2. CAF des Hauts-de-Seine
 
@@ -10868,7 +10506,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 - M. Bertrand Fragonard, président du Conseil de l’âge, vice-président du HCFEA ;
 
 <!-- p. 422 -->
-<!-- entete-page: Annexe X 4 -->
 
 - M. Michel Villac, président du Conseil de la famille, vice-président du HCFEA ;
 
@@ -10919,7 +10556,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 - M. Cédric Sirugue, directeur général des services de la mairie de Sèvres ;
 
 <!-- p. 423 -->
-<!-- entete-page: 5 Annexe X -->
 
 - Mme Sandrine Fissoune, directrice Éducation, famille, enfance et jeunesse ;
 
@@ -10972,7 +10608,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 - Mme Maëlle Léna, chargée de mission famille.
 
 <!-- p. 424 -->
-<!-- entete-page: Annexe X 6 -->
 
 ### 10. Juridictions
 
@@ -11003,7 +10638,6 @@ Enfin, indépendamment de l’articulation de leurs réseaux et actions, il n’
 # Lettre de mission
 
 <!-- p. 427 -->
-<!-- entete-page: Pièce jointe -->
 
 # JI GOUVERNEMENT
 
@@ -11042,7 +10676,6 @@ Après une période 2012-2017 marquée par un renforcement <;lu ciblage relatif 
 [^14]: 14 avenue Duquesne - 75350 PARIS SP 07
 
 <!-- p. 428 -->
-<!-- entete-page: Pièce jointe 2 -->
 
 Des travaux et rapports importants ont par ailleurs été remis sur la politique familiale au sens large (notamment le rapport de la mission d'information sur l'adaptation de la politique familiale française aux défis de la société du XXIe siècle, rendu public en 2020) ou plus ciblé (rapport de la commission sur les mille premiers jours de l'enfant, remis en 2020) ou sur des prestations spécifiques (notamment les rapports de l'IGAS et du Haut conseil à la famille, à l'enfance et à l'âge sur le congé parental indemnisé). Le HCFEA achèvera également au premier semestre 2021 un état des lieux des évolutions de la politique familiale sur les quinze dernières années.
 
@@ -11063,7 +10696,6 @@ la possibilité de simplifier, non spécifiquement dans un objectif d'économies
 - 2 - la cohérence de la prise en compte par les dispositifs sociaux et fiscaux de la situation des familles monoparentales;
 
 <!-- p. 429 -->
-<!-- entete-page: Pièce jointe 3 -->
 
 l'adaptation de notre système de prestations sociales aux évolutions des formes de famille, et notamment aux situations de séparation induisant une garde alternée des enfants, pour lesquelles aujourd'hui un partage des prestations entre les parents n'est possible que de manière très partielle, pour les allocations familiales;
 

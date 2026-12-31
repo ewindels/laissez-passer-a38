@@ -65,7 +65,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - Des mesures sectorielles — p. 69
@@ -113,7 +112,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement
 
@@ -142,7 +140,6 @@ Alors que les prix du pétrole et de l’électricité restaient élevés en 202
 En réponse à la hausse conjuguée des prix de l’électricité, du gaz et des produits pétroliers sur les marchés européens, et comme tous ses voisins, la France a adopté depuis 2021 des mesures exceptionnelles visant à protéger de prix de l’énergie trop élevés, les ménages et les clients professionnels (entreprises, associations, collectivités territoriales, etc.). Élaborées dans l’urgence, et ajustées au fil du temps et de l’évolution des prix supportés par telle ou telle catégorie de consommateurs, ces mesures accumulent près de 25 dispositifs aux caractéristiques très diverses en termes de champ d’application, de modalités de mise en œuvre et de coût. Elles sont, en masses financières, majoritairement destinées aux ménages (pour 60 %) et pour l’essentiel (à 90%) non ciblées en fonction des revenus ou des capacités d’absorption de ce choc par les bénéficiaires. Les aides aux entreprises sont cependant plus ciblées que celles aux ménages, mais leur multiplicité aboutit à un paysage particulièrement complexe de l’intervention publique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les principaux dispositifs sont par ailleurs mis en œuvre par les fournisseurs d’énergie ou les distributeurs de carburant, qui ont ainsi hérité d’une grande partie de la charge administrative des décisions prises par l’État et endossé la responsabilité de cette dernière aux yeux des consommateurs. Cette mise en œuvre intermédiée pose par ailleurs des questions en termes de complète répercussion des soutiens publics, d’abord versés aux fournisseurs et distributeurs, au profit des clients finals et n’est pas exempte de risques d’effets d’aubaine dès lors qu’une partie des aides ne se traduit pas par des baisses de prix ou au contraire permet de surcompenser la hausse initiale des prix. Ces risques sont notamment présents pour certaines périodes d’application des boucliers tarifaires ainsi que pour la baisse de la taxe intérieure sur la consommation finale d’électricité (TICFE) intervenue début 2022. Ils appellent un renforcement des contrôles de la part des organismes en charge, en particulier la Commission de régulation de l’énergie (CRE) et l’Agence de services et de paiement (ASP).
 
@@ -169,7 +166,6 @@ La protection des clients finals contre des prix de l’électricité trop volat
 [^2]: 2 https://www.ccomptes.fr/system/files/2022-07/20220705-rapport-organisation-marches-electricite_0.pdf
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Dans ce contexte, les coûts d’approvisionnement des fournisseurs, répercutés dans les prix de détail avant boucliers et amortisseurs, ont quasiment quadruplé entre 2021 et 2023, après une première hausse en 2022. Si leur hausse en 2022 a accompagné une augmentation significative des coûts de production nationaux, ce ne serait plus le cas en 2023. Dans ce cadre, les mesures exceptionnelles de baisse de prix mises en œuvre par les pouvoirs publics, qui sont, à l’exception du guichet supplémentaire d’ARENH en 2022, exclusivement financées par l’État, se limitent à répartir entre le consommateur et le contribuable la charge d’une rémunération des acteurs du secteur bien au-delà de leurs propres coûts. La Cour estime au total que la facture globalement acquittée par les clients finals et les contribuables3 pour l’approvisionnement en électricité excédera ainsi de 37 Md€ les coûts de production nationaux sur 2022-2023, ceux-ci étant entendus comme les coûts comptables complets associés aux moyens de production en service.
 
@@ -196,7 +192,6 @@ Les pouvoirs publics ont certes cherché en parallèle, à promouvoir la sobrié
 Le maintien d’un signal-prix sur les consommations marginales est en outre d’autant plus nécessaire que la consommation de gaz et de carburants pétroliers est aujourd’hui sous-tarifée au regard du contenu en carbone de ces produits. À cet égard, la sortie des boucliers tarifaires semble une bonne occasion pour définir des principes de fixation des tarifs d’accises respectifs de la consommation de gaz et d’électricité en tenant compte des besoins d’internalisation des coûts d’émissions de gaz à effet de serre (GES) propres à chaque produit énergétique et par rapport à une référence commune de coût de ces émissions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Même si les pouvoirs publics ont déjà pris des décisions répondant à divers enjeux identifiés par la Cour au cours de son enquête (couverture pluriannuelle des coûts de fourniture des tarifs réglementés de vente par EDF, prolongation de la contribution sur les rentes infra-marginales en 2024, fin des aides non ciblées aux consommations d’énergie fossile), la crise récente des prix de l’énergie a mis en évidence l’incapacité de l’État de mettre en place, sans coût excessif pour les finances publiques, un dispositif garantissant aux consommateurs d’électricité des prix en ligne avec les coûts de production nationaux, que ce soit par la régulation en place ou les mesures exceptionnelles déployées depuis 2022.
 
@@ -227,7 +222,6 @@ Ces hausses historiques sur les marchés de gros se sont transmises aux prix de 
 [^5]: 5 https://www.ccomptes.fr/system/files/2022-07/20220705-rapport-organisation-marches-electricite_0.pdf 6 C’est-à-dire les marchés où s’échange l’électricité pour livraison le lendemain.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Les régulations publiques dans l’organisation des marchés de l’électricité et du gaz
 
@@ -268,7 +262,6 @@ La hausse des prix de l’énergie intervenue à partir de 2021 sur les marchés
 L’explosion des prix de gros du gaz et du pétrole approvisionnant la France (respectivement +700% et +100% au plus fort de la crise) au cours de l’année 2022 a beaucoup à voir avec la reprise économique post-covid puis le conflit russo-ukrainien. Cependant, les niveaux inédits atteints par les prix sur les marchés français de gros de l’électricité (plus de 600 €/MWh à terme contre habituellement 40 à 60 €/MWh) ont traduit non seulement les effets systémiques des prix du gaz sur ceux de l’électricité, au sein du marché européen interconnecté, mais aussi les craintes d’une insuffisance de production en France liée à l’indisponibilité partielle du parc nucléaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### A - Une conjonction de facteurs
 
@@ -305,7 +298,6 @@ Le renforcement de l’objectif de réduction des émissions de gaz à effet de 
 Source : Ember
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Or, cette hausse de prix se traduit par une augmentation des coûts de production des centrales électriques utilisant des combustibles fossiles, qui doivent détenir des quotas d’émission à proportion des volumes de gaz ou de charbon utilisés. Cette augmentation des coûts a, à son tour, induit une hausse d’au moins 30 €/MWh du prix moyen sur le marché spot de l’électricité en France10.
 
@@ -340,7 +332,6 @@ Sur le marché du gaz, la hausse des prix engagée au cours de l’année 2021 �
 [^13]: 13 Produits correspondant à une puissance constante sur toute l’année civile. 14 Le couplage des marchés entre pays de la « plaque » européenne interconnectée assure l’unicité des prix spot sur cette plaque, et donc la convergence des prix à terme, mais seulement tant que les interconnexions aux frontières ne sont pas saturées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Dans le sillage du maintien des prix élevés du gaz et en raison des moindres disponibilités du parc nucléaire, les prix spot de l’électricité se sont maintenus tout au long de l’année 2022 à des niveaux moyens supérieurs ou égaux à ceux atteints fin 2021, entre 200 et 500 €/MWh. Ces prix ont atteint plus de 650 €/MWh en moyenne mensuelle pour le CAL 202315, avec des pics de cotation à plus de 1 100 €/MWh, et se sont maintenus à plus de 350 €/MWh jusqu’en décembre 2022. Les prix spot de l’électricité ont retrouvé depuis mai 2023 les niveaux de l’été 2021 sous 100 €/MWh. Ils affichent, malgré tout, des niveaux deux fois supérieurs aux prix moyens de la décennie 2010-2020.
 
@@ -371,7 +362,6 @@ En moyenne, une variation du coût de la matière première, à la hausse comme 
 16Quelle transmission des prix du pétrole aux prix des carburants, Banque de France, Bloc-Notes Eco n°233, 14/10/2021. 17 Cf. étude de la Banque de France, Bloc-Notes Eco n° 233 du 14 octobre 2023 : Quelle transmission des prix du pétrole au prix des carburants .
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 est proche de celle constatée pour le produit raffiné, le prix de ce dernier étant très dépendant du prix du Brent et le poids du coût du pétrole brut dans le coût de production du produit raffiné étant d’environ 90 %.
 
@@ -398,7 +388,6 @@ Dans ce cadre, comme pour le gaz, les contrats de fourniture peuvent proposer au
 [^19]: 19 Dans les zones non couvertes par le gestionnaire principal des réseaux de distribution (GRDF), les ELD assurent la gestion du réseau et la fourniture aux clients finals. 20 Les volumes d’ARENH correspondent à un produit dit calendaire, c’est-à-dire un ruban de puissance constant toutes les heures d’une année civile.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution comparée des prix de gros à terme de l’électricité et du TRV et de ses composantes « marché »
 
@@ -427,7 +416,6 @@ Toutefois, les éléments de ce suivi ne détaillent pas les caractéristiques p
 Dans ces conditions, la direction générale de l’énergie et du climat (DGEC) indique avoir mené fin 2022 une enquête spécifique auprès des fournisseurs d’électricité pour obtenir une répartition des contrats en cours par tranches de prix, afin d’affiner les impacts prévisionnels des mesures destinées aux PME/TPE.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 De son côté, dans sa note de conjoncture de décembre 2022, l’Insee a constaté que la forte hausse des prix de gros du gaz et de l’électricité depuis le second semestre 2021 ne s’est, jusqu’en octobre 2022, que très partiellement répercutée sur les prix payés par les entreprises pour le gaz, et très peu sur les prix payés pour l’électricité. Au-delà de l’effet du bouclier tarifaire, applicable toutefois aux seules entreprises éligibles aux tarifs réglementés de vente (ce qui concerne 45 % des entreprises de service et 17 % dans l’industrie), l’INSEE explique ce phénomène par l’existence de l’ARENH (cf. supra) mais aussi par le fait que les contrats à prix fixes concernaient, pour l’électricité, notamment 44 % des entreprises industrielles et 27 % des entreprises de services, et pour le gaz près de 60 % des entreprises tous secteurs confondus (pondéré des chiffres d’affaires). Ainsi, plus de 60 % des entreprises ont été, au moins à court terme, protégées contre les hausses de prix de gros du fait de leur contrat de fourniture.
 
@@ -456,7 +444,6 @@ Sur le gaz, le bouclier, qui a pris la forme d’un « blocage » des tarifs ré
 Néanmoins, ce bouclier gaz ne couvrait pas les contrats collectifs assurant la fourniture de gaz ou de chaleur aux habitations (copropriétés consommant plus de 150 MWh/an, logements sociaux, résidences sociales). Cette lacune a été comblée par la création d’une aide spécifique à l’habitat collectif couvrant près de 5 millions de logements, annoncée le 16 février 2022 et mise en œuvre par décret. Cette aide a par la suite été étendue aux casernes de gendarmerie, aux EHPAD et à diverses structures pour lesquelles les prix de l’énergie ne sont pas répercutés systématiquement aux résidents22. Dans ces structures à caractère social, il s’agit plus d’un soutien à l’équilibre financier que d’une aide destinée aux ménages.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Sur l’électricité, le bouclier mis en place par la loi de finances pour 2022 a d’emblée visé l’ensemble des ménages détenant un contrat de fourniture, quelles que soient ses caractéristiques, soit plus de 34 millions de logements concernés (dont 21 au TRV). Il a pris la forme d’une limitation à 4 % de l’augmentation du niveau TTC du TRV fixé pour 2022, obtenu à la fois par une baisse de taxe (abaissement du niveau de la taxe intérieure de consommation finale d’électricité) affectant tous les types de contrats et par un « blocage » du TRV HT à un niveau inférieur au niveau calculé par la CRE. Pour les ménages détenant un contrat en offre de marché, le dispositif a pris la forme d’une aide financière versée, à leur demande, aux fournisseurs afin qu’ils abaissent leur prix d’un montant identique à l’écart entre le TRV théoriquement applicable et le TRV « bloqué » par le gouvernement. En outre, un déplafonnement partiel de l’ARENH, mis en œuvre en mars 2022, a permis d’abaisser les coûts d’approvisionnement de tous les fournisseurs, profitant ainsi aux clients finals non concernés par le bouclier, et réduisant le coût du bouclier pour l’État.
 
@@ -489,7 +476,6 @@ Enfin, une « indemnité carburant », réservée aux 10 millions de travailleur
 En ce qui concerne les entreprises, les dispositifs de soutien ont été définis en fonction de ce que permet l’encadrement européen des aides aux entreprises (cf. infra).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La baisse de la taxe intérieure sur la consommation finale d’électricité (TICFE) mise en œuvre à partir du 1er février 2022, et surtout le guichet supplémentaire d’ARENH en mars 2022, ont, de fait, bénéficié pour une part aux entreprises. Par ailleurs, les petits professionnels éligibles au tarif réglementé de vente ont été intégrés de façon rétrospective au bouclier 2022 et à sa compensation, à l’occasion de la loi de finances pour 2023, même si les arrêtés pris en janvier 2022 et mettant en œuvre le blocage de la hausse à 4 % TTC avaient de fait déjà inclus les tarifs réglementés de vente non résidentiels.
 
@@ -526,7 +512,6 @@ Note de lecture : le total est supérieur à 100% en raison des arrondis. Source
 Par ailleurs, plus de 60 % du soutien apporté, en valeur, bénéficie aux ménages. Ceux-ci sont notamment les bénéficiaires quasi-exclusifs du bouclier gaz et des aides à l’habitat collectif, et les bénéficiaires majoritaires du bouclier électricité dans ces différentes composantes (cf. annexe n° 1).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En termes de granularité, les mesures prises vont de l’ARENH additionnel, qui bénéficie à plus de 39 millions de sites de consommations électriques, à l’aide à la conchyliculture, qui concernait 2 900 entreprises, et que seules 53 d’entre elles ont utilisée. Cet éventail se retrouve en termes de coûts des mesures, entre le bouclier tarifaire électricité, pour près de 22 Md€24, et l’aide à la conchyliculture, pour 80 000 €.
 
@@ -559,7 +544,6 @@ Une partie des dispositifs de soutien direct aux clients finals est automatiquem
 Issue d’une accumulation de mesures visant progressivement à étendre et à adapter la protection contre les hausses de prix de l’énergie à de nouvelles catégories d’agents économiques, la liste des dispositifs et leurs critères d’éligibilité présentent, en particulier sur le champ des clients professionnels, un panorama relativement complexe, comme l’illustrent les supports de communication établis par la DGE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : panorama des dispositifs créés selon la situation des entreprises
 
@@ -580,7 +564,6 @@ Les aides des boucliers tarifaires, aides à l’habitat collectif et amortisseu
 [^25]: 25 EDF indique quant à lui que, pour l’application du bouclier gaz aux contrats en offre de marché, la distinction Base/B0/B1 utilisé pour les TRVg ne correspond pas à la segmentation actuelle des offres selon les tarifs de distribution (T1/T2), ce qui nécessite des retraitements des données du SI. 26 À titre d’exemple, la LFI 2023 prévoit un défraiement pour la mise en place du dispositif de l’amortisseur, limité à 0,2 €/MWh sur les volumes livrés aux clients. ENGIE estime que ses actions de communication interne et externe, la formation des conseillers, les développements informatiques en urgence et le back-office représentent un coût compris dans une fourchette allant de 0,4 à 0,9 €/MWh.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Engie et EDF considèrent, par ailleurs, que la production d’importants volumes d’informations à destination de la CRE, dans des délais serrés, pour la vérification des différentes contraintes imposées par la loi sur le niveau des compensations du bouclier tarifaire est aussi source de charges et de difficultés opérationnelles (extraction des données pertinentes, reconstitution des coûts d’approvisionnement au bon périmètre).
 
@@ -611,7 +594,6 @@ Selon les données utilisées par la Commission, la France se distingue de la mo
 Les risques d’effet d’aubaine sont essentiellement associés aux mesures générales de soutien ne prenant pas en compte le degré d’exposition des acteurs économiques aux hausses de prix ou leur capacité à supporter ou à absorber l’impact de ces hausses. C’est le cas en particulier pour les boucliers tarifaires, les aides à l’habitat collectif, la remise carburant et l’amortisseur électricité et l’aide « 280 euros » pour les TPE. Ces risques peuvent se matérialiser dès lors que des soutiens sont accordés au-delà de la seule compensation de hausses de prix effectivement subies. L’effet d’aubaine peut alors profiter soit aux clients finals, qui peuvent se retrouver à payer des prix inférieurs à ceux d’avant crise, soit aux fournisseurs ou metteurs à la consommation, si leurs recettes augmentées des compensations excèdent leurs coûts d’approvisionnement. Dans ce cadre, la non répercussion aux clients finals des compensations financières reçues peut constituer un effet d’aubaine pour les fournisseurs. Enfin, le cumul de certaines aides peut aussi conduire à des effets d’aubaine indésirables, s’ils ne sont pas proscrits et contrôlés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### A - La baisse de TICFE
 
@@ -640,7 +622,6 @@ Tout d’abord, pour la plupart des dispositifs, aucune obligation ne s’impose
 [^29]: 29 Dans le cadre des boucliers, la baisse de prix est par définition automatique pour les clients aux TRV et ceux détenant un contrat stipulant une indexation sur les TRV. La question de la répercussion ne se pose donc que pour les contrats en offre de marché.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 S’agissant de la « remise carburant », versée directement aux metteurs à la consommation (distributeurs les plus en amont du réseau de distribution : importateurs, raffineurs, etc.), eux-mêmes chargés de la rétrocéder aux stations-services, qui devaient ensuite la répercuter au consommateur final, les représentants de l’ensemble de ces opérateurs ont signé une charte – n’emportant aucune obligation juridique – les engageant à répercuter l’aide aux consommateurs finals et à en assurer la visibilité auprès d’eux. Le choix a été fait de ne pas imposer par la loi cette répercussion mais de compter sur la forte concurrence en vigueur dans ce secteur, pour l’obtenir des opérateurs. Le décret instaurant la remise a néanmoins prévu une transmission de données de prix par les stations-service à la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), devant permettre à cette dernière de vérifier la réalité de la répercussion (cf. infra).
 
@@ -665,7 +646,6 @@ Inversement, sans contraintes sur le niveau de prix que la compensation de l’�
 [^30]: 30 L’évaluation de la CRE pour l’ensemble des offres de marché est de plus de 800 M€, mais parmi les clients résidentiels en offre de marché, 35 % (données CRE 2021) sont en offres indexées sur les TRV, pour lesquelles le risque de non répercussion est a priori limité. 31 Données transmises par 35 fournisseurs représentant 96 % des volumes d’ARENH+.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 De plus, en n’imposant aucune limitation des compensations du bouclier électrique 2022 en fonction des coûts d’approvisionnement, la loi prive la CRE de la prérogative explicite de réduire les compensations des fournisseurs qui auraient pu, dans le contexte de volatilité des marchés en 2022, optimiser leurs coûts d’approvisionnement en-dessous de celui sous-jacent au tarif réglementé de vente .
 
@@ -690,7 +670,6 @@ S’agissant de la « remise carburant », les contrôles et analyses menés par
 [^32]: 32 Casino a adopté une remise sous forme de bons d’achat dans ses 234 stations les 01/04/22 et 02/04/22. Auchan a offert un bon d’achat de 6 € pour l’achat d’au moins 30 litres de carburant. Leclerc a vendu du carburant à prix coûtant dans ses 636 stations du 28/07/22 au 30/07/22. Carrefour a anticipé au 25/03 la remise du gouvernement entrant en vigueur le 01/04/22. Les Magasins Super U ont diminué leur marge d’un à deux centimes par litre. Total Énergies a mis en place une aide de 10 c€/l dans 1 150 stations en zone rurale le 14/02/22, avant de l’étendre à tout son réseau du 01/04/22 au 15/05/22 et de l’augmenter à 12 c€/l du 01/07/22 au 31/08/22 pour ses stations sur autoroutes. Le groupe a ensuite adopté, sur tout son réseau, une aide de 20 c€/l du 01/09/22 au 15/11/22 puis de 10 c€/l jusqu’au 31/12/22.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Une subvention discutable aux petites stations-services
 
@@ -717,7 +696,6 @@ Interrogée sur les risques de cumul, l’ASP a répondu à la Cour qu’» aucu
 Avec la fin du bouclier tarifaire gaz au 1er juillet 2023 et la forte baisse des prix du gaz, et donc du montant unitaire du bouclier, dès avril 2023, le risque de cumul est circonscrit en pratique au soutien apporté au titre des consommations du 1er trimestre 2023, mais qui concentre près de la moitié de la consommation annuelle de gaz. Il porte ainsi sur une partie des 400 M€ d’aides, équivalent au coût unitaire du bouclier tarifaire appliqué aux consommations de gaz des copropriétés au 1er trimestre de l’année. EDF a précisé à la Cour avoir opté pour le bouclier tarifaire pour tous ces clients syndicats de copropriétaires (cf. infra) en excluant donc tout cumul. Rien ne garantit, en l’absence de contrôle, qu’aucun fournisseur n’adresse de demande d’aide à l’habitat collectif pour des clients ayant, par ailleurs, bénéficié du bouclier.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -744,7 +722,6 @@ Les nombreuses mesures adoptées, de par leur large champ et leur calibrage ont 
 Les mesures de soutien décidées par les pouvoirs publics ont, pour la plupart d’entre elles, bénéficié à tous les ménages sans distinction et ont couvert sans limitation leurs consommations de gaz, d’électricité ou de carburant. Elles se sont traduites par un niveau de protection élevé et des prix payés en moyenne plus faibles que chez nos principaux voisins européens.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### A - Un bouclier électricité bénéficiant largement aux ménages
 
@@ -773,7 +750,6 @@ En revanche, les diminutions de taxes pesant sur la consommation d’électricit
 En niveau, les prix français TTC sont restés fin 2022 bien inférieurs à ceux des principaux pays de l’UE. Toutefois, les prix espagnols ont fortement baissé au premier semestre 2023, enregistrant à brève échéance le reflux des prix constatés sur les marchés de gros de l’électricité et du gaz, tout en continuant à bénéficier des baisses de taxes. Ils sont ainsi passés sous les prix français.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des prix de l’électricité payés par les ménages dans l’Union européenne
 
@@ -806,7 +782,6 @@ Selon les informations recueillies début 2022, la direction générale de l’�
 La plupart des structures d’habitat collectif publiques ou privées ont pu bénéficier de l’aide spécifique mise en place par décret du 9 avril 2022, pour leurs consommations depuis le 1er novembre 2021. L’aide unitaire correspond à celle du bouclier tarifaire, mais, à compter du 1er janvier 2023 une compensation supplémentaire est prévue pour les contrats souscrits au second semestre 2022 à des prix excédant de plus de 30 % le TRVg théorique. En effet, pour ces contrats, souvent à prix fixes et renouvelés parfois à des prix proches de 200 €/MWh à l’automne 2022, l’aide unitaire du bouclier tarifaire apporte une protection qui se réduit à mesure que les prix de gros refluent vers leurs niveaux de 2021 ; elle est même nulle depuis le mois de mai 2023. Seule la partie complémentaire de l’aide permet alors de réduire la facture, sans avoir pu toutefois ramener le prix payé à moins de 130 % du TRV « bloqué » entre mars et juin 2023, comme l’illustre le graphique suivant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : effets comparés du bouclier et de l’aide collective sur un contrat de copropriété renouvelé à 190 €/MWh en novembre 2022 (en €/MWh)
 
@@ -829,7 +804,6 @@ Les prix TTC payés par les ménages ont moins augmenté en 2022 en France que d
 [^36]: 36 La catégorie des clients résidentiels sur laquelle Eurostat publie les évolutions de prix ne couvre en effet que les contrats individuels, concernés donc par le bouclier tarifaire, et exclut les contrats collectifs (copropriétés, logements sociaux, etc..) qui représentent près de 30 % de la consommation finale des ménages.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolution des prix TTC du gaz payés par les ménages dans l’Union européenne (en €/kWh)
 
@@ -858,7 +832,6 @@ Enfin, l’évolution des prix des carburants s’est avérée plus favorable en
 [^40]: 40 Le CAE estime l’élasticité-prix moyenne de la consommation de carburant des ménages à entre -0,40 et -0,21 : quand les prix augmentent de 1 %, cette consommation diminue à court terme en moyenne de 0,21 % à 0,40 %.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : prix moyens européens hebdomadaires des carburants du 01/04/22 au 11/11/22
 
@@ -885,7 +858,6 @@ Le montant prévisionnel cumulé de ces chèques exceptionnels était de 2,86 Md
 [^41]: 41 Gratuité de la mise en service et de l’enregistrement des contrats d’électricité et de gaz naturel, abattement de 80% sur la facturation d’un déplacement en raison d’une interruption de fourniture découlant d’un impayé, accès aux données de facturation (en temps réel pour l’électricité), etc.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les taux d’usage de ces chèques exceptionnels tournent autour de 80 %. Pour le chèque exceptionnel 2021, utilisable jusqu’au 31 mars 2023, le taux d’utilisation était de 81 % fin novembre 2023. Pour celui de 2022, utilisable jusqu’au 31 mars 2024, il était de 78 % fin novembre 2023. Pour les chèques « fioul » et « bois » (tous deux utilisables jusqu’au 31 mars 2024), les périodes pendant lesquelles ils pouvaient être demandés ont dû être allongées d’un mois en raison du faible nombre de requêtes, et leurs taux d’usage sont respectivement de 81,6 % et 80,6 % fin novembre 2023.
 
@@ -921,7 +893,6 @@ Selon le CGDD, en valeur absolue, le soutien apporté par les mesures est plus i
 [^46]: 46 Pierre Madec, Mathieu Plane, Raul Sampognaro. Une analyse des mesures budgétaires et du pouvoir d’achat en France en 2022 et 2023, OFCE Policy brief, n° 112, 22 février 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : comparaison des montants de soutien, en valeur absolue et rapportés au revenu, selon les ménages classés par déciles de revenus
 
@@ -954,7 +925,6 @@ La principale autre mesure, à savoir le guichet d’aide au paiement des factur
 [^47]: 47 L’abaissement de la TICFE à son niveau plancher de 0,5 €/MWh pour les professionnels, du fait des taux réduits qui s’appliquaient à certains, et notamment aux entreprises électro-intensives (EI), représente une baisse de prix en général plus faible que pour les ménages : moins de 7 €/MWh par exemple pour les EI.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution des prix HTVA payés en France par les clients professionnels (en €/MWh)
 
@@ -983,7 +953,6 @@ La forte hausse des prix en France en 2023 traduit avec décalage les niveaux in
 [^49]: 49 L’avance au titre des coûts supportés en 2023 est faite sur la base d’un prix de 84,54 €/t fixé par arrêté du 28 décembre 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### B - Une absence de mesures spécifiques sur le prix du gaz
 
@@ -1014,7 +983,6 @@ Le secteur des travaux publics et agricoles a bénéficié d’un nouveau report
 [^50]: 50 La transmission directe des coûts des intrants importés et de l’énergie aux prix de production : un impact très variable d’une entreprise à l’autre, Insee Analyse n° 84 de mai 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les PME du secteur des travaux publics ont aussi bénéficié d’une aide pour leurs dépenses de carburant, égale à 0,125 % du chiffre d’affaires annuel 2021 qui pouvait être demandée jusqu’au 30 juin 2022. Elle a représenté un coût de 16 M€. En outre, des mesures non financières ont été mises en œuvre pour les PME de ce secteur : prise en compte des conséquences de la crise dans le cadre des marchés publics, accélération de la publication des index du BTP, réactivation des cellules de crise.
 
@@ -1045,7 +1013,6 @@ Les autres mesures de soutien au financement du besoin en fonds de roulement son
 [^51]: 51 Source : Note d’exécution budgétaire de la Mission « Engagements financiers de l’État », Cour des comptes, avril 2023. 52 Les prêts garantis par l’État - Une réponse efficace à la crise, un suivi nécessaire, Cour des comptes, juillet 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### E - Les aides à certaines administrations publiques
 
@@ -1078,7 +1045,6 @@ D’après le Centre pour la recherche économique et ses applications (CEPREMAP
 [^56]: 56 C’est-à-dire la balance commerciale relative aux produits énergétiques : gaz, électricité, pétrole et carburant pour l’essentiel. 57 Rapport du commerce extérieur de la France, 2023. 58 Soutien à l'économie, maîtrise des finances publiques et lutte contre les inégalités : le bouclier tarifaire est-il un bon instrument ?, communication de l’Observatoire Macroéconomie du CEPREMAP à la Conférence-débat : « Quels enjeux budgétaires face à la crise énergétique ? » co-organisée par l’IPP et le CEPREMAP, 17 novembre 2022. 59 Les effets macroéconomiques du bouclier tarifaire : une évaluation à l’aide du modèle ThreeME, Conseil d’Analyse Économique (CAE), Focus n° 97, juillet 2023.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La direction générale du Trésor61 évalue que le bouclier tarifaire sur le gaz et l'électricité et la « remise carburant » ont ensemble limité directement la hausse de l'indice des prix à la consommation de plus de deux points en moyenne annuelle en 2022. Selon les estimations de l’INSEE, l’inflation aura finalement atteint 5,2 % en France sur l’ensemble de l’année 2022, soit 3,3 points de moins que la moyenne de l’Union européenne, ou encore 2,8 points de moins qu’en Allemagne. Le CAE a calculé que le bouclier tarifaire permettrait de diminuer encore l’inflation de 0,68 point de pourcentage en 202362.
 
@@ -1111,7 +1077,6 @@ Ces chiffrages sont encore entachés d’incertitudes. Tout d’abord, le coût 
 Par ailleurs, l’estimation du coût du bouclier électrique 2023 et de l’amortisseur électricité dépend de la qualité des déclarations de prévisions de pertes 2023 réalisées par les fournisseurs, ainsi que des résultats définitifs des contrôles que la CRE effectuera pour vérifier le respect des différentes contraintes prévues par la loi : de premiers retraitements à la baisse ont été opérés par la CRE sur les déclarations des fournisseurs pour l’évaluation de juillet 2023 (cf. supra) mais le contrôle sur la base des coûts réels d’approvisionnement n’est pas encore achevé.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 En outre, la CRE n’inclut pas dans son estimation du coût du bouclier tarifaire électricité l’impact budgétaire du « blocage » des TRV dans les zones non interconnectées (ZNI) : cet impact est inclus de fait, mais non identifié, dans les charges de service public de l’énergie au titre des ZNI (compensation des surcoûts de production et des obligations d’achat) qui auraient été plus faibles en l’absence de bouclier : il pourrait s’élever à près d’1,3 Md€ au titre de 202364. À l’inverse, l’impact de la hausse de 10 % du TRV à partir du 1er août 2023 n’a pas été intégré par la CRE dans son évaluation du coût du bouclier tarifaire de juillet 2023 reprise par la Cour. Selon la direction générale du Trésor, cette hausse pourrait se traduire par une diminution de 1,8 Md€ du coût du bouclier 2023 pour l’État.
 
@@ -1142,7 +1107,6 @@ Enfin, si l’effet TVA de la baisse de TICFE mérite en revanche d’être comp
 [^65]: 65 Le transport routier individuel représente 55 % du pétrole consommé par l’ensemble des transports (source : Chiffres clés des transports, Service des données et études statistiques, mars 2023). Sans prendre en compte les faibles variations de consommation en quantité et le fait que la TVA sur les carburants est de 13 % en Corse et nulle en outre-mer, on peut estimer, très schématiquement que la perte de recette de TVA pour l’État liée à la « remise carburant » est égale à 20 % de 55 % du montant total dépensé pour cette aide (0 .2*0.55*7,6=0,836).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### B - Des financements compensatoires significatifs
 
@@ -1169,7 +1133,6 @@ En ce qui concerne les compléments de rémunération, devenus généralement n�
 [^67]: 67 Ce qui se traduit par un moindre volume d’énergie sous complément de rémunération à partir de 2022, par rapport aux prévisions initiales de juillet 2021 et juillet 2022. Selon la DGEC, ces reports de prise d’effet concernent environ 5 GW de capacités, dont 1 GW déjà entré en service entre septembre 2022 et juillet 2023.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Un déplafonnement justifié des remboursements sur contrats de rémunération
 
@@ -1214,7 +1177,6 @@ La CRE anticipe également des charges de service public de l’énergie (SPE) n
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 L’augmentation du prix des quotas d’émission de CO2 depuis 2021 a concouru à accroître le coût marginal de production d’électricité par les centrales à combustible fossile, et donc le prix de gros de l’électricité (cf. supra). Elle entraîne aussi une hausse des recettes que retirent les États-membres de l’UE de la mise aux enchères de ces quotas dans le cadre du système européen d’échange de quotas d’émission (SEQE-UE).
 
@@ -1251,7 +1213,6 @@ La contribution sur les rentes infra-marginales (CRI), instaurée par l’articl
 [^73]: 73 Prévue aux article L.532-2 et R.523-4 du code de l’énergie. 74 Articles L.523-3 et R.523-5.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Cette contribution consiste en un prélèvement fiscal de 90 % de la part des revenus des exploitants de moyens de production situés en France excédant un niveau forfaitaire défini par des seuils de recette unitaire, fixés par technologie, appliqués aux volumes produits. La loi de finances pour 2023 précise les seuils de recettes unitaires, le périmètre des technologies de production concerné et le périmètre des ventes prises en compte. Elle prévoit trois périodes distinctes de taxation : du 1er juillet au 30 novembre 2022, du 1er décembre 2022 au 30 juin 2023 et du 1er juillet au 31 décembre 2023. Elle prévoit enfin qu’une marge forfaitaire négative pour une période de taxation puisse être reportée à hauteur de 80 % sur les périodes de taxation suivantes.
 
@@ -1280,7 +1241,6 @@ La contribution temporaire de solidarité (CTS)77 est un prélèvement fiscal ex
 [^76]: 76 Le facteur principal de diminution du rendement prévisionnel de la taxe estimé par la CRE est la baisse des prix de gros (le phénomène de résiliations anticipées s’étant très largement ralenti depuis la mise en place de la CRI). 77 La CTS a été créée par l’article 40 de la LFI 2023, en application du Règlement (UE) 2022/1854 du Conseil du 6 octobre 2022 sur une intervention d'urgence pour faire face aux prix élevés de l'énergie.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 #### C - Un coût net qui se confirme comme très élevé pour l’État
 
@@ -1332,7 +1292,6 @@ Les deux principales critiques adressées aux boucliers tarifaires sont, d’une
 [^78]: 78 « Les politiques publiques au défi du retour de l’inflation », note du CAE n°78 de juillet 2023. 79 “Why governments should target support amidst high energy prices” – OCDE, juin 2022. 80 Amaglobeli, David, Emine Hanedar, Gee Hee Hong, and Céline Thévenot. 2022. « Fiscal Policy for Mitigating the Social Impact of High Energy and Food Prices”, IMF Note 2022/001, June 2022. 81 Le conseil de l’Union européenne recommande que la France s’attache à « éliminer progressivement d’ici à la fin de 2023 les mesures de soutien en vigueur relatives à l’énergie, en utilisant les économies correspondantes pour réduire le déficit public; dans le cas où de nouvelles hausses des prix de l’énergie nécessiteraient des mesures de soutien, à veiller à ce que celles-ci ciblent la protection des ménages et des entreprises vulnérables, soient financièrement abordables, et préservent les incitations à économiser l’énergie ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 La question du signal-prix renvoie à celle de la correcte prise en compte de la rareté ou des coûts de production des différentes énergies et aussi à la question de l’internalisation des externalités environnementales. Ces questions devraient être traitées avant tout par les politiques de régulation sectorielle et par les politiques fiscales appliquées au secteur de l’énergie. Mais les mesures exceptionnelles adoptées dans le contexte de la crise récente des prix de l’énergie ont fortement redessiné, le temps de cette crise, l’action publique et ses effets en termes de signal-prix transmis aux consommateurs.
 
@@ -1361,7 +1320,6 @@ En tout état de cause, la consommation d’électricité corrigée des variatio
 [^82]: 82 Ils sont en effet soumis au SEQE-UE.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 #### B - Une régulation impuissante à maintenir des prix de détail en ligne avec les coûts de production nationaux
 
@@ -1390,7 +1348,6 @@ Par ailleurs, les projections qu’il est possible de faire, sous toutes réserv
 [^86]: 86 EDF maintient, depuis avril 2023, sa prévision de production annuelle dans une fourchette de 300 à 330 TWh. Fin novembre, la production cumulée a déjà dépassé 285 TWh et la France est redevenue le premier exportateur net d’électricité en Europe.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : comparaison des coûts de production nationaux et des prix* qui auraient été payés par les consommateurs sans mesures exceptionnelles (en €/MWh)
 
@@ -1423,7 +1380,6 @@ Surtout, le déplafonnement partiel de l’ARENH en 2022 a induit un transfert f
 [^88]: 88 Ces bilans mettent en regard les factures des consommateurs, les contributions de l’État, les coûts de production et les soldes commerciaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : bilan monétaire électrique simplifié pour 2022 au périmètre de la métropole
 
@@ -1450,7 +1406,6 @@ Cet écart entre les factures payées par les consommateurs et les soutiens publ
 [^89]: 89 Délibération n° 2024-05 du 18 janvier 2024 portant proposition des tarifs réglementés de vente d’électricité.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Or, la captation des rémunérations excédentaires des producteurs, à travers la contribution sur les rentes infra-marginales, ne semble pas, d’après les prévisions de rendement disponibles (cf. supra), en mesure de produire des effets à hauteur des marges effectivement dégagées. Ce rendement prévisionnel, soit au plus 4,5 Md€ au titre du second semestre 2022 et de l’année 2023, même augmenté des redevances des concessions hydroélectriques (1,5 Md€ sur 2022-2024), est très inférieur aux 37 Md€ de marges identifiées supra. Il laisserait, avant prise en compte de l’impôt sur les sociétés et pour les seules années 2022-2023, une marge nette de plus de 30 Md€ aux acteurs des marchés de gros.
 
@@ -1479,7 +1434,6 @@ En 2022, une partie de la protection des clients finals a été obtenue par la c
 [^92]: 92 Mesurée par l’EBITDA.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 En tout état de cause, même avec un déplafonnement d’ARENH limité à 20 TWh, EDF a enregistré en 2022 d’importantes pertes financières liées à la chute de la production du parc nucléaire, et dans une moindre mesure hydraulique. Cette chute de production, non anticipée avant fin 2021, a conduit EDF à des achats nets massifs sur les marchés de gros en 2022, pour plus de 65 TWh à un prix moyen de 395 €/MWh. En outre, la cession d’ARENH additionnel par EDF s’est faite en contrepartie de rachats de volumes équivalents à prix administré auprès des fournisseurs, occasionnant une perte financière de 4,1 Md€. Ainsi, alors que la hausse des prix facturés par EDF à ses clients finals s’est traduite par un surcroît de recettes de 11 Md€ en 2022, la chute des volumes produits a conduit au total EDF à enregistrer un EBITDA93 négatif de - 23,1 Md€ sur le champ de ses activités « France non régulées » (cf. annexe n°12).
 
@@ -1508,7 +1462,6 @@ Certes, en 2022, selon les données d’Eurostat, les prix HT et hors achemineme
 Près de la moitié du prix payé par les entreprises, et près d’un quart du prix payé par les ménages couvrirait ainsi une rémunération de la production nationale au-delà de ces coûts. La direction générale de l’énergie et du climat confirme d’ailleurs que « le niveau HT du TRV gelé de 2023 est […] déjà à un niveau qui correspond à une vision plafond de la couverture des coûts du système électrique ». Cette appréciation, qui portait sur le niveau du tarif réglementé de vente (TRV) en vigueur au premier semestre 2023, signifie qu’en réhaussant de 10 % le niveau TTC du TRV au 1er août 2023, le gouvernement a accru l’écart entre le TRV et les coûts de production nationaux, dans le but de réduire le coût du bouclier pour l’État.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Ces constats suggèrent que la recherche à très court terme d’une limitation du coût budgétaire net des mesures de protection pour l’État devrait passer, pour le secteur de l’électricité, par une révision des dispositifs de captation des marges bénéficiaires de la filière et leur prolongation en 2024, plutôt que par une augmentation des prix payés par les clients finals.
 
@@ -1539,7 +1492,6 @@ Finalement, le Gouvernement a annoncé le 14 novembre 2023, et soumis à consult
 [^94]: 94 Cet accord prévoit en effet la possibilité pour les États membres de mettre en place des régimes de soutien sous la forme de « contrats d'écart compensatoire bidirectionnels » y compris pour les investissements destinés à prolonger la durée de vie du parc nucléaire existant, et dont les recettes (en cas de prix élevés) sont redistribuées aux clients finals.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La robustesse de ce nouveau cadre, fondé sur une correction ex-post de prix de marché le cas échéant supérieurs aux coûts de production, plutôt que sur une fixation en amont des prix en fonction de ces derniers, devrait être examinée notamment au regard de sa capacité à apporter aux clients finals une protection suffisante face à une crise similaire à celle de 2022 conjuguant des prix à terme dépassant 500 €/MWh et une chute conjoncturelle de la production nucléaire de plus de 20%.
 
@@ -1570,7 +1522,6 @@ La situation des mois de mai et juin 2023 se caractérisait certes déjà par un
 [^96]: 96 Selon une étude récente du CAE et de l’Insee, l’élasticité-prix de la consommation de carburant, qui mesure les baisses de consommation induite par des hausses de prix, varierait fortement selon le profil historique de consommation : pour les plus gros « rouleurs », cette élasticité est faible, -0,32, et traduit la rigidité des besoins de déplacements en véhicule ; pour les moins « rouleurs », les capacités d’adaptation sont plus fortes, avec une élasticité de -1,06.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Surtout, l’absence de prolongation du bouclier tarifaire gaz au-delà du 30 juin 2023, a privé l’État de la possibilité d’organiser un remboursement partiel des coûts du bouclier 2022 sur la base de prix de référence devenus inférieurs au niveau du TRV « bloqué » de 2023, ce qui aurait permis de réduire le coût global du bouclier tarifaire, et au-delà, de contrebalancer les effets négatifs qu’a pu avoir le bouclier gaz en termes d’abolition du signal-prix sur la consommation d’une énergie carbonée.
 
@@ -1605,7 +1556,6 @@ De façon alternative, limiter les aides à des volumes forfaitaires de consomma
 [^99]: 99 Voir notamment Ito (2012) : Do consumers respond to marginal or average price ? Evidence from nonlinear electricity pricing.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Par contraste, malgré ses défauts actuels, l’outil du chèque énergie apparaît comme un bon moyen de préserver les signaux-prix et de limiter le coût budgétaire du soutien pour l’État. Il reste ainsi considéré comme utile en situation de crise, à condition de mieux le calibrer (notamment en adaptant les critères d’éligibilité à la suppression de la taxe d’habitation100).
 
@@ -1638,7 +1588,6 @@ Pour certains clients finals, les baisses de TICFE mises en œuvre en 2022 et 20
 [^101]: 101 Le produit correspondant aux anciennes taxes locales continue cependant à être versé par l’État aux collectivités locales destinataires (communes, groupements et départements). L’État supporte ainsi la totalité du manque à gagner lié aux baisses de tarif de la TICFE.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 #### B - Des modalités de taxation du gaz et de l’électricité à clarifier lors de la sortie des boucliers
 
@@ -1667,7 +1616,6 @@ Au bénéfice d’une plus grande clarté des objectifs poursuivis par les polit
 Or, la loi de finances initiale pour 2024, par son article 92, a certes permis au gouvernement de majorer dès le 1er janvier 2024 le tarif d'accise sur le gaz naturel (ex-TICGN) de 8 €/MWh, ce qui reflète une tarification sous-jacente du carbone de l'ordre de 90 €/t, mais permet aussi au gouvernement de rétablir en partie dès 2024 les tarifs d’accise sur l’électricité (ex-TICFE) en vigueur avant 2022, ce qui ne reflèterait à nouveau plus les niveaux respectifs des coûts environnementaux à internaliser pour les consommations de gaz et d’électricité.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1708,7 +1656,6 @@ Or, pour réguler les marchés de l’électricité, et plus précisément la pr
 [^104]: 104 Hypothèse conforme aux projections du scénario de référence du bilan prévisionnel de RTE – édition 2023.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Ces objectifs, mentionnés dans le document de consultation publique, visent à assurer « une exposition des consommateurs aux coûts complets des installations de production d’électricité » de sorte que « les consommateurs français, ménages et entreprises, puissent bénéficier de prix stables, proches des coûts de production de l'électricité en France ». Les difficultés rencontrées en 2022 et 2023 pour atteindre un objectif de cette nature sans coût net pour l’État invitent dès lors à être particulièrement vigilant sur les modalités d’établissement de l’assiette des revenus de la production nucléaire soumis à taxation mais aussi à assurer la plus grande transparence possible sur le lien entre la fixation des seuils et taux de taxation et le niveau des coûts complets du parc de production.
 
@@ -1719,7 +1666,6 @@ Ces objectifs, mentionnés dans le document de consultation publique, visent à 
 ACER ........... European Union Agency for the Cooperation of Energy Regulators APDC ........... Activité partielle de droit commun APLD ........... Activité partielle de longue durée ARENH ........ Accès régulé à l’électricité nucléaire historique ARS .............. Agence régionale de santé ASP .............. Agence de services et de paiement BFR .............. Besoin en fond de roulement BTP .............. Bâtiment et travaux publics CA ................ Chiffre d’affaires CAE .............. Conseil d’analyse économique CAL .............. Contrat Calendar CEE .............. Certificat d’économie d’énergie CEPREMAP . Centre pour la recherche économique et ses applications CfD ............... Contract for difference (contrat pour différence) CGDD .......... Commissariat général au développement durable CIBS ............. Code des impositions sur les biens et services CP ................. Complément de prix (dans le cadre du dispositif de l’ARENH) CPAM .......... Caisse primaire d’assurance maladie CPO .............. Conseil des prélèvements obligatoires CRE .............. Commission de régulation de l’énergie CRI ............... Contribution sur les rentes infra-marginales CSC .............. Corrosion sous contrainte CSPE ............ contribution au service public de l’électricité CTS .............. Contribution temporaire de solidarité DGAMPA .... Direction générale des affaires maritimes, de la pêche et de l’aquaculture DGCCRF ...... Direction générale de la concurrence, de la consommation et de la répression des fraudes DGDDI ......... Direction générale des douanes et droits indirects DGE ............. Direction générale des entreprises DGEC ........... Direction générale de l’énergie et du climat
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 DGFiP .......... Direction générale des finances publiques DGITM......... Direction générale des infrastructures, des transports et des mobilités DGT ............. Direction générale du Trésor DIRM ........... Direction inter-régionale de la mer DLF .............. Direction de la législation fiscale DM ............... Direction de la mer EBITDA ....... Earnings before interest, taxes, depreciation and amortization (excédent brut d’exploitation) EHPAD ........ Établissement d'hébergement pour personnes âgées dépendantes ELD  ............. Entreprise locale de distribution ENIM ........... Établissement national des invalides de la marine EnR .............. Énergie renouvelable ETC .............. Encadrement temporaire de crise ETI ............... Entreprise de taille intermédiaire GES .............. Gaz à effet de serre GNR ............. Gazole non routier HT ................ Hors taxe HTVA .......... Hors TVA IPC ............... Indice des prix à la consommation IPCH ............ Indice des prix à la consommation harmonisé IR.................. Impôt sur le revenu IS .................. Impôt sur les sociétés LFI................ Loi de finances initiale LFR .............. Loi de finances rectificative LTECV ......... Loi relative à la transition énergétique pour la croissance verte MIRES ......... Mission Recherche et Enseignement supérieur MSA ............. Mutuelle sociale agricole MTE ............. Ministère de la transition énergétique NEB .............. Note d’exécution budgétaire NOME .......... Nouvelle organisation du marché de l’électricité OCDE ........... Organisation pour la coopération et le développement économique OFCE ........... Observatoire français des conjonctures économiques OPEP ............ Organisation des pays exportateurs de pétrole PEG .............. Point d’échange gaz PGE .............. Prêt garanti par l’État PIB ............... Produit intérieur brut PLF ............... Projet de loi de finances (initial)
 
@@ -1759,7 +1705,6 @@ métropolitain
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ### Annexe n° 1 : principales caractéristiques du soutien public
 
@@ -1768,14 +1713,12 @@ métropolitain
 Source : Cour des comptes d’après données DGEC, DB, DLF, CRE
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ###### Graphique n° 23 : part du soutien ciblé en fonction de la capacité à supporter les hausses de prix au sein de l’ensemble des mesures adoptées
 
 Source : Cour des comptes d’après données DGEC, DB, DLF, CRE
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ### Annexe n° 2 : mesures prises dans d’autres pays
 
@@ -1790,7 +1733,6 @@ Selon cette catégorisation, sur l’ensemble de l’Union européenne, 58 % du 
 Source : Commission européenne
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 Selon les données utilisées par la Commission, la France se distingue de la moyenne des États-membres par un recours nettement plus important aux mesures de baisse de prix non ciblées (près de 90 % en 2022 comme en 2023), les mesures de soutien au revenu étant beaucoup moins utilisées (8 %) mais toutes ciblées. Néanmoins, la part importante des mesures de soutien au revenu, à l’échelle de l’UE, résulte en partie du classement de 85 % du soutien public allemand 2023 en mesures non ciblées en faveur du revenu, incluant les « freins » électriques et gaziers mis en place en 2023, alors qu’ils visent à caper les prix payés par les consommateurs. Sous cette réserve, la France ne serait pas si éloignée des choix majoritairement opérés par les États-membres pour calibrer leurs soutiens.
 
@@ -1830,7 +1772,6 @@ Selon les données utilisées par la Commission, la France se distingue de la mo
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 <!-- tableau id=p126-t328 pages=126-127 -->
 |  | Impact budgétaire net en 2023 En % du PIB | Mesures de réduction de prix › Non ciblées › Part du soutien total (somme = 100%) | Mesures de réduction de prix › Ciblées › Part du soutien total (somme = 100%) | Mesures de soutien au revenu › Non ciblées › Part du soutien total (somme = 100%) | Mesures de soutien au revenu › Ciblées › Part du soutien total (somme = 100%) | Total ciblé |
@@ -1866,7 +1807,6 @@ Selon les données utilisées par la Commission, la France se distingue de la mo
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 Source : Commission européenne
 
@@ -1879,7 +1819,6 @@ L’ACER a effectué de son côté un recensement des mesures d’urgence prises
 [^105]: 105 La Commission avait par ailleurs évalué à 1 % de PIB supplémentaire en 2023 l’hypothèse d’une prolongation des soutiens jusqu’en décembre 2023, par rapport aux calendriers arrêtés à l’automne 2022.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ###### Graphique n° 25 : répartition des mesures recensées par l’ACER visant à lutter contre la hausse des prix du gaz et de l’électricité
 
@@ -1892,7 +1831,6 @@ Par ailleurs, en décembre 2022, le Trésor résumait de la manière suivante le
 [^106]: 106 Clavères, G., Répartition des pertes dues à la dégradation des termes de l’échange énergétique, Trésor-Eco, décembre 2022, n° 318.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 La suite de cette annexe présente de façon plus détaillée les mesures adoptées dans quatre pays européens : Allemagne, Espagne, Italie et Royaume-Uni. Les éléments d’information sont essentiellement tirés de l’étude de l’institut Bruegel et des recensements de l’ACER et de la Commission européenne.
 
@@ -1913,7 +1851,6 @@ Avec diverses mesures de soutien au pouvoir d’achat (sans ciblage particulier 
 - La taxe EEG a finalement été supprimée en totalité à partir de juillet 2022 ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 - En septembre 2022, un nouveau plan de soutien à 65 Md€ est annoncé. Parmi plusieurs mesures de soutien général aux revenus107 et aux entreprises, il inclut une aide forfaitaire de 300 € par retraité (6 Md€) et 200 € par étudiant, pour faire face aux factures d’énergie, ainsi qu’un supplément de 415 € au titre de l’indemnité de chauffage et un report de l’augmentation du prix du CO2 ;
 
@@ -1936,7 +1873,6 @@ Avec diverses mesures de soutien au pouvoir d’achat (sans ciblage particulier 
 [^107]: 107 Aménagement du barème de l’impôt sur le revenu, des déductions fiscales pour frais professionnels, augmentation des allocations familiales, exonérations fiscales des cotisations de retraite, etc… 108 Alors que ce tarif laisserait près de 13 Md€ de coûts d’exploitation annuels à couvrir par des recettes non tarifaires.
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 - La baisse des taxes sur les carburants a pris fin en décembre 2022.
 
@@ -1961,7 +1897,6 @@ Finalement, l’Espagne, conjointement avec le Portugal, a bénéficié à parti
 [^109]: 109 La mesure a été acceptée par la Commission européenne car les capacités d’interconnexions entre la péninsule ibérique et le reste des pays de l’Union européenne sont très limitées et qu’ainsi la mesure n’affectera que peu les autres marchés.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 À titre illustratif, sur les mois de juillet et août 2022, cette « exception ibérique » a permis aux consommateurs de payer leur électricité à un prix moyen de 140 €/MWh, réhaussé de 135 €/MWh de taxe ad hoc, soit 275 €/MWh. Sans ce mécanisme, le prix payé aurait été de près de 330 €/MWh.
 
@@ -1976,7 +1911,6 @@ Une action sur les tarifs régulés et les tarifs sociaux
 À partir d’octobre 2021, les hausses trimestrielles du tarif régulé du gaz (« tarif de dernier recours » auquel sont éligibles les ménages consommant moins de 50 MWh par an) sont plafonnées à +5%. Le bénéfice de ce tarif régulé a été élargi aux copropriétés en chauffage collectif au gaz à partir d’octobre 2022.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 Les tarifs sociaux de l’électricité et du gaz, pour les ménages les moins aisés, matérialisés par des rabais sur les factures, ont été renforcés à travers une hausse des taux de rabais sur l’électricité de 25 à 60 % dès octobre 2021, puis 65 % à partir d’octobre 2022 et même 80 % pour les ménages les plus modestes. Pour le gaz, l’aide est portée en moyenne à 375 €/an et par ménage pour 2022, soit un doublement.
 
@@ -1995,7 +1929,6 @@ En octobre 2021, un premier plan de mesures d’allégement des prix du gaz et d
 En mars 2022, un plan de 4,4 Md€ a permis à 5,2 millions de ménages de payer l'électricité et le gaz aux prix de l'été 2021 et a réduit le prix de l'essence de 25 c€ jusqu'à la fin du mois d’avril 2022. En complément, ont été instaurés des crédits d'impôt pour les entreprises et la possibilité pour les citoyens de payer leurs factures d'énergie en plusieurs versements. Ces mesures ont été financées par une taxe exceptionnelle de 10 % sur les entreprises énergétiques.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Le Sénat a approuvé en avril 2022 des dépenses supplémentaires de 8 Md€, dont 5,5 Md€ pour contrer la hausse des prix de l'énergie, et le reste pour aider les secteurs de l'économie les plus touchés. Ces mesures incluent le gel des charges du système sur les factures d'électricité tout au long de l'été, une TVA sur le gaz à 5 %, l’extension du bonus social pour l'électricité et le gaz à tous les ménages à faible revenu, des crédits d'impôt pour les entreprises à forte intensité énergétique, un fonds de 800 M€ pour le secteur automobile, et un soutien à l’installation d'énergies renouvelables.
 
@@ -2008,7 +1941,6 @@ En juillet 2022, le gouvernement a présenté un projet de loi intitulé "Aiuti 
 Le projet de loi « Aiuti-bis » a été approuvé en septembre 2022 par le Sénat pour un montant total de 17 Md€, comprenant de nouvelles mesures par rapport au projet du gouvernement : extension du télétravail pour les travailleurs vulnérables et les parents, embauche permanente de travailleurs temporaires dans l'administration, etc.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 Un décret-loi « Aiuti-ter » a été approuvé le même mois par le gouvernement, ajoutant 6,2 Md€ de dépenses supplémentaires par rapport au texte du Sénat, pour financer notamment l’extension du crédit d'impôt pour les entreprises et l’élargissement du "bonus social électricité et gaz" à 600 000 ménages supplémentaires. Le paquet, qui s'adresse à un public total de 22 millions de personnes, prévoit une prime unique de 150 € pour les ménages aux revenus inférieurs à 20 K€ brut par an, y compris les retraités, les salariés, les travailleurs indépendants et saisonniers.
 
@@ -2025,7 +1957,6 @@ Le 3 février 2022, le gouvernement a annoncé une aide de 350 £ pour la majori
 À la suite de l’invasion de l’Ukraine, le gouvernement a décidé le remboursement de la taxe municipale de 150 £ pour les foyers les plus modestes, évalué à entre 5 à 6 Md£. Le régulateur britannique de l'énergie, Ofgem, a annoncé une augmentation du plafond tarifaire de l'énergie de 1 277 £ à 1 971 £ pour un ménage à usage moyen à partir du 1er avril 2022. En mai 2022, il a annoncé que ce plafond augmenterait encore de 800 £, pour atteindre 2 800 livres en octobre 2022.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Le chancelier Rishi Sunak a alors annoncé, fin mai 2022, un programme d'urgence d'une valeur de 15 Md£ pour aider les ménages à faire face au coût de la vie, comprenant un doublement de la remise d'octobre 2021 sur les factures d'énergie, la suppression de l'obligation de rembourser cette remise en cinq ans, et une aide supplémentaire de 650 £ pour 8 millions de ménages bénéficiant de prestations sous condition de ressources. Un financement a été prévu notamment par le biais d'une taxe sur les bénéfices exceptionnels des entreprises pétrolières et gazières, évaluée à 5 Md£ sur 2023.
 
@@ -2038,7 +1969,6 @@ En septembre 2022, sous la direction de la nouvelle Première ministre, Liz Trus
 Enfin, en novembre 2022, le gouvernement a annoncé l'extension aux 2023-2024 des mesures de soutien pour faire face au coût de la vie pour les personnes bénéficiant de prestations sous condition de ressources pour l’équivalent de 8,2 Md€), pour les retraités (2,7 Md€) et pour les personnes bénéficiant de prestations d'invalidité (1,6 Md€).
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 ### Annexe n° 3 : le cadre européen des mesures exceptionnelles
 
@@ -2057,7 +1987,6 @@ L’encadrement prévoit des aides spécifiquement destinées à couvrir les sur
 [^110]: 110 Usage prévu par l’article 10, paragraphe 3, de la directive 2009/29/CE sur le SEQE.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 - un volet général pour toutes les entreprises : les dépenses admissibles à l’aide sont les volumes de gaz et d’électricité achetés de février à décembre 2022 pour la fraction de prix payé dépassant 200 % du prix payé sur la période équivalente de l’année 2021. L’aide est plafonnée à 30 % de cette dépense éligible, dans la limite globale de 2 M€ par entreprise (tenant compte des aides au titre de la section 2.1) ;
 
@@ -2076,7 +2005,6 @@ Des assouplissements plus conséquents ont été décidés par la voie d’une n
 [^111]: 111 Pour éviter de soutenir des entreprises subissant des pertes d’exploitation non majoritairement liées aux prix de l’énergie. 112 Notamment l’aluminium, la sidérurgie, la fabrication de papiers, de matières plastiques, de verre, d’engrais, etc…
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 Pour les aides ciblées, les évolutions sont les suivantes :
 
@@ -2097,7 +2025,6 @@ Enfin, une nouvelle catégorie d’aides admissibles a été définie (section 2
 [^113]: 113 Sur la base de leurs dépenses d’énergie 2021 (au moins 3 % du chiffre d’affaires) ou 2022 (au moins 6 % du chiffre d’affaire au premier semestre).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Entretemps, le Conseil de l’Union européenne a adopté le 6 octobre 2022 le règlement 2022/1854 sur une intervention d’urgence pour faire face aux prix élevés de l’énergie. Ce règlement prévoit que les États membres puissent mettre en place des mesures de soutien aux clients finals d’électricité, qui atténuent de manière ciblée l’incidence des prix élevés de l’électricité. Ce règlement s’applique jusqu’au 31 décembre 2023.
 
@@ -2106,7 +2033,6 @@ Ces mesures peuvent inclure des transferts directs aux clients finals ou l’ind
 C’est ce même règlement qui prévoit la mise en œuvre par les États membres d’un plafonnement des recettes des producteurs d’électricité, issues des marchés, à un montant unitaire maximum de 180 €/MWh (avec une certaine marge de manœuvre à la hausse ou à la baisse). C’est dans ce cadre qu’a été adoptée en France la contribution sur les rentes infra-marginales en LFI pour 2023. Le règlement prévoit que l’intégralité des recettes excédant ce plafonnement soit utilisée pour financer les mesures susmentionnées de soutien aux clients finals d’électricité.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 <!-- tableau id=p141-t223 pages=141-142 -->
 - **Titre** : Annexe n° 4 : synthèse provisoire des coûts pour l’État des mesures exceptionnelles
@@ -2167,12 +2093,10 @@ C’est ce même règlement qui prévoit la mise en œuvre par les États membre
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Note de lecture : les coûts sont millésimés selon l’année de consommation des volumes bénéficiant de l’aide ; ainsi, le bouclier tarifaire 2023 qui concerne les volumes consommés entre le 1er février 2023 et le 31 janvier 2024 présente un coût en 2023 et en 2024.  De même, la baisse de TICFE s’applique jusqu’en janvier 2025 inclus (la part annuelle de consommation du mois de janvier est prise par hypothèse à 15% pour les particuliers et à 1/12ème pour les entreprises). Source : Cour des comptes d’après données CRE, DLF, DGEC, DGE, documents budgétaires et rapports parlementaires
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 <!-- tableau id=p143-t223 pages=143-144 -->
 - **Titre** : Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
@@ -2217,12 +2141,10 @@ Note de lecture : les coûts sont millésimés selon l’année de consommation 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après données CRE, PLFR 2022, et administrations
 
 <!-- p. 145 -->
-<!-- entete-page: ANNEXES 145 -->
 
 ### Annexe n° 6 : le contrôle de la répercussion des aides aux clients finals et de l’absence d’effet d’aubaine
 
@@ -2235,7 +2157,6 @@ En ce qui concerne les boucliers tarifaires 2022, dont les modalités sont défi
 [^114]: 114 C’est la Cour qui souligne. 115 La baisse de prix est par définition automatique pour les clients aux TRV.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Toutefois, sur le bouclier gaz 2022, la loi impose que la compensation ne soit accordée que dans les limites de la couverture des coûts d’approvisionnement des fournisseurs, ce qui limite de fait la possibilité pour un fournisseur de recevoir une aide sans réduire ses prix aux clients, dès lors que le prix initial couvrirait ses coûts. En revanche, la LFI 2022 n’enserre la compensation financière des fournisseurs au titre du bouclier électricité 2022 dans aucune contrainte en termes de limitation des effets d’aubaine, en fonction des niveaux de prix effectivement pratiqués avant bouclier ou en fonction des coûts d’approvisionnement supportés par le fournisseur.
 
@@ -2246,7 +2167,6 @@ Le cas de l’amortisseur électricité est différent dans la mesure où il con
 Pour les aides à l’habitat collectif, qui passent aussi dans le cas général par les fournisseurs d’énergie, ou les exploitants d’installations de chauffage et gestionnaires de réseaux de chaleurs, il n’y a pas de répercussion à proprement parler sur les prix payés, mais l’aide est demandée a posteriori du paiement des factures pour le compte des clients et le décret impose que cette aide soit répercutée par le fournisseur à son client au plus tard trente jours après le versement par l’ASP.
 
 <!-- p. 147 -->
-<!-- entete-page: ANNEXES 147 -->
 
 En ce qui concerne la remise carburant, aucune obligation juridique n’a été imposée aux opérateurs pour répercuter le montant de la remise au client final. Le choix a été fait de compter sur la forte concurrence existant entre eux pour les inciter à le faire. Seul un engagement moral leur a été demandé, au travers de la signature d’une charte, d’afficher dans les stations-service une information sur ce dispositif et de répercuter la remise.
 
@@ -2261,7 +2181,6 @@ Dans le bilan publié à l’occasion de la délibération n°2023-225 du 13 sep
 [^116]: 116 Référence prise aux prix observés en mai 2021. 117 La répercussion est en particulier automatique pour les clients aux TRV et pour les contrats indexés sur les TRV. 118 Notamment en excluant les surcoûts déjà répercutés sur les clients ou ceux non liés aux coûts d’approvisionnement stricto sensu (par exemple ceux liés à l’augmentation des impayés ou du BFR).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Dans sa délibération du 31 mars 2022 la CRE précisait par ailleurs que, si EDF ne dispose pas à proprement parler de volumes d’ARENH, elle considère toutefois qu’EDF devra reverser à ses clients touchés par la hausse des prix des montants équivalents à ceux que les fournisseurs alternatifs sont tenus de répercuter.
 
@@ -2276,7 +2195,6 @@ Le bouclier 2022, dont les modalités sont définies par l’article 181 de la L
 Comme indiqué supra, la CRE considère que cette compensation n’est assortie d’aucune obligation de répercussion vers les clients sous forme de réduction de prix. Moyennant quoi, la CRE compte se limiter, dans l’exercice de fixation des montants de charges de SPE définitives de juillet 2024, à la vérification du périmètre d’éligibilité des clients, au contrôle des volumes consommés et au calcul des charges de SPE par application du montant unitaire d’aide. Elle ne prévoit donc pas de vérifier si les compensations financières accordées se sont traduites pas des baisses de prix au profit des clients finals, ni si le niveau de ces compensations a pu excéder ce qui était nécessaire aux fournisseurs pour proposer des offres au niveau des TRV ou au niveau de leur coût d’approvisionnement.
 
 <!-- p. 149 -->
-<!-- entete-page: ANNEXES 149 -->
 
 Or, au périmètre des clients finals hors EDF119, la CRE constatait, à l’occasion du bilan de la répercussion de l’ARENH+, que « en 2022, 9,8 millions de consommateurs sur 10,6 millions ont été complètement protégés de la hausse des prix par le dispositif de bouclier tarifaire, par la répercussion ARENH+, ou par les contrats à prix fixe », ce qui signifie qu’ils ont bénéficié de prix au plus égaux à ceux supportés en 2021 et donc, pour certains ménages, d’une protection potentiellement supérieur à celle des TRV.
 
@@ -2289,7 +2207,6 @@ Les évaluations préliminaires par la CRE des montants de pertes de recettes à
 [^119]: 119 Données transmis par 35 fournisseurs représentant 96 % des volumes d’ARENH+. 120 Délibérations n° 2023-61 du 16 février 2023 et n° 2023-106 du 13 avril 2023. 121 Les déclarations demandées aux fournisseurs pour cette évaluation préliminaires n’incluaient pas les données permettant de vérifier le respect des contraintes mentionnées.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 L’amortisseur électricité consiste quant à lui explicitement en une réduction de prix pratiquée par les fournisseurs d’électricité, dont le IX de l’article 181 de la LFI 2023 fixe les principes de calcul et qui doit donc être contrôlée par la CRE. Pour autant, les moyens pris par la CRE pour effectuer ce contrôle n’apparaissent pas clairement à travers les demandes de données déclaratives faites auprès des fournisseurs : celles-ci ne prévoient pas de déclarations de mise en œuvre effective des baisses de prix, attestées par un commissaire aux comptes (CAC), mais seulement la moyenne des parts variables des contrats concernés, avant application de l’amortisseur. Il est toutefois prévu une certification spécifique des CAC sur la bonne application à l’échelle annuelle des dispositifs d’amortisseurs.
 
@@ -2304,7 +2221,6 @@ Les dispositions de la LFI 2022 relatives au bouclier gaz 2021-2022, si elles pr
 [^122]: 122 Précision apportée dans la délibération n°2022-271 du 3 novembre 2022.
 
 <!-- p. 151 -->
-<!-- entete-page: ANNEXES 151 -->
 
 La limitation des compensations en fonction de la couverture des coûts d’approvisionnement a été contrôlée par la CRE pour son évaluation des charges de SPE au titre du bouclier gaz 2021-2022 de novembre 2022123. Elle s’est ainsi assuré que « les compensations calculées ne viennent ainsi couvrir que des pertes effectivement supportées par les fournisseurs ». La vérification de cette contrainte, à nouveau effectuée en vue de l’évaluation des charges de SPE de juillet 2023, a conduit à réduire de 33,9 M€ le montant des pertes à compenser au titre de 2022, par rapport aux demandes des fournisseurs. La vérification du respect des autres contraintes applicables selon la loi au bouclier 2023 a abouti à un abattement de 108,7 M€ (- 7,5 %) des demandes de compensation.
 
@@ -2313,7 +2229,6 @@ En revanche, la situation rencontrée en mai et juin 2023, avec un TRV « gelé 
 [^123]: 123 Délibération n° 2022-271 du 3 novembre 2022.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 - La « remise carburant »
 
@@ -2326,7 +2241,6 @@ Lors des 9 000 contrôles qu’elle a effectués en stations sur l’année 2022
 Source : DGCCRF
 
 <!-- p. 153 -->
-<!-- entete-page: ANNEXES 153 -->
 
 De son côté, la DGEC a effectué des contrôles dans 180 stations lors des premiers jours du dispositif, par l’intermédiaire des directions régionales de l’environnement, de l’aménagement et du logement (DREAL). Entre le 31 mars et le 1er avril 2022, elle a constaté une baisse moyenne des prix de 17 c€/l pour le gazole et de 16 c€/l pour le sp 95-e5, ce qui témoigne d’une bonne prise en compte de la remise (cf. tableau suivant).
 
@@ -2352,7 +2266,6 @@ Enfin, pendant toute la durée de la mesure de ristourne, la DGEC a effectué un
 La DGEC a ainsi constaté des écarts moyens proches des montants de la remise TTC : 19 c€/l pour le gazole et le sp95-e5, du 1er avril au 31 août 2022, puis de 31 c€/l pour le gazole et de 33 c€/l pour le sp95-e5, du 1er septembre au 15 novembre 2022 (cf. tableau suivant).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 <!-- tableau id=p154-t210 pages=154 -->
 - **Titre** : Tableau n° 6 : écart moyen entre prix théoriques et prix réels TTC des carburants en France du 1er avril au 15 novembre 2022
@@ -2374,7 +2287,6 @@ La DGEC a toutefois complété cette analyse par une prise en compte des variati
 Source : DGEC
 
 <!-- p. 155 -->
-<!-- entete-page: ANNEXES 155 -->
 
 ### Annexe n° 7 : les prix de vente au détail de l’électricité dans le cadre des mesures exceptionnelles de soutien
 
@@ -2401,7 +2313,6 @@ Les prix de vente au détail HT de l’électricité fixés dans les contrats en
 La composante approvisionnement reflète les prix auxquels les fournisseurs achètent l’électricité en gros. À ce titre, elle intègre l’accès régulé à l’électricité nucléaire historique (ARENH) au prix de 42 €/MWh pour une part dépendant des droits ARENH de leurs clients, dans la limité du plafonnement global du volume annuel d’ARENH. Cette part dépend du profil de consommation des clients finals, qui détermine le volume de droits ARENH d’un fournisseur. Les droits ARENH couvraient ainsi, jusqu’en 2023, autour de 67 % du volume de consommation annuel pour les ménages et peuvent dépasser 80 % pour les entreprises. Cependant, le plafonnement à 100 TWh des volumes globaux d’ARENH cédés annuellement aux fournisseurs conduit à écrêter les volumes attribués à chaque fournisseur dès lors que la demande globale de ces derniers excède ce plafond. Cet écrêtement réduit alors la part de consommation effectivement couverte par l’ARENH. Pour 2022, cette part aurait ainsi été d’environ 42 % pour les ménages et environ 50 % pour les entreprises, sans l’ouverture d’un guichet additionnel en mars 2022 dans le cadre des mesures exceptionnelles de soutien. Au-delà de la part ARENH, la composante d’approvisionnement traduit la stratégie d’achat et de couverture du fournisseur sur les marchés de gros ou directement auprès des producteurs, par exemple dans le cadre de contrat de long terme.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ###### Les différents types de contrats de fourniture et les tarifs réglementés de vente
 
@@ -2412,7 +2323,6 @@ Tous les ménages et certains petits professionnels sont par ailleurs éligibles
 Au 30 septembre 2021, les données recueillies par la CRE sur les contrats de fourniture en électricité montraient la répartition plus précise suivante :
 
 <!-- p. 157 -->
-<!-- entete-page: ANNEXES 157 -->
 
 <!-- tableau id=p157-t206 pages=157 -->
 - **Titre** : Tableau n° 7 : répartition des différents types de contrats (en volumes de consommation)
@@ -2441,7 +2351,6 @@ Près de 80 % de la consommation des ménages, et près de 55 % de celle des pet
 Le niveau de tarif issu de cet empilement doit en outre permettre de couvrir les coûts comptables de fourniture des clients au TRV supportés par EDF.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### L’impact des hausses de prix de gros et des mesures exceptionnelles sur l’évolution du niveau du TRV
 
@@ -2452,7 +2361,6 @@ Pour le TRV 2023, les calculs de la CRE ont tenu compte de la forte augmentation
 [^124]: 124 Lié au fait que la révision du TRV pour l’année en cours n’intervient qu’au 1er février. 125 C’est-à-dire les variations infra annuelles de la consommation horaire. 126 En l’espèce, les prix à terme pour 2023 ont nettement baissé entre novembre et décembre 2022 ; l’inverse s’était produit un an auparavant. 127 https://www.ccomptes.fr/system/files/2022-07/20220705-rapport-organisation-marches-electricite_0.pdf
 
 <!-- p. 159 -->
-<!-- entete-page: ANNEXES 159 -->
 
 <!-- tableau id=p159-t222 pages=159 -->
 - **Titre** : Tableau n° 8 : déterminants des évolutions des TRV bleus résidentiels avant et après mesures exceptionnelles sur 2021-2023 (en €/MWh)
@@ -2490,7 +2398,6 @@ Pour le TRV 2023, les calculs de la CRE ont tenu compte de la forte augmentation
 Par rapport à ces évolutions théoriques, les mesures adoptées par le gouvernement ont permis de réduire de 32,4 €/MWh le niveau HT du TRV 2022, dont la moitié grâce à l’attribution de 20 TWh supplémentaire d’ARENH aux fournisseurs alternatifs en mars 2022, au prix de
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 46,2 €/MWh, et la moitié par un plafonnement du niveau du TRV HT par arrêté interministériel. En 2023, le nouveau plafonnement mis en place au 1er février permettait de réduire en net de 128,5 €/MWh le niveau HT du TRV. L’augmentation du 10 % du TRV effectif à partir du 1er juillet 2023 atténuerait cet effet en moyenne de 11 €/MWh sur l’année.
 
@@ -2503,7 +2410,6 @@ Source : Cour des comptes d’après délibérations de la CRE
 C’est la baisse du tarif d’accise de la TICFE (- 24,7 €/MWh) qui a permis de limiter à 4 % l’augmentation du TRV TTC en 2022. Accrue de 6,3 €/MWh en 2023, cette baisse de TICFE permet de limiter à 15 % l’augmentation du TRV TTC au 1er février 2023.
 
 <!-- p. 161 -->
-<!-- entete-page: ANNEXES 161 -->
 
 <!-- tableau id=p161-t210 pages=161 -->
 - **Titre** : Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriques et appliqués sur 2021-2023 (en €/MWh)
@@ -2527,7 +2433,6 @@ C’est la baisse du tarif d’accise de la TICFE (- 24,7 €/MWh) qui a permis 
 Sur l’ensemble des ménages, le prix moyen HTVA de l’électricité a augmenté, selon les données d’Eurostat, de 7,4 % entre 2021 et 2022. En supposant que le prix des contrats non indexés sur les TRV se stabilise en 2023, le prix moyen payé par l’ensemble des ménages s’établirait à 206 €/MWh (il est de 190,9 €/MWh sur le premier semestre 2023, avant la hausse du TRV au 1er août). Sur l’ensemble des clients professionnels, la progression des prix 2023 est fondée sur le maintien au second semestre 2023 du niveau de prix moyen constaté au premier semestre d’après les données d’Eurostat.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 <!-- tableau id=p162-t210 pages=162 -->
 - **Titre** : Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-2023 (en €/MWh)
@@ -2565,7 +2470,6 @@ Pour les entreprises, ces hypothèses aboutissent à une progression moyenne pr�
 [^128]: 128 Indice de prix de production de l'industrie française pour le marché français − CPF 35.11 et 35.14 − Électricité vendue aux entreprises consommatrices finales.
 
 <!-- p. 163 -->
-<!-- entete-page: ANNEXES 163 -->
 
 ### Annexe n° 8 : les prix de vente au détail du gaz dans le cadre des mesures exceptionnelles de soutien
 
@@ -2590,7 +2494,6 @@ Comme pour l’électricité, les prix TTC du gaz payés dans le cadre des contr
 La composante d’approvisionnement traduit la stratégie d’achat et de couverture du fournisseur sur les marchés de gros. Dans le cas d’Engie pour la fourniture des tarifs réglementés de vente (TRVg) en vigueur jusqu’au 30 juin 2023, la stratégie d’achat était reflétée par les références de prix de marché utilisées pour la révision mensuelle de la part « énergie » du TRVg. Ils répercutent ainsi directement les variations de ces prix et aurait dû connaître, sans la mise en place d’un « bouclier tarifaire », des hausses parallèles à ceux-ci.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### Formule tarifaire de la composante approvisionnement des TRVg
 
@@ -2627,7 +2530,6 @@ Le niveau du TRVg est par ailleurs différencié selon différentes classes de c
 Pour les clients particuliers, les tarifs réglementés du gaz (TRVG) existent encore jusqu’au 30 juin 2023. Même s’ils ne peuvent plus couvrir de nouveaux clients depuis décembre 2019, ils concernaient encore un quart des ménages en 2022, pour près de 30 TWh de consommation annuelle, selon l’observatoire des marchés de détail de la CRE, au sein d’un volume annualisé de consommation de 116 TWh pour les ménages en contrat individuel.
 
 <!-- p. 165 -->
-<!-- entete-page: ANNEXES 165 -->
 
 Les autres clients finals peuvent conclure avec les fournisseurs des contrats indexés sur les TRVG (pour les ménages) ou sur tout autre référence de prix de marché, ou des contrats à prix fixe des différentes durées (jusqu’à trois ans par exemple pour certaines copropriétés).
 
@@ -2669,7 +2571,6 @@ Le bouclier tarifaire a consisté à « geler » la part variable du TRVg à son
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Cette différence étant devenue négative à partir de mai 2023, la CRE a fixé à zéro le montant unitaire de compensation pour mai et juin 2023. En pratique, les clients au TRVg et l’ensemble des ménages en contrat gaz individuels ont connu les évolutions de prix suivantes.
 
@@ -2694,7 +2595,6 @@ Cette différence étant devenue négative à partir de mai 2023, la CRE a fixé
 Source : Cour des comptes d’après données CRE
 
 <!-- p. 167 -->
-<!-- entete-page: ANNEXES 167 -->
 
 Les tarifs réglementés n’existent plus pour le gaz depuis le 1er juillet 2023. Dans le cadre des dispositions de l’article 181 de la LFI pour 2023, qui prévoyait le maintien d’un bouclier tarifaire gaz sur le second semestre 2023, et pour les besoins de la mise en œuvre du bouclier, la CRE a proposé les modalités de calcul d’un prix de référence « représentati[f] des coûts d'approvisionnement des fournisseurs pour leurs offres de marché à destination des clients [résidentiels] ». À partir de ces modalités, fixées par arrêté du 18 avril 2023, la CRE calcul chaque mois, et publie sur son site internet, une fourchette de prix de référence correspondant à l’application de la formule suivante :
 
@@ -2707,7 +2607,6 @@ Prix de référence = 80% × MA2PEG + 20% × QAPEG où :
 L’aide unitaire du bouclier tarifaire qui se serait appliquée au second semestre aurait été calculée comme la différence entre ce prix de référence et un prix cible défini par arrêté et au moins égal au TRVg « bloqué » applicable au premier semestre 2023. C’est également sur la base de ce prix de référence qu’est calculée l’aide gaz à l’habitat collectif toujours en vigueur jusqu’au 31 décembre 2023.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ### Annexe n° 9 : l’ARENH dans le cadre des mesures exceptionnelles
 
@@ -2722,7 +2621,6 @@ En pratique, jusqu’en 2022, les volumes servis aux fournisseurs alternatifs (d
 [^129]: 129 Soit une puissance constante tout au long de l’année. 130 Un guichet de mi-année était aussi organisé en juin de chaque année jusqu’en 2021. 131 Depuis la mise en place du mécanisme de capacités en 2017 en France, les fournisseurs doivent acquérir des garanties de capacité à hauteur de la puissance appelée par leurs clients lors de certaines heures de tension du système électrique.
 
 <!-- p. 169 -->
-<!-- entete-page: ANNEXES 169 -->
 
 En théorie, les fournisseurs alternatifs bénéficient de droits ARENH (soit les volumes auxquels ils peuvent prétendre) qui sont fonction des profils de consommation de leur portefeuille de clients (cf. encadré infra). La CRE établit a posteriori le niveau de ces droits pour chaque fournisseur et contrôle que les volumes d’ARENH reçus n’excèdent pas ce niveau. En cas d’écart, le fournisseur est redevable d’un « complément de prix » dit CP1132 dont le montant revient à EDF si le plafond global d’ARENH n’a pas été atteint au guichet, ou est réparti entre les autres fournisseurs dans la limite des droits ARENH de chacun, si la somme des droits ARENH de tous les fournisseurs dépasse le plafond global. Les fournisseurs dont les volumes reçus excèdent de plus de 10% les droits ARENH sont en outre redevables d’un second complément de prix (dit CP2) reversé à EDF puis déduit des charges de service public de l’énergie que l’État lui compense133.
 
@@ -2735,7 +2633,6 @@ Les modalités de détermination des droits ARENH peuvent elles-mêmes donner li
 [^132]: 132 Calculé sur la base des volumes en excédent des droits et des prix de marché constatés. 133 Le produit du CP2 bénéficie donc in fine à l’État.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 C’est ce type de pratique qui a conduit la CRE à renforcer le contrôle
 
@@ -2748,7 +2645,6 @@ L’ARENH a un effet sur les coûts d’approvisionnement des fournisseurs alter
 Dans ces conditions, l’écrêtement des demandes d’ARENH, dès lors que ces demandes sont bien représentatives des droits ARENH des fournisseurs, conduit les fournisseurs à n’approvisionner aux conditions avantageuses de l’ARENH qu’une partie des droits ARENH de leurs clients, et donc à accroître leur coût moyen d’approvisionnement quand les prix de marché excédent 42 €/MWh, ce qui se répercute sur les prix de détail proposés aux clients finals. Cette mécanique s’opère par ailleurs automatiquement sur le niveau des TRV, en raison des modalités de calcul utilisées par la CRE (cf. annexe n°7). Dans son évaluation de politique publique sur les marchés de l’électricité, publiée en juillet 2022, la Cour avait indiqué que l’écrêtement de l’ARENH s’était traduit, au périmètre des clients résidentiels au TRV ou en offre de marché, par un surcoût de facture de près de 1,3 Md€ en cumul sur 2019-2021. Au périmètre des seuls TRV, l’effet de l’écrêtement 2022 a été estimé à 6,5 Md€, du fait de l’ampleur des demandes d’ARENH et de la forte hausse des prix de marché.
 
 <!-- p. 171 -->
-<!-- entete-page: ANNEXES 171 -->
 
 Les mêmes raisons expliquent qu’un montant très important de complément de prix CP1 a été appliqué par la CRE au titre de 2022, soit 1,5 Md€ dus par 76 fournisseurs en situation d’excèdent d’ARENH. Ce montant doit être reversé à l’ensemble des fournisseurs, chacun recevant un montant fonction des pertes subies liées à la demande excédentaire des autres. Certains fournisseurs reçoivent ainsi un gain net de CP1. Mais la rétrocession de ce gain aux clients finals n’a rien de systématique d’après la CRE, qui a invité les fournisseurs, dans sa délibération n°2023-176 du 29 juin 2023, à restitué les gains de CP1 en recherchant « des modalités contractuelles adaptées avec leurs clients concernés ».
 
@@ -2763,12 +2659,10 @@ Les pistes fiscales (baisse de TICFE) et transitoires (reports tarifaires) ayant
 Pour les clients résidentiels, dont les droits ARENH représentent en moyenne 67 % de la consommation électrique annuelle (avant écrêtement), ce surcroît d’ARENH allège de l’ordre de 15 €/MWh le coût d’approvisionnement de la consommation 2022. Pour une entreprise dont le profil de consommation ouvre un droit ARENH équivalent à 80 % de la consommation annuelle, la baisse de coût moyen d’approvisionnement induite peut atteindre plus de 20 €/MWh. Dans le cadre de ses mission générales de surveillance du fonctionnement des marchés, la CRE veille à ce que les fournisseurs répercutent l’ARENH additionnel sur les prix payés par les clients en offre de marché sans créer toutefois d’effets d’aubaine (cf. annexe n°6).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 L’effet de l’ARENH additionnel a été par ailleurs pris en compte par la CRE dans le calcul du TRV théorique applicable au 1er août 2022, ce qui s’est traduit par une baisse de 16,5 €/MWh sur le niveau moyen du TRV théorique sur février 2022-janvier 2023.
 
 <!-- p. 173 -->
-<!-- entete-page: ANNEXES 173 -->
 
 ### Annexe n° 10 : les prix des carburants
 
@@ -2783,7 +2677,6 @@ Le cours du pétrole brut permet de définir une marge amont pour les compagnies
 Source : CGDD
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 ###### La marge brute de raffinage
 
@@ -2796,7 +2689,6 @@ Source : DGEC
 L’indicateur économique habituellement retenu pour le raffinage est la marge brute de raffinage sur Brent, qui représente la différence entre la valorisation d’un panier représentatif de produits pétroliers raffinés sur le marché de Rotterdam (pour une unité moyenne, caractéristique de l’équipement des raffineries françaises) et la cotation du Brent. La DGEC calcule et diffuse un indicateur de marge brute de raffinage sur Brent. Cette marge « théorique » est un indicateur illustrant en tendance l’environnement économique du raffinage et diffère de la marge réelle de chaque raffinerie française.
 
 <!-- p. 175 -->
-<!-- entete-page: ANNEXES 175 -->
 
 ###### Graphique n° 33 : évolution mensuelle de la marge brute de raffinage sur Brent entre août 2018 et août 2023 (€/t)
 
@@ -2813,7 +2705,6 @@ Elle couvre donc les coûts d’acheminement depuis la raffinerie ou le point d�
 Elle couvre enfin le coût des obligations supportées par les carburants : certificats d’économie d’énergie (CEE), utilisation d'énergies renouvelables (taxe incitative relative à l’utilisation d’énergies renouvelables dans les transports - TIRUERT), obligation de recours au pavillon français, obligation de stocks stratégiques. Les marges brutes de transport-distribution reflètent également les conditions de concurrence dans des marchés nationaux, voire locaux.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ###### Graphique n° 34 : évolution en 2022 des coûts moyens de transport et de distribution (c€/l)
 
@@ -2824,7 +2715,6 @@ Source : DGEC
 Source : DGEC
 
 <!-- p. 177 -->
-<!-- entete-page: ANNEXES 177 -->
 
 ###### Graphique n° 36 : cotation et prix HT en France et dans l'Union européenne du gazole entre septembre 2021 et août 2023 (c€/l)
 
@@ -2837,14 +2727,12 @@ Les États membres communiquent aux services de la Commission européenne les do
 Enfin, un suivi en temps réel des prix des carburants en temps réel à la pompe est prévu par les textes. Le site internet du Gouvernement www.prix-carburants.gouv.fr, créé le 1er janvier 2007 a pour objet de recenser les prix des carburants pratiqués en temps réel dans les stations-service. La déclaration des prix pratiqués est obligatoire pour tout gérant de point de vente de carburants ayant vendu au moins 500 mètres cube des carburants SP95, gazole, E85, GPLC, SP95-E10, SP98. Ces prix doivent être mis à jour dès qu'ils font l'objet d'un changement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : prix de vente moyens mensuels des carburants TTC en France entre août 2022 et août 2023 (c€/l)
 
 Source : DGEC
 
 <!-- p. 179 -->
-<!-- entete-page: ANNEXES 179 -->
 
 ### Annexe n° 11 : la contribution sur les rentes infra-marginales
 
@@ -2863,7 +2751,6 @@ Le champ d’application de la CRI concerne les installations de production d’
 Le périmètre des revenus de marché comprend les revenus résultant de l’ensemble des contrats de fourniture d’électricité, correspondant à des ventes ou des achats ou des instruments dérivés associés. Il incorpore les aides publiques versées en substitution d’une fraction du prix de vente, et donc les aides du bouclier tarifaire et de l’amortisseur électricité. En revanche, sont explicitement exclus, en particulier :
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 - les volumes cédés par EDF dans le cadre de l’ARENH, ainsi que les achats d’électricité dont la revente relève de l’ARENH ;
 
@@ -2878,7 +2765,6 @@ En vertu de ces exclusions, la DGEC comme la DLF ont indiqué que les pertes fin
 Les seuils unitaires au-delà desquels les revenus sont taxables ont été fixé par la loi, pour chacune des technologies de production dans le champ de la CRI :
 
 <!-- p. 181 -->
-<!-- entete-page: ANNEXES 181 -->
 
 <!-- tableau id=p181-t198 pages=181 -->
 - **Titre** : Tableau n° 15 : seuils unitaires par technologie
@@ -2907,7 +2793,6 @@ Selon la CRE, les seuils des filières EnR ont été fixés à des niveaux corre
 La DGEC indique de son côté que « ces seuils sont par construction un majorant des coûts et [qu’] il n’y a dons pas de lien direct entre le seuil de 90 €/MWh pour le nucléaire et le prix de l’ARENH ». La Cour observe toutefois que le seuil retenu pour le nucléaire, sachant que la CRI ne concerne pas la production vendue aux guichets ARENH, aboutit à considérer pour l’ensemble de la production nucléaire une rémunération unitaire « cible » d’environ 63 €/MWh, qui se rapproche du coût comptable de production 2022. Elle observe aussi que plus le volume de production nucléaire sera important, en 2023, plus cette rémunération « cible » sera élevée alors que le coût comptable unitaire de production, lui, diminuera. Pour une production 2023 située entre 300 et 330 TWh, cette rémunération serait ainsi de 69 à 71 €/MWh.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### Les recettes attendues
 
@@ -2918,7 +2803,6 @@ La CRI est déclarée par les assujettis concomitamment au dépôt des déclarat
 Selon les estimations figurant à l’état A annexé à la LFI pour 2023, les recettes budgétaires attendues en 2023 au titre de cette contribution s’élevaient à 12,3 Md€. Selon la DLF, ce chiffrage était cohérent avec une contribution d’EDF à hauteur de 5 Md€. Les prévisions publiées à l’occasion du programme de stabilité 2023-2027, font état d’une recette totale limitée à 5,5 Md€, avec une contribution d’EDF qui serait nulle pour toutes les périodes, du fait du report autorisé des marges taxables négatives. Mais les derniers chiffrages de l’évaluation des voies et moyens annexé au PLF 2024, et du rapport économique, social et financier joint, ne correspondent plus qu’à une recette de 4,3 Md€ pour l’ensemble des périodes de taxation (juillet 2022-décembre 2023).
 
 <!-- p. 183 -->
-<!-- entete-page: ANNEXES 183 -->
 
 ### Annexe n° 12 : les conséquences des hausses de prix et des mesures exceptionnelles pour EDF
 
@@ -2933,7 +2817,6 @@ L’impact de l’ARENH additionnel est finalement venu neutraliser plus de la m
 [^134]: 134 Ont aussi joué, dans une moindre mesure, la baisse de la production hydroélectrique (-9,4 TWh) et le retour de près de 600 000 clients résidentiels vers les offres de marché d’EDF (+ 36 %) au cours du second semestre 2022, avec la nécessité pour EDF d’approvisionner leur consommation, pour près de 2 TWh. 135 En 2021, EDF avait réalisé 15 TWh de ventes nettes (hors reventes des volumes sous obligation d’achat) sur les marchés.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 <!-- tableau id=p184-t198 pages=184 -->
 - **Titre** : Tableau n° 16 : décomposition de la baisse d’EBITDA en 2022
@@ -2961,7 +2844,6 @@ EDF a considéré que l’article 181 de la LFI 2023, prolongeant le bouclier ta
 [^136]: 136 Selon cette norme, « les subventions octroyées pour couvrir des charges spécifiques sont comptabilisées en produits sur le même exercice que celui de la charge liée ».
 
 <!-- p. 185 -->
-<!-- entete-page: ANNEXES 185 -->
 
 Or, les dispositions de l’article 181 de la LFI 2023 n’imputent aux
 
@@ -2976,7 +2858,6 @@ Ce sujet peut par ailleurs avoir des incidences fiscales en réduisant globaleme
 [^137]: 137 Publié le 28 mars 2023.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Dans le contexte d’augmentation des prix de gros de l’électricité, de nombreux clients sont revenus vers le fournisseur historique pour bénéficier du TRV et de ses offres de marché. Le nombre de clients résidentiels au TRV a ainsi cessé de diminuer à partir d’août 2022, augmentant même de 140 000 entre août et décembre 2022. Sur l’année 2022, le portefeuille de ménages en offre de marché a par ailleurs progressé de 900 000 (+60 %). Ces retours ont notamment eu lieu dans le cadre de la désignation d’EDF comme fournisseur de secours à titre transitoire, pour les clients victimes d’une défaillance de leur fournisseur. Ce mécanisme de bascule automatique vers EDF a été activé à six reprises en 2022, couvrant 17 000 sites résidentiels et 25 000 sites non résidentiels. Les clients résidentiels ont été basculés au TRV, avec la nécessité pour EDF d’approvisionner les consommations correspondantes. Pour les clients non résidentiels, EDF a rétrocédé à ces nouveaux clients la valeur de l’ARENH non livrée au fournisseur défaillant.
 
@@ -2991,7 +2872,6 @@ Indépendamment, l’Insee, dans sa première évaluation des comptes nationaux 
 [^138]: 138 Publié le 28 mars 2023. 139 Selon l’Insee, « en comptabilité nationale, cette baisse de prix est considérée comme une subvention sur les produits, versée par l’État ».
 
 <!-- p. 187 -->
-<!-- entete-page: ANNEXES 187 -->
 
 La Cour note quant à elle que les modalités d’évaluation retenues pour l’instant par EDF pour sa contribution sur les rentes infra-marginales au titre de 2022 font que les pertes liées au service des 19,5 TWh d’ARENH additionnels sont pris en compte dans la marge taxable et accroissent ainsi le déficit reportable sur la contribution 2023 :  la marge taxable d’EDF au titre de la contribution sur les rentes infra-marginales (CRI) serait au total fortement négative, selon les estimations de l’entreprise, à près de - 20 Md€ pour la période de juillet à décembre 2022 inclus, après abattement de 10 %. De cette façon, une partie au moins des pertes identifiées par EDF au titre de l’«ARENH+» pourrait se traduire in fine par une moindre taxation d’EDF en 2023, affectant ainsi les recettes de l’État.
 
@@ -3004,7 +2884,6 @@ Cependant, l’année 2022 est atypique dans la mesure où, pour la première fo
 [^140]: 140 L’article R. 337-19 dans sa rédaction actuelle précise que le niveau des TRV est fixé selon les formules de l’empilement appliquées par la CRE « sous réserve de la prise en compte des coûts de l'activité de fourniture de l'électricité aux tarifs réglementés d'Électricité de France et des entreprises locales de distribution ». 141 Le calcul effectué jusqu’en 2021 par la CRE intègre ainsi charges d’exploitation, dotations aux amortissements et frais financiers, mais avec un traitement des intérêts intercalaires passés que la Cour a jugé contestable et qui joue sur 1 à 2 €/MWh.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 L’intégration des achats nets sur le marché à terme se traduirait, pour 2022, par un rehaussement du coût de production unitaire de l’ordre de 55 €/MWh, atteignant ainsi près de 143 €/MWh. En tenant des facteurs de répartition entre catégories de clients (qui se détériorent pour les TRV en 2022143), le coût unitaire de fourniture au TRV pourrait approcher 180 €/MWh pour les ménages, et excéderait de 75 €/MWh le niveau des TRV calculé par la CRE144, ce qui pourrait conduire la CRE à constater une insuffisance de couverture des coûts par les TRV en 2022145 pour plus de 7 Md€ pour les TRV bleus résidentiels et non résidentiels, et près de 7,9 Md€ en intégrant les tarifs de cession d’EDF aux ELD146.
 
@@ -3013,7 +2892,6 @@ En 2023, la situation pourrait être très différente. À ce stade, l’estimat
 [^142]: 142 Par ailleurs, EDF propose de sortir les volumes d’obligation d’achat des calculs de coût de production, et d’intégrer les achats/ventes de garanties de capacité. 143 Selon les données d’EDF, la part de la fourniture des clients au TRV dans le coût de production augmenterait en 2022 tandis que la proportion des ventes aux TRV diminue dans le total des ventes d’EDF. 144 Pour leur composant énergie + capacité + marge. 145 Dans son rapport de juillet 2022 sur l’organisation des marchés de l’électricité, la Cour avait par ailleurs émis des réserves sur les modalités actuelles de calcul des coûts de production des TRV, en particulier la prise en compte des intérêts intercalaires historiques ; mais les enjeux associés représentent moins de 5 €/MWh. 146 L’article R337-26 du code d’énergie prévoit que ces tarifs de cession sont aussi déterminés « sous réserve de la prise en compte des coûts d'Électricité de France pour l'activité de fourniture de l'électricité aux tarifs de cession ». 147 Pour leur composant énergie + capacité + marge.
 
 <!-- p. 189 -->
-<!-- entete-page: ANNEXES 189 -->
 
 ###### Graphique n° 37 : évolution comparée des coûts de production/fourniture selon les méthodologies retenues et des recettes unitaires liées au TRV bleu résidentiel (en €/MWh)
 
@@ -3026,7 +2904,6 @@ Enfin, si la sur-couverture 2023 était susceptible d’être captée en partie 
 [^148]: 148 La rémunération des capitaux propres, pour des taux nominaux d’au plus 12 %, a représenté sur les années récentes un enjeu d’au plus 12 €/MWh sur les coûts comptables de production des TRV (cf. rapport de juillet 2022 sur l’organisation des marchés de l’électricité), et rapportée à des volumes d’au moins 470 TWh.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ### Annexe n° 13 : la fiscalité des énergies dans le cadre des mesures exceptionnelles de soutien
 
@@ -3043,7 +2920,6 @@ La TICFE, initialement limitée à un tarif de 0,5 €/MWh, a intégré en 2016 
 Les taxes locales ont été récemment intégrées au sein de la TICFE par l’article 54 de la LFI 2021 : au 1er janvier 2022 pour la TDCFE, au taux maximum de 3,18 €/MWh, et au 1er janvier 2023 pour la TCCFE, au taux maximum de 6,37 €/MWh, ce qui conduit à l’évolution suivante pour les taux normaux applicables au titre de la TICFE (hors inflation applicable à la fraction de tarif supérieure à 22,5 €/MWh) :
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES 191 -->
 
 <!-- tableau id=p191-t198 pages=191 -->
 - **Titre** : Tableau n° 17 : taux normaux de TICFE hors minorations exceptionnelles
@@ -3080,7 +2956,6 @@ Le produit annuel de la TICFE (hors taxes locales) dépasse les 7 Md€ depuis 2
 [^149]: 149 La formulation des critères d’électro-intensivité a été modifiée récemment par l’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l'Union européenne. 150 Cf. article L.312-65 du code des impositions sur les biens et services. 151 Au sens de la communication 2012/C158/04 de la Commission européenne relative aux lignes directrices concernant certaines aides d’État dans le contexte du SEQE-UE après 2012.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 L’impact des mesures exceptionnelles de soutien
 
@@ -3103,7 +2978,6 @@ L’article 64 de la LFI 2023 a prolongé cet abaissement pour la période du 1e
 La baisse de TICFE ainsi consentie par rapport aux taux applicables hors mesures exceptionnelle se déclinent ainsi selon les différentes catégories de clients finals et d’usages :
 
 <!-- p. 193 -->
-<!-- entete-page: ANNEXES 193 -->
 
 <!-- tableau id=p193-t198 pages=193 -->
 - **Titre** : Tableau n° 20 : baisse de TICFE selon le tarif initial
@@ -3140,7 +3014,6 @@ La baisse de TICFE ainsi consentie par rapport aux taux applicables hors mesures
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Les ménages, dont la consommation en électricité a représenté 155 TWh en 2022, ont ainsi bénéficié d’une baisse de TICFE d’un montant global de 3,8 Md€ au titre de la période du 1er février 2022 au 31 janvier 2023, soit environ 3,3 Md€ en 2022. A volume de consommation inchangé, le prolongement de la baisse de TICFE en 2023 représentera pour eux 4,8 Md€ au titre de la période du 1er février 2023 au 31 janvier 2024 ; au total, en 2023 ils auront ainsi bénéficié d’une réduction de TICFE représentant 4,7 Md€.
 
@@ -3175,7 +3048,6 @@ Sur la base de la répartition des volumes de consommation selon les taux normau
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: ANNEXES 195 -->
 
 La traduction de ces baisses dans les recettes budgétaires annuelles de l’État s’opère toutefois avec un certain décalage pour la TICFE collectée, et reversée à l’État, par les fournisseurs ayant mis en place pour leurs clients des échéanciers de paiements d’acomptes sur 2022 n’ayant pas intégré la baisse de TICFE. Dans ce cas, le trop-perçu est régularisé à l’émission de la facture récapitulative et peut donner lieu à remboursement a posteriori. C’est ainsi que la baisse de TICFE s’est traduite en comptabilité budgétaire par un recul des recettes de 4,9 Md€ sur l’exercice 2022 par rapport à 2021153, soit une perte de recettes de 5,6 Md€ liée à la mesure, si l’on tient compte du fait que l’intégration de la TDCFE aurait dû faire progresser le produit de TICFE de l’ordre de 700 M€154.
 
@@ -3192,7 +3064,6 @@ Depuis la fusion de la contribution spéciale au tarif de solidarité (CTSS), de
 [^153]: 153 Cf. note d’analyse de l’exécution budgétaire 2022 sur les recettes fiscales de l’État, accompagnant le Rapport sur le budget de l’État en 2022 (résultats et gestion) publié par la Cour des comptes le 13 avril 2023. 154 La fraction correspondante de TICFE en 2022 est versée aux départements par l’État, qui prend ainsi à sa charge l’intégralité des baisses des taxes sur la consommation d’électricité. 155 La CTA est calculée par application d’un taux sur la part fixe du TURPE. 156 Ce qui correspond à une composante carbone de 44,6 €/tCO2.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Depuis le 1er janvier 2021, cette exonération a disparu au profit d’une modulation du tarif normal de TICGN en fonction du taux moyen de biogaz injecté dans les réseaux. Ce taux augmentant, le tarif de TICGN, fixé annuellement par arrêté, est passé de 8,45 €/MWh en 2020 à 8,37 €/MWh en 2023. Il s’applique notamment aux consommations des ménages157. Des taux réduits sont prévus notamment pour le secteur agricole (0,54 et 1,60 €/MWh) ainsi que pour les entreprises énergo-intensives, soumises au système européen d’échange de quotas d’émission (1,52 €/MWh) ou soumises à un risque de fuite de carbone (1,60 €/MWh). Certains usages sont enfin exonérés de TICGN. Ces tarifs sont significativement inférieurs aux taux normaux de TICFE, à catégories de clients identiques (cf. supra).
 
@@ -3217,7 +3088,6 @@ Dès lors, sur la période d’application du bouclier tarifaire électricité, 
 [^157]: 157 Avant le 1er avril 2014, les ménages étaient au contraire exonérés de TICGN.
 
 <!-- p. 197 -->
-<!-- entete-page: ANNEXES 197 -->
 
 ###### La fiscalité des carburants
 
@@ -3232,7 +3102,6 @@ Jusqu’au 31 décembre 2021, l’accise sur les produits énergétiques autres 
 [^158]: 158 Les départements et régions de la Guadeloupe et de la Réunion, les collectivités uniques de Guyane et de Martinique ainsi que le département de Mayotte.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Elle est acquittée par les metteurs à la consommation lors de l’importation, à la sortie de l’entrepôt fiscal suspensif (sortie du régime de suspension d’accise) ou lors de la détention en dehors d’un régime de suspension de l’accise lorsque l’accise n’a été acquittée ni sur le territoire de taxation ni sur celui des autres États membres de l’Union européenne.
 
@@ -3251,7 +3120,6 @@ Un tarif normal de 18,82 €/MWh est également prévu pour les gazoles utilisé
 Conformément à la directive taxation 2003/96/CE encadrant la taxation de l’énergie, il existe en France des taux réduits ou exonérations destinés à préserver la compétitivité de certains secteurs économiques lorsque les produits énergétiques autres que les gaz naturels et les charbons sont utilisés à usage carburant dans les transports. C’est ainsi le cas pour les consommations de produits énergétiques listées (gazoles, essences uniquement ou toutes sauf électricité) et utilisées dans les activités de transport suivantes qui bénéficient d’un taux réduit ou d’un taux zéro (cf. tableau suivant).
 
 <!-- p. 199 -->
-<!-- entete-page: ANNEXES 199 -->
 
 ###### Tableau n° 24 : activités de transport bénéficiant d’un taux réduit ou taux zéro
 
@@ -3270,7 +3138,6 @@ La majoration régionale de l’accise
 Depuis 2011, les conseils régionaux et l’Assemblée de Corse peuvent majorer les taux normaux de l’accise sur les gazoles et les essences utilisés comme carburant pour le transport et vendus sur leur territoire. Les recettes fiscales issues de cette taxe sont affectées au financement de grands projets d’infrastructure de transport durable prévus par la loi de 2009 sur le Grenelle de l’environnement ou à l’amélioration du réseau de transports urbains en Île-de-France.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Depuis le 1er janvier 2017, une majoration supplémentaire est également applicable dans la région Ile-de-France pour les gazoles et les essences qui y sont vendus. Cette mesure vise à financer le développement des transports en commun durable par le syndicat des transports de la région Île-de-France. Enfin, une minoration s’applique aux essences vendues en Corse. Les tarifs en €/MWh figurant dans le tableau suivant s’appliquent en 2023.
 
@@ -3287,7 +3154,6 @@ Dans les collectivités régies par l’article 73 de la Constitution, jusqu’a
 La région détermine les tarifs normaux des catégories fiscales des gazoles et des essences, sans pouvoir excéder les montants applicables en métropole. La collectivité détermine également les tarifs réduits et les tarifs particuliers pour les produits relevant de ces catégories fiscales. Les recettes de cette accise, qui reviennent directement à ces collectivités, sont d’environ 500 M€ par an pour l’ensemble de ces collectivités.
 
 <!-- p. 201 -->
-<!-- entete-page: ANNEXES 201 -->
 
 Taxe incitative relative à l'utilisation d'énergie renouvelable
 
@@ -3300,7 +3166,6 @@ Elle fixe un objectif d’utilisation d’énergie renouvelable dans le transpor
 La loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 prévoit, au 1er janvier 2023, la hausse des objectifs d’incorporation de la TIRUERT pour l’essence de 9,2 % à 9,5 % et pour le gazole de 8,4 % à 8,6 %.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ### Annexe n° 14 : les charges de SPE hors mesures exceptionnelles
 
@@ -3313,7 +3178,6 @@ Ces niveaux de rémunération sont assurés directement par EDF ou par les entre
 [^159]: 159 Et encore très marginalement par des organismes agréés au sens de l’article L.314-6-1 du code de l’énergie, sur demande des producteurs. 160 18 points de TICFE représentaient 5,9 Md€ en 2020 et 2021.
 
 <!-- p. 203 -->
-<!-- entete-page: ANNEXES 203 -->
 
 Sur le secteur du gaz, la production de biométhane à fin d’injection dans le réseau de gaz fait aussi l’objet d’un soutien public qui compense les fournisseurs de gaz pour les coûts nets qu’ils supportent à raison de l’obligation d’achat de la production de biométhane à prix réglementé. Ces tarifs d’achat dépassent 100 €/MWh PCS, quand les prix du gaz ont rarement dépassé 30 €/MWh avant 2021.
 
@@ -3350,7 +3214,6 @@ La délibération de la CRE n°2023-200 du 13 juillet 2023 a constaté les charg
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après données CRE et hypothèses Cour pour le contrefactuel * hors centrale à cycle combiné gaz de Landivisiau pour laquelle le soutien n'est pas proportionnel à l'électricité produite
 
@@ -3361,7 +3224,6 @@ Au titre de 2023 et 2024, les évaluations de la CRE aboutissent à une charge d
 Au total, de 2021 à 2024, l’écart entre les charges de SPE anticipables avant crise et les dernières évaluations en date de la CRE porterait sur près de 28,6 Md€ de moindres charges nettes au périmètre des EnR électriques et de la cogénération fossile en métropole, près de 800 M€ de moindres charges sur le biométhane injecté, en revanche 900 M€ de charges supplémentaires sur le soutien aux ZNI.
 
 <!-- p. 205 -->
-<!-- entete-page: ANNEXES 205 -->
 
 Ce faisant, ces écarts ne captent pas seulement l’effet des hausses des prix de gros du gaz et de l’électricité sur la période mais aussi les effets induits par les décisions prises soit par les producteurs soit par les pouvoirs publics dans ce contexte. La CRE a ainsi souligné l’ampleur des résiliations anticipées de contrats de soutien (obligation d’achat ou complément de rémunération) par des producteurs voulant se soustraire aux remboursements. Le cumul des résiliations demandées représentait 4,7 GW fin mai 2023, pour des volumes de production soustraits aux remboursements que l’on peut estimer à environ 3 TWh en 2022 et près de 10 TWh en 2023, et des pertes de recettes associées de l’ordre de 700 M€.
 
@@ -3374,7 +3236,6 @@ Par ailleurs, une partie de l’augmentation de puissance soutenue en contrat de
 [^161]: 161 Par une modification rétroactive des cahiers des charges des appels d’offre pour compléments de rémunération, permettant aux producteurs lauréats de vendre leur électricité sur les marchés en amont de la prise d’effet de leur contrat de soutien
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ### Annexe n° 15 : estimations du coût de production électrique national
 
@@ -3389,7 +3250,6 @@ Le coût de production unitaire résultant de ces calculs pour les filières EnR
 [^162]: 162 Une augmentation du CMPC considéré par EDF aurait notamment un impact de près de 1,5 Md€ à la hausse sur le coût de production 2022. Inversement, les charges financières liées au changement du taux d’actualisation des charges nucléaires de long terme associés à l’aval du cycle du combustible sont devenues fortement négatives en 2022. 163 Le niveau de ces tarifs a par exemple été critiqué par la CRE en tant qu’ils risqueraient de se traduire, pour les contrats de complément de rémunération issus du régime défini pour les éoliennes terrestres en 2016, par des rémunérations excessives. Par ailleurs, certains de ces contrats prévoient une indexation des tarifs de référence en fonction de l’inflation (indice du coût du travail et des prix de production) mais sur une part des coûts excédant largement celle réellement exposée, ce qui accroît au fil du temps l’écart entre rémunération garantie et coûts de production.
 
 <!-- p. 207 -->
-<!-- entete-page: ANNEXES 207 -->
 
 Au total, le coût de production national se situerait, selon ces calculs, à 32,6 Md€ en 2021 (soit 62 €/MWh) et passerait à 37,5 Md€ en 2022 (soit 84 €/MWh).
 
@@ -3420,7 +3280,6 @@ Pour 2023, à ce stade, l’estimation consiste à considérer un majorant du co
 [^164]: 164 D’après les données de RTE, sur les 10 premiers mois de 2023, la production éolienne est déjà en hausse de 28 % (+5 TWh) par rapport à la même période 2022 ; les hausses sont de 10 % sur l’hydraulique et 15 % sur le photovoltaïque. 165 D’après les données de RTE, sur les 10 premiers mois de 2023, la production thermique fossile est déjà en recul de 33 % par rapport à la même période 2022.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 <!-- tableau id=p208-t198 pages=208 -->
 - **Titre** : Tableau n° 29 : évaluation du coût de production national en 2021
@@ -3467,7 +3326,6 @@ Pour 2023, à ce stade, l’estimation consiste à considérer un majorant du co
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: ANNEXES 209 -->
 
 <!-- tableau id=p209-t198 pages=209 -->
 - **Titre** : Tableau n° 31 : évaluation du coût de production national en 2023
@@ -3491,7 +3349,6 @@ Pour 2023, à ce stade, l’estimation consiste à considérer un majorant du co
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 ### Annexe n° 16 : éléments de bilans électriques monétaires 2022 et 2023
 
@@ -3502,7 +3359,6 @@ Le solde commercial, selon les données des douanes, est également considéré.
 Pour 2022, les volumes de consommation et les prix moyens hors taxe sont ceux constaté. Pour 2023, au vu de la baisse des volumes de consommations déjà constatée sur les sept premiers mois de l’année par rapport à 2022 (-5,4 % d’après les données de RTE), il est fait l’hypothèse d’un recul de 5% de la consommation des ménages et de 6 % de celle des professionnels sur l’ensemble de l’année. Dans ces conditions, pour un volume de production qui serait, par hypothèse, en hausse en 2023, la France redeviendrait exportatrice net en volume. Sur les 10 premiers mois de 2023, c’est déjà le cas avec un solde net d’environ 40 TWh en volume. On considère ici que le solde commercial 2023 sera au final positif d’au moins 3 Md€ (il est déjà de 2,1 Md€ sur les 10 premiers mois de l’année).
 
 <!-- p. 211 -->
-<!-- entete-page: ANNEXES 211 -->
 
 <!-- tableau id=p211-t198 pages=211 -->
 - **Titre** : Tableau n° 32 : éléments de bilan électrique monétaire
@@ -3523,7 +3379,6 @@ Pour 2022, les volumes de consommation et les prix moyens hors taxe sont ceux co
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ### Annexe n° 17 : détails des mesures
 
@@ -3578,7 +3433,6 @@ Pour 2022, les volumes de consommation et les prix moyens hors taxe sont ceux co
 - Mesures de soutien au BFR des entreprises
 
 <!-- p. 213 -->
-<!-- entete-page: ANNEXES 213 -->
 
 ##### Bouclier tarifaire électricité
 
@@ -3601,7 +3455,6 @@ Les pertes de recettes sur offres de marché sont traitées en charges de servic
 [^166]: 166 Le Conseil d’État a annulé cet arrêté par décision du 26 juillet 2023, mais sans revenir sur ses effets antérieurs à cette décision (c’est-à-dire sur le niveau du TRV appliqué aux clients non résidentiels entre le 1er février et le 31 juillet 2022).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Pour le bouclier 2023, la compensation des fournisseurs, pour les TRV comme pour les offres de marché, est traitée en charges de service public de l’énergie (SPE). Elle est calculée par rapport à un TRV 2023 théorique incluant le rattrapage tarifaire du bouclier 2022. Les fournisseurs au titre de leurs offres de marché sont alors redevables à l’État, au titre de 2023, du montant correspondant à ce rattrapage, afin de ne pas être compensés deux fois pour le bouclier 2022. La compensation financière qu’ils peuvent obtenir au titre de 2023 est par ailleurs calculée moyennant le respect de plusieurs contraintes relatives aux niveaux de prix pratiqués et aux coûts d’approvisionnement.
 
@@ -3616,7 +3469,6 @@ L’évaluation définitive des compensations, respectant l’ensemble des contr
 Pour 2022, le blocage du TRV garantit en moyenne une augmentation de 4 % du niveau TTC de ce tarif au 1er février 2022, soit un niveau de 161 €/MWh HT pour les ménages et de 166 €/MW pour les petits professionnels. Moyennant la baisse des taux de TICFE intervenant à cette même date, ainsi que l’effet du guichet additionnel d’ARENH sur le TRV théorique calculé par la CRE, ce blocage a conduit à un écart moyen de 15,9 €/MWh HT entre le TRV théorique et le TRV bloqué, pour les clients résidentiels. C’est ce montant qui sert de base à la compensation financière des fournisseurs. L’augmentation réelle du montant des factures TTC des clients résidentiels, à volume donné de consommation, peut varier quant à elle entre 1 % et plus de 17 % selon les formules tarifaires choisies et selon le volume de consommation annuelle.
 
 <!-- p. 215 -->
-<!-- entete-page: ANNEXES 215 -->
 
 Pour 2023, le blocage du TRV garantit en moyenne une augmentation de 15 % du niveau TTC de ce tarif au 1er février 2023, par rapport au TRV 2022 bloqué, soit un niveau de 193,3 €/MWh HT pour les ménages et 199 €/MWh pour les petits professionnels. Ce blocage a conduit à un écart moyen de 144,6 €/MWh entre le TRV théorique et le TRV bloqué, pour les clients résidentiels, et 144,9 €/MWh pour les clients non résidentiels, selon la délibération n°2023-200 de la CRE. Mais le gouvernement a décidé d’une augmentation supplémentaire de 10 % du niveau TTC du TRV au 1er août 2023, portant ce niveau à 212,7 €/MWh pour les ménages.
 
@@ -3635,7 +3487,6 @@ Selon la CRE, la consommation 2022 annualisée pour les clients aux TRV a été 
 Pour 2023, dans l’attente de la réception de toutes les attestations nécessaires, les fournisseurs ont eu tendance à déclarer de façon prévisionnelle les consommations de tous leurs clients professionnels raccordés à une puissance inférieure à 36 kVA. Les demandes de compensation reçues en avril 2023 par la CRE ont ainsi concerné 16,3 TW pour les petits professionnels, 140,1 TWh pour les ménages et 8,1 TWh pour les cessions d’EDF aux ELD. Dans son évaluation de juillet 2023, la CRE a opéré un plafonnement des prévisions de pertes déclarés au titre des clients professionnels hors TRV à hauteur de 133% des pertes concernant des clients dont l’éligibilité a été attestée.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Au titre du bouclier 2022, la CRE évalue un coût de 825 M€, qui ne concerne que les clients en offre de marché. Au titre du bouclier 2023, après prise en compte des limitations de compensation prévues par la loi, la CRE évalue un coût de 21 823 M€ pour l’État (qui inclut le coût du bouclier 2022 pour les clients au TRV à travers le rattrapage opéré sur le niveau théorique du TRV 2023) dont 19 593 M€ au bénéfice des ménages ; par ailleurs, les fournisseurs sont redevables en 2023 d’une somme globale évaluée à 985 M€, neutralisant le rattrapage tarifaire au titre de 2022 incorporé au TRV 2023 et donc à la compensation 2023. Ces chiffrages ne concernent que les consommations en métropole, hors zones non interconnectés (ZNI). Ils ne tiennent pas compte, en outre, de la hausse de 10 % des TRV applicables à partir du 1er août 2023, qui pourrait réduire d’environ 1,8 Md€ le coût du bouclier 2023.
 
@@ -3660,7 +3511,6 @@ Arrêté du 30 janvier 2023 relatif aux tarifs réglementés de vente de l’él
 Arrêté du 30 janvier 2023 relatif aux tarifs réglementés de vente de l’électricité applicables aux consommateurs non résidentiels en France métropolitaine continentale
 
 <!-- p. 217 -->
-<!-- entete-page: ANNEXES 217 -->
 
 Arrêté du 28 juillet 2023 relatif aux tarifs réglementés de vente de l’électricité applicables aux consommateurs résidentiels en France métropolitaine continentale
 
@@ -3679,7 +3529,6 @@ Délibération n°2023-78 du 23 mars 2023 : modalités d’application des contr
 Délibération n°2023-91 du 30 mars 2023 : modalités de déclaration pour l’évaluation des CSPE 2023
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ##### Bouclier tarifaire gaz
 
@@ -3704,7 +3553,6 @@ Les fournisseurs souhaitant bénéficier d’acomptes en 2022 ont dû déclarer 
 Tous les fournisseurs (yc au TRVG) déclarent avant le 10 janvier 2023 leurs pertes prévisionnelles pour le S1 2023. Ces déclarations permettent le versement d’acomptes dès 2023.
 
 <!-- p. 219 -->
-<!-- entete-page: ANNEXES 219 -->
 
 L’évaluation définitive des compensations, respectant l’ensemble des contraintes prévues par la loi, ne se fera qu’au terme de l’année civile écoulée (soit en 2024 pour 2023).
 
@@ -3729,7 +3577,6 @@ Au S2 2023, le bouclier aurait pris la forme d’une obligation de réduire les 
 Le décret habitat collectif, comme la CRE, rappelle que le cumul entre bouclier gaz et aide collective n’est pas possible. Mais les conditions du choix, ainsi que les moyens de vérifier le non cumul, ne sont pas précisées.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ###### Volumétrie et coût
 
@@ -3756,7 +3603,6 @@ Article 181 de la loi de finances pour 2023
 Arrêté du 18 avril 2023 relatif à la référence de prix du gaz sur les marchés représentative des coûts d’approvisionnement des fournisseurs
 
 <!-- p. 221 -->
-<!-- entete-page: ANNEXES 221 -->
 
 Aide gaz à l’habitat collectif
 
@@ -3791,7 +3637,6 @@ Ont enfin été intégrés, pour leurs consommations du 1er janvier 2023 au 31 d
 - les établissements de la protection judiciaire de la jeunesse.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 ###### Point d’application et procédure
 
@@ -3804,7 +3649,6 @@ Source : DGEC
 L’aide, directement perçue par les fournisseurs ou exploitants, est à reverser aux clients titulaires des contrats de fourniture (syndicats de copropriétaires, gestionnaire de logements sociaux, etc.) qui doivent répercuter cette aide sur les charges ou redevances acquittées par les personnes physiques hébergées.
 
 <!-- p. 223 -->
-<!-- entete-page: ANNEXES 223 -->
 
 ###### Schéma n° 3 : calendrier de répercussion de l’aide à l’habitat collectif
 
@@ -3821,7 +3665,6 @@ Avec la fin du bouclier gaz au 1er juillet 2023 et la baisse des prix de gros, q
 [^167]: 167 Prix fixé par arrêté interministériel sur proposition de la CRE.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ###### Articulation avec les autres mesures
 
@@ -3848,7 +3691,6 @@ Par ailleurs, la DGEC estime que le cumul ne serait pas un problème dans la mes
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: ANNEXES 225 -->
 
 La DGEC indique enfin dans ses réponses écrites que, par ailleurs, « des échanges entre la CRE et l’ASP se tiennent également pour éviter les doublons d’aide pour un même client ».
 
@@ -3861,7 +3703,6 @@ La DGEC a estimé initialement que la consommation annualisée en habitat collec
 Or, l’exploitation des demandes reçues au 1er juillet 2023, pour les périodes du 1er novembre 2021 au 30 juin 2022 d’un côté, et du 1er juillet au 31 décembre 2022 de l’autre, laisse présager des dépenses bien moindres : 580 M€ pour la première période, pour une consommation aidée de 21 TWh et une aide unitaire moyenne de 27 €/MWh, et 703 M€ pour le second semestre 2022, pour une consommation aidée de 11 TWh et une aide unitaire moyenne de 61 €/MWh.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 <!-- tableau id=p226-t210 pages=226 -->
 - **Titre** : Tableau n° 34 : montants d’aide à l’habitat collectif associés aux demandes reçues au 01/07/2023
@@ -3895,7 +3736,6 @@ Articles 10 et 11 du décret n° 2023-62 du 3 février 2023 : report des dates d
 Décret n° 2023-877 du 14 septembre 2023 relatif aux dispositifs du bouclier tarifaire gaz et électricité en faveur de l'habitat collectif résidentiel et de l'amortisseur électricité pour les très petites entreprises
 
 <!-- p. 227 -->
-<!-- entete-page: ANNEXES 227 -->
 
 Aide électricité à l’habitat collectif et à l’électromobilité
 
@@ -3926,7 +3766,6 @@ Il est également ouvert aux résidences à caractère social (logements-foyers,
 En 2023, l’aide bénéficie aussi aux aménageurs d’infrastructures de recharges électriques.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ###### Point d’application et procédure
 
@@ -3945,7 +3784,6 @@ L’aide, directement perçue par les fournisseurs ou exploitants, est à revers
 Pour le second semestre 2022, l’aide unitaire, appliquée aux volumes de consommation, est égale à 70 % de l’écart entre le prix du contrat et le TRV « gelé » en vigueur (soit 103,4 €/MWh hors taxe et hors acheminement), dans la limite de 130 €/MWh.
 
 <!-- p. 229 -->
-<!-- entete-page: ANNEXES 229 -->
 
 Pour 2023, l’aide unitaire, appliquée aux volumes de consommation, est égale à 100 % de l’écart entre le prix du contrat et le TRV « gelé » en vigueur (soit 136,61 €/MWh hors taxe et hors acheminement), dans la limite de 143,2 €/MWh.
 
@@ -3982,7 +3820,6 @@ Il est en vigueur du 1er janvier au 31 décembre 2023. La LFI pour 2024 prévoit
 L’amortisseur consiste en une réduction des prix de détail à appliquer par les fournisseurs aux clients éligibles. Pour se faire connaître, les clients potentiellement éligibles doivent transmettre à leur fournisseur une attestation qu’ils remplissent les critères d’éligibilité.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 Les réductions de prix ne sont pas applicables aux volumes consommés lors des périodes de forte tension du système électrique. Les fournisseurs sont compensés par l’État des pertes de recettes induites par ces baisses de prix. La compensation entre dans le cadre des charges de service public de l’énergie ; elle correspond aux baisses de prix prévues par le dispositif mais n’est due que dans la limite de la couverture des coûts d’approvisionnement des fournisseurs, vérifiée par la CRE.
 
@@ -4003,7 +3840,6 @@ La réduction de prix à appliquer par les fournisseurs est calculée comme suit
 correspondant à une aide unitaire égale à la différence entre le prix moyen annuel (HT et hors acheminement) du contrat et 180 €/MWh, dans la limite de 320 €/MWh, appliquée à la moitié de la consommation mensuelle (dans la limite de 90 % de la consommation historique du client).
 
 <!-- p. 231 -->
-<!-- entete-page: ANNEXES 231 -->
 
 Le montant unitaire de l’aide est calculé à partir de niveau moyen annuel des prix du contrat. Il peut être modulé selon les mois, pour éviter notamment l’affichage de prix négatifs certains mois, tout en respectant en moyenne annuelle le montant unitaire calculé.
 
@@ -4014,7 +3850,6 @@ Selon les données recueillis par la CRE en avril 2023, le montant unitaire moye
 Note de lecture : En supposant une consommation 2023 égale à la consommation historique. Si elle est inférieure, la baisse de prix unitaire peut être jusqu’à 10 % plus importante. Source : Cour des comptes d’après textes règlementaires
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Le bénéfice annuel cumulé du dispositif d’amortisseur électricité ne peut excéder deux millions d’euros par client éligible.
 
@@ -4051,7 +3886,6 @@ Délibération n° 2023-91 du 30 mars 2023 : modalités de déclaration pour l�
 Déliberation n °2023-69 du 23 février 2023 : organisation du guichet de déclaration de mars 2023.
 
 <!-- p. 233 -->
-<!-- entete-page: ANNEXES 233 -->
 
 Aide « 280 euros »
 
@@ -4070,7 +3904,6 @@ Les fournisseurs sont compensés par l’État des pertes de recettes induites p
 Le plafonnement est égal à 230 €/MWh hors taxe et hors acheminement. Il est obtenu, pour les entreprises bénéficiant du bouclier, par une aide égale à la différence entre la part variable du prix après bouclier et 230 €/MWh. Pour les entreprises bénéficiant du sur-amortisseur, qui ont déjà un prix plafonné à 230 €/MWh sur 90% de leur consommation historique, il est obtenu en étendant ce plafonnement sur la consommation non couverte.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 ###### Graphique n° 40 : effets de l’aide 280 euros
 
@@ -4085,7 +3918,6 @@ L’aide « 280 euros » peut venir en supplément de l’amortisseur ou du bouc
 La prévision de dépense fournie par l’administration est de 170 M€.
 
 <!-- p. 235 -->
-<!-- entete-page: ANNEXES 235 -->
 
 ###### Textes
 
@@ -4108,7 +3940,6 @@ Septembre 2022-décembre 2023 : dépense éligible = facture de gaz et d’élec
 [^168]: 168 Dont les charges de gaz et d’électricité en 2021 étaient supérieures à 3 % du chiffre d’affaires 2021 ou dont les charges du premier semestre 2022 représentent plus de 6 % du chiffre d’affaires du premier semestre 2022.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 - Une aide aux entreprises conjoncturellement énergo-intensives169 égale à 50 % des coûts éligibles et plafonnée à 4 M€ par groupe. Du fait de la hausse importante des prix de l’énergie à partir du second semestre 2022, la population d’entreprises éligible à ce volet pourrait être conséquente.
 
@@ -4127,7 +3958,6 @@ Le dispositif se présente sous la forme d’une aide versée a posteriori et en
 [^169]: 169 Dont les charges en gaz et d’électricité sur la période éligible sont supérieures à 3 % du chiffre d’affaires 2021. 170 Dont les charges de gaz et d’électricité en 2021 étaient supérieures à 3 % du chiffre d’affaires 2021 ou dont les charges du premier semestre 2022 représentent plus de 6 % du chiffre d’affaires du premier semestre 2022.
 
 <!-- p. 237 -->
-<!-- entete-page: ANNEXES 237 -->
 
 <!-- tableau id=p237-t279 pages=237 -->
 - **Titre** : Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des factures d’énergie
@@ -4146,7 +3976,6 @@ Le dispositif se présente sous la forme d’une aide versée a posteriori et en
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 Les dossiers de demande sont instruits de façon centralisée à la DDFiP du Var (83), avec l’assistance des DRFiP des Bouches-du Rhône et du Rhône et des DDFiP 06, 28 et 29.
 
@@ -4175,7 +4004,6 @@ Les niveaux d’aide dépendent de l’ampleur de la hausse de prix subie par le
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: ANNEXES 239 -->
 
 ###### Articulation avec les autres mesures
 
@@ -4202,7 +4030,6 @@ En effet, le suivi statistique opéré par la DGFiP, en charge du guichet, montr
 [^171]: 171 Chiffrage réalisé en mai 2022. 172 Données Eurostat.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 - au titre de la période 4 (novembre décembre 2022), 5 312 dossiers déposés (limite de dépôt 31 mars 2023), 2628 validés pour 131 M€ et 465 en attente pour potentiellement 76 M€.
 
@@ -4225,7 +4052,6 @@ Au 18 juillet, la DGFiP recensait 10 380 dossiers déposés pour un total de 500
 [^173]: 173 Ces estimations font l’hypothèse que les PME bénéficient du guichet électricité en complément de l’amortisseur et que l’amortisseur n’est pas inclus dans les plafonds d’aide par entreprise. Or, l’amortisseur a bien été finalement notifié et inclus dans le plafond. 174 Prix hors taxes, hors amortisseur et bouclier. 175 Seuls les montants perçus au titre des volets à 50 et 150 M€ peuvent être impactés par la transmission des surcoûts, l’EBE intervenant dans l’éligibilité et le plafond des volets.
 
 <!-- p. 241 -->
-<!-- entete-page: ANNEXES 241 -->
 
 Fin août 2023, la nouvelle prévision de la DGE s’établissait entre 2,7 et 2,9 Md€ pour l’ensemble du dispositif sur 2022-2023.
 
@@ -4254,7 +4080,6 @@ Dispositif applicable en France métropolitaine et dans les départements et ré
 [^176]: 176 Durée prolongée, d’après la DGEC en raison du niveau des prix sur les carburants encore élevé au 31 juillet 2022 (supérieurs à 2€/litre sans la remise), du risque de ruée vers les stations-services en plein pic estival, et de la nécessité de poursuivre le dispositif dans l'attente d’un accord au parlement sur les suites à lui donner.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 - du 1er septembre au 15 novembre 2022 (initialement au 31 octobre 2022177)
 
@@ -4283,7 +4108,6 @@ L’ASP a mis en œuvre deux types de procédures :
 [^177]: 177 Durée prolongée pour éviter une ruée vers le carburant en fin de période qui aurait renforcé les difficultés d’approvisionnement, quelques semaines après une grève du secteur de la distribution de produits pétroliers qui avait conduit à des ruptures dans de nombreuses stations-services. 178 Carburants aériens, combustibles, fiouls lourds à usage carburant, et produits utilisés autrement que comme carburants dans l'industrie (notamment pour l'alimentation des chaudières, les procédés minéralogiques, les procédés métallurgiques et double usage) et produits exonérés au titre de la production d'électricité ou d'autres produits énergétiques.
 
 <!-- p. 243 -->
-<!-- entete-page: ANNEXES 243 -->
 
 Avance remboursable et aide complémentaire :
 
@@ -4318,7 +4142,6 @@ Des montants différents ont été fixés pour la ristourne sur les trois pério
 L’avance remboursable a été de 3 000 € pour les stations-service ayant vendu moins de 500 hl en moyenne mensuelle en 2021, et de 6 000 € pour celles entre 500 et 1 000 hl/mois. L’aide complémentaire a ensuite été des mêmes montants pour les deux mêmes catégories de stations-service. Les volumes retenus étaient ceux mis à la consommation et transmis à la DGDDI pour les mois de février et mars 2022.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 ###### Volumétrie et coût
 
@@ -4355,7 +4178,6 @@ Au 01/09/23, le coût total de gestion facturé par l’ASP à l’État était 
 [^179]: 179 Action 17 « Mesures exceptionnelles de protection des consommateurs », activité 03 « Mesures à destination des consommateurs de carburant »
 
 <!-- p. 245 -->
-<!-- entete-page: ANNEXES 245 -->
 
 Indemnité carburant
 
@@ -4382,7 +4204,6 @@ Des contrôles peuvent être effectués par la DGFiP pendant cinq ans, en demand
 [^180]: 180 Véhicule à motorisation thermique et/ou électrique, à deux, trois ou quatre roues, à l’exclusion des quadricycles lourds à moteur, des véhicules agricoles, des poids lourds et des véhicules de fonction ou de service. 181 Ciblée sur les 60 % des travailleurs les plus modestes, d’un montant de 100 € par véhicule et activable dès lors que les prix des carburants dépasseront certains seuils.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ###### Calibrage - Niveau de protection
 
@@ -4413,7 +4234,6 @@ Mesure exceptionnelle de soutien à demander avant le 31 mai 2022, pour les entr
 La mise en œuvre des deux dispositifs a été confiée au ministère chargé des transports (DGITM – Direction générale des infrastructures, des transports et des mobilités) (opérant pour le compte du ministère de l’agriculture, s’agissant de l’aide aux entreprises de négoce d’animaux vivants).
 
 <!-- p. 247 -->
-<!-- entete-page: ANNEXES 247 -->
 
 La gestion du dispositif et le versement des aides ont été confiés à l’ASP (convention du 11/04/22 entre le ministère chargé des transports et l’ASP, et avenant du 06/10/22).
 
@@ -4442,7 +4262,6 @@ En conséquence, un portail déclaratif spécifique a été mis en place et un n
 L’aide est calculée en fonction du nombre et de la catégorie des véhicules exploités par les entreprises.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 <!-- tableau id=p248-t198 pages=248 -->
 - **Titre** : Tableau n° 38 : barème de l’aide aux entreprises de transport
@@ -4478,7 +4297,6 @@ Un grand nombre de recours ont été déposés :
 - 1 854 recours d’entreprises estimant être éligibles mais considérées comme non éligibles par l’ASP (dont 1 250 acceptés) - 11 455 recours d’entreprises estimant que des erreurs ont été commises dans le calcul de leur aide (dont 8 342 acceptés) - 493 recours gracieux à la suite du traitement des recours précédents - 4 recours contentieux.
 
 <!-- p. 249 -->
-<!-- entete-page: ANNEXES 249 -->
 
 ###### Textes
 
@@ -4507,7 +4325,6 @@ Cette fiche traite surtout de l’aide financière. Le sujet du GNR fait l’obj
 - Ne pas avoir de dette fiscale ou sociale impayée au 31 décembre 2019.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ###### Point d’application et procédure
 
@@ -4532,7 +4349,6 @@ L’aide a été dotée d’une enveloppe de 80 M€ (décret d’avance du 7 av
 [^182]: 182 Cour des comptes, Analyse de l’exécution budgétaire 2022, Mission « Economie », avril 2023.
 
 <!-- p. 251 -->
-<!-- entete-page: ANNEXES 251 -->
 
 Aide au secteur de la pêche
 
@@ -4571,7 +4387,6 @@ L’Enim a été entièrement gestionnaire de la phase 1 (instruction des dossie
 [^183]: 183 Prolongation par le décret n°2022-1286 du 4 octobre 2022.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 La phase 1, organisée dans l’urgence, a consisté en un acompte sur le valoir des phases 2 et 3. Lors de ces dernières, l’aide calculée était diminuée du montant déjà versé (avec recouvrement par l’Enim du trop-perçu si elle s’avérait inférieure). En phase 2, les entreprises ont, par ailleurs, pu demander une avance en déclarant un volume de consommation prévisionnel (avec, là aussi, une procédure de recouvrement prévue en cas d’avance excessive). Ces opérations se sont révélées complexes à gérer pour l’Enim.
 
@@ -4602,7 +4417,6 @@ Ces modalités ont été précisées par des conventions passées, pour chaque p
 [^184]: 184 30 000 € par entreprise sur trois années glissantes, toutes aides confondues.
 
 <!-- p. 253 -->
-<!-- entete-page: ANNEXES 253 -->
 
 - 35 cts/l. de carburant acheté du 17 mars au 31 mars 2022
 
@@ -4635,7 +4449,6 @@ Les frais de gestion par l’Enim (remboursés par l’État), se sont avérés 
 [^185]: 185 9,48 M€ en phase 1 à 3 077 entreprises ; 15,27 M€ en phase 2 à 1 455 entreprises ; 7,87 M€ en phase 3 à 1 138 entreprises.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 - Arrêté du 4 octobre 2022 modifiant l’arrêté du 23 mai 2022 relatif à la mise en œuvre d’une aide visant au soutien des entreprises de pêche pour faire face à l’augmentation des prix des matières premières et notamment de l’énergie liée à l’agression de la Russie contre l’Ukraine dans le cadre du plan de résilience économique et sociale - Décret n°2023-116 du 20 février 2023 portant création d’une aide à la trésorerie pour les entreprises de pêche - Arrêté du 22 février 2023 relatif à la mise en œuvre d’une aide visant au soutien des entreprises de pêche pour faire face à l’augmentation des prix des matières premières et notamment de l’énergie liée à l’agression de la Russie contre l’Ukraine - Décret n°2023-439 du 5 juin 2023 portant création d'une aide à la trésorerie pour les entreprises de pêche - Arrêté du 8 juin 2023 relatif à la mise en œuvre d’une aide visant au soutien des entreprises de pêche pour faire face à l’augmentation des prix des matières premières et notamment de l’énergie liée à l’agression de la Russie contre l’Ukraine - Arrêté du 27 juillet 2023 modifiant l’arrêté du 8 juin 2023 relatif à la mise en œuvre d’une aide visant au soutien des entreprises de pêche pour faire face à l’augmentation des prix des matières premières et notamment de l’énergie liée à l’agression de la Russie contre l’Ukraine
 
@@ -4652,7 +4465,6 @@ La LFR 2021 prévoyait la suppression de ce tarif au 1er janvier 2023. La LFR d�
 Finalement, la LFI 2024 organise une suppression progressive entre 2024 et 2030 (complète pour le secteur des travaux publics, et partielle pour le secteur agricole sur la même période).
 
 <!-- p. 255 -->
-<!-- entete-page: ANNEXES 255 -->
 
 ###### Volumétrie et coût
 
@@ -4679,7 +4491,6 @@ Les contribuables prennent en compte les derniers barèmes kilométriques publi�
 [^186]: 186 Dans le secteur privé, l’employeur assure la prise en charge des frais du salarié contraint d'utiliser son véhicule personnel dans le cadre professionnel de deux manières : - par le versement d'indemnités kilométriques sur la base du barème fiscal fixé par l’arrêté du 26 février 2020. Le barème est calculé en fonction de la puissance du véhicule et du nombre de kilomètres parcourus, et intègre la dépréciation du véhicule, les frais de réparation et d’entretien, les dépenses de pneumatiques, la consommation de carburant et les primes d’assurances. - par un remboursement des frais réels sur justifications. Les frais réels ne peuvent alors excéder le montant qui serait admis en déduction en application du barème. Ce barème est également utilisé par les salariés qui recourent à un véhicule personnel à des fins professionnelles et qui, pour la détermination de leur revenu annuel imposable à l’impôt sur le revenu, optent pour la déduction des frais réels de déplacement.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ###### Calibrage - Niveau de protection
 
@@ -4704,7 +4515,6 @@ Cette mesure consiste en une revalorisation de l’indemnité kilométrique au b
 [^187]: 187 Cour des comptes, Analyse de l’exécution budgétaire 2022, Recettes fiscales de l’État, avril 2023. 188 Les taux des indemnités kilométriques qui leur sont applicables sont identiques à ceux applicables aux agents publics de l'État, en application du décret n°2001-654 du 19 juillet 2001 fixant les conditions et les modalités de règlements des frais occasionnés par les déplacements des personnels des collectivités locales et établissements publics mentionnés à l'article 2 de la loi n° 84-53 du 26 janvier 1984 modifiée. 189 Décret n° 92-566 du 25 juin 1992 fixant les conditions et les modalités de règlement des frais occasionnés par les déplacements des fonctionnaires et agents relevant de la fonction publique hospitalière sur le territoire métropolitain de la France.
 
 <!-- p. 257 -->
-<!-- entete-page: ANNEXES 257 -->
 
 ###### Point d’application et procédure
 
@@ -4733,7 +4543,6 @@ Le coût pour l’État (hors collectivités locales et fonction publique hospit
 [^190]: 190 Dans le secteur public, l’article 10 du décret n°2006-781 du 3 juillet 2006 permet que les agents utilisent leur véhicule terrestre à moteur, sur autorisation de leur chef de service, quand l'intérêt du service le justifie. L'agent autorisé à utiliser son véhicule pour les besoins du service est indemnisé de ses frais de transport soit sur la base du tarif de transport public de voyageurs le moins onéreux, soit sur la base d'indemnités kilométriques, dont les taux sont fixés par l’arrêté du 3 juillet 2006. Ces taux sont dépendants de la puissance fiscale du véhicule, du lieu où s’effectue le déplacement et du nombre de kilomètre réalisés.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 Chèques énergie exceptionnels
 
@@ -4758,7 +4567,6 @@ Les bénéficiaires des deux chèques énergies exceptionnels ont reçu leur ch�
 Parmi les bénéficiaires du chèque « fioul », ceux déjà identifiés comme ayant utilisé leur dernier chèque énergie auprès d’un vendeur de fioul ont reçu automatiquement le chèque en novembre 2022 (soit 133 516 ménages). Les autres ont dû le demander sur le portail dédié, entre le 8 novembre 2022 et le 31 mars 2023 (date ensuite décalée au 31 mai 2023, en raison du faible nombre de demandes191), en transmettant une facture de fioul à leur nom (ou une attestation de leur syndic ou du propriétaire et/ou du gestionnaire de leur logement). Une fois leur dossier validé, le chèque leur était envoyé dans un délai d’un mois.
 
 <!-- p. 259 -->
-<!-- entete-page: ANNEXES 259 -->
 
 Les bénéficiaires du chèque « bois » ont tous dû le demander sur le portail dédié, entre le 27 décembre 2022 et le 30 avril 2023 (date ensuite décalée au 31 mai 2023, en raison du faible nombre de demandes, comme pour le chèque « fioul »192). Une fois leur dossier validé, le chèque leur était envoyé dans un délai d’un mois.
 
@@ -4777,7 +4585,6 @@ Le chèque « fioul » a concerné les ménages chauffés au fioul domestique au
 [^191]: 191 Au 10/03/22, 133 292 demandes pour 1,6 millions de ménages bénéficiaires estimés. 192 Au 10/03/22, 369 090 demandes sur les 2,7 millions de ménages bénéficiaires. 193 Avenants n° 3 du 10/01/22 et n° 4 du 20/07/22 pour le chèque exceptionnel 2021, avenant n° 5 du 13/12/22 pour le chèque exceptionnel 2022 et le chèque fioul, avenant n° 6 du 23/12/22 pour le chèque bois.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 Le chèque « bois » a été adressé aux ménages chauffés au bois au RFR/UC inférieur à 27 500 € (les sept premiers déciles de revenu), pour un montant de 50, 100 ou 200 €, en fonction des revenus, de la composition du ménage et du type de combustible bois utilisé (cf. tableau ci-dessous).
 
@@ -4809,7 +4616,6 @@ Le total des crédits ouverts pour ces quatre chèques s’élève à 2,86 Md€
 - 600 M€ pour le chèque exceptionnel 2021, avec des frais de gestion prévus de 5,2 M€ (avenant n° 3), ensuite diminués à 3,8 M€ (avenant n° 4). Au 1er mars 2023, le taux d’usage était de 79,8 %.
 
 <!-- p. 261 -->
-<!-- entete-page: ANNEXES 261 -->
 
 - 1,8 Md€ pour le chèque énergie exceptionnel 2022 (LFR 2022 de décembre 2022), avec des frais de gestion prévus de 20,8 M€ (avenant n° 5). Fin novembre 2023, le taux d’usage était de 78 %.
 
@@ -4848,7 +4654,6 @@ Le total des crédits ouverts pour ces quatre chèques s’élève à 2,86 Md€
 - Décret n°2023-231 du 30 mars 2023 relatif au report des dates limites de demande du chèque énergie pour les ménages chauffés au fioul domestique et du chèque énergie pour les ménages chauffés au bois
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 Filet de sécurité des collectivités locales
 
@@ -4887,7 +4692,6 @@ Filet de sécurité 2022 :
 - La demande d’acompte doit être adressée conjointement au représentant de l’État dans le département et au directeur départemental des finances publiques.
 
 <!-- p. 263 -->
-<!-- entete-page: ANNEXES 263 -->
 
 - La décision de versement de l’acompte est prise par arrêté du premier, sur la base d’un état comportant une prévision des paramètres d’éligibilité de l’aide. Si le montant définitif de la dotation s’avère inférieur à celui estimé pour le calcul du versement de l’acompte, la différence fait l’objet d’un reversement au plus tard le 31 octobre 2023.
 
@@ -4922,7 +4726,6 @@ L’aide 2023 est égale à 50 % de la différence entre :
 2022.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ###### Volumétrie et coût
 
@@ -4953,7 +4756,6 @@ Cette aide, annoncée par le gouvernement le 27/10/22, vise à « aider tous les
 [^194]: 194 Communiqué de presse du 28/10/22 du ministère de l’enseignement supérieur et de la recherche. https://www.enseignementsup-recherche.gouv.fr/fr/le-gouvernement-amplifie-son-soutien-aux-acteurs-de-l-enseignement-superieur-et-de-la-recherche-face-87748
 
 <!-- p. 265 -->
-<!-- entete-page: ANNEXES 265 -->
 
 NB : les 223 opérateurs de la mission Recherche et Enseignement supérieur représentent plus de la moitié des 438 opérateurs de l’État195.
 
@@ -4982,7 +4784,6 @@ Dans son analyse de l’exécution budgétaire 2022196, la Cour a constaté que 
 [^195]: 195 Source : NEB 2022 Mission Recherche et Enseignement supérieur, Cour des comptes, avril 2023. 196 Analyse de l’exécution budgétaire 2022, mission « Recherche et Enseignement supérieur », Cour des comptes, avril 2023.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 La Cour a ainsi estimé que « si les états financiers définitifs venaient confirmer la bonne situation financière des opérateurs du programme 150 - Formations supérieures et recherche universitaire et la hausse de leur trésorerie et de leurs fonds de roulement en 2022, en dépit des surcoûts liés à la revalorisation du point d’indice et à l’augmentation des prix de l’énergie, cela conduirait à questionner la pertinence de la décision de mettre en place un fonds de compensation énergétique dès 2022, dont 100 M€ ont été effectivement versés cette année ».
 
@@ -5001,7 +4802,6 @@ Dans le cadre du plan de résilience, une aide a été prévue pour ce secteur, 
 [^197]: 197 Source : https://www.assemblee-nationale.fr/dyn/16/amendements/0273C/CION_FIN/ CF1108.pdf
 
 <!-- p. 267 -->
-<!-- entete-page: ANNEXES 267 -->
 
 Cette aide consiste en une baisse des péages fret entièrement compensée par l’État à SNCF Réseau198. Elle a permis de compenser la moitié des hausses de coûts de production observées en 2022199.
 
@@ -5022,7 +4822,6 @@ La demande devait inclure notamment les preuves des surcoûts éligibles, attest
 [^198]: 198 Source : https://www.assemblee-nationale.fr/dyn/16/rapports/cion-dvp/l16b0286-tvi_rapport-avis 199 Source : https://www.senat.fr/rap/l22-771-211-2/l22-771-211-2_mono.html 200 Source : https://www.ecologie.gouv.fr/operateurs-fret-autorises-changer-fournisseur-faire-baisser-leur-facture-delectricite
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Les DIRM et DM pouvaient réaliser des contrôles administratifs complémentaires et des contrôles sur place avant ou après paiement, pour vérifier le respect des conditions prévues par les textes et l’exactitude du calcul de l’aide. Les irrégularités constatées pouvaient aboutir à une réduction ou au reversement de tout ou partie de l’aide, et à une sanction financière en cas de fausse déclaration.
 
@@ -5045,7 +4844,6 @@ Prêt garantie par l’État « Résilience »
 Le PGE Résilience, annoncé dans le cadre du Plan de résilience le 16 mars 2022, est un prêt garanti par l’État ouvert aux entreprises françaises ayant un besoin significatif de trésorerie en raison du conflit en Ukraine : hausse des prix de l’énergie et des matières premières, mais aussi difficultés d’approvisionnement ou encore rupture de certains débouchés commerciaux.
 
 <!-- p. 269 -->
-<!-- entete-page: ANNEXES 269 -->
 
 Rendu disponible à partir du 8 avril 2022 jusqu’au 30 juin 2022, il été prolongé au 31 décembre 2022201 puis au 31 décembre 2023202.
 
@@ -5064,7 +4862,6 @@ Seule différence par rapport au PGE Covid : le montant maximum du PGE Résilien
 [^201]: 201 Article 23 de la loi n°2022-1157 du 16 août 2022 de finances rectificatives pour 2022, et arrêté du 19 septembre 2022. 202 Article 147 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023, et arrêté du 30 décembre 2022. 203 Article 6 de la loi de finances rectificative n° 2020-289 du 23 mars 2020 et arrêté du même jour. 204 Le PGE Covid, dont la distribution s’est achevée le 30 juin 2022, a bénéficié à 700 000 entreprises, pour un encours total de 141 Mds€ (source : communiqué de presse du ministère de l’économie du 23/09/22). 205 Dans le cas où l’entreprise ne dispose pas de trois, mais seulement de deux ou un exercice comptable clos, ce plafond est égal à 15 % de son chiffre d’affaires annuel moyen respectivement réalisé sur les deux derniers ou sur le dernier exercice comptable clos. Dans le cas d’une entreprise qui ne dispose d’aucun exercice comptable clôturé, le chiffre d’affaires annualisé est calculé comme la projection linéaire du chiffre d’affaires réalisé à date au cours de l’exercice.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Le PGE Résilience prend la même forme que le PGE Covid : même durée maximale (jusqu’à six ans), même période minimale de franchise de remboursement (douze mois), même quotité garantie et prime de garantie. Enfin, les bénéficiaires peuvent choisir les règles de remboursement et d’amortissement de leur prêt selon les mêmes modalités que pour le PGE Covid. Et, comme pour ce dernier, les principaux réseaux bancaires se sont engagés à proposer le PGE à prix coûtant sur la durée totale du prêt.
 
@@ -5089,7 +4886,6 @@ pour 2023
 [^206]: 206 Ce dispositif leur permet d'étaler la période de remboursement sur deux ou quatre années supplémentaires, dans une limite de 10 ans. Il est issu de l’accord de place signé le 19 janvier 2022 par le ministère de l'économie, la Banque de France, la fédération bancaire française et l'institut d'émission d'Outre-mer.
 
 <!-- p. 271 -->
-<!-- entete-page: ANNEXES 271 -->
 
 - Arrêté du 30 décembre 2022 portant modification de l’arrêté du 23 mars 2020 accordant la garantie de l’État aux établissements de crédit et sociétés de financement en application de l’article 6 de la loi n°2020-289 de finances rectificative pour 2020
 
@@ -5120,7 +4916,6 @@ Outre le « PGE Résilience », le Plan de résilience a prévu, pour faciliter 
 Bpifrance, et peut être d’une durée de 2 à 10 ans, avec un différé d’amortissement du capital de deux ans maximum. Il n’est assorti d’aucune sûreté mais comporte une retenue de garantie de 5 % restituée après remboursement du prêt.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 \3. Prêts à taux bonifié :
 
@@ -5139,7 +4934,6 @@ Bpifrance, et peut être d’une durée de 2 à 10 ans, avec un différé d’am
 - Les salariés disposant d’un contrat de travail de droit français et employés par des entreprises russes implantées en France dont l’activité est réduite en raison des conséquences de la guerre en Ukraine, sont également éligibles au dispositif d’activité partielle de droit commun, dans les conditions prévues ci-dessus.
 
 <!-- p. 273 -->
-<!-- entete-page: ANNEXES 273 -->
 
 - Activité partielle de longue durée (APLD)
 
@@ -5170,7 +4964,6 @@ environ 200 opérations ont été effectuées pour près de 350 M€ de financem
 le barème des taux d'emprunt des aides de soutien en trésorerie des petites et moyennes entreprises fragilisées par la crise de covid-19.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ### Annexe n° 18 : la contribution temporaire de solidarité (CTS)
 
@@ -5191,7 +4984,6 @@ Le taux de la CTS est de 33 %. Cette contribution n’est pas admise dans les ch
 Des modalités particulières de calcul de la CTS sont prévues pour les sociétés ou groupements soumis à l'IR et en cas de restructuration. Dans le cas d’un groupe fiscal intégré, la contribution est due par chaque membre du groupe qui remplit individuellement les conditions d’entrée dans le champ d’application de la CST.
 
 <!-- p. 275 -->
-<!-- entete-page: ANNEXES 275 -->
 
 ###### Recettes
 

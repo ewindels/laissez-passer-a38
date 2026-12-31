@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Direction de l’action du Gouvernement
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -138,7 +135,6 @@ La mission « Direction de l’action du Gouvernement » regroupe des entités t
 Dans l’exercice de sa mission de coordination interministérielle, le secrétariat général du Gouvernement veille, sous l’autorité du Premier ministre, à la programmation de l’activité normative. À ce titre, il entre dans ses attributions de prévenir le risque de carence du Gouvernement dans l’adoption des décrets nécessaires à l’application des lois. Le secrétariat général du Gouvernement doit ainsi contribuer à ce que les décrets soient adoptés dans le délai raisonnable au-delà duquel, selon le juge administratif, naît une faute de l’État à n’avoir pas pris les mesures conditionnant l’application de la loi. A cet effet, il est en mesure de déployer, sous l’autorité du cabinet du Premier ministre, un ensemble d’actions propres à éviter des retards. Il consacre un soin particulier à l’examen de la question de l’application des lois au stade de la programmation semestrielle du travail gouvernemental. De plus, il a la charge de la mise à jour de l’information publiquement diffusée par le Gouvernement sur le site Internet Légifrance quant à l’état de l’application des lois. Il peut également, dans une certaine mesure, contribuer à la programmation des travaux du Conseil d’État pour permettre la parution des décrets soumis à son examen dans les meilleurs délais. La marge d’action du secrétariat général du Gouvernement n’est toutefois pas sans limite en ce domaine. Il appartient en effet au seul ministère identifié en réunion interministérielle de programmation comme principalement compétent pour l’élaboration d’un texte d’assumer la charge de sa conception et de l’organisation du travail interservices correspondant, ainsi que de procéder, hormis pour les textes délibérés en Conseil des ministres, à la saisine du Conseil d’État. Dans le projet annuel de performance, l’objectif de diligence dans l’application des lois trouve par conséquent sa traduction dans un indicateur d’application. L’indicateur d’application des lois se décompose lui-même en quatre sous-indicateurs. Le premier est le taux d’application de l’ensemble des lois de la législature promulguées depuis plus de six mois. Les trois autres rendent compte du délai de mise en application des lois depuis le début de la législature.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Direction de l’action du Gouvernement 9 -->
 
 ### Taux de déficit de transposition des directives européennes (Indicateur P129.1.2)
 
@@ -149,7 +145,6 @@ Depuis 1997, la Commission européenne présente tous les six mois un état de l
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) assure la coordination interministérielle de la sécurité et de la défense au profit du Premier ministre, et du Président de la République. Point de convergence de nombreux métiers, il ne lui est pas possible de présenter un indicateur qui synthétiserait l’ensemble de ses missions.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l’action du Gouvernement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 Le secrétaire général de la défense et de la sécurité nationale a en revanche en propre, aux termes du 7° de l’article R1132-3 du code de la défense, la mission de proposer au Premier ministre et de mettre en œuvre la politique du Gouvernement en matière de sécurité des systèmes d’information. Il dispose à cette fin de l’« Agence nationale de la sécurité des systèmes d’information » (ANSSI), service à compétence nationale, créée le 7 juillet 2009 et qui lui est rattachée (décret n° 2009-834). La sécurité des systèmes d’information est devenue un des enjeux majeurs de la sécurité et de la défense de l’État. De plus, l’ANSSI représente plus de la moitié des effectifs budgétaires et des efforts d’investissement gérés par le SGDSN, proportion qui augmentera encore avec sa montée en puissance. Ces divers facteurs expliquent l’intérêt d’un indicateur lié à la sécurité des systèmes d’information. L’indicateur sur le niveau de sécurité des systèmes d’information (SSI) de l’État recouvre deux objectifs :
 
@@ -201,7 +196,6 @@ Le secrétaire général de la défense et de la sécurité nationale a en revan
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Direction de l’action du Gouvernement 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -236,7 +230,6 @@ Le secrétaire général de la défense et de la sécurité nationale a en revan
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +267,6 @@ Le secrétaire général de la défense et de la sécurité nationale a en revan
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 129 -->
 
 # Coordination du travail gouvernemental
 
@@ -294,7 +286,6 @@ Le secrétaire général de la défense et de la sécurité nationale a en revan
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -347,7 +338,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 ### INDICATEUR 3.5 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 15 -->
 
 ### INDICATEUR 3.6 Efficience de la fonction achat
 
@@ -376,7 +366,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 INDICATEUR 7.3 Pourcentage des personnels d’encadrement partenaires du SGMAP estimant qu’il apporte un appui efficace dans la mise en oeuvre de la modernisation de l’action publique à travers ses actions
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -393,7 +382,6 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 Depuis 1997, la Commission européenne présente tous les six mois un état de la transposition des directives européennes en droit interne, établissant un classement des États membres en fonction du nombre de directives non encore transposées. En la matière, deux objectifs ont été successivement fixés. D’une part, le Conseil européen, réuni à Stockholm les 23 et 24 mars 2001, a invité les États membres à réduire leur déficit de transposition à 1,5 %. Le Conseil européen, réuni à Bruxelles les 8 et 9 mars 2007, a par la suite décidé de ramener cet objectif, de 1,5 % de déficit maximum de transposition des directives du marché intérieur, à 1 % de ces mêmes directives, à compter de 2009. D’autre part, lors du Conseil européen de Barcelone des 15 et 16 mars 2002, un nouvel objectif a été fixé, celui d’atteindre au printemps 2003, 100 % de transposition pour les directives qui auraient dû être transposées plus de deux ans auparavant (dites directives de Barcelone). De fait, la transposition des directives intéressant le marché unique a beaucoup progressé. Le déficit de transposition moyen des États membres de l’Union européenne est ainsi passé de 6,3 % en novembre 1997 à 1 % en février 2009 (contre 1,2 % en février 2008). En France, si le secrétariat général des affaires européennes (SGAE) a bien une mission d’impulsion et de coordination en matière de transposition des directives, son action n’en demeure pas moins indirecte et de nombreux autres acteurs jouent un rôle décisif dans l’action de transposition : les ministères, pour la rédaction des dispositions législatives et réglementaires ; les cabinets ministériels et le cabinet du Premier ministre, avec l’appui du secrétariat général du Gouvernement, pour l’arbitrage sur le contenu et le calendrier de validation des textes ; le Parlement, pour le calendrier d’adoption des dispositions législatives ; le secrétariat général du Gouvernement, pour le suivi des contreseings et la publication des textes. Pour l’année 2013, le taux français de déficit de transposition des directives européennes a été publié en février 2014, avec un résultat de 0,6 %, qui n’a pas permis d’égaler notre record de l’année précédente (0,3%, soit 4 directives en retard) grâce à une forte mobilisation du groupe à haut niveau sur la transposition réunissant un réseau de correspondants dans les ministères animé par le SGAE, ce qui représente un déficit de transposition de 7 directives seulement. Sur la période, le taux moyen communautaire est de 0,7 %. En 2013, trois projets de lois portant diverses dispositions d’adaptation au droit de l’Union européenne ont été publiés, le premier en matière économique et financière, le deuxième en matière de développement durable et le troisième en matière de justice pénale. Le Gouvernement a veillé à l’adoption des décrets d’application de ces véhicules qui doivent permettre d’achever la transposition d’un nombre important de directives venues à échéance. Compte tenu du nombre de textes à transposer, il parait opportun de reprendre comme objectif pour 2015 le plafond de 1 % fixé par le Conseil européen (soit une douzaine de directives en retard).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 ### INDICATEUR 1.1 : Taux d’application des lois
 
@@ -415,7 +403,6 @@ Précisions méthodologiques
 Sous-indicateur « Taux d’application des lois de plus de six mois promulguées depuis le début de la législature » Sources des données : Les données sont fournies par le secrétariat général du Gouvernement. Ce sous-indicateur vise à mesurer le taux d’application des lois promulguées depuis le début de la législature, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application. Mode de calcul : Les résultats sont obtenus à partir du quotient suivant : Numérateur : nombre de mesures d’application des lois promulguées, entre le début de la XIVe  législature et le 30 juin de l’année N, qui ont reçu application entre le début de la XIVe législature et le 31 décembre de l’année N ; Dénominateur : nombre total de mesures nécessaires à l’application des lois promulguées entre le début de la XIVe législature et le 30 juin de l’année N. Sous-indicateurs « Délai d’application inférieur ou égal à 6 mois », « Délai d’application entre 6 mois et 12 mois » et « Délai d’application supérieur à 12 mois » Ces sous-indicateurs ayant été mis en place à compter du PAP 2013, les valeurs de réalisation 2012 ne sont pas renseignées. Sources des données : Les données sont fournies par le secrétariat général du Gouvernement. Il s’agit de répartir les mesures ayant reçu application (numérateur du premier sous-indicateur 1.1) en fonction de leur délai de mise en application : inférieur ou égal à 6 mois, entre 6 et 12 mois, supérieur à 12 mois.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Mode de calcul : Le délai d’application d’une mesure est obtenu par différence entre la date de publication du dernier décret d’application et la date de publication de la loi ou la date d’entrée en vigueur de la mesure si la loi en prévoit une entrée en vigueur différée. Les mesures présentant un caractère « éventuel » (notamment lorsque le texte de loi prévoit une date d’entrée en vigueur par décret et/ou « au plus tard le ») ne sont prises en compte, au dénominateur comme au numérateur, qu’à leur publication. Le délai de publication attaché à ces mesures est par nature égal à zéro.
 
@@ -450,7 +437,6 @@ Sous-indicateur « Taux de déficit de transposition des directives européennes
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 Ministère des Affaires sociales et de la Santé
 
@@ -485,7 +471,6 @@ L’amélioration de l’information du citoyen sur les actions du Gouvernement 
 - les campagnes d’information ministérielles. Afin de mener à bien sa mission d’information des Français sur l’action du Gouvernement, le SIG réalise les actions suivantes :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - il fait réaliser des études et sondages qui permettent de mesurer les attentes d’information des citoyens et de participer, en retour, à la définition d’une stratégie de communication adaptée. A l’issue des campagnes de communication, celles-ci sont, dans la plupart des cas, évaluées, et les enseignements de ces évaluations servent à optimiser les actions de communication ultérieures ;
 
@@ -519,7 +504,6 @@ Sous-indicateur « Sentiment d’information sur l’action du gouvernement » S
 Le taux prévisionnel de 40 % pour 2014 se justifie par le changement de méthodologie de l’enquête avec laquelle est mesuré le sentiment d’information sur l’action du Gouvernement. En effet, le nouveau marché passé fin 2013 prévoit désormais une réalisation de cette enquête en ligne et non plus en face à face. Or, l’expérience montre qu’une interrogation en ligne se traduit généralement par des taux inférieurs à ceux mesurés en face à face. Ayant un rapport particulier à l’information, les internautes déclarent en effet un déficit d’information plus élevé que les Français interrogés en face à face, déficit qui semble plus relever du jugement sur l’information reçue que de la quantité d’information à laquelle ils sont exposés. Ils se montrent ainsi plus exigeants alors même qu’ils reçoivent plus d’information. L’enquête réalisée en décembre 2013 selon les deux méthodologies (en face à face et en ligne) pour mesurer les écarts de niveau d’information le confirme : 43 % des personnes interrogées en ligne se sentent bien informées sur l’action du Gouvernement alors qu’elles sont 49 % à avoir cet avis en face à face. Il s’agit d’une première mesure en ligne, qui doit être renouvelée afin de confirmer ou infirmer ce niveau d’information. De plus, la réduction des campagnes de communication devrait se poursuivre. C’est pourquoi la prévision relative au sentiment d’information pour 2014 et les années suivantes a été actualisée à 40 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 ### Sous-indicateur « nombre de visiteurs uniques de la toile gouvernementale »
 
@@ -545,7 +529,6 @@ Précisions méthodologiques
 Sources des données : Les données sont fournies par la division des systèmes d’information (DSI) de la direction des services administratifs et financiers (DSAF), ainsi que par la sous-direction finances et le bureau des ressources humaines du secrétariat général de la défense et de la sécurité nationale (SGDSN). Sous-indicateur « Ratio d’efficience bureautique » : Mode de calcul Les résultats sont obtenus à partir du quotient suivant : Numérateur : coûts des postes de travail bureautique. Pour les coûts directs, les crédits de paiement de l’année N. Pour les coûts indirects, l’unité de calcul est l’homme-jour, avec l’hypothèse de calcul suivante : un homme jour est égal à un jour travaillé, et un ETP est égal à 218 hommes-jours. Dénominateur : correspond à la moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI et le SGDSN (ANSSI inclus).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Le nombre de postes physiques étant supérieur au nombre d'agents au SGDSN (source du bureau des systèmes d’information et de la communication), il a été retenu pour ce calcul le nombre d'agents exprimés en ETP correspondant au nombre d'agents disposant d'au moins un poste de travail informatique. Le périmètre correspond aux services et organismes soutenus par les services du Premier ministre et au SGDSN. Sous-indicateur « Nombre de postes bureautiques » : Mode de calcul : moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI et le SGDSN.
 
@@ -576,7 +559,6 @@ Sources des données : les données sont fournies par la division du patrimoine 
 Mode de calcul : Le ratio "SUN / SUB" : Numérateur : surface utile nette (SUN) en m² Dénominateur : surface utile brute (SUB) en m² Le ratio "SUN / effectifs administratifs" : Numérateur : surface utile nette (SUN) en m² Dénominateur : effectifs administratifs Effectifs administratifs : effectifs physiques possédant un poste de travail (bureau). Sont exclus les agents techniques de maintenance, les agents de sécurité, les agents d’entretien et de nettoyage, ainsi que le personnel de restauration. Le ratio "entretien courant / SUB" : Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments Dénominateur : surface utile brute (SUB) en m² Le ratio "entretien lourd / SUB" : Numérateur : dépenses d’investissement relatives à la mise en conformité des bâtiments, aux grosses réparations, à l'amélioration et aux transformations Dénominateur : surface utile brute (SUB) en m²
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 Le périmètre correspond aux bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière pour les programmes 129 et 309 (entretien des bâtiments de l’État). Le type de surface ainsi que la nature des dépenses immobilières se déclinent, selon la typologie donnée par le guide méthodologique du SPSI.
 
@@ -607,7 +589,6 @@ Les variations actuelles de ce ratio correspondent aux évolutions conjoncturell
 Les efforts de limitation de dépense menés annuellement sont maintenus et se traduisent par une réalisation inférieure aux prévisions initiales. La prévision actualisée de 2014 est projetée à partir de la réalisation constatée au 1er semestre. A l’horizon 2017, l’implantation sur le site de Fontenoy devrait permettre d’infléchir le niveau des dépenses d’entretien courant. Sous-indicateur : « Ratio entretien lourd / SUB »
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 La prévision 2014 inclut le règlement de trois chantiers terminés au 1er semestre 2014 et celui des deux chantiers en cours à mi-année. Il prend également en compte le démarrage de nouveaux travaux d’ici fin 2014, dont des créations de grilles et portails anti-intrusion à l’entrée de certains sites, en complément de la programmation d’entretien lourd. La prévision 2015 priorise la restauration de la façade sur jardin de l’hôtel Cassini, mais aussi la poursuite des opérations notamment de restauration du clos et couvert des bâtiments, de mise aux normes des cuisines, d’accessibilité des sites aux personnes à mobilité réduite. A l’horizon 2017, la programmation technique pluriannuelle implique un maintien voire une amélioration du niveau d’entretien lourd et d’adaptation des bâtiments domaniaux, dans le prolongement des actions déjà entreprises.
 
@@ -647,7 +628,6 @@ Ils comprennent l’ensemble des agents titulaires, contractuels ou mis à dispo
 S’agissant des prévisions relatives aux effectifs gérés au titre de 2015, il est à noter d’une part, que 41 agents de l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé), dont 30 contractuels sont pris en gestion par la DSAF et, d’autre part, que 12 emplois seront transférés à la DISIC au titre de la réorganisation de l’opérateur national de paie (ONP) au 1er janvier 2015. En ce qui concerne les gérants, le ratio d’efficience devrait s’élever à 1,92 % dans la mesure où un emploi de gestionnaire RH sera supprimé au sein du Commissariat général à l’égalité des territoires (CGET). S’agissant de la cible à l’horizon 2017, la principale caractéristique du périmètre des services gérés étant qu’il est en constante évolution, l’exercice est structurellement difficile. Cependant, pour ce qui concerne les effectifs gérants, il est probable que les mutualisations engagées au sein de la fonction RH se traduiront, à l’horizon 2017, par une évolution du ratio à la baisse.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 ### INDICATEUR 3.4 : Respect des coûts et délais des grands projets d’investissement
 
@@ -691,7 +671,6 @@ Précisions méthodologiques
 Sources des données : Les données sont fournies par la sous-direction des ressources humaines (SDRH) de la direction des services administratifs et financiers (DSAF).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Mode de calcul : Elles résultent des modalités de souscription aux déclarations auprès du fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP). Les résultats sont obtenus par le quotient suivant exprimé en pourcentage :
 
@@ -728,7 +707,6 @@ Sources des données : logiciel interministériel Instrument de mesure de la per
 Les dépenses constatées en 2012 représentent un montant de 354 M€ (hors loyers immobiliers et charges immobilières connexes), pour les programmes du périmètre ministériel. Les gains cumulés en termes d’achats sont fixés à 19,4 M€ à fin 2015 (soit 7 M€ en 2014 et 12,4 M€ en 2015). Pour les années 2016 et 2017 l’objectif annuel est de 10,6 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 <!-- tableau id=p027-t153 pages=27 -->
 - **Titre** : Tableau récapitulatif des gains pour chaque année :
@@ -760,7 +738,6 @@ Précisions méthodologiques
 Sources des données : les données sont fournies par la MILDCA à partir d’un sondage réalisé annuellement. Mode de calcul : la valeur de l’indicateur correspond au rapport entre le nombre de personnes interrogées qui ont répondu connaitre la dangerosité des drogues et le nombre total de personnes interrogées, exprimé en pourcentage.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -785,7 +762,6 @@ Sources des données : les éléments d’ordre financier sont fournis en fin d�
 L’indicateur 4.2 est directement dépendant des dotations allouées au dispositif de prévention territoriale tant par la MILDECA que par les différents partenaires locaux publics ou privés. Dans un contexte de baisse générale des dotations étatiques, la mobilisation des chefs de projets territoriaux pour impulser les actions cofinancées par la MILDECA et les services déconcentrés, agences régionales de santé, collectivités locales et autres partenaires associatifs, est rendue plus délicate et nécessite la définition préalable d’une stratégie régionale adaptée aux problématiques locales présentant les acteurs de proximité à solliciter. L’évaluation du pilotage territorial de la politique de prévention et de lutte contre les drogues et les conduites addictives, réalisée début 2014 dans le cadre de la démarche de modernisation de l’action publique et à la demande de la MILDECA, a mis en évidence cette nécessité de poursuivre l’établissement d’une stratégie régionale fondée sur un dialogue renforcé avec les acteurs locaux. Conformément à ce qui est inscrit dans le plan gouvernemental 2013-2017 il sera engagé par la MILDECA une intensification du dialogue de gestion avec les chefs de projets territoriaux qui aura notamment pour objectif d’œuvrer à la définition de pistes d’action en vue de mobiliser les différents partenaires directement concernés par l’application du plan gouvernemental. Toutefois, ces mesures ne sont pas gages à elles seules du niveau de mobilisation des partenaires locaux dans la lutte contre les drogues et conduites addictives.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 Ainsi, et compte tenu du contexte budgétaire actuel, les résultats 2013 mettent en exergue des prévisions et cibles pour la période 2014-2017 trop ambitieuses. La MILDECA souhaite donc actualiser les données pour afficher une réalisation en progression de 5 points en 2014 puis une progression modérée de 3 points par an jusqu’en 2017 ; évolution qui semble réalisable au regard des mesures et politiques programmées pour le dispositif de prévention territorial. OBJECTIF n° 5 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -808,7 +784,6 @@ Précisions méthodologiques
 En 2013, année de création du CGSP, le recueil des données relatives aux trois sous-indicateurs est effectué à périmètre constant par rapport à 2012. Sont concernés : le CGSP, le Centre d’études prospectives et d’informations internationales (CEPII), le Conseil d’analyse économique (CAE), le Conseil d’orientation pour l’emploi (COE), le Conseil d’orientation des retraites (COR), et pour la période incluse entre le 1er janvier et le 23 avril 2013 le Conseil d’analyse de la société (CASOC), dissout par décret n° 2013-333 du 22 avril 2013. Sous-indicateur « Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes associés à son réseau » : Sources des données : le suivi des sous-indicateurs pour le CGSP et les organismes associés précités est assuré par le secrétariat général du Commissariat général à la stratégie et à la prospective. Mode de calcul : ce sous-indicateur retrace le nombre de publications téléchargées annuellement depuis le site Internet du CGSP, et de chacun des organismes rattachés précités. Les données sont issues des statistiques mensuelles de consultation fournies par une société prestataire. Sous-indicateur « Visibilité médiatique des travaux du CGSP et des organismes associés à son réseau » Source des données : le suivi des sous-indicateurs pour le CGSP et les organismes associés précités est assuré par le secrétariat général du Commissariat général à la stratégie et à la prospective. Mode de calcul : ce sous-indicateur rend compte, pour une année donnée, du nombre de références au CGSP et aux organismes rattachés précités dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision). Les données sont obtenues mensuellement à partir des restitutions fournies par une société prestataire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Sous-indicateur «Impact des travaux stratégiques et prospectifs sur les décisions publiques » : Source des données : le suivi des sous-indicateurs pour le CGSP et les organismes associés précités est assuré par le secrétariat général du Commissariat général à la stratégie et à la prospective. Mode de calcul : ce sous-indicateur rend compte, pour une année donnée, du niveau de satisfaction des travaux stratégiques et prospectifs du CGSP et des organismes de son réseau auprès d’un public cible.
 
@@ -835,7 +810,6 @@ Le secrétariat général de la défense et de la sécurité nationale (SGDSN) a
 Créé par le décret n° 2012-1198 du 30 octobre 2012, le secrétariat général pour la modernisation de l’action publique (SGMAP) est placé sous l’autorité du Premier ministre et mis à disposition de la ministre chargée de la réforme de l’État, de la décentralisation et de la fonction publique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 Le SGMAP regroupe l’ensemble des services en charge de la politique pour la modernisation de l’action publique dont la direction interministérielle des systèmes d’information et de communication de l’État (DISIC), véritable DSI stratégique de l’État, et dont dépend le service à compétence nationale : « réseau interministériel de l’État » (RIE). La DISIC est chargée d’animer et de coordonner les actions des administrations de l’État visant à améliorer la qualité, l'efficacité, l'efficience et la fiabilité du service rendu par les systèmes d'information et de communication. Elle assure un rôle de veille quant à la cohérence de la simplification des relations entre les usagers et les administrations d’État, ou entre celles-ci et d’autres autorités administratives. Elle est en charge du pilotage de la conception et de la mise en œuvre des opérations de mutualisation des systèmes d’information et de communication d’usage partagé entre les administrations d’État et entre celles-ci et d’autres autorités administratives. Enfin, elle contribue à la promotion de l’innovation et de la compétitivité de l’économie nationale dans le secteur des technologies de l’information et de la communication, par les réponses qu’elle apporte aux besoins propres de l’État en cette matière. Depuis 2013, la DISIC pilote avec les ministères la mise en œuvre du cadre stratégique commun du système d’information (SI) de l’État, document de synthèse qui fixe des cibles à atteindre à l’échéance de 5 ans pour orienter la transformation du SI de l’État. Au titre des mutualisations, la DISIC construit le réseau interministériel de l’État qui, à terme, viendra remplacer l’ensemble des réseaux ministériels existants. Le cadre stratégique commun du SI de l’État présente, pour la période 2012-2017, un ensemble d’objectifs visant à améliorer la performance du SI de l’État. Ces objectifs portent spécifiquement sur la création de valeur pour les utilisateurs du SI, la recherche d’efficience du SI et l’amélioration du pilotage de la fonction SI. Un indicateur global est construit en agrégeant l’ensemble des dimensions de la performance SI :
 
@@ -865,7 +839,6 @@ Précisions méthodologiques
 Sous-indicateur : « Maturité globale en sécurité des systèmes d’information de l’État» Source des données : les données sont fournies par l'Agence nationale de la sécurité des systèmes d'information (ANSSI). Les données de base sont les niveaux de maturité effectifs (réels) des départements ministériels et les niveaux adéquats à atteindre pour chaque département ministériel, communiqués par les fonctionnaires de sécurité des systèmes d’information (FSSI). Mode de calcul Cet indicateur se présente sous la forme d’une note de 0 à 5, où 5 est l’optimum ; il reflète l’écart entre un niveau de maturité effectif et un niveau de maturité considéré comme adéquat en fonction de l’activité du ministère. Ainsi les ministères régaliens, compte tenu de leurs activités, doivent atteindre un niveau de maturité plus élevé que les ministères non régaliens. Ces niveaux sont déterminés à l’aide d’un guide méthodologique et d’un questionnaire établis par l‘ANSSI en collaboration avec les départements ministériels. Les données fournies par les ministères peuvent éventuellement être corrigées à partir des constats faits par l’ANSSI lors de ses inspections. Sous-indicateur : « Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information » Source des données : les données sont fournies par l'Agence nationale de la sécurité des systèmes d'information (ANSSI). Mode de calcul : la valeur de ce sous-indicateur de politique transversale SSI est obtenue par moyenne de trois composantes :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - le taux de connexion des passerelles des organismes de l’État au centre gouvernemental de détection des attaques informatiques ;
 
@@ -900,7 +873,6 @@ Précisions méthodologiques
 Sources des données : Départements ministériels et direction interministérielle des systèmes d’information et de communication (DISIC). Mode de calcul : L’indicateur de maturité proposé pour chaque département ministériel est construit en agrégeant l’ensemble des dimensions de la performance
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 SI :
 
@@ -937,7 +909,6 @@ Le secrétariat général pour la modernisation de l’action publique (SGMAP) c
 «data.gouv.fr » et ainsi d’apprécier le déploiement d’une politique de transparence de l’action publique ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - le pourcentage des personnels d’encadrement partenaires du SGMAP estimant qu’il apporte un appui efficace dans la mise en œuvre de la modernisation de l’action publique à travers ses actions. En effet, le SGMAP est chargé d’animer et de conduire, en liaison avec les ministères, des chantiers de transformation portant notamment sur l’organisation des services, la rationalisation des processus ou la transition numérique des administrations. En entretenant un contact permanent avec les administrations le SGMAP contribue au partage des bonnes pratiques, et se met en situation d’adapter son offre de service et d’ajuster le rythme de ses travaux aux besoins précis des ministères.
 
@@ -972,7 +943,6 @@ L’engagement pris par le Président de la République et le Gouvernement de mi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 Précisions méthodologiques
 
@@ -983,7 +953,6 @@ Sous-indicateur « Nombre de ressources en open data (site « data.gouv.fr ») �
 Le Gouvernement attache une grande importance à la politique d’ouverture et au partage des données publiques (« open data »), coordonnée par la mission Etalab. L’élaboration d’une Feuille de route du Gouvernement français en matière d’ouverture et de partage des données publiques en 2013, les engagements internationaux pris dans la Charte du G8 sur l’Open Data et l’adhésion de la France à l’Open Government Partnership en avril 2014, ou encore la création de la fonction d’Administrateur Général des Données au niveau national, témoignent de l’engagement du Gouvernement et des administrations dans cette politique. La France figure parmi les pays les plus avancés en la matière. Le portail www.data.gouv.fr a été totalement redéveloppé l’an dernier, la nouvelle version a été inaugurée en décembre 2013. Premier site d’open data national ouvert aux contributions citoyennes, il est le pivot de la stratégie nationale d’open data. Il est un véritable réseau social où les administrations rencontrent les innovateurs autour du partage de données. Il crée une communauté de producteurs et de ré-utilisateurs de données d’intérêt général. Les métriques du nombre de fichiers, de comptes actifs et de réutilisation sont automatiquement actualisées et publiées par l’outil open source sur lequel est fondé data.gouv.fr. Les prévisions s’appuient sur une extrapolation établie à partir des six premiers mois d’activité de la plateforme. Les indicateurs progresseront au rythme du développement du réseau social, nourri des contributions de toute la communauté. Porté par l’importance accordée à la politique d’open data, par la maturité croissante des administrations en la matière, par la diversification des sources de données et par la mise à disposition croissante de jeux de données à fort impact économique et social, le rythme d’ouverture des données et l’activité liée à leur réutilisation s’accélèreront à partir de 2015.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 7.3 : Pourcentage des personnels d’encadrement partenaires du SGMAP estimant qu’il apporte un appui efficace dans la mise en oeuvre de la modernisation de l’action publique à travers ses actions
 
@@ -1004,7 +973,6 @@ Sources des données : enquête réalisée par le SGMAP auprès de ses réseaux 
 Le secrétariat général pour la modernisation de l'action publique (SGMAP) est une administration de mission, qui a vocation à être la cheville ouvrière de la réforme de l'État, aux côtés de toutes les administrations (services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales). Il ambitionne d’être, au sein de l’État, le lieu d’expertise et d’excellence en matière de transformation des politiques publiques et des administrations. Le SGMAP a un rôle de « partenaire stratégique » vis-à-vis des administrations dans la conduite de leurs réformes, dans une posture d’animation, d’accompagnement et d’expertise dans les différents domaines de la transformation, mais aussi d’aiguillon bienveillant, dans le respect des contraintes propres à chaque administration. Cet indicateur fait suite à celui mis en place dans le cadre de la mesure de la performance de l’action de la DGME inscrite dans le programme 221 et interrompu en 2012 avec la fin de la RGPP. Identique d’un point de vue méthodologique, il en diffère largement par son périmètre, le champ des missions du SGMAP étant beaucoup plus étendu (notamment aux domaines de l’évaluation des politiques publiques, des systèmes d’information et des données ouvertes). Dans ce contexte nouveau, marqué par de nombreux changements, le SGMAP ambitionne d’atteindre pour la première année 75 %, puis de porter le degré de satisfaction des acteurs de la modernisation à 80 %.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1043,7 +1011,6 @@ Le secrétariat général pour la modernisation de l'action publique (SGMAP) est
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1080,7 +1047,6 @@ Le secrétariat général pour la modernisation de l'action publique (SGMAP) est
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1110,7 +1076,6 @@ Le secrétariat général pour la modernisation de l'action publique (SGMAP) est
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1135,7 +1100,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1158,7 +1122,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Les crédits du programme 129 dans le projet de loi de finances (PLF) pour 2015 par sous-action et par titre se présentent de la façon suivante :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Ventilation des crédits demandés par destination et titre
 
@@ -1229,7 +1192,6 @@ Ventilation des crédits demandés par destination et titre
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1268,7 +1230,6 @@ En 2015, les dotations de plusieurs structures figurant sur le programme 129 « 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Précisions méthodologiques
 
@@ -1294,7 +1255,6 @@ correspondant au rattachement au sein du secrétariat général du Gouvernement 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 <!-- tableau id=p045-t149 pages=45 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1343,7 +1303,6 @@ Le schéma d’emplois retenu pour le programme 129 en 2015 s’établit à +54 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 | Répartition en % au sein de programme 129 › Action 01 : Coordination du travail gouvernemental Action 02 : Coordination de la sécurité et de la défense Action 03 : Coordination de la politique européenne (SGAE) Action 10 : Soutien Action 11 : Stratégie et prospective Action 15 : MILDT | A+ A B C › 6,53% 13,18% 8,83% 22,13% 9,95% 12,68% 24,29% 12,32% 8,57% 36,43% 14,29% 27,86% 2,79% 18,73% 17,93% 44,82% 8,88% 15,38% 7,69% 10,65% 22,73% 27,27% 4,55% 22,73% | Total titulaires › 50,67% 59,24% 87,14% 84,26% 42,60% 77,27% | Contractuels › 49,33% 40,76% 12,86% 15,74% 57,40% 22,73% |
@@ -1354,7 +1313,6 @@ Le schéma d’emplois retenu pour le programme 129 en 2015 s’établit à +54 
 L’effectif est en majorité composé de personnels titulaires (62 %) sauf pour l’action 11 « Stratégie et prospective » où la proportion de contractuels est de 57 %. Ceci s’explique par la nécessité, dans les organismes, de rechercher des compétences ciblées en rapport avec l’objet des études qui leur sont confiées. Dans les services concernés, les agents contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et l’informatique de haut niveau. La majorité des agents titulaires sont des agents de catégorie C, en raison notamment des activités conduites par certains services du programme : ainsi, l’action 01 (22 % de personnels de catégorie C) supporte les personnels de soutien des activités des cabinets ministériels (secrétariat et intendance) ; l’action 10 (45 % de personnels de catégorie C) répond à une logique de mutualisation des services au nombre desquels figurent l’accueil, l’entretien mobilier et immobilier, la gestion et le fonctionnement du parc automobile ainsi que la gestion des ressources humaines.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 ### Ventilation des emplois et des crédits – Plafond 2015
 
@@ -1406,7 +1364,6 @@ Ventilation des emplois et des crédits – Plafond 2015
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p048-t137 pages=48 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1450,7 +1407,6 @@ La prévision d’exécution 2014 hors CAS « Pensions » s’élève à 144 011
 - aux économies liées aux suppressions de poste au service d’information du gouvernement (- 5 ETP), au secrétariat général du Gouvernement (- 2 ETP), à la direction des services administratifs et financiers (- 5 ETP), au secrétariat général des affaires européennes (- 2 ETP), au Commissariat général à la stratégie et à la prospective (- 5 ETP), au secrétariat général de la défense et de la sécurité nationale (-1 ETP) et au secrétariat général pour la modernisation de l'action publique (-4 ETP). Le montant des mesures catégorielles s’élève à 332 375 €. La GIPA représente 102 502 €. Enfin, le GVT solde est estimé à 1 238 690 €.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t135 pages=49 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1502,7 +1458,6 @@ Les coûts d’entrée et de sortie au sein du programme 129 sont inférieurs au
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1546,7 +1501,6 @@ Le montant de la cotisation employeur au Fonds national d'aide au logement (FNAL
 Le montant global des prestations sociales relatives au programme « Coordination du travail gouvernemental » s’élève à 3 124 562 €. Les principaux postes de ces dépenses sont les suivants : les allocations pour perte d'emploi (1 774 712 €) et les remboursements des trajets domicile-travail (1 108 500 €).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1586,7 +1540,6 @@ Le montant global de l’action sociale relative au programme « Coordination du
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p052-t170 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1621,7 +1574,6 @@ Le montant des engagements sur années antérieures non couverts par des paiemen
 - action 01 « coordination du travail gouvernemental » : 22,6 M€ d’engagements non couverts fin 2014
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 Les engagements non couverts fin 2014, soit une prévision de 21,1 M€, sont principalement issus des engagements pluriannuels liés au déploiement et fonctionnement du réseau interministériel de l’État (RIE). Les paiements prévisionnels sur ces engagements antérieurs sont estimés à 18,9 M€ en 2015 et 2,2 M€ en 2016. Sur les 33,6 M€ de prévision d’engagements pour 2015, 14,7 M€ devraient être couverts par des paiements en 2015 et 18,9 M€ en 2016. Le service d’information du gouvernement a une prévision d’engagements non couverts au 31 décembre 2014 de 1,5 M€. Ces engagements antérieurs devraient totalement être soldés sur les paiements 2015.
 
@@ -1636,7 +1588,6 @@ Les engagements non couverts fin 2014, soit une prévision de 21,1 M€, sont pr
 - action 15 « Mission interministérielle de lutte contre les drogues et conduites addictives » Le montant des engagements non couverts de la mission interministérielle de lutte contre les drogues et conduites addictives (MILD&CA) s’élevait à 6,9 M€ au 31 décembre 2013, dont 1,2 M€ sur des tranches fonctionnelles. Il correspondait dans sa grande majorité à des engagements contractés par les ministères concernés par la lutte contre le trafic de stupéfiants, principalement dans le cadre de l'utilisation des crédits rattachés par voie d’attribution de produits. Les restes à payer se rapportaient notamment à l'acquisition de petits matériels ou de programmes d'équipement. La MILD&CA prévoit de couvrir l’intégralité de ces engagements antérieurs en 2014. Les CP 2015 n’ont de la sorte pas vocation à couvrir des engagements antérieurs ou de manière marginale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1688,7 +1639,6 @@ Les missions du service d’information du Gouvernement sont les suivantes :
 - diffuser aux élus, à la presse et au public des informations sur l’action gouvernementale ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - entreprendre des actions d’information d’intérêt général à caractère interministériel sur le plan national et, en liaison avec les préfets et les ambassadeurs, dans le cadre des services déconcentrés de l’État ;
 
@@ -1743,7 +1693,6 @@ Les crédits de fonctionnement, d’un montant de 2,3 M€ en AE et CP, sont des
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 #### 1. Innovation et service aux usagers
 
@@ -1772,7 +1721,6 @@ La direction interministérielle des systèmes d’information et de communicati
 La mission « Etalab » est chargée de l’ouverture des données publiques en mettant l'accent, en particulier, sur les données à fort impact sociétal (santé, éducation, etc.) et/ou à fort potentiel d’innovation sociale et économique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Les crédits de fonctionnement (1 M€ en AE/CP) doivent permettre d’accompagner la mission Etalab dans les activités d’hébergement et de maintenance du portail unique interministériel data.gouv.fr destiné à rassembler et à mettre à disposition librement l’ensemble des informations publiques, ainsi que dans les missions d’accompagnement des administrations dans la production de données de qualité.
 
@@ -1820,7 +1768,6 @@ L’action du secrétariat général de la défense et de la sécurité national
 - coordination interministérielle : il assure le secrétariat des conseils de défense et de sécurité nationale dans toutes ses formations, préside les instances et travaux interministériels relatifs à la politique de défense et de sécurité nationale et participe à l’analyse des crises internationales pouvant affecter notre environnement de sécurité ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 - planification de gestion de crise : il élabore la planification interministérielle de défense et de sécurité nationale et veille à sa mise en œuvre ;
 
@@ -1868,7 +1815,6 @@ Les crédits de fonctionnement destinés aux directions et services soutenus par
 - le financement d’études dans le domaine de la sécurité des systèmes d’information (SSI), de projets en recherche et développement de systèmes de communication sécurisés et d’activités de prévention et de défense des systèmes d’information pilotés par l’ANSSI pour les besoins des autorités gouvernementales, des services de l’État et des opérateurs d’importance vitale pour un montant de 9 M€ en AE et 9,6 M€ en CP. D’une part, sont financés pour un montant de 3,8 M€ en AE et 4,1 M€ en CP les moyens et activités du Centre opérationnel de sécurité des systèmes d’information (COSSI), dont le fonctionnement du centre national de crise cyberdéfense et le développement d’outils d’analyse nécessaires à la détection des attaques informatiques et la conduite d’inspections SSI. Le COSSI intervient non seulement auprès des administrations au bénéfice desquelles l’ANSSI assure la fonction de cyberdéfense pour l’ensemble des systèmes d’information de l’État, mais également au profit des opérateurs d’importance vitale. D’autre part, sont financés pour un montant de 5,2 M€ en AE et 5,5 M€ en CP les moyens et activités d’expertise, d’assistance et de sensibilisation de l’agence au titre de sa compétence d’autorité nationale en matière de sécurité des systèmes d’information ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - les dépenses de développement (pour les dépenses non immobilisées), de déploiement, de maintenance et de fonctionnement opérationnel des réseaux et systèmes de communication sécurisés mis à la disposition du gouvernement et des services de l’État, pour un montant prévu de 15,5 M€ en AE et 14,5 M€ en CP. Les réseaux et systèmes sécurisés interministériels développés et soutenus par le SGDSN, pour un montant prévu de 8,6 M€ en AE et 7,2 M€ de CP, sont constitués du réseau de téléphonie fixe Rimbaud, du réseau intranet ISIS, du système de visioconférence Horus et du système de messagerie et phonie mobile Hermès. Les autres réseaux et systèmes sécurisés soutenus comprennent ceux développés et exploités par le Centre de transmission gouvernemental (CTG) : liaisons sécurisées directes d’État à État, moyens de communication des résidences et voyages officiels, le système interministériel d’interconnexion des messageries classifiées SIMS et le système d’hypervision des systèmes sécurisés gouvernementaux. Ces différents systèmes s’appuient sur le développement d’un réseau fibre optique propre exploité par le CTG reliant au fur et à mesure des nœuds de communication gouvernementaux et ministériels ;
 
@@ -1887,7 +1833,6 @@ SGDSN assure la coordination, et notamment la réalisation d’études d’éval
 - les autres dépenses de fonctionnement courant des directions et services soutenus par le SGDSN, pour un montant de 7,2 M€ en AE et 7,1 M€ en CP. Ce poste de dépense comprend, d’une part, les dépenses consacrées à l’informatique non spécifique et à la bureautique des directions et services soutenus par le SGDSN. Il comprend l’acquisition de serveurs et d’équipements actifs de réseaux, les dépenses d’entretien des réseaux locaux ainsi que l’acquisition et la maintenance de logiciels bureautiques ou spécifiques dans le domaine du soutien des services. Il s’agit également des besoins d’informatique courante caractérisés par des acquisitions d’ordinateurs, de périphériques et de consommables informatiques. Ce poste comprend d’autre part les abonnements et frais de télécommunication sur postes fixes ou mobiles cryptés ainsi que les frais de connexion sur différents réseaux, les frais de mission des agents, en particulier dans le cadre de missions de cybersécurité ou de mise en œuvre des moyens de transmission sécurisés, la contribution aux frais de restauration des agents sur les sites occupés par le SGDSN, représentant l’essentiel des crédits d’action sociale en faveur du personnel, et diverses autres dépenses courantes (mobiliers, fournitures, achats de documentation, etc.).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 #### 1.2 Subventions pour charge de service public
 
@@ -1908,7 +1853,6 @@ Les crédits d’investissement du SGDSN, d’un montant de 79,1 M€ en AE et d
 - le développement et l’acquisition de produits de sécurité informatique, principalement en vue de la protection des réseaux gouvernementaux, et le renforcement de la capacité de détection et de défense contre les risques du cyber-espace ; - le développement de moyens interministériels dont ceux destinés à la prévention des risques nucléaires, radiologiques, biologiques, chimiques et explosifs (NRBC-E). Un montant de 5,2 M€ en AE et 5,8 M€ en CP sera consacré au développement et à la modernisation des systèmes et réseaux de communication gouvernementaux sécurisés, principalement avec la poursuite du programme de modernisation du réseau Intranet sécurisé interministériel pour la synergie gouvernementale (ISIS v2), du développement de services de visioconférence sécurisée, du développement des moyens des liaisons gouvernementales et voyages officiels (SOLANGE), du programme de système interministériel de messagerie sécurisée (SIMS), du projet d’hypervision des systèmes d’information et de communication sécurisés gouvernementaux et du programme interministériel de cryptophonie de nouvelle génération (CNG). Un financement de 8 M€ en AE et 13,3 M€ en CP est prévu pour le développement et l’acquisition de produits de sécurité informatique. Ce poste comprend l’acquisition de chiffreurs pour les moyens de communication gouvernementaux et la poursuite du programme interministériel de modernisation des produits de sécurité des communications électroniques. Un montant de 0,4 M€ en AE et 1,5 M€ en CP est prévu pour des projets immobilisés liés à la sécurité des systèmes d’information tant dans le domaine du développement de l’expertise technique, principalement pour les besoins des laboratoires de l’ANSSI, que dans celui de la prévention et de la défense des systèmes d’information contre les cyber- attaques, avec le développement et l’acquisition de matériels et de logiciels spécifiques nécessaires aux missions du COSSI, et en particulier le centre national de crise cyberdéfense. Un montant de 0,6 M€ en AE et CP est prévu pour le financement de moyens interministériels de défense et de sécurité nationale dont l’acquisition d’équipements d’intervention pour les besoins du DCI. Un montant de 5 M€ en AE et 3,5 M€ en CP sera consacré aux dépenses immobilières. L’investissement immobilier concerne à titre principal deux projets d’extension en cours de définition induits par la montée en puissance de l’ANSSI pour un montant prévu de 3,5 M€ en AE et 1,5 M€ en CP. En effet, l’extension des besoins de moyens techniques de l’ANSSI nécessite le développement de salles climatisées informatiques de type Data center au-delà des espaces disponibles sur les sites actuellement occupés. Ce projet fera l’objet d’une assistance à maîtrise d’ouvrage. Par ailleurs, la mise en œuvre du plan de continuité des activités des services soutenus par le SGDSN - et à titre principal l’ANSSI – nécessite la création d’un centre de secours sur un site différent de ceux actuellement occupés par ces services. L’investissement immobilier concerne d’autre part les travaux de rénovation et de mise en conformité des locaux occupés dans l’Hôtel national des Invalides. Enfin, 59,9 M€ en AE et 81,1 M€ en CP seront consacrés à la poursuite de projets interministériels concourant à la défense et à la sécurité nationale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1932,7 +1876,6 @@ Une dotation de 0,7 M€ de CP est prévue au titre du protocole d’accord plur
 Cette action regroupe les crédits de rémunération et les crédits de fonctionnement du secrétariat général des affaires européennes (SGAE).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 Administration de mission placée sous l'autorité directe du Premier ministre, le SGAE couvre l'ensemble des domaines définis par le traité sur l'Union européenne, à l'exception de la politique étrangère et de sécurité commune (PESC) qui reste de la seule compétence du ministère des affaires étrangères, pour autant que cette politique ne fasse pas appel à des instruments communautaires. Le SGAE est également compétent pour les questions traitées dans le cadre de l'organisation de coopération et de développement économique (OCDE) et, depuis quelques années, du codex alimentarius, programme commun de l'organisation des Nations Unies pour l'alimentation et l'agriculture (FAO) et de l'organisation mondiale de la santé (OMS) consistant en un recueil de normes, codes d'usages, directives et autres recommandations relatifs à la production et à la transformation agroalimentaire qui ont pour objet la sécurité sanitaire des aliments. Il en va de même pour les questions traitées dans le cadre d'autres institutions ou organisations internationales, lorsqu'elles relèvent de la compétence communautaire et font, à ce titre, l'objet d'une coordination communautaire (organisation mondiale du commerce, conférence des Nations Unies sur le commerce et le développement, etc.). Les recettes du fonds de concours en provenance du Conseil de l'Union européenne permettant le remboursement des frais de déplacement des délégués français aux réunions du Conseil et de ses instances sont estimées à 0,2 M€ en AE et CP en 2015. La gestion de ce fonds de concours est confiée au SGAE. Environ un tiers des crédits est destiné au SGAE et l’autre partie est transférée vers d’autres programmes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1961,7 +1904,6 @@ Les crédits du secrétariat général des affaires européennes (SGAE) s’él�
 - 0,1 M€ en AE et CP au titre de la contribution au Fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP) et des gratifications données aux stagiaires. Par ailleurs, les recettes du fonds de concours en provenance du Conseil de l'Union européenne permettant le remboursement des frais de déplacement des délégués français aux réunions du Conseil et de ses instances sont estimées à 0,2 M€ en AE et CP en 2015. La gestion de ce fonds de concours est confiée au SGAE. Une partie des crédits est destinée au SGAE et l’autre partie est transférée vers d’autres programmes. ACTION n° 10 Soutien
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p064-t183 pages=64 -->
 - **Titre** : 13,6 %
@@ -1985,7 +1927,6 @@ La direction des services administratifs et financiers du Premier ministre assur
 - patrimoine et logistique Elle met en place et gère l’ensemble des moyens de fonctionnement et d’équipement et assure la conduite des opérations immobilières. Par ailleurs, l’arrêté du 3 février 2012 modifiant l’arrêté du 11 février 2011 portant organisation de la direction des services administratifs et financiers du Premier ministre crée la sous-direction du pilotage des services déconcentrés chargée de la gestion des emplois déconcentrés, du pilotage et de l’animation des directions départementales interministérielles et de la gestion budgétaire et des moyens mutualisés. Enfin, dans une perspective transversale, elle peut se voir confier l’animation, la coordination et le pilotage opérationnel de la mise en œuvre de politiques et de projets qui intéressent l’ensemble des services budgétairement rattachés au Premier ministre. En liaison avec le haut fonctionnaire au développement durable des services du Premier ministre, elle participe à la mise en œuvre des politiques de développement durable.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 <!-- tableau id=p065-t149 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2037,7 +1978,6 @@ Les services soutenus dans leur fonctionnement par la Direction des services adm
 - plusieurs entités des programmes 129 et 308 pour lesquelles des remboursements interviennent, en cours de gestion, au profit de l’action 10 « Soutien » dans le cadre de conventions de prestations (Secrétariat général des affaires européennes, Commissariat général à la stratégie et à la prospective, Mission interministérielle de lutte contre les drogues et les conduites addictives, Commission pour l’indemnisation des victimes de spoliation intervenues du fait des législations antisémites pendant l’Occupation, autorités administratives indépendantes du Programme 308). Les crédits prévus s’élèvent à 36,3 M€ en AE et 40,4 M€ en CP. Ils sont destinés à couvrir les dépenses suivantes : Fonctionnement courant : 2 M€ en AE et CP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p066-t117 pages=66 -->
 |  | AE | CP |
@@ -2086,7 +2026,6 @@ CP justifient la budgétisation des loyers en AE≠CP. Ainsi, le montant d’AE 
 - les loyers budgétaires : 13,7 M€ en AE et en CP. Ces loyers concernent dix immeubles domaniaux situés :
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 <!-- tableau id=p067-t116 pages=67 -->
 | Adresse (Paris 7e) | Loyers budgétaires (€) /an |
@@ -2117,7 +2056,6 @@ AE et CP) ;
 - les prestations d’assurances des véhicules (0,1 M€ en AE et CP). Dépenses informatiques et de télécommunications : 6,6 M€ en AE et 6,7 M€ en CP Les crédits alloués aux dépenses de fonctionnement informatiques et de télécommunications se répartissent comme suit :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p068-t117 pages=68 -->
 |  | AE | CP |
@@ -2139,7 +2077,6 @@ AE et CP) ;
 Les abonnements en ligne et l’accès aux supports d’informations dématérialisées s’élèvent à 0,2 M€ en AE et CP. Les dépenses de téléphonie regroupent les abonnements et les communications des téléphones mobiles, fixes, cryptés, ainsi que le coût des abonnements à diverses connexions internet pour un montant de 0,9 M€ en AE et CP. L’achat de matériels téléphoniques s’élève à 0,3 M€ en AE et 0,2 M€ en CP. Ces dépenses prennent en compte le changement prévu des smartphones sécurisés. Les dépenses liées aux projets informatiques (2,4 M€ en AE et 2,1 M€ en CP) et les dépenses de prestations intellectuelles (0,6 M€ en AE et 0,7 M€ en CP) concernent principalement le projet DSI 2015 ainsi que les opérations mises en œuvre pour la rénovation des infrastructures du système d’information et du parc applicatif. En particulier, le coût des opérations liées au projet Ségur-Fontenoy à la charge de la Division des systèmes d’informations est estimé à 0,9 M€ en AE (dont 50 000 € en titre 5) et 0,4 M€ en CP. Les coûts de mise en œuvre du projet de dématérialisation des réunions interministérielles prévu pour 2015 s’élèvent à 0,4 M€ en AE et CP. Enfin, le coût des projets de mise en œuvre d’une gestion des contentieux et d’une gestion des décorations est estimé à 0,3 M€ en AE et 0,2 M€ en CP. Les dépenses liées aux réseaux informatiques s’élèvent à 0,6 M€ en AE et 0,7 M€ en CP. Elles intègrent notamment les coûts de la redevance d’occupation pour la circulation des fibres optiques (0,2 M€ en AE et CP) et les dépenses d’entretien et de mise en conformité des infrastructures (0,3 M€ en AE et 0,5 M€ en CP). Les coûts d’hébergement externe (0,6 M€ en AE et CP) interviennent dans le cadre de la mise en place d’une plateforme mutualisée pour l’hébergement des sites internet des différentes entités soutenues par la DSAF. Les dépenses liées aux moyens d’impression (0,5 M€ en AE et CP) s’inscrivent dans un marché de location-maintenance et de tarification à la page qui expire à la fin du premier semestre 2015. Il est prévu de renouveler ce marché pour une période de quatre ans. Les autres dépenses (consommables informatiques et maintenance des logiciels ; matériels informatiques, logiciels bureautiques et maintenance ; coûts de développement de sites web) sont estimées à 0,5 M€ en AE et 0,8 M€ en CP. Frais de représentation : 0,6 M€ en AE et CP Frais de déplacements : 1,6 M€ en AE et CP Études : 0,2 M€ en AE et CP Formation : 0,8 M€ en AE et CP Les axes prioritaires qui constitueront le plan de formation 2015 s’inscrivent dans la continuité des actions déjà menées en 2014 :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 - accompagnement des agents dans la valorisation de leur parcours professionnel : des préparations aux concours et examens professionnels seront organisées ; des actions d’aide à la mobilité géographique et/ou fonctionnelle seront conduites ; des actions de développement des compétences en matière de management seront mises en œuvre ;
 
@@ -2166,7 +2103,6 @@ Les abonnements en ligne et l’accès aux supports d’informations dématéria
 - les subventions à l’Institution de gestion sociale des armées (IGESA), aux Fauvettes et à l’association « Education et plein air finances » (EPAF), pour faire bénéficier les enfants des agents des services du Premier ministre des séjours proposés par ces organismes. Spectacle de Noël : 0,1 M€ en AE et CP Contribution au Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHP) : 0,1 M€ en AE et CP Subventions aux associations œuvrant en matière sociale : 0,1 M€ en AE et CP Il s’agit des subventions versées aux associations œuvrant en matière culturelle et sportive, ouvertes aux agents des services du Premier ministre. Activités juridiques et expertises : 0,2 M€ en AE et CP La dotation correspond aux réparations civiles et aux frais de justice.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Accompagnement à la mobilité : 0,2 M€ en AE et CP La dotation correspond aux remboursements des personnels mis à disposition par des personnes morales autres que l’État (opérateurs, collectivités territoriales). Autres dépenses diverses : 0,4 M€ en AE et CP
 
@@ -2200,7 +2136,6 @@ Les crédits d’intervention sont destinés aux subventions accordées par la d
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 \1. Le Commissariat général à la stratégie et à la prospective (CGSP), France Stratégie. France Stratégie, nom d’usage du Commissariat général à la stratégie et à la prospective (CGSP), est un organisme de réflexion, d’expertise et de concertation placé auprès du Premier ministre. Créé par le décret n° 2012-333 du 22 avril 2013 modifié, France Stratégie se veut à la fois un outil de concertation au service du débat social et citoyen, et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de huit organismes :
 
@@ -2245,7 +2180,6 @@ Créé par le décret n° 2000-393 du 10 mai 2000, le Conseil d’orientation de
 - formuler chaque année un avis technique relatif à la durée d'assurance requise par les personnes âgées de 56 ans pour bénéficier d’une retraite à taux plein ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - participer à l’information sur le système de retraite et les effets des réformes conduites pour garantir son financement ;
 
@@ -2274,7 +2208,6 @@ Créé par décret du 7 octobre 2003, pérennisé par la loi du 19 décembre 200
 Créé par le décret n° 2012-428 du 29 mars 2012 le Haut Conseil du financement de la protection sociale a pour mission d’organiser une réflexion entre les acteurs du système de protection sociale sur les moyens d’assurer un financement des régimes de protection sociale conjuguant les impératifs d'équité, de développement et de compétitivité de l'économie française, et de soutenabilité à long terme dans le respect des trajectoires de redressement des finances publiques. Le Haut Conseil est chargé d’établir un état des lieux du système de financement de la protection sociale, dont une première édition a été réalisée en octobre 2013, et de formuler des propositions d’évolution. Le Haut Conseil peut également être saisi de toute question relative au financement de la protection sociale par le Premier ministre, le ministre chargé de la sécurité sociale ou le ministre chargé de l’économie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 ### 8. Le Centre d’études prospectives et d’informations internationales
 
@@ -2319,7 +2252,6 @@ Un montant de 4,2 M€ en AE et en CP est prévu en 2015 au titre des dépenses 
 - études et recherches : 1,9 M€ ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - colloques et dépenses liées, frais de mission : 0,9 M€ ;
 
@@ -2346,7 +2278,6 @@ Créé en 1979, l’Institut français des relations internationales (IFRI) a po
 Créé en 1991, l’Institut de relations internationales et stratégiques (IRIS) est un institut de recherche organisé sous la forme d’une association loi de 1901. Acteur incontournable de la recherche française traitant des questions stratégiques et internationales, il a pour objectifs principaux de : - contribuer à la recherche et au débat sur les questions internationales et stratégiques, en offrant une lecture différente et originale des enjeux nationaux et internationaux ; - créer un lieu de dialogue et de réflexion entre tous ceux qui composent la communauté stratégique (spécialistes, responsables politiques, hauts fonctionnaires, industriels, militaires, experts, universitaires, etc.). La contribution du CGSP au budget de l’IRIS prend la forme d’une subvention qui s’élève à 0,2 M€ pour 2015. Cette dotation doit notamment permettre à l’organisme de : - réaliser des publications dans le domaine des relations internationales et stratégiques ; - développer la recherche sur l’Europe, les États-Unis, la défense, la sécurité et le Moyen-Orient ; - organiser des colloques internationaux et des cycles de séminaires stratégiques.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 75 -->
 
 ### ACTION n° 13 Ordre de la Légion d’honneur
 
@@ -2386,7 +2317,6 @@ Cette action comprend trois missions qui se rapportent à la gestion des ordres 
 Les dépenses de la Grande Chancellerie de la Légion d’Honneur sont couvertes par une subvention pour charges de service public d’un montant de 24,5 M€ en AE et CP et par une dotation en fonds propres de 2,5 M€ en AE et CP affectée aux investissements. La subvention pour charges de service public a été abondée en 2015 de 1,4 M€ compte tenu de l’assujettissement de l’établissement à la taxe sur les salaires. Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 14 Ordre de la Libération
 
@@ -2430,7 +2360,6 @@ Cette action regroupe les crédits du conseil national des communes « Compagnon
 Les charges de l’Ordre de la Libération sont couvertes principalement par une subvention pour charges de service public d’un montant de 1,4 M€ en AE et CP. La subvention pour charges de service public a été abondée en 2015 de 30 000 € compte tenu de l’assujettissement de l’établissement à la taxe sur les salaires. Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 77 -->
 
 ### ACTION n° 15 Mission interministérielle de lutte contre les drogues et les conduites addictives
 
@@ -2459,7 +2388,6 @@ Cette action regroupe les crédits de la mission interministérielle de lutte co
 La MILD&CA a recentré son budget autour de deux axes majeurs que sont le dispositif territorial, d’une part, et la mise en œuvre du plan gouvernemental, d’autre part. Le budget de la MILD&CA est réparti entre le titre 3, pour son fonctionnement courant et celui de ses opérateurs, et le titre 6 retraçant l’ensemble des subventions allouées au dispositif territorial et aux établissements ou organismes partenaires dans la mise en œuvre de la politique de lutte contre la drogue et les conduites addictives et notamment des 131 mesures du plan gouvernemental.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2470,7 +2398,6 @@ Les dépenses de fonctionnement sont maintenues à leur niveau 2014 aux fins de 
 Les dépenses d’intervention constituent le premier poste de dépenses de la MILD&CA, le dispositif territorial consommant à lui seul 60% des crédits ouverts en LFI (9,8 M€). S’adjoignent à ces dotations régionales, les fonds alloués à l’international, notamment l’ONUDC et le Conseil de l’Europe pour la coordination internationale et européenne de l’action de lutte contre la drogue (1,4 M€), les subventions versées dans le cadre de la recherche (1 M€), et l’ensemble des montants versés à des organismes partenaires pour mettre en œuvre les mesures nationales du plan gouvernemental (1,4 M€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 ## OPÉRATEURS
 
@@ -2520,7 +2447,6 @@ Crédits de paiement
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p080-t154 pages=80 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2539,7 +2465,6 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 81 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2567,7 +2492,6 @@ Le Centre interministériel de formation anti-drogue (CIFAD) a été créé le 3
 Les dépenses de fonctionnement sont consacrées au fonctionnement du centre et au financement des actions de formation, des actions de prévention et des séminaires dans la zone Caraïbe et en Amérique latine, conformément à la convention constitutive. Le personnel du CIFAD est mis à disposition à titre gracieux par les ministères concernés par l’objet du GIP. Le coût de la masse salariale de ces mises à disposition est estimé à 0,9 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
@@ -2621,7 +2545,6 @@ Les dépenses de fonctionnement sont consacrées au fonctionnement du centre et 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 83 -->
 
 ### CONSEIL NATIONAL DES COMMUNES « COMPAGNON DE LA LIBÉRATION »
 
@@ -2671,7 +2594,6 @@ Les ressources du conseil national des communes « Compagnon de la Libération �
 (1) voté
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2719,7 +2641,6 @@ Dans le cadre de la LOLF, l’Ordre de la Légion d’honneur, personne morale d
 L’Ordre de la Légion d’honneur, composé de la grande chancellerie chargée de la gestion des ordres nationaux
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 85 -->
 
 (Légion d’honneur et ordre national du Mérite) et de la médaille militaire, du musée consacré à l’histoire des ordres et des décorations et des maisons d’éducation qui assurent l’éducation des filles, petites-filles et arrière-petites-filles des décorés des ordres nationaux et de la médaille militaire ainsi que des filles et petites-filles de légionnaires étrangers, est placé sous l’autorité du grand chancelier, nommé par le Président de la République, Grand maître de l’Ordre.
 
@@ -2764,7 +2685,6 @@ L’opérateur Grande Chancellerie de la Légion d’honneur a atteint les objec
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 - la conservation raisonnée de son patrimoine immobilier prestigieux de dimension nationale, et classé monuments historiques, en planifiant les interventions lourdes relevant de la restauration des bâtiments et de la rénovation des installations techniques, dans le cadre de programmes pluriannuels rigoureux, et compatibles avec le fonctionnement de l’Institution.
 
@@ -2804,7 +2724,6 @@ Par ailleurs le bâtiment scolaire de Saint Denis, livré en 1985, devra faire l
 L’Ordre de la Légion d’honneur a l’obligation de pourvoir à l’entretien de ces bâtiments. Il s’agit pour certains d’entre eux (Palais de la Légion d’honneur et ancienne abbaye royale de Saint Denis) de bâtiments historiques, mais aussi d’établissements scolaires (site de Saint Germain en Laye et site de Saint Denis) accueillant des jeunes filles internes. Il y a également un musée qui accueille du public.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 87 -->
 
 L’entretien de ces bâtiments est donc de grande importance.
 
@@ -2853,7 +2772,6 @@ Enfin, la subvention pour charges de service public de l’établissement a bén
 (1) voté
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2894,7 +2812,6 @@ L’institut des hautes études de défense nationale (IHEDN) a pour mission de 
 - satisfaire les besoins de formation aux questions de défense et d’affaires internationales exprimés par le ministère de la défense et le ministère des affaires étrangères (MAE), les autorités publiques, le monde économique et les autres acteurs de la société civile. À cet égard, l’IHEDN doit devenir l’un des partenaires spécialisés susceptibles de concourir au renforcement des qualités managériales des cadres à haut potentiel de la fonction publique. Une attention particulière sera portée à la réponse aux besoins du MAE. L’ambition pédagogique affichée impose de tirer tout le bénéfice des travaux de recherche menés par d’autres institutions françaises ou étrangères ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 89 -->
 
 - demeurer au cœur d’un dispositif de transmission des savoirs, essentiel à la prise de conscience collective des enjeux de défense et de sécurité nationale. Cette action de sensibilisation doit concerner le plus grand nombre. En région, elle promeut, sans les confondre, les politiques de défense et de sécurité. Elle doit s’étendre vers les populations les plus modestes, souvent à l’écart de la connaissance de l’outil de défense et de son fonctionnement ;
 
@@ -2915,7 +2832,6 @@ Investissant sur l’avenir, l’institut conduit une action déterminée depuis
 Avec la baisse tendancielle de la subvention de l’État, l’IHEDN est obligé d’adapter son modèle économique. La hausse des droits d’inscription a été initiée depuis 2011. Dans le même temps, le recours aux partenariats avec les entreprises devra être poursuivi, amplifié et formalisé. Toutes les pistes mériteront de faire l’objet d’investigations poussées : subsidiarité avec l’université ou d’autres instituts, mutualisation, renforcement sur le cœur de métier.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p090-t144 pages=90 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2974,7 +2890,6 @@ Avec la baisse tendancielle de la subvention de l’État, l’IHEDN est obligé
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 91 -->
 
 <!-- tableau id=p091-t137 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3008,7 +2923,6 @@ Avec la baisse tendancielle de la subvention de l’État, l’IHEDN est obligé
 - mutualiser les champs, missions et moyens ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 - garantir la qualité administrative et budgétaire. Ces objectifs stratégiques sont assortis d'objectifs intermédiaires et d'indicateurs, comme par exemple le nombre d'heures de formation délivrées, le nombre de personnes formées, le taux de satisfaction des formations et le taux de renouvellement des intervenants.
 
@@ -3058,7 +2972,6 @@ Avec la baisse tendancielle de la subvention de l’État, l’IHEDN est obligé
 (1) voté
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3103,7 +3016,6 @@ Avec la baisse tendancielle de la subvention de l’État, l’IHEDN est obligé
 - un chargé de mission « administration pénitentiaire » (cadre de la direction de l’administration pénitentiaire, rémunéré par le ministère de la Justice). Les emplois rémunérés par les collectivités territoriales concernent deux postes d’officiers de sapeurs-pompiers mis à disposition de l’INHESJ contre remboursement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 ### OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
 
@@ -3123,7 +3035,6 @@ L'observatoire français des drogues et toxicomanies (OFDT) est un groupement d'
 L’opérateur est financé par une subvention pour charges de service public attribuée par la MILDECA de 3 M€ dans le PLF 2015.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
@@ -3185,12 +3096,10 @@ L’opérateur est financé par une subvention pour charges de service public at
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2015 -->
 
 L’Observatoire français des drogues et toxicomanie, grâce aux mesures décidées fin 2013 et mises en place au 1er semestre 2014, respectera les objectifs fixés par le plan triennal 2013-2015.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 97 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3199,7 +3108,6 @@ Note explicative
 Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits prévisionnels complets des actions du programme, obtenus après ventilation des crédits de pilotage, de soutien ou de services polyvalents, vers les actions de politique publique. L’introduction de l’outil CHORUS, comme application de tenue de la CAC depuis le PLF 2014, permet de valoriser dans les PAP, les choix de modélisation analytique préalablement opérés par les ministères pour chacun des programmes dont ils ont la charge. SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2015 -->
 
 ### LECTURE DU SCHÉMA
 
@@ -3251,7 +3159,6 @@ Les dotations de l’action 10 « Soutien » ont vocation à être intégralemen
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2015 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 99 -->
 
 <!-- tableau id=p099-t135 pages=99 -->
 - **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
@@ -3274,7 +3181,6 @@ Pour le projet de loi de finances 2015, la méthodologie est similaire à celle 
 L’intégralité des crédits de l’action 10 sont déversés vers les programmes et actions de politiques publiques soutenus ainsi que 0,5 % du titre 2 de l’action 1 vers le P333. La ventilation primaire détermine les assiettes de calculs initiales. Sur cette base, l’action 10 du P129 déverse 92 % de ses crédits au sein du programme, 4,5 % de ses crédits vers le P333, 3 % de ses crédits vers le P308 et 0,5 % de ses crédits vers le P158. La ventilation secondaire permet de cibler les actions réceptrices au sein de chacun des programmes bénéficiant d’un soutien effectif de l’action 10 du P129. 97,3 % du déversement interne au P129 est effectué au profit de l’action 1 (cabinet du Premier ministre, secrétariat général du Gouvernement, secrétariat général pour la modernisation de l’action publique, service d’information du Gouvernement et commissions rattachées). La part restante est déversée au profit de l’action 15 (MILDCA). Cette proportion est cohérente avec les missions d’administration générale de la DSAF (Action 10) assurées au profit des services du Premier ministre.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2015 -->
 
 Le déversement au profit du P308 concerne 3 de ses actions. Les actions 5 et 6 (Commission d’accès aux documents administratifs, Comité consultatif national d’éthique et Commission nationale consultative des droits de l’homme) bénéficient de 88,9% du volume des crédits déversés, dont 49,2% au profit de l’action 5 (Contrôleur général des lieux de privation de liberté). La part restante est déversée au profit de l’’action 7 (CNCIS et CCSDN). Le déversement effectué au profit du P158 « indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale » est faible comparé aux montants des crédits répartis. Il s’opère exclusivement sur l’action 1 du programme. Ce déversement matérialise le soutien apporté par la direction des services administratifs et financiers à la Commission pour l’indemnisation des victimes de spoliations. L’action 3 du P333 reçoit l’ensemble des crédits déversés sur ce programme depuis le P129 (action 10 et action 1). Ce déversement recouvre les dépenses liées au fonctionnement (masse salariale comprise) de l’équipe ministérielle en charge de la gestion du programme 333 « moyens mutualisés des administrations déconcentrées » ainsi que les crédits correspondant à la rémunération des agents contribuant à la REATE au sein du SGMAP.
 
@@ -3283,7 +3189,6 @@ Le déversement au profit du P308 concerne 3 de ses actions. Les actions 5 et 6 
 L’écart entre les crédits directs et les crédits complets s’élève à -0,7% au PLF 2015, et reste donc stable par rapport à celui du PLF 2014 (-0,9%).
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 308 -->
 
 # Protection des droits et libertés
 
@@ -3302,7 +3207,6 @@ L’écart entre les crédits directs et les crédits complets s’élève à -0
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3345,7 +3249,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 ### INDICATEUR 3.1 Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 308 Protection des droits et libertés 103 -->
 
 ### OBJECTIF 4 Accompagner les professionnels dans leur démarche de conformité à la loi
 
@@ -3362,7 +3265,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 ### INDICATEUR 5.4 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3387,7 +3289,6 @@ L'objectif retenu pour le Conseil supérieur de l'audiovisuel vise à mesurer le
 L’instruction des demandes d’avis en cas de refus de communication de documents ou de décision défavorable en matière de réutilisation des informations publiques (2e alinéa de l’article 20 de la loi du 17 juillet 1978) est une mission essentielle de la CADA. Dans un cadre plus large, elle veille au respect de la liberté d’accès et du droit de réutilisation. Les actions de la Commission dans le développement du réseau de personnes responsables au sein des autorités administratives, de la formation et de la sensibilisation des administrations conduisent à une limitation du nombre de dossiers instruits, or ces actions ne sont pas prises en compte dans l’indicateur. A titre d’exemple, le traitement des demandes de renseignement émanant des administrations n’apparaît pas dans l’indicateur actuel. La CADA, grâce à la mise en service d’une nouvelle application de gestion informatique qui intègre à la fois les dossiers instruits mais aussi les dossiers de demande de renseignements, envisage de modifier à l’horizon 2015 son indicateur. Il deviendrait un sous-indicateur du « nombre de demandes traitées par agent ». L’objectif cible devra être modifié en conséquence. En l’état actuel, la cible fixée à 620 dossiers annuels traités par agent pour 2017, permet à la Commission, à la fois de maintenir sa qualité de service dans des délais contraints, mais également de répondre aux demandes de renseignement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 105 -->
 
 ### Indicateur 1.2 « Délai moyen d’instruction des dossiers »
 
@@ -3410,7 +3311,6 @@ La saisine pour avis de la CADA joue un rôle de filtre permettant de réduire l
 La commission nationale de contrôle des interceptions de sécurité (CNCIS) a pour mission première de vérifier la légalité et d ’ assurer le contrôle de proportionnalité des demandes d’interceptions de sécurité, soit un peu plus de 6000 dossiers par an. Elle assure le contrôle des interceptions autorisées par le Premier ministre ou son délégué. Elle contrôle a posteriori toutes les demandes validées portant sur le recueil de données techniques de communication. L’indicateur retenu s’attache à mesurer la performance de la CNCIS à l’égard de l’usager, entendu ici comme directions des ministères habilités à solliciter des interceptions de sécurité, dans le délai de traitement des demandes soumises à l’urgence absolue. Elles exigent, au regard de l’imminence de l’acte, de l’importance du renseignement ou de la gravité du risque d’atteintes aux intérêts fondamentaux de la Nation, un avis et une décision dans un délai inférieur à une heure. La mise en œuvre d’une procédure informatisée et commune de traitement des demandes urgentes comme ordinaires, va conduire à la prise en compte, dans cet indicateur sur le délai d’instruction, de l’ensemble des saisines de la Commission en matière d’interceptions.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -3433,7 +3333,6 @@ Cet indicateur permet de suivre une autre partie des activités de contrôle de 
 Le Défenseur des droits a souhaité rendre compte au travers d’un nouvel indicateur de l’efficacité de son action. Celui-ci est destiné à mesurer dans quelle proportion ses propositions de nature juridique sont suivies d’effet. La création de cet indicateur répond aux préconisations de la Représentation nationale. Ainsi, le rapport parlementaire du 28 octobre 2010 du comité d’évaluation et de contrôle considérait que les autorités indépendantes non dotées d’un pouvoir coercitif devaient se doter d’un indicateur permettant de mesurer si les recommandations sont ou non suivies d’effet.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 107 -->
 
 ### INDICATEUR 1.1 : Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
@@ -3462,7 +3361,6 @@ L’application informatique-métier « Agora » permet l’enregistrement et le
 Le passage de la France au tout numérique est maintenant achevé depuis plus de deux ans. Les problèmes résiduels de réception ont, pour la plupart, trouvé une solution. Le lancement des six nouvelles chaînes en haute définition, commencé en décembre 2012, poursuit son déploiement (jusqu’en juin 2015), avec une anticipation des problèmes potentiels de mieux en mieux assurée. S’il en résulte une baisse notable des saisines adressées au Conseil sur le passage de la France au tout numérique, il est à noter que la campagne pour les élections municipales de mars 2014, pour les élections en Nouvelle Calédonie (mai 2014) et pour l’élection des représentants au Parlement européen de mai 2014 a déjà entraîné de nombreuses réactions de la part du public. C’est pourquoi la prévision actualisée 2014 passe de 888 (PAP2014) saisines à 955 (prévision actualisée 2014). Les données 2014 n’ont pas été reconduites pour l’année 2015. En effet, une seule élection est prévue (conseillers régionaux et/ ou départementaux). L’année 2017 devrait conduire les électeurs à se manifester plus massivement auprès du Conseil du fait de la tenue de l’élection présidentielle puis des élections législatives. L’augmentation de cet indicateur est motivée également par le fait que les personnes saisissent de plus en plus fréquemment le Conseil du fait de ses nouvelles missions (services de médias audiovisuels à la demande – SMAD - droits des femmes, etc.) ou d’une meilleure connaissance de celles-ci (signalétique, déontologie, langue française). En outre, à l’heure actuelle, même s’il est difficile d’évaluer l’impact qu’aura, sur le public, le lancement de la radio numérique terrestre, à compter du 20 juin 2014, cet événement peut néanmoins être un facteur supplémentaire justifiant l’évolution des données susmentionnées.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### Commission d’accès aux documents administratifs (CADA)
 
@@ -3484,14 +3382,12 @@ L’enregistrement et le suivi des dossiers jusqu’à la notification de l’av
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 109 -->
 
 Précisions méthodologiques
 
 Défenseur des droits Sources des données : les données sont fournies par la direction des systèmes d’information, de la documentation et des études du Défenseur des droits. Mode de calcul : les quatre autorités administratives indépendantes intégrées au Défenseur des droits avaient chacune une approche différente de cet indicateur. A partir de 2012, celui-ci est calculé de manière uniforme par différence entre la date de fin d’instruction du dossier et celle de réception par l’institution. Par ailleurs, tous les dossiers sont pris en compte dans le calcul de cet indicateur, ce qui inclut les dossiers irrecevables pour lesquels l’institution apporte dans le cadre de sa mission d’accès aux droits une information/réorientation aux réclamants ainsi que les dossiers traités par les délégués présents sur l’ensemble du territoire. Conseil supérieur de l’audiovisuel (CSA) Sources de données : les données sont fournies par les directions concernées et consolidées par la direction administrative et financière. Mode de calcul : le délai moyen indiqué ci-dessus est calculé par la différence entre la date de réception du courrier postal ou électronique du téléspectateur ou de l’auditeur ayant saisi le Conseil et la date de la réponse qui y est apportée par le service de l’information et de la documentation, de la direction des technologies et de la direction des programmes, avec ou sans examen par le Collège du Conseil. Commission d’accès aux documents administratifs (CADA) Sources de données : les données sont fournies par le secrétariat général de la commission d’accès aux documents administratifs. Mode de calcul : les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque évènement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’enregistrement et la date de notification pour l’ensemble des demandes inscrites aux séances de l’année. Commission nationale de contrôle des interceptions de sécurité (CNCIS) Sources de données : les données sont fournies par le délégué général de la Commission sur la base des données enregistrées sur les registres des documents classifiés. Mode de calcul : le délai d’instruction des demandes d’interception court entre l’instant de la saisine de la commission pour le contrôle d’une interception de sécurité demandée selon la procédure dite d’urgence absolue et celui de l’avis, favorable ou non, formulé et transmis par la commission, à l’autorité décisionnelle, à savoir le Premier ministre ou son délégué. Commission nationale de l’informatique et des libertés (CNIL) Sources des données : les données sont fournies par le service informatique de la CNIL à partir de l’application métier. Mode de calcul : les résultats, exprimés en jours calendaires, sont obtenus à partir du quotient suivant : Numérateur : somme des délais d’instruction (différence entre la date d’arrivée de la plainte et sa date de clôture) des plaintes clôturées sur le mois considéré. Dénominateur : nombre de plaintes clôturées sur le mois considéré. Contrôleur général des lieux de privation de liberté Sources de données : Les données sont fournies par les services administratifs du contrôleur général des lieux de privation de liberté (CGLPL). Mode de calcul : Le sous-indicateur mesure le délai entre la date de réception de la demande et la date du courrier apportant une première réponse aux questions posées, hors accusé de réception (prise en compte de l’information en vue d’une enquête ou d’une visite d’établissement, incompétence). Les délais sont calculés à partir des données extraites du logiciel ACROPOLIS.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3508,7 +3404,6 @@ Commencé en décembre 2012, le déploiement des six nouvelles chaînes en haute
 L’augmentation de 15 % du nombre des saisines de la CADA sur l’année 2013 explique la relative dégradation du délai de traitement au cours de cette même année. Cette augmentation a pesé plus particulièrement sur les deux rapporteurs généraux de la CADA qui signent 97 % des avis. Cette charge de travail supplémentaire a été difficilement compatible avec leur activité professionnelle principale et a occasionné des retards dans la validation et la notification des avis. Le délai moyen d’instruction des dossiers en 2013 (40,3 jours) est le résultat d’un décompte manuel opéré par sondage. Le module statistique intégré au nouveau système de gestion informatique indique, quant à lui, un délai de traitement de 33 jours pour 2013. La CADA a décidé de retenir le résultat le moins favorable. Les chiffres définitifs ne seront connus au travers de l’outil statistique qu’en fin d’année 2014. Cependant, en procédant de nouveau par sondage sur un échantillon suffisamment large et représentatif, il a été établi une amélioration au premier trimestre 2014, pour un niveau d’activité sensiblement identique à celui du premier trimestre 2013. Le délai de traitement moyen est estimé à 38,2 jours. Cette estimation permet d’envisager pour 2015 le maintien de la prévision à 36 jours. Cet objectif pourra être atteint si le niveau d’activité se maintient à environ 5 000 dossiers dans l’année.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 111 -->
 
 ### Commission nationale de contrôle des interceptions de sécurité (CNCIS)
 
@@ -3538,7 +3433,6 @@ Précisions méthodologiques
 Contrôleur général des lieux de privation de liberté Sources de données : Les données sont fournies par les services administratifs du contrôleur général des lieux de privation de liberté (CGLPL). Mode de calcul : Les résultats intègrent les missions diligentées entre le 1er janvier et le 31 décembre de chaque année. Commission nationale de contrôle des interceptions de sécurité (CNCIS) Sources de données : les données sont fournies par le délégué général de la Commission nationale de contrôle des interceptions de sécurité (CNCIS). Elles proviennent des procès-verbaux de l’assemblée plénière de la Commission qui définit les orientations en matière de vérification et de contrôle.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Mode de calcul : le nombre annuel de sites contrôlés sur les 26 antennes régionales et services déconcentrés répartis dans toutes les régions de la métropole et dans les départements d’outre-mer auxquels s’ajoutent les services centraux et les plates-formes nationales (soit 40 sites au total).
 
@@ -3572,7 +3466,6 @@ Défenseur des droits Le nouvel indicateur se décompose en deux sous-indicateur
 - le taux de jugements confirmant les observations de l’Institution. L’Institution s’est dotée au cours de l’année 2013 d’une application métier unique, dénommée AGORA, fusionnant tous les logiciels des précédentes autorités. Cette application permet des analyses statistiques suffisamment fines pour mesurer la performance des actions du Défenseur des droits. Il est donc possible de calculer avec précision et fiabilité les deux sous-indicateurs susmentionnés. Sous-indicateur : « Le taux de résolution amiable des réclamations » Sources des données : les données sont fournies par la direction des systèmes d’information, de la documentation et des études du Défenseur des droits. Mode de calcul : une requête ciblée sur AGORA permet de recenser tous les dossiers traités au cours de l’année écoulée et dans lesquels soit une atteinte à un droit à une liberté a été établie soit la situation du réclamant a été jugée préoccupante et pour lesquels un règlement amiable a été proposé. On calcule ensuite, parmi ces dossiers, ceux qui ont été suivis d’effet, étant précisé qu’un règlement amiable réussi intervient généralement après des échanges informels avec le mis en cause et le réclamant mais qu’il peut aussi faire suite à une décision formalisée (c’est le cas pour les recommandations et les demandes de poursuites disciplinaires). Sous-indicateur : «Taux de jugements qui confirment les observations en justice du Défenseur des droits »
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 113 -->
 
 Sources des données : les données sont fournies par la direction administrative et financière du Défenseur des droits. Mode de calcul : une requête ciblée sur AGORA permet de recenser tous les jugements rendus au cours de l’année écoulée pour lesquels l’Institution a présenté des observations en justice (quelle que soit l’année au cours de laquelle ces observations ont été présentées et quel que soit le degré de juridiction). On décompte ensuite, parmi ces jugements, ceux qui confirment les observations de l’Institution, pour en déduire un ratio d’efficacité.
 
@@ -3593,7 +3486,6 @@ La loi « informatique et libertés » insiste sur le rôle de la Commission nat
 Le CCNE, créé par la loi n° 2004-800 du 6 août 2004, a pour mission de donner un avis sur les problèmes moraux qui sont soulevés par la recherche dans les domaines de la biologie, de la médecine et de la santé, que ces problèmes concernent l’homme, des groupes sociaux ou la société toute entière. Il estime avoir rempli sa mission dès lors que ses avis ont suscité un débat, soit au sein de la représentation nationale et des administrations concernées par son domaine de réflexion, soit dans la communauté professionnelle de la science et de la santé, soit plus largement encore dans la société civile en raison des échos que les médias leur ont donnés. Ce débat sociétal a pour fonction essentielle d’apporter un éclairage à la décision politique.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### Conseil supérieur de l’audiovisuel (CSA)
 
@@ -3634,7 +3526,6 @@ Mode de calcul : Le délai de transmission est apprécié (en jours) du moment o
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 115 -->
 
 Précisions méthodologiques
 
@@ -3667,7 +3558,6 @@ Sources de données : Les données sont fournies par le secrétariat général d
 La CNCDH envisage de rendre 13 avis et 3 études en 2014. Cette prévision correspond à un rythme comparable à celui de l’année précédente mais reste sensiblement plus élevée aux résultats pour 2011 et 2012. Le résultat pour 2012 reste toutefois exceptionnel en raison du renouvellement des membres des collèges de la Commission qui a occasionné un ralentissement temporaire de l’activité.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Le rôle de la CNCDH est d’éclairer la décision des pouvoirs publics. Rappelons à cet égard que la saisine de la CNCDH par le Gouvernement devrait intervenir pour tout projet de loi touchant aux droits de l’homme, à l’action humanitaire ou au droit international humanitaire, mais n’est pas obligatoire. De plus, la CNCDH a toujours la faculté de s’autosaisir. Le nombre d’avis adoptés au cours de l’année dépend ainsi étroitement du nombre de saisines de la CNCDH par le Gouvernement. En 2014, année marquée par les élections municipales et européennes, la CNCDH constate un ralentissement du nombre de projets de loi, et partant, du nombre de saisines de la CNCDH. Ce facteur, extrinsèque à l’activité de la CNCDH, explique l’écart entre la prévision initiale et celle actualisée en cours d’année 2014. La CNCDH a d’ores et déjà publié en 2014 deux ouvrages (Rapport sur la lutte contre le racisme, l’antisémitisme et la xénophobie 2013, remis au Gouvernement le 1er avril 2014 ; Les actes du colloque « Défendre en justice la cause des personnes détenues »), et publiera en décembre l’ouvrage « Droits de l’homme en France (2012-2013) », qui paraît tous les deux ans. Enfin, le nombre d’auditions de la présidente de la CNCDH ou de membres désignés par elle s’inscrit toujours sur un rythme très soutenu. Concernant l’année 2015, année de renouvellement des collèges de la CNCDH, les prévisions s’établissent à 7 avis et 2 études. Comme en 2012, l’année 2015 sera marquée par une paralysie temporaire de l’activité, le nombre d’avis adoptés devraient être approximativement le même qu’en 2012. Toutefois, au-delà du seul nombre d’avis adoptés, la CNCDH devrait publier deux études (le rapport annuel sur la lutte contre le racisme, l’antisémitisme et la xénophobie, et compte tenu de l’élargissement de son mandat, un rapport sur la traite des êtres humains). En effet, le conseil des ministres du 14 mai dernier a adopté le Plan d’action national contre la traite des êtres humains (2014-2016) qui fait de la CNCDH le rapporteur national indépendant en charge d’un rapport annuel. Ainsi, sous réserve que la CNCDH dispose des moyens nécessaires pour mener à bien cette nouvelle mission, un rapport devrait être publié dès 2015. Concernant 2017, la cible est estimée à 13 avis et 2 études. Le nombre d’avis devrait rester proche de celui de 2014, compte tenu du fait que l’année 2017 est également une année électorale. La CNCDH devrait publier en 2017 une étude sur la traite des êtres humains et le rapport annuel sur la lutte contre le racisme, l’antisémitisme et la xénophobie.
 
@@ -3680,7 +3570,6 @@ Dès lors qu’il s’agit de la première année de mise en œuvre de l’indic
 Les indicateurs ci-dessous reposent sur le nombre de fréquences nouvelles autorisées, de nouveaux services conventionnés, du nombre de modifications administratives et des études de planification en vue de la réalisation de modifications des fréquences effectuées par le CSA, que ce soit en télévision ou en radio. Il convient de souligner que ces indicateurs n’ont pas vocation, en soi, à augmenter chaque année, étant donné que ces activités dépendent fortement du contexte et notamment des demandes du secteur audiovisuel. De plus, ils ne représentent pas l’ensemble de l’activité du CSA en matière de régulation des fréquences de la télévision et de la radio.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 117 -->
 
 ### INDICATEUR 3.1 : Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
@@ -3749,7 +3638,6 @@ Sources de données : Les sources de données sont :
 - numérique transitoire ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - passage ;
 
@@ -3783,7 +3671,6 @@ Sources de données : Les sources de données sont :
 Depuis la fin de FM+, le Conseil continue à densifier à la marge le spectre FM. Par ailleurs, il a décidé de mener une réflexion sur les possibilités d’enrichir de manière plus intensive le paysage radiophonique en FM. En outre, le nombre de fréquences mises en appel à candidatures dépend certes des études menées pour dégager de nouvelles ressources, mais aussi de l’arrivée à échéance des autorisations aux termes des 15 ans (autorisations délivrées pour une durée de 5 ans, reconductibles deux fois par tacite reconduction). Le volume de ces fréquences arrivant à échéance est très dépendant d’une année sur l’autre. On notera à cette fin qu’un appel à candidatures lancé en année N a des conséquences que sur l’année N+1, puisque le Conseil doit alors procéder à la phase d’agrément de sites, à savoir vérifier la conformité du site proposé avec les termes du plan de fréquences annexé à l’appel à candidatures. Par ailleurs, l’article 17 de la loi n°2013-1028 du 15 novembre 2013 relative à l’indépendance de l’audiovisuel public a renforcé l’article 31 de la loi relative aux consultations publiques préalables aux appels à candidatures, en donnant la possibilité au Conseil de l’assortir d’une étude d’impact. Avant le lancement de chaque appel à candidatures en radio, le Conseil doit donc s’interroger sur l’opportunité de mettre en application ces dispositions. Ce point a retardé le calendrier des appels à candidatures. Le lancement de la majorité des appels à candidatures prévus en 2013 a donc été reporté à 2014. Il en est de même pour les prévisions 2015. Pour 2017, il est supposé que le Conseil décide de se lancer dans un chantier de densification intensive du spectre. Les premiers appels seraient alors lancés en 2016. Une hypothèse d’un gain en fréquences moyen a été prise. En parallèle, dans l’attente des suites qui seront données à son rapport sur la numérisation de la radio, le Conseil continue à travailler sur les plans de fréquences RNT. En effet, il est, d’une part, nécessaire de réaliser les études fréquentielles en vue de pouvoir répondre aux sollicitations des pays frontaliers en termes de coordination internationale des fréquences. D’autre part, le Conseil se doit de préparer les plans de fréquences en amont, au cas où il serait envisagé de lancer de nombreux appels. Pour 2015 et 2017, il a été supposé que le Conseil lancera de nouveaux appels à candidatures sur un nombre très limité de villes. La volumétrie est sans incidence sur l’ordre de grandeur des indicateurs.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 119 -->
 
 Enfin, le Conseil travaille aussi sur des saisines externes, telles que, par exemple, les demandes de coordination internationale, les demandes de fréquences ou les demandes de modifications des données techniques des autorisations. Une hypothèse sur les volumétries moyennes observées les précédentes années a été prise. Par ailleurs, le nombre de reconductions en radio est cyclique et dépend du nombre de fréquences arrivant à échéance des 5 ans (1ère reconduction) ou des 10 ans (2ème reconduction). Ce nombre va connaître une augmentation en 2016 et en 2017 en raison notamment des premières reconductions des autorisations délivrées dans le cadre des appels généraux en outre-mer et surtout des secondes reconductions des premiers appels généraux de fréquences concernées par les appels. Quant au nombre de modifications apportées aux conventions des radios existantes en hertzien et en non hertzien, il est très dépendant de l’évolution législative et réglementaire ainsi que des demandes de la part des radios : il est donc plus difficilement prévisible. Pour la télévision, il s’agit de la somme des réaménagements de fréquences déjà autorisées en TNT et pour les télévisions locales. S’y ajoutent le nombre de reconduction d’autorisations hertziennes ainsi que le nombre de modifications apportées aux conventions des radios existantes en hertzien et en non hertzien. La remarque faite plus haut pour la radio, quant au nombre de modifications apportées aux conventions, est également valable pour la télévision. OBJECTIF n° 4 : Accompagner les professionnels dans leur démarche de conformité à la loi
 
@@ -3804,7 +3691,6 @@ Précisions méthodologiques
 Commission nationale de l’informatique et des libertés (CNIL) Dans le cadre de ses objectifs de qualité de service, la CNIL a décidé la réalisation d’une enquête annuelle auprès des vecteurs de la conformité à la loi que sont les correspondants « informatique et libertés » (CIL). Parmi les questions posées par le prestataire extérieur, titulaire du marché public, en charge de l’enquête, l’une concerne le degré de satisfaction globale des correspondants à l’égard du service rendu par la CNIL. Cet indicateur est croisé avec les autres réponses apportées dans le cadre de l’enquête, qui couvrent les différents types de services apportés aux CIL par la CNIL, afin d’identifier les axes d’amélioration et d’adapter l’offre de service. Sources des données : les données représentatives sont fournies par le titulaire du marché ayant pour objet la réalisation d’enquêtes et de sondages auprès de 500 CIL. Mode de calcul : pourcentage cumulé des correspondants se déclarant « très satisfaits » ou « satisfaits » de la qualité de service rendu par la CNIL.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3827,7 +3713,6 @@ Le Conseil a mis en place des outils de pilotage et de contrôle de gestion (tab
 L’optimisation de la gestion des fonctions support est une préoccupation majeure de la CNIL qui met en œuvre, depuis plusieurs années, un suivi régulier et précis de ses coûts de fonctionnement généraux. Compte tenu des faibles marges de manœuvre budgétaire qui se dégagent année après année au niveau étatique, la maîtrise des budgets de fonctionnement courant est en effet essentielle. Le budget de fonctionnement a de ce fait été optimisé en dégageant sur chaque poste de dépenses la marge d’économies identifiée. Pour ce faire, la CNIL a notamment adhéré aux marchés mutualisés passés d’une part, par les services du premier ministre et le service des achats de l’État (SAE) et d’autre part, l’UGAP pour acquérir la majorité de ses fournitures courantes, ses abonnements ou logiciels nécessaires à son fonctionnement en bénéficiant ainsi de coûts optimisés, grâce aux économies d’échelle réalisées. En amont, les enveloppes budgétaires sont prioritairement déterminées au regard de la nature obligatoire des dépenses (engagements juridiques ; dépenses de fonctionnement courant inévitables telles que les fluides, le nettoyage et le gardiennage des locaux). Le solde de budget est ensuite ventilé sur les projets dits métiers priorisés par l’Institution. Le suivi trimestriel des enveloppes établies en début d’exécution budgétaire permet de mieux maîtriser l’exécution budgétaire annuelle. Concernant la fonction « ressources humaines », le faible nombre de personnes affectées à la gestion des personnels et leur absence de progression depuis 2010 est à rapprocher de l’augmentation continue et importante des effectifs des personnels de la CNIL. L’absence de croissance des effectifs chargés de la gestion est rendue possible à la fois par la qualité des personnels recrutés et par la recherche systématique des processus de gestion et des outils les mieux adaptés. Enfin, la CNIL poursuit les efforts entrepris pour se conformer à la loi du 10 juillet 1987 sur le taux d’emploi des personnes handicapées.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 121 -->
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
@@ -3870,7 +3755,6 @@ Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 L’institution a terminé le renouvellement des postes informatiques en 2013. En 2015, l’institution commencera une nouvelle action en ce sens sur 3 ans, pour les postes informatiques les plus anciens. Il y a lieu de revoir légèrement à la baisse le ratio établi dans le cadre du PAP 2013 du fait de l’amplification du rattachement de l’Institution aux marchés interministériels, permettant des gains financiers substantiels sur les approvisionnements en matériels bureautiques. Les droits d’usages liés aux licences des logiciels (système d’exploitation et suite bureautique) ont été achetés en 2011 et n’interviennent pas dans le calcul du ratio.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### Conseil supérieur de l’audiovisuel (CSA)
 
@@ -3910,7 +3794,6 @@ Défenseur des droits Sous-indicateur : « ratio d’entretien courant / SUB du 
 - Dénominateur : postes de travail. Le Défenseur des droits dispose de 273 postes de travail informatisés (services centraux : 223 postes agents +
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 123 -->
 
 30 postes stagiaires + 10 postes prestataires externes + 10 MAD). Conseil supérieur de l’audiovisuel (CSA) Sous-indicateur : « ratio d’entretien courant / SUB du CSA » Sources des données : les données sont fournies par la direction administrative et financière du CSA Mode de calcul :
 
@@ -3939,7 +3822,6 @@ La rationalisation des charges de maintenance et d’entretien courant initiée 
 Les locaux actuellement occupés, dans une phase transitoire, ne permettent pas de se rapprocher de la norme interministérielle plus précocement. Conseil supérieur de l’audiovisuel (CSA) Sous-indicateur : « ratio d’entretien courant / SUB du CSA »
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 L’évolution du ratio entretien courant/SUB du CSA est liée essentiellement aux nouveaux projets du Conseil et notamment au démarrage de la mise en place des travaux pour le futur plan de reprise d’activité (PRA) pour la salle informatique et la sécurisation des serveurs du Conseil mais également à la création d’une agence comptable conformément au décret n°2014-382 du 28 mars 2014 relatif à l’organisation et au fonctionnement du Conseil en tant qu’Autorité Publique Indépendante. Enfin, Le Conseil s’engage en 2014 dans un plan de travaux de mise aux normes des différents comités territoriaux de l’audiovisuel et notamment dans le renforcement des mesures de sécurité. A titre exceptionnel et conformément aux éléments susmentionnés, ce sous indicateur augmentera en 2014 pour diminuer à nouveau en 2015 et atteindre enfin, en 2017, le ratio prévu dans la prévision du PAP 2014.
 
@@ -3974,7 +3856,6 @@ Mode de calcul : Les résultats sont obtenus à partir du quotient suivant :
 - Numérateur : effectif gérant (ETPE) : 12,4 - Dénominateur : effectif géré (personnes physiques) : 349
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 125 -->
 
 Sont inclus parmi les effectifs gérés : les 223 agents du siège, les 10 agents mis à disposition, les délégués territoriaux, les vacataires et les stagiaires. Conseil supérieur de l’audiovisuel (CSA) Sources des données : les données sont fournies par la direction administrative et financière. Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 
@@ -4019,7 +3900,6 @@ Précisions méthodologiques
 Défenseur des droits
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Sources des données : les données sont fournies par le département de l’administration générale du Défenseur des droits / pôle des Ressources humaines et du dialogue social.
 
@@ -4050,7 +3930,6 @@ Le Conseil est très sensibilisé sur les questions de recrutement de personnes 
 La CNIL s’est engagée dans un partenariat avec HANPLOI depuis 2012 en vue d’identifier des candidats correspondants aux profils recherchés. De plus, en collaboration avec le médecin de prévention un examen de solutions visant à identifier des personnels en situation de handicap au sein de l’institution est réalisé.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 127 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4087,7 +3966,6 @@ La CNIL s’est engagée dans un partenariat avec HANPLOI depuis 2012 en vue d�
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4122,7 +4000,6 @@ La CNIL s’est engagée dans un partenariat avec HANPLOI depuis 2012 en vue d�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 129 -->
 
 <!-- tableau id=p129-t237 pages=129 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4145,7 +4022,6 @@ La CNIL s’est engagée dans un partenariat avec HANPLOI depuis 2012 en vue d�
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4165,7 +4041,6 @@ La CNIL s’est engagée dans un partenariat avec HANPLOI depuis 2012 en vue d�
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 131 -->
 
 Les tableaux ci-après présentent la répartition des crédits du programme par sous-action et par titre.
 
@@ -4224,7 +4099,6 @@ Les tableaux ci-après présentent la répartition des crédits du programme par
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4249,7 +4123,6 @@ Précisions méthodologiques
 Pour 2015, le plafond d’emplois du programme 308 s’élève à 508 ETPT et résulte d’une part de la transformation du Conseil supérieur de l’audiovisuel (CSA) en autorité publique indépendante (API) et d’autre part des créations et des suppressions d’emplois suivantes : - +7 ETPT pour la CNIL conformément au schéma d’emplois arbitré (+3 ETPT au titre de l’extension année pleine du schéma d’emploi de 2014 et + 4 ETPT au titre de l’année 2015). Ces créations de postes se fondent sur la forte croissance de l’activité de la CNIL, croissance que diverses mesures de simplification ne permettent pas de juguler compte tenu de l’explosion des traitements de données à caractère personnel ; - +10 ETPT pour la Haute autorité pour la transparence de la vie publique afin d’accompagner la montée en puissance de l’activité de conseil et de contrôle ; - -1 ETPT pour le Défenseur des droits dans le cadre du schéma d’emplois arbitré ; - +3 ETPT pour le Contrôleur général des lieux de privation de liberté afin d’accompagner l’élargissement des compétences aux contrôles de la procédure visant les étrangers concernés par une mesure d’éloignement ainsi que de renforcer le pôle saisines du CGLPL. Les dépenses de personnel du programme 308 s’élèvent à 37 960 097 € : - 36 499 212 € représentent la masse salariale du plafond d’emplois, dont 3 644 359 € de contribution au compte d’affectation spéciale (CAS) des pensions ; - 1 460 885 € permettent le versement d’indemnités hors plafond d’emplois (essentiellement les indemnités des présidents ou des membres des commissions et le remboursement de mises à disposition). La loi n°2007-1545 du 30 octobre 2007 autorise notamment le Contrôleur général des lieux de privation de liberté à recruter des contrôleurs occasionnels et une dotation pour leur indemnisation de 341 850 € est prévue dans ce cadre. Le montant des dépenses figurant dans la colonne « Demandés pour 2015 » du tableau « Dépenses de personnel » ne prend pas en compte les dépenses de CAS pensions, les dépenses liées aux collaborations ainsi que les dépenses hors PSOP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 133 -->
 
 Les mesures de périmètre pour 2015 correspondent à la transformation du Conseil supérieur de l’audiovisuel (CSA) en autorité publique indépendante (API).
 
@@ -4303,7 +4176,6 @@ Les sorties prévues correspondent notamment au schéma d’emplois de -2 ETP po
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p134-t135 pages=134 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -4338,7 +4210,6 @@ Parmi les autorités administratives indépendantes composant le programme 308, 
 L’effectif du programme 308 se compose en majorité de contractuels (69 %). La forte proportion des contractuels au sein de la Commission nationale de l’informatique et des libertés (CNIL) et du Défenseur des droits (DDD) est liée à la recherche de profils très spécialisés, pour lesquels il n’existe pas de filière organisée au sein de la fonction publique, en rapport avec l’objet des études qui leur sont confiées.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 135 -->
 
 <!-- tableau id=p135-t131 pages=135 -->
 - **Titre** : Ventilation des emplois - Plafond 2015
@@ -4391,7 +4262,6 @@ L’effectif du programme 308 se compose en majorité de contractuels (69 %). La
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p136-t137 pages=136 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4439,7 +4309,6 @@ La prévision d’exécution 2014 hors CAS Pensions s’élève à 52 199 119 �
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 137 -->
 
 <!-- tableau id=p137-t135 pages=137 -->
 - **Titre** : COÛTS MOYENS (HORS CAS PENSIONS)
@@ -4497,7 +4366,6 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 Le montant de la cotisation employeur au fonds national d'aide au logement (FNAL) est estimé à 116  912 € pour 2015.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p138-t150 pages=138 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4532,7 +4400,6 @@ Le montant global des prestations sociales relatives au programme « Protection 
 Le montant global de l’action sociale relative au programme « Protection des droits et libertés » s’élève à 530 000 € composé majoritairement de dépenses concernant la restauration pour un montant de 515 000 €.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 139 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4607,7 +4474,6 @@ La prévision du solde des engagements non couverts par des paiements au 31 déc
 - Haute autorité pour la transparence de la vie publique : 2,5 M€ dont 0,5 M€ en 2015 au titre du bail dont la signature doit intervenir fin 2014.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Au-delà des baux, le solde des engagements non couverts par des paiements au 31 décembre 2014 correspond à des dépenses de fonctionnement, dont l’exécution, sur plusieurs exercices, entraîne un décalage des paiements au-delà de 2014. Les autorisations d’engagement demandées pour 2014, d’un montant de 60,5 M€, et les paiements prévisionnels de 60,9 M€ en 2014 se répartissent comme suit :
 
@@ -4624,7 +4490,6 @@ Au-delà des baux, le solde des engagements non couverts par des paiements au 31
 - Haute autorité pour la transparence de la vie publique : 0,5 M€ couverts à hauteur de 0,5 M€ en CP 2015. S’agissant de la CNIL, l’écart en 2015 entre les AE et les CP correspond à l’engagement pour une période de trois ans des AE nécessaires à la couverture du renouvellement du bail arrivé à échéance fin 2014. Le renouvellement des baux du Défenseur des droits est intervenu en 2014 pour une période de trois ans (11, rue Saint-Georges, Paris 9ème et 7 et 9, rue Saint-Florentin, Paris 8ème). L’écart entre les AE et les CP correspond donc à l’annuité 2015 des baux. Enfin, la signature d’un nouveau bail est prévue fin 2014 afin de pourvoir à l’hébergement de la Haute autorité pour la transparence de la vie publique. Les AE correspondantes seront engagés en 2014. Les paiements sont estimés à 0,5 M€ par an.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 141 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4668,7 +4533,6 @@ Les dépenses de fonctionnement s’élèvent à 9,8 M€ en autorisations d’e
 - fonctionnement courant et projets métiers (acquisition postes informatiques, déplacements professionnels, fluides, nettoyage et gardiennage des locaux, frais de réseaux et communication, SDSI, travaux du pôle Etudes, Innovation et Prospective, etc.) : 2 M€ en AE et 3,1 M€ en CP.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -4700,7 +4564,6 @@ Créé par la loi du 17 Janvier 1989, le Conseil supérieur de l’audiovisuel (
 Pour la première fois pour l’exercice 2015, le Conseil supérieur de l’audiovisuel va délibérer sur les crédits nécessaires à l’accomplissement de ses missions.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 143 -->
 
 Une dotation de 38 M€ (dont 1,5 M€ destinés à couvrir la taxe sur les salaires) sera répartie entre les dépenses de fonctionnement, de personnel et d’investissement.
 
@@ -4718,7 +4581,6 @@ Une dotation de 38 M€ (dont 1,5 M€ destinés à couvrir la taxe sur les sala
 Le Contrôleur général des lieux de privation de liberté (CGLPL) est une autorité administrative indépendante créée par la loi n° 2007-1545 du 30 octobre 2007 modifiée par la loi n° 2014-528 du 26 mai 2014, dont la mission a été rappelée par la loi pénitentiaire du 24 novembre 2009. La nomination de la Contrôleure générale est intervenue en juillet 2014, après avis des commissions des lois de l’Assemblée nationale et du Sénat. Le CGLPL a pour mission de s’assurer du respect des droits fondamentaux des personnes privées de liberté. Sa compétence s’étend à tous les établissements pénitentiaires (maisons d’arrêt, centres de détention, centres pénitentiaires, maisons centrales, centres de semi-liberté, établissements pour mineurs, etc.), aux centres éducatifs fermés de la protection judiciaire de la jeunesse, aux zones d’attente, aux centres ou locaux de rétention administrative, aux locaux de garde à vue et de rétention douanière, aux geôles et « dépôts » des tribunaux, aux établissements de santé habilités à recevoir des personnes hospitalisées sans leur consentement pour des soins psychiatriques, ainsi que depuis la promulgation de la loi du 26 mai 2014, aux exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’État de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations, et aux conduites sur place de vérifications de situations portées à sa connaissance Assisté de son équipe de contrôleurs et de collaborateurs placés sous sa seule autorité, le Contrôleur général peut visiter ces lieux à tout moment, y compris de manière inopinée. Il peut demander à s’entretenir avec toute personne dont le concours lui paraît nécessaire, dans des conditions assurant la confidentialité de leurs échanges, et se faire communiquer toute information ou pièce utiles à l’exercice de sa mission. À l’issue de chaque visite, le Contrôleur général établit un rapport de visite, assorti de recommandations, qu’il adresse aux ministres compétents invités à lui faire connaître leurs observations. Il peut décider de rendre publiques ses recommandations au Journal officiel. Le Contrôleur général peut être saisi par le Premier ministre, les membres du Gouvernement, les membres du Parlement, et diverses autorités administratives indépendantes. Toute personne physique ou morale s’étant donné pour objet le respect des droits fondamentaux, ainsi que toute personne privée de liberté elle-même, peut porter à sa connaissance des faits ou des situations susceptibles de relever de sa compétence. Il peut enfin se saisir de sa propre initiative. Le courrier adressé par les personnes détenues au Contrôleur général est protégé. Dans son domaine de compétences, le Contrôleur général émet des avis, formule des recommandations et peut proposer au Gouvernement la modification des textes de lois et règlements applicables. Il remet chaque année un rapport d’activité au Président de la République et au Parlement. Ce rapport est rendu public. L’élargissement des compétences du Contrôleur général des lieux de privation de liberté, prévues par la loi n° 2014-528 du 26 mai 2014, notamment le contrôle des exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’État de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations, la conduite sur place de vérifications de situations portées à sa connaissance, s’est traduit par un accroissement des moyens d’une part, sur le titre 2 en raison de la création de trois emplois de contrôleurs et d’autre part, hors titre 2 afin de tenir compte de l’impact des nouvelles missions en matière de frais de déplacement. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p144-t186 pages=144 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -4768,7 +4630,6 @@ La commission d’accès aux documents administratifs (CADA) créée par la loi 
 - elle met à disposition des usagers et des administrations, par le biais de son site internet et d’une lettre d’information mensuelle, une documentation pratique et actualisée ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 145 -->
 
 - elle anime le réseau des personnes responsables de l’accès aux documents administratifs (PRADA) et de la réutilisation des informations publiques ; - elle établit un rapport annuel public présentant ses travaux et une analyse de l’activité, où peuvent figurer des propositions de modification des dispositions législatives ou règlementaires relatives au droit d’accès aux documents administratifs ou au droit de réutilisation des informations publiques.
 
@@ -4789,7 +4650,6 @@ La commission nationale consultative des droits de l’homme (CNCDH), créée en
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -4831,7 +4691,6 @@ Au sein de cette action, deux autorités administratives indépendantes particip
 Autorité administrative indépendante instituée par la loi n° 91-646 du 10 juillet 1991, dont les attributions ont été complétées par les lois du 9 juillet 2004, du 23 janvier 2006 et du 21 décembre 2012, la commission nationale de contrôle des interceptions de sécurité (CNCIS) a pour mission de garantir la protection du secret des correspondances ainsi que la légalité des interceptions de sécurité et des recueils de données techniques de communication. Elle a également des attributions pour l’importation, la commercialisation, la détention, l’emploi des matériels d’interception, en qualité de membre de la commission R226.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 147 -->
 
 La CNCIS rend des avis auprès du gouvernement et exerce les contrôles sur les mesures d’investigation portant sur les communications électroniques en matière de prévention et de renseignement dans les domaines de la criminalité et de la délinquance organisée, du terrorisme, du maintien ou de la reconstitution des groupements dissous, de la sécurité nationale et de la sauvegarde du potentiel économique et scientifique de la Nation. La CNCIS a une structure décisionnelle et collégiale composée de deux parlementaires (un député et un sénateur) représentant la majorité parlementaire et l’opposition, ainsi que d'un président (président de chambre de la Cour de cassation ou président de section du Conseil d'État). L'activité de la CNCIS, notamment la préparation et l'exécution des décisions de la formation plénière, est assurée par le délégué général assisté du chargé de mission, tous deux magistrats de l'ordre judiciaire. La CNCIS rédige un rapport annuel. Celui-ci est remis au Premier ministre et aux présidents des assemblées parlementaires, puis il est rendu public. Les missions de la Commission ont évolué à l’issue de l’adoption de la loi de programmation militaire qui prévoit en son article 20 un régime unifié de recueil des données techniques de communications pour les directions du renseignement habilitées et un régime spécifique pour les mesures de géolocalisation en temps réel. Ce dispositif doit entrer en vigueur le 1er janvier 2015. La réforme du cadre légal des services de renseignement, comprenant celle du contrôle des activités des services de renseignement, est préconisée dans plusieurs rapports parlementaires dont celui de l’Assemblée nationale du 14 mai 2013 portant sur l’évaluation du cadre juridique applicable aux services de renseignement et celui de la commission d’enquête de l’Assemblée nationale relatif au fonctionnement des services de renseignement français dans le suivi et la surveillance des mouvements radicaux armés. Ces réformes sont de nature à emporter des conséquences importantes tant au niveau des attributions de la CNCIS que de la structure même de l’autorité administrative indépendante.
 
@@ -4858,7 +4717,6 @@ Les crédits hors titre 2 de la commission nationale de contrôle des intercepti
 - 44 000 euros en AE et en CP, soit 40 % des crédits 2015, au titre des frais spécifiques liés à l’élaboration des avis et aux opérations de contrôle comprenant celles quotidiennes effectuées au sein de la Commission et celles liées aux opérations de contrôle sur place et sur pièce en métropole et outre-mer, effectuées auprès des services chargés de l’exploitation des mesures autorisées, par le Premier Ministre pour celles relevant de la loi du 10 juillet 1991, et par le ministre de l’intérieur pour celles prévues par la loi du 23 janvier 2006. L’augmentation des crédits, d’environ 12% par rapport à la LFI 2014, s’explique notamment par :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - l’accroissement des attributions de la Commission en matière d’avis et de contrôles des mesures d’investigation concernant les communications électroniques résultant des lois du 9 juillet 2004, du 23 janvier 2006, du 21 décembre 2012 et de la loi de programmation militaire du 18 décembre 2013 ;
 
@@ -4894,7 +4752,6 @@ Le Défenseur des droits peut être saisi directement, par tout citoyen, ou par 
 Au titre de la protection des droits et libertés, il cherche à assurer le traitement transversal de dossiers, auparavant traités à l’aune des compétences de l'une des anciennes autorités administratives indépendantes, privilégie chaque fois que cela est possible la médiation, sans exclure de recourir, si le dossier le justifie, aux autres prérogatives que lui attribuent les textes. Il veille également à assurer la cohérence de l'ensemble des décisions prises dans ses différents domaines de compétences.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 149 -->
 
 Concernant ses modalités d’intervention pour traiter les réclamations individuelles qui lui sont soumises, il bénéficie, en premier lieu, de prérogatives importantes en matière de pouvoirs d’enquête afin de solliciter des explications auprès de toute personne physique ou morale, publique ou privée, y compris si elles sont tenues de respecter le secret professionnel, et même, avec l'accord de la juridiction saisie, si elles font l'objet d'une instruction judiciaire. Il peut procéder à des visites de vérification au sein d'un organisme, formuler des recommandations auxquelles il peut donner différentes formes de publicité. En second lieu, il dispose d’une gamme importante d’outils juridiques pour régler les difficultés portées à sa connaissance, soit par la voie du règlement amiable (règlement informel, médiation, transaction, etc.), soit en soutenant une démarche de sanction administrative (saisine des autorités aux fins de poursuites disciplinaires ou de sanction administrative), ou judiciaire (dénonciation de certaines infractions au ministère public, présentation d’observations devant les juridictions).
 
@@ -4927,7 +4784,6 @@ La répartition prévisionnelle des dépenses pour 2015 se décline comme suit :
 -2,8 M€ en AE et 2,8 M€ en CP soit 20,88 % des CP 2015, consacrés aux gratifications des stagiaires, aux frais de justice, au remboursement de personnels de droit privé issus de la CPAM et de la CAF mis à disposition, aux indemnités des délégués territoriaux et thématiques, ainsi qu’au programme JADE (jeunes ambassadeurs des droits de l’enfant).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 10 Haute autorité pour la transparence de la vie publique
 
@@ -4963,7 +4819,6 @@ L’écart entre les autorisations d’engagement et les crédits de paiement s�
 - 0,2 M€ en AE et CP au titre des dépenses informatiques (achat d’équipements informatiques, développement d’un applicatif métier et d’un site en ligne).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 151 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5012,7 +4867,6 @@ P129 Coordination du travail gouvernemental
 Le programme 308 bénéficie d’une partie des déversements des différentes actions de soutien du programme 129.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLF 2015 -->
 
 <!-- tableau id=p152-t157 pages=152 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5069,7 +4923,6 @@ Le programme 308 « Protection des droits et libertés » est en matière de com
 La nature des crédits issus du programme 129 inclut la masse salariale (titre 2) et les crédits de fonctionnement (hors titre 2). Les crédits sont déversés via une clé ETPT sur les actions de politiques publiques suivantes : - action 5 du programme 308 : Contrôleur général des lieux de privation de liberté ; - action 6 du programme 308 : Commission d’accès aux documents administratifs, Comité consultatif national d’éthique, Commission nationale consultative des droits de l’homme ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 153 -->
 
 -action 7 du programme 308 : Commission nationale de contrôle des interceptions de sécurité, Commission consultative du secret de la défense nationale. Les autres actions du programme 308 ne sont pas concernées par la comptabilité d’analyse des coûts car ces actions de politiques publiques portent en leur sein les crédits de soutien. Il s’agit : - de la Commission nationale de l’informatique et des libertés (action 02) ; - du Conseil supérieur de l’audiovisuel (action 3) - du Défenseur des droits (action 9). - de la Haute autorité pour la transparence de la vie publique (action 10).
 
@@ -5086,7 +4939,6 @@ Le déversement au profit du P308 concerne 3 de ses actions. Les actions 5 et 6 
 L’écart entre les crédits directs et les crédits complets s’élève à 2,5% au PLF 2015, soit en légère diminution par rapport à celui du PLF 2014 (3,6%).
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 333 -->
 
 # Moyens mutualisés des administrations déconcentrées
 
@@ -5105,7 +4957,6 @@ L’écart entre les crédits directs et les crédits complets s’élève à 2,
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Moyens mutualisés des administrations déconcentrées Programme n° 333 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5128,7 +4979,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 - une direction départementale de la cohésion sociale et une direction départementale de la protection des populations (schéma à trois directions). Cette organisation a contribué à simplifier les démarches des usagers en organisant les administrations de l’État autour de trois fonctions clairement identifiées : le développement des territoires, la cohésion sociale et la protection des populations (alimentation, consommation, protection des consommateurs). Sous l’autorité du préfet, elle a permis la création de synergies entre les services et rendu possible le regroupement des implantations des services déconcentrés. Elle a également favorisé la mise en commun des moyens d’administration générale. Le troisième comité interministériel pour la modernisation de l’action publique (CIMAP) avait conforté et renforcé le rôle de l’administration territoriale de l’État, rappelant que, pour l’exercice de certaines missions, le niveau départemental devait rester le niveau de référence et que la présence de l’État dans ce cadre ne devait pas se limiter aux fonctions régaliennes.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées PROJET ANNUEL DE PERFORMANCES Programme n° 333 157 -->
 
 Le renforcement du rôle des préfets et la mise en place de nouveaux outils de coordination interministérielle et de mutualisation territoriale constituent à ce titre une nouvelle étape de la déconcentration. Le Gouvernement a fait le choix de concentrer les énergies sur la rénovation du pilotage et du fonctionnement de l’administration déconcentrée, plutôt que d’engager une nouvelle réorganisation structurelle alors que les précédentes n’ont pas encore été assimilées. Le programme 333 constitue un outil de cette volonté politique. Par ailleurs, le programme 333 participe également de la volonté du Président de la République qui a appelé, le 28 mars 2013, à une accélération de l’action de simplification. Cette action (évolution des normes, simplification des démarches, numérisation, etc.) s’accompagne d’une nouvelle ambition en matière de relation entre administration et usagers. C’est pourquoi le programme ministériel de modernisation et de simplification (PMMS) des services du Premier ministre a mis l’accent sur la relation de service en DDI. L’amélioration de la relation de service en directions départementales interministérielles comprend, d’une part, l’accueil proprement dit et, d’autre part, la qualité de la prestation délivrée à l’usager. Des actions sont engagées dans ce sens (meilleure qualité de l’information, meilleur taux de réponse aux questions, baisse du temps d’attente lors de l’accueil physique et au téléphone, amélioration de l’information délivrée aux usagers au niveau local, fin de l’hétérogénéité ou de la redondance des informations). Simplifier et moderniser l’action publique vise également à rendre le meilleur service au meilleur coût. Au-delà des efforts d’amélioration continue engagés dans les administrations publiques impactant les DDI, plusieurs chantiers de gestion et d’organisation financière ont été lancés impactant la gestion du programme 333 (Cf. CIMAP du 18 décembre 2013 annonçant de nouvelles ambitions notamment dans le cadre de l’optimisation de la fonction financière de l’État et la modernisation de la politique immobilière). Le conseil des ministres du 2 juillet 2014 marquant le lancement d’une nouvelle étape de la réforme de l’État, a été l’occasion pour le Premier ministre de préciser qu’à l’échelon départemental, l’État verra ses responsabilités régaliennes et opérationnelles confortées dans son rôle de proximité vis-à-vis de l’usager et continuera de veiller à la cohésion sociale et territoriale en offrant un accès rapide à tous les services publics. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5145,7 +4995,6 @@ Le renforcement du rôle des préfets et la mise en place de nouveaux outils de 
 ### INDICATEUR 2.1 Taux de féminisation des postes de direction
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5179,7 +5028,6 @@ Sources des données : Depuis 2012, les données sont fournies : - par la direct
 - Dénominateur : nombre de postes de travail bureautique des DDI. Le nombre de postes de travail bureautique (PC fixes et portables) est recensé en fin d’année N.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 Moyens mutualisés des administrations déconcentrées 159 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5224,7 +5072,6 @@ Les prévisions d’évolution de l’indicateur étaient basées sur l’hypoth
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Précisions méthodologiques
 
@@ -5247,7 +5094,6 @@ L’enquête REATE  réalisée en février 2014 a permis d’établir les surfac
 L’article 1er de la Constitution de 1958 prévoit, en son 2ème alinéa, que : « La loi favorise l’égal accès des femmes et des hommes aux mandats électoraux et fonctions électives, ainsi qu’aux responsabilités professionnelles et sociales. » Sur ce fondement juridique, les employeurs publics comme les employeurs privés ont un devoir d’exemplarité en matière d’égalité professionnelle entre les femmes et les hommes. Dans ce cadre, le Gouvernement préconise une approche intégrée de la question de l’égalité entre les femmes et les hommes, c'est-à-dire la prise en compte de ce sujet à tous les niveaux et dans toutes les réformes relatives à la fonction publique en mesurant leur impact en termes d’égalité professionnelle. Une étape majeure a été franchie en matière d'égalité professionnelle dans la fonction publique le 8 mars 2013, avec la signature d’un accord entre le Premier ministre, la ministre chargée de l’égalité femmes-hommes et l'ensemble des organisations syndicales représentatives et des employeurs de la fonction publique.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 Moyens mutualisés des administrations déconcentrées 161 -->
 
 ### INDICATEUR 2.1 : Taux de féminisation des postes de direction
 
@@ -5268,7 +5114,6 @@ Sources des données : DSAF/SDPSD/bureau de la gestion des emplois déconcentré
 Cet indicateur est suivi depuis la création des directions départementales interministérielles. Il porte sur une population totale de 550 postes dont 75 environ sont renouvelés annuellement. La progression de l’indicateur de 2% par an entre 2013 et 2014 se vérifie par une politique de la parité homme femme sur les emplois de directeur engagée par la DSAF. La progression de cet indicateur à hauteur de 33 % en 2015 puis à 35 % en 2017 constitue donc un objectif ambitieux pour 2015 et 2017. Cet indicateur repose notamment sur un travail portant sur les viviers de candidates et sur le processus de nomination lui-même.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5297,7 +5142,6 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 333 Moyens mutualisés des administrations déconcentrées 163 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5324,7 +5168,6 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p164-t237 pages=164 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5345,7 +5188,6 @@ Cet indicateur est suivi depuis la création des directions départementales int
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 165 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5383,7 +5225,6 @@ Précisions méthodologiques
 Pour 2015, le plafond d’emplois du programme « Moyens mutualisés des administrations déconcentrées » s’élève à 837 ETPT et résulte des éléments suivants par rapport à 2014 : -3 ETPT, compte tenu de l’effet année pleine du schéma d’emploi de 2014 (effet sur 2015 : -1 ETPT) et de la réalisation du schéma d’emploi de 2015 (effet en 2015 : -2 ETPT). Ces 837 emplois, dont 796 agents titulaires et 41 agents contractuels, représentent respectivement 95 % et 5 % de l’effectif total. Ils sont répartis comme suit :
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Le montant des dépenses figurant dans la colonne « demandés pour 2015 » du tableau « dépenses de personnel » ne prend pas en compte les dépenses de CAS pensions ainsi que les dépenses hors PSOP. Les dépenses de personnels du programme 333 s’élèvent à 106 452 621 € :
 
@@ -5425,7 +5266,6 @@ Les sorties prévues correspondent au schéma d’emploi de -3 ETP ayant un impa
 Les agents affectés dans les administrations déconcentrées gérées par le programme 333 étant majoritairement sous statut d’emploi ou en position normale d’activité, les primo-recrutements sont comptabilisés au niveau des programmes d’origine de ces agents et ne sont donc pas identifiés dans le tableau ci-dessus.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 167 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5463,7 +5303,6 @@ Le programme 333 (action 03) regroupe depuis 2013 les emplois déconcentrés des
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p168-t160 pages=168 -->
 - **Titre** : Ventilation des crédits par catégorie de dépenses – Plafond 2015
@@ -5511,7 +5350,6 @@ Le programme 333 (action 03) regroupe depuis 2013 les emplois déconcentrés des
 La prévision d’exécution 2015 hors CAS Pensions s’élève à 78 918 860 €. L’impact du schéma d’emplois de l’année n-1 (-71 687 €) correspond à l’effet extension année pleine de la suppression de 3 ETP intervenue en 2014 (-1 ETPT). Le schéma d’emplois de l’année n se traduit quant à lui par une baisse de 2 ETPT (-109 943 €). Le montant des mesures catégorielles s’élève à 200 000 €. Enfin, le GVT solde est estimé à 300 000 €.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 169 -->
 
 <!-- tableau id=p169-t135 pages=169 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5573,7 +5411,6 @@ Le montant de la contribution employeur au compte d'affectation spéciale des pe
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du programme « Moyens mutualisés des administrations déconcentrées » est estimé à 2 000 000 € pour 2015.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### FNAL
 
@@ -5612,7 +5449,6 @@ Le montant global des prestations sociales relatives au programme « Moyens mutu
 Le montant global de l’action sociale relative au programme « Moyens mutualisés des administrations déconcentrées » s’élève à 250 000 €. Les principaux postes de ces dépenses sont les suivants : la restauration (113 750 €) et la médecine de prévention (136 250 €).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 171 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5655,7 +5491,6 @@ Le montant prévisionnel des engagements restants à couvrir au 31 décembre 201
 - 12,2 M€ de dépenses de fonctionnement courant liées à des contrats pluriannuels (location-bail, contrat de maintenance, etc.), dont 9,3 M€ seront couverts en 2015.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5687,7 +5522,6 @@ L’action n°01 du programme regroupe les moyens de fonctionnement courant des 
 Les crédits de titre 3 de l’action 01 s’élèvent à 77,7 M€ en AE et en CP, soit 86,4 % des crédits affectés à cette action.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 173 -->
 
 Les dépenses de l’action 01 correspondent aux postes suivants :
 
@@ -5706,7 +5540,6 @@ Les dépenses de l’action 01 correspondent aux postes suivants :
 - les frais de déplacement : 8 M€, soit 10,3 % de la dépense consacrée au fonctionnement. Ce poste de dépenses subit une légère baisse au regard de la prévision pour l’année 2014 (8,3 M€). Toutefois, malgré le déploiement de systèmes de visioconférence, l’augmentation des coûts de transports et d’hébergement ne permet pas une diminution importante de ces dépenses.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - la bureautique, les moyens d’impression et l’informatique : 7,5 M€ soit 9,6% des crédits de fonctionnement de l’action 01. Ce panier de dépenses intègre les équipements bureautiques, les moyens d’impression, les dépenses liées aux infrastructures et exploitation des serveurs. La mise en œuvre prévue en 2015 d’un marché mutualisé pour la maintenance des équipements génèrera une baisse des coûts à ce titre. Les dépenses de moyens d’impression ne font plus l’objet de diminution significative, les marchés mutualisés ayant été mis en place durant les années antérieures. Toutefois, des mises en œuvre de mutualisation de matériel se poursuivent. Les crédits relatifs au renouvellement du parc informatique figurent dans la rubrique « dépenses d’investissement ».
 
@@ -5735,7 +5568,6 @@ Les dépenses d’investissement concernent principalement le renouvellement du 
 - les équipements téléphoniques et informatiques : 3,5 M€ Sur les équipements de téléphonie et internet, l’évolution des technologies liées aux télécommunications engendre des renouvellements de matériel, tels les autocommutateurs. La prévision s’élève à 1 M€. Sur la partie informatique, 2,5 M€ sont prévus pour garantir le renouvellement régulier du parc informatique nécessaire au bon fonctionnement des services.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 175 -->
 
 ### ACTION n° 02 Loyers et charges immobilières des administrations déconcentrées
 
@@ -5767,7 +5599,6 @@ Les crédits de l’action 02 couvrent les dépenses immobilières de l’État 
 - le transfert au siège de la DREAL de Haute-Loire du SEADR (service économie agricole), libérant un site soumis à loyer externe. 22 agents sont concernés par cette opération. La baisse des crédits destinés aux loyers en 2015 provient essentiellement de l’effet en année pleine des économies générées par les opérations de rationalisation immobilière engagées antérieurement. En effet, les regroupements de services, issus de la RéATE, ont été largement mis en œuvre depuis 2010. Une pause est observée sur l’année 2015, les abandons de sites prévus traduisant l’aboutissement des opérations engagées en 2013 et 2014. De nouveaux regroupements sont toutefois à l’étude pour les années à venir.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p176-t149 pages=176 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5792,7 +5623,6 @@ Les dépenses prises en charge au titre de cette action couvrent l’ensemble de
 - Loyers budgétaires : 141,7 M€ en AE et en CP. La diminution des crédits par rapport au projet de loi de finances pour 2014 (-8,4 M€) s’explique essentiellement par l’effet en année pleine de l’abandon de sites liés à des regroupements de services. Concernant les autres dépenses immobilières : Les crédits s’élèvent à 114,1 M€ en AE et en CP. Ils représentent 32,7 % des crédits de l’action 02 en CP.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 177 -->
 
 Ces crédits sont dédiés aux « autres dépenses immobilières » et sont ainsi répartis :
 
@@ -5828,7 +5658,6 @@ Ces crédits sont dédiés aux « autres dépenses immobilières » et sont ains
 Les éléments d’analyse concernant les effectifs de l’action 03 « Emplois déconcentrés des services du Premier ministre » figurent dans la partie « Dépenses de personnel » transverse au programme.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLF 2015 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5917,7 +5746,6 @@ ECONOMIE ET FINANCES
 Le programme 333 est un programme de soutien des administrations déconcentrées et a donc vocation à être déversé vers les programmes portants les politiques publiques soutenues par les administrations locales concernées. Sont maintenus à titre subsidiaire sur ce programme un déversement de crédits du programme 129 correspondant aux crédits de masse salariale des personnels dédiés au pilotage et au support des administrations déconcentrées.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées ANALYSE DES COÛTS Programme n° 333 179 -->
 
 <!-- tableau id=p179-t157 pages=179 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5975,7 +5803,6 @@ Le programme 333 est un programme de soutien des administrations déconcentrées
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLF 2015 -->
 
 <!-- tableau id=p180-t123 pages=180 -->
 - **Unité** : (en milliers d’euros)
@@ -6020,7 +5847,6 @@ L’intégralité des crédits du programme 333 a vocation à être déversée v
 Pour le projet de loi de finances 2015, la méthodologie n’a pas évolué.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2015 Moyens mutualisés des administrations déconcentrées ANALYSE DES COÛTS Programme n° 333 181 -->
 
 ### ANALYSE DES ÉCARTS
 

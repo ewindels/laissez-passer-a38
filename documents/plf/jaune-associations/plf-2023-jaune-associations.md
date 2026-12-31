@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -77,7 +76,6 @@ D’autre part, la liste des crédits attribués diffusée dans un format élect
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 7 -->
 
 # Orientations stratégiques
 
@@ -108,7 +106,6 @@ Au-delà des mesures spécifiques du plan de relance, les associations peuvent b
 Enfin, les bénévoles méritent une reconnaissance de tous les instants. Le ministère mettra ainsi en avant les associations et les bénévoles lors des journées mondiales et à l’occasion des Jeux Olympiques et Paralympiques de Paris 2024.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 ## Analyse statistique de l’effort financier de l’État en faveur des associations
 
@@ -144,7 +141,6 @@ Plus de 70 % des versements aux associations au niveau des programmes sont des 
 *Ce total ne comprend pas les versements couverts par les secrets protégés par la loi. Il ne comprends pas, pour le programme 163, un versement de 38 560 602,00 € au fonds de coopération de la jeunesse et de l’éducation populaire (SIRET 784362493 00024) qui finance des emplois occupés par des jeunes dans de nombreuses associations. Le détail des bénéficiaires associatifs finaux était incorporé à la liste des rapports antérieurs. Enfin, le total ne comprend pas, pour le programme 163, un versement de 2 114 860,00 € à l’office franco québécois pour la jeunesse (SRET 784719239 00021).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 9 -->
 
 <!-- tableau id=p009-t166 pages=9 -->
 - **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
@@ -168,7 +164,6 @@ Plus de 70 % des versements aux associations au niveau des programmes sont des 
 Près des trois quarts (72,5 %) de l’ensemble des versements aux associations au niveau des programmes (74 362 sur 102 619) sont constitués de montants inférieurs à 20 k€. Le montant de ces versements aux associations au niveau des programmes compte pour 3,5 % dans le montant total des versements aux associations. À l’opposé, 9,8 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 k€ (3,4 % sont mêmes constituées de montants supérieurs ou égaux à 500 k€) et représentent 89,1 % du montant total des versements aux associations au niveau des programmes (75,2 % pour les versements supérieurs ou égaux à 500 k€). La part des versements de subventions dont le montant est inférieur à 20  k€ est un peu plus faible (68 %) et 12 % des versements de subventions sont supérieurs ou égaux à 100 k€. Le montant moyen des versements de subventions (109 100 €) est ainsi légèrement supérieur à celui de l’ensemble des versements (102 700 €).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 <!-- tableau id=p010-t574 pages=10-11 -->
 - **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
@@ -212,10 +207,8 @@ Près des trois quarts (72,5 %) de l’ensemble des versements aux associations
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 La segmentation des versements par mission du budget de l’État, ainsi qu’aux programmes budgétaires correspondants, témoigne de leur articulation avec les politiques publiques mises en œuvre. Leur classement par ministère n’a pas été retenu dans la mesure où les changements de périmètres ministériels compliquent la lecture des données.
 
@@ -234,7 +227,6 @@ L’Île-de-France est le territoire qui perçoit le plus, aussi bien en ce qui 
 Toutefois, ces résultats doivent être relativisés car la localisation des subventions est issue des données administratives des associations. Ceci ne présage pas toujours que l’utilisation des fonds y est également localisée. Globalement, les versements sont principalement localisés au lieu du siège social. Elle dépend en réalité du territoire où l’association exerce son activité qui peut être bien plus large que le département ou la région du siège social. Ainsi, certaines associations, notamment parmi les plus subventionnées, disposent de leur siège social en région Île-de-France alors que leurs activités se déroulent sur l’ensemble du territoire national, voire au-delà.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 13 -->
 
 ## Fonds pour le développement de la vie associative
 
@@ -251,7 +243,6 @@ Le fonds pour le développement de la vie associative (FDVA) accompagne financi�
 S’agissant de la formation des bénévoles, la répartition par secteur associatif des 1  970 associations soutenues est la suivante :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 La répartition géographique est la suivante :
 
@@ -262,14 +253,12 @@ Du fait que les services de la région Bretagne s’appuient sur un autre télé
 La répartition des secteurs n’est pas disponible pour les trois départements du Grand Est (Bas-Rhin, Haut-Rhin, Moselle) relevant du code local compte tenu de l’absence de numéro RNA permettant de rattacher l’association à un objet social et un secteur.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 15 -->
 
 Par voie de conséquence, les données sectorielles régionales, pour le volet régional Formations, ne sont pas disponibles en l’absence des données pour les trois départements susvisés.
 
 S’agissant du fonctionnement général d’une association ou de la mise en œuvre de projets ou d’activités qu’une association a créés dans le cadre du développement de nouveaux services à la population, la répartition par secteur associatif des 13 376 associations soutenues est la suivante :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 La répartition géographique est la suivante :
 
@@ -282,7 +271,6 @@ La répartition des secteurs n’est pas disponible pour les trois départements
 Par voie de conséquence, les données sectorielles ne sont pas disponibles en l’absence des données pour les trois départements susvisés, s’agissant du volet fonctionnement-innovation.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 17 -->
 
 ## Liste des dépenses fiscales relatives aux associations
 
@@ -320,10 +308,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 21 -->
 
 # Politiques ministérielles de subventionnement
 
@@ -362,7 +348,6 @@ Le ministère des Armées contribue au financement des associations à travers d
 Les crédits contribuant au financement des associations concernées relèvent depuis 2022 du programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens entre la Nation et son armée ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 ### Programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation »
 
@@ -409,7 +394,6 @@ Le montant des crédits attribués aux associations sur le périmètre du progra
 Les associations bénéficiaires de ces subventions œuvrent dans des domaines divers tels que l’action sociale, l’entraide professionnelle ou le développement culturel. Le montant des subventions versées via le fonds pour les restructurations de la défense (FRED) s’élève à 0,1 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 23 -->
 
 ## Cohésion des territoires et relations avec les collectivités territoriales
 
@@ -446,7 +430,6 @@ Le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP)
 Le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) a été créé en 1964 sous la forme d’une association loi 1901. Ce fonds a pour principal but de faciliter la rétribution de personnels permanents employés par des associations. Les subventions accordées dans ce cadre permettent de pérenniser un projet dont la réalisation nécessite l’emploi d’un salarié.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 L’article 19 de la loi n° 2006-586 du 23 mai 2006 relative au volontariat associatif et à l’engagement éducatif autorise le FONJEP à intervenir pour le compte de l’État, des collectivités territoriales et de leurs établissements publics, en procédant au versement des subventions destinées au financement de la rémunération de personnels d’associations.
 
@@ -487,7 +470,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 - assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 25 -->
 
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité du directeur général des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs.
 
@@ -508,7 +490,6 @@ Le programme 177 permet le financement de subventions aux associations et têtes
 Les associations constituent des partenaires essentiels pour la mise en œuvre des politiques publiques incombant au ministère de la Culture. La souplesse de la loi de 1901 se prête particulièrement à la multiplicité des missions d’intérêt général dont le ministère a la charge : démocratisation, médiation, promotion de la culture de proximité, mise en valeur des patrimoines sous toutes leurs formes, spectacle vivant, promotion des arts plastiques, vitalité du pluralisme, en particulier radiophonique, autant de domaines dans lesquels l’association est une forme répandue, voire majoritaire, d’organisation. L’effort financier du ministère envers les associations se déploie donc sur deux axes complémentaires : aide structurelle de celles qui concourent de manière pérenne aux missions du ministère, aide ponctuelle sur projet à celles qui sont les plus innovantes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 ## Économie, finances et souveraineté industrielle et numérique
 
@@ -543,7 +524,6 @@ Les subventions allouées aux associations de consommateurs s’inscrivent dans 
 Sont définies comme relevant du service d’intérêt économique général assuré par les associations de consommateurs les actions visant à l’organisation de l’accueil des consommateurs, l’activité de traitement amiable des réclamations et de participation aux modes alternatifs de règlement amiable des litiges, l’activité de communication externe, à l’exclusion d’une activité commerciale de presse.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 27 -->
 
 Par ailleurs, le dispositif de répartition par les associations nationales des subventions destinées aux associations locales qui leur sont affiliées leur permet de mieux structurer leur fonctionnement et l’animation de leur réseau.
 
@@ -576,7 +556,6 @@ Les autres subventions les plus importantes versées au titre du programme 192 c
 En 2021, le MACP a accordé des subventions à des associations conformément au titre 1 er du décret n° 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des personnels de l’État. Dans ce cadre, le ministère subventionne des associations dont la vocation est d’améliorer la qualité de vie des agents et de leurs familles notamment dans les domaines de la restauration, des loisirs de la culture, du handicap et du conseil lié aux problématiques de logement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 Le subventionnement de ces associations s’accompagne de conventions d’objectifs et de moyens définissant pour chaque association les objectifs et les indicateurs ainsi que les moyens financiers humains et matériels qui leur sont accordés.
 
@@ -615,7 +594,6 @@ Le programme 163 « Jeunesse et vie associative » soutient également les act
 Le fond de développement de la vie associative (FDVA) permet à l’État d’être présent aux côtés des toutes petites associations de tout secteur en lien avec les priorités déterminées par la gouvernance locale du fonds. Avec plus de 14 000 subventions par an et près de 55 M€ en 2021, ces crédits sont répartis entre le volet « Formation des bénévoles » à hauteur de 8 M€ et le volet « Fonctionnement et innovations » à hauteur de 47 M€ dont 20 M€ sur fonds de concours.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 29 -->
 
 En outre, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux. Le total de ces mesures, rattachées au programme 163, est estimé à plus de 2 Md€ en 2021.
 
@@ -632,7 +610,6 @@ Aux termes de l’article L811-3 du code de l’éducation, les premières sièg
 Les relations partenariales entre le MESRI et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l'action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (Cifre).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 ## Europe et affaires étrangères
 
@@ -663,7 +640,6 @@ Pour le BOP-CAJC, les versements effectués correspondent à des règlements au 
 Le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation est chargé de concevoir, au plan national, les politiques de prévention de la délinquance et de prévention de la radicalisation. Il coordonne l’animation des réseaux des services déconcentrés de l’État, interministériel et européen, et des grands réseaux associatifs dans la déclinaison de ces deux politiques publiques au plan territorial.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 31 -->
 
 Pour éviter de porter atteinte à la sécurité publique, ainsi qu’à la sécurité des personnes concernées, les associations qui bénéficient de ces versements ont été retirées de la liste pour un total de 1 858 699,00 €.
 
@@ -698,7 +674,6 @@ Programme 107 « Administration pénitentiaire » : la direction de l’administ
 À ce titre, la DAP organise des réunions en présence de l’ensemble des associations en vue d’échanger sur différentes thématiques ou questionnements des associations. Par ailleurs, la DAP associe ces structures à différents groupes de travail (amélioration des relations des personnes détenues avec leur famille, lutte contre la pauvreté, développement de lieux d’hébergement, accompagnement des personnes bénéficiant d’un aménagement de peine pour raison médicale, statut des intervenants, modalités d’intervention du secteur associatif au sein des établissements pénitentiaires, etc).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 Programme 166 « Justice judiciaire » : la direction des services judiciaires (DSJ) verse notamment des subventions au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France.
 
@@ -727,7 +702,6 @@ Pour l’essentiel, les subventions aux associations allouées par le ministère
 Parallèlement, les contextes socio-économiques des outre-mer accentuent certains phénomènes de marginalisation sociale, qui rendent particulièrement nécessaire le renforcement des actions menées en direction des associations dans le domaine sanitaire et social, en complémentarité avec les politiques menées par les autres ministères concernés. En outre, dans les collectivités territoriales d’outre-mer, où les jeunes représentent une part sensiblement plus importante de la population qu’en France hexagonale, le sport, la culture et l’éducation contribuent fortement au lien social et constituent des secteurs pour lesquels les outre-mer possèdent des atouts spécifiques (sportifs de haut niveau ; diversité culturelle) qu’il convient de soutenir à travers l’aide au milieu associatif local, l’organisation d’événements fédérateurs, ou la participation à des événements nationaux ou internationaux.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 33 -->
 
 ## Services du Premier ministre
 
@@ -760,7 +734,6 @@ Le programme 304 subventionne des associations et fédérations œuvrant dans le
 - Protection des enfants, des jeunes et des familles vulnérables.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2023 -->
 
 ## Transition écologique et cohésion des territoires
 
@@ -773,7 +746,6 @@ Nombre de ces associations sont présentes au sein d’instances consultatives n
 Les crédits sont également attribués aux associations de la société civile qui, par le contact qu’elles sont en mesure d’établir avec les citoyens, présentent un intérêt avéré pour le ministère, en ce qu’elles contribuent efficacement à un débat public ouvert et de qualité dans le domaine de la transition écologique et énergétique. Enfin, des subventions sont accordées afin de consolider les fédérations et associations qui contribuent à une meilleure coordination du tissu associatif environnemental et à la formation des bénévoles.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués 35 -->
 
 # Description de la liste des crédits attribués
 
@@ -798,7 +770,6 @@ L’administration utilise le service public des données de référence prévu 
 Les établissements situés dans les collectivités d'outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués PLF 2023 -->
 
 <!-- tableau id=p036-t138 pages=36 -->
 - **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite

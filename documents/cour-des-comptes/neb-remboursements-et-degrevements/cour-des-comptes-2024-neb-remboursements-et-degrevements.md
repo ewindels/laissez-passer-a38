@@ -74,7 +74,6 @@ Sur le programme 201, l’écart à la LFI s’explique par le montant élevé d
 [^1]: 1 Soit respectivement 146,523 Md€ en 2024, dont 141,568 Md€ pour les remboursements et dégrèvements d’impôts d’État et 4,955 Md€ pour les remboursements et dégrèvements d’impôts locaux 2 Cour des comptes, Gérer mes biens immobiliers : une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État, janvier 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les montants des écarts entre la réalisation 2024 et la LFI 2024 varient fortement par sous-actions. Ils sont positifs pour 16 sous-actions (pour un total de 13,2 Md€) et négatifs pour 9 sous-actions (pour un total de 7,2 Md€). En valeur absolue, ils sont supérieurs à 500 M€ pour 10 sous-actions. Ils se compensent en partie lorsqu’ils sont agrégés au niveau des actions,  des programmes et de la mission. Leurs montants interrogent la méthode de prévision utilisée par l’administration.
 
@@ -119,7 +118,6 @@ Les dépenses de personnel liées à la gestion des dépenses de la mission ne s
 [^3]: 3 Les recettes fiscales brutes sont de 467,248 Md€ en 2024 et estimées à 500,3 Md€ en 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : les dépenses de la mission par programme - exécution 2024 (en M€)
 
@@ -219,7 +217,6 @@ In fine, les restitutions d’IS s’élèvent à 18 Md€, soit 0,5 Md€ au-de
 Les restitutions de TVA ont été revues en baisse en cours d’année (- 3,7 Md€ entre la LFI et la LFG). Si l’évolution des demandes de remboursement de crédit de TVA (RCTVA), est demeurée à +4 % entre la LFI et la LFG, l’observation en cours d’année de délais de traitement des demandes de RCTVA par les services plus importants que prévu initialement a conduit à réviser à la baisse en LFG les rythmes de traitement des demandes, induisant une réduction de la prévision de remboursements. L’impact budgétaire des remboursements de TVA est finalement inférieur de 0,3 Md€ aux dernières prévisions de LFG, en raison d’un rythme de traitement des demandes moins rapide qu’anticipé.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En ce qui concerne, les remboursements d’impôts sur le revenu, leur montant a été révisée de +1,5 Md€ entre la LFI et la LFG pour prendre en compte les données de restitutions de solde disponibles à la 3ème émission d’impôt sur le revenu. Cette hausse de restitutions de prélèvement à la source est liée au faible dynamisme des revenus réels imposables. Au final, ces remboursements ont été très proches de ceux prévus en LFG.
 
@@ -300,7 +297,6 @@ Les révisions entre la LFI et la LFG sur l’action gestion des produits de l�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Source : DGFiP
 
@@ -355,7 +351,6 @@ Après une croissance modérée entre 2021 et 2022 (+ 1,8 %), les remboursements
 L’exécution 2024 a été supérieure de 6,8 Md€ à l’exécution 2023 pour 18 sous-actions et inférieure de 2,7 Md€ à l’exécution 2023 pour 7 autres sous-actions, ce qui amène à s’interroger sur les méthodes de prévisions déployées par l’administration fiscale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t138 pages=20 -->
 - **Titre** : Tableau n° 9 :  écarts entre l’exécution 2024 et 2023 par sous-actions (M€)
@@ -427,7 +422,6 @@ Concernant les remboursements d’impôt sur le revenu, leur hausse de 1,1 Md€
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Les remboursements en lien avec les politiques publiques en repli
 
@@ -493,7 +487,6 @@ Les remboursements et dégrèvements de l’action gestion des produits de l’�
 Après une baisse importante en 2022, conséquence du contrecoup de l’octroi en 2021 de dégrèvements exceptionnels pour corriger des erreurs déclaratives, les remboursements et dégrèvements d’IR se sont stabilisés en 2023 avant d’augmenter à nouveau en 2024 (+ 1,3 Md€ par rapport à 2023). Les dépenses liées à des contentieux sur l’IS augmentent également. En revanche, les dégrèvements de TVA diminuent.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : dépenses de l’action « gestion des produits de l’État »
 
@@ -560,7 +553,6 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 5 Md€ en 2
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Source : DGFiP
 
@@ -629,7 +621,6 @@ Source : Cour des comptes
 [^9]: 9 Le PIB pour 2024 est estimé à 2 925,6 Md€. 10 Le montant des recettes fiscales butes est de 467,248 Md€ en 2024. Il était de 69,4 Md€ en 2005.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Lorsqu’on limite l’analyse aux remboursements et dégrèvements d’impôts d’État, ils atteignent 30,3 % des recettes fiscales brutes.
 
@@ -694,7 +685,6 @@ Les remboursements d’impôt sur les sociétés, liés à la mécanique de l’
 [^12]: 12 Voir page 37 de la Communication à la commission des finances de l’Assemblée nationale de janvier 2025 sur le bilan des réformes récentes des impôts locaux et de conséquences pour leurs parties prenantes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les remboursements d’impôts liés à des politiques publiques devraient s’accroître sous l’effet de la montée en charge du dispositif de contemporanéisation du crédit d’impôt sur le revenu services à la personne.
 
@@ -741,7 +731,6 @@ Depuis dix ans, cet indicateur évolue dans une fourchette étroite (entre 88 % 
 [^13]: 13 Etudes budgétaires publiées sur impots.gouv.fr ; situations mensuelles de l’Etat publiées sur economie.gouv.fr ; cahier statistique annexé au rapport annuel d’activité de la DGFiP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution des valeurs de l’indicateur 1.1 du programme 200
 
@@ -835,7 +824,6 @@ Ces travaux pourraient être la première phase d’un projet plus ambiteux visa
 ## Annexes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -859,7 +847,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t096 pages=40 -->
 |  |  | délivrer une information exhaustive sur les montants contestés au travers des réclamations contentieuses, ni d'anticiper le quantum qui fera l'objet d'un dégrèvement. Enfin, il paraîtrait extrêmement délicat d’établir un calendrier détaillant les périodes au cours desquelles les dégrèvements seraient exécutés ». |  |  |

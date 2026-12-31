@@ -89,7 +89,6 @@ Sénatrice
 (1) Cette commission est composée de : Mme Catherine Deroche, présidente ; Mme Élisabeth Doineau, rapporteure générale ; M. Philippe Mouiller, Mme Chantal Deseyne, MM. Alain Milon, Bernard Jomier, Mme Monique Lubin, MM. Olivier Henno, Martin Lévrier, Mmes Laurence Cohen, Véronique Guillotin, M. Daniel Chasseing, Mme Raymonde Poncet Monge, vice-présidents ; Mmes Florence Lassarade, Frédérique Puissat, M. Jean Sol, Mmes Corinne Féret, Jocelyne Guidez, secrétaires ; Mme Cathy Apourceau-Poly, M. Stéphane Artano, Mme Christine Bonfanti-Dossat, MM. Bernard Bonne, Laurent Burgoa, Jean-Noël Cardoux, Mmes Catherine Conconne, Annie Delmont-Koropoulis, Brigitte Devésa, MM. Alain Duffourg, Jean-Luc Fichet, Mmes Frédérique Gerbaud, Pascale Gruny, M. Xavier Iacovelli, Mmes Corinne Imbert, Annick Jacquemet, Victoire Jasmin, Annie Le Houerou, Viviane Malet, Colette Mélot, Michelle Meunier, Brigitte Micouleau, Annick Petrus, Émilienne Poumirol, Catherine Procaccia, Daphné Ract-Madoux, Marie-Pierre Richer, Laurence Rossignol, M. René-Paul Savary, Mme Nadia Sollogoub, MM. Dominique Théophile, Jean-Marie Vanlerenberghe, Mme Mélanie Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 ##### SOMMAIRE
 
@@ -102,7 +101,6 @@ EXAMEN EN COMMISSION ...........................................................
 RAPPORT DE LA COUR DES COMPTES .........................................................................29
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 ##### AVANT-PROPOS
 
@@ -119,7 +117,6 @@ Si les constats de la Cour établissent l’intérêt du dispositif dans l’am�
 [^1]: 1 Cnam, Améliorer la qualité du système de santé et maîtriser les dépenses. Propositions de l’Assurance Maladie pour 2023, juillet 2022.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 ###### I. SUPPRIMANT LE RESTE À CHARGE SUR UN PANIER DE SOINS
 
@@ -144,7 +141,6 @@ La constitution des trois paniers 100 % santé a visé à garantir la qualité d
 [^2]: 2 Convention nationale organisant les rapports entre les chirurgiens-dentistes libéraux et l’assurance maladie, approuvée par arrêté du 20 août 2018 et entrée en vigueur le 1er avril 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 Contenu des paniers 100 % santé
 
@@ -175,14 +171,12 @@ Optique (prise en charge tous les deux ans)
 Le plafonnement du prix des équipements 100 % santé, l’augmentation des prises en charge par l’AMO et les organismes complémentaires ont progressivement été mis en place entre le 1er janvier 2019 et le 1er janvier 2021. Dans le secteur de l’optique, le panier 100 % santé est intégralement remboursé depuis le 1er janvier 2020. La convention dentaire de 2018 a prévu l’application échelonnée de plafonds sur les actes prothétiques du panier, tous intégralement remboursés à compter du 1er janvier 2021, en contrepartie d’une revalorisation des actes conservateurs. Enfin, en matière d’aides auditives, le reste à charge sur le panier 100 % santé a été progressivement réduit par l’entrée en vigueur de prix limites de vente et le rehaussement de la prise en charge par l’AMO et les organismes complémentaires, le remboursement étant intégral depuis le 1er janvier 2021.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Calendrier de mise en œuvre de la réforme
 
 Source : Commission des affaires sociales du Sénat
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 B. LE 100 % SANTÉ A PERMIS D’AMÉLIORER L’ACCÈS FINANCIER AUX
 
@@ -205,12 +199,10 @@ Source : Commission des affaires sociales du Sénat, d’après les chiffres de 
 [^3]: 3 Unocam, Baromètre 100 % santé. Principaux résultats de l’année 2021, 5 juillet 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 À cet égard, la Cour souligne que le dispositif, dans le secteur optique, est structurellement différent de ceux mis en place dans les deux autres secteurs : là où le 100 % santé est venu supprimer le reste à charge des assurés sur des prothèses dentaires et aides auditives d’ores et déjà consommées par une partie d’entre eux, il a consisté en optique à introduire une nouvelle gamme de produits, dont la qualité est garantie mais dont le prix est largement inférieur aux équipements jusque-là consommés. Le faible recours au panier sans reste à charge dans ce secteur pourrait être dû tant à la préexistence d’un panier d’équipements plus onéreux qu’aux critères esthétiques des assurés.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 II. LES DIFFICULTÉS CONSTATÉES DANS LE PILOTAGE ÉCONOMIQUE DE LA RÉFORME POURRAIENT ENTRAÎNER DES EFFETS CONTRAIRES À SON OBJET
 
@@ -225,7 +217,6 @@ L’équilibre financier de la réforme, fondé sur la compensation partielle de
 En revanche, sur la même période, les organismes complémentaires font état de dépenses dépassant largement les prévisions : du fait notamment d’économies en optique sensiblement inférieures à celles anticipées, le coût annuel de la réforme pour l’AMC a été très fortement réévalué par la Mutualité française, de 144 M€ à 338 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Dépenses supplémentaires prévisionnelles et réalisées induites par la réforme
 
@@ -244,7 +235,6 @@ INSUFFISANTS
 Au-delà des difficultés liées à l’appréciation de l’équilibre économique de la réforme et de ses incidences sur le secteur de l’AMC, la Cour fait état, dans son rapport, de plusieurs insuffisances dans le suivi et le pilotage du dispositif.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 D’abord, les effets économiques du dispositif sur les trois secteurs demeurent difficilement évaluables et insuffisamment suivis, qu’il s’agisse des professionnels de santé ou des industries productrices des équipements visés par la réforme. La Cour relève, à cet égard, n’avoir pas pu obtenir de données précises et objectivées ni sur l’évolution des revenus, ni sur l’évolution des marges ni, encore, sur l’origine des équipements du 100 % santé. Comme elle l’a affirmé à l’occasion de l’examen du PLFSS pour 2019, la commission des affaires sociales juge nécessaire la mise en place d’un suivi rigoureux, complet et opérationnel de la réforme, visant à évaluer ses effets sur l’accès aux soins et le reste à charge des assurés comme ses incidences économiques sur les secteurs et professionnels de santé concernés.
 
@@ -255,7 +245,6 @@ Ces difficultés de suivi ne permettent pas une conduite fine de la réforme, au
 [^1]: 1 Le seuil a été fixé, pour 2021, à 935 000 aides auditives pour adultes. À fin novembre 2021, 1,38 million d’unités avaient d’ores et déjà été remboursées d’après la Cour.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ###### III. TROIS ANS APRÈS SON ENTRÉE EN VIGUEUR, LE DISPOSITIF
 
@@ -276,7 +265,6 @@ Dans le même objectif d’assurer la visibilité et la promotion du dispositif,
 [^2]: 2 Cnam, op. cit., p. 266.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Enfin, si la loi de financement de la sécurité sociale pour 2021 a rendu obligatoire, à compter du 1er janvier 2022, la pratique du tiers payant intégral par les organismes complémentaires pour les biens des paniers 100 % santé, la Cour relève que le tiers payant était jusque-là assez peu développé dans les secteurs concernés et souligne que des obstacles techniques, organisationnels voire juridiques pourraient empêcher la mise en œuvre de cette obligation. Un cycle de réunions est organisé par le ministère à ce sujet en 2022, dans l’objectif d’établir un cahier des charges techniques. Il doit être l’occasion d’identifier les éventuels obstacles restants comme la manière de les surmonter.
 
@@ -289,12 +277,10 @@ Si les paniers sans reste à charge définis couvrent la majorité des soins ess
 Au-delà du périmètre, la qualité des équipements et actes inclus dans les paniers sans reste à charge et leur adéquation aux avancées techniques et thérapeutiques doit également être évaluée. Ce besoin est particulièrement prégnant dans les secteurs de l’optique et de l’aide auditive, connaissant des innovations fréquentes et susceptibles de rendre les paniers 100 % santé obsolètes si ceux-ci ne s’avèrent pas suffisamment évolutifs. Partiellement assise sur les remontées des industriels et des distributeurs, cette évaluation doit également inclure les retours d’expérience des patients ayant bénéficié d’un dispositif sans reste à charge. Le PLFSS pour 2019 prévoyait d’ailleurs la possibilité d’imposer aux distributeurs ou fabricants de participer à un dispositif d’évaluation comprenant la transmission d’un questionnaire au patient. À cet égard, la Cour relève que les travaux relatifs aux modalités d’évaluation par questionnaire, démarrés en 2018, n’ont toujours pas abouti. Il est désormais nécessaire que ces travaux soient accélérés et contribuent rapidement à l’évaluation de la qualité et de l’attractivité des paniers 100 % santé. La commission des affaires sociales regrette que les travaux relatifs à l’actualisation des paniers de soin ne puissent pas, dès cette année, s’appuyer sur de telles remontées pourtant indispensables.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Enfin, l’opportunité d’une extension du dispositif du 100 % santé à de nouveaux secteurs marqués eux aussi par des restes à charge importants doit être évaluée et débattue. À cet égard, la Cnam a récemment proposé l’extension du dispositif à trois nouveaux secteurs : les prothèses capillaires, marquées par un renoncement aux soins important et une prise en charge limitée aux modèles d’entrée de gamme ; les semelles orthopédiques, pour lesquelles la nomenclature actuelle apparaît inadaptée et laisse aux patients un reste à charge important ; l’orthodontie, enfin, pour laquelle la Cnam évalue le reste à charge des ménages à 23 % de la dépense. Une telle extension du dispositif apparaît risquée à court terme, du fait des difficultés de suivi, de pilotage et d’évaluation relevées par la Cour dans son rapport. Elle nécessiterait, au demeurant, des réformes importantes dans les secteurs considérés (mise à jour de la nomenclature pour les semelles orthopédiques, fixation d’honoraires limites dans l’orthodontie, etc.). Ces perspectives doivent en revanche inciter le gouvernement à mieux déployer et évaluer le dispositif du 100 % santé, afin d’en faire dans les prochaines années un outil efficace et soutenable d’amélioration de l’accès aux soins.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ##### EXAMEN EN COMMISSION
 
@@ -317,7 +303,6 @@ Si j’ai bien lu votre enquête, le bilan ne peut être que provisoire mais je 
 M. François de La Guéronnière, président de section à la Cour des comptes. – Je vous remercie vivement de m’avoir invité à présenter ce rapport de la Cour des comptes sur la réforme du 100 % santé. Je voudrai tout d’abord rappeler le cadre dans lequel cette réforme a été mise en œuvre. Le 100 % santé était une promesse électorale du président de la République formulée durant la campagne de 2017. La réforme ne remet pas en cause l’articulation entre l’assurance maladie obligatoire et l’assurance complémentaire santé. Si les premiers éléments de cette réforme se sont concrétisés dès 2018, son entrée en vigueur intégrale n’a eu lieu qu’en 2021. La Cour n’a donc disposé que d’un recul limité pour procéder à ce premier bilan de mise en œuvre du 100 % santé, bilan qui repose sur des données parcellaires. Enfin, la réforme a été percutée par la crise sanitaire qui a probablement retardé sa mise en œuvre.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Ma présentation s’articulera autour de trois points : un rappel des objectifs de la réforme, une présentation des premiers résultats, une évaluation des coûts.
 
@@ -336,7 +321,6 @@ Pour le dentaire les résultats sont plutôt favorables. Le panier sans reste à
 Pour l’audioprothèse, le recours au 100 % santé concerne 40 % des aides auditives vendues en 2021. Selon les informations communiquées à la Cour par l’Unocam, une diminution des restes à charge a pu être constatée. Cette forte augmentation du nombre de patients doit être confirmée dans la durée (avec un nombre d’aides auditives par patient qui a augmenté entre 2018 et 2021, pour passer de 1,82 à 1,94) tandis que les prestations de suivi doivent faire l’objet d’une attention soutenue et de contrôles réguliers.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 C’est dans le domaine de l’optique que le bilan est le plus contrasté. Des offres sans reste à charge existaient déjà avant la mise en œuvre de la réforme, dont l’apport est limité. Seuls 17 % des équipements sont délivrés avec au moins un bien du panier sans reste à charge. Ce taux n’est que de 9% lorsque les bénéficiaires de la complémentaire santé solidaire sont écartés du panel. Aucune progression du taux de recours n’est constatée, au contraire, nous assistons à une augmentation du reste à charge de 23% en 2019 à 27% en 2020.
 
@@ -355,7 +339,6 @@ Cet équilibre reposait sur des hypothèses insuffisamment documentées et très
 Le coût prévisionnel de la réforme estimé par le ministère de la Santé s’élevait à 170 millions d’euros, dont 87 millions d’euros d’ici 2023 pour l’assurance maladie obligatoire (économies attendues sur le dentaire et l’optique) ; 80 millions d’euros pour les complémentaires (fortes économies sur l’optique en contrepartie de fortes hausses sur le dentaire et l’audioprothèse).
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 La cour n’ayant pas accès aux comptes des complémentaires santé, les chiffres qu’elle a recueillis reposent sur les données déclarées par ces derniers.
 
@@ -372,7 +355,6 @@ Ces constats dressés, la Cour formule trois recommandations. Premièrement, met
 Deuxièmement, réviser à la baisse les prix limites de vente des audioprothèses du panier 100 % santé.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Troisièmement, prévoir, dans le cadre de futures négociations conventionnelles avec les syndicats de chirurgiens-dentistes une clause permettant d’agir en cas de dérapage de la trajectoire des dépenses de prothèses dentaires ; renforcer les contrôles de la mise en œuvre du 100 % santé par les chirurgiens-dentistes.
 
@@ -391,7 +373,6 @@ Les dépenses induites par la réforme se sont révélées inférieures aux pré
 Vous êtes-vous appuyés, dans le cadre de vos travaux, sur les conclusions du comité de suivi mis en place par le PLFSS pour 2019 ? Cette structure vous paraît-elle adaptée aux besoins de suivi ? Vous semble-t-elle avoir eu un rôle efficace jusque à présent dans le pilotage de la réforme - j’ai cru comprendre de vos propos que la réponse devait être négative ?
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Une actualisation des paniers de soins doit être engagée cette année. Elle pourrait notamment conduire à une diminution du prix limite de vente des aides auditives, préconisée dans votre rapport. La révision doit-elle selon vous poursuivre d’autres objectifs ? Les paniers, notamment, doivent-ils être enrichis, par exemple pour les fortes correction en optique, pour les piles pour audioprothèses, ou pour les prothèses en céramique pour molaires ?
 
@@ -410,7 +391,6 @@ La Cour a toutefois déjà eu l’occasion de réfléchir à l’articulation en
 M. Erwan Samyn, rapporteur extérieur à la Cour des comptes. – La Cour recommande effectivement un meilleur partage des données entre l’assurance maladie obligatoire et les complémentaires. Le code de la santé publique prévoit déjà que, dans le cadre du système national des données de santé, les complémentaires mettent à disposition un échantillon représentatif des données de remboursement. Or cette disposition n’est pas appliquée. Veiller à l’application de cette disposition pourrait être l’occasion d’enrichir le dispositif, en y ajoutant des données sur les garanties offertes par les différentes complémentaires.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Cette disposition n’étant pas appliquée, nous ne disposons que de données un peu anciennes. Le dernier rapport de la Drees fait état d’excédents légèrement supérieurs en 2020 - 637 millions d’euros - à leur niveau de 2019 - 462 millions d’euros. Il est néanmoins difficile d’en tirer des conclusions très assurées : il s’agit d’une moyenne, et l’on ignore la situation financière de ces différents organismes complémentaires en 2021.
 
@@ -423,7 +403,6 @@ M. François de la Guéronnière. – J’en viens à la question de l’éventu
 M. Erwan Samyn – S’agissant du tiers payant intégral, nous n’avons pas eu de remontées particulières sur ce point de la part des administrations. Le cycle de réunions que vous évoquez n’a sans doute pas donné d’effet probant jusqu’à présent. Si la situation venait à se figer, seule une disposition législative pourrait lever les blocages constatés.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Mme Corinne Imbert. – Vous abordez dans votre rapport les soins conservateurs en matière dentaire en mentionnant qu’ils seraient moins concernés par la question des délais importants d’accès aux soins que d’autres secteurs comme l’optique. Ce n’est pas le sentiment que nous avons dans nos départements.
 
@@ -438,7 +417,6 @@ D’autres réticences ou craintes de la part des professionnels sont liées au 
 M. François de la Guéronnière – Sur l’ambition d’un meilleurs accès aux prestations, vous avez la bonne appréciation des choses. Le taux de recours au panier 100 % Santé est bien le plus élevé pour l’audioprothèse. Nous avons constaté une augmentation du nombre de personnes s’étant équipé d’audioprothèses ainsi qu’une diminution du reste à charge. Cette hausse du taux de recours est flagrante à tel point que nous nous sommes interrogés sur la pertinence du recours à certains équipements. Les deux oreilles sont beaucoup plus systématiquement couvertes alors que ce n’est pas toujours nécessaire. Nous recommandons donc d’investiguer sur ce domaine en particulier.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Dans le secteur de l’optique, le taux de recours demeure beaucoup plus faible. J’ai déjà rappelé une circonstance explicative qui réside dans le fait que des offres de « zéro reste à charge » préexistaient à la réforme avec les contrats responsables ou les contrats de la complémentaire santé solidaire. Le 100 % Santé a donc eu un apport moindre que pour les audioprothèses. En outre, les moyens ont été concentrés sur les paniers 100 % et se sont détournés des autres paniers. Puisque le recours au panier 100 % Santé n’a pas été à la hauteur des objectifs, il en a résulté une hausse du taux de reste à charge. Le bilan est donc nettement moins favorable.
 
@@ -457,7 +435,6 @@ Mme Élisabeth Doineau, rapporteure générale. – La crise a en effet boulever
 Il faudra regarder l’incidence pour les patients mais aussi pour les professionnels comme les dentistes, les audioprothésistes et les opticiens et en tirer les conséquences dans la nuance et la mesure. Certains opticiens m’ont indiqué être contrôlés de manière excessive ! Il faut également regarder si la réforme n’a pas mis en danger des entreprises françaises fabricantes de lunettes, comme c’était notre crainte lors du vote de la réforme. Des fabricants jurassiens de montures nous avaient interpellés sur le risque de favoriser les lunettes importées au détriment de la production nationale.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Sur l’audioprothèse, nous partions effectivement de plus loin que pour l’optique. La montée en charge a donc été plus forte. Toutefois, ce que j’entends aussi de la part des audioprothésistes, c’est que la qualité des produits éligibles au 100 % santé ne correspond pas toujours au besoin des patients qui sont obligés de revenir plusieurs fois auprès des professionnels pour régler des problèmes techniques de leur équipement.
 
@@ -476,7 +453,6 @@ M. François de La Guéronnière – La question de l’articulation entre régi
 Ce mode d’organisation complique l’évaluation de la réforme du 100 % santé car la transmission des données se fait de manière incomplète, c’est pour cela que la Cour recommande la mise en place d’un partage des données entre l’assurance maladie obligatoire et les complémentaires santé.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Notre rapport remis à l’Assemblée nationale en 2018 esquissait des scénarios pour régler cette question des champs d’intervention respectifs de l’assurance maladie obligatoire et des complémentaires santé.
 
@@ -485,7 +461,6 @@ Mme Catherine Deroche, présidente. – Je vous remercie pour cette présentatio
 Ce point de l’ordre du jour a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ##### RAPPORT DE LA COUR DES COMPTES
 
@@ -559,7 +534,6 @@ L’instruction a été réalisée par la sixième chambre de la Cour. L’enqu�
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 36 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Des échanges sont également intervenus avec l’ensemble des parties prenantes : Unocam,
 
@@ -596,7 +570,6 @@ Si les résultats de la réforme sont difficiles à mesurer, faute de recul et d
 Dans le secteur dentaire, le panier sans reste à charge représente une part très majoritaire des actes prothétiques réalisés (55% %), ce qui se traduit par une diminution globale des restes à charge pour les ménages. Elle s’accompagne d’une hausse conséquente du nombre de patients en 2021 (5,16 millions contre 4,4 en 2020 et 4,75 en 2019), qui doit néanmoins être interprétée à la lumière de la baisse du recours aux soins en 2020, en raison de la crise sanitaire, et du rattrapage qui pourrait s’en être suivi en 2021. En leur sein, le nombre de nouveaux patients apparaît d’ailleurs limité (parmi les 3,5 millions de patients ayant eu recours à un acte prothétique au premier semestre 2021, 92 % avaient déjà eu recours à un chirurgien-dentiste entre 2017 et 2020 et 70 % avaient eu recours à un chirurgien-dentiste en 2020). En lieu et place est constatée une augmentation du nombre de prothèses par patient.
 
 <!-- p. 38 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En audiologie, le panier sans reste à charge représente fin 2021 40 % des aides auditives et se conjugue avec une forte hausse du nombre de patients (0,7 millions contre 0,45 millions en 2020), dans un secteur toutefois historiquement dynamique, avec, comme pour le dentaire, des restes à charge en baisse et une tendance à l’augmentation du nombre d’appareils vendus par patients.
 
@@ -675,7 +648,6 @@ Quant au renoncement aux soins avant la réforme, il variait aussi beaucoup selo
 [^6]: 6 L’APFS réunit les cinq entités gestionnaires de réseaux de soins en France (Carte Blanche Partenaires, Itelis, Kalixia, Santéclair et Sévéane), soit environ 50 millions de patients. 7 Baromètre 100 % santé, 2e édition, juin 2022 ; données 2019 et 2021, recueillies auprès de la FNMF, de France-Assureurs et du CTIP (hors CSS). Les chiffres de l’Unocam sur le niveau des restes à charge sont les seuls disponibles pour la période avant réforme, la Drees ne suivant les restes à charge pour les prothèses dentaires et auditives que depuis 2020. 8 Ce qui correspond pour l’optique à une période antérieure à la réforme, et pour les prothèses dentaires et auditives, au début de la montée en charge du dispositif.
 
 <!-- p. 46 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le renoncement aux soins était bien plus fréquent chez les personnes n’ayant pas de complémentaire santé. Or, elles ne bénéficient pas de la réforme. L’enquête EHIS réalisée en 2019 montre en effet une inégale répartition du renoncement dans la population selon le type de couverture d’assurance santé9 (cf. tableau n°2). Parmi les personnes ayant eu besoin d’un soin de santé, les personnes sans complémentaire santé ont renoncé 1,7 fois plus aux soins dentaires que les personnes bénéficiant de la CMU-C et 2,7 fois plus que les personnes bénéficiant d’une complémentaire santé privée ; 2,2 fois plus aux soins optiques que les personnes bénéficiant de la CMU-C et 5,1 fois plus que les personnes bénéficiant d’une complémentaire santé privée ; 5,5 fois plus aux aides auditives que les bénéficiaires de la CMU-C et 2,7 fois plus que les personnes bénéficiant d’une complémentaire santé privée.
 
@@ -744,7 +716,6 @@ En optique, la réforme est entrée en vigueur intégralement au 1er janvier 202
 [^10]: 10 Article 51. 11 Décret n° 2019-21 du 11 janvier 2019, pris en application de l’article 51 de la LFSS pour 2019, et visant à garantir un accès sans reste à charge à certains équipements d'optique, aides auditives et soins prothétiques dentaires. Sur son fondement, différents arrêtés sont venus compléter cet encadrement qui s’applique également à l’optique et, dans une moindre, mesure au dentaire qui relève également de dispositions de nature conventionnelle. 12 Le tarif qui détermine le remboursement de l’assurance maladie, calculé comme un pourcentage de la BRSS (60 % pour les aides auditives). 13 Elle a été revalorisée de 199,71 € en 2018 à 300 € en 2019, 350 € en 2020 et 400 € en 2021 (avis relatif à la tarification des aides auditives visées à l'article L. 165-1 du code de la sécurité sociale publié au journal officiel de la République française du 28 novembre 2018). Pour les personnes de 20 ans et moins, la base de remboursement de la sécurité sociale de 1 400 € est restée inchangée.
 
 <!-- p. 48 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant les prothèses dentaires, la réforme est portée par la convention dentaire14 entrée en vigueur le 1er avril 2019. Elle poursuit un objectif plus large de rééquilibrage de l’activité dentaire par la diminution du recours aux soins prothétiques au profit des soins conservateurs et chirurgicaux. Pour ce faire, la convention a revalorisé les actes relevant des soins conservateurs, de manière progressive sur toute la durée de la convention et a, dans le même temps, mis progressivement en place des honoraires plafonds, applicables au 1er janvier de chaque année, pour toute une liste d’actes prothétiques. Il a également été prévu15, à compter du 1er janvier 2020 ou 2021 selon les actes, le remboursement intégral par l’assurance maladie obligatoire et l’assurance maladie complémentaire de certains des actes concernés par ces honoraires limites, définissant ainsi trois paniers : un panier sans reste à charge, un panier à prix modérés (dont les honoraires sont limités, mais sans remboursement intégral par les assurances maladie obligatoire et complémentaires) et un panier à tarifs libres.
 
@@ -777,7 +748,6 @@ Dans ces trois secteurs, les paniers sans reste à charge ont été définis de 
 [^16]: 16 Loi n° 2021-1754 du 23 décembre 2021, article 68. 17 Igas/IGESR, La filière visuelle : modes d’exercice, pratiques professionnelles et formations, janvier 2020. 18 Dans des conditions définies par le décret n°2022-691 du 26 avril 2022. 19 Demande de les autoriser à renouveler les ordonnances pour les primo-presbytes déjà porteurs de lunettes et à adapter la correction inscrite sur la prescription optique lors de la première délivrance. 20 Igas/IGESR, Évaluation de la filière auditive, novembre 2021. 21 Ibid. 22 Article 74. Un bilan initial et un compte rendu des soins réalisés par l'orthophoniste devront être adressés au médecin traitant et reportés dans le dossier médical partagé. 23 Prévues par l’arrêté du 14 novembre 2018 portant modification des modalités de prise en charge des aides auditives et prestations associées au chapitre 3 du titre II de la liste des produits et prestations prévue à l’article L. 165-1 du code de la sécurité sociale. 24 Prévues par le même arrêté. Les aides de classe 1 doivent comporter au moins trois des options d’une liste dite A ; les aides auditives de classe 2 doivent comporter au moins six des options de la liste A et une option de la liste dite B. La liste A comporte par exemple les options suivantes : un système générateur de signaux ajustables permettant la mise en place des thérapies sonores de traitement de la perception des acouphènes ; une connectivité sans fil permettant un échange de données avec des dispositifs de communication sans fil (fonction télécommande et/ou Bluetooth) ; un réducteur de bruit du vent qui permet une atténuation des basses fréquences générées par les turbulences à l'entrée du ou des microphones ; une synchronisation binaurale, permettant de synchroniser les traitements du son entre l'oreille droite et gauche le cas échéant La liste B est constituée des options suivantes : une bande passante élargie ≥ 10 000 Hz permettant de capter des sons sur une étendue de fréquences de 0 à 10 000 Hz ; au moins 20 canaux de réglages permettant une amplification du son différente sur 20 plages de fréquences non chevauchantes différentes ; un réducteur de bruit impulsionnel permettant d'augmenter le confort d'écoute du patient en réduisant les bruits de durée inférieure à 300 ms ; une batterie rechargeable et son chargeur branché sur secteur associé, permettant de s'affranchir de l'utilisation de piles traditionnelles.
 
 <!-- p. 50 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les opticiens et les audioprothésistes ont l’obligation de proposer les équipements des paniers 100 % santé et de présenter un nouveau devis normalisé avec présence systématique d’une offre de ces paniers. Les chirurgiens-dentistes ne sont soumis, en cas de proposition d’un acte n’appartement pas au panier 100 % santé, qu’à une obligation de mention au devis des alternatives issues du panier 100 % santé.
 
@@ -832,7 +802,6 @@ Le panier sans reste à charge et le panier modéré représentent une part trè
 [^32]: 32 L’objectif fixé dans le baromètre de l’action publique est de 45 % de prothèses issues du panier sans reste à charge en 2022. 33 Pour la période de janvier à juin 2021, la part des couronnes du panier sans reste à charge est de 84 % pour les incisives et canines, de 88 % pour les premières prémolaires, de 52 % pour les deuxièmes prémolaires, de 23 % pour les premières molaires et 35 % pour les deuxièmes molaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t137 pages=54 -->
 - **Titre** : Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiques
@@ -897,7 +866,6 @@ Hors bénéficiaires de la CSS, la classe 1 représente 35 % des aides auditives
 [^35]: 35 Source : SNDS, calculs de la Cnam. 36 Les données du baromètre de l’Unocam confirment cette hausse, quoique dans une moindre ampleur : elles font état d’une augmentation de 18 % entre 2019 et 2021, passant de 2,2 actes prothétiques en moyenne en 2019 à 2,6 en 2021. 37 Les dernières données disponibles sont issues de l’enquête européenne European Health Interview Survey (EHIS) menée en 2019, d’ailleurs non comparables avec celles utilisées avant la mise en œuvre de la réforme, en raison d’un changement méthodologique. S’agissant des tendances observées, la Cnam relève par ailleurs que la part des renoncements aux soins accompagnés en 2021 par les missions accompagnement santé de l’assurance maladie, concernant spécifiquement les soins prothétiques dentaires, est en diminution (18 % du nombre total de cas de renoncement aux soins repérés et traités en 2021, contre 29 % en 2019). Ces données mériteront d’être confirmées dans la durée. 38 L’objectif fixé dans le baromètre du Gouvernement est de 40 % en 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t137 pages=56 -->
 - **Titre** : Tableau n° 5 : part du panier « 100 % santé » dans le volume total des aides auditives
@@ -957,7 +925,6 @@ L’année 2021 a vu 330 000 personnes de plus qu’en 2018 être équipées, le
 [^42]: 42 Source : SNDS, calculs de la Cour des comptes sur le champ des non-bénéficiaires de la CSS. Les parts sont respectivement de 44 % et 30 % pour les bénéficiaires de la CSS, montrant un phénomène similaire bien que moins marqué pour cette population. 43 Source : DGAFP, chiffre au 31 décembre 2018.
 
 <!-- p. 58 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t138 pages=58 -->
 - **Titre** : Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en milliers
@@ -1014,7 +981,6 @@ Les équipements d’optique, verres et montures, ont connu une bien moindre pé
 [^45]: 45 À cette occasion, l’audioprothésiste est amené à réaliser les tests nécessaires à la vérification de l'efficacité de l'appareillage (contrôle de l'audition et courbes de l'appareillage), à modifier les réglages de l'aide auditive si les besoins du patient le nécessitent et à entretenir l'appareillage.
 
 <!-- p. 60 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Si la part des équipements d’optique comportant au moins un élément (verres ou monture) de la classe A atteint 17% en 2021, c’est-à-dire un niveau relativement proche de la cible de 20 % que s’est fixée le gouvernement, c’est donc avant tout du fait du recours des bénéficiaires de la CSS à ces équipements.
 
@@ -1080,7 +1046,6 @@ Si la réduction des restes à charge grâce au dispositif 100 % santé est rée
 [^47]: 47 Ibid.
 
 <!-- p. 62 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### A - Une communication à renforcer et des pratiques à contrôler
 
@@ -1134,7 +1099,6 @@ Ces problèmes sont corroborés par les contrôles menés par la Cnam et son ré
 [^52]: 52 1 009 visites dans 705 établissements de 16 régions. Les dentistes sont dans une situation différente, le devis, notamment, étant d’origine conventionnelle et non réglementaire, limitant les possibilités de contrôle de cette administration. 53 Leur répartition est globalement cohérente avec la répartition des contrôlés (15 % de mixtes ; 25 % d’audioprothésistes et 60 % d’opticiens, les plus nombreux). 54 Les contrôles menés avaient une vocation plus large de vérification du bon respect de la réglementation sur l’information des consommateurs, indépendamment de la réforme. 55 L'indication d'un reste à charge pour l'offre 100 % santé a été constatée par les services de la DGCCRF chez 21 % des opticiens, 20 % des audio-prothésistes et 11 % des opérateurs « mixtes ». Une communication dévalorisante a été constatée à la fois chez les opticiens et chez les audioprothésistes. 56 L’arrêté du 3 décembre 2018 portant modification des modalités de prise en charge de dispositifs médicaux et prestations associées pour la prise en charge d'optique médicale au chapitre 2 du titre II de la liste prévue à l'article L. 165-1 (LPP) du code de la sécurité sociale (point VI.2) prévoit que « chaque opticien-lunetier, qu'il soit physique ou virtuel en ligne, présente dans son point de vente au moins 35 montures de classe A pour adultes et de 20 montures de classe A pour enfants. » (Souligné par la Cour). 57 501 suites dont 72 % d’avertissements, 22 % d’injonctions et 6 % de procès-verbaux. 58 La CPAM du Bas-Rhin a ainsi contacté, en 2021, 200 assurés ayant bénéficié, en 2020, de prothèses dentaires et 650 assurés en optique. Parmi les premiers, elle relève que 21 % des patients ayant eu recours au panier libre n’avait pas eu d’information quant à l’existence d’autres paniers ; ce taux montant à 32 % parmi les patients ayant eu recours au panier modéré. S’agissant des seconds, elle constate que 44 % des personnes ayant eu recours à un bien du panier libre n’avait pas eu d’information relative à l’existence du panier 100 % santé.
 
 <!-- p. 64 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La Cnam réfléchit désormais à mener une analyse approfondie des pratiques de facturation des chirurgiens-dentistes, à la suite d’anomalies identifiés dans des devis dentaires parvenus aux CPAM59 et s’est par ailleurs engagée à relancer des campagnes d’information de la population.
 
@@ -1185,7 +1149,6 @@ La Cnam réfléchit sans attendre à l’extension de la réforme du 100 % sant�
 [^62]: 62 Lettre du GIFO à la DSS le 6 mars 2020, réitérée le 27 mai 2021. 63 « Il s’agit de réalisations hors normes réalisées sur demande spécifique auprès du verrier. Les équipements de surfaçage communément utilisés ne sont pas capables d’aller au-delà de certaines puissances et/ou combinaisons de puissances. La fabrication de ces verres est alors soumise à une étude préalable de faisabilité. Si la faisabilité est confirmée, des outils spécifiques à usage unique doivent être créés par le verrier pour la fabrication d’un seul verre. » 64 « Compte tenu des contraintes techniques de performance optique (limiter les aberrations qui seraient très gênantes pour le porteur) et d’épaisseur du verre (gérer la torsion entre différents méridiens), il est techniquement impossible de proposer un verre avec les indices prévus par la nomenclature lorsque le cylindre est très élevé. C’est la raison pour laquelle les plus forts cylindres ne sont pas couverts en classe A lorsque l’indice exigé est supérieur à 1.5. » 65 « Laisser la technique d'amincissement à l'appréciation de l'opticien-lunetier au-delà d’un cylindre de 4 dioptries, comme c’est le cas pour les sphères au-delà de -12/+12 dioptries. » 66 Qui auraient vocation à couvrir les verres dont la sphère va au-delà de -20 dioptries, les verres dont la somme sphère + cylindre est supérieure à + 16 dioptries, les verres dont le cylindre est supérieur à 6 dioptries et les verres dont le prisme est supérieur à 5 dioptries. 67 Ce qui nécessitera d’après la Cnam, pour les semelles orthopédiques, un chantier de mise à jour de la nomenclature et, pour l’orthodontie, une phase préalable de fixation d’honoraires limites de facturation.
 
 <!-- p. 66 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Une obligation de proposer le tiers-payant intégral insuffisamment
 
@@ -1243,7 +1206,6 @@ Le chiffrage prévisionnel de la réforme reposait sur deux éléments jouant en
 Ainsi, pour tenter d’évaluer le coût de la réforme pour les audioprothèses, le ministère de la santé a pris pour référence le volume d’appareils qui étaient vendus en-deçà du prix limite de vente qui allait être retenu pour le panier 100 % santé (1 300 €). Cela lui a permis de calculer la part initiale de vente de biens relevant de ce futur panier. Cette méthode fait néanmoins courir le risque d’une sous-estimation liée au report d’une partie de la consommation, vers les appareils au prix inférieur au prix limite de vente et ce, dès la première année. Une pénétration croissante du panier 100 % a par ailleurs été postulée avec un maximum attendu pour les audioprothèses dès la première année complète de mise en œuvre de la réforme.
 
 <!-- p. 70 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : cibles prévisionnelles du poids des paniers 100 % santé pour l’optique
 
@@ -1316,7 +1278,6 @@ La question de la robustesse de ces prévisions peut être posée, du fait d’h
 [^82]: 82 Économie résultant des moindres remboursements des paniers libres.
 
 <!-- p. 72 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### II - Un coût réel incertain
 
@@ -1377,7 +1338,6 @@ Les dépenses de l’assurance maladie se révèlent plus faibles qu’anticipé
 [^83]: 83 Aux termes de l’article L. 1461-1 du code de la santé publique, le SNDS a vocation à rassembler et à mettre à disposition les données des bases existantes en matière sanitaire et médico-sociales, à savoir notamment un échantillon représentatif des données de remboursement par bénéficiaire transmises par des organismes d’assurance maladie complémentaire. 84 La prise en charge de l’assurance maladie obligatoire étant réduite sur les biens du panier libre. Une chronique comparant les volumes anticipés et réalisés ainsi que les taux de pénétration attendus et réalisés figure en annexe 9. 85 La DSS note qu’en « 2019, la convention dentaire et la réforme 100 % santé ont eu globalement les impacts escomptés [effet global de + 170 M€] mais qu’en 2020, au lieu d’une augmentation des remboursements dentaires [+ 250 M€ attendus au global], les données montrent une baisse très importante de – 287 M€ sur l’ensemble du champ dentaire », précisant qu’« il est impossible de quantifier séparément les effets de la réforme et de la convention en 2020 des effets de la crise sanitaire ». « L’activité dentaire a été la plus touchée par le confinement du printemps 2020 (activité absolument nulle en avril 2020 notamment) ».
 
 <!-- p. 74 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Ces évolutions de dépenses ne représentent toutefois pas le coût de la réforme du 100 % santé, qui doit être isolé d’autres facteurs d’évolution, comme la crise sanitaire et l’évolution tendancielle des dépenses. Sur la base des hypothèses d’effet de la réforme sur les volumes d’audioprothèses présentés au chapitre II (I. B.), la Cour a estimé à 346 M€ l’effet de la réforme sur les dépenses d’audioprothèses. Ce chiffrage repose sur des hypothèses fortes, présentées à l’annexe n° 10, et doit donc être pris avec précaution.
 
@@ -1444,7 +1404,6 @@ S’il est difficile d’indiquer dans quelle mesure ces hausses, supérieures �
 [^89]: 89 La FNMF anticipe une moindre évolution des volumes qu’annoncé, une fois l’effet rattrapage passé (+ 25 % contre + 40 %), expliquant le gain espéré sur ce poste. 90 - 515 M€ contre - 445 M€.
 
 <!-- p. 76 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Selon la FNMF, la réforme augmenterait de 1,7 % les prestations des complémentaires, avec une incidence plus forte sur les mutuelles, liée à la structure spécifique de leur portefeuille (population plus âgée, garanties en moyenne moins couvrantes).
 
@@ -1514,7 +1473,6 @@ L’objectif premier des réseaux de soins est d’offrir des prestations, réal
 [^96]: 96 Ibid. 97 La part des dépenses de soins prothétiques dentaires augmenterait de 45 % à 56 %, celle des aides auditives, de 40 % à 45 % et la part des dépenses d’optique diminuerait, de 64 % à 61 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Or, à ce stade, rien de tel n’est observé. Selon l’institut Xerfi98, le nombre de patients transitant
 
@@ -1555,7 +1513,6 @@ Le second repose sur une clause de rendez-vous en cas d’écart significatif de
 [^103]: 103 La crise sanitaire, du fait des difficultés d’approvisionnement, aurait eu, de son côté, tendance à favoriser les productions nationales. À ce stade, néanmoins, il n’est pas possible de savoir si cette tendance s’avèrera durable. 104 Il est également prévu un mécanisme de protection des patients s’agissant du panier libre en audioprothèse. Si le prix médian dépasse 1 600 € TTC sur une année donnée, un prix limite de vente pourra être mis en place pour les aides auditives de classe II à hauteur de 1750 € TTC. En 2021, le prix médian était de 1 473 €. 105 Certains réseaux affirment être déjà parvenus à réduire le prix d’achat à 850 €, laissant supposer que cette diminution de 50 € est atteignable. 106 À cet égard, le Comité d’alerte sur l’évolution des dépenses d’assurance maladie relève, dans son avis n° 2022-1 du 15 avril 2022, que « la montée en charge du 100 % Santé entretient la progression des dépenses de dispositifs médicaux, en particulier sur les audioprothèses et les soins dentaires (+0,3 Md € environ). »
 
 <!-- p. 80 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1606,7 +1563,6 @@ ANNEXES
 56
 
 <!-- p. 87 -->
-<!-- entete-page: 57 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : liste des personnes rencontrées
 
@@ -1657,7 +1613,6 @@ UFC- Que Choisir
 - M. Daniel Bideau, vice-président d’UFC-Que Choisir et animateur du réseau santé - M. Grégory Caret, directeur de l’observatoire de la consommation
 
 <!-- p. 89 -->
-<!-- entete-page: 59 COUR DES COMPTES -->
 
 Syndicat des audioprothésistes
 
@@ -1716,7 +1671,6 @@ Groupement des Industriels et Fabricants de l'Optique (GIFO)
 - M. Eric Lefort, président, dirigeant de Marcolin France - M. Nicolas Sériès, vice-président, dirigeant de Zeiss France - Mme Laure-Anne Copel, secrétaire générale
 
 <!-- p. 91 -->
-<!-- entete-page: 61 COUR DES COMPTES -->
 
 <!-- tableau id=p091-t177 pages=91 -->
 - **Titre** : Annexe n° 3 : évolution des plafonds de remboursement des prothèses dentaires dans le cadre du panier sans reste à charge et du panier à tarifs maîtrisés
@@ -1766,7 +1720,6 @@ ANNEXES
 64
 
 <!-- p. 95 -->
-<!-- entete-page: 65 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : après réforme (panier libre - moins de 18 ans)
 
@@ -1789,7 +1742,6 @@ Source : DSS
 Source : DSS
 
 <!-- p. 97 -->
-<!-- entete-page: 67 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : restes à charge des bénéficiaires de la CSS par type de verres et par montures
 
@@ -1821,7 +1773,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: 69 COUR DES COMPTES -->
 
 <!-- tableau id=p099-t161 pages=99 -->
 - **Titre** : Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans le secteur des audioprothèses
@@ -1860,7 +1811,6 @@ Dans ce cadre, une offre de service a été développée et a été rendue opér
 L’année 2022 voit le lancement d’une offre destinée aux chirurgiens-dentistes, s’appuyant, comme le dispositif ROC, sur le standard du programme SESAM Vitale.
 
 <!-- p. 101 -->
-<!-- entete-page: 71 COUR DES COMPTES -->
 
 ##### Annexe n° 9 : écarts de pénétration du panier 100 % santé et de volume de biens par rapport aux prévisions initiales
 
@@ -1948,7 +1898,6 @@ Si on fait l’hypothèse (cf. annexe n°7), d’une hausse des volumes d’audi
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: 73 COUR DES COMPTES -->
 
 ##### Annexe n° 11 : l’enjeu de la lisibilité des contrats
 

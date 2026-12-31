@@ -270,7 +270,6 @@ La proposition de rédaction est adoptée.
 L’article liminaire est adopté dans la rédaction du Sénat.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # PREMIÈRE PARTIE
 
@@ -307,7 +306,6 @@ M. Charles de Courson, député. Pourquoi ne pas vous être calés sur les 1,5 %
 M. David Amiel, rapporteur pour l’Assemblée nationale. Il est d’usage de se caler sur les estimations d’inflation – hors tabac – faites par l’Insee pour l’année de perception des revenus, donc l’année 2024 ; les plus récentes, publiées en janvier, annoncent un taux d’inflation de 1,8 %.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 M. Matthias Renault, député. Nous avons eu ce débat lors de la première lecture en commission. Entre le dépôt du texte et la réactualisation de l’Insee, la prévision d’inflation est passée de 2 % à 1,8 %.
 
@@ -344,7 +342,6 @@ Article 2 quater : Ajout d’une rubrique dans la déclaration fiscale du crédi
 Proposition commune de rédaction des rapporteurs
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Il s’agit d’une précision rédactionnelle.
 
@@ -379,7 +376,6 @@ Article 2 septies : Ouverture aux non-résidents de la réduction d’impôt sur
 La proposition commune des rapporteurs tendant à supprimer l’article est adoptée.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 En conséquence, l’article 2 septies est supprimé.
 
@@ -418,7 +414,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. L’année 2025 étant
 Aussi proposons-nous un système un peu différent : les contribuables verseront un acompte de 95 % en 2025 sur la base d’estimations réalisées par leurs soins, ce qui permettra de conserver le rendement budgétaire pour cette année. Une majoration de 20 % s’appliquera en cas de non-paiement de l’acompte ou lorsque le versement sera inférieur de plus de 20 % au montant de la contribution finale.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Ce dispositif vise les contribuables dont une part très importante des revenus est liée au capital et qui sont taxés au titre du prélèvement forfaitaire unique (PFU). Par nature, ces revenus sont plus volatils que ceux du travail et davantage soumis à des erreurs d’estimation.
 
@@ -437,7 +432,6 @@ M. Jean-Philippe Tanguy, député. La proposition de M. de Courson visait à mai
 M. Philippe Brun, député. Nous souhaitons reprendre la proposition de M. de Courson.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Mme Eva Sas, députée. Nous souhaitons pour notre part que l’amendement voté à l’Assemblée nationale sur la pérennisation du dispositif soit repris dans la rédaction finale. Une durée de vie d’une seule année entraînera inévitablement des effets d’aubaine.
 
@@ -454,7 +448,6 @@ M. Claude Raynal, sénateur, vice-président. M. Amiel ne m’a pas convaincu. U
 M. Charles de Courson, député. Quelle est la différence entre la proposition du Sénat et la mienne ? La disposition que je vous ai soumise a été adoptée en première lecture en séance à l’Assemblée nationale. Il s’agit, pour définir le seuil d’assujettissement de la CDHR, de s’en tenir au seul revenu fiscal de référence (RFR) tel que retenu pour le calcul de la contribution exceptionnelle sur les hauts revenus (CEHR). Dans le système initialement proposé, le RFR était minoré de certaines catégories de revenus, tandis que l’impôt effectivement payé était majoré d’une série d’avantages fiscaux. Ce n’était pas cohérent ; en effet, le but de l’article 3 est que les plus fortunés soient imposés sur le revenu au moins à 20 %. J’ai retiré ma proposition car les rapporteurs ne m’ont pas précisé en quoi elle différait de la leur.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Par ailleurs, je ne recommandais pas de pérenniser le dispositif mais de le faire disparaître lorsque le déficit public sera retombé à moins de 3 %, c’est-à-dire en 2029 si la France tient ses engagements envers la Commission européenne.
 
@@ -483,7 +476,6 @@ Article 3 bis : Suppression de la réduction d’impôt accordée aux adhérents
 La proposition commune de rédaction des rapporteurs est adoptée.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 L’article 3 bis est adopté dans la rédaction issue du Sénat.
 
@@ -508,7 +500,6 @@ Proposition de rédaction des sénateurs du groupe Socialiste, Écologiste et R�
 M. Patrick Kanner, sénateur. Il s’agit de reprendre une disposition relative à l’augmentation du PFU qui figurait dans un amendement adopté par le Sénat en première lecture, mais qu’une seconde délibération souhaitée par le Gouvernement a malheureusement fait tomber. Elle représenterait pourtant une recette supplémentaire de 900 millions à 1 milliard d’euros pour l’État, ce qui serait bien utile en cette période.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Je vous renvoie à mon explication liminaire. Avis défavorable.
 
@@ -531,7 +522,6 @@ La proposition de rédaction est adoptée.
 L’article 3 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Article 3 quater : Correction d’une erreur matérielle relative à la réduction d’impôt pour les souscriptions au capital des PME
 
@@ -568,7 +558,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de rete
 M. Charles de Courson, député. Je suis tout à fait favorable à cette disposition, mais combien coûte-t-elle ?
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous avons demandé une estimation mais n’avons pas encore obtenu de réponse.
 
@@ -591,7 +580,6 @@ M. Albéric de Montgolfier, sénateur. Le Sénat adopte cette disposition chaque
 M. Charles de Courson, député. Les rapporteurs ont raison de nous proposer la suppression de cet article. D’une part, la notion de fortune improductive, retenue pour fonder le nouvel impôt, apparaît très imprécise et vague : cette disposition, ni objective ni rationnelle, risquerait donc d’être censurée par le Conseil constitutionnel. D’autre part, le seuil d’imposition serait porté à 2,57 millions d’euros, ce qui exonérerait d’impôt les deux tiers des redevables actuels de l’IFI ; or cette perte de recettes serait bien supérieure au surcroît d’impôt payé par le tiers de contribuables restant.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 # M. Éric Coquerel, député, président. Je suis d’accord avec vous.
 
@@ -614,7 +602,6 @@ Propositions de M. Matthias Renault et de M. Éric Coquerel tendant à supprimer
 M. Matthias Renault, député. Si mes souvenirs sont bons, cet article avait été rejeté en première lecture à l’Assemblée nationale. Cette disposition, qui ne s’appliquera qu’à compter de 2026, peut être considérée comme un cavalier budgétaire. Elle renvoie à un débat de fond sur la politique énergétique de notre pays, et mériterait donc à ce titre de faire l’objet d’un véhicule législatif dédié. Cette remarque s’applique également aux articles 5 à 7 du présent PLF.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 M. Éric Coquerel, député, président. Le dispositif proposé prétend réparer les dégâts causés par l’ouverture à la concurrence du marché de l’électricité dans les années 1990, à la suite de l’adoption d’une directive européenne en 1996. Il n’atteint absolument pas son but. Je vous propose donc de supprimer cet article.
 
@@ -641,7 +628,6 @@ La proposition commune des rapporteurs est adoptée.
 L’article 5 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Article 6 : Répartition des coûts du mécanisme de capacités entre les utilisateurs du système électrique
 
@@ -670,7 +656,6 @@ Proposition de M. Jean-Philippe Tanguy tendant à supprimer l’article
 M. Jean-Philippe Tanguy, député. Nous nous opposons fermement à cet article, qui prévoit une augmentation de la TVA applicable aux abonnements d’électricité. Les clients d’EDF ont reçu ce mois-ci une facture comprenant une charmante nouvelle : la baisse des tarifs réglementés au 1er février s’accompagne d’une hausse du coût de l’abonnement qui, pour de nombreux foyers, neutralise presque la baisse des tarifs. Ce n’est pas le fait qu’il s’agisse d’une obligation européenne qui va nous faire changer d’avis.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 M. Emmanuel Maurel, député. Comment le Gouvernement en est-il arrivé à réduire de 30 % les droits d’accise sur le charbon et de 20 % ces mêmes droits sur les fiouls lourds ? Nous parlons tout de même de carburants sales !
 
@@ -695,7 +680,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Là encore, notre propositi
 M. Éric Coquerel, député, président. Cet article me pose un problème : au nom de la lutte contre la concurrence internationale, il permettra aux grandes entreprises de bénéficier de tarifs réduits d’accise, et donc d’importants avantages fiscaux. Je voterai contre.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -732,7 +716,6 @@ La proposition de rédaction est adoptée.
 L’article 7 quinquies est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Article 7 sexies : Inclusion, dans le calcul de la Tiruert, de l’hydrogène fourni pour l’alimentation des moteurs à combustion interne des véhicules
 
@@ -765,7 +748,6 @@ La proposition de rédaction est adoptée.
 L’article 7 octies est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Article 8 : Évolution de la taxe sur les émissions de dioxyde de carbone et de la taxe sur la masse en ordre de marche
 
@@ -796,7 +778,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. Notre proposition de rédaction vise à tenir compte de l’entrée en vigueur différée du PLF et à ne pas considérer comme des véhicules de tourisme les véhicules particuliers transformés en véhicules utilitaires. Elle comporte également des ajustements rédactionnels.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -829,7 +810,6 @@ La proposition de rédaction est adoptée.
 L’article 9 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Article 10 : Mise en cohérence avec le droit de l’Union européenne des taux réduits de TVA sur les opérations liées au chauffage
 
@@ -866,7 +846,6 @@ La proposition de rédaction est adoptée.
 L’article 10 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Article 10 quater : Extension de l’application du taux majoré de la réduction d’impôt pour l’investissement productif en outre-mer aux investissements réalisés en Nouvelle-Calédonie
 
@@ -899,7 +878,6 @@ La proposition de rédaction est adoptée.
 L’article 10 sexies est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Article 10 septies : Dispense d’agrément pour les organismes de logement social réalisant des opérations de construction ou d’acquisition de logements locatifs intermédiaires ouvrant droit au crédit d’impôt en faveur des investissements productifs en outre-mer
 
@@ -934,7 +912,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Ce n’est pas certain. Il 
 La proposition de rédaction est adoptée.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 L’article 10 nonies est adopté dans la rédaction issue du Sénat.
 
@@ -969,7 +946,6 @@ M. Thierry Cozic, sénateur. Les rapporteurs ont rappelé la nécessité de fair
 M. Jean-François Husson, rapporteur pour le Sénat. Le coût dans cette version est très inférieur à celui que vous indiquez.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Mme Christine Lavarde, sénatrice. Il existe un considérable effet de seuil sur ce dispositif : pour conserver le taux de TVA à 10 % et ne pas passer à 20 %, les équipements photovoltaïques sont souvent sous-dimensionnés. Cette situation impose des contraintes fortes au réseau, puisque les installations, outre leur autoconsommation, tirent sur celui-ci.
 
@@ -996,7 +972,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Notre inquiétude touc
 M. Pascal Savoldelli, sénateur. En tant que rapporteur spécial de la mission Remboursements et dégrèvements, j’avais recommandé d’appliquer cette interdiction, mesure que la commission des finances du Sénat a unanimement soutenue. Ce vote avait été confirmé en séance publique, d’où ma surprise de constater que certains de mes collègues soutiennent sa suppression.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. Jean-René Cazeneuve, député. L’idée est de refuser l’introduction de critères trop restrictifs conduisant à fortement restreindre le nombre d’acteurs sur le marché.
 
@@ -1021,7 +996,6 @@ La proposition commune de rédaction des rapporteurs tendant à supprimer l’ar
 En conséquence, l’article 10 quaterdecies est supprimé.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Article 10 quindecies : Possibilité d’une cession gratuite de terrain à la société d’aménagement foncier et d’établissement rural (Safer) de Guyane et exonération décennale de taxe sur le foncier non bâti
 
@@ -1058,7 +1032,6 @@ Proposition commune de rédaction des rapporteurs
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous avons longuement débattu de cet article important à l’automne. Notre proposition de rédaction procède aux ajustements rendus nécessaires par la censure du précédent gouvernement. Elle instaure un mécanisme de versement d’acompte, sur le modèle de celui de la contribution différentielle sur les hauts revenus, de 98 % du montant de la contribution estimée en décembre 2025, au moment du dernier acompte de l’impôt sur les sociétés (IS) : l’objectif est d’obtenir le rendement estimé de 8 milliards en 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 En outre, afin de dissuader les comportements d’optimisation qui pourraient être encouragés si l’assiette de la contribution exceptionnelle était uniquement calculée sur le fondement des bénéfices de 2025, nous proposons de la lisser en retenant la moyenne de l’IS dû en 2024 et 2025.
 
@@ -1077,7 +1050,6 @@ M. Jean-René Cazeneuve, député. Il ne faut pas exagérer les capacités des g
 M. Éric Coquerel, député, président. Monsieur Mattei, la rédaction de l’article 1er prévoit une application « sous réserve de dispositions contraires ».
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 M. Charles de Courson, député. Mesurons-nous bien tous les conséquences de l’adoption de cet article ? Pensez-vous que nous retrouverons facilement 8 milliards en 2026 puisque la contribution est temporaire – à supposer que ce montant corresponde bien au rendement de la contribution ? Quelles seront les conséquences pour l’investissement des grands groupes français, dont l’activité se déroule principalement à l’étranger ?
 
@@ -1100,7 +1072,6 @@ Notre proposition s’inscrit dans une démarche de régulation des Gafam, souve
 M. David Amiel, rapporteur pour l’Assemblée nationale. Cette proposition vise à étendre la taxe dite Gafam. Son objet est d’ailleurs proche decelui de l’article 11 ter, qui vise à assujettir les Gafam à la taxe sur les services fournis par les opérateurs de communications électroniques. Nous renvoyons cette question aux accords internationaux, notamment au pilier 1 de l’accord trouvé à l’OCDE pour établir les bases d’une concurrence équitable à l’échelle mondiale en matière de fiscalité des entreprises.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 M. Éric Coquerel, député, président. Cet accord est contesté par Donald Trump…
 
@@ -1131,7 +1102,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Notre proposition de rédac
 La proposition de rédaction est adoptée.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 L’article 11 bis est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -1162,7 +1132,6 @@ Mme Eva Sas, députée. Je regrette que cette mesure ne s’applique qu’une se
 La proposition de rédaction est adoptée.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 L’article 12 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -1197,7 +1166,6 @@ La proposition de rédaction est adoptée.
 L’article 14 est adopté dans la rédaction issue du Sénat.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 # Après l’article 14
 
@@ -1222,7 +1190,6 @@ M. Charles de Courson, député. Il s’agit de plafonner l’assiette du CIR à
 M. Jean-François Husson, rapporteur pour le Sénat. Nous sommes en désaccord avec cette proposition de durcissement.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 M. Jean-Paul Mattei, député. Les brevets ne sont pas concernés, ce qui me semble regrettable étant donné que la France est en retard en termes de propriété intellectuelle.
 
@@ -1261,7 +1228,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 14 sexies est adopté dans la rédaction issue du Sénat.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Article 14 septies : Renforcement des sanctions à l’encontre des intermédiaires impliquées dans des montages abusifs
 
@@ -1294,7 +1260,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. L’article prévoyait un r
 Proposition des députés du groupe Rassemblement national tendant à supprimer l’article
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 M. Matthias Renault, député. Comme en première lecture, les députés du groupe Rassemblement national sont défavorables au report de la suppression de la CVAE.
 
@@ -1329,7 +1294,6 @@ La proposition de rédaction est adoptée.
 L’article 16 bis est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Article 17 : Aménagement du régime spécial des fusions à la suite de l’adoption de l’ordonnance n° 2023-393 du 24 mai 2023 portant réforme du régime des fusions, scissions, apports partiels d’actifs et opérations transfrontalières des sociétés commerciales
 
@@ -1354,7 +1318,6 @@ M. Bernard Delcros, sénateur. Je regrette que nos rapporteurs aient renoncé au
 M. Jean-François Husson, rapporteur pour le Sénat. Les territoires ruraux concernés sont souvent passés de zone de revitalisation rurale (ZRR) à France ruralités revitalisation (FRR), un tout nouveau dispositif. Il faut aussi veiller à préserver le lien entre le monde agricole et la vie collective dans les communes. Nous devons travailler sur le sujet avec les commissions des finances et les délégations aux collectivités territoriales et à la décentralisation de nos deux assemblées.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 M. Charles de Courson, député. Notre collègue a raison : les 20 % d’exonérations votées il y a plus de trente-cinq ans, quand Jacques Chirac était Premier ministre, sont compensées. De même que le sont les exonérations totales en Corse et de 80 % dans les départements d’outre-mer. Il y a un problème de cohérence. Comment expliquer que les 20 % historiques soient compensés mais pas les 10 % supplémentaires ? Nous discutons sur des montants de 70 à 80 millions d’euros.
 
@@ -1381,7 +1344,6 @@ La proposition de rédaction est adoptée.
 L’article 18 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Article 18 quater : Réduction de l’avantage fiscal attaché au dispositif fiscal forestier dit « Sérot-Monichon » (exonération partielle des droits de mutation à titre gratuit (DMTG) pour les propriétés forestières)
 
@@ -1412,7 +1374,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de reve
 M. Charles de Courson, député. L’exonération est liée aux montages que peuvent réaliser des groupements d’agriculteurs. En outre, certaines communes s’insurgent de ne recevoir aucune contrepartie alors que de tels équipements impliquent la circulation d’engins qui dégradent la voirie. Il faut donc maintenir l’article.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 M. Philippe Brun, député. C’est la nature de l’activité – et non celle du propriétaire – qui doit déterminer la base taxable. La méthanisation est une activité de nature industrielle qui ne doit pas bénéficier d’exonérations accordées à l’agriculture en raison de la saisonnalité des récoltes et des difficultés inhérentes à ce secteur. La TFPB doit être appliquée aux méthaniseurs.
 
@@ -1437,7 +1398,6 @@ M. Charles de Courson, député. En Champagne, les propriétés de la Côte des 
 M. Jean-Paul Mattei, député. Le dispositif est bien encadré par la durée de détention requise. Dans le cadre d’un pacte Dutreil, il n’y a pas de plafonnement et la durée de détention est de quatre ans. On peut voir ces exploitations comme un patrimoine, mais elles sont aussi un outil de travail.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 M. Philippe Brun, député. Je souhaiterais modifier la proposition des rapporteurs en remplaçant 20 millions d’euros par 5 millions d’euros.
 
@@ -1464,7 +1424,6 @@ M. Éric Coquerel, député, président. Comme Jean-Paul Mattei, je ne comprends
 M. David Amiel, rapporteur pour l’Assemblée nationale. Dans toutes les sociétés, il est d’usage de prendre en compte la valeur nette des dettes dans l’assiette taxable. La précédente loi de finances initiale a renforcé les contrôles pour vérifier que la société n’a pas contracté des dettes de façon excessive afin de contourner les DMTO. Nous proposions de nous en tenir là.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 La proposition de suppression est adoptée.
 
@@ -1497,7 +1456,6 @@ Mme Eva Sas, députée. Je regrette la suppression de ce crédit d’impôt, ado
 M. Jean-François Husson, rapporteur pour le Sénat. Les crédits s’élèveraient à 20 millions d’euros en AE et à 10 millions d’euros en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 M. Charles de Courson, député. Il existe déjà des dispositifs, financés sur fonds européens, pour encourager la plantation de haies. Je rejoins donc les rapporteurs : il n’est pas utile d’y ajouter un crédit d’impôt.
 
@@ -1532,7 +1490,6 @@ La proposition commune des rapporteurs, rédactionnelle, est adoptée.
 L’article 21 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Article 21 bis : Modernisation des procédures de recouvrement de la direction générale des douanes et des droits indirects (DGDDI)
 
@@ -1571,7 +1528,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de préciser
 La proposition de rédaction est adoptée.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 L’article 22 quater est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -1602,7 +1558,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de fixer le 
 Le Sénat avait aussi adopté une hausse du tarif pour l’aviation d’affaires moins forte que celle prévue par le Gouvernement. Là encore nous proposons une voie médiane pour un coût ramené à 50 millions d’euros par rapport à la proposition du Gouvernement.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 La rédaction proposée prévoit enfin un tarif réduit pour les embarquements à destination et en provenance des outre-mer et de la Corse ainsi que pour les lignes d’aménagement du territoire, sous réserve de l’accord de la Commission européenne.
 
@@ -1629,7 +1584,6 @@ M. Vincent Capo-Canellas, sénateur. Le Sénat avait adopté, sur ma proposition
 Le trafic intérieur a baissé de 25 % depuis 2019 : la décroissance est déjà là. Il importe de maintenir l’emploi en province et de desservir les territoires éloignés, dont certains sont difficilement accessibles en train. Nombre de lignes intérieures sont en outre déficitaires ou très peu profitables. Attention à ne pas détruire la base fiscale en voulant aller trop loin. Je me range au compromis proposé, mais nous devrons être très attentifs à la situation économique de ces lignes, sans quoi nous finirons par désespérer les territoires qui s’en trouveront dépourvus.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 M. Boris Vallaud, député. Thomas Cazenave a déjà essayé de nous démontrer qu’en baissant les impôts, on générerait plus de recettes ; les impôts ont bien baissé mais les recettes n’ont pas augmenté.
 
@@ -1648,7 +1602,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Nous espérons qu’une sol
 M. Albéric de Montgolfier, sénateur. Il y a un espace, me semble-t-il, pour les petites compagnies aériennes, qui se trouveraient éligibles aux aides de minimis.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 La réunion, suspendue à treize heures quinze, reprend à quatorze heures trente-cinq.
 
@@ -1681,7 +1634,6 @@ Article 22 septies : Extension d’une déduction exceptionnelle favorisant l’
 Proposition commune des rapporteurs tendant à la suppression de l’article
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons la suppression de cette extension.
 
@@ -1722,7 +1674,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons, en retenant la rédaction du Sénat, de proroger l’abattement exceptionnel sur les plus-values réalisées lors de la cession d’un droit de surélévation.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -1765,7 +1716,6 @@ La proposition de suppression est adoptée.
 En conséquence, l’article 24 sexies est supprimé.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Article 24 septies : Prorogation du dispositif Loc’Avantages jusqu’en 2027
 
@@ -1802,7 +1752,6 @@ M. Charles de Courson, député. Je suis moi aussi très favorable à ce disposi
 M. Jean-Paul Mattei, député. Il serait regrettable de supprimer ce dispositif. Rappelons que les collectivités sont amenées à prendre en charge le gardiennage et la surveillance des sites fermés. Le maintien de la cotisation foncière des entreprises (CFE) inciterait les industriels à dépolluer rapidement les sites.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 M. Éric Coquerel, député, président. J’ajoute que cette taxe génère bien entendu des recettes.
 
@@ -1829,7 +1778,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Il serait souhaitable que, 
 M. Éric Coquerel, député, président. Je rappelle que le Gouvernement peut présenter de nouveaux amendements lors de la discussion en séance du texte adopté par la CMP.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Article 24 decies : Suppression des conditions de localisation pour l’éligibilité au prêt à taux zéro (PTZ) dans les logements neufs et anciens pendant une durée de trois ans
 
@@ -1856,7 +1804,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Je précise que seul l’an
 M. Charles de Courson, député. Lorsque nous en avons débattu, tout le monde était d’accord pour que le neuf soit éligible dans tout le territoire. S’agissant de l’ancien, certains trouvaient que son éligibilité au PTZ coûterait trop cher ;
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 d’autres défendaient une position intermédiaire consistant à le rendre éligible dans les zones non tendues. La solution ici proposée est un compromis.
 
@@ -1891,7 +1838,6 @@ La proposition de suppression est adoptée.
 En conséquence, l’article 24 duodecies est supprimé.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Article 24 terdecies : Création d’une contribution au titre de l’introduction d’une instance devant une juridiction
 
@@ -1928,7 +1874,6 @@ La proposition de rédaction est adoptée.
 L’article 25 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Article 25 bis : Révision du régime fiscal applicable aux plans d’investissement des dirigeants et des salariés
 
@@ -1965,7 +1910,6 @@ Article 26 : Instauration pour les grandes entreprises d’une taxe sur les réd
 Proposition commune de rédaction des rapporteurs, proposition de rédaction des députés du groupe Socialistes et apparentés et des sénateurs du groupe Socialiste, écologiste et républicain
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. La rédaction que nous proposons vise à préserver le rendement de la taxe, en dépit de l’absence d’un PLF voté dans les temps habituels. Elle reprend la rédaction adoptée par le Sénat en seconde délibération, avec une taxe temporaire applicable aux opérations réalisées entre mars 2024 et février 2025 puis une taxe pérenne qui s’appliquera à compter de mars 2025, ainsi que des ajustements rédactionnels.
 
@@ -1988,7 +1932,6 @@ Je comprends les réticences, mais je regrette que les services de Bercy n’aie
 M. Matthias Renault, député. En séance, le gouvernement a argué qu’en 2017, la Cour de justice de l’Union européenne (CJUE) avait jugé la taxe de 3 % sur les dividendes contraire à la directive « mère-filles ». Je ne comprends pas en quoi cela s’appliquerait au rachat d’actions.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous voulons tous asseoir la taxe sur la valeur vénale, à l’image de ce qui a été fait aux États-Unis, d’autant que l’objectif à terme est bien d’en éteindre l’assiette. Mais nous n’avons pas trouvé de solution juridique assurant la conformité à la directive « mère-fille ».
 
@@ -2015,7 +1958,6 @@ Cet article vise à mettre un terme aux pratiques frauduleuses d’arbitrage de 
 Saisi par le gouvernement, le Conseil d’État a formulé plusieurs observations et recommandations, notamment pour garantir la constitutionnalité du dispositif, sans en remettre en cause les avancées substantielles : toutes ont été intégrées dans cette proposition de rédaction. Néanmoins, d’autres propositions formulées par le
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Gouvernement en marge de la CMP me semblaient superflues et susceptibles de fragiliser le dispositif. Elles n’ont donc pas été retenues.
 
@@ -2036,7 +1978,6 @@ M. Jean-Paul Mattei, député. La proposition de Jean-René Cazeneuve me semble 
 M. Philippe Brun, député. Il est difficile d’arbitrer sans avoir connaissance de l’avis du Conseil d’État.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Cette rédaction a été travaillée avec les meilleurs experts, dont les magistrats du PNF, qui nous ont affirmé que le dispositif ne risquait pas de fragiliser les contentieux en cours, bien au contraire.
 
@@ -2067,7 +2008,6 @@ Proposition commune de rédaction des rapporteurs, propositions de rédaction de
 M. David Amiel, rapporteur pour l’Assemblée nationale. Voilà une nouvelle recette, monsieur le président Coquerel ! Notre proposition vise à adapter les dates d’entrée en vigueur du dispositif afin de laisser aux opérateurs chargés de liquider et recouvrer la taxe le temps de paramétrer leurs systèmes d’information.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 M. Raphaël Daubet, sénateur. Mes différentes propositions visent à élargir l’assiette de la TTF aux transactions intrajournalières, éventuellement avec un relèvement de son taux à 0,4 % ou 0,5 %.
 
@@ -2084,7 +2024,6 @@ M. Philippe Juvin, député. Le système britannique est très différent, car s
 M. Charles de Courson, député. Voilà des années que nous débattons de la taxe sur les activités financières (TAF). Avant de parler de son taux, nous pourrions parler de son assiette. Beaucoup d’entre nous sont choqués par les transactions intraday, qui échappent à la taxe alors qu’elles relèvent de la spéculation pure, mais l’extension de la taxe à ces opérations les ferait sortir de France : cela n’aurait de sens que dans un cadre européen, mais il n’y a actuellement aucune harmonisation d’assiette ni de taux. Une augmentation de 0,1 point n’est déjà pas négligeable : nous verrons le résultat après une première année. La position des rapporteurs est raisonnable.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 M. Boris Vallaud, député. Il aurait été bon d’avoir la même réflexion avant de décider s’il fallait baisser les impôts de 50 milliards d’euros et de créer le déficit que nous nous efforçons d’éponger. Ceux qui en portent la responsabilité pourraient aussi avoir celle d’augmenter un peu plus les recettes. Un taux de 0,5 % me semble bien fondé, même si je pense que nous pourrions aller jusqu’à 0,6 %.
 
@@ -2109,7 +2048,6 @@ La proposition de suppression est adoptée.
 En conséquence, l’article 26 quinquies est supprimé.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 Article 27 : Intégration des communes anciennement classées en zone de revitalisation rurale dans le nouveau zonage France ruralités revitalisation et prorogation du dispositif d’exonérations fiscales et sociales dans les bassins d’emploi à redynamiser
 
@@ -2146,7 +2084,6 @@ La proposition de rédaction est adoptée.
 L’article 27 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Article 27 quater : Alignement des modalités d’indexation sur l’inflation de la taxe de séjour selon les modalités de principe prévues au code des impositions sur les biens et services (CIBS)
 
@@ -2179,7 +2116,6 @@ Article 28 bis : Autorisation des paris sur des épreuves hippiques passées et 
 La proposition commune de rédaction des rapporteurs est adoptée.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 L’article 28 bis est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -2206,7 +2142,6 @@ M. Éric Coquerel, député, président. Le jeu vidéo est un fleuron de la cré
 M. Philippe Brun, député. Ce crédit d’impôt, instauré en 2014 pour le projet de loi de finances pour 2015 à l’initiative d’un ministre de l’économie qui s’appelait Emmanuel Macron et d’une secrétaire d’État au numérique qui s’appelait Axelle Lemaire, existait déjà au Québec et il s’agissait alors d’éviter la fuite vers ce territoire des développeurs de nos fleurons Ubisoft et Gameloft, qui sont parmi les leaders mondiaux. Cette mesure, qui a eu un effet positif, a été autorisée en tant qu’aide d’État par la Commission européenne, qui l’a validée. Il serait regrettable de nous priver d’un tel outil dans la compétition mondiale.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 M. Philippe Juvin, député. Avec au moins 3,5 milliards d’euros de chiffre d’affaires en France, le marché du jeu vidéo est un secteur très compétitif et très important économiquement. Les niches ont pour fonction de compenser un système qui taxe beaucoup les entreprises. Cette disposition est tout à fait nécessaire.
 
@@ -2241,7 +2176,6 @@ La proposition de suppression est adoptée.
 En conséquence, l’article 28 sexies est supprimé.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Article 28 septies : Doublement du plafond du crédit d’impôt audiovisuel pour les oeuvres d’animation
 
@@ -2276,7 +2210,6 @@ La proposition de rédaction est adoptée.
 L’article 28 nonies est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Article 29 : Fixation pour 2025 de la  dotation globale de fonctionnement (DGF) et des variables d’ajustement
 
@@ -2303,7 +2236,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Non, ce n’est pas li
 La proposition de rédaction est adoptée.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 L’article 29 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -2336,7 +2268,6 @@ M. Éric Coquerel, député, président. Cette proposition de rédaction prévoi
 M. Patrick Kanner, sénateur. Il s’agit de tenir l’engagement de rénover les écoles, notamment des quartiers nord, pris par le Président de la République dans le cadre du plan Marseille en grand. Si cette proposition n’était pas adoptée, nous mettrions en grande difficulté budgétaire la métropole Aix-Marseille-Provence. M. Payan, le maire de Marseille, se sent ainsi démuni devant les Marseillais.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 M. Éric Coquerel, député, président. Des représentants de secteurs très divers, y compris de l’État, soutiennent cette proposition. L’État a créé une SPLA-IN (société publique locale d’aménagement d’intérêt national) pour mettre en œuvre le plan de reconstruction et de rénovation des écoles primaires. Or cette société ne bénéficie pas du FCTVA, ce qui représente une perte de recettes de 120 millions d’euros pour Marseille. Cette mesure, qui s’échelonnerait sur trente ans, rapporterait 4 millions d’euros par an à Marseille et serait indolore pour l’État. Je soutiens donc cette proposition.
 
@@ -2355,7 +2286,6 @@ M. Charles de Courson, député. Quel était l’objet du rescrit fiscal ? La so
 Mme Christine Lavarde, sénatrice. Dans le cadre de la réforme de l’assiette du FCTVA, nous avons déjà débattu longuement au Sénat du statut des SPL qui réalisent des opérations d’aménagement de terrain ou des opérations pour le compte de communes. Les gouvernements successifs ont toujours refusé de l’élargir aux SPL, sous prétexte que la nouvelle assiette du FCTVA avait été négociée avec les associations d’élus et que le débat ne devait pas être rouvert. Or cette mesure pourrait ne pas viser que Marseille ; par une toute petite porte, on rouvre le débat sur l’assiette de la FCTVA sur lequel on met des œillères depuis plusieurs années. Par ailleurs, le périmètre de cette mesure, qui ne concerne que les écoles, risque de faire l’objet de contentieux.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Je partage l’intention des auteurs de cette proposition car il existe un problème spécifique à Marseille qui appelle une réponse urgente. Nous pourrions prendre quelques minutes pour vérifier la rédaction.
 
@@ -2376,7 +2306,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. La solution proposée 
 M. Jean-François Husson, rapporteur pour le Sénat. Je propose une solution alternative : nous pourrions saisir le Conseil d’État afin qu’il évalue rapidement cette mesure d’ici à la lecture des conclusions de la CMP en séance publique.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 M. Jean-Paul Mattei, député. Nous pourrions prévoir que le gouvernement prenne des décrets pour fixer le cadre juridique, notamment pour préciser la notion d’intérêt national qui s’applique à Marseille, afin que cette mesure ne s’applique qu’à ce cas particulier. Un régime dérogatoire peut se justifier par un intérêt général supérieur.
 
@@ -2407,7 +2336,6 @@ Article 31 bis : Assujettissement des seules résidences secondaires à la taxe 
 Proposition commune de rédaction des rapporteurs, proposition de rédaction de M. Raphaël Daubet
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Certaines structures, comme les maisons d’assistantes maternelles ou les structures d’hébergement d’urgence, restent assujetties à la taxe d’habitation. Cet article vise à restreindre l’assiette de la taxe aux seules résidences secondaires. Nous proposons de corriger un oubli, en ajoutant les locaux d’hébergement à titre temporaire des personnes en difficulté gérés par des offices HLM.
 
@@ -2430,7 +2358,6 @@ M. Charles de Courson, député. Les rapporteurs ont raison. Autrefois, les taux
 M. Claude Raynal, sénateur, vice-président. Il faut en effet être prudent. Bientôt, cette liaison sera inutile car les impositions locales auront disparu !
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 La proposition de suppression est adoptée.
 
@@ -2463,7 +2390,6 @@ M. Charles de Courson, député. Le taux de la TSCA est de 7 % pour les assuranc
 M. David Amiel, rapporteur pour l’Assemblée nationale. Je préfère notre proposition de rédaction qui garantit un équilibre budgétaire.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 La proposition de rédaction des rapporteurs est adoptée.
 
@@ -2498,7 +2424,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Pour une période de trois 
 M. Matthias Renault, député. Compte tenu de la crise du logement, je propose la suppression de l’article et m’étonne que nos collègues Républicains puissent, même dans une version amoindrie, soutenir une telle mesure.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 M. Jean-Paul Mattei, député. Cette mesure va ralentir les transactions immobilières. J’ai conscience des besoins des départements, mais trop d’impôt tue l’impôt.
 
@@ -2521,7 +2446,6 @@ Bref, ce dispositif intervient à contretemps.
 M. Jean-René Cazeneuve, député. Moi non plus, je ne crois pas que ce soit le bon moment d’augmenter les impôts des Français de 500 millions à 1 milliard d’euros. À cet égard, j’aurais au moins aimé que la mesure abonde le système de péréquation, car si certains départements sont en mesure d’augmenter les frais de notaire, ce ne sont pas nécessairement ceux qui ont le plus besoin de ressources supplémentaires pour pallier l’augmentation de leurs dépenses sociales.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 M. Thierry Cozic, sénateur. Le groupe Socialiste soutient cet article. Eu égard à la situation compliquée que traversent les départements, nous voulions même aller plus loin, mais le compromis proposé est satisfaisant.
 
@@ -2544,7 +2468,6 @@ Article 31 decies : Ajustement des modalités de compensation de la suppression 
 Proposition commune des rapporteurs tendant à la suppression de l’article
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de supprimer cet article, qui pose de nombreuses difficultés juridiques et opérationnelles.
 
@@ -2573,7 +2496,6 @@ M. Emmanuel Maurel, député. Plusieurs collègues ultramarins appartenant à di
 Mme Eva Sas, députée. Si le VMR représente un progrès, quoiqu’insuffisant au regard des besoins, je regrette que nous nous apprêtions à supprimer l’article suivant, qui prévoit l’augmentation du versement mobilité (VM) pour financer les services express régionaux métropolitains (Serm). Nous avons entendu de grandes annonces au sujet des RER métropolitains, mais il n’y a plus personne au moment de trouver les financements !
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Cette question est cruciale. En effet, aucun territoire ne parvient à assurer le bon fonctionnement des transports. Le VMR est une mesure qui bénéficiera à tout le monde, les entreprises ayant également besoin de transports collectifs pour acheminer les salariés sur leur lieu de travail.
 
@@ -2594,7 +2516,6 @@ Je précise également que 10 % du produit contribuera au financement des AOM lo
 En outre, un comité des partenaires sera instauré, au sein duquel les entreprises occuperont au moins 50 % des sièges. Son rôle sera de s’assurer que les fonds servent à l’amélioration du service et au renforcement des infrastructures. Les employeurs demandent cet effort, afin d’améliorer les conditions de travail des salariés.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 M. Philippe Brun, député. Nous avons besoin du VMR pour financer les SERM et honorer les promesses. Ce dispositif est attendu par tous les présidents de région.
 
@@ -2617,7 +2538,6 @@ Et j’aurai la même question concernant la fraction de 10 % revenant aux AOM.
 Quoi qu’il en soit, n’oublions pas que les entreprises se plaignent de l’augmentation des charges. Or le VMR est bien un impôt de production. On me répondra qu’elles pourront répercuter le coût sur les prix, mais les choses sont plus compliquées que cela.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 M. Claude Raynal, sénateur, vice-président. S’agissant des impôts de production, il y a tout de même eu des gains significatifs. Quand on compare le manque à percevoir et le résultat pour l’économie, il m’arrive même de les regretter !
 
@@ -2642,7 +2562,6 @@ Quant aux territoires d’outre-mer, comme cet aspect a été longuement discut�
 M. Jean-François Husson, rapporteur pour le Sénat.  En outre-mer, les dispositifs fiscaux sont différents – les collectivités locales y bénéficient par exemple du produit de l’octroi de mer.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Revenons à l’Hexagone. Dans les territoires peu denses, les transports collectifs sont beaucoup moins développés qu’ailleurs.
 
@@ -2663,7 +2582,6 @@ L’alinéa 12 prévoit de répartir 10 % du produit du versement mobilité aux 
 Par ailleurs, vous ne m’avez toujours pas indiqué si la taxe prévue sera affectée.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 Selon moi, les alinéas 11 et 12 doivent être retravaillés d’ici le vote sur le texte issu des travaux de la CMP, lundi.
 
@@ -2694,7 +2612,6 @@ Proposition commune des rapporteurs tendant à supprimer l’article et proposit
 M. David Amiel, rapporteur pour l’Assemblée nationale. Cet article du Sénat prévoit de déplafonner le tarif de la taxe régionale sur les certificats d’immatriculation de véhicules. Nous proposons pour notre part de maintenir le plafond actuel.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 M. Éric Coquerel, député, président. Matthias Renault a également proposé de supprimer l’article.
 
@@ -2721,7 +2638,6 @@ M. Jean-Philippe Tanguy, député. C’est une rupture de confiance entre l’É
 Il en va de même pour le gaz : l’État a recommandé à nos concitoyens de diminuer leur consommation pour faire des économies. Maintenant qu’ils l’ont fait, l’État augmente le Turpe (tarif d’utilisation des réseaux publics d’électricité). Plus nos concitoyens économisent, plus ils payent. Ce système absurde exaspère le contribuable. Après qu’ils ont choisi un comportement vertueux pour faire des économies, l’État les fait payer ! C’est n’importe quoi.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 M. Charles de Courson, député. Les rapporteurs ont raison de rendre leur liberté aux collectivités locales. En l’état, si le parc automobile était intégralement électrifié, les recettes de cette taxe disparaîtraient. Si l’État choisissait de maintenir l’exonération pour les véhicules électriques – ou à hydrogène ou hybrides – il devrait proposer une compensation aux régions, or il ne le fait pas.
 
@@ -2746,7 +2662,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de maintenir
 Ce dispositif permettra d’améliorer les mobilités et les déplacements dans les territoires les moins bien pourvus, sans créer de nouvel impôt, simplement en utilisant les quotas carbone prévus par l’Union européenne pour la décarbonation de l’économie.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -2785,7 +2700,6 @@ La proposition de rédaction est adoptée.
 L’article 32 bis est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Article 32 ter : Diminution de la fraction de TVA affectée à l’audiovisuel public
 
@@ -2816,7 +2730,6 @@ M. Philippe Brun, député. Nous proposons de supprimer le prélèvement de 70 m
 M. Charles de Courson, député. Les finances actuelles du Conservatoire de l’espace littoral et des rivages lacustres l’empêchent de saisir les opportunités d’achat. Je propose donc de modifier la version du Sénat pour que le plafond de la fraction de la taxe annuelle sur les engins maritimes à usage personnel (TAEMUP) affectée au Conservatoire soit relevé de 3 millions d’euros.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 En contrepartie, les tarifs de la TAEMUP pour les navires taxables dont la puissance administrative est égale ou supérieure à 51 chevaux-vapeur et pour les véhicules nautiques à moteur taxables dont la puissance propulsive nette maximale est supérieure ou égale à 160 kilowatts seraient relevés de 3 millions d’euros.
 
@@ -2845,7 +2758,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 33 bis est adopté dans la rédaction du Sénat.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Article 34 : Dispositions relatives aux affectations : reconduction des budgets annexes et comptes spéciaux existants
 
@@ -2884,7 +2796,6 @@ Article 38 : Relations financières entre l’État et la sécurité sociale
 Proposition commune de rédaction des rapporteurs et proposition de rédaction de M. Charles de Courson
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de revenir à la rédaction du Sénat, qui prend acte de la réforme des allégements généraux discutée dans le PLFSS.
 
@@ -2917,7 +2828,6 @@ La proposition de rédaction est adoptée.
 L’article 39 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 Article 39 bis : Pouvoir parlementaire de fixation des tarifs de la taxe d’aéroport entre des montants planchers et plafonds selon les catégories d’aérodromes
 
@@ -2944,7 +2854,6 @@ M. Charles de Courson, député. Nous venons d’adopter un crédit d’impôt d
 M. David Amiel, rapporteur pour l’Assemblée nationale. Cette question s’adresse plutôt au ministère de l’économie et des finances. Je signale toutefois qu’un examen de la situation de Corsair par la Commission européenne est en cours au sujet des aides d’État ; la décision sera rendue prochainement. En attendant, il importe de donner au ministère les moyens de mettre en œuvre le plan de redressement de Corsair.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -2973,7 +2882,6 @@ La proposition de rédaction des rapporteurs est adoptée.
 L’article 40 est adopté dans la rédaction du Sénat.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 TITRE II
 
@@ -2998,7 +2906,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Nous avons gardé l’amend
 Par rapport au texte du Sénat, nous avons prévu quelques hausses de recettes – une moindre indexation du barème de l’impôt sur le revenu et la hausse de la taxe de solidarité sur les billets d’avion – mais aussi quelques baisses, comme la suppression du versement mobilité pour les Serm et la baisse du versement mobilité des régions de 0,2 à 0,15 %. Nous verrons le solde total à la fin de l’examen de la seconde partie.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -3007,7 +2914,6 @@ L’article 41 est adopté dans la rédaction du Sénat.
 L’ensemble de la première partie est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 # DEUXIÈME PARTIE
 
@@ -3036,7 +2942,6 @@ Proposition de rédaction commune des rapporteurs
 M. David Amiel, rapporteur pour l’Assemblée nationale. Notre proposition inclut la baisse de 8,78 millions d’euros en autorisations d’engagement et en crédits de paiement proposée par le gouvernement, à laquelle s’ajoute un rabot supplémentaire de 4,24 millions d’euros qu’il a également proposé. Nous avons par ailleurs retenu l’amendement déposé au Sénat par M. Kerrouche proposant une hausse de 2,09 millions d’euros pour lancer une expérimentation d’aide aux petites communes dans l’ingénierie de projet.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -3057,7 +2962,6 @@ M. Philippe Brun, député. Nous proposons également de maintenir les crédits 
 M. Jean-François Husson, rapporteur pour le Sénat. Le compromis que nous proposons part du texte initial et non du texte adopté par le Sénat. Les crédits de l’Agence bio sont donc maintenus dans la rédaction proposée.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 M. Philippe Brun, député. Je vois également que vous avez supprimé le fonds de soutien à la filière noisette créé au Sénat. Nous n’y sommes pas défavorables, mais nous aimerions savoir quelles avancées du Sénat ont été supprimées.
 
@@ -3078,7 +2982,6 @@ M. Jean-Philippe Tanguy, député. La question a une dimension politique. On ne 
 M. Jean-François Husson, rapporteur pour le Sénat. Il n’aura échappé à personne que nous avons adopté, dans la première partie, divers dispositifs fiscaux dont le retard de mise en œuvre était un des principaux motifs de protestation des agriculteurs puisqu’on leur promet ce type de mesures depuis un an.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 M. Éric Coquerel, député, président. Je souscris au propos de M. Tanguy, car beaucoup de députés ont rencontré des problèmes majeurs lors de ces manifestations. Or, je le rappelle, nous avions proposé, avec Charles de Courson, qu’un projet de loi portant diverses dispositions d’ordre financier présenté dès début janvier permette de remédier aux difficultés liées notamment aux crédits d’impôt dont devaient bénéficier les agriculteurs. Un tel texte aurait apaisé leurs craintes.
 
@@ -3099,7 +3002,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Je rappelle que les crédit
 M. Éric Coquerel, député, président. Personne n’a parlé de maltraitance. En tout état de cause, on s’éloigne beaucoup du taux de 0,7 % du revenu national brut qui avait été initialement promis.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 M. Thierry Cozic, sénateur. Les socialistes voteront contre la proposition de rédaction des rapporteurs, qui compromet la capacité de la France à honorer ses engagements internationaux en matière de solidarité et de lutte contre les inégalités mondiales. Non seulement les coupes proposées affaiblissent fortement notre influence diplomatique et notre contribution à la stabilité des pays en développement, mais elles envoient un signal ambigu quant à la volonté de la France de lutter contre la corruption et de restituer les biens mal acquis aux populations lésées.
 
@@ -3128,7 +3030,6 @@ M. Patrick Kanner, sénateur. Je rappelle que le produit de la redevance était 
 La proposition de rédaction des rapporteurs est adoptée.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 # Mission Cohésion des territoires
 
@@ -3155,7 +3056,6 @@ Huitièmement, nous proposons une baisse de 300 millions d’euros en AE et CP s
 Enfin, nous proposons une réduction de 460 millions d’euros en CP sur le programme 135, en lien avec une plus grande mobilisation de la trésorerie de l’Agence nationale de l’habitat (Anah), un renforcement de la lutte contre la fraude et la prise en compte de l’interruption du versement de MaPrimRénov’ durant la période des services votés.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 M. Éric Coquerel, député, président. Le logement des familles les plus défavorisées est un problème dans l’ensemble du pays. En Seine-Saint-Denis, par exemple, des bailleurs sociaux réclament à des familles – dont on imagine les revenus – un retard de charges qui peut atteindre 2 000 euros. Je propose donc non seulement de maintenir le texte adopté au Sénat, mais d’augmenter de 1 milliard d’euros le budget des aides personnelles au logement de manière à revaloriser la part consacrée au paiement des charges énergétiques, qui n’a pas augmenté depuis dix-huit ans.
 
@@ -3174,7 +3074,6 @@ M. Patrick Kanner, sénateur. Même si nous n’attendions pas grand-chose, nous
 Les 1,2 million d’habitants du bassin minier – dont je précise qu’il couvre également une partie du Pas-de-Calais – attendaient ces crédits de rénovation. Ils sont, certes, insuffisants, mais je prends acte de l’attention accordée par la ministre à l’enjeu des aménagements urbains.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Certes, nous proposons des coupes, mais nous avons fait de la dentelle pour tenter, jusqu’à la dernière minute, de trouver les solutions les plus satisfaisantes possible dans le cadre de l’effort collectif de redressement.
 
@@ -3203,7 +3102,6 @@ Proposition commune de rédaction des rapporteurs et proposition de rédaction d
 M. Jean-François Husson, rapporteur pour le Sénat. Il s’agit de reprendre une minoration de crédits de 70 millions d’euros sur le programme 551.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 M. Éric Coquerel, député, président. Je propose quant à moi de maintenir ces 70 millions d’euros.
 
@@ -3238,7 +3136,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. S’agissant de la mis
 Un amendement de M. Cédric Perrin, sénateur, vise à augmenter les crédits dédiés au secrétariat général de la défense et de la sécurité nationale (SGDSN) de 2 millions d’euros, gagé sur le programme 308. Nous proposons par ailleurs de minorer de 5 % les crédits alloués au haut-commissariat au plan.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Proposition de rédaction de M. Éric Coquerel
 
@@ -3265,7 +3162,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. L’amendement II-1216 du G
 L’amendement II-2196 rectifié du Gouvernement majore les AE du programme 380 à hauteur de 150 millions d’euros et minore les crédits de plusieurs programmes à hauteur de 175,5 millions d’euros en AE et 574,8 millions d’euros en CP.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 La création d’un fonds territorial climat répond à une demande ancienne et continue du Sénat, qui a adopté à l’unanimité un amendement à cet effet.
 
@@ -3288,7 +3184,6 @@ Proposition de rédaction de M. Éric Coquerel
 M. Éric Coquerel, député, président. Je considère que les crédits votés par le Sénat ne compensent pas la baisse de 1,3 milliard d’euros en AE et en CP sur la mission Écologie, développement et mobilité durables. Je propose d’annuler cette baisse, d’autant que le ministère en charge de l’écologie a été fortement affecté par les annulations de crédit de 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Propositions de rédaction des sénateurs du groupe Socialiste, écologiste et républicain et des députés du groupe Socialistes et apparentés
 
@@ -3309,7 +3204,6 @@ S’agissant du fonds Barnier, le Sénat a adopté une disposition plus subtile,
 Le fonds territorial climat a été créé par la loi de finances pour 2024 mais n’a pas été mis en œuvre. Nous nous sommes contentés d’en flécher à nouveau les crédits dans l’attente des mesures réglementaires, notamment la définition des entités juridiques qui y sont éligibles.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 Mme Éva Sas, députée. Les 80 millions d’euros en CP ne portent pas le fonds Barnier à 450 millions d’euros. Je soutiens sa diversification au profit du retrait-gonflement des argiles et des PPRNP. Je tiens à faire observer que les 80 millions d’euros en CP sont pris sur le fonds Vert. Dans ce jeu de bonneteau, l’augmentation du fonds Vert finance celle du fonds Barnier.
 
@@ -3326,7 +3220,6 @@ Mme Christine Lavarde, sénatrice. Le plan eau ne bénéficie d’aucun crédit 
 M. Jean-Philippe Tanguy, député. À mon grand désespoir, le Conseil constitutionnel a tranché, dans l’indifférence générale, en faveur des promoteurs éoliens contestant le reversement de certaines aides à l’État. D’après la Commission de régulation de l’énergie (CRE), cette décision aura un impact sur le budget de 1,8 milliard d’euros. Qu’en est-il ?
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 M. Jean-René Cazeneuve, député. Une copie présentant une perte nette de près de 1 milliard d’euros, ce n’est pas glorieux s’agissant d’une politique qui devrait être prioritaire pour nous tous. J’y vois la conséquence de la sanctuarisation de nombreux budgets, des retraites aux collectivités territoriales en passant par les dépenses sociales. Il faut donc réduire les budgets alloués à l’État, à l’exclusion des secteurs régaliens, ce qui induit une forte pression à la baisse sur un nombre réduit de budgets. Je le regrette, mais c’est la conséquence de nos choix successifs.
 
@@ -3345,7 +3238,6 @@ M. Philippe Juvin, député. Pour relativiser les difficultés que nous connaiss
 M. Éric Coquerel, député, président. Certes, mais il faut tenir compte de l’inflation.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 M. Charles de Courson, député. Les crédits ouverts ici et fermés là s’élèvent en tout à 6,6 milliards d’euros. Quelle part de ces crédits est gagée ? Avez-vous reçu un engagement du Gouvernement de lever les gages lors du vote du budget ?
 
@@ -3370,7 +3262,6 @@ Deuxièmement, un amendement du Gouvernement visant à augmenter les crédits du
 Troisièmement, un amendement du Gouvernement, avec un identique de M. Canévet, visant à diminuer les crédits de la mission à hauteur de 180 millions d’euros en AE et de 193 millions d’euros en CP, répartis sur plusieurs programmes.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Quatrièmement, un amendement du Gouvernement visant à diminuer les crédits de la mission de plus de 26 millions d’euros en AE et CP, répartis entre les programmes 343 et 305.
 
@@ -3393,7 +3284,6 @@ Douzièmement, un amendement de la commission des affaires économiques du Séna
 Treizièmement, un amendement de M. Midy, déposé à l’Assemblée nationale en première lecture, visant à augmenter de 1 million d’euros en AE et en CP les crédits du programme 134 pour le programme French Tech Tremplin.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Quatorzièmement, un autre amendement de M. Midy visant à augmenter de 1 million d’euros en AE et en CP les crédits du programme 134 pour les bourses French Tech à destination des femmes.
 
@@ -3410,7 +3300,6 @@ Nous devons être attentifs au dialogue entre les deux parties et à l’évolut
 M. Charles de Courson, député. L’occasion nous est donnée de réfléchir au contenu du service public rendu par La Poste. Sa mission de distribution de la presse, par exemple, lui coûte quelque 500 millions d’euros. Nous pourrions raisonnablement réduire la liste des organes de presse qui y sont éligibles. De leur côté, les agences postales communes et les points Poste offrent souvent un meilleur service que les bureaux de poste d’autrefois ; certains sont ouverts six jours par semaine. On peut aussi se demander s’il faut continuer à délivrer le courrier six jours sur sept. En ces temps de pénurie budgétaire, il serait raisonnable de revoir avec La Poste la nature des services publics que nous lui imposons.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 M. Jean-Paul Mattei, député. Je reconnais l’intérêt des agences postales. La Poste réalise aussi de véritables missions de service public de proximité, y compris dans la ruralité, et assure une présence auprès des personnes âgées ou isolées. À l’avenir, elle pourrait contribuer au maintien à domicile de personnes dépendantes. Il serait dommage de brider cet élan susceptible de développer les services à la personne. Ne cassons pas la dynamique de La Poste dans les territoires. Je suis donc sensible à la proposition de nos collègues.
 
@@ -3425,7 +3314,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Un contrat est en cours de 
 M. Jean-Paul Mattei, député. La Poste assure d’autres missions que celles qui relèvent d’une contractualisation avec l’AMF. J’entends vos arguments, monsieur le rapporteur, mais nous devons définir une trajectoire. La Poste dispense un service remarquable – voyez ce qui se passe chez nos voisins, où la privatisation amoindrit la présence sur le terrain.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 La proposition commune de rédaction des rapporteurs est adoptée.
 
@@ -3454,7 +3342,6 @@ Côté dépenses, la proposition de rédaction inclut également un amendement d
 S’agissant des économies, nous conservons un amendement de la commission des finances du Sénat diminuant de 5 millions d’euros la dotation de l’Office national d’information sur les enseignements et les professions (Onisep) ; un amendement réduisant de 170 millions d’euros les dépenses transversales de la mission ; et un amendement du Sénat baissant de 50 millions d’euros les crédits consacrés à la formation des enseignants. Nos collègues sénateurs s’exprimeront sur ce dernier point : l’amendement vise à alerter sur la sincérité de cette ligne budgétaire, les crédits étant souvent consommés pour autre chose que la formation.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 M. Aurélien Le Coq, député. Le rétablissement des 4 000 postes coûte 50 millions d’euros, mais vous ponctionnez cette même somme sur la formation des enseignants. Contrairement à ce que vous répétez, il ne s’agit donc pas d’un effort de votre part. On recrutera des personnels, mais on ne les formera pas !
 
@@ -3473,7 +3360,6 @@ D’ailleurs, dans ma région, qui n’est pas un cas isolé, je n’entends pas
 Enfin, le Sénat n’avait-il pas adopté un amendement allouant 210 millions d’euros au recrutement d’infirmières scolaires ? Leur retour est en effet une urgence absolue, compte tenu de la dégradation de la santé des jeunes et des questions importantes qu’ils peuvent avoir à poser, s’agissant notamment de la sexualité.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 M. Patrick Kanner, sénateur. Revenir sur la suppression de 4 000 postes, que prévoyait le budget de Michel Barnier et que le Sénat avait approuvée, est une bonne nouvelle. Personne n’ignore la démographie, mais cette mesure nous permettra d’améliorer l’encadrement des élèves, notamment dans les secteurs difficiles.
 
@@ -3498,7 +3384,6 @@ La proposition commune de rédaction est adoptée.
 La réunion, suspendue à dix-neuf heures cinquante-cinq, reprend le vendredi 31 janvier 2025 à huit heures trente-cinq.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 # Mission Immigration, asile et intégration
 
@@ -3529,7 +3414,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons d’aug
 La proposition de rédaction est adoptée.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 # Mission Médias, livres et industries culturelles
 
@@ -3556,7 +3440,6 @@ M. Thierry Cozic, sénateur. Il s’agissait de nous assurer que les engagements
 La proposition de rédaction des rapporteurs est adoptée.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 # Mission Plan de relance
 
@@ -3585,7 +3468,6 @@ Nous reprenons des amendements du Sénat plus ciblés, augmentant notamment de 3
 Nous proposons d’augmenter de 150 millions d’euros les crédits qui ont été votés au Sénat, permettant de majorer de 110 millions d’euros le programme 150, pour prendre davantage en compte les dépenses contraintes des universités, ainsi que de renforcer le financement de la recherche, car l’écart entre le budget de la recherche pour 2025 et les montants prévus par la loi de programmation de la recherche pour les années 2021 à 2030 était trop important.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 Proposition de rédaction de M. Éric Coquerel
 
@@ -3614,7 +3496,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. Par rapport au texte initial du projet de loi de finances, cette proposition inclut deux amendements du gouvernement, augmentant de 50 millions d’euros les crédits de la mission au bénéfice de la Corse et ajustant la dotation générale de décentralisation à hauteur de 2 millions d’euros. Par ailleurs, un amendement de notre commission des finances augmente de 10 millions d’euros la dotation de soutien aux communes pour les aménités rurales.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 Les crédits du programme 119 baissent de 150 millions d’euros pour contrebalancer la hausse de la dotation globale de fonctionnement (DGF) de 150 millions d’euros adoptée en première partie. Les crédits de la dotation d’équipement des territoires ruraux (DETR) sont sanctuarisés. La baisse portera sur les crédits de la dotation de soutien à l’investissement local (DSIL).
 
@@ -3639,7 +3520,6 @@ Proposition de rédaction des rapporteurs
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons une correction technique pour réévaluer les crédits de la mission compte tenu des dernières estimations des recettes fiscales.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -3664,7 +3544,6 @@ Proposition de rédaction des députés du groupe Socialistes et apparentés et 
 M. Patrick Kanner, sénateur. Il s’agit de maintenir le budget de l’AME à 1,3 milliard d’euros. Comme l’a dit le président, il ne s’agit pas d’une question budgétaire – d’ailleurs, il ne s’agit pas d’une ligne budgétaire fermée : elle évolue selon la demande.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 Tout cela doit être assumé. On voit mal un hôpital refuser en cas d’urgence un étranger en situation irrégulière. Ce combat est éminemment politique, pour ne pas dire idéologique. L’actualité récente – le « sentiment de submersion » – a montré qu’il est bien réel. Porter les crédits de l’AME à 1,3 milliard d’euros est un arbitrage politique que nous soutenons.
 
@@ -3685,7 +3564,6 @@ Enfin, il n’y a pas, s’agissant de l’AME, les gentils et les méchants. No
 M. Éric Coquerel, député, président. Il ne s’agit pas seulement de diminuer les dépenses, nous le savons tous. Les sommes en discussion ne suffiraient pas à résorber le déficit. En réalité, l’objectif est de commencer à remettre en question l’AME. On se rassure en se disant que les gens seront toujours soignés, mais on s’engage sur la pente, alors que la précédente majorité gouvernementale avait toujours refusé de toucher à l’AME malgré les demandes répétées de la droite et de l’extrême droite. La prochaine étape, c’est la remise en cause du panier, c’est évident. Ne sous-estimons pas la portée de la décision d’aujourd’hui.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 M. Jean-René Cazeneuve, député. Le sujet est délicat : comme l’a dit M. Juvin, il n’y a pas les bons d’un côté et les méchants de l’autre. Si nous ne faisons rien, la dépense excédera 1,3 milliard d’euros. La ramener à 1,1 milliard d’euros en une seule année serait trop brutal et conduirait à une remise en cause significative du panier de soins.
 
@@ -3700,7 +3578,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Monsieur le président, il 
 Plusieurs ont souligné qu’un débat budgétaire n’est pas le lieu pour discuter de l’AME, dont l’enjeu ne serait pas budgétaire. Cependant, pour chaque politique publique, les sommes précises que nous choisissons d’affecter sont très faibles au regard de la politique budgétaire dans son ensemble. On peut faire des lois sur le logement ou la santé, reste que toute mesure a un coût ! Et, pour répondre à M. Vallaud, il s’agit bien de crédits évaluatifs. Les crédits arrêtés seront dépassés en tant que de besoin. Enfin, le panier de soins relève du pouvoir réglementaire ; comme le sujet est politiquement sensible, on en remet toujours la discussion au lendemain, mais ce serait le moment de le redéfinir.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 Je n’imagine pas que nous renoncions à la prise en charge des situations d’urgence. En revanche, nous avons déjà fait bouger les lignes de la protection sociale, en modifiant les modalités de remboursement, les franchises ou le reste à charge – c’est-à-dire en redéfinissant les limites de la solidarité nationale. Il est logique que les personnes étrangères bénéficient d’un régime spécifique en cas d’urgence : on ne peut pas leur demander de remplir les mêmes conditions que quelqu’un installé depuis trente ans. Néanmoins, en conservant toute la dimension humaine de l’AME, il faut analyser l’évolution des dépenses et chercher à éviter les pratiques abusives. Nous devons continuer à dialoguer pour qu’une majorité se prononce.
 
@@ -3715,7 +3592,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Pour nous, il faut dis
 Par cohérence, je serai défavorable à l’adoption de l’article 65 : nous ne sommes pas dans le bon texte pour modifier le dispositif. C’est vrai, monsieur
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 Husson, les décisions budgétaires ont des conséquences sur les politiques publiques, mais cette question précise mérite vraiment un débat spécifique.
 
@@ -3738,7 +3614,6 @@ M. Jean-François Husson, rapporteur pour le Sénat. Je demande une suspension d
 La réunion est suspendue de neuf heures vingt-cinq à neuf heures quarante.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 La proposition de rédaction de M. David Amiel est adoptée.
 
@@ -3761,7 +3636,6 @@ Proposition de rédaction de M. Éric Coquerel
 M. Éric Coquerel, député, président. Ces hausses de crédit sont financées par des baisses. Je propose pour ma part de rétablir les crédits de cette mission à leur niveau initial.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 Proposition de rédaction des députés du groupe Socialistes et apparentés et des sénateurs du groupe Socialiste, écologiste et républicain
 
@@ -3792,7 +3666,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de retenir deux amendements. Le premier, du Gouvernement, tend à minorer de 60 millions d’euros les crédits du programme 348, de 4 millions d’euros les crédits du programme 349, de 14 millions d’euros les crédits du programme 148 et de 165 000 euros les crédits du programme 368. Le second, déposé par M. Amiel lors de l’examen en première lecture à l’Assemblée nationale, vise à majorer de 2,5 millions d’euros les crédits du programme 148, pour financer l’extension aux agents publics de plus de 30 ans de la garantie Visale (visa pour le logement et l’emploi).
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 Proposition de rédaction de M. Éric Coquerel
 
@@ -3817,7 +3690,6 @@ M. Matthias Renault, député. Pouvez-vous préciser les raisons de l’ampleur 
 M. David Amiel, rapporteur pour l’Assemblée nationale. Une réforme réglementaire fera diminuer le niveau des primes. Une augmentation du reste à charge pour les entreprises, pour les niveaux de formation supérieurs à bac + 3, a également été votée au Sénat ; nous y reviendrons tout à l’heure.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Il y a aussi des révisions de prise en charge au titre du compte personnel de formation. Enfin, des mesures d’efficience et de bonne gestion ont été prises dans les centres de formation d’apprentis.
 
@@ -3854,7 +3726,6 @@ La proposition de rédaction des rapporteurs est adoptée.
 L’article 43 et l’état C sont adoptés dans la rédaction du Sénat.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Article 44 : Crédits des comptes d’affectation spéciale et des comptes de concours financiers
 
@@ -3891,7 +3762,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de repr
 La proposition de rédaction est adoptée.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 # Compte d’affectation spéciale Participations financières de l’État
 
@@ -3926,7 +3796,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Cette proposition tien
 Nous prévoyons aussi une baisse de 80 millions d’euros des crédits de la mission Audiovisuel public par rapport  au texte initial du projet de loi de finances. Nous reprenons la répartition voulue par nos collègues sénateurs, qui protège davantage les plus petites structures.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 M. Vincent Capo-Canellas, sénateur. J’appelle votre attention sur le fait que, si nous diminuons les crédits alloués à Arte, cela a des répercussions côté allemand, du fait du traité qui lie nos deux pays.
 
@@ -3965,7 +3834,6 @@ Proposition commune de rédaction des rapporteurs
 M. David Amiel, rapporteur pour l’Assemblée nationale. Cette proposition reprend les crédits inscrits dans le texte initial du projet de loi de finances.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -4002,7 +3870,6 @@ La proposition de rédaction est adoptée.
 L’article 47 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 Article 48 : Plafonds des emplois des opérateurs de l’État
 
@@ -4043,7 +3910,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 52 est adopté dans la rédaction du Sénat.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 Article 53 : Sécurisation des prêts et dispositions relatives au financement de la collectivité de Nouvelle-Calédonie
 
@@ -4084,7 +3950,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 55 est adopté dans la rédaction du Sénat.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Article 55 bis : Extension du périmètre du dispositif de garantie des projets stratégiques
 
@@ -4119,7 +3984,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 55 quinquies est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 Article 56 : Souscription à l’augmentation de capital de la Banque africaine de développement
 
@@ -4160,7 +4024,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 59 bis est adopté dans la rédaction du Sénat.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 Article 59 ter : Droit de communication des données de l’administration fiscale au Centre national de la musique
 
@@ -4197,7 +4060,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. La proposition vise à apporter des précisions et des améliorations rédactionnelles à cet article, qui modifie légèrement l’assiette de cotisation au régime de retraite additionnelle de la fonction publique des fonctionnaires ultramarins. C’est un régime qui a déjà fait l’objet de modifications il y a peu.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -4236,7 +4098,6 @@ Article 60 B : Ouverture du fichier national des comptes bancaires et assimilés
 Proposition commune de rédaction des rapporteurs
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de conserver la rédaction du Sénat, qui prévoit l’ouverture du fichier des comptes bancaires et assimilés (Ficoba) pour lutter contre la fraude en ce domaine.
 
@@ -4273,7 +4134,6 @@ M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de repr
 La proposition de rédaction est adoptée.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 L’article 60 est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
@@ -4306,7 +4166,6 @@ M. Jean-Philippe Tanguy, député. En changeant totalement les contrats, ne risq
 M. Charles de Courson, député. Cette question se pose pour les anciens contrats, le Conseil constitutionnel ayant déjà censuré plusieurs dispositions les concernant.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Mme Christine Lavarde, sénatrice. Ce dispositif diffère de celui qui a été censuré par le Conseil constitutionnel. En effet, il est prévu que, lorsque les prix sont négatifs, le producteur se voit rémunéré selon le prix garanti pour couvrir ses coûts fixes de production. En revanche, l’État n’aura plus à compenser une vente d’électricité à un prix négatif dans la mesure où cette électricité n’aura pas été produite, ni, par définition, vendue. Cela aura pour effet de diminuer les charges pesant sur lui. Cela évite le renforcement des épisodes de prix négatifs.
 
@@ -4339,7 +4198,6 @@ M. Jean-Philippe Tanguy, député. Je ne vois nulle mention dans l’article de 
 M. Jean-François Husson, rapporteur pour le Sénat. La mise en œuvre ne porte pour le moment que sur quelques lots de bâtiments du ministère de l’économie et du ministère de l’intérieur.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 M. Matthias Renault, député. Cette mesure est issue d’une mission d’information menée à l’Assemblée nationale. Celle-ci ne proposait toutefois pas de conduire une expérimentation mais de s’inspirer de l’évolution qu’a connue La Poste, au sein de laquelle une société anonyme a été chargée de gérer l’intégralité de l’immobilier. L’idée, à terme, est que l’ensemble de l’immobilier de l’État soit géré par une foncière, ce qui est loin d’être neutre.
 
@@ -4362,7 +4220,6 @@ Article 60 ter : Demande de rapport sur l’actualisation de la loi de programma
 Proposition des rapporteurs tendant à la suppression de l’article
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de supprimer l’article.
 
@@ -4393,7 +4250,6 @@ M. Charles de Courson, député. Chacun convient que l’on ne pourra pas indéf
 M. Jean-François Husson, rapporteur pour le Sénat. Les commissions des finances et les délégations aux collectivités territoriales de nos assemblées peuvent se saisir de cette question, qui revient chaque automne.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -4426,7 +4282,6 @@ La proposition commune des rapporteurs tendant à supprimer l’article est adop
 En conséquence, l’article 61 quater est supprimé.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 Article 61 quinquies : DETR : gestion des sièges vacants et suppression de l’interdiction de cumul avec d’autres dotations d’investissement
 
@@ -4465,7 +4320,6 @@ Proposition de rédaction de M. Charles de Courson
 M. Charles de Courson, député. Ramener de 100 000 à 50 000 euros le seuil à partir duquel les demandes de subvention sont discutées par les commissions départementales entraînera l’embolie de ces dernières. Nous sommes nombreux ici à siéger dans ces commissions : nous n’allons quand même pas examiner tous les dossiers ! Par ailleurs, dans la quasi-totalité des départements, le préfet délègue à ses sous-préfets la gestion d’enveloppes ; si le seuil est fixé à 50 000 euros, je me demande ce qu’il leur restera. Avant de diviser ce montant par deux, fixons-le à 75 000 euros et voyons ce que cela donne…
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 M. Jean-René Cazeneuve, député. L’enjeu n’est pas colossal, mais je suis d’accord avec M. de Courson. À la demande des élus locaux, les commissions DETR ont déjà la possibilité de discuter de projets dont le montant est inférieur à 100 000 euros. Du reste, les réunions sont déjà très longues… L’abaissement du seuil à 50 000 euros ne ferait que ralentir le processus et éloigner la discussion des sujets principaux. Cela me semble donc une fausse bonne idée.
 
@@ -4488,7 +4342,6 @@ M. Philippe Brun, député. Cet article, que les rapporteurs proposent de suppri
 M. Jean-François Husson, rapporteur pour le Sénat. Dans les grands départements, la représentation des sénateurs au sein des commissions DETR pose parfois des problèmes d’équilibre en matière de parité ou de sensibilités politiques. Lorsque les autres membres de la commission ont été désignés et que la composition de l’instance ainsi constituée n’est pas paritaire, nous sommes parfois contraints de remplacer un parlementaire titulaire afin de respecter l’obligation de parité. Cela crée des tensions. Nous proposons cependant de maintenir le dispositif actuel, qui fonctionne, même s’il suscite parfois un peu d’aigreur chez certains ou certaines d’entre nous.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 La proposition de suppression est adoptée.
 
@@ -4521,7 +4374,6 @@ Proposition commune des rapporteurs tendant à la suppression de l’article
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de ne pas modifier le droit existant.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 La proposition de suppression est adoptée.
 
@@ -4558,7 +4410,6 @@ Proposition commune des rapporteurs tendant à la suppression de l’article
 M. Jean-François Husson, rapporteur pour le Sénat. Cet article avait vocation à résoudre un problème de péréquation des DMTO entre les départements. Or, à ce stade, il ne satisfait pas l’ensemble de ces collectivités. Nous vous proposons donc de le supprimer.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 M. Stéphane Sautarel, sénateur. Nous mesurons bien que l’augmentation temporaire des taux de DMTO, prévue en première partie, produira des effets inégaux selon les territoires. Nous avions donc proposé de partager entre les départements la moitié du rendement de la hausse de 0,5 point, dans le cadre d’un troisième dispositif de péréquation, qui se serait ajouté aux deux dispositifs existants. Compte tenu de la position exprimée par Départements de France, je me range toutefois à la proposition des rapporteurs tendant à supprimer l’article.
 
@@ -4573,7 +4424,6 @@ M. Claude Raynal, sénateur, vice-président. J’irai dans le même sens que no
 M. Jean-Paul Mattei, député. J’ai déjà exprimé mes réticences s’agissant de l’augmentation des taux de DMTO. Ce sont les départements qui en ont le plus besoin qui décideront, peut-être, de l’appliquer : il me semble donc logique que ce gain leur bénéficie en totalité.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 La proposition de suppression est adoptée.
 
@@ -4596,7 +4446,6 @@ La proposition de rédaction est adoptée.
 L’article 62 quater est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 Article 63 : Répartition des produits des taxes afférentes aux laboratoires géologiques et aux centres de stockage de déchets radioactifs en couche géologique profonde destinés au stockage de déchets radioactifs de haute activité et de moyenne activité à vie longue
 
@@ -4617,7 +4466,6 @@ Proposition commune des rapporteurs tendant à la suppression de l’article
 M. David Amiel, rapporteur pour l’Assemblée nationale. Nous proposons de confirmer la suppression, par le Sénat, de cet article au profit de l’article 64 bis.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 La proposition de suppression est adoptée.
 
@@ -4642,7 +4490,6 @@ Je comprends la philosophie du mécanisme proposé, mais il ne nous paraît pas 
 M. Charles de Courson, député. Le Sénat a supprimé, à raison, l’article 64 proposé par le gouvernement, et a cherché un autre dispositif pour le remplacer. Ce dernier répartit l’effort demandé, de 1 milliard d’euros, entre les départements, les régions et le bloc communal. Bizarrement, ce prélèvement est considéré comme une recette de l’État – la ministre chargée des comptes publics me l’a confirmé –, mais les sommes seront ensuite restituées, en trois ans, à hauteur de 90 %, aux collectivités contributrices. Les 10 % restants, soit 100 millions d’euros sur trois ans, seront versés à un fonds de péréquation selon des modalités rappelées par M. Husson.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 Pensez-vous un seul instant que ce dispositif permettra de freiner la dépense publique locale ? Je n’y crois pas du tout : cette usine à gaz n’aura absolument aucun effet, d’autant que les quelque 2 000 collectivités concernées comptent parmi les plus riches.
 
@@ -4663,7 +4510,6 @@ M. Jean-René Cazeneuve, député. Je ne partage pas la position de M. de Courso
 Un effort global de 2,2 milliards d’euros est donc demandé aux collectivités territoriales, dont une partie leur sera rendue. Par ailleurs, dans la première partie du texte, nous avons voté l’augmentation de certaines de leurs ressources, ce qui rétablit une forme d’équilibre.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 M. Claude Raynal, sénateur, vice-président. J’écoute M. Jean-René Cazeneuve et les bras m’en tombent !
 
@@ -4690,7 +4536,6 @@ La proposition de rédaction est adoptée.
 L’article 64 ter est adopté dans la rédaction issue des travaux de la commission mixte paritaire.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 # Mission Santé
 
@@ -4715,7 +4560,6 @@ Introduire l’article 65 dans un projet de loi de finances n’a aucun sens ; c
 M. David Amiel, rapporteur pour l’Assemblée nationale. Il me semble nécessaire de séparer le débat budgétaire du débat sur l’immigration, raison pour laquelle je suis favorable au gel des crédits de l’AME au niveau de ceux de la loi de finances pour 2024 et à la suppression de l’article 65.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 M. Éric Coquerel, député, président. Je voterai la suppression de cet article, mais sans illusion quant à sa probable réapparition si ce gouvernement se maintenait au pouvoir. Je ne doute pas que celui-ci, tôt ou tard, modifie le panier de soins ; en outre, le fait que nous ne le remanions pas ne compense pas, à mon sens, la diminution de 111 millions d’euros du budget consacré à l’AME, que nous avons adoptée tout à l’heure.
 
@@ -4748,7 +4592,6 @@ Article 65 bis : Application d’un taux d’indemnisation de 90 % en matière d
 Proposition commune de rédaction des rapporteurs
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 M. Jean-François Husson, rapporteur pour le Sénat. Nous proposons de retenir la rédaction issue des travaux du Sénat.
 
@@ -4773,7 +4616,6 @@ L’article 65 bis est adopté dans la rédaction du Sénat.
 # Mission Travail, emploi et administration des ministères sociaux
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 Article 65 ter : Ciblage des aides aux employeurs d’apprentis
 
@@ -4808,7 +4650,6 @@ Proposition commune de rédaction des rapporteurs
 M. Jean-François Husson, rapporteur pour le Sénat. La rédaction du Sénat minorait les niveaux de prise en charge à partir du niveau de diplôme bac + 3. Celle que nous proposons transforme ce dispositif en une participation de l’employeur à la prise en charge des contrats d’apprentissage, ce qui ne dégrade pas la situation des CFA (centres de formation d’apprentis). De plus, elle laisse plus de souplesse au gouvernement pour déterminer les modalités d’application de l’article, ce qui permettra de consulter les partenaires sociaux préalablement à toute décision.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 La proposition de rédaction est adoptée.
 
@@ -4839,7 +4680,6 @@ La proposition commune de rédaction des rapporteurs est adoptée.
 L’article 65 nonies est adopté dans la rédaction du Sénat.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 # Compte d’affectation spéciale Pensions
 
@@ -4872,7 +4712,6 @@ La révision du taux d’inflation utilisé pour l’indexation du barème de l�
 Le report de l’adoption de la loi de finances pour 2025 se traduit par une moindre recette d’un peu moins de 100 millions d’euros s’agissant du système d’acompte de 95 % sur la contribution différentielle applicable aux très hauts revenus et de 160 millions d’euros pour la contribution exceptionnelle sur les bénéfices des grandes entreprises, consécutive notamment à la non-application de cette contribution pour l’exercice 2024.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 Le décalage de l’entrée en vigueur de la mise en conformité des règles relatives à la TVA a pour conséquence une diminution de recettes de 130 millions d’euros pour l’État.
 
@@ -4897,7 +4736,6 @@ M. Éric Coquerel, député, président. Il s’agit notamment, je le précise, 
 Merci à tous ! Nous avons travaillé rapidement sans pour autant négliger les débats de fond. Bien entendu, on peut être plus ou moins heureux, selon ses convictions politiques, du résultat de cette commission mixte paritaire, mais nos travaux se sont globalement bien passés.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 La proposition de rédaction est adoptée.
 

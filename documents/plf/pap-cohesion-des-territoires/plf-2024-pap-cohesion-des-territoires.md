@@ -202,7 +202,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Cohésion des territoires
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -229,7 +228,6 @@ En 2023, le Gouvernement a continué à faire évoluer les conditions d’octroi
 Par ailleurs, depuis le 1er janvier 2023, la non-décence énergétique peut entraîner la conservation des APL versée aux bailleurs par les organismes payeurs. Le Gouvernement a ainsi doté la CNAF de crédits afin de permettre aux CAF de mieux lutter contre la non-décence des logements au travers du mécanisme de conservation des aides.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Cohésion des territoires Mission 11 -->
 
 ##### Urbanisme, territoires et amélioration de l’habitat
 
@@ -256,7 +254,6 @@ Enfin, en matière d’urbanisme et de politique d’aménagement, la stratégie
 Au regard des profondes recompositions territoriales (métropolisation, périurbanisation, fragilisation des villes petites et moyennes), et face aux crises qui touchent la France dans un contexte international incertain, l’enjeu pour l’État est d’accompagner les collectivités locales, d’assurer aux citoyens l’égal accès à un socle de services fondamentaux et de veiller au dialogue et à la coopération entre tous les territoires. Dans ce cadre, le programme 112 « Impulsion et coordination des politiques d’aménagement du territoire » concourt à la réalisation de trois principaux objectifs : inscrire le partenariat avec les collectivités dans la durée sur la base des contrats territoriaux pluriannuels et globaux, renforcer l’appui d’ingénierie apporté aux collectivités, notamment grâce à l’action de l’Agence nationale de la cohésion des territoires, et accompagner les grandes transformations territoriales par le déploiement et la poursuite de programmes d’appuis spécifiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### Interventions territoriales de l’État
 
@@ -293,7 +290,6 @@ La politique de la ville intervient de manière territorialisée dans les quarti
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Cohésion des territoires Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -348,7 +344,6 @@ Le tableau ci-dessus comporte une rupture de série à compter de la réalisatio
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 Source : CNAF – ALLSTAT FR6 au titre de juin 2021
 
@@ -387,7 +382,6 @@ Compte tenu de la rupture de série de l’indicateur 2022 par rapport aux exerc
 Les cibles de l’indicateur pour 2024 et 2025 sont basées sur la cible pour 2023 (toutes choses égales par ailleurs).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Cohésion des territoires Mission 15 -->
 
 Il convient de noter que la mise en œuvre de la réforme des APL en temps réel au 1er janvier 2021 n’a pas eu d’effet d’augmentation du taux d’effort médian. Enfin, en complément de leur action de solvabilisation des ménages, les aides personnelles au logement sont un levier d’action sur l’entretien et l’amélioration de la qualité du parc de logements. Ainsi un dispositif de conservation des aides est mis en place (progressivement depuis 2015) en cas de constatation de la non-décence d’un logement.
 
@@ -426,7 +420,6 @@ Source des données : application nationale sur le numéro unique.
 Service responsable de la collecte des données de base : Services enregistreurs des demandes de logement social (art. R. 441-2-1 du CCH)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 Mode de calcul : l’indicateur de l’année N est calculé à partir du ratio suivant :
 
@@ -479,7 +472,6 @@ Dénominateur
 Nombre total d’attributions de logements sociaux
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Cohésion des territoires Mission 17 -->
 
 Mode de calcul
 
@@ -536,7 +528,6 @@ Le système d’information du SIAO fournit les données source. Les données sy
 Depuis 2019, suite au déploiement sur l’ensemble du territoire du SI-SIAO, les données synthétisées pour la production de l’indicateur sont des données agrégées. L’évolution prend en compte la personne en tant que demandeur et non plus la demande comme ce fut le cas jusqu’en 2018. Les données sont issues du SI-SIAO et collectées annuellement dans le cadre de l’enquête au 31 décembre.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -577,7 +568,6 @@ L’indicateur a vocation à mesurer l’évolution de la situation sociale des 
 Il correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Cohésion des territoires Mission 19 -->
 
 Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations, de 45,9 % en réalisation 2022 (calculé par l’INSEE à partir de données fiscales 2020), est stable par rapport au millésime 2021.
 
@@ -622,7 +612,6 @@ Lecture et pertinence :
 L’indicateur est ciblé exclusivement sur deux zonages permettant des exonérations fiscales au titre de l’aménagement du territoire. Les DROM ont été exclus du périmètre car ils sont zonés en totalité pour les AFR. Depuis 2009, l’INSEE fournit ces mêmes statistiques, en y incluant tant les reprises et les réactivations d’entreprises, que des nouveaux secteurs économiques comme la construction et le secteur financier.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -633,7 +622,6 @@ L’année 2020 a été très particulière du fait du contexte sanitaire et de 
 Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse (-2,9 % en glissement annuel), de façon plus prononcée que le mois précédent (-1,0 %). Les créations d’entreprises individuelles sous le régime de micro-entrepreneur diminuent plus modérément (-4,2 %) que celles des entreprises individuelles classiques (-12,3 %). Ces chiffres reflètent toutefois le contexte général tous territoires confondus (et non pas seulement les territoires en ZRR). Du fait du contexte économique actuel et en se basant sur la dynamique actuelle de création d’entreprises, il est anticipé d’ici à la fin de 2022 une valeur de l’indice à -2,4, comme avant la crise sanitaire, et ce jusqu’en 2026.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Cohésion des territoires Mission 21 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -713,10 +701,8 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Cohésion des territoires Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Cohésion des territoires Mission 23 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -816,10 +802,8 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Cohésion des territoires Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Cohésion des territoires Mission 25 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -857,7 +841,6 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cohésion des territoires Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -882,7 +865,6 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -909,7 +891,6 @@ L’année 2023 a également été marquée par le lancement du 2e plan Logement
 Le projet de loi de finances pour 2024 dote ainsi le programme 177 à hauteur de 2,9 Md€, autour de deux axes stratégiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Présentation stratégique Programme n° 177 vulnérables 29 -->
 
 ##### 1/ Lancer le deuxième plan quinquennal Logement d’abord (2023-2027) pour construire sur les réussites de premier plan et amplifier les réformes structurelles engagées :
 
@@ -930,7 +911,6 @@ Le deuxième plan quinquennal Logement d’abord vise à poursuivre les dynamiqu
 Au-delà de l’accès au logement, principe stratégique clé du programme, l’accès à l’emploi des personnes sans domicile est une priorité. Le projet stratégique France Travail prévoit un rapprochement des acteurs du service public de l’insertion et de l’emploi avec le secteur Accueil Hébergement Insertion pour déployer à plus grande échelle les co-accompagnements et favoriser la levée des freins à l’insertion. Cette modalité d’accompagnement est déjà expérimentée auprès des personnes engagées dans le « Contrat d’engagement pour les jeunes – Jeunes en rupture ». Dès 2024, le programme EMILE, qui facilite la mobilité géographique des personnes sans domicile par l’accès combiné à l’emploi et au logement, sera renforcé.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation stratégique PLF 2024 -->
 
 ##### Acteurs et pilotage du programme
 
@@ -953,7 +933,6 @@ de la politique de lutte contre le sans-abrisme, sont confiés depuis le 1er avr
 [^1]: [1] https ://www.ccomptes.fr/system/files/2023-04/NEB-2022-Cohesion-territoires.pdf
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Objectifs et indicateurs de performance Programme n° 177 vulnérables 31 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1004,7 +983,6 @@ Source des données :
 En 2022, l’objectif fixé en matière d’accès au logement pour les ménages issus d’un hébergement généraliste ou sans-abri a été atteint (6,6 % des attributions de logements locatifs sociaux concernent des ménages sans domicile). Dans le même temps il est constaté une contraction du volume total d’attributions de logements sociaux depuis plusieurs années (baisse de la rotation dans le parc). Pour 2023, 2024 et 2025, la cible de l’indicateur est ainsi maintenue à 6 % (maintien voire augmentation du numérateur, maintien voire baisse du dénominateur).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR mission
 
@@ -1045,7 +1023,6 @@ Depuis 2019, suite au déploiement sur l’ensemble du territoire du SI-SIAO, le
 La cible est reconduite pour 2024 et pour les années suivantes. Le pilotage territorial resserré de la politique publique autour des SIAO vise à améliorer le taux de réponse aux demandes des personnes.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Objectifs et indicateurs de performance Programme n° 177 vulnérables 33 -->
 
 #### OBJECTIF 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
@@ -1089,7 +1066,6 @@ Source des données :  les données seront issues d’une enquête de la DIHAL
 En 2024, les cibles sont revues à la baisse et actualisées sur la base d’une estimation de l’état d’avancement des contractualisations. En effet, pour tenir compte du retard pris du fait de la crise Covid et de gestion de l’accueil des déplacés d’Ukraine, l’instruction du 22 avril 2022 relative à la campagne budgétaire des CHRS a proposé à titre conservatoire le desserrement du calendrier de contractualisation des CPOM avec les gestionnaires de CHRS, étendu au 1er janvier 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1126,7 +1102,6 @@ En 2024, les cibles sont revues à la baisse et actualisées sur la base d’une
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Présentation des crédits et des dépenses fiscales Programme n° 177 vulnérables 35 -->
 
 <!-- tableau id=p035-t227 pages=35 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1165,7 +1140,6 @@ En 2024, les cibles sont revues à la baisse et actualisées sur la base d’une
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1209,10 +1183,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Présentation des crédits et des dépenses fiscales Programme n° 177 vulnérables 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1254,7 +1226,6 @@ Ce transfert de crédits permettra d’améliorer la qualité du service rendu p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1290,7 +1261,6 @@ Totaux 2 925 669 370 24 893 347 21 893 347 10 460 271
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1330,7 +1300,6 @@ Cette aide est composée d’une part fixe d’un montant de 56,20 € et d’u
 Depuis 2022, les gestionnaires ont l’obligation de fournir le rapport de visite de conformité pour percevoir l’aide.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 41 -->
 
 ##### Les actions en faveur de la résorption des bidonvilles : 8,0 M€ (AE=CP)
 
@@ -1347,7 +1316,6 @@ Dans le cadre du Logement d’abord, 2,9 M€ sont consacrés au renforcement d
 Au niveau déconcentré, ces crédits sont versés à des associations conventionnées pour prévenir les situations de rupture sociale, notamment des jeunes, dans le cadre d’accompagnement social, d’actions socio-éducatives et d’accès aux loisirs, de permanences de médiation juridique et sociale. Ils peuvent également contribuer au financement d’actions de médiation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 #### ACTION (98,6 %)
 
@@ -1387,7 +1355,6 @@ Au 31 décembre 2022, sur la base de l’enquête conduite sur le parc d’hébe
 -2 041 « autres »
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 43 -->
 
 S’agissant du parc de logement adapté, on dénombrait au 31 décembre 2022 :
 
@@ -1424,7 +1391,6 @@ La généralisation de la contractualisation pluriannuelle avec les établisseme
 Les interventions financées dans l’action 12 recouvrent les dépenses de veille sociale et celles liées à l’hébergement d’urgence, les dotations aux CHRS ainsi que le financement des structures de logement adapté.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 ##### La veille sociale : 212,5 M€ (AE=CP)
 
@@ -1455,7 +1421,6 @@ Les crédits sont répartis entre le financement :
 Malgré l’effort financier réalisé et la hausse substantielle des capacités d’accueil, les dispositifs d’hébergement d’urgence continuent d’être fortement sollicités. Dans de nombreux départements, en particulier les plus urbanisés, le dispositif d’hébergement généraliste doit faire face à des flux migratoires difficilement maîtrisables et très sensibles à la conjoncture. La prise en charge de familles avec des enfants en bas âge rend nécessaire une certaine adaptation du parc. L’augmentation des publics à situations administratives complexes (demande de titre de séjour en cours, déboutés de la demande d’asile ou de titre de séjour) explique le recours aux places d’hôtel, leur situation ne permettant pas de les orienter vers le logement adapté. En 2024, les crédits permettront de financer le maintien des capacités d’accueil à hauteur de 203 000 places en moyenne annuelle. Cette dotation intègre également le financement en année pleine des 1 000 nouvelles places dédiées aux femmes victimes de violences intrafamiliales dont l’ouverture a été annoncée par la Première ministre suite au Grenelle contre les violences conjugales.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 45 -->
 
 Au sein de ce parc d’hébergement d’urgence, sont identifiés des hébergements spécifiques pour les femmes victimes de violence. Même si prioritairement, l’objectif des interventions auprès des femmes victimes de violence est de mettre en œuvre la mesure d’éviction du conjoint violent et de permettre aux femmes de continuer à résider au domicile conjugal lorsqu’elles le souhaitent, le recours des femmes victimes de violences à un dispositif d’hébergement temporaire est encore fréquemment nécessaire. Au 31 décembre 2022, 4 385 places sont dédiées aux femmes victimes de violence dans le parc d’hébergement d’urgence, auxquelles s’ajoutent 3 198 places dédiées en CHRS, 1 988 places en ALT et 519 places en logement accompagné, ce qui représente un total de plus de 10 000 places. 1016 nouvelles places vont ouvrir suite à l’annonce la Première Ministre du 3 septembre 2022 : un tiers d’ici la fin de l’année 2023 et les deux tiers restants en 2024. Parmi ces nouvelles places, 545 places se situeront en hébergement d’urgence, les autres seront financées au titre de l’ALT1.
 
@@ -1474,7 +1439,6 @@ Le financement des CHRS est assuré par une dotation globale de fonctionnement v
 L’établissement de contrats pluriannuels d’objectifs et de moyens (CPOM) entre l’État et les opérateurs a pour objectif de faire évoluer l’offre d’hébergement et d’accompagnement en fonction des besoins constatés sur les territoires tout en rationalisant certaines dépenses à travers la mutualisation de fonctions transversales qui peuvent être partagées entre plusieurs dispositifs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 ##### Les dispositifs développant des modes de logement adapté : 567,5 M€ (AE=CP)
 
@@ -1499,7 +1463,6 @@ Ce dispositif permet d’aider des associations agréées par l’État à prend
 La mobilisation du parc locatif privé, en complément du parc locatif social lorsque celui-ci est insuffisant ou inadapté (localisation, typologie des logements disponibles…), demeure un objectif important du deuxième plan Logement d’abord. Sur la période 2023-2027, il est prévu l’ouverture de 30 000 nouvelles places, dont 6 000 en 2023.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 47 -->
 
 - Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 46,2 M€ (AE=CP)
 
@@ -1528,7 +1491,6 @@ En 2022, 12 532 logements ont été mobilisés en faveur du public réfugiés, 
 Elle porte le co-financement du programme AGIR (programme d’accompagnement global et individualisé réfugiés). Conçu par la direction générale des étrangers en France (DGEF), la délégation générale à l’emploi et à la formation professionnelle (DGEFP), la DIHAL, la délégation interministérielle à l’accueil et l’intégration des réfugiés (DIAIR) et l’Office français de l’immigration et de l’intégration (OFII), ce programme a pour objectif de systématiser l’accompagnement des bénéficiaires de la protection internationale (BPI) vers l’emploi et le logement en veillant à la cohérence de leurs parcours et à la synergie des dispositifs. A l’issue de son déploiement progressif, le programme devrait permettre d’accompagner près de 50 000 BPI par an, avec un objectif de 80 % d’accès au logement pérenne et de 60 % d’accès à un emploi pérenne pour les BPI pris en charge.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 Ces crédits contribuent également à financer l’accompagnement social des publics non pris en charge par AGIR, notamment les publics relogés grâce à la plateforme nationale pour le logement des réfugiés, qui permet à des réfugiés hébergés dans des zones de fortes tensions d’accéder au logement en zones détendues. Enfin, il participe au financement du programme interministériel « Cohabitations Solidaires », porté par la DIHAL, la direction générale des étrangers en France (DGEF), et la délégation interministérielle à l’accueil et l’intégration des réfugiés (DIAIR). Lancé en juin 2019, ce dispositif vise à développer des projets d’accueil de réfugiés chez des particuliers ou les colocations entre personnes réfugiés et citoyens français. Le montant de cette enveloppe est stable par rapport à l’année 2023.
 
@@ -1547,7 +1509,6 @@ Cette enveloppe intègre par ailleurs le coût de la compensation de la revalori
 Les moyens du programme EMILE – « Engagés pour la Mobilité et l’Insertion par le Logement et l’Emploi » sont également renforcés dans le cadre du Pacte des solidarités afin de pérenniser les dispositifs mis en œuvre dans l’accompagnement personnalisé à l’accès à l’emploi et au logement de personnes sans domicile dans les territoires tendus (Île-de-France).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Hébergement, parcours vers le logement et insertion des personnes Justification au premier euro Programme n° 177 vulnérables 49 -->
 
 #### ACTION (0,3 %)
 
@@ -1585,7 +1546,6 @@ Ces dépenses sont dédiées au pilotage et à l’animation du secteur AHI (acc
 Un montant de 2,9 M€ est consacré au financement des systèmes d’informations d’élaboration d’outils de gouvernance. Ces crédits permettront en particulier de poursuivre le déploiement des outils informatiques performants pour conduire la réforme du secteur AHI, notamment le SI-SIAO (système d’information des services intégrés d’accueil et d’orientation) et le SI-ENC (système d’information de l’étude nationale des coûts) afin d’améliorer le pilotage et la régulation du dispositif aux différents niveaux territoriaux. Ils intègrent également les crédits reçus en transfert entrant correspondant à la mise en place d’un pilotage unifié du système d’information Exploc relatif à la prévention et au pilotage de la politique en matière d’expulsions locatives.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 Justification au premier euro PLF 2024 -->
 
 ##### Les crédits dédiés au titre des subventions d’ingénierie et au soutien aux associations têtes de réseaux
 
@@ -1600,7 +1560,6 @@ Une enveloppe de 5,4 M€ permet d’apporter un soutien financier aux associat
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide à l'accès au logement Programme n° 109 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1631,7 +1590,6 @@ La trajectoire de financement des aides au logement a significativement évolué
 - la seconde est la réforme dite des « APL en temps réel », mise en œuvre à partir de janvier 2021. Elle a permis de calculer et verser les aides sur la base des revenus des douze derniers mois connus, en lieu et place des revenus figurant sur les déclarations fiscales ayant deux ans d’ancienneté. L’actualisation des ressources prises en compte pour calculer les aides permet de déterminer de façon plus juste le montant du droit à verser aux bénéficiaires, en s’adaptant de manière réactive et progressive (tous les trois mois) à l’évolution de leurs ressources. Cette actualisation s’appuie sur les informations relatives aux salaires et aux revenus de remplacement issues des déclarations sociales nominatives et des systèmes d’informations spécifiques mis en place dans le cadre du prélèvement à la source de l’impôt sur le revenu. Cette réforme structurelle, qui n’affecte pas les règles de calcul du droit, a permis dans un contexte de crise sanitaire et économique, d’assurer le versement d’une aide la plus adéquate possible aux ménages bénéficiaires, et de prendre en compte les changements de situation avec une plus grande réactivité.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Aide à l'accès au logement Programme n° 109 53 -->
 
 Plusieurs évolutions ont par ailleurs été mises en œuvre en 2023 :
 
@@ -1648,7 +1606,6 @@ L’article 12 de la loi 2023-668 du 27 juillet 2023 visant à protéger les log
 Par ailleurs, conformément à l’objectif de lutte contre la non décence et dans le cadre du plan d’actions du ministère chargé du logement contre les marchands de sommeil, un dispositif de conservation des allocations de logement par les CAF et la MSA vise à inciter les bailleurs de logements non décents à effectuer les travaux nécessaires à leur mise en conformité. Le locataire continue de ne payer que la différence entre le loyer et l’aide et n’est donc pas pénalisé par ce dispositif. Les sommes d’aide ainsi conservées seront restituées au bailleur sous réserve de la mise en décence du logement dans un délai de 18 mois. Ce dispositif est légèrement en baisse par rapport aux années passées. Il est passé de plus de 4 200 nouvelles conservations en 2021 à près de 4 000 en 2022, soit une baisse de 5,25 %. L’efficacité du dispositif peut être jugée par le taux de conservations « libérées » sur le nombre total de sorties du dispositif. En 2022, parmi les 4 000 sorties de conservation, 3 800 étaient des libérations suite à la mise aux normes de décence du logement, soit un taux de 95 %. Ce taux élevé suggère que cet outil constitue un levier efficace pour la mise aux normes de décence d’un logement dès lors que la non-décence est détectée.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide à l'accès au logement Programme n° 109 Présentation stratégique PLF 2024 -->
 
 Depuis le 1er janvier 2023, la non-décence énergétique est une nouvelle cause de non-décence pouvant conduire à la conservation des APL par les organismes payeurs. Ce critère se base sur le diagnostic de performance énergétique (DPE). Ce dispositif de conservation des aides pour non-décence énergétique devrait monter en charge au cours des prochaines années. Des crédits ont été ouverts dans le cadre de la nouvelle Convention d’objectifs et de gestion (COG) de la CNAF couvrant la période 2023-2027 afin de permettre aux CAF de renforcer leur action.
 
@@ -1661,7 +1618,6 @@ Par ailleurs, le programme 109 soutient les associations dont la participation a
 ##### INDICATEUR 1.1 : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Aide à l'accès au logement Programme n° 109 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1699,7 +1655,6 @@ Précisions méthodologiques
 Le tableau ci-dessus comporte une rupture de série à compter de la réalisation 2021. Jusqu’aux RAP 2020 et PAP 2022, l’indicateur reposait sur des données de référence basées sur le mois de décembre de chaque année. À compter du RAP 2021 et du PAP 2023, l’indicateur s’appuie sur des données de référence basées sur le mois de juin (cf infra pour le détail des raisons du changement de mois de référence). Les cibles de l’indicateur s’appuient donc sur la nouvelle date de référence des données. Le tableau ci-dessous permet de reconstituer la profondeur historique des réalisations de l’indicateur avec la nouvelle date de référence.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 Objectifs et indicateurs de performance PLF 2024 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation |
@@ -1751,7 +1706,6 @@ Pour l’année 2021, malgré la mise en place de la réforme de la base ressour
 À partir de 2022, les revenus sont ceux des 12 derniers mois connus (M-2 ; M-13). Pour l’année 2022 et contrairement aux années précédentes, le taux d’effort net est calculé au titre du mois de décembre 2022 à partir des données ayant eu un mois de fiabilisation (dites « FR1 »), considérées comme semi-définitives. En 2022, le nouvel indicateur, en cohérence avec la réforme de la contemporanéisation, est donc plus juste puisqu’il prend en compte le revenu le plus récent connu. Toutefois, le taux d’effort est calculé sur le mois de décembre à partir de données, FR1 provisoires, qui peuvent encore évoluer par la suite. Les travaux se poursuivent dans l’optique d’avoir pour le prochain exercice un indicateur venant d’une base consolidée à 6 mois.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Aide à l'accès au logement Programme n° 109 57 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1762,7 +1716,6 @@ Les cibles de l’indicateur pour 2024 et 2025 sont basées sur la cible pour 20
 Il convient de noter que la mise en œuvre de la réforme des APL en temps réel au 1er janvier 2021 n’a pas eu d’effet d’augmentation du taux d’effort médian. Enfin, en complément de leur action de solvabilisation des ménages, les aides personnelles au logement sont un levier d’action sur l’entretien et l’amélioration de la qualité du parc de logements. Ainsi un dispositif de conservation des aides est mis en place (progressivement depuis 2015) en cas de constatation de la non-décence d’un logement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l'accès au logement Programme n° 109 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1795,7 +1748,6 @@ Il convient de noter que la mise en œuvre de la réforme des APL en temps réel
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Aide à l'accès au logement Programme n° 109 59 -->
 
 <!-- tableau id=p059-t227 pages=59 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1828,7 +1780,6 @@ Il convient de noter que la mise en œuvre de la réforme des APL en temps réel
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1855,7 +1806,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Aide à l'accès au logement Programme n° 109 61 -->
 
 ## Justification au premier euro
 
@@ -1872,7 +1822,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1908,7 +1857,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Aide à l'accès au logement Programme n° 109 63 -->
 
 ### Justification par action
 
@@ -1946,7 +1894,6 @@ L’aide personnalisée au logement (APL), créée par la loi n° 77-1 du 3 jan
 - dans le secteur locatif : logements ou logements-foyers conventionnés, financés par des prêts locatifs à usage social (PLUS), des prêts locatifs aidés d’intégration (PLAI), des prêts locatifs sociaux (PLS), les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale (PALULOS) ou subventions de l’Agence nationale de l’habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLF 2024 -->
 
 La loi de finances pour 2018 a acté la mise en extinction des APL accession. Ainsi, les prêts signés après le 1er janvier 2018 ne sont plus éligibles. Une dérogation a néanmoins été prévue jusqu’au 1er janvier 2020 pour l’aide personnalisée au logement, dans le cas de l’achat d’un logement dans l’ancien, en zone 3. La loi de finances pour 2019 a ouvert une seconde dérogation, couvrant la même période, pour les projets d’accession en outre-mer ayant par ailleurs bénéficié d’un soutien de l’État. Dans le cadre de la loi de finances pour 2020, et au regard des problématiques spécifiques de lutte contre l’habitat insalubre en Outre-mer, le Gouvernement a créé un nouveau dispositif d’aide à l’accession et de sortie de l’insalubrité, permettant d’assurer l’équilibre financier des opérations de construction et amélioration de l’habitat.
 
@@ -1989,7 +1936,6 @@ Tableau 2 : bénéficiaires 2022 des aides personnelles au logement
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Aide à l'accès au logement Programme n° 109 65 -->
 
 <!-- tableau id=p065-t157 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2048,7 +1994,6 @@ La prévision actualisée des prestations d’APL, d’ALS et d’ALF à verser 
 Ainsi, afin d’assurer l’équilibre du FNAL, la contribution de l’État au fonds s’élèvera pour 2024 à 13 892 M€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,1 %)
 
@@ -2074,7 +2019,6 @@ L’activité principale du réseau ANIL/ADIL consiste à fournir des informatio
 En 2022, les ADIL ont délivré 890 500 consultations juridiques, fiscales et financières et 81 500 conseils en matière de rénovation énergétique en tant qu’Espace Conseil France Renov’. La demande de conseils relatifs à la location (49 %) est, comme les années précédentes, la principale demande. La part des consultations en matière d’amélioration de l’habitat dont la rénovation énergétique représente 20 % des consultations du réseau. Les consultations concernant les difficultés dans le logement représentent quant à elles 14 % des consultations. Le logement indigne a suscité davantage de consultations (hausse de près de 9 %).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Aide à l'accès au logement Programme n° 109 67 -->
 
 Les collectivités territoriales et leurs établissements publics, qui sont amenés à participer de plus en plus directement à la mise en œuvre de la politique du logement, font également appel aux ADIL pour s’approprier les outils réglementaires et mettre en place des dispositifs locaux (traitement de l’insalubrité, aides à l’accession, contribution aux plans départementaux d’action pour le logement des personnes défavorisées, prévention des expulsions, etc.).
 
@@ -2099,7 +2043,6 @@ Les ADIL participent à la mise en œuvre du droit au logement opposable (DALO).
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2132,7 +2075,6 @@ L’Anah est également chargée de piloter et animer à l’échelle nationale 
 S’agissant de la rénovation énergétique du parc social, une enveloppe de 200 M€ a été ouverte en 2023 dans le cadre du Fonds national des aides à la pierre (FNAP) et dédiée à la résorption des « passoires thermiques ». En 2024, le projet de loi de finances prévoit la création d’un dispositif fiscal « seconde vie » offrant aux opérations de rénovation performantes le bénéfice d’une exonération de taxe foncière sur les propriétés bâties équivalente à celle prévue en faveur des constructions de logements sociaux neufs.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Présentation stratégique Programme n° 135 71 -->
 
 Le fonds d’épargne géré par la Caisse des dépôts et consignations est par ailleurs mobilisé pour accélérer la rénovation énergétique du parc social, en particulier avec le dispositif de l’éco-prêt logement social (« eco-PLS »). Une nouvelle convention a été signée le 12 avril 2023 entre l’État et la CDC permettant de porter l’enveloppe de prêts à 6 Md€ sur la période 2023 à 2027.
 
@@ -2155,7 +2097,6 @@ La nouvelle convention quinquennale entre l’État et Action Logement, signée 
 L’accroissement de l’offre se combine avec sa diversification, afin notamment de fluidifier les parcours résidentiels. En ce sens, et afin également de favoriser la rénovation du parc en drainant les financements des investisseurs institutionnels, le projet de loi de finances pour 2024 prévoit d’étendre le dispositif en faveur du logement locatif intermédiaire, jusqu’alors limité au neuf en zones tendues, à l’acquisition-amélioration et à de nouveaux territoires (zones objets d’opérations de revitalisation de territoires – ORT, de projets partenariaux d’aménagement – PPA, d’opérations programmées pour l’amélioration de l’habitat - OPAH, d’opérations de requalification de copropriétés dégradées – ORCOD, de grandes opérations d’urbanisme – GOU et territoires de réindustrialisation), et aux SCPI.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation stratégique PLF 2024 -->
 
 ##### 3. Réhabiliter le parc des logements les plus dégradés, adapter l’habitat et améliorer sa qualité
 
@@ -2186,7 +2127,6 @@ Les établissements publics fonciers (EPF), qui se voient accorder en 2024 une h
 ##### INDICATEUR 1.4 : Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain ou d’une opération de requalification de copropriétés dégradées
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Présentation stratégique Programme n° 135 73 -->
 
 ##### OBJECTIF 2 : Promouvoir la mixité sociale au sein des agglomérations au travers de la mixité de l'offre
 
@@ -2209,7 +2149,6 @@ Les établissements publics fonciers (EPF), qui se voient accorder en 2024 une h
 ##### INDICATEUR 5.3 : Développement des pôles urbains d'intérêt national
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2247,7 +2186,6 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 75 -->
 
 Précisions méthodologiques
 
@@ -2286,7 +2224,6 @@ Ces indicateurs sont fortement dépendants du comportement des ménages les plus
 Le recentrage des dernières années des aides directes sur les zones les plus tendues et le maintien d’un haut niveau de production de logements sociaux ont pour objectif de permettre, dans les prochaines années, de réduire progressivement la différence de fluidité (pression et mobilité) entre les zones tendues et les zones détendues. Les mesures d’encouragement à la mobilité dans le parc social prises dans la loi Élan pourraient également contribuer à améliorer l’indicateur grâce au rôle accru dévolu aux commissions d’attribution des logements et d’examen de l’occupation des logements (CALEOL) et le réexamen de situation tous les trois ans.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -2330,7 +2267,6 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 77 -->
 
 #### INDICATEUR
 
@@ -2386,7 +2322,6 @@ Après avoir connu une baisse en 2020, l’activité des commissions de médiati
 Compte tenu de la baisse du taux de rotation dans le parc social observée ces dernières années en zone tendue, du récent ajout d’un motif de recours DALO qui permet de saisir la commission DALO sans condition de délai lorsque le demandeur ou une personne à sa charge est logé dans un logement non adapté à son handicap, et de l’intégration de nouveaux ménages prioritaires, il est à penser que le nombre de recours reçus dans les prochaines années ne devrait pas baisser.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 Toutefois, les différents leviers proposés dans le cadre du plan Logement d’abord puis du Conseil national de refondation « logement », notamment sur le volet « Soutenir la production et la rénovation de logements sociaux », pourront permettre, en complément des autres dispositifs existants, d’agir en faveur de la mobilité dans le parc social et dans le sens d’une amplification de la production neuve, ce qui favorisera la capacité à reloger les personnes prioritaires et dans des délais plus courts pour les années à venir.
 
@@ -2423,7 +2358,6 @@ La loi égalité-citoyenneté fixe un objectif de résultat en matière de polit
 Ces EPCI concernés ont l’obligation de se doter d’une conférence intercommunale du logement (CIL) et d’une convention intercommunale d’attribution (CIA). La CIA est un document contractuel qui fixe notamment un engagement annuel quantifié et territorialisé d’attributions de logements sociaux suivies de baux signés à réaliser hors QPV en faveur des demandeurs du premier quartile de revenu ou de ceux qui sont relogés dans le cadre d’une opération ANRU ou d’une ORCOD. Leur signature doit permettre d’améliorer l’atteinte de l’objectif visé. La mise en place de la CIL constitue un préalable indispensable à la définition des orientations et à l’élaboration de la CIA.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 79 -->
 
 Au 31 décembre 2022, 317 EPCI avaient mis en place leur conférence intercommunale du logement (CIL), soit 76 % de ceux pour lesquels c’est obligatoire, et parmi ceux-ci, seuls 158 EPCI, soit 38 % avaient adopté une convention intercommunale d’attribution (CIA).
 
@@ -2440,7 +2374,6 @@ Si l’effort des communes, à l’échelle nationale, pour construire plus de l
 La loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise à favoriser une application homogène du dispositif SRU, à mieux articuler l’action de l’État vis-à-vis des communes en retard de développement de l’offre de logements sociaux et à préciser les conditions de mobilisation des outils devant permettre leur production effective. En outre, ces dispositions ont pour effet de recentrer l’application du dispositif SRU sur les territoires où la pression sur la demande de logement social le justifie réellement et d’éviter qu’il ne trouve à s’appliquer dans des communes éloignées des bassins de vie et d’emploi par une desserte insuffisante en transport en commun. Ainsi, en améliorant l’opérationnalité des dispositifs existants, la mise en œuvre de ces dispositions favorisera une meilleure répartition de l’effort national, dans le cadre d’un dispositif SRU cohérent avec les contextes locaux.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le bilan de l’application des dispositions de l’article 55 de la loi Solidarité et Renouvellement Urbain (SRU), promulguée il y a 20 ans, est largement positif. Le dispositif actuel a ainsi trouvé son équilibre en permettant de concentrer cette nécessaire solidarité nationale sur les territoires où la pression sur le logement social est la plus forte. Près de deux millions de logements sociaux ont ainsi été produits de 2001 à 2020, dont près de la moitié dans les communes déficitaires et soumises à rattrapage, preuve de son rôle catalyseur de la production de logement social dans notre pays.
 
@@ -2457,7 +2390,6 @@ Face à ce constat, le Gouvernement a souhaité, au travers de la loi n° 2022-
 - renforcer la fermeté vis à vis des territoires insuffisamment mobilisés : en cas de carence, le taux de majoration du prélèvement ne peut être inférieur au rapport différentiel entre le nombre de logements sociaux non réalisés et l’objectif total de logements à atteindre.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 81 -->
 
 #### INDICATEUR
 
@@ -2493,7 +2425,6 @@ S’agissant du parc privé, la politique de l’habitat est principalement orie
 La lutte contre l’habitat indigne est mise en œuvre grâce à l’articulation de procédures coercitives et d’actions incitatives : traitement de l’habitat insalubre ou dangereux et du risque de saturnisme infantile, mise en sécurité des équipements communs, amélioration de l’habitat très dégradé, lutte contre le surpeuplement accentué et les hôtels meublés vétustes que leurs services effectifs et leurs conditions d’occupation rendent indignes, réalisation de travaux d’office, actions foncières, etc.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 La prévention et le redressement des copropriétés dégradées constituent également un enjeu majeur de la politique d’amélioration du parc privé et une préoccupation croissante des politiques de l’habitat qui suppose d’agir sur la gouvernance et la santé financière de ces ensembles. C’est notamment l’un des objectifs poursuivis par la loi ELAN. Elle suppose également d’accompagner et d’aider les copropriétaires dans la réalisation des travaux nécessaires pour remédier aux dysfonctionnements et dégradations de leurs immeubles.
 
@@ -2512,7 +2443,6 @@ Aujourd’hui regroupé en quatre aides distinctes (MaPrimeRénov, MaPrimeRénov
 - Un second pilier « efficacité » : assurant le maintien d’aides pour certaines catégories de gestes contribuant à la décarbonation du parc de logements. L’installation d’un équipement de chauffage ou d’eau chaude sanitaire décarboné conditionnera l’accès à ces aides. Les passoires énergétiques seront exclues de ces financements, afin de favoriser l’orientation des ménages concernés vers un parcours de rénovation globale.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 83 -->
 
 #### INDICATEUR
 
@@ -2565,7 +2495,6 @@ N : nombre de copropriétés aidées au sein des sites suivis pour lesquels un 
 Concernant la lutte contre l’habitat indigne, les taux prévisionnels tiennent compte d’une marge de progression attendue via des opérations programmées d’améliorations de l’habitat (OPAH-RU) du programme de revitalisation des centre-bourgs qui sont en phase opérationnelle (et désormais intégrées au programme Petites villes de demain), ainsi que du déploiement des opérations de revitalisation du territoire (ORT) dans le cadre des programmes Action Cœur de Ville et Petites villes de demain.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 S’agissant de la lutte contre la précarité énergétique mesurée par l’indicateur « Gain énergétique avant/après travaux des logements financés par l’ANAH dans le cadre de la lutte contre la précarité énergétique », le gain énergétique demandé pour les travaux financés par l’Anah est d’au moins 35 % pour les opérations réalisées par les propriétaires occupants depuis 2021 (25 % auparavant), comme pour les opérations dont le maître d’ouvrage est un bailleur ou un syndicat de copropriétaires.
 
@@ -2582,7 +2511,6 @@ En 2022, le secteur du bâtiment (résidentiel et tertiaire) a émis 64 Mtéq de
 Ce secteur contribue ainsi le plus fortement à la baisse globale des émissions entre 2021 et 2022. Il atteint ainsi en 2022 son niveau d’émissions de GES le plus bas sur la période observée (depuis 1990), et dans la continuité de la diminution des émissions observées depuis 2017, malgré la hausse temporaire observée en 2021 liée au rebond post-Covid.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 85 -->
 
 Le bâtiment demeure un des secteurs clés dans la lutte contre le réchauffement climatique et la transition énergétique. L’usage de sources d’énergie fossiles pour le chauffage et la production d’eau chaude sanitaire, notamment dans les bâtiments d’habitation, reste par ailleurs important : le recours à d’autres sources d’énergie, notamment des sources d’énergie renouvelables, doit continuer à être encouragé pour parvenir à la neutralité carbone du secteur à l’horizon 2050, conformément aux objectifs fixés par la Stratégie nationale bas carbone.
 
@@ -2611,7 +2539,6 @@ Les outils seront adaptés en fonction des types de passoires énergétiques pou
 Afin d’atteindre cet objectif, il continuera de s’appuyer sur les réseaux, notamment le service France Rénov’ mis en place depuis le 1er janvier 2022 et les outils financiers existants comme MaPrimeRénov’ qui remplace définitivement le crédit d’impôt pour la transition énergétique (CITE) depuis le 1er janvier 2021, l’éco-PTZ, les CEE, ainsi que les autres aides proposées par l’Agence nationale de l’habitat.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 A cela s’ajoute, le critère de performance énergétique introduit par la loi énergie climat et repris par la loi climat et résilience pour caractériser la décence d’un logement à usage d’habitation. Ainsi, depuis le 1er janvier 2023, un logement est qualifié de non-décent du point de vue de sa performance énergétique lorsque sa consommation conventionnelle en énergie, estimée par le DPE et exprimée en énergie finale par mètre carré de surface habitable et par an, est supérieure à 450 kWh/m² en France métropolitaine.
 
@@ -2651,7 +2578,6 @@ Rénovation Énergétique (ONRE) – « Le Parc de logements par classe de perf
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 Précisions méthodologiques
 
@@ -2694,7 +2620,6 @@ Pour 2023 et 2024, les effets des obligations instituées par la loi Énergie Cl
 De plus, la loi Énergie Climat et la loi Climat Résilience imposent des objectifs ambitieux afin de réduire le nombre d’habitations dites passoires énergétiques dans le parc de logements en France.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 5 – Promouvoir la planification, la connaissance et le développement des territoires
 
@@ -2715,7 +2640,6 @@ Cette maîtrise du développement urbain repose également sur la planification 
 De même, la constitution (ou la reconstitution) de pôles de développement urbain sur des sites stratégiques est un enjeu économique et social pour le rayonnement national et européen ou pour la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, constitue un levier important sur les investissements immobiliers privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 #### INDICATEUR
 
@@ -2773,7 +2697,6 @@ Les ordonnances du 17 juin 2020 visant à revoir la hiérarchie des normes et à
 Les deux ordonnances permettront d’arriver à des mesures de simplification dans l’élaboration des SCoT qui devraient aboutir à en accroître le nombre, et à revoir les périmètres dans le sens d’un élargissement, moyennant une phase transitoire en 2021 - 2022, au cours de laquelle les porteurs de SCoT en élaboration pourront choisir de se mettre en conformité avec cette ordonnance. Elles devraient induire un nouvel élargissement des périmètres de SCoT, à l’échelle des bassins d’emploi, pour les démarches prescrites après l’entrée en vigueur de la loi, ou lors du bilan pour les SCoT déjà en cours, soit à un horizon de 6 ans minimum.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 Dans ce contexte, l’indicateur utilisé jusqu’en 2022 (part de la population couverte par un SCOT) est apparu moins de pertinent à mesure qu’il s’approchait des 100 % et a été remplacé par un nouvel indicateur permettant de rendre compte de la dynamique de modernisation des SCoT à la suite de l’ordonnance du 17 juin 2020 et de l’intégration des objectifs de réduction de la consommation d’espaces naturels, agricoles et forestiers et de lutte contre l’artificialisation des sols prévus par la loi n° 2021-1104 du 22 août 2021 dite loi « climat et résilience ». La rupture dans la série des cibles entre 2022 et 2023 s’explique par ce changement d’indicateur.
 
@@ -2792,7 +2715,6 @@ A la suite de la réforme territoriale qui a favorisé les fusions d’EPCI, des
 Fin 2022, la France comptait 387 PLUi opposables auxquels viennent s’ajouter 409 PLUi en cours d’élaboration, soit un total de 796 PLUi approuvés ou en cours, y compris les PLUi sectoriels, ce qui explique qu’il y a donc plus de procédures PLUi que d’EPCI compétents. Ces procédures concernaient, au 31 décembre 2022, 18 688 communes et près de 38 millions d’habitants, soit respectivement 53,4 % des communes et 55 % de la population.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Urbanisme, territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 #### INDICATEUR
 
@@ -2835,7 +2757,6 @@ Les EPF, qu’ils soient d’État ou locaux, investissent de plus en plus le ch
 La cible 2023 de 13 % n’a pas été atteinte en 2022 ; le résultat cumulé pour les deux types de structures EPF/EPFL s’établit à 9,4 %. Les EPF sous tutelle de l’État atteignent 10,4 % (N1 = 110 694 716 € et N3 = 1 060 400 000 €). Les EPF locaux quant à eux sont à 6,5 % (N2 = 25 234 390 € et N4 = 386 096 030 €).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -2887,7 +2808,6 @@ Comme anticipé lors de l’exercice précédent, le rebond constaté en 2022 ne
 Concernant le second sous-indicateur, la valeur-cible recherchée doit être supérieure à 1 pour s’assurer que les EPA contribuent positivement à l’effort de production de logements soit directement soit en dynamisant le territoire par leurs projets. Le niveau des dépenses d’aménagement des EPA maintenu durant la crise sanitaire a permis de consolider un retour à la normale depuis fin 2021. La prévision actualisée pour 2023 reste fixée au-dessus de la moyenne nationale. Toutefois comme anticipé, le rebond observé en 2022 ne perdurera pas en 2023-2025, en raison des perspectives économiques pesant sur le secteur.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2936,7 +2856,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 <!-- tableau id=p095-t227 pages=95 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2989,7 +2908,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3063,10 +2981,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 101 -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p102-t151 pages=102 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3093,7 +3009,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Urbanisme, territoires et amélioration de l'habitat Programme n° 135 103 -->
 
 <!-- tableau id=p103-t151 pages=103 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -3107,7 +3022,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -3142,7 +3056,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 105 -->
 
 ### Dépenses pluriannuelles
 
@@ -3184,7 +3097,6 @@ A la fin du second trimestre 2023, plus de vingt-trois mille collectivités éta
 Ces outils n’ont pas vocation à se substituer aux outils métiers des services consultés et des services instructeurs des collectivités compétentes mais de permettre leur interconnexion et que la dématérialisation puisse se déployer à l’ensemble de l’écosystème.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 Les chiffres évoqués plus haut sont encourageants. Pour autant, les bénéfices de l’instruction dématérialisée seront pleinement ressentis lorsque l’ensemble des outils des acteurs impliqués dans l’instruction seront raccordés et pleinement opérationnels.
 
@@ -3217,7 +3129,6 @@ Enfin, la plateforme Plat’AU doit être en capacité de verser les dossiers in
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 107 -->
 
 <!-- tableau id=p107-t130 pages=107 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -3261,7 +3172,6 @@ Totaux 1 822 739 526 405 000 000 405 000 000 1 872 957 576
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -3293,7 +3203,6 @@ Les crédits d’aides à la pierre financent principalement des subventions des
 L’objectif régional de production de ces logements locatifs sociaux est fondé sur les propositions issues des concertations locales organisées par les préfets dans tous les territoires entre les partenaires de la chaîne de production et les acteurs du logement social. Cet objectif global et décomposé par typologie de produits tient compte des obligations de production triennale découlant de l’article 55 de la loi SRU. Le conseil d’administration du FNAP déterminera ainsi au cours du dernier trimestre 2023, les modalités de fixation des objectifs de production de logements locatifs sociaux pour 2024 et leur décomposition, selon la catégorie de financement (PLAI, PLUS, PLS).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 109 -->
 
 Ces objectifs entrent directement en lien avec les orientations gouvernementales en matière de production de logements locatifs sociaux.
 
@@ -3328,7 +3237,6 @@ L’engagement pour le renouveau du bassin minier est un programme ambitieux sur
 Le Président de la République a annoncé en février 2022 que le solde des AE restant à engager, soit près de 50  M€ d’AE prévues entre 2023 et 2027 seraient engagées entièrement en 2022 et 2023. Un échéancier de paiement a été fixé jusqu’en 2026 afin de solder ces engagements. Pour 2024, 19,8 M€ de CP sont demandés afin de continuer le paiement de ces engagements.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ##### Système National d’Enregistrement de la demande de logement social (SNE) : 5 M€ en AE et CP
 
@@ -3364,7 +3272,6 @@ Cette action retrace une partie des moyens consacrés à la politique de soutien
 Les ménages qui souhaitent acquérir un logement ont, la plupart du temps, recours à l’emprunt. L’État a donc mis en place des dispositifs qui permettent de solvabiliser les ménages et de sécuriser leur projet d’accession. Grâce à ces interventions, les ménages disposant de ressources modestes peuvent accéder au crédit immobilier dans de bonnes conditions.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 111 -->
 
 Compte tenu du caractère très majoritairement fiscal et extra budgétaire des outils de cette politique, ces crédits se limitent aux commissions de gestion versées à la Société de Gestion des Financements et de la Garantie de l’Accession Sociale à la propriété (SGFGAS).
 
@@ -3399,7 +3306,6 @@ Au titre du programme 135, l’État verse à la Société de Gestion des Financ
 Une répartition analytique des coûts de fonctionnement de la SGFGAS est réalisée entre les différentes commissions, en fonction des moyens consacrés par la société à chacun de ces dispositifs financiers.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 La dotation prévue en 2024 pour ces commissions de gestion de la SGFGAS rattachées au programme 135 s’élève à 4,2 M€. Une rationalisation des missions de gestion et de contrôle de la SGFGAS a été entreprise afin que celle-ci remplisse les missions qui lui sont assignées, tout en maîtrisant ses coûts de fonctionnement.
 
@@ -3425,7 +3331,6 @@ L’article 196 de la loi ELAN a généralisé et systématisé l’application 
 La simplification des polices de l’habitat indigne, réalisée par ordonnance du 16 septembre 2020, est entrée en vigueur le 1er janvier 2021.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 113 -->
 
 <!-- tableau id=p113-t157 pages=113 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3461,7 +3366,6 @@ Il s’agit d’actions à mettre en œuvre aux différents stades de la procéd
 Ces crédits sont destinés à majorer les aides de l’Anah au profit des propriétaires modestes qui réalisent des travaux de résorption de l’habitat insalubre, dans le cadre du renforcement de son intervention. L’Anah va ainsi aider les territoires qui s’engagent dans un traitement renforcé de sortie d’indignité, dans le cadre d’une contractualisation, en appuyant son action sur les résultats de l’expérimentation menée depuis 2019 sur 6 territoires d’accélération.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 #### ACTION (78,0 %)
 
@@ -3508,7 +3412,6 @@ L’application des mesures de la loi du 5 mars 2007 instituant le droit au loge
 Les recours contentieux du droit au logement en dehors du recours spécifique prévu à l’article.441-2-3-1 du CCH (recours en indemnisation du préjudice, recours pour excès de pouvoir à l’encontre de la décision de la commission de médiation) sont très minoritaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 115 -->
 
 ##### Contentieux de l’urbanisme : 3,8 M€ en AE et CP
 
@@ -3535,7 +3438,6 @@ Dans le respect des grands objectifs fixés par les différents textes législat
 - la poursuite, au regard en particulier des évolutions climatiques, de l’implication en direction des territoires ultramarins, notamment à travers l’appui à l’évolution de la Réglementation Thermique, Aération et Acoustique (RTAA), à la mise en œuvre des actions du Plan Logement Outre-Mer et à la gestion des risques (inondation, canicule, cyclone, risque sismique, …) avec notamment des études en cours pour mieux caractériser le risque cyclonique et définir en lien avec les autres risques les dispositions constructives à envisager.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ##### Subvention à l’Anah pour la rénovation thermique des logements privés : 1038,3 M€ en AE et CP
 
@@ -3558,7 +3460,6 @@ Si les partenaires publics disposent d’une connaissance fine du parc locatif s
 La mise en place progressive d’observatoires des loyers à l’échelle locale présente donc un intérêt majeur pour l’État, les collectivités locales, les acteurs du logement en général et les habitants. D’une part, il s’agit de réduire l’asymétrie d’information entre locataires et bailleurs sur les marchés locatifs privés. D’autre part, la connaissance des niveaux des loyers offre de nombreuses opportunités pour améliorer les dispositifs de politiques publiques en matière d’habitat, qu’il s’agisse de la définition des zonages sur lesquels s’appuient diverses mesures publiques en faveur du logement, notamment d’attribution des aides, des interventions directes sur le niveau des loyers (plafonds réglementés, loyers de conventionnement Anah ou dispositif de régulation des prix à la location) ou encore de la mise en œuvre des politiques locales, telles que déclinées dans les PLH.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 117 -->
 
 L’article 3 de la loi ALUR consacre ces observatoires locaux des loyers (OLL) en leur conférant une mission de service public dans des conditions garantissant la qualité scientifique de leurs productions statistiques et leur indépendance. Ils représentent par ailleurs un élément préalable indispensable à la mise en œuvre du dispositif d’encadrement des loyers revu dans le cadre de la loi ELAN.
 
@@ -3594,7 +3495,6 @@ Elle regroupe les crédits budgétaires qui concourent globalement à la mise en
 - des activités de formation continue des agents, notamment des agents des services déconcentrés avec les frais de déplacement.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p118-t157 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3637,7 +3537,6 @@ Ces études portent notamment sur :
 - l’appui assuré au niveau national auprès des services déconcentrés sur les dossiers les plus complexes en matière d’urbanisme.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 119 -->
 
 ##### Enquête nationale logement : 0,65 M € en CP
 
@@ -3670,7 +3569,6 @@ En matière d’urbanisme, les investissements liés aux différents systèmes d
 Le Géoportail de l’Urbanisme (GPU) poursuit ses évolutions techniques, fonctionnelles et ergonomiques. La migration de son hébergement sur la géoplateforme de l’IGN a été réalisée en 2023 ayant dû être retardée d’une année en raison de difficultés rencontrées par l’IGN pour le développement de sa plateforme. Après une phase expérimentale en 2022, le dispositif de raccordement des interfaces GPU et @ctes permettant aux collectivités locales de télétransmettre automatiquement leurs documents d’urbanisme publiés sur le GPU aux services de l’état, au titre du contrôle de légalité, a été généralisé en 2023. Une nouvelle convention cadre pluriannuelle sera établie entre la DHUP et l’IGN pour assurer les prochains développements de fonctionnalités rendues possibles par la nouvelle géoplateforme. En particulier il s’agira de développer le volet d’évaluation des politiques publiques du GPU par la mise à disposition de l’historique des documents d’urbanisme et le déploiement de divers indicateurs en lien notamment avec l’objectif de réduction de l’artificialisation.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 Le programme de dématérialisation de l’application du droit des sols et de la fiscalité associée (Démat. ADS - Permis de construire en ligne) permet la réception et le traitement dématérialisé des DAU par les services de l’État et les collectivités locales, en proposant une suite logicielle qui s’articule, en fonction des situations, avec les outils des collectivités. Le traitement dématérialisé comprend l’instruction mais également la taxation et le contrôle de la légalité. Ce programme, soutenu par le fonds pour la transformation de l’action publique (FTAP), est une des 10 démarches de simplification prioritaires retenues par le comité Interministériel de la transformation publique CITP.
 
@@ -3695,7 +3593,6 @@ Les données sont produites département par département et seront diffusées e
 La dotation budgétaire au profit des Start-ups d’État permet le financement des phases d’investigation, de construction et l’accélération de produits numériques innovants développés avec l’approche Start-up (https ://beta.gouv.fr/approche) proposée dans le cadre du programme beta.gouv.fr de la Dinum, avec l’appui de la Fabrique numérique du pôle ministériel. En moyenne, chaque année, quatre à huit problèmes de politiques publiques relatif à l’urbanisme, l’habitat, le logement, l’aménagement et les territoires sont investigués. Ils peuvent donner lieu à la construction d’un produit numérique innovant dont les impacts sont mesurés en continu et évalués tous les six mois par un comité décisionnel qui acte la poursuite ou l’arrêt du service. Le portefeuille actuel sur le champ du programme 135 se compose de plus d’une quinzaine de startups d’État et est en pleine croissance. Parmi les produits les plus matures au succès éprouvé peuvent être cités :
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 121 -->
 
 https ://www.dossierfacile.fr https ://zerologementvacant.beta.gouv.fr https ://aides-territoires.beta.gouv.fr https ://acceslibre.beta.gouv.fr https ://resorption-bidonvilles.beta.gouv.fr
 
@@ -3716,7 +3613,6 @@ La formation continue des agents des services déconcentrés nécessite la progr
 Ces dépenses concernent uniquement l’administration centrale. Elles se rattachent notamment aux frais de documentation (remboursement au programme support, P217) et aux frais de déplacements des agents de la DGALN.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 #### ACTION (17,2 %)
 
@@ -3758,7 +3654,6 @@ Cette action comprend également les crédits consacrés, depuis 2021, au financ
 La dotation correspond aux crédits nécessaires à l’activité des architectes-conseils de l’État (ACE) et paysagistes conseils de l’État (PCE) mandatés pour apporter un conseil extérieur et spécialisé sur des projets d’architecture, d’urbanisme, d’aménagement ou de construction importants ou complexes. La dotation inclut, d’une part, le remboursement des frais de mission engagés par les ACE-PCE et, d’autre part, les indemnités qui leur sont versées lorsqu’ils participent à des jurys de concours, notamment dans le cadre d’une convention conclue entre le ministère chargé de la culture, le ministère chargé du développement durable et la mission interministérielle pour la qualité des constructions publiques (MIQCP).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 123 -->
 
 ##### Études locales urbanisme et aménagement : 2 M€ en AE et CP
 
@@ -3777,7 +3672,6 @@ Enfin, les objectifs de lutte contre l’artificialisation des sols et d’adapt
 C’est l’un des objectifs du nouveau réseau « Planif territoires » d’accompagner ces changements de trajectoire de la planification au plus près des territoires, par la production de doctrine, la mise à disposition d’outils, les échanges et la valorisation des pratiques, et plusieurs actions ont déjà été réalisées ou initiées en ce sens (séminaire de lancement du réseau le 8 novembre 2022, deux lettres d’information interactives mettant en valeur les actions locales, un atelier participatif avec des élus, le renouvellement du site internet…). La feuille de route en 4 axes du réseau pour 2023-2024 permettra de travailler sur la gouvernance, l’ingénierie, et les questions relatives à la mise en œuvre du « ZAN » en planification (densité, renaturation, nature en ville et eau) ainsi que sur la planification bas carbone et la prise en compte du paysage. Ces travaux intègrent également la problématique de la planification dans les territoires ruraux ou très ruraux.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 L’État appuie également l’action de la fédération nationale des Parcs naturels régionaux et de la fédération nationale des SCoT, pour accompagner l’élaboration d’une planification de qualité et finance depuis 2020 une assistance à maîtrise d’ouvrage pour accompagner le développement et l’élaboration de la planification (PLU) en Corse.
 
@@ -3802,7 +3696,6 @@ La session nationale « Aménagement touristique durable » sur 3 sites a lanc
 Une nouvelle session nationale « Aménager les territoires productifs, sobres et créateurs de valeur » " a été lancée à l’été 2023, 6 sites sont en cours de sélection, le jury s’est tenu fin juillet 2023, pour une attribution des marchés subséquents d’ici à la fin 2023 et un lancement sur le terrain pour chaque site en 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 125 -->
 
 Une offre de service complémentaire « Atelier territorial à la carte », qui est une déclinaison de la démarche nationale mais dans le cadre d’une demande qui émane du terrain - hors appel à manifestation d’intérêt de la session thématique nationale. Les demandes sont portées par le préfet de département, délégué territorial de l’ANCT et les DDT(M). Une capitalisation globale de la 1ere génération d’ateliers à la carte lancée à l’automne en 2023 et se poursuivra en 2024.
 
@@ -3819,7 +3712,6 @@ L’action de l’État sur la ville durable vise l’accompagnement et la facil
 - la démarche ÉcoQuartier propose aux collectivités un label, un référentiel, des formations gratuites, des accompagnements, un réseau de partenaires et une plateforme, pour accompagner et valoriser les projets exemplaires (536 quartiers labellisés sur le territoire national depuis 2009 et l’exportation à l’international de la démarche depuis 2016 (Japon, Colombie, Mexique, Sénégal, Costa Rica, Roumanie)). La circulaire du 9 mars 2023 signée par le ministre chargé du logement précise les modalités du renouvellement de la démarche impulsé en 2021 par le nouveau président de la commission nationale : le renforcement des accompagnements a été mis en œuvre avec la poursuite en 2023 de l’accompagnement en ingénierie par le cerema de 15 projets par an sur 3 ans et de nouveaux accompagnements ont été lancés (ateliers France Ville Durable, ateliers flash des territoires, évaluation de l’impact carbone avec la méthode Énergie Carbone de l’Ademe) ; le nouveau « guide de l’aménagement durable » a été publié suite à l’actualisation du référentiel ÉcoQuartier, et est désormais disponible en ligne en format numérique et accessible à tous ; le processus de labellisation a évolué avec une labellisation désormais ciblée sur les ÉcoQuartiers livrés et vécus la mise en place d’indicateurs de performances, pour garantir la qualité et le rôle de démonstrateurs des projets dans le cadre de la campagne de labellisation de 2023 ; le cerema accompagne les porteurs de projets et les services déconcentrés pour la bonne appropriation de ces nouveaux indicateurs (webinaires, FAQ sur plateforme d’échange, etc). L’animation nationale est relancée avec l’organisation d’un séminaire des DREAL et DDT et du club national ÉcoQuartier.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 - la mise au point, le déploiement et la valorisation de référentiels (européen pour la ville durable RFSC, standard ISO 37101 dont l’évaluation a été lancée en février 2023 en vue de sa révision) ;
 
@@ -3848,7 +3740,6 @@ Sur les défis du changement climatique, le concours d’idées AMITER (réamén
 - Crises planétaires, villes globales : le PUCA se propose d’explorer la ville sous l’influence des réseaux sociaux et des plateformes internationales
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 127 -->
 
 Le PUCA et le GIP EPAU ont une activité très importante de capitalisation et de valorisation des programmes au travers d’un grand nombre de publications en édition interne et externes chez plusieurs éditeurs. La valorisation se fait également au travers de capsules vidéo, de webinaires et de séminaires ouverts au public.
 
@@ -3871,7 +3762,6 @@ En outre, une enveloppe de 15 M€ en AE et 13 M€ en CP sera affectée au fi
 Les établissements publics fonciers de l’État (EPF) et les établissements publics fonciers et d’aménagement (EPFA) accompagnent les collectivités locales dans la définition et la mise en œuvre de leur stratégie foncière afin de mobiliser et recycler du foncier et de favoriser le développement durable, la lutte contre l’étalement urbain et la limitation de l’artificialisation des sols en cohérence avec l’objectif du Zéro artificialisation nette (ZAN). Ils interviennent par le portage de terrains en vue de leur aménagement pour la construction de logements, notamment sociaux et le développement économique, pour le compte d’une collectivité. Ils contribuent ainsi à l’optimisation du foncier, à la revitalisation des cœurs de ville et au recyclage urbain, en particulier par la requalification des friches. Ils œuvrent également à la lutte contre l’habitat indigne ainsi que la lutte contre les copropriétés dégradées dans le cadre d’opérations de requalification de copropriétés dégradées d’intérêt national (ORCOD-IN) qui peuvent leur être confiées. Ils répondent également aux enjeux de la résilience territoriale (recomposition territoriale face aux aléas, à l’instar du recul du trait de côte pour les EPF littoraux) et de la renaturation. Les EPF locaux, créés à l’initiative des collectivités sur des périmètres plus limités, ont des missions très similaires. Les agences pour la mise en valeur de la zone des cinquante pas géométriques aux Antilles exercent principalement des missions de régularisation foncière sur un domaine public maritime naturel spécifique : « les cinquante pas géométriques ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 La taxe spéciale d’équipement (TSE), taxe additionnelle adossée sur les 4 taxes locales (taxe d’habitation, taxes foncières sur les propriétés bâties et sur les propriétés non bâties, cotisation foncière des entreprises), représente le principal financement de ces établissements. Elle constitue une ressource essentielle pour tous ces établissements publics, destinée à permettre le financement de leurs interventions et notamment de leurs acquisitions foncières. Les plafonds de TSE pour les établissements de l’État (EPFE, EPFA, Agences des cinquante pas géométriques) sont définis en loi de finances chaque année.
 
@@ -3899,7 +3789,6 @@ S’agissant de la cohésion sociale, il s’agit des trois actions suivantes :
 - le financement d’une expérimentation (en Île-de-France) de rachats d’hôtels afin de les transformer en résidences hôtelières à vocation sociale (RHVS) ainsi qu’au développement de l’habitat modulaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 129 -->
 
 Les derniers engagements sur ces actions ont été réalisés en 2022, conformément au dispositif prévu par le plan de relance. À la fin 2023, il est prévu d’exécuter 17,1 M€ en CP sur ces lignes. Les transferts attendus en 2024 et 2025 ont donc pour objectif de couvrir le besoin en CP des engagements de 2021 et 2022. Le reste des crédits de paiement sera exécuté en 2024 et 2025 (17,72 M€ à ventiler sur ces deux annuités). Ces montants sont susceptibles d’être ajustés en fonction de la gestion du second semestre 2023 et du rythme effectif de finalisation des opérations.
 
@@ -3933,7 +3822,6 @@ La totalité des engagements (485 M€) a eu lieu en 2021 et 2022, conforméme
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3969,7 +3857,6 @@ La totalité des engagements (485 M€) a eu lieu en 2021 et 2022, conforméme
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 131 -->
 
 ## Opérateurs
 
@@ -3999,7 +3886,6 @@ Les états financiers des opérateurs (budget initial 2023 par destination pour 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4045,7 +3931,6 @@ Les travaux doivent participer à l’amélioration de l’habitat en matière d
 Le « conventionnement Anah » permet par ailleurs de développer une offre de logements privés accessibles aux locataires sous plafond de ressources, que le logement bénéficie ou pas de travaux subventionnés par l’Agence.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 133 -->
 
 Les propriétaires qui acceptent de signer une convention de location à loyer maîtrisé avec l’Anah disposent, en contrepartie, d’avantages fiscaux (dispositif fiscal « Louer abordable » jusqu’en 2021, devenu « Loc’Avantages » en 2022).
 
@@ -4074,7 +3959,6 @@ Le conseil d’administration approuve les délibérations budgétaires Il fixe 
 L’action de l’Anah s’appuie également sur une commission des recours et une commission nationale pour la lutte contre l’habitat indigne
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ##### Perspectives 2024
 
@@ -4103,7 +3987,6 @@ En 2024, pour accompagner cette réforme les moyens alloués à la rénovation �
 Depuis le 1er janvier 2022 et en application de la loi Climat et Résilience du 22 août 2021, l’ANAH est également chargée de piloter et animer à l’échelle nationale le réseau de guichets locaux France Rénov’, le service public de la rénovation de l’habitat, dont la mission est d’informer, conseiller et accompagner les citoyens dans leurs projets d’amélioration, notamment énergétique, de leur logement. C’est en ce sens que la réforme MonAccompagnateurRénov’, une assistance à maîtrise d’ouvrage (AMO) obligatoire pour mobiliser les aides du pilier « performance », prendra toute son importance opérationnelle en 2024 dans le cadre de la réforme des aides à la rénovation thermique.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 135 -->
 
 En 2024, les moyens alloués à l’Anah devront permettre d’intensifier les efforts consentis pendant la relance et de maintenir l’ambition en matière de rénovation énergétique à un haut niveau, dans un contexte d’inflation du coût des travaux et avec l’objectif d’amplifier la part de rénovations performantes et globales.
 
@@ -4130,7 +4013,6 @@ L’Agence a maintenu un effort constant ces dernières années en faveur de ces
 En 2024, le budget de l’ANAH devrait permettre d’adapter 45 000 logements. Cette augmentation des objectifs sera accompagnée d’un soutien financier accru de la part de l’État. Afin de permettre à l’agence de déployer cette programmation, le programme 135 versera à l’ANAH 67 M€ au titre de l’adaptation des logements au vieillissement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 ###### L’humanisation des centres d’hébergement
 
@@ -4151,7 +4033,6 @@ L’Anah, en 2024, poursuivra les paiements des subventions engagées au titre d
 - renforcer les moyens en faveur de la rénovation des logements dans le cadre des programmes nationaux territorialisés soutenus par l’Anah (Plan Initiative Copropriétés, programme « Action Cœur de Ville » et plan « Petites villes de Demain »).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4192,7 +4073,6 @@ Créée par la loi du 13 décembre 2000 relative à la solidarité et au renouve
 Ces deux missions s’insèrent totalement dans le dispositif global de surveillance financière des OLS réalisé notamment par la CDC et les fédérations de bailleurs sociaux. Elles peuvent être complémentaires, puisque les aides accordées au titre des protocoles contribuent également à éviter les impayés sur les prêts de la CDC, et en conséquence, à réduire le risque d’appel en garantie.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 En complément, dans le cadre de la réforme du secteur du logement social prévue par la loi « ELAN », une commission de péréquation et de réorganisation (CPR) a succédé mi-2019 à la commission de réorganisation, afin d’accompagner financièrement les regroupements et réorganisations des organismes de logement social. Elle a permis de distribuer plus de 113 M€ de subventions. Le conseil d’administration a validé un nouveau règlement de la CPR en mai 2023. L’arrêté correspondant est paru au JO le 26 juillet 2023.
 
@@ -4221,7 +4101,6 @@ En outre, la loi ALUR a confié trois missions supplémentaires à la CGLLS :
 L’ensemble de ces emplois est financé par deux cotisations instaurées par voie législative, qui relèvent d’un principe de mutualisation des ressources entre les différentes familles de bailleurs sociaux. La CGLLS collecte ainsi une première cotisation assise sur les loyers versés par les locataires du parc social, ainsi qu’une cotisation additionnelle, assise sur le nombre de logements et l’autofinancement net des organismes. Dans le cadre de la cotisation principale, la CGLLS assure également une péréquation de l’impact de la réduction de loyer de solidarité entre les bailleurs sociaux.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 139 -->
 
 Enfin, elle gère le Fonds national d’accompagnement vers et dans le logement (FNAVDL), créé par la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011. Ce fonds, administré par un comité de gestion composé de représentants de l’État, est alimenté par les astreintes résultant des condamnations prononcées contre l’État dans le cadre du droit au logement opposable. Il finance des actions d’accompagnement personnalisé et de gestion locative adaptée, en faveur des publics reconnus prioritaires et auxquels un logement doit être attribué en urgence au sens de la loi sur le droit au logement opposable, ainsi que de toute personne ou famille éprouvant des difficultés particulières en raison, notamment, de l’inadaptation de ses ressources ou de ses conditions d’existence, pour accéder à un logement décent et indépendant ou s’y maintenir. Le présent projet de loi de finances complète l’article L. 452-1 du code de la construction et de l’habitation relatif aux missions de la Caisse pour prévoir le financement du FNAVDL par la CGLLS.
 
@@ -4256,7 +4135,6 @@ La CGLLS poursuivra ses missions au service du logement locatif social, en parti
 En termes d’organisation, la Caisse poursuivra :
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 - l’approfondissement du contrôle interne et de la conformité de l’établissement en procédant à la mise à jour de la cartographie des risques et en mettant progressivement en place des plans de contrôle de niveau 1 et 2 ;
 
@@ -4295,7 +4173,6 @@ En sa qualité de garant des prêts de la CDC, la CGLLS a continué à garantir 
 (1) LFI et LFR le cas échéant
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Urbanisme, territoires et amélioration de l'habitat Justification au premier euro Programme n° 135 141 -->
 
 #### OPÉRATEUR FNAP - Fonds national des aides à la pierre
 
@@ -4330,7 +4207,6 @@ Le budget initial du FNAP pour 2023 a été modifié par le budget rectificatif 
 4° la majoration du prélèvement « SRU » (35,5 M€).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 Justification au premier euro PLF 2024 -->
 
 Sur la base de ce niveau de ressources prévisionnel, le CA du FNAP a, pour 2023 :
 
@@ -4381,7 +4257,6 @@ Enfin, conformément aux dispositions de l’article R.435-8 du code de la const
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4412,7 +4287,6 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 Créée par la loi n° 2019-753 du 22 juillet 2019 portant création de l’Agence nationale de la cohésion des territoires, l’ANCT répond au souhait des élus de disposer d’un accès renforcé à l’ingénierie des services de l’État et des différents opérateurs qui interviennent dans les territoires pour soutenir leurs projets.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Présentation stratégique Programme n° 112 145 -->
 
 En regroupant plusieurs acteurs (Commissariat général à l’égalité des territoires, Agence du numérique et Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux), et en conventionnant avec cinq partenaires (l’Agence nationale pour la rénovation urbaine (ANRU), l’Agence nationale de l’habitat (ANAH), le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), l’Agence de la transition écologique (ADEME), et la Caisse des dépôts et consignations), l’ANCT permet de fédérer les moyens de l’État et de ses opérateurs, en complément des outils développés par les collectivités.
 
@@ -4439,7 +4313,6 @@ Les enjeux prioritaires de ces territoires répondent à des exigences spécifiq
 - Moderniser les zones de revitalisation rurale (ZRR) pour dynamiser et continuer à revitaliser les petites communes via des aides économiques afin de soutenir l’installation d’entreprises et de professionnels de santé.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation stratégique PLF 2024 -->
 
 - Le programme « Petites Villes de demain » cible les communes de moins de 20 000 habitants qui exercent des fonctions de centralité et présentent des signes de fragilité. Plus de 1 600 communes sont accompagnées depuis le lancement du programme en 2020. Le programme prévoit un appui complet pour une accélération des projets, avec notamment le co-financement d’un poste de chef de projet.
 
@@ -4468,7 +4341,6 @@ Les enjeux prioritaires de ces territoires répondent à des exigences spécifiq
 ##### INDICATEUR 3.1 : Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Objectifs et indicateurs de performance Programme n° 112 147 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4513,7 +4385,6 @@ L’élaboration de zonages spécifiques constitue un amortisseur économique po
 L’année 2020 a été très particulière du fait du contexte sanitaire et de la crise économique liés à l’épidémie de Covid-19. Les dynamiques du taux de création et son écart entre territoires aidés et moyenne nationale sont fonctions du cycle économique. En phase de croissance, la démographie des entreprises du commerce et des services est plus dynamique et avantage les territoires denses, ce qui est l’inverse en phase plus difficile du cycle économique. L’écart mesuré de créations d’entreprises s’est ainsi légèrement réduit en 2020, à -2,1, tout en restant défavorable aux territoires aidés du fait de la structure sectorielle de ces territoires (dynamisme du transport et de l’entreposage notamment). En 2021 et 2022, un rétablissement de l’activité économique a été constaté. En 2021, l’écart mesuré s’est établi à -1,4.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Objectifs et indicateurs de performance PLF 2024 -->
 
 Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse (-2,9 % en glissement annuel), de façon plus prononcée que le mois précédent (-1,0 %). Les créations d’entreprises individuelles sous le régime de micro-entrepreneur diminuent plus modérément (-4,2 %) que celles des entreprises individuelles classiques (-12,3 %). Ces chiffres reflètent toutefois le contexte général tous territoires confondus (et non pas seulement les territoires en ZRR). Du fait du contexte économique actuel et en se basant sur la dynamique actuelle de création d’entreprises, il est anticipé d’ici à la fin de 2022 une valeur de l’indice à -2,4, comme avant la crise sanitaire, et ce jusqu’en 2026.
 
@@ -4551,7 +4422,6 @@ Modalité de calcul :
 Cet indicateur est fondé sur l’accessibilité des structures France services depuis le domicile de chaque usager du service public et sur l’approfondissement des démarches administratives proposées dans l’offre de service socle du programme.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Objectifs et indicateurs de performance Programme n° 112 149 -->
 
 Annoncé le 25 avril 2019 par le Président de la République, le déploiement de ce réseau de services publics polyvalents vise à permettre aux usagers de procéder aux principales démarches administratives du quotidien dans un lieu unique, à moins de 30 minutes de leur domicile. Les espaces France Services constituent un complément de services de proximité dans les territoires où les opérateurs, au premier rang desquels se trouvent les opérateurs nationaux, n’assurent plus une présence physique suffisante.
 
@@ -4595,7 +4465,6 @@ Premier sous-indicateur : L’effet levier des crédits FNADT est entendu comme
 Second sous-indicateur : Évolution annuelle du nombre d’engagements d’années antérieures par chaque budget opérationnel de programme (BOP) régional, depuis l’année 2016.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Objectifs et indicateurs de performance PLF 2024 -->
 
 Troisième sous-indicateur : Décompte du nombre de projets financés par la FNADT portant sur la transition écologique au niveau des BOP puis au niveau du programme. Un projet est considéré comme favorable à la transition écologique s’il concerne au moins une des six thématiques listées dans le rapport Budget vert  : proposition de méthode pour une budgétisation verte de 2019 à savoir la lutte contre le changement climatique ; l’adaptation au changement climatique et la prévention des risques naturels, la gestion de la ressource en eau ; l’économie circulaire, les déchets et la prévention des risques technologiques ; la lutte contre les pollutions ; la biodiversité et la protection des espaces agricoles, naturels et sylvicoles.
 
@@ -4622,7 +4491,6 @@ Le quatrième sous-indicateur s’inscrit dans la même perspective de mesure de
 La cible de 15 % des crédits du FNADT mobilisé sur des projets verts a été définie à partir d’une cotation énergétique partielle des projets 2022.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Objectifs et indicateurs de performance Programme n° 112 151 -->
 
 #### OBJECTIF 3 – Renforcer les capacités stratégiques et techniques des collectivités territoriales et des acteurs dans les territoires
 
@@ -4660,7 +4528,6 @@ Afin de mesurer l’efficacité de la mise en œuvre de l’offre d’ingénieri
 L’accompagnement technique, juridique ou financier d’une collectivité en propre par des agents de l’ANCT correspond à l’engagement de mettre l’expertise de l’Agence au service des projets des collectivités territoriales. Elle peut également intervenir en activant son marché d’ingénierie ou ses partenaires afin d’apporter la meilleure réponse possible au besoin des collectivités.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Objectifs et indicateurs de performance PLF 2024 -->
 
 ###### 1.1.2. Nombre de projets impliquant un prestataire issu du contrat-cadre d’ingénierie
 
@@ -4669,7 +4536,6 @@ Afin de démultiplier ses capacités d’action, l’Agence a décidé de se dot
 Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements effectivement réalisés en 2022 et de la politique dynamique conduite par l’Agence en faveur des collectivités territoriales. Elles tiennent compte notamment du déploiement de nouveaux types d’accompagnement dans le domaine numérique (accompagnement numérique sur mesure).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 153 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4710,7 +4576,6 @@ Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p154-t227 pages=154 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4738,7 +4603,6 @@ Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 155 -->
 
 <!-- tableau id=p155-t225 pages=155 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4765,7 +4629,6 @@ Les cibles 2023 à 2025 ont été déterminées en fonction des accompagnements 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4807,7 +4670,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p158-t437 pages=158-159 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4828,7 +4690,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Présentation des crédits et des dépenses fiscales Programme n° 112 159 -->
 
 <!-- tableau id=p159-t507 pages=159-160 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4849,10 +4710,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 161 -->
 
 ## Justification au premier euro
 
@@ -4890,7 +4749,6 @@ Le programme 112 fait l’objet de deux mesures de transfert hors titre 2 au PLF
 -1 300 000 € en AE et CP depuis le programme 147 « Politique de la ville » correspondant au rebasage de la subvention pour charges de service public de l’Agence nationale de la cohésion des territoires, avec l’intégration des dépenses relatives à l’animation des cités éducatives, portées par le programme 147 ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 Ainsi que 800 000 € en AE et CP depuis le programme 343 « Plan France Très haut débit » correspondant au rebasage de la subvention pour charges de service public de l’Agence nationale de la cohésion des territoires après que l’opérateur a repris la gestion administrative et financière des crédits liés aux actions du PFTHD.
 
@@ -4923,7 +4781,6 @@ Ces chefs de projets sont portés budgétairement par des crédits de titre 2 d�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 163 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4972,7 +4829,6 @@ Ces chefs de projets sont portés budgétairement par des crédits de titre 2 d�
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p164-t151 pages=164 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5010,7 +4866,6 @@ Ces chefs de projets sont portés budgétairement par des crédits de titre 2 d�
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 165 -->
 
 ### Dépenses pluriannuelles
 
@@ -5057,7 +4912,6 @@ Ainsi, sur 743,9 M€ de crédits contractualisés et actualisés, 581,2 M€ de
 Les crédits du programme 112 dédiés à cette période de programmation ne concernent donc que les crédits de paiement permettant de couvrir les engagements contractés jusqu’en 2020. À ce titre, il est estimé qu’après
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 2024 le besoin en crédits de paiement pour assurer le solde intégral des engagements s’élèvera à 39,2 M€. Dès 2024, une enveloppe de 19,3 M€ est réservée au paiement de ces restes à payer.
 
@@ -5092,7 +4946,6 @@ Pour la génération 2024-2027 des CCT, un montant de 5 490 000 € en AE es
 Par ailleurs, la ventilation des crédits par territoire n’a qu’une valeur indicative et ne constitue pas une pré-programmation des crédits. Celle-ci interviendra en fin d’année, après la tenue de dialogues de gestion entre le responsable de programme (RPROG) et chaque responsable de budget opérationnel de programme (RBOP) en outremer.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 167 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5145,7 +4998,6 @@ La couverture des engagements 2024 nécessite un montant de 222,4 M€ en CP d�
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 La consommation prévisionnelle en 2024 des CP sur les engagements antérieurs à 2024 s’élève à 110 120 529 € et relève principalement des dispositifs d’intervention portés par le programme 112, pour lesquels des engagements pluriannuels fermes sont contractés.
 
@@ -5170,7 +5022,6 @@ Cette évaluation n’intègre donc pas l’estimation d’un taux de chute moye
 En revanche, les subventions pour le financement des structures France Services et le versement de subventions pour charge de service public à l’Agence nationale de la cohésion des territoires et à Business France font l’objet d’une consommation égale en AE et CP.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 169 -->
 
 ### Justification par action
 
@@ -5217,7 +5068,6 @@ Dans le cadre de la génération 2021-2027 des contrats de plan État-régions (
 - un élargissement du périmètre de contractualisation à de nouvelles thématiques ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 - la mise en œuvre de la différenciation territoriale avec des CPER dont le contenu et la maquette seront différents en fonction des enjeux régionaux ;
 
@@ -5264,7 +5114,6 @@ Pour répondre aux difficultés de certains territoires particulièrement fragil
 Le contenu de ces pactes est très transversal et leur financement interministériel et partenarial : santé, culture, sport, agriculture, biodiversité, transition énergétique, éducation, enseignement supérieur, recherche, innovation, numérique, développement économique, formation, emploi, etc. Leur mise en œuvre fait l’objet d’un suivi attentif mobilisant quotidiennement les équipes projets au sein des préfectures, et des administrations centrales concernées.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 171 -->
 
 ##### Contrats de convergence et de transformation – 5 490 000 € en AE et 4 244 819 € en CP
 
@@ -5315,7 +5164,6 @@ Les projets qui sont soutenus dans le volet cohésion des territoires relèvent 
 Les dépenses financées au titre de l’action 12 du programme 112 portent sur les engagements FNADT non pris dans le cadre d’une contractualisation. Elles correspondent notamment à la mise en œuvre des dispositifs de soutien aux territoires décidés lors des comités interministériels d’aménagement et de développement du territoire des années précédentes ou de décisions arrêtées par le Gouvernement sur des dispositifs spécifiques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 ##### Amélioration de l’accès à un socle essentiel de services à la population – Espaces France Services – 55,7 M€ en AE et CP
 
@@ -5350,7 +5198,6 @@ Ces crédits permettront le financement du recrutement, par les collectivités t
 Mis en place dans le cadre du redéploiement des implantations territoriales des armées, ce plan finance les contrats de redynamisation des sites de défense (CRSD) et les plans locaux de redynamisation (PLR). Les CRSD correspondent à des sites concernés par une perte importante d’emplois, qui connaissent une grande fragilité économique et démographique. Les PLR s’adressent à l’ensemble d’un département, tout en suivant une démarche analogue à celle des CRSD, et concernent des situations de pertes d’emplois moins importantes que celles constatées sur les territoires des CRSD. Le programme 112 ne porte désormais plus que des crédits de paiements pour l’apurement des restes à payer, principalement pour le CRSD n° 2 de Châteaudun, signé fin 2019 et entré dans sa phase opérationnelle depuis 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 173 -->
 
 ##### Soutien aux associations – 1,4 M€ en AE et CP
 
@@ -5387,7 +5234,6 @@ Les CP seront notamment mobilisés pour financer les dernières tranches de subv
 Dans le cadre du plan France relance, 34,52 M€ sont ouverts au PLF 2024 sur le programme 364 « cohésion » et ont vocation à être transférés vers le programme 112 au titre des restes à payer des annuités CPER/CPIER (30,52 M€) et des programmes de l’Agence nationale pour la cohésion des territoires (4 M€).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p174-t157 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5422,7 +5268,6 @@ Business France est l’opérateur né de la fusion au 1er janvier 2015 entre l
 La loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a créé une nouvelle catégorie de dépenses relative à la subvention pour charges d’investissement (SCI), vecteur de financement de l’investissement des opérateurs par l’État.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 175 -->
 
 A ce titre, une partie de la subvention versée à l’ANCT relève depuis 2023 de la SCI et s’établit à 3,8 M€ en AE et en CP. Ces crédits s’inscrivent dans l’action de l’opérateur en faveur des commerces de proximité et de l’activité artisanale dans les villes moyennes et les quartiers prioritaires de la politique de la ville.
 
@@ -5465,7 +5310,6 @@ Le pacte État-métropoles, mis en œuvre en 2017 ne s’exécute plus qu’en C
 Les CP 2024 serviront à couvrir les restes à payer des engagements pris en 2017.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5500,7 +5344,6 @@ Les CP 2024 serviront à couvrir les restes à payer des engagements pris en 20
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Justification au premier euro Programme n° 112 177 -->
 
 <!-- tableau id=p177-t140 pages=177 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5520,7 +5363,6 @@ Les CP 2024 serviront à couvrir les restes à payer des engagements pris en 20
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -5545,7 +5387,6 @@ D’une manière générale, les missions de l’ANCT sont actuellement articul�
 L’agence apporte une aide « sur mesure » aux collectivités territoriales et leurs groupements en facilitant l’accès des porteurs de projets aux différentes formes, publiques ou privées, d’ingénierie juridique, financière et technique. Cette aide intervient en complément, et non en concurrence, de l’offre d’ingénierie disponible au niveau local. Pour cela, outre les ressources techniques et financières de l’État et de ses opérateurs dans les territoires, l’ANCT dispose d’un marché d’ingénierie mobilisable en fonction des besoins des collectivités.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 179 -->
 
 Il s’agit là d’une mission essentielle de l’agence qui répond au souhait des élus de disposer d’un accès plus simple aux services de l’État et aux différents opérateurs qui interviennent dans les territoires pour soutenir leurs projets.
 
@@ -5564,7 +5405,6 @@ La mise en œuvre de l’action de l’État en matière d’aménagement et de 
 - Société numérique : ce programme vise, dans le cadre de la stratégie nationale pour un numérique inclusif, à permettre au plus grand nombre de s’approprier les nouveaux outils numériques en démultipliant les solutions d’accompagnement, partout et pour tous les Français. C’est la condition nécessaire afin de maintenir un accès effectif aux droits, aux soins, à l’éducation, à l’information, d’une partie importante de nos concitoyens dans une situation de limitation des déplacements. Les différents dispositifs de la stratégie nationale pour un numérique inclusif ont été déployés progressivement en 2021 et 2022. Il s’agit essentiellement du déploiement de 4 000 conseillers numériques France Services, financés par le plan France relance, pour développer des ateliers d’initiation et de perfectionnement sur le terrain, de la conception et du déploiement de kits d’inclusion numérique accessibles et attractifs (pour les bibliothèques, les centres sociaux, les mairies, les tiers-lieux, les associations caritatives, etc.) et enfin du développement des outils pour agir et d’une offre de formation pour les 10 000 aidants numériques. Par ailleurs, l’agence favorise l’inclusion numérique de tous les français avec des programmes comme le « passe numérique » ou les fabriques de territoires.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLF 2024 -->
 
 ##### 3- L’aménagement et la restructuration des espaces commerciaux et artisanaux
 
@@ -5585,7 +5425,6 @@ L’ANCT déploie son action dans les territoires grâce aux préfets, délégu�
 Le préfet, assisté par un délégué territorial adjoint qu’il nomme, est l’interlocuteur unique des porteurs de projets et de l’équipe siège de l’ANCT. À ce titre il reçoit, qualifie et oriente les sollicitations en fonction des ressources disponibles au niveau local ou national. Il anime le comité local de cohésion territoriale qui regroupe des représentants des collectivités territoriales, des opérateurs partenaires de l’ANCT (ADEME, ANAH, ANRU, CDC, CEREMA) et des acteurs locaux de l’ingénierie publique (établissements publics fonciers, établissements publics d’aménagement, agences d’urbanisme, agences techniques départementales, conseils d’architecture, d’urbanisme et d’environnement) et tous les acteurs engagés localement dans l’accompagnement des collectivités. Il se réunit autant que de besoin et au moins deux fois par an dans chaque département.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 181 -->
 
 Le comité régional des financeurs, composé des représentants locaux des opérateurs membres du comité national de coordination, a pour objet de mobiliser les crédits nécessaires à l’accompagnement des collectivités territoriales dans la réalisation de leurs projets de territoire.
 
@@ -5614,7 +5453,6 @@ L’ANCT poursuivra l’accompagnement des collectivités territoriales en ingé
 L’année 2024 sera l’occasion pour l’agence d’entamer la mise en œuvre du plan France ruralités, annoncé par la Première ministre le 15 juin 2023, articulé autour de plusieurs axes cités précédemment notamment le soutien aux communes rurales dans la conduite de leurs projets grâce au lancement d’un nouveau programme de l’ANCT, baptisé « Villages d’avenir », et au recrutement de 100 chefs de projets « ruralités », dont les emplois sont portés par le programme 112. Ces chefs de projets seront recrutés et installés auprès des préfets de départements.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p182-t151 pages=182 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5649,7 +5487,6 @@ Enfin, à la suite de la création d’une nouvelle catégorie de dépenses rela
 Le rapport de la Cour des comptes pour 2021 a préconisé de transférer à l’ANCT la gestion administrative et financière des crédits du Plan France Très Haut Débit (PFTHD), gérés jusqu’ici par la Caisse des dépôts et consignations. La concertation ministérielle du 24 mars 2022 a validé la reprise de ces missions par l’ANCT, qui est devenue, au 1er janvier 2023, l’interlocuteur unique des porteurs de projets, d’un point de vue technique, administratif et financier. Le total des AE inscrits dans la convention de mandat sur la gestion administrative et financière des crédits PFTHD, signée pour une durée de 5 ans, s’élève à 1,8 Md€, dont 1,6 Md€ sur le P343.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Impulsion et coordination de la politique d'aménagement du territoire Opérateurs Programme n° 112 183 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5679,7 +5516,6 @@ Pour 2024, l’ANCT bénéficie d’un relèvement de son plafond d’emplois ha
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de la ville Programme n° 147 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5706,7 +5542,6 @@ Le précédent quinquennat a été marqué par de nombreuses avancées en termes
 La Mobilisation nationale pour les habitants des quartiers, annoncée le 18 juillet 2018, ainsi que les mesures annoncées lors du Comité interministériel des villes du 29 janvier 2021 ont donné une nouvelle impulsion à cette dynamique partenariale. L’ensemble de ces mesures fait l’objet d’un suivi précis dans le cadre des comités de suivi du Comité interministériel des villes, organisés tout au long des années 2021, 2022 et 2023.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Politique de la ville Programme n° 147 187 -->
 
 La mobilisation de tous les acteurs, y compris des entreprises, a ainsi été amplifiée, par exemple à travers la mise en place d’une « Grande équipe de la réussite républicaine » dans tous les territoires, et par le déploiement du Pacte avec les Quartiers pour Toutes les Entreprises (PAQTE) s’appuyant sur des entreprises volontaires pour prendre des engagements en faveur des habitants des quartiers.
 
@@ -5731,7 +5566,6 @@ Plusieurs dispositifs fiscaux constituent des vecteurs de développement de ces
 Le calendrier de la réforme de la politique de la ville nécessite de prendre des dispositions transitoires afin d’assurer la mise en œuvre de ces outils en 2024. Une réforme plus globale de mesures fiscales à destination des entreprises s’installant dans les QPV sera menée dans le cadre du projet de loi de finances pour 2025.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de la ville Programme n° 147 Présentation stratégique PLF 2024 -->
 
 ##### La montée en puissance du Nouveau programme national de renouvellement urbain (NPNRU)
 
@@ -5774,7 +5608,6 @@ En 2024 et les années suivantes, l’ensemble des services de l’État mobilis
 ##### INDICATEUR 4.2 : Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 189 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5814,7 +5647,6 @@ L’indicateur 1.1 consiste à mesurer l’écart entre la densité d’établis
 Depuis 2015, un soutien spécifique à l’activité commerciale de proximité dans l’ensemble des quartiers prioritaires de la politique de la ville a été instauré. Les entreprises ayant une activité commerciale bénéficient d’une exonération de taxe foncière sur les propriétés bâties (TFPB) pendant une période de cinq ans et de cotisation foncière des entreprises (CFE) pendant une période de 8 ans (avec une dégressivité à partir de la 5e année), et depuis 2016 pour les entreprises de moins de 50 salariés et dont le chiffre d’affaires annuel n’excède pas 10 M€. Cette mesure diminue l’écart suivi par le second indicateur.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de la ville Programme n° 147 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’année 2020 présente une baisse de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -33,7 à -29,1) et une stabilité de l’écart spécifique aux commerces (-3,3). Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive ; cette situation concerne plus particulièrement le secteur du transport.
 
@@ -5854,7 +5686,6 @@ Explications sur la construction de l’indicateur :
 - datation : La réalisation 2022 correspond à l’année scolaire 2020-2021 et donc à la session 2021 du brevet des collèges. Les résultats de la session 2022 ne sont pas connus à ce jour.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 191 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5893,7 +5724,6 @@ datation : La réalisation 2021 correspond aux données du millésime 2019 du
 L’Insee a mis en place une nouvelle source, le Fichier localisé social et fiscal (Filosofi). Ce fichier est issu du rapprochement des données fiscales exhaustives en provenance de la direction générale des finances publiques (déclaration de revenus des personnes physiques, taxe d’habitation et fichier d’imposition des personnes physiques) et des données sur les prestations sociales émanant des principaux organismes gestionnaires de ces prestations (CNAF, CNAV, CCMSA). Ces données permettent ainsi de reconstituer un revenu déclaré (avant impôt) et un revenu disponible (après impôt et y compris prestations sociales) avec une estimation plus précise des prestations réellement perçues à des niveaux locaux fins : jusqu’à la commune et prochainement à des niveaux infracommunaux.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de la ville Programme n° 147 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sources des données taux de chômage des QPV et celui de leurs agglomérations : Insee, Enquête emploi en continue (EEC), la réalisation 2021 correspond aux données de l’enquête emploi 2020 et la réalisation 2022 aux données de l’enquête emploi 2021 – Traitements : ANCT-ONPV
 
@@ -5916,7 +5746,6 @@ En 2021, le taux de chômage annuel moyen chez les 15-64 ans habitant des quarti
 Le contexte économique actuel conduit à prévoir une stabilisation des écarts pour les années 2024 et suivantes.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Politique de la ville Programme n° 147 193 -->
 
 #### OBJECTIF 4 – Améliorer la qualité de l'habitat pour les habitants des quartiers concernés dans le cadre des programmes de rénovation urbaine
 
@@ -5950,7 +5779,6 @@ Contrairement au Programme national de rénovation urbaine (PNRU), qui fixait un
 Pour le taux de reconstitution du logement social, sur les agglomérations tendues, les projets et les opérations s’engagent plus tardivement. Or, le risque d’avoir une part plus élevée de reconstitutions en QPV est plus important dans ces territoires, du fait de la rareté du foncier notamment et de certaines opportunités offertes par des opérations d’aménagement importantes, comme les gares du Grand Paris en Île-de-France. L’impact de ces projets sur le taux de reconstitution hors QPV (qui évolue donc à la baisse) se fait donc sentir plus tardivement.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de la ville Programme n° 147 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -5979,7 +5807,6 @@ Le règlement général de l’agence pour le NPNRU indique que « la requalifi
 Au vu des ambitions affichées dans les projets contractualisés, le taux d’opérations visant le « BBC rénovation 2009 » devrait représenter une part conséquente des requalifications financées dans le cadre du programme.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 195 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6020,7 +5847,6 @@ Au vu des ambitions affichées dans les projets contractualisés, le taux d’op
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p196-t227 pages=196 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -6046,7 +5872,6 @@ Au vu des ambitions affichées dans les projets contractualisés, le taux d’op
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 197 -->
 
 <!-- tableau id=p197-t225 pages=197 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -6080,7 +5905,6 @@ Au vu des ambitions affichées dans les projets contractualisés, le taux d’op
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6108,7 +5932,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Politique de la ville Programme n° 147 199 -->
 
 <!-- tableau id=p199-t180 pages=199 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (8)
@@ -6128,7 +5951,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de la ville Programme n° 147 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p200-t179 pages=200 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (8)
@@ -6148,7 +5970,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 201 -->
 
 ## Justification au premier euro
 
@@ -6183,7 +6004,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Le programme 147 fait l’objet d’une mesure de transfert hors titre 2 au PLF 2024 s’élevant à – 1,3 M€ en AE et CP à destination du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire ». Cette mesure correspond au rebasage de la subvention pour charge de service public de l’Agence nationale de la cohésion des territoires, avec l’intégration des dépenses relatives à l’animation des cités éducatives, portées par le P147.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6232,7 +6052,6 @@ Le programme 147 fait l’objet d’une mesure de transfert hors titre 2 au PL
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 203 -->
 
 <!-- tableau id=p203-t164 pages=203 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6283,7 +6102,6 @@ Le programme 147 fait l’objet d’une mesure de transfert hors titre 2 au PL
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -6315,7 +6133,6 @@ Le programme 147 fait l’objet d’une mesure de transfert hors titre 2 au PL
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 205 -->
 
 ### Justification par action
 
@@ -6349,7 +6166,6 @@ Trois priorités transversales sont déclinées dans chacun des trois piliers du
 En 2024, les contrats de ville continueront de disposer d’un budget constant permettant de répondre à l’engagement présidentiel de stabilisation des crédits de la politique de la ville. En outre, les crédits programmés permettent d’initier la généralisation progressive du dispositif des cités éducatives à l’ensemble QPV (28 M€ supplémentaires en 2024) ainsi que la pérennisation de l’opération « quartiers d’été » (30 M€) et du dispositif des adultes relais (98 M€).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p206-t157 pages=206 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6388,7 +6204,6 @@ Le programme de réussite éducative (PRE) repose sur l’approche globale des d
 Le ministère chargé de la Ville a développé le programme en concentrant les moyens vers les nouveaux quartiers prioritaires et vers les établissements scolaires inclus dans un REP+ de l’Éducation nationale. Le PRE représente 529 programmes, outre-mer compris, et bénéficie à plus de 100 000 élèves, dont près de 85 % bénéficient d’un parcours personnalisé après avis des équipes pluridisciplinaire de soutien, (comprenant des représentants de l’Éducation nationale, des travailleurs sociaux, des animateurs, des personnels médicaux ou paramédicaux). Les principales thématiques d’actions sont le soutien aux parents, la santé et l’accompagnement scolaire.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 207 -->
 
 ##### 1.1.3 Éducation – les cités éducatives : 105,8 M€
 
@@ -6419,7 +6234,6 @@ Les actions financées par le programme 147 visent à soutenir et valoriser les 
 Outre le financement d’actions locales, les actions financées en matière culturelle recouvrent plusieurs mesures structurantes comme le déploiement des micro-folies ou le développement de la pratique collective d’un instrument en formation orchestrale (actions Démos ou Orchestres à l’école).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 La mobilisation renforcée des bibliothèques et des médiathèques est également prévue, y compris dans la dimension civique et citoyenne de leurs activités. La politique d’éducation artistique et culturelle, en lien avec les ministères de l’Éducation nationale et de la Culture, continue également d’être renforcée, notamment hors temps scolaire.
 
@@ -6452,7 +6266,6 @@ Le programme 147 apporte des financements concernant les domaines suivants :
 Un soutien particulier aux acteurs de terrain est apporté depuis 2019 par le programme 147 à la vie associative, notamment grâce à la pérennisation du nombre de postes FONJEP (Fonds de Coopération de la Jeunesse et de l’Éducation Populaire) financés par le programme 147 à hauteur de 7 164 € pour 1 520 postes depuis 2019, afin de soutenir l’emploi associatif et contribuer à la consolidation des interventions au plus près des habitants.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 209 -->
 
 Les associations de proximité implantées en QPV sont également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
 
@@ -6485,7 +6298,6 @@ Concernant l’emploi, ces financements complémentaires aux dispositifs de droi
 Les crédits du programme 147 peuvent également être mobilisés, dans le cadre du volet emploi des contrats de ville, sur des actions telles que la mise en relation avec des entreprises, l’accès aux savoirs de base et aux compétences clés ainsi qu’à la lutte contre l’illettrisme.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 Le lancement en 2020 des cités de l’emploi, déployées dans une vingtaine de départements avec une dotation annuelle de 100 000 euros pour financer de l’ingénierie et des actions, permet, à l’instar des cités éducatives, de mettre en réseau et rapprocher les acteurs de l’emploi, pour rendre plus efficaces, au niveau local, les politiques visant à favoriser l’emploi dans les QPV. Aux 24 premières cités de l’emploi créées en 2020 se sont ajoutées 60 nouvelles cités labellisées en 2021. Il a été décidé que ce dispositif soit mis progressivement en extinction pour une clôture lors de l’exercice budgétaire 2026. La ressource allouée à ce dispositif pour 2024 est de 3,7 M€.
 
@@ -6510,7 +6322,6 @@ Les dispositifs mis en œuvre au titre de ce pilier des contrats de ville ont po
 Les actions financées concernent notamment le soutien à l’ingénierie et à la formation, dans le cadre de la gestion urbaine de proximité (GUP), mais aussi le soutien aux initiatives des habitants, en rapport avec l’amélioration de leur cadre de vie. Il s’agit par ce biais de les associer et de les faire participer, en tant qu’occupants des lieux, aux actions d’amélioration et de préservation de la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics (auto-réhabilitation des logements, sensibilisation à la propreté ou à la consommation énergétique, aménagements des espaces communs ou des abords, jardins partagés, médiation, appui aux gardiens d’immeubles, etc.) reconnaissant ainsi toute leur place aux côtés des collectivités locales, des bailleurs sociaux et des différents intervenants sur les quartiers.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 211 -->
 
 La réalisation de projets urbains dans les quartiers prioritaires, dans le cadre ou non du NPNRU, nécessite également l’association et l’accompagnement des habitants, aux actions et comportements nécessaires pour améliorer et préserver la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics. A ce titre, les démarches d’auto-réhabilitation accompagnée peuvent notamment concourir à l’amélioration des logements d’un quartier, à la participation des habitants aux politiques publiques, à la qualification professionnelle des parties prenantes ainsi qu’à l’amélioration du lien social. Le développement de telles démarches dans les QPV permet d’intervenir en complément des projets de réhabilitation à la charge des bailleurs sociaux, et contribuent au projet de gestion du quartier.
 
@@ -6535,7 +6346,6 @@ La contribution de la France au programme européen de coopération territoriale
 Enfin, des actions de formation et d’accompagnement des professionnels de la politique de la ville, ainsi que de certains dispositifs spécifiques (coordinateurs des programmes de réussite éducative, gestion urbaine de proximité, lutte contre les discriminations) et des délégués du préfet sont également financés par le programme. Cette dotation couvre également le plan de formation « Valeurs de la République et laïcité », qui a pour objet la qualification et l’accompagnement des professionnels de terrain (agents publics, salariés et bénévoles des associations) pour l’application du principe de laïcité dans les situations professionnelles qu’ils rencontrent au quotidien.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 ##### 4.2. Structures mutualisatrices : 2,1 M€
 
@@ -6566,7 +6376,6 @@ Pour 2024, les crédits du programmes permettront d’assurer la poursuite du fi
 Les crédits des adultes-relais permettent également de couvrir les besoins pour le plan de professionnalisation à hauteur de 2 M€. En outre, afin de renforcer la logique d’insertion professionnelle, des financements sont prévus pour permettre un accompagnement professionnel des adultes relais, géré au niveau régional. Ils favorisent la formation aux métiers de la médiation et facilite la mobilité en fin de contrat.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 213 -->
 
 #### ACTION (6,3 %)
 
@@ -6605,7 +6414,6 @@ Dans le cadre du Contrat d’engagement Jeune (CEJ), le Gouvernement a renforcé
 La contribution du ministère de la transition écologique et de la cohésion des territoires au financement de l’EPIDE s’élève à 38,9 M€ en AE et en CP, stable par rapport à la LFI 2023. Cette contribution comprend une subvention pour charges de service public de 34 M€ et un transfert aux collectivités à hauteur de 4,5 M€. Il est convenu, entre les tutelles, que le ministère chargé de la ville contribue à hauteur d’un tiers au fonctionnement de l’établissement. Les deux-tiers restants étant financés par le ministère chargé de l’emploi via le programme 102.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 L’EPIDE connait de forts enjeux de développement. Dans le cadre du plan d’investissement dans les compétences (PIC), il a été décidé de doter l’EPIDE de 255 places supplémentaires. Ce nouvel accroissement des capacités d’accueil de l’établissement doit se traduire par le déménagement du centre de Combrée (Maine) à Avrillé, par la rénovation et l’extension du centre de Lanrodec (Côtes-d’Armor) ainsi que par l’ouverture d’un vingt-et-unième centre de formation en Seine-Saint-Denis.
 
@@ -6630,7 +6438,6 @@ La totalité de la dette du programme 147 envers les caisses de sécurité socia
 Les crédits alloués ont pour vocation de financer les dépenses afférentes à l’allocation mensuelle versée aux volontaires ainsi qu’à la prime calculée au prorata du nombre de mois de volontariat effectivement accomplis, en application de l’article L. 130-3 du code du service national.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 215 -->
 
 #### ACTION (3,0 %)
 
@@ -6680,7 +6487,6 @@ Cette action porte la contribution apportée par l’État au financement du nou
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Politique de la ville Programme n° 147 Justification au premier euro PLF 2024 -->
 
 Les crédits de l’action 4 ont vocation à financer le NPNRU conduit par l’ANRU. Cet établissement public à caractère industriel et commercial (EPIC) a été créé par l’article 10 de la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine. L’agence apporte son soutien aux collectivités territoriales, aux établissements publics et organismes privés ou publics conduisant des opérations de renouvellement urbain, répondant aux objectifs de mixité sociale et de développement durable, tant en matière de construction ou de réhabilitation de logements sociaux que d’aménagement des QPV.
 
@@ -6715,7 +6521,6 @@ En 2023, le budget de l’ANRU a prévu de consacrer 1 600 M€ en AE et 748,7
 En 2024, le PLF prévoira 35 M€ supplémentaires soit un total de 50 M€ compte tenu de la montée en puissance des décaissements de l’agence.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Politique de la ville Programme n° 147 217 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6743,7 +6548,6 @@ En 2024, le PLF prévoira 35 M€ supplémentaires soit un total de 50 M€ co
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Interventions territoriales de l'État Programme n° 162 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6768,7 +6572,6 @@ L’action 08 Volet territorialisé du plan national d’action chlordécone en 
 L’action 09 Plan littoral 21 traduit la mobilisation de l’État en faveur du développement du territoire littoral de l’Occitanie, dont le premier accord-cadre a été signé en mars 2017 entre l’État, la région Occitanie et la Caisse des dépôts et consignations et qui a fait l’objet d’un renouvellement en janvier 2022 pour la période 2023-2027. Ce plan se décline autour de 3 axes : la résilience écologique (réchauffement climatique, transition énergétique, etc.), l’économie dans toutes ses dimensions sous la double approche de l’innovation et de l’irrigation du territoire en profondeur (agriculture, pêche, conchyliculture, tourisme, éolien flottant, numérique, activités sportives, etc.) et la cohésion sociale (réhabilitation des stations, logement, requalification des espaces urbains, patrimoine naturel et culturel).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Interventions territoriales de l'État Programme n° 162 221 -->
 
 L’action 10 Fonds interministériel pour la transformation de la Guyane porte la majorité des mesures inscrites au titre de la participation de l’État au contrat de convergence et de transformation (CCT) de la Guyane. Les cinq volets du contrat couvrent la cohésion des territoires, la mobilité multimodale, les territoires résilients, les territoires d’innovation et de rayonnement ainsi que la cohésion sociale et l’employabilité. Comme en 2023, les crédits 2024 permettent d’anticiper le renouvellement de l’engagement de l’État en faveur du territoire pour 2024-2027 (les nouveaux CCT Outre-Mer viennent d’être actés pour cette période de 2024 à 2027) et annoncé lors du Comité interministériel des outre-mer du 18 juillet 2023.
 
@@ -6797,7 +6600,6 @@ L’action 13 Plan sargasses II matérialise depuis 2023 l’engagement de l’�
 ##### INDICATEUR 4.1 : Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6834,7 +6636,6 @@ Par conséquent, dans le cadre du second plan de lutte contre les algues vertes 
 Le calcul de l’indicateur est effectué en deux temps : moyenne par baie des concentrations en nitrates des 18 principaux cours d’eau contributeurs puis, moyenne globale des concentrations obtenues dans les huit baies.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Interventions territoriales de l'État Programme n° 162 223 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6861,7 +6662,6 @@ Ils figurent néanmoins dans le PAP 2024 sans cible pour les années 2024, 2025 
 Quant au raccordement à la fibre optique qui devait permettre à l’ensemble des habitants de l’île de bénéficier des opportunités et des services apportés par l’accès au très haut débit, il arrive à son terme en 2024 et ne sera pas reconduit pour les exercices ultérieurs.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -6905,7 +6705,6 @@ La phase de lancement de l’opération d’aménagement du téléporté d’Aja
 L’objectif principal de l’action 08 du PITE consiste à réduire l’exposition des populations de Martinique et de Guadeloupe à la chlordécone. L’atteinte de cet objectif est appréciée par la mesure des taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées d’origine végétale, animale, et issues de la production halieutique, consommées ou mises sur le marché. Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Interventions territoriales de l'État Programme n° 162 225 -->
 
 #### INDICATEUR
 
@@ -6948,7 +6747,6 @@ Les valeurs cibles ont été définies de manière différenciée selon le type 
 Les cibles 2023 sont maintenues pour l’ensemble des denrées. Elles tiennent compte des dispositifs d’accompagnement mis en place au bénéfice des agriculteurs et pêcheurs qui doivent les conduire à mieux maîtriser le risque chlordécone sans que des non-conformités ponctuelles ne puissent être écartées.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Interventions territoriales de l'État Programme n° 162 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Améliorer les conditions de vie de la population guyanaise
 
@@ -6986,7 +6784,6 @@ Les opérations de réhabilitation ou d’extension d’établissements scolaire
 Les micro-folies visent à permettre 18 700 visites chaque année. 5 dispositifs ont déjà ouvert leurs portes au public : Totem la canopée des sciences (08/11/2020, objectif 2 200 visites/an), la régie de quartier des Âmes claires (22/12/2020, objectif 3 000 visites/an), Guyane Art Factory (16/03/2021, objectif 2 500 visites/an), CIAP Saint-Laurent du Maroni (08/06/2021, objectif 4 000 visites/an) et Contain’Art au lycée de Mana (14/05/2022 objectif 2 500 visites/an). 2 autres projets sont en cours : inter’actions CAF- Trois Sauts (objectif 3 000 visites/an) et inter’actions CAF- Cayodé (objectif 1 500 visites/an).
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Interventions territoriales de l'État Programme n° 162 227 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7043,7 +6840,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 5 dispositif
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Interventions territoriales de l'État Programme n° 162 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p228-t227 pages=228 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7069,7 +6865,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 5 dispositif
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Interventions territoriales de l'État Programme n° 162 229 -->
 
 <!-- tableau id=p229-t225 pages=229 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -7100,7 +6895,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 5 dispositif
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -7123,7 +6917,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 5 dispositif
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 231 -->
 
 ### Dépenses pluriannuelles
 
@@ -7144,7 +6937,6 @@ Au 25 août 2023, les consommations s’élèvent à 5 644 203 € en AE et 6
 La DGOM a reçu un mandat de négociation pour mettre en place le CCT Guyane pour la période 2024-2027. Les négociations sont toujours en cours pour préciser les différentes participations des partenaires pour cette nouvelle programmation.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7180,7 +6972,6 @@ La DGOM a reçu un mandat de négociation pour mettre en place le CCT Guyane pou
 L’estimation des engagements non couverts par des crédits de paiement au 31 décembre 2023 porte sur 390,1 M€. La majeure partie des restes à payer concerne l’action 10 « fonds interministériel pour la transformation de la Guyane » (142 M€) et l’action 4 « plan d’investissement pour la Corse » (227 M€). Au regard des restes à payer au 31 décembre 2022, la diminution des restes à payer fin 2023 résulte pour l’action 10 de l’avancement de l’opération du Pont Larivot. S’agissant de l’action 4 Corse, la diminution des restes à payer provient du solde entre des paiements réalisés sur les opérations du PEI qui s’est terminé fin 2022 et la montée en puissance du PTIC. Les autres actions du programme présentent des restes à payer résiduels (moins de 5 M€).
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 233 -->
 
 ### Justification par action
 
@@ -7214,7 +7005,6 @@ L’action eau et agriculture en Bretagne est articulée autour des 4 axes suiva
 - Axe 5 : lutter contre la prolifération des algues vertes
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p234-t157 pages=234 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7257,7 +7047,6 @@ Le plan de transformation et d’investissement de la Corse (PTIC), annoncé par
 Les crédits ouverts sont des crédits d’intervention versés aux collectivités territoriales maîtres d’ouvrage des investissements.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 235 -->
 
 Les crédits prévus en 2024 contribueront, en AE, au financement des déclarations d’intentions signées dans le cadre de la mise en œuvre du PTIC, à hauteur de 47 907 005 €.
 
@@ -7312,7 +7101,6 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI 
 - le Fonds d’amortissement des charges d’électrification (FACÉ) pour la remise à niveau des réseaux d’électrification rurale.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p236-t175 pages=236 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7358,7 +7146,6 @@ Les crédits seront consacrés à la réalisation de campagne de communication c
 L’objectif de cette stratégie consiste à développer une recherche transversale prenant en compte les attentes de la population locale, sous le pilotage d’un comité scientifique ayant une vision globale des impacts de la chlordécone, et plus largement des autres pesticides.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 237 -->
 
 Les travaux de recherche seront poursuivis sur le devenir de la chlordécone dans l’environnement s’agissant plus particulièrement du risque de diffusion de la contamination. Les laboratoires de recherche et d’analyses seront accompagnés afin de sécuriser et renforcer leurs capacités analytiques sur les différentes matrices suivies dans le cadre d’études ou lors de programmes de contrôles.
 
@@ -7391,7 +7178,6 @@ L’objectif de cette stratégie est d’améliorer la prévention des risques p
 Un dispositif spécifique d’accueil et d’accompagnement des exploitants et travailleurs agricoles dans leurs démarches de déclaration de malades professionnelles est instauré depuis janvier 2022 en Martinique. En Guadeloupe, cette mission est assurée par la caisse générale de sécurité sociale. Il doit permettre d’informer et faciliter les bénéficiaires potentiels des possibilités de mobilisation du fonds d’indemnisation des victimes de pesticides insuffisamment sollicité dans les premières années suivant sa création.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 Après des appels à projets réalisés en 2022, les centres régionaux de pathologies professionnelles et environnementales doivent être créés dans les deux territoires. Ces centres auront une mission d’expertise, de consultation et d’animation de réseau des professionnels de santé qui sera renforcée s’agissant du chlordécone.
 
@@ -7432,7 +7218,6 @@ Le littoral d’Occitanie, aménagé par l’État dans les années 1960 dans le
 Le « plan littoral 21 Méditerranée » s’inscrit dans le cadre de la stratégie nationale pour la mer et le littoral. Structuré autour de trois piliers, une stratégie, une gouvernance, et un dispositif de financement, il propose une vision à horizon 2050 et une approche globale autour de l’environnement, de l’innovation et de la cohésion sur la base de l’accord-cadre signé le 10 mars 2017 par l’État, le conseil régional d’Occitanie et la Caisse des dépôts.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 239 -->
 
 L’action 09 « plan littoral 21 », multiforme et particulièrement variée dans les domaines abordés, a pour objectif de privilégier une approche intégrée de l’ensemble de la démarche face aux différentes sources de financement mobilisables, et de donner de la lisibilité quant à l’action de l’État et l’impulsion nécessaire pour lancer cette dynamique de transformation.
 
@@ -7475,7 +7260,6 @@ La proximité de métropoles de référence en matière d’économie numérique
 La filière halieutique est orientée autour de la pêche, de façon contrastée, avec deux principaux ports, Sète et Le Grau-du-Roi, et des petits métiers répartis tout le long de la côte. Il est nécessaire de modifier les pratiques de pêche en finançant la construction d’un modèle pérenne d’exploitation. L’Université de Montpellier est au centre du dispositif en termes de recherche et d’innovation pour faire évoluer la filière qu’il est indispensable de soutenir afin de pérenniser ses activités, de les ancrer dans le littoral et de les développer. Des actions spécifiques portant sur le développement de la filière conchylicole seront mises en œuvre afin de pérenniser de façon concertée avec la profession cette activité.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 L’appel à projets Avenir Littoral financé sur les crédits État qui a pour objectif de développer des solutions innovantes constitue un outil désormais reconnu de développement du littoral. Il finance la recherche halieutique, le développement du numérique, l’accompagnement de la filière aquaculture, la recherche collaborative et les stratégies d’innovation. Ces financements entrent dans la nécessaire adaptation de l’économie littorale aux enjeux dans ces domaines au regard de la crise Covid notamment.
 
@@ -7518,7 +7302,6 @@ Dans ce cadre six actions sont ainsi priorisées :
 - la valorisation du patrimoine culturel et naturel.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 241 -->
 
 En conclusion, l’action s’attachera à poursuivre l’aménagement durable du territoire avec des opérations déjà amorcées en lien avec le conservatoire du littoral avec la double caractéristique de mettre en valeur le patrimoine dans des zones où le caractère naturel doit être préservé.
 
@@ -7556,7 +7339,6 @@ Parmi les mesures phares déclinées par la loi EROM pour atteindre ces objectif
 Ainsi, le premier Plan de convergence et de transformation de la Guyane concerne la décennie 2019-2028.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 La première contractualisation multipartite destinée à entériner la mise en œuvre opérationnelle des grandes orientations définies dans le plan porte sur 2019 à 2022, soit une période de quatre années. Un avenant a été signé en 2023 afin de prolonger d’un an cette contractualisation. Son application budgétaire est principalement assurée par la mise en œuvre, à compter de 2020, de l’action 10 « fonds interministériel pour la transformation de la Guyane » afin de regrouper la majorité des financements dans un programme unique, tel que le prévoit la circulaire du Premier ministre du 28 janvier 2018 portant nouvelle organisation des services de l’État en Guyane.
 
@@ -7597,7 +7379,6 @@ Des développements d’infrastructures et d’usages numériques, culturels, sa
 2 Micro-Folies verront le jour, à Régina et à Kourou avec un objectif de 7 400 visites/an en 2023. Montant à prévoir : 85 k€.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 243 -->
 
 ##### AXE 2 : mobilité multimodale
 
@@ -7638,7 +7419,6 @@ S’agissant de l’assainissement, les actions aidées en priorité sont les é
 - de répondre aux obligations réglementaires en matière d’assainissement (notamment la directive européenne « eaux résiduaires urbaines n° 91/271/CEE du 2& mai 1991 ;
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 - d’atteindre ou de maintenir le bon état des eaux au sens de la directive européenne n° 2000/60/CE adoptée le 23 octobre 2000 ;
 
@@ -7691,7 +7471,6 @@ Les financements dédiés à l’acquisition d’équipements scientifiques devr
 La contractualisation avec les collectivités territoriales dans le cadre des CCT constitue un levier pour l’État afin d’asseoir la territorialisation des politiques publiques et son articulation avec celles des collectivités ultra-marines.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 245 -->
 
 Ce volet comprend deux objectifs stratégiques :
 
@@ -7731,7 +7510,6 @@ Mise en réseau des acteurs de l’orientation et de la professionnalisation et 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,1 %)
 
@@ -7765,7 +7543,6 @@ Les tensions sur la gestion quantitative et sur la qualité de l’eau sont part
 Pour ce faire, un montant de 100 000 € par an est attendu pour engranger des résultats très significatifs en matière d’engagement des territoires, comme cela a pu être le cas avec le lancement de Projets de Territoires pour la Gestion de l’Eau au cours de l’année 2021. Les actions pour les années 2023 et 2024 pourront se concentrer davantage sur l’ingénierie liée aux problématiques de qualité d’eau dans les captages d’eau potable jugés prioritaires ou concernés par des non-conformités en eau distribuée. Il s’agira d’appui à l’ingénierie ou la réalisation d’études, ou encore soutenir l’animation en particulier dans les bassins engagés dans des démarches de projets de territoire pour la gestion de l’eau.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 247 -->
 
 ##### AXE 2 : accompagner la transition agro-écologique des exploitations agricoles
 
@@ -7806,7 +7583,6 @@ Une enveloppe à hauteur de 60 000 € permettra de couvrir des frais de prest
 La reconquête de la ressource en eau reste une priorité pour les Pays de la Loire.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 ##### AXE 3 : renforcer les connaissances et le suivi
 
@@ -7857,7 +7633,6 @@ L’agence de l’eau Loire-Bretagne est sollicitée pour contribuer à cette en
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 249 -->
 
 #### ACTION (2,6 %)
 
@@ -7899,7 +7674,6 @@ L’action 12 est articulée autour des 3 axes suivants :
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Interventions territoriales de l'État Programme n° 162 Justification au premier euro PLF 2024 -->
 
 #### ACTION (6,0 %)
 
@@ -7947,7 +7721,6 @@ Le plan représente un budget annuel prévisionnel de 7,6 M€ dont les contrib
 Pour Saint-Martin et Saint-Barthélemy, les besoins s’élèvent à 1 285 000 € pour l’année 2024. Cette somme se décompose entre l’axe 1 « Action préventive » à hauteur de 85 000 € et l’axe 3 « la gouvernance » à hauteur de 1 200 000 €.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Interventions territoriales de l'État Programme n° 162 251 -->
 
 L’axe 1 correspond aux actions d’exploitation des données issus des capteurs de gaz ainsi qu’à leur entretien sur les deux îles du nord. Le montant s’élève à 75 000 € sur Saint-Martin et 10 000 € sur Saint-Barthélemy.
 

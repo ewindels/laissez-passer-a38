@@ -32,7 +32,6 @@ L’offre en sièges au départ de France métropolitaine pour la saison hiver 2
 [^1]: 1 Offre programmée théorique dans la mesure où la crise COVID a commencé à produire des restrictions de déplacements sur certaines destinations dès février 2020, voir Méthodologie.
 
 <!-- p. 2 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # COMMENT SE COMPORTE LE PAVILLON FRANÇAIS SUR LES DIFFÉRENTS CONTINENTS ?
 
@@ -53,7 +52,6 @@ Le marché intra-métropolitain représente près de 13 % de l‘offre. L’hive
 [^2]: 2 Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, la Polynésie français et la Nouvelle-Calédonie. 3 Pays d’Europe appartenant à l’Union Européenne (UE), l’Espace Economique Européen (EEE), la Suisse et le Royaume-Uni. 4 Pays d’Europe n’entrant pas dans 2, ex : Turquie, Serbie.
 
 <!-- p. 3 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # L’Europe EU+ enregistre une augmentation modérée (+1 %) reposant uniquement sur le dynamisme du pavillon français (+8 %)
 
@@ -74,7 +72,6 @@ La Turquie reste le pays avec l’offre la plus importante de la région bien qu
 # Carte 2 : Évolution de l'offre en sièges en Europe entre l'hiver 2024-2025 et l'hiver 2025-2026
 
 <!-- p. 4 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # L’offre vers l’Afrique du Nord et le Proche-Orient repart à la hausse cet hiver (+5 %)
 
@@ -107,7 +104,6 @@ L’offre à destination du Qatar est quant à elle en baisse, notamment en rais
 [^5]: 5 Pour l’ensemble des pays du Proche-Orient, l’offre prévisionnelle déposée par les compagnies aériennes pourrait cependant être amenée à évoluer en raison du contexte géopolitique.
 
 <!-- p. 5 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # Carte 3 : Évolution de l'offre en sièges en Afrique et au Moyen-Orient entre l'Hiver 2024-2025 et l'Hiver 2025-2026
 
@@ -126,7 +122,6 @@ L’Amérique latine et Caraïbes représente moins de 3 % de l’offre. Le pavi
 [^6]: 6 La compagnie justifie l’interruption de la liaison en raison d’une demande plus faible durant l’hiver européen ainsi que des coûts opérationnels plus élevés à cette période. 7 Le spécialiste de la distribution aérienne, Euroairlines, commercialise des vols charters entre Roissy-CDG et Punta Cana. Cela représente environ
 
 <!-- p. 6 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # L’offre vers les Outre-mer en Amérique (Antilles-Guyane) est en recul de 3 %
 
@@ -141,7 +136,6 @@ L’Asie-Pacifique représente 4 % de l’offre. Le pavillon français, malgré 
 Le marché thaïlandais se consolide (+14 %), avec l’ouverture notamment de la liaison Paris-Phuket ainsi que la hausse de l’offre, par Air France et Aircalin, vers Bangkok. La Malaisie passe du 15e au 10e rang régional (en termes de niveau d’offre), à la suite de la mise en service de la desserte de Kuala Lumpur à partir de la fin de l’hiver dernier. Le Pakistan est de nouveau desservi cet hiver, Pakistan International Airlines ayant remis en service la liaison entre Paris et Islamabad à l’été 2025 à la suite de la levée de l’interdiction imposée par l’Agence de l’Union européenne pour la sécurité aérienne.
 
 <!-- p. 7 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # L’offre vers l’Outre-mer en Asie-Pacifique (Polynésie française et Nouvelle-Calédonie) est en hausse (+5 %) ; Aircalin renforce la desserte de Nouméa via Bangkok
 
@@ -150,7 +144,6 @@ La Polynésie française et la Nouvelle-Calédonie représentent 4 % de l’offr
 # Carte 5 : Évolution de l'offre en sièges en Asie-Pacifique entre l'Hiver 2024-2024 et l'Hiver 2025-2026
 
 <!-- p. 8 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 # MÉTHODOLOGIE
 
@@ -171,7 +164,6 @@ L’extraction des données OAG hiver 2025-2026 a été réalisée le 6 octobre 
 Source : Données OAG, traitements SDE3
 
 <!-- p. 9 -->
-<!-- entete-page: Novembre 2025 n°29 -->
 
 <!-- tableau id=p009-t082 pages=9 -->
 - **Titre** : Tableau 1 : Évolution de l’offre en sièges par zone géographique (saison IATA hiver 2025-2026 / hiver 2024-2025) ANNEXES

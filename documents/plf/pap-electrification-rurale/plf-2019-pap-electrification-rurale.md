@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -114,7 +111,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -150,7 +146,6 @@ Afin de permettre le financement des restes à payer, dont le montant à fin 201
 Le montant des dépenses sur le CAS étant estimé à 360 M€ pour l’exercice 2019, cette mesure génère un solde positif de 17 M€ sur l’exercice.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +174,6 @@ Le montant des dépenses sur le CAS étant estimé à 360 M€ pour l’exercice
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -194,7 +188,6 @@ Le montant des dépenses sur le CAS étant estimé à 360 M€ pour l’exercice
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -212,7 +205,6 @@ Le montant des dépenses sur le CAS étant estimé à 360 M€ pour l’exercice
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Électrification rurale Programme n° 793 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -244,7 +236,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -282,7 +273,6 @@ Les prévisions 2018 et 2019 sont donc construites sur la base des coûts réels
 Afin de contribuer à la réduction du coût moyen des travaux de renforcement et d’extension, le ministère s’attachera en 2019 à promouvoir les bonnes pratiques observées au sein de certaines AODE.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.2 Nombre de départs mal alimentés
 
@@ -328,7 +318,6 @@ Précisions méthodologiques
 Le résultat de cet indicateur est issu de l’inventaire de l’état des réseaux de distribution en zone rurale dressé tous les 2 ans, ces valeurs sont donc constantes sur deux années constitutives. Pour les années 2017 à 2018, la valeur du stock 2017 a été prise en compte. Cet indicateur vise à mesurer le niveau de sécurisation apporté dans la distribution d’électricité en zone rurale par la mesure du nombre de kilomètres de fil nu restant à couvrir sur l’ensemble des ouvrages ruraux du réseau, ce stock ayant pour vocation de diminuer dans le temps.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 17 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -356,7 +345,6 @@ Les stocks de fil nu sont en diminution régulière à mesure des efforts consac
 Le coût moyen de la prise en charge des fils nus varie selon que son remplacement est effectué par une mise en souterrain (plus coûteuse) ou par la pose de câble aérien torsadé. La cible à 70 000 € reflète un prix se situant à mi-chemin entre le coût moyen du câble souterrain et le coût moyen du câble torsadé aérien.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -395,7 +383,6 @@ Le coût moyen de la prise en charge des fils nus varie selon que son remplaceme
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -432,7 +419,6 @@ Le coût moyen de la prise en charge des fils nus varie selon que son remplaceme
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -447,7 +433,6 @@ Le coût moyen de la prise en charge des fils nus varie selon que son remplaceme
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -468,7 +453,6 @@ Le coût moyen de la prise en charge des fils nus varie selon que son remplaceme
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -502,7 +486,6 @@ Les restes à payer au 31 décembre 2018 sont estimés à 599 M€ et prennent e
 La répartition des CP afférents aux AE 2019 se base sur les rythmes de consommation des CP observés depuis la création du CAS : 7,6 % en année N de dotation, 44,5 % en année N+1, 23,4 % en N+2, 15 ,6 % en N+3 et enfin 8,1 % en N+4.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -555,7 +538,6 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La dotation 2019 est en hausse de 800 k€ par rapport à la LFI 2018 pour faire face aux demandes d’extension de réseaux non satisfaites à ce jour. Les travaux relatifs à l’extension des réseaux relèvent de l’application des dispositions de l’article L.342-11 du Code de l’énergie.
 
@@ -608,7 +590,6 @@ Les aides relevant de cette action visent à la sécurisation des départs de r�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 La dotation 2019 est stable par rapport à la LFI 2018. Sont éligibles aux aides relevant de cette action, les travaux portant sur des départs dont le linéaire de la portion traitée comporte plus de 50 % de fils nus ─ hors fils nus faible section. Sont également éligibles à ces mêmes aides, les travaux permettant de résorber définitivement, et au titre d’une même et seule année, tous les départs mal alimentés restants du réseau basse tension en fils nus de faible section.
 
@@ -651,7 +632,6 @@ ACTION N° 08 0,1 %
 Les frais de fonctionnement du CAS sont constitués des frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale (prévue à l’article 4.1.3. de l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire), d’une part, au titre du secrétariat du Conseil à l’électrification rurale, et, d’autre part, au titre de la gestion quotidienne des opérations du CAS. Elles recouvrent la préparation et suivi de la répartition des aides, le contrôle de l’éligibilité de la dépense, le suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, le suivi des dépenses et des pièces justificatives, ainsi que de toutes les opérations de contrôle sur pièces et sur place.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p026-t156 pages=26 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -689,7 +669,6 @@ Cette action, financée jusqu’en 2013 par le programme 794, a pour objet d’a
 La dotation 2019 est stable par rapport à la LFI 2018. Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée qui précise le projet de ligne et les travaux envisagés. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l'objet d’une publication au Journal officiel. De plus, les aides ne sont versées que si la demande d’aide est accompagnée d’une attestation établie par le directeur régional de l’environnement, de l’aménagement et du logement et certifiant qu’après autorisation d’exécution, délivrance du permis de construire, accords amiables des propriétaires et/ou mise en servitude légale par décision préfectorale, les travaux de construction des lignes THT ont effectivement commencé. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9 e alinéa du I de l’article L.2224-31 du Code général des collectivités territoriales est également sollicité.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 ACTION N° 10 1,4 %
 
@@ -719,7 +698,6 @@ La dotation 2019 est en hausse de 2,6 M€ par rapport à la LFI 2018 dans le bu
 L’aide porte sur le coût relatif au renforcement ou à l'enfouissement des portions de réseaux, la remise en état immédiate du réseau étant à la charge du gestionnaire du réseau de distribution. Les demandes d’aides doivent faire l’objet d’un dossier établi par l’autorité organisatrice de la distribution d’électricité, cosigné par le gestionnaire de réseau de distribution concerné, et être présentées dans un délai maximum de six mois suivant la survenance des intempéries. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9 e alinéa du I de l’article L.2224-31 du Code général des collectivités territoriales est également sollicité.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
@@ -737,7 +715,6 @@ L’aide porte sur le coût relatif au renforcement ou à l'enfouissement des po
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -762,7 +739,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité, de production OBJECTIFS ET INDICATEURS DE PERFORMANCE dans les zones non interconnectées Programme n° 794 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -798,7 +774,6 @@ Le mode de calcul repose sur un suivi fin et par projet des aides accordées : c
 Le nombre de sites ayant bénéficié d'un financement du CAS Facé en métropole s'élève à 10 depuis le début de l'année 2018. Les prévisions 2018 et 2019 ont été construites sur la base des montants validés lors des trois comités restreints depuis le début de l’année 2018. Elle fait apparaître une hausse du coût moyen de 33 %, liés d’une part au coût d’acheminement du matériel en zone de haute montagne pour certains sites et d’une part à des augmentations de puissance des installations individuelles.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
@@ -830,7 +805,6 @@ La prévision du nombre de sites pouvant bénéficier d'une subvention en outre-
 Le coût moyen a été revu à la hausse en 2018 et 2019 au regard des frais d’hélitreuillage du matériel dans des zones non accessibles.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité, de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -863,7 +837,6 @@ Le coût moyen a été revu à la hausse en 2018 et 2019 au regard des frais d�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -894,7 +867,6 @@ Le coût moyen a été revu à la hausse en 2018 et 2019 au regard des frais d�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité, de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -907,7 +879,6 @@ Le coût moyen a été revu à la hausse en 2018 et 2019 au regard des frais d�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -925,7 +896,6 @@ Le coût moyen a été revu à la hausse en 2018 et 2019 au regard des frais d�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité, de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 37 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -966,7 +936,6 @@ Les restes à payer au 31 décembre 2018 sont estimés à 4,4 M€ et prennent e
 La répartition des CP afférents aux AE 2019 prend pour hypothèse le paiement d’une partie des travaux d’électrification du cirque de Mafate dès 2019. Au-delà de cette opération spécifique, la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1004,7 +973,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité, de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 39 -->
 
 ACTION N° 03 62,5 %
 
@@ -1054,7 +1022,6 @@ Cette action a pour objet d’aider à la réalisation d’opérations de maîtr
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La dotation 2019 est en baisse de 0,5 M€ par rapport à la LFI 2018 afin de s'adapter au volume de dossiers présentés sur les derniers exercices.
 

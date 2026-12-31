@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -174,7 +172,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 f) les versements du budget général.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation du compte Participations financières de l'État Mission 9 -->
 
 2°) En dépenses :
 
@@ -203,7 +200,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -226,7 +222,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Participations financières de l'État Mission 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -265,7 +260,6 @@ D’autre part, dans le cadre de la re-budgétisation du Fonds pour l’Innovati
 Aucun remboursement de créances rattachées à des participations financières n’est prévu en 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Ligne n° 05 :    200 M€
 
@@ -302,7 +296,6 @@ c) 29 M€ seront versés du Programme n° 363 : « Compétitivité » de l
 d) 45 M€ seront versés depuis le programme 144 « Environnement et prospective de la politique de défense ».
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Participations financières de l'État Mission 13 -->
 
 B] Au titre des opérations de désendettement, 6 586 486 312 € seront mobilisés à partir du Programme 369 « Amortissement de la dette de l’État liée à la Covid-19 » pour un abondement préalable du CAS PFE avant versement de la totalité à la Caisse de la dette publique (CDP). Il s’agit du deuxième versement permettant d’amortir à due concurrence une partie de la dette « COVID » contractée dans le cadre de la gestion de la crise sanitaire.
 
@@ -313,7 +306,6 @@ Au vu de l’ensemble de ces éléments, le montant de recettes prévisionnelles
 Cependant comme les années précédentes, la prévision de recettes est une prévision notionnelle qui ne saurait en aucun cas préjuger du choix et des montants des opérations telles qu’elles pourraient être décidées et mises en œuvre effectivement en 2023.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -339,7 +331,6 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Participations financières de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -369,7 +360,6 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -395,7 +385,6 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -430,7 +419,6 @@ Enfin, l’État a également souscrit à hauteur de 305 M€ auprès de diffé
 La situation actuelle, marquée par la guerre en Ukraine qui amplifie certains risques économiques, continue de présenter de fortes incertitudes pour les entreprises du périmètre de l’APE . Les enjeux de transition énergétique sont accélérés par la crise géopolitique, qui accroît nos besoins d’indépendance énergétique. La filière Transport doit gérer sa sortie de crise, avec des rythmes de reprise contrastés selon les secteurs et les infrastructures. L’industrie européenne continue d’être confrontée à de nombreux défis, y compris s’agissant de l’industrie de défense. De façon transversale, la prise en compte de la transition écologique accélère considérablement la transformation des modèles d’affaires de nombreuses entreprises du périmètre.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Présentation stratégique Programme n° 731 19 -->
 
 Les crises récentes, enfin, ont fait émerger de nouvelles menaces et donc de nouveaux domaines pouvant relever de la souveraineté économique, notamment dans le domaine numérique.
 
@@ -457,7 +445,6 @@ Enfin, ce programme n’appréhende pas les moyens humains et de fonctionnement 
 ##### INDICATEUR 2.2 : Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -486,7 +473,6 @@ Trois indicateurs permettent de mesurer la performance globale des participation
 3) le taux de rendement de l’actionnaire (ou Total Shareholder Return) correspond, sur le périmètre des entreprises cotées, au taux de rentabilité d’une action sur une période donnée et intègre les dividendes distribués et la plus-value latente ou réalisée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 21 -->
 
 Au-delà de la création de valeur et des performances financières des entreprises, l’APE a souhaité renforcer l’engagement de l’État actionnaire en matière de responsabilité sociale et environnementale (RSE) à laquelle est également lié le succès économique et financier à long terme des entreprises. La « charte RSE » de l’APE retient comme priorité de faire de la RSE un sujet central de l’entreprise, d’engager la transition vers une économie bas carbone, de réduire les impacts de l’activité de l’entreprise sur l’environnement, d’agir en employeur responsable et de dégager un impact sociétal positif.
 
@@ -538,7 +524,6 @@ A données comparables, la Rentabilité Opérationnelle des Capitaux Employés (
 Cette évolution est principalement la résultante d’une forte augmentation de la rentabilité opérationnelle passant de 0,2 Mds€ en 2020 à 8,1 Mds€ en 2021. La rentabilité opérationnelle de l’exercice 2021 reste cependant encore en retrait par rapport à celle de l’exercice 2019, qui était de 10,7 Mds€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’amélioration de la rentabilité est due à l’augmentation de la marge opérationnelle (+3,8  Mds€) en lien avec la reprise d’activité suite au rebond post crise sanitaire (essentiellement le secteur ferroviaire +2,5  Mds€) accentuée par la diminution des pertes de valeurs (+0,8 Mds€), des provisions (+1,7 Mds€), des moins-values sur cessions d’actifs (-1,4 Mds€).
 
@@ -587,7 +572,6 @@ Les évolutions des trois facteurs s’expliquent ainsi sur la période 2020-202
 4) La soutenabilité de la dette s’améliore (0,9 %), le niveau de la dette nette s’élevant à 109,2 Mds€ en 2021.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 23 -->
 
 #### INDICATEUR
 
@@ -633,7 +617,6 @@ Explications de l’évolution du TSR avec le CAC 40-GR :
 A l’occasion de la rédaction du PAP 2021, le CAC 40-GR a été ajouté comme nouveau sous-indicateur. Le TSR CAC 40-GR représente l’évolution de la capitalisation boursière de l’ensemble des entreprises de l’indice CAC 40, plus les dividendes bruts perçus par leurs actionnaires, permettant de connaître la rentabilité à long terme des investissements dans les sociétés composant le CAC 40. Sa méthode de calcul s’approche de celle retenue pour le TSR du portefeuille de l’État et permet en ce sens de comparer plus finement la performance du portefeuille de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2023 -->
 
 <!-- tableau id=p024-t148 pages=24 -->
 - **Titre** : Dividendes perçus par l’État actionnaire (en Mds€ par exercice budgétaire) :
@@ -673,7 +656,6 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 25 -->
 
 Précisions méthodologiques
 
@@ -736,7 +718,6 @@ Précisions méthodologiques
 Sources des données  : Contrats d’études préalables aux placements et contrats de garantie et de placement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2023 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -767,7 +748,6 @@ Concernant l’indicateur 2.2, et notamment de sa dépendance à la réalisation
 Par ailleurs, aucune information sur les taux de commission ne pourrait être communiquée sans porter préjudice aux intérêts patrimoniaux de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -804,7 +784,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p028-t226 pages=28 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -835,7 +814,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 29 -->
 
 ## Justification au premier euro
 
@@ -855,7 +833,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -891,7 +868,6 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 31 -->
 
 ### Justification par action
 
@@ -939,7 +915,6 @@ L’État peut également procéder à des opérations en capital dans deux autr
 En 2015, l’État, actionnaire unique, a souscrit au capital de la SLI à hauteur de 750 M€, assorti d’un engagement pour 1 Md€ de fonds propres. Ces fonds sont destinés à financer à horizon 2025 environ 10  830 logements intermédiaires au sens de l’ordonnance du 20 février 2014 à l’origine du dispositif (engagement de location minimum de 10 ans à des loyers plafonnés par décret), localisés dans des bassins d’emploi tendus. L’État libère le capital souscrit à mesure que la société constitue son patrimoine. Après plusieurs décalages du plan d’affaires, liés à la conjoncture du marché immobilier (rareté du foncier, augmentation des coûts de construction et allongement des délais d’autorisation), le fonds SLI affiche désormais un rythme d’investissement important et devrait terminer la phase de constitution de son actif d’ici 2024 (52 % fin 2021). Au 31 août 2022, 389,9 M€ ont été libérés. Les prochains versements évalués à 110 M€ en 2023 serviront à financer un total de plus de 2 000 nouveaux logements intermédiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2023 -->
 
 ##### - Financement de plans de transformation dans le secteur audiovisuel public : 58 M€
 
@@ -966,7 +941,6 @@ Parmi les quatre grands acteurs publics de l’investissement en fonds propres, 
 Parallèlement, le 3 septembre 2020, le Premier ministre a annoncé un 4 e Programme d’investissements d’avenir (PIA 4) qui interviendra en renfort du plan de relance gouvernemental. Le PIA 4 sera doté de 20  Mds€ sur 5 ans, dont 2,5 Mds€ en fonds propres, dédiés à des investissements stratégiques et prioritaires ainsi qu’à des financements pérennes pour l’enseignement supérieur, la recherche et l’innovation. Le PIA 4 est désormais intégré au Plan France 2030, lui-même doté de 4 Mds€ en fonds propres (soit 1 Md€ sur le Programme 424 et 3 Mds€ sur le Programme 425)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 33 -->
 
 principalement destinés à la croissance de start-ups à tous les stades de leur développement. Pour 2023, le Gouvernement propose de financer 1 950 M€.
 
@@ -1005,7 +979,6 @@ Par ailleurs, la France a également décidé de participer :
 - à l’augmentation de capital de la Banque Internationale pour la Reconstruction et le Développement (BIRD) d’une part et de la Société Financière d’Investissement (SFI) d’autre part, pour un montant global de 545 MUSD sur cinq ans (soit de 2019 à 2023 concernant la BIRD et de 2021 à 2025 concernant la SFI), soit près de 492 M€ tel qu’évalué initialement et désormais réévalué à 508,5 M€ après versement des quatre premières échéances entre 2019 et 2022 d’un montant total de 294,6 M€. En 2023, une échéance évaluée à 109,2 M€ sera attendue (soit 56,8 M€ au titre de la BIRD et 52,4 M€ au titre de la SFI).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2023 -->
 
 Enfin, l’augmentation de capital de la Banque de développement des États de l’Afrique centrale (BDEAC) à hauteur de 3,7 M€ mentionnée lors des projets de loi de finances pour 2021 puis pour 2022 mais non réalisée, n’est au final pas retenue au titre de la prochaine gestion 2023 compte tenu des incertitudes quant à son lancement effectif dans les prochains mois.
 
@@ -1043,7 +1016,6 @@ Il peut réaliser ce type d’opérations en tant qu’investisseur, mais, le pl
 Une opération relevant de l’Action 3 a été identifiée à la date de rédaction du Projet annuel de performance 2023, relevant du périmètre de l’APE :
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 35 -->
 
 ##### - Versement de compléments de prix au titre d’opérations d’acquisition de titres ORANO : 126 M€
 
@@ -1085,7 +1057,6 @@ Les dotations aux fonds publics de capital risque sont une illustration de ce ty
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2023 -->
 
 Au titre des opérations inscrites à l’action 4 - ne relevant pas du périmètre APE - et qui nécessiteront l’ouverture de crédits (AE=CP) en loi de finances initiale pour 2023, figurent :
 
@@ -1120,7 +1091,6 @@ Au titre de 2023, la prévision de dépense est évaluée à 29 M€. Le CAS «
 - Par ailleurs, l’État poursuivra en 2023 le financement de ses prises de participation au Fonds Ace Aéro Partenaires, au Fonds France Nucléaire, ainsi qu’au Fonds Avenir Automobile 2 sans qu’une ouverture de crédits supplémentaire soit nécessaire. En effet, ces opérations seront financées en recettes et en crédits par report du solde comptable du CAS PFE de 2022 sur 2023 dont une partie sera dédiée à ces opérations précisément. Ces dépenses ont été financées en recettes à partir d’abondements depuis le Programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 37 -->
 
 ##### a) Abondement par l’État du Fonds Ace Aéro partenaires : 50 M€
 
@@ -1162,7 +1132,6 @@ Au titre de 2023, il est envisagé dépense prévisionnelle à hauteur de 40 M�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2023 -->
 
 L’Agence des participations de l’État est dotée de moyens de fonctionnement propres, mais le recours par l’État actionnaire à des moyens externes peut s’avérer indispensable pour réaliser les opérations retracées par le compte d’affectation spéciale afin de protéger et maximiser les intérêts de l’État.
 
@@ -1210,7 +1179,6 @@ Il est précisé que les autres frais liés à la rémunération des conseils fi
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1243,7 +1211,6 @@ En l’absence de recettes de cession, et compte tenu du caractère stratégique
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Désendettement de l'État et d'établissements publics de l'État Objectifs et indicateurs de performance Programme n° 732 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1280,7 +1247,6 @@ La dette nette des établissements correspond à leur dette financière brute d�
 La dette est établie en données nettes, afin d’éliminer l’impact du décalage entre le versement de dotation et le remboursement d’échéances et de prendre en compte les ressources propres que l’établissement peut affecter au désendettement (cession d’actifs ou abondements via le Budget général).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1311,7 +1277,6 @@ En 2023, le CAS « Participations financières » présente un montant de dép
 En tenant compte désormais des recettes disponibles résultant de l’abondement du budget général et non plus exclusivement des recettes de cessions, le ratio s’élèvera à 62,54 %
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Désendettement de l'État et d'établissements publics de l'État Présentation des crédits et des dépenses fiscales Programme n° 732 43 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1340,7 +1305,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p044-t226 pages=44 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1371,7 +1335,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 45 -->
 
 ## Justification au premier euro
 
@@ -1387,7 +1350,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1423,7 +1385,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 47 -->
 
 ### Justification par action
 

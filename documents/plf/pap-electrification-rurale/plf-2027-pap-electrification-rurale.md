@@ -104,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -123,7 +122,6 @@ Ce compte retrace :
 a) les aides liées au financement d’une partie du coût des travaux de développement et d’adaptation des réseaux ruraux de distribution publique d’électricité, prévues aux septième et huitième alinéas du I de l’article L. 2224-31 du Code général des collectivités territoriales ; b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -157,7 +155,6 @@ Données issues de CHORUS pour le montant des restes à payer établis au 31 dé
 Le stock est rapporté à la dotation moyenne sur les 4 années antérieures (N-1 à N-4) considérant que l’année N de programmation est réservée à l’engagement des travaux (établissement du programme prévisionnel) et présente peu de consommation de CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -166,7 +163,6 @@ Le nombre d’années de restes à payer permet d’apprécier l’état d’ava
 L’objectif pour 2026 était fixé à 0,85 année mais paraît déjà délicat à atteindre : il est donc proposé de maintenir le même objectif pour 2027. Par la suite, l’objectif fixé poursuit l’amélioration du stock de crédits engagés sur les programmations précédentes mais non encore décaissés. La nouvelle règlementation doit contribuer, progressivement, à réduire le stock de subventions non décaissées et la sensibilisation des AODE se poursuit pour une mise en œuvre de leurs programmes de travaux de façon accélérée de manière à consommer plus rapidement les subventions qui leur sont octroyées. Toutefois, compte tenu de la nature pluriannuelle des travaux subventionnés par le CAS Facé, il paraît désormais prudent de viser une valeur « plancher » de 0,8 année à horizon 2029 : l’indicateur ne pourra, par construction, pas tendre vers 0. La valeur cible de la part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne est fixée à 8 % en 2027 compte tenu de la baisse substantielle obtenue entre 2024 et 2025. Les objectifs suivants restent orientés à la baisse compte tenu de l’application de la nouvelle réglementation qui tend à accélérer la mise en œuvre des travaux subventionnés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -189,7 +185,6 @@ L’objectif pour 2026 était fixé à 0,85 année mais paraît déjà délicat 
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -208,7 +203,6 @@ Afin d’assurer la résorption du déséquilibre historique du CAS résultant d
 Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du CAS Facé est de 391,5 M€ en 2027, 398,3 M€ en 2028 et 405,3 M€ en 2029.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -250,7 +244,6 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -284,7 +277,6 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -307,7 +299,6 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 # PROGRAMME 793 : Électrification rurale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -340,12 +331,10 @@ Le décret n° 2024-1249 du 30 décembre 2024 relatif aux aides pour l’électr
 ##### INDICATEUR 1.1 : Résorption des départs mal alimentés (DMA)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -383,7 +372,6 @@ L’indicateur mesure, à un rythme annuel, la baisse en pourcentage du stock de
 Il est prévu, en 2027, un maintien à 21 % des DMA résorbés grâce aux subventions du CAS. La résorption des DMA avec les aides du CAS Facé restera prépondérante en comparaison de la résorption sans ce financement. La résorption des 15 298 DMA relevés à fin 2025 dans le cadre de l’inventaire Facé 2025 implique des renforcements de 13 066 km de lignes basse tension en contrainte et 4 387 postes transformateurs en contrainte. Le coût de ces travaux est étalé sur plusieurs années.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 #### INDICATEUR
 
@@ -411,7 +399,6 @@ L’indicateur utilisé mesure la résorption de fils nus par les crédits « s�
 L’indicateur mesure la diminution du linéaire de fils nus, élément de fragilité de la distribution électrique rurale. Il est prévu de maintenir un rythme de résorption relativement constant jusqu’à ce que les fils nus résiduels deviennent marginaux (une dizaine d’années). La part des fils nus résorbés avec les aides du Facé restera largement prépondérante.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -464,7 +451,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -503,7 +489,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -527,7 +512,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -569,7 +553,6 @@ Les restes à payer au 31 décembre 2026 sont estimés à 633,51 M€ et prennen
 - une prévision d’exécution 2026 en AE de 354,65 M€ et en CP de 379,14 M€, qui s’explique par le report sur les exercices suivants de la majeure partie des CP ouverts en raison de la nature pluriannuelle des travaux financés. Cette prévision n’est pas définitive et sera actualisée en fin de gestion 2026.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -608,7 +591,6 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 Les travaux relatifs à l’extension des réseaux relèvent de l’application des dispositions de l’article L.342-1 et suivants du code de l’énergie. La dotation budgétaire prévue en PLF 2027 pour cette action est stable par rapport à la répartition annuelle arrêtée pour l’année 2026 par l’arrêté du 20 mars 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (12,7 %)
 
@@ -648,7 +630,6 @@ Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depui
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depuis 2021, seule l’action 11 est abondée en LFI et des reports en CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribuées avant 2021.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 #### ACTION (0,2 %)
 
@@ -680,7 +661,6 @@ Cette action a pour objet d’aider l’enfouissement de réseaux sous maîtrise
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée qui précise le projet de ligne et les travaux envisagés. La mesure connaît peu de demandes, elle est en stagnation. La dernière demande reçue datait de 2022 et a été soldée en 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (8,4 %)
 
@@ -717,7 +697,6 @@ Les actions financées concernent la sécurisation des départs de réseau basse
 La mesure regroupe les deux anciens sous-programmes respectivement relatifs aux fils nus et aux fils nus à faible section.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depuis 2021, seule l’action 11 est abondée en LFI et des reports en CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribuées avant 2021.
 
@@ -728,7 +707,6 @@ La dotation budgétaire prévue en PLF 2027 est en diminution compte-tenu de la 
 # PROGRAMME 794 : Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -745,7 +723,6 @@ La répartition des aides relevant de la catégorie spéciale entre les différe
 Le bien-fondé des opérations à financer fait l’objet d’un examen au cas par cas dans le cadre d’une gouvernance dédiée réunissant notamment des représentants des AODE et des gestionnaires de réseau.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -790,7 +767,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p036-t236 pages=36 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -821,7 +797,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Justification au premier euro
 
@@ -841,7 +816,6 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -883,7 +857,6 @@ Les restes à payer au 31 décembre 2026 sont estimés à 20,44 M€ et prennent
 - une prévision d’exécution 2026 de 3,71 M€ en AE et 8,54 M€ en CP, qui s’explique par le report sur les exercices suivants de la majeure partie des CP ouverts au titre des engagements depuis 2020 en raison de la nature pluriannuelle des projets financés. Cette prévision n’est pas définitive et sera actualisée en fin de gestion 2026.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -922,7 +895,6 @@ Les financements de cette sous-catégorie sont appelés à baisser dans le cadre
 Cette action a pour objet d’aider à la réalisation d’opérations de production à partir d’installations de proximité en zone non interconnectée, lorsque ces opérations sont justifiées économiquement en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses, ou inenvisageables compte tenu des contraintes environnementales. Les installations concernées ne doivent pas dépasser le seuil de puissance fixé par le décret n° 2004-46 du 6 janvier 2004 fixant le seuil mentionné à l’article L. 2224-33 du code général des collectivités territoriales (1 mégawatt en
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 France métropolitaine et 2 mégawatts en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Saint-Pierre-et-Miquelon).
 
@@ -963,7 +935,6 @@ Cette action finance l’installation sur les réseaux en basse tension des disp
 La dotation budgétaire prévue en PLF 2027 pour cette action est de 1 000 000 €, stable par rapport à la LFI 2026.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (10,0 %)
 

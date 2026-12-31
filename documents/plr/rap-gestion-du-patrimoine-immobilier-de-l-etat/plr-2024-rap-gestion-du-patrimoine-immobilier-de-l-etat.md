@@ -101,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -138,7 +137,6 @@ Le compte retrace : 1° en recettes :
 - des dépenses d’investissement et plus marginalement de dépenses de fonctionnement liées à des opérations immobilières ou des dépenses d’entretien du propriétaire réalisées par l’État sur des biens immobiliers dont l’État est propriétaire ou, lorsqu’il n’en a pas la propriété, sur des biens immobiliers figurant à l’actif de son bilan, sous réserve que ces dépenses soient directement liées à des opérations concourant à une gestion performante du parc immobilier de l’État ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - des dépenses d’investissement et de fonctionnement liées à des opérations de cession, d’acquisition ou de construction d’immeubles du domaine de l’État ou des dépenses d’entretien du propriétaire réalisées par des établissements publics et autres opérateurs de l’État, sous réserve que ces dépenses soient directement liées à des opérations concourant à une gestion performante du parc immobilier de l’État ;
 
@@ -149,7 +147,6 @@ Le compte retrace : 1° en recettes :
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -194,7 +191,6 @@ Les informations relatives aux surfaces utiles brutes (SUB) et au nombre de post
 Le périmètre d’étude concerne plus précisément les bâtiments situés en France (France métropolitaine et d’outre-mer) dans lesquels la SUN représente plus de 50 % de la SUB du bâtiment (immeubles majoritairement de bureaux). Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors opérateurs) en propriété ou en location.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -209,7 +205,6 @@ Le ratio d’occupation des surfaces a un objectif baissier, reflétant ainsi le
 À cela il faut ajouter que les données figurant dans le référentiel technique (RT), servant au calcul de l’indicateur, ne sont pas complètes pour l’ensemble des sites. L’action menée par la DIE et les autres services de l’État pour assurer la complétude du RT conduit ainsi à élargir le périmètre du numérateur et du dénominateur de l’indicateur, le faisant varier également de cette manière.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -242,7 +237,6 @@ Cette baisse des engagements et des dépenses peut être globalement expliquée 
 En trésorerie, le solde du CAS, de 707 M€ au 1er janvier 2024, s’est finalement établi à 764 M€ au 31 décembre. La variation de trésorerie s’est donc élevée à +57 M€ en 2024.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -271,7 +265,6 @@ Le montant encaissé de 199,2 M€ tient compte de 18,7 M€ de recettes excepti
 Un bien a été cédé à l’euro symbolique en 2024. Ces dispositions spécifiques portent sur les terrains militaires uniquement, pour un prix de cession fixe de 1 € et un taux de « décote » de 100 %, représentant pour l’année 2024 un ensemble de biens évalués à 4 285 000 M€. Le coût cumulé total depuis la mise en place du dispositif de cession à l’euro symbolique en 2009 s’élève à plus de 315,3 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le montant des redevances domaniales encaissées en 2024 s’élève à 119,6 M€, un chiffre supérieur au montant prévisionnel de la LFI. Les encaissements de redevances domaniales sont également supérieurs aux deux précédentes années (118,6 M€ en 2023, 98,4 M€ en 2022).
 
@@ -288,7 +281,6 @@ Les recettes du CAS sont complétées par des versements du budget général pou
 Les autres versements concernent l’utilisation de l’accord-cadre du service local du Domaine de Paris pour des missions d’assistance et de conseil en vue de l’acquisition de biens immobiliers, de la cession d’actifs domaniaux, de la location d’immeubles et du renouvellement de baux pour le compte de l’État en région Île-de-France.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -321,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -343,7 +334,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -379,7 +369,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 721 : Contribution des cessions immobilières au désendettement de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -398,7 +387,6 @@ Aucune programmation de crédits n’a été ouverte pour 2024 et aucune contrib
 Aucun indicateur de performance n’a été retenu pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits
 
@@ -444,7 +432,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p022-t164 pages=22 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -469,7 +456,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Justification au premier euro
 
@@ -502,7 +488,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -520,7 +505,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 # PROGRAMME 723 : Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -543,7 +527,6 @@ L’élaboration des programmations immobilières et financières supportées pa
 Le responsable de programme recherche une sélectivité accrue dans ses choix. Il s’agit notamment des travaux lourds et de remise en état, pour lesquels, en dehors des ressources qui doivent rester allouées aux opérations d’entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants est recherchée. La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 La principale opération financée en 2024 au titre des travaux structurants est l’opération du ministère chargé de la transition écologique de rénovation/extension du site de Saint-Mandé, pour la création du futur siège de l’établissement public de l’office français de la biodiversité (OFB), pour un montant de 34,5 M€ en AE.
 
@@ -556,7 +539,6 @@ Les opérations financées en 2024 comprennent également les poursuites d’op�
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -597,7 +579,6 @@ La DIE à ce titre met en œuvre plusieurs actions essentielles dans un objectif
 - la dynamisation de l’action plus traditionnelle des cessions immobilières ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 - les travaux engagés par la DIE pour traiter les biens qui ne peuvent être remployés par des services ou valorisés (invendables ou insusceptibles d’être loués aux prix du marché). Il s’agit à la fois d’étudier de quelle manière ils peuvent être remployés pour d’autres politiques publiques tout en évitant de devenir une charge coûteuse pour les finances publiques.
 
@@ -606,7 +587,6 @@ En tout état de cause, l’État fait le choix de ne pas céder des biens embl�
 L’exégèse de cet indicateur comporte un écueil : une évolution favorable de son dénominateur (signe d’une action énergique de remploi ou de valorisation) tend à dégrader le ratio. Son interprétation doit donc se faire en prenant systématiquement en compte les valeurs absolues et pas seulement relative du numérateur et du dénominateur de manière à confronter le ratio avec l’évolution générale de la dynamique impulsée par la DIE. Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) avaient une valeur de 177,5 M€ au 31 décembre 2023, ils représentent 234,3 M€ au 31 décembre 2024. Parallèlement, la valeur nette comptable des bureaux remis au Domaine depuis plus de 36 mois sans être valorisés ou réemployés ou réemployés a décru légèrement, passant de 58 M€ au 31 décembre 2023 à 57,1 M€ au 31 décembre 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -653,7 +633,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -717,7 +696,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t435 pages=32 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -750,7 +728,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t297 pages=33 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -789,7 +766,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -800,7 +776,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Justification au premier euro
 
@@ -839,7 +814,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -875,7 +849,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 Les restes à payer au 31 décembre 2023 s’élevaient au total pour le programme 723 « Opérations immobilières et entretien des bâtiments de l’État » à 287,7 M€.
 
@@ -888,7 +861,6 @@ La prévision réalisée lors du projet annuel de performance repose comme chaqu
 Au 31 décembre 2024, cinq BOP ministériels comptabilisent 58,8 % des restes à payer (armées, écologie, finances, affaires étrangères et services du premier ministre). La hausse des restes à payer à la fin de l’exercice 2024 s’explique en particulier par l’engagement des crédits relatifs à l’opération Saint-Mandé du ministère de la Transition écologique prévue pour un montant de 34,5 M€. L’Île-de-France, les Hauts de France et Provence-Alpes-Côte d’Azur enregistrent les restes à payer les plus élevés en région (respectivement 22,6 M€, 10,8 M€ et 10,4 M€).]
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -920,7 +892,6 @@ La principale opération financée au titre des travaux structurants est l’op�
 En CP, le constat est identique. Les BOP ministériels enregistrent 89 % des décaissements de l’action 11 dont 48 % proviennent du ministère des armées. Côté régions, le taux de consommation des projets immobiliers est en nette chute par rapport à 2023, conséquence d’une consommation 2023 en projets immobiliers qui était exceptionnelle en raison de l’acquisition du Bâtiment « Osmose » à Strasbourg pour servir de siège au Parlement européen (64,3 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t157 pages=39 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -953,7 +924,6 @@ Les dépenses de fonctionnement (titre 3) réalisées sur l’action 11 accompag
 Les dépenses d’intervention (titre 6) d’un montant de 0,7 M€ en AE et 0,7 M€ en CP et les dépenses d’opérations financières (titre 7) d’un montant de 2,6 M€ en AE et 6,3 M€ en CP) sont marginales et représentent respectivement 0,7 % en AE et 0,5 % en CP pour les premières et 2,6 % en AE et 4,4 % en CP des dépenses de l’action 11. Les dépenses d’opérations financières concernent des dotations en fonds propres au profit d’opérateurs.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t167 pages=40 -->
 - **Titre** : ACTION 12 – Contrôles règlementaires, audits, expertises et diagnostics
@@ -987,7 +957,6 @@ La loi impose à l’État, comme à tout propriétaire, que les bâtiments occu
 Les dépenses d’investissement représentent seulement 12,7 % des dépenses de l’action 12 en CP. Notamment, les dépenses d’audits, expertises et diagnostics peuvent relever du titre 5 si elles sont rattachées à des projets immobiliers.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t167 pages=41 -->
 - **Titre** : ACTION 13 – Maintenance à la charge du propriétaire
@@ -1023,7 +992,6 @@ Les dépenses de l’action 13 sont constituées très majoritairement par des c
 Les dépenses d’investissement représentent 4,8 % des dépenses de l’action 13 en CP. Relèvent principalement de l’investissement, les dépenses de maintenance corrective à la charge du propriétaire qui assurent la remise en état ou en fonction d’un composant ou d’un équipement suite à des défaillances ou détériorations constatées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les dépenses d’intervention constatées en titre 6 représentent 7,4 % des dépenses de l’action 13 en CP. Elles correspondent à des versements à l’établissement Grand Paris Aménagement (GPA) pour la réalisation de travaux de maintenance préventive dans le cadre de la convention de gestion des fonciers de l’État.
 
@@ -1062,12 +1030,10 @@ Les dépenses de GER n’atteignent pas le niveau de dépenses qui avait été �
 Ces dépenses correspondent aux travaux lourds réalisés sur le bâti et les équipements de remise aux normes, d’amélioration de la performance énergétique, des agendas d’accessibilité programmés (Ad’ap). Les dépenses concernent également des travaux de mise en sécurité incendie, des travaux d’isolation du clos et couvert, de ravalement de façades, des opérations de mise en accessibilité, de mise en sécurité électrique, etc.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 A l’inverse des autres actions d’entretien bâtimentaire, les dépenses d’investissement (titre 5) représentent 62,5 % des AE et 67,3 % en CP des paiements de l’action 14. Les dépenses de fonctionnement (titre 3) représentent 38,2 % des engagements et 32,6 % en CP des dépenses de l’action 14.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1123,6 +1089,5 @@ A l’inverse des autres actions d’entretien bâtimentaire, les dépenses d’
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les principaux bénéficiaires de crédits en 2024 sont l’office national des forêts (ONF), l’université de Paris Saclay (opération « Biologie-Pharmacie-Chimie » réalisée dans le cadre de l’Opération campus Saclay pour 5,1 M€), le centre régional des œuvres universitaires et scolaires (CROUS) de Montpellier (construction de logements étudiants sur le site de l’ancienne école de chimie de Montpellier pour 2,46 M€) et Voies navigables de France (VNF). Ces sommes correspondent au reversement de produits de cessions.

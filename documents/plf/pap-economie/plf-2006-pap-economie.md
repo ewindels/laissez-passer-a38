@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNDB.doc 07/10/05 09:02 -->
 
 # Projet de loi de finances
 
@@ -118,12 +117,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -139,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -182,7 +178,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -225,14 +220,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 # Programme 134 :
 
 # Développement des entreprises
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -273,7 +266,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -312,7 +304,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -340,7 +331,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -434,15 +424,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p016-t354 pages=16 -->
 - **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
@@ -458,7 +445,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -494,7 +480,6 @@ Action n°06 (2,71%)
 Action n°07 (20,80%)
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ### Présentation du programme
 
@@ -559,7 +544,6 @@ Six budgets opérationnels de programme (BOP) ont été définis au niveau centr
 Au niveau local, le BOP central du réseau du Minéfi à l’étranger et du commerce extérieur se décompose en une
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 UO par direction régionale du commerce extérieur (DRCE) (26) et une UO par mission économique (118), tandis que le BOP confié à la DCASPL comporte 106 UO, confiées aux préfets pour la mise en œuvre des crédits d’intervention des délégations régionales au commerce et à l’artisanat (DRCA) et des contrats de plan État-région. Par ailleurs, le BOP formation comporte une UO par école des mines et une UO pour le Groupe des écoles de télécommunication (GET), l’école supérieure d’électricité (Supélec) et l’école nationale supérieure de création industrielle (ENSCI).
 
@@ -608,7 +592,6 @@ Elle dirige l'action des services qui lui sont rattachés :
 La DGEMP veille à la sécurité des approvisionnements ainsi qu’à l’utilisation d’énergies compétitives et sûres. Elle entretient, dans ces domaines, des relations avec les pays étrangers et les organismes internationaux. Elle exerce la tutelle  sur EDF, GDF, Charbonnages de France, l’Agence nationale pour la gestion des déchets radioactifs (ANDRA), AREVA, le Bureau de recherches géologiques et minières
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 (BRGM) et l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME). Elle étudie les interactions entre la politique de l'énergie et des matières premières et les politiques mises en œuvre par d’autres ministères comme, par exemple, celui de l'environnement.
 
@@ -669,7 +652,6 @@ Celles-ci empruntent différents canaux et reposent sur une connaissance approfo
 -faciliter l'accès au financement des PME. A cette fin, l'État verse des dotations à OSEO-sofaris qui gère des fonds de garanties dans l’objectif d’accroître l’offre de crédit. Cette action est renforcée par celle d’OSEO- bdpme, qui intervient en cofinancement avec les banques ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 -encourager l’investissement en fonds propres. Dans ce but, l’État abonde des fonds de garantie au sein d’OSEO-sofaris, qui interviennent en couverture des investissements réalisés par certains fonds de capital risque ;
 
@@ -722,7 +704,6 @@ Elle poursuit quatre priorités :
 L’action est mise en œuvre par la direction générale des entreprises et repose sur une coordination étroite entre les niveaux national et local (les DRIRE) ainsi qu’avec les collectivités territoriales, les chambres de commerce et d’industrie et leurs établissements d’enseignement, les organisations professionnelles, les réseaux industriels, les experts comptables, les prestataires de services aux entreprises... en vue de bien cerner les besoins et les attentes des entreprises (industrielles ou de services à l’industrie) ainsi que les forces et les faiblesses des territoires. De cette connaissance dépendra la qualité des réponses qui seront apportées par les pouvoirs publics.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 L'identification des priorités passe par des analyses et des études techniques, économiques et sociales à caractère prospectif sur les secteurs et les technologies concernés, complétées par des visites ou des échanges avec les entreprises et leurs relais.
 
@@ -781,7 +762,6 @@ Dans ce cadre, l'action a pour objet de :
 -veiller à ce que chacun puisse accéder au service public par une couverture adéquate du territoire, des horaires d’ouverture et des conditions de fonctionnement appropriés, des tarifs orientés globalement par les coûts ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 -favoriser l’appropriation, par les entreprises et les particuliers, des technologies, des services et des contenus numériques en renforçant la confiance des utilisateurs ainsi que la sécurité des réseaux et des transactions informatiques ;
 
@@ -838,7 +818,6 @@ Les écoles des mines, le groupe des écoles des télécommunications (GET) et l
 Ces établissements forment des ingénieurs possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les écoles des mines (5 100 élèves) et celles des télécommunications (4 400 élèves) offrent en plus des formations spécialisées (à bac + 6) conduisant à la délivrance de mastères, ainsi que des formations doctorales. Elles forment également des ingénieurs pour l’administration (ingénieurs des mines, ingénieurs des télécommunications, ingénieurs de l'industrie et des mines). SUPELEC accueille 1 440 étudiants, 170 doctorants et environ 1 500 stagiaires de la formation continue.
 
@@ -889,7 +868,6 @@ L’action recouvre cinq priorités :
 Pour les entreprises industrielles, l’action est mise en œuvre par la direction générale des entreprises (DGE), qui a un rôle d’appui à l’égard de la mission interministérielle aux mutations économiques (MIME). Elle implique également la direction générale du Trésor et de la politique économique (DGTPE), ainsi que, pour les anciens bassins miniers, la direction générale de l’énergie et des matières premières (DGEMP). Elle est relayée au plan local par les DRIRE, proches des entreprises et des territoires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Outre des moyens spécifiques d'intervention tels que les dispositifs de conversion industrielle ou les fonds d'industrialisation, la DGE met en œuvre des actions d'anticipation ou d'accompagnement des mutations affectant les entreprises ou les territoires :
 
@@ -936,7 +914,6 @@ La mission de l’EPIC UBIFRANCE est de proposer, essentiellement à titre payan
 La mission de l’agence française pour les investissements internationaux (AFII) est de faire la promotion du territoire national auprès des investisseurs et des relais d’opinion étrangers, de prospecter des investisseurs et d’attirer des projets internationalement mobiles. Elle coordonne à cette fin l’action des entreprises, des collectivités territoriales, des agences de développement, des services de l’État et des prestataires de services.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ###### Éléments caractéristiques des activités et des moyens mobilisés
 
@@ -987,7 +964,6 @@ Les objectifs et indicateurs sont structurés comme suit :
 -le dernier objectif porte sur la simplification de l’environnement administratif des entreprises.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Le choix des objectifs et des indicateurs répond à la double préoccupation de :
 
@@ -1012,7 +988,6 @@ Le FISAC (Fonds d’intervention pour les services, l’artisanat et le commerce
 Les entreprises industrielles structurent les territoires, notamment ceux où elles sont installées. Anticiper les mutations industrielles, afin de mobiliser des moyens et des acteurs en cas de crise, s’avère nécessaire. L’effet de différents facteurs sociaux ou économiques (conjoncture, intervention d’acteurs locaux, stratégie des grandes entreprises…) est important et est évalué par des indicateurs de contexte.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p028-t107 pages=28 -->
 - **Titre** : Indicateur n° 1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
@@ -1051,7 +1026,6 @@ L’indicateur est calculé sur l’ensemble des entreprises ayant bénéficié 
 Sources des données : OSEO-sofaris et base DIANE.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p029-t097 pages=29 -->
 - **Titre** : Indicateur n° 2 : Taux de survie à trois ans des entreprises aidées
@@ -1101,7 +1075,6 @@ Afin de faciliter la lecture des résultats obtenus, les taux de survie pris en 
 Sources des données : croisement d’une enquête menée par la DCASPL à partir d’informations collectées auprès des DRCA et des éléments d’information fournis par l’INSEE.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - Sous-indicateur c : Taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles.
 
@@ -1146,7 +1119,6 @@ Mode de calcul : nombre d’entreprises distinctes hors administration ayant bé
 [^2]: 2 Afrique du Sud, Algérie, Allemagne, Brésil, Canada, Chine, Corée du Sud, Etats-Unis, Hongrie, Israël, Inde, Italie, Japon, Malaisie, Maroc, Mexique, Pays-Bas, Pologne, République Tchèque, Royaume-Uni, Russie, Taiwan, Thaïlande, Turquie et Tunisie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Afin d’éviter les doubles comptabilisations d’une même entreprise, les entreprises clientes sont décomptées sur la base du numéro SIRET, pour les entités domiciliées en France, et de l'identifiant de l'entreprise, indiqué sur la base de données ATHENA de la DGTPE, pour les entreprises à l’étranger.
 
@@ -1191,7 +1163,6 @@ Sources des données : direction générale des douanes et des droits indirects 
 La maîtrise de la consommation d’énergie constitue la première des quatre priorités de la loi de programme fixant les orientations de la politique énergétique. La cible est une réduction de l’intensité énergétique finale de 2% d’ici 2015 et de 2,5% par an d’ici 2030. En 2004, la baisse avait été de 1,72%, alors qu’elle était de 2,27% en 2003 et faisait suite à une hausse de 0,24% en 2002. Les principaux leviers d’action du programme en ce domaine étant les certificats d’économie d’énergie et les programmes incitatifs de l’ADEME, les indicateurs de performance portent sur ces deux dispositifs.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Le dispositif des certificats d’économie d’énergie vise à encourager l’investissement dans le domaine des économies d’énergie. Il impose aux fournisseurs d’électricité, de gaz et de fioul domestique ainsi qu’aux producteurs de chaleur ou de froid de réaliser des économies d’énergie en vue d’atteindre un objectif national. Les professionnels s’en acquittent en obtenant des certificats délivrés par les pouvoirs publics. La valeur des certificats est fonction de l’offre (le nombre de certificats délivrés) et de la demande (émanant des professionnels). En cas de non respect des objectifs assignés les professionnels sont tenus d’acquitter au Trésor un versement libératoire.
 
@@ -1234,7 +1205,6 @@ Les engagements d’économies que l’agence a pris dans le contrat de plan qui
 Le contrat de plan Etat-ADEME arrivant à échéance en 2006, et aucune hypothèse n’étant encore retenue pour la période ultérieure, l’année cible est fixée à 2006.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p033-t091 pages=33 -->
 - **Titre** : Afin de faciliter la lecture de l’indicateur, les valeurs absolues permettant son calcul sont fournies à titre d’information :
@@ -1273,7 +1243,6 @@ Modalités d’interprétation : Le sous indicateur a) risque de rester à 100% 
 Source des données : Observatoire de l’énergie (DGEMP) - Le volume de la production d’électricité d’origine renouvelable obtenue par procédure d’appel d’offre ou tarifs réglementés est fournie à l’Observatoire de l’énergie par EDF et les distributeurs non nationalisés agissant comme acheteurs de l’électricité produite dans le cadre de l’obligation d’achat.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p034-t107 pages=34 -->
 - **Titre** : Indicateur n° 2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
@@ -1310,7 +1279,6 @@ La réponse aux besoins des entreprises peut s’évaluer par le taux de placeme
 La qualité de l’enseignement et de la recherche pratiquée dans les établissements d'enseignement supérieurs du programme peut être mesurée indirectement par le taux d’étudiants étrangers (indicateur n°3). L’attractivité des écoles d’ingénieurs relevant de la tutelle du Minéfi dépend de leur activité de recherche, du niveau général de recrutement, de la qualité du corps enseignant et de leur positionnement à l’international. Les diplômés de ces écoles sont de plus en plus amenés à opérer dans un contexte international auquel ils doivent être bien préparés. Il importe, qu’outre des stages à l’étranger, ils bénéficient au sein même des écoles d’un environnement international de qualité. Cet environnement résulte de l’accueil en nombre significatif d’étudiants et d’enseignants étrangers, provenant généralement d’universités partenaires où nos propres élèves et enseignants vont passer une partie de leur cursus.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p035-t097 pages=35 -->
 - **Titre** : Indicateur n° 1 : Evolution de la productivité des écoles d’ingénieurs
@@ -1369,7 +1337,6 @@ Mode de calcul : nombre d’élèves étrangers diplômés au cours de l’anné
 Source des données : statistiques des écoles.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ###### Objectif n° 6 (du point de vue de l’usager) : Répondre aux besoins des entrepreneurs en simplifiant l’environnement administratif des entreprises.
 
@@ -1395,7 +1362,6 @@ Mode de calcul : % de personnes répondant d’accord ou tout à fait d’accord
 Source des données : FLASH EUROBAROMETRE « l'esprit d'entreprise », sondage téléphonique réalisé par l’institut Gallup pour le compte de la Commission européenne, auprès d’un échantillon national de 500 personnes, représentatif de la population âgée de 15 ans et plus.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ## Projet annuel de performances :
 
@@ -1435,7 +1401,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ##### Éléments sur les effets de structure
 
@@ -1491,7 +1456,6 @@ Les coûts moyens mentionnés dans le tableau ci-dessus ont été calculés à p
 D’autres effets de structure ont un impact sur l’évolution de la masse salariale du programme. Ainsi la part du GVT positif  liée aux avancements d’échelon des agents présents deux années consécutives est estimée à 0,84 %.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ##### Éléments salariaux
 
@@ -1535,7 +1499,6 @@ C’est donc un effectif de 183 ETPT qui se consacre à l’action n° 01 du pro
 S’agissant de l’action n° 02, les effectifs réels de la DCASPL ont diminué de 5 ETPT après le transfert des fonctions assurées jusque là par des services de la DARQSI (notamment la tutelle des chambres consulaires).
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les effectifs de l’action n° 03 (direction générale des entreprises) participent aux actions 04, 05 et 06 du programme « Développement des entreprises », ainsi qu’au programme « Recherche industrielle ». Les réformes conduites au sein de cette direction et les efforts de productivité réalisés ont permis de proposer des suppressions d’emplois.
 
@@ -1577,7 +1540,6 @@ Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Co
 Les dépenses de fonctionnement de l’action sont fixées à 24 868 400 € en AE et 22 982 400 € en CP. Elles recouvrent des dépenses de fonctionnement  hors personnel (catégorie 31) et des subventions pour charges de service public (catégorie 32).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p041-t101 pages=41 -->
 - **Titre** : Les dépenses de fonctionnement autre que personnel (catégorie 31) de l’action 1 s’élèvent à 4 886 000 € en AE et  3 000 000 € en CP. Elles concernent trois dispositifs :
@@ -1620,7 +1582,6 @@ Les sujets exacts sont en cours de définition et les montants prévisionnels af
 - Les crédits pour les études de l’observatoire de l’énergie sont fixés à 613 000 € en AE et 700 000 € en CP. Ces dotations s’inscrivent dans le cadre d’une nouvelle intensification des besoins en statistiques fines avec la généralisation dans le domaine énergétique des objectifs quantifiés et des indicateurs de performance. Cette intensification est la conséquence d’un niveau d’exigence accru de la commission européenne en matière de statistiques et de l’évolution défavorable des marchés de l’énergie, qui exige en réaction une meilleure visibilité sur différents sujets sensibles.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p042-t101 pages=42 -->
 - **Titre** : Les subventions pour charges de service public (catégorie 32) s’élèvent à 19 982 400 € en AE=CP. Elles concernent deux bénéficiaires.
@@ -1663,7 +1624,6 @@ Le SNOI rembourse la société par utilisation de crédits provenant de deux imp
 - les dépenses de TVA qui font l’objet chaque année d’une inscription en Loi de finances Initiale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 L’obligation pour la France de supporter sur fonds nationaux le remboursement de la TVA inhérente aux dépenses d’exploitation et de rénovation de la partie française du réseau des pipelines interallié est inscrite dans la Charte de l’OTAN ratifiée par la loi n°54-1195 du 3 décembre 1954.
 
@@ -1704,7 +1664,6 @@ Ils recouvrent :
 - le Centre d’Études Supérieures des matières Premières (CESMAT) qui forme des cadres d’entreprises minières ou d’administrations des mines des pays producteurs de matières premières, afin de créer un réseau de décideurs de ce secteur francophones et francophiles.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - la Fondation Énergie pour le monde (FONDEM). Il s’agit d’une action prioritaire en matière de coopération internationale avec une association reconnue d’utilité publique (ONG) qui a été créée il y a une dizaine d’année sous l’impulsion de la DGEMP en vue de réaliser des programmes d’électrification rurale décentralisée (ERD) à partir des énergies renouvelables - la contribution française au Forum international de l’Énergie dont le secrétariat permanent a pour fonction de soutenir institutionnellement le dialogue entre les pays producteurs et les pays consommateurs d’énergie, notamment entre les conférences ministérielles qui se réunissent tous les deux ans.
 
@@ -1738,7 +1697,6 @@ Les crédits d’intervention de cette action s’élèvent à 277,156 M€ en A
 Cette action comporte deux branches complémentaires, l’une, dite de « Soutien au développement des PME », conduite par la DCASPL, l’autre, intitulée « Garanties financières aux entreprises », placée sous la direction de la DGTPE.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p045-t078 pages=45 -->
 | Dispositifs | AE | CP |
@@ -1773,7 +1731,6 @@ Les crédits du CPDC (comité professionnel de la distribution des carburants) s
 Les crédits de politique économique sont fixés à  2 870 000 € en AE et CP. Les actions développées dans ce cadre visent à la formation et au perfectionnement des agents de développement économique qui exercent dans les chambres de métiers et de l’artisanat et les chambres de commerce et de l’industrie. Deux organismes sont principalement concernés : l’Institut supérieur des métiers (ISM) et le Centre d’études et de formation des assistants techniques du commerce et des services (CEFAC). L’ISM (2.280.000 € ) a pour objet d’organiser la formation et le perfectionnement des agents de développement économique, des cadres de l’artisanat ainsi que de ses élus, en fonction au sein des chambres de métiers et des organisations professionnelles ;de développer la recherche sur l’évolution du secteur des métiers ; de construire et animer un réseau de compétences pour assurer l’adaptation des innovations technologiques au secteur de l’artisanat, et d’étudier les modes de diffusion de ces innovations dans ces entreprises. Le CEFAC (590 000 €) forme, en un stage de deux ans, les assistants techniques qui ont pour mission l’accompagnement des chefs d’entreprises commerciales et de services, par des actions de sensibilisation à la gestion et aux nouvelles technologies. L’objectif est de concourir à la pérennité des entreprises, notamment PME et TPE, et au développement du commerce et des services dans les quartiers urbains difficiles.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les crédits pour la politique de formation et d’accompagnement sont fixés à 1 190 000 € en AE et CP. Les actions menées par le ministère des PME, du commerce, de l’artisanat et des professions libérales s’organisent principalement en liaison avec trois types d’acteurs : l’APCM (assemblée permanente des chambres de métiers : 839 000 €) avec qui une convention destinée à renforcer la qualité de l’apprentissage et à développer la formation professionnelle continue a été signée, les CFA (centres nationaux de formation des apprentis : 222 000 €), qui reçoivent des subventions de fonctionnement (charges salariales et frais de fonctionnement) et des organismes favorisant la formation et la promotion de l’ensemble des métiers de l’artisanat :  le Comité d'organisation des expositions du travail (COET : 49 000 €) et le Comité français des Olympiades des métiers (COFOM : 80 000 €).
 
@@ -1794,7 +1751,6 @@ L’Etat exerce une tutelle sur le réseau des chambres consulaires afin d’ass
 Deux dispositifs complémentaires ont été mis en place : l’aide au départ des commerçants et artisans et la prime de transmission accompagnée. Les chefs d’entreprises individuelles, artisanales et commerciales peuvent bénéficier, lorsqu’ils envisagent de cesser leur activité professionnelle, d’une indemnité de départ, sous conditions de ressources, d’âge et de durée d’affiliation à leur régime de retraite. En outre, dès le début de 2006, devrait être rendue effective la prime de transmission prévue par la loi Dutreil II. Le dispositif vise à octroyer au cédant d’un fonds de commerce une prime pour lui permettre d’assurer le tutorat de son successeur.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - Proposer des prêts et garanties aux PME (il est prévu à ce titre 22 120 000 € en AE et CP).
 
@@ -1838,7 +1794,6 @@ L'enveloppe budgétaire 2006 permettra de continuer à soutenir l’effort gouve
 4 - d'assurer le financement des sociétés innovantes pour 53 300 000 € en AE=CP.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 La dotation permettra la continuation de l'activité du fonds Biotech. Elle financera aussi d'autres mesures prévues en faveur de l'innovation, dont le financement du FEI développement technologique qui permet la garantie des FCPI et FCPR dédiés technologie, dans un contexte de reprise de l'activité de capital risque en France. Un fonds développement innovation, dédié aux prêts bancaires destinés à financer des projets d'innovation portés par des entreprises de plus de 3 ans, sera créé.
 
@@ -1874,7 +1829,6 @@ Les dépenses de transfert aux entreprises (catégorie 62) sont fixées à 50 97
 D’ores et déjà, a été annoncé par le ministre, le lancement du plan « TIC-PME », dans le domaine des technologies de l’information et de la communication. Un appel à projets dans le domaine de la création et du design devrait également être lancé prochainement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les projets sélectionnés font l’objet de soutien financier, sous forme de subventions. Le montant moyen d’intervention pour un projet, qui réunit plusieurs partenaires, est compris entre 300 000 et 700 000 €. S’agissant d’actions « collectives », la part des aides versées directement aux entreprises est assez faible, de l’ordre de 20% des sommes consacrées à des appels d’offres, quand bien même les bénéficiaires finaux des actions sont bien des PME.
 
@@ -1912,7 +1866,6 @@ Les dépenses d’intervention sous forme de transferts aux autres collectivité
 - des subventions aux organismes internationaux (8 059 218 € en AE et CP) : le ministère anime les réflexions sur les travaux de normalisation et joue un rôle actif au niveau multilatéral, en participant à des instances telles que l’Union internationale des télécommunications (UIT), l’Union Postale Universelle (UPU), la Conférence européenne des Postes et Télécommunications (CEPT), les organisations internationales de satellites, les structures assurant la gouvernance d'Internet, également dans le cadre des Nations Unies. En contrepartie, elle participe au financement de ces instances.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - des subventions à des associations (1210 000 € en AE et CP) qui accompagnent le développement des télécommunications et de la société de l’information, aussi bien en tant que relais ou complément de l’action des pouvoirs publics qu’au titre de la défense des intérêts des « consommateurs » ou des utilisateurs, sous forme de subvention annuelle. Sont concernés notamment :
 
@@ -1960,7 +1913,6 @@ Elles recouvrent :
 Les dépenses d’intervention de l’action (transferts aux ménages) s’établissent à  2 380 030 € en AE et CP. Elles correspondent à l’octroi, par les écoles des mines de bourses d’entretien aux élèves du cycle ingénieurs civils justifiant de ressources insuffisantes. Ces bourses sont calculées selon les barèmes de l’Education nationale. Le nombre d’élèves bénéficiaires représente environ 30% de l’effectif total.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ##### Action n° 06 : Accompagnement des mutations industrielles
 
@@ -2005,7 +1957,6 @@ La répartition prévisionnelle des AE par domaine d’actions est la suivante :
 - Immobilier d’entreprise : 55 % - Aides à l’entreprise (matériel, aides à l’emploi, recherche développement) : 24 % - Aides à la création d’entreprises : 6 %
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - Stratégie de développement (promotion, prospection, communication, études stratégiques…) : 5 % - Compétences (formation, transferts de technologie…) : 10 % En raison de l’importance des actions déjà accomplies, le FIBM n’a pas vocation à être pérennisé sauf pour les bassins dont la fermeture est récente. L’utilisation des CP de l’action (34 440 000 M€) est justifiée par la couverture des AE engagées et non encore soldées de ces 3 types d’interventions avant 2006 et celles de 2006 ainsi que par la couverture engagements précédemment contractés pour assurer l’industrialisation de la Lorraine, à travers le fonds d’industrialisation de la Lorraine(FIL), qui doivent encore faire l’objet de versements (CP) en gestion 2006.
 
@@ -2063,7 +2014,6 @@ Les principaux postes de dépenses sont : déplacements, informatique, parc auto
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les principaux postes de dépense appellent les commentaires suivants :
 
@@ -2118,7 +2068,6 @@ Elles sont stables et continueront d’être un poste important de dépense lié
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ###### Subventions aux opérateurs (32) : 55 254 909 € en AE = CP.
 
@@ -2159,7 +2108,6 @@ La dotation des contrats de plan Etat-région s'élève à 66 309 363,24 € pou
 Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des activités jugées prioritaires par l’Etat. Il est ainsi prévu de consacrer de 7 000 000 € à financer des plans d’action sectoriels vers les pays cibles, où le potentiel de croissance de nos exportations est le plus fort.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p055-t160 pages=55 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2174,7 +2122,6 @@ Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des acti
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ## Projet annuel de performances :
 
@@ -2225,7 +2172,6 @@ Il s’agit des crédits versés à l’AFII, à l’ADEME, à UBIFRANCE, à l�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ### Présentation des principaux opérateurs
 
@@ -2254,7 +2200,6 @@ L’ADEME, rattachée au programme « Prévention des risques et lutte contre le
 L’ADEME intervient dans la mise en œuvre de l’action « Politique de l’énergie et des matières premières » du programme « Développement des entreprises ».
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Elle bénéficie dans ce cadre de 30,7 M€ d’AE et de 33,20 M€ de CP.
 
@@ -2296,7 +2241,6 @@ Dans le cadre du PAP du programme « Développement des entreprises », la perfo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 #### Budget prévisionnel 2005
 
@@ -2358,7 +2302,6 @@ L’ANDRA est placée sous la triple tutelle des ministères chargés de l'indus
 -développer la politique de diffusion scientifique et de participation aux activités d'enseignement ;
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 -assurer l'exploitation du laboratoire souterrain de Meuse/Haute-Marne tout en l'ouvrant à la communauté scientifique ;
 
@@ -2415,7 +2358,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ##### Ecoles des Mines
 
@@ -2460,7 +2402,6 @@ Elles mettent en œuvre un plan stratégique baptisé OSEM (Orientations straté
 -une gouvernance adaptée à une stratégie coordonnée du Groupe des Écoles des Mines.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p062-t103 pages=62 -->
 - **Titre** : Financements de l’État
@@ -2512,7 +2453,6 @@ Le Groupe des Écoles des Télécommunications (GET) est un établissement publi
 Les principales missions du GET sont la formation initiale d'ingénieurs, la formation continue diplômante ou non, et e la recherche académique ou appliquée, dans les domaines des télécommunications, et plus largement des sciences et technologies de l'information et de la communication.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 En matière de formation, le GET se positionne comme une fédération d'écoles à taille humaine et complémentaires répondant à la diversité des besoins en cadres supérieurs des technologies de l'information et de la communication.
 
@@ -2560,7 +2500,6 @@ Le GET avait adopté un plan stratégique pour la période 2001-2005 visant une 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p064-t089 pages=64 -->
 - **Unité** : (en milliers d’euros)
@@ -2606,7 +2545,6 @@ SUPELEC est lié par une convention de fonctionnement à l'Etat (industrie, ense
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p065-t110 pages=65 -->
 - **Titre** : Budget de l’opérateur (2005)
@@ -2646,7 +2584,6 @@ Privilégiant une approche de service, le contrat passé avec l'Etat retient sep
 o promouvoir la propriété industrielle, soutenir l'innovation et la compétitivité des entreprises (accompagnement des entreprises, formation, participation aux pôles de compétitivité) ; o améliorer la qualité et la rapidité dans la délivrance ou la gestion des titres (simplification des procédures, introduction et utilisation des nouvelles technologies, principe d'une « e administration ») ; o rendre accessible toute l'information sur la propriété industrielle et les entreprises (accessibilité pour répondre aux besoins de l'intelligence économique, diffusion des informations dans le respect des règles de la concurrence) ; o s'impliquer dans la lutte contre la contrefaçon (secrétariat du comité national anti contrefaçon, réseau international d’experts, projet e-mage) ; o renforcer l'influence de la France dans le monde de la propriété industrielle (représentation, actions de coopérations) ; o dynamiser les ressources humaines pour accompagner l'évolution des professions ; o moderniser les locaux de l'INPI.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Le suivi de ces objectifs se fera par l'intermédiaire d'indicateurs.
 
@@ -2702,7 +2639,6 @@ L’ENSCI a été créée le 26 octobre 1984 sous la forme d’un établissement
 Elle reçoit une subvention du MINEFI qui s'élève à 1,43 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ##### Laboratoire national de métrologie et d’essais
 
@@ -2751,7 +2687,6 @@ La subvention versée au LNE inclut les 210 000 € du programme 127.
 ###### Budget de l’opérateur (2005)
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p068-t089 pages=68 -->
 - **Unité** : (en milliers d’euros)
@@ -2803,7 +2738,6 @@ Le délégué interministériel est consulté sur tous les projets de normes ava
 Le contrat d’objectifs passé par l'AFNOR avec l'Etat expire à la fin 2005, son renouvellement est en cours.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p069-t119 pages=69 -->
 - **Titre** : Financements de l’État
@@ -2844,7 +2778,6 @@ L’investissement est financé sur fonds propres.
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2901,7 +2834,6 @@ TECHNOLOGIQUES ET DEVELOPPEMENT
 INDUSTRIEL
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 <!-- tableau id=p071-t106 pages=71 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2943,7 +2875,6 @@ Par ailleurs, en raison d’un seuil de matérialisation trop petit pour être g
 Toutefois, 23 agents de la DGEMP travaillent au service des 2 autres programmes impliquant directement la direction, les programmes « Passifs financiers miniers », « Recherche dans le domaine de l’énergie », et 11,3 ETP participent à l’action « Contrôles techniques de sécurité et de métrologie » du programme « Contrôle et prévention des risques technologiques et développement industriel ».
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 Les agents des écoles des mines participent pour partie à l’action « Recherche publique sur les technologies de base » du programme « Recherche industrielle » mais pour des raisons de rationalisation de la gestion de ces effectifs, l’ensemble des personnels des écoles des mines a été inscrit sur le programme « Développement des entreprises ».
 
@@ -2998,7 +2929,6 @@ Les coûts engagés par la DGE dans l’action « Environnement et compétitivit
 - 9,52 % pour l’action « Accompagnement des mutations industrielles » ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
 
 - 16,11 % pour l’action « Développement des télécommunications, des postes et de la société de l’information » ;
 
@@ -3051,7 +2981,6 @@ La ventilation des coûts du programme de « Conduite et pilotage des politiques
 La part des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle » qui concourt au soutien des effectifs de la direction générale du Trésor et de la politique économique (DGTPE) participant à la réalisation de l’action « Développement international de l’économie française » a été répartie au prorata des ETP participant à la mise en œuvre de cette action en application des règles précisées supra, soit 12,88 % pour mémoire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 # Programme 127 :
 
@@ -3060,7 +2989,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 # développement industriel
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -3095,7 +3023,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -3126,7 +3053,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p078-t131 pages=78 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -3154,7 +3080,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 #### Évaluation des dépenses fiscales3
 
@@ -3170,7 +3095,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -3200,7 +3124,6 @@ Action n°04 (38,42%)
 Action n°05 (29,99%)
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ### Présentation du programme
 
@@ -3255,7 +3178,6 @@ Le programme comprend les cinq actions suivantes :
 - Contrôle de la sûreté nucléaire et de la radioprotection, consistant à élaborer la réglementation en matière de sûreté nucléaire et de radioprotection, à en contrôler l’application, à mettre en œuvre une organisation en cas d’urgence et à contribuer à l’information du public.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - Développement industriel, consistant à accompagner le développement des entreprises et à favoriser celui d’un environnement favorable à leur compétitivité et à celle des territoires.
 
@@ -3298,7 +3220,6 @@ La DARQSI (secrétariat général des DRIRE) assure l’interface avec le minist
 La DARQSI représente le ministère délégué à l’industrie dans les différentes instances qui concernent l’environnement et donne un avis sur les projets de texte correspondants.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### Action n° 02 : Contrôles techniques de sécurité et de métrologie
 
@@ -3351,7 +3272,6 @@ Afin de répondre aux finalités de l’action, la sous-direction de la sécurit
 Ces divisions sont relayées au niveau départemental ou interdépartemental par des subdivisions ou des groupes de subdivisions qui réalisent les contrôles et les instructions. Cela concerne plus de 1190 ETP en 2005 en DRIRE. Parmi ces 1190 ETP, environ 70 sont affectés à la mise en œuvre des contrôles liés à l’action « politique de l’énergie et des matières premières » du programme « Développement des entreprises » (agents polyvalents).
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### Action n° 03 : Contrôle de la sûreté nucléaire et de la radioprotection
 
@@ -3425,7 +3345,6 @@ Europe notamment à travers l’association WENRA (Western European Nuclear Regu
 Au plan fiscal, le montant total de la taxe sur les installations nucléaires de base (INB), créée en 2000, sera de 345 M€ en 2005.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 L’ASN s’est dotée d’un plan stratégique pluriannuel inclus dans le « rapport sur la sûreté nucléaire et la radioprotection », présenté à la presse tous les ans par son Directeur général et disponible sur le site Internet
 
@@ -3482,7 +3401,6 @@ Les services centraux de la direction générale des entreprises accompagnent, s
 A l'instar des autres services du MINEFI, les DRIRE font notamment partie du Pôle "Gestion publique et développement économique" constitué auprès du Préfet de Région et piloté par le trésorier payeur général (TPG).
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### Action n° 05 : Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement
 
@@ -3539,7 +3457,6 @@ Les objectifs du programme visent à assurer :
 Le programme met en œuvre plus spécifiquement les politiques de contrôle et de prévention des risques technologiques et les politiques de développement industriel de l'Etat, et notamment des ministères de l'économie, des finances et de l'industrie (MINEFI), de l'Ecologie et du développement durable (MEDD), de la santé et des solidarités (MSS) et des transports.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 La direction générale des entreprises (DGE), la direction de l'action régionale, de la qualité et de la sécurité industrielle (DARQSI) du MINEFI et la direction générale de la sûreté nucléaire et de la radioprotection (DGSNR), qui relève du MINEFI, du MEDD et du MSS, participent au pilotage des différentes actions du programme.
 
@@ -3580,7 +3497,6 @@ Définis à partir des finalités du programme et des attentes des bénéficiair
 L’une des principales attentes des bénéficiaires de l’action est que soit assuré un haut niveau de protection des personnes, des biens et de l’environnement. Il s’agit d’ailleurs de la raison d’être des contrôles techniques effectués dans les domaines de compétence du programme. Or, dans les domaines d’activité qui sont ceux du programme, la sécurité est directement corrélée à la minimisation du risque d’accidents. C’est pourquoi le premier objectif choisi pour cette action est de prévenir et limiter les risques d’accidents.
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Les facteurs d’accidents sont multiples. Ils peuvent aussi bien provenir de travaux effectués par des tiers, d’un enchaînement de circonstances, d’événements non prévisibles (météorologiques par exemple), ou d’une défaillance technique. Par ailleurs, l’expérience montre que ce genre d’accidents est peu fréquent. Pour que l’indicateur ait un sens, il est donc nécessaire de choisir une échelle de temps suffisamment large. Une période de trois ans paraît convenir.
 
@@ -3612,7 +3528,6 @@ Pour suivre cet objectif, il est impératif de mesurer l’efficacité de la ges
 Pour réaliser cet objectif et atteindre la cible fixée, les moyens d’action mis en œuvre comprendront, d’une part, les leviers d’action prévus pour la réalisation de l’objectif 7 relatif à la limitation du coût de la fonction support et, d’autre part, une mesure visant à optimiser les délais d’habilitation des agents pour assurer l’inspection des installations classées. La finalité de cette mesure est de rendre plus rapidement opérationnels les agents nouvellement affectés sur un poste d’inspection afin d’augmenter le nombre d’inspections réalisées.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p089-t107 pages=89 -->
 - **Titre** : Indicateur n° 1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
@@ -3657,7 +3572,6 @@ Précisions méthodologiques :
 Mode de calcul : Nombre d’instruments trouvés conformes à la réglementation (c’est-à-dire commettant une erreur inférieure à l’erreur maximale tolérée) divisé par le nombre total des instruments effectivement vérifiés.
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Sources des données : La surveillance du parc des instruments de mesure réglementés en service, est réalisée par les DRIRE à l’échelle départementale puis régionale. Les données sont donc collectées par les DRIRE, synthétisées par la DARQSI.
 
@@ -3710,7 +3624,6 @@ L’ASN a effectué en 2004 plus de 750 inspections relatives à la sûreté nuc
 - les inspections réactives, menées à la suite d’un incident ou d’un événement particulièrement significatif ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - les inspections de chantier, qui permettent d’assurer une présence importante de l’ASN sur les sites à l’occasion des arrêts de tranche des REP, voire d’autres travaux, notamment en phase de démantèlement.
 
@@ -3761,7 +3674,6 @@ Précisions méthodologiques :
 Il est à noter que les différentes lignes de l’indicateur seront régulièrement revues en fonction de l’évolution des connaissances en matière de « doses » reçues.
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Par ailleurs, elles devront être ajustées pour gagner en pertinence, à mesure que la connaissance des doses sera affinée.
 
@@ -3815,7 +3727,6 @@ Mode de calcul : Le calcul du délai court à compter du dépôt d'une demande c
 ###### Pour permettre à chacun de se faire une opinion sur les risques nucléaires et de participer aux processus de décision, l’Autorité de sûreté nucléaire (ASN) a une politique importante d’information. Ainsi l’ensemble des lettres adressées aux exploitants
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 d’installations nucléaires de base (INB) à la suite des inspections réalisées par l’ASN est publié sur son site Internet asn.gouv.fr ; il en va de même du « rapport sur la sûreté nucléaire et la radioprotection en France » qu’élabore chaque année l’ASN. Cette politique doit encore être développée. Les indicateurs choisis permettent d’apprécier l’impact de cette politique auprès des différentes cibles.
 
@@ -3860,7 +3771,6 @@ Deux indicateurs complémentaires permettent de mesurer la performance de l’ac
 L’instrument principal dont disposera le programme pour favoriser l’accès des PME à l’innovation et au financement est la mise en œuvre d’actions collectives. La pertinence et l’efficacité de ces actions se mesurent par deux indicateurs complémentaires :
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - le nombre d’entreprises accompagnées dans le cadre d’actions collectives par rapport au nombre d’entreprises du bassin économique concerné. Cet indicateur permet de mesurer l’adéquation des actions menées avec les besoins des PMI locales ;
 
@@ -3909,7 +3819,6 @@ Pour réaliser cet objectif et atteindre la cible fixée, les moyens d’action 
 - l’analyse comparative des coûts pour dégager les bonnes pratiques et tendre vers une rationalisation des dépenses.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p095-t097 pages=95 -->
 - **Titre** : Indicateur n° 1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
@@ -3932,7 +3841,6 @@ L’indicateur pourra être suivi régulièrement et consolidé définitivement 
 ###### Source des données : DRIRE.
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ## Projet annuel de performances :
 
@@ -3980,7 +3888,6 @@ La colonne « variation 2006/2005 » (-38 ETPT) du tableau ci-dessus comprend :
 - les créations d’emplois du programme pour +22 ETPT ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - le transfert d’emplois vers le ministère de l’écologie et du développement durable au titre de l’inspection des installations classées pour -46 ETPT.
 
@@ -4022,7 +3929,6 @@ Les réformes conduites au sein du programme « contrôle et prévention des ris
 Par ailleurs et dans le cadre du plan pluriannuel de renforcement des effectifs de l’Autorité de sûreté nucléaire (ASN) initié en 2002, 22 créations d’emplois ont été prévues au PLF 2006 : 7 ETPT à la la Direction Générale de la Sûreté Nucléaire et de la Radioprotection (DGSNR) et 15 ETPT dans les divisions de la sûreté nucléaire et de la radioprotection (DSNR) des Directions Régionales de l'Industrie, de la Recherche et de l'Environnement. Elles contribuent à la montée en charge du contrôle de la radioprotection.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p098-t107 pages=98 -->
 - **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
@@ -4071,7 +3977,6 @@ Le PLF 2006 prévoit également une provision pour la mise en place d’un dispo
 Action n° 01 : les effectifs correspondant à l’activité inspection des installations classées relèvent de la compétence du ministère de l’écologie et du développement durable, au titre du programme « Prévention des risques et lutte contre les pollutions ».
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Le programme « Contrôle et prévention des risques technologiques et développement industriel » ne comportera, en prévision 2006, ni effectifs ni crédits rattachés à cette action. En effet, le MEDD procèdera sur ce programme à un transfert en gestion des effectifs et crédits correspondants pour assurer cette activité.
 
@@ -4120,7 +4025,6 @@ Ces crédits permettent la mise en œuvre de prestations interministérielles à
 - les allocations aux personnes handicapées.
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - l’action sociale du ministère
 
@@ -4165,7 +4069,6 @@ La connaissance de ces éléments se fera dans le cadre du rapport annuel de per
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p101-t110 pages=101 -->
 - **Titre** : Ventilation des effectifs
@@ -4218,7 +4121,6 @@ Ces études ont pour objet de renforcer le contrôle de deuxième niveau mené p
 En ce qui concerne le respect des directives européennes, les résultats des opérations de surveillance du marché réalisées ces dernières années font apparaître un taux de non-conformités parfois élevé, notamment dans le domaine des artifices de divertissement. La sous-direction de la sécurité industrielle et de la métrologie se propose d’organiser en 2006 une série d’opérations « coup de poing » dans quelques secteurs cibles touchant le grand public (appareils à gaz, extincteurs, artifices de divertissement, instruments de pesage, distributeurs de carburant). Ces opérations donneront systématiquement lieu au contrôle des équipements prélevés par des laboratoires habilités et à communication à la presse de tout ou partie des résultats constatés, afin de multiplier l’effet des actions de l’administration au moyen d’une large information des secteurs professionnels concernés.
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Les crédits correspondants s’établissent à 0,50 M€ en AE et en CP.
 
@@ -4264,7 +4166,6 @@ Concernant le domaine de la sûreté nucléaire, l’ASN mobilise ses moyens sur
 L’ASN inscrit son action dans le cadre d’un plan stratégique pluriannuel 2005-2007 et bénéficiera, à sa demande, fin 2006, d’un audit International Regulatory Review Team (IRRT), réalisé par ses homologues étrangers conduits par l’Agence internationale de l’énergie atomique (AIEA).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4309,7 +4210,6 @@ Pour ses besoins d’expertises dans le domaine de la sûreté nucléaire et de 
 Pour diversifier ses expertises ainsi que pour bénéficier d’autres compétences spécifiques, l’ASN dispose de crédits propres, soit 0,90 M€ en AE et en CP, en 2006.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4359,7 +4259,6 @@ Ces crédits regroupent les études mises en œuvre par les DRIRE dans le domain
 Les études sont en effet une contribution essentielle à ces deux axes politiques :
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - Les pôles régionaux (pôles « gestion publique et développement économique ») ont reçu pour mission de développer leur connaissance du tissu local et de rechercher les modalités d’un accompagnement renforcé du développement des entreprises. Le réseau des DRIRE va être particulièrement mobilisé à cet égard en 2006, et le principe de diagnostics du tissu industriel a été généralisé. L’anticipation des mutations donne lieu en outre à des travaux plus spécifiques (bassins, filières …).
 
@@ -4406,7 +4305,6 @@ Dans le cadre de la labellisation des 67 pôles de compétitivité intervenue lo
 - des structures de gouvernance :
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - pour les 6 pôles mondiaux, une équipe de 3 personnes (0,30 M€) par an, auxquels il convient d’ajouter 0,04 M€ de moyens de fonctionnement (locaux, matériel, frais de déplacement). Soit au total 0,34 M€ par pôle majeur ;
 
@@ -4455,7 +4353,6 @@ L’écart entre AE et CP sur le titre 6, soit 11,38 M€, s’explique par la n
 Le tableau suivant présente un calendrier par type de procédure des délais moyens entre les décisions d’attribution des aides et le paiement (nécessitant les justificatifs de paiement par l’entreprise). Avec un délai minimal d’un an pour clore un dossier, les crédits de paiement sont engagés sur au moins deux années calendaires.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p107-t088 pages=107 -->
 |  | Justification 1ère dépense | Fin du programme | Délai total |
@@ -4508,7 +4405,6 @@ L’action n° 05 Soutien aux DRIRE regroupe 796 ETPT qui se répartissent comme
 o fonction d’état major : 41 ETPT ; o fonctions de pilotage et de gestion des DRIRE : 481 ETPT ; o agents mis à disposition* dans d’autres directions du MINEFI et d’autres administrations : 274 ETPT.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 * Il s’agit principalement des techniciens du MINEFI redéployés dans d’autres administrations dans le cadre de l’externalisation du contrôle technique des véhicules poids-lourds, ainsi que des agents déployés au sein d’autres structures (laboratoire national de métrologie et d’essai, direction régionale du commerce et de l’artisanat…).)
 
@@ -4545,7 +4441,6 @@ Le réseau des DRIRE est confronté à la nécessité de revoir son parc immobil
 Depuis 2004, un programme immobilier a ainsi été engagé (tant en investissement qu’en occupations locatives) pour permettre d’absorber ces variations d’effectifs. 9 000 m² de locaux ont ainsi été loués ou sont en cours de construction pour répondre aux besoins. Parallèlement 17 000 m² ont été cédés suite à la vente des centres de contrôles de véhicules poids lourds.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Sur cette base, la budgétisation en AE est de 2,30 M€ en 2006 et celle des CP de 5,14 M€. La différence entre AE et CP s’explique par le fait que le dimensionnement des crédits prend en compte les opérations déjà engagées en 2006, ainsi que les projets nouveaux, étudiés au cas par cas.
 
@@ -4592,7 +4487,6 @@ Il résulte de cette répartition que 76 % des CP seront consacrés au financeme
 Ainsi, sur la base d’un montant d’AE de 74,62 M€, le montant de CP à ouvrir après la gestion 2006 s’établit, pour cette action, à près de 62 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Action n°05 Soutien aux DRIRE
 
@@ -4617,7 +4511,6 @@ Pour ce qui est des dépenses immobilières, plus de 45 % des dépenses permettr
 Pour cette première année de budgétisation des AE, les dépenses courantes ont été calculées en AE = CP, les éventuels écarts s’équilibrant sensiblement à moyen terme.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ## Projet annuel de performances :
 
@@ -4664,7 +4557,6 @@ dans le domaine de sécurité industrielle :
 dans le domaine de l’hygiène des industries extractives :
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 - assistance pour l’application de la réglementation sur le contrôle des accidents majeurs mettant en cause des canalisations de gaz, d’hydrocarbures ou de produits chimiques : études de sécurité, justification des mesures préventives, études des mesures de protection en matière d’urbanisme.
 
@@ -4725,7 +4617,6 @@ Il n’existe pas encore d’indicateur de performance spécifique à l’activi
 La présentation complète de cet opérateur, ainsi que les crédits qui y sont rattachés, figure dans le projet annuel de performance du programme « Développement des entreprises ».
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ##### Institut de radioprotection et de sûreté nucléaire (IRSN)
 
@@ -4756,7 +4647,6 @@ L’activité conduite par l’IRSN au profit de l’ASN sert directement l’un
 La présentation complète de cet opérateur figure dans le projet annuel de performance du programme « Recherche dans le domaine des risques et des pollutions ».
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4801,7 +4691,6 @@ PASSIFS FINANCIERS MINIERS
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 <!-- tableau id=p115-t130 pages=115 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -4855,7 +4744,6 @@ Placé sous la responsabilité du directeur du personnel, de la modernisation et
 \04. Contribution au respect du droit et à la sécurité juridique ;
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 \05. Prestations d’appui et de support ;
 
@@ -4900,19 +4788,16 @@ Modalités de rapprochement et de ventilation des crédits du programme « Contr
 Pour ce qui est de l’action réalisée pour le compte du MEDD, la traçabilité des crédits transférés entre programmes est assurée par le rattachement de ces crédits à une sous-action de l’action intitulée : « Dotation transférée du Medd » pour l'action « Prévention des risques technologiques et des pollutions ». Le montant du déversement correspond à une estimation basée sur les crédits 2005. La part des crédits complémentaires fournis par le Minéfi, dans le cadre notamment de la mise en œuvre des fonctions supports est, quand à elle, rattachée à une deuxième sous-action dénommée « Dotation complémentaire du Minéfi ».
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
 
 Enfin, la répartition de la part des coûts de masse salariale des effectifs de la direction générale de l’énergie et des matières premières rattachés à l’action « Politique de l’énergie et des matières premières » du programme « Développement des entreprises » concourant à la réalisation de l’action « Contrôle technique de sécurité et de métrologie » du programme « Contrôle et prévention des risques technologiques et développement industriel » est effectuée au prorata des équivalents temps plein rémunérés (ETPR) participant à sa mise en oeuvre.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 # Programme 199 :
 
 # Régulation et sécurisation des échanges de biens et services
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -4953,7 +4838,6 @@ Enfin, la répartition de la part des coûts de masse salariale des effectifs de
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -4992,7 +4876,6 @@ Enfin, la répartition de la part des coûts de masse salariale des effectifs de
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p122-t131 pages=122 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -5021,7 +4904,6 @@ Enfin, la répartition de la part des coûts de masse salariale des effectifs de
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -5063,7 +4945,6 @@ Action n°08 (1,15%)
 Action n°09 (18,41%)
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ### Présentation du programme
 
@@ -5124,7 +5005,6 @@ Les finalités du programme conduisent à l’organiser en neuf actions :
 -L’action « Régulation et contrôle des marchés de l’énergie », mise en œuvre par la Commission de régulation de l’énergie (CRE), a pour finalité d’assurer l’exercice d’une concurrence effective et le fonctionnement efficace des marchés de l’électricité et du gaz. A cet effet, elle garantit l’absence de discrimination et elle veille à l’indépendance de l’exercice des missions des gestionnaires de réseaux. Elle contribue au développement du marché unique européen de l’énergie.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 -L’action « Régulation des communications électroniques et des postes », mise en œuvre par l’Autorité de régulation des communications électroniques et des postes (ARCEP), vise, dans le secteur des communications électroniques, à favoriser l’exercice de la concurrence, à veiller à la fourniture et au financement du service public et, en matière de régulation postale, à concilier le service universel et l’introduction de la concurrence.
 
@@ -5167,7 +5047,6 @@ L’action a pour finalité d’informer de façon loyale le consommateur et de 
 Afin de garantir aux consommateurs et aux professionnels la qualité des produits et services, ainsi que la loyauté de l’information et des transactions, la DGCCRF effectue des contrôles, soit de sa propre initiative, soit sur plainte. Ces contrôles visent à prévenir ou sanctionner les tromperies et falsifications, notamment par rapport aux règles et signes de qualité. Certains de ces contrôles peuvent donner lieu à des prélèvements, pour analyse par les laboratoires.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 La DGCCRF soutient la normalisation et les signes officiels de qualité, notamment en collaborant avec l’Agence française de normalisation (AFNOR), avec laquelle elle a conclu une convention financière, et le Comité français d’accréditation (COFRAC), qui a pour fonction de vérifier la compétence des organismes de contrôle, en vue de leur accorder une accréditation.
 
@@ -5202,7 +5081,6 @@ La conduite de l’action par la DGDDI s’organise autour de cinq axes stratég
 -Offrir aux acteurs économiques l’intégration optimale de la dimension douanière dans la gestion des flux de marchandises, afin, notamment, de réduire les surcoûts liés aux opérations du commerce international et de faciliter la recherche de compétitivité des entreprises. Cette préoccupation est également essentielle pour assurer les conditions de l’attractivité douanière de la France par rapport aux autres plateformes européennes de dédouanement des marchandises. Les mesures mises en oeuvre consistent à simplifier et à personnaliser les procédures douanières utilisées par les entreprises, à réduire les délais d’accomplissement des formalités de dédouanement des marchandises, ou encore à développer les facilités offertes par la télédéclaration ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 -Développer et adapter le dispositif d’information et d’aide aux entreprises, à travers la mise à disposition d’informations statistiques et réglementaires sur le commerce international par des moyens dématérialisés ;
 
@@ -5253,7 +5131,6 @@ Par leur diversité, les trafics incriminés sont autant de moyens d’expressio
 Dans le cadre de sa participation aux missions de sécurité et de sûreté, la DGDDI intervient au moment du franchissement des frontières sur des personnes ou des marchandises, mais aussi en amont de la zone frontalière, notamment avec son dispositif aéronaval, pour prévenir ou empêcher la pénétration des vecteurs de fraude. Elle intervient également à l’occasion de la circulation sur le territoire national, en application de réglementations nationales et européennes. Ainsi, par sa forte capacité de mobilisation tant en zone frontalière, qu’à l’intérieur du territoire national et par sa fonction de gestion des frontières extérieures de l’Union européenne, la DGDDI concourt de manière directe et constante à la protection des marchés national et européen, et à la sécurité des citoyens. En outre, la réalisation de saisies sur des marchandises de fraude en transit sur le territoire national explique la participation active de la DGDDI à un dispositif douanier de coopération internationale et européenne très structuré.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Ces activités de lutte contre la fraude s’exercent dans un environnement international de plus en plus ouvert et imprévisible, dans lequel les circuits de fraude et les modes opératoires des organisations criminelles évoluent en fonction de leur capacité d’adaptation et de leur réactivité pour déjouer les dispositifs répressifs.
 
@@ -5294,7 +5171,6 @@ Pour les produits alimentaires, les priorités des services d’enquête portent
 A titre d’exemple, concernant les produits non alimentaires, les contrôles peuvent porter sur les équipements électriques et électroniques, les produits de sport ou de loisir et une priorité a été donnée à la lutte contre les accidents de la vie courante.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 - Eléments caractéristiques des activités et des moyens mobilisés
 
@@ -5349,7 +5225,6 @@ Le règlement institue un régime de compétences parallèles permettant à la C
 Pour assurer une application homogène du droit communautaire de la concurrence par les juridictions nationales, le Conseil peut intervenir auprès des juridictions en tant qu’ amicus curiae (son rôle consistant alors à éclairer ces dernières dans des situations débordant le seul intérêt des parties au litige).
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Action n° 07 : Régulation et contrôle des marchés de l’énergie (CRE)
 
@@ -5398,7 +5273,6 @@ L’Autorité de régulation des communications électroniques et des postes (AR
 -favoriser « l’exercice au bénéfice des utilisateurs d’une concurrence effective et loyale » ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 -veiller « à la fourniture et au financement de l’ensemble des composantes du service public des télécommunications » dont la loi a réaffirmé le principe dans un environnement concurrentiel. La concurrence doit être compatible avec l’égal accès de tous au service téléphonique. La désignation de l’opérateur ou des opérateurs en charge du service universel se fait désormais sur appel à candidatures ;
 
@@ -5459,7 +5333,6 @@ déconcentrés et aux services logistiques (locaux, transports, laboratoires, in
 Pour la DGDDI, le périmètre de l'action «  soutien » correspond :
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 - aux services dédiés, tant au niveau central que local, aux fonctions précitées, qu'il s'agisse du pilotage des politiques et services ou de la gestion des moyens (par exemple : commandement et secrétariat général des directions territoriales régionales, services de l'administration centrale, etc.), y compris ceux en charge de la formation professionnelle et des systèmes d'information ;
 
@@ -5506,7 +5379,6 @@ Les neuf objectifs correspondent aux finalités d’intérêt général du progr
 - Pour garantir la protection des citoyens et des consommateurs, en assurant le niveau de sécurité des produits échangés ou circulant sur le territoire qu’ils sont en droit d’exiger, et en développant la confiance dans l’acte d’achat, le programme poursuit deux objectifs d’efficacité socio-économique :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 - Améliorer l’efficacité de la lutte contre les fraudes douanières et la contrebande, en orientant l’action des services douaniers vers les secteurs à hauts risques sociaux et économiques : produits stupéfiants et contrebande de tabacs et d’alcools (objectif n° 4) ;
 
@@ -5549,7 +5421,6 @@ Le taux de suite opérationnelle des indices transmis aux services spécialisés
 L’indicateur n°4, nombre d’indices de pratiques anticoncurrentielles dans un secteur défini / nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB), permet de vérifier que la recherche d’indices de pratiques anticoncurrentielles ne se concentre pas exagérément sur certains secteurs d’activité économique.
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p134-t097 pages=134 -->
 - **Titre** : Indicateur n° 1 : Montant des saisies de marchandises de contrefaçon.
@@ -5604,7 +5475,6 @@ Les valeurs absolues qui permettent de vérifier que le volume d’activité n�
 Source des données : système d’information de la DGCCRF.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p135-t097 pages=135 -->
 - **Titre** : Indicateur n° 3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
@@ -5654,7 +5524,6 @@ L’indicateur est calculé de la façon suivante : nombre d’indices de pratiq
 Source des données : système d’information de la DGCCRF.
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Rendre des décisions de qualité dans les délais.
 
@@ -5708,7 +5577,6 @@ Autorité de régulation des communications électroniques et des postes : déla
 Commission de régulation de l’énergie : délai légal de 2 mois, avec possibilité de prolongation à 4 mois pour le traitement des différends et pas de délai légal pour les plaintes.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Conseil de la concurrence : pas de délai légal, le sous-indicateur mesure le délai moyen de traitement des contentieux.
 
@@ -5757,7 +5625,6 @@ L’objectif est d’obtenir que les produits (non alimentaires ou alimentaires)
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ###### Précisions méthodologiques :
 
@@ -5790,7 +5657,6 @@ Parmi les secteurs prioritaires des services répressifs, sont spécifiquement c
 Sur le plan opérationnel, l’action répressive de la DGDDI s’inscrit dans les grandes tendances observées au niveau international. Ainsi, en 2002, plus de 1000 tonnes de cannabis ont été saisies dans le monde, l’Europe constituant l’une des principales régions avec 70% des saisies. Le cannabis en provenance du Maroc reste la drogue la plus consommée en Europe (900 tonnes saisies en 2003). La structure des trafics illicites de cocaïne et d’héroïne est moins stable, une forte pression continuant néanmoins de caractériser la cocaïne. Le développement des drogues synthétiques est confirmé.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p139-t107 pages=139 -->
 - **Titre** : Indicateur n° 1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
@@ -5833,7 +5699,6 @@ La globalisation des échanges internationaux et le développement du cadre inst
 Cette démarche prolonge les orientations et réglementations fixées au niveau européen, qui visent à réviser en profondeur les procédures douanières dans le but de les simplifier et de profiter pleinement des opportunités offertes par les technologies de l’information, dans le cadre de la politique et du projet e-Douane pour le traitement dématérialisé des opérations et de la compatibilité des systèmes électroniques des douanes européennes.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 L’indicateur rend compte du niveau d’incidence directe de l’intervention de la DGDDI sur les flux de marchandises, au moment de leur placement sous un régime douanier. L’objectif est de réduire progressivement ce délai et de tendre vers une harmonisation nationale.
 
@@ -5884,7 +5749,6 @@ Pour les centres nationaux d’appel téléphonique (« Info Douane Services » 
 Pour la DGDDI, les résultats attendus correspondent à la phase de lancement et consolidation d’un nouveau service d’information et de renseignement.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Pour la DGCCRF, les prévisions 2005 à 2008 tiennent compte du fait que le service interministériel d’accueil téléphonique « 3939 » vient en support de premier niveau.
 
@@ -5924,7 +5788,6 @@ La récente réorganisation des services de la surveillance doit permettre de pr
 Pour faire progresser le ratio temps consacré aux enquêtes rapporté au temps total travaillé (indicateur n°2), la DGCCRF poursuivra le mouvement de regroupement des tâches de gestion du niveau départemental vers le niveau supérieur (régional ou inter-régional selon le cas) et le ré-examen des tâches de gestion.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p142-t097 pages=142 -->
 - **Titre** : Indicateur n° 1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
@@ -5977,7 +5840,6 @@ L’efficience des contrôles est mesurée par le montant moyen des droits ou ta
 L’indicateur est disponible trimestriellement et annuellement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Les prévisions sont établies sur la base d’un maintien de l’effort soutenu des services de contrôle, tout en tenant compte de l’incidence sur les résultats de la tendance à la baisse de certaines taxations entrant dans le calcul de l’indicateur, notamment les droits de douane et assimilés.
 
@@ -6018,7 +5880,6 @@ La CRÉ est en charge de l'évaluation de la contribution au service public de l
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ###### Précisions méthodologiques :
 
@@ -6050,7 +5911,6 @@ Il s’agit du délai moyen entre l'expiration du délai de déclaration et l'en
 ###### Source des données : CRE.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ## Projet annuel de performances :
 
@@ -6092,7 +5952,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Éléments sur les effets de structure
 
@@ -6148,7 +6007,6 @@ Les réformes conduites au sein du programme et les efforts de productivité per
 Cependant, et compte tenu du caractère prioritaire, des créations d’emplois ont été prévues : 20 à la direction générale des douanes et droits indirects pour le renforcement de TRACFIN, 3 à la Commission de régulation de l’énergie, 2 à l’Autorité de régulation des communications électroniques et des postes et 2 au Conseil de la concurrence.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p147-t091 pages=147 -->
 - **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
@@ -6186,7 +6044,6 @@ Elle permettra par ailleurs le financement en année pleine de la revalorisation
 Le PLF 2006 prévoit également une provision pour la mise en place d’un dispositif d’intéressement prévoyant que dès lors qu’un nombre suffisant d’objectifs représentatifs de l’activité et de la qualité de service d’une direction sera atteint, l’ensemble de ses agents bénéficiera d’un intéressement forfaitaire. Pour l’année 2006, ce dispositif concerne les directions à réseau du Minefi.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p148-t122 pages=148 -->
 - **Titre** : Effectifs et activité des services
@@ -6230,7 +6087,6 @@ Hormis ces effectifs, la plupart des agents ont une activité polyvalente, qui n
 Concernant la Commission de régulation de l’énergie : cinq ans après sa création et dans un contexte caractérisé par la préparation de l’ouverture complète  des marchés du gaz et de l’électricité à l’échéance du 1er juillet 2007, la Commission de régulation de l’énergie a vu évoluer le niveau de ses emplois budgétaires (ETPT) de la façon suivante entre 2004 et 2006 : 105 emplois en 2004, 117 en 2005 (estimation) et 120  en 2006, compte tenu de la création de 3 ETPT.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 L’ensemble des effectifs de catégorie A représente 92,5% du total des emplois. Cette répartition, effectuée selon le critère de l’indice moyen de ces catégories, s’explique par le fait que la majorité des effectifs de la CRE est constituée de cadres recrutés sur des emplois de contractuels.
 
@@ -6271,7 +6127,6 @@ o l’action sociale interministérielle Ces crédits permettent la mise en œuv
 Les dépenses liées à l’action sociale interministérielle sont estimées, pour le programme, à 0,36 M€.
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 o l’action sociale du ministère L'action sociale ministérielle est mise en oeuvre dans le cadre d'une politique ministérielle, s'adressant à l'ensemble des agents, quel que soit leur programme de rattachement. Elle est animée et conduite par la direction du personnel, de la modernisation et de l’administration.
 
@@ -6317,7 +6172,6 @@ Les crédits communs aux trois actions de la DGCCRF (« régulation concurrentie
 Les crédits d’investissement de l’action n°01 sont inscrits dans l’action n°09 « soutien ».
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Coûts synthétiques
 
@@ -6369,7 +6223,6 @@ L’action « Protection économique du consommateur », conduite par la DGCCRF,
 Outre les crédits de rémunérations afférents à ces effectifs, cette action porte également des crédits de fonctionnement et d’intervention en faveur des associations de consommateurs.
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6416,7 +6269,6 @@ En PLF 2006, les crédits destinés aux associations de consommateurs et au CRED
 Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits demandés pour 2006 (soit 94 002 566 € hors crédits d’intervention et subventions de fonctionnement).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Le nombre de jours enquêteurs sur le terrain pour l’action n° 02 est issu du logiciel « AGAT ».
 
@@ -6476,7 +6328,6 @@ Un montant de 2,67 M€ est inscrit au titre des dépenses informatiques relativ
 - la comptabilité des recettes.
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Le solde des crédits de fonctionnement (1,01 M€) correspond aux dépenses prévues au titre des achats de véhicules et de matériels divers.
 
@@ -6513,7 +6364,6 @@ Les crédits d’intervention comprennent également un montant de 771 681 € (
 La ventilation par action des crédits hors titre 2 a été effectuée par une affectation directe par action des crédits d’investissement en fonction des opérations envisagées. Pour les autres crédits hors titre 2, des clefs de répartition résultant d'une analyse des dépenses par catégories fonctionnelles de services ont été appliquées à la dotation de fonctionnement courant sollicitée en PLF 2006.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p155-t107 pages=155 -->
 - **Titre** : Déterminants physiques de la dépense :
@@ -6546,7 +6396,6 @@ La ventilation par action des crédits hors titre 2 a été effectuée par une a
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p156-t105 pages=156 -->
 - **Titre** : Ventilation des effectifs
@@ -6601,7 +6450,6 @@ Les crédits 2006 permettront également d’envisager le renouvellement du parc
 L’année 2006 verra également la poursuite des chantiers de construction des bureaux de contrôle nationaux juxtaposés (BCNJ) de Delle-Boncourt, à la frontière suisse, et Porta, à la frontière andorrane, qui résultent d’engagements internationaux pris par la France (coût total pluriannuel de 8,1 M€ pour Porta et de 10,97 M€ pour Delle-Boncourt).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6635,7 +6483,6 @@ Le coût d’une heure opérationnelle représente, pour un service donné, le r
 Le coût direct économique de chaque service opérationnel de la surveillance intègre des charges budgétaires ainsi que des données de nature analytique telles que l’amortissement des équipements, les charges patronales de l’Etat ou l’estimation d’un « loyer » pour les immeubles domaniaux.
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Action n° 05 : Sécurité du consommateur
 
@@ -6679,7 +6526,6 @@ Les crédits de fonctionnement de la commission de sécurité des consommateurs 
 Les crédits d’investissement de l’action n°05 sont inscrits dans l’action n° 09 « soutien ».
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p159-t105 pages=159 -->
 - **Titre** : Coûts synthétiques
@@ -6733,7 +6579,6 @@ En PLF 2006, le Conseil de la concurrence propose de reconduire sa dotation au n
 ###### Autorisations d’engagement : 915 500 € et crédits de paiement : 915 500 €
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Pour 2006, les dépenses de fonctionnement courant sont estimées à 735 500 €, soit 29 % du total des dépenses de fonctionnement. Parmi ces dépenses, 173 500 € seront dédiés à l’aménagement du site Opéra et au déménagement du site de Valois (130 000 € au titre du mobilier, 28 500 € au titre du matériel technique et de bureau et 15 000 € au titre des véhicules).
 
@@ -6797,7 +6642,6 @@ La ventilation des dépenses informatiques, hors coût des réseaux s’élevant
 Outre les crédits de rémunérations afférents à ces effectifs, cette action porte également les crédits de fonctionnement justifiés ci-dessous.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6850,7 +6694,6 @@ La superficie des  locaux de la CRE est prévue pour accueillir les effectifs qu
 - Les investissements immobiliers liés à des travaux d’agencement s’élèveront à 63 000 € en 2006.
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### DÉPENSES D’INFORMATIQUE (HORS CONSOMMABLES LIÉS À LA BUREAUTIQUE INCLUS DANS LES DEPENSES DE
 
@@ -6904,7 +6747,6 @@ L’essentiel des dépenses de fonctionnement de la Commission est constitué de
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p163-t105 pages=163 -->
 - **Titre** : Ventilation des effectifs
@@ -6961,7 +6803,6 @@ Les autres dépenses immobilières concernent les frais d’aménagement pour un
 ###### Autorisations d’engagement : 820 000 € et crédits de paiement : 820 000 €
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### Action n° 09 : Soutien
 
@@ -7013,7 +6854,6 @@ Les dépenses informatiques relatives à l’action 9 s’élèvent à 7,15 M€
 Cette action porte également les dépenses de fonctionnement relatives à l’action n°4 « fiscalité des marchandises et des moyens de  transport » du programme Gestion fiscale et financière de l’Etat et du secteur public local. Ces dépenses feront l’objet d’une ventilation analytique dans le cadre de la comptabilité d’analyse des coûts. o Les crédits de fonctionnement communs aux trois actions de la DGCCRF (« régulation concurrentielle des marchés », « protection économique du consommateur » et « sécurité du consommateur ») correspondants aux locaux, aux véhicules de services des enquêteurs, à la formation, à la communication, à l’informatique et au pilotage comprennent : 1/ Les moyens matériels pour les enquêtes et le pilotage (DGCCRF)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Les moyens matériels attribués pour les enquêtes et le pilotage comptent cinq catégories principales de dépenses de fonctionnement :
 
@@ -7048,7 +6888,6 @@ En sensibilisant les occupants du parc domanial de l'Etat au coût de leur occup
 Cette expérimentation sur le programme « régulation et sécurisation des échanges de biens et services, pilotée par le ministère chargé du budget, porte également sur les programmes "gestion fiscale et financière de l'Etat et du secteur public local" et "conduite et pilotage des politiques économique, financière et industrielle".
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7093,7 +6932,6 @@ Concernant la DGCCRF, les coûts présentés dans le tableau ci-dessous sont cal
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 Ces coûts représentent des ratios indicatifs des frais de fonctionnement nécessaires à l’activité « cœur de métier » de la DGCCRF, à savoir faire respecter les règles de concurrence, celles relatives à la protection économique du consommateur et de la sécurité des produits alimentaires afin de développer un marché loyal.
 
@@ -7142,7 +6980,6 @@ Le renouvellement partiel du parc aéronaval et naval de la douane, de l’armem
 Les crédits demandés permettront également de poursuivre la construction de deux bureaux à contrôles nationaux juxtaposés à la frontière suisse et andorrane (AE 2006 : 7,6 M€ ; CP 2006 : 9 M€) conformément aux engagements internationaux souscrits par la France.
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 2) En outre, une partie du programme d’études 2006 de l’Autorité de régulation des communications électroniques et des postes, action 08 Régulation des télécommunications électroniques et des postes, fera l’objet d’autorisations d’engagement en fin d’exercice. Il s’agit notamment des études et analyses de marchés qui seront effectuées dans le domaine postal. Ces études seront engagées au quatrième trimestre 2006 et payées en 2006 et 2007. Il est prévu en 2006, l’ouverture au titre des analyses et études de 1,7 M€ en AE et 1,3 M€ en CP.
 
@@ -7151,7 +6988,6 @@ Les crédits demandés permettront également de poursuivre la construction de d
 Pour cette première année de budgétisation des AE, les dépenses ont été calculées en AE = CP, les éventuels écarts s’équilibrant sensiblement à moyen terme.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ## Projet annuel de performances :
 
@@ -7199,7 +7035,6 @@ Ses travaux participent à l’accroissement de la qualité des produits et des 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -7248,7 +7083,6 @@ des postes (ARCEP)
 Soutien
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 <!-- tableau id=p171-t136 pages=171 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -7292,7 +7126,6 @@ Pour la DGDDI, le périmètre de l’action « Soutien » correspond :
 Pour la DGCCRF, cette action comprend des dépenses des services exerçant des fonctions transversales de gestion des moyens pour l’ensemble des actions du programme « Régulation et sécurisation des échanges de biens et services », ainsi que celles qui ne peuvent pas être réparties a priori et qui ont vocation à être ventilées a posteriori entre les autres actions sur une base analytique.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 
 ###### Présentation des fonctions de soutien du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -7345,14 +7178,12 @@ Modalités de rapprochement et de ventilation des crédits du programme « Régu
 La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programme « Régulation et sécurisation des échanges de biens et services » qui participent à la mise en œuvre de l’action  «Fiscalité des marchandises et des moyens de transport » du programme « Gestion fiscale et financière de l’Etat et du secteur public local » est ventilée au sein de cette action au prorata des effectifs concourant à sa réalisation, soit 784 agents sur les 15.358 agents de la DGDDI participant à des actions opérationnelles.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 # Programme 174 :
 
 # Passifs financiers miniers
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -7383,7 +7214,6 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -7412,7 +7242,6 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p176-t131 pages=176 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -7433,7 +7262,6 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -7460,7 +7288,6 @@ Action n°03 (2,07%)
 Action n°04 (86,83%)
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ### Présentation du programme
 
@@ -7513,7 +7340,6 @@ Les crédits de ce programme sont répartis dans deux budgets opérationnels de 
 Le premier BOP, dirigé par le responsable de programme, rassemble l’ensemble des crédits alloués à la DGEMP pour ce programme, au sein d’une unique unité opérationnelle placée sous la responsabilité de la directrice des ressources énergétiques et minérales.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 Le second, confié au Directeur de l’Action Régionale, de la Qualité et de la Sécurité Industrielle, rassemble les crédits de la DARQSI. Vingt-cinq unités opérationnelles gèrent ces crédits : une pour l’administration centrale et une par DRIRE.
 
@@ -7562,7 +7388,6 @@ En 2004, 5% du territoire minier a été inventorié, portant à 25% le total é
 Au total, 50% des sites diagnostiqués à risque font l’objet d’une prescription d’un PPRM et 3% d’un PPRM approuvé.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ###### Organisation mise en place
 
@@ -7611,7 +7436,6 @@ L’action consiste à élaborer le cadre juridique de l’indemnisation, à app
 Jusqu’en 1994, les sociétés minières pouvaient légalement introduire dans leurs actes de vente une clause les exonérant de leur responsabilité en cas de dommages liés à leur activité.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 Depuis la loi après-mines du 30 mars 1999, l’Etat indemnise les biens grevés d’une telle clause dès lors que leur propriétaire, à condition qu’il soit une collectivité locale ou une personne physique, subit un sinistre minier.
 
@@ -7662,7 +7486,6 @@ Sur l’ensemble des concessions diagnostiquées à risque, 70% ont été sécur
 Pour répondre aux finalités de l’action, l’Etat a mis en place des pôles de compétence « après-mines » à Metz, Alès et Caen, qui interviennent auprès des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) afin d’harmoniser les pratiques et définir les priorités, en relation avec la DARQSI. La mise en œuvre des travaux de sécurité est gérée au niveau régional par les 24 divisions «sol, sous-sols» des DRIRE et au niveau central par la sous-direction de la sécurité industrielle et de la métrologie.
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ##### Action n° 04 : Prestations à certains retraités des mines
 
@@ -7709,7 +7532,6 @@ Partant des attentes des bénéficiaires et de l’analyse des finalités du pro
 ###### Objectif n° 1 (du point de vue du citoyen) : Mettre en sécurité l’ensemble du territoire minier.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 Le programme poursuit une finalité consistant à assurer l’arrêt de l’exploitation minière dans les meilleures conditions possibles en tenant compte, notamment, des besoins de sécurité des personnes et des biens exprimés par les citoyens et les collectivités territoriales. Pour répondre à ce besoin, un des leviers majeurs du programme mis en œuvre est la mise en place de plans de prévention des risques miniers (PPRM) sur les sites à risques qui consistent notamment à assurer la sécurité sur ces sites.
 
@@ -7768,7 +7590,6 @@ Source des données : Les données seront collectées par les DRIRE.
 Il s’agit d’améliorer la qualité de l’action de l’administration tant en terme de rigueur dans la gestion des coûts que de rapidité dans l’exécution des travaux. Le coût et les délais de la mise en sécurité constituent des éléments d’appréciation de la performance de l’administration en matière de qualité du diagnostic, de choix de l’entreprise et de suivi des travaux.
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 Un bon diagnostic, en permettant de prévoir correctement les travaux à réaliser, est un préalable indispensable au démarrage de la procédure sur de bonnes bases.
 
@@ -7825,7 +7646,6 @@ Source des données : Les données seront collectées par les DRIRE.
 Mode de calcul : nombre moyen de mois constaté, pour l’ensemble des expropriés indemnisés dans l’année hors cas de recours contentieux, entre l’approuvé du Ministre sur la proposition du Préfet de lancer l’opération d’expropriation, et la mise en paiement de l’indemnité.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p185-t097 pages=185 -->
 - **Titre** : Indicateur n° 2 : Pourcentage des expropriations réglées à l’amiable.
@@ -7882,7 +7702,6 @@ Mode de calcul : Coûts de gestion  (salaires et charges de personnel - personne
 Source des données : Système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p186-t107 pages=186 -->
 - **Titre** : Indicateur n° 2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
@@ -7926,7 +7745,6 @@ Mode de calcul : Montant des créances recouvrées au cours de l’année rappor
 Source des données : Système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ## Projet annuel de performances :
 
@@ -7974,7 +7792,6 @@ Personnel : 2 600 000 € TTC
 Missions et déplacements : 270 000 € TTC
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 Locations : 145 000 € TTC
 
@@ -8022,7 +7839,6 @@ Ces crédits vont permettre de financer les coûts induits par 36 installations 
 L’Entreprise Minière et Chimique (EMC) doit être dissoute en 2006. Dans ce contexte, Les MDPA, ancienne filiale à 100 % de l’EMC ont été par décret en date du 26 novembre 2004 rattachées directement à l’État à compter du 1er janvier 2005. Les fonds alloués aux MDPA, détaillés dans le tableau ci-dessous, auront pour finalité de financer les différents aspects de l’  « après-mine » dans le bassin potassique sur les plans : sociaux, techniques, de réindustrialisation et environnementaux. Les crédits nécessaires au fonctionnement des MDPA ont été estimés à 36 721 000 € en 2006.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p189-t078 pages=189 -->
 | Besoin de financement prévisionnel des MDPA 2006 (en euros) |  | Besoin de financement prévisionnel des MDPA 2006 (en euros) |
@@ -8079,7 +7895,6 @@ Un crédit de 76 000 € a été alloué pour 2006.
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -8131,7 +7946,6 @@ Sous cette action sont regroupées les catégories de dépenses suivantes :
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ##### Action n° 04 : Prestations à certains retraités des mines
 
@@ -8221,7 +8035,6 @@ Le budget d'intervention de l'ANGDM en 2006 sera de 517 374 000 €, 3 000 000 �
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p192-t535 pages=192-193 -->
 - **Titre** : 2ème dispositif : prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines  (CANSSM) : AE = CP = 42 320 000 €
@@ -8250,7 +8063,6 @@ Le budget d'intervention de l'ANGDM en 2006 sera de 517 374 000 €, 3 000 000 �
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n’a pas de signification en raison de la très grande multiplicité des situations personnelles des bénéficiaires.
 
@@ -8272,7 +8084,6 @@ La somme de 19 668 000 € versée à la CNIEG en 2006 au titre de la prise en c
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ## Projet annuel de performances :
 
@@ -8314,7 +8125,6 @@ Les emplois 2004 ne comportent pas l’opérateur ANDGM, créé le 1er janvier 2
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ### Présentation des principaux opérateurs
 
@@ -8358,7 +8168,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p196-t089 pages=196 -->
 - **Unité** : (en milliers d’euros)
@@ -8406,7 +8215,6 @@ Un contrat d’objectifs a été signé en 2005 par les Ministres charges de la 
 Les objectifs concernant la nouvelle mission du BRGM sur le programme « Passifs financiers miniers » ne sont pas encore finalisés. Les indicateurs ne sont donc pas formalisés pour la partie après mine.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ##### Groupement d’Intérêt Public INERIS/BRGM
 
@@ -8457,7 +8265,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p198-t089 pages=198 -->
 - **Unité** : (en milliers d’euros)
@@ -8479,7 +8286,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -8516,7 +8322,6 @@ INDUSTRIEL
 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
 <!-- tableau id=p200-t130 pages=200 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -8570,7 +8375,6 @@ La détermination de la part du coût du programme « Développement des entrepr
 - 3,1 ETPT sur l’action « Prestations à certains retraités des mines ».
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 
  Identification des agents à compétences transversales sur l’ensemble de la Direction (encadrement et fonctions de soutien), calcul de leurs coûts sur la base de leur masse salariale réelle et répartition de ces coûts sur chaque action du programme au prorata des effectifs affectés directement.
 

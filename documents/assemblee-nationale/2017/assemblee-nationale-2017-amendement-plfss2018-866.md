@@ -67,7 +67,6 @@ b) Le II est ainsi rédigé ;
 1/4
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 866 -->
 
 « Les tarifs sont relevés au 1er janvier de chaque année à compter du 1er janvier 2019, dans une proportion égale au taux de croissance de l’indice des prix à la consommation hors tabac de l’avant-dernière année. Ces montants sont exprimés avec deux chiffres après la virgule, le deuxième chiffre étant augmenté d’une unité si le chiffre suivant est égal ou supérieur à cinq. Ils sont constatés par arrêté du ministre chargé du budget, publié au Journal officiel.
 
@@ -92,7 +91,6 @@ Or, la réduction de la consommation de sucres, et notamment de boissons sucrée
 2/4 sucre par jour pour une population générale adulte saine. Elle rappelle que 20 % des adultes ont des apports en sucres totaux supérieurs à cette limite mais aussi que cette limite, pourtant déjà élevée pour des populations vulnérables comme les enfants et les adolescents est dépassée par 20 % des 3-10 ans.
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 866 -->
 
 Par ailleurs, une récente étude de l’INRA[2] montre que 15 à 27 % des sucres ajoutés proviennent des boissons sucrées et que pour les consommateurs excessifs de ces sucres doivent pour atteindre les recommandations nutritionnelles de l’Organisation mondiale de la santé réduire leur consommation de boissons sucrées (hors jus de fruits) de 66 %.
 
@@ -119,7 +117,6 @@ La taxation n’est pas modifiée pour le département de Mayotte.
 3/4 également que les deux taxes seront cumulables, afin de tenir compte des boissons contenant à la fois des édulcorants et du sucre.
 
 <!-- p. 4 -->
-<!-- entete-page: APRÈS ART. 13 N° 866 -->
 
 [1] OMS, Sugars intake for adults and children-Guideline, 2015. [2] Lluch A, Maillot M, Gazan R, Vieux F, Delaere F, Vaudaine S, Darmon N. Individual Diet Modeling Shows How to Balance the Diet of French Adults With or Without Excessive Free Sugar Intakes. Nutrients, 20 février 2017. doi :10.3390/nu9020162
 

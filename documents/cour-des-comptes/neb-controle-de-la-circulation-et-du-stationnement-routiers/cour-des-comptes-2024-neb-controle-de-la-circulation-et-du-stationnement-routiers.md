@@ -79,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - F - Des indicateurs de performance aux résultats contrastés — p. 49
@@ -107,7 +106,6 @@ Les recettes affectées au CAS issues de ces amendes radars sont cependant prés
 [^1]: 1 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Seulement 62 % des dépenses du CAS ont un lien avec la sécurité routière
 
@@ -170,7 +168,6 @@ Après une présentation du CAS et des raisons pour lesquelles son existence ne 
 [^5]: 5 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Compte d’affectation spéciale Contrôle de la circulation et du stationnement routiers
 
@@ -322,7 +319,6 @@ Les nombreuses modifications apportées à son architecture et son fonctionnemen
 Source : Cour des comptes, d’après les données de la direction du budget
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### I - Des évolutions qui rendent l’architecture du CAS très complexe et peu lisible
 
@@ -379,7 +375,6 @@ De même, la subvention de l’ANTAI est éclatée sur plusieurs programmes diff
 Enfin, les règles de répartition des recettes alimentant le CAS, combinées à la forte volatilité desdites recettes, conduisent à de fortes variations - à la hausse comme à la baisse - des crédits affectés à l’AFITF, et aux collectivités via le programme 754, d’une année sur l’autre, sans corrélation avec leurs besoins pluriannuels d’investissement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### II - Un CAS éloigné de son objectif initial
 
@@ -440,7 +435,6 @@ L’insuffisante lisibilité du CAS a conduit à la création, en LFI 2016, d’
 - le rapport au Parlement sur l’usage des crédits par l’AFITF et les collectivités ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - les documents budgétaires du CAS Contrôle de la circulation et du stationnement routiers (PAP, RAP) ;
 
@@ -495,7 +489,6 @@ La direction du budget, qui partage l’analyse de la Cour, réitère sa proposi
 Contrôle et modernisation de la politique de la circulation et du stationnement routiers. Ces programmes financent des dépenses qui, dans l’hypothèse d’une rebudgétisation, devraient être rattachées au programme 207 - Sécurité et éducation routières, qui supporte des dépenses de même nature. ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - le programme 755 - Désendettement de l’État pourrait être remplacé par un versement direct au budget général, sur le modèle du préciput opéré sur le produit des amendes forfaitaires majorées (45 M€) ;
 
@@ -538,7 +531,6 @@ Les hypothèses de prévision de recettes sont réalisées par la délégation �
 Les hypothèses de prévisions pour la LFI 2024 sont plus prudentes que celles retenues en LFI 2023. Le nombre d’équipements (4 700) et leur taux de disponibilité (93 %) est stable par rapport aux prévisions des années précédentes, tandis que le taux de transformation des messages d’infractions en ACO baisse légèrement à 67,7 %. Le taux de paiement retenu pour les avis de contraventions pour les immatriculations françaises (71 %) et (68 %) est significativement plus bas qu’en LFI 2023 (77 %), mais plus en ligne avec les taux de paiements effectivement constatés ces dernières années (entre 70 et 72 %, cf. infra) : la sincérité budgétaire en est améliorée
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 A l’inverse, une hausse significative de 7% des dossiers d’infraction était anticipée (26,17 millions, contre 24,41 millions en 2023) - alors que les hypothèses de disponibilité d’équipements demeuraient stables par rapport à la programmation de 2023. La disponibilité effective des équipements étant en hausse tout au long de l’année 2022 (taux de disponibilité de 87% en moyenne sur 2022, et 91% en décembre 2022), une hypothèse d’augmentation des recettes des amendes radars a été établie par rapport à l’exécuté 2022 (769 M€, contre 707 M€ exécutés en 2022).
 
@@ -629,7 +621,6 @@ Source : direction du budget et Cour des comptes
 Cependant, cette réduction de l’écart global entre le prévisionnel et l’exécuté par rapport à 2023 masque des écarts plus significatifs selon les catégories de recettes considérées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1 - Des recettes d’amendes forfaitaires radars non majorées inférieures de 14 % aux recettes estimées en LFI
 
@@ -735,7 +726,6 @@ Si les PLF 2022 et 2023 parvenaient à ajuster le montant prévisionnel sur l’
 Le taux de paiement des amendes forfaitaires radars non majorées s’établit en légère hausse par rapport à la période précédente (71,9% entre juillet 2023 et juin 2024, contre 70,5% l’an passé). Ce taux est cependant inférieur au taux enregistré en 2018-2019 (74,8%) et reste insatisfaisant, notamment au regard des faibles performances du recouvrement des amendes forfaitaires radars majorées, qui demeurent structurellement en-dessous de 30%.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : évolution du taux de paiement des AF et des AFM radars
 
@@ -827,7 +817,6 @@ La loi MAPTAM a prévu un système de compensation des pertes de recettes liées
 [^15]: 15 Ce mode de compensation est prévu par l’article 45 de la loi de finances pour 2016 qui organise à l’intérieur du CAS un prélèvement sur le produit des amendes radars.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En 2024, le mode de compensation d’Ile-de France Mobilités (IDFM) et de la région Ile-de-France (RIF) a été une nouvelle fois mis en œuvre pour 35 communes concernées par des prélèvements sur fiscalité pour un montant de 33,8 M€ (contre 50 communes et 2 départements pour 41,6 M€ en 2023).
 
@@ -872,7 +861,6 @@ En fin de gestion, les recettes encaissées par le programme 755 en 2024 s’él
 Les dépenses du programme 754 avaient atteint un niveau historiquement bas en 2021 en raison de la chute du produit des amendes encaissé en 2020. La reprise observée depuis 2022 augmente mécaniquement les dépenses en 2024, qui s’élèvent à 736 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les recettes encaissées par le programme 754 en 2024 s’élèvent à 782 M€, dont 71 M€ au titre des amendes forfaitaires radars non majorée et 711 M€ au titre des amendes forfaitaires hors radars et amendes forfaitaires majorées. Ces dernières recettes seront versées aux collectivités territoriales en 2025.
 
@@ -960,7 +948,6 @@ Compte tenu du niveau d’acceptabilité sociale de ces équipements (taux de re
 [^3]: 3 000
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 2 - Une gestion complexe du programme 754 et des reports de crédits élevés et très aléatoires
 
@@ -1035,7 +1022,6 @@ L’action 1 - Dispositif de contrôle, dont l’objet est de maintenir et de mo
 [^18]: 18 Arrêté du 12 mars 2024 portant report de crédits - Légifrance
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t120 pages=38 -->
 - **Titre** : Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2024)
@@ -1095,7 +1081,6 @@ Concernant la conduite de voiture radars, le dispositif d’externalisation a é
 [^19]: 19 Ces marchés couvraient les huit régions Bretagne, Pays-de-Loire, Centre-Val-de-Loire, Nouvelle-Aquitaine, Bourgogne-Franche-Comté, Grand-Est, Hauts-de-France et Normandie, soit un total de 55 départements.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t134 pages=40 -->
 - **Titre** : Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2022-2024)
@@ -1152,7 +1137,6 @@ L’action 3 a bénéficié de redéploiement depuis l’action 1 pour pallier c
 L’action 4 - Fichier national du permis de conduire couvre les dépenses liées à la mise en œuvre du programme de modernisation du système d’information de l’éducation routière et du permis de conduire (Si-ERPC) validé par la direction interministérielle du numérique (DINUM) en septembre 2019, ainsi que l’envoi des lettres de retrait et restitution de points.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant de l’éditique, la volumétrie des lettres de retrait et de restitution de points a fortement baissé par rapport à 2023, avec un total de 13,6 millions de courriers adressés en 2024 contre 22,77 millions en 2023. Cette diminution est liée à la mesure de non-retrait de point pour les petits excès de vitesse. Les dépenses d’éditique sont donc mécaniquement passées de 20,7 M€ en 2023 à 14,5 M€ en 2024.
 
@@ -1218,7 +1202,6 @@ La différence entre la restitution Chorus et la consommation réelle des crédi
 [^21]: 21 La loi de finances du 30 décembre 2015 prévoit une dotation d’au moins la moyenne des trois dernières années pour les départements et d’une distribution spécifique à l’Ile-de-France (50 % pour le syndicat des transports d’Ile-de-France, 25 % pour la région Ile-de-France et 25 % aux communes d’Ile-de-France).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Au 31/12/2024, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 450 794 404 € en AE et 452 642 192 € en CP, correspondant aux éléments suivants :
 
@@ -1281,7 +1264,6 @@ Le COP définitif 2024-2027 a été adopté à l’occasion du conseil d’admin
 [^22]: 22 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 23 Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2024, les subventions versées à l’ANTAI se sont élevées à 120 M€ (100 M€ de subvention pour charges de service public, et 20 M€ de subventions pour charge d’investissement), en hausse par rapport à 2023 (116 M€) et 2022 (109 M€).
 
@@ -1360,7 +1342,6 @@ Elles constituent le premier poste de dépenses de l’agence (78 % contre 81 % 
 Elles sont en baisse de 4% par rapport à 2023, en raison d’un niveau bas de l’activité sur le contrôle automatisé sur le second semestre 2024 (indisponibilité des radars).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### 2 - Les dépenses d’investissement : 26,1 M€ en CP (contre 21,7 M€ en 2023)
 
@@ -1428,7 +1409,6 @@ Une meilleure adhésion des usagers aux règles de sécurité routière est donc
 En 2023, 3 398 personnes ont perdu la vie sur les routes de France, contre 3 550 en 2022, soit une évolution à la baisse de -4,3%. Le bilan reste toutefois plus élevé qu’en 2019, année pré-covid où l’on enregistrait 3 244 décès sur les routes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n°12 : évolution de la vitesse moyenne des véhicules de tourisme de jour
 
@@ -1469,7 +1449,6 @@ En 2019, le ratio ACO/DIF PVe État s’établissait à 97,3 %.
 ## Annexes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

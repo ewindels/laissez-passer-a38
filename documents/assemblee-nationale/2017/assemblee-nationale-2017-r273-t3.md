@@ -563,7 +563,6 @@ Suivant l’avis favorable du Rapporteur général, la commission adopte l’art
 * *     *
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 TITRE II AUTORISATIONS BUDGÉTAIRES POUR 2018 –
 
@@ -605,7 +604,6 @@ L’évolution des plafonds des autorisations d’emplois par ministère par rap
 (1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 <!-- tableau id=p018-t071 pages=18 -->
 | Ministère | Plafond des autorisations d’emplois prévu LFI 2017 | Plafond des autorisations d’emplois prévu PLF 2018 |
@@ -641,7 +639,6 @@ Suivant l’avis favorable du Rapporteur général, la commission adopte l’art
 * *     *
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Article 34 Plafonds des emplois des opérateurs de l’État
 
@@ -688,7 +685,6 @@ Le présent article arrête les plafonds des autorisations d’emplois des opér
 Cette hausse résulte essentiellement de mesures de périmètre (+ 7 249 ETPT), dont l’entrée dans le champ des opérateurs de l’établissement public chargé de la formation professionnelle des adultes (AFPA), qui représente 7 710 ETPT.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Pour autant, les effectifs des opérateurs de l’État devraient diminuer à hauteur de 1 276 ETP en 2018, selon le schéma d’emplois prévu par le présent projet de loi de finances. Les principales créations et suppressions d’emplois concernent les opérateurs :
 
@@ -719,7 +715,6 @@ Elle est applicable aux emplois d’établissements dépourvus de la personnalit
 (1) Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 1974 (1), qui prévoit qu’un décret en Conseil d’État détermine les conditions dans lesquelles « l’autonomie financière pourra être conférée à des établissements et organismes de diffusion culturelle ou d’enseignement situés à l’étranger et dépendant du ministère des affaires étrangères ».
 
@@ -753,7 +748,6 @@ Le présent article fixe le plafond des autorisations d’emplois des autorités
 La loi de finances pour 2012 (2) a instauré la fixation de ce plafond d’autorisations d’emplois. Celle-ci avait également prévu la création d’une annexe générale au projet de loi de finances de l’année relative aux API et aux AAI dont (1) Loi n° 73-1150 du 27 décembre 1973 de finances pour 1974. (2) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, article 72.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État (1). Cette annexe générale est désormais prévue à l’article 23 de la loi du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes (2).
 
@@ -784,7 +778,6 @@ Les plafonds d’emplois des autorités publiques indépendantes, fixés en loi 
 autorités publiques indépendantes. L’article 52 de la présente loi a abrogé l’article 106 de la loi de finances précitée.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 L’augmentation du plafond de 4 emplois entre 2017 et 2018 concerne exclusivement le Haut Conseil du commissariat aux comptes, afin de mettre en œuvre les nouvelles missions issues de l’ordonnance du 17 mars 2016 (1).
 
@@ -799,7 +792,6 @@ Suivant l’avis favorable du Rapporteur général, la commission adopte l’art
 (1) Ordonnance n° 2016-315 du 17 mars 2016 relative au commissariat aux comptes.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 TITRE III REPORTS DE CRÉDITS DE 2017 SUR 2018
 
@@ -832,7 +824,6 @@ PROGRAMMES CONCERNÉS PAR UNE MAJORATION DE REPORTS
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 * *     *
 
@@ -841,7 +832,6 @@ Suivant l’avis favorable du Rapporteur général, la commission adopte l’art
 * *     *
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 TITRE IV DISPOSITIONS PERMANENTES
 
@@ -874,7 +864,6 @@ La loi du 13 août 2004 relative à l’assurance maladie a augmenté le taux de
 La loi de finances pour 2013 est revenue sur la déductibilité de la hausse de 0,7 point sur les revenus du capital, la rendant non déductible.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 I.  L’ÉTAT DU DROIT
 
@@ -909,7 +898,6 @@ S’agissant des revenus du capital, sont assujetties à la CSG les personnes qu
 (1) Auxquelles s’applique également la déduction forfaitaire de 1,75 %. (2) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012, article 29.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 <!-- tableau id=p029-t071 pages=29 -->
 | Catégories de revenus | Taux de CSG |
@@ -953,7 +941,6 @@ De façon générale, la règle fiscale de droit commun est que les impôts de m
 (1) Conseil constitutionnel, décision n° 90-285 DC du 28 décembre 1990, Loi de finances initiale pour 1991. (2) En revanche, la CSG est assimilée à une contribution sociale en droit européen, conséquence de la décision de la Cour de justice des Communautés européennes (CJCE) du 15 février 2000, Commission c/ France. La Cour de cassation, dans un arrêt du 31 mai 2012, a confirmé cette « double nature » de la CSG, imposition de toute nature en droit interne et contribution sociale au regard du droit européen.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 l’article 154 quinquies du code général des impôts (CGI) introduit par la loi de finances pour 1997 (1), pour des parts variables selon les catégories de revenus.
 
@@ -972,7 +959,6 @@ Puis, lors de l’augmentation de 1,3 % du taux de la CSG réalisée par la prem
 1997 de finances pour 1998, article 80.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Cette déductibilité a concerné l’intégralité de la CSG, y compris celle portant sur les revenus de remplacement (pour lesquels la CSG a augmenté de 1 point en 1997 puis de 2,8 points en 1998) et les revenus du capital, qui pourtant n’étaient pas auparavant soumis à cotisations.
 
@@ -1001,7 +987,6 @@ Toutefois, la loi de finances pour 2013 est revenue sur la déductibilité de la
 - Le Conseil constitutionnel a été amené à se prononcer sur la déductibilité de la CSG de l’assiette de l’impôt sur le revenu, notamment dans sa décision sur la loi de finances pour 2013 (3). Il a estimé que « le principe d’égalité devant les charges publiques ne fait pas obstacle à ce que le législateur, dans l’exercice des compétences qu’il tient de l’article 34 de la Constitution, rende déductible un impôt de l’assiette d’un autre impôt ou modifie cette déductibilité, (1) Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, article 72. (2) Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, article 37. (3) Conseil constitutionnel, décision n° 2012-662 du 29 décembre 2012, Loi de finances pour 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 dès lors qu’en modifiant ainsi la charge pesant sur les contribuables, il n’entraîne pas de rupture caractérisée de l’égalité entre ceux-ci ».
 
@@ -1026,7 +1011,6 @@ Son salaire net imposable s’élève à 2 489 euros + 75,5 euros de CSG non dé
 CSG, dans le cadre du rapport Impôt sur le revenu, CSG, quelles réformes ?, février 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 - Le revenu net imposable annuel est égal à 30 962 euros, soit un
 
@@ -1053,7 +1037,6 @@ Par comparaison aux revenus d’activité ou de remplacement, dans leur ensemble
 (1) En appliquant le barème de l’impôt 2017 sur les revenus de 2016.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Compte tenu de la mise en place du prélèvement forfaitaire unique (PFU) prévue par l’article 11 du présent projet de loi de finances, la part de ces revenus soumis au barème de l’impôt sur le revenu devrait en outre devenir plus marginale.
 
@@ -1090,12 +1073,10 @@ Le tableau ci-dessous offre une vision d’ensemble des revenus du capital en fo
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Conformément à la jurisprudence constitutionnelle, la déductibilité de la CSG perçue sur les revenus du capital est limitée aux cas où ces revenus sont imposés au barème de l’impôt sur le revenu, à l’exclusion des cas où l’imposition est réalisée à un taux proportionnel.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Le Conseil constitutionnel a, en effet jugé, dans sa décision sur la loi de finances pour 1998 (1), qu’« il appartenait au législateur de prévoir, afin de ne pas remettre en cause le caractère progressif du montant de l’imposition du revenu des personnes physiques, que la déductibilité partielle de la contribution sociale généralisée continuerait à ne bénéficier qu’aux revenus et produits soumis au barème progressif de l’impôt sur le revenu et non à ceux soumis à un taux proportionnel ».
 
@@ -1138,7 +1119,6 @@ LES PRÉLÈVEMENTS SOCIAUX SUR LES REVENUS DU CAPITAL
 (1) Conseil constitutionnel, décision n° 97-395 DC du 30 décembre 1997, Loi de finances pour 1998.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 <!-- tableau id=p037-t071 pages=37 -->
 | Année | Total des prélèvements sociaux | dont CSG | Part de la CSG déductible (en points) | Part de la CSG non déductible (en points) |
@@ -1165,7 +1145,6 @@ Dans le considérant 47 de sa décision sur la loi de finances pour 2013 (2), le
 (1) Conseil constitutionnel, décision n° 97-395 DC du 30 décembre 1997, Loi de finances pour 1998. (2) Conseil constitutionnel, décision n° 2012-662 DC du 29 décembre 2012, Loi de finances pour 2013.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 sur la contribution sociale généralisée sur les revenus du patrimoine et les produits de placement, demeure limitée ; que son incidence sur la majoration du taux d’imposition des revenus du patrimoine et des produits de placement soumis au barème de l’impôt sur le revenu ne saurait, par suite, conduire à la regarder comme entraînant une rupture caractérisée de l’égalité devant les charges publiques ».
 
@@ -1188,7 +1167,6 @@ N’entrent pas dans cette catégorie, pour l’application de la déductibilit�
 - de l’ensemble des revenus entrant dans la catégorie des bénéfices industriels et commerciaux (BIC), des bénéfices non commerciaux (BNC) ou des bénéfices agricoles (BA) qui ne sont pas soumis aux prélèvements sociaux sur les revenus d’activité ou de remplacement ;
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 - des revenus de l’assurance-vie dont l’imposition est réalisée, sur option du redevable, au barème de l’impôt sur le revenu.
 
@@ -1219,7 +1197,6 @@ DANS LE CADRE DE LA « BASCULE » DE COTISATIONS SALARIALES VERS LA CSG
 - Le présent article est directement corrélé aux dispositions de l’article 7 du projet de loi de financement de la sécurité sociale pour 2018, qui rehausse le taux de la CSG de 1,7 point, pour toutes les catégories de revenus, en contrepartie d’une diminution des cotisations salariales(1), se traduisant par une mise à (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), l’allégement de cotisations famille et maladie pour les travailleurs indépendants et la suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 contribution plus forte des revenus du capital et des pensions de retraite pour le financement de la protection sociale.
 
@@ -1242,7 +1219,6 @@ En revanche, les autres revenus de remplacement, notamment les allocations chôm
 - La hausse du taux de la CSG devrait se traduire par des recettes supplémentaires évaluées à 22,9 milliards d’euros en 2018, qui sont ventilées comme suit entre les différentes catégories de revenus :
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 <!-- tableau id=p041-t096 pages=41 -->
 - **Titre** : VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
@@ -1276,7 +1252,6 @@ A.  LA DÉDUCTIBILITÉ DE LA HAUSSE DE 1,7 POINT DE CSG SUR LES REVENUS D’ACTI
 L’alinéa 8 (III) prévoit que la hausse de la part déductible de CSG s’applique à compter de l’imposition des revenus de l’année 2018, corrélativement à l’application de l’augmentation de CSG, à compter du 1er janvier 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 - Le tableau ci-après récapitule l’évolution de la part de CSG déductible et non déductible, avant et après la réforme :
 
@@ -1306,7 +1281,6 @@ Les effets de la mesure proposée ne sont pas les mêmes pour les revenus d’ac
 - Dans le cadre de la bascule de cotisations salariales vers la CSG, les personnes percevant des revenus d’activité bénéficieront d’un allégement de cotisations sociales (1), et le cas échéant du versement d’une prime compensatrice (pour les fonctionnaires qui ne bénéficient pas des allégements de cotisations, ou (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), allégement de cotisations famille et maladie pour les travailleurs indépendants et suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 n’en bénéficient que pour partie), parallèlement à la hausse de 1,7 point de la CSG.
 
@@ -1329,7 +1303,6 @@ S’agissant des fonctionnaires, pour lesquels la hausse de CSG sera compensée 
 (1) La CSG portant sur 98,25 % du revenu brut, la hausse de 1,7 point se traduit par une hausse de prélèvement de 1,67 point du revenu brut in fine (soit 1,7 × 0,9825). La baisse de cotisations atteint 2,2 points au 1er janvier 2018 (0,75 + 1,45), et 3,15 au 1er octobre 2018 (0,75 + 2,4), soit, après prise en compte de la CSG, une hausse de revenu disponible de 0,53 point pour les neuf premiers mois de 2018 et de 1,48 point à compter du 1er octobre 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 et/ou de l’allégement de cotisations. Les fonctionnaires verraient donc leur impôt sur le revenu augmenter, alors même que leur revenu disponible resterait le même.
 
@@ -1352,7 +1325,6 @@ Cet « effet retour » au titre de l’impôt sur le revenu est d’autant plus 
 (1) Le RFR correspond au revenu net imposable du foyer fiscal, auquel différents abattements et revenus exonérés sont réintégrés, afin de refléter ses capacités contributives effectives. Le RFR sert de façon croissante de critère pour déterminer l’éligibilité à des avantages fiscaux et sociaux – notamment l’allégement puis le dégrèvement total de taxe d’habitation prévu par l’article 3 du présent projet de loi de finances –, et de certaines prestations sociales.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 En tout état de cause, l’impôt sur le revenu acquitté augmentera uniquement en conséquence de la hausse de revenu effectivement perçu, et non de la hausse de revenu résultant des seuls allégements de cotisations.
 
@@ -1373,7 +1345,6 @@ La très grande majorité des personnes retraitées concernées par la hausse de
 (1) En prenant en compte l’effet de l’abattement sur le revenu global net prévu par l’article 157 bis pour les personnes de plus de soixante-cinq ans ou invalides, qui s’élève à 1 176 euros pour ce niveau de revenus en 2017, sachant que ce montant devrait être revalorisé de 1 % en 2018, en application de l’article 2 du présent projet de loi de finances.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 - Le RFR des titulaires de pensions de retraite et d’invalidité concernés par la hausse de la CSG diminuera dans les mêmes proportions que leur revenu imposable, ce qui pourrait les faire bénéficier d’avantages fiscaux et sociaux, le cas échéant.
 
@@ -1404,7 +1375,6 @@ Pour l’explicitation du présent article, il convient d’indiquer que le PFU 
 Le tableau ci-dessous synthétise les revenus du capital impactés par l’article 11 du présent projet de loi de finances.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 <!-- tableau id=p047-t087 pages=47-48 -->
 - **Titre** : LES REVENUS DU CAPITAL IMPACTÉS PAR LA MISE EN PLACE DU PFU
@@ -1423,7 +1393,6 @@ Le tableau ci-dessous synthétise les revenus du capital impactés par l’artic
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 L’ensemble des revenus du capital soumis au PFU, selon les modalités décrites ci-dessus, ne seront donc plus éligibles à la déductibilité de la CSG, sauf dans le cas où le contribuable opte pour leur imposition au barème de l’IR.
 
@@ -1444,7 +1413,6 @@ Dès lors qu’ils sont imposés au barème de l’impôt sur le revenu (soit de
 - les rentes viagères constituées à titre onéreux ;
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 - les revenus de capitaux mobiliers ;
 
@@ -1469,7 +1437,6 @@ Paradoxalement, ce gain d’acquisition, pourtant qualifié d’avantage salaria
 Pour l’ensemble de ces gains, le présent article prévoit que la CSG sera déductible à hauteur du rapport entre le montant soumis à l’impôt sur le revenu (après les abattements mentionnés ci-dessus) et le montant soumis à la CSG.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Exemple
 
@@ -1500,7 +1467,6 @@ La hausse de CSG déductible a été décomposée en plusieurs sous-assiettes, �
 (1) L’évaluation préalable de l’article 7 du projet de loi de financement pour la sécurité sociale pour 2018 évalue toutefois le gain en recettes pour la CSG à 22,5 milliards d’euros en 2018, soit 400 millions d’euros de moins. (2) Le taux marginal d’imposition moyen pour les revenus de remplacement est celui des foyers fiscaux déclarant des revenus de remplacement concernés par la hausse de CSG, et non l’ensemble des foyers fiscaux percevant des revenus de remplacement.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 VENTILATION DES RECETTES SUPPLÉMENTAIRES DE CSG
 
@@ -1536,7 +1502,6 @@ PERTES DE RECETTES DE L’ORDRE DE 600 MILLIONS D’EUROS EN 2019 ET UNE HAUSSE 
 - En l’absence de réponses du Gouvernement au questionnaire du Rapporteur général sur les effets consolidés de la réforme, tant au titre de la déductibilité de la CSG que des allégements de cotisations, sur l’effet « retour » pour l’impôt sur le revenu, il est possible de procéder à une évaluation sommaire, sur la base des informations disponibles :
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 - les allégements de cotisations salariales maladie et chômage représentent de l’ordre de 14,1 milliards d’euros en 2018 et de 18,5 milliards d’euros en 2019 (sous l’effet de la suppression progressive de la cotisation chômage, qui ne joue à plein qu’à compter de 2019), pour les salariés du secteur privé ;
 
@@ -1559,7 +1524,6 @@ In fine, la diminution des recettes d’impôt sur le revenu résultant de la ba
 (1) S’ils se traduisent, selon les chiffres de l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale pour 2018, par un gain de pouvoir d’achat de 180 millions d’euros, les chiffres disponibles (soit 2,1 milliards d’euros de recettes supplémentaires de CSG figurant dans le tableau de l’évaluation préalable du présent article et 2,1 milliards d’euros d’allégements de cotisations mentionnés dans l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale pour 2018) ne permettent pas de le déceler.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 <!-- tableau id=p053-t098 pages=53 -->
 - **Titre** : EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2019
@@ -1583,7 +1547,6 @@ In fine, la diminution des recettes d’impôt sur le revenu résultant de la ba
 De ce fait, l’effet « retour » au titre de l’impôt sur le revenu en 2020 devrait être positif, avec environ 160 millions d’euros de recettes supplémentaires.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 <!-- tableau id=p054-t098 pages=54 -->
 - **Titre** : EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2020
@@ -1609,7 +1572,6 @@ De ce fait, l’effet « retour » au titre de l’impôt sur le revenu en 2020 
 * *     *
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Article 39 Prorogation d’un an de la réduction d’impôt sur le revenu en faveur
 
@@ -1640,7 +1602,6 @@ Elle a également adopté un amendement du Rapporteur général destiné à assu
 Enfin, ont été adoptés deux amendements du Rapporteur général, l’un demandant la remise d’un rapport sur le zonage géographique établi pour l’application du dispositif « Pinel », l’autre avançant la date de remise du rapport d’évaluation de cet avantage fiscal au 1er septembre 2019, au lieu du 31 décembre 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 I.  L’ÉTAT DU DROIT : UN DISPOSITIF DE SOUTIEN FISCAL EN FAVEUR DE
 
@@ -1663,7 +1624,6 @@ Le dispositif « Besson » a remplacé le « Périssol » à l’été 1999. Out
 (1) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, article 80. (2) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 5.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 En 2003, le « Robien » s’est substitué au « Besson » en atténuant les contraintes pour les investisseurs, par la suppression du plafond de ressources pour les locataires et la hausse des plafonds de loyers, pour les situer au niveau du marché. Un nouveau découpage en trois zones (A, B et C) a également été élaboré pour mieux prendre en compte la réalité des tensions des marchés locatifs locaux. Le 1er septembre 2006, ce zonage a d’ailleurs été revu afin de limiter les constructions dans les secteurs de moindre tension, alors même que certains investissements peu viables économiquement, et peu utiles pour le marché locatif, avaient été favorisés par le « Robien » dans sa première version. Une subdivision de la zone B a été mise en place pour créer une zone B2 avec un plafond de loyer inférieur ; en outre, le plafond de loyer de la zone C a été diminué. Le dispositif avec ces nouvelles caractéristiques a alors été dénommé « Robien recentré ».
 
@@ -1680,7 +1640,6 @@ La réduction d’impôt s’applique aux contribuables domiciliés fiscalement 
 - Les investissements éligibles à la réduction d’impôt sont les logements acquis ou construits entre le 1er janvier 2013 et le 31 décembre 2017 qui appartiennent à l’une des catégories suivantes :
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 <!-- tableau id=p058-t087 pages=58 -->
 - **Titre** : TABLEAU RÉCAPITULATIF DES LOGEMENTS OUVRANT DROIT À LA RÉDUCTION D’IMPÔT
@@ -1706,7 +1665,6 @@ Afin de favoriser le développement de ces SCPI, en les rendant plus attractives
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Un classement des communes au sein des cinq zones A bis, A, B1, B2 et C (1) est prévu par un arrêté des ministres chargés du logement et du budget. Le zonage géographique actuel résulte d’un arrêté du 1er août 2014 (2), applicable depuis le 1er octobre 2014 et non modifié depuis.
 
@@ -1725,7 +1683,6 @@ D’ENGAGEMENT DE LOCATION
 - Dans le cadre de la réduction d’impôt « Duflot », telle qu’issue de la loi de finances pour 2013, les logements devaient être loués nus à usage d’habitation principale pendant une durée minimale de neuf ans et ce, dans un délai de douze mois après la date d’achèvement de l’immeuble ou de son acquisition par le contribuable si celle-ci était postérieure. Le taux de la réduction d’impôt était fixé à 18 %, tandis que son montant était réparti de manière égale (soit 2 % par an) sur (1) La zone A bis regroupant les marchés locatifs les plus tendus et la zone C les marchés détendus. (2) Arrêté du 1er août 2014 pris en application de l’article R. 304-1 du code de la construction et de l’habitation.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 neuf années à compter de l’année d’achèvement du logement ou de l’année de son acquisition si elle était postérieure.
 
@@ -1749,7 +1706,6 @@ Enfin, s’agissant des investissements locatifs réalisés outre-mer, le taux d
 - Le taux de la réduction d’impôt s’applique au prix de revient d’au plus deux logements, retenu dans la limite d’un plafond par mètre carré de surface habitable, fixé à 5 500 euros, afin de limiter l’effet inflationniste de la réduction d’impôt sur les prix de l’immobilier dans les zones les plus tendues.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Le montant total des dépenses retenues pour l’application de la réduction d’impôt au titre de l’acquisition ou de la construction d’au plus deux logements et de la souscription de titres, ne peut excéder globalement 300 000 euros par contribuable pour une même année d’imposition.
 
@@ -1774,7 +1730,6 @@ Les ressources des locataires ne doivent pas être supérieures à des plafonds 
 (1) Soit respectivement les réductions d’impôt accordées au titre d’investissements dans le logement, au titre d’investissements productifs et au titre d’investissements dans le logement social.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 - L’article 5 de la loi de finances pour 2015 a levé l’interdiction pour le contribuable de louer le bien ouvrant droit à l’avantage fiscal à un ascendant ou un descendant, et ce pour les investissements réalisés à compter du 1er janvier 2015.
 
@@ -1833,7 +1788,6 @@ Source : chiffres de l’observatoire de l’immobilier de la FPI.
 [^10]: 10 000
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Le nombre de ventes nettes a crû de 14,4 % entre 2013 et 2014, de près de 44 % entre 2014 et 2015, et de près de 24 % entre 2015 et 2016. Les deux premiers trimestres de 2017 traduisent un maintien du niveau des ventes au niveau constaté en 2016.
 
@@ -1865,7 +1819,6 @@ De ce fait, les pertes de recettes se cumulent d’une année sur l’autre, ce 
 Il convient de noter qu’il peut exister un décalage entre l’année d’engagement de l’investissement, selon les modalités d’acquisition du logement neuf ou ancien à réhabiliter, et l’année d’imputation de la réduction d’impôt, ce qui explique que les effets du dispositif « Pinel » ne s’achèvent pas en 2030 (soit douze ans à partir de 2018), mais en 2032.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 À titre d’exemple, un contribuable ayant acquis un logement en l’état futur d’achèvement en décembre 2017 bénéficiera de la réduction d’impôt au titre de l’année où le logement est achevé. Si le logement est achevé en février 2020, par exemple (soit dans la limite du délai de trente mois), le contribuable bénéficiera de la réduction d’impôt à compter de 2021 (au titre de l’imposition des revenus de 2020) ; s’il opte pour un engagement de location de douze années, la dépense fiscale afférente à cet investissement s’échelonnera jusqu’en 2032.
 
@@ -1899,7 +1852,6 @@ Par ailleurs, l’incidence sur le budget de l’État de ces différentes mesur
 (1) ZRR : zones de revitalisation rurale. Source : Évaluations des voies et moyens, tome II, annexées aux projets de loi de finances.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 III.  LE DROIT PROPOSÉ : LA PROROGATION DU DISPOSITIF POUR
 
@@ -1928,7 +1880,6 @@ Dans son rapport sur la situation et les perspectives des finances publiques pub
 Il apparaît donc utile de prévoir un travail d’évaluation et d’analyse sur le sujet, alors même que la prorogation de l’avantage fiscal porte sur une durée non négligeable, soit quatre années, et que ses incidences budgétaires vont s’étaler jusqu’en 2036.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 B.  LE RECENTRAGE DE L’AVANTAGE FISCAL SUR LES ZONES
 
@@ -2141,7 +2092,6 @@ onne, Béz
 Le Mans,
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Troyes, La Roche-sur-Yon…), des communes de la grande couronne autour de Paris non situées en zone A bis, A et B1, ainsi que les communes de Corse non situées en zones A ou B1.
 
@@ -2175,7 +2125,6 @@ Aux termes de l’article R. 304-1 du CCH, l’arrêté établissant le classeme
 En effet, les dispositions prévoyant que les logements situés dans les zones B2 et C peuvent être éligibles à l’avantage fiscal, dès lors qu’ils se trouvent dans des communes ayant fait l’objet d’un agrément du représentant de l’État dans la région après avis (conforme dans le cas de la zone C, simple dans le cas de la zone B2) du comité régional de l’habitat et de l’hébergement, sont supprimées (b du 1° du I). Cette suppression emporte une coordination à l’article 279-0 bis A relatif à l’application du taux réduit de TVA (2° du I).
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 L’objectif de cette mesure est de recentrer le bénéfice de l’avantage fiscal sur les zones les plus tendues : l’évaluation préalable relève à cet égard que « dès lors que la reprise du marché immobilier est avérée, notamment en matière de relance de la construction de logements neufs, la question de la pertinence du soutien fiscal pour les zones du territoire ne présentant pas une tension importante sur le marché locatif doit être posée, notamment au regard du coût budgétaire croissant du dispositif ʺ Pinel ʺ ».
 
@@ -2197,7 +2146,6 @@ Néanmoins, le Rapporteur général estime qu’il serait nécessaire de prévoi
 (1) Rapport public thématique de la Cour des comptes sur le logement en Île-de-France, avril 2015.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 S’agissant des communes relevant de la zone C, le décret relatif à l’agrément et au classement de ces communes est paru le 4 mai 2017 ; au 26 septembre 2017, 16 communes de la zone C faisaient l’objet d’un agrément (1). La portée effective de l’élargissement du dispositif « Pinel » à la zone C réalisé par la loi de finances pour 2017 pourrait donc s’avérer très limitée, compte tenu des délais restreints pour la réalisation des investissements – l’extension à la zone C ne s’appliquant que pour l’année 2017, et pour les logements réalisés à compter de l’entrée en vigueur d’un agrément. Cet état de fait ne semble pas satisfaisant, et il serait utile de prévoir des dispositions spécifiques permettant aux communes de zone C qui viennent d’obtenir un agrément de bénéficier effectivement du dispositif « Pinel ».
 
@@ -2228,7 +2176,6 @@ Les informations figurant dans ce tableau montrent également qu’une part pré
 Bretagne, Guichen, Janzé, Liffré, Melesse, Montauban-de-Bretagne, Montfort-sur-Meu, Vitré, Aizenay, Le Poiré-sur-Vie.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 zones l’éligibilité des acquisitions de logements réalisées avant le 31 mars 2018, sous réserve que le contribuable puisse justifier :
 
@@ -2253,7 +2200,6 @@ Ce chiffre est proche de celui constaté pour l’année 2015, pour laquelle le 
 (1)  Le coût brut est évalué à 7,4 milliards d’euros, et le coût net est ramené à 6,9 milliards d’euros, une fois prise en compte la partie de la réduction d’impôt qui ne pourra être imputée sur l’impôt, du fait du plafonnement des niches pour l’essentiel.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 31 000 euros par logement. Cette estimation est également cohérente avec le montant moyen des investissements, soit environ 175 000 euros, auquel s’appliquerait une réduction d’impôt de 18 % (en retenant un engagement de location de neuf années).
 
@@ -2274,7 +2220,6 @@ Ce chiffre est proche de celui constaté pour l’année 2015, pour laquelle le 
 Ainsi, la réduction d’impôt « Pinel » devrait occasionner des pertes de recettes de 1,3 milliard d’euros en 2022 ; son coût devrait croître jusqu’en 2024-2025, pour diminuer ensuite.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 PROJECTION DE LA DÉPENSE FISCALE ASSOCIÉE AU DUFLOT-PINEL À PARTIR DE 2014
 
@@ -2307,7 +2252,6 @@ M. le Rapporteur général. Il s’agit tout simplement de prévoir l’éligibi
 ## M. Charles de Courson. Très bon amendement !
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 M. Pierre Cordier. Pourriez-vous nous donner la liste des communes concernées ?
 
@@ -2330,7 +2274,6 @@ M. le Rapporteur général. Adoptons cet amendement aujourd’hui, et réfléchi
 Mme Sylvia Pinel. Le lissage proposé par notre Rapporteur général me paraît intéressant. En revanche, ce qui est prévu pour la zone B1 me paraît contrevenir au souci de simplicité, de lisibilité et d’efficacité du dispositif. Pourquoi redemander un agrément alors que la cartographie a été refaite en 2014 ? Je peux comprendre que l’on veuille revoir une cartographie dont le terme est d’ailleurs l’année 2017, mais redemander des agréments, quand on sait à quel point la procédure peut parfois être complexe et longue… Cela ne me paraît propice à une véritable relance de la construction.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 M. le Rapporteur général. J’ai effectivement demandé que l’on revoie le zonage, parce que c’est parfois un peu incohérent, et c’est à l’aune de ce que nous ferons en la matière que je pourrai peut-être vous répondre plus précisément, chère collègue. Actuellement, des villes de 100 000 habitants sont en zone C, des communes rurales de 120 habitants sont en zone B2 – j’en connais au moins une. Il arrive que la commune-centre soit dans une zone et les communes limitrophes dans une autre, alors que, non loin de là, une agglomération soit tout entière dans la même zone. Je sais bien que la cartographie repose sur le caractère plus ou moins tendu de la zone, mais je peux difficilement comprendre qu’une zone rurale soit en zone B2 et une ville de 100 000 habitants en zone C. Je demande donc un rapport complet sur la question.
 
@@ -2351,7 +2294,6 @@ M. le Rapporteur général. L’amendement II-CF712, que nous venons d’adopter
 M. Bertrand Sorre. L’amendement II-CF677 vise à maintenir le dispositif en zone B2. Je peux en témoigner en tant qu’ancien maire d’une petite commune littorale en zone B2 : les effets du dispositif y sont tout à fait palpables, puisqu’il permet un équilibre générationnel et social. Cela se fait particulièrement sentir dans les écoles de ces territoires à la population vieillissante.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 M. le Rapporteur général. Une commune qui dispose de l’agrément continuera de bénéficier des effets de celui-ci, cher collègue.
 
@@ -2374,7 +2316,6 @@ Puis elle étudie, en discussion commune, les amendements II-CF511, II-CF512 et 
 M. Jean-Paul Mattei. L’amendement II-CF511 vise à ne pas exclure du dispositif les communes qui font l’objet d’un programme de rénovation urbaine. Les amendements II-CF512 et II-CF514 visent à préserver les mesures liées à l’investissement locatif dans les quartiers prioritaires situés en zone B2. Ne créons pas des séparations au sein de programmes éligibles pour des raisons de date. Cela peut être préjudiciable à la construction, car nuisible à la sécurité juridique.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 M. le Rapporteur général. Toutes les communes qui ont obtenu l’agrément en zone B2 continueront à bénéficier du dispositif. Il n’y a pas, en revanche, de nouveau dispositif, et il est vrai que je demande également, par voie d’amendement, que l’on réexamine la question du zonage avant le 1er septembre 2018, pour que nous en ayons une vision claire au moment d’aborder le projet de loi de finances pour 2019.
 
@@ -2399,7 +2340,6 @@ Puis, elle examine l’amendement II-CF515 de M. Jean-Paul Mattei.
 M. Jean-Paul Mattei. Je trouve ridicule d’exclure des territoires ruraux du dispositif « Pinel ». Certes, ils ne sont pas forcément en zone tendue, mais la constructibilité y connaît d’autres limites, tels les schémas de cohérence territoriale (SCoT). Il n’y a donc pas de risque d’appel d’air. Je propose donc que les communes de moins de 5 000 habitants en zone B2 soient éligibles au dispositif « Pinel », afin de favoriser la rénovation des bourgs ruraux.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 M. le Rapporteur général. Notre logique consiste plutôt à demander un rapport qui nous permette d’appréhender globalement les problèmes relatifs à ces zones. Je suis donc défavorable à cet amendement. Je le répète, le problème est beaucoup plus compliqué : il y a des communes de 100 000 habitants en zone C.
 
@@ -2420,7 +2360,6 @@ M. le Rapporteur général. L’amendement que je vais défendre tout à l’heu
 Mme Véronique Louwagie. Au vu de toutes ces situations problématiques, ne vaudrait-il pas mieux demander au Gouvernement qu’il revoie l’ensemble du zonage et qu’il reporte cet article 39 qui, s’il est maintenu, ne va faire qu’accroître les inégalités.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 M. le Rapporteur général. C’est en effet une question qui mérite d’être posée, et je pense que mon amendement relatif à l’ensemble du zonage permettra de disposer d’une vision plus cohérente et plus globale du zonage pour le prochain projet de loi de finances.
 
@@ -2453,7 +2392,6 @@ M. le Rapporteur général. Il s’agit d’avancer de quatre mois la date de re
 Puis elle adopte l’article 39 modifié.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 * *     *
 
@@ -2478,7 +2416,6 @@ M. Jean-Paul Mattei. Il convient de reconduire le dispositif d’encouragement �
 L’amendement II-CF480, quant à lui, propose que le dispositif ne soit plus limité aux parcelles de plus de 4 hectares. Il s’agit d’améliorer ce dispositif d’investissement en faveur des forêts, lesquelles ont toute leur importance dans le développement durable.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 M. Vincent Ledoux. L’amendement II-CF450 vise à proroger le dispositif d’encouragement à l’investissement en forêt et à doubler les plafonds de dépenses éligibles.
 
@@ -2509,7 +2446,6 @@ L’amendement II-CF502 est un amendement de repli, qui ne comporte pas de modif
 M. le Rapporteur général. Vous soulevez un problème important pour les territoires ultramarins. Je suis favorable à la prorogation du dispositif, mais non à la majoration du taux. Je donne donc un avis défavorable à l’amendement II-CF501 mais favorable à l’amendement II-CF502.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 L’amendement II-CF501 est retiré.
 
@@ -2542,7 +2478,6 @@ M. Mohamed Laqhila. Il s’agit de proroger le dispositif d’aide fiscale à l�
 M. le Rapporteur général. Compte tenu de ce qu’ont subi récemment les départements et territoires d’outre-mer, j’émets un avis favorable à cet amendement, sous réserve que sa rédaction soit modifiée à la marge d’ici la séance.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 ## La commission adopte l’amendement (amendement n° II-1491).
 
@@ -2567,7 +2502,6 @@ Quant à l’amendement défendu par Mme de Montchalin, beaucoup plus raisonnabl
 Mme Véronique Louwagie. Il est tout à fait contre-productif de relever le taux de réduction de l’impôt sans toucher au plafond, ainsi que le propose l’amendement de Mme de Montchalin. En effet, avec un taux de 30 %, un contribuable, s’il veut bénéficier du plafond de 10 000 euros de réduction, n’aura pas besoin d’investir plus de 33 000 euros, au lieu de 55 000 euros avec un taux de 18 %. Cette mesure n’a donc en réalité aucun effet incitatif pour les contribuables qui souhaiteraient investir dans les PME.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Mme Valérie Rabault. Il me semble que nous nous étions mis d’accord sur le fait de ne plus adopter d’amendements sans que leur coût prévisionnel ait été chiffré. Je m’étonne donc que Mme de Montchalin n’ait pas chiffré le sien. D’ailleurs, la plupart des amendements de la liasse ne sont pas chiffrés. Il semble donc que nous sommes retournés dans l’« ancien monde », prêts à voter les yeux fermés sans que personne y trouve à redire.
 
@@ -2582,7 +2516,6 @@ Je pense donc qu’un dispositif d’une durée de cinq ans avec un taux de 30 %
 M. Laurent Saint-Martin. Monsieur de Courson, je vous renvoie à la philosophie qui préside à ces mesures. Notre idée n’est pas de remplacer un dispositif de défiscalisation par un autre, mais de procéder à un tuilage, le temps que nous ayons élaboré, avec tous les acteurs financiers, dans la banque et les assurances, de nouveaux dispositifs et de nouveaux produits favorables à l’investissement en fonds propres des entreprises et que l’ensemble de la tuyauterie soit en place. Cela ne peut donc être qu’une mesure temporaire – qui, contrairement à ce que dit Valérie Rabault, a été chiffrée à 350 millions d’euros –, et cinq ans ne se justifient pas plus qu’un an.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Par ailleurs, il ne s’agit pas d’opposer les investisseurs et les entreprises, puisque nous favorisons directement les entreprises en facilitant leur financement en fonds propres, ce qui n’a rien à voir avec un cadeau fiscal. En renforçant les fonds propres des entreprises, nous leur permettrons d’investir et d’embaucher.
 
@@ -2599,7 +2532,6 @@ Dans ce cas précis, j’entends vos remarques sur le plafond mais nous avons pr
 M. François Pupponi. J’en viens à me demander si nous sommes dirigés par un gouvernement ou par une entreprise de plomberie, puisqu’on nous parle de tuyauterie… Pour reprendre l’exemple des aides personnalisées au logement (APL), là où vous attendiez 1,5 milliard d’euros d’économies, vous n’en réaliserez que 800 millions, puisque le dispositif ne sera applicable qu’en juin. Vous mettez donc en effet en œuvre tout un système de tuyauterie pour rentrer dans vos frais, ce qui montre en vérité que tout ceci n’est pas bien préparé. On parle quand même ici d’un amendement à 350 millions d’euros…
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Mme Valérie Rabault. Si l’on fait la somme de tous les amendements qu’a fait adopter la majorité, on atteint le milliard d’euros, et je souhaiterais que chaque amendement proposé soit chiffré noir sur blanc.
 
@@ -2614,7 +2546,6 @@ M. Éric Coquerel. L’idée de rustine me plaît, mais c’est aussi l’aveu d
 M. Stanislas Guerini. Je veux réagir sur deux points en réponse aux propos de Valérie Rabault. Le coût de 350 millions d’euros que vous évoquez n’est pas le bon. Le coût doit être calculé déduction faite du report naturel de l’ISF-PME vers l’« IR-PME ».
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 Par ailleurs, vous opposez les montants de diminution du taux d’IS pour certaines PME et le fait de favoriser les investissements dans les PME. Nos visions sont fondamentalement différentes : vous voulez moins taxer les bénéfices de ces PME. Mais, avant de faire des bénéfices qu’on puisse taxer, il faut produire ses bénéfices ! Pour cela il faut que l’on puisse investir dans les PME, pour qu’elles puissent innover, s’agrandir, conquérir des marchés à l’international, créer de nouveaux produits. Notre projet permettra en réalité d’augmenter la base taxable de bénéfice. Il ne faut pas opposer les investisseurs et les PME : les investisseurs permettent aux PME de renforcer leurs fonds propres et de réussir.
 
@@ -2633,7 +2564,6 @@ S’agissant du plafond, nous avons fait un choix assumé, celui de ne pas pilot
 M. le président Éric Woerth. Enfin, il s’agit surtout qu’il y ait des flux d’investissements. Il faut se placer du côté de l’entreprise, pas de celui-ci qui investit.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Mme Amélie de Montchalin. Je suis d’accord. Si vous souhaitez accroître le coût de cette mesure pour nos finances publiques, la séance publique sera le bon endroit pour en parler.
 
@@ -2662,7 +2592,6 @@ La commission rejette l’amendement.
 * *     *
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Article additionnel après l’article 39 Prorogation d’une année de la réduction d’impôt « Censi-Bouvard »
 
@@ -2681,7 +2610,6 @@ M. le Rapporteur général. Ces amendements recouvrent deux problématiques. La 
 D’autre part, si le « Censi-Bouvard » a été réorienté de la construction neuve de résidences de tourisme vers leur réhabilitation, c’est parce que des friches touristiques commençaient à se développer dans beaucoup de zones touristiques, sans qu’aucun dispositif ne finance la réhabilitation de ces immeubles. Nous avions eu l’occasion de le souligner lors des débats sur le deuxième volet de la loi du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne. Je suis défavorable à la réouverture du débat pour les résidences de tourisme neuves. En revanche, je suis favorable, je le répète, à la prorogation du dispositif d’un an pour les résidences étudiantes et pour les personnes âgées, de façon à disposer d’un bilan et savoir quoi faire à l’issue de ce bilan.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 M. Charles de Courson. Il faudrait alors sous-amender votre amendement pour préciser qu’on demande une évaluation. Pour ce dispositif, comme beaucoup d’autres, il faut savoir à qui bénéficie l’avantage fiscal. Bénéficie-t-il aux promoteurs, à l’acquéreur, ou aux deux ? Notre évaluation des dispositifs applicables dans les départements et territoires d’outre-mer soulignait que 7 % à 8 % des gains allaient aux intermédiaires qui montaient les produits de défiscalisation et que 25 % à 30 % partaient dans le « sur-prix ». Les bénéficiaires finaux ne touchaient donc que d’une moitié de l’avantage. Cela pose le problème de l’efficacité de ces mesures, qu’il convient d’évaluer.
 
@@ -2704,7 +2632,6 @@ Mon amendement prévoit une incitation fiscale pour favoriser la rénovation. Il
 M. le Rapporteur général. Le dispositif « Censi-Bouvard réhabilitation », dont je viens de parler, a été adopté à la quasi-unanimité du Parlement. Il s’applique non seulement en montagne, mais également dans toutes les zones concernées, car un dispositif de ce type ne peut pas être réservé à la montagne. Votre dispositif est plus large et plus favorable. Je propose qu’on en reste à la réduction d’impôt que nous avons votée en loi de finances pour 2017, car votre amendement serait quelque peu coûteux. Je ne voudrais pas que l’on retombe dans les écueils du dispositif « Censi-Bouvard neuf ».
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 La commission rejette l’amendement.
 
@@ -2733,7 +2660,6 @@ La commission examine, en discussion commune, l’amendement II-CF709 du rapport
 M. le Rapporteur général. Je vous rappelle que notre commission a adopté un amendement de tuilage concernant la sortie de certaines dépenses du crédit d’impôt pour la transition énergétique (CITE), rédigé par M. Jean-Noël Barrot. Cet amendement avait été adopté à la quasi-unanimité de notre commission. Entre-temps, le Gouvernement a reporté le dispositif en seconde partie du présent projet de loi de finances. Je vous propose donc de reprendre les dispositions prévues par l’amendement déposé par notre collègue M. Barrot.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 Mme Véronique Louwagie. Notre amendement vise à maintenir le CITE dans son format actuel.
 
@@ -2762,7 +2688,6 @@ Le dispositif que nous proposons consiste à conserver la suppression du décala
 M. le Rapporteur général. Votre amendement comporte plusieurs éléments, qui ont fait l’objet d’analyses dans les rapports remis en octobre dernier par l’IGF. C’est d’ailleurs la raison pour laquelle le Gouvernement va sans doute rouvrir, dans le cadre du projet de loi de finances rectificative, la discussion sur certains éléments contenus dans ce rapport. Je vous propose de retirer votre amendement et de redéposer lors de l’examen du collectif de fin d’année pour sa partie évoquée dans les rapports de l’IGF.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 M. le président Éric Woerth. Depuis l’année dernière, on me propose de le retirer pour le déposer sur le texte suivant ! Le gouvernement socialiste avait fait la même chose. Mais mon amendement est une véritable alternative à ce prélèvement à la source, à la charge des entreprises.
 
@@ -2777,7 +2702,6 @@ Mme Cendra Motin. Après la lecture du très intéressant rapport que nous a rem
 M. le président Éric Woerth. Ce n’est pas uniquement une affaire de charges, mais aussi de net à payer, de confidentialité, de conjugalisation. Cela signifie aussi un risque de pression sur les salaires. Le danger, plus généralement, est que cela conduise le salarié à considérer que son travail est net d’impôts. Or je pense, au contraire, que le travail doit être non net d’impôts, et que l’impôt doit être réglé après, sans quoi, un jour, nos factures d’électricité seront-elles aussi prélevées à la source.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Mme Cendra Motin. Le taux d’imposition d’une personne ne dit absolument rien de sa situation fiscale. Certaines personnes, certains couples, ont des propriétés, ou beaucoup d’enfants, et un taux d’imposition identique à celui d’un célibataire sans enfant. Derrière les taux de prélèvement, les réalités sont très diverses et ne donnent à l’employeur aucune indication dont elle ne dispose déjà. La situation familiale des salariés est connue, pas celle relative à ses propriétés.
 
@@ -2796,7 +2720,6 @@ Mme Amélie de Montchalin. Un peu compliquée sans doute, mais on ne peut pas pa
 Mme Stella Dupont. Ces débats me font parfois sourire. C’est un procès d’intention qui nous est fait. Nous n’étions pas prêts, tout le monde le sait : inutile de se raconter des histoires.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 M. le président Éric Woerth. Lorsque le précédent gouvernement a voulu instaurer le prélèvement à la source, l’administration fiscale nous assurait que tout était prêt. Les mêmes fonctionnaires nous ont dit le contraire, assis aux mêmes places, quelques mois après. Il y a donc une place laissée à l’interprétation...
 
@@ -2821,7 +2744,6 @@ La commission rejette l’amendement.
 Puis elle examine l’amendement II-CF30 de M. Marc Le Fur.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 M. Marc Le Fur. Je voudrais alerter nos collègues, et en particulier nos nouveaux collègues puisque ce débat a eu lieu sous la législature précédente.
 
@@ -2848,7 +2770,6 @@ La commission examine, en discussion commune, les amendements II-CF34, II-CF375,
 M. Marc Le Fur. Ces amendements portent sur le taux neutre, imaginé par le gouvernement précédent pour remédier aux problèmes de confidentialité.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Imaginons une secrétaire dont les revenus sont modestes, mais dont le conjoint a des revenus très élevés. Ou l’inverse ! Son taux d’impôt sera très conséquent, et connu de l’employeur. C’est pourquoi le Gouvernement a imaginé un taux neutre, mais celui-ci est si difficile d’accès et si défavorable au contribuable que personne n’aura intérêt à l’utiliser.
 
@@ -2877,7 +2798,6 @@ Mme Véronique Louwagie. De quelle manière pourraient-ils déduire leurs frais 
 M. le Rapporteur général. Je pense que c’est possible, mais je vérifierai.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 Mme Cendra Motin. En tant qu’ancienne indépendante, je confirme que l’on peut déduire ces frais. J’ajoute que les frais de gestion et d’édition des tickets-restaurant, notamment sur carte à puce, sont si élevés qu’un indépendant n’y trouverait aucun intérêt.
 
@@ -2904,7 +2824,6 @@ J’appelle l’attention de nos collègues sur le fait qu’au 1er janvier 2018
 M. le Rapporteur général. Avis défavorable, pour les raisons évoquées tout à l’heure : nous en débattrons dans le cadre du prochain projet de loi de finances rectificative. Par ailleurs, certains de ces amendements, monsieur Le Fur, ont déjà été adoptés l’an dernier. C’est le cas, en particulier, des amendements II-CF43 et II-CF44. Je vous invite donc à déposer des amendements complémentaires de ce qui a été adopté, plutôt que des amendements redondants.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 La commission rejette successivement ces amendements.
 
@@ -2941,7 +2860,6 @@ M. Marc Le Fur. L’adjectif « surérogatoire » ne nous est pas encore familie
 C’est de la vie quotidienne de nos compatriotes que nous parlons.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Suivant l’avis défavorable du Rapporteur général, la commission rejette successivement ces amendements.
 
@@ -2974,7 +2892,6 @@ La commission rejette successivement ces amendements.
 * *     *
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Article additionnel après l’article 39 Prorogation de trois ans des exonérations applicables
 
@@ -2999,7 +2916,6 @@ La commission adopte successivement le sous-amendement II-CF730 et l’amendemen
 * *     *
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Article 40 Prorogation et réforme du prêt à taux zéro (PTZ)
 
@@ -3028,7 +2944,6 @@ La loi du 7 octobre 2016 pour une République numérique a mis en place au 1er j
 La loi de finances rectificative pour 2016 a rendu éligible aux PTZ l’accès à la propriété dans le cadre d’un bail réel solidaire.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Principaux amendements adoptés par la commission des finances
 
@@ -3055,7 +2970,6 @@ L’effort financier consenti dans ce cadre par les établissements de crédits 
 (1) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, article 90. (2) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 107.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Prévu initialement pour être émis du 1er janvier 2011 au 31 décembre 2014, le PTZ a été maintenu pour trois années supplémentaires par la loi de finances pour 2015 (1) dans le cadre du plan de relance de la construction de logements du précédent Gouvernement. Dans l’état du droit, le dispositif doit prendre fin au 31 décembre 2017.
 
@@ -3074,7 +2988,6 @@ La condition de performance énergétique pour les logements neufs a été par l
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (2) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, article 90. (3) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, article 86. (4) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 59.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 - connaître un niveau de vacance du parc de logements au moins supérieur à la moyenne nationale, fixé à 8 % par décret ;
 
@@ -3089,7 +3002,6 @@ Dans la perspective, d’une part, de simplifier les critères d’éligibilité
 (1) Pour l’achat d’une maison de 250 000 euros, le montant des travaux pour être éligible au PTZ pour les logements anciens doit s’élever au minimum à 83 334 euros. (2) Arrêté du 30 décembre 2014 relatif au champ d’application géographique des prêts ne portant pas intérêt consentis pour financer des opérations de primo-accession dans l’ancien sous conditions de travaux. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 107.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 <!-- tableau id=p106-t087 pages=106 -->
 - **Titre** : ÉVOLUTION DES OPÉRATIONS ÉLIGIBLES AU PTZ
@@ -3125,7 +3037,6 @@ Enfin, deux cas particuliers doivent être abordés : le PTZ permet également d
 (1) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 dispositifs particuliers d’accession à un logement, neuf comme ancien, pour les ménages aux revenus modestes et intermédiaires :
 
@@ -3148,7 +3059,6 @@ Toutefois, l’article L. 31-10-3 du CCH précise que cette condition de primo-a
 Depuis la loi de finances pour 2012, le PTZ est accordé sous conditions de ressources, en fonction de la composition du ménage et de la localisation géographique du logement. L’article L. 31-10-3 du CCH dispose que le montant total des ressources, c’est-à-dire l’ensemble des ressources des personnes (1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 destinées à occuper à titre de résidence principale le logement, divisé par le coefficient familial, doit être inférieur à un plafond fixé par décret, en fonction de la localisation du logement. Le coefficient familial est déterminé en fonction du nombre de personnes destinées à occuper le logement.
 
@@ -3178,7 +3088,6 @@ La loi prévoit enfin que le plafond de ressources fixé pour bénéficier du PT
 (1) L’article 59 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015 a augmenté le revenu plancher en diminuant ce dénominateur de dix à neuf. (2) L’article 107 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 a augmenté le plafond de 36 000 euros à 37 000 euros.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 PLAFONDS DE RESSOURCES PAR ZONE GÉOGRAPHIQUE ET PAR COMPOSITION DU
 
@@ -3221,7 +3130,6 @@ Zone C : reste du territoire.
 L’article L. 31-10-8 du CCH dispose que « le montant du prêt est égal à une quotité du coût total de l’opération retenu dans la limite d’un plafond. Il ne peut excéder le montant du ou des autres prêts, d’une durée au moins égale à deux ans, concourant au financement de la même opération ». Le montant du PTZ dépend donc d’une quotité (un pourcentage) appliquée au coût total de l’opération, dans la limite d’un plafond.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 Le coût total de l’opération pris en compte pour le calcul du montant du prêt est plafonné en fonction de la localisation du logement et de la composition du ménage. La loi précise que le plafond retenu ne peut être supérieur à 156 000 euros ni inférieur à 79 000 euros pour une personne seule, et fait l’objet pour les ménages d’une déclinaison en fonction du coefficient familial déjà mentionné pour la détermination du plafond des ressources de l’emprunteur.
 
@@ -3255,7 +3163,6 @@ Le décret du 29 décembre 2015 (2) modifiant l’article R. 31-10-9 du CCH pré
 (1) Décret n° 2015-1813 du 29 décembre 2015 relatif aux prêts ne portant pas intérêt consentis pour financer la primo-accession à la propriété. (2) Idem.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 À titre d’exemple, un couple éligible au PTZ pour un logement neuf situé en zone C dans le cadre d’une opération de 160 000 euros, peut bénéficier d’un PTZ pour un montant maximal de 56 000 euros (40 % du plafond de 140 000 euros).
 
@@ -3289,7 +3196,6 @@ PLAFONDS DE REVENUS POUR UNE PERSONNE PERMETTANT DE DÉTERMINER
 L’appartenance à l’une des tranches mentionnées ci-dessus est déterminée pour les ménages de plus d’une personne par la correspondance entre, d’une part, les limites de tranche et, d’autre part, le montant total des ressources divisé par le coefficient familial présenté précédemment.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Une fois l’appartenance à une tranche déterminée, la fraction du prêt faisant l’objet d’un différé de remboursement et la durée de chacune des périodes de remboursement sont fixées dans les conditions suivantes :
 
@@ -3324,7 +3230,6 @@ Enfin, l’article L. 31-10-6 du CCH impose que « le logement doit demeurer la 
 (1) Le gain a été calculé sur la base d’une hypothèse d’un prêt d’un montant et d’une durée équivalents, avec un taux d’intérêt annuel de 1,7 % sur 20 ans et 1,9 % sur 25 ans. Source : commission des finances.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t087 pages=113 -->
 - **Titre** : SYNTHÈSE DES CONDITIONS DU BÉNÉFICE DU PTZ
@@ -3351,7 +3256,6 @@ Les PTZ sont distribués par les établissements de crédits et les sociétés d
 (1) Article 244 quater V du code général des impôts.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 Il s’agit d’un crédit d’impôt sur les bénéfices, prévu par l’article 244 quater V du CGI, dont l’imputation sur les comptes de l’entreprise est répartie par fractions égales sur les cinq exercices suivant l’émission du prêt. Il « fait naître au profit de l’établissement de crédit ou la société de financement une créance, inaliénable et incessible, d’égal montant ».
 
@@ -3372,7 +3276,6 @@ Outre l’effet conjoncturel lié à la baisse des taux d’intérêt, les princ
 - la hausse des plafonds de revenus de 36 000 à 37 000 euros qui a permis de rendre éligibles 8 577 PTZ supplémentaires ;
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 - l’extension à l’ensemble de la zone C du PTZ pour les logements anciens sous condition de travaux qui a permis de rendre éligibles 18 989 PTZ supplémentaires ;
 
@@ -3394,7 +3297,6 @@ Les PTZ sont principalement émis en zones tendues, puisque 59,7 % en 2016 et 63
 L’augmentation de la quotité du PTZ à 40 % pour toutes les tranches et quelle que soit la zone a conduit à une hausse sensible de la quotité moyenne entre 2015 et 2016. Pour rappel, le précédent dispositif en vigueur en décembre 2014 prévoyait une quotité, pour un logement neuf ou ancien, qui variait en fonction de la localisation du bien immobilier : 18 % pour la zone C, 21 % pour la zone B2 et 26 % pour la zone A et B1. Ainsi, la quotité moyenne et le montant moyen du PTZ ont sensiblement augmenté pour l’ensemble des zones géographiques : de 33,7 % pour un montant moyen du PTZ de 64 395 euros en 2016 contre 19,6 % pour un montant moyen du PTZ de 37 656 euros en 2015, soit une hausse du montant moyen du PTZ de près de 71 %. En revanche, le montant moyen de l’opération financée est en baisse de 0,6 % par rapport à 2015, et se situe en 2016 à 191 367 euros.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 RÉPARTITION DES PTZ PAR ZONE GÉOGRAPHIQUE EN FRANCE MÉTROPOLITAINE
 
@@ -3429,7 +3331,6 @@ Il convient également de comparer les principales caractéristiques des PTZ en 
 Ainsi, les PTZ pour les logements neufs représentent 77 % des PTZ émis en 2016 contre 94 % en 2015. La forte augmentation du nombre de PTZ pour les logements anciens résulte principalement de la généralisation en 2016 de ce dispositif à l’ensemble du territoire : en 2015, 97 % des PTZ pour les logements anciens ont été émis en zone C contre un peu moins de 60 % en 2016. En revanche, les PTZ pour les logements neufs sont principalement concentrés en 2015 comme en 2016 sur les zones à forte tension sur le marché immobilier (zones A, B1 et B2), puisque ces zones concentraient respectivement 64,4 % et 64,2 % des PTZ dans le neuf émis sur l’ensemble du territoire.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 PRINCIPALES CARACTÉRISTIQUES DES PTZ SELON LE TYPE D’OPÉRATION
 
@@ -3479,7 +3380,6 @@ NOMBRE DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 <!-- tableau id=p118-t098 pages=118 -->
 - **Titre** : PART DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
@@ -3521,7 +3421,6 @@ Enfin, les principales catégories utilisatrices du PTZ en 2016 sont, par ordre 
 Le rapport sur les aides à l’accession à la propriété du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale souligne que ce ciblage sur les ménages aux revenus modestes et intermédiaires obéit à une logique économique particulière : le PTZ est en effet « un prêt complémentaire, qui permet de « solvabiliser » les opérations d’accession des ménages qui ont du mal à acquérir un logement, en raison des prix élevés de l’immobilier (…) mais qui disposent des ressources pour rembourser les mensualités de deux prêts » (1). Il conclut ainsi que « les équilibres sociaux du dispositif actuel, qui évite de cibler les ménages aux ressources faibles – car ce serait leur faire prendre des risques trop importants – et d’aider les catégories plus aisées, (…) sont satisfaisants » (2).
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 Toutefois, la Cour des comptes tire des conclusions différentes de la situation actuelle, et estime que « dans un objectif d’efficacité et d’efficience, les aides à l’accession pourraient tout d’abord être recentrées sur les ménages qui en ont le plus besoin pour accéder à la propriété », notamment en tenant compte des enjeux particuliers de l’accession à la propriété dans « les zones tendues » et les « centres anciens dégradés », situés en zones détendues (3). Pour la Cour, de telles mesures permettraient de recentrer le dispositif dans les zones où son efficacité est la plus forte, tout en maîtrisant la dépense fiscale associée.
 
@@ -3545,7 +3444,6 @@ L’augmentation observée en 2013 résulte du recentrage du dispositif sur les 
 (1)  Mme Audrey Linkenheld et M. Michel Piron, Rapport d’information du comité d’évaluation et de contrôle des politiques publiques sur l’évaluation des aides à l’accession à la propriété, XIVe législature, n° 4536, 22 février 2017 (lien). (2) Idem. (3) Cour des comptes, Les aides de l’État à l’accession à la propriété, enquête demandée par le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, novembre 2016 (lien).
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 <!-- tableau id=p120-t088 pages=120 -->
 - **Titre** : ÉVOLUTION DU COÛT DU PTZ EN FONCTION DES MODIFICATIONS DU DISPOSITIF
@@ -3585,7 +3483,6 @@ Le montant du crédit d’impôt imputé chaque année diffère de la dépense g
 biais du crédit d’impôt, rembourser aux banques pendant les cinq années suivant l’émission du PTZ.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 <!-- tableau id=p121-t094 pages=121 -->
 - **Titre** : CRÉDIT D’IMPÔT DU PTZ PAR ANNÉE D’IMPUTATION
@@ -3621,7 +3518,6 @@ Il s’agit, par cet article, de répondre à l’engagement du Président de la
 d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, novembre 2016 (lien).
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 À cette fin, le A du I du présent article subordonne :
 
@@ -3642,7 +3538,6 @@ Trois critères sont ainsi retenus afin de définir ces zones géographiques, av
 - concernant les PTZ pour les logements anciens, à partir du 1er janvier 2018, une zone géographique ne se caractérisant pas par un déséquilibre important entre l’offre et la demande de logements, soit les zones actuelles B2 et C.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ÉVOLUTION PROPOSÉE PAR LE PROJET DE LOI DES CRITÈRES GÉOGRAPHIQUES
 
@@ -3679,7 +3574,6 @@ NOUVELLE ÉVOLUTION DES CRITÈRES GÉOGRAPHIQUES D’ÉLIGIBILITÉ AU PTZ
 Enfin, le III du présent article prévoit la remise au Parlement d’un rapport d’évaluation du dispositif du PTZ et de la dépense fiscale associée avant le 31 décembre 2019. Ce rapport serait complémentaire de celui déjà prévu par l’article 244 quater V qui prévoit la remise d’une étude d’impact, jointe au décret fixant les conditions d’attribution et les modalités des PTZ, faisant « apparaître les mesures prises pour que le montant des crédits d’impôt (…) ne dépasse pas 2,1 milliards d’euros ». Le Rapporteur général propose qu’en complément de ce rapport, le Gouvernement remette également au Parlement un rapport d’évaluation des zones géographiques retenues pour l’attribution du PTZ avant le 1er septembre 2018, à la suite de la définition du nouveau zonage qui devrait intervenir en début d’année prochaine.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 B.  UNE MODIFICATION DES CRITÈRES DE DÉROGATION À LA CONDITION DE PRIMO-ACCESSION POUR CERTAINS CAS D’INVALIDITÉ
 
@@ -3962,7 +3856,6 @@ ts neufs a
 cée par le
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 D’un point de vue budgétaire, le décalage entre l’offre de prêt et le versement effectif des fonds, ainsi que l’étalement de la créance sur les cinq années suivant l’émission de prêt, conduit à un report dans le temps de la dépense fiscale associée. Cette dernière croît également dans le temps, du fait de l’accumulation progressive des différentes générations de prêts émises à partir de 2018. L’incidence budgétaire du présent article est ainsi évaluée pour l’ensemble du quinquennat à 2,035 milliards d’euros (par rapport à la non-prolongation du dispositif au-delà de 2017 ; sans tenir compte des annonces présidentielles).
 
@@ -3983,7 +3876,6 @@ M. Thibault Bazin. Pour la lisibilité de nos débats, monsieur le Rapporteur g�
 M. François Pupponi. Je pourrais éventuellement retirer mon amendement sous réserve d’une précision : votre amendement, monsieur le Rapporteur général, modifiera-t-il également les quotités du PTZ ?
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 M. le Rapporteur général. Non, la fixation des quotités relève du domaine réglementaire.
 
@@ -4000,7 +3892,6 @@ M. François Pupponi. J’entends votre explication, monsieur le Rapporteur gén
 M. Thibault Bazin. L’amendement du Rapporteur général ne me convient pas du tout. D’une part, une prolongation de deux ans seulement ne suffit pas. D’autre part, recentrer le périmètre du PTZ pose un problème de fond lié à la notion de déséquilibre important entre l’offre et la demande. En zone rurale ou rurbaine, la possibilité de construire des logements neufs impose une pression sur l’ancien et crée un cercle vertueux. En Lorraine, par exemple, 98 % des logements seront touchés par vos dispositions. La vraie question est celle de l’accès au PTZ. Il faut offrir aux familles ayant des revenus modestes la chance d’accéder à la propriété sur tout le territoire français, car ces familles sont souvent très éloignées des zones où vous entendez recentrer la mesure. C’est pourquoi cet amendement ne peut pas, selon moi, être accepté en l’état.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 M. le Rapporteur général. L’idée est de maintenir le PTZ dans les logements neufs pendant deux années supplémentaires, et ce dans toutes les zones, en attendant le rapport sur le zonage.
 
@@ -4019,7 +3910,6 @@ Mme Véronique Louwagie. N’aurions-nous pas intérêt à attendre la nouvelle 
 D’autre part, l’amendement du Rapporteur général est un moindre mal par rapport à la version initiale de l’article 40 mais il n’est pas satisfaisant car le PTZ, dans de nombreuses situations, est l’élément déclencheur de l’accès à la propriété. Or, on en prive les intéressés, alors qu’il était parfois l’élément qui permettait de faire accepter un dossier par une banque.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 M. Denis Sommer. J’ai bien compris que le PTZ dans le neuf serait maintenu jusqu’à la fin de 2019, mais je m’interroge sur les communes dans lesquelles certains quartiers relèvent de la politique de la ville. Les processus de rénovation urbaine et d’accompagnement social engagés depuis plusieurs années vont se poursuivre. La mixité sociale est absolument primordiale ; c’est même le premier objectif de l’ANRU. Or, en matière de mixité sociale, on constate que les objectifs n’ont été atteints nulle part ou presque, pour toutes sortes de raisons. Quoi qu’il en soit, la question de l’accession sociale à la propriété dans l’ancien et dans le neuf est essentielle dans les quartiers relevant de l’ANRU comme dans leurs périphéries, afin de dégager des espaces pour poursuivre le processus de rénovation urbaine.
 
@@ -4034,7 +3924,6 @@ M. Fabien Di Filippo. Je peine à comprendre pourquoi, s’agissant du PTZ, on p
 M. le Rapporteur général. La question des quotités, que Mme Pinel et plusieurs autres ont soulevée, relève du domaine réglementaire. Je vous invite donc à poser la question en séance au ministre, car c’est à lui de s’engager sur ce sujet – dont je suis conscient qu’il est extrêmement important – afin que nous obtenions des réponses très claires.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 S’agissant du zonage et du sous-zonage, je proposerai, comme sur le dispositif « Pinel », qu’un rapport fasse le point sur ces questions aberrantes. Les notions de zones tendues et non tendues, par exemple, sont très particulières : certaines villes de même taille situées dans un même bassin d’emploi ne sont pourtant pas classées dans la même catégorie ; ailleurs, tantôt les agglomérations sont retenues avec les villes, tantôt elles ne le sont pas. Il arrive même que des communes de moins de 500 habitants soient classées dans la catégorie B2.
 
@@ -4053,7 +3942,6 @@ M. le Rapporteur général. La vente du parc social à ses occupants dans l’an
 M. François Pupponi. Pourtant, le PTZ est supprimé dans le logement ancien en zones tendues !
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 M. le Rapporteur général. En cas de rachat d’un logement social par le locataire occupant, le prêt fonctionne.
 
@@ -4080,7 +3968,6 @@ M. le Rapporteur général. Mon amendement II-CF700 maintient pendant deux anné
 M. le président Éric Woerth. En effet, l’amendement préserve la situation actuelle pendant deux ans hors logements anciens.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 Mme Amélie de Montchalin. Je suis surprise, monsieur Le Fur : dans l’hémicycle, vous nous dites qu’il faut revitaliser l’existant dans les centres-bourgs. Précisément, nous faisons le choix d’encourager la rénovation, l’entretien et l’achat dans le logement ancien en zones B2 et C.
 
@@ -4101,7 +3988,6 @@ Mme Sylvia Pinel. Je ne comprends pas la volonté que manifeste la majorité d�
 M. François Pupponi. Les collectivités locales déposent actuellement leurs dossiers de convention avec l’ANRU. L’ANRU et l’État souhaitent favoriser l’accession sociale à la propriété pour éviter la concentration de logements sociaux ; dans le même temps, les dispositifs qui permettent l’accession sont supprimés ! Sans doute faudra-t-il donc sous-amender votre amendement, monsieur le Rapporteur général, en précisant que le PTZ est maintenu jusqu’en 2024 dans les zones relevant de l’ANRU. On ne saurait en effet encourager les gens à privilégier l’accession sur le logement social tout en supprimant les PTZ dans les quartiers concernés !
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 La commission rejette l’amendement II-CF606.
 
@@ -4130,7 +4016,6 @@ M. le Rapporteur général. Il s’agit d’avancer au 1er septembre la date de 
 ## La commission adopte l’amendement (amendement n° II-1498).
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 Elle examine ensuite l’amendement II-CF488 de M. Michel Castellani.
 
@@ -4161,7 +4046,6 @@ La commission se saisit des amendements identiques II-CF360 de Mme Véronique Lo
 Mme Véronique Louwagie. Il s’agit de mobiliser des ressources en faveur de l’investissement productif, pour aider nos entreprises, tout en privilégiant la préparation de la retraite. L’amendement II-CF360 vise donc à instaurer une exonération unique au profit des contrats d’assurance-vie détenus depuis huit ans ou plus qui auraient été investis à hauteur d’au moins 50 % en engagements de type « eurocroissance ».
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 M. Charles de Courson. Nous n’avons cessé de nous demander si tel ou tel amendement incitait à l’investissement dans les entreprises. Eh bien, l’amendement II-CF657 va dans ce sens !
 
@@ -4182,7 +4066,6 @@ Elle en vient à l’amendement II-CF169 de M. François Pupponi.
 M. François Pupponi. Le Gouvernement a indiqué qu’il fallait relever le taux de la TVA dans le logement social pour financer la suppression de la réduction de loyer de solidarité. Il y aura une période de l’année où l’APL ne pourra être l’objet d’un prélèvement et où le loyer ne pourra être réduit. Pour compenser cette perte d’économies, le Gouvernement propose une TVA à 10 %, comme nous l’avions fait dans notre contre-budget. Cet amendement met en œuvre notre proposition et celle du Gouvernement.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 M. le Rapporteur général. Cette mesure est présentée comme une alternative à l’application de la réduction de loyer de solidarité (RLS) et de la hausse de la contribution à la Caisse de garantie du logement locatif social (CGLLS). Elle répond aux critiques formulées par la Cour des comptes et aurait un impact financier de près de 750 millions d’euros sur les bailleurs sociaux. Il me semble que le débat que nous avons eu lors de l’examen de l’article 52 rattaché à la mission Cohésion des territoires a permis une clarification. Dans tous les cas de figure, si nous devons adopter une hausse de la TVA en lieu et place de la RLS, elle devra être effective dès 2018. Je vous invite donc à déposer votre amendement en projet de loi de finances rectificative de fin d’année avec une entrée en vigueur en 2018. Cela me semblerait beaucoup plus raisonnable que ce que vous proposez, et vous auriez une réponse plus adéquate. En attendant, je suis défavorable à cet amendement.
 
@@ -4203,7 +4086,6 @@ Elle examine ensuite l’amendement II-CF541 de M. Fabien Roussel.
 M. Jean-Paul Dufrègne. L’urbanisme commercial entraîne dans notre pays des comportements de consommation problématiques, notamment en termes de transport. Les hypermarchés, dont le développement en France est un phénomène unique en Europe, sont sources de nuisances, en termes tant de concurrence avec les commerces de centre-ville que d’accessibilité. Il est normal que, causant de nombreux déplacements automobiles, ils contribuent au financement d’une politique d’aménagement et de transport plus respectueuse de l’environnement. Dans cet esprit, nous proposons d’étendre à l’ensemble du territoire la taxe additionnelle sur les surfaces de stationnement annexées aux locaux commerciaux et aux locaux de stockage d’une superficie supérieure à 2 500 mètres carrés de surface de vente.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 Suivant l’avis défavorable du Rapporteur général, la commission rejette l’amendement.
 
@@ -4228,7 +4110,6 @@ M. Julien Aubert. Cette réponse est un petit peu exaspérante, monsieur le Rapp
 Je crois pourtant que le Parlement est souverain. Je vous invite chers collègues à ouvrir le débat : le Parlement a-t-il le droit de débattre de fiscalité agricole à un autre moment que celui souhaité par le Gouvernement ? Oui, et les auteurs de l’amendement nous font une proposition intelligente. Cette baisse de 25 euros est de l’ordre du symbole. Les parlementaires ont-ils le droit de déplacer une virgule dans le projet de budget qui leur est présenté ? Pour défendre ce droit, je vous invite à adopter cet amendement.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 Mme Cendra Motin. Je vous rassure, cher collègue, notre majorité réfléchit, elle construit ses textes, mais elle aime examiner les problèmes dans leur globalité, de A à Z, plutôt que de se contenter d’une vue partielle. C’est pourquoi, effectivement, nous travaillons depuis quelques mois sur les problématiques agricoles, nous nous posons toutes les questions et nous réfléchissons à des propositions en matière de fiscalité agricole. Nous serons très heureux de pouvoir en débattre avec vous en commission et dans l’hémicycle lorsque nous présenterons les textes.
 
@@ -4245,7 +4126,6 @@ Puis elle se saisit des amendements identiques II-CF190 de M. Dino Cinieri, II-C
 Mme Véronique Louwagie. L’amendement II-CF190 va permettre de corriger une situation, précisément parce que tout n’avait pas été vu de A à Z. Il existe un certain nombre d’exonérations ou réductions de droits d’enregistrement subordonnées au respect de conditions de fond et de forme. Il ne s’agit pas revenir sur les conditions de fond, qui doivent bien entendu être respectées, mais certaines conditions de forme sont des obligations déclaratives particulièrement lourdes. Ainsi, si une seule des pièces qui doivent être produites dans le cadre du dispositif dit « Dutreil » manque, c’est tout le bénéfice de celui-ci qui est remis en question. Le rapport remis par Thierry Mandon du mois de juillet 2013 préconisait d’ailleurs de substituer aux obligations déclaratives des obligations de transmission à première demande.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 Nous proposons que le défaut de production d’une pièce justificative ne remette pas en cause le bénéfice d’un régime de faveur, les montants en jeu et les effets pouvant être très importants.
 
@@ -4268,7 +4148,6 @@ M. Jean-Paul Mattei. Je soutiens ces amendements de bon sens. Les conditions de 
 Tout à l’heure, je n’ai pas voté l’amendement sur les groupements fonciers, parce que le monde agricole mérite mieux que des baisses de 25 euros, soyons sérieux. Le monde agricole mérite des amendements bien plus substantiels.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 M. le président Éric Woerth. Bien sûr, mais nous avions aussi évoqué la dotation pour aléas et de nombreux autres sujets agricoles.
 
@@ -4289,7 +4168,6 @@ Je vous rappelle que la contribution climat-énergie s’incrémente tous les an
 L’amendement II-CF295 prévoit une aide et aux régions et aux intercommunalités. L’amendement II-CF243 ne porte que sur les intercommunalités. L’amendement II-CF244 fait en particulier référence au Grand plan d’investissement. On peut flécher une partie de la contribution climat- énergie, mais cela vient aussi s’intégrer dans le cadre du Grand plan d’investissement et des 20 milliards d’euros fléchés pour la transition énergétique. Il s’agit d’articuler tout cela. C’est vraiment un amendement d’appel pour poursuivre ce qui est engagé et qui est vraiment dynamisant.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 M. le Rapporteur général. Nous avons déjà eu ce débat en première partie. Je suis défavorable à ces amendements, mais j’ai bien compris que certains sont des amendements d’appel. Le Gouvernement répondra donc au banc.
 
@@ -4310,7 +4188,6 @@ M. Emmanuel Maquet. Cet amendement vise à instaurer une taxe sur les gaz hydrof
 M. le Rapporteur général. C’est un amendement dont j’avais demandé qu’il soit déposé en seconde partie. J’approuve plutôt l’esprit dont il procède, même s’il faut peut-être une certaine réécriture. Je m’en remets à votre sagesse, pour que le débat ait lieu avec le Gouvernement. J’espère qu’un amendement sera adopté sur ces sujets.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 ## La commission adopte l’amendement (amendement n° II-1499).
 
@@ -4337,7 +4214,6 @@ M. le Rapporteur général. Qu’il soit clair que, par principe j’émettrai s
 M. Charles de Courson. Lorsqu’elle a été créée, la taxe sur les défrichements devait être affectée à des investissements dans le domaine forestier. Or, ce n’est qu’en partie le cas, puisqu’elle est écrêtée. Pourriez-vous d’ailleurs nous rappeler, monsieur le Rapporteur général, quel est son produit actuel ?
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 M. le Rapporteur général. Elle rapporte 200 000 euros, et le plafond est donc loin d’être atteint.
 
@@ -4372,7 +4248,6 @@ Le présent article dresse la trajectoire de la baisse progressive du taux norma
 Cette trajectoire n’est pas exclusive de l’application du taux réduit de 15 % applicable sur les 38 120 premiers euros des petites et moyennes entreprises (PME) dont le chiffre d’affaires n’excède pas 7,63 millions d’euros.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 L’impact pour les finances publiques est estimé, une fois la baisse du taux normal complète en vigueur, à une perte de recettes annuelle de 4,1 milliards d’euros.
 
@@ -4403,7 +4278,6 @@ rectificative pour 2017 pour faire face au coût du contentieux de la contributi
 [^13]: 13 octobre 2016, pages 155-190. (4) Les nouvelles contributions additionnelles à l’IS prévues par le premier projet de loi de finances
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 \1.  Le taux normal de l’IS de 33 1/3 %
 
@@ -4434,7 +4308,6 @@ Le taux facial d’IS, utilisé dans les comparaisons internationales, est plus 
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. (2) Loi n° 92-1376 du 30 décembre 1992 de finances pour 1993. (3) Règlement (UE) n ° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Avec la prise en compte de la contribution sociale sur l’IS, prévue à l’article 235 ter ZC du CGI, assise sur l’IS au taux de 3,3 %, le taux facial de l’impôt est porté à 34,43 %.
 
@@ -4485,7 +4358,6 @@ Taux facial
 (1) La contribution additionnelle à l’IS au titre des montants distribués, prévue à l’article 235 ter ZCA du CGI, n’est pas intégrée aux calculs du taux facial dans la mesure où, contrairement à son intitulé, elle n’est pas une réelle contribution additionnelle à cet impôt : elle est assise sur les montants distribués, non sur l’IS. Sa suppression est prévue par l’article 13 du présent projet de loi de finances ; l’alinéa de l’article 235 ter ZCA prévoyant son principe a par ailleurs été abrogé à compter du 8 octobre 2017 à la suite d’une décision du Conseil constitutionnel du 6 octobre 2017 (décision n° 2017-660 QPC).
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 C.  LES TAUX RÉDUITS D’IS
 
@@ -4520,7 +4392,6 @@ Le rehaussement du chiffre d’affaires rendant éligible au bénéfice du taux 
 (1) Fraction ajustée, le cas échéant, prorata temporis. (2) Cette extension résulte de l’adoption d’un amendement du Gouvernement. (3) En application des dispositions combinées du b du 1° du I et du 3 du II de l’article 11 de la loi de finances pour 2017 précitée.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 d’affaires applicable au taux réduit soit étendu aux modalités de calcul de la CVAE, d’où la mesure de coordination prévue au 2° du I de l’article 11 précité (1).
 
@@ -4545,7 +4416,6 @@ Le tableau suivant dresse la synthèse de la baisse programmée par la loi de fi
 (1) Pour plus de précisions sur les modalités de calcul du taux effectif de la CVAE, il est renvoyé au commentaire de l’article 7 du présent projet de loi de finances (M. Joël Giraud, Rapport sur le projet de loi de finances pour 2018, tome II, Assemblée nationale, XVe législature, n° 273, 12 octobre 2017). Cet article prévoit notamment l’extension de la consolidation du chiffre d’affaires aux sociétés qui, sans constituer un groupe fiscalement intégré, satisfont aux conditions de détention du capital pour en être un, tirant les conséquences d’une décision du Conseil constitutionnel.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 ÉCHÉANCIER DE LA TRAJECTOIRE DE LA BAISSE DU TAUX NORMAL D’IS À 28 %
 
@@ -4589,7 +4459,6 @@ Un taux facial d’impôt sur les bénéfices des sociétés élevé est suscept
 Les choix des investisseurs reposent avant tout sur l’importance du marché et la qualité, l’abondance et le coût des facteurs de production. Ainsi, un État doté d’une fiscalité lourde peut tout à fait, s’il satisfait aux précédents critères de choix, se montrer particulièrement attractif et performant. Néanmoins, à situations comparables, la fiscalité a un impact et peut s’avérer déterminante dans l’arbitrage des investisseurs.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 De Mooij et Ederveen (2003) ont ainsi montré qu’une baisse d’un point du taux de l’impôt sur les sociétés entraîne, toutes choses égales par ailleurs, une hausse des investissements directs étrangers (IDE) de 3 à 4 % (1).
 
@@ -4610,7 +4479,6 @@ Néanmoins, et ainsi que l’illustre le tableau suivant, le taux de la France r
 Empirical Research », International Tax and Public Finance, 10, 2003, pages 673-693. (2) Le profit commercial, dans cette étude, est calculé en soustrayant au produit des ventes (recettes) les coûts de consommation intermédiaire, les salaires bruts, les dépenses administratives, les provisions et la dépréciation commerciale. (3) Paying Taxes 2015, page 95.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 RAPPORT DES PRÉLÈVEMENTS OBLIGATOIRES SUR LES ENTREPRISES
 
@@ -4640,7 +4508,6 @@ FACIAL ÉLEVÉ MAIS UN PRODUIT MODÉRÉ
 Malgré la trajectoire de baisse du taux normal prévue par la loi de finances pour 2017 précitée, le taux normal de l’IS retenu pour les comparaisons internationales restera, jusqu’en 2020, de 33 1/3 % et, en intégrant la contribution sociale de 3,3 %, de 34,43 %. Ce taux est l’un des plus élevés de l’Union européenne et du monde, ainsi que l’illustre le graphique suivant.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Taux apparents de l’IS dans l’Union européenne et aux États-Unis
 
@@ -4781,7 +4648,6 @@ Si deux pays, Malte et les États-Unis d’Amérique, affichent un taux facial s
 Le taux apparent américain, de 38,91 %, quant à lui, ne tient naturellement pas compte des annonces faites par le président Donald Trump le 27 septembre
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 2017, consistant en une baisse du taux normal fédéral de 35 % pour le ramener à 20 %. A également été avancée la mise en place d’une « tax holiday », dispositif fiscal dérogatoire qui consiste à imposer à un taux réduit les bénéfices logés à l’étranger et qui seraient rapatriés aux États-Unis. L’objectif de ce mécanisme est d’inciter les entreprises à faire revenir leurs bénéfices par une imposition à un taux exceptionnel. Cet outil, qui revient in fine à récompenser les entreprises s’étant livrées à de l’évitement fiscal, a été utilisé en 2005, avec un taux de 5 %. Il aurait permis de ramener sur le territoire américain environ 300 milliards de dollars, conduisant à une hausse des recettes de l’ordre de 15 milliards de dollars (1).
 
@@ -4807,7 +4673,6 @@ Malgré son taux élevé, le rendement net de l’IS a diminué de plus de moiti
 (1) M. Pierre-Alain Muet, Rapport d’information sur l’optimisation fiscale des entreprises dans un contexte international, Assemblée nationale, XIVe législature, n° 1243, 10 juillet 2013.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 Évolution du rendement net de l’IS (2007-2017)
 
@@ -4870,7 +4735,6 @@ Recettes nettes
 Source : commission des finances et exposé des motifs du présent projet de loi de finances.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 En 2017, pour la première fois, le rendement net de l’IS devrait être inférieur à la moitié du rendement brut – ce dernier ayant été relativement constant depuis 2012.
 
@@ -4915,7 +4779,6 @@ L’assiette de l’IS est souvent présentée comme « mitée », notamment par
 (1) France Stratégie – Comité de suivi du CICE, Rapport 2017, octobre 2017.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Cependant, ce « mitage » doit être relativisé dans la mesure où de nombreuses mesures, notamment depuis 2011, ont conduit à résorber l’assiette. Peuvent ainsi être mentionnés :
 
@@ -4950,7 +4813,6 @@ La baisse du taux normal de l’IS prévue par la loi de finances pour 2017 est 
 - elle fournit aux investisseurs étrangers un signal positif susceptible de les attirer par un taux facial diminué.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 Cependant, même avec un taux normal de 28 %, la France se situerait toujours dans le groupe des États européens ayant les taux d’IS les plus élevés, ainsi que l’illustre le graphique suivant (qui reprend le graphique comparant les taux nominaux, en actualisant le taux français, établi à 28,924 % avec la contribution sociale de 3,3 %).
 
@@ -4993,7 +4855,6 @@ Au demeurant, ce graphique ne tient pas compte des baisses possibles ou annoncé
 Ces éléments militent pour une poursuite de la baisse du taux, afin que la France puisse s’inscrire à un niveau proche de la moyenne de ses principaux partenaires. Cette poursuite est notamment préconisée par le Conseil des prélèvements obligatoires (CPO) qui, dans son rapport de décembre 2016, estimait que le taux cible pertinent de l’IS français était de 25 % (1). Il se fondait sur une étude comparée de la moyenne des taux d’IS pondérée en fonction de la valeur ajoutée du secteur privé, reprise dans l’évaluation préalable du présent article. D’après cette étude, reposant sur les calculs de la Commission européenne, la moyenne pondérée s’établissait en 2015 à 25,6 % pour l’Union européenne hors France, et à 26,2 % pour les grandes économies européennes, hors France (2).
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 \5.  La question débattue des taux implicite d’imposition
 
@@ -5018,7 +4879,6 @@ Enfin, en 2016 le CPO estimait, après une nouvelle actualisation des données, 
 (1) Conseil des prélèvements obligatoires, Adapter l’impôt sur les sociétés à une économie ouverte, décembre 2016. (2) Ont été qualifiées de « grandes économies » de l’Union européenne les pays dont la valeur ajoutée privée représente au moins 20 % de celle de la France. Sept pays répondent à ce critère : Allemagne, Espagne, Italie, Pays-Bas, Pologne, Suède, Royaume-Uni.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 tout état de cause il ne semble pas que la taille de l’entreprise exerce une influence déterminante sur son niveau d’imposition. » (1)
 
@@ -5037,7 +4897,6 @@ Le CPO relevait que l’existence d’un taux réduit est un facteur d’incitat
 (1) Conseil des prélèvements obligatoires, Adapter l’impôt sur les sociétés à une économie ouverte, décembre 2016, pages 122. (2) Id., page 40. (3) Id., page 122. (4) Id., pages 129. (5)  OCDE, Taxation of SMEs in OECD and G20 countries, septembre 2015.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 Cette pratique de structuration artificielle en petites entités n’est pas propre au taux réduit pour les PME. Elle peut être rapprochée de celle en matière de CVAE, dont le taux effectivement supporté par les entreprises dépend du chiffre d’affaires, à travers un barème progressif. Pour éviter que les groupes au sein desquels les liens capitalistiques sont forts (détention d’au moins 95 % du capital) ne procèdent à des structurations artificielles à travers une filialisation, le chiffre d’affaires retenu pour déterminer le taux applicable à chaque société membre de ces groupes est celui consolidé au niveau du groupe (1).
 
@@ -5066,7 +4925,6 @@ Concrètement, la trajectoire proposée est la suivante :
 - aucune modification n’est apportée à l’étape 2017 prévue dans la loi de finances pour 2017, à savoir l’application d’un taux de 28 % pour les (1) Pour plus de précisions sur les modalités de détermination du taux effectif de CVAE pour les sociétés membres de tels groupe, il est renvoyé au commentaire précité de l’article 7 du présent projet de loi de finances.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 75 000 premiers euros de bénéfice des PME. Cette année n’est en effet pas prise en compte par l’article, ce dernier s’appliquant à compter de 2018 ;
 
@@ -5091,7 +4949,6 @@ Il ne s’agit pas d’une suppression du taux réduit – qui est maintenu sans
 Tirant les conséquences de cette suppression, le même 2° du II abroge également le 2° du I et les 3 et 4 du II de l’article 11 précité, qui portaient mesures de coordination du rehaussement du chiffre d’affaires s’agissant de la CVAE et prévoyaient l’entrée en vigueur de ce rehaussement à compter de 2019.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 Le tableau ci-après dresse la synthèse de la trajectoire proposée par le présent article.
 
@@ -5133,7 +4990,6 @@ Les C, D et G du I ajustent les taux des retenues à la source et prélèvements
 - Le C porte sur la retenue à la source prévue à l’article 182 B du CGI, qui concerne certains revenus non salariaux tirés de prestations réalisées en France (ainsi que les salaires payés à raison de prestations sportives, qui ne sont pas concernées par le dispositif proposé). Le taux de cette retenue à la source, pour les revenus dans le champ du présent article, est de 33 1/3 % (il est de 75 % lorsque le bénéficiaire des revenus est établi dans un État ou territoire non coopératif ─ ETNC ─ au sens de l’article 238-0 A du CGI). Le C aligne le taux de 33 1/3 % sur le taux normal de l’IS résultant de la trajectoire proposée.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 - Le D porte sur la retenue à la source applicable aux produits distribués par des sociétés françaises à des non-résidents prévue à l’article 119 bis du CGI, et dont les taux sont fixés à l’article 187 du même code. Quatre taux sont applicables en fonction des revenus et de leurs bénéficiaires :
 
@@ -5158,7 +5014,6 @@ Afin de limiter des schémas d’optimisation fiscale assis sur l’asymétrie r
 (1) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 - le taux réduit de 15 % s’applique non sur l’intégralité des redevances perçues, mais sur la différence entre les redevances perçues et celles versées : à cet effet, les redevances versées ne sont pas déduites du résultat imposable au taux normal, mais uniquement des redevances perçues ;
 
@@ -5185,7 +5040,6 @@ Enfin, à compter de 2022, le rapport sera de (25 – 15) / (25), soit 10 / 25, 
 En application de l’article 39 quindecies et du a bis du I de l’article 219 du CGI, en cas de liquidation d’une entreprise, les moins-values nettes à long terme (soit l’excédent des moins-values à long terme sur les plus-values à long terme) peuvent être imputées sur le résultat imposable de l’exercice de liquidation, à hauteur d’une fraction égale au rapport entre, d’une part, le taux d’imposition des plus-values à long terme applicable lors de l’exercice de réalisation des moins-values et, d’autre part, le taux normal de l’IS applicable au titre de l’exercice de liquidation (33 1/3 % jusqu’en 2018 inclus).
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 Pour les entreprises à l’impôt sur le revenu (IR), l’article 39 quindecies prévoit que la fraction des moins-values nettes à long terme imputable est de 16 / 34 de leur montant (soit 47 %). Le numérateur, 16, correspond au taux d’imposition des plus-values nettes à long terme pour les sociétés relevant de l’IR (16 %), tandis que le dénominateur, 34, correspond au taux normal de l’IS applicable jusqu’au 1er janvier 1993 (34 %). La doctrine fiscale prévoit cependant que le rapport est bien celui indiqué plus haut, en prenant au dénominateur le taux normal d’IS applicable au titre de l’exercice de liquidation, ce qui permet de retenir le taux de 33 1/3 (1).
 
@@ -5216,7 +5070,6 @@ Pour les entreprises à l’IS, la chronique sera similaire, le numérateur éta
 (1) Bulletin officiel des finances publiques, BOI-BIC-PVMV-20-40-20. La dernière modification législative apportée à l’article 39 quindecies remonte à la loi n° 91-1322 du 30 décembre 1991 de finances pour 1992, soit avant le passage du taux normal de l’IS de 34 % à 33 1/3 %.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 \4.  La précision des conditions de déductibilité des intérêts d’emprunt
 
@@ -5249,7 +5102,6 @@ La baisse du taux normal d’IS à 25 % conduira à alléger la charge fiscale p
 (1) Pour le détail des principaux dispositifs d’encadrement de la déductibilité des charges financières, il est renvoyé au commentaire de l’article 14 du présent projet de loi de finances (M. Joël Giraud, Rapport sur le projet de loi de finances pour 2018, tome II, Assemblée nationale, XVe législature, n° 273, 12 octobre 2017).
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 A.  UN COÛT ANNUEL SUPPLÉMENTAIRE DE 4,1 MILLIARDS D’EUROS
 
@@ -5277,7 +5129,6 @@ L’impact consolidé de la baisse à 25 %, c’est-à-dire l’impact total au 
 Cette consolidation repose sur les données figurant dans les évaluations préalables des projets de loi de finances pour 2017 et 2018. L’évaluation préalable du projet de loi de finances pour 2017 n’intégrait pas le coût lié au rehaussement du plafond de chiffre d’affaires pour bénéficier du taux réduit pour les PME, la mesure ayant été adoptée par voie d’amendement. En 2019, toutes les entreprises concernées par ce rehaussement auraient été imposées à 28 % avec la trajectoire prévue par la loi de finances pour 2017. Le gain par entreprise induit par le bénéfice du taux réduit se serait donc établi à 4 955,6 euros. D’après l’évaluation préalable du présent article, 20 400 entreprises sont concernées. Sur cette base, le coût du rehaussement aurait donc été de l’ordre de 100 millions d’euros par an, à compter de 2019. En conséquence, le tableau intègre dans la trajectoire de la loi de finances pour 2017, et à compter de 2019, ce coût supplémentaire. L’impact consolidé présenté est donc, toujours à compter de 2019, majoré de 0,1 milliard d’euros.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 <!-- tableau id=p168-t098 pages=168 -->
 - **Titre** : IMPACT CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL D’IS À 25 %
@@ -5316,7 +5167,6 @@ trajectoires.
 La poursuite de la baisse du taux normal entamée par la dernière loi de finances sera nécessairement plus avantageuse pour les entreprises dans la mesure où elle accentuera la réduction de ce taux d’un point et demi en 2021 et de trois points à compter de 2022. Le graphique suivant illustre la différence des deux trajectoires de baisse du taux normal d’IS (hors impact des contributions exceptionnelles prévues à l’article 1er du premier projet de loi de finances rectificative pour 2017).
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 Comparaison des trajectoires de baisse du taux normal d’IS
 
@@ -5349,7 +5199,6 @@ Trajectoire PLF 2018
 S’agissant du taux facial, utilisé dans le cadre des comparaisons internationales, la nouvelle trajectoire se révèle aussi plus avantageuse et ce, dès 2019, ainsi que l’illustre le graphique ci-après (également hors impact des contributions exceptionnelles prévues à l’article 1er du premier projet de loi de finances rectificative pour 2017).
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 Comparaison de l’évolution du taux facial d’IS
 
@@ -5396,7 +5245,6 @@ Cette modification au titre de l’année 2019 emporte quatre effets.
 - En premier lieu, elle met fin à la distinction reposant sur le chiffre d’affaires et supprime donc l’important effet de seuil que celle-ci entraînait. Le tableau suivant illustre l’effet de seuil ainsi produit, à travers la situation de deux entreprises dont le chiffre d’affaires n’est séparé que d’un euro.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 <!-- tableau id=p171-t098 pages=171 -->
 - **Titre** : COMPARAISON DE L’IS DÛ EN 2019 SELON LA TRAJECTOIRE APPLICABLE
@@ -5427,7 +5275,6 @@ En conséquence, moins de 2 % des entreprises concernées par le présent articl
 - Enfin, en quatrième et dernier lieu, la suppression de la distinction en fonction du chiffre d’affaires permettra, dès 2019, d’afficher un taux facial en diminution, là où la trajectoire prévue par la loi de finances pour 2017 supposait pour cela d’attendre 2020.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 \3.  Le maintien du champ du taux réduit PME actuellement en vigueur
 
@@ -5450,7 +5297,6 @@ Le maintien du périmètre du taux réduit au plafond de 7,63 millions de chiffr
 Dépenses fiscales, page 228.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 de 2019 par la loi de finances pour 2017, le gain tiré de ce taux réduit par rapport à l’IS dû en 2019 en vertu de cette trajectoire.
 
@@ -5483,7 +5329,6 @@ La trajectoire prévue par le dispositif proposé, à savoir une baisse du taux 
 Le tableau suivant dresse la comparaison de la trajectoire prévue par la loi de finances pour 2017 et celle proposée dans le présent article, pour les entreprises concernées par le rehaussement.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 COMPARAISON DE LA CHARGE FISCALE DÉCOULANT DES DEUX TRAJECTOIRES POUR
 
@@ -5515,7 +5360,6 @@ Au demeurant, il faut rappeler qu’en 2019, les entreprises bénéficieront d�
 Les deux graphiques suivants illustrent l’évolution de l’IS dû, entre 2019 et 2022, en fonction de la trajectoire retenue, pour deux entreprises aux chiffres d’affaires respectifs de 10 et 40 millions d’euros, et témoignent de l’avantage substantiel retiré par les entreprises avec la trajectoire proposée, même en l’absence de bénéfice du taux réduit, par rapport à la trajectoire prévue par la loi de finances pour 2017.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 Comparaison de l’IS dû par une entreprise réalisant un chiffre d’affaires de 10 millions d’euros
 
@@ -5578,7 +5422,6 @@ Le niveau de bénéfice à partir duquel un taux intégral de 25 % est plus avan
 [^400]: 400 000
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 <!-- tableau id=p176-t098 pages=176 -->
 - **Titre** : IS DÛ SELON LE TAUX APPLICABLE
@@ -5631,7 +5474,6 @@ Bénéfice imposable
 [^10]: 10 000
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 Il ressort de ce graphique que :
 
@@ -5654,7 +5496,6 @@ Cette suppression concernerait potentiellement 1,5 million d’entreprises, et 7
 La trajectoire proposée par le présent article profitera à toutes les entreprises, quelle que soit leur taille, comme l’illustre le tableau suivant.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 <!-- tableau id=p178-t098 pages=178 -->
 - **Titre** : COMPARAISON DE L’IS DÛ EN 2022
@@ -5690,7 +5531,6 @@ La commission examine l’amendement II-CF581 de M. Jean-Paul Dufrègne
 M. Jean-Paul Dufrègne. Le présent amendement propose de supprimer cet article, qui vise à diminuer progressivement le taux de l’IS. En dix ans, le rendement net de cet impôt a été plus que divisé par deux, un rendement désormais largement inférieur à la moyenne des pays de l’OCDE.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 Il y a lieu de supprimer ou de recentrer les dispositifs dérogatoires à l’impôt sur les sociétés, en particulier le CICE, afin d’en améliorer le rendement, de créer de l’emploi, de favoriser l’investissement et la conversion écologique de l’économie.
 
@@ -5715,7 +5555,6 @@ Mme Christine Pires Beaune. Ces amendements visent à favoriser les PME. Le prem
 M. le Rapporteur général. Avis défavorable. J’ajoute que, si Mme Rabault a reproché à Amélie de Montchalin de ne pas chiffrer ses amendements, elle n’a pas non plus chiffré le premier des deux que vous venez de présenter. Nous l’avons fait : l’adoption de l’amendement II-CF592 coûterait à l’État 1,5 milliard d’euros.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 La commission rejette l’amendement.
 
@@ -5754,7 +5593,6 @@ Le CICE est ouvert aux entreprises imposées d’après leur bénéfice réel, q
 (1) Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012. (2) Dont le dispositif initial portait sur un crédit d’impôt au titre des dépenses de formation pour les entreprises.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 (IR). Les entreprises imposées d’après les régimes « micro » ne sont ainsi pas incluses dans le champ du crédit d’impôt (1).
 
@@ -5783,7 +5621,6 @@ Le taux du CICE a évolué depuis 2013 :
 (1) Micro-BIC (bénéfices industriels et commerciaux) prévu à l’article 50-0, micro-BNC (bénéfices non commerciaux) prévu à l’article 102 ter et micro-BA (bénéfices agricoles), prévu à l’article 64 bis du CGI. (2) Jeunes entreprises innovantes définies à l’article 44 sexies-0 A au titre de l’article 44 sexies A, entreprises créées dans les zones d’aide à finalité régionales (ZAFR) au titre de l’article 44 sexies, entreprises créées pour reprendre une entreprise industrielle en difficulté au titre de l’article 44 septies, entreprises qui exercent une activité ou se créent dans les zones franches urbaines – territoires entrepreneurs (ZFU-TE) au titre des articles 44 octies et 44 octies A, entreprises implantées dans des bassins d’emploi à redynamiser (BEAR) au titre de l’article 44 duodecies, entreprises créées dans les zones de restructuration de la défense (ZRD) au titre de l’article 44 terdecies, PME créées dans les zones franches d’activités des départements d’outre-mer (ZFADOM) au titre de l’article 44 quaterdecies, et enfin entreprises créées dans les zones de revitalisation rurale (ZRR) au titre de l’article 44 quindecies.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 - pour les rémunérations versées entre 2014 et 2016 inclus, il était de 6 % ;
 
@@ -5812,7 +5649,6 @@ Le CICE s’impute sur l’impôt dû au titre de l’année durant laquelle les
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2016. (2) En vertu de l’article 65 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (3) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016. (4) Règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 Si le CICE excède l’impôt dû, son bénéficiaire se trouve titulaire d’une créance sur l’État qui s’imputera sur l’impôt dû au titre des trois années suivantes. Si, à l’issue de cette période, l’intégralité de la créance de CICE n’a pas été consommée, l’excédent est remboursé. L’intégralité de l’avantage fiscal, dans une telle hypothèse, est donc perçue par l’entreprise quatre ans après le versement des rémunérations lui servant d’assiette.
 
@@ -6019,7 +5855,6 @@ commission de
 es finances.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 E.  LE CONTRÔLE ET L’ÉVALUATION DU CICE
 
@@ -6040,7 +5875,6 @@ Afin de résorber la distorsion de concurrence entre organismes à but lucratif,
 Les partenaires sociaux représentés proviennent de la CGT, de la CFDT, de la CGT-FO, de la CFTC, de la CFE-CGC, du Medef, de la CPME et de l’U2P. Parmi les administrations présentes, peuvent notamment être mentionnées la direction générale des finances publiques, la direction général du Trésor, celles du travail et de la sécurité sociale, la direction générale de l’INSEE ou encore la Banque de France et l’Agence centrale des organismes de sécurité sociale (ACOSS). (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Le CITS, dont le régime est inspiré de celui du CICE et présenté précédemment, correspond à 4 % des rémunérations comprises dans l’assiette de la taxe sur les salaires et qui n’excèdent pas 2,5 SMIC.
 
@@ -6071,7 +5905,6 @@ Le tableau et le graphique ci-après font état, pour chaque millésime entre 20
 (1) Il s’agit des associations loi 1901, des fondations reconnues d’utilité publique, des syndicats professionnels et de leurs unions, des mutuelle – avec un plafonnement à 30 salariés pour celles qui n’interviennent pas dans la sphère sanitaire et sociale – et des centres de lutte contre le cancer.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 <!-- tableau id=p187-t098 pages=187 -->
 - **Titre** : ÉVOLUTION DU MONTANT DES CRÉANCES DE CICE (2013-2016)
@@ -6125,7 +5958,6 @@ S’il croît à mesure que le montant des créances de chaque millésime augmen
 Le tableau ci-après fait état de l’évolution du coût du CICE, distinguant le coût en comptabilité nationale et celui en comptabilité budgétaire. La première, qui correspond à une comptabilité d’engagement, tient compte des créances déclarées auprès de l’administration, qu’elles soient consommées ou non. La seconde, qui est une comptabilité de caisse, repose sur les créances effectivement consommées (imputées sur l’impôt ou ayant fait l’objet de restitution immédiate).
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 <!-- tableau id=p188-t106 pages=188 -->
 - **Titre** : ÉVOLUTION DU COÛT DU CICE (HORS MESURES PROJET DE LOI DE FINANCES POUR 2018)
@@ -6176,7 +6008,6 @@ La hausse constatée entre 2014 et 2015 correspond au passage d’un taux de 4 %
 Le CICE peut s’imputer sur l’impôt dû, l’excédent étant alors reporté, ou faire l’objet d’une restitution immédiate pour certaines entreprises (notamment les jeunes entreprises et celles en difficultés).
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 Le tableau suivant fait état, pour chaque millésime entre 2013 et 2016, du montant des créances selon leur consommation, en distinguant selon l’impact sur l’IS ou l’IR.
 
@@ -6214,7 +6045,6 @@ B.  LES BÉNÉFICIAIRES DU CICE
 Les entreprises imposées d’après un régime réel d’imposition sont éligibles au CICE, qu’elles relèvent de l’IR ou de l’IS. Ce sont cependant celles à l’IS qui constituent le contingent le plus nombreux et qui captent la très grande majorité des créances, ainsi que l’illustre le tableau ci–après.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 RÉPARTITION DES CRÉANCES DE CICE PAR CATÉGORIE DE REDEVABLES
 
@@ -6273,7 +6103,6 @@ Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
 [^100]: 100 000
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 Pour chaque millésime, les données sont celles disponibles au 5 août 2017, expliquant les valeurs au titre de l’année 2016, pour laquelle les données sont les plus incomplètes. Aussi, la diminution importante qui ressort du graphique entre 2015 et 2016 ne doit pas être prise comme une désaffection des entreprises vis-à-vis du CICE : il s’agit d’un biais statistique.
 
@@ -6300,7 +6129,6 @@ SELON LES CATÉGORIES D’ENTREPRISES
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 Répartition des créances du CICE 2016
 
@@ -6347,7 +6175,6 @@ Le tableau suivant compare, pour chaque catégorie d’entreprises, les effectif
 Il ressort de ces données la part du CICE perçue par les PME est plus importante que la part d’emploi de ces entreprises. Le même constat est tiré s’agissant des grandes entreprises. Les ETI, quant à elles, connaissent une relative constance entre montant de CICE et part dans l’emploi salarié. Les micro-entreprises, elles, perçoivent moins que leur part dans l’emploi. Plutôt qu’un dysfonctionnement dans le ciblage du CICE, ce décalage s’explique probablement par un moindre taux de déclarations tendant à bénéficier du CICE chez ces entreprises.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 \3.  La répartition des bénéficiaires par secteur d’activité
 
@@ -6578,7 +6405,6 @@ lois qui, en
 n cas de d
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 - à moyen terme, via le canal coût du travail, l’entreprise peut embaucher, augmenter ses salaires ou diminuer ses prix. Les deux dernières modalités, à terme, sont susceptibles d’avoir un effet positif sur l’emploi par l’amélioration des performances de l’entreprise, qui sera capable d’embaucher ;
 
@@ -6597,7 +6423,6 @@ S’agissant du taux de marge (1), qui avait atteint son plus bas niveau en 2013
 (1) Qui correspond au rapport de l’excédent brut d’exploitation à la valeur ajoutée.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 Taux de marge des sociétés non financières (2011-2018)
 
@@ -6640,7 +6465,6 @@ Le comité de suivi, dans son rapport publié en octobre 2017, souligne que le C
 (1) France Stratégie, comité de suivi du CICE, Rapport 2017, octobre 2017, page 54.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Par ailleurs, le comité considère comme robustes les résultats concluant à l’absence d’impact de court terme du CICE sur l’investissement, la recherche et les exportations (1).
 
@@ -6681,7 +6505,6 @@ S’agissant des salaires, les conclusions des équipes de recherche du comité 
 (1) Id., page 27. (2) Projet de loi de finances pour 2018, Rapport économique, social et financier, page 48. (3) Qui correspond au rapport de la formation brute de capital fixe à la valeur ajoutée.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 là encore, la temporalité de la transmission des effets du CICE ne permet pas d’établir avec certitude une absence totale d’effets pour l’avenir.
 
@@ -6708,7 +6531,6 @@ Un dispositif plus contemporain, outre sa lisibilité et sa simplicité, serait 
 (1) France Stratégie, comité de suivi du CICE, Rapport 2017, octobre 2017, page 27.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 III.  LE DISPOSITIF PROPOSÉ
 
@@ -6745,7 +6567,6 @@ Le II du présent article abroge les dispositions du code du travail relatives �
 - les articles L. 2323-56 et L. 2323-57, relatifs aux modalités de contrôle, par le comité d’entreprise, de l’emploi du CICE par l’entreprise (prévoyant notamment la remise d’un rapport transmis au comité de suivi régional du CICE et, le cas échéant, la saisine des organes d’administration ou de surveillance et l’information des associés) ;
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 - le deuxième alinéa du 3° de l’article L. 1233-57-3, prévoyant la prise en compte par l’administration du rapport prévu à l’article L. 2323-56 dans le cadre de l’homologation d’un accord au titre d’un plan de sauvegarde de l’emploi.
 
@@ -6766,7 +6587,6 @@ La disparition programmée du CICE, du fait de sa transformation en allégements
 (1) Ordonnance n° 2017-1386 du 22 septembre 2017 relative à la nouvelle organisation du dialogue social et économique dans l’entreprise et favorisant l’exercice et la valorisation des responsabilités syndicales. L’article L. 1233-57-3 du code du travail n’est pas modifié par cette ordonnance s’agissant de la référence au rapport concernant l’utilisation du CICE. (2) À cet effet, il faudrait supprimer le second alinéa du I de l’article L. 2312-25 et abroger le paragraphe 3 de la sous-section 5 de la section 3 du chapitre II du titre Ier du livre III de la deuxième partie de ce code, contenant les articles L. 2312-61 et L. 2312-62.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 A.  L’IMPACT DU DISPOSITIF PROPOSÉ SUR LES FINANCES PUBLIQUES
 
@@ -6798,7 +6618,6 @@ Le tableau suivant présente, de façon plus détaillée, l’impact de chacune 
 Les données présentées résultent des calculs de la commission des finances. L’administration fiscale, malgré plusieurs demandes du Rapporteur général, n’a en effet pas fourni d’éléments sur ce point.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 <!-- tableau id=p202-t098 pages=202 -->
 - **Titre** : GAIN FISCAL DÛ AU DISPOSITIF PROPOSÉ
@@ -6851,7 +6670,6 @@ PROPOSÉ
 Du fait du rétablissement d’un taux de 6 % en 2018 et de la suppression de l’outil en 2019, le dispositif proposé conduira à un allégement substantiel du coût du CICE, allant à terme jusqu’à sa disparition totale. Le tableau et le graphique ci-après détaillent l’évolution du coût du CICE, intégrant les effets du présent article.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 <!-- tableau id=p203-t098 pages=203 -->
 - **Titre** : ÉVOLUTION DU COÛT DU CICE
@@ -6900,7 +6718,6 @@ Pour la première fois, en 2020, le coût en comptabilité nationale sera infér
 - l’impact de cette suppression en comptabilité nationale sera presque immédiat ;
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 - en revanche, en 2020, des créances des millésimes 2016 à 2018 continueront de s’imputer sur l’impôt dû.
 
@@ -6936,7 +6753,6 @@ Cette réduction de 6 points peut être vue comme un « équivalent CICE » en m
 - D’autre part, une extension de l’allégement général des cotisations patronales, applicable aux rémunérations comprises entre un SMIC et 1,6 SMIC, aux cotisations patronales d’assurance chômage et de retraite complémentaire (dont la cotisation pour l’association pour la gestion du fonds de financement – AGF). Cette mesure, traduite par une modification de l’article L. 241-13 du CSS, conduira à une réduction supplémentaire des cotisations patronales de (1) Rapport au nom de la commission des affaires sociales sur le projet de loi de financement de la sécurité sociale pour 2018, Assemblée nationale, XVe législature, n° 316, 18 octobre 2017, page 163.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 3,9 points au niveau du SMIC, portant la réduction globale à ce niveau de rémunération à 9,9 points (en ajoutant la réduction de cotisation maladie).
 
@@ -6974,7 +6790,6 @@ IMPACT FINANCIER DES ALLÉGEMENTS DE CHARGES PATRONALES
 Le tableau suivant fait état de l’évolution de l’impact financier des allégements de charges entre 2019 et 2021.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 ÉVOLUTION DE L’IMPACT FINANCIER DES ALLÉGEMENTS DE CHARGES PATRONALES
 
@@ -7006,7 +6821,6 @@ Cette simplification et l’immédiateté de l’avantage seront de nature à ac
 (1) Rapport précité sur le projet de loi de financement de la sécurité sociale pour 2018, pages 152 sqq.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 différemment pour des allégements directs de charges, qui par définition sont destinés à réduire ce coût et donc à favoriser l’embauche et, plus généralement, le développement de l’activité des entreprises.
 
@@ -7029,7 +6843,6 @@ Le Maire, ministre de l’économie et des finances, préalable au Conseil « Ec
 M. Pierre Moscovici, commissaire européen aux affaires économiques et financières, à la fiscalité et aux douanes, mercredi 4 octobre 2017, séance de 8 heures 30, compte rendu n° 3.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 ## b. L’absence d’alternative satisfaisante
 
@@ -7060,7 +6873,6 @@ D’autre part, en 2019, elles percevront certes un CICE réduit d’un point, m
 Les années suivantes, elles continueront à bénéficier des allégements de charges mais percevront toujours une partie du CICE, du fait du décalage temporel de l’outil.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 Le tableau suivant présente la chronique de l’évolution du gain pour les entreprises par rapport au bénéfice d’un CICE à 7 %. Il repose sur le chiffrage des allégements de charges à 24,8 milliards d’euros (supposé constant). La chronique débute en 2019 dans la mesure où la baisse du taux du CICE ne produit d’effet qu’à compter de cette année. Le montant associé à la suppression du CICE inclut l’effet de la baisse d’un point du taux.
 
@@ -7096,7 +6908,6 @@ Au-delà de l’impact immédiat pour les finances publiques et les entreprises,
 Le passage d’un crédit d’impôt imputable sur l’IS ou l’IR à des allégements de charges patronales entraînera, pour les entreprises, un « effet retour » sur l’impôt. Les charges patronales sont en effet déductibles du résultat imposable ; leur diminution consécutive aux allégements aura donc pour conséquence mécanique d’accroître ce résultat, augmentant ainsi l’impôt dû.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 À titre d’exemple, un euro de CICE conduit à un euro de gain. En revanche, un euro d’allégement de charges conduit à accroître l’assiette imposable d’un euro. Pour un IS à 25 %, le gain net est donc de 0,75 euro.
 
@@ -7121,7 +6932,6 @@ Source : Gouvernement, PLF 2018 – Les moyens de l’action.
 (1) IS et IR, mais eu égard à la relative modestie des créances sur l’IR au regard de celles sur l’IS, seul ce dernier impôt a été pris en compte.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 ## b. L’augmentation de la réserve de participation
 
@@ -7148,7 +6958,6 @@ La suppression du CICE ne changera rien à cette situation, puisque la jurisprud
 (1) Conseil d’État, 20 mars 2013, Sociétés Études et Productions Schlumberger, n° 347633, aux Tables. (2) Concernant le crédit d’impôt recherche, cette décision était applicable mutatis mutandis au CICE.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 actuelle. En conséquence, la réserve de participation sera elle aussi plus importante.
 
@@ -7341,7 +7150,6 @@ tion préalable
 e.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 soit un gain net de 1,4 milliard d’euros une fois intégrée la suppression du CITS (1).
 
@@ -7366,7 +7174,6 @@ M. le président Éric Woerth. L’amendement II-CF462 supprime la baisse du tau
 (1) Ainsi que l’a indiqué à l’Assemblée nationale Mme Agnès Buzyn, ministre des solidarités et de la santé, lors de l’examen de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018 le jeudi 26 octobre 2017. Cela ressort également du dossier de présentation des mesures du projet de loi de financement de la sécurité sociale pour 2018 (PLFSS 2018 – Les moyens de l’action, 28 septembre 2017, page 20).
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 M. le Rapporteur général. Je tiens à souligner le coût de ces amendements : plus de 3 milliards d’euros pour les premiers et environ 13 milliards d’euros pour le dernier. Avis défavorable.
 
@@ -7391,7 +7198,6 @@ La commission adopte l’article 42 sans modification.
 * *     *
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 Article 43 Suppression du crédit d’impôt de taxe sur les salaires
 
@@ -7428,7 +7234,6 @@ CICE à des organismes exonérés d’IS comme un avantage sélectif incompatibl
 présent projet de loi de finances.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 - il est assis sur les rémunérations qui n’excèdent pas 2,5 SMIC ;
 
@@ -7463,7 +7268,6 @@ Sont concernés :
 - sans condition d’effectif lorsqu’elles relèvent du livre III du code de la mutualité, c’est-à-dire lorsqu’elles pratiquent la prévention, l’action sociale et la gestion de réalisations sanitaires et sociales ;
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 - les centres de lutte contre le cancer.
 
@@ -7488,7 +7292,6 @@ Cet abattement était cependant perçu comme ne permettant pas d’assurer une �
 (1) MM. Yves Blein, Laurent Grandguillaume, Jérôme Guedj et Régis Juanico, Rapport sur l’impact de la mise en œuvre du crédit d’impôt pour la compétitivité et l’emploi (CICE) sur la fiscalité du secteur non lucratif, décembre 2013.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 B.  LA TRANSFORMATION DU CICE ET DU CITS EN ALLÉGEMENTS DE
 
@@ -7521,7 +7324,6 @@ de l’examen de l’article 8 du projet de loi de financement de la sécurité 
 [^18]: 18 octobre 2016, page 163. (2) Pour le détail du dispositif d’allégements de charge, il est renvoyé au commentaire de l’article 8 du projet
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 Le dispositif est un miroir de celui prévu à l’article 42, qui supprime, à compter de la même date, le CICE pour les organismes qui en bénéficiaient. Ainsi qu’il a été vu, ces suppressions sont dues à la transformation du CICE et du CITS en allégements de charges patronales prévue à l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
 
@@ -7559,7 +7361,6 @@ Si, à première vue, la suppression du CITS peut apparaître comme pénalisant 
 Or, d’après l’évaluation préalable du présent article et les documents produits par le Gouvernement lors de la présentation du projet de loi de financement de la sécurité sociale pour 2018, le secteur non lucratif sera l’un de ceux retirant le gain le plus important de la transformation du CICE et du CITS en allégements de charges. Le gain net, incluant la suppression du CITS, est évalué à 1,4 milliard d’euros par an, ainsi qu’il a été vu.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 L’ampleur du gain s’explique notamment par le passage d’un crédit d’impôt au taux de 4 % à des allégements renforcés de 9,9 points, conduisant à une diminution plus importante du coût du travail que celle offerte sous l’empire du CITS.
 
@@ -7588,7 +7389,6 @@ M. Gilles Lurton. L’article 43 supprime le CITS à compter de 2019, pour le re
 L’objet de cet amendement n’est pas de remettre en cause la transformation du CITS en dispositif de baisse de cotisations patronales, appelée de ses vœux par le secteur, mais de rehausser le taux du CITS de 4 à 6 %, le rapprochant ainsi du niveau du différentiel de charges sociales et fiscales du secteur public hospitalier, social et médico-social.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 M. le Rapporteur général. J’ai moi aussi reçu de la Fédération des établissements hospitaliers et d’aide à la personne privés non lucratifs (FEHAP) la proposition que reprend l’amendement de M. Lurton. Cet amendement coûterait 300 millions d’euros à la sécurité sociale, alors que le secteur non lucratif va être l’un des principaux gagnants de la transformation des allégements de charges, puisque le gain net pour ce secteur sera de 1,4 milliard d’euros par an. Avis défavorable.
 
@@ -7611,7 +7411,6 @@ Suivant l’avis défavorable du Rapporteur général, elle rejette ensuite l’
 * *     *
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 Article 44 Suppression du taux supérieur de la taxe sur les salaires
 
@@ -7642,7 +7441,6 @@ A.  LES REDEVABLES DE LA TAXE SUR LES SALAIRES
 Prévue aux articles 231 et suivants du CGI, la taxe sur les salaires est un impôt progressif assis sur les rémunérations versées par certains employeurs. Son produit est affecté aux administrations de sécurité sociale. (1) Article 70 du décret n° 48-1986 du 9 décembre 1948 porte réforme fiscale des impôts directs, des impôts indirects, des droits d’enregistrement et des droits de mutation. Ce décret a également créé l’impôt sur les sociétés. (2) Loi n° 52-401 du 14 avril 1952 de finances pour l’exercice 1952, article 39. (3) Loi n° 66-10 du 6 janvier 1966 portant réforme des taxes sur le chiffre d’affaires, article 39.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 Son assiette est identique à celle de la contribution sociale généralisée (CSG), par renvoi à l’article L. 136-2 du code de la sécurité sociale.
 
@@ -7667,7 +7465,6 @@ Toutefois, un certain nombre d’exonérations sont prévues. Peuvent ainsi êtr
 - les employeurs qui exercent une profession agricole au sens des dispositions régissant la mutualité sociale agricole (MSA), ce qui recouvre (1) Sont également exonérés les employeurs dont le chiffre d’affaires de l’année précédant celle de versement des rémunérations n’excède pas les plafonds de la franchise en base de TVA, prévus à l’article 293 B du CGI. (2) En conséquence, les rémunérations qui seraient versées, de façon dérogatoire, directement depuis les budgets annexes et les comptes spéciaux du Trésor sont assujetties à la taxe sur les salaires.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 notamment les exploitations de culture et d’élevage, les entreprises de travaux agricoles ou encore celles de travaux forestiers (1).
 
@@ -7707,7 +7504,6 @@ Une autre présentation du barème de la taxe sur les salaires consiste à soust
 (1) Il s’agit, pour ces employeurs agricoles, d’une exonération de fait. Le 3 de l’article 231 du CGI renvoie en effet à un décret le soin de fixer les modalités particulières de calcul de la taxe sur les salaires pour les professions relevant du régime agricole « au regard des lois sur la sécurité sociale ». Or, le seul décret paru sur ce fondement concerne les organismes coopératifs, mutualistes et professionnels agricoles et les agriculteurs effectuant des opérations de caractère industriel ou commercial, respectivement visés par les articles 53 bis et 53 ter de l’annexe III du CGI. Les autres employeurs agricoles, à défaut d’être régis par les modalités particulières prévues à l’article 231 du CGI, se trouvent donc exonérés. (2) Loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 - 15,75 % (20 % – 4,25 %) pour la quatrième et dernière tranche.
 
@@ -7751,7 +7547,6 @@ Au titre du second salaire, la taxe due sera de 692 euros.
 Le montant total de taxe sur les salaires sera donc de 4 474 euros.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Calcul de la taxe sur les salaires – exemple 2 (application directe du barème progressif)
 
@@ -7792,7 +7587,6 @@ L’article 111 de la loi de finances rectificative pour 2016 (1) a subordonné 
 (1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016. (2) Règlement (UE) n° 651/2014 de la Commission, du 17 juin 2014, déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité. Pour plus de détails sur ce dispositif, il est renvoyé au commentaire de l’article 33 du projet de loi de finances pour 2016 (Rapport sur le projet de loi de finances rectificative pour 2016, Assemblée nationale, XIVe législature, n° 4272, 1er décembre 2016, pages 546-556).
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 \3.  La franchise et la décote de taxe sur les salaires
 
@@ -7827,7 +7621,6 @@ La suppression du CICE et du CITS est prévue à compter de 2019 par les article
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. (2) Pour plus de détails sur le CITS, il est renvoyé au commentaire de l’article 43 du présent projet de loi de finances.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 C.  LE PAIEMENT DE LA TAXE SUR LES SALAIRES
 
@@ -7866,7 +7659,6 @@ Compte tenu de son assiette, qui a tendance à croître d’une année sur l’a
 (1) Il est admis que le dépôt puisse intervenir au plus tard le 31 janvier.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 ainsi que l’illustrent le tableau et le graphique suivants, qui font état de l’évolution du produit depuis 2010 et des prévisions 2017 et 2018.
 
@@ -7912,7 +7704,6 @@ L’augmentation de 1,2 milliard d’euros constaté entre 2012 et 2013 trouve s
 - l’introduction du troisième taux majoré de 20 % (qui expliquerait 0,1 milliard d’euros de la hausse).
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 Inversement, la diminution de 100 millions d’euros constatée entre 2013 et 2014 trouve son origine dans la forte augmentation de l’ « abattement Hamon », qui est passé de 6 002 euros en 2013 à 20 000 euros en 2014.
 
@@ -7933,7 +7724,6 @@ Parmi les activités du premier de ces deux secteurs, ce sont celles de nature s
 (1) Commission des comptes de la sécurité sociale, Résultats 2015 et prévisions 2016 et 2017, septembre 2016.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 <!-- tableau id=p232-t098 pages=232 -->
 - **Titre** : RÉPARTITION DU PRODUIT DE TAXE SUR LES SALAIRES PAR SECTEURS D’ACTIVITÉ
@@ -8145,7 +7935,6 @@ termes d
 ’affichage
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 Ainsi qu’il a été vu, ce taux supérieur concerne essentiellement les entreprises financières et d’assurance, et principalement les plus importantes d’entre elles compte tenu des rémunérations ciblées.
 
@@ -8166,7 +7955,6 @@ D’après les éléments parus dans la presse, et pour ne prendre que des exemp
 (1) Voire 11,8 % en y intégrant des activités proches selon la fédération professionnelle TheCityUK. (2) M. Claude Bartolone, Rapport d’information sur les suites du référendum britannique et le suivi des négociations, Assemblée nationale, XIVe législature, n° 4485, 15 février 2017. (3) Mouvement appelé « Brexodus ».
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 Francfort et HSBC prévoirait de relocaliser 1 000 emplois à Paris. Ce serait toutefois Francfort, siège de la BCE, qui attirerait le plus les banques mondiales, qui choisiraient d’y implanter leur siège européen ou d’accroître les effectifs des établissements dont elles disposeraient déjà. L’organisme Frankfurt Main Finance, chargé de la promotion du centre financier, indiquait ainsi qu’il s’attendait à ce que 10 000 postes supplémentaires déménagent à Francfort d’ici 2022 (1).
 
@@ -8203,7 +7991,6 @@ En plus du taux normal de 4,25 %, deux taux majorés existeront :
 [^21]: 21 juillet 2017.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 La mesure s’appliquera aux rémunérations versées à compter du 1er janvier 2018.
 
@@ -8239,7 +8026,6 @@ En 2019, le gain sera double :
 (1) En réalité, la mesure devrait, théoriquement, avoir un impact léger dès 2018, en raison des modalités particulières de liquidation de l’IS dû par les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros : le dernier acompte d’IS de ces entreprises, appelé « cinquième acompte », n’est pas assis sur le résultat de l’exercice précédent mais sur une fraction de l’IS estimé dû au titre de l’exercice en cours. Ce « cinquième acompte » intègrera donc l’élargissement de l’assiette consécutif à la suppression du taux supérieur de taxe sur les salaires. Toutefois, l’impact est difficilement évaluable et reste, en tout état de cause, très indirect par rapport au dispositif proposé. Cela ne remet donc pas en cause la pertinence du placement du présent article en seconde partie.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 - l’État percevra 30 millions d’euros supplémentaires sur les acomptes versés au titre de l’IS 2019.
 
@@ -8278,7 +8064,6 @@ COMPARAISON DE LA TAXE SUR LES SALAIRES DUE
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 Le rapport entre la taxe due et la rémunération versée est relativement constant, autour de 13 %, là où, pour les mêmes rémunérations, il variait de 14,6 % à près de 18 % avec application du taux supérieur.
 
@@ -8307,7 +8092,6 @@ L’article 44 vise à supprimer le taux supérieur de la taxe sur les salaires,
 Par ailleurs, nous serions favorables à une loi qui contienne les écarts salariaux entre un et vingt.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 Mme Christine Pires Beaune. Mon amendement vise aussi à supprimer l’article 44, afin de maintenir la dernière tranche de taxe sur les salaires, qui ne s’applique que pour des rémunérations supérieures à 152 279 euros. Quand on peut payer un cadre plus de 152 000 euros, on doit pouvoir payer une taxe sur cette dernière tranche de salaires, sachant que sa suppression entraînerait une perte de 140 millions pour la sécurité sociale, et ce, dès 2018.
 
@@ -8336,7 +8120,6 @@ La commission examine l’amendement II-CF284 de Mme Véronique Louwagie.
 Mme Véronique Louwagie. Il s’agit, avec cet amendement, de réactiver un dispositif qui a existé il y a une quinzaine d’années et qui permet aux entreprises individuelles de constituer des provisions pour investissement et pour dépenses de mise en conformité, à compter du 1er janvier 2019. L’amendement prend en compte pour cela la définition des petites entreprises, telle qu’établie par le règlement de l’Union européenne n° 651/2014 et intègre également dans le champ du dispositif les entreprises de transport et les entreprises de transformation des produits agricoles.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Comme je mesure que cet amendement a un coût, nous demandons la réalisation d’une étude d’impact d’ici cinq ans. C’est un dispositif qui a fait ses preuves et pourrait être utile à des entreprises qui ont des projets mais ne peuvent investir du fait de leur situation financière.
 
@@ -8361,7 +8144,6 @@ M. François Pupponi. La clause d’embauche locale permettait à une entreprise
 Dans la mesure où l’Assemblée a adopté hier le dispositif des emplois francs, qui va faciliter l’embauche des habitants de ces quartiers à l’extérieur, nous proposons de rétablir la clause d’embauche locale à son niveau antérieur d’un habitant sur trois.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 M. le Rapporteur général. Cet amendement est problématique dans la mesure où il ne prend en compte que l’aspect fiscal de l’implantation en ZFU, sans se préoccuper de la question des exonérations de charges sociales.
 
@@ -8390,7 +8172,6 @@ Mme Amélie de Montchalin. Nous travaillons toujours avec le souci d’être coh
 La commission rejette l’amendement.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 * *     *
 
@@ -8415,7 +8196,6 @@ M. le président Éric Woerth. Nous allons donc voter cette extension de la déd
 * *     *
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Article additionnel après l’article 44 Réduction de cinq à trois ans de la durée de l’option pour la moyenne
 
@@ -8440,7 +8220,6 @@ M. le Rapporteur général. J’entends bien votre importante remarque. L’amen
 * *     *
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 Article additionnel après l’article 44 Simplification de formalités administratives applicables dans le cadre
 
@@ -8467,7 +8246,6 @@ Elle en vient à l’amendement II-CF301 de M. Pierre-Yves Bournazel.
 M. Pierre-Yves Bournazel. Afin de préserver la diversité de l’offre de création du théâtre privé, dans un contexte extrêmement difficile pour le secteur, je propose un crédit d’impôt pour le théâtre, seule activité culturelle de création à ne pas disposer d’un tel dispositif.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 En effet, de très nombreux l’ensemble des secteurs culturels bénéficient déjà d’un crédit d’impôt : le spectacle vivant musical ou de variété, les œuvres phonographiques, l’audiovisuel, le cinéma, la création de jeux vidéo ou les entrepreneurs de spectacles. Pour stimuler la création et développer de nouveaux talents, il faut ouvrir cette possibilité aux entreprises de spectacle d’art dramatique. Le dispositif de crédit d’impôt aurait un impact budgétaire raisonnable et maîtrisé, tout en étant une incitation particulièrement efficace à la prise de risques artistiques et à la création d’emplois. Cela pourrait aussi concourir au rayonnement de notre pays et de nos villes. Notre théâtre a besoin de soutien !
 
@@ -8488,7 +8266,6 @@ L’amendement II-CF20 est retiré.
 La commission examine l’amendement II-CF419 de Mme Amélie de Montchalin.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 Mme Amélie de Montchalin. Cet amendement vise à améliorer le CIR en faveur des titulaires d’un doctorat. Ce crédit d’impôt est utile à la localisation des activités de recherche en France, mais nous manquons d’éléments clairs quant à son impact sur l’embauche de chercheurs et de docteurs formés et ayant fait leurs études et leurs travaux de recherche en France.
 
@@ -8507,7 +8284,6 @@ Mme Natalia Pouzyreff. Cet amendement reprend les éléments communiqués par Mm
 M. le Rapporteur général. Comme tout à l’heure, je comprends l’objectif mais je ne suis pas certain que les modalités soient opportunes. L’incitation existe déjà par le doublement des dépenses prises en compte pour recruter des docteurs. Le lien que vous proposez dans l’amendement est inverse : il n’avantage pas le recrutement de docteurs, tout en pénalisant le recrutement de non-docteurs – techniciens, laborantins, ingénieurs sans doctorat. Vous risquez aussi de pénaliser les entreprises qui ont peu de docteurs, non par choix mais parce qu’elles n’en ont pas le besoin.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 En l’état de sa rédaction, l’amendement pourrait en outre conduire à ce que les dépenses de personnel liées à l’emploi de docteurs soient prises en compte non pour le double de leur montant, mais pour cinq fois ce montant. Je vous invite à le retirer.
 
@@ -8526,7 +8302,6 @@ M. le Rapporteur général. Je comprends votre objectif, mais ce sujet a déjà 
 M. Julien Aubert. Il me semble que c’est une question de principe et d’égalité. Dire que l’égalité coûte cher n’est guère recevable, monsieur le Rapporteur général, car on pourrait étendre cet argument à beaucoup de sujets !
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 Ensuite, la politique d’Emmanuel Macron consiste justement à rapprocher les indépendants du régime général. On le voit avec le Régime social des indépendants (RSI). On nous explique que tout le monde doit être traité de la même façon. Ces amendements vont donc dans le sens de l’histoire, en tout cas de votre histoire…
 
@@ -8549,7 +8324,6 @@ La commission rejette l’amendement.
 * *     *
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 Article additionnel après l’article 44 Prorogation de deux années du crédit d’impôt
 
@@ -8576,7 +8350,6 @@ L’amendement II-CF240 est adopté (amendement n° II-1503).
 En conséquence, les amendements II-CF238, II-CF239 et II-CF237 tombent.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 * *     *
 
@@ -8605,7 +8378,6 @@ Puis la commission se saisit de l’amendement II-CF205 de Mme Huguette Bello.
 M. Jean-Paul Dufrègne. Le présent amendement vise à ouvrir le crédit d’impôt aux travaux de réhabilitation et de rénovation du parc immobilier détenu par des organismes de logement social dans les outre-mer. Cette possibilité est déjà ouverte aux rénovations et réhabilitations d’hôtels, de résidences de tourisme et de village de vacances, mais pas au logement social.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 Suivant l’avis défavorable du Rapporteur général, la commission rejette l’amendement.
 
@@ -8632,7 +8404,6 @@ Il prévoit également, au profit des mêmes contribuables et à compter de 2019
 Le coût du dispositif est estimé à 85 millions d’euros par an, dont 57 millions d’euros pour l’État (il sera neutre pour les collectivités, l’État prenant à sa charge la perte de recettes à travers un prélèvement sur recettes).
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 Dernières modifications législatives intervenues
 
@@ -8669,7 +8440,6 @@ Dans certaines hypothèses, la base d’imposition est réduite (nouvelles entre
 (1) Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 \2.  Le champ d’application de la CFE
 
@@ -8692,7 +8462,6 @@ Les exonérations sont prévues aux articles 1449 à 1466 F du CGI :
 (1) Cependant, l’activité doit être assujettie à l’impôt sur le revenu ou l’impôt sur les sociétés. (2) À l’exception du 3° de l’article 1459(qui permet à la commune ou à l’EPCI de s’opposer à l’exonération) et du 8° de l’article 1460 (qui prévoit une exonération temporaire de deux ans pour les avocats). (3) Jusqu’en 2013 inclus, existait une exonération temporaire d’un an pour les autoentrepreneurs démarrant leur activité.
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 - les exonérations facultatives permanentes sont prévues aux articles 1464 à 1464 M du CGI, concernant notamment les entreprises de spectacles vivants et les cinémas, ainsi que certaines activités des établissements publics administratifs d’enseignement supérieur ou de recherche (1) ;
 
@@ -8725,7 +8494,6 @@ Le solde de CFE est acquitté au plus tard le 15 décembre N.
 (1) Sont également exonérées de façon facultative à titre permanent certaines locations de meublés, en application du 3° de l’article 1459. (2) Direction générale des collectivités locales, Fiscalité locale – éléments de référence 2016 pour 2017.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 B.  LA COTISATION MINIMUM DE CFE
 
@@ -8760,7 +8528,6 @@ La cotisation minimum correspond au produit de cette base minimum par le taux de
 (1) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, article 108. (2) Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, article 37. (3) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, article 76.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 Illustration de la liquidation de la cotisation minimum de CFE
 
@@ -8785,7 +8552,6 @@ Par dérogation, et en application de l’article 1600 A du CGI, la taxe additio
 (1) Existe également une taxe additionnelle à la CVAE pour les CCI, prévue aux I et III de l’article 1600. (2) Le taux est de 0,044 % pour les prestations de service, de 0,015 % pour l’achat-vente et la fourniture de logement, et de 0,007 % pour les artisans régulièrement inscrits au répertoire des métiers et qui restent sur la liste électorale de la CCI de leur circonscription. (3) À compter de 2018, la taxe ne sera plus composée que du droit fixe et du droit additionnel à la CFE. (4) Le taux est de 0,48 % pour les prestations de service (0,65 % en Alsace et 0,83 % en Moselle), et de 0,22 % pour l’achat-vente (0,29 % en Alsace et 0,37 % en Moselle).
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 II.  LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -8812,7 +8578,6 @@ La commune dans laquelle ils exercent retient comme base minimum un montant de 5
 (1) Pour le détail des régimes micro-fiscaux, il est renvoyé au commentaire de l’article 10 du présent projet de loi de finances (Joël Giraud, Rapport sur le projet de loi de finances pour 2018, tome II, Assemblée nationale, XVe législature, n° 273, 12 octobre 2017, pages 311-327).
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 COMPARAISON DU MONTANT DE CFE DUE ET DU REVENU IMPOSABLE POUR DES
 
@@ -8847,7 +8612,6 @@ Sont notamment prévus :
 (1) Le chiffre d’affaires annuel moyen d’un micro-entrepreneur est d’environ 14 000 euros, d’après les données de l’Agence centrale des organismes de sécurité sociale (ACOSS) publiées en juillet 2017.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 - la suppression du régime social des indépendants et l’adossement des travailleurs indépendants au régime général (article 11 du projet de loi de financement de la sécurité sociale pour 2018) ;
 
@@ -8876,7 +8640,6 @@ Les 1°, 2° et 3° du I du présent article, par coordination, prévoient d’e
 - Le 1° complète le I de l’article 1600 du CGI, relatif à la taxe pour frais de CCI, en y rétablissant un 12° exonérant de cette taxe les redevables précédemment mentionnés. L’exonération porte sur l’ensemble de la taxe, dans ses deux composantes (taxe additionnelle à la CFE et taxe additionnelle à la CVAE – cette dernière n’étant en tout état de cause pas due dans la mesure où elle (1) Règlement (UE) n° 1407/2013 de la Commission, du 18 décembre 2013, relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 est assise sur une fraction de la CVAE due, qui n’est effectivement due qu’à partir d’un chiffre d’affaires de 500 000 euros).
 
@@ -8899,7 +8662,6 @@ Ce prélèvement sur recettes correspondra, pour chaque commune ou EPCI, aux bas
 (1) Dans sa rédaction résultant de l’article 41 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, dite loi « El Khomri », qui a abrogé à compter de 2018 le second droit additionnel composant la taxe.
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 Le II précise que, pour les communes membres d’un EPCI sans fiscalité propre (syndicat), le taux retenu pour la détermination de la compensation est celui applicable dans la commune en 2018 majoré du taux appliqué au profit de l’EPCI (un syndicat ne pouvant, par définition, voter de taux, ce dernier est calculé par l’administration sur la base du produit voté par le syndicat, et s’ajoute au taux voté par la commune).
 
@@ -8924,7 +8686,6 @@ D’après l’évaluation préalable, le présent article entraînera, à compt
 (1) En application des articles 1609 nonies C et 1609 quinquies C du CGI.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 IMPACT DES EXONÉRATIONS DE COTISATION MINIMUM DE CFE
 
@@ -8962,7 +8723,6 @@ PRÈS D’UN MILLION DE REDEVABLES
 Ainsi qu’il a été vu, près d’un million de redevables de la cotisation minimum de CFE réalisent un chiffre d’affaires inférieur à 5 000 euros.
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 Le dispositif proposé par le présent article offrira donc un gain moyen de 85 euros à chacun d’eux (1), s’inscrivant donc non seulement dans le train de mesures destinées à alléger la charge des entreprises et des travailleurs indépendants, mais également dans la lignée des mesures en faveur du pouvoir d’achat des ménages.
 
@@ -8987,7 +8747,6 @@ Mme Véronique Louwagie. L’article 45 prévoit des exonérations de cotisation
 (1) Gain théorique moyen de 162 euros, ramené à 85 euros du fait des sommes non versées par les redevables.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 allégements de CFE prévus pour les entreprises redevables dont le chiffre d’affaires est inférieur ou égal à 5 000 euros ; mais l’exonération fiscale amoindrit l’autonomie fiscale des collectivités territoriales, à l’inverse du dégrèvement. De plus, dans l’hypothèse d’une exonération fiscale, le prélèvement sur recettes de l’État qui serait institué pour pouvoir compenser le manque à gagner des collectivités territoriales pèsera dans l’enveloppe globale des concours financiers de l’État aux collectivités territoriales, dont l’évolution est limitée.
 
@@ -9016,7 +8775,6 @@ Suivant l’avis défavorable du Rapporteur général, la commission rejette l�
 Puis elle se saisit, en discussion commune, des amendements II-CF303 de Mme Véronique Louwagie et II-CF542 de M. Fabien Roussel.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 Mme Véronique Louwagie. Cet amendement propose de fusionner la taxe sur les logements vacants et la majoration de taxe d’habitation sur les résidences secondaires, afin de préserver les mécanismes destinés à inciter à l’occupation des logements, d’améliorer la lisibilité et d’éviter les effets d’aubaine.
 
@@ -9041,7 +8799,6 @@ Il est donc proposé un abattement de 75 % de la taxe foncière en raison des ch
 J’appelle enfin votre attention sur le mauvais état de nos canaux.
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 M. le Rapporteur général. Sur ce dernier point, je ne peux que vous approuver. Toutefois, votre amendement prive les collectivités territoriales de recettes alors que les occupants de ces bateaux bénéficient de services publics locaux.
 
@@ -9072,7 +8829,6 @@ Mme Véronique Louwagie. Cet amendement propose d’étendre, si les collectivit
 M. le Rapporteur général. Le coût serait très important. Avis défavorable.
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 M. Michel Castellani. Je suis favorable à cet amendement, qui va dans le sens du développement durable, de l’emploi et de la réduction de la dépendance énergétique, donc d’une amélioration du solde de notre commerce extérieur.
 
@@ -9099,7 +8855,6 @@ M. le Rapporteur général. Il ne me paraît pas raisonnable d’utiliser la CFE
 La commission rejette l’amendement.
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 * *     *
 
@@ -9122,7 +8877,6 @@ M. Daniel Labaronne. Une clarification semble en effet indispensable, afin d’e
 M. le Rapporteur général. La qualification d’un établissement en immobilisation industrielle se fait au cas par cas et résulte d’une définition issue d’une décision du Conseil d’État de 2005. Nombre d’entre nous ont été prévenus des difficultés rencontrées par des entreprises qui estiment que les services fiscaux ont procédé à des requalifications injustifiées : c’est une situation que l’on trouve partout.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 L’an dernier déjà, nous avions tenté de résoudre le problème en présentant des amendements. Je me souviens que le député-maire du Havre de l’époque était intervenu : dans les zones portuaires, les amendements revenaient à exonérer de fait l’intégralité des hangars industriels, ce qui provoquait entre autres un effondrement du produit des impôts locaux.
 
@@ -9145,7 +8899,6 @@ M. Gilles Lurton. J’adhère entièrement aux propos qui viennent d’être ten
 M. le Rapporteur général. Les amendements qui demandent un moratoire portent atteinte au principe de séparation des pouvoirs : une injonction au pouvoir exécutif et une immixtion dans le cours de procédures juridictionnelles seraient immanquablement censurées par le Conseil constitutionnel.
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 C’est pourquoi nous devons avoir cette discussion avec le ministre en séance publique, afin qu’il calme le jeu en attendant que le rapport soit remis. Lui seul a l’autorité pour agir.
 
@@ -9164,7 +8917,6 @@ M. le Rapporteur général. Pour répondre aux questions qui m’ont été posé
 M. le président Éric Woerth. Cette solution devrait convenir à tous, étant entendu que nous demanderons des précisions en séance publique.
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 M. Daniel Labaronne. L’essentiel est de définir l’immobilisation industrielle. Ce rapport débouchera-t-il sur cette définition très précise ?
 
@@ -9191,7 +8943,6 @@ Puis elle examine les amendements identiques II-CF293 de Mme Lise Magnier, II-CF
 Mme Lise Magnier. En attendant de disposer de ce rapport et d’une définition beaucoup plus précise qui sécurise les entreprises, il faut aussi empêcher la rétroactivité des requalifications. Il ne serait pas acceptable, en effet, qu’un redevable de bonne foi subisse les conséquences d’une erreur liée au flou juridique. L’amendement II-CF293 vise donc à faire progresser la matérialisation du droit à l’erreur et à tirer les conséquences de la bonne foi du redevable en prévoyant que la requalification ne peut avoir aucun effet rétroactif dans le flou juridique actuel.
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 M. le Rapporteur général. La non-rétroactivité d’un contrôle fiscal pose quelques problèmes. Je m’engage donc à interroger le ministre lors de la présentation de mon amendement sur l’opportunité de « lever le pied » concernant certains contrôles fiscaux, mais la non-rétroactivité, a fortiori réservée à certains contrôles seulement, présenterait un réel risque constitutionnel ; je ne saurais donc la demander. Avis défavorable.
 
@@ -9216,7 +8967,6 @@ Suivant l’avis défavorable du Rapporteur général, la commission rejette les
 Puis elle examine l’amendement II-CF451 de M. Michel Castellani.
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 M. Michel Castellani. Cet amendement reprend le rapport présenté en juillet 2017 par le président de l’exécutif de Corse et approuvé par l’Assemblée de Corse. Il apparaît nécessaire de réguler et maîtriser la circulation des 30 000 camping-cars qui fréquentent la Corse, notamment pendant les quatre mois d’été, dont chacun comprend qu’ils ont des répercussions importantes sur l’écosystème, sans parler de l’encombrement des routes. Nous proposons donc d’instaurer une écotaxe à caractère incitatif pour privilégier les stationnements aménagés au détriment des stationnements sauvages, qui sont trop fréquents. La collectivité territoriale de Corse remboursera le montant de la taxe sur présentation de justificatifs attestant du stationnement du véhicule dans des aires adaptées.
 
@@ -9243,7 +8993,6 @@ Après l’article 45
 La commission examine l’amendement II-CF705 de M. Olivier Dussopt.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 M. Jean-Louis Bricout. Cet amendement vise à offrir la possibilité aux collectivités ayant instauré́ la taxe de séjour de calculer cette taxe, pour les seuls meublés non classés, sur la base d’un pourcentage appliqué au prix de la nuit en lieu et place d’un tarif. Cette proposition vise à rétablir une certaine équité entre les niveaux d’imposition des secteurs classés et non classés. C’est le tarif le plus bas – 74 centimes au maximum – qui s’applique à tous les meublés non classés, tels que les locations réalisées via des plateformes de réservation du type Airbnb, alors que les biens loués sont parfois d’une catégorie bien supérieure. Afin de rétablir l’équité fiscale entre les hébergeurs classés et non classés, il est donc proposé d’offrir la possibilité aux collectivités qui le souhaitent d’appliquer à ces meublés non classés une taxation proportionnelle au prix de la chambre, dans la limite de 5 %, Ainsi la taxe de séjour acquittée serait bien, pour ces établissements non classés, proportionnelle à la qualité de l’hébergement.
 
@@ -9266,7 +9015,6 @@ Article additionnel après l’article 45 Harmonisation des taux de versement tr
 La commission est saisie, en discussion commune, de l’amendement II-CF539 de M. Fabien Roussel, des amendements identiques II-CF555 de Mme Amélie de Montchalin et II-CF693 du Rapporteur général, ainsi que des amendements identiques II-CF557 de Mme Amélie de Montchalin et II-CF695 du Rapporteur général.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 Mme Amélie de Montchalin. L’amendement II-CF555 vise à poursuivre jusqu’en 2021 l’harmonisation progressive des taux du versement transport ; l’amendement II-CF557 ne proroge cette mesure qu’en 2018. Il serait plus efficace d’adopter le premier, qui s’appliquera pendant quatre ans ; cela nous éviterait d’avoir le même débat tous les ans.
 
@@ -9291,7 +9039,6 @@ La commission examine l’amendement II-CF465 de M. Marc Fesneau.
 Mme Sarah El Haïry. Alors que la revalorisation des valeurs locatives pour les locaux professionnels produit ses effets sur les feuilles d’impôt reçues dès l’automne, nous souhaitons alerter sur le fait qu’elle pénalisera beaucoup plus les commerces de centre-ville et de centre-bourg que les grandes surfaces de plus de 400 mètres carrés. Pour que le bloc communal puisse prendre en compte l’impact local de cette actualisation, nous proposons donc la possibilité d’une part d’un abattement jusqu’à 15 % sur la taxe foncière portant sur les locaux commerciaux, d’autre part de moduler davantage le coefficient s’appliquant à la taxe sur les surfaces commerciales afin que les communes puissent équilibrer leurs ressources et piloter l’équilibre entre grandes surfaces commerciales et commerces de centre-ville. Autrement dit, l’objet de cet amendement consiste à permettre aux commerces de centre-ville et de centre-bourg de s’en sortir et ne pas subir un impact plus fort que les grandes surfaces. Il laisse la possibilité aux communes de s’adapter à la revalorisation des bases locatives en élargissant les possibilités de pilotage dont elles disposent via la taxe foncière et la taxe sur les surfaces commerciales.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 M. le Rapporteur général. À titre personnel, je trouve cette idée très intéressante, mais cet amendement attribue aux communes deux facultés qui ne sont pas reliées juridiquement, ce qui est problématique. Je vous invite à le retravailler en vue de la séance publique afin de pouvoir au moins donner un avis de sagesse ; en l’état, avis défavorable.
 
@@ -9302,7 +9049,6 @@ L’amendement est retiré.
 * *     *
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 Article 46 Modification du champ de l’obligation de certification des logiciels
 
@@ -9329,7 +9075,6 @@ I.  L’ÉTAT DU DROIT
 Afin de lutter contre la dissimulation d’une partie de l’assiette de la taxe sur la valeur ajoutée (TVA) par l’utilisation de logiciels ou systèmes de caisse frauduleux, plusieurs dispositifs législatifs sont venus progressivement renforcer les obligations incombant non seulement aux éditeurs et aux distributeurs de tels logiciels ou systèmes, mais également aux utilisateurs assujettis à la TVA. L’utilisation de logiciels ou de systèmes de caisse frauduleux ou permissifs (1) permet à son utilisation d’effacer des recettes de la comptabilité de l’entreprise et de reconstituer fictivement une comptabilité de caisse, réduisant d’autant l’assiette de la TVA de manière frauduleuse.
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 A.  LES OBLIGATIONS APPLICABLES AUX ÉDITEURS ET AUX DISTRIBUTEURS
 
@@ -9344,7 +9089,6 @@ La loi a également institué, à l’encontre des concepteurs et éditeurs de l
 (1) Un logiciel est frauduleux lorsqu’il fait directement l’objet d’une programmation spécifique par l’éditeur pour permettre l’effacement des recettes, tandis qu’il est permissif lorsqu’il permet d’installer une mise à jour rendant la fraude possible par l’utilisateur. (2) Loi n° 2013-1117 du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière, article 20. (3) L’article L. 123-12 du code de commerce dispose que « toute personne physique ou morale ayant la qualité de commerçant doit procéder à l’enregistrement comptable des mouvements affectant le patrimoine de son entreprise ». Il dispose également qu’elle « doit établir des comptes annuels à la clôture de l’exercice au vu des enregistrements comptables et de l’inventaire. Ces comptes annuels comprennent le bilan, le compte de résultat et une annexe, qui forment un tout indissociable ».
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 destinée à égarer l’administration », d’omettre des écritures ou de faire passer des écritures inexactes ou fictives au livre-journal (1) de l’entreprise, « en modifiant, supprimant ou altérant de toute autre manière un enregistrement stocké ou conservé au moyen d’un dispositif électronique, sans préserver les données originales ». En outre, les personnes passibles de l’amende sont solidairement responsables du paiement des droits rappelés mis à la charge des utilisateurs d’un logiciel ou système de caisse frauduleux.
 
@@ -9367,7 +9111,6 @@ Il est toutefois prévu que l’obligation relative à la tenue d’une comptabi
 (1) Le livre-journal constitue un registre dans lequel l’entreprise inscrit de manière quotidienne les différentes opérations financières qu’elle effectue et qui font évoluer le patrimoine de son entreprise. (2) Le bénéfice de la franchise en base TVA, prévu à l’article 293 B du CGI, fait l’objet d’un développement spécifique au B du III.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 Ainsi, avant la loi de finances pour 2016 (1), aucune disposition législative ou réglementaire n’interdisait aux entreprises assujetties à la TVA de détenir ou d’utiliser un logiciel frauduleux : seule leur commercialisation était sanctionnée par l’article 1770 undecies du CGI.
 
@@ -9388,7 +9131,6 @@ L’obligation s’impose à tous les types de logiciels et systèmes de caisse 
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 88.
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 L’administration fiscale définit les logiciels de comptabilité et les logiciels de gestion de la manière suivante :
 
@@ -9411,7 +9153,6 @@ Ainsi, l’obligation de sécurisation s’applique à « tous les systèmes inf
 (1) Bulletin officiel des finances publiques (BOFiP), « Droit de communication et procédures de recherche et de lutte contre la fraude, Droit de communication auprès de diverses personnes », n° 180, 3 août 2016 (lien). (2) Idem. (3) Idem.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 Il est enfin précisé que l’obligation s’impose également aux logiciels comptables ou de gestion dits « libres » ou développés en interne par l’assujetti lui-même, étant entendu que « les modifications que les utilisateurs peuvent apporter au logiciel libre ou développé en interne ne doivent pas avoir pour objet ou pour effet d’altérer le respect des conditions d’inaltérabilité, de sécurisation, de conservation et d’archivage » (1).
 
@@ -9436,7 +9177,6 @@ Le respect des conditions d’inaltérabilité, de sécurisation, de conservatio
 (1) BOFiP, « Obligation d’utiliser un logiciel de comptabilité ou de gestion ou un système de caisse satisfaisant à des conditions d’inaltérabilité, de sécurisation, de conservation et d’archivage des données en vue du contrôle de l’administration fiscale », n  40, 3 août 2016 (lien).
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 - soit par un certificat délivré par un organisme accrédité par l’instance nationale d’accréditation, à savoir le Comité français d’accréditation (Cofrac).
 
@@ -9451,7 +9191,6 @@ L’article 88 de la loi de finances pour 2016 a inséré dans le CGI un article
 En effet, la loi de finances pour 2016 a également créé une nouvelle procédure de contrôle codifiée à l’article L. 80 O du LPF afin de doter l’administration fiscale d’un droit de contrôle spécifique : ses agents peuvent intervenir de manière inopinée dans les locaux professionnels d’une personne assujettie à la TVA pour vérifier la détention par cette personne de l’attestation ou du certificat pour chacun des logiciels ou systèmes de caisse, et le cas échéant, d’appliquer l’amende fiscale prévue à l’article 1770 duodecies du CGI. L’intervention peut être mise en œuvre de 8 heures à 20 heures ou, en dehors de ces heures, durant les heures d’activité professionnelle de la personne contrôlée. Elle donne lieu, au début de l’intervention, à la remise d’un avis d’intervention, et lors de la conclusion de la procédure, à la remise d’un procès-verbal qui mentionne le cas échéant l’obligation de mise en conformité dans un délai de soixante jours. Dans le cas où l’assujetti refuse l’intervention des agents, ceux-ci en dressent également procès-verbal.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 Il est également précisé que ces contrôles spécifiques ne relèvent pas des procédures de contrôle de l’impôt prévues aux articles L. 10 à L. 54 A du LPF. Il s’agit ainsi de limiter la nouvelle procédure aux seules constatations matérielle, sans examens de la situation fiscale ou de la comptabilité de l’entreprise, qui supposent l’engagement de procédures particulières.
 
@@ -9472,7 +9211,6 @@ L’obligation de certification des logiciels de gestion ou de comptabilité et 
 simplification du dispositif applicable au 1er janvier 2018, n° 22, 15 juin 2017 (lien).
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 A.  UNE MESURE QUI S’INSCRIT PLUS GLOBALEMENT DANS LE CADRE
 
@@ -9523,7 +9261,6 @@ Source : Commission européenne, direction générale de la fiscalité et des do
 Reports on the VAT Gap in the EU-28 Member States: 2017 Final Report, 18 septembre 2017 (lien). (3) Idem.
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 En France, l’écart de TVA est évalué à 20,1 milliards d’euros en 2015 par rapport à un montant théorique de recettes de TVA de 171,7 milliards d’euros, soit un écart de TVA représentant 11,7 % des recettes théoriques, en baisse par rapport à 2014 où il s’élevait à 12,9 % des recettes théoriques, mais en forte hausse par rapport à 2011 où il s’élevait à moins de 7,9 %. Ainsi, l’écart de TVA en France fluctue autour de 12 % depuis la hausse importante de 4 points observée en 2011.
 
@@ -9552,7 +9289,6 @@ B.  UNE MESURE JUGÉE EN L’ÉTAT ACTUEL TROP CONTRAIGNANTE
 Si l’objectif initial de l’obligation de certification était de lutter contre la fraude à la TVA permise par l’utilisation de logiciels ou systèmes de caisse frauduleux, son champ d’application s’est rapidement révélé trop vaste et contre-productif. Ainsi, l’obligation doit en l’état s’imposer à l’ensemble des assujettis à la TVA, y compris les assujettis non redevables de la TVA, tels que les personnes bénéficiant de la franchise en base TVA ou celles effectuant uniquement des opérations exonérées par la loi, alors même que le risque de fraude pour ces personnes est inexistant.
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 De plus, le nombre de logiciels, progiciels ou matériels de caisse concernés représente un volume important à certifier pour les éditeurs dans un délai relativement court. La mise à jour et le renouvellement en moins d’un an de l’ensemble des logiciels de gestion ou de comptabilité des entreprises est jugé coûteux et trop complexe par la plupart des organisations professionnelles concernés.
 
@@ -9573,7 +9309,6 @@ En effet, l’article L. 47 A du LPF dispose que les contribuables qui tiennent 
 simplification du dispositif applicable au 1er janvier 2018, n° 22, 15 juin 2017 (lien).
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 traitements informatiques qui concourent directement ou indirectement à la formation des résultats comptables ou fiscaux et à l’élaboration des déclarations rendues obligatoires par le code général des impôts ainsi que sur la documentation relative aux analyses, à la programmation et à l’exécution des traitements » (article L. 13 du LPF). Depuis la loi relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière (1), les agents de l’administration fiscale peuvent, dans le cadre des contrôles inopinés tendant à la constatation de l’existence et de l’état des documents comptables, « réaliser deux copies des fichiers relatifs aux informations, données et traitements informatiques ainsi que de la documentation relative aux analyses, à la programmation et à l’exécution des traitements » (article L. 47 A du LPF).
 
@@ -9584,7 +9319,6 @@ Dès lors, lorsque la comptabilité est tenue au moyen de systèmes informatisé
 (1) Loi n° 2013-1117 du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière, article 14. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, article 14. (3) La vérification de comptabilité permet à l’administration de contrôler sur place, dans les locaux de l’entreprise, la comptabilité et de la confronter à certaines données ou faits pour vérifier l’exactitude des déclarations souscrites. L’examen de comptabilité permet d’effectuer des opérations de contrôle du bureau sans se déplacer dans les locaux de l’entreprise.
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 B.  UNE LIMITATION DU DISPOSITIF AUX SEULS ASSUJETTIS POUR
 
@@ -9613,7 +9347,6 @@ La facture doit être délivrée par le fournisseur, qui peut cependant délégu
 Dans la mesure où les factures émises servent de justificatifs, nécessaires à l’établissement de la comptabilité, et font office de support à la détermination des droits sur la TVA et au contrôle de l’administration fiscale, il n’est pas nécessaire d’imposer à ces assujettis une obligation additionnelle de sécurisation des logiciels et systèmes de caisse. En effet, la fraude aux recettes à la TVA est principalement constatée lorsque les assujettis ne sont pas tenus d’effectuer, pour leurs opérations ou leurs prestations, une facturation. Il s’agit ainsi de ne pas soumettre à l’obligation les prestations de service ou de vente de marchandise entre professionnels, et de la recentrer sur le secteur du commerce et des ventes aux particuliers.
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 Le second cas concerne les assujettis bénéficiant de la franchise en base TVA. Pour rappel, le bénéfice de cette franchise, prévu à l’article 293 B du CGI, est réservé aux assujettis établis en France, quelle que soit leur forme juridique, à la seule condition que leur chiffre d’affaires hors taxes de l’année précédente n’excède pas :
 
@@ -9634,7 +9367,6 @@ Enfin, le troisième cas concerne l’ensemble des assujettis à la TVA effectua
 (1) Une personne assujettie à la TVA est une personne qui réalise des opérations économiques qui réalise des ventes de biens ou des prestations de services de manière indépendante, qu’elle paye ou non l’impôt. Le redevable est celui qui paye l’impôt : si un redevable est toujours assujetti, la réciproque n’est pas valable du fait de l’existence d’exonérations ou d’une franchise en base TVA.
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 - les prestations de services et livraisons de biens étroitement liées à l’enseignement scolaire et universitaire, la formation professionnelle continue, ainsi que les cours et leçons particulières fournis par des personnes physiques ;
 
@@ -9653,7 +9385,6 @@ Dans ce cadre, la mesure proposée aura peu de conséquence pour les finances pu
 Dans tous les cas, la mesure proposée constitue une mesure de simplification bienvenue pour de nombreuses petites entreprises, notamment celles soumises à la franchise de base, qui avait émises de nombreuses inquiétudes quant au coût de la mesure. Lors de l’examen de l’article 88 de la loi de finances pour 2016, la rapporteure générale avait ainsi estimé le coût de l’acquisition d’un nouveau logiciel ou système de caisse de l’ordre de 300 à 500 euros par caisse (1).
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 * *     *
 
@@ -9678,7 +9409,6 @@ Mme Cendra Motin. Cette obligation, déjà votée, est circonscrite aux logiciel
 page 128.
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 louées sous forme de services de logiciels en mode SAAS (software as a service) et les sociétés de services et d’ingénierie en informatique (SSII) effectuent les mises à jour sans difficulté. En clair, l’existence d’un accompagnement et le fait que les éditeurs sont prêts à mettre en œuvre cette mesure qui n’est pas nouvelle doivent nous inciter à envisager son application avec optimisme.
 
@@ -9707,7 +9437,6 @@ La commission rejette l’amendement.
 Elle est saisie de l’amendement II-CF92 de Mme Véronique Louwagie.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 Mme Véronique Louwagie. Cet amendement vise à reporter l’entrée en vigueur de l’amende au 1er janvier 2019.
 
@@ -9730,7 +9459,6 @@ Les amendements sont retirés.
 La commission adopte l’article 46 modifié.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 * *     *
 
@@ -9751,7 +9479,6 @@ M. le président Éric Woerth. Considérez-vous que le non-respect de cette obli
 M. Stanislas Guerini. L’amendement tend à alourdir l’amende prévue en cas de non-certification des logiciels de caisse en étendant, au passage, cette notion à celle d’application informatique. Il me semble donc que cette disposition est cohérente avec l’article 46.
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 M. le Rapporteur général. Je précise que l’amendement vise les cas de fraude fiscale aggravée, ce qui ne correspond pas à l’hypothèse que vous mentionnez, madame Louwagie, à moins que la non-certification des logiciels de caisse ne relève d’une manœuvre organisée à l’échelle d’un réseau commercial ou afin de placer de l’argent dans un paradis fiscal.
 
@@ -9772,7 +9499,6 @@ M. Stanislas Guerini. La non-certification d’un logiciel n’entraîne pas la 
 M. François Pupponi. Mme Louwagie a raison : si l’administration fiscale considère que la non-certification des caisses enregistreuses s’inscrit dans le cadre d’une fraude fiscale aggravée, l’auteur de celle-ci peut être privé de ses droits civiques. Ce n’est pas automatique, mais c’est possible.
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 M. le président Éric Woerth. Encore faut-il que l’administration fiscale soit en mesure de porter plainte.
 
@@ -9799,7 +9525,6 @@ Elle est ensuite saisie de l’amendement II-CF463 du président Éric Woerth.
 M. le président Éric Woerth. Cet amendement a trait aux prix de transfert, qui sont un des éléments extrêmement importants de la fraude et de l’évasion fiscales, lesquelles sont plus que jamais à l’ordre du jour. En 2009, nous avions fait en sorte, avec Christine Lagarde, de compléter la documentation qui peut être demandée par l’administration fiscale pour contrôler le niveau des prix de transfert. Or, depuis cette date, la France n’a pas revu cette liste de documents, contrairement à l’OCDE. Nous vous proposons donc d’adopter le standard international en la matière ; cela me paraît absolument nécessaire.
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 M. le Rapporteur général. Un certain nombre de choses ont déjà été faites dans ce domaine, mais il est vrai que votre proposition est extrêmement intéressante. J’émets donc, une fois n’est pas coutume, un avis favorable à cet amendement, qui nous permettra d’avoir le point de vue du Gouvernement sur cette initiative dont j’approuve totalement l’esprit. Je pense toutefois qu’il sera peut-être nécessaire, en séance publique, de reporter d’un an, voire de deux ans, la date de remise du rapport demandé par l’amendement et portant sur la mise en œuvre du dispositif, qui est prévue pour l’automne 2019, soit moins d’un an après la mise en application du dispositif. Mais, je le répète, j’approuve l’esprit de l’amendement et son caractère éthique.
 
@@ -9818,7 +9543,6 @@ Puis elle examine l’amendement II-CF394 de Mme Olivia Gregoire.
 Mme Olivia Gregoire. Par cet amendement, je propose que le Gouvernement remette au Parlement un rapport sur les dispositifs d’accompagnement et de sauvetage des entreprises en difficulté et sur leur potentielle amélioration, sujet auquel nous accordons tous, me semble-t-il, une importance extrême. La France mène une politique assez volontariste en la matière, mais des progrès peuvent et doivent être réalisés afin d’obtenir de meilleurs résultats, notamment en détectant les défaillances plus tôt. L’enjeu est d’éviter que des défaillances ne s’accompagnent de plans sociaux. Sans doute faut-il, pour cela, améliorer la coopération entre les acteurs et repenser la politique de résolution de ces situations.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 M. le Rapporteur général. Un tel rapport permettrait d’interroger le ministre sur le coût des dispositifs en vigueur et leurs résultats concrets, ainsi que sur les pistes de réforme et sur l’ambition du futur projet de loi sur les entreprises. J’émets donc un avis favorable.
 
@@ -9841,7 +9565,6 @@ M. le Rapporteur général. Vous poursuivez dans une voie qui avait été tracé
 * *     *
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 Article 47 Suppression de la contribution exceptionnelle de solidarité
 
@@ -9876,7 +9599,6 @@ Le produit total de cette contribution s’est établi à 1,42 milliard d’euro
 (1) Loi n° 82-939 du 4 novembre 1982 relative à la contribution exceptionnelle de solidarité en faveur des travailleurs privés d’emploi.
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 \1.  Le champ des redevables de la CES
 
@@ -9899,7 +9621,6 @@ Toutefois, ces différents employeurs ont la faculté, par l’exercice d’une 
 - Enfin, se trouvent également dans le champ de la CES, en principe, les agents non titulaires des collectivités territoriales et les agents non statutaires des établissements publics administratifs autres que ceux de l’État, ainsi que les agents non statutaires des groupements d’intérêt public, les agents non titulaires des établissements publics d’enseignement supérieur et des établissements publics à (1) Par exemple La Poste, la SNCF, la RATP, Naval Group…
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 caractère scientifique et technologique, ainsi que les assistants d’éducation de certains établissements d’enseignement.
 
@@ -9920,7 +9641,6 @@ En réponse aux questions du Rapporteur général, le Gouvernement s’est conte
 - En application de l’article L. 5423-27 du code du travail, l’assiette de la CES est la rémunération nette totale des salariés – y compris l’ensemble des éléments ayant le caractère d’accessoire du traitement, de la solde ou du salaire, à l’exclusion des remboursements de frais professionnels –, dans la limite d’un plafond égal à quatre fois le plafond annuel de sécurité sociale (PASS) (1), qui correspond à une rémunération mensuelle de 13 076 euros. Il s’agit donc du même plafond que celui retenu pour l’assiette de la cotisation chômage dans le régime Unédic.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 La contribution sociale généralisée (CSG), dans sa totalité, la contribution au remboursement de la dette sociale (CRDS) et les cotisations de prévoyance ne sont pas déductibles de l’assiette de la CES, à la différence des cotisations retraite (principale et complémentaire) et, le cas échéant, de la cotisation maladie.
 
@@ -9937,7 +9657,6 @@ Selon les éléments transmis par le Gouvernement, les estimations disponibles r
 (1) Le PASS est égal à 39 228 euros pour l’année 2017. (2) Cette rémunération nette comprend la rémunération de base mensuelle brute augmentée de l’indemnité de résidence et diminuée des cotisations de sécurité sociale obligatoires, des prélèvements pour pension et, le cas échéant, des prélèvements au profit des régimes de retraite complémentaire obligatoires. (3) Décret n° 2017-241 du 24 février 2017 modifiant le seuil d’assujettissement à la contribution exceptionnelle de solidarité.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 par mois, et d’évaluer approximativement le nombre d’agents concernés pour chaque versant de la fonction publique.
 
@@ -9969,7 +9688,6 @@ Sont notamment financées par le Fonds les allocations suivantes :
 - l’allocation équivalent retraite (AER), destinée à garantir un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent pas percevoir leur pension de retraite, faute d’avoir soixante ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse, et dont le montant a atteint 25,8 millions d’euros en 2016 ; cette allocation, supprimée le 1er janvier 2011, est aujourd’hui en extinction ;
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 - l’allocation de solidarité spécifique-formation (ASS-F), versée au bénéficiaire de l’ASS qui suit une formation inscrite dans son projet personnalisé d’accès à l’emploi, pour 23,6 millions d’euros en 2016 ;
 
@@ -9994,7 +9712,6 @@ Noël versée aux bénéficiaires de certaines prestations sociales. (3) Ordonna
 involontairement privés d’emploi.
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 <!-- tableau id=p306-t098 pages=306 -->
 - **Titre** : ÉVOLUTION DES RESSOURCES ET DES DÉPENSES DU FONDS DE SOLIDARITÉ
@@ -10023,7 +9740,6 @@ Le fonctionnement du Fonds de solidarité a fait l’objet de critiques nourries
 - L’article 143 de la loi de finances rectificative pour 2016 (1) est venu tirer les conclusions des constats de la Cour des comptes, en supprimant le Fonds de solidarité et en transférant le recouvrement de la CES à la branche recouvrement de la sécurité sociale, c’est-à-dire aux Unions de recouvrement des (1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 cotisations de la sécurité sociale et d’allocations familiales (URSSAF), à compter du 1er janvier 2018.
 
@@ -10050,7 +9766,6 @@ Il convient de préciser que la hausse de 1,7 point de CSG ne s’appliquera, s�
 (1) Les allocations chômage ainsi que les indemnités journalières de sécurité sociale ne sont donc pas dans le champ de la hausse de 1,7 point de CSG.
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 - Cette « bascule » se traduira par un gain de pouvoir d’achat final de 0,5 point entre le 1er janvier et le 30 septembre 2018, puis de 1,45 point à compter du 1er octobre 2018, pour les salariés du secteur privé.
 
@@ -10073,7 +9788,6 @@ Pour compenser la hausse de 1,7 point de la CSG pour cette catégorie d’actifs
 (1) Puisque la hausse de CSG est égale à 1,67 point (soit 98,25 % de 1,7 %).
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 - en permettant une réduction de 2,15 points supplémentaires de la cotisation famille (correspondant au 1,7 point de hausse de CSG, du fait des différences d’assiette) ;
 
@@ -10096,7 +9810,6 @@ III.  LE DROIT PROPOSÉ
 (1) Les fonctionnaires territoriaux à temps incomplet (moins de vingt-huit heures par semaine) sont affiliés au régime général de la sécurité sociale, et non au régime spécial des fonctionnaires, et à ce titre, ils sont redevables de la cotisation maladie de 0,75 %. (2) Sauf exceptions, telles que les maîtres et documentalistes contractuels de l’enseignement privé.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 L’évaluation préalable relève également que le transfert de la collecte de la CES aux URSSAF aurait pu poser des difficultés de recouvrement, compte tenu des règles particulières applicables à la CES en termes d’assiette et de critères d’exonération ; elle conclut ainsi que le risque entourant la bascule du recouvrement de la CES aux URSSAF au 1er janvier 2018 invite également à supprimer la CES dans le cadre de la compensation de la hausse de CSG – même si l’on peut se demander si les spécificités de la CES étaient d’une complexité telle qu’elles auraient empêché sa collecte.
 
@@ -10115,7 +9828,6 @@ Outre l’allocation de solidarité spécifique et les allocations versées aux 
 (1) Cet article, introduit par l’article 143 de la loi de finances rectificative pour 2016, devait entrer en vigueur au 1er janvier 2018, mais il est supprimé par le 3° du I du présent article. (2) Loi n° 96-1181 du 30 décembre 1996 de finances pour 1997.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 La suppression de la CES s’applique aux revenus perçus à compter du 1er janvier 2018 (IV), soit la date à compter de laquelle s’applique la hausse de 1,7 point de CSG.
 
@@ -10140,7 +9852,6 @@ Sur la base des informations disponibles, on peut évaluer à au moins 4,4 milli
 Le nombre des autres bénéficiaires de la présente mesure, qu’ils soient employés par des entreprises publiques, ou encore par La Poste ou les chambres de commerce et d’industrie, n’est pas connu.
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 Il n’est donc pas possible de déterminer le gain moyen résultant de la mesure proposée, puisque l’on ignore le nombre total de bénéficiaires.
 
@@ -10231,7 +9942,6 @@ que dans l
 ci-après :
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 <!-- tableau id=p314-t071 pages=314 -->
 | Cas | Assujettissement à la cotisation maladie | Assujettissement à la CES | Total des baisses de cotisations résultant de l’article 7 du PLFSS 2018 et du présent article | Reste à compenser sur la hausse de CSG |
@@ -10257,7 +9967,6 @@ Selon les données figurant dans l’évaluation préalable de l’article 38 du
 (1) Soit 1,7 % de 98,25 % de leur salaire brut, compte tenu de la déduction forfaitaire de 1,75 % au titre des frais professionnels.
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 de l’assiette de l’impôt sur le revenu, les recettes supplémentaires issues de la hausse de CSG se répartissent comme suit :
 
@@ -10294,7 +10003,6 @@ Afin de « permettre une mise en place rapide de l’indemnité, compte tenu de 
 L’indemnité versée serait ainsi égale à 1,67 % de la rémunération globale brute de l’agent perçue en 2017 (soit le montant égal à la hausse de 1,7 point de
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 CSG, compte tenu de la déduction forfaitaire de 1,75 % pour frais professionnels), dont seraient déduites, le cas échéant, la CES versée en 2017 et la cotisation maladie versée en 2017. Le montant obtenu serait alors multiplié par un coefficient de 1,1053, afin de neutraliser les effets de l’assujettissement de cette prime à la CSG au taux de 9,2 % et à la CRDS de 0,5 % (le coefficient serait ainsi égal à
 
@@ -10321,7 +10029,6 @@ Le Gouvernement indique que « l’indemnité tiendra compte des situations de v
 - Enfin, est précisé qu’« afin de ne pas dégrader l’attractivité de la fonction publique, il a été décidé d’étendre le bénéfice d’une prime calculée de manière plus forfaitaire aux nouveaux entrants. », c’est-à-dire aux agents publics entrant en fonction après le 1er janvier 2018 – ainsi que ceux réintégrés (soit les agents éloignés du service et ne percevant pas de rémunération en leur qualité d’agent public au 31 décembre 2017).
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 Pour ces agents, la compensation serait « calculée de manière forfaitaire, par application d’un pourcentage de 0,76 % à la rémunération brute assujettie à la CSG correspondant au premier mois de leur prise en charge. Ce pourcentage de 0,76 % correspond au différentiel entre la hausse de CSG et le taux de la CES de 1 % (que ces agents n’auront jamais à acquitter) » – ce taux prenant en compte l’assiette de la CSG (compte tenu de la déduction forfaitaire de 1,75 %) et du « retour CSG-CRDS ».
 
@@ -10342,7 +10049,6 @@ Seraient exclus du bénéfice de cette prime les agents actuellement redevables 
 - Pour 2018, le coût de cette indemnité est estimé à 1,6 milliard d’euros pour les trois versants de la fonction publique, dont 700 millions d’euros au titre de la fonction publique de l’État et de l’ordre de 900 millions d’euros au titre de la fonction publique territoriale et hospitalière.
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 - Se pose la question des salariés d’employeurs du secteur public et parapublic, qui ne sont pas fonctionnaires d’État, hospitaliers ou territoriaux, mais qui se trouvent dans le champ de la CES – par exemple des salariés de La Poste ou de chambres de commerce et d’industrie.
 
@@ -10359,7 +10065,6 @@ Les éléments de réponse du Gouvernement sur le nombre de salariés concernés
 Par un communiqué de presse du ministre de l’action et des comptes publics publié le 10 novembre, le Gouvernement précise que pour les collectivités locales, le montant total de l’indemnité à verser aux agents à compter de janvier 2018 est estimé à 530 millions d’euros par an, tandis qu’il est estimé à 320 millions d’euros par an pour les employeurs hospitaliers, soit un total de 850 millions d’euros par an.
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 Il indique qu’« alors qu’il n’y était pas juridiquement contraint, comme dans le cas d’un transfert de compétences aux collectivités locales, le Gouvernement  a décidé la compensation intégrale de cette indemnité », qui « prendra la forme d’une baisse de 1,62 point du taux de cotisation employeur maladie sur les fonctionnaires de la fonction publique territoriale et hospitalière, qui passera ainsi de 11,5 % à 9,88 % ».
 
@@ -10391,7 +10096,6 @@ EFFETS DES MESURES D’ALLÉGEMENTS DE COTISATIONS ET DE VERSEMENT DE PRIMES
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 * *     *
 
@@ -10416,7 +10120,6 @@ Puis elle examine l’amendement II-CF617 de Mme Valérie Rabault.
 M. Jean-Louis Bricout. Une fois n’est pas coutume non plus, il me semble qu’il y a un problème d’insincérité. Force est en effet de constater que l’on ne retrouve pas dans le budget l’engagement qu’avait pris le Gouvernement de compenser la hausse de 1,7 point de la CSG pour les agents publics. Cette mesure, qui coûtera 3 milliards d’euros à ces derniers, doit être compensée en partie par la suppression de la contribution exceptionnelle de solidarité et en partie, puisque celle-ci ne rapporte que 1,4 milliard, par une prime. Or, à la lecture de la mission Crédits non répartis, on s’aperçoit que l’État n’a provisionné que 290,5 millions d’euros pour 2018. Le compte n’y est donc pas. C’est pourquoi nous proposons, par cet amendement, que le Gouvernement remette au Parlement, avant le 1er septembre prochain, un rapport faisant le point sur les mesures de compensation pour les agents publics.
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 M. le Rapporteur général. Votre demande de rapport me semble justifiée. Mais puisque, dans un autre amendement, M. Pellois demande un rapport identique pour des agents du secteur parapublic, notamment ceux des chambres d’agriculture, je vous propose de vous rallier tous deux à mon amendement II-CF710, par lequel je propose que le rapport porte sur les agents du secteur public et parapublic, qui sont dans la même situation.
 
@@ -10441,7 +10144,6 @@ La commission examine l’amendement II-CF197 de Mme Véronique Louwagie.
 Mme Véronique Louwagie. Cet amendement a pour objet de clarifier le régime fiscal applicable aux installations d’énergies marines renouvelables, en cohérence avec la volonté du législateur, exprimée dans la loi du 20 juin 2016 pour l’économie bleue, de rattacher le régime de ces installations à la branche des assurances maritimes, en étendant l’exonération de taxe sur les conventions d’assurance dont bénéficient les véhicules maritimes aux installations d’énergies marines renouvelables. Il s’agit donc de réparer ce qui est probablement une omission.
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 M. le Rapporteur général. Le problème soulevé est virtuel, car les premiers parcs devraient être fonctionnels entre 2019 et 2021. En outre, la filière bénéficie de nombreux dispositifs de soutien public : tarifs d’achat garantis ou soutien financier par les programmes d’investissements d’avenir (PIA). Avis défavorable.
 
@@ -10466,7 +10168,6 @@ M. le Rapporteur général. On essaie de nous faire croire qu’une voiture de c
 M. le président Éric Woerth. Je crois, monsieur le Rapporteur général, que vous avez une mauvaise compréhension du sujet. Il ne s’agit pas de Formule 1 ou d’anciennes Formule 1, mais de voitures utilisées dans le cadre de stages de conduite. Du point de vue fiscal, les circuits où elles sont utilisées sont traités de façon inégale selon leur localisation et la direction des impôts dont ils dépendent. Je peux me tromper, car je n’ai pas une connaissance particulière de ces circuits, mais je crois qu’il s’agit d’un véritable problème.
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 M. le Rapporteur général. Je précise que les véhicules en question ne sont pas « exclusivement affectés » à l’apprentissage de la conduite ; ils sont surtout affectés au pilotage sur circuit pour la recherche de sensations fortes. C’est parfaitement légitime, mais, de ce fait, ils ne relèvent pas exclusivement de l’enseignement. C’est pourquoi, madame Louwagie, si votre amendement était adopté, il n’aurait absolument pas pour effet d’exonérer les sociétés concernées.
 
@@ -10491,7 +10192,6 @@ Elle examine ensuite l’amendement II-CF25 de Mme Véronique Louwagie.
 Mme Véronique Louwagie. Cet amendement vise à supprimer la taxe sur les farines, mais je m’interroge : n’a-t-il pas déjà été adopté par notre commission ? Chacun s’accorde à constater que cette taxe a perdu tout lien avec les motivations ayant présidé à sa création, qu’elle est inéquitable car elle ne pèse pas sur les farines d’importation, et que sa collecte coûte démesurément cher par rapport à son produit.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 M. le Rapporteur général. L’Assemblée nationale a rejeté un amendement similaire pourtant adopté par notre commission, saisie pour avis du PLFSS pour 2018. Je vais donc me ranger à la position prise en séance publique et donner un avis défavorable.
 
@@ -10532,7 +10232,6 @@ Selon les termes de l’évaluation préalable, le présent article vise à :
 - et à faire converger les règles applicables aux secteurs public et privé en matière de prise en charge des congés de maladie.
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 I.  L’ÉTAT DU DROIT
 
@@ -10563,7 +10262,6 @@ La disposition relative au jour de carence dans la fonction publique est entrée
 (1) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, article 105. (2) Article L. 27 du code des pensions civiles et militaires de retraite. (3) Amendement n° 817, adopté à l’Assemblée nationale lors de la troisième séance du 15 novembre 2011. (4) M. Yves Bur, Rapport d’information fait au nom de la commission des affaires sociales sur le projet de loi, modifié par le Sénat, de financement de la sécurité sociale pour 2012, Assemblée nationale, XIIIe législature, n° 3966, 16 novembre 2011, page 27. (5) Sous-amendement du Gouvernement n° 314 à l’amendement n° 215 de la commission des finances, adopté en nouvelle lecture à l’Assemblée nationale le 14 décembre 2011.
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 du 24 février 2012 (1). Celle-ci a précisé que le délai de carence ne s’appliquait pas non plus :
 
@@ -10608,7 +10306,6 @@ Pour la fonction publique de l’État, il a été possible d’assurer le suivi
 (1) Circulaire MFPF1205478C du ministre du budget, des comptes publics et de la réforme de l’État et du ministre de la fonction publique, 24 février 2012. (2) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (3) Données issues de la direction générale de l’administration et de la fonction publique (DGAFP), direction générale de l’offre de soins (DGOS) et direction générale des collectivités locales (DGCL), juillet 2013.
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 Selon les éléments transmis par le Gouvernement, il apparaît que 22 % des agents ont fait l’objet d’une retenue pour journée de carence en 2012, soit 500 000 agents pour un total de 755 000 journées de carence comptabilisées (1).
 
@@ -10633,7 +10330,6 @@ L’expérimentation est applicable aux agents de la fonction publique de l’É
 2009, juillet 2012. (3) Loi n° 2009-1646 du 24 décembre 2009 de financement de la sécurité sociale pour 2010, article 91.
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 le directeur général de la Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) et les ministres chargés de la sécurité sociale, de la fonction publique et les collectivités territoriales concernées.
 
@@ -10654,7 +10350,6 @@ Depuis le 7 mai 2012, les agents de la fonction publique de l’État sont soumi
 (1) L’expérimentation pour la fonction publique de l’État concerne par exemple l’ensemble des administrations déconcentrées situées dans le ressort des caisses primaires d’assurance maladie (CPAM) de Clermont-Ferrand, Lyon, Nice, Rennes et Strasbourg/Sélestat/Haguenau, ainsi que certains services centraux du ministère de l’économie et des finances de Paris. (2) Loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012, article 76. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 147. (4) L’exposé des motifs de l’article 67 du projet de loi de finances pour 2014 précisait qu’« il est prévu de préparer la généralisation du contrôle du bien-fondé des arrêts maladie par les caisses primaires d’assurance maladie, afin de remédier aux insuffisances du mécanisme de contrôle existant fondé sur le recours aux médecins agréés ».
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 publiques territoriale et hospitalière (1). Toutefois, ce dispositif de transmission des arrêts de travail dans un délai de quarante-huit heures ne s’applique pas aux personnels militaires, qui bénéficient de dispositions statutaires spécifiques relatives à l’octroi des congés maladie.
 
@@ -10679,7 +10374,6 @@ L’évaluation préalable du présent article a évalué l’effet du renforcem
 (1) Décret n° 2012-173 du 7 mai 2012 modifiant le décret n° 86-442 du 14 mars 1986 relatif à la désignation des médecins agréés, à l’organisation des comités médicaux et des commissions de réforme, aux conditions d’aptitude physique pour l’admission aux emplois publics et au régime des congés de maladie des fonctionnaires.
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 <!-- tableau id=p330-t098 pages=330 -->
 - **Titre** : ÉCONOMIES GÉNÉRÉES PAR LE RENFORCEMENT DES SANCTIONS
@@ -10716,7 +10410,6 @@ Selon l’évaluation du présent article, les salariés bénéficient d’un sy
 (1) Prévue à l’article L. 1226-1 du code du travail.
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 \2.  La prise en charge de la rémunération en cas de maladie
 
@@ -10746,7 +10439,6 @@ FPE : fonction publique d’État. FPT : fonction publique territoriale. FPH : f
 Toutefois, cette différence devrait s’atténuer avec l’adoption du projet de loi de financement de la sécurité sociale pour 2018, qui prévoit en son article 7 la suppression de la cotisation salarié maladie de 0,75 %.
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 \3.  La proportion de salariés couverts par des conventions garantissant le maintien partiel ou total de la rémunération au cours des trois jours de carence
 
@@ -10785,7 +10477,6 @@ Les rares études sur le sujet ont souligné le niveau équivalent du taux d’a
 (1) Catherine Pollak, « L’effet du délai de carence sur le recours aux arrêts maladie des salariés du secteur privé », Dossiers solidarité et santé, DREES, janvier 2015.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 En 2015, la direction générale de l’administration et de la fonction publique (DGAFP) a publié une étude sur le lien entre absence pour raisons de santé et les conditions de travail dans la fonction publique et le secteur privé (1). Celle-ci relève la proportion d’agents de la fonction publique et de salariés dans le secteur privé ayant eu au moins un arrêt maladie dans l’année.
 
@@ -10812,7 +10503,6 @@ L’INSEE a publié récemment une étude sur le jour de carence dans la fonctio
 (1) Emma Davie, « Absence pour raisons de santé et lien avec les conditions de travail dans la fonction publique et le secteur privé », Rapport annuel sur l’état de la fonction publique, DGAFP, 2015. (2) INSEE, « Le jour de carence dans la fonction publique de l’État : moins d’absences courtes, plus d’absences longues », Insee Analyses, n° 36, novembre 2017.
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 <!-- tableau id=p334-t095 pages=334 -->
 - **Titre** : PRÉVALENCES DES ABSENCES POUR RAISON DE SANTÉ
@@ -10838,7 +10528,6 @@ Toutefois, cette différence de prévalence résulte notamment des caractéristi
 (1) Dares Analyses, « Les absences au travail des salariés pour raisons de santé : un rôle important des conditions de travail », n° 9, février 2013.
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 \2.  Les différences de taux d’absentéisme au sein de la fonction publique
 
@@ -10877,7 +10566,6 @@ La direction de la recherche, des études, de l’évaluation et des statistique
 (1) Cour des comptes, La situation et les perspectives des finances publiques, juin 2017, page 151. (2) Catherine Pollak, idem. (3) Catherine Pollak, idem.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 <!-- tableau id=p336-t087 pages=336 -->
 - **Titre** : RECOURS AUX ARRÊTS MALADIE SELON LA PRISE EN CHARGE DU DÉLAI DE CARENCE
@@ -10915,7 +10603,6 @@ Cela signifie qu’ils ne bénéficient plus du maintien de leur traitement ou d
 L’évaluation préalable du présent article associe la mesure à l’amorce d’une harmonisation avec le cadre juridique applicable aux salariés du secteur privé.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 Le présent article ne comporte pas de mesure visant les salariés bénéficiant d’un dispositif de maintien de salaire prévu par un statut et non des indemnités journalières d’un régime de sécurité sociale. Cette mesure avait été intégrée par un sous-amendement du Gouvernement lors de l’examen du projet de loi de finances pour 2012 ayant instauré un jour de carence au sein de la fonction publique. Celle-ci semblait viser les salariés relevant d’un régime spécial.
 
@@ -10936,7 +10623,6 @@ Le II du présent article prévoit quatre exceptions au principe du jour de care
 (1) Cour des comptes, Les finances publiques locales 2016, octobre 2016. (2) Catherine Pollak, idem. (3) IGA, IGAS, IGF, Évaluation du dispositif expérimental confiant à six caisses primaires d’assurance maladie le contrôle des arrêts maladie des fonctionnaires, décembre 2015.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 - lorsque la maladie provient d’une invalidité, prévue aux articles L. 27 et L. 35 du code des pensions civiles et militaires de retraite, « ou d’un accident survenu dans l’exercice ou à l’occasion de l’exercice de leurs fonctions » ;
 
@@ -10963,7 +10649,6 @@ IV.  L’IMPACT BUDGÉTAIRE ET ÉCONOMIQUE ATTENDU
 À titre de rappel, la masse salariale s’élève à environ 85 milliards d’euros pour le périmètre de l’État (hors contributions au compte d’affectation spéciale Pensions), 10 milliards d’euros pour les opérateurs de l’État, 70 milliards d’euros pour la fonction publique territoriale et 55 milliards d’euros pour la fonction publique hospitalière.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 La Cour des comptes a préconisé à différentes reprises le rétablissement d’une journée de carence au sein de la fonction publique (1). En juin dernier, elle évaluait la restauration du jour de carence à 0,4 milliard d’euros d’économies.
 
@@ -10999,7 +10684,6 @@ Nous sommes tous préoccupés par la maîtrise de la dépense publique comme par
 (1) Dernièrement dans son rapport sur la situation et les perspectives des finances publiques, juin 2017, page 151.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 M. le Rapporteur général. Vous n’êtes pas sans savoir, chère collègue, que les deux régimes ne sont pas véritablement comparables.
 
@@ -11024,7 +10708,6 @@ La question du deuxième jour de carence renvoie au problème du micro-absentéi
 En tout état de cause, il ne me semble pas que l’ajout d’un, de deux ou de trois jours de carence supplémentaires soit de nature à améliorer la prise en charge globale des agents de la fonction publique.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 M. le président Éric Woerth. Vous semblez estimer qu’un jour de carence est juste, mais pas deux...
 
@@ -11049,7 +10732,6 @@ La commission rejette l’amendement.
 ## Elle adopte l’article 48 sans modification.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 * *     *
 
@@ -11068,7 +10750,6 @@ L’amendement est retiré.
 * *     *
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 II. – AUTRES MESURES
 
@@ -11101,7 +10782,6 @@ La commission adopte l’amendement n° II-CF107 ainsi rectifié (amendement n°
 (1) Rapport n° 273, annexe n° 4 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a4.asp.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 * *     *
 
@@ -11134,7 +10814,6 @@ Suivant l’avis favorable du rapporteur spécial, la commission adopte l’arti
 (1) Rapport n° 273, annexe n° 7 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a7.asp. (2) Rapport n° 273, annexe n° 7 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a7.asp.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 * *     *
 
@@ -11159,7 +10838,6 @@ M. Éric Cocquerel. Samedi, il y a eu un rassemblement à Paris de tous les bail
 (1) Rapport n° 273, annexe n° 8 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a8.asp et annexe n° 9 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a9.asp.
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 M. François Jolivet, rapporteur spécial. La réduction de loyer de solidarité est un prélèvement sur l’APL qui aurait dû être versé au locataire puisque l’article 52 définit des plafonds permettant de retirer des APL aux bailleurs qui les perçoivent. Il y aura de ce fait des locataires qui verront leur loyer baisser alors qu’ils ne touchent pas d’APL.
 
@@ -11178,7 +10856,6 @@ Enfin, les chantiers en cours ne vont pas s’arrêter du jour au lendemain, nou
 M. Jean-Louis Masson. À l’échelle européenne, on constate que partout les constructions sont insuffisantes et les prix trop élevés. L’inflation des prix dépasse la progression des revenus et de plus en plus d’Européens sont écrasés par les prix du logement. 11,3 % des ménages de l’Union Européenne consacrent plus de 40 % de leurs revenus à leur logement ; 5,7 % seulement des ménages en France. La France a produit 100 000 logements sociaux en 2016, c’est-à-dire 25 % de la production européenne. Ces politiques n’ont donc pas été aussi inefficaces que vous le prétendez.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 M. Éric Coquerel. Le vrai problème est celui de la rareté du logement qui fait que le taux d’effort des familles ne cesse d’augmenter. Il faudrait construire un million de logements sociaux en cinq ans.
 
@@ -11195,7 +10872,6 @@ Puis, elle examine les amendements II-CF151 de M. Marc Le Fur, II-CF161 de M. Fr
 M. François Pupponi. La suppression de l’APL accession est complètement contra-cyclique. Aujourd’hui, 120 000 personnes peuvent acheter un premier logement en libérant du logement social ou privé. En supprimant l’APL accession, ils ne pourront plus être solvabilisés. Plutôt que de financer l’APL accession, on va financer l’APL classique car on ne leur permettra pas de sortir du logement social et donc cela continue de peser sur le financement de l’État.
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 M. Jean-Louis Masson. Effectivement, 70 % des moins de trente ans sont éligibles à l’APL accession. Sans pouvoir accéder à la propriété, ils resteront dans le logement social.
 
@@ -11224,7 +10900,6 @@ M. François Jolivet, rapporteur spécial. J’ai bien compris vos inquiétudes 
 La commission rejette l’amendement II-CF162 de M. François Pupponi.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 Puis elle examine l’amendement II-CL52 de M. Jean-Louis Masson. Après l’avis défavorable du rapporteur spécial, l’amendement II-CL52 est rejeté.
 
@@ -11259,7 +10934,6 @@ M. François Jolivet, rapporteur spécial. Mon avis est défavorable concernant 
 La commission rejette les amendements II-CF168, II-CF167 et II-CF164.
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 Puis elle examine l’amendement II-CD25 de M. Guy Bricout.
 
@@ -11290,7 +10964,6 @@ M. François Pupponi. Cet amendement propose que soit créé, à compter de 2018
 (1) Loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine.
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 M. François Jolivet, rapporteur spécial. Cette idée est aussi au cœur des négociations entre les organismes HLM et le gouvernement. Pour l’instant, c’est un avis défavorable.
 
@@ -11317,7 +10990,6 @@ M. Alexis Corbière. Cet amendement porte sur la sécurité numérique. On compt
 Mme Marie-Christine Dalloz, rapporteure spéciale. Vous demandez un rapport sur les risques en matière de cyberattaques. Je vous invite à vous reporter au dernier livre blanc sur la défense et la sécurité nationale qui y consacre de longs développements. Ce sont des sujets très sensibles. J’ai auditionné le secrétaire général de la défense et de la sécurité nationale (SGDSN), et je pense qu’il y a des sujets qu’il faut éviter de mettre sur la place publique afin de ne pas justement inspirer des cyberattaques. Je vous invite également à consulter le site internet réalisé avec le concours de l’ANSSI pour accompagner les citoyens, les collectivités, les entreprises et associations face au risque numérique : « cybermalveillance.gouv.fr. ». Ce site est très bien fait et accessible. Avis défavorable sur votre amendement.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 La commission rejette l’amendement II-CL97 de Mme Danièle Obono.
 
@@ -11344,7 +11016,6 @@ Il a fait l’objet d’un commentaire dans le rapport spécial relatif à cette
 (1) Rapport n° 273, annexe n° 17 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a17.asp.
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 * *     *
 
@@ -11369,7 +11040,6 @@ M. Éric Coquerel rapporteur spécial. Je rappelle que la politique de l’eau e
 (1) Rapport n° 273, annexe n° 16 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a16.asp.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 La commission rejette l’amendement II-CF214, puis, malgré l’avis défavorable du rapporteur spécial, adopte l’article 54, sans modification.
 
@@ -11394,7 +11064,6 @@ La commission rejette successivement les amendements II-CF216 et II-CF220.
 Puis elle examine les amendements II-CF217et II-CF221 de M. Éric Coquerel.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 M. Éric Coquerel, rapporteur spécial. Le ministre a parlé de la dette que nous pourrions laisser à nos enfants en termes financiers, mais il y en a une autre, la dette écologique. C’est la règle verte : nous ne pouvons pas continuer de consommer et produire plus que ce que la terre peut donner ou absorber. Toutes les ressources que la planète est capable de renouveler en un an sont consommées dès le mois d’août, alors que c’était en décembre il y a trente ans.
 
@@ -11417,7 +11086,6 @@ La commission rejette l’amendement II-CF215.
 Elle examine ensuite l’amendement II-CF218 de M. Éric Coquerel.
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 M. Éric Coquerel, rapporteur spécial. Concernant les agences de l’eau, je demande un rapport d’information pour les motifs que j’ai développés en défendant l’amendement II-CF214.
 
@@ -11438,7 +11106,6 @@ Nous pouvons donc supposer qu’au moment du démantèlement, le danger radioact
 M. Julien Aubert, rapporteur spécial. Le sujet du Tricastin n’a aucun lien avec le démantèlement des centrales. Dans le cas d’espèce, il s’agissait d’une digue pour laquelle l’ASN a estimé qu’en cas de séisme cinq fois supérieur au séisme le plus important observé depuis mille ans dans la zone, et au cas où, au même moment, il se produirait une inondation de la centrale, alors il y aurait un risque – bien entendu de très faible probabilité. EDF a d’ailleurs contesté cette procédure.
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 L’ASN est donc capable de faire son travail avec ses moyens actuels.
 
@@ -11465,7 +11132,6 @@ La commission adopte l’amendement II-CF698.
 * *     *
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 Après l’article 54
 
@@ -11490,7 +11156,6 @@ M. François Ruffin. Si des rapports ont déjà été rendus, je souhaiterais sa
 M. Xavier Roseren, rapporteur spécial. Je vous renvoie au rapport public 2016 de la Cour des comptes et au rapport d’activité annuel de la commission des infractions fiscales, établi conformément à l’article 16 de la loi du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière. Le ministre Gérald Darmanin a rappelé qu’il s’agit d’une priorité, car la fraude fiscale porte atteinte au pacte républicain.
 
 <!-- p. 359 -->
-<!-- entete-page: — 359 — -->
 
 La commission rejette l’amendement II-CE77.
 
@@ -11511,7 +11176,6 @@ M. Jean-Paul Dufrègne. Le contexte actuel montre que notre Assemblée attend de
 M. le président Éric Woerth. Les coopérations entre les États et les administrations fiscales se renforcent considérablement depuis dix ans. La communauté internationale progresse sur ce sujet.
 
 <!-- p. 360 -->
-<!-- entete-page: — 360 — -->
 
 M. Philippe Chassaing, rapporteur spécial. Vous n’avez pas, monsieur Jumel, le monopole de l’indignation sur la fraude fiscale. Le ministre est pleinement engagé dans ce combat et a fixé un délai de deux années pour progresser encore en la matière.
 
@@ -11542,7 +11206,6 @@ Il a fait l’objet d’un commentaire dans le rapport spécial relatif à cette
 (1) Rapport n° 273, annexe n° 23 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a23.asp.
 
 <!-- p. 361 -->
-<!-- entete-page: — 361 — -->
 
 Mme Bénédicte Peyrol, rapporteure spéciale. Il s’agit de mettre fin à la majoration d’une quote-part de la majoration des rentes que l’État prend en charge.
 
@@ -11569,7 +11232,6 @@ Article additionnel après l’article 55 Rapport du Gouvernement sur l’indemn
 La commission en vient à l’amendement II-CF279 de Mme Cendra Motin.
 
 <!-- p. 362 -->
-<!-- entete-page: — 362 — -->
 
 Mme Cendra Motin, rapporteure spéciale. Cet amendement vise à demander au Gouvernement de remettre au Parlement un rapport sur la pertinence de modifier le zonage de l’indemnité de résidence des fonctionnaires et sur les effets qu’aurait le rattachement de cette indemnité au lieu de résidence des agents et non au plus au lieu de leur résidence administrative.
 
@@ -11592,7 +11254,6 @@ Sur cet amendement précis, je reconnais toutefois l’intérêt de votre demand
 La commission adopte le sous-amendement II-CF335 puis elle adopte l’amendement II-CL79 ainsi amendé (amendement n° II-664).
 
 <!-- p. 363 -->
-<!-- entete-page: — 363 — -->
 
 * *     *
 
@@ -11615,7 +11276,6 @@ M. Laurent Saint-Martin, rapporteur spécial. Je vous renvoie à ce qui a été 
 Mme Danièle Obono. Nous parlons ici d’une administration dont le contrôle est la mission. Elle doit être suffisamment dotée en moyens humains justement pour suivre les dossiers et faire de la prévention pas seulement de la sanction, à l’égard des TPE et des PME notamment. Nous savons tous les effets de l’évasion fiscale sur les finances publiques : il y aurait là un investissement source d’efficacité.
 
 <!-- p. 364 -->
-<!-- entete-page: — 364 — -->
 
 La commission rejette l’amendement II-CL85.
 
@@ -11644,7 +11304,6 @@ Mme Danièle Obono. L’égalité des droits devant l’impôt est mise à mal p
 M. Laurent Saint-Martin, rapporteur spécial. L’optimisation fiscale, que je déplore comme vous, est un vrai sujet en particulier quand elle est agressive, mais un rapport n’y apportera pas de solution. Cela passera par la coopération internationale et par une meilleure lisibilité de la fiscalité, ce que nous avons commencé à faire sur les revenus du capital.
 
 <!-- p. 365 -->
-<!-- entete-page: — 365 — -->
 
 La commission rejette l’amendement II-CL80.
 
@@ -11665,7 +11324,6 @@ Puis la commission examine l’amendement II-CL88 de M. Ugo Bernalicis.
 Mme Danièle Obono. La ministre de la justice a annoncé la semaine dernière en commission élargie que son ministère ne recourrait plus aux partenariats public-privé. Ceci est peut-être le signe que la Cour des comptes s’apprête à publier un rapport incendiaire sur ce sujet mais cela traduit aussi sans doute une évolution, du fait des scandales environnementaux, des affaires de conflits d’intérêts et de corruption engendrés par ces montages, ainsi qu’en raison de l’explosion de leurs coûts. Nous saluons donc ce geste car les partenariats public-privé sont, de notre point de vue, un danger pour les finances publiques et le bon fonctionnement de l’État.
 
 <!-- p. 366 -->
-<!-- entete-page: — 366 — -->
 
 Nous souhaitons donc que le Gouvernement réalise un rapport qui établisse de manière précise le surcoût engendré par les partenariats pour les grands projets, y compris ceux des collectivités territoriales, tels que le Grand stade de Lille.
 
@@ -11696,7 +11354,6 @@ M. Stanislas Guerini, rapporteur spécial. L’amendement propose la suppression
 (1) Rapport n° 273, annexe n° 28 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a28.asp.
 
 <!-- p. 367 -->
-<!-- entete-page: — 367 — -->
 
 dans le département. Ils plaident en outre pour une refondation plus générale de la politique d’intégration, afin de la rendre plus ambitieuse. Ils constatent et regrettent que les conditions pour mettre en œuvre ce dispositif au 1er janvier 2018 ne soient toujours pas réunies. D’abord, ainsi que l’a rappelé l’Office français de l’immigration et de l’intégration, il n’y a pas à Mayotte assez de prestataires pour répondre au besoin de formation, qui devrait concerner 6 000 personnes par an au regard du nombre de titres délivrés entre 2011 et 2015. Ensuite, le décret prévoyant les conditions de la mise en œuvre progressive des formations linguistiques n’a toujours pas été pris. Enfin, la mise en place de ces contrats ne peut être déconnectée de la situation plus générale de Mayotte, rappelée durant les débats de la commission élargie, qui est très problématique en ce qui concerne le fonctionnement des services publics, notamment celui de l’éducation. Ils considèrent au regard de ces éléments, que ce sujet devra être abordé dans le cadre des assises de l’outre-mer. Avis défavorable sur cet amendement.
 
@@ -11723,7 +11380,6 @@ Mme Danièle Obono. Il s’agit d’un amendement de suppression de l’article.
 (1) Rapport n° 273, annexe n° 28 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a28.asp.
 
 <!-- p. 368 -->
-<!-- entete-page: — 368 — -->
 
 maintenir ce système, car nous considérons que l’on ne peut laisser des personnes sans ressources aussi brutalement, d’autant qu’un droit de recours existe en matière d’asile.
 
@@ -11740,7 +11396,6 @@ M. Stanislas Guerini, rapporteur spécial. Il s’agit de l’amendement mention
 Suivant l’avis favorable de MM. Jean-Noël Barrot et Stanislas Guerini, rapporteurs spéciaux, la commission adopte l’article 57 rattaché, ainsi modifié.
 
 <!-- p. 369 -->
-<!-- entete-page: — 369 — -->
 
 * *     *
 
@@ -11767,7 +11422,6 @@ Il institue une contribution forfaitaire à la charge des contrôleurs des pays 
 Si je ne suis pas opposé sur le principe, l’amendement du Gouvernement n’est accompagné d’aucune évaluation de la charge qu’il représenterait pour les commissaires aux comptes. On ne comprend pas nécessairement la pertinence d’une seconde cotisation ne pesant que sur les honoraires des missions accomplies auprès d’« entités d’intérêt public », champ qu’il reste à définir. Enfin, le plafonnement du produit versé au H3C n’est pas déterminé puisque l’exposé des motifs évoque un amendement de coordination avec les dispositions de l’article 15 du projet de loi de programmation des finances publiques en cours d’examen.
 
 <!-- p. 370 -->
-<!-- entete-page: — 370 — -->
 
 De toute évidence, des précisions paraissent indispensables. À ce stade, j’émets donc un avis défavorable et je demande à ce que nous en rediscutions en séance publique.
 
@@ -11788,7 +11442,6 @@ Mme Bénédicte Taurine. Nombreux sont les grands projets inutiles et imposés q
 M. Olivier Serva, rapporteur spécial. Je partage tout à fait la volonté d’apporter un éclairage sur les grands projets d’investissements dans les outre-mer, notamment par le biais d’un rapport. Cependant, l’article 17 de la loi de programmation des finances publiques pour les années 2012 à 2017 prévoit déjà que les projets d’investissements financés par l’État dont le coût excède un certain seuil font l’objet d’évaluations socio-économiques ; celles-ci sont soumises à des contre-expertises dont le Parlement est destinataire. Par ailleurs, le document de politique transversale Évaluation des grands projets d’investissements publics dresse l’inventaire des projets d’investissements réalisés. Comme vous le demandez, il récapitule les dossiers qui ont fait l’objet d’une contre-expertise. En outre, le droit de l’environnement prévoit un certain nombre de dispositifs, comme l’enquête publique, qui permettent de prendre en compte les impacts sur les écosystèmes. Enfin, dans chaque territoire, les projets de convergence permettront d’établir un diagnostic clair sur les besoins et de programmer les investissements nécessaires en fonction des constats qui seront établis. Pour toutes ces raisons, je vous suggère de retirer votre amendement ; la séance publique sera l’occasion de demander à la ministre des précisions sur tel ou tel point.
 
 <!-- p. 371 -->
-<!-- entete-page: — 371 — -->
 
 L’amendement II-AS18 est rejeté.
 
@@ -11805,7 +11458,6 @@ L’amendement II-AS19 est rejeté.
 (1) Loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique.
 
 <!-- p. 372 -->
-<!-- entete-page: — 372 — -->
 
 * *     *
 
@@ -11828,7 +11480,6 @@ M. Alexis Corbière. Connaissant votre rigueur, je vous trouve là bien clément
 Pour un républicain, celui ou celle qui accompagne le Président ne doit pas avoir de statut. Tel est l’esprit de notre amendement. Nous ne préjugeons pas de la sincérité de ce qui est fait à l’heure actuelle : ce n’est pas un problème de mauvaise gestion, c’est une question de principe.
 
 <!-- p. 373 -->
-<!-- entete-page: — 373 — -->
 
 M. Philippe Vigier, rapporteur spécial. J’ai la chance d’être rapporteur spécial depuis une dizaine d’années et je crois être assez scrupuleux et vigilant. Je suis tout disposé à vous montrer l’ensemble des questions que j’ai adressées à la présidence. Vous verrez qu’elles sont plutôt sévères. J’ai même abordé un sujet qui a été soulevé dans la presse, les frais de maquillage, sur lesquels j’ai fait des recommandations dans mon rapport. Ces sujets ne sont pas passés au travers des mailles.
 
@@ -11851,7 +11502,6 @@ La commission rejette l’amendement II-DN41.
 * *     *
 
 <!-- p. 374 -->
-<!-- entete-page: — 374 — -->
 
 Article 58 Automatisation du Fonds de compensation pour la taxe sur la valeur ajoutée
 
@@ -11882,7 +11532,6 @@ Mme Annie Genevard. Cet amendement porte sur la dotation de soutien à l’inves
 (1) Rapport n° 273, annexe n° 36 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a36.asp. (2) Rapport n° 273, annexe n° 36 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a36.asp.
 
 <!-- p. 375 -->
-<!-- entete-page: — 375 — -->
 
 soit composée que d’une seule enveloppe dédiée aux grandes priorités d’investissement, avec la possibilité d’affecter 10 % de façon dérogatoire aux dépenses de fonctionnement, par exemple pour des études préalables.
 
@@ -11905,7 +11554,6 @@ M. Jean-Louis Bricout. Je m’inquiète de la réaffectation de 50 millions d’
 Mme Marie-Noëlle Battistel. Je m’inquiète du fait qu’il existe beaucoup de petites communes qui ne sont pas éligibles à la DETR et qui ne peuvent donc pas passer devant les commissions d’attribution de cette dotation. Si l’enveloppe n’est pas indépendante, elles sont exclues de fait du nouveau dispositif. Ma seconde crainte porte sur le fait que la diminution de l’enveloppe globale de la DETR, ne conduise à une diminution en proportion de cette enveloppe. Il me semblait qu’un consensus s’était créé pour que cette enveloppe indépendante soit sanctuarisée et je vois que la conclusion est toute autre.
 
 <!-- p. 376 -->
-<!-- entete-page: — 376 — -->
 
 M. Jean-René Cazeneuve, rapporteur spécial. Nous avons un objectif de simplification à tenir qui va à l’encontre de la formation de deux enveloppes distinctes. De plus, nous ne voulons pas recréer la réserve parlementaire. Notre objectif est que ce soit les élus qui aient une autonomie de gestion de ces montants, au plus proche du terrain.
 
@@ -11926,7 +11574,6 @@ M. Jean-Louis Bricout. Je me réjouis de l’abondement de crédits vers les con
 Mme Christine Pires Beaune. Monsieur le président, je voudrais que vous vous engagiez à demander l’utilisation de la DSIL en 2017 et que la commission des finances soit destinataire de la répartition de ce fonds. En effet, l’année dernière, ce fonds possédait plusieurs enveloppes : une de 150 millions d’euros réservés aux métropoles, une autre de 440 millions d’euros au sein de laquelle les métropoles pouvaient encore émarger. S’il y a des nouvelles métropoles, il faudra que les crédits les concernant soient mis à part pour que la DSIL globale ne subisse pas de diminution.
 
 <!-- p. 377 -->
-<!-- entete-page: — 377 — -->
 
 M. le président Éric Woerth. Je suis d’accord avec vous, nous auditionnerons le ministre à ce sujet.
 
@@ -11945,7 +11592,6 @@ M. le président Éric Woerth. Je vous invite à reposer la question en séance 
 M. Christophe Jerretie, rapporteur spécial. Avis défavorable mais nous sommes tous attentifs à ce que les parlementaires aient les informations. Lorsqu’il y a quatre parlementaires dans un département cela ne poserait pas de problème mais s’il y en a vingt-cinq ? On serait face à des problématiques de gouvernance et de séparation des pouvoirs s’il y a plus de parlementaires que d’élus locaux. Il faut éviter de complètement modifier les commissions DETR qui globalement fonctionnent correctement.
 
 <!-- p. 378 -->
-<!-- entete-page: — 378 — -->
 
 M. Damien Abad. Il faudra me préciser les départements où il y a vingt-cinq parlementaires. Il faut au moins que les parlementaires puissent être associés, c’est important.
 
@@ -11972,7 +11618,6 @@ M. Benoit Simian.  Dans le même esprit, cet amendement vise à défendre davant
 Mme Sarah El Haïry. Nous sommes dans la continuité de ce qui a été dit. Nous souhaitons un modèle similaire à celui de la DETR pour plus de transparence et de dialogue. Aujourd’hui aucune transparence n’est obligatoire sachant que la DETR fonctionne plutôt bien on aimerait élargir son mode de fonctionnement à la DSIL, surtout au regard du montant de cette dernière.
 
 <!-- p. 379 -->
-<!-- entete-page: — 379 — -->
 
 M. Christophe Jerretie, rapporteur spécial. La DSIL est un fonds réparti à l’échelon régional et dédié à des aménagements importants. Cela pose une question en effet et il faudra voir avec le ministre mais j’émets un avis défavorable à ce stade.
 
@@ -12005,7 +11650,6 @@ M. Christophe Jerretie, rapporteur spécial. Favorable au sous-amendement.
 Mme Christine Pires Beaune. Sous réserve de vérification, l’exposé des motifs est inexact. Aujourd’hui les commissions DETR examinent les dossiers dont la subvention est supérieure à 150 000 euros ce qui veut dire qu’ils examinent 3 % des dossiers soumis à la DETR.
 
 <!-- p. 380 -->
-<!-- entete-page: — 380 — -->
 
 M. le président Éric Woerth. Il y a une ambiguïté qu’il faudrait éclaircir.
 
@@ -12030,7 +11674,6 @@ M. Jean-Paul Mattei. J’ai du mal à comprendre ce blocage sur la présence des
 M. François Pupponi. Je rappelle que la majorité actuelle avait dénoncé le clientélisme qui aurait résulté de la réserve parlementaire, ce qui était faux car tout était public et transparent. Maintenant, quelques-uns vont distribuer les subventions dans le département et ils vont faire de la politique. Je déclare publiquement ici qu’il y a des associations de ma circonscription qui ont déjà été contactées par des députés La République en Marche qui leur ont affirmé « on va vous donner des subventions, dites-nous ce que vous voulez ». Je donnerai des noms. Quel est ce fonctionnement que l’on met en place dans lequel certains ont le droit d’attribuer des subventions sur le dos des autres !
 
 <!-- p. 381 -->
-<!-- entete-page: — 381 — -->
 
 M. Christophe Jerretie, rapporteur spécial. Votre propos est excessif. La réserve parlementaire est supprimée. De ce point de vue, toutes les commissions seraient à remettre en question. C’est à nous de créer l’impartialité. Si certains ont ce genre d’attitude, nous traiterons le problème.
 
@@ -12055,7 +11698,6 @@ La commission adopte l’amendement II-CF715 rectifié (amendement n° II-1419).
 La commission examine en discussion commune les amendements II-CF720 de M. Joël Giraud, Rapporteur général, et II-CF566 et II-CF567 de Mme Christine Pires Beaune. (1) Rapport n° 273, annexe n° 36 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a36.asp.
 
 <!-- p. 382 -->
-<!-- entete-page: — 382 — -->
 
 M. le Rapporteur général. Quand une commune nouvelle formée à partir de plusieurs communes compte moins de 1 000 habitants, elle ne bénéficie pas de la DGF bonifiée de 5 %. Ceci freine l’incitation au regroupement des petites communes. Cet amendement supprime donc ce plancher de 1 000 habitants. L’amendement relève également de 10 000 à 15 000 habitants le seuil de population pour bénéficier de cette bonification. Ces dispositions ont été négociées avec le Gouvernement et la direction générale des collectivités locales.
 
@@ -12076,7 +11718,6 @@ Mme Émilie Bonnivard. L’observatoire des finances et de la gestion publique l
 M. Xavier Roseren. Les dotations sont calculées par rapport à la « population DGF » qui comptabilise un habitant par résidence secondaire. Les résidences secondaires sont de plus en plus souvent réellement occupées par leurs propriétaires, par exemple s’ils exercent leur activité en télétravail ou bien s’ils sont retraités.
 
 <!-- p. 383 -->
-<!-- entete-page: — 383 — -->
 
 Mme Émilie Bonnivard. Je défends également un amendement de repli qui propose de retenir 1,5 habitant par résidence secondaire.
 
@@ -12097,7 +11738,6 @@ Mme Émilie Bonnivard. Certaines communes cumulent les désavantages.
 M. Damien Abad. En effet, c’est la double peine pour les communes touristiques de montagne.
 
 <!-- p. 384 -->
-<!-- entete-page: — 384 — -->
 
 M. Jean-René Cazeneuve, rapporteur spécial. La DGF négative est la résultante de la contribution des communes au redressement des finances publiques, mais ne pas en tenir compte pour des communes qui sont globalement les plus riches créerait un avantage. C’est donc une mesure de justice, d’équité et de solidarité entre les communes, et mon avis est défavorable.
 
@@ -12118,7 +11758,6 @@ M. le président Éric Woerth. Nous devons vraiment avoir ce débat, messieurs l
 La commission examine l’amendement II-CF568 de Mme Christine Pires Beaune.
 
 <!-- p. 385 -->
-<!-- entete-page: — 385 — -->
 
 Mme Christine Pires Beaune. L’amendement prévoit une progression de la péréquation pour le bloc communal identique à celle de l’année dernière.
 
@@ -12145,7 +11784,6 @@ M. le Rapporteur général. Cet amendement propose de prolonger pour l’année 
 M. Jean-René Cazeneuve, rapporteur spécial. Cette mesure est évaluée à 900 000 euros. Avis favorable.
 
 <!-- p. 386 -->
-<!-- entete-page: — 386 — -->
 
 ## La commission adopte l’amendement II-CF721 (amendement n° II-1439).
 
@@ -12170,7 +11808,6 @@ M. Christophe Jerretie, rapporteur spécial. Cet amendement porte sur les syndic
 M. Gilles Carrez. J’apprécie cette proposition. Les ex-SAN sont rentrés dans le droit commun. Ils ont pour caractéristique d’avoir permis la construction de milliers de logements en une seule génération. Il a fallu construire des équipements et les amortir. Ils ont donc des ressources importantes puisqu’on a réussi à y faire venir des activités mais ils ont également des dettes considérables. Lorsqu’a été mise en place la dotation d’intercommunalité dans le cadre de la « loi Chevènement », puis le FPIC, on a veillé à ce que leur potentiel fiscal soit corrigé de leur surendettement. Fin 2016, Christine Pires Beaune, qui était rapporteure spéciale, a souhaité qu’on revienne plus rapidement au droit commun. Avec Dominique Lefebvre, nous avons déposé une proposition de loi qui a été adoptée très rapidement pour donner un an de délai. Dans notre amendement, je propose un délai de dix ans, mais je me rallie bien volontiers à la position de nos rapporteurs spéciaux.
 
 <!-- p. 387 -->
-<!-- entete-page: — 387 — -->
 
 M. Jean-Paul Mattei. Nous proposions une prorogation plus courte, mais je retire également mon amendement au profit de celui des rapporteurs.
 
@@ -12189,7 +11826,6 @@ Les amendements II-CF510 et II-CF468 sont retirés.
 * *     *
 
 <!-- p. 388 -->
-<!-- entete-page: — 388 — -->
 
 Article additionnel après l’article 60 Rapport du Gouvernement au Parlement sur les modalités de prise en compte dans la répartition des dotations et des fonds de péréquation
 
@@ -12218,7 +11854,6 @@ M. Christophe Jerretie, rapporteur spécial. Avis favorable. Cet amendement peut
 * *     *
 
 <!-- p. 389 -->
-<!-- entete-page: — 389 — -->
 
 Article 61 Modification des règles de répartition des dispositifs
 
@@ -12247,7 +11882,6 @@ Mme Annie Genevard. Nous demandons la réduction de l’enveloppe du FPIC, qui e
 (1) Rapport n° 273, annexe n° 36 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a36.asp.
 
 <!-- p. 390 -->
-<!-- entete-page: — 390 — -->
 
 l’enveloppe soit stable, les contributions sont en forte progression. En effet, le nombre de contributeurs diminuant, le montant de leur contribution augmente. Cette situation a pour corollaire l’imprévisibilité de la contribution.
 
@@ -12278,7 +11912,6 @@ Suivant l’avis défavorable des rapporteurs spéciaux, la commission rejette l
 La commission examine l’amendement II-CF311 de Mme Émilie Bonnivard.
 
 <!-- p. 391 -->
-<!-- entete-page: — 391 — -->
 
 Mme Émilie Bonnivard. Il s’agit d’un amendement de cohérence. On ne peut pas être riche et pauvre à la fois. Les communes défavorisées, et notamment les communes qui sont bénéficiaires du fonds départemental de péréquation de la taxe professionnelle (FDPTP), ont par essence moins de ressources propres et plus de charges. Cet amendement vise à les exonérer de toute contribution au FPIC.
 
@@ -12305,7 +11938,6 @@ M. François Pupponi. Un fonds de solidarité Île-de-France a été créé il y
 M. Jean-René Cazeneuve, rapporteur spécial. La loi a fixé pour le fonds un objectif annuel de ressources s’établissant à 230 millions en 2013, 250 millions d’euros en 2014, 270 millions d’euros en 2015, 290 millions d’euros en 2016, 310 millions d’euros en 2017. Cet objectif permet de garantir la visibilité de ses ressources du fonds et témoigne de la volonté d’accroître la réduction des inégalités entre les communes franciliennes. Par parallélisme avec le FPIC, il n’est pas souhaitable d’augmenter le FSRIF.
 
 <!-- p. 392 -->
-<!-- entete-page: — 392 — -->
 
 Mme Christine Pires Beaune. Je plaide en faveur de cet amendement. Ce fonds ne peut être mis sur le même plan que le FPIC et car il est concentré sur l’Île-de-France, qui paye pour elle-même. L’incidence sur le FPIC est minime car le FSRIF passe avant le FPIC.
 
@@ -12330,7 +11962,6 @@ M. Jean-René Cazeneuve, rapporteur spécial. Avis favorable car cela précisera
 La commission adopte l’amendement II-CF724 (amendement n° II-1450), puis adopte l’article 61 modifié.
 
 <!-- p. 393 -->
-<!-- entete-page: — 393 — -->
 
 * *     *
 
@@ -12359,7 +11990,6 @@ L’amendement II-CF585 est rejeté.
 * *     *
 
 <!-- p. 394 -->
-<!-- entete-page: — 394 — -->
 
 Article 62 Revalorisation de la dotation pour les titres sécurisés
 
@@ -12390,7 +12020,6 @@ Les amendements II-CF345 et II-CF551 sont retirés.
 (1) Rapport n° 273, annexe n° 36 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a36.asp.
 
 <!-- p. 395 -->
-<!-- entete-page: — 395 — -->
 
 * *     *
 
@@ -12409,7 +12038,6 @@ M. le président Éric Woerth. Ces questions ont été longuement évoquées lun
 Mme Amélie de Montchalin. Il en a effectivement déjà été question tant en commission qu’en séance publique. Nous souhaitons que le prochain projet de loi de finances rectificative inclue une telle disposition mais les échanges que j’ai pu avoir, notamment avec Mme Rabault, sur le point de savoir s’il était possible d’aborder la question sous un angle plus dynamique montrent que l’absence d’existence légale de l’OAT soulève des difficultés d’ordre juridique. Dès lors, le Parlement devrait s’engager à réviser régulièrement le taux – bien entendu de façon symétrique, à la fois pour les créanciers et pour les débiteurs. Nous aurons évidemment l’occasion d’en reparler.
 
 <!-- p. 396 -->
-<!-- entete-page: — 396 — -->
 
 L’amendement II-CF691 est retiré.
 
@@ -12432,7 +12060,6 @@ L’amendement II–CL104 est retiré.
 * *     *
 
 <!-- p. 397 -->
-<!-- entete-page: — 397 — -->
 
 # Santé
 
@@ -12451,7 +12078,6 @@ Mme Marie-Christine Dalloz. Vous raisonnez en termes de coûts en comparant celu
 Mme Émilie Cariou, présidente. Mme la ministre a bien précisé que l’AME n’ouvrait pas un accès gratuit à tous les soins mais à un panier de soins bien défini.
 
 <!-- p. 398 -->
-<!-- entete-page: — 398 — -->
 
 Mme Amélie de Montchalin. Le groupe La République en marche votera contre cet amendement. Rétablir le droit de timbre va aboutir un report de la demande de soins pour finalement un coût médical qui sera plus élevé. Il est essentiel que le panier de soins auquel la ministre a fait référence soit accessible à tous ceux qui en ont besoin, sans délai, dans l’intérêt de tous sur le territoire.
 
@@ -12472,7 +12098,6 @@ Les seuls crédits dédiés à l’AME augmentent, de plus de 109 millions d’e
 Mme Amélie de Montchalin. Un rapport peut toujours être utile, mais la ministre n’a pas cherché pas à cacher des éléments, les données figurent dans les documents budgétaires et vous avez accès en tant que rapporteure spéciale aux informations que vous souhaitez. Comme cela vient d’être dit, la diminution du nombre de bénéficiaires intervient après une forte hausse et le budget est, en réalité, maîtrisé. Le contrôle de ces questions relève des missions des rapporteurs spéciaux.
 
 <!-- p. 399 -->
-<!-- entete-page: — 399 — -->
 
 M. Jean-Louis Touraine. L’augmentation des coûts est proportionnelle à celle des bénéficiaires qui sont passés entre 2003 et 2016, de 180 000 à 311 000. Leur diminution des derniers mois laisse penser qu’il n’y aura pas d’envolée des demandes. Le coût fluctue en fonction du nombre de bénéficiaires et pour chacun d’entre eux reste constant. Nous n’avons pas besoin d’un nouveau rapport.
 
@@ -12491,7 +12116,6 @@ La commission examine l’amendement II-CE75 de Mme Ericka Bareigts.
 Mme Ericka Bareigts. Cet amendement demande à ce qu’un rapport soit élaboré sur la possibilité de créer un fonds d’indemnisation pour les victimes du dispositif médical implantable de stérilisation définitive Essure. Au moins 2 000 femmes seraient concernées. Elles subissent au quotidien de multiples effets indésirables. Nombreuses sont celles qui ont dû renoncer à leur activité professionnelle et n’ont ainsi plus de revenus. Ces femmes sont en contentieux avec le laboratoire Bayer dans des procédures qui pourront durer de nombreuses années. Par ailleurs, aucun protocole de retrait permettant l’explantation du dispositif n’a été prévu en cas d’échec ou de complications. Son retrait impose une intervention chirurgicale lourde. Comme pour les victimes du Mediator et de la Dépakine, elles souhaitent la création d’un fonds d’indemnisation adossé à l’Office national d’indemnisation des accidents médicaux (ONIAM), sans préjudice des actions qui peuvent être exercées selon le droit commun.
 
 <!-- p. 400 -->
-<!-- entete-page: — 400 — -->
 
 M. Jean-Louis Touraine. Cette demande d’indemnisation est légitime. Le nickel présent dans ce dispositif peut susciter des allergies ou des intolérances. Faut-il pour autant mettre en place un processus d’indemnisation dérogatoire ? Aujourd’hui, les fonds spécifiques sont créés en cas de faute des pouvoirs publics, d’indemnisations de très grande ampleur ou de risque de défaut d’indemnisation. Il faut éviter de multiplier les fonds difficiles à calibrer car on ne connaît pas le nombre des victimes au moment de leur création, mais au contraire mutualiser le risque en cas d’accident thérapeutique, dans le fonds de droit commun sachant que l’indemnisation sera la même.
 
@@ -12510,7 +12134,6 @@ La commission rejette l’amendement II-CE75.
 * *     *
 
 <!-- p. 401 -->
-<!-- entete-page: — 401 — -->
 
 # Solidarité, insertion et égalité des chances
 
@@ -12543,7 +12166,6 @@ La commission adopte l’amendement II-CF126 (amendement n° II-97).
 (1) Rapport n° 273, annexe n° 41 : http://www.assemblee-nationale.fr/15/budget/plf2018/b0273-tIII-a41.asp.
 
 <!-- p. 402 -->
-<!-- entete-page: — 402 — -->
 
 * *     *
 
@@ -12564,7 +12186,6 @@ Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spécia
 Sur ce premier amendement, elle considère qu’il s’agit davantage d’un amendement d’appel pour discuter en séance publique avec le Gouvernement sur les actions à mener en matière de sauvetage d’entreprises que d’une réelle demande d’informations. Son avis est donc défavorable.
 
 <!-- p. 403 -->
-<!-- entete-page: — 403 — -->
 
 La commission rejette l’amendement II–CF440.
 
@@ -12585,7 +12206,6 @@ Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spécia
 La commission rejette l’amendement II–CF534.
 
 <!-- p. 404 -->
-<!-- entete-page: — 404 — -->
 
 Suivant l’avis de Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spéciale, la commission rejette ensuite l’amendement II-CF543 de M. Éric Coquerel.
 
@@ -12604,7 +12224,6 @@ Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spécia
 M. Charles de Courson. J’étais de ceux qui ont combattu cette privatisation – privatisation non pas des autoroutes, mais des sociétés concessionnaires, puisqu’à l’échéance des concessions, l’État est toujours propriétaire des infrastructures. C’était une énorme erreur à tout point de vue. En 2013, le très intéressant rapport de la Cour des comptes s’est interrogé sur le point de savoir si les groupes avaient abusé de leurs pouvoirs de concessionnaires pour réaliser les travaux avec leurs filiales de BTP. C’est, pour partie, le cas et la Cour a essayé de comparer les prix de revient en fonction du caractère, interne ou externe à ces groupes, des travaux, relevant quelques écarts, quoique relativement faibles. Je rappelle que l’administration maîtrise la réévaluation des tarifs des péages mais que le système du foisonnement a abouti à une augmentation du point moyen des péages. Je ne suis donc pas défavorable à cet amendement. Certains pensent même que l’État devrait racheter les concessions, mais à quel coût ?
 
 <!-- p. 405 -->
-<!-- entete-page: — 405 — -->
 
 Mme Émilie Cariou. Compte tenu des interventions de M. Coquerel et de Mme Pires Beaune, complétées par l’avis éclairé de M. de Courson, je pense qu’il s’agit d’un sujet essentiel sur lequel nous avons besoin d’y voir beaucoup plus clair. Un rapport ciblé nous paraît tout à fait justifié et nous y sommes donc favorables.
 
@@ -12621,7 +12240,6 @@ La commission examine ensuite l’amendement II–CF553 de M. Éric Coquerel.
 M. Éric Coquerel. Le ministre a parlé tout à l’heure d’aides aux PME, y compris aux entreprises en difficulté, et estimé que faire des cadeaux fiscaux aux détenteurs de capitaux pouvait permettre de développer l’investissement productif – on connaît tout le discours sur les cadeaux au capital, les investissements productifs de demain et l’emploi d’après-demain. Très franchement, je ne vois pas comment favoriser les dividendes des très grandes entreprises aurait un effet mécanique sur les PME. Au contraire, j’ai même tendance à penser, y compris par expérience pratique et personnelle, que, très souvent, les PME, en réalité, payent au niveau de leur chiffre d’affaires et de leurs marges précisément ceux qui, en dernier ressort, sont leurs donneurs d’ordres, même de manière indirecte, et qu’elles financent ainsi la rente des plus grosses entreprises. C’est une des raisons pour lesquelles un pôle public bancaire serait aujourd’hui nécessaire, car il pourrait assurer ce qui manque cruellement aux PME aujourd’hui, à savoir des taux d’intérêt très faibles, quand elles sont en difficultés et que les banques, dans ces situations-là, se montrent – c’est le moins qu’on puisse dire – assez impitoyables avec elles.
 
 <!-- p. 406 -->
-<!-- entete-page: — 406 — -->
 
 ## Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spéciale. Avis défavorable.
 
@@ -12642,7 +12260,6 @@ Elle est ensuite saisie de l’amendement II–CF554 de M. Éric Coquerel.
 M. Éric Coquerel. Au moment où il est question de privatiser les aéroports de Paris, cet amendement vise à demander au Gouvernement de remettre au Parlement « un rapport d’information faisant état des privatisations des aéroports de Toulouse, Nice et Lyon et des problèmes financiers, de sécurité et de souveraineté nationale que ces privatisations peuvent poser ». Chacun conviendra que les aéroports sont un secteur stratégique pour l’État à tous égards, que ce soit en matière de sécurité, y compris face aux actes terroristes, de sécurité aérienne ou de gestion du transport aérien. Il nous semble donc nécessaire de disposer d’un rapport au moment même où commence à se développer la vente de ces aéroports, y compris à des sociétés étrangères. Cela nous semble à la fois poser un problème stratégique en matière de transports et de sécurité aérienne et constituer une mauvaise opération pour l’État.
 
 <!-- p. 407 -->
-<!-- entete-page: — 407 — -->
 
 ## Mme Christine Pires Beaune, suppléant Mme Valérie Rabault, rapporteure spéciale. Avis favorable.
 
@@ -12655,7 +12272,6 @@ Au cours de sa séance du jeudi 9 novembre 2017 après-midi, la commission adopt
 Puis, elle adopte l’ensemble du projet de loi de finances pour 2018 ainsi modifié.
 
 <!-- p. 409 -->
-<!-- entete-page: — 409 — -->
 
 ANNEXE :
 
@@ -12700,4 +12316,3 @@ LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: — 411 — -->

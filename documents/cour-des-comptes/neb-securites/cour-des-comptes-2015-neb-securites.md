@@ -54,7 +54,6 @@ Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 18,22
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SÉCURITÉ 3 -->
 
 Les dépenses de la mission par nature (en % des CP) :
 
@@ -112,7 +111,6 @@ opérateurs exécutés
 [^244]: 244 816 241 852
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -129,7 +127,6 @@ Les arbitrages rendus prévoyaient l’attribution de ressources complémentaire
 [^1]: 1 Ainsi qu’après la neutralisation d’une attribution exceptionnelle d’autorisations d’engagement de 167 M€ en 2014 pour la passation du contrat de maintenance des avions de la sécurité civile, restée sans emploi. 2 L’avis, favorable, au programme 207- Sécurité et éducation routières, a été donné par le CBCM près le MEDDE.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SÉCURITÉ 5 -->
 
 Environ la moitié de la réserve de précaution, qui s’élevait à 283 M€ en autorisations d’engagement et à 297,7 M€ en crédits de paiement, a été restituée pour emploi aux programmes de la mission.3
 
@@ -148,7 +145,6 @@ Les dépenses de rémunération représentent 86 % des crédits de la mission ex
 [^3]: 3 Respectivement en AE et CP, 56,3% et 46,5% pour l’ensemble de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les dépenses de fonctionnement sont globalement contenues. Retraitée des crédits de paiement exécutés au titre du PLAT (estimés à 78 M€), leur exécution s’élève à 2 Md€, à un niveau équivalent à celui de 2014, bien que supérieur à celui prévu en loi de finances initiale (1,95 Md€). Cette relative stabilité est essentiellement due à la baisse de du coût des carburants (aériens et terrestres) ainsi que des fluides.
 
@@ -159,7 +155,6 @@ Les crédits d’intervention exécutés (pour 176 M€), localisés pour près 
 Les crédits d’investissement ouverts en loi de finance initiale sont de 346 M€ en autorisations d’engagement et de 364 M€ en crédits de paiement, en augmentation de 3,5 % (en CP) par rapport à 2014. Les taux d’exécution progressent, respectivement, à 92 % et à 80 %, sous l’effet des dépenses d’équipement et des investissements prévus par le PLAT, mais également en la faveur de la relance de projets immobiliers ou informatiques, notamment de la sécurité civile. Dans la police comme dans la gendarmerie, ces crédits sont affectés de manière prioritaire à l’acquisition de véhicules ainsi qu’à des projets de construction ou de rénovation immobiliers, dont certains présentaient un caractère d’urgence avérée.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SÉCURITÉ 7 -->
 
 ##### Appréciation d’ensemble
 
@@ -182,7 +177,6 @@ La démarche de recensement des risques métiers par chaque direction, relancée
 Les restes à payer de la mission, corrigés de ceux créés par l’engagement, pour sept années, du marché de maintenance des avions de la sécurité civile pour un montant de 210 M€, ne progressent que de 1,8%. Sans ce retraitement, leur progression est de 17%.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le montant des autorisations d’engagement affectées non engagées (AENE) à la fin de l’exercice diminue de près de 20%.
 
@@ -201,7 +195,6 @@ La clarification des responsabilités dans la chaîne de la dépense du programm
 Les recommandations relatives aux dépenses fiscales ainsi qu’à la cessation des mises à disposition de personnel à titre gratuit non conformes aux textes ne sont pas pleinement mises en œuvre, même si, s’agissant de cette dernière, il est relevé que le ministre de l’intérieur a ordonné la fin, au plus tard en juin 2016, des mises à disposition de policiers au profit d’organismes chargés d’action sociale et que les autres situations devraient, progressivement, faire l’objet d‘un réexamen. Les recommandations de la Cour sur ces points sont maintenues.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SÉCURITÉ 9 -->
 
 ###### Les recommandations formulées au titre de la gestion 2015
 
@@ -214,7 +207,6 @@ Au titre de la gestion 2015, la Cour formule ou reconduit les recommandations su
 - 3. donner une base juridique aux dépenses fiscales relatives aux indemnités des réservistes et aux indemnités journalières d’absence temporaire (IJAT) ; les détailler dans les documents budgétaires ainsi que les indemnités versées aux gendarmes participant à des opérations extérieures (OPEX).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -241,7 +233,6 @@ Au titre de la gestion 2015, la Cour formule ou reconduit les recommandations su
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SÉCURITÉ 11 -->
 
 ### Introduction
 
@@ -256,7 +247,6 @@ Pour faire face à ces menaces, exceptionnelles dans leur durée et dans leur pr
 [^4]: 4 241 863 ETPT exécutés en 2015. 5 Les programmes de la mission contribuent à 14 des 18 politiques publiques interministérielles donnant lieu à l’établissement d’un document de politique transversale (DPT) joint au projet de loi de finances. 6 Entre 2011 et 2014, les dépenses de fonctionnement et d’investissement des programmes 152- Gendarmerie nationale et 176- Police nationale ont reculé de 9,2% de 2,27 Md€ à 2,06 Md€ (données CHORUS) alors que les dépenses de rémunération progressaient, sur la même période de 6,3%, de 1,45 Md€ à 1,54 Md€, bien que les effectifs diminuaient de près de 1% de 240 298 ETPT à 237 962 ETPT.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Dans ce cadre, depuis avril 2014, 8 800 signalements ont été effectués auprès du centre national d’assistance et de prévention de la radicalisation (CNAPR), 5 580 sites internet ont fait l’objet de demandes de fermeture ou de blocage, 260 arrêtés d’interdiction de sortie du territoire et 74 arrêtés d’interdiction du territoire ont été pris, 2 525 perquisitions administratives ont été réalisées, 375 armes, plus de 21 000 munitions, 537 kg de cannabis, 3,2 kg de cocaïne et 1,1 M€ en numéraire ou en valeurs ont été saisis.
 
@@ -269,7 +259,6 @@ La clarification de l’architecture budgétaire des dépenses de la sécurité 
 [^7]: 7 Loi n°2014-1353, du 13 novembre 2014, renforçant les dispositions relatives à la lutte contre le terrorisme. 8 Loi n°2015-912, du 24 juillet 2015, relative au renseignement. 9 Loi n°2015-1501, du 20 novembre 2015 prorogeant l’application de la loi n°55-385 relative à l’état d’urgence et renforçant l’efficacité de ses dispositions. 10 Le « plan de lutte contre la radicalisation violente et les filières jihadistes » (annoncé le 23 avril 2014), le plan de « renforcement du dispositif de lutte contre le terrorisme » (annonce du 21 janvier 2015), le plan « répondre au défi des migrations : respecter les droits – faire respecter le droit » » (annonce du 17 juin 2015) et le « pacte de sécurité » (annonce du 16 novembre 2015). 11 Notamment lors des notes d’analyse de l’exécution budgétaire de 2013 et de 2014 de la mission Sécurités. 12 Soit 82,5 M€ pour 1 490 ETPT (données d’exécution 2014).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SÉCURITÉ 13 -->
 
 Cependant, confrontés à l’augmentation de la part des dépenses obligatoires13, notamment de rémunération, ainsi qu’au renforcement de la régulation budgétaire, les responsables de programme évoquent la difficulté accrue du pilotage des crédits. En 2015, pour préserver l’exécution du plan de renforcement des moyens de lutte contre le terrorisme, le responsable du programme 152- Gendarmerie nationale, a fait porter une partie significative de la régulation sur des dépenses obligatoires.
 
@@ -278,7 +267,6 @@ Des mesures de rationalisation sont pourtant mises en œuvre : Les fonctions sup
 [^13]: 13 La part des dépenses de rémunérations dans celles de la mission passe, à périmètre constant (après neutralisation des dépenses de titre 2 du programme 207- Sécurités et éducation routières, et prise en compte de celles du programme 161- Intervention des services opérationnels, devenu le programme 161 – Sécurité civile, en 2014), de 85,2 % en 2011 à 88,2 % en 2015. En montant, ces dépenses augmentent de 6,3% sur la période, de 14 668 M€ en 2011 à 15 592,5 M€ en 2014. 14 SGAMI pour le soutien en zone de défense, service de l’achat des équipements et de la logistique de la sécurité intérieure (SAELSI) ou service des technologies et des systèmes d’information de la sécurité intérieure (STSI2). 15 La Cour recommande de faire évoluer les règles d’organisation du temps de travail des policiers, complexes et coûteuses. Rapport « Police et gendarmerie nationales : dépenses de rémunération et temps de travail » (mars 2013). 16 Décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## 1 Les dépenses de l’exercice et la gestion des crédits
 
@@ -309,7 +297,6 @@ Les crédits disponibles, après les différents mouvements intervenus en cours 
 [^17]: 17 Pour 18,38 Md€ (en AE) et 18,18 Md€ (en CP) en 2014.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SÉCURITÉ 15 -->
 
 Les mouvements en cours d’exercice sont modestes au regard du montant des crédits ouverts en loi de finances initiale. Néanmoins, pour le programme 161- Sécurité civile, les autorisations d’engagement ouvertes en loi de finances initiale sont majorées de plus de 75% par les reports et le décret d’avance du 9 avril 2015 afin de permettre l’engagement d’un marché de maintenance des avions de la sécurité civile.
 
@@ -342,7 +329,6 @@ Les mouvements en cours d’exercice sont modestes au regard du montant des cré
 Le montant des crédits non consommés en fin d’exercice avant les annulations de la loi de finances rectificative pour 2015 (247,3 M€ en AE et 167 M€ en CP, dont 70,2 M€ au titre des dépenses de rémunération) apparait supérieur à celui des crédits d’urgence ouverts par le décret d’avance du 9 avril 2015 (203,1 M€ en AE, 110,3 M€ en CP, dont 25,8 M€ au titre des dépenses de rémunération), suggérant qu’une meilleure mobilisation des crédits disponibles au sein de la mission auraient pu permettre de financer une part plus importante du plan de renforcement des moyens de lutte contre le terrorisme (PLAT), même si une partie des crédits en cause est, de fait, « fléchée » car se rapportant à des projets d’investissement reportés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.1.3 Le renforcement marqué des dépenses d’investissement
 
@@ -355,7 +341,6 @@ L’exécution 2015 confirme une inflexion dans l’orientation de la dépense. 
 [^18]: 18 Après retraitement des dépenses de rémunération du programme 207- Education et sécurités routières. 19 Article 7 de la loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SÉCURITÉ 17 -->
 
 <!-- tableau id=p017-t204 pages=17 -->
 - **Titre** : Tableau 3. Exécution 2013-2015 par programme et par titre20 (en CP)
@@ -391,7 +376,6 @@ Données : CHORUS
 [^20]: 20 Les dépenses de titre 4 sont non significatives au titre de chacune des années. 21 Regroupant l’ensemble des crédits de la mission Sécurité civile en 2013. 22 Y compris les crédits de la mission Sécurité civile en 2013 23 A périmètre constant, après neutralisation des dépenses de titre 2 du P207 en 2014.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 1.2 La programmation des crédits
 
@@ -419,7 +403,6 @@ Données : responsables de programme
 [^24]: 24 Données PAP 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SÉCURITÉ 19 -->
 
 Le programme 161- Sécurité civile, ne fait l’objet que de modifications de périmètre mineures à l’intérieur même de la mission, notamment pour renforcer le SAELSI, pour un montant global de dépenses de rémunération de 0,82 M€.
 
@@ -454,7 +437,6 @@ Données : LFI pour 2015
 [^25]: 25 Après retraitement des dépenses de titre 2 du programme 207- Sécurité et éducation routières. 26 A périmètre constant.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le plan de renforcement des moyens de lutte contre le terrorisme a modifié ces équilibres. Les documents présentés au visa intégraient le résultat des arbitrages qui en résultaient.
 
@@ -471,7 +453,6 @@ Pour les dépenses hors titre 2, la prévision s’établissait à 1 302 M€ en
 [^27]: 27 Notamment les articles 67 et 68 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 28 L’instruction ministérielle du 1er juin 2015 sur les modalités d’exercice de la fonction financière ministérielle au ministère de l’intérieur renforce le rôle du secrétaire général du ministère, responsable de la fonction financière ministérielle (RFFiM), dans la coordination de la programmation des dépenses ainsi que dans le suivi de l’exécution budgétaire. Elle précise expressément que le DRICE et le DPEGECP sont « établis » par le RFFiM, en liaison avec les responsables de programme. 29 Comprenant également 100 000 journées de réservistes supplémentaires, pour un montant de 9,1 M€, hors contributions au CAS Pensions.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SÉCURITÉ 21 -->
 
 Cette prévision excédait les ressources disponibles de 43 M€ en autorisations d’engagement et de 46,7 M€ en crédits de paiement. Ces besoins n’étaient couverts que par un dégel complémentaire d’autorisations d’engagement à due concurrence et de 41,7 M€ de crédits de paiement, complété d’une demande d’ouverture de 5M€. A cet égard, le responsable de programme estime qu’en raison de la part des dépenses obligatoires ainsi que des orientations ministérielles à mettre en œuvre « la réserve de précaution ne peut être destinée aux [seuls] aléas de gestion ». Or, ce programme bénéficiait de ressources complémentaires à hauteur de 78 M€ (en AE et en CP), dont certaines étaient prélevées sur la réserve de précaution30, destinées à faire face au coût du PLAT. Ces déséquilibres conduisaient le CBCM à émettre un avis défavorable sur la programmation des dépenses de titre 2 comme de hors titre 2 et à refuser de viser le DPGECP.
 
@@ -486,7 +467,6 @@ La prévision de dépenses hors titre 2 du programme, y compris celles prévues 
 [^30]: 30 Pour le P 152- Gendarmerie nationale, les dépenses hors titre 2 du PLAT étaient, en programmation, financées par un abondement complémentaire de 23 M€ ainsi que par le dégel de la réserve de précaution à hauteur de 55 M€. 31 Y compris les crédits destinés à abonder, à hauteur de 8 M€, ceux dédiés à la réserve civile de la police.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Le programme 161- Sécurité civile
 
@@ -499,7 +479,6 @@ La prévision de dépenses hors titre 2 (530,42 M€ en AE et 292,95 M€ en CP)
 [^32]: 32 Résultant de fonds de concours et de reports. 33 Ouvertures de crédits et dégel de la réserve de précaution.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SÉCURITÉ 23 -->
 
 Si le besoin de financement complémentaire pour l’engagement d’un nouveau marché de maintenance des avions de la sécurité civile, dont le périmètre avait été élargi par rapport au marché précédent34 et la durée augmentée35 suite à l’échec, non prévisible, de la procédure compétitive constaté en fin d’année 2014 pouvait être justifiée au nom de la continuité de la couverture du risque de feux de forêt, tel n’était pas le cas du dégel de la réserve de précaution demandé pour 6,4 M€ (en AE et en CP) afin de financer la contribution de l’Etat au budget spécial de la préfecture de police au titre de la participation au budget de la brigade de sapeurs-pompiers de Paris (BSPP)36, laquelle ne présente nullement le caractère d’un « aléa de gestion37 » qui ne pouvait être anticipé. Le CBCM a donc approuvé avec réserve la programmation proposée et n’a pas visé le DPGECP du programme.
 
@@ -512,7 +491,6 @@ Compte tenu des observations qui précèdent, la Cour ne peut que reconduire sa 
 [^34]: 34 En incluant la maintenance des deux avions de type « Dasch 8 » dont dispose la sécurité civile. 35 Portée de 5ans à 7 ans. 36 Contribution prévue à l’article L. 2512. 19 du code général des collectivités territoriales. 37 Selon les termes de la circulaire du Premier ministre du 14 janvier 2013 relative aux règles pour une gestion responsable des dépenses de l’Etat.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 1.3 La gestion infra-annuelle des crédits
 
@@ -529,7 +507,6 @@ La levée de la réserve a financé une partie des dépenses nécessaires à la 
 [^38]: 38 L’article 12 de la LPFP 2014-2019 prévoit la possibilité d’appliquer un taux de mise en réserve modulé pour les subventions pour charges de service public (SCSP) comportant une partie affectée aux dépenses de personnel. La question est donc posée de savoir si le budget spécial de la ville de Paris peut être assimilé aux organismes visés. Pour l’application de cette mesure, la circulaire de la direction du budget du 13 août 2014 relative au cadre budgétaire et comptable des organismes publics et des opérateurs de l’Etat pour 2015 précise que le CBCM doit alors être informé des modalités de calcul du taux pondéré et en mesure d’en vérifier l’assiette.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SÉCURITÉ 25 -->
 
 <!-- tableau id=p025-t174 pages=25 -->
 - **Titre** : Tableau 6. Evolution 2015 de la réserve de précaution de la mission Sécurités
@@ -559,7 +536,6 @@ Sur le programme 161- Sécurité civile, les crédits de titre 2 rendus disponib
 Sur le programme 207- Sécurité et éducation routières, les crédits obtenus (3 M€ en AE et 2 M€ en CP) ont permis les campagnes de communication de fin d’année, dont le budget avait supporté les réductions votées en loi de finances initiale pour 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1.3.2 Les mouvements réglementaires et législatifs
 
@@ -580,7 +556,6 @@ Par rapport à 2014, les fonds de concours et les attributions de produits de la
 Le montant de ceux perçus par le programme 152- Gendarmerie nationale, (113,4 M€) s’établissement à un niveau légèrement supérieur à celui programmé (112,9 M€). Les attributions de produits s’élèvent à 110,7 M€ (en AE et en CP), dont 77,3 M€ en titre 2 provenant de la rémunération de prestations effectuées au profit d’entreprises publiques ou parapubliques (EDF, Banque de France, SNCF). Comme le relevait la
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SÉCURITÉ 27 -->
 
 Cour à l’occasion de l’examen de l’exécution budgétaire de 2014, le projet annuel de performances pour 2015 ne faisait pas état des recettes (62 M€ recouvrés en 2015) provenant de la garde des centrales EDF, n’informant que partiellement le Parlement sur les ressources internes du programme. Cette omission est corrigée dans le PAP pour 2016.
 
@@ -597,7 +572,6 @@ Les autres mouvements, de moindre importance, sont justifiés par des remboursem
 [^39]: 39 Données CHORUS au 28 janvier 2016. 40 En 2014, le montant des fonds de concours et des attributions de produits exécuté s’est élevé à 11,15 M€. 41 Le décret de transfert n°2015-727 du 29 juin 2015, le décret de transfert n°2015-1514 du 20 novembre 2015, le décret de virement n°2015-1561 du 30 novembre 2015 et le décret de transfert n°2015-1596 du 7 décembre 2015. 42 Transferts du P152 et du P176 vers le programme129- Coordination du travail gouvernemental, de la mission Direction de l’action du gouvernement. 43 Mouvements croisés entre le P152 et le P161.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 1.3.2.4 Des ouvertures et des annulations qui se compensent partiellement
 
@@ -610,7 +584,6 @@ Néanmoins, dans le cadre du plan d’économie de 4 Md€ des administrations p
 [^44]: 44 Décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SÉCURITÉ 29 -->
 
 <!-- tableau id=p029-t181 pages=29 -->
 - **Titre** : Tableau 7. Ouvertures et annulations de crédits de la mission Sécurités
@@ -644,7 +617,6 @@ Les responsables de programme indiquent avoir utilisé la fongibilité des créd
 Par ailleurs, le responsable du programme 176- Police nationale, a fait usage de la fongibilité asymétrique, à hauteur de 0,25 M€, pour financer par des crédits de titre 2 le remboursement, imputé en dépenses de fonctionnement, des personnels mis à disposition par d’autres programmes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 1.3.4 Les opérations de fin de gestion
 
@@ -670,7 +642,6 @@ In fine, les ouvertures par décret d’avance et le dégel de la réserve ont p
 [^45]: 45 De 23,7 M€ en 2014 à 0,49 M€ en 2015.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SÉCURITÉ 31 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -693,7 +664,6 @@ Néanmoins, même en présence de schémas d’emplois favorables, renforcés pa
 [^46]: 46 Après neutralisation des rémunérations exécutées au titre du programme 207- Sécurité et éducation routières. 47 Soit, après neutralisation du plafond d’emplois du programme 207- Sécurité et éducation routières, et prise en compte de celui du programme 161-Intervention des services opérationnels, qui relevait en 2013 de la mission Sécurité civile.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t223 pages=32 -->
 - **Titre** : Tableau 9. Evolution du plafond d’emplois
@@ -722,7 +692,6 @@ Le schéma d’emplois de la mission, fixé en loi de finances initiale à 381 E
 [^48]: 48 Emplois effectifs et masse salariale appréciés à périmètre constant, cette dernière progressant de 15,41 Md€ à 15,76 Md€.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SÉCURITÉ 33 -->
 
 <!-- tableau id=p033-t174 pages=33 -->
 - **Titre** : Tableau 10. Réalisation du schéma d’emplois de la mission
@@ -762,7 +731,6 @@ Les 100 emplois ouverts au titre du plan de lutte contre le terrorisme sont pour
 [^49]: 49 Ainsi que des corrections pour des agents mis à disposition.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 2.1.1.2 Le schéma d’emplois de la police
 
@@ -790,7 +758,6 @@ In fine, après correction des sur-exécutions passées, les schémas d’emploi
 [^50]: 50 Dont 166 au titre du PLAT, les recrutements intervenant en cours d’année. 51 Dont le taux de recrutement est actuellement de 86 %.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SÉCURITÉ 35 -->
 
 Ces écarts par rapport au schéma initial majoré sont de près de 7% pour la gendarmerie nationale et de 14% pour la police nationale.
 
@@ -831,7 +798,6 @@ Parmi les facteurs de croissance de la masse salariale, le schéma d’emplois e
 [^52]: 52 A périmètre constant, les dépenses de titre 2 augmentent, de 2014 à 2015, de 15,59 Md€ à 15,76 Md€, CAS Pensions, compris.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t235 pages=36 -->
 - **Titre** : Tableau 15. Composantes de l’évolution de la masse salariale de la mission, hors CAS Pensions
@@ -859,7 +825,6 @@ La présence de ressources excédentaires s’explique, notamment :
 - par une sous consommation, pour ce même programme, de 4,3 M€, de la provision constituée pour faire face aux contentieux catégoriels liés à l’avantage spécifique d’ancienneté (ASA). Les recours sur ce motif étant en voie d’extinction, la provision inscrite en loi de finances pour 2016 est limitée à 1,6 M€ (au lieu de 15,7 M€ en LFI pour
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SÉCURITÉ 37 -->
 
 2015). Néanmoins 13 000 contentieux, liés aux critères géographiques d’attribution de cette indemnité restent pendants ;
 
@@ -884,7 +849,6 @@ Pour le programme 152- Gendarmerie nationale, ces situations concernent 4 196 ET
 S’agissant des mises à disposition à titre gratuit, au bénéfice de ministères, d’institution internationales, mais également d’organismes tels que des associations, dont un club de tir, ou un SDIS, le responsable du programme indique qu’une instruction diffusée en fin d’année 2015, prévoit le réexamen de l’ensemble de ces situations et que, par ailleurs, le ministre a décidé de mettre fin, au plus tard au 30 juin 2016, aux mises à disposition d’associations chargées d’action sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Pour le programme 161- Sécurité civile, cinq agents sont mis à la disposition d’administrations ou d’organismes sans donner lieu à remboursement.
 
@@ -897,7 +861,6 @@ Ces dépenses, qui s’élèvent à 2,08 Md€ (en CP), représentent la plus gr
 [^53]: 53 De 1 998,3 M€ en 2014 à 2 077,5 M€ en 2015 (données CHORUS).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SÉCURITÉ 39 -->
 
 <!-- tableau id=p039-t174 pages=39 -->
 - **Titre** : Tableau 16. Suivi de l’exécution des dépenses hors titre 2 du PLAT
@@ -923,7 +886,6 @@ Au sein de la mission, la situation n’est pas homogène, trois des programmes 
 [^54]: 54 Ressources attribuées par décret d’avance et dégel. 55 Evaluation après déduction des dépenses relevant normalement des titres 5 ou 6 (subvention au FIPD, acquisitions de véhicules, dépenses immobilières ou de SIC immobilisées). 56 Nécessitant des redéploiements d’AE au sein du programme en fin de gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t194 pages=40 -->
 - **Titre** : Tableau 17. Exécution des crédits de fonctionnement
@@ -942,7 +904,6 @@ Données : CHORUS et responsables de programme
 Les baisses les plus significatives sont liées à celles des cours du pétrole ou de l’énergie. La sécurité civile indique néanmoins que la diminution du coût du carburant aéronautique résulte d’un trop versé de 2,4 M€ au service des essences des armées en 2014, remboursé en 2015, et que la baisse du coût a été absorbée par l’augmentation, en 2015, de l’activité opérationnelle.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SÉCURITÉ 41 -->
 
 <!-- tableau id=p041-t174 pages=41 -->
 - **Titre** : Tableau 18. Dépenses de fonctionnement en diminution
@@ -985,7 +946,6 @@ Données : CHORUS
 Les crédits, hors crédits de rémunération, attribués au titre du plan renforcement de lutte contre le terrorisme ont été affectés à l’amélioration de l’équipement des unités et ou des services spécialisés (SDLP, RAID, GIGN), à des projets informatiques ou technologiques, à l’acquisition de véhicules, d’armes, de munitions ou de protections pour les services territoriaux, mais également à des subventions ou des travaux immobiliers, notamment pour l’installation de la DGSI sur le site d’Asnières.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t247 pages=42 -->
 - **Titre** : Tableau 20. Exécution des crédits hors titre 2 du PLAT (en CP)
@@ -1013,7 +973,6 @@ Le PLAT marque une inflexion en ce domaine en mettant à la disposition des unit
 [^57]: 57 FIPD : Fonds interministériel de prévention de la délinquance.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SÉCURITÉ 43 -->
 
 <!-- tableau id=p043-t145 pages=43 -->
 | Tableau 21. Equipements acquis dans le cadre du PLAT › En nombre |  | Tableau 21. Equipements acquis dans le cadre du PLAT › P 152 |  | Tableau 21. Equipements acquis dans le cadre du PLAT › P 176 |
@@ -1053,7 +1012,6 @@ Au total, l’exécution budgétaire du PLAT peut être restituée de la manièr
 Données : Cour des comptes et responsables de programme * : donnée provisoire n.c. : non communiqué
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’absence de communication, par la police nationale, du montant des crédits de titre 2 consommés dans le cadre du PLAT ne permet pas de dresser un bilan complet de l’exécution des crédits alloués à ce titre. Néanmoins, s’agissant des crédits hors titre 2, ceux-ci ont été consommés à hauteur de 93 % en crédits de paiement et de 106 % en autorisations d’engagement, contraignant les responsables de programme à des réallocations de ressources.
 
@@ -1076,7 +1034,6 @@ Données : Cour des comptes et responsables de programme * : Annulations support
 [^58]: 58 Avant incidence de la correction de la sur-exécution de 2014 ainsi que des effets du PLAT. 59 Schéma d’emplois réalisé. 60 Variation 2015/2014 des crédits de titre 2 disponibles, y compris incidence des mouvements intervenus en cours de gestion. Données CHORUS. 61 Crédits ouverts par décret d’avance, nets des annulations intervenues en cours d’année.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SÉCURITÉ 45 -->
 
 #### 2.3 Des dépenses d’intervention maitrisées
 
@@ -1105,7 +1062,6 @@ La croissance des dépenses de titre 6 du programme 176- Police nationale, est i
 [^62]: 62 Créé par une loi du 5 mars 2007, le FIPD est destiné à financer des actions réalisées dans le cadre de la contractualisation de la politique de la ville entre l’État et les collectivités territoriales ainsi que des plans de prévention de la délinquance.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 S’agissant du programme 161- Sécurité civile, les dépenses d’intervention, qui regroupent principalement la subvention au budget spécial de la ville de Paris au titre du financement de la BSPP (80,36 M€ en CP), la contribution au régime d’indemnisation des sapeurs-pompiers volontaires (11,7 M€), la subvention de fonctionnement versée à l’école nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) pour 4,6 M€, les sommes attribuées aux SDIS au titre du fonds d’aide à l’investissement (FAI) pour 2,19 M€, ainsi que les remboursements aux SDIS au titre des colonnes de renfort (1,6 M€), sont en légère diminution en exécution (103,4 M€) par rapport à 2014 (106 M€) malgré une activité opérationnelle soutenue64. Par ailleurs, l’écart, de l’ordre de 5 M€, constaté chaque année depuis 2012 entre les crédits engagés et ceux exécutés, supérieurs, s’explique par la fermeture progressive du fonds d’aide à l’investissement des SDIS (FAI), qui n’est plus doté qu’en crédits de paiement.
 
@@ -1120,7 +1076,6 @@ Les crédits d’investissement de la mission ouverts en loi de finances initial
 [^63]: 63 Cette imputation devrait être rectifiée en 2016. 64 Notamment en raison d’une superficie de feux de forêt supérieure à 2014, d’évènements comme les attentats ou le crash de l’avion de la compagnie Germanwings ainsi que la crise des migrants. A ce dernier titre, une subvention exceptionnelle de 0,8M€ a ainsi été versée à ce titre au SDIS du Pas-de-Calais.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SÉCURITÉ 47 -->
 
 Les engagements s’élèvent à 322,3 M€ et les crédits exécutés à 290,9 M€, soit 12,6% (en CP) des crédits hors rémunération exécutés en 2015.
 
@@ -1143,7 +1098,6 @@ Données : CHORUS
 [^65]: 65 L’écart entre le montant des AE ouvertes en LFI et celles consommées était de 17,4% en 2014, il n’est que de 7,5 % en 2015. Pour les CP, l’écart est de 20% en 2015, alors qu’il était de 27,8% en 2014.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La sous-exécution résiduelle peut être attribuée à la fois aux retards de certains projets, aux imprécisions de comptabilisations de certaines dépenses (cf. infra), ainsi qu’à la pratique, déjà relevée par la Cour à l’issue des exercices 2013 comme 2014, consistant, comme l’indique la DGPN66, à imputer en dépenses de fonctionnement (titre 3) une partie des dépenses de projets initialement budgétées en investissement (titre 5). La DGSCGC justifie cette pratique par « la volonté d’afficher auprès des parlementaires et des collectivités territoriales […] l’effort d’investissement consenti ». Toutefois, dans cette situation, l’information délivrée à la représentation nationale n’est pas conforme aux dispositions de la LOLF. La Cour rappelle que la correcte imputation comptable, qui relève de la régularité, doit nécessairement s’accompagner d’une programmation sincère et respectueuse de la distinction entre les différents titres.
 
@@ -1156,7 +1110,6 @@ Les crédits ouverts en titre 5 en loi de finances initiale au profit du program
 [^66]: 66 Le responsable de programme indique que « certaines opérations d’investissement immobilier sont entièrement budgétées en T5 dans la nomenclature par activités du programme bien qu’elles connaissent, lors de l’exécution, une imputation partiellement en T3. La nomenclature du P176, et la nécessité de limiter le nombre d’activités, ne permet pas de dupliquer toutes les activités correspondantes pour faire une programmation en T3 et en T5 sur toutes ces opérations d’investissement immobilier. De plus, sur une opération d’investissement importante, il est extrêmement délicat de prévoir de manière précise ex ante le montant qui sera consacré à des dépenses qui seront in fine imputées en T3 et celui qui sera consacré à des dépenses in fine imputées en T5. […] Cette pratique ne contrevient [pas aux] dispositions de la LOLF, qui [prévoient] l’entière fongibilité des crédits [autres que ceux de rémunération]». 67 Donnée DEPAFI.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SÉCURITÉ 49 -->
 
 <!-- tableau id=p049-t174 pages=49 -->
 - **Titre** : Tableau 26. P152 : Exécution des dépenses d’investissement
@@ -1198,7 +1151,6 @@ Les crédits d’investissement ouverts en loi de finances initiale au profit du
 [^68]: 68 Montant estimé à partir de l’affectation des crédits demandés par décret d’avance.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t247 pages=50 -->
 - **Titre** : Tableau 28. P176 : Exécution des dépenses d’investissement
@@ -1219,7 +1171,6 @@ Des opérations immobilières d’ampleur comme la restructuration du cantonneme
 [^69]: 69 Données DEPAFI. 70 Montant estimé à partir de l’affectation des crédits demandés par décret d’avance. 71 Le relogement de la PJPP sur la ZAC Batignolles prend la forme d’un marché de CRAEM (conception, réalisation, aménagement, entretien et maintenance), composé de sept tranches, attribué en décembre 2012 au groupe VINCI pour un montant total de 134,8 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SÉCURITÉ 51 -->
 
 <!-- tableau id=p051-t174 pages=51 -->
 - **Titre** : Tableau 29. P176 : Répartition des dépenses d’investissement
@@ -1258,7 +1209,6 @@ Les travaux immobiliers des centres de déminage, dont l’urgence était avér�
 [^72]: 72 En 2014, le taux de consommation des AE disponibles était de moins de 30%. Il s’élevait à 35% pour les CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Enfin, le projet de déménagement de la base aérienne de la sécurité civile (BASC) de Marignane à Nîmes (13,2 M€ engagés en 2015) affiche d’ores et déjà, à l’échéance 2018, un dépassement de 1,4 M€ des coûts immobiliers, initialement évalués à 16,8 M€. En raison de ce montant, inférieur au seuil de 20 M€ hors taxes prévu par le décret n°2013-1211, le projet n’a pas fait l’objet d’une déclaration auprès du commissariat général à l’investissement.
 
@@ -1294,7 +1244,6 @@ Les dépenses d’investissement de ce programme sont, pour leur majorité, affe
 Données : CHORUS
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SÉCURITÉ 53 -->
 
 #### 2.5 Des subventions aux opérateurs en diminution
 
@@ -1330,7 +1279,6 @@ Données : CHORUS
 [^73]: 73 Qui n’est pas classé parmi les opérateurs de l’Etat. 74 Pour l’ENSP, qui relève de la catégorie des opérateurs, le plafond d’emplois est fixé en loi de finances. Pour l’ENSOSP, le plafond d’emplois résulte d’une délibération du conseil d’administration. 75 Au PAP 2015 de la mission, les effectifs de l’INPS progressent de 676 à 730 ETPT. 76 Y compris une subvention d’investissement de 1,4 M€. 77 Y compris la dotation financière au titre du remboursement du capital de l’emprunt souscrit par l’établissement : 2,8 M€ (2,4 M€ en 2014).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Au titre de la régulation financière et des efforts de maîtrise des coûts, le montant de la subvention pour charges de service public prévue en programmation au profit de l’ENSP (22,6 M€) a été réduite de 2,8 M€ et il a été procédé, en début d’année 2015 à un prélèvement de 2 M€ sur la trésorerie de l’INPS. Néanmoins, en raison de l’importante mise à contribution de cet opérateur suite aux attentats de janvier et de novembre 2015 au titre desquels 3 300 prélèvements biologiques ou génétiques ont été effectués, celui-ci a bénéficié d’une subvention d’investissement de 1,43 M€.
 
@@ -1345,7 +1293,6 @@ Ce montant a progressé de près de 40% depuis 2013, essentiellement sous l’ef
 [^78]: 78 Evalué à partir des crédits exécutés (en CP). 79 A raison de 20,9 M€ au titre de la réserve civile de la police nationale et de 47,3 M€ au titre des réservistes de la gendarmerie nationale, dont le nombre de jours réalisés par ces derniers a progressé de 468 000 jours en 2014 à 540 000 jours en 2015.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SÉCURITÉ 55 -->
 
 <!-- tableau id=p055-t174 pages=55 -->
 - **Titre** : Tableau 35. Evolution des dépenses fiscales de la mission Sécurités
@@ -1370,7 +1317,6 @@ D’autre part, la dépense fiscale, présentée dans le projet annuel de perfor
 [^80]: 80 non significatif (inférieur à 0,5M€) 81 Voir la communication du Procureur général près la Cour des comptes du 22 juillet 2013, sous la référence 13/044/CPG66723, au ministre de l’économie et des finances, au ministre chargé du budget et au ministre de l’intérieur. 82 L’article 81-17° du CGI, évoqué dans le PAP comme fondement juridique de cette exonération, ne vise pas les rémunérations versées aux réservistes. 83 Montant cité au projet annuel de performance pour 2015 du programme 152-Gendarmerie nationale.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le responsable du programme 152- Gendarmerie nationale, est donc invité à transmettre à la direction du budget ainsi qu’à la direction générale des finances publiques (DGFiP) les éléments permettant l’évaluation de cette dépense fiscale.
 
@@ -1381,7 +1327,6 @@ Enfin, si l’exonération des cotisations sociales des indemnités et des avant
 [^84]: 84 Selon la DLF, l’assiette de la dépense fiscale n°120 127 est composée du « montant des indemnités aux réservistes (sans gendarmerie), aux volontaires du service civique, aux volontaires internationaux en entreprise, aux volontaires internationaux pour l’administration, aux volontaires de solidarité internationale ». 85 A raison de 42,8 M€ versés aux gendarmes mobiles et de 31,6 M€ aux CRS. 86 Source : Système d’information PSIDI. 87 Annexe 5 au PLFSS pour 2015, relative à la « présentation des mesures d’exonération des cotisations et contributions et leurs compensations ». 88 Article 20 de la loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SÉCURITÉ 57 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -1409,7 +1354,6 @@ Le responsable du programme 176- Police nationale, indique que la nécessité de
 Ces pratiques, qui peuvent également résulter d’une insuffisante qualité des travaux d’imputation comptable de la dépense, appellent des corrections ou une mise en cohérence des référentiels budgétaires des programmes concernés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La qualité de l’exécution budgétaire pourrait également être améliorée par une imputation plus rigoureuse de certaines dépenses.
 
@@ -1424,7 +1368,6 @@ Les restes à payer de la mission progressent de près de 17 % par rapport à 20
 [^89]: 89 L’AGIRA est chargée d’organiser la recherche de contrats d’assurance vie non réclamés en cas de décès du souscripteur. 90 Selon le plan comptable de l’Etat. 91 Compte n°64685 du plan comptable de l’Etat. 92 Le programme 161- Sécurité civile, est également concerné par des erreurs de même nature, mais pour des montants moindres (0,04 M€ en 2015).
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SÉCURITÉ 59 -->
 
 (210 M€ en AE). Corrigée de ce montant, la progression n’est que de 1,8%.
 
@@ -1460,7 +1403,6 @@ L’administration évalue le stock d’heures supplémentaires non récupérée
 Egalement, 13 000 contentieux liés aux conditions géographiques d’attribution de l’avantage spécifique d’ancienneté (ASA) restent pendants. Comparativement, le coût total des 54 200 régularisations intervenues sur la période 2007 à 2015, liées aux critères catégoriels d’attribution, s’élève à 141,8 M€. 93 Sauf pour les CRS. 94 En 2011 et 2012, une partie des heures récupérables a été indemnisée en l’absence de base réglementaire. Les montants versés se sont élevés globalement à 31,8 M€ en 2011 et à 32,9 M€ en 2012.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Enfin, 286 recrutements de policiers effectués au titre du PLAT sont intervenus en fin d’année, reportant sur 2016 leur coût budgétaire complet.
 
@@ -1473,7 +1415,6 @@ Les indicateurs de performance de la mission pour 2015 ont été définis antér
 Dans le cadre de la rationalisation du suivi de la performance, le nombre d’indicateurs de la mission est ramené, en 2015, de 57 à 49. Certains indicateurs de moyens sont supprimés, d’autres, tels que ceux relatifs à « l’indice d’engagement des forces mobiles en prévention de proximité » ou au « nombre de jours de déplacements longue distance » sont harmonisés entre les programmes 152- Gendarmerie nationale, et 176- Police nationale.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SÉCURITÉ 61 -->
 
 <!-- tableau id=p061-t186 pages=61 -->
 - **Titre** : Tableau 39. Evolution de la maquette de performance de la mission Sécurités entre 2014 et 2015
@@ -1497,7 +1438,6 @@ Il n’est pas constaté d’évolution corrélée systématique entre le renfor
 Ainsi, si le nombre de crimes ou délits en matière d’atteinte aux biens constatés diminue tant pour le programme 152- Gendarmerie nationale, que pour le programme 176- Police nationale, le nombre de cambriolages augmente en zone police.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t194 pages=62 -->
 - **Titre** : Tableau 40. Indicateurs représentatifs de la mission en progrès
@@ -1522,7 +1462,6 @@ Les événements de 2015 ont même pu avoir une incidence négative non anticip�
 [^95]: 95 L’administration indique qu’un groupe de travail a été mis en place afin de faire évoluer ces modalités de suivi statistique.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION SÉCURITÉ 63 -->
 
 <!-- tableau id=p063-t186 pages=63 -->
 - **Titre** : Tableau 41. Indicateurs représentatifs de la mission dont l’objectif n’est pas atteint
@@ -1551,7 +1490,6 @@ En matière de lutte contre les feux de forêt, la croissance de la part des feu
 [^96]: 96 L’augmentation du facteur « alcool » parmi les causes d’accidents mortels résulte également de la prise en compte, en 2015, pour l’appréciation de ce critère, des conducteurs dont le taux d’alcoolémie se situe entre 0,2 gr/l et 0,5 gr/l.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Enfin, s’agissant de l’évolution, non conforme aux objectifs, du stock de munitions anciennes collectées, la DGSCGC indique que celle-ci est la conséquence de la fermeture, durant l’été 2013, du camp militaire de Canjuers (Var), utilisé pour la destruction de certaines de ces munitions.
 
@@ -1564,7 +1502,6 @@ La définition des indicateurs adéquats devrait être l’occasion d’une réf
 [^97]: 97 Disposition arrêtée lors du comité ministériel d’audit interne du ministère de l’intérieur du 7 avril 2015.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SÉCURITÉ 65 -->
 
 ## 4 Les recommandations de la Cour
 
@@ -1587,7 +1524,6 @@ Au titre de l’examen de la gestion budgétaire de la mission Sécurités pour 
 S’agissant de la première recommandation, il est constaté, certes dans un contexte budgétaire favorable, que le schéma d’emplois de la mission Sécurités a été respecté, qu’aucun programme n’a procédé à des dépassements massifs et que l’exécution est restée dans l’enveloppe attribuée. Par ailleurs, la recommandation n°2, reformulée, rappelle le principe selon lequel, même en programmation, la réserve de précaution, ne saurait être utilisée pour couvrir des dépenses, notamment de titre 2, prévisibles. Cette recommandation peut donc être levée cette année.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Cependant, la Cour restera vigilante sur la maitrise des dépenses de titre 2 qui doit rester une priorité des responsables de programme.
 
@@ -1598,7 +1534,6 @@ S’agissant de la troisième recommandation, les responsables de programmes ind
 S’agissant de la quatrième recommandation, le responsable du programme 152- Gendarmerie nationale, tout en admettant que l’indemnité journalière d’absence temporaire (IJAT) ne couvre plus les frais de déplacement professionnel des forces mobiles de sécurité98, indique que la suppression de l’exonération d’impôt sur les revenus dont bénéficient, de fait, ces indemnités entrainerait une perte pour les personnels concernés. Toutefois, il est relevé que le taux de l’indemnité a été revalorisé de 30 % (de 30 € à 39 € au 1er janvier 2017)99 sans qu’il soit remédié à l’absence irrégulière d’assujettissement aux prélèvements fiscaux (et sociaux). Par ailleurs, le responsable de programme, tout en reconnaissant l’absence de base légale de l’exonération d’impôt sur les revenus des indemnités versées aux réservistes, souligne que la mesure contribue à renforcer l’attractivité de la réserve et donc les capacités 98 Et donc que ces indemnités ne sont pas assimilables à des remboursements de frais de mission susceptibles de bénéficier de l’exonération d’impôt sur les revenus prévue à l’article 81-1° du CGI (cf. la communication du procureur général du 22 juillet 2013 au ministre de l’économie et des finances, au ministre du budget et au ministre de l’intérieur sous la référence n°13/044/CPG 66 723). 99 Arrêté du 29 juin 2015 fixant le taux de l’indemnité journalière d’absence temporaire des personnels des compagnies républicaines de sécurité et des militaires de la gendarmerie se déplaçant en unité ou fraction d’unité en métropole et outre-mer.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SÉCURITÉ 67 -->
 
 opérationnelles des forces de sécurité et indique que la consolidation des bases juridiques de cette exonération doit s’inscrire dans une approche interministérielle. Pour sa part, le responsable du programme 176- Police nationale, se déclare favorable à cette consolidation. Enfin, en réponse à la recommandation relative à l’information de la représentation nationale sur les dépenses fiscales non encore évaluées, ainsi que sur le montant des indemnités versées aux gendarmes en opérations extérieures (OPEX), la direction générale de la gendarmerie nationale se borne à indiquer que l’évaluation des dépenses fiscales relève du ministère des finances, sans fournir les éléments permettant cette évaluation ou ceux attendus quant aux indemnités versées aux gendarmes en opérations extérieures. La DGGN précise toutefois que le montant des crédits affectés au paiement des IJAT et des indemnités des gendarmes en opérations extérieures figure dans les documents budgétaires joints au projet de loi de finances pour 2016. Cela étant, la DGGN n’a pas confirmé le caractère pérenne de ces informations. Par ailleurs, celles-ci ne répondent pas pleinement aux attentes de la Cour, qui portent sur la publication des dépenses exécutées. Pour l’ensemble de ces raisons, la recommandation doit être reconduite.
 
@@ -1611,7 +1546,6 @@ A l’issue de l’examen des conditions d’exécution du budget 2015 de la mis
 \1. recommandation reformulée : établir une programmation des crédits  en fonction des besoins connus et prévisible afin d’éviter les sous-budgétisations et destiner la réserve de précaution à la couverture des seuls aléas de gestion ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 \2. recommandation reconduite : mettre fin aux mises à disposition gratuites de personnels non conformes aux textes ;
 

@@ -95,7 +95,6 @@ La mission justice n’a pas été exonérée des mesures de maîtrise des dépe
 De surcroît, la gestion a été affectée par des mouvements de fongibilité au sein même des programmes, pour l’essentiel au bénéfice de la gestion déléguée des établissements pénitentiaires ainsi que des frais de justice, là encore au détriment de l’investissement immobilier et de l’informatique ministérielle, pourtant considérés comme prioritaires.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un schéma d’emploi saturé mais un plafond d’emplois sous-exécuté
 
@@ -174,7 +173,6 @@ La loi de finances initiale (LFI) 2025 traduit cette ambition : Elle a ouvert 12
 [^3]: 3 Il ne comprend pas les juridictions administratives, dont les crédits sont inscrits au programme165 – Conseil d’État et autres juridictions administratives de la mission Conseil et contrôle de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : exécution 2025 (CP, en Md€)
 
@@ -231,7 +229,6 @@ En revanche, les AE baissent considérablement entre la LFI 2024 et la LFI 2025 
 [^4]: 4 Par comparaison la LFI 2024 a été votée conformément au montant prévu en LOPJ.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Tous les programmes bénéficient en 2025 d’une hausse notable de leurs crédits en CP par rapport à 2024. Parmi les hausses les plus significatives :
 
@@ -264,7 +261,6 @@ Tous les programmes bénéficient en 2025 d’une hausse notable de leurs crédi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Source : Cour des comptes, d’après les LFI 2024 et 2025
 
@@ -299,7 +295,6 @@ Les économies intègrent un autre amendement minorant les crédits du ministèr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Source : ministère de la justice
 
@@ -335,7 +330,6 @@ Ce taux de consommation est en hausse par rapport à 2024 pour les AE (91,4 %) e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Alors que la progression des crédits ouverts en CP en LFI 2025 traduisait la priorité reconnue à la mission justice dans un contexte budgétaire difficile, les annulations et les gels qui lui ont été appliqués ont de nouveau, comme en 2024, réduit les marges de manœuvre qui lui étaient données pour la conduite de ses chantiers prioritaires.
 
@@ -369,7 +363,6 @@ En effet, les mouvements en gestion ont fait évoluer la ressource disponible à
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - La période de « services votés » du 1er janvier au 14 février 2025 a eu peu d’impact sur l’exécution globale de la dépense
 
@@ -400,15 +393,12 @@ En dehors des services votés, la gestion budgétaire a été affectée par une 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 [^5]: 5 Même si certaines difficultés ont pu être constatées localement. 6 Décret n° 2025-374 du 25 avril 2025 portant annulation de crédits - Légifrance 7 Décret du 21 février 2024, qui prévoyait une annulation de 304,2 M€ en AE=CP pour les crédits HT2 et de 23,6 M€ en AE=CP pour les crédits de titre 2.
 
 <!-- p. 17 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Source : ministère de la justice
 
@@ -439,7 +429,6 @@ Au sein du programme 166, des mouvements sont intervenus à hauteur de 99 M€, 
 [^8]: 8 Loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 (1) - Légifrance 9 Cour des comptes, La gestion de l’immobilier des services judiciaires, février 2026
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Au sein du programme 107, les mouvements ont porté sur 107 M€, au détriment de l’immobilier du propriétaire (-102 M€) principalement au bénéfice de la gestion déléguée et de la gestion publique des établissements pénitentiaires (dépenses de fonctionnement).
 
@@ -464,7 +453,6 @@ Ces fonds sont principalement en provenance de l’agence de gestion et de recou
 La LOPJ prévoyait sur la période 2023-2025 l’affectation d’un montant de 30,4 Md€ hors CAS pensions sur la mission justice. L’exécution de la LOPJ pour la troisième année consécutive fait apparaître un montant exécuté de 29,4 Md€. L’effort est donc conséquent pour la mission justice, même si un différentiel cumulé atteint près de 1 Md€. Ceci traduit à la fois l’impact de la régulation budgétaire et la sous exécution des programmes d’investissement, les prévisions de renforcement des effectifs ayant été réalisées.
 
 <!-- p. 19 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t189 pages=19 -->
 - **Titre** : Tableau n° 6 : comparatif entre la LOPJ10 et les montants exécutés sur la période 2023-2025
@@ -520,7 +508,6 @@ L’exécution des dépenses par titres fait apparaître les tendances suivantes
 [^10]: 10 Trajectoire actualisée aux effets de périmètre (+ 54 M€) et de transferts (-6 M€) intervenus en 2025.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - les dépenses de personnel (titre 2) s’élèvent à 7,26 Md€ en AE=CP. Elles ont cru de 3,4 % entre 2024 et 2025, confirmant la tendance haussière constatée depuis 2021 (+23 % en quatre ans, depuis 2021). Elles traduisent la concrétisation des recrutements prévus par la LOPJ ainsi que les différentes mesures de revalorisations indemnitaires et de repyramidage, pour les magistrats et les greffiers.
 
@@ -569,7 +556,6 @@ Source : Cour des comptes
 Ces évolutions traduisent la concrétisation des efforts faits en direction des personnels judiciaires et pénitentiaires, dont le nombre et les rémunérations ont progressé. Elles ont été possibles en raison du choix qui a été fait de faire porter l’impact de la régulation budgétaire prioritairement sur les dépenses d’investissements.
 
 <!-- p. 21 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 #### A - Les emplois et les dépenses de personnel
 
@@ -608,7 +594,6 @@ Enfin, à l’échelle de la mission, le taux de rotation12 diminue sur les deux
 [^11]: 11 Le schéma d’emploi correspond au solde des créations et des suppressions d'emplois sur une année civile. Il est exprimé en équivalents temps plein (ETP), et présenté chaque année, par mission du budget général et des budgets annexes, en loi de règlement. 12 Taux de rotation = (entrées en année N + sorties en année N) / (effectifs au 1er janvier de l’année N *2) 13 Rapport annuel sur l'état de la fonction publique - Édition 2025 - Personnels de la fonction publique civile : entrants et sortants en 2023
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t136 pages=22 -->
 - **Titre** : Tableau n° 8 :  taux de rotation du personnel sur l’ensemble de la mission justice
@@ -641,7 +626,6 @@ En rupture par rapport aux années précédentes (cf. NEB 2024), les concours de
 [^14]: 14 La direction de l’administration pénitentiaire est devenue direction générale à compter du 1er février 2026 (décret n°2025-1275 du 22 décembre 2025).
 
 <!-- p. 23 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Le programme 310 – Conduite et pilotage de la politique de la justice
 
@@ -675,7 +659,6 @@ Les lois de finances successives votées depuis 2022 ont accordé une hausse du 
 [^15]: 15 Le plafond d'emplois s’exprime en équivalent temps plein travaillé (ETPT) et correspond aux autorisations d'emplois ouvertes au titre des crédits ouverts sur le titre des dépenses de personnels rémunérés par l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En 2025 l’écart entre le plafond voté et le plafond réalisé est de 2 543 ETPT, soit une exécution du plafond d’emplois à hauteur de 97,4 %, alors que cette exécution était encore de 99,5 % en 2021.
 
@@ -736,15 +719,12 @@ Tableau n° 10 :  écart entre le plafond d’emplois de la mission et l’exéc
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 [^16]: 16 Étant précisé que la LOPJ inclut dans le solde des 10 000 créations nettes d’emplois les 605 équivalents temps plein recrutés en gestion 2022 au titre de la justice de proximité.
 
 <!-- p. 25 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Source : Ministère de la justice
 
@@ -765,7 +745,6 @@ L'article 11 de la LPFP 2018-2022 a introduit, à compter du PLF 2019, un nouvea
 Récurrente depuis 2020, cette sous-exécution du plafond d’emplois a longtemps traduit les difficultés du ministère à recruter, en raison d’une faible attractivité de ses métiers. Les mesures de revalorisations statutaires et financières mises en œuvre tant pour les carrières judiciaires que pénitentiaires ont permis de renforcer cette attractivité, ce dont atteste l’amélioration de l’exécution du schéma d’emploi de la mission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Mais cette amélioration est aussi la conséquence du choix des agents pénitentiaires de différer leur départ à la retraite pour bénéficier d’un déroulement de carrière plus favorable (cf. supra). Les responsables de programme doivent donc continuer à être vigilants sur la gestion des recrutements et la fidélisation des effectifs.
 
@@ -812,15 +791,12 @@ Cette hausse plus importante pour les dépenses affectées au CAS pensions s’e
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 [^17]: 17 Au 1er janvier 2026, ce taux passe à 82,28 %.
 
 <!-- p. 27 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Source : ministère de la justice
 
@@ -865,15 +841,12 @@ Ceci ne reflète pas encore les revalorisations décidées en 2025 mais dont l�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 27 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 [^18]: 18 Retraitées des mesures de périmètre et de transfert.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : ministère de la justice
 
@@ -890,7 +863,6 @@ Certaines mesures indemnitaires ont par ailleurs été lancées en 2025, dont la
 En 2025, la LFI a prévu des CP à hauteur de 3 089,8 M€, soit +4,1 % par rapport à la LFI de 2024. L’exécution est supérieure à la programmation à hauteur de 26,9 M€, tendance imputable pour la majeure partie à la sur-exécution des programmes 107 (+19,19 M€,), 166 (+8,39 M€) et 182 (+11,89 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t149 pages=29 -->
 - **Titre** : Tableau n° 14 :  taux d’exécution des dépenses de fonctionnement en 2025 et taux d’évolution par rapport à 2024
@@ -929,7 +901,6 @@ Les dépenses de fonctionnement des établissements en gestion publique augmente
 [^19]: 19 Au 31 décembre 2025, le nombre de détenus s’élève à 86 172 personnes, pour une densité carcérale de 135,5%, soit une augmentation de +6,7% de la population carcérale (80 786 détenus au 31 décembre 2024, et 75 130 au 31 décembre 2023).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - la lutte contre la criminalité organisée, avec la création de quartiers au sein d’établissements pénitentiaires visant à mettre à l’écart les détenus liés au narcotrafic et à la criminalité organisée (QLCO)20 ;
 
@@ -958,7 +929,6 @@ Enfin, les dépenses de titre 3 liées à l’ANTENJ augmentent de 1,8 M€ (à 
 [^20]: 20 Les QLCO sont créés par la loi n° 2025-532 du 13 juin 2025 et par le décret n° 2025-620 du 8 juillet 2025. Les QLCO livrés en 2025 sont situés dans les centres pénitentiaires de Vendin-le-Veil (depuis le 31 juillet 2025 et Condé-sur-Sarthe (novembre 2025). 3 QLCO supplémentaires sont prévus en 2026 (Aix-Luynes, Valence et Réau).
 
 <!-- p. 31 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Au global sur la mission, on constate une sur-exécution du titre 3 à hauteur de 103 %, plus particulièrement marquée pour les programmes 107 (107%) et 310 (104 %). Afin de couvrir cette sur-exécution, et d’éviter des reports de charges excessifs voire des intérêts moratoires, des redéploiements de crédits depuis le titre 5 (investissement) vers le titre 3 (fonctionnement) ont été mobilisés :
 
@@ -991,7 +961,6 @@ En dépit de l’engagement et de la conduite de programmes lourds de constructi
 Par ailleurs, les crédits sont en forte sous-exécution en 2025 par rapport à la LFI, à hauteur de 53% en AE (423 M€ exécutés sur 823,3 M€ votés) et 66 % en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : Tableau n° 16 : évolution des dépenses d’investissement en CP entre 2023 et 2025
@@ -1026,7 +995,6 @@ Au 31 décembre 2025, le « plan 15 000 », qui devait initialement s’achever 
 [^21]: 21 Audit flash Le plan 15 000 places de prison
 
 <!-- p. 33 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 - 25 établissements livrés, représentant 7 504 places brutes (5 531 places nettes), dont trois l’ont été en 2025 : l’agrandissement du centre pénitentiaire de Nîmes (150 places nettes), le centre pénitentiaire de Baumettes 3 (740 places nettes) et la structure d’accompagnement à la sortie de Ducos (120 places nettes) ;22 - sept établissements encore en travaux, représentant 2 882 places brutes (2 402 places nettes), pour une livraison de 1 182 d’entre elles dès 2026 (830 places nettes) 23 ;
 
@@ -1047,7 +1015,6 @@ Comme la Cour l’a relevé dans un rapport publié en février 202624, cette te
 [^22]: 22 En 2024, trois établissements ont été livrés : les structure d’accompagnement vers la sortie (SAS) de Noisy-le-Grand, Toulon et Colmar, pour un total de 420 places nettes, portant à 6494 places brutes réalisées sur 15000 ; 23 En 2024, 9 établissements sont encore en travaux (pour un total prévu de 2917 places nettes) : le dispositif d’accroissement de capacité (DAC) de Nîmes, la SAS Ducos, le centre pénitentiaire (CP) Baumettes 3, le CP Bordeaux-Gradignan, le DAC de Baie-Mahault, le DAC de Basse-Terre. Et les travaux de trois nouveaux projets ont été lancés : l’InSERRE Arras, le CP Entraigues Comtat Venaissin et la maison d’arrêt (MA) Seine Saint Denis ; 24 La gestion de l’immobilier des services judiciaires | Cour des comptes
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Ainsi, comme entre 2023 et 2024, l’exécution des crédits de paiement est en diminution entre 2024 et 2025 (-6 %, à 179,8 M€), et les crédits sont exécutés à hauteur de 57 %. De même, les AE exécutées sont en diminution de 66 % par rapport à 2024 et sont exécutées à hauteur de 64 %.
 
@@ -1074,7 +1041,6 @@ Face au vieillissement du parc judiciaire et aux besoins nouveaux liés à l’a
 Comme la Cour l’a recommandé, la finalisation du schéma pluriannuel de stratégie immobilière (SPSI) ministériel est indispensable et doit s’accompagner d’une trajectoire de financement arbitrée dans un cadre interministériel pour l’ensemble de la mission justice.
 
 <!-- p. 35 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Le programme 310 – Conduite et pilotage de la politique de la justice
 
@@ -1110,7 +1076,6 @@ En effet, la progression observée était plus forte que prévue en LFI sur le n
 [^25]: 25 Il s‘agit des montants versés aux caisses autonomes de règlements pécuniaires des avocats (CARPA), et non des crédits effectivement consommés par ces dernières.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les importantes dépenses de guichet de cette action ont rendu nécessaire le dégel du reliquat de la réserve de précaution en fin d’année à hauteur de 27,7 M€ en AE et CP afin d’assurer la fin de gestion, ce qui a permis à la trésorerie des barreaux de retrouver totalement son niveau prudentiel, équivalant à 30 jours de consommation. La trésorerie des barreaux en fin d’année 2025 est supérieure de 23,1 M€ à celle en fin d’année 2024. D’un montant de 61,2 M€, elle permet globalement aux CARPA de rétribuer les avocats jusqu’à début février 2026.
 
@@ -1135,7 +1100,6 @@ Les dépenses de titre 6 sont en nette évolution, de 43,6 M€ en 2024 à 106,9
 Les charges à payer concernent les dépenses qui ont été engagées, dont la prestation a été fournie et le service fait constaté, mais qui n’ont pas pu être liquidées avant la clôture de gestion. Elles constituent par conséquent des dettes certaines qui, en fonction des reports obtenus ou disponibles, grèvent les exercices suivants.
 
 <!-- p. 37 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Le montant des charges à payer augmente sensiblement entre 2024 et 2025, de 257,6 M€ à 332 M€, principalement sous l’effet du programme 166.
 
@@ -1170,7 +1134,6 @@ Le programme 166 comptabilise des restes à payer de 2,4 Md€ à fin 2025, dont
 [^26]: 26 Cet agrégat, construit par la DSJ, plus large que les charges à payer, permet d’appréhender l’ensemble des dettes de court terme relatives aux frais de justice : il comprend les charges à payer, les dettes fournisseurs et les mémoires déposés dans Chorus mais non encore certifiés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t203 pages=38 -->
 - **Titre** : Tableau n° 20 : restes à payer par programme (en M€)
@@ -1213,7 +1176,6 @@ Sur le programme 310, 2,2 M€ en CP ont été attribués en reports de fonds de
 Sur les programmes 107 et 166, aucun report général de CP n’ayant été obtenu au titre de l’exercice 2024, ceux-ci n’ont par conséquent pas contribué en 2025 à la couverture des charges à payer de l’exercice précédent.
 
 <!-- p. 39 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 Sur le programme 182, les reports s’élevant à 0,1 M€ en CP, et les charges à payer 2024 sur 2025 s’élevant à 12,9 M€, les reports n’ont permis de couvrir ces dernières que très marginalement, même si cela n’a pas eu d’impact sur la soutenabilité du programme en 2025.
 
@@ -1254,12 +1216,10 @@ Au 31 décembre 2025, le ministère de la justice recense un montant total de 32
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Source : ministère de la justice
 
 <!-- p. 41 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1302,7 +1262,6 @@ De surcroît, alors même que la programmation 2025 prévoyait une hausse substa
 Cette progression a plusieurs causes. Si le nombre d’affaires poursuivables est pourtant orienté à la baisse depuis 2020, la progression des frais peut s’expliquer à la fois par la hausse du nombre d’actes réalisés par affaire et l’augmentation du coût moyen de ces actes. La complexité croissante des affaires poursuivies joue également un rôle, de même que l’orientation de la politique pénale : affaires de narcotrafics susceptibles de générer plus d’interceptions judiciaires ; violences intra-familiales qui nécessitent des enquêtes sociales ou psychiatriques ; saisies confiscatoires encouragées dans le cadre de la politique de sécurité routière ; etc.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Cependant, la forte hausse enregistrée en 2025 s’explique également et en grande partie par une priorité donnée par le responsable de programme à une résorption de la dette sur certaines opérations budgétaires, contribuant ainsi à une réduction des charges à payer sur la période et traduisant les efforts de bonne gestion de ce dernier.
 
@@ -1354,7 +1313,6 @@ Dans la continuité des actions déployées en 2024, qui ciblaient quatre segmen
 [^27]: 27 rapport_frais_justice.pdf. 28 https://www.justice.gouv.fr/sites/default/files/2025-05/JUSB2513190C.pdf
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les segments visés en 2025 étaient les suivants :
 
@@ -1405,7 +1363,6 @@ Le responsable de programme a également mis en œuvre une série d’actions vi
 - modification du décret statutaire des professeurs techniques afin de faciliter l’accès au corps notamment pour les contractuels de la PJJ ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - construction des plans de formation adaptés spécifiques aux contractuels (les contractuels bénéficiant d'un contrat de plus d'un an intègrent les dispositifs de formation d'accès à l'emploi. Dès 2026, un dispositif national de formation spécifiquement dédié aux contractuels devrait être mis en place et décliné dans les pôles territoriaux de formation) ;
 
@@ -1477,7 +1434,6 @@ L’informatique ministérielle représente en 2025 56 % des dépenses programm�
 Les crédits dédiés à la transformation numérique du ministère ont tendance, comme les crédits d’investissement immobilier, à constituer une variable d’ajustement pour la régulation budgétaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En effet, l’informatique ministérielle a été exécutée à hauteur de 93 %, à 265,4 M€, ce qui s’explique par une annulation de crédits subie dès le mois d’avril à hauteur de 15,7 M€. Les annulations ont porté principalement sur les dépenses d’investissement (cf. supra).
 
@@ -1524,7 +1480,6 @@ L’une des priorités de la mission justice porte sur le délai de traitement d
 S’agissant de la proportion d’affaires civiles terminées en moins de douze mois en première instance sur l’année écoulée, la cible était de 83 % en 2024, et a été dépassée en exécution (83,9 %). L’estimation provisoire pour 2025 est de 85 %, conforme à la cible initiale, et la cible 2026 a été fixée à 87 %. Pour mémoire, le taux était encore de 79,1 % en 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 S’agissant de la proportion d’affaires pénales terminées en moins de douze mois en première instance sur l’année écoulée, le taux tend à diminuer en 2024, à 78,8 % (pour une cible de 81 %) contre 80,4 % en 2023. Le déstockage significatif d’affaires dans les tribunaux correctionnels (- 7 % en 2024) a cependant pu avoir un effet sur l’indicateur de délai de traitement. Pour autant, le taux devrait se rétablir à 82 % en 2025, conforme à la cible.
 
@@ -1553,7 +1508,6 @@ délinquance. Pour les majeurs, la direction générale de l’administration p�
 L’analyse de la récidive est indispensable pour apprécier l’efficacité des politiques menées par le ministère. Il importe donc que les travaux engagés aboutissent et la Cour réitère sa recommandation en ce sens.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1586,7 +1540,6 @@ La circulaire du premier ministre relative à la gestion budgétaire du 23 avril
 [^30]: 30 Circulaire du Premier ministre relative à la gestion budgétaire - Légifrance
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : Tableau n° 27 : ressources et dépenses cumulées des opérateurs, en M€
@@ -1658,7 +1611,6 @@ La baisse des dépenses de fonctionnement par rapport au budget initial, qui enr
 Le plafond d’emplois exécuté (272 ETPT) est légèrement inférieur à la programmation prévue en LFI (275 ETPT), programmation elle-même stable par rapport à 2024.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### D - École nationale de la magistrature31
 
@@ -1677,7 +1629,6 @@ Le plafond d’emplois exécuté (271 ETPT) est légèrement inférieur à la pr
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB .......................................... 60 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 61
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1709,7 +1660,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- p. 63 -->
 
@@ -1725,7 +1675,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- p. 65 -->
 
@@ -1741,4 +1690,3 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->

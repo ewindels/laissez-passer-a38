@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 II - LE CNAPS ..................................................................................................................................................... 66 III - L’ANTS ET LES TAXES AFFECTÉES DE LA MISSION .................................................................... 68
 
@@ -100,7 +99,6 @@ La programmation à la hausse des moyens de la mission ne concerne que les deux 
 Cette hausse s’inscrit dans les axes stratégiques de la mission, le numérique et l’immobilier, l’année 2023 pouvant à cet égard être considérée comme posant les bases d’un nouveau cadre de pilotage et de gestion pour les années à venir, avec la création de nouvelles entités. Conformément aux orientations arrêtées par la LOPMI, deux nouvelles directions ont été créées en juillet 2023 : la direction des entreprises et partenariats de sécurité et des armes (DEPSA) et la direction de la transformation du numérique (DTNUM) issue de la réorganisation de la direction du numérique (DNUM) dans le cadre plus large de la réforme de la fonction numérique du ministère.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La création de la DEPSA, rattachée au secrétariat général, s’inscrit dans la volonté du ministère de l’Intérieur et des Outre-mer de repenser le pilotage de la sécurité globale en resserrant le lien fonctionnel entre l’ensemble des acteurs privés et publics qui contribuent à assurer la protection des Français. Cette direction prend également en charge à partir du 1er janvier 2024 la gestion des crédits d'équipements en vidéoprotection du fonds interministériel de prévention de la délinquance mentionné aux articles R132-4-1 et suivants du code de la sécurité intérieure.
 
@@ -143,7 +141,6 @@ Les opérateurs « historiques » de la mission, le CNAPS et l’ANTS ont dû fa
 L’analyse de l’exécution budgétaire 2023 de la mission AGTE conduit à reprendre les quatre recommandations déjà émises dans le cadre de l’analyse de la précédente exécution budgétaire : ces recommandations sont mentionnées dans le récapitulatif ci-après, et font l’objet d’un examen détaillé dans le corps de la présente note.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 L’une de ces recommandations fait l’objet d’une légère reformulation, pour tenir compte des constats de l’enquête de suivi de la Cour des comptes de décembre 2023 concernant le rapport de la Cour de 2019 relatif à la préfecture de police de Paris, ayant mis en exergue la nécessité d’un travail conjoint préalable de remise à plat de la répartition des financements des missions exercées par la Préfecture de police pour aboutir à la suppression du budget spécial et ainsi envisager un nouveau régime des relations financières entre l’État, la Ville de Paris et les autres collectivités concernées.
 
@@ -178,7 +175,6 @@ Cette programmation à la hausse des moyens de la mission ne concerne que les de
 Après une analyse de l’exécution budgétaire, certains points d’attention par programme sont mis en évidence, de même que l’analyse de la performance. La dernière partie de l’analyse porte sur les moyens consacrés par l’État à la politique de la mission AGTE et sur les opérateurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission « administration générale et territoriale de l’État »
 
@@ -272,7 +268,6 @@ Elle est également marquée en 2023 par la LOPMI, dans laquelle s’inscrit la 
 [^2]: 2 Introduites par la révision constitutionnelle de 2008, les lois de programmation des finances publiques fixent le cadre pluriannuel des finances publiques. La LPFP 2023 – 2027 fixe la trajectoire financière pour les prochains exercices budgétaires et les moyens qui permettront de la respecter. Le texte prévoit un retour du solde public sous le seuil des 3% du PIB d'ici 2027.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI) La LOPMI vise à répondre aux enjeux de transformation numérique, sécuritaires et de renforcement des capacités du MI face aux crises. Selon le rapport qui lui est annexé, cette loi « est d’abord une loi de transformation numérique », qui entend saisir toutes les opportunités offertes par les nouvelles technologies pour améliorer le service rendu au citoyen. Cette modernisation doit être rendue possible « en offrant aux agents du ministère de l’intérieur les outils numériques et la formation pour en tirer pleinement profit. »
 
@@ -287,7 +282,6 @@ La trajectoire des crédits du programme 216 s’inscrit dans le cadre de la LOP
 [^3]: 3 Ce montant global s’applique à l’ensemble des programmes du MI concernés par la LOPMI.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Cette programmation à la hausse des moyens de la mission ne concerne que les deux principaux programmes budgétaires 216 « Conduite et pilotage des politiques de l’intérieur » et 354 « Administration territoriale de l’État ». Outre que le programme 232 « Vie politique » n’est pas directement mentionné par la LOPMI, il convient de souligner que sa programmation initiale dépend essentiellement du calendrier électoral et des conditions de financement de la vie politique. Or le calendrier électoral 2023 n’a pas été marqué par des élections nationales majeures, contrairement à 20224. Sont à signaler en 2023 : l’organisation d’élections territoriales en Polynésie française et d’élections sénatoriales partielles ainsi que d’élections législatives partielles (4 en métropole et 3 pour des circonscriptions des Français de l’étranger). Il en résulte une diminution significative des crédits du programme 232 de l’ordre de 76,9 % en AE (- 377,9 M€) et 75,5 % en CP (- 368,9 M€).
 
@@ -308,7 +302,6 @@ Les responsables de programme font état de leur difficulté à rétablir les cr
 [^4]: 4 2022 a été marqué par deux scrutins nationaux relatifs aux élections présidentielles et législatives et quatre scrutins territoriaux outre-mer. 5 La direction du budget avait pour sa part considéré en 2021 que le stock de Rdc, s’élevant 23,68 M€ en 2021, était alors revenu à un niveau raisonnable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t185 pages=18 -->
 - **Titre** : Tableau n° 2 : construction de la loi de finances initiale 2023
@@ -334,7 +327,6 @@ Le solde d’ETPT est en hausse par rapport à 2022 (+ 110 ETPT, contre + 60 ETP
 - des évolutions de périmètre de l’administration territoriale : dans la région Grand Est, l’expérimentation de la gestion des effectifs administratifs de la sécurité routière par le programme 354 induit le transfert de 64 ETPT et de 3,52 M€ depuis le programme 207 ; en Nouvelle Calédonie, la fusion des services administratifs et techniques de la police nationale (SATPN) avec la DRH du Haut-Commissariat en raison de la création d’un SGC implique le transfert d’effectifs PN des fonctions supports du programme 176 à hauteur de
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 20 ETPT et de 1,40 M€ ; les prérogatives du conseil supérieur de l’administration territoriale de l’État (CSATE) ayant évolué,18 ETPT et 3,35 M€ sont transférés depuis le programme 216 ; dans la région Auvergne-Rhône-Alpes, le transfert d’un ETPT est destiné à la gestion de l’axe fluvial Rhône-Saône.
 
@@ -353,7 +345,6 @@ La programmation présentée au travers du document de programmation unique (DPU
 [^6]: 6 Par décret du 23 mars 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Concernant les crédits de hors titre 2, les responsables de programmes (RPROG) 216 et 354 ont en effet transmis des programmations faisant état d’une insuffisance prévisionnelle de crédits à hauteur de 16,4 M€ en AE/CP, soit le montant du surgel au titre de la provision pour risques et aléas éventuels liés à l’exécution de la LOPMI8, imposée dans la lettre plafond du ministère de l’Intérieur et des Outre-mer, comme cela a été précédemment indiqué (cf. encadré LOPMI au point A, supra). À cela s’ajoutaient des risques et aléas identifiés dès le début de gestion et rappelés par le CBCM à savoir :
 
@@ -372,7 +363,6 @@ Concernant les dépenses de titre 2, le CBCM a relevé que la programmation des 
 [^7]: 7 Il convient de rappeler que le CBCM du MI s’inscrit dans le cadre de la mise en œuvre de modalités de programmation et de contrôles budgétaires allégées, régies par l’arrêté du 17 décembre 2019 portant expérimentation relatives à l’élaboration, au contenu, à la validation et au contrôle des documents de programmation et de répartition budgétaires. Ce dispositif vise à donner davantage de marges d’action aux responsables de programme, notamment par une mise à disposition des crédits plus tôt dans l’année et un allègement des contrôles en gestion. 8 Source : CBCM. 9 Un exemple peut être donné avec l’évacuation complète de la préfecture de Haute-Corse en raison de présence d’amiante et de risque d’effondrement. 10 Des abondements du programme 216 ont été réalisés en 2021 et 2022 à hauteur de 10 M€ en provenance des programmes 135 « Urbanisme, territoires et amélioration de l'habitat » et 109 « Aide à l’accès au logements ».
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 S’agissant du programme 232, le CBCM a relevé que la prévision d’exécution concernant les dépenses sur le titre 2 faisait apparaître un dépassement à la ressource prévisionnelle de 2,16 M€.
 
@@ -385,7 +375,6 @@ S’agissant du programme 232, le CBCM a relevé que la prévision d’exécutio
 Source : Cour des comptes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t137 pages=22 -->
 - **Titre** : Tableau n° 3 : exécution des crédits de la mission en 2023
@@ -421,7 +410,6 @@ La loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023
 Elle a ouvert des crédits supplémentaires sur le programme 216, pour un montant de 10 M€ en AE et en CP, au titre de la réparation des caméras de vidéoprotection suite aux émeutes de l’été 2023. S’agissant du programme 232, elle a annulé 6,02 M€ en AE et 9,52 M€ CP de crédits en hors titre 2. En ce qui concerne le programme 354, elle a relevé le plafond d’emploi de 110 ETPT permettant ainsi au programme 354 d’assurer : le renfort des services de centres d'expertise et de ressource des titres (CERT) CNI- Passeports à hauteur de 100 ETPT afin de réduire les délais d’instruction des titres d’identité et de voyage (au titre du plan gouvernemental « Engagement national pour les titres ») ; la création d’une équipe projet pour la cité administrative de Nanterre, avec le transfert de 2 ETPT depuis le programme 156 « gestion fiscale et financière de l'État et du service public local »  ; le soutien à la clôture de la programmation opérationnelle des crédits du fonds européen de développement régional (FEDER) 2014-2020 en Guadeloupe et à Mayotte pour 8 ETPT ; la réparation des atteintes aux bâtiments de l'administration territoriale de l’État durant l'épisode de violences urbaines de juin 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 En 2023, aucune loi de finances rectificative n’est intervenue.
 
@@ -442,7 +430,6 @@ La mise en réserve des crédits appliquée en 2023 a été constituée conform�
 [^11]: 11 Ont été annulés par ce décret pour 2023 des crédits d’un montant de 4 800 000 000 € en AE et de 5 000 000 000 € en CP applicables à trois programmes qui ne sont pas inclus dans la mission AGTE (552 « dépenses accidentelles et imprévisibles » ; 134 « Développement des entreprises et régulations » ; 723 « Opérations immobilières et entretien des bâtiments de l’Etat »). 12 Circulaire du 30 novembre 2022 relative au lancement de la gestion budgétaire 2023 et à la mise en place de la réserve de précaution.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ce surgel LOPMI a tenu lieu de réserve ministérielle pour le programme 216 et partiellement pour le programme 354, le programme 232 n’ayant pas effectué de réserve ministérielle car n’étant pas concerné par la LOPMI.
 
@@ -475,7 +462,6 @@ La réserve totale de la mission, tous titres confondus, s’établit à 143,3 M
 [^13]: 13 La réserve LOPMI a été constitué sur le programme 216 de 10,7 M€ en hors titre 2 et de 3,10 M€ en titre 2, et sur le programme 354 de 5,7 M€ en hors titre 2 et de 7,60 M€ en titre 2.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Aucune catégorie de crédits n’a été dispensée de gel sur les programmes de la mission, à l’exception des crédits contentieux portés par le programme 216 qui ont été dispensés du surgel LOPMI compte tenu des fortes contraintes pesant en 2023 sur les dépenses de contentieux, comme relevé par le CBCM (cf. supra, point I. C).
 
@@ -494,7 +480,6 @@ Un mouvement de fongibilité asymétrique technique a été opéré le 15 décem
 [^14]: 14 Exemple : la prise à bail de surfaces supplémentaires nécessaires à l’installation de l’Office central de lutte contre les violences faites aux mineurs (environ 1 400 m²), créé au sein de la Direction nationale de la Police Judiciaire
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2023, le programme 232 « Vie politique » n’a pas réalisé de mouvement de fongibilité asymétrique, contrairement à 2022 qui avait été marquée par le financement des élections et le recours à la fongibilité asymétrique en fin d’année.
 
@@ -513,7 +498,6 @@ La Cour recommande depuis plusieurs années de trouver une solution de gestion d
 [^15]: 15 Programme 107 Administration pénitentiaire pour 52 109 M€ HCAS ; programme 212 Soutien de la politique de la défense pour 60 525 M€ HCAS ; programme 176 Police nationale pour 296 006 M€ ; programme 152 Gendarmerie nationale pour 93 636 M€. 16 Pour mémoire : 130 ETPT en 2022, 112 ETPT en 2021, 100 ETPT en 2020, 100 ETPT en 2019, 98 ETPT en 2018 et 100 ETPT en 2017. 17 En 2023, la compensation a fait l’objet de deux décrets de transfert en provenance du programme 147 « Politique de la ville » de la mission « Cohésion des territoires » : un premier décret n° 2023-511 du 27 juin 2023 portant transfert de crédits pour un montant de 4 050 450 € en AE et CP (68 ETPT) ; un second décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits pour un montant de 4 164 617 € en AE et CP (70 ETPT).
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Dans sa réponse à la Cour, le ministère de l’Intérieur et des Outre-mer précise que « le responsable de programme RPROG s'attache à ne recourir aux décrets de transferts que dans les cas où la dépense ne peut faire l'objet de transfert en base en LFI et si la facturation interne ne peut être mise en œuvre. » Il invoque le fait que, s'agissant des délégués du préfet, le sujet concerne plusieurs ministères et programmes, avec pour chef de file le programme 147, en précisant que « le maintien de ces emplois sur un programme propre avant transfert au titre du remboursement des programmes concernés permet d'assurer la visibilité de postes dont l'intérêt pour la politique de la ville est fondamental ».
 
@@ -532,7 +516,6 @@ Cette manière de procéder n’est pas conforme aux dispositions précitées. I
 [^18]: 18 Le dispositif actuel repose sur deux articles suivants du code générale des collectivités territoriales (CGCT). L'article L. 1211-5 du CGCT qui prévoit qu'une dotation, destinée à couvrir les frais de fonctionnement du comité des finances locales et le coût des travaux qui lui sont nécessaires est prélevée sur les ressources prévues pour la dotation globale de fonctionnement ouverte en LFI de l'année « n ». L'article R. 1211-17 du CGCT qui dispose que la dotation prévue à l'article précité est versée au trésor public et rattachée au budget du ministère de l'intérieur et des Outre-mer selon la procédure de fonds de concours pour dépenses d'intérêt public.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La Cour avait déjà, à l’occasion de l’analyse de l’exécution budgétaire 2010 puis dans une communication du Procureur général19, soulevé cette irrégularité. Le ministère avait, dans sa réponse, indiqué que des réflexions étaient en cours afin de concilier le respect de la LOLF et le maintien d’un lien entre le comité des finances locales et les agents contractuels concernés.
 
@@ -551,7 +534,6 @@ Le plan « France relance » présenté par le Premier ministre le 3 septembre 2
 [^19]: 19 Communication du Procureur général près la Cour des comptes n° 61-169 du 30 mai 2011. 20 Pour mémoire : ce montant était de 0,91 M€ en 2022 et de 0,87 M€ en 2021. 21 Cette observation sur la procédure de financement est sans incidence sur le choix du programme d’imputation de la ressource destinée à rémunérer les collaborateurs de la DGCL. À cet égard, il y a lieu de mentionner pour information la recommandation formulée par la Cour de manière réitérée dans sa NEB « Relations avec les collectivités territoriales » concernant les crédits de fonctionnement et d’investissement de la DGCL, dont le CFL et l’OFGL, tendant à regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales, y compris ceux du comité des finances locales et de l’observatoire des finances et de la gestion publique locales au sein du programme 216 – Conduite et pilotage des politiques de l’intérieur (DGCL).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Comme indiqué au point I – B supra, les crédits du plan de relance (195,7 M€ en CP) avaient fait l'objet d'un décret de transfert en gestion en 2022 et ont été soclés par le responsable de programme dans la construction de la LFI 2023 ; ils ne sont plus en tant que tels considérés comme des crédits du plan de relance.
 
@@ -572,7 +554,6 @@ C’est surtout le programme 216 qui accuse un faible taux de consommation en AE
 [^22]: 22 Cette mission est constituée des programmes 362 - Écologie, 363 - Compétitivité et 364 - Cohésion. 23 Ces crédits sont positionnés sur le BOP 0363-CDCR : quand bien même ce BOP ne relève pas du programme 216 mais du programme 363, il est placé sous la responsabilité du la DEPAFI qui assure également les fonctions de responsable délégué du programme 216. 24 Une consommation est toujours négative en fin d'exercice, c'est qu'il y a eu plus de retraits d'engagement d'années antérieures que de consommations d'AE 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - la sous-consommation de 4,9 M€ d'AE suite au décalage du renouvellement du bail de l’immeuble « Le Gouverneur » à Lyon qui abrite le SGAMI sud-est en raison des négociations non abouties entre le bailleur et le service local des domaines ;
 
@@ -597,7 +578,6 @@ Ces éléments révèlent une réelle fragilité du ministère de l’intérieur
 La soutenabilité de court terme, c’est-à-dire celle qui s’envisage sur l’année suivante, est maîtrisée.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### exécution 2019 – 2023 (en Md€)
 
@@ -659,7 +639,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### LFI et exécution 2019 – 2023 (CP, en Md€)
 
@@ -699,7 +678,6 @@ LFI (CP) Exécution (CP)
 Source : Cour des comptes
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 #### A - L’évolution des dépenses par titre
 
@@ -743,7 +721,6 @@ La structure de la mission, restée relativement stable depuis 2015 par titre de
 [^25]: 25 Les changements intervenus en 2020 étaient liés à l’évolution des périmètres des programmes : la part des dépenses de personnel avait diminué, passant de 70 % à 62 % des crédits de la mission, tandis que celle des crédits de fonctionnement avait augmenté de 10 points de 21 à 31 % des dépenses. En 2021, les dépenses de personnel et les dépenses de fonctionnement étaient restées stables par rapport à 2020, représentant respectivement 60 % et 32,5 % des crédits de la mission (62 % et 31 % en 2020), de même que les crédits d’investissement et ceux d’intervention qui s’élevaient à respectivement 2,3 % et 4,7 % des crédits en 2021 (3 % et 4 % en 2020).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### B - Emplois et dépenses de personnel
 
@@ -792,7 +769,6 @@ Source : Cour des comptes
 Le plafond d’emplois de la mission augmente de 221 ETPT en 2023 par rapport à 2022. Son taux d’exécution est de 99,70 %.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ###### plafond d’emplois et exécution de 2019 à 2023 pour les opérateurs (en ETPT)
 
@@ -840,7 +816,6 @@ Depuis 2018, le schéma d’emplois était exigeant pour l’ensemble de la miss
 Le solde initial en LFI pour le programme 354 s’élevait à 48 ETP, ce qui a permis de créer 42 emplois pérennes en 2023 au sein des préfectures et des sous-préfectures, en particulier pour renforcer la capacité de gestion de crise et de communication interministérielle (10 ETP), les services chargés des étrangers (12 ETP, la lutte en matière de fraude en matière de titre
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 (7 ETP) et les CERT, l’accueil du public (5 ETP), les capacités de pilotage immobilier et numérique (3 ETP) et la lutte contre le séparatisme et la radicalisation (5 ETP). A ces 42 ETP se sont ajoutés 6 ETP créés au titre du renforcement de l’évaluation de l’encadrement supérieur.
 
@@ -876,7 +851,6 @@ Le programme 216 a connu une sous-exécution de la masse salariale sur l’anné
 [^26]: 26 Le centre administratif départemental de Nanterre qui fait l’objet d’un projet de rénovation regroupe 14 services de l'État et près de 2000 agents.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 - la sous-exécution de dépenses type prime de restructuration ;
 
@@ -897,7 +871,6 @@ S’agissant de la masse salariale du programme 354, celle-ci s’est exécutée
 [^27]: 27 Manque à gagner estimé à 8,4 M€ par le ministère de l’intérieur et des Outre-mer selon l’annexe 3 AGTE du rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale sur le PLF 2022. 28 Il s’agit de la rémunération du président, du vice-président, des agents permanents et des renforts temporaires, ainsi que de l’indemnisation des rapporteurs généraux et des rapporteurs pour le contrôle des comptes de campagne.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - d’autres dépenses exécutées en 2023 (23,2 M€) telles que l’indemnisation des jours de compte épargne temps (CET, 8 M€), les mesures de restructuration (0,1 M€) et d’autres dépenses (15,1 M€) parmi lesquelles la prime exceptionnelle de pouvoir d’achat (9,2 M€) et la prime de précarité des contractuels à durée déterminée.
 
@@ -935,7 +908,6 @@ Certaines de ces dépenses de titre 2 du programme 354 ont été couvertes « so
 Au titre de l’année 2023, la dépense totale liée aux contractuels du programme 354 s’établit à 144,5 M€ pour 4 200,4 ETPT répartis dans l’ensemble des BOP déconcentrés : il s’agit de la dépense totale liée aux contractuels, y compris les cotisations patronales et prime de précarité (3,3 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 L’évolution de la masse salariale relative aux contractuels traduit à la fois la hausse de leur nombre et les deux relèvements du minimum de traitement de la fonction publique en lien avec l’évolution du SMIC et de l’inflation, la revalorisation du point d’indice opérée à mi année et enfin la hausse du coût moyen de recrutement (+8 % en France métropolitaine entre 2022 et 2023 du coût moyen des contractuels recrutés sur des postes pérennes) qui constitue un levier d’amélioration de l’attractivité des postes. En outre, en 2023, 9,6 M€ ont été versés au titre de l’allocation d’aide au retour à l’emploi (ARE) au bénéfice de 1 009 bénéficiaires.
 
@@ -962,7 +934,6 @@ Sur les 4 200,4 ETPT susmentionnés, 1 610 ETPT ont été consacrés à la missi
 - instruction des autres titres (permis de conduire, CIV et titres d’identité) : 593 ETPT (en hausse de 160 ETPT par rapport à 2022), soit 37 % consacrés à cette mission et 14 % du total général ; cette hausse s’explique par les plans de renforts complémentaires opérés pour les CERT CNI-PSP en 2023 en lien avec l’engagement national en faveur des titres porté par le Gouvernement et, dans une moindre mesure pour les CERT PC.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t137 pages=40 -->
 - **Titre** : Tableau n° 8 : répartition des personnels contractuels au sein du programme 354
@@ -992,7 +963,6 @@ En ce qui concerne le programme 216, les contractuels portés par ce programme e
 Comme évoqué précédemment concernant le schéma d’emploi, le programme 216 est confronté à la nécessité de recourir à un nombre important de contractuels, en particulier sur des métiers en tension compte tenu de la rareté de l’offre en ce qui concerne des expertises pointues en particulier dans les domaines de l’immobilier et du numérique. L’administration, qui indique ne pas disposer de suffisamment de ressources en interne, est conduite à recourir à des personnels contractuels pour lesquels elle se retrouve en situation de concurrence avec le secteur privé. Ces facteurs de rareté de l’offre et de concurrence conduisent l’administration à devoir être plus attractive en termes de rémunérations.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 #### C - Des dépenses de fonctionnement en baisse
 
@@ -1019,7 +989,6 @@ S’agissant du programme 216, les dépenses en lien avec le numérique (291 M�
 Les dépenses de l’action 6 « affaires juridiques et contentieuses » (133 M€ en CP) connaissent une forte augmentation par rapport à 2022 (101 M€ en CP) et à la LFI 2023 (91 M€ en CP). La consommation 2023 particulièrement dynamique, s’explique par le report des charges 2022 recensé par les RUO, de 20 M€ dont 12,4 M€ au titre des refus de concours de la force publique. Le montant de report des charges a doublé par rapport à 2022. La consommation reste soutenue dans l’ensemble des domaines de l’action, et plus particulièrement sur le contentieux des étrangers.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En revanche, le montant exécuté des dépenses immobilières (129 M€ en CP), s’il est en hausse par rapport à 2022 (114 M€ en CP) est inférieur aux prévisions 2023 (156 M€ en CP) en raison, notamment, du paiement en avance de phase des deux crédits bails immobiliers pour un montant de 7,3 M€ (Garance et Levallois). Le responsable de programme explique que ce paiement, réalisé en accord avec le comptable, procède d’une volonté d’optimiser la consommation des crédits de paiement sur l’exercice 2022, ouvrant ainsi la possibilité de dégager des ressources sur l’exercice suivant. Il convient en revanche de noter que le paiement en avance de phase ne peut expliquer à lui seul la sous-consommation des crédits à propos de laquelle le responsable de programme ne fournit pas d’autre explication.
 
@@ -1032,7 +1001,6 @@ Les responsables de programme ont poursuivi pour leurs dépenses de fonctionneme
 Le SAILMI, destiné à renforcer la performance de la chaîne achat du ministère, regroupe l’ensemble de la fonction achat, de la stratégie d’achat jusqu’à la logistique en passant par la prescription, la passation des marchés et le suivi budgétaire des dépenses mutualisées en administration centrale. Il couvre tous les achats des directions métiers de l’administration centrale du ministère de l’intérieur et des Outre-mer, exceptés ceux de la direction générale de la sécurité intérieure.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 L’évaluation des économies en résultant se fonde actuellement sur les gains obtenus par rapport aux marchés précédents ou aux offres concurrentes non retenues (économies d’achat) ainsi que sur les volumes estimés et les révisions de prix qui pourront être opérées par les titulaires. À terme, cette démarche devra tenir compte des coûts évités et des coûts de possession, en particulier sur les segments d’achat les plus significatifs, comme les véhicules par exemple. S’agissant des marchés informatiques, la méthode d’évaluation des économies d’achat n’est pas pertinente selon le ministère de l’intérieur et des Outre-mer, en raison de la rapidité des évolutions techniques qui rendent difficile toute comparaison avec les marchés antérieurs. Le recours à la méthode d’écart par rapport à la moyenne des offres est privilégié, approche conduisant souvent à constater un surcroît d’économies.
 
@@ -1058,7 +1026,6 @@ Les dépenses d’investissement représentent toujours une très faible part de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les crédits d’investissement ouverts en LFI 2023 connaissent une augmentation importante par rapport à la LFI 2022 (+ 304 M€ en AE et + 235 M€ en CP). Pour autant, le taux d’exécution de ces crédits s’établit 43 % en AE et 42 % en CP.
 
@@ -1079,7 +1046,6 @@ Il n’en demeure pas moins que la Cour déplore à nouveau cette sous-exécutio
 Les dépenses d’intervention représentent une faible part des crédits de la mission, 4 %, soit 162,9 M€. Elles sont en baisse de 13,2 M€, soit 7,5 % par rapport à 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t138 pages=45 -->
 - **Titre** : Tableau n° 11 : dépenses d’intervention de la mission 2021 – 2023
@@ -1110,7 +1076,6 @@ S’agissant du programme 216, les reports de droits s’élèvent à 121,3 M€
 [^29]: 29 Pour la dixième année consécutive, le montant de l’aide publique aux partis politiques s’établit à 68,7 M€. 30 44,73 € par bureau de vote et 0,1 € par électeur inscrit.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le programme 232 demande le report de 8,52 M€ en AE (aucune AENE) et 9,38 M€ en CP.
 
@@ -1129,7 +1094,6 @@ De façon plus détaillée, les restes à payer augmentent sur le programme 216 
 En ce qui concerne le FIPD, le montant des restes à payer au 31 décembre 2023 s’élève à 41,98 M€, ce qui représente 51 % de la ressource du FIPD en 2023 (reports de crédits inclus) laquelle s’élève à 82,22 M€. Selon les éléments de réponse fournis par l’administration, le montant des restes à payer a fortement augmenté depuis 2019 (1,18 M€ en 2019, 2,90 M€ en 2020, 2,27 M€ en 2021, 7 M€ en 2022 et 27 M€ en 2023). Certains restes à payer sont anciens : ainsi, 2 M€ restent encore à payer en cumulé sur les engagements correspondant à la période 2016 – 2019, ce qui est significatif.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 Sur l’ensemble de la période 2016 - 2023, l’essentiel des restes à payer est constitué par le volet « S » sécurisation du FIPD (31,26 M€) et plus particulièrement la vidéoprotection qui représente à elle seule 27,12 M€ soit 87% des restes à payer du volet « S » et 65 % de l’ensemble des restes à payer. Dans ce contexte, une revue de ces différents engagements gérés au niveau des préfectures pourrait être engagée, à l’occasion du transfert de la gestion des crédits d'équipements en vidéoprotection à la DEPSA à partir du 1er janvier 2024.
 
@@ -1148,12 +1112,10 @@ En outre, les dépenses de fonctionnement sont cotées selon une méthodologie s
 Dans la NEB 2022, la direction du budget avait indiqué que des travaux de cotation des dépenses conduisant à la production de déchets papier (élections et titres) étaient conduits dans le cadre de la préparation du budget vert 2024. En effet, dans le rapport 2024 sur l’impact environnemental du budget de l’État, une part de la mission correspondant aux crédits dédiés à la propagande électorale (100 M€) se voit attribuer une cotation défavorable sur l’objectif de gestion des déchets du fait de l’utilisation massive et non optimisée de papier.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Pour 2023, la portée de l’exercice de mesure de l’impact environnemental reste donc, à ce stade, très limitée s’agissant de la mission AGTE. Il conviendra que les exercices de cotation éditions ultérieurs puissent lui donner un contenu plus tangible, notamment s’agissant des dépenses qui s’y prêtent le plus, comme les dépenses immobilières et numériques.
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 ###### ______________________ RECOMMANDATIONS _______________________________
 
@@ -1182,7 +1144,6 @@ C’est dans ce contexte que la Cour a souligné dans sa NEB 2021 que le regroup
 En sens inverse, la Cour notait que la persistance d’autres sources de financement, comme le plan de relance ou les contributions des directions métiers, si elle permettait le bouclage des financements des projets informatiques, ne contribuait pas à l’amélioration de la visibilité sur ces financements. En effet, dans un contexte où les besoins de nouveaux projets numériques s’accroissent, les crédits transférés en 2020 sur le programme 216, en principe une fois pour toutes, ne suffisent pas à couvrir ces besoins, d’où la nécessité de solliciter les directions métiers pour qu’elles apportent leur contribution, soit sur leurs propres programmes, soit par transfert des crédits vers le programme 216.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La Cour relevait en outre dans sa NEB 2021, précitée, que le manque de visibilité sur les besoins de financement des projets numériques du ministère de l’intérieur et des Outre-mer et du maintien en condition opérationnelle de ses applications informatiques était un constat partagé par la direction du budget, la CBCM et la DEPAFI. La Cour considérait qu’un travail analogue à celui qui avait été mené sur l’immobilier devait être mis en œuvre afin de consolider les besoins pluriannuels de financement des différents projets numériques et de la maintenance en condition opérationnelle des applications informatiques du ministère de l’intérieur et des Outre-mer, dans le cadre d’une démarche partagée entre le ministère, la direction du budget et la CBCM.
 
@@ -1221,7 +1182,6 @@ Huit nouvelles UO ont ainsi été créées en 2023 pour le BOP numérique (CNUM)
 [^33]: 33 Police nationale, gendarmerie nationale, direction générale des étrangers en France, sécurité civile, sécurité routière, direction générale des collectivités locales, direction du management de l’administration territoriale et de l’encadrement supérieur (dans deux dimensions distinctes : administration territoriale et élections).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Au surplus, ce mouvement de réinternalisation « métiers » des crédits s’inscrit dans un contexte de création de la nouvelle agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS), relevant du périmètre de la mission AGTE et qui sera opérateur à partir de 202434 et de l’agence du numérique des forces de sécurité intérieure (ANSFI). L’ANSFI dépend désormais budgétairement des programmes 152 – Gendarmerie nationale et 176 « police nationale », qui portent donc de nouveau les crédits numériques rétrocédés par le programme P216.
 
@@ -1266,7 +1226,6 @@ S’agissant des indicateurs relatifs à l’activité contentieuse du ministèr
 [^36]: 36 « La préfecture de police de Paris, réformer pour mieux assurer la sécurité dans l’agglomération parisienne », rapport public thématique, Cour des comptes, décembre 2019, p. 88. 37 « La préfecture de police de Paris : enquête de suivi du rapport public thématique publié en 2019 - Exercices 2019-2023 », décembre 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t185 pages=56 -->
 - **Titre** : Tableau n° 12 : résultats de certains indicateurs PAP du programme 216
@@ -1314,7 +1273,6 @@ La démarche de performance du programme 216 est normée par la direction du bud
 Il résulte de cette situation que les indicateurs ne sont pas mobilisés en cours de gestion. La collecte des données est réalisée à l’occasion de la rédaction du rapport annuel de performance et aucune étude provisoire n’est réalisée en gestion.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 En définitive, la démarche de performance du programme ne reflète absolument pas la diversité et la richesse des outils mobilisés par le responsable de programme, secrétaire général du ministère, dans le pilotage de ses missions.
 
@@ -1373,7 +1331,6 @@ LES POLITIQUES PUBLIQUES : POINTS D’ATTENTION PAR PROGRAMME
 [^38]: 38 Prévision PAP 2022. 39 Résultats provisoires pour le premier semestre ou les trois premiers trimestres. 40 Délai moyen – il n’inclut ni les itérations avec l’usager ni les scories dues aux demandes abandonnées. 41 Indicateur intégré au PAP 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 S’agissant des CNI et des passeports, la forte augmentation de la demande en lien avec le rattrapage des demandes reportées durant la crise sanitaire a provoqué une mise en tension de la chaîne de délivrance des titres d’identité. L’année 2023 a été marquée par une nouvelle hausse de la demande de titres, largement supérieure à celle de l’année 2022 pourtant déjà élevée. La demande de titres, de l’ordre de 11,5 millions en 2022 a dépassé les 14 millions en 202342.
 
@@ -1417,7 +1374,6 @@ Pour les titres de séjour, le délai moyen de traitement des premières demande
 [^45]: 45 Ce délai ne concerne que les demandes qui sont traitées en CERT, les autres étant traitées automatiquement ou directement par les professionnels de l’automobile.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 L’allongement des délais de traitement des demandes de titres de séjour s’explique par l’augmentation du flux des demandes. La mise en place progressive de nouveaux SI et leur prise en main par les agents (ANEF pour le séjour et NATALI pour les naturalisations) ont aussi pesé sur les performances des services.
 
@@ -1452,7 +1408,6 @@ Pour sa part, le programme 354 a versé en 2023 4,74 M€ en CP pour l’aide fi
 Le programme 232 - Vie politique ne finance pas de dispositif dédié à la jeunesse (15-25 ans).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1487,7 +1442,6 @@ L’ACMOSS est qualifié d’opérateur de l’État à compter du PLF 2024. En 
 Au budget initial 2023, 61 emplois sont rémunérés par l’agence. Les effectifs sont constitués d’agents directement recrutés ainsi que d’agents transférés en gestion ou mis à disposition par les programmes contributeurs. Au PLF 2024, afin d’accompagner la montée en puissance de l’agence, le plafond d’emploi est relevé à 76 ETPT, 72 ETPT provenant des programmes P 175 – Police nationale et P 152 – Gendarmerie nationale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t152 pages=66 -->
 - **Titre** : Tableau n° 16 : les ressources et les dépenses des deux opérateurs de la mission AGTE 2021-2023 (en CP, en M€)
@@ -1543,7 +1497,6 @@ Enfin, en raison de la suppression, en 2022, des commissions locales d’agréme
 [^47]: 47 Le montant brut de la SCSP était de 17,2 M€. La réserve de précaution s’est élevée à 0,3 M€ soit une dotation de 16,9 M€. Les versements complémentaires décidés en cours d’exercice n’ont pas fait l’objet de mise en réserve. 48 Dans le contexte du projet des déménagements des sites du siège et de la délégation territoriale d’Île-de-France.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### III - L’ANTS et les taxes affectées de la mission
 
@@ -1602,7 +1555,6 @@ Les ressources propres sont, entre autres, liées à la fabrication des cartes d
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Source : données de l’ANTS
 
@@ -1627,7 +1579,6 @@ Le niveau de trésorerie au 31 décembre 2023 est de 90,1M €, en baisse par ra
 ## Annexes
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1671,7 +1622,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t121 pages=74 -->
 |  |  | personnel sur le programme 122 n'est pas possible, le programme ne portant pas de crédits de personnels, ceux-ci sont portés par le P 216. De plus, la possibilité d'effectuer un décret de virement depuis les crédits HT2 du P122 vers le titre 2 du programme 216 est interdit par la LOLF. La DB a été sollicitée afin d’envisager les modalités d’un abondement du budget général sur le programme 216 ou une modification du CGCT. Sans réponse à ce jour. |  |
@@ -1692,7 +1642,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t152 pages=76 -->
 - **Titre** : Annexe n° 3 : évolution des flux croisés entre l’ANTS et la mission AGTE
@@ -1737,7 +1686,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t184 pages=78 -->
 - **Titre** : Annexe n° 4 : programmation budgétaire indicative des crédits prévus par la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)

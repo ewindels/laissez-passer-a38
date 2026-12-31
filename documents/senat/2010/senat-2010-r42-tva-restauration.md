@@ -42,7 +42,6 @@ Sénateur.
 (2) Ce groupe d’études est composé de : M. Michel Houel, président ; MM. Denis Badré, Gérard Cornu, Mmes Sylvie Desmarescaux, Élisabeth Lamure, Patricia Schillinger, vice-présidents ; MM. Jean-Pierre Chauveau, Philippe Nachbar, secrétaires ; MM. Gérard Bailly, René Beaumont, Michel Bécot, Paul Blanc, Élie Brun, Auguste Cazalet, Mmes Marie-Hélène Des Esgaulx, Catherine Dumas, MM. Alain Fouché, Jean-Claude Frécon, Adrien Gouteyron, Mme Sylvie Goy-Chavent, M. Charles Guené, Mme Christiane Hummel, MM. Benoît Huré, Jean-Marc Juilhard, Antoine Lefèvre, Hervé Maurey, Mme Colette Mélot, MM. Jean-Claude Merceron, Georges Patient, Jackie Pierre, Rémy Pointereau, Bruno Retailleau, Charles Revet, Mme Esther Sittler.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -91,7 +90,6 @@ Sénateur.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # INTRODUCTION
 
@@ -108,12 +106,10 @@ Plutôt que la suppression du taux réduit de TVA, il paraît donc plus sage de 
 Comme le disait Bergson, nous devons bien attendre que le morceau de sucre fonde. Cette maxime s’applique à tous ceux qui souhaitent évaluer l’action publique. L’évaluation est bien entendu indispensable, mais elle doit laisser à une politique le temps de développer ses effets et aux informations le temps de remonter du terrain. Vouloir conclure trop vite, s’empresser de mettre fin à une expérience avant d’être en mesure d’estimer vraiment son impact, paraît tout aussi peu souhaitable que de maintenir un dispositif inapproprié simplement parce que l’on n’aurait pas le courage de se désavouer. Il faut être pour l’évaluation, mais contre l’acharnement et l’instabilité législative.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Peut-être d’autres outils, plus ciblés, auraient-ils pu atteindre, à un moindre coût, des résultats semblables à ceux du taux réduit. Votre rapporteur laisse à d’autres le soin d’examiner cette question. Pour sa part, il se borne à constater que nous nous trouvons dans un régime de taux réduit depuis à peine plus d’un an et que changer de nouveau la règle du jeu après si peu de temps présenterait de sérieux inconvénients économiques, sociaux et politiques. Qu’obtiendrions-nous en effet si nous relevions maintenant le taux de TVA ? Une forte inflation des prix du secteur, un recul de la demande et donc de l’emploi, une remise en question des importants avantages obtenus par les salariés. Pour éviter ces effets indésirables, il faudrait accompagner ce retour en arrière de mesures d’accompagnement elles-mêmes coûteuses. Cela paraît complexe et peu sérieux. Si le taux réduit était un échec complet, cela vaudrait sans doute la peine de le faire. Mais comme le taux réduit dans la restauration a finalement produit des effets positifs significatifs, il y a plus d’inconvénients que d’avantages à modifier encore les règles du jeu.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 ## I. LA RÉDUCTION DU TAUX DE TVA DANS LA RESTAURATION :
 
@@ -146,7 +142,6 @@ Entre 1980 et 2000, l’emploi dans la restauration et l’hébergement augmente
 [^1]: 1 « L’hôtellerie, la restauration et les cafés, un secteur très spécifique en termes d’emploi et de rémunération », INSEE Première, n° 889, mars 2003.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 DES DONNÉES INÉDITES SUR L’EMPLOI DANS LA RESTAURATION
 
@@ -187,7 +182,6 @@ Source : établi à partir des données de l’INSEE.
 [^1]: 1 Cette série figure à l’annexe 3. On rappelle que, construite à partir des déclarations annuelles des données sociales, elle concerne uniquement l’emploi salarié. Cela limite l’analyse qu’on peut faire de l’évolution de l’emploi dans le secteur car, en raison d’un grand nombre de très petites entreprises, la restauration se caractérise par une proportion relativement importante d’emplois indépendants. 2 Il s’agit pour environ un tiers d’emplois à temps partiel.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 b) … mais dont les perspectives se sont assombries
 
@@ -223,7 +217,6 @@ Source : établi à partir des données de l’INSEE.
 Plus précisément, cette évolution décevante du chiffre d’affaires en volume ne concerne pas le secteur de la restauration dans son ensemble. Pour la restauration rapide, la décennie 2000 se caractérise par un dynamisme comparable à celui de la décennie précédente : son indice de CA en volume augmente de façon presque continue sur la période (+ 30 %). En revanche entre 2000 et 2009, le CA en volume de la restauration traditionnelle, des cafétérias et des débits de boissons subit, par étapes, une érosion conduisant au final à un recul de 10 % par rapport au niveau de la mi-2001. Cette évolution divergente entre restauration traditionnelle et restauration rapide a sans aucun doute contribué à renforcer les revendications pour harmoniser les taux.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 D’une manière qui peut sembler à première vue étonnante, malgré cette érosion de son activité en volume, le secteur de la restauration dans son ensemble, restauration traditionnelle comprise, a continué à créer des emplois entre 2001 et 2007. C’est la conséquence à la fois de la réduction du temps de travail dans le secteur (réduction de la durée hebdomadaire du travail et augmentation du nombre conventionnel de jours fériés) et d’un soutien massif de l’État pour contenir l’élévation du coût du travail (dispositifs généraux et spécifiques d’allègements de charges).
 
@@ -250,7 +243,6 @@ La loi n° 2006-1771 du 30 décembre 2006 de finances rectificatives pour 2006, 
 [^1]: 1 À partir de janvier 2008, elles n’ont plus été versée que dans la limite de 30 emplois équivalents temps plein et dans le respect du règlement européen sur les aides de minimis.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 - un dispositif d’amortissement accéléré (en deux ans au lieu de cinq) pour les investissements visant à répondre à des obligations légales ou réglementaires de mise en conformité ;
 
@@ -271,7 +263,6 @@ En mars 2010, une étude de l’Insee portant sur la période 1994-2007 titrait 
 1Bénédicte Mordier, « Les petits restaurants ne sont pas dans leur assiette », Insee Première n° 1286 - mars 2010.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 10 salariés, qui représentent 93 % des 89 900 entreprises du secteur de la restauration traditionnelle1.
 
@@ -295,7 +286,6 @@ De fait, la situation économique des très petits restaurants traditionnels (0 
 [^1]: 1 Les statistiques sur le nombre d’entreprises fournissent des résultats assez différents selon les sources. La source DADS (Déclaration annuelle de Données Sociales, formalité que doit remplir toute entreprise employant des salariés) compte un peu plus de 75 000 entreprises dans la restauration en 2007. Ce nombre n’inclut cependant pas les entreprises sans salarié, très nombreuses dans la restauration (17 761) à cette date. L’annexe 3 fournit un panorama plus complet (inclut la restauration traditionnelle, les hôtels avec restaurants et les débits de boisson), mais les chiffres sont plus anciens (2006).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Part du profit avant impôt dans les entreprises de la
 
@@ -330,7 +320,6 @@ La dégradation de la profitabilité des restaurants traditionnels entre 2000 et
 [^1]: 1 Les consommations intermédiaires correspondent à la valeur des biens et services transformés ou entièrement consommés au cours du processus de production. Pour un restaurant, il s’agit des coûts de sous-traitance, crédit-bail, location et rémunération du personnel extérieur à l’entreprise. S’ajoutent les dépenses en énergie, les aliments qui entrent dans la composition des repas et quelques dépenses additionnelles (décoration, linge de table...).
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Tableau 1 : part des consommations intermédiaires dans
 
@@ -369,7 +358,6 @@ Les données de l’INSEE ne permettent pas véritablement de comprendre les rai
 [^1]: 1 Les « pôles de vie » sont des zones dont l’activité commerciale de proximité est importante. Ces pôles de vie regroupent ainsi les centres-villes ainsi que quelques pôles en périphérie (qui sont des centres de quartier). Le plus grand pôle de vie de chaque commune correspond le plus souvent au centre-ville.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 c) … et du coût du travail
 
@@ -401,7 +389,6 @@ La vigueur des salaires dans le secteur de la restauration s’explique par les 
 [^1]: 1 Bénédicte Mordier, « Les petits restaurants ne sont pas dans leur assiette », Insee Première n° 1286 - mars 2010.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Rareté du travail et salaires dans la restauration
 
@@ -488,7 +475,6 @@ d) … que n’a pu compenser une forte progression  des prix de vente
 Pour maintenir leurs marges face à l’augmentation du poids des salaires et des consommations intermédiaires, les entreprises de la restauration ont tenté de répercuter la hausse du coût des intrants dans leurs prix de vente. Le secteur se caractérise ainsi, entre 2001 et 2009, par une tendance inflationniste forte : la hausse des prix à la consommation y est nettement plus soutenue que dans le reste de l’économie, comme l’atteste le graphique suivant.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Evolution des prix dans la restauration
 
@@ -581,7 +567,6 @@ CA en volume CA en valeur
 Source : établi à partir des données de l’INSEE.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Cependant une telle politique de hausse de prix de vente, dès lors qu’on suppose que la demande n’est pas inélastique aux prix, a très probablement contribué à détourner une partie de la clientèle vers d’autres formes de restauration et, par là-même, a alimenté un cercle vicieux « recul de la demande/hausse des prix/recul de la demande ».
 
@@ -602,7 +587,6 @@ L’amélioration de la situation des salariés constitue le troisième volet. L
 [^1]: 1 Contrairement à ce que son nom indique, ce « contrat » n’en est pas un, puisqu’il ne recouvre aucune obligation juridique. L’engagement des professionnels est seulement « moral ».
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Enfin, dans le domaine de l’investissement, les restaurateurs s’engagent à entreprendre un effort d’investissement afin de mettre aux normes leurs établissements, d’améliorer l’accueil et le confort, d’acquérir de nouveaux équipements et de moderniser les restaurants. Pour accompagner cet effort, un fonds de modernisation est créé : reposant sur un mécanisme de cofinancement en partenariat avec les banques, il vise à créer « un effet de levier » devant permettre de mobiliser 1 milliard d’euros de prêts à l’investissement.
 
@@ -629,7 +613,6 @@ L’assiette nette sur laquelle s’applique la réduction du taux de TVA de 19,
 [^1]: 1 Deux remarques concernant ce chiffre : – prendre la valeur 2007, seule disponible au moment du chiffrage par le ministère des finances, conduit plutôt, au final, à une majoration de l’estimation de perte de recettes, car le secteur de la restauration a subi une forte crise en 2008 et 2009 et a vu son chiffre d’affaires global reculer (selon l’indice de chiffre d’affaires du secteur calculé par l’Insee) ; – le chiffre d’affaires fourni par la comptabilité nationale est supérieur à 44,4 milliards d’euros, car il inclut une estimation du chiffre d’affaires non déclaré, dont le montant s’élève à 5,3 milliards d’euros.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Le coût net pour l’État est cependant inférieur à 3 milliards d’euros dans la mesure où la réduction du taux de TVA dans la restauration s’est accompagnée de la suppression de certaines aides dont bénéficiait le secteur de la restauration, aides qui représentaient un coût pour l’État de 617 millions d’euros.
 
@@ -644,7 +627,6 @@ La deuxième remarque, importante pour le secteur HCR, est qu’une partie du co
 [^1]: 1 Ces effets positifs se manifestent à travers plusieurs canaux. La baisse des prix à la consommation « restitue » du pouvoir d’achat aux consommateurs (du moins si ceux-ci n’épargnent pas pour anticiper le coût du remboursement du déficit public générée par la perte de recettes). Cela se traduit donc par un surcroît de consommation et par des recettes de TVA supplémentaires. Les revalorisations salariales et les embauches fournissent des recettes sociales nouvelles, s’accompagnent d’une baisse des dépenses liées au chômage, augmentent l’assiette de l’impôt sur le revenu et génèrent des recettes de TVA via un supplément de dépenses de consommation. Enfin, l’amélioration du résultat courant des entreprises se traduit par une hausse des recettes de l’impôt sur les bénéfices (impôt sur le revenu s’il s’agit d’entreprises individuelles ou impôt sur les sociétés dans le cas contraire).
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Enfin, en ce qui concerne la méthode d’évaluation de la baisse du taux de TVA, votre rapporteur a constaté que les outils d’évaluation disponibles se focalisaient uniquement sur le secteur HCR. On peut ainsi se faire une idée de la « restitution » opérée par les entreprises du secteur HCR, mais la destination des 400 millions d’euros de remise de TVA dont ont bénéficié les entreprises hors HCR reste en grande partie inconnue. Il existe donc, en quelque sorte, un angle mort dans l’évaluation.
 
@@ -682,7 +664,6 @@ La réduction du taux de TVA sur les ventes à consommer sur place bénéficie a
 [^1]: 1 Il s’agit bien sûr de la baisse de prix TTC. Dès lors que la réduction du taux de TVA n’est pas intégralement répercutée sur les prix à la consommation, on a en effet, simultanément, une baisse des prix TTC et une hausse des prix HT.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## 1. La baisse des prix attendue
 
@@ -707,7 +688,6 @@ On doit rappeler que l’hypothèse d’une répercussion intégrale sur la vari
 [^1]: 1 Les lettres b,c,d et f renvoient au tableau p. 17. 2 Une estimation à partir des taux moyens de TVA effectivement appliqués sur les différents segments du marché de la restauration conduit même à un chiffre inférieur (cf. annexe…).
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Si l’on retient cet objectif d’une répercussion du tiers de la baisse de TVA aux consommateurs, on en conclut que la cible à atteindre était une baisse de l’indice des prix à la consommation dans la restauration de l’ordre de  - 2,5 %.
 
@@ -724,7 +704,6 @@ Indépendamment de tout objectif politique, des mécanismes économiques objecti
 [^1]: 1 C’est d’ailleurs là un enseignement qu’on peut tirer de toutes les expériences de baisse des taux de TVA menées en Europe au cours des dernières années : une baisse non pérenne, ou perçue comme telle, est une mesure inefficace. 2 Voir annexe 3, chiffres sur la démographie des entreprises du secteur.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 ## 2. La baisse de prix constatée
 
@@ -737,7 +716,6 @@ Pour rompre avec les approximations initiales, il faut s’en tenir au seul indi
 [^1]: 1 « Niveau et évolution de la concurrence sectorielle en France », Trésor-Eco, n°27, janvier 2008.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Indice des prix dans la restauration
 
@@ -774,7 +752,6 @@ Pour aller plus loin dans l’analyse, on doit cependant s’intéresser à la m
 [^1]: 1 Tous les indices de prix sont accessibles en ligne à l’adresse : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=indices.htm.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Evolution des prix réels dans la restauration
 
@@ -849,7 +826,6 @@ Les prix « réels » à la consommation ont en effet bel et bien baissé dans d
 Certes, le rythme de la baisse a été plus lent qu’on aurait pu le souhaiter puisque, sur les six premiers mois d’application de la réforme, le secteur de la restauration a restitué aux consommateurs environ 1/6 du montant total des gains liés à la réduction du taux de TVA, au lieu du 1/3 prévu. Cependant, la mesure est ensuite montée en puissance et a permis d’atteindre, entre mars et juillet 2010, la cible de baisse des prix visée initialement. Cela a été possible grâce à une progression très modérée des prix du secteur par rapport à l’inflation. Un bilan honnête de l’effet « prix » de la réduction de TVA ne doit donc pas se focaliser uniquement sur l’ampleur un peu décevante de la baisse des prix immédiatement constatée, mais doit également intégrer cet effet de modération des prix dans la durée, modération d’autant plus remarquable que la restauration est un secteur traditionnellement très inflationniste.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 baisse réelle des prix dans la restauration
 
@@ -916,7 +892,6 @@ Il a beaucoup été dit que la baisse des prix à la consommation observée dans
 D’un côté, lorsqu’on sait que 70 % des repas servis par la restauration hors domicile sont facturés sous le seuil de 10 euros, cela signifie qu’une baisse des prix TTC de l’ordre de 2,5 % se traduit par une diminution d’au plus 25 centimes pour 70 % des additions. Exprimée en euros, cette baisse paraît modeste. Dans l’esprit du public, le constat que « l’addition baisse peu » n’a pu qu’alimenter un sentiment de déception, même si, arithmétiquement, la baisse de TVA sur la note de chaque client considéré individuellement ne pouvait être que très modeste. Ceci étant, 25 centimes par addition, surtout si la dépense se renouvelle fréquemment (ce qui est en particulier le cas pour tous les Français dont la consommation hors domicile est liée à l’activité professionnelle), ce n’est pas négligeable lorsqu’on resitue cette somme par rapport au revenu disponible des ménages. Le niveau de vie médian d’un individu en France en 2008 s’établit par exemple à 1 582 euros1. Le seuil de pauvreté en France, sous lequel vivent 4,272 millions de personnes, s’établit quant à lui à 791 euros mensuels2. Bref, mépriser une baisse de 25 centimes par addition, c’est oublier que des millions de Français déterminent leurs choix de consommation en prenant en considération des écarts de prix de cet ordre.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 C’est pourquoi, aussi modeste, voire même décevante, qu’elle puisse paraître, la baisse des prix à la consommation n’en a pas moins produit un effet économiquement mesurable. C’est, notamment, ce que plusieurs des restaurateurs auditionnés par votre rapporteur ont constaté. Le groupe Flo, qui a suivi une politique de baisse des prix assez dynamique (- 6 % entre juillet 2009 et juin 2010) affirme avoir pu mesurer la réaction de la clientèle : « une baisse de prix inférieure à un euro suffit à faire changer un client de trottoir ». C’est le constat dressé également par le Syndicat national de la restauration thématique et commerciale (SNRTC). Ses adhérents auraient baissé les prix sur une quarantaine de produits (soit 30 % de la carte), dans des proportions significatives (de l’ordre de - 5 à -20 %), aboutissant à une baisse moyenne des tarifs de 3,8 %. Ils auraient observé en retour une croissance de la fréquentation de 6 %.
 
@@ -931,7 +906,6 @@ La réaction de la demande à une variation de prix se mesure à l’aide de ce 
 [^1]: 1 Le niveau de vie est le rapport du revenu disponible d’un ménage au nombre d’unités de consommation qui le composent. 2 Sous le seuil de 50 %. En 2008.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Cette double observation montre très clairement que l’activité des restaurants a augmenté en même temps que les prix à la consommation baissaient. Plus précisément, on observe qu’en moyenne une baisse des prix de 1 % s’est accompagnée d’une hausse du chiffre d’affaires hors taxe de 1,1 %. Il est quasi certain que la demande de restauration a augmenté parce que les prix à la consommation dans ce secteur ont diminué. Simplement, il est impossible de dire précisément quelle fraction de la hausse constatée de l’activité (+ 2,75 % du chiffre d’affaires en volume entre juin 2009 et juin 2010) s’explique par la baisse des prix à la consommation (- 2,5 % sur la même période).
 
@@ -986,7 +960,6 @@ B. LES CRÉATIONS ET LES SAUVEGARDES D’EMPLOIS
 L’ampleur et le rythme de l’ajustement de l’emploi en réponse à une réduction du taux de TVA dépend en théorie d’un nombre important de facteurs qui ne jouent pas tous dans le même sens, de sorte que l’effet global est a priori assez difficile à déterminer dans le cadre d’une étude impact ex-ante1. Dans le cadre d’un rapport d’évaluation ex post, les choses sont cependant plus simples à appréhender. On a ainsi déjà pu déterminer qu’au bout d’un an la réduction de 14 points du taux de TVA a entraîné une baisse de l’ordre de 2,5 % de l’indice des prix à la consommation dans la restauration. On sait également que cette baisse des prix s’est accompagnée d’une hausse de l’activité en volume des entreprises de 2,75 % en un an. Dans un secteur intensif en travail comme la restauration, cela doit théoriquement se traduire par une croissance visible de l’emploi.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 ## 1. Une reprise des créations d’emploi depuis l’automne 2009
 
@@ -1065,7 +1038,6 @@ Source : établi à partir des données de l’INSEE.
 [^1]: 1 Copenhagen economics, “Study on reduced VAT applied to goods and services in the Member States of the European Union Final report”, Thursday, 21 June 2007. 2 On rappelle que, construite à partir des déclarations annuelles des données sociales, cette série concerne uniquement l’emploi salarié. Cela limite l’analyse qu’on peut faire de l’évolution de l’emploi dans le secteur car en raison d’un grand nombre de très petites entreprises, la restauration se caractérise par une proportion importante d’emplois indépendants.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Il serait sans doute excessif d’attribuer la totalité des créations d’emplois dans la restauration à la seule réduction du taux de TVA. De façon générale en effet, l’emploi dans le tertiaire marchand a recommencé à croître en France depuis l’automne 2009, ce qui correspond à une amélioration progressive de la situation économique globale. La croissance de l’emploi dans la restauration a cependant été près de trois fois plus forte que dans le secteur du tertiaire marchand considéré dans son ensemble (+ 3,2 % entre octobre 2009 et juin 2010 contre + 1,1 %). Cela témoigne d’un effet « TVA » positif sur l’emploi du secteur. Si l’emploi dans la restauration avait augmenté au même rythme que le tertiaire marchand depuis juin 2009, ce n’est pas 30 000 emplois qui auraient été créés, mais seulement 10 000. On aboutit donc par cette estimation à un effet positif sur l’emploi de la baisse de TVA de 20 000 emplois.
 
@@ -1152,7 +1124,6 @@ On constate qu’au plus fort de la crise, l’emploi dans la restauration a moi
 [^1]: 1 Cf. p. 8.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 En corrigeant la hausse de l’emploi dans la restauration stricto sensu de la hausse constatée au niveau du tertiaire marchand dans son ensemble, on aboutit finalement à un impact positif de la baisse de TVA de + 19 400 emplois, très proche des estimations jusqu’à présent disponibles (+ 20 000).
 
@@ -1253,7 +1224,6 @@ Votre rapporteur aurait souhaité aller encore plus loin dans l’analyse de l�
 [^1]: 1 On peut simplement dire que l’emploi créé est principalement de l’emploi direct, car, même si la croissance de l’intérim est extrêmement dans la restauration depuis un an, l’intérim pèse encore relativement peu dans les flux et le stock global d’emplois dans le secteur (environ 1 %).
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## 2. Un effet plus incertain sur la sauvegarde de l’emploi
 
@@ -1272,7 +1242,6 @@ Le cas de la restauration n’a cependant pas un caractère très atypique par r
 [^1]: 1 Estimation fournie par le Synhorcat.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Evolution des défaillances d'entreprises
 
@@ -1303,7 +1272,6 @@ Source : établi à partir des données de l’INSEE.
 On peut certes penser que l’ampleur très forte de la baisse du nombre de défaillances dans le secteur HCR (- 25 % contre – 15 %) manifeste un effet TVA. Cependant, une observation comparée, dans la durée, des défaillances dans le secteur HCR et dans l’ensemble du secteur tertiaire montre que les évolutions dans le premier sont souvent plus marquées que dans le second. Le recul plus marqué des défaillances dans le secteur HCR, entre juin et septembre 2009, n’a donc rien d’exceptionnel. Par ailleurs, rapporté au nombre réel des défaillances, cet écart de 10 points de pourcentage conduit à estimer le nombre d’entreprises sauvegardées dans le secteur HCR à un peu plus de 150 entre juin et septembre 2009 (soit un peu plus de 500 emplois sauvés si l’on retient une moyenne de 3,5 emplois par entreprises dans le secteur hébergement-restauration). On se situe, là encore, dans l’épaisseur du trait statistique, ce qui interdit de tirer des conclusions fermes.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 La réduction du taux de TVA dans le secteur HCR s’est accompagnée d’une vive reprise des créations d’emplois à partir de l’automne 2009. Les effectifs du secteur hébergement-restauration ont ainsi augmenté de 30 000 de septembre 2009 à juin 2010. On peut imputer cette évolution à un effet « TVA », même si la totalité des emplois nouveaux ne peuvent pas lui être attribués puisque le secteur tertiaire dans son ensemble a recommencé à créer des emplois dans la période.
 
@@ -1320,7 +1288,6 @@ Inversement, on déplore que le secteur de la restauration rapide, pourtant bén
 1Codes NAF 5510Z, 5610A, 5610B, 5630Z, 5621Z et 9311Z.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 restauration rapide une partie de l’argent injecté dans le secteur, il importe toutefois de souligner avec force que la restauration rapide ne peut s’exempter de l’effort salarial consenti par les autres entreprises de la restauration.
 
@@ -1351,7 +1318,6 @@ Le droit à la prime est ouvert à l’ensemble des salariés des entreprises re
 [^1]: 1 Ces valeurs correspondent à celles de l’avenant n° 5 du 15 avril 2008. Ce dernier avait déjà entraîné une revalorisation très significative de la grille salariale de la branche telle qu’elle était définie par l’avenant n° 2 bis, du 5 février 2007. 2 La valeur 8,95 résulte de l’avenant n° 12 du 29 avril 2010 relatif aux salaires minima au 1er juillet 2010.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Le montant de la prime est égal à 2 % du salaire de base annuel dans la limite de 500 euros par an pour un salarié employé à temps complet (au prorata du temps de travail contractuel pour les salariés à temps partiel).
 
@@ -1389,7 +1355,6 @@ On part des effectifs équivalents temps plein des différents secteurs concern�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## 3. Le bénéfice de jours fériés payés supplémentaires
 
@@ -1414,7 +1379,6 @@ Le financement repose sur une participation paritaire des salariés et des emplo
 Au final, les revalorisations salariales diverses correspondent, selon les calculs de votre rapporteur, à une croissance de la masse salariale, en année pleine, de 916 millions d’euros. Ce chiffre n’est qu’une approximation destinée à fixer un ordre de grandeur. Le coût véritable pourrait être légèrement supérieur ou inférieur. L’important est de retenir que l’effet « salaires » de la baisse de TVA se traduit par une restitution annuelle aux salariés du secteur HCR de l’ordre du milliard d’euros.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 D. LE RÉTABLISSEMENT DES COMPTES DES ENTREPRISES DE LA
 
@@ -1433,7 +1397,6 @@ La réduction du taux de TVA sert ces objectifs en permettant une augmentation d
 [^1]: 1 Selon un sondage réalisé par à la demande de l’ordre des experts-comptables auprès des restaurateurs, 35 % des sondés ont affirmé avoir constaté une amélioration de la rentabilité qui a facilité leur accès au crédit.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Evolution des prix HT
 
@@ -1498,7 +1461,6 @@ Pour mesurer cette formation d’épargne, on ne dispose encore que d’informat
 Une étude a été réalisée à la demande de votre rapporteur par la Fédération des centres de gestion agréés. Elle porte sur un échantillon important, de près de 4 900 restaurants, qui regroupe des entreprises de taille plutôt réduite (3 salariés en moyenne). Cette étude montre que la marge brute des restaurants a bondi de 3,8 % entre 2008 et 2009 (après une croissance de seulement 0,8 % entre 2007 et 2008). Quant au résultat courant, c’est-à-dire le bénéfice avant impôt, il a augmenté de 5,4 % entre 2008 et 2009 alors qu’il avait chuté de 4 % entre 2007 et 2008.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 <!-- tableau id=p041-t159 pages=41 -->
 - **Titre** : LE RÉSULTAT DES ENTREPRISES DE LA RESTAURATION EN 2009
@@ -1522,7 +1484,6 @@ Votre rapporteur est assez confiant sur ce point à la condition que les pouvoir
 Au cours de sa réunion du mercredi 13 octobre 2010, votre commission de l’économie, du développement durable et de l’aménagement du territoire a adopté le rapport de votre groupe de travail, le groupe socialiste s’abstenant.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## ANNEXE I
 
@@ -1549,7 +1510,6 @@ L’État représenté par Madame Christine LAGARDE, Ministre de 1’économie, 
 - l’Union des métiers et des industries de l’hôtellerie (UMIH), représentée par sa Présidente confédérale, Madame Christine PUJOL ;
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 - la Confédération des professionnels indépendants de l’hôtellerie (CPIH), représentée par son Président Monsieur Jean-François G1RAULT ;
 
@@ -1578,7 +1538,6 @@ L’État s’engage à appliquer un taux réduit de TVA de 5,5 % pour la restau
 [^1]: 1 Exclusivement sur les dispositions des articles 2-1 et 3 du présent contrat.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 ARTICLE 2 - ENGAGEMENTS DES ORGANISATIONS PROFESSIONNELLES
 
@@ -1603,7 +1562,6 @@ Les entreprises de restauration exploitant des formules relevant de secteurs d�
 Les restaurateurs s’engagent à identifier de façon lisible, à l’extérieur et à l’intérieur de leur établissement (menu extérieur, carte ou ardoise), les produits ayant bénéficié de la baisse intégrale de la TVA.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Une vitrophanie sera également apposée à l’extérieur de l’établissement en référence à l’engagement pris dans le cadre des États Généraux de la Restauration.
 
@@ -1636,7 +1594,6 @@ Les organisations professionnelles s’engagent enfin dans le cadre conventionne
 Les négociations porteront sur la réévaluation des minimas conventionnels, notamment par l’étirement des grilles de classification et la prise en compte de l’existence des formations qualifiantes ou diplômantes dans ces mêmes grilles. Les partenaires sociaux engageront en parallèle des négociations sur la refonte des classifications.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Par ailleurs, les partenaires sociaux gardent toute liberté d’engager les discussions et négociations qui leur sembleraient nécessaires, participant à l’amélioration du dialogue social dans les secteurs de la restauration.
 
@@ -1659,7 +1616,6 @@ Les organisations professionnelles mettront en place un dispositif conventionnel
 Les négociations porteront sur l’amélioration des garanties de prévoyance (telle que notamment délai de carence, incapacité, invalidité, dépendance...) et/ou sur la mise en place d’une mutuelle couvrant au minimum les « frais de santé ».
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 MODALITÉS DE SUIVI DES ENGAGEMENTS
 
@@ -1706,7 +1662,6 @@ Cet objectif se décompose ainsi :
 [^1]: 1 Cette tendance pourra être pondérée en fonction de la conjoncture économique constatée sur la durée du présent contrat.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 - 20 000 jeunes supplémentaires en alternance – apprentissage ou contrat de professionnalisation (dans les 26 mois suivant la mise en œuvre effective de la TVA).
 
@@ -1733,7 +1688,6 @@ Dans le but de mutualiser les connaissances, les organisations professionnelles 
 3° acquérir de nouveaux équipements s’inscrivant dans une démarche de préservation de l’environnement et de développement durable conformément à l’engagement pris par la profession en faveur du maintien d’un environnement de qualité économe des richesses naturelle et favorisant le développement durable ;
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 4° rénover les outils informatiques en ce qui concerne la gestion, les caisses électroniques et les accès Internet ;
 
@@ -1760,7 +1714,6 @@ EN MATIÈRE D’INVESTISSEMENTS DE MODERNISATION
 - nombre de Maîtres restaurateurs au 31 décembre de chaque année.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ARTICLE 3 - COMITE DE SUIVI ET CONDITIONS D’APPLICATION DE L’ACCORD
 
@@ -1775,7 +1728,6 @@ Chaque semestre, le comité de suivi élaborera et rendra publics les indicateur
 Fait à Paris, le 28 avril 2009
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## ANNEXE II
 
@@ -1800,7 +1752,6 @@ Les entreprises visées par le champ d’application sont généralement répert
 Sont exclus les établissements de chaînes relevant principalement du code NAF 56. 10B et dont l’activité principale consiste à préparer, à vendre à tous types de clientèle, des aliments et boissons variés présentés en libre-service, que le client dispose sur un plateau et paye avant consommation, étant précisé qu’une chaîne est au minimum composée de 3 établissements ayant une enseigne commerciale identique.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## Article 1 bis1 : Extension du champ d’application
 
@@ -1830,7 +1781,6 @@ Pour ce faire, les partenaires sociaux s’engagent à se réunir en commission 
 [^1]: 1 Article exclu de l’extension comme étant contraire aux dispositions de l’article L. 2261-19 du code du travail aux termes desquelles la convention de branche ou ses avenants doivent, pour pouvoir être étendus, avoir été négociés et conclus en commission composée des représentants des organisations syndicales d’employeurs et de salariés représentatives dans le champ d’application considéré. (Arrêté du 19 février 2010, art. 1er). 2 La valeur 8,95 résulte de l’avenant n° 12 du 29 avril 2010 relatif aux salaires minima au 1er juillet 2010.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 ## Article 3 : Reconnaissance des qualifications
 
@@ -1873,7 +1823,6 @@ Cette commission technique paritaire devra :
 - désigner un ou des experts conseils pour l’accompagner dans la réalisation de ces travaux. La prise en charge sera assurée par le futur régime de frais de santé ;
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 - remettre régulièrement ses travaux à la commission mixte paritaire, seule décisionnaire.
 
@@ -1898,7 +1847,6 @@ Le présent article définit le montant et les bénéficiaires de cette prime.
 Le droit à la prime qui est lié à la réduction du taux de la TVA à 5,5 % dans la restauration est ouvert à l’ensemble des salariés des entreprises relevant du champ d’application du présent avenant à la convention collective nationale des HCR, sous réserve qu’ils remplissent deux conditions cumulatives :
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 - avoir 1 an d’ancienneté à la date de versement de la prime ;
 
@@ -1934,7 +1882,6 @@ Enfin, cette prime, plafonds y compris, est modulée en fonction de l’activit�
 Le premier versement de la prime liée à la réduction du taux de la TVA aura lieu à l’échéance de la paie du 1er juillet 2010 ; les versements suivants se feront chaque année à la même date de la même échéance de paie.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 S’agissant des salariés des entreprises saisonnières et des salariés saisonniers des établissements permanents, cette prime sera versée au terme du contrat saisonnier (à l’exclusion de toute rupture à l’initiative du salarié).
 
@@ -1965,7 +1912,6 @@ Les 4 autres jours fériés sont accordés selon les modalités suivantes :
 Le travailleur saisonnier est un salarié employé conformément aux dispositions légales en vigueur, notamment aux articles L. 1242-2 (3°), L. 1243-10 et D. 1242-1 du code du travail, dans les établissements permanents ou saisonniers pour des tâches normalement appelées à se répéter chaque année à dates à peu près fixes en fonction du rythme des saisons ou des modes de vie collectifs.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Pour les salariés des établissements saisonniers et ceux sous contrats saisonniers dans les établissements permanents, justifiant de 9 mois d’ancienneté dans un même établissement et / ou entreprise au sens de l’article L. 1244-2 du code du travail, bénéficient en plus du 1er mai, le cas échéant, des jours fériés (arrondis à l’entier supérieur) selon les modalités d’application définies au 1 de l’article 6 du présent avenant et au prorata de la durée du contrat de travail.
 
@@ -2002,7 +1948,6 @@ Les salariés à temps partiel bénéficient des droits à jours fériés dans l
 Cependant, la disposition conventionnelle, qui prévoit l’attribution de 1 jour de compensation ou son indemnisation lorsque le jour férié coïncide avec un jour de repos hebdomadaire, est applicable aux salariés à temps partiel, et prorata temporis pour les salariés à temps partiel dont le temps de travail prévu au contrat est réparti sur moins de 5 jours par semaine.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Le chômage des jours fériés ne doit entraîner aucune réduction du salaire.
 
@@ -2033,7 +1978,6 @@ Le présent avenant est à durée indéterminée.
 Il entrera en application le premier jour du mois suivant la publication au Journal officiel de son arrêté d’extension.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Le présent accord fera l’objet des formalités de dépôt conformément aux articles L. 2231-6, L. 2261-1 et D. 2231-2 du code du travail.
 
@@ -2042,7 +1986,6 @@ Le présent accord fera l’objet des formalités de dépôt conformément aux a
 Le présent avenant ne peut être dénoncé ou modifié qu’à condition d’observer les règles définies aux articles 3 et 4 de la convention collective nationale des hôtels, cafés et restaurants du 30 avril 1997.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 ## ANNNEXE III
 
@@ -2087,7 +2030,6 @@ Jusqu’à présent les données de l’INSEE relatives à l’emploi mélangeai
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 <!-- tableau id=p064-t105 pages=64 -->
 |  |  |  |  |
@@ -2132,7 +2074,6 @@ Le tableau ci-dessous est équivalent au tableau précédent à ceci près qu’
 activité 5610A 5610B 5610C 5621Z 5630Z
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 B. LES SALAIRES
 
@@ -2182,7 +2123,6 @@ C. LE CHIFFRE D’AFFAIRES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 \2. La répartition du chiffre d’affaires au cours de l’année
 
@@ -2226,7 +2166,6 @@ D. STATISTIQUES SUR LA DÉMOGRAPHIE D’ENTREPRISE
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 <!-- tableau id=p067-t121 pages=67 -->
 - **Titre** : b) Entreprises avec ou sans salariés
@@ -2285,7 +2224,6 @@ D. STATISTIQUES SUR LA DÉMOGRAPHIE D’ENTREPRISE
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 <!-- tableau id=p068-t121 pages=68 -->
 - **Titre** : 3. Les défaillances
@@ -2325,7 +2263,6 @@ D. STATISTIQUES SUR LA DÉMOGRAPHIE D’ENTREPRISE
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 E. STATISTIQUES SUR LA LOCALISATION DES RESTAURANTS
 
@@ -2376,7 +2313,6 @@ E. STATISTIQUES SUR LA LOCALISATION DES RESTAURANTS
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 <!-- tableau id=p070-t121 pages=70 -->
 - **Titre** : F. LE TAUX DE TVA EFFECTIF MOYEN
@@ -2399,7 +2335,6 @@ Le taux moyen avant la baisse de la TVA a été calculé sur les mois de janvier
 Sur les mois de janvier à décembre 2009, seulement 0,3 % des montants imposables déclarés ne relevaient ni du taux normal à 19,6 %, ni du taux réduit à 5,5 %. Nous avons donc exclu les montants imposables aux autres taux, dans le calcul du taux moyen.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 G. LE POSTE « RESTAURANT » DANS LA DÉPENSE DE CONSOMMATION DES MÉNAGES
 
@@ -2418,7 +2353,6 @@ G. LE POSTE « RESTAURANT » DANS LA DÉPENSE DE CONSOMMATION DES MÉNAGES
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Tableau budget-1
 
@@ -2453,7 +2387,6 @@ Tableau budget-1
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: – 73 - -->
 
 # ANNEXE IV
 
@@ -2494,7 +2427,6 @@ Tableau budget-1
 - Fédération CGT commerce et services : M. Stéphane Fustec, secrétaire fédéral.
 
 <!-- p. 75 -->
-<!-- entete-page: – 75 - -->
 
 # ANNEXE V
 
@@ -2511,7 +2443,6 @@ Tableau budget-1
 - Mme Patricia Schillinger, sénateur du Haut-Rhin, membre du groupe d’études « Artisanat et services ».
 
 <!-- p. 77 -->
-<!-- entete-page: – 77 - -->
 
 # ANNEXE VI
 
@@ -2538,7 +2469,6 @@ La Cabane, Crécy la Chapelle  77580
 Moulin de Rosmadec, Pont Aven  29930
 
 <!-- p. 79 -->
-<!-- entete-page: – 79 - -->
 
 # ANNEXE VII
 
@@ -2557,7 +2487,6 @@ Autant le dire tout de suite, j’estime que, si toutes les conclusions de la Co
 Je ne dirais certainement pas que le bilan de la réduction du taux de TVA dans la restauration est parfait, mais, chiffres à l’appui, je voudrais montrer qu’il est bien meilleur qu’on le prétend souvent. L’observation minutieuse des faits montre en effet que l’impact positif de cette mesure n’a cessé de s’amplifier au fil du temps. Les constats décevants qui ont été dressés, sans doute à juste titre, dans les tout premiers mois d’application du taux réduit, me semblent donc, aujourd’hui, en grande partie obsolètes.
 
 <!-- p. 80 -->
-<!-- entete-page: – 80 - -->
 
 Comme le disait Bergson, nous devons bien attendre que le morceau de sucre fonde. Je crois que cette maxime s’applique à tous ceux qui souhaitent évaluer l’action publique. L’évaluation est bien entendu indispensable, mais elle doit laisser à une politique le temps de développer ses effets et aux informations le temps de remonter du terrain. Vouloir conclure trop vite, s’empresser de mettre fin à une expérience avant d’être en mesure d’estimer vraiment son impact, me paraît tout aussi peu souhaitable que de maintenir un dispositif inapproprié simplement parce que l’on n’aurait pas le courage de se désavouer. Je suis donc pour l’évaluation, mais contre l’acharnement et l’instabilité législative.
 
@@ -2572,7 +2501,6 @@ Je commence par la question des prix.
 Cette question vient naturellement en premier pour deux raisons. La première, c’est que, du point de vue de l’analyse économique, la baisse des prix est le point de départ du raisonnement. La réduction du taux de TVA est en effet censée permettre la baisse des prix à la consommation, ce qui doit conduire à un accroissement de l’activité des entreprises et in fine à des créations d’emplois. La deuxième raison, c’est que l’essentiel de l’attention de la presse s’est jusqu’à présent concentrée sur ce point. Par un effet de loupe propre aux médias, toute la question de la TVA dans la restauration a eu tendance à se réduire à la question des prix, avec cette idée fausse que ce qui n’était pas restitué aux consommateurs sous forme de baisse des prix allait forcément dans la poche des restaurateurs.
 
 <!-- p. 81 -->
-<!-- entete-page: – 81 - -->
 
 Avant de parler de l’ampleur et du rythme des baisses de prix constatées, il est cependant indispensable de se poser une question préalable : quelle était la baisse de prix attendue ? De combien les prix étaient-ils supposés baisser ? Cette question fondamentale, qui est moins simple à résoudre qu’elle en a l’air, a été trop souvent négligée, ce qui a créé beaucoup de confusion et généré une certaine déception dans l’opinion.
 
@@ -2585,7 +2513,6 @@ Un tiers pour les prix, cela signifie donc une baisse des prix possible non pas 
 J’examinerai plus loin la question de savoir si une baisse des prix de cette ampleur était suffisante pour enclencher une dynamique économique positive. Ma réponse est oui : 2,5 %, cela suffit pour créer de l’activité et de l’emploi. Mais à ce stade, je tiens seulement à souligner que, pour être honnête, le bilan du volet « prix » ne doit pas être établi par rapport au chiffre sans fondement économique de 11,8 % à la recherche duquel les médias sont partis et qu’ils n’ont bien sûr pas trouvé. C’est normal, car la cible qui était visée, c’était une réduction d’environ 2,5 % sur les prix de vente TTC, pas davantage. C’est donc par rapport à cette cible que le succès doit être évalué.
 
 <!-- p. 82 -->
-<!-- entete-page: – 82 - -->
 
 Je veux d’ailleurs souligner qu’indépendamment des clauses du contrat d’avenir et de la volonté politique affichée de partager également la baisse de TVA entre les prix, les salaires et l’excédent d’exploitation, les prix n’auraient de toutes manières vraisemblablement pas pu baisser dans des proportions plus importantes que ces 2,5 %, et ce pour au moins trois raisons :
 
@@ -2604,7 +2531,6 @@ On constate que les prix dans la restauration ont connu une baisse quasi immédi
 Cette analyse est cependant incomplète. Ce qui fait sens, c’est en effet de s’intéresser à la manière dont les prix dans la restauration ont évolué par rapport à l’inflation. C’est en effet l’écart par rapport au niveau général des prix à la consommation qui permet de mesurer l’évolution des prix « réels » dans la restauration.
 
 <!-- p. 83 -->
-<!-- entete-page: – 83 - -->
 
 Si l’on fait cela, la conclusion change sensiblement. On voit en effet que les prix « réels » à la consommation ont bel et bien baissé dans des proportions significatives. L’inflation a augmenté de 1,4 % en France de juin 2009 à août 2010, tandis que, dans le même temps, le recul des prix dans la restauration s’établissait à 0,7 %. La baisse réelle des prix (c’est-à-dire l’écart entre les prix du secteur et le niveau général des prix à la consommation) atteint donc les 2,5 points espérés en mai 2010.
 
@@ -2625,7 +2551,6 @@ J’estime pour ma part qu’un objectif de créations de 40 000 emplois en deux
 Cet objectif de 40 000 créations de postes est-il en voie d’être atteint ? La réponse est clairement positive. Depuis l’automne 2009, le secteur de l’hébergement et de la restauration a recommencé à créer des emplois : près de 30 000 entre octobre 2009 et juin 2010, ce qui représente une croissance des effectifs de + 3,25 %.
 
 <!-- p. 84 -->
-<!-- entete-page: – 84 - -->
 
 Je comprends les nuances qu’on peut apporter à cette observation. Observer une croissance des emplois est une chose, l’attribuer aux effets de la réduction du taux de TVA en est une autre. C’est exact, mais tout de même, les faits sont là : la restauration a créé des emplois depuis un an à un rythme très supérieur à celui du reste de l’économie. Si l’emploi dans le tertiaire marchand a recommencé à croître en France depuis l’automne 2009, en liaison avec une amélioration progressive de la situation économique globale, la croissance de l’emploi dans la restauration a été près de trois fois plus forte que dans le secteur tertiaire marchand : + 3,2 % entre octobre 2009 et juin 2010, contre + 1,1 %. Cela témoigne, me semble-t-il, d’un effet « TVA » positif sur l’emploi dans ce secteur. Si l’emploi dans la restauration avait augmenté au même rythme que le tertiaire marchand depuis juin 2009, ce n’est pas 30 000 emplois qui auraient été créés, mais seulement 10 000.
 
@@ -2642,7 +2567,6 @@ La lecture des accords et l’évaluation chiffrée de leur impact sur la masse 
 - une prime TVA est créée : elle durera aussi longtemps que le taux réduit restera en vigueur. Son mécanisme est assez complexe, ce qui rend le chiffrage de son coût délicat. Le droit à la prime est ouvert à l’ensemble des salariés sous réserve qu’ils aient un an d’ancienneté à la date de versement de la prime. Les salariés saisonniers en bénéficient au prorata de la durée de leur contrat de travail, sous réserve qu’ils justifient de 4 mois d’ancienneté au sein d’un même établissement et/ou entreprise. Le montant de la prime est égal à 2 % du salaire de base annuel dans la limite de 500 € par an pour un salarié employé à temps complet. Enfin, cette prime, plafonds y compris, est modulée en fonction de l’activité de l’entreprise : elle est donc plus faible dans les hôtels et les débits de boisson. J’arrive au final à un coût estimé d’environ 160 millions d’euros par an ;
 
 <!-- p. 85 -->
-<!-- entete-page: – 85 - -->
 
 - l’accord du 15 décembre 2009 prévoit également l’octroi de deux jours fériés supplémentaires, ce qui porte à dix le nombre total de jours fériés pour les salariés du secteur, en plus du 1er mai. Au passage, le nombre de jours fériés des salariés de la branche est passé en cinq ans de 4 à 11, ce dont on peut se féliciter compte tenu de la pénibilité des tâches dans la restauration. J’estime le coût total de cette mesure à 83 millions d’euros ;
 
@@ -2657,7 +2581,6 @@ Le soutien public à l’investissement dans la restauration se justifie de deux
 La réduction du taux de TVA sert ces objectifs en permettant de restaurer les conditions de la profitabilité des entreprises du secteur : la remise de TVA qui n’est pas répercutée sur les prix à la consommation et les salaires permet en effet d’accroître l’excédent d’exploitation des entreprises. De la sorte, celles-ci sont en mesure de constituer une épargne, qui pourra être investie dans un deuxième temps. Par ailleurs, l’amélioration de la situation comptable d’une entreprise lui permet d’accéder plus facilement au crédit. C’est donc aussi bien le financement externe qu’interne qui est favorisé.
 
 <!-- p. 86 -->
-<!-- entete-page: – 86 - -->
 
 Il est très difficile à ce stade de mener une évaluation satisfaisante de ce volet du contrat d’avenir. Pour l’instant, l’évolution du taux d’investissement des entreprises ne montre pas une reprise nette de l’accumulation du capital productif. Cela n’a en soi rien de surprenant, car la baisse de la TVA ne peut avoir un impact sur l’investissement qu’avec un délai assez long. Pour monter, financer et finalement lancer un projet d’investissement conséquent, il faut en effet aujourd’hui un à deux ans dans la restauration selon le témoignage fourni par certains des restaurateurs auditionnés. Si la réduction du taux de TVA a un effet positif sur l’accumulation du capital productif, cela se verra donc seulement dans les chiffres de l’investissement des mois ou des années à venir.
 
@@ -2672,7 +2595,6 @@ Ce résultat correspond à ce qu’on pouvait attendre : à partir du moment où
 Je suis assez confiant sur ce point, à la condition que les pouvoirs publics assurent au secteur de la restauration une certaine stabilité de ses perspectives en ne remettant pas en cause les règles du jeu tous les ans. Je suis confiant, car l’ambition, je dirais même l’idéal, de la plupart des petits entrepreneurs, je suis moi-même issu du monde de l’entreprise donc je peux en parler en connaissance de cause, c’est avant tout de développer leur entreprise. Un restaurateur qui fait des bénéfices se rémunère dessus, et c’est normal, mais il ne le fait pas au détriment de son entreprise en rognant sur l’investissement. Si nous offrons au dispositif la stabilité suffisante pour donner le temps au profit de se transformer en investissement, si nous continuons à mettre la pression sur les restaurateurs en leur rappelant qu’ils ont pris des engagements et qu’ils doivent les tenir, je suis certain que les profits d’aujourd’hui feront bien les investissements de demain.
 
 <!-- p. 87 -->
-<!-- entete-page: – 87 - -->
 
 Voilà, mes chers collègues, les principales conclusions qui figurent dans mon rapport d’évaluation sur le taux réduit de TVA dans la restauration. J’ai cherché à vérifier si les engagements pris dans le contrat d’avenir avait été respectés et j’ai trouvé que, globalement, c’était bien le cas. Les effets positifs sont certes plus lents à se manifester qu’on pouvait l’espérer, mais ils se produisent néanmoins et ils continueront, je pense, à gagner en ampleur dans les mois qui viennent.
 
@@ -2689,7 +2611,6 @@ Je voudrais demander au rapporteur quelles sont les mesures de rétorsion envisa
 M. Michel Houel, rapporteur. – Le secteur de la restauration rapide n’a pas conclu d’accord de branches dans le domaine des salaires et n’a  donc pas joué le jeu de la restitution aux salariés, contrairement au secteur des
 
 <!-- p. 88 -->
-<!-- entete-page: – 88 - -->
 
 HCR. Malheureusement, il n’existe aucun moyen légal de contraindre les restaurateurs n’ayant pas respecté les engagements du contrat d’avenir à le faire.
 
@@ -2704,7 +2625,6 @@ M. Michel Houel, rapporteur. – Les restaurants sont effectivement un élément
 Mme Bariza Khiari. – On peut reconnaître que la réduction du taux de TVA a permis des avancées significatives pour les salariés du secteur des HCR, mais elle reste malgré tout l’objet de plusieurs critiques. Concrétisation d’une promesse électorale ancienne, elle est avant tout une mesure clientéliste. C’est une décision coûteuse pour les finances publiques qui n’a convaincu ni les consommateurs ni la Cour des comptes, ni même l’ensemble des parlementaires de la majorité. D’ailleurs, la divergence des conclusions du rapport du Conseil des prélèvements obligatoires et du rapport de M. Michel Houel est une source d’étonnement. Enfin, on peut se demander si c’est bien le rôle du contribuable de financer la reconstitution de la trésorerie et des profits des entreprises de la restauration. Pour conclure, je déplore que le rapport n’explore pas la piste d’un relèvement du taux de TVA applicable aux ventes à emporter ou à consommer sur place à un niveau intermédiaire entre 5,5 % et 19,6 %.
 
 <!-- p. 89 -->
-<!-- entete-page: – 89 - -->
 
 M. Michel Houel, rapporteur. – Le coût de la réduction du taux de TVA dans la restauration constitue un effort limité si on le rapporte au coût global des niches fiscales.
 
@@ -2723,7 +2643,6 @@ M. Michel Bécot – Je tiens à insister sur le rôle d’animation de la resta
 M. Robert Navarro – La réduction du taux de TVA sur les ventes à consommer sur place corrige une distorsion de concurrence injustifiable. Je suis néanmoins réservé sur l’opportunité de mettre en œuvre une mesure coûtant 2,4 milliards d’euros lorsque les caisses publiques sont vides. L’injection d’une telle somme aurait eu des effets positifs dans n’importe quel secteur de l’économie, ce qui pose de nouveau la question de savoir pourquoi la restauration a été choisie de préférence à un autre secteur. Enfin, je me demande si, au bout du compte, les grandes entreprises du secteur de la restauration ne seront pas les principales bénéficiaires d’un dispositif qui visait pourtant avant tout à soutenir les plus petites entreprises.
 
 <!-- p. 90 -->
-<!-- entete-page: – 90 - -->
 
 Mme Jacqueline Panis – Je souhaite savoir si les golfs sont concernés par la réduction du taux de TVA. Je veux aussi dire que la mesure a eu un impact très positif dans les zones frontalières.
 
@@ -2738,7 +2657,6 @@ M. Gérard Bailly – Je souhaite que la publication de ce rapport fasse l’obj
 M. Martial Bourquin – Je ne suis pas, par principe, opposé à la réduction du taux de TVA mais je considère que celle ci s’est opérée dans de mauvaises conditions. En pleine crise des finances publiques, il n’était pas opportun d’opérer cette dépense. Par ailleurs, l’octroi du taux réduit, en réponse aux revendications des restaurateurs, s’est fait sans véritable contrepartie. Il aurait été plus judicieux de conditionner la baisse de taux à la conclusion préalable d’un accord juridiquement contraignant sur les salaires, l’emploi, la formation et l’investissement.
 
 <!-- p. 91 -->
-<!-- entete-page: – 91 - -->
 
 M. Michel Magras – Je souhaite savoir si les données chiffrées contenues dans le rapport concernent également les territoires d’outre-mer.
 

@@ -110,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,10 +198,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -251,7 +247,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du premier degré Programme n° 140 15 -->
 
 ### PROGRAMME 140
 
@@ -269,7 +264,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -282,7 +276,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 L’objectif essentiel du programme 140 « enseignement scolaire public du 1er degré » est que chaque élève, à l’issue de sa scolarité élémentaire, dispose des connaissances et des compétences suffisantes pour poursuivre sa scolarité au collège et ainsi viser l’acquisition du socle commun de connaissances et de compétences à l’issue de sa scolarité obligatoire. Cette politique s’inscrit aujourd’hui dans un contexte d’augmentation du nombre des enfants en âge d’être scolarisés. L’Education nationale mobilisera dans ce contexte toutes les ressources possibles et les répartira sur le territoire de manière la plus équitable possible pour atteindre ces objectifs. Un effort supplémentaire sera fait en matière de répartition académique des postes d’enseignants du 1er degré : les académies présentant des profils proches du point de vue démographique, territorial et social verront une convergence accrue de leurs dotations. Ce souci fera, dans la mesure du possible, l’objet d’une égale attention au sein des académies lors de la répartition des moyens entre départements. La nécessaire différenciation dans l’allocation des moyens en faveur des élèves issus d’un milieu social défavorisé sera maintenue, voire accentuée, notamment au regard de la mise en place des réseaux « ambition réussite », qui concernent 1 736 écoles à la rentrée 2007. Au-delà des moyens supplémentaires dont bénéficient ces réseaux, c’est l’implication des équipes pédagogiques et des parents d’élèves autour d’un projet commun, dans le cadre scolaire, mais aussi périscolaire, et l’accompagnement que pourront fournir les corps d’inspection qui seront facteurs de réussite des élèves concernés. Le ministère est engagé dans une politique de réduction des redoublements qui s’appuie sur une plus grande importance donnée à l’accompagnement individuel des élèves. Grâce au développement de l’accompagnement individuel, le redoublement à l’école primaire est réduit. A cette fin, le redéploiement de moyens, notamment ceux des réseaux d’aide scolaire aux élèves en difficulté, en faveur des Projets Personnalisés de Réussite Educative sera poursuivi. Une réelle capacité d’évaluation et de pilotage de la performance du système éducatif implique la mise en place, dès l’année scolaire 2007-2008, de procédures d’évaluation des acquis des élèves. Trois compétences seront évaluées en CE1 au terme du cycle des apprentissages fondamentaux : la maîtrise de la langue française, le calcul et les compétences sociales. Au terme du cycle des approfondissements (classe de CM2) c’est l’ensemble des composantes du socle qui donnera lieu à évaluation. Dans cette perspective, le système d’information du 1er degré permettra de recueillir les premières indications à la fin de l’année scolaire 2007-2008. Dans l’immédiat, le choix a été fait d’introduire dans l’objectif n°1 du programme « Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire » des indicateurs approchés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 140 Enseignement scolaire public du premier degré 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -305,7 +298,6 @@ L’objectif essentiel du programme 140 « enseignement scolaire public du 1er d
 - INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée - INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe - INDICATEUR 4.3 : Proportion d’écoles de une à trois classes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -342,7 +334,6 @@ L’objectif essentiel du programme 140 « enseignement scolaire public du 1er d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 19 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -377,7 +368,6 @@ L’objectif essentiel du programme 140 « enseignement scolaire public du 1er d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -412,7 +402,6 @@ L’objectif essentiel du programme 140 « enseignement scolaire public du 1er d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -436,7 +425,6 @@ L’objectif essentiel du programme 140 « enseignement scolaire public du 1er d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -472,7 +460,6 @@ Action n°06 (5,23%)
 Action n°07 (0,79%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -483,7 +470,6 @@ L’école primaire apporte aux élèves les instruments (maîtrise de la langue
 L’égalité des chances est un principe fondateur du système éducatif français. La politique d’éducation prioritaire en est une des expressions les plus ambitieuses. Elle concerne un élève sur cinq. La politique mise en œuvre en faveur des écoles en éducation prioritaire conduit à une différence de traitement pour compenser un déséquilibre reconnu, lié à la concentration de populations qui partagent certaines caractéristiques (essentiellement sociales et souvent culturelles) en relation avec une plus grande vulnérabilité face aux exigences scolaires. L’objectif central est de renforcer la prévention des difficultés et, à terme, d’améliorer les résultats scolaires par des actions éducatives et pédagogiques centrées sur les besoins des élèves ; les objectifs et les programmes sont ceux de toutes les écoles primaires. Des moyens importants sont mis en œuvre : tous les personnels bénéficient de mesures spécifiques ; les classes y comptent en moyenne deux élèves de moins que les autres ; l’engagement financier y est de 10 à 15 % plus élevé qu’ailleurs. Un plan de relance de l’éducation prioritaire a été annoncé le 8 février 2006 après plusieurs mois de concertation avec les organisations syndicales et les fédérations de parents d’élèves. Sa mise en œuvre est précisée dans la circulaire du 30 mars 2006 n° 2006-058, « Principes et modalités de la politique de l’éducation prioritaire ». La nouvelle logique, qui a présidé à la relance de l’éducation prioritaire, a conduit à une réorganisation de l’éducation prioritaire. On distingue désormais deux types de réseaux, créés en lieu et place des réseaux existants : les réseaux « ambition réussite » (RAR), arrêtés au niveau national à la rentrée 2006, et les réseaux de réussite scolaire (RRS), arrêtés par les académies pour la rentrée 2007. Au vu des évolutions sociologiques constatées, une partie des écoles et collèges actuellement en éducation prioritaire a vocation à en sortir. Ces modifications entraînent des changements de vocabulaire. Le terme de « ZEP » (zone d’éducation prioritaire) est remplacé par celui, plus générique et moins stigmatisant, d’« éducation prioritaire » et la dénomination « REP » (réseau d’éducation prioritaire) est supprimée. A la rentrée 2007, 4 nouveaux réseaux intègrent le dispositif, ce qui portera la liste nationale à 253 réseaux « ambition réussite ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Structurées en réseau et fédérées autour d’un même projet, les équipes pédagogiques de l’éducation prioritaire doivent veiller à l’articulation de leur action avec l’ensemble des dispositifs hors temps scolaire en réservant une place particulière aux relations avec les familles. Par ailleurs, un pilotage national fort, incarné par un délégué à l’éducation prioritaire, de la politique mise en œuvre est réaffirmé de même que la nécessité d’une évaluation rigoureuse à tous les niveaux. Action législative et réglementaire
 
@@ -529,7 +515,6 @@ Après une baisse liée à l’évolution démographique, l’école a connu ent
 * personnels enseignants du programme 1er degré Source : Fichiers de paye Sources : MEN-DEPP / DGESCO L’école primaire est l’élément de service public le plus présent sur le territoire : dans plus de 2 communes sur 3.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 25 -->
 
 Environnement (partenaires / co-financeurs) Les communes, propriétaires des locaux, assurent la construction, les réparations, l’équipement et le fonctionnement des écoles. Le conseil municipal décide de la création et de l’implantation des écoles après avis du représentant de l’Etat. Les conseils généraux, responsables des transports scolaires, sont partenaires de l’Ecole pour tout ce qui a trait à l’aide sociale à l’enfance, à la protection maternelle et infantile, à la politique en faveur des handicapés. De par leurs responsabilités en matière de gestion d’équipements à vocation culturelle, ils contribuent à la politique scolaire de la lecture, en particulier en milieu rural.
 
@@ -552,7 +537,6 @@ ACTION n° 06 : Pilotage et encadrement pédagogique
 ACTION n° 07 : Personnels en situations diverses
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -588,7 +572,6 @@ La scolarisation pré-élémentaire concerne les enfants de deux ans à six ans.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 27 -->
 
 ### ACTION n° 02 Enseignement élémentaire
 
@@ -611,7 +594,6 @@ L’école élémentaire correspond aux cinq premières années de la scolarisat
 Pour atteindre l’objectif principal de ce programme, le système éducatif se doit, à la fois, d’assurer la scolarisation de tous les enfants en âge d’aller à l’école en proposant des aménagements adaptés aux besoins particuliers de certains d’entre eux (enfants du voyage, enfants non francophones, enfants intellectuellement précoces, enfants malades ou handicapés) et de favoriser la réussite scolaire de chacun en développant des aides spécifiques, différentes selon la nature des besoins. Prévention et traitement des difficultés scolaires (dont réseaux d’aides spécialisées aux élèves en difficulté - RASED). A l’école maternelle, certains élèves manifestent des difficultés observables dès les premiers apprentissages. A l’école élémentaire, l’entrée dans les apprentissages systématiques et structurés prévus par les programmes constitue un moment délicat qui expose les élèves qui n’y sont pas prêts à des obstacles qu’ils surmontent difficilement par la suite. Lorsque l’action du maître ne suffit pas, il peut être nécessaire de recourir, quel que soit le niveau, à des aides spécialisées : celles-ci ont une finalité de prévention précoce et visent à éviter l’aggravation des difficultés ou constituent des remédiations quand les problèmes sont avérés voire structurés. Les aides spécialisées peuvent être dispensées soit en petits groupes, soit individuellement, parfois dans le cadre même de la classe, l’enseignant spécialisé co-intervenant avec le maître de la classe dans laquelle l’élève reste inscrit. A l’école élémentaire, les aides sont coordonnées dans le cadre des programmes personnalisés de réussite éducative.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Pour conduire ces actions, les RASED sont organisés dans chaque circonscription d’enseignement du premier degré sous l’autorité de l’inspecteur de l’éducation nationale en charge de la circonscription. Ils sont composés :
 
@@ -641,7 +623,6 @@ L’objet est double : faciliter l’accès de l’école à tous les élèves p
 - soit intégration individuelle dans une classe ordinaire, si besoin avec un AVS, - soit affectation dans une classe d’intégration scolaire (CLIS) : classe à petit effectif réunissant, pour certaines séquences d’apprentissage, des élèves ayant des besoins relativement proches, sont précisées dans le cadre d’un projet individualisé élaboré en association étroite avec les parents de l’enfant et avec d’autres intervenants, soignants ou rééducateurs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 29 -->
 
 <!-- tableau id=p029-t128 pages=29 -->
 - **Titre** : Scolarisation des élèves handicapés  dans le premier degré
@@ -674,7 +655,6 @@ L’enseignement du premier degré est lié à la formation initiale des profess
 - le tissu scolaire participe à la préparation des épreuves professionnelles des concours de recrutement du professorat des écoles et à la professionnalisation des futurs enseignants en dégageant les moyens nécessaires à l’accueil des étudiants et stagiaires sur le terrain (écoles d’application, stages en responsabilité,…) et en mettant à disposition des IUFM un large potentiel de formateurs (instituteurs, professeurs des écoles, maîtres formateurs, conseillers pédagogiques) ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - par ailleurs, les emplois des stagiaires de seconde année d’IUFM sont inclus dans ce programme ; ils représentent d’ailleurs des moyens d’enseignement car, depuis la rentrée 2006, ils déchargent les directeurs d’école à 4 classes, et remplacent, lors de leurs stages en responsabilité, les personnels qui partent en formation.
 
@@ -707,7 +687,6 @@ Les absences des enseignants sont liées à diverses raisons :
 - que le calibrage et l’organisation des moyens affectés permettent leur utilisation optimale. Les personnels affectés au remplacement sont tous des enseignants titulaires. Ils bénéficient d’une indemnité de sujétion spéciale de remplacement (ISSR) pendant la durée du remplacement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 31 -->
 
 <!-- tableau id=p031-t126 pages=31 -->
 - **Titre** : Proportion des emplois affectés au remplacement
@@ -750,7 +729,6 @@ Les directeurs d’écoles sont des instituteurs ou des professeurs des écoles 
 Dans le 1er degré, les missions d’impulsion, d’évaluation, d’inspection et d’animation sont assurées principalement par les inspecteurs de l’éducation nationale chargés d’une circonscription (IEN-CCPD) et, depuis quelques années, par des inspecteurs d’académie-inspecteurs pédagogiques régionaux (IA-IPR 1er degré). Les inspecteurs chargés d’une circonscription du premier degré représentent, dans leur circonscription, l’inspecteur d’académie directeur des services départementaux. À ce titre, outre les missions déjà évoquées, ils préparent et exécutent les actes d’administration et de gestion du premier degré, en particulier la carte scolaire et la gestion des personnels enseignants.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Les écoles n’ayant pas de personnalité juridique, l’inspecteur chargé d’une circonscription est l’interlocuteur institutionnel des maires et des élus locaux, ainsi que des responsables des services de l’État impliqués dans les politiques éducatives territoriales. Pour mener à bien ces missions l’IEN-CCPD est assisté d’une équipe de circonscription composée de conseillers pédagogiques et d’un secrétariat. Potentiel de pilotage
 
@@ -795,7 +773,6 @@ L’affectation sur un emploi de réadaptation, pour les personnels ayant dû in
 A la rentrée 2007 un nouveau dispositif d’accompagnement des personnels sera mis en œuvre. Des mesures de prévention et d’accompagnement sont prévues. L’affectation sur poste adapté se substituera aux dispositifs antérieurs de réadaptation et de réemploi. L’affectation sur poste adapté sera de courte ou longue durée. Dans le premier cas
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 140 Enseignement scolaire public du premier degré 33 -->
 
 (PACD) elle est prononcée pour une durée d’un an renouvelable dans la limite d’une durée maximale de 3 ans. Dans le second cas (PALD), elle est prononcée pour une durée de quatre ans. Références réglementaires - Décret n°86-185 du 4 février 1986 : affectations de personnels relevant du ministère de l’éducation nationale dans des emplois de réadaptation.
 
@@ -828,7 +805,6 @@ Les fonctionnaires mis à disposition en application des articles 41 à 44 de la
 Les décharges d’activité et les autorisations spéciales d’absence pour l’exercice d’un mandat syndical constituent une contribution de l’institution à la représentation démocratique des personnels. Y sont consacrés environ 630 ETP. Les décharges d’activité et les autorisations spéciales d’absence pour l’exercice d’un mandat syndical reposent sur les dispositions du décret n°82-447 du 28 mai 1982 relatif à l’exercice du droit syndical dans la fonction publique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -860,7 +836,6 @@ Précisions méthodologiques :
 - Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des CM2 des écoles publiques Il présente, pour le français comme pour les mathématiques, le rapport (x100) du nombre des élèves atteignant le seuil de compétences retenu au nombre total des élèves de l'échantillon. Il est construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves, il doit donc être assorti d’intervalles de confiance. L'interprétation des éventuelles évolutions de l'indicateur devra tenir compte de ces intervalles de confiance, calculés au seuil de risque de 5%.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 35 -->
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CE1 les trois compétences du palier 1 du socle commun
 
@@ -908,7 +883,6 @@ Précisions méthodologiques :
 - Sources : MEN - DEPP - Champ : Enseignements public et privé sous contrat, France métropolitaine + DOM. Cet indicateur apprécie globalement la « fluidité » des parcours scolaire en élémentaire. Il est construit à partir du flux d’élèves venant d’une école publique, entrant en 6ème dans les établissements publics et privés, dont l’âge est supérieur à l’âge « normal », venant du public. Mode de calcul : Entrants en 6ème, venant du public et ayant au moins un an de retard / entrants en 6ème et venant du public.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.5 : Proportion d’élèves apprenant l’allemand
 
@@ -949,7 +923,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 - étudier l’évolution de leurs résultats scolaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 37 -->
 
 ### INDICATEUR 2.1 : Rapport des proportions d’élèves maîtrisant en fin de CE1 les trois compétences du palier 1 du socle commun en Réseaux Ambition Réussite / hors Education Prioritaire et en Réseaux Réussite Scolaire / hors Education Prioritaire
 
@@ -993,7 +966,6 @@ Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : E
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Précisions méthodologiques :
 
@@ -1033,7 +1005,6 @@ Précisions méthodologiques :
 - Source : MEN-DGESCO - Champ : Enseignement public, France métropolitaine + DOM - Mode de calcul : Cet indicateur est en cours de développement : il devrait être disponible en 2008 pour le PLF 2009. Il vise à rendre compte de l’effort de compensation fait en direction des élèves des écoles des réseaux « ambition réussite », d’une part, et des réseaux « de réussite scolaire », d’autre part, afin que ceux-ci bénéficient de conditions d’enseignement améliorées. Il est actuellement indisponible du fait de l'absence jusqu'à présent de système d’information du premier degré.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 39 -->
 
 ### INDICATEUR 2.6 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du premier degré
 
@@ -1077,7 +1048,6 @@ Précisions méthodologiques :
 - Source : MEN – DGRH - Champ : 1er degré public France métro + DOM
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 - Mode de calcul : Cet indicateur est obtenu par exploitation nationale des bases de gestion académique. Il est calculé comme suit :
 
@@ -1126,7 +1096,6 @@ Précisions méthodologiques :
 - Source : MEN - DGESCO - Champ : Enseignement public, France métro + DOM - Mode de calcul : Cet indicateur, construit à partir des logiciels de gestion des personnels du premier degré, rapporte, pour une année scolaire, le nombre de journées d'absence -pour congés de maladie et maternité- effectivement remplacées au nombre total des journées d'absence pour raisons de maladie ou maternité. Il s'agit d'une moyenne annuelle qui ne rend pas compte des difficultés ponctuelles de remplacement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 41 -->
 
 ### INDICATEUR 3.5 : Taux de rendement du remplacement
 
@@ -1163,7 +1132,6 @@ Précisions méthodologiques :
 - critères territoriaux = indicateurs INSEE : population rurale, rurale isolée, densité des 2-6 ans au km - critères sociaux : taux de RMI, taux de chômage, poids des catégories sociales défavorisées
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Est ensuite calculé pour chaque académie, l'écart (en pourcentage) entre son taux d'encadrement (P/E) et un P/E théorique d'équilibre Les académies pour lesquelles l'écart à la dotation théorique est supérieur à 2 % sont considérées comme nettement - excédentaires (dotation constatée - dotation théorique > 2%) ou - déficitaires (dotation théorique - dotation constatées > 2%). Lorsque le nombre d'académies dont la dotation effective se situe entre – 2% et + 2% de la dotation théorique sera égal à 30, on pourra considérer que l'objectif d'équité est atteint, chaque académie étant dotée en fonction de ses besoins et de ses contraintes territoriales et sociales.
 
@@ -1196,7 +1164,6 @@ Précisions méthodologiques :
 - Source : MEN-DEPP - Champ : Enseignement public, France métro + DOM. Cet indicateur, établi annuellement, permet d’apprécier le degré de concentration du réseau des écoles. Il est construit à partir du nombre de classes permanentes dans les écoles maternelles et élémentaires. Il rapporte le nombre d’écoles ayant entre 1 et 3 classes permanentes au nombre total d’écoles (maternelles et élémentaires).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 43 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1237,7 +1204,6 @@ Précisions méthodologiques :
 Les évolutions en ETPT résultent du schéma d’emploi, des mesures de transfert, et de l’extension en année pleine des mesures 2007. Prise en compte de la démographie des élèves dans le premier degré : + 700 emplois - Création de 700 emplois d’enseignants du premier degré à la rentrée 2008 (soit + 233 ETPT) au titre de l’évolution démographique (+ 37 000 élèves dans l’enseignement public du premier degré à la rentrée 2008).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Stagiaires :  670 emplois - Suppression de 670 emplois d’enseignants stagiaires à la rentrée 2008 (soit – 223 ETPT) compte tenu des perspectives de recrutement. Par ailleurs, la généralisation, à la rentrée 2008, des projets personnalisés de réussite éducative (PPRE) sera mise en œuvre grâce à la mobilisation des enseignants affectés dans les réseaux d’aides spécialisées aux élèves en difficulté (RASED). L’impact sur la masse salariale au titre de l’année 2008 de ces mesures d’emplois est de +1,2 M€ hors CAS (CAS pensions : 0,46 M€). Mesures de périmètre et de transfert entre programmes : . Mesure de périmètre : Instituteurs à Mayotte : 230 emplois - Il est prévu, à la rentrée 2008, l’intégration dans la fonction publique de l’Etat de 230 instituteurs du cadre territorial de Mayotte (soit 77 ETPT), dont la rémunération est actuellement versée par la collectivité d’outre-mer. . Transfert entre programmes : -44 emplois - 10 emplois (-10 ETPT) d’enseignants du premier degré sont transférés vers le programme « Enseignement privé du premier et du second degrés » au titre du remplacement d’enseignants de l’enseignement public exerçant dans des établissements privés d’enseignement spécialisé par des maîtres agréés de l’enseignement privé (mesure de régularisation).
 
@@ -1250,7 +1216,6 @@ Stagiaires :  670 emplois - Suppression de 670 emplois d’enseignants stagiaire
 La quasi-totalité des sorties de titulaires dans ce programme sont les départs à la retraite d’enseignants du premier degré. Parmi les autres sorties figurent, pour la catégorie « enseignants stagiaires », les stagiaires recrutés l’année précédente et titularisés à la rentrée de l’année en cours et, dans la catégorie « enseignants du premier degré », les enseignants recrutés sur liste complémentaire sur les concours de l’année précédente et qui sont mis en formation à la rentrée suivante. Elles comprennent, également, les décès, démissions et les effets du temps partiel sur l’occupation des emplois ainsi que les accès à d’autres corps notamment les enseignants promus dans les corps d’inspection.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 45 -->
 
 ### HYPOTHÈSES D’ENTRÉES
 
@@ -1301,7 +1266,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur de point fonction publique de  54,4113 €, ce qui conduit à inscrire un montant de crédits supplémentaires de 7,6 M€ hors CAS pensions (CAS pensions : 3,1 M€). L’hypothèse retenue dans le cadre de l’élaboration du PLF 2008 est celle d’un GVT solde à zéro, le GVT positif étant compensé par l’effet des entrées et des sorties.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 464 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 46 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5% dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 5 095,7 M€, dont 5 067,5 M€ au titre des personnels civils (taux de 55,71%) et 28,2 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
@@ -1326,7 +1290,6 @@ Les principales indemnités sont les suivantes :
 Formation des personnels : 4 M€, au titre de la rémunération des intervenants.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 47 -->
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
@@ -1353,7 +1316,6 @@ La convention du 10 novembre 2000 entre l’État et la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 La dépense liée au remboursement, à la collectivité territoriale de Mayotte, de la rémunération des instituteurs territoriaux s’impute sur les actions 01 « pré-élémentaire », 02 « élémentaire » et 03 « besoins éducatifs particuliers ». Le montant de crédits pour 2008 s’élève à 19,76 M€ (AE = CP), conformément aux modalités de calcul suivantes :
 
@@ -1372,7 +1334,6 @@ La dépense liée au remboursement, à la collectivité territoriale de Mayotte,
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 49 -->
 
 <!-- tableau id=p049-t173 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1395,7 +1356,6 @@ La dépense liée au remboursement, à la collectivité territoriale de Mayotte,
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1431,7 +1391,6 @@ Les dépenses de fonctionnement imputées sur cette action sont destinées à fi
 - Effectif prévisionnel : 275 enseignants - Coût moyen prévisionnel par agent : 400 €
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 51 -->
 
 Dépense prévisionnelle 2008 des frais de déplacement : 110 000 € Rémunération des instituteurs du cadre territorial de Mayotte Les crédits s’élèvent à 3 161 200 € en AE et CP (cf. présentation des coûts synthétiques transversaux). ACTION n° 02 : Enseignement élémentaire
 
@@ -1467,7 +1426,6 @@ Les dépenses de fonctionnement imputées sur cette action sont destinées à fi
 La loi du 13 août 2004 relative aux libertés et responsabilités locales dispose que l’État prend en charge les droits de reproduction par reprographie à usage pédagogique d’œuvres protégées dans les écoles élémentaires et les écoles maternelles. Dans ce cadre, le contrat conclu avec le Centre français d’exploitation du droit de copie (CFC) prévoyait une montée en charge du dispositif entre 2005 et 2007. En 2007, le montant global de cette redevance forfaitaire s’élevait à 6 M€ pour l’ensemble des établissements scolaires publics et privés du premier degré. La part revenant au public est de 5 189 050 €.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### Les droits d’auteur : 0,25 M€
 
@@ -1499,7 +1457,6 @@ Ces dépenses de transfert sont destinées à la mise en œuvre, au titre du con
 Les crédits d’intervention de cette action sont destinés à subventionner des associations qui soutiennent les politiques éducatives développées dans l’enseignement élémentaire. Il s’agit par exemple de la Société française de physique pour l’opération « La main à la Pâte », de partenariats avec les écoles dans le cadre de voyages scolaires, des classes culturelles transplantées. La dotation réservée à ces subventions en 2008 s’élève à 877 000 €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 53 -->
 
 <!-- tableau id=p053-t175 pages=53 -->
 - **Titre** : ACTION n° 03 : Besoins éducatifs particuliers
@@ -1535,7 +1492,6 @@ Certaines actions pédagogiques liées à la satisfaction de besoins éducatifs 
 - l’enseignement à l’extérieur de l’école. Cela concerne, entre autres, les enfants suivant une scolarité à domicile, les enfants du voyage. Les effectifs prévisionnels pour la rentrée 2007 des élèves entrant dans le cadre de l’action « Besoins éducatifs particuliers » s’élèvent à 44 388 (hors élèves handicapés). Le montant des crédits 2008 prévus pour le financement de ces actions s’élève à 1 358 420 €.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - Effectif prévisionnel à la rentrée 2007 : 44 388 élèves - Synthèse des dépenses de crédits pédagogiques exécutées en 2006 selon le type d’activités :
 
@@ -1567,7 +1523,6 @@ Les crédits de cette action incluent également le remboursement des frais de d
 Les crédits de cette action recouvrent les dépenses afférentes à l’organisation de la formation continue des personnels du premier degré, directeurs d’écoles et enseignants (y compris dans le domaine de l’adaptation scolaire et la scolarisation des élèves handicapés – ASH). Sont prévus à ce titre 16 826 000 € (hors rémunération des intervenants) Directeurs d’écoles Aux termes de l’arrêté du 4 mars 1997, les directeurs d’école bénéficient, à leur nomination, de 5 semaines de stage de formation obligatoire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 55 -->
 
 Le nombre de nouveaux directeurs nommés chaque année est de 3 400. Le nombre de journées suivies par chacun d’eux est de 25 et le coût moyen d’une journée de formation s’élève à 13,50 €. Le coût de la formation des directeurs d’école pour 85 000 journées de stage est de 1 147 000 €.
 
@@ -1602,7 +1557,6 @@ Le nombre total de journées de formation suivies par les enseignants du premier
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les dépenses portent sur les frais de déplacement des personnels d’inspection et des conseillers pédagogiques dont les fonctions nécessitent de fréquents déplacements. Les crédits prévus pour 2008 s’élèvent à 6 M€ (AE = CP).
 
@@ -1623,7 +1577,6 @@ Les dépenses portent sur les frais de déplacement des personnels d’inspectio
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 57 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1714,7 +1667,6 @@ RECHERCHE UNIVERSITAIRE
 RECHERCHE UNIVERSITAIRE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLF 2008 -->
 
 <!-- tableau id=p058-t168 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1749,7 +1701,6 @@ RECHERCHE UNIVERSITAIRE
 L’action « Remplacement » rassemble les moyens en personnel destinés à pallier les absences des enseignants du premier degré. Ces absences sont liées à diverses raisons : formation continue, stages longs de préparation AIS ou congés de maladie et de maternité. Par cette action l’Etat tente de concilier deux impératifs : que les absences pénalisent le moins possible les élèves et que le calibrage et l’organisation des moyens affectés permettent leur utilisation maximale. L’action « Pilotage et encadrement pédagogique » comprend les moyens en personnel titulaire qui permettent d’assurer la mise en place d’un pilotage et d’un encadrement pédagogique de qualité garantissant le bon fonctionnement de chacune des écoles. Les responsabilités administratives, pédagogiques ainsi que les relations extérieures à l’école sont remplies par un enseignant nommé dans l’emploi fonctionnel de directeur d’école. Les inspecteurs de l’éducation nationale sont chargés de l’encadrement pédagogique de proximité. L’action « Personnels en situations diverses » concerne les personnels enseignants titulaires du 1er degré, qui, pour divers motifs d’ordre individuel ou fonctionnel, quittent leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou parallèlement. Ces personnels peuvent se trouver dans plusieurs situations : affectation sur un emploi de réadaptation, partenariats divers auprès d’organismes en relation avec l’enseignement ou décharges d’activité et autorisations spéciales d’absence permettant l’exercice d’un mandat syndical.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 59 -->
 
 ### MODALITÉS DE RAPPROCHEMENT ET DE VENTILATION DES CREDITS DE SOUTIEN DANS LES ACTIONS :
 
@@ -1770,7 +1721,6 @@ L’action « Remplacement » rassemble les moyens en personnel destinés à pal
 Les montants après ventilation interne et externe des actions du programme « Enseignement scolaire public du premier degré » enregistrent les mêmes évolutions que les crédits demandés au PLF, abondés des fonds de concours.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré Programme n° 141 61 -->
 
 ### PROGRAMME 141
 
@@ -1788,7 +1738,6 @@ Les montants après ventilation interne et externe des actions du programme « E
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1809,7 +1758,6 @@ Ce programme permet d’assurer les moyens nécessaires à l’enseignement publ
 - revaloriser l’enseignement professionnel, en renforçant son efficacité et son attractivité. Le développement des dispositifs d’accompagnement individualisés sera un axe majeur de réponse à la grande difficulté scolaire, qui permettra en outre de réduire le nombre de redoublements. Plus spécifiquement, la mise en œuvre des réformes prévues par la loi d'orientation et de programme pour l’avenir de l’école impliquera la généralisation des projets personnalisés de réussite éducative (PPRE) en collège et des mesures relatives à l'enseignement des langues étrangères au collège et au lycée, qui seront assurées par redéploiement en poursuivant les efforts de rationalisation de l’offre d’enseignement. Au collège, l’accent mis sur les savoirs fondamentaux implique le dépistage précoce des élèves en difficulté scolaire. La mise en place progressive de la « Base élèves » dans le premier degré, la reprise des informations relatives au niveau scolaire dans celle du second degré couplé à l’évaluation de 6ème permettront à terme de disposer d’un suivi des difficultés scolaires d’un élève dès son entrée en 6ème et donc de prévoir les actions d’accompagnement nécessaires. Le dispositif d’accompagnement éducatif sera proposé aux collégiens volontaires et sera assuré après les cours, quatre jours par semaine à raison de 2 heures. Il comportera des sessions d’aide aux devoirs, de pratique sportive et de pratique artistique et culturelle. Ce dispositif pourra s’appuyer sur ceux d’ores et déjà mis en place par les collectivités territoriales et pourra faire intervenir des partenaires associatifs, en plus des enseignants volontaires et assistants pédagogiques. Les collèges de l’éducation prioritaire offriront le dispositif dès l’année scolaire 2007/2008. Ils seront généralisés à l’ensemble des collèges à la rentrée 2008. Par ailleurs, pour le second degré, la scolarisation des jeunes handicapés en milieu ordinaire et l’amélioration de leurs conditions de scolarisation sont un objectif majeur ; l’acquisition de matériel pédagogique adapté et le renforcement de la formation continue des enseignants contribuent à cette politique. Des moyens spécifiques, notamment ceux de l’accompagnement individuel et collectif des élèves handicapés, sont également assurés à partir du programme « Vie de l’élève ». La prévention de la difficulté scolaire passe aussi par des moyens accordés aux établissements relevant de l’éducation prioritaire. L’effort de réduction des écarts de réussite scolaire entre les élèves de ces structures et les autres s’appuiera sur les 253 collèges « ambition réussite », qui bénéficieront de moyens majorés et de projets d’établissement structurants. Leurs élèves seront également les premiers bénéficiaires de l’assouplissement de la sectorisation scolaire déjà entamé à la rentrée 2007 et qui sera poursuivi à la rentrée 2008.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 63 -->
 
 La prévention des sorties du système éducatif sans qualification fera l’objet d’une attention toute particulière : la lutte contre l’absentéisme, la revalorisation des filières professionnelles, et les dispositifs de rescolarisation (mission générale d’insertion, dispositifs relais) contribueront à cette politique. Le dialogue stratégique avec les académies sera poursuivi. L’optimisation de l’offre éducative se traduira notamment à travers la réduction des surnombres et une amélioration de l’utilisation du potentiel de remplacement. L’autonomie des établissements, notamment en matière d’organisation des enseignements, sera développée. Par ailleurs, les enseignants dans le cadre d’une politique d’extension de leur pouvoir d’achat pourront bénéficier d’heures supplémentaires en plus grand nombre. Ces politiques nécessitent d’être évaluées. La révision des programmes scolaires du collège en liaison avec le socle commun de connaissances et de compétences interviendra progressivement au cours de l’année scolaire 2007-2008. Par conséquent, les premiers élèves qui valideront ce socle commun le feront à la fin de l’année scolaire 2008-2009. Pour autant, la description des indicateurs rendant compte de cette évaluation figure dans le projet annuel de performances pour 2008 en cohérence avec la politique ministérielle. Des données relatives à l’évaluation des compétences de base en français et en mathématiques sont néanmoins déjà présentées. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1828,7 +1776,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 - INDICATEUR 3.1 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 - INDICATEUR 3.2 : Ecart des taux de réussite entre "apprentis" et "scolaires" - INDICATEUR 3.3 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI)
 
@@ -1849,7 +1796,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 - INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée - INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes) - INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées - INDICATEUR 7.4 : Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves) - INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 65 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1877,7 +1823,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p066-t254 pages=66 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -1901,7 +1846,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 67 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1928,7 +1872,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p068-t254 pages=68 -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -1953,7 +1896,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 69 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1980,7 +1922,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p070-t254 pages=70 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -2005,7 +1946,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 71 -->
 
 <!-- tableau id=p071-t237 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2033,7 +1973,6 @@ Ambition Réussite / hors Education Prioritaire  et en Réseaux Réussite Scolai
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -2069,7 +2008,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 73 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2123,7 +2061,6 @@ Action n°12 (10,13%)
 Action n°13 (0,54%)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2155,7 +2092,6 @@ L’enseignement secondaire est structuré en deux cycles complémentaires dispe
 - Circulaire n°2007-079 du 29 mars 2007 relative aux lycées « ambition réussite ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 75 -->
 
 Environnement (partenaires / co-financeurs) - Autres départements ministériels.
 
@@ -2195,7 +2131,6 @@ Ce programme est placé sous la responsabilité du directeur général de l’en
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 <!-- tableau id=p076-t133 pages=76 -->
 - **Titre** : Les enseignants* dans le programme du second degré public au 31/01/2007 (France métropolitaine et DOM)
@@ -2250,7 +2185,6 @@ Plusieurs thématiques transversales au programme sont à souligner :
 L’égalité des chances est un principe fondateur du système éducatif français. La politique d’éducation prioritaire, développée depuis plus de vingt ans, en est une des expressions les plus ambitieuses. Pour le second degré, elle concerne principalement les collèges, mais des lycées professionnels et quelques lycées généraux et technologiques y sont associés ; elle touche environ un élève sur cinq. Des moyens importants sont mis en œuvre. Ils peuvent prendre la forme de crédits pédagogiques spécifiques et de moyens humains supplémentaires soit par le biais de décharges de service bonifié, soit par la reconnaissance d’un taux d’encadrement supérieur aux normes retenues pour les publics situés hors de l’éducation prioritaire. En « ambition réussite », 1000 enseignants supplémentaires, 3000 assistants pédagogiques, un principal adjoint et une infirmière scolaire par réseau renforcent, depuis le plan de relance, les équipes pédagogiques des 249 réseaux « ambition réussite » créés à la rentrée 2006, qui passent à 253 à la rentrée 2007. L’objectif central est d’améliorer les résultats scolaires par des actions éducatives et pédagogiques centrées sur les besoins individuels des élèves. Un plan de relance de l’éducation prioritaire a été annoncé le 8 février 2006 après plusieurs mois de concertation avec les organisations syndicales et les fédérations de parents d’élèves. Sa mise en œuvre est précisée dans la circulaire du 30 mars 2006 n° 2006-058, « Principes et modalités de la politique de l’éducation prioritaire ». La nouvelle logique, qui a présidé à la relance de l’éducation prioritaire, a conduit à une réorganisation de l’éducation prioritaire. On distingue désormais deux types de réseaux, créés en lieu et place des réseaux existants : les réseaux « ambition réussite » (RAR), arrêtés au niveau national à la rentrée 2006, et les réseaux de réussite scolaire (RRS), arrêtés par les académies pour la rentrée 2007. Au vu des évolutions sociologiques constatées, une partie des écoles et collèges actuellement en éducation prioritaire a vocation à en sortir. Ces modifications entraînent des changements de vocabulaire. Le terme de « ZEP » (zone d’éducation prioritaire) est remplacé par celui, plus générique et moins stigmatisant, d’ « éducation prioritaire » et la dénomination « REP » (réseau d’éducation prioritaire) est supprimée. Structurées en réseau et fédérées autour d’un même projet, les équipes pédagogiques de l’éducation prioritaire doivent veiller à l’articulation de leur action avec l’ensemble des dispositifs hors temps scolaire en réservant une place particulière aux relations avec les familles. Par ailleurs, un pilotage national fort, incarné par un délégué à l’éducation prioritaire, de la politique mise en œuvre est réaffirmé de même que la nécessité d’une évaluation rigoureuse à tous les niveaux. La liste des lycées « ambition réussite », raisonnablement circonscrite, sera arrêtée prochainement au niveau national sur proposition des académies : une trentaine de lycées se verront octroyer le label « ambition réussite » d’ici la rentrée 2007 au regard d’un projet d’établissement pertinent s’appuyant sur l’implication de toute la communauté éducative. Ils participeront ainsi de l’égalité des chances en accompagnant des élèves issus de l’éducation prioritaire, sans pour autant être inscrits dans un réseau et sans être spécifiquement visés par le plan de relance de l’éducation prioritaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 77 -->
 
 ### L’action culturelle
 
@@ -2287,7 +2221,6 @@ ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 ACTION n° 13 : Personnels en situations diverses
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2312,7 +2245,6 @@ EPLE : collèges. Politique réglementaire - Décret n°96-465 du 29 mai 1996 mo
 - Arrêté du 29 mai 1996 modifié par l’arrêté du 14 janvier 2002 relatif à l’organisation des enseignements dans les classes de sixième de collège ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 79 -->
 
 - Arrêté du 26 décembre 1996 modifié par l’arrêté du 14 janvier 2002 et par l’arrêté du 6 avril 2006 relatif à l’organisation des enseignements du cycle central de collège ;
 
@@ -2361,7 +2293,6 @@ L’enseignement général et technologique en lycées est sanctionné par le di
 - faire accéder le maximum d’élèves à la maîtrise d’au moins deux langues étrangères.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 La classe de seconde générale et technologique est une classe de détermination permettant aux élèves de choisir à son issue une des séries conduisant au baccalauréat général ou technologique. L’enseignement comprend des enseignements communs obligatoires, deux enseignements de détermination choisis par l’élève parmi une offre d’enseignements correspondant aux séries de baccalauréat et un enseignement facultatif. Par ailleurs, la réforme des lycées de 1999 a conduit à développer une individualisation de l’aide aux élèves les plus en difficulté à l’entrée au lycée. En classes de première et de terminale de chaque série, l’enseignement comprend des enseignements communs, des enseignements de spécialité et des enseignements facultatifs. En 2000, de nouvelles pratiques pédagogiques fondées sur des approches interdisciplinaires (travaux personnels encadrés) ont été introduites dans les trois séries d’enseignement général. Dans la voie technologique, des dispositifs d’adaptation accueillent des titulaires d’un BEP ou d’un CAP souhaitant préparer un baccalauréat technologique. Acteurs - EPLE : Lycée d’enseignement général et technologique Politique réglementaire - Arrêtés du 18 mars 1999 modifiés, relatifs à l’organisation et horaires :
 
@@ -2405,7 +2336,6 @@ La classe de seconde générale et technologique est une classe de déterminatio
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 81 -->
 
 ### ACTION n° 03 Enseignement professionnel sous statut scolaire
 
@@ -2451,7 +2381,6 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Sources : MEN-DEPP, bases-relais pour les enseignants * non comprises les sections d’enseignement professionnel des LEGT. Repères & références statistiques : éditions 2006 Partenaires Les entreprises versent aux établissements une partie de leur taxe d’apprentissage.
 
@@ -2466,7 +2395,6 @@ EPLE : Lycée professionnel et lycée d’enseignement général et technologiqu
 L’apprentissage vise à faire acquérir à des jeunes de 16 à 25 ans une qualification professionnelle initiale par une formation se déroulant sous contrat de travail, pour partie dans une entreprise et pour partie dans un établissement de formation. Pour diversifier leur offre de formation, les établissements publics locaux d’enseignement (EPLE), en complément des formations sous statut scolaire, offrent cette voie de préparation aux diplômes professionnels de niveaux V, IV et III en créant à cette fin soit des centres de formation d’apprentis (CFA, multi formations) soit des sections d’apprentissage (limitées à une formation). Les EPLE accueillent également des apprentis au sein d’unités de formation par apprentissage (UFA) et de sections spécifiques (dites L 116-1-1, du nom de l’article du code du travail qui les définit), créées par convention avec des CFA gérés par des organismes publics ou privés. La création des CFA et des sections d’apprentissage (SA) directement gérés par des EPLE fait l’objet de conventions passées avec les régions, qui, après expertise effectuée par les services académiques, fixent l’offre de formation et les modalités d’organisation pédagogique et financière de ces structures. Elle repose aussi sur un partenariat étroit avec le monde économique pour répondre aux besoins de celui-ci et organiser avec lui la formation des apprentis. L’Etat assure aux EPLE gestionnaires des centres une aide financière à leur fonctionnement, la prise en charge éventuelle de leurs coordonnateurs pédagogiques et la mise à disposition d’emplois gagés d’enseignants.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 83 -->
 
 <!-- tableau id=p083-t148 pages=83 -->
 - **Titre** : Répartition par âge des apprentis des CFA et SA publics sous tutelle de l’éducation nationale (hors apprentis des UFA)
@@ -2516,7 +2444,6 @@ EPLE : LP et LEGT. Politique législative et réglementaire - Code du travail, A
 - Loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale, dont un chapitre est consacré au financement de l’apprentissage.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - Loi n°2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école.
 
@@ -2548,7 +2475,6 @@ Les classes préparatoires aux grandes écoles ont pour fonction d’accroître 
 - Décret n°2007-692 du 3 mai 2007 modifiant le décret 94-1015 du 23 novembre 1994 relatif à l’organisation et au fonctionnement des classes préparatoires aux grandes écoles organisées dans les lycées relevant des ministres chargés de l’éducation, de l’agriculture et des armées ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 85 -->
 
 - Arrêté du 23 novembre 1994 relatif à l’admission et au régime des études dans les classes préparatoires aux grandes écoles organisées dans les lycées relevant du ministre chargé de l’éducation ou fonctionnant sous contrat d’association dans des établissements privés. Par ailleurs, chaque filière est régie par des arrêtés propres :
 
@@ -2567,7 +2493,6 @@ Pour atteindre l’objectif stratégique principal du programme 2nd degré, le s
 - Dispositifs relais : circulaire n°2003-085 du 16 mai 2003 ; circulaire n°2000-141 du 4 septembre 2000, circulaire n°99-147 du 4 octobre 1999 ; circulaire n°98-120 du 12 juin 1998, convention cadre du 2 octobre 2002 et avenant du 17 décembre 2003.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### Prévention et traitement des difficultés scolaires (SEGPA, EREA, dispositifs relais)
 
@@ -2582,7 +2507,6 @@ L’objectif premier est de conduire le plus rapidement possible chaque adolesce
 Une convention conclue entre la direction de l’enseignement scolaire, la direction des populations et des migrations et le Fonds d’aide et de soutien à l’intégration et à la lutte contre les discriminations (FASILD) fournit le cadre national du partenariat mis en œuvre avec les responsables départementaux de l’accueil des immigrants et le FASILD, désormais remplacé par l’Agence nationale pour la cohésion sociale et l’égalité des chances.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 87 -->
 
 ### Scolarisation des élèves malades ou handicapés
 
@@ -2608,7 +2532,6 @@ L’objectif est d’assurer la continuité du cursus scolaire des élèves ne p
 Pour assurer, dans ou hors l’école, les soins et/ou rééducations nécessaires aux élèves malades ou handicapés, des partenariats peuvent être noués (par voie conventionnelle) avec des établissements ou services sanitaires ou médico-éducatifs ou des personnels paramédicaux exerçant en libéral.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### ACTION n° 07 Aide à l’insertion professionnelle
 
@@ -2627,7 +2550,6 @@ L’orientation regroupe un ensemble d’activités dont l’objectif essentiel 
 - l’accueil de tout public et en priorité des jeunes scolarisés et de leur famille, en vue de délivrer un conseil individuel (information sur les études, les formations professionnelles, les qualifications et les métiers…), - l’observation, l’analyse des transformations locales du système éducatif et des évolutions du marché du travail et la production de documents de synthèse à destination des équipes éducatives ou des élèves, - l’animation des échanges et des réflexions entre les partenaires du système éducatif, les parents, les jeunes, les décideurs locaux et les responsables économiques, - et la mise à disposition du public de toutes les ressources documentaires utiles pour l’orientation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 89 -->
 
 3 787 conseillers d’orientation-psychologues travaillent essentiellement auprès des collégiens, des lycéens, des jeunes en voie d’insertion professionnelle et des étudiants. Pour environ 60 % de leur temps, ils interviennent dans les établissements scolaires où, outre leur activité de conseil individuel auprès des jeunes, ils participent, en tant que conseillers techniques des chefs d’établissement, à l’élaboration et la mise en œuvre du volet orientation des projets d’établissement ainsi qu’à la mise en place d’actions d’éducation à l’orientation, en collaboration avec les équipes éducatives et particulièrement les professeurs principaux. 521 directeurs de CIO assurent la responsabilité des 578 centres et annexes et organisent l’activité des personnels sur chacun de leur territoire géographique (district, bassin d’éducation, etc.). Le nombre total des personnels d’orientation relevant du programme n°141 “enseignement public du second degré ” est donc de 4 308. Les tâches d’accueil, de gestion, de secrétariat et de maintenance du fonds documentaire sont assurées par un personnel administratif en poste au CIO (programme n°214 « de soutien de la politique de l’Education nationale »). Dans les établissements scolaires, les enseignants participent aux activités d’éducation à l’orientation. Ils perçoivent une indemnité de suivi et d’orientation (ISO) à ce titre, dont une part modulable rémunère la charge du professeur principal, dont l’importance augmente avec la mise en place des entretiens personnalisés d’orientation. Partenaires - L’Onisep (services centraux et délégations régionales) pour la collecte, la mise en forme et la diffusion de l’information sur les parcours de formation et les métiers, dont la subvention relève du programme n°214 “soutien de la politique de l’Education nationale”.
 
@@ -2650,7 +2572,6 @@ L’orientation regroupe un ensemble d’activités dont l’objectif essentiel 
 Les activités du ministère de l’éducation nationale en direction des publics adultes, salariés et demandeurs d’emploi s’inscrivent dans la logique de l’éducation et de la formation tout au long de la vie telle que définie au niveau européen. Les groupements d’établissements (GRETA) qui rassemblent des collèges, lycées et lycées professionnels, accueillent chaque année autour d’un demi million de stagiaires, salariés et demandeurs d’emploi, aussi bien pour des formations d’adaptation que de qualification. En 2005, le chiffre d’affaires des 259 GRETA, représentant 4,6% sur le marché concurrentiel de la formation continue, s’élève à 400 millions d’euros - soit une diminution de 1,5% par rapport à 2004 Le nombre de stagiaires accueillis (446 000) représente 1,7 % de la population active et a donné lieu à 58 millions d’heures stagiaires. L’action des GRETA s’inscrit dans le cadre d’orientations et de plans académiques de développement élaborés et animés par les délégués académiques à la formation continue (30 DAFCO) et le développement de la formation continue des adultes auprès des prescripteurs et des entreprises est assuré par les conseillers en formation continue. Face aux profondes évolutions législatives, les GRETA adaptent leur offre de formation aux nouveaux besoins en développant des formations sur mesure, notamment par le renforcement de la modularisation, de la souplesse et de l’individualisation des parcours de formation. L’éducation nationale propose un service global aux stagiaires de la formation professionnelle continue, allant de l’amont à l’aval des formations : ce service global couvre l’orientation, les bilans de compétences, l’accompagnement, la validation, la certification, l’aide à l’insertion… L’éducation nationale a intégré une démarche qualité dans l’ensemble de ses prestations, attestée en particulier par la délivrance d’un label qualité GretaPlus. Elle offre un système de validation et de certification avec des modes d’évaluation diversifiés et des diplômes professionnels découpés en unités. En outre, des complémentarités sont recherchées entre les diplômes qu’elle délivre et les autres certifications. Enfin, l’éducation nationale s’attache à développer la validation des acquis de l’expérience (VAE). Depuis 2002, la VAE permet à toute personne ayant trois années d’expérience au minimum, en rapport avec la certification postulée, d’obtenir tout ou partie d’un diplôme technologique ou professionnel en faisant valoir ses compétences et ses connaissances acquises à la faveur de ses activités professionnelles, associatives ou bénévoles. Succédant à la validation des acquis professionnels (VAP), la VAE s’inscrit dans le principe de l’élargissement et de la diversification des modalités d’accès aux certifications professionnelles et aux diplômes de l’éducation nationale. Le dispositif de VAE connaît depuis sa mise en œuvre en 2002 un succès important en matière d’effectifs d’usagers qui en bénéficient. En 2006, 78 856 personnes ont été accueillies et informées par les DAVA, soit autant que l’année précédente. 22 284 personnes ont déposé une demande de validation des acquis (21 379 en 2005). Davantage d’usagers ont bénéficié d’un conseil et d’un accompagnement personnalisés : 24 167 (20 371 en 2005). 23 016 dossiers ont été examinés par un jury (21 379 en 2005). Sur ce chiffre, 13 951 diplômes ont été délivrés (12 668 en 2005) et 6 545 validations partielles ont été réalisées (6 066 en 2005). Le dispositif de VAE de l’éducation nationale repose sur l’existence dans chaque académie d’un dispositif académique de validation des acquis (DAVA) qui associe plusieurs services et structures académiques (GIP FCIP, DEC, GRETA…) afin d’accueillir, de conseiller et d’accompagner les candidats dans le processus de validation.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### Acteurs
 
@@ -2681,7 +2602,6 @@ L’enseignement secondaire participe à la formation initiale des enseignants d
 - par ailleurs, les emplois des stagiaires de seconde année d’IUFM sont inclus dans ce programme ; ils font partie des moyens d’enseignement délégués aux recteurs.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 91 -->
 
 ### La formation continue
 
@@ -2712,7 +2632,6 @@ L’enjeu étant la continuité du service dû aux élèves, il s’agit ici de 
 - heures supplémentaires effectives (HSE) attribuées à des vacataires ou des titulaires, notamment à partir de 2006 pour le remplacement de courte durée. Les moyens correspondants sont inclus dans les dotations académiques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Une indemnité de sujétion spéciale de remplacement (ISSR) est attribuée aux personnels titulaires affectés à ces fonctions. Acteurs : EPLE Politique réglementaire - Décret n°99-823 du 17 septembre 1999 et note de service n° 99-152 du 7 octobre 1999 : Exercice des fonctions de remplacement dans les établissements d’enseignements du second degré.
 
@@ -2739,7 +2658,6 @@ La direction de l’établissement est assurée par un chef d’établissement q
 (*) uniquement personnels du programme second degré Source : MEN-DEPP L’inspection du 2nd degré En charge de l’encadrement pédagogique sur le territoire académique, les inspecteurs appartenant aux corps des inspecteurs d’académie - inspecteurs pédagogiques régionaux (IA-IPR) et des inspecteurs de l’éducation nationale des spécialités de l’enseignement technique, de l’enseignement général ainsi que de l’information et de l’orientation (IEN-ET/EG/IO) remplissent trois missions principales : ils participent au pilotage pédagogique, ils veillent à la qualité et à l’efficacité de l’enseignement et participent à la gestion individualisée des personnels. C’est l’observation directe des pratiques pédagogiques qui est au centre de leur activité ; elle est la condition de leur action de contrôle et d’évaluation et nourrit leur action de conseil et d’animation.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 141 Enseignement scolaire public du second degré 93 -->
 
 <!-- tableau id=p093-t132 pages=93 -->
 - **Titre** : Potentiel de pilotage
@@ -2784,7 +2702,6 @@ La spécificité des missions pédagogiques et éducatives confiées aux personn
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Références réglementaires :
 
@@ -2811,7 +2728,6 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 Les décharges d’activité et les autorisations spéciales d’absence pour l’exercice d’un mandat syndical constituent une contribution de l’institution à la représentation démocratique des personnels. Elles reposent sur les dispositions du décret n°82-447 du 28 mai 1982 relatif à l’exercice du droit syndical dans la fonction publique. 925 ETPT environ y sont consacrés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 95 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2832,7 +2748,6 @@ Cet objectif majeur du programme traduit l’ambition de la communauté national
 - faire accéder le maximum d’élèves à la maîtrise des langues étrangères et accroître le nombre d'élèves apprenant l'allemand aux différents niveaux de la scolarité. Concourent à la réalisation de cet objectif les actions 1 à 4 et 6 et 8 du programme. Portant sur chacune des étapes pertinentes de la scolarité secondaire et s’attachant à plusieurs aspects significatifs du parcours des élèves, les indicateurs retenus mettent principalement en évidence les certifications effectives de la population visée, en commençant par le baccalauréat, diplôme le plus symbolique puisqu’il représente à la fois le couronnement de l’enseignement secondaire et le premier diplôme universitaire. Toutefois, ce diplôme reste encore marqué socialement, d'où un indicateur relatif à l'accès au baccalauréat général des jeunes relevant de CSP défavorisées. Une attention particulière est portée aux compétences acquises au terme de la scolarité obligatoire (appréciées ici au terme du collège) puisque ce n'est que jusqu'à ce moment que toutes les générations d'élèves sont touchées dans leur totalité. L'appréciation des compétences réellement acquises sera plus fine à la lecture des résultats obtenus grâce aux livrets de compétences du socle commun. Le taux d’accès au diplôme national du brevet permet de compléter cette évaluation. Parallèlement, le travail sur l’orientation des élèves est renforcé, notamment par des responsabilités accrues revenant aux professeurs principaux, et par l’enseignement optionnel de découverte professionnelle. Enfin, la prise en compte des engagements européens est intégrée à travers les indicateurs relatifs au niveau de formation atteints à l’issue de l’enseignement secondaire, à la progression de la formation scientifique et technique des filles et aux compétences acquises en langue étrangère.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
@@ -2868,7 +2783,6 @@ Précisions méthodologiques :
 Précisions méthodologiques : Sources des données : MEN - DEPP. Champ : Enseignements public et privé, France métro + DOM. Cet indicateur est destiné à vérifier, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Il présente donc la proportion de bacheliers dans une génération fictive de personnes qui auraient à chaque âge les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon le baccalauréat pour tenir compte de parcours scolaires différents. On somme ensuite, pour chaque PCS, le taux d'accès aux bacs généraux, technologiques et professionnels. Les origines sociales sont définies à partir de la nomenclature des PCS (Professions et catégories socioprofessionnelles) de l’INSEE ; la catégorie « Défavorisée » correspond principalement aux ouvriers, retraités ouvriers et employés, chômeurs n'ayant jamais travaillé, personnes sans activité professionnelle et PCS inconnu. Cet indicateur conjoncturel mesure le taux d'accès d'une population fictive. Il ne s'agit pas du taux d'accès pour une véritable génération qui ne peut être calculé que lorsque les jeunes de cette génération ont atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. En l'absence de bases de données par PCS, sont utilisées les données sur les élèves en 6ème sept ans auparavant. Les répartitions par PCS des différentes populations sont donc estimées par la répartition en 6ème. Il existe donc un biais si la structure des professions des parents évolue entre les classes de 6ème et de terminale.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 97 -->
 
 ### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
@@ -2922,7 +2836,6 @@ Précisions méthodologiques :
 - Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des classes de 3ème (y compris SEGPA) des collèges publics. Il présente, pour le français comme pour les mathématiques, le rapport (x100) du nombre des élèves atteignant le seuil de compétences retenu au nombre total des élèves de l'échantillon. Il est construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves, il doit donc être assorti d’intervalles de confiance. L'interprétation des éventuelles évolutions de l'indicateur devra tenir compte de ces intervalles de confiance, calculés au seuil de risque de 5%.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.6 : Proportion d’élèves maîtrisant en fin de troisième le socle commun
 
@@ -2972,7 +2885,6 @@ Précisions méthodologiques :
 - Source : MEN-DEPP - Champ : Etablissements du second degré publics et privés dépendant du MEN en France métropolitaine et dans les DOM. Cet indicateur apprécie la capacité de l’enseignement professionnel à conduire ses élèves de seconde professionnelle, jusqu’à l’obtention du baccalauréat professionnel, diplôme de niveau IV, ceci même au prix d’éventuels redoublements. Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde professionnelle, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en terminale de BEP, de terminale de BEP en première professionnelle (après obtention du BEP), de première professionnelle en terminale professionnelle et de terminale professionnelle au baccalauréat professionnel, l’année scolaire considérée. Par exemple, un élève de seconde professionnelle de 2004-2005 a 27% de chance d’obtenir le baccalauréat, s’il rencontre dans sa scolarité, les mêmes conditions de passage en classe supérieure et de redoublement que celles constatées entre les années 2004-2005 et 2005-2006 et les mêmes conditions de réussite au BEP et au baccalauréat que celles de la session 2006.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 99 -->
 
 ### INDICATEUR 1.9 : Proportion d’élèves en classes terminales des filières scientifiques et techniques
 
@@ -3034,7 +2946,6 @@ Précisions méthodologiques :
 - dénominateur : effectif de référence correspondant à l'effectif total d'élèves scolarisés par type de formation, que les élèves apprennent ou non une langue vivante. L'allemand peut être appris comme première, deuxième ou troisième langue vivante. L'indicateur (numérateur) cumule les élèves « germanophones », indépendamment de la place qu'occupe l'apprentissage de l'allemand dans leur cursus. La mise à jour annuelle peut se faire en janvier suivant la rentrée. L'année 2006 correspond à l'année scolaire 2006-2007.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.12 : Taux de redoublement
 
@@ -3071,7 +2982,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 101 -->
 
 <!-- tableau id=p101-t113 pages=101 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | Cible |
@@ -3113,7 +3023,6 @@ Précisions méthodologiques :
 - Source : MEN-DEPP - Champ : Enseignement public, France métro + DOM. Cet indicateur devrait permettre, sous réserve d’être attentif aux conditions de comparabilité liées notamment aux caractéristiques sociales des publics concernés, d’analyser l’ampleur et l’évolution des écarts entre les résultats au brevet des d’élèves des collèges « Ambition-réusssite », ceux des collèges des réseaux de réussite scolaire et les résultats des élèves des autres collèges publics. Il est fondé, pour chacun de ces ensembles d’élèves, sur le rapport entre le nombre d’admis au brevet au nombre total des élèves présents au brevet.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en RAR - hors EP et en RRS - hors EP
 
@@ -3146,7 +3055,6 @@ Précisions méthodologiques : Sources des données : MEN - DGESCO. Champ : Ense
 Le lycée professionnel est pour l’enseignement public du second degré, une voie de formation empruntée par presque un tiers de lycéens, avec succès puisque près de 4 candidats sur 5 réussissent leur examen terminal. Cependant, pour honorer l’obligation du système éducatif d’offrir à tous les jeunes, avant leur sortie du système éducatif, l’accès à une qualification destinée à faciliter leur insertion professionnelle en tenant compte de leurs compétences et de leurs souhaits, l’appareil éducatif s’efforce de proposer des modalités de formation qui multiplient les chances des jeunes d’accéder à une qualification. Cet objectif vise donc le développement de ces modalités au bénéfice de la formation et de la qualification des élèves et notamment le développement des formations par apprentissage à tous les niveaux (du CAP au BTS) dans des CFA publics ou des sections d'apprentissage mises en place dans des lycées publics (cf. action 4). Cet objectif vise également des modes d’action destinés aux jeunes de plus de 16 ans, non soumis donc à l’obligation scolaire mais à l’égard desquels le système éducatif est engagé ; il s’agit des actions d’insertion qui s’adressent aux jeunes en situation ou en voie de rupture de scolarité (action 7) et donc les plus éloignés d’une première qualification. Ces actions cherchent à réinsérer les jeunes en question dans un parcours qualifiant, le plus souvent en lycée professionnel.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
 Les indicateurs qui suivent ont été retenus pour mettre en relief l’impact de ces modalités d’action.
 
@@ -3212,7 +3120,6 @@ Précisions méthodologiques :
 - taux d'accès à l'emploi ; en attendant l'amélioration du système d'informations, le calcul suivant a été effectué : moyenne pondérée entre le nombre de jeunes déclarant avoir trouvé un emploi x 100 rapporté au nombre d'inscrits dans l’ensemble des actions de la MGI.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Jusqu’en 2004, l'enquête a recensé le devenir des élèves tout au long de l'année civile, alors que la périodicité des actions se déroule sur l'année scolaire ; les actions qui se déroulent de septembre à décembre ne sont pas terminées et les devenirs ne peuvent pas être indiqués. Enfin, le devenir des jeunes est  renseigné à la fin de l'action et non pas quelques mois après ; or, toutes les études montrent que la relation formation - emploi n'est ni immédiate ni directe. Par ailleurs, en l'absence d'un système d'information relatif au suivi dans l'emploi des jeunes pendant plusieurs mois, qui tiendrait compte de chaque formation suivie, on ne peut indiquer si l'emploi occupé est durable ou non. Pour le sous - indicateur 2, l'accès à l'emploi dépendant principalement de la conjoncture économique, le taux d'emploi indiqué à l'issue de certaines actions n'est pas totalement imputable aux actions elles-mêmes. Il convient d'être prudent sur les résultats en termes d'insertion dans l'emploi au terme de l'action de formation spécifique. L’objectif visé doit tenir compte de l’incertitude liée à la prévision d’emploi à moyen terme. Pour tenir compte de l'ensemble des données contribuant à la construction de l'indicateur dans son ensemble, il faudra attendre la rénovation du système d'informations «SCOLARITE» qui permettra de suivre le parcours des élèves jusqu'à leur sortie et dont l'exploitation conduira à des informations plus fiables qu'actuellement. OBJECTIF n° 4 : Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
@@ -3257,7 +3164,6 @@ Précisions méthodologiques :
 - Mode de calcul :
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 105 -->
 
 Pour établir cet indicateur, sont pris en compte les bacheliers technologiques inscrits dans l'ensemble des STS, publiques (y compris STS du ministère de l'agriculture) et privées France métropolitaine + DOM. Ce taux est calculé comme suit : (bacheliers technologiques de la session N inscrits en STS public et privé l'année N / N+1) x 100 / (bacheliers technologiques session N). L'exploitation des différentes sources entraîne des doubles comptes.
 
@@ -3305,7 +3211,6 @@ Précisions méthodologiques :
 - Mode de calcul : Les jurys pouvant accorder soit le diplôme complet soit une ou des unités constituant le diplôme, cet indicateur est décomposé en deux sous – indicateurs établis comme suit : a : taux de certification totale = part des personnes ayant obtenu un diplôme complet par la VAE par rapport au nombre de dossiers examinés par un jury ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 b : taux de certification partielle = part des personnes ayant obtenu une ou des parties de diplôme (unité) par rapport au nombre de dossiers examinés par un jury. Les dossiers déposés l'année « n » peuvent être examinés par le jury l'année « n+1 », or on rapporte des décisions favorables des jurys en « n » au nombre de dossiers déposés l'année « n ». OBJECTIF n° 6 : Disposer d’un potentiel d’enseignants qualitativement adapté
 
@@ -3354,7 +3259,6 @@ Précisions méthodologiques :
 - Champ : 2nd degré public – France métro + DOM
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 107 -->
 
 - Mode de calcul : Cet indicateur mesure le nombre de journées d’absence effectivement remplacées par rapport au nombre total de journées d’absence ayant fait l’objet d’une demande de remplacement (absences égales ou supérieures à 15 jours).
 
@@ -3391,7 +3295,6 @@ Précisions méthodologiques : Sources : MEN – DEPP Champ : collèges publics,
 L’Etat se doit d’assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire. La répartition du budget du programme, notamment des moyens en personnels, entre les budgets opérationnels académiques, qui est effectuée au niveau national- vise donc à assurer une équité des dotations entre les académies, en tenant compte à la fois de la démographie des élèves et des disparités des situations géographiques et sociales. C'est la première dimension de cet objectif majeur pour le pilotage du programme, la réalisation du rééquilibrage recherché demandant une action prolongée. En outre, compte tenu de la maîtrise des dépenses recherchée, la volonté d'équité dans les dotations académiques doit s'accompagner de la part des responsables opérationnels - d'une part, de la même volonté d'équité dans la répartition entre unités d'enseignement des moyens alloués dans le cadre des budgets opérationnels, - d'autre part, d'un effort de rationalisation de l'utilisation de ces moyens. Cet objectif souligne donc également cette nécessité d'optimisation qui concerne aussi bien l'affectation des moyens et leur utilisation effective au bénéfice des élèves, que la vigilance à porter à la taille des structures (établissement ou groupes d'élèves). Les "petites" structures sont en effet relativement coûteuses en moyens sans pour autant pouvoir toujours proposer à leurs élèves une offre de formation suffisamment riche et diversifiée. Il s'agit non pas de chercher systématiquement à les réduire mais d'en contenir les proportions dans des limites justifiées lorsqu'elles parviennent à concilier service de proximité et qualité de l’offre. Les indicateurs retenus portent sur ces différentes dimensions de l’aménagement du territoire éducatif.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée
 
@@ -3428,7 +3331,6 @@ Précisions méthodologiques :
 - Mode de calcul : Cet indicateur est construit à partir d'une photographie prise un moment donné de l'année scolaire (décembre, janvier). il rapporte le nombre d'heures d'enseignement effectuées devant les élèves au potentiel total des moyens disponibles. Numérateur = heures d’enseignement : les heures d’enseignement effectuées par les enseignants devant les élèves sont directement comptées dans les bases de données académiques (« bases-relais »).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 109 -->
 
 Dénominateur = potentiel total des moyens exprimé en heures : ce potentiel en moyens d’enseignement prend en compte les emplois d’enseignants titulaires, stagiaires et non titulaires et les heures supplémentaires ; les emplois sont convertis en heures selon le rendement horaires des emplois constaté dans les bases académiques (« bases-relais »), les heures, heures supplémentaires effectives (HSE), sont exprimées en heures supplémentaires année (HSA).
 
@@ -3475,7 +3377,6 @@ Précisions méthodologiques :
 - Mode de calcul : Cet indicateur vise à d’apprécier le nécessaire équilibre à trouver entre, d’une part, la demande sociale en faveur du maintien d’établissements à proximité des usagers et donc d'un tissu scolaire dense et, d’autre part, l’optimisation des moyens afin d’atteindre une masse critique nécessaire pour assurer une formation de qualité. C'est donc le pourcentage de collèges et de LP ayant des effectifs inférieurs à 200 élèves qui est apparu le plus significatif. Cet indicateur est décomposé en deux sous - indicateurs portant sur deux catégories d'EPLE non assimilables -les collèges et les LP- qui, d'une part, n'ont pas le même rôle dans le paysage éducatif et, d'autre part, relèvent de collectivités territoriales différentes (département / région). Les notions de « collèges » et de « LP » font référence à la nature des EPLE (en tant qu'entité juridique), telle qu'elle est renseignée dans la Base Centrale des Etablissements (BCE). La taille des EPLE, qui entre dans l'élaboration du numérateur de l'indicateur, prend en compte l'intégralité des élèves sous statut scolaire (hors ceux de la MGI), qu'ils soient scolarisés dans l'EPLE lui-même, dans ses sections ou dans ses annexes (ainsi, les élèves de SEGPA entrent dans le calcul de la taille des collèges). Ces sous-indicateurs sont donc calculés comme suit : a : nombre de collèges de moins de 200 élèves x 100 / nombre total de collèges. b : nombre de LP de moins de 200 élèves x 100 / nombre total de LP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
@@ -3502,7 +3403,6 @@ Précisions méthodologiques :
 - Mode de calcul : Cet indicateur est construit à partir de deux systèmes de bases relais : système automatisé de gestion et d'information des élèves des établissements du second degré : « SCOLARITE » et système automatisé de gestion des enseignants des établissements du second degré public (EPP). Il rapporte le pourcentage d'heures d'enseignement effectuées face à des structures (divisions ou groupes) de 10 élèves et moins au total des heures d'enseignement. La valeur moyenne gommant des disparités significatives, des sous - indicateurs sont proposés pour rendre compte des situations différentes des collèges, SEGPA, LP, LEGT pré-bac, CPGE et STS.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 111 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3542,7 +3442,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p112-t117 pages=112 -->
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -3557,7 +3456,6 @@ Précisions méthodologiques :
 Les évolutions en ETPT résultent du schéma d’emploi, des mesures de transfert, et de l’extension en année pleine des mesures 2007. Prise en compte de la démographie des élèves dans le second degré : -1 500 emplois - Non renouvellement de 1 500 emplois d’enseignants du second degré à la rentrée 2008 (soit -500 ETPT), au titre de l’évolution de la démographie dans le second degré (-14 000 élèves). Résorption des surnombres disciplinaires et rationalisation du remplacement : -1 700 emplois - Non renouvellement de 1 700 emplois d’enseignants du second degré à la rentrée 2008 (soit -567 ETPT) grâce à l’optimisation de la gestion du potentiel d'enseignement. Un meilleur calibrage des postes mis aux concours favorisera l'accélération de la résorption des surnombres disciplinaires. Par ailleurs, les marges de progression existantes seront utilisées pour améliorer l'efficience du remplacement notamment pour les personnels affectés sur zone de remplacement. La combinaison de ces mesures permettra d'économiser 1 700 emplois. Mobilisation d’heures supplémentaires à destination des enseignants : -3 500 emplois 63 000 heures-années (soit 27,89 M€) seront mobilisées, sous forme d’heures supplémentaires, permettant le non renouvellement de 3 500 emplois d’enseignants du second degré à la rentrée 2008 (soit -1 167 ETPT). L’enveloppe d’heures supplémentaires prévue augmentera le pouvoir d’achat des enseignants. La mise en œuvre des réformes prévues par la loi d'orientation et de programme pour l’avenir de l’école, notamment la généralisation des PPRE en collège et les mesures relatives à l'enseignement des langues étrangères, sera assurée par redéploiement en poursuivant les efforts de rationalisation de l’offre d’enseignement. Dans ce cadre, 200 unités pédagogiques d’intégration (UPI) seront également créées, soit 166 pour l'enseignement public et 34 pour l'enseignement privé, en faveur de l'accueil des élèves handicapés. Stagiaires : -2 130 emplois - Diminution de 2 130 du nombre des enseignants stagiaires à la rentrée 2008 (soit 710 ETPT) compte tenu des perspectives de recrutement. Personnels administratifs en EPLE : -400 emplois - Non renouvellement du départ de 400 emplois de personnels administratifs en mi-année (soit -200 ETPT). L'extension des mutualisations entre EPLE (agences comptables, mutualisation des achats…) et l'allègement de charges administratives pesant sur les établissements accompagneront cette mesure. L’impact sur la masse salariale de ces mesures d’emplois est de – 96,89 M€ hors CAS pensions (CAS :- 40,56 M€). Mesures de périmètre et de transfert entre programmes : . Mesure de périmètre : 9 emplois La loi organique relative à Mayotte faisant obligation à l’État de prendre en charge au plus tard en 2010 les personnels exerçant des fonctions relevant de la compétence de l’État, il est prévu, à partir d’un phasage sur 3 ans, d’intégrer sous statut État, à la rentrée 2008, 9 agents territoriaux (3 ETPT).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 113 -->
 
 . Transfert entre programmes : +121 emplois - 24 emplois (-24 ETPT) sont transférés à partir du programme « Enseignement scolaire public du second degré » vers le programme « Soutien de la politique de l’éducation nationale », soit 22 emplois au titre d’agents affectés à des fonctions de délégués académiques des relations européennes, internationales et de coopération (DAREIC) auprès des recteurs d’académie et 2 emplois correspondant à des personnels mis à la disposition de l’administration centrale pour exercer des fonctions administratives. + 145 emplois (145 ETPT) font l’objet de transfert dans le cadre d’ajustements techniques entre programmes.
 
@@ -3576,7 +3474,6 @@ La quasi-totalité des sorties dans ce programme sont les départs à la retrait
 Les entrées correspondent, pour la catégorie « personnels enseignants du second degré », aux titularisations de stagiaires recrutés l’année précédente et aux flux de recrutement d’enseignants contractuels.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p114-t113 pages=114 -->
 | Catégorie | Sorties (1) | dont Retraites | Entrées | Solde |
@@ -3634,7 +3531,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur de point fonction publique de 54,4113 €, ce qui conduit à inscrire un montant de crédits supplémentaires de 13,48 M€ hors CAS pensions (CAS pensions : 4,87 M€).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 115 -->
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2008 est celle d’un GVT solde à zéro, le GVT positif étant compensé par l’effet des entrées et des sorties. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 740 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 72 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5% dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 8 015,3 M€, dont 7 970,9 M€ au titre des personnels civils (taux de 55,71%) et 44,4 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
@@ -3655,7 +3551,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 28 164,96 M
 - traitements indiciaires (titulaires, non-titulaires et stagiaires) : 14 370 M€, - majorations de traitement et indexation pour les personnels affectés outre mer : 393 M€, - supplément familial de traitement : 167 M€, - indemnité de résidence : 130 M€, - bonification indiciaire et nouvelle bonification indiciaire : 57 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### . Indemnités : 1 205 M€
 
@@ -3680,7 +3575,6 @@ Ces crédits sont destinés au financement des heures supplémentaires années (
 - congés de longue durée : 99 M€, - chômage : 57 M€, soit une économie de 8 M€ par rapport à l’exercice 2007, - accidents du travail ou de service et maladies professionnelles : 18 M€, - capital décès : 13 M€.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 117 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3714,7 +3608,6 @@ Frais de déplacement : 12,2 M€ - Dépenses de fonctionnement Les modalités d
 Droits d’auteur : 0,6 M€ - Dépenses de fonctionnement Des conventions sur l’utilisation des œuvres de l’esprit à des fins d’illustration des activités d’enseignement et de recherche ont été signées le 13 mars 2006 avec les sociétés de perception et de répartition de droits tels que la PROCIREP, la SACEM ou la SEAM. L’utilisation de ces œuvres donne lieu, chaque année, au paiement de droits forfaitaires à partir des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré », « Enseignement privé du premier et du second degrés » pour un montant de 1 M€. La part du programme « Enseignement scolaire public du second degré » est de 583 000 €.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p118-t168 pages=118 -->
 | Actions | Montant programmé en 2008 |
@@ -3727,7 +3620,6 @@ Droits d’auteur : 0,6 M€ - Dépenses de fonctionnement Des conventions sur l
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 119 -->
 
 <!-- tableau id=p119-t173 pages=119 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3750,7 +3642,6 @@ Droits d’auteur : 0,6 M€ - Dépenses de fonctionnement Des conventions sur l
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3792,7 +3683,6 @@ Cf. coûts synthétiques transversaux.
 Cf. coûts synthétiques transversaux. Subventions versées aux collèges, aux établissements régionaux d’enseignement adapté (EREA) et aux sections d’enseignement général et professionnel (SEGPA) : 64,7 M€ La suppression de l’action 14, sur laquelle étaient inscrites les « subventions globalisées aux EPLE » conduit à répartir les crédits correspondants entre les actions 01, 02, 03 et 05. Cette nouvelle présentation permettra d’offrir une visibilité accrue de la destination des crédits, répartis en fonction des niveaux d’enseignement. Les établissements relevant de l’action 01 « Enseignement en collège » pourront continuer à recevoir des crédits du ministère sous la forme d’une subvention globalisée versée depuis cette action. Les effectifs prévisionnels de la rentrée scolaire 2007 s’élèvent, toutes structures d’enseignement public du second degré confondues, à 4 501 700 élèves. Le montant total de la subvention aux EPLE s’élevant à 109,6 M€, le ministère de l’éducation consacre une somme de 24,3 €, par élève et par an, au titre des crédits pédagogiques.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 121 -->
 
 Une mesure de transfert vers le programme « Soutien de la politique de l’éducation nationale » est prévue pour un montant de 1,5 M€ au titre du versement de subventions aux associations assurant la mise en œuvre des politiques éducatives. 2 540 900 élèves sont attendus dans les collèges, EREA et SEGPA à la rentrée 2007. La subvention prévue pour 2008 s’élève à 64,7 M€, soit une dotation prévisionnelle par élève de 25,5 €. Si une partie des crédits pédagogiques inscrits sur cette action permet de financer plus spécifiquement des dépenses à destination des élèves à besoins éducatifs particuliers, cette subvention permet de couvrir les dispositifs pédagogiques restés à la charge de l’État dont la liste est fixée par les articles D. 211-14 et suivants du code de l’éducation :
 
@@ -3838,7 +3728,6 @@ Cf. coûts synthétiques transversaux.
 Dans le cadre de la politique européenne de diversification linguistique qui préconise la maîtrise de deux langues étrangères, le ministère de l’éducation nationale met en place une certification en langues adossée au cadre européen commun de référence pour les langues. Un marché a été passé en 2007 sur une période de 3 ans pour une mise en place des épreuves de certification : en mars 2008 pour le niveau B1 (classes de seconde) en anglais et en espagnol, en janvier 2009 pour le niveau C1 (classes de terminale). Ces épreuves devraient concerner environ 34 000 candidats en B1 et 21 000 candidats en C1. Ce marché relatif à la certification en langues est arrêté pour un montant de 2,3 M€ dont 0,6 M€ sont d’ores et déjà financés en 2007. 1,7 M€ restent à couvrir sur deux exercices budgétaires : 0,9 M€ pour 2008 et 0,8 M€ pour 2009.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p122-t254 pages=122 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3872,7 +3761,6 @@ Cf. coûts synthétiques transversaux. Subventions versées aux lycées d’ense
 Frais de déplacement : 0,3 M€ (personnels enseignants) Cf. coûts synthétiques transversaux.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 123 -->
 
 ### Droits d’auteur : 0,09 M€
 
@@ -3918,7 +3806,6 @@ Cf. coûts synthétiques transversaux. Subventions versées aux lycées professi
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En 2005-2006, les effectifs relevant de l’apprentissage en EPLE et des CFA à recrutement national représentent environ 8 % des apprentis comptabilisés en France métropolitaine et DOM-TOM.
 
@@ -3950,7 +3837,6 @@ Frais de déplacement : 0,07 M€ (personnels enseignants) Cf. coûts synthétiq
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 125 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3984,7 +3870,6 @@ Cf. coûts synthétiques transversaux. Subventions versées aux établissements 
 Cette action recouvre uniquement les crédits alloués aux dispositifs relais. Ne sont récapitulés sur cette action hors titre 2 qu’une faible partie des financements liés aux besoins éducatifs particuliers. En effet, des crédits importants sont également imputés sur le titre 2, rémunération des personnels encadrant les élèves. Les crédits concernant l’achat de matériel pédagogique à destination des élèves handicapés sont quant à eux regroupés sur l’action 03 « Accompagnement des élèves handicapés » du programme « Vie de l’élève ». Les financements hors titre 2 à partir du programme « Enseignement scolaire public du second degré » consacrés à la prévention et au traitement des difficultés scolaires, aux sections d’enseignement général et professionnel adapté - SEGPA, aux établissements régionaux d’enseignement adapté - EREA, à l’intégration des primo arrivants, à la scolarisation des élèves malades ou handicapés et à l’enseignement à l’extérieur de l’EPLE sont répartis entre les actions 01, 02, 03 et 05. Le nombre d’élèves attendus à la rentrée 2007 dans les SEGPA où la scolarité se déroule en référence aux cycles et aux contenus d’enseignement du collège est estimé à 97 800. Près de 10 700 élèves sont scolarisés dans les 80 établissements régionaux d’enseignement adapté, 8 d’entre eux accueillant des jeunes handicapés.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En 2006-2007, 38 530 élèves handicapés fréquentent les établissements publics du second degré dont 8 520 en unités pédagogiques d’intégration (UPI). Les objectifs sont d’assurer la continuité du cursus des élèves présentant un handicap, une maladie invalidante ou chronique et de leur permettre de réaliser tous les apprentissages scolaires ou professionnels dont ils sont capables. S’agissant des élèves nouveaux arrivants non francophones, 16 165 élèves ont été scolarisés en collège en 2006-2007, 3 281 ont été accueillis en lycée d’enseignement général et technologique ou en lycée professionnel. Dispositifs relais : 7,6 M€ (hors titre 2) Ces dispositifs participent à la lutte contre l’échec scolaire et à la prévention de la marginalisation sociale. Ils ont pour objectif d’accompagner les élèves en difficulté, en finançant le fonctionnement de classes relais (instituées par la circulaire n° 98-120 du 12 juin 1998) ainsi que d’ateliers relais (créés par la convention cadre du 2 octobre 2002). Deux textes relatifs au financement des dispositifs relais ont été publiés, courant 2006 : la circulaire n° 2006-129 du 21 août 2006 relative à l’organisation et au pilotage des dispositifs relais, la convention cadre du 14 avril 2006 relative aux ateliers relais. Ces deux dispositifs d’accueil temporaire des élèves visent à réinsérer durablement les élèves qui rejettent l’institution scolaire. Ils proposent des parcours de formation générale, technologique ou professionnelle en engageant les élèves dans des processus de resocialisation et de réinvestissement dans les apprentissages scolaires. Les dispositifs relais reposent sur l’acceptation des jeunes et de leur famille, souvent formalisée dans un contrat. Toujours rattachés à un collège et inscrits dans le projet d’établissement, ils peuvent, selon les possibilités et les choix locaux, être situés ou non dans les locaux du collège. L’accueil dans les dispositifs doit permettre aux élèves de conduire et de réussir un projet de formation. Tout élève fréquentant un dispositif demeure sous statut scolaire, l’accent étant mis sur la collaboration entre l’équipe éducative du dispositif et celle du collège (éventuellement de lycée) pour favoriser un retour réussi. 74 % des élèves de dispositifs relais ont été rescolarisés en collège et 4 % en lycée professionnel tandis que d’autres sont engagés dans une poursuite de formation ou un emploi. Les crédits ouverts en loi de finances pour 2007, d’un montant de 7,6 M€, sont reconduits pour 2008. La dotation moyenne par dispositif est de l’ordre de 20 100 €. La dotation moyenne par élève s’établit, quant à elle, à 1 080 €.
 
@@ -4000,7 +3885,6 @@ En 2006-2007, 38 530 élèves handicapés fréquentent les établissements publi
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 127 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4032,7 +3916,6 @@ En ce qui concerne le devenir des élèves, 64% des bénéficiaires ont poursuiv
 L’amélioration de l’accès des jeunes au marché du travail passe également par un rapprochement du monde de l’école avec le monde de l’entreprise. C’est l’objet du dispositif « Ingénieurs pour l’école » financé par des moyens alloués à une association qui est cofinancée par l’État et par des entreprises publiques ou privées. Le dispositif « IPE », formalisé dans la convention - cadre révisée le 1er mars 2007 par le ministère de l’éducation nationale et l’association Ingénieurs pour l’école, consiste à détacher de leur entreprise dans des établissements scolaires, à titre transitoire, des ingénieurs et des cadres, afin qu'ils puissent mettre leur expérience professionnelle au service du système éducatif. L'objectif est de favoriser le rapprochement entre l'école et l'entreprise, de contribuer au renforcement des enseignements technologiques et professionnels et d'accroître les chances d'accès des jeunes à l'emploi. Ce dispositif a débuté à la rentrée 1994-1995 dans trois académies. Il a été ensuite étendu à d’autres académies. La nouvelle convention - cadre prévoit l’affectation de 48 ingénieurs en académies. Parmi les entreprises qui contribuent à ce dispositif se trouvent : Air-France, EDF, EADS, France TELECOM, France Télévision, Schneider, Safran, Total...
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p128-t190 pages=128 -->
 - **Titre** : En 2008 comme en 2007, le montant de la subvention à l’association Ingénieurs pour l’école s’élève à 1,8 M€. ACTION n° 08 : Information et orientation
@@ -4080,7 +3963,6 @@ L’amélioration de l’accès des jeunes au marché du travail passe égalemen
 Le ministère met 0,2 M€ à la disposition de certaines académies afin d’encourager le développement d’actions ponctuelles dans le domaine de la formation des adultes. Sont concernés par ces financements les centres nationaux de ressources chargés de collecter et de diffuser des données qualitatives et quantitatives sur la formation des adultes.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 129 -->
 
 ### La validation des acquis de l’expérience : 4,8 M€
 
@@ -4098,7 +3980,6 @@ Les GRETA sont des groupements d’établissements publics locaux d’enseigneme
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4130,7 +4011,6 @@ L’offre de formation continue proposée aux personnels enseignants, d’éduca
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 131 -->
 
 <!-- tableau id=p131-t151 pages=131 -->
 - **Titre** : ACTION n° 12 : Pilotage, administration et encadrement pédagogique
@@ -4167,7 +4047,6 @@ L’article 65 de la loi n°2001-616 du 11 juillet 2001 relative à Mayotte pré
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4298,7 +4177,6 @@ UNIVERSITAIRE
 UNIVERSITAIRE
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 133 -->
 
 <!-- tableau id=p133-t168 pages=133 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4339,7 +4217,6 @@ UNIVERSITAIRE
 L’action « Post-baccalauréat en lycée » regroupe les crédits consacrés aux enseignements post-baccalauréat assurés dans les lycées. Ces enseignements sont organisés dans les sections de techniciens supérieurs et dans les classes préparatoires aux grandes écoles. L’accès à ces filières est de nature sélective et l’admission se fait sur dossier. L’action « Information et orientation » regroupe les crédits destinés à l’information et l’orientation des jeunes afin de les aider à construire des projets scolaires et professionnels en cohérence avec leurs intérêts. Ces activités sont assurées par les Centres d’Information et d’Orientation, les conseillers d’orientation-psychologues qui travaillent essentiellement auprès des collégiens, des lycéens, des jeunes en voie d’insertion professionnelle et des étudiants. Par ailleurs, dans les établissements scolaires, les enseignants participent aux activités d’éducation à l’orientation. Enfin, les tâches d’accueil, de gestion, de secrétariat et de maintenance du fonds documentaire sont assurées par des personnels administratifs.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLF 2008 -->
 
 L’action « Remplacement » regroupe les moyens qui ont pour objet de satisfaire dans les EPLE les besoins de remplacement à l’année (ou en cours d’année) correspondant à des postes d’enseignement non pourvus ainsi que les besoins de suppléance des professeurs temporairement absents. Le potentiel de suppléance est composé comme suit :
 
@@ -4360,7 +4237,6 @@ L’action « Remplacement » regroupe les moyens qui ont pour objet de satisfai
 - Ventilation des crédits de l’action « Pilotage, administration et encadrement pédagogique» : une première distinction est opérée entre les crédits de cette action consacrés aux missions des personnels d’inspection, les crédits destinés aux missions des personnels de direction et les crédits pour les missions des personnels exerçant des fonctions d’administration. Au sein des crédits concourant aux missions des personnels d’inspection une distinction est ensuite opérée entre ceux destinés aux missions d’inspection et ceux consacrés aux missions de formation, d’animation ou à l’expertise. En effet, seules les missions d’inspection sont exercées à la fois dans l’enseignement public et dans l’enseignement privé. Une fois isolés, les crédits consacrés aux missions d’inspection ont été ventilés au prorata des effectifs d’ETPT des personnels d’inspection conformément aux recommandations du CIAP :
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2008 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 135 -->
 
 - des actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du second degré » ;
 
@@ -4377,7 +4253,6 @@ L’action « Remplacement » regroupe les moyens qui ont pour objet de satisfai
 Les montants après ventilation interne et externe des actions du programme « Enseignement public du second degré » enregistrent les mêmes évolutions que les crédits demandés au PLF, abondés des fonds de concours.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2008 Programme n° 230 Vie de l’élève 137 -->
 
 ### PROGRAMME 230
 
@@ -4395,7 +4270,6 @@ Les montants après ventilation interne et externe des actions du programme « E
 <!-- /sommaire -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie de l’élève Programme n° 230 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4408,7 +4282,6 @@ Les montants après ventilation interne et externe des actions du programme « E
 La qualité de la vie de l’élève est indissociable de sa réussite scolaire. Elle doit procurer un environnement propice aux apprentissages et contribue elle-même aux apprentissages fondamentaux, notamment à l’acquisition des compétences sociales et civiques et au développement de l’autonomie et de l’initiative de l’élève. La prévention et la réduction de la violence scolaire sont des objectifs prioritaires afin que chacun, élève et enseignant, bénéficie d’un climat propice à l’enseignement et à l’apprentissage. La mise en place de dispositifs SOS Violence, l’existence de correspondants identifiés dans les services de police ou de gendarmerie, un fonctionnement plus concerté et réactif entre les services de l’État doivent être renforcés. L’action pédagogique et le dialogue avec les parents d’élèves permettent d’agir en amont et avec une efficacité reconnue. En matière de promotion de la santé scolaire, la loi n°2007-293 du 5 mars 2007 réformant la protection de l’enfance a instauré trois visites médicales obligatoires en sus du bilan de santé obligatoire de six ans. Elle prévoit que ces examens, pratiqués par un médecin de l’éducation nationale ou attestés par un professionnel de santé choisi par la famille, interviennent à neuf, douze et quinze ans, afin d’identifier tout obstacle à la réussite scolaire. Les efforts particuliers en faveur des élèves relevant de l’éducation prioritaire seront poursuivis : la priorité dans l’affectation des personnels sociaux, le suivi sanitaire plus particulier des élèves en difficulté sociale, l’augmentation des bourses de collège suite à l’adoption d’un amendement parlementaire en loi de finances pour 2007 et une répartition adaptée des crédits de fonds sociaux entre les établissements sont autant de composantes de ces efforts. Ce programme contribue également à l’accroissement du nombre des jeunes handicapés scolarisés en milieu ordinaire puisqu’il comporte les crédits permettant de rémunérer les personnels exerçant les fonctions d’auxiliaire de vie scolaire. Les objectifs en la matière sont à la fois quantitatifs et qualitatifs : il s’agit, d’une part, d’exécuter les décisions d’attribution d’un accompagnant individuel prises par les commissions des droits et de l’autonomie des maisons départementales des personnes handicapées et, d’autre part, de faire en sorte que ces accompagnants soient les mieux formés possible. Ce programme porte également des crédits associés aux études dirigées offertes en éducation prioritaire en 2007-2008 puis généralisées aux collèges à la rentrée 2008. Les collégiens volontaires pourront en bénéficier après les cours à raison de deux heures par semaine. Ce dispositif pourra s’appuyer sur ceux d’ores et déjà mis en place par les collectivités et pourra faire intervenir des partenaires associatifs en plus des enseignants volontaires et assistants pédagogiques.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 230 Vie de l’élève 139 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4431,7 +4304,6 @@ La qualité de la vie de l’élève est indissociable de sa réussite scolaire.
 EP
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4464,7 +4336,6 @@ EP
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 141 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4495,7 +4366,6 @@ EP
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4526,7 +4396,6 @@ EP
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 143 -->
 
 <!-- tableau id=p143-t237 pages=143 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4551,7 +4420,6 @@ EP
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### PRÉSENTATION DES DÉPENSES FISCALES2
 
@@ -4588,7 +4456,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 230 Vie de l’élève 145 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4618,7 +4485,6 @@ Action n°04 (17,05%)
 Action n°05 (20,29%)
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l’élève Programme n° 230 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4643,7 +4509,6 @@ Ce programme est placé sous la responsabilité du directeur général de l’en
 EPLE.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 230 Vie de l’élève 147 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -4658,7 +4523,6 @@ ACTION n° 04 : Action sociale
 ACTION n° 05 : Accueil et service aux élèves
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l’élève Programme n° 230 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4699,7 +4563,6 @@ Le sport scolaire contribue à favoriser :
 - le développement personnel de l’élève, - l’enseignement des valeurs fondamentales (tolérance et esprit sportif, expérience de l’échec et de la victoire, respect de la règle et de l’autre), - l’apprentissage de la responsabilité et de la vie collective : au sein de l’association sportive (AS) de l’établissement, de l’environnement proche et en lien avec les fédérations sportives.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 230 Vie de l’élève 149 -->
 
 Les actions recouvrent cinquante activités sportives, proposées dans le cadre de l’AS -facultative dans les écoles, obligatoire dans les collèges et les lycées - à tous les élèves volontaires, tout au long de l’année, à raison de trois heures par semaine. Ces activités permettent la découverte, l’initiation, la promotion ou encore la compétition. Elles sont fédérées et organisées par les opérateurs suivants : l’Union sportive de l’enseignement du premier degré (USEP), l’Union nationale du sport scolaire (UNSS) du second degré. Ces fédérations reçoivent des subventions annuelles du ministère de l’éducation nationale et du ministère chargé des sports.
 
@@ -4730,7 +4593,6 @@ Le fonds de vie lycéenne créé par le plan d’urgence pour les lycées de 199
 La loi a confié à l’éducation nationale une mission de suivi de la santé des élèves. Il s’agit à la fois de veiller à la santé des élèves (bien-être physique, mental et social), de contribuer à la réussite scolaire et de participer à la politique générale en matière de santé publique. La prise en compte de la santé des élèves concerne l’ensemble de la communauté éducative. Elle s’appuie plus spécifiquement sur la mission de promotion de la santé qu’assurent les médecins et les personnels infirmiers de l’éducation nationale. Ainsi, dans le cadre de  la mise en œuvre de la loi n°2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école, il est prévu que chaque établissement dispose des services d’une infirmière ou d’un infirmier. Pour atteindre cet objectif, un plan de créations d’emplois de personnels infirmiers sur cinq ans est préconisé. A ce titre, les moyens des services infirmiers en faveur des élèves ont été renforcés. Par ailleurs, la mise en œuvre de la loi du 5 mars 2007, relative à la protection de l’enfance, instaure le renforcement de la prévention par la mise en place de bilans médicaux obligatoires (6ème, 9ème,12ème et 15ème années).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l’élève Programme n° 230 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 <!-- tableau id=p150-t191 pages=150 -->
 - **Titre** : Les personnels de santé
@@ -4760,7 +4622,6 @@ L’action relative à la santé scolaire porte particulièrement sur les points
 - documents relatifs à la prévention des conduites addictives notamment destinés à l’accompagnement des établissements scolaires pour la mise en œuvre de l’interdiction de fumer.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 230 Vie de l’élève 151 -->
 
 Partenaires - Direction générale de la santé (contrat cadre du 17 juillet 2003).
 
@@ -4787,7 +4648,6 @@ Il s’agit d’apporter aux élèves handicapés l’aide humaine dont ils ont 
 - dans le premier degré, 19% sont des AVS-Co - dans le second degré, 41% sont des AVS-Co D’autres assistants d’éducation ont pour mission exclusive l’aide individualisée (AVS-I) auprès d’élèves handicapés pour lesquels cette aide a été reconnue nécessaire par la commission des droits et de l’autonomie (décret du 31 décembre 2005) au sein des maisons départementales des personnes handicapées (MDPH). Les AVS-I assurent l’accompagnement individuel des élèves, à temps plein ou à temps partiel selon les besoins, dans une école ou un établissement d’enseignement public ou privé sous contrat. Les AVS-I sont recrutés par l’inspecteur d’académie, directeur des services départementaux de l’éducation nationale qui désigne un coordonnateur départemental chargé de planifier leur emploi du temps en liaison étroite avec les directeurs d’école et chefs d’établissements concernés et d’assurer leur encadrement et leur suivi. L’attribution d’un AVS-I auprès d’un élève peut être envisagée - quelle que soit la nature de son handicap et quel que soit le niveau d’enseignement - dès lors qu’un examen approfondi de la situation fait apparaître le besoin, pour une durée déterminée - d’une aide humaine apportée dans le cadre de la vie scolaire quotidienne, en vue d’optimiser son autonomie dans les apprentissages, de faciliter sa participation aux activités collectives et aux relations interindividuelles et d’assurer son installation dans les conditions optimales de sécurité et de confort. Au cours de l’année scolaire 2006-2007, 28 120 élèves handicapés ont été accompagnés à titre individuel par un AVS-I. En moyenne, 76% d’entre eux sont accompagnés à temps partiel.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l’élève Programme n° 230 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 <!-- tableau id=p152-t189 pages=152 -->
 - **Titre** : Proportion d’élèves handicapés accompagnés en 2006-2007
@@ -4819,7 +4679,6 @@ Tous les membres de l’équipe éducative assurent l’accueil des élèves et 
 Le service social de l’éducation nationale participe au développement de la prévention précoce souhaitée par le législateur dans la nouvelle loi de protection de l’enfance du 5 mars 2007. Par son travail de proximité auprès des élèves et dans les équipes éducatives, il est fortement impliqué dans l’évaluation des situations des enfants à protéger ou à signaler. A l’inspection académique, il est principalement le référent protection de l’enfance auprès des partenaires internes et externes. Son action s’inscrit dans un partenariat multiple et dans un contexte législatif et réglementaire en constante évolution.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 230 Vie de l’élève 153 -->
 
 ### Bourses
 
@@ -4854,7 +4713,6 @@ Les fonds sociaux attribués aux collèges et lycées sont destinés à faire fa
 - Partenaires - Collectivités territoriales (service de l’aide sociale à l’enfance…) - Caisse d’allocations familiales (CAF) - Institutions judiciaires - REAAP (Réseau d’écoute, d’appui et d’accompagnement des parents)
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l’élève Programme n° 230 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - Acteurs - EPLE - MDPH (Maison départementale des personnes handicapées)
 
@@ -4879,7 +4737,6 @@ La politique de l’internat scolaire public a été relancée en juillet 2000 e
 - Décret n°2001-1137 du 28 novembre 2001 instituant une prime à l’internat.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 155 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4909,7 +4766,6 @@ Précisions méthodologiques :
 - Champ : Enseignement public, France métropolitaine - Mode de calcul : L’indicateur retenu ici est la « proportion d’élèves absents plus de 4 demi-journées non régularisées au mois de janvier ». Il propose une appréciation de l’ampleur du phénomène et de son évolution en ce mois de l’année qui ne connaît pas de vacances et qui est représentatif de la majorité des mois de l’année scolaire. a : L’indicateur n’est disponible que pour le 2nd degré (Enquête mensuelle auprès d’un échantillon national représentatif des établissements publics du 2nd degré). Il est constitué de sous - indicateurs (disponibles seulement pour le 2nd degré) calculés comme suit : b : Moyenne pondérée du nombre d’élèves absents plus de quatre demi-journées non régularisées au cours du mois de janvier dans les collèges de l’échantillon ayant répondu à l’enquête, rapportée aux effectifs de ces collèges issus de « SCOLARITE » (x 100). c : idem pour les LEGT d : idem pour les LP. Il s'agit de moyennes dont le niveau et l'évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par l'absentéisme. Pour le second degré, ces sous indicateurs pourront être construits à partir de données exhaustives - incluant les DOM - (et éventuellement améliorées) après mise en place de « SCONet », et de logiciels de suivi des absences associés à « SCONet » dans l'ensemble des établissements publics du second degré. (*) Le sous indicateur relatif au premier degré le sera en fonction de l’avancement de la mise en place du système d’information du 1er degré (en cours de construction).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.2 : Proportion d’actes de violence grave signalés
 
@@ -4933,7 +4789,6 @@ Dans ce domaine également l’école n’est pas seule à agir mais elle est la
 - prévenir les comportements à risques : Diverses actions concourent à cette prévention, les CESC des lycées et collèges, notamment, définissent la politique de chaque établissement dans ce cadre, en lien avec les différents partenaires.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 157 -->
 
 ### INDICATEUR 2.1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
@@ -4972,7 +4827,6 @@ Précisions méthodologiques :
 - Mode de calcul :
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Les informations actuelles, recueillies par enquête auprès des seuls personnels de santé, sont trop parcellaires pour permettre d'en extraire un indicateur. Cet indicateur est donc à construire à partir du système d'information du 2nd degré en cours de rénovation : "SCONET", évolution de "SCOLARITE" permettra en effet à terme d'enregistrer pour chaque élève des informations sur les formations suivies et les certifications obtenues. L’attestation de formation aux premiers secours a été prévue par un décret de janvier 2006 entré en application à la rentrée 2006. Les informations seront disponibles pour le rapport annuel de performances 2007.
 
@@ -5024,7 +4878,6 @@ Précisions méthodologiques :
 - l’USEP (Union Sportive de l'Enseignement du Premier degré) pour les écoles dans lesquelles la création d’association sportive d’établissement n’est pas obligatoire mais recommandée et favorisée.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 159 -->
 
 ### OBJECTIF n° 4 : Contribuer à l’amélioration de la qualité de vie des élèves à besoins éducatifs particuliers
 
@@ -5077,14 +4930,12 @@ Précisions méthodologiques :
 - le premier est établi à partir du système de gestion des emplois d’assistance sociale
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 - numérateur = ETPT de personnels d’assistance sociale exerçant en établissements en EP x 100 - dénominateur = potentiel d’assistance sociale en ETPT - le second à partir des données disponibles à la DEPP :
 
 - numérateur = effectifs des élèves des établissements en EP x 100 - dénominateur = effectifs totaux des EPLE Ce sous indicateur ne peut être calculé de façon satisfaisante, mais il devrait être ajusté à partir de l’affinement de la description des charges de travail et des lieux d’exercice des personnels concernés, dans le cadre de la mise en œuvre d’un système d’information sur les ressources humaines.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 161 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5127,7 +4978,6 @@ Mesure prévue, à la rentrée 2008, au titre de la mise en œuvre de la loi d�
 - Création de 300 emplois d’infirmières (soit +100 ETPT) conformément à l’objectif fixé par la loi d’orientation et de programme pour l’avenir de l’école. Celle-ci prévoit que chaque établissement du second degré devra bénéficier d’ici 2010 des services d’une infirmière identifiée qui participera à l’éducation des élèves en matière de santé, de nutrition et proposera un programme d’actions en matière de comportements à risques pour la santé. L’objectif nécessite la création de 1 500 emplois sur 5 ans soit 300 emplois par an. Ces emplois seront créés grâce à une meilleure mobilisation des emplois de surveillance qui permettra la suppression de 300 emplois de MISE à la rentrée 2008 (soit -100 ETPT) L’impact sur la masse salariale de ces mesures d’emplois est de + 0,2 M€ hors CAS pensions (CAS : + 1,08 M€).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Extension en année pleine des mesures intervenues à la rentrée 2007 : Pour la catégorie « Personnels d’accompagnement et de suivi des élèves et étudiants », l’extension en année pleine des mesures 2007 représente - 3 260 ETPT (pour l’essentiel, transformation de maîtres d’internat et surveillants d’externat en assistants d’éducation). Décentralisation : Transfert de - 26 700 emplois au 1er janvier 2008 (- 26 700 ETPT), au titre de la décentralisation pour un montant de - 834,73 M€ CAS compris (CAS : 254,41 M€):
 
@@ -5146,7 +4996,6 @@ Ce programme regroupe les rémunérations des personnels titulaires, stagiaires,
 - personnels d’éducation (CPE) - maîtres d’internat et surveillants d’externat - auxiliaires vie scolaire chargés de l’accompagnement individuel des élèves handicapés - personnels de santé (médecins et infirmières) - assistants et assistantes sociales - personnels techniques, ouvriers et de service des EPLE
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 163 -->
 
 Parmi ces personnels, 20% environ appartiennent à la catégorie A, 14% environ à la catégorie B et 66% environ à la catégorie C (situation 2007 avant mesures de décentralisation).
 
@@ -5185,7 +5034,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur de point fonction publique de 54,4113 €, ce qui conduit à inscrire un montant de crédits supplémentaires de 1,44 M€ hors CAS pensions (CAS pensions : 0,56 M€). L’hypothèse retenue dans le cadre de l’élaboration du PLF 2008 est celle d’un GVT solde à zéro, le GVT positif étant compensé par l’effet des entrées et des sorties.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 60 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 6 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5% dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 499,25 M€, dont 496,5 M€ au titre des personnels civils (taux de 55,71%) et 2,7 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
@@ -5212,7 +5060,6 @@ Les principales indemnités sont les suivantes :
 Cette dotation est constituée afin de permettre la mise en place en 2008 de 1 050 000 heures supplémentaires effectives dans le cadre du dispositif d’accompagnement éducatif hors temps scolaire. . Vacations : 11 M€ . Formation des personnels: 1,6 M€ au titre de la rémunération des intervenants.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 165 -->
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
@@ -5235,7 +5082,6 @@ Cette dotation est constituée afin de permettre la mise en place en 2008 de 1 0
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p166-t173 pages=166 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5258,7 +5104,6 @@ Cette dotation est constituée afin de permettre la mise en place en 2008 de 1 0
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 167 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5297,7 +5142,6 @@ L’Etat finance la couverture des accidents de travail des élèves à travers 
 Des subventions sont attribuées à Mayotte et à la Polynésie française au titre du remboursement de la rémunération des maîtres d’internat et des surveillants d’externat qui sont des agents des collectivités d’outre-mer. S’agissant de Mayotte, l’article 65 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte prévoit que l’Etat doit rembourser à la collectivité les dépenses correspondant aux personnels qu’elle met à disposition dans les services qui relèvent de la compétence de l’Etat. Ce remboursement fait l’objet de conventions annuelles entre l’Etat et la collectivité départementale de Mayotte.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Sur le hors titre 2 du programme « Vie de l’élève », l’Etat rembourse ainsi en 2007 à Mayotte le coût de la rémunération de 101 agents territoriaux de surveillance. La loi de programme pour l’outre-mer n°2003-660 du 21 juillet 2003 prévoit par ailleurs l’intégration, d’ici 2010, de ces personnels dans la fonction publique d’Etat. Un phasage sur 3 ans des créations d’emplois nécessaires à ces intégrations est prévu, dans les conditions suivantes :
 
@@ -5333,7 +5177,6 @@ Les missions d’assistance éducative sont assurées, à ce jour, par plusieurs
 Créés par la loi 2003-400 du 30 avril 2003, les assistants d’éducation, recrutés prioritairement parmi les étudiants, exercent des missions de surveillance et d’encadrement des élèves. Ils exercent pour les deux tiers d’entre eux leurs fonctions à mi-temps et sont recrutés par des contrats d’une durée maximale de trois ans, renouvelables dans la limite d’une période d’engagement totale de six ans. Ils doivent être titulaires du baccalauréat ou d’un titre ou diplôme de niveau IV. Ils sont affectés pour 8% dans les écoles et pour 92% dans les établissements de l’enseignement secondaire. Depuis la mise en place de ce dispositif, les assistants d’éducation prennent progressivement le relais des maîtres d’internat et surveillants d’externat (MI-SE). Ils peuvent exercer leurs fonctions dans un ou plusieurs EPLE ou dans une ou plusieurs écoles.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 169 -->
 
 Depuis la rentrée scolaire 2005, les fonctions assurées par les assistants d’éducation ont été élargies au soutien et à l’accompagnement pédagogique des élèves. Les « assistants pédagogiques » sont recrutés à mi-temps et sont nécessairement titulaires d’un diplôme de niveau bac +2. On dénombre, en mai 2007, 2 820 assistants pédagogiques exerçant à mi-temps. La dotation prévue en 2008 pour ce dispositif tient compte de la revalorisation salariale intervenue au 1er juillet 2007 qui porte la rémunération moyenne annuelle d’un assistant d’éducation à temps plein à 22 960 € (charges sociales incluses). Elle permet de rémunérer l’équivalent de 47 000 assistants d’éducation, en tenant compte des indemnités journalières de sécurité sociale directement perçues par les EPLE et d’un turn-over de l’ordre de 4%.
 
@@ -5344,7 +5187,6 @@ Depuis la rentrée scolaire 2005, les fonctions assurées par les assistants d�
 - l’aide aux devoirs et aux leçons, - la pratique sportive, - la pratique artistique et culturelle. Sa mise en œuvre sera assurée soit par des enseignants qui percevront, à ce titre, des heures supplémentaires effectives (43 M€ inscrits sur le titre 2 des programmes vie de l’élève et enseignement privé des premier et second degrés), soit par des assistants pédagogiques, soit par des associations intervenant, notamment, dans le domaine du sport et dans le domaine artistique et culturel, qui bénéficieront de subventions.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Il est ainsi prévu de recruter, à compter de janvier 2008, 1 000 ETP d’assistants pédagogiques (coût en année pleine estimé à 23 M€) et 5 000 ETP d’assistants pédagogiques supplémentaires au cours du 1er trimestre de l’année scolaire 2008-2009 (coût en tiers d’année estimé à 39 M€). Le montant des subventions qui seront versées à des associations est estimé à 15 M€. 20 M€ du Centre national pour le développement du sport (CNDS) seront affectés au développement des activités et équipements sportifs des élèves en temps périscolaire, en particulier au bénéfice de l’accueil des collégiens de 16h à 18h.
 
@@ -5353,7 +5195,6 @@ Il est ainsi prévu de recruter, à compter de janvier 2008, 1 000 ETP d’assis
 - Autres subventions versées aux EPLE au titre de la vie collégienne et lycéenne : 15,75 M€ Dispositif Ecole ouverte : Lancée en 1991, en partenariat avec le ministère chargé des affaires sociales et le Fonds d’Action Sociale pour les travailleurs immigrés et leurs familles (FAS), l’opération Ecole ouverte permet d’accueillir les élèves dans les collèges et les lycées pendant les vacances scolaires ainsi que les mercredis et samedis de l’année scolaire. Il est proposé aux élèves des activités éducatives, scolaires, culturelles, sportives et de loisirs. Le coût théorique d’une semaine Ecole ouverte est de 6 100 € (dont 60% au titre des rémunérations et 40% au titre du fonctionnement). Dans le cadre du partenariat avec le ministère en charge des affaires sociales, le ministère de l’éducation nationale doit financer 67% de la dépense correspondante. En 2006, les moyens consacrés au dispositif Ecole ouverte par l’ensemble des partenaires se sont élevés à 15,2 M€, dont près de 10 M€ ont été pris en charge par le ministère de l’éducation nationale. 693 établissements ont proposé 3 178 semaines Ecole ouverte pour 126 000 élèves accueillis. Le coût global par élève est de 121 €, 80 € étant pris en charge par le programme « Vie de l’élève ». La moitié des collèges « Ambition réussite » étaient engagés dans cette opération à la rentrée 2006. Il est prévu d’augmenter, en 2008, la proportion de ces établissements qui bénéficieront de ce dispositif. Comité d’éducation à la santé et à la citoyenneté et fonds de vie lycéenne : Créés par la circulaire n°98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par le chef d’établissement et associant notamment la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. 80,2% des établissements, soit 6 040 sur 7 531 disposaient d’un CESC durant l’année scolaire 2006-2007. Par ailleurs, un fonds de vie lycéenne (FVL) est créé dans chaque lycée pour soutenir les initiatives des élèves dans l’animation de leur établissement. Les crédits consacrés aux CESC et aux FVL permettent notamment de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement. Au total, une enveloppe de 15,75 M€ est prévue pour l’ensemble de ces dispositifs. En 2008, ces dispositifs se complèteront avec celui de l’accompagnement éducatif.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 171 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -5401,7 +5242,6 @@ Frais de déplacement : 2,6 M€ (personnels itinérants de santé scolaire : m�
 Le code de l’éducation (article L541-1) fait obligation à l’institution scolaire d’assurer une visite médicale à tous les enfants et de donner les suites nécessaires à ces visites, notamment en prenant les mesures appropriées pour que les familles soient aussitôt informées des constatations médicales. Lorsque les collectivités prennent en charge cette mission, l’Etat leur verse une subvention. En 2008, il est prévu de verser une subvention aux collectivités locales dites à « régime autonome » ou « semi-autonome » qui continuent de prendre en charge les prestations de santé scolaire, pour un montant de 7,65 M€ (Amiens, Grenoble, Lille, Lyon, Nantes, Nice, Paris et Strasbourg), soit + 0,2 M€ par rapport à 2007.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Il est également prévu de verser à la Nouvelle-Calédonie 0,25M€ au titre du remboursement des prestations de santé scolaire dispensées dans le premier degré par les provinces de Nouvelle-Calédonie pour le compte de l’Etat. L’article 21 III de la loi organique n°99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie prévoit en effet le transfert transitoire à l’Etat de la prise en charge de la santé scolaire du premier degré. ACTION n° 03 : Accompagnement des élèves handicapés
 
@@ -5427,7 +5267,6 @@ On dénombre 155 400 élèves handicapés scolarisés en milieu scolaire ordinai
 Le MEN finance des matériels pédagogiques adaptés répondant aux besoins particuliers d’enfants déficients sensoriels ou moteurs pour faciliter leur intégration en milieu ordinaire. Ce financement permet, d’une part, d’équiper en matériel collectif les écoles et les établissements scolaires publics accueillant des élèves handicapés et, d’autre part, d’attribuer, si nécessaire, des matériels pédagogiques adaptés aux élèves effectuant leur scolarité dans un établissement scolaire public ou privé sous contrat. La mise à disposition de ces matériels est réalisée dans le cadre d’une convention de prêt. Sur l’année scolaire 2005-2006, dans l’enseignement public, 15 187 élèves ont bénéficié d’un équipement adapté, dont 3 200 nouveaux équipés par rapport à l’année précédente. La dotation prévue pour ce dispositif en 2008 s’élève à 13 M€ et permettra d’équiper 4 160 élèves supplémentaires pour une dépense moyenne de 3 125 euros par élève nouvellement équipé.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 173 -->
 
 ### L’accompagnement spécialisé des élèves handicapés scolarisés en STS et en CPGE (0,3 M€)
 
@@ -5452,7 +5291,6 @@ Cf. coûts synthétiques transversaux.
 Des assistants d’éducation - auxiliaires de vie scolaire sont placés auprès des élèves handicapés. Ils exercent des missions d’accueil et d’accompagnement nécessaires à l’intégration scolaire des enfants ou adolescents présentant un handicap. Ils peuvent exercer leurs fonctions dans un ou plusieurs établissements ou dans une ou plusieurs écoles. Les moyens qu’il est prévu de mettre à la disposition des EPLE pour la rémunération des assistants d’éducation auxiliaires de vie scolaire-collectifs (AVSCO) s’élèvent en 2008 à 38 M€. Cette enveloppe correspond à la rémunération de 1 666 AVSCO en année pleine, et au recrutement, à la rentrée 2008, de 166 AVSCO supplémentaires.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Elle permet de financer l’extension en année pleine de la mesure de création de 166 AVSCO intervenue à la rentrée 2007 (2,5 M€), de couvrir les revalorisations salariales résultant de l’augmentation de la valeur du point et de l’indice plancher de la fonction publique (1,2 M€) et de créer, à la rentrée 2008, conformément aux engagements pris dans le cadre de la loi d’orientation sur l’école, au titre de l’ouverture de nouvelles unités pédagogiques d’intégration (UPI), 166 AVSCO (1,3 M€). ACTION n° 04 : Action sociale
 
@@ -5492,7 +5330,6 @@ Le code de l’éducation (articles L 531-1 et L531-4) prévoit l’attribution 
 - Bourses de lycée : attribuées en fonction des ressources et des charges des familles, les bourses nationales de lycée sont une aide destinée aux familles les plus défavorisées pour leur permettre d’assurer les frais de scolarité de leurs enfants (décrets n°59-38 et 59-39 du 2 janvier 1959). Elles concernent les élèves scolarisés en lycée et en établissement régional d’enseignement adapté. En complément des bourses de lycée, des primes sont attribuées aux boursiers en fonction des enseignements choisis : prime d’entrée en classe de seconde, première et terminale, prime d’équipement, prime à la qualification.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 175 -->
 
 - Bourses au mérite : attribuées de droit à tous les boursiers ayant obtenu une mention bien ou très bien au diplôme national du brevet, les bourses au mérite peuvent également être attribuées à certains boursiers qui se sont distingués en classe de 3ème par leur effort dans le travail scolaire.
 
@@ -5521,7 +5358,6 @@ Le code de l’éducation (articles L 531-1 et L531-4) prévoit l’attribution 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### Fonds sociaux : 40 M€
 
@@ -5553,7 +5389,6 @@ Parallèlement aux aides attribuées sur critères définis nationalement, des e
 Sur la base des mêmes fondements juridiques que ceux développés à l’action 1 du programme, l’Etat rembourse à la collectivité de Mayotte les dépenses correspondant à la rémunération des personnels techniques territoriaux qu’elle met à disposition dans les services qui relèvent de la compétence de l’Etat. En 2007, ce remboursement concerne 129 agents techniques territoriaux.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 177 -->
 
 La loi de programme pour l’outre-mer n°2003-660 du 21 juillet 2003 prévoit par ailleurs l’intégration de ces personnels dans la fonction publique d’Etat en 2010 au plus tard. Un phasage sur 3 ans des créations d’emplois nécessaires à ces intégrations est en conséquence proposé, dans les conditions suivantes :
 
@@ -5584,7 +5419,6 @@ Les établissements du premier et du second degrés qui restent à la charge de 
 - les établissements du second degré de Saint Pierre et Miquelon, Mayotte, Nouvelle Calédonie et Wallis et Futuna. Les prévisions d’effectifs d’élèves à la rentrée scolaire 2008 sont de 46 000 élèves dans ces établissements qui sont, pour la plupart, implantés dans les collectivités d’outre mer. Cette évolution a donné lieu à l’ouverture de 7 établissements de 2004 à 2008, pour une progression des effectifs de 34% sur la même période. L’Etat finance les frais de fonctionnement de ces établissements sur le programme « Vie de l’élève ». Compte tenu de l’augmentation du nombre d’élèves, l’inscription de 6,9 M€, soit 1,9 M€ de plus que le montant inscrit dans le PAP pour 2007, est prévue pour 2008 (soit une dotation par élève de 150 €).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5651,7 +5485,6 @@ L’ÉDUCATION NATIONALE
 L’ÉDUCATION NATIONALE
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 179 -->
 
 <!-- tableau id=p179-t168 pages=179 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5685,7 +5518,6 @@ Ce programme se singularise dans la mesure où aucun de ses crédits n’est ven
 Les montants après ventilation interne et externe des actions du programme « Vie de l’élève » enregistrent les mêmes évolutions que les crédits demandés au PLF, abondés des fonds de concours. A cet égard, l’évolution de l’action « Accueil et services aux élèves » est liée aux mesures de décentralisation.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés Programme n° 139 181 -->
 
 ### PROGRAMME 139
 
@@ -5703,7 +5535,6 @@ Les montants après ventilation interne et externe des actions du programme « V
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5716,7 +5547,6 @@ Les montants après ventilation interne et externe des actions du programme « V
 Les dispositions normatives qui régissent les rapports entre l’État et les établissements privés d’enseignement précisent que « dans les classes sous contrat, l’enseignement est dispensé selon les règles et programmes de l’enseignement public » et que « l’orientation scolaire et professionnelle des élèves […] est assurée suivant des principes compatibles avec les objectifs retenus pour l’enseignement public ». Aussi, le projet annuel de performances du programme enseignement privé du premier et du second degrés s’inscrit dans le cadre de la mise en œuvre de la loi d’orientation et de programme pour l’avenir de l’école du 23 avril 2005 qui, en particulier, donne mission au système éducatif de garantir à tous les élèves l’acquisition d’un socle commun des connaissances et compétences indispensables à chacun pour développer ses talents et atteindre ses objectifs personnels et professionnels. Dans le premier degré le rôle de l’enseignement scolaire dans la construction de ce socle commun est déterminant. L’enjeu majeur de l’école est la maîtrise de la lecture et des apprentissages fondamentaux par tous les élèves. La mise en place, dès l’année scolaire 2007-2008, de procédures d’évaluation des acquis des élèves au terme du cycle des apprentissages fondamentaux (classe de CE1) et du cycle des approfondissements (classe de CM2) permettra, à cet égard, de disposer d’une réelle capacité d’évaluation et de pilotage de la performance du système éducatif. Le système d’information du premier degré fournira les premières indications sur ces évaluations à la fin de l’année scolaire 2007-2008. C’est pourquoi le choix a été fait d’introduire dans l’objectif n°1 du programme « Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire » des indicateurs traduisant ces évaluations, même si les données qui seront obtenues à la fin de l’année scolaire 2006-2007 ne répondront pas nécessairement aux exigences statistiques. Trois compétences seront évaluées en CE1 : la maîtrise de la langue française, le calcul et les compétences sociales et civiques (éducation civique, à la responsabilité…). En CM2, c’est l’ensemble des composantes du socle commun de connaissances et de compétences qui donnera lieu à évaluation. Le suivi plus individualisé des élèves en difficulté est indispensable : les programmes personnalisés de réussite éducative doivent faciliter l’acquisition des savoirs fondamentaux. Compte tenu de sa faible efficacité, le redoublement à l’école élémentaire devra être réduit au profit de l’accompagnement individuel. L’effort des établissements d’enseignement privé du premier degré pour l’accueil des élèves handicapés en milieu ordinaire devra être poursuivi. Dans le second degré, la loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école a donné mission au système éducatif de garantir à tous les élèves l’acquisition du socle commun de compétences et de connaissances au terme de la scolarité obligatoire. La loi a fixé, par ailleurs, plusieurs objectifs : garantir que 100 % des élèves auront acquis au terme de leur formation scolaire un diplôme ou une qualification reconnue, assurer que 80 % d'une classe d'âge accèdera au niveau du baccalauréat et conduire 50% de l'ensemble d'une classe d'âge à un diplôme de l'enseignement supérieur. Toutes les composantes du système éducatif doivent donc concourir à la réalisation de ces objectifs. En conséquence, s’appuyant sur les acquis du premier degré, l’enseignement du second degré a au moins un double défi à relever : la mise en œuvre du socle commun de connaissances et de compétences qui doit être acquis par tous au terme de la scolarité obligatoire et la préparation des jeunes à leur future insertion sociale et professionnelle via les différentes voies de formation offertes par l'enseignement scolaire puis l'enseignement supérieur.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 183 -->
 
 La révision pluriannuelle de certains programmes d’enseignement du collège (langues vivantes et pôle scientifique) en liaison avec le socle commun de connaissances et de compétences est entrée en vigueur à la rentrée 2007. S’agissant des autres disciplines, une profonde révision est actuellement en cours. Par conséquent, la validation du socle commun de connaissances et de compétences des élèves ne pourra intervenir au plus tôt qu’à la fin de l’année scolaire 2008-2009. Pour autant, la description des indicateurs rendant compte de cette évaluation doit figurer dans le projet annuel de performances pour 2008 en cohérence avec la politique ministérielle. Quatre compétences sont d’ailleurs isolées : la maîtrise de la langue française, la pratique d’une langue vivante étrangère, les mathématiques et la culture scientifique et l’utilisation des nouvelles technologies. Au collège, l’accent mis sur les savoirs fondamentaux implique le dépistage précoce des élèves en difficulté scolaire ; la mise en place progressive du système d’information « Base élèves » dans le 1er degré et son interfaçage avec celui du 2nd degré permettra à terme de disposer d’une visibilité des difficultés scolaires d’un élève dès son entrée en 6ème et donc de mettre en place les actions d’accompagnement nécessaires, notamment par la voie des programmes personnalisés de réussite éducative et la mise en place progressive d’études dirigées. D’ores et déjà une dizaine de collèges ont été classés «ambition-réussite», bénéficiant ainsi de moyens spécifiques pour le soutien et l’accompagnement des élèves en difficulté. D’une manière plus générale, les projets d’installation des établissements privés dans les quartiers en difficulté seront, dans le respect des équilibres nationaux, encouragés et soutenus. De la même manière, une utilisation plus sélective du redoublement, encore trop important dans le premier cycle du second degré de l’enseignement privé, au profit de dispositifs d’accompagnement individualisés constituera indubitablement un facteur de réussite scolaire. Enfin, l’accroissement de l’effectif des adolescents handicapés scolarisés en milieu ordinaire et l’amélioration de leurs conditions de scolarisation participent également de la politique d’égalité des chances, et des mesures continueront d’être prises pour favoriser cette politique de scolarisation en milieu ordinaire, les établissements privés étant incités à accueillir en plus grand nombre ces élèves. Par ailleurs, les enseignants, dans le cadre d’une politique d’extension de leur pouvoir d’achat, pourront bénéficier d’heures supplémentaires en plus grand nombre. En cohérence avec les enjeux évoqués ci-dessus, le choix des objectifs de performance retenus pour ce programme répond à une triple volonté :
 
@@ -5725,7 +5555,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 -« conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire », - « conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants », - « accroître la réussite des élèves à besoins éducatifs particuliers », - « favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire », - « disposer d’un potentiel d’enseignants qualitativement adapté et promouvoir une répartition harmonieuse des moyens sur le territoire ». Les quatre premiers objectifs sont légitimement centrés sur les élèves, indiquant les compétences diverses que les premiers et second cycles se doivent de leur apporter, selon les niveaux et types d’enseignement dispensés, le troisième objectif s’intéressant plus particulièrement aux élèves les plus vulnérables et le quatrième au devenir des élèves à l’issue de leur formation secondaire. Comme le souligne le rapport d’audit du CIAP publié le 13 février 2007 portant sur le programme 139, il est logique que la détermination de ces quatre objectifs soit commune pour l’enseignement public et privé sous contrat puisque ce dernier concourt au service public de l’enseignement et poursuit les mêmes buts que l’enseignement public. Le cinquième objectif concerne les enseignants, leur accompagnement, leur présence en face des élèves et leur répartition harmonieuse sur le territoire : « conditions » non suffisantes mais nécessaires à la réalisation des objectifs définis pour les élèves. Aussi, afin de faire suite au rapport d’audit précité, qui préconise de mieux faire ressortir la spécificité de la gestion de l’enseignement privé, un nouvel indicateur, qui mesure les disparités par académie en nombre d’enseignants devant élève, est renseigné. Il permet de mesurer la réduction des écarts constatés entre académies qui sont encore trop importants dans l’enseignement privé. Le choix de ces objectifs ne minimise pas l'intérêt des autres dimensions constitutives de la mise en œuvre du programme (décrites dans la partie "Présentation des actions"). Ces cinq objectifs ont été sélectionnés car fondamentaux, permanents et donc "incontournables". Le champ de chaque indicateur est clairement identifié afin de distinguer les indicateurs spécifiques au privé de ceux qui sont communs public + privé. En effet, certains de ces indicateurs ne peuvent parfois couvrir que le champ public + privé. Les outils d’évaluation et les systèmes d’information en vigueur ne permettent pas de disposer de tous les indicateurs retenus. Ainsi, ne sont pas renseignés au PAP 2008 les indicateurs relatifs à l’acquisition des compétences du socle commun (indicateurs 1-1, 1-2, 2-1). Toutefois, les évolutions nécessaires sont d’ores et déjà amorcées pour rendre les informations disponibles le plus rapidement possible. Dans l’attente, des indicateurs provisoires sont renseignés concernant l’acquisition des compétences de base en français et mathématiques (indicateurs 1-3 et 2-2). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 ### OBJECTIF 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
@@ -5736,7 +5565,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 - INDICATEUR 2.1 : Proportion d’élèves maîtrisant en fin de 3ème les compétences du socle commun - compétences 1 à 7 et socle commun - - INDICATEUR 2.2 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques - INDICATEUR 2.3 : Taux d’accès au brevet - INDICATEUR 2.4 : Proportion d’élèves en classes terminales des filières scientifiques et techniques - INDICATEUR 2.5 : Proportion de filles en classes terminales des filières scientifiques et techniques - INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de 2nd cycle de l’enseignement secondaire - INDICATEUR 2.7 : Taux d’accès au baccalauréat - INDICATEUR 2.8 : Taux d’accès à un baccalauréat général ou technologique des élèves entrant en 2nde général ou technologique
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 185 -->
 
 - INDICATEUR 2.9 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées - INDICATEUR 2.10 : Taux d’accès à un Bac Pro des élèves de BEP entrant en 2nde professionnelle (public+privé) - INDICATEUR 2.11 : Taux de redoublement - INDICATEUR 2.12 : Proportion d’élèves apprenant l’allemand
 
@@ -5753,7 +5581,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 - INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années - INDICATEUR 5.2 : Taux de remplacement (des congés maladie ou maternité) - INDICATEUR 5.3 : Taux de prise en charge de l’enseignement des langues vivantes étrangères par les maîtres du 1er degré - INDICATEUR 5.4 : Nombre d’académies bénéficiant d’une dotation en personnels équilibrée - INDICATEUR 5.5 : Proportion d’écoles ayant d’une à trois classes
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5780,7 +5607,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 187 -->
 
 <!-- tableau id=p187-t254 pages=187 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -5803,7 +5629,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5828,7 +5653,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 189 -->
 
 <!-- tableau id=p189-t254 pages=189 -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -5851,7 +5675,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -5876,7 +5699,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 191 -->
 
 <!-- tableau id=p191-t254 pages=191 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -5899,7 +5721,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p192-t237 pages=192 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5921,7 +5742,6 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 193 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5972,7 +5792,6 @@ Action n°11 (2,32%)
 Action n°12 (3,80%)
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -6015,7 +5834,6 @@ Enseignants (2nd degré)
 80
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 195 -->
 
 ### Environnement (partenaires / co-financeurs)
 
@@ -6054,7 +5872,6 @@ ACTION n° 11 : Remplacement
 ACTION n° 12 : Soutien
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -6085,7 +5902,6 @@ Les moyens mobilisés pour cette action, par l’Etat, sont uniquement des moyen
 L’école élémentaire privée sous contrat, qui correspond aux cinq premières années de la scolarisation obligatoire, accueille environ 566 700 élèves de 6 à 11 ans qui ont quasiment tous suivi un cursus à l’école maternelle et des acquis sur lesquels s’appuyer. Les exigences de l’école primaire ont changé de nature depuis qu’elle prépare tous ses élèves à devenir des collégiens ; il faut désormais qu’ils maîtrisent les outils du travail intellectuel qui sera demandé dans le second degré. C’est en particulier ce qui rend impérieuse l’exigence de maîtrise de la langue française. Les compétences-clés en vue de la scolarisation secondaire concernent tous les savoirs et savoir-faire qui constituent les bases et les conditions des acquisitions ultérieures. Il en va ainsi, depuis toujours, des domaines de la langue française (expression et compréhension orales, lecture et production d’écrit) et des mathématiques ; c’est en voie de le devenir pour la première langue vivante étrangère et pour les nouvelles technologies qui constituent, comme le français et les mathématiques, des domaines constitutifs du socle commun exigible en fin de scolarité obligatoire. Ce socle commun comprend par ailleurs des éléments appartenant aux autres disciplines, pour lesquelles les apprentissages de l’école élémentaire ne constituent pas stricto sensu des conditions des apprentissages ultérieurs. Ces acquisitions ont néanmoins une importance reconnue en tant que repères culturels et pour développer la curiosité, la mémoire et des attitudes méthodologiques favorables au travail intellectuel. L’école élémentaire prend en compte les différents rythmes d’acquisition des élèves et propose les aides nécessaires à ceux qui en ont besoin pour surmonter les obstacles propres aux apprentissages. Les aides sont d’abord apportées au sein de la classe par la différenciation pédagogique. En cas de difficultés moyennes ou graves des enseignants supplémentaires, notamment spécialisés, interviennent dans le cadre des programmes personnalisés de réussite éducative. L’attention personnalisée portée à chaque élève permet, le cas échéant, d’organiser les adaptations nécessaires à ses progrès, en relation avec un professionnel spécialisé si la nature et l’ampleur des difficultés requièrent des mesures spécifiques. Politique législative et réglementaire - Code de l’éducation - Loi n°2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école (intégrée dans le Code de l’Education) - Décret 2005-1014 du 24 août 2005 relatif aux dispositifs d’aide et de soutien pour la réussite des élèves à l’école.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 197 -->
 
 - Arrêté du 24 mars 2006 modifiant l’annexe de l’arrêté du 25 janvier 2002 relatif aux programmes d’enseignement de l’école primaire.
 
@@ -6116,7 +5932,6 @@ Evolution des effectifs d’élèves des divisions en élémentaire privé sous 
 L’enseignement au collège s’adresse à tous les enfants sortant de l’école primaire. Il vise à faire acquérir aux élèves un socle commun de connaissances et de compétences et à assurer la nécessaire diversité des parcours pour y parvenir. Il repose sur un équilibre des disciplines intellectuelles, artistiques, manuelles, physiques et sportives, permet de révéler les aptitudes et les goûts des élèves et prépare leur orientation. Deux grands principes structurent cet enseignement : la volonté de faire acquérir à tous au moins le socle commun et la diversification pédagogique nécessaire pour tenir compte des compétences et intérêts des collégiens.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### L’acquisition du socle commun de connaissances et de compétences
 
@@ -6155,7 +5970,6 @@ Les moyens mobilisés pour cette action, par l’Etat, sont uniquement constitu�
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 199 -->
 
 <!-- tableau id=p199-t132 pages=199 -->
 - **Titre** : Le premier cycle privé sous contrat en 2006-2007 (FM + DOM) - effectifs d’élèves des divisions sous contrat des établissements privés
@@ -6203,7 +6017,6 @@ L’enseignement général et technologique en lycées est sanctionné par le di
 Les moyens mobilisés pour cette action, par l’Etat, sont uniquement constitués des moyens d’enseignement (32 268 personnes physiques), donnant lieu à une dépense de rémunération. Les subventions versées aux lycées d’enseignement général et technologique au titre du forfait d’externat, à partir du titre 6, sont comptabilisées à l’action 9 « fonctionnement des établissements ».
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### L’évolution des effectifs
 
@@ -6253,7 +6066,6 @@ L’enseignement professionnel vise à faire acquérir à des jeunes lycéens un
 Les moyens mobilisés pour cette action, par l’Etat, sont uniquement constitués des moyens d’enseignement (15 560 personnes physiques), donnant lieu à une dépense de rémunération. Les subventions versées aux établissements dispensant un enseignement professionnel au titre du forfait d’externat, à partir du titre 6, sont comptabilisées à l’action 9 « fonctionnement des établissements ». L’évolution des effectifs
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 201 -->
 
 <!-- tableau id=p201-t204 pages=201 -->
 - **Titre** : Evolution des effectifs d’élèves des établissements d’enseignement professionnel sous statut scolaire privés sous contrat, FM+DOM, en milliers
@@ -6301,7 +6113,6 @@ Les moyens mobilisés pour cette action, par l’Etat, sont uniquement constitu�
 Les enseignements post-baccalauréat assurés dans les lycées sont organisés dans les sections de techniciens supérieurs et dans les classes préparatoires aux grandes écoles. L’accès à ces filières est de nature sélective et l’admission se fait sur dossier.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Les sections de techniciens supérieurs (STS) sont implantées dans les lycées. Ces classes préparent après le baccalauréat au brevet de technicien supérieur (BTS). Le BTS est un diplôme national de l’enseignement supérieur de niveau III qui atteste d’une qualification professionnelle et sanctionnent un niveau d’études à bac + 2. Le BTS est conçu dans un objectif d’insertion professionnelle. Il permet à ses titulaires d’assumer des tâches d’encadrement et confère le titre de technicien supérieur breveté. Les classes préparatoires aux grandes écoles (CPGE) ont pour fonction d’accroître le niveau des connaissances des bacheliers dans différents champs disciplinaires de manière à les rendre aptes à suivre une formation en grande école dans les filières littéraires, économiques et commerciales et scientifiques. Chaque filière est subdivisée en voies. Les éléments caractéristiques des activités consistent en l’application d’un programme national d’études propre à chaque voie de préparation, fixé par arrêté, après élaboration en co-partenariat avec les grandes écoles. Il est suffisamment détaillé pour ne pas prêter à interprétation. Ces connaissances sont évaluées par les concours qu’organisent les grandes écoles. Aux activités traditionnelles d’enseignement s’ajoutent, dans la filière scientifique, les travaux d’initiative personnelle encadrée dont l’objectif est de permettre à l’étudiant de développer des qualités et capacités d’ouverture d’esprit, d’initiative personnelle, d’esprit critique, d’aptitude à l’imagination expérimentale et à la collecte d’information pour l’analyser et la communiquer. Politique législative et réglementaire - Code de l’éducation. STS :
 
@@ -6335,7 +6146,6 @@ Les moyens mobilisés pour cette action, par l’Etat, sont uniquement constitu�
 [^1]: 1 Section préparant aux BTS en 1an, BTS en 2 ans, BTS et DTS en 3 ans et DCESF, DMA et classes de mise à niveau. 2 DPECF, DECF, DNTS, DSAA, DESCF, préparations diverses post-bac, formations complémentaires post BTS. Source : MEN-DEPP
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 203 -->
 
 ### ACTION n° 07 Dispositifs spécifiques de scolarisation
 
@@ -6356,7 +6166,6 @@ Les sections d’enseignement général et professionnel adapté (SEGPA), au nom
 L’objectif est de conduire le plus rapidement possible chaque élève à un usage de la langue française compatible avec les exigences des apprentissages qu’il doit faire en milieu scolaire compte tenu de son âge. Les modalités prévues de scolarisation consistent à offrir à la fois un enseignement intensif du français et une approche immersive du « français scolaire ». Ceci justifie la double inscription, dans une classe particulière à effectif limité (classe d’initiation pour le premier degré, classe d’accueil pour le second degré) et dans une classe ordinaire. Le but est de réaliser leur intégration à temps complet dans une classe ordinaire le plus vite possible. Politique législative et réglementaire - Code de l’éducation - Loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### Les moyens mobilisés
 
@@ -6387,7 +6196,6 @@ Cette action regroupe les crédits destinés :
 - au fonctionnement des établissements privés sous contrat (forfait d’externat, crédits pédagogiques, Polynésie), - à couvrir la rémunération des contrats aidés recrutés dans les écoles ou établissements du second degré sous contrat, - au fonctionnement des écoles privées sous convention de Wallis et Futuna, - à des écoles techniques hors contrat.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 205 -->
 
 ### Forfait d’externat
 
@@ -6404,7 +6212,6 @@ En application du décret n° 60-389 du 22 avril 1960 modifié relatif au contra
 Pour la Polynésie française, conformément à loi organique n° 2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie française et à la convention n° HC 56-07 du 4 avril 2007, une contribution forfaitaire de fonctionnement est versée au territoire. Celle-ci intègre les dépenses pédagogiques, la part matériel du forfait d’externat, les crédits attribués pour la formation des personnels enseignants des établissements d’enseignement privés sous contrat. Pour Wallis et Futuna, la convention du 16 octobre 2006 portant concession de l’enseignement primaire à la Mission catholique définit les conditions dans lesquelles s’effectue la prise en charge par l’Etat des dépenses de personnels et de fonctionnement administratif afférentes aux écoles préélémentaires et élémentaires et aux internats qui y sont rattachés. S’agissant de la Nouvelle Calédonie, le contrat de développement Etat - Province Nord 2006-2010, signé le 6 mars 2006, prévoit notamment le financement d’opérations de rénovation et de réhabilitation des infrastructures de l’enseignement privé. Trois écoles techniques hors contrat reconnues par l’Etat reçoivent une subvention du ministère : l’Institut d’éducation motrice et de formation professionnelle de Voreppe, l’Institut du travail social de Pau, l’Ecole pratique de la chambre de commerce et d’industrie de Marseille.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### ACTION n° 10 Formation initiale et continue des enseignants
 
@@ -6435,7 +6242,6 @@ Les enseignants des établissements d’enseignement privés sont formés dans l
 La réforme des IUFM, qui est entrée en application le 1er septembre 2007, comporte deux volets. Un premier volet, institutionnel, prévoit l’intégration des IUFM au sein des universités. Le second volet redéfinit les modalités de formation, tant en 1ère qu’en 2nde année d’IUFM. Par rapport au dispositif actuel de formation, les principales modifications portent sur la professionnalisation accrue de la formation avec une augmentation sensible de la durée des stages, et sur le rééquilibrage entre la 1ère année, consacrée essentiellement à la formation disciplinaire, et la
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 139 Enseignement privé du premier et du second degrés 207 -->
 
 2nde année, plus orientée vers la formation pédagogique et en alternance. Enfin, la réforme crée un suivi par l’IUFM des enseignants durant les deux premières années de fonctions. L’Etat doit négocier avec l’enseignement privé une nouvelle convention cadre sur la formation initiale des maîtres qui tire pleinement les conséquences de la réforme des IUFM, et notamment le nouveau cahier des charges de la formation des enseignants. Cette convention ne pourra toutefois être signée et mise en œuvre pour la rentrée 2007. Aussi, à titre transitoire dans l’attente de la signature de la convention cadre,  les aspects pédagogiques de la réforme ont été mis en œuvre dès le 1er septembre 2007, dans le cadre des structures existantes.
 
@@ -6464,7 +6270,6 @@ Cette action est relative aux prestations diverses versées à des enseignants e
 Les conditions de cessation d’activité de certains maîtres contractuels ou agréés des établissements d’enseignement privé sous contrat sont, conformément au principe de parité posé à l’article L. 914-1 du code de l’éducation, identiques à celles des enseignants du public. Aussi un régime temporaire de retraite des maîtres de l’enseignement privé (RETREP) a-t-il été mis en place afin de permettre aux maîtres du privé, qui relèvent pour le risque vieillesse du régime général de sécurité sociale, de bénéficier d’une retraite à taux plein aux mêmes conditions d’âge que leur collègue du public. En 2007, pour satisfaire au principe de parité des conditions de cessation d’activité des maîtres de l’enseignement privé et de leur collègues du public, le RETREP a été modifié pour prendre en compte, suite à la loi de réforme des retraites de 2003, l’introduction de la décote dans le code des pensions civiles et militaires de retraites de l’État ainsi que les nouvelles dispositions relatives à la dispense de condition d’âge pour les parents de trois enfants et celles relatives aux personnes handicapées. L’ouverture du RETREP intervient désormais :
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - dès l’âge de 55 ans pour les instituteurs ou les professeurs des écoles comptant 15 ans de service comme instituteur ;
 
@@ -6485,7 +6290,6 @@ La loi de finances pour 2003 n° 2002-1575 du 30 décembre 2002 (article 132) es
 Le décret n° 78-252 du 8 mars 1978, en son article 2, spécifie que les maîtres contractuels ou agréés à titre définitif des établissements d’enseignement privés sous contrat ont droit à tous les avantages et indemnités attribués par l’Etat aux maîtres titulaires de l’enseignement public de la catégorie correspondante. Par conséquent un droit à l’indemnisation de leurs frais de changement de résidence et de leur frais de déplacement temporaire leur est reconnu dans les conditions et les limites fixées par le décret n° 90-437 du 28 mai 1990, article 19.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 209 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6514,7 +6318,6 @@ Précisions méthodologiques :
 - Source : MEN.DEPP - Mode de calcul : En cours de réalisation. Grâce à l’installation du système d’information du premier degré, il sera possible de comptabiliser le pourcentage d’élèves, en fin de CE2, maîtrisant les compétences du palier 1 du socle commun.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2) - compétences 1 à 7 et socle commun -
 
@@ -6567,7 +6370,6 @@ Précisions méthodologiques :
 Précisions méthodologiques :
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 211 -->
 
 - Source : MEN-DEPP - Champ : public et privé sous contrat, France métropolitaine + DOM Cet indicateur apprécie globalement la " fluidité " des parcours scolaire en élémentaire. ». Il est construit à partir du flux d’élèves venant d’une école PRIVEE entrant en 6ème dans les établissements publics et privés, dont l’âge est supérieur à l’âge " normal " : Total : entrants en 6ème, venant du PRIVE et ayant au moins un an de retard / entrants en 6è et venant du PRIVE a. entrants en 6ème, venant du PRIVE et ayant un an de retard / entrants en 6è venant du PRIVE b. entrants en 6ème, venant du PRIVE et ayant deux ans de retard ou plus / entrants en 6è venant du PRIVE
 
@@ -6614,7 +6416,6 @@ C’est l’un des objectifs majeurs de l’ensemble du programme puisqu’il tr
 - limiter les sorties sans qualification en augmentant la proportion d’élèves sortant du système éducatif avec au moins un diplôme de fin de second cycle de l’enseignement secondaire ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 - accroître la proportion d’élèves en filières scientifiques et techniques en encourageant l’équilibre filles-garçons ;
 
@@ -6642,7 +6443,6 @@ C’est l’un des objectifs majeurs de l’ensemble du programme puisqu’il tr
 Précisions méthodologiques - Source : MEN - DEPP - Mode de calcul : En cours de réalisation. Grâce à l’installation du système d’information du second degré, il sera possible de comptabiliser le pourcentage d’élèves, en fin de 3ème, maîtrisant les compétences du socle commun.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 213 -->
 
 ### INDICATEUR 2.2 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
@@ -6698,7 +6498,6 @@ Précisions méthodologiques :
 - Champ : privé sous contrat, France métro + DOM.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Il s’agit du rapport entre le nombre d’élèves inscrits dans les classes terminales des filières scientifiques et techniques de la voie générale (série S) et de la voie technologique (séries STI et STL) et les effectifs des classes de terminales générales et technologiques. Cet indicateur ne donne pas une image tout à fait exacte des choix d'orientation des élèves à cause de la perturbation liée aux taux de redoublement différents selon les séries.
 
@@ -6759,7 +6558,6 @@ Précisions méthodologiques :
 - Champ : public + privé, France métro + DOM. Il s'agit de la proportion de bacheliers dans une génération fictive de personnes qui auraient, à chaque âge, les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents. C'est un indicateur conjoncturel qui mesure le taux d'accès d'une population fictive. Il ne s'agit pas du taux d'accès pour une véritable génération qui ne peut être calculé que lorsque les jeunes de cette génération ont atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. Portant sur une classe d’âge, ce taux rend compte en fait des résultats de l’ensemble des modes d’accès à ce diplôme (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres…). Cette déclinaison rend compte de la diversité des voies de formation empruntées pour accéder à cette certification ainsi que des évolutions des équilibres entre elles. Exemple d'interprétation pour le taux d’accès au baccalauréat de la session 2006 en France métropolitaine et DOM : L'indicateur vaut : 62,1 %, cela signifie que : si les taux de candidature et de réussite par âge observés à la session 2006 restaient inchangés à l'avenir, 62,1 % de la génération des jeunes âgés de 15 ans en 2006 obtiendraient le baccalauréat.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 215 -->
 
 ### INDICATEUR 2.8 : Taux d’accès à un baccalauréat général ou technologique des élèves entrant en 2nde général ou technologique
 
@@ -6794,7 +6592,6 @@ Précisions méthodologiques :
 - Champ : public + privé, France métro + DOM. Cet indicateur est destiné à vérifier, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Il présente donc la proportion de bacheliers dans une génération fictive de personnes qui auraient à chaque âge les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon le baccalauréat pour tenir compte de parcours scolaires différents. On somme ensuite, pour chaque PCS, le taux d'accès aux bacs généraux, technologiques et professionnels. Les origines sociales sont définies à partir de la nomenclature des PCS (Professions et catégories socioprofessionnelles) de l’INSEE ; la catégorie « Défavorisée » correspond principalement aux ouvriers, retraités ouvriers et employés, chômeurs n'ayant jamais travaillé, personnes sans activité professionnelle et PCS inconnu. Cet indicateur conjoncturel mesure le taux d'accès d'une population fictive. Il ne s'agit pas du taux d'accès pour une véritable génération qui ne peut être calculé que lorsque les jeunes de cette génération ont atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. En l'absence de bases de données par
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 PCS, sont utilisées les données sur les élèves en 6ème sept ans auparavant. Les répartitions par PCS des différentes populations sont donc estimées par la répartition en 6ème. Il existe donc un biais si la structure des professions des parents évolue entre les classes de 6ème et de terminale.
 
@@ -6850,7 +6647,6 @@ Précisions méthodologiques :
 - Source : MEN-DEP - Champ : privé sous contrat, France métro + DOM (collège, lycée, LP, EREA) L'indicateur porte sur l'ensemble des élèves scolarisés dans le second degré, quel que soit l'établissement de scolarisation (collège, lycée, lycée professionnel, EREA). Il rapporte l’ensemble des effectifs d'élèves qui apprennent l'allemand en première, deuxième ou troisième langue vivante, quelle que soit la place qu'occupe l'apprentissage de l'allemand dans leur cursus, à l’effectif total d'élèves scolarisés par type de formation, que les élèves apprennent ou non une langue vivante.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 217 -->
 
 ### OBJECTIF n° 3 : Accroître la réussite scolaire des élèves à besoins éducatifs particuliers
 
@@ -6878,7 +6674,6 @@ Précisions méthodologiques :
 - Champ : privé sous contrat 1er et 2nd degrés, France métropolitaine + DOM Premier sous indicateur (1er et 2nd degrés): Devant l’impossibilité de mettre en évidence la proportion d’élèves handicapés bénéficiant d’une intégration scolaire (puisque les sources d’information permettant d’appréhender le nombre total d’enfants handicapés sont insuffisantes), le choix a été fait de rendre compte de la place qu’occupent ces élèves dans l’enseignement du premier degré ; il s'agit d'élèves scolarisés à temps plein ou à temps partiel. Cet indicateur est donc construit comme suit : 100 x Nombre d’élèves handicapés (= enfants handicapés scolarisés) / nombre total d’élèves. Deuxième sous indicateur (1er et 2nd degrés) : En cours d’élaboration. En attente des résultats sur le socle commun.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### OBJECTIF n° 4 : Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
@@ -6917,7 +6712,6 @@ Précisions méthodologiques :
 - Champ : public + privé, France métro + DOM. Pour établir cet indicateur sont pris en compte les bacheliers technologique inscrits dans l'ensemble des STS, publiques (y compris STS du ministère de l'agriculture) et privées France métropolitaine + DOM - Cet taux est calculé comme suit : (bacheliers technologiques de la session N inscrits en STS l'année N - N+1) / (bacheliers technologiques session N) x100 L'exploitation des différentes sources entraîne des doubles comptes.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 219 -->
 
 ### INDICATEUR 4.3 : Rapport de la proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et de la proportion des 25-49 ans en situation d’emploi
 
@@ -6949,7 +6743,6 @@ La nature même de l’acte éducatif donne aux enseignants une importance primo
 - de rationaliser l'utilisation des moyens par une attention à porter à la taille des structures. Les indicateurs retenus concernent ces cinq préoccupations.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années
 
@@ -7008,7 +6801,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 221 -->
 
 Précisions méthodologiques :
 
@@ -7033,7 +6825,6 @@ Précisions méthodologiques :
 - Source : MEN-DEPP - Champ : privé sous contrat, France métro + DOM. Cet indicateur permet d’apprécier le degré de concentration du réseau des écoles est établi annuellement Indicateur construit à partir du nombre de classes permanentes dans les écoles maternelles et élémentaires. Il rapporte le nombre d’écoles ayant entre 1 et 3 classes permanentes au nombre total d’écoles (maternelles et élémentaires)
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7074,7 +6865,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 223 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -7100,7 +6890,6 @@ Ce programme regroupe la dépense de personnel consacrée aux personnels enseign
 (1) hors transfert
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p224-t137 pages=224 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -7138,7 +6927,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur de point fonction publique de 54,4113 €, ce qui conduit à inscrire un montant de crédits supplémentaires de 3,88 M€ hors CAS pensions. L’hypothèse retenue dans le cadre de l’élaboration du PLF 2008 est celle d’un GVT solde à zéro, le GVT positif étant compensé par l’effet des entrées et des sorties. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 204 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de  22,8 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5% dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 25,25 M€, dont 25,11 M€ au titre des personnels civils (taux de 55,71%) et 0,14 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 225 -->
 
 ### MESURES CATÉGORIELLES
 
@@ -7163,14 +6951,12 @@ Le montant des dépenses de personnel de ce programme s’élève à 6 156,99 M�
 - cotisations relatives aux retraites (régimes d’assurance vieillesse des agents non titulaires et cotisation au compte d’affectation spéciale « pensions civiles » pour les agents de l’État) : 700 M€, - cotisations sécurité sociale (titulaires, stagiaires et non titulaires) : 513 M€, - cotisation au titre de la taxe pour les transports, versée aux collectivités locales : 42 M€, - cotisation au titre du régime de retraite additionnel de la fonction publique : 0,4 M€
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - Prestations sociales (congé longue durée, congé de fin d’activité, capital décès, chômage, allocations d’invalidité temporaire, prise en charge des accidents de services ou du travail, prise en charge des trajets domicile travail) : 50 M€. Les principaux postes de dépenses sont les suivants :
 
 - chômage : 27 M€, - congés de longue durée : 8 M€, - capital décès : 7 M€. RETREP (régime temporaire de retraite pour les enseignants du privé) : 258 M€. Après trois années de quasi stabilité, le nombre moyen de bénéficiaires du RETREP devrait diminuer en 2008 et s’établir à 14 070. En revanche, l’avantage moyen servi devrait progresser de 4,5% en raison de l’indexation des avantages temporaires de retraite sur le coût de la vie et de l’augmentation moyenne des prestations servies aux nouveaux bénéficiaires, soit une augmentation par rapport à la dépense constatée en 2007 de 16,5 M€. Action sociale : 1,8 M€, au titre d’aides en faveur des personnels des établissements d’enseignement privés (aide aux enfants handicapés, séjours d’enfants, aides à la famille, secours urgents, subventions versées aux services de restauration), ce qui correspond à environ 5 000 bénéficiaires.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 227 -->
 
 <!-- tableau id=p227-t173 pages=227 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7193,7 +6979,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 6 156,99 M�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7252,7 +7037,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 6 156,99 M�
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 229 -->
 
 <!-- tableau id=p229-t147 pages=229 -->
 - **Titre** : ACTION n° 07 : Dispositifs spécifiques de scolarisation
@@ -7327,7 +7111,6 @@ Bourses d'enseignement adapté
 67,3 M€
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7363,7 +7146,6 @@ En vertu de l’article L 211-8 du code de l’éducation nationale dans sa réd
 Des conventions sur l’utilisation des œuvres de l’esprit à des fins d’illustration des activités d’enseignement et de recherche ont été signées le 13 mars 2006. L’utilisation de ces œuvres donne lieu au paiement de droits forfaitaires à partir des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré », « Enseignement privé du premier et du second degrés » pour un montant annuel de 1 M€. Par parité avec l’enseignement public et sur la base du nombre d’élèves scolarisés dans l’enseignement privé, la part du programme « Enseignement privé du premier et du second degrés» est chiffrée à 0,2 M€.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 231 -->
 
 <!-- tableau id=p231-t154 pages=231 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7389,7 +7171,6 @@ Le contrat de développement 2006-2010 pour la Nouvelle Calédonie, prévoit, po
 Transfert aux établissements d’enseignement privés sous contrat Forfait d’externat : 577,6 M€ - Part « rémunération » du forfait d’externat : 575,9 M€ L’article L 442-9 du code de l’éducation prévoit que l’État participe, sous forme de subvention, aux dépenses de rémunérations des personnels non enseignants afférentes à l’externat des collèges et des lycées d’enseignement privés sous contrat d’association. Après le transfert aux collectivités territoriales au 1er janvier 2007 de la contribution forfaitaire des dépenses de rémunérations des personnels techniciens, ouvriers et de service (TOS), les personnels non enseignants pris en considération pour déterminer le montant du forfait d’externat sont les personnels de direction, d’éducation et de surveillance (à l’exception des emplois de vie scolaire qui font l’objet d’un dispositif de financement distinct), les personnels administratifs, sociaux, de santé et les personnels de laboratoire. Cette subvention est versée par élève et est calculée en fonction du coût de ces personnels pour les classes correspondantes de l’enseignement public. 19 taux sont fixés, chaque année par arrêté, variant en fonction du niveau de formation des élèves. Le montant des crédits prévus au titre du forfait d’externat en 2008 s’élève à 575,9 M€. Le nombre d’élèves attendu à la rentrée 2007 est de 1 166 000, soit une diminution de 6 000 élèves (- 0,5 %) par rapport à la rentrée précédente. La baisse de 0,9 M€ des crédits prévus au titre du forfait d’externat au PLF 2008 par rapport à la LFI 2007 résulte de la conjonction de la baisse des effectifs d’élèves (6 000) représentant une économie de 2,9 M€ (- 0,5 % par rapport à la dotation 2007) et de l’augmentation de la valeur du point fonction publique pour un montant de 2 M€. La dotation moyenne par élève est de 494 €. Elle se décompose ainsi : 492 € par élève en collège, 463 € par élève en lycée d’enseignement général et technique et 634 € par élève en lycée professionnel.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - Part « matériel » du forfait d’externat : 1,7 M€ L’État participe forfaitairement à la part « matériel » des dépenses afférentes au fonctionnement de l’externat des établissements du second degré privés de Nouvelle-Calédonie et de Saint-Pierre-et-Miquelon pour un montant de 1,7 M€.
 
@@ -7422,7 +7203,6 @@ Les emplois vie scolaire sont recrutés sur des contrats d’avenir et des contr
 L’État verse des subventions aux associations soutenant et développant la politique de l’éducation nationale. Pour ce qui concerne l’enseignement privé, l’État a passé convention avec l’Union générale sportive de l’enseignement libre (UGSEL). L’UGSEL a pour objet de réaliser et de promouvoir les activités physiques et sportives pour les élèves du premier degré et du second degré de l’enseignement catholique sous contrat avec l’État. Ainsi, l’UGSEL organise des compétitions sportives et des séjours et manifestations destinés à développer la pratique des sports et des loisirs. Pour ce faire, l’UGSEL finance la formation de tout éducateur pouvant concourir à ces pratiques. Enfin, elle assure les relations nécessaires entre les instances politiques, administratives et sportives internes et externes à l’enseignement catholique.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 233 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7460,7 +7240,6 @@ L’article L. 914-1 du code de l’éducation dispose que les charges afférent
 - au titre de la formation initiale du second degré. 4,8 M€ pour FORMIRIS et les associations territoriales : la formation initiale du second degré est partagée entre les IUFM qui assurent la formation disciplinaire et les associations de formation de l’enseignement privé responsables de la formation pédagogique. Le coût moyen par stagiaire, pour la partie de la formation qui n’est pas assurée par les
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 IUFM et en tenant compte notamment du financement du stage de cinq semaines introduit à la rentrée 2006 pour les lauréats des concours internes, est évalué à 1 500 €. Les effectifs éligibles à la formation initiale de l’enseignement privé du second degré sont estimés à 3 200 (900 stagiaires et 2 300 étudiants). Sur les quatre dernières années scolaires (2002-2003 à 2005-2006), les centres de formation privés ont assuré, en moyenne, 31,8 % des heures de formation, 68,2 % étant assurés par les IUFM.
 
@@ -7497,7 +7276,6 @@ Actualisation des crédits destinés aux centres de formation privés au regard 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 235 -->
 
 ### Frais de déplacement : 2,1 M€
 
@@ -7520,7 +7298,6 @@ En 2006, les crédits d’action sociale en faveur des personnels d’établisse
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat effectuées par un médecin sans lien juridique avec l’Etat sont assimilées à des prestations de service. La dépense de fonctionnement réalisée à ce titre en 2006 s’élève à 0,3 M€. La prévision de dépense pour 2008 est également de 0,3 M€.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7623,7 +7400,6 @@ RECHERCHE UNIVERSITAIRE
 RECHERCHE UNIVERSITAIRE
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2008 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 237 -->
 
 <!-- tableau id=p237-t168 pages=237 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -7668,7 +7444,6 @@ L’action «  Fonctionnement des établissements » regroupe les crédits desti
 - à des écoles techniques hors contrat. L’action « Remplacement » rassemble les moyens en personnel destinés à pallier les absences des enseignants. Ces absences sont liées à diverses raisons : formation continue et professionnelle, stages longs de spécialisation AIS, congés de maladie, de longue maladie, de longue durée, de maternité et paternité, parental. Par cette action l’Etat tente de concilier deux impératifs : que les absences pénalisent le moins possible les élèves et que le calibrage et l’organisation des moyens affectés permettent leur utilisation maximale. L’action « Soutien » comprend les crédits destinés aux prestations diverses versées à des enseignants en situation particulière (Retrep, chômage, CFA, frais de déplacement).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLF 2008 -->
 
 ### MODALITÉS DE RAPPROCHEMENT ET DE VENTILATION DES CREDITS DE SOUTIEN DANS LES ACTIONS :
 
@@ -7687,7 +7462,6 @@ L’action «  Fonctionnement des établissements » regroupe les crédits desti
 Les montants après ventilation interne et externe des actions du programme « Enseignement privé du premier et du second degrés » enregistrent les mêmes évolutions que les crédits demandés au PLF, abondés des fonds de concours.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale Programme n° 214 241 -->
 
 ### PROGRAMME 214
 
@@ -7706,7 +7480,6 @@ Les montants après ventilation interne et externe des actions du programme « E
 <!-- /sommaire -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l’éducation nationale Programme n° 214 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7727,7 +7500,6 @@ Le programme de soutien de la politique de l’éducation nationale contribue à
 - la démarche de réduction des corps gérés sera poursuivie afin de simplifier le paysage statutaire, d’améliorer les déroulements de carrière et de favoriser la diversité des parcours professionnels pour répondre à l’évolution des besoins des établissements et des services.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 214 Soutien de la politique de l’éducation nationale 243 -->
 
 Enfin, les nouvelles approches managériales qui accompagnent la recherche de la performance permettent d’améliorer l’efficience de la fonction soutien. Ainsi la mise en place d’un département de pilotage des achats doit permettre de développer une politique d’achat qui s’appuie sur une expertise centrale qui diffuse des méthodes et outils d’ingénierie propre à assurer la performance globale de la fonction. Dans le même sens, une politique immobilière active vise à rationaliser la cartographie des implantations de l’administration centrale et des services déconcentrés. Le regroupement des structures permettra la baisse des coûts fixes d’exploitation. Au-delà de la politique immobilière, le ministère de l’éducation nationale s’attache à rationaliser son administration territoriale en recherchant une meilleure articulation des compétences entre l’échelon départemental et le niveau académique. Le réseau des contrôleurs de gestion placés auprès des responsables des programmes de la mission enseignement scolaire relevant du ministère de l’éducation nationale et auprès des responsables de BOP participe au pilotage et à la diffusion d’une culture de la performance. L’ensemble de ces actions se traduira par une plus grande efficacité de la dépense (indicateur 3.1). Le management de la performance reste le levier central de la fonction soutien par le développement de la contractualisation avec les responsables de BOP et l’expérimentation d’une programmation pluriannuelle, la coordination des outils et des processus et la professionnalisation des acteurs dans leur rôle de pilotage. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7744,7 +7516,6 @@ Enfin, les nouvelles approches managériales qui accompagnent la recherche de la
 - INDICATEUR 3.1 : Dépense de fonctionnement par agent - INDICATEUR 3.2 : Efficience bureautique
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7787,7 +7558,6 @@ Enfin, les nouvelles approches managériales qui accompagnent la recherche de la
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 245 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7828,7 +7598,6 @@ Enfin, les nouvelles approches managériales qui accompagnent la recherche de la
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -7869,7 +7638,6 @@ Enfin, les nouvelles approches managériales qui accompagnent la recherche de la
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 247 -->
 
 <!-- tableau id=p247-t237 pages=247 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7900,7 +7668,6 @@ Enfin, les nouvelles approches managériales qui accompagnent la recherche de la
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7945,7 +7712,6 @@ Action n°09 (8,18%)
 Action n°10 (0,45%)
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 214 Soutien de la politique de l’éducation nationale 249 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7968,7 +7734,6 @@ Six opérateurs sont rattachés au programme :
 -le centre international d’études pédagogiques (CIEP) : articles R. 314-51 et suivants du code de l’éducation ; - le centre national d’enseignement à distance (CNED) : décret n° 2002-602 du 25 avril 2002 ; - le centre national de documentation pédagogique (CNDP) et les centres régionaux de documentation pédagogique (CRDP) qui forment le service culture édition ressources pour l’éducation nationale (SCEREN) : articles R. 314-70 et suivants du code de l’éducation ;
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 -l’office national d’information sur les enseignements et les professions (ONISEP) : articles D. 313-14 et suivants du code de l’éducation ; - le centre d’études et de recherche sur les qualifications (CEREQ) : articles R. 313-37 et suivants du code de l’éducation ; - l’institut national de recherche pédagogique (INRP) : articles D. 314-24 et suivants du code de l’éducation. RÉCAPITULATION DES ACTIONS
 
@@ -7993,7 +7758,6 @@ ACTION n° 09 : Certification
 ACTION n° 10 : Transports scolaires
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 214 Soutien de la politique de l’éducation nationale 251 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -8032,7 +7796,6 @@ L’action « évaluation et contrôle » concerne :
 Les aspects pédagogiques et l’évaluation individuelle des enseignants relèvent de l’inspection générale de l’éducation nationale (IGEN) et des inspecteurs pédagogiques régionaux. La mission de contrôle, d’évaluation et de conseil de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) porte sur les aspects administratifs, financiers, comptables de l’organisation de toutes les structures, de statut public ou privé, recevant des fonds publics. Le haut conseil de l’éducation (HCE) a pour mission de rendre l’information sur l’école la plus indépendante et transparente possible et de favoriser ainsi la qualité du débat public sur l’éducation. La direction de l’évaluation, de la prospective et de la performance (DEPP) définit et met en œuvre le dispositif d’évaluation du système éducatif et contribue à l’évaluation des politiques conduites par le ministère, y compris la performance.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### Les moyens
 
@@ -8073,7 +7836,6 @@ Cette action est pilotée, au sein de l’administration centrale, par la direct
 Cette action regroupe les crédits de rémunération des personnels en charge de cette activité, tant en administration centrale qu’en services déconcentrés, les crédits de fonctionnement du médiateur de l’éducation nationale et de la direction des affaires juridiques ainsi que les crédits relatifs aux frais de justice et aux réparations civiles.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 214 Soutien de la politique de l’éducation nationale 253 -->
 
 ### ACTION n° 05 Action internationale
 
@@ -8112,7 +7874,6 @@ Cette action regroupe les opérations de mise en œuvre de la politique RH du mi
 La direction générale des ressources humaines (DGRH), la direction de l’encadrement (DE), les services du secrétariat général et la direction des affaires financières (service des pensions) participent au pilotage de cette action. L’école supérieure de l’éducation nationale (ESEN) est chargée du pilotage et de la mise en œuvre de la formation des personnels d’encadrement des services centraux et déconcentrés ainsi que des établissements publics. Ces acteurs assurent la mise en œuvre de la politique RH des ministères de l’éducation nationale et de l’enseignement supérieur et de la recherche.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### Les moyens
 
@@ -8145,7 +7906,6 @@ Cette action regroupe l’ensemble des subventions pour charges de service publi
 Les finalités de cette action concernent la définition, la mise en œuvre et le pilotage des politiques transversales relatives aux systèmes d’information, aux équipements informatiques et à l’immobilier des programmes de la mission « enseignement scolaire » relevant du ministère de l’éducation nationale et des programmes de la mission « recherche et enseignement supérieur » relevant du ministère de l’enseignement supérieur et de la recherche.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 214 Soutien de la politique de l’éducation nationale 255 -->
 
 ### Les acteurs
 
@@ -8192,7 +7952,6 @@ La participation de l’État au financement de dépenses de transports scolaire
 Cette action intègre les crédits destinés au financement des dépenses de transport terrestre, aérien ou maritime.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8237,7 +7996,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 257 -->
 
 <!-- tableau id=p257-t113 pages=257 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
@@ -8284,7 +8042,6 @@ Précisions méthodologiques :
 - Cet indicateur remplace l’indicateur n°1-4 du PAP 2007 « Dispersion académique des emplois administratifs par rapport à la moyenne nationale ». En effet, le classement utilisé jusqu’en 2006 agrégeait les effectifs administratifs relevant du programme 214 « Soutien de la politique de l’éducation nationale » (emplois en services administratifs) et ceux du programme 141 « Enseignement scolaire public du second degré » (administratifs en EPLE). Il est proposé de ne retenir à l’avenir que le classement relatif aux emplois du programme Soutien dans ce nouvel indicateur « Dispersion académique des emplois du programme 214 par rapport à la moyenne nationale ». Dans l’attente de la livraison prévue fin 2007 d’un nouvel outil SERACA qui mesure, à partir des contenus des SIRH, la répartition des effectifs du programme Soutien entre services académiques et entre les différentes fonctions qui y sont assurées, une estimation de la dispersion des emplois entre académies est réalisée à partir d’un recensement des effectifs opéré en 2005. L’estimation de la dispersion des emplois s’appuie uniquement sur les charges des services. L’effet des structures n’a pas été pris en compte dans ce modèle intermédiaire.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité de la gestion des ressources humaines
 
@@ -8316,7 +8073,6 @@ Précisions méthodologiques :
 - Sources des données : SG-DEPP / SG-DGRH (MIPH) (*) Taux d’emploi prévu par la loi L’ensemble des bases de données de gestion des personnels (EPP, AGAPE, POPPEE et AGORA) a été modifié afin que cet indicateur soit renseigné par les services chargés de la saisie du stock. Dans l’attente de remontées d’information consolidées, sont utilisés les résultats d’une enquête effectuée par sondage au cours du premier semestre 2006 auprès d’un échantillon de 15 002 personnels enseignants et non enseignants. Le taux de réponse aux questionnaires a été de 54 % (8 113 agents). Le taux de bénéficiaires de l’obligation d’emploi obtenu par sondage est le rapport entre le nombre de personnels relevant de la loi de 1987 en faveur de l’emploi des travailleurs handicapés et le nombre de total d’agents enquêtés.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 259 -->
 
 Les taux d’emploi des années 2005 et 2006 ont été corrigés : ils prennent en compte de nouvelles catégories de bénéficiaires (titulaires d’une allocation adultes handicapés (AAH) et titulaires de la carte invalidité) intégrées dans la déclaration d’emploi effectuée auprès du fonds pour l’insertion des personnes handicapées dans la fonction publique. Le transfert des ouvriers (TOS) auprès des collectivités territoriales dans le cadre de la décentralisation devrait présenter un impact sur la proportion des personnes handicapées – non enseignantes. C’est pourquoi à ce stade, la cible « tous personnels » est maintenue à 3,3% pour la prévision actualisée 2007.
 
@@ -8377,7 +8133,6 @@ Précisions méthodologiques :
 - L’indicateur est construit par enquêtes annuelles faites auprès des services « payes » des rectorats. Il mesure le délai de prise en charge complète des personnels titulaires et stagiaires nouvellement nommés (mutés, réintégrés et nouveaux recrutés) à la rentrée scolaire. La date d’observation est le 31 octobre de chaque année.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 2.5 : Part des surnombres disciplinaires
 
@@ -8431,7 +8186,6 @@ Précisions méthodologiques :
 - Sont considérés comme surnombres disciplinaires les enseignants recensés au-delà des besoins d’enseignement et de remplacement pour une année scolaire donnée. Le dénombrement s’effectue par académie et par discipline en équivalent temps plein. La somme de ces surnombres est ensuite calculée, par discipline, au niveau national et rapportée au nombre total d’enseignants de la discipline. Pour une année n, la date d’observation est en juin de l’année n (*). La liste des disciplines mentionnées est limitée à celles qui présentent chaque année les plus forts volumes d’effectifs en surnombre, y compris dans l’enseignement professionnel où le nombre de spécialités des différents concours de recrutement s’élève à 327. (*) La date d’observation de cet indicateur est modifiée pour le PAP 2008. En effet, jusqu’en 2007, la date d’observation de cet indicateur était en juin n+1 pour une année scolaire de référence n-1/n. Afin de mesurer les actions menées au cours de l’année n, d’améliorer les délais de production (dans le cadre du RAP notamment) et d’harmoniser cet indicateur avec ceux présentés dans d’autres programmes (« Enseignement scolaire public du premier degré » et « Enseignement scolaire public du second degré »), la date d’observation est désormais en juin de l’année n pour une année scolaire de référence n-1/n. NB : Les chiffres inscrits dans la colonne « prévision 2007 actualisée » correspondent à la réalisation 2007, les données étant déjà disponibles.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 261 -->
 
 ### INDICATEUR 2.6 : Mobilisation des surnombres disciplinaires
 
@@ -8482,7 +8236,6 @@ Précisions méthodologiques :
 - pour les services déconcentrés, des dépenses de fonctionnement général (hors loyers, hors frais de déplacement et rémunération de personnels) rapportées aux effectifs rattachés aux structures administratives. Pour l’administration centrale, des changements méthodologiques ont été effectués. En effet, le chiffrage, à compter de 2007, s’appuie sur un recensement des seules dépenses liées à l’activité administrative. Les indicateurs 2007 et cibles suivantes ne peuvent donc être comparés avec ceux des années précédentes. Le ministère s’est engagé dans la rénovation d’un outil de décompte des effectifs, adapté aux besoins du nouveau cadrage budgétaire. Les éléments d’un recensement précis des effectifs comprenant notamment ceux pour lesquels leur installation physique dans les services académiques (cas des IA-IPR, IEN et des personnels des CIO d’Etat rémunérés sur le programme enseignement scolaire public du second degré) seront disponibles en 2008. Les cibles proposées tiennent compte des effets de la politique immobilière qui vise à rationaliser la cartographie des implantations (diminution en nombres et regroupements,…). La valeur cible pour les deux premiers sous-indicateurs est donnée en euros constants.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 3.2 : Efficience bureautique
 
@@ -8502,7 +8255,6 @@ Précisions méthodologiques
 - Sources des données : SG-STSI. Ce nouvel indicateur est créé pour répondre à la circulaire budgétaire n°2IMPAP-07-431 du 12 mars 2007 (annexe 6 – B. Indicateur « Informatique »). Le nombre de postes de travail correspond au nombre d’agents utilisateurs augmenté du nombre des personnes non agents de l’Etat bénéficiant d’un équipement bureautique (chargés de missions temporaires, fournisseurs, stagiaires, …) Le ratio d’efficience bureautique comprend au dénominateur ce nombre de postes de travail et au numérateur la somme des achats, des droits de licence, de la formation et de l’assistance aux utilisateurs, des maintenances des matériels et logiciels bureautiques, y compris les serveurs dédiés à la bureautique (à l’exception des coûts liés aux réseaux et aux applications internet et intranet ainsi que des coûts de personnels utilisateurs en formation).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 263 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -8552,7 +8304,6 @@ Catégorie Autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -8569,7 +8320,6 @@ Personnels administratifs : -600 emplois - Non renouvellement de 600 emplois de 
 - vers l’Enseignement supérieur : 555 emplois (-555 ETPT) sont transférés vers le programme 150 « Formations supérieures et recherche universitaire ». Suite à la nouvelle organisation gouvernementale, cette mesure vise à transférer les moyens en personnels correspondant aux structures qui mettent en œuvre la politique de l’enseignement supérieur et de la recherche (direction générale de la recherche et de l’innovation, direction générale de l’enseignement supérieur, inspection générale des bibliothèques et directions régionales de la recherche de la technologie).
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 265 -->
 
 - en provenance de l’Enseignement supérieur : L’objet de la mesure est de transférer sur le programme « Soutien de la politique de l’éducation nationale » 3 emplois (+3 ETPT) de personnels d’encadrement (ingénieurs de recherche) affectés aux missions d’hygiène et sécurité, inscrits actuellement sur le programme 150 « Formations supérieures et recherche universitaire ».
 
@@ -8590,7 +8340,6 @@ La quasi-totalité des sorties dans ce programme sont les départs à la retrait
 Les entrées correspondent essentiellement aux flux de recrutement.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p266-t126 pages=266 -->
 | Catégorie | Sorties (1) | dont Retraites | Entrées | Solde |
@@ -8638,7 +8387,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur de point fonction publique de 54,4113 €, ce qui conduit à inscrire un montant de crédits supplémentaires de 0,68 M€ hors CAS pensions (CAS pensions : 0,19 M€). L’hypothèse retenue dans le cadre de l’élaboration du PLF 2008 est celle d’un GVT solde à zéro, le GVT positif étant compensé par l’effet des entrées et des sorties. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 30 M€.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 267 -->
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 3 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5% dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 301,76 M€, dont 300,1 M€ au titre des personnels civils (taux de 55,71%) et 1,66 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31%).
 
@@ -8655,7 +8403,6 @@ Le montant des dépenses de personnel de ce programme s’élève à 1 295,47 M�
 - Indemnité forfaitaires pour travaux supplémentaires : 30 M€, - Indemnité d’administration et de technicité : 18 M€, - Prime de fonctions des personnels affectés au traitement de l’information : 8,5 M€, - Prime de participation à la recherche scientifique : 7 M€. . Vacations : 21 M€. Formation des personnels : 6,07 M€, au titre de la rémunération des intervenants. Examens et concours : 67 M€.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
@@ -8695,7 +8442,6 @@ pour 2008
 [^14]: 14 533 870 7 914 768
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 269 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -8722,7 +8468,6 @@ pour 2008
 SHON : Surface hors œuvre nette SUB : Surface utile brute Les surfaces du parc immobilier de l’administration centrale couvrent 17 sites centraux, propriétés d’Etat, répartis entre Paris (16 sites) et La Baule et 3 sites en location à Paris. Le coût de l’entretien courant est un constat des dépenses 2006 rapporté aux surfaces utiles brutes 2008 qui sont sensiblement identiques à celles de 2006 et 2007. Le coût de l’entretien lourd correspond au montant inscrit en programmation 2008.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p270-t173 pages=270 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8745,7 +8490,6 @@ SHON : Surface hors œuvre nette SUB : Surface utile brute Les surfaces du parc 
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 271 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8789,7 +8533,6 @@ Subventions aux associations : 40 M€ 39 976 964 € en AE et en CP sont inscri
 - Ligue de l’enseignement (dépense 2006 : 14,15 M€) - Fédération nationale des Francas (dépense 2006 : 2,18 M€) - Centre d’entraînement aux méthodes d’éducation active (dépense 2006 : 2,46 M€)
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - Fédération générale des associations départementales des pupilles de l’enseignement public (dépense 2006 : 2,22 M€) - Fédération des œuvres éducatives et de vacances de l’éducation nationale (dépense 2006 : 1,41 M€) - Office central de coopération de l’école (dépense 2006 : 1,18 M€) - Éclaireuses et éclaireurs de France (dépense 2006 : 0,50 M€) - Jeunesse en plein air (dépense 2006 : 0,43 M€) - Association de la fondation étudiante pour la ville (dépense 2006 : 0,52 M€) Outre les associations citées ci-dessus qui sont financées de manière récurrente, d’autres associations reçoivent une subvention comprise entre 1 000 € et 200 000 €. Dans le cadre de la relance de la politique de l’éducation prioritaire, des subventions d’un montant total de 5 M€ sont versées, depuis 2006, au titre de la mise en œuvre de projets visant à accompagner les élèves du second degré des quartiers sensibles dans le choix de leur orientation et à favoriser la réalisation de leur projet scolaire et professionnel. Compensation des personnels mis à disposition : 19,8 M€ 19 818 194 € en AE et en CP sont inscrits sur cette action pour le versement de subventions destinées à compenser la transformation de mises à disposition d’agents auprès d’associations en détachements. En novembre 2006, 363 détachements sont intervenus, auxquels se sont ajoutés 9 détachements en mars 2007. Les principales associations concernées, outre celles citées ci-dessus, sont les suivantes :
 
@@ -8813,7 +8556,6 @@ Mesures de transfert :
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 273 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8857,7 +8599,6 @@ Une dotation de 1 300 000 € est prévue pour les frais de déplacement des mem
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les crédits de fonctionnement dédiés à la communication du ministère figurent sur cette action et s’élèvent à 7 673 382 € en AE et en CP. Ils sont principalement destinés à financer :
 
@@ -8907,7 +8648,6 @@ Les crédits de fonctionnement courant de cette action couvrent les dépenses re
 - au règlement d’indemnités accordées à la suite de transactions amiables (dépenses 2006 : 0,862 M€) ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 275 -->
 
 - au paiement des consultations juridiques suscitées par le ministère (règlement des frais et honoraires versés aux avocats) (dépenses 2006 : 0,4 M€) Les crédits dédiés aux dépenses juridiques sont de 7 625 327 € en AE et en CP.
 
@@ -8944,7 +8684,6 @@ Les dépenses juridiques sont soumises à un certain nombre d’aléas difficile
 Les moyens prévus au titre du fonctionnement s’élèvent à 2 353 947 € en AE et en CP. Les crédits de fonctionnement courant de cette action sont consacrés à l’organisation des formations, des échanges et des stages en France ou à l’étranger au bénéfice des enseignants des premier et second degrés, ainsi qu’au fonctionnement de la direction des relations européennes et internationales et de la coopération (DREIC). En outre, la France assurera la présidence de l’Union Européenne et animera en coopération avec le Conseil de l’UE et la Commission européenne l’ensemble des activités dans ce domaine. La DREIC, pour le compte du ministère de l’éducation nationale, aura la responsabilité d’organiser les manifestations prévues pour le secteur « Education ». 23 réunions sont en effet envisagées au titre de l’éducation. Des crédits destinés au financement de la présidence de l’UE doivent également faire l’objet d’une imputation sur un programme interministériel spécifique relevant des services du Premier Ministre.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -8983,7 +8722,6 @@ Mesures de transfert :
 - depuis la mission « Action extérieure de l’Etat » au titre de la contribution à l’OCDE pour le Forum mondial de la science : + 34 000 € en AE et en CP.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 277 -->
 
 <!-- tableau id=p277-t151 pages=277 -->
 - **Titre** : ACTION n° 06 : Politique des ressources humaines
@@ -9027,7 +8765,6 @@ Les crédits de fonctionnement dédiés aux frais de changement de résidence et
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les crédits dédiés aux frais de changement de résidence et aux congés bonifiés sont en diminution par rapport à 2007 de 4,81 M€ en raison d’une diminution du nombre de dossiers traités suite à la décentralisation de personnels TOS (-2,47 M€) et à la diminution des restes à payer sur ce poste (prévision d’une diminution des besoins de 2,34 M€).
 
@@ -9059,7 +8796,6 @@ La formation initiale et continue des personnels non enseignants et des personne
 - les coûts liés à l’organisation des formations (locations de salles, fournitures, publications, documentations, achats de matériels pédagogiques et informatiques, études et recherches…). Les crédits hors titre 2 dédiés à ces formations sont de 7 142 247 € en AE et en CP. En outre, chaque année, le ministère signe une convention avec l’école nationale de la santé publique au titre de la formation initiale des médecins scolaires. La participation annuelle est de 200 000 €.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 279 -->
 
 <!-- tableau id=p279-t139 pages=279 -->
 - **Titre** : Coût moyen d’une journée de formation par stagiaire (hors ESEN) prévu en 2008
@@ -9099,7 +8835,6 @@ Les crédits prévus au titre des honoraires médicaux s’élèvent à 3 000 00
 Sur cette action sont imputés les crédits d’action sociale de l’ensemble des personnels de l’éducation nationale. Les crédits d’action sociale représentent 52 473 521 € en AE et en CP et se répartissent entre le titre 2 et le titre 3. En effet, une part de ces crédits, estimée à 24 M€ en AE et en CP, est imputée en titre 2. Il s’agit de l’ensemble des prestations ministérielles ou interministérielles destinées à aider les agents et leurs familles.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les prestations interministérielles qui représentent en 2006 une dépense totale de 11,19 M€ se déclinent sur les champs suivants :
 
@@ -9142,7 +8877,6 @@ Les prestations interministérielles qui représentent en 2006 une dépense tota
 En application des articles R314-4-1 et R314-5 du code de la construction et de l’habitat (modifiés par le décret n°2004-246 du 19 mars 2004), les services de l’État sont autorisés à réserver des logements pour leurs personnels auprès des organismes gestionnaires de logements sociaux. A ce titre, le ministère de l’éducation nationale dispose d’un parc de 130 logements sociaux en réservation propre. Il est prévu en 2008 de réserver 30 logements supplémentaires pour un montant de 1 500 000 € en AE et en CP. Le coût moyen de réservation d’un logement (durée de 22 ans, loyer de 6,42 €/m2 habitable) est de 50 000 €.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 281 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -9184,7 +8918,6 @@ Les crédits d’investissement de cette action couvrent les dépenses d’inves
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p282-t177 pages=282 -->
 - **Titre** : ACTION n° 07 : Établissements d’appui de la politique éducative
@@ -9228,7 +8961,6 @@ Mesure de financement de la revalorisation du taux du CAS Pensions pour les EPN 
 - depuis le titre 2 des programmes « enseignement scolaire public du premier degré » et « enseignement scolaire public du second degré », des crédits de rémunérations des personnels en réemploi affectés au CNED : + 41 579 513 €. Mesure d’économie liée à la suppression de 21 emplois et sur le fonctionnement des EPN : -3 768 300 € .
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 283 -->
 
 <!-- tableau id=p283-t151 pages=283 -->
 - **Titre** : ACTION n° 08 : Logistique, système d’information, immobilier
@@ -9271,7 +9003,6 @@ Les dépenses de fonctionnement courant recouvrent les dépenses de matériels, 
 - Effectif prévisionnel 2008 : 27 261 agents - Coût moyen du fonctionnement par agent : 2 580 € - Dépenses de fonctionnement courant prévisionnelles 2008 : 70,35 M€ Les crédits de fonctionnement courant sont en diminution par rapport à la LFI 2007 de 11,9 M€ en raison du transfert vers la Mission Recherche et Enseignement Supérieur des crédits de fonctionnement du ministère de l’enseignement supérieur et de la recherche(-5,7 M€), du transfert des crédits liés aux charges de fonctionnement des emplois vacants de gestionnaires de TOS (- 0,9 M€) et d’une économie établie à partir du niveau d’exécution constaté en 2006 (- 5,3 M€). Les principaux postes de dépenses de fonctionnement courant sont les suivants :
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - frais de télécommunications (dépense 2006 : 16,46 M€) : téléphonies, internet et frais des réseaux de télécommunications, - frais postaux (dépense 2006 : 12,22 M€) - entretien divers matériels (dépense 2006 : 6,68 M€) : matériels techniques, industriels, de reprographie, de télécommunications, de bureau … - fournitures de bureau et papeterie et autres matières et fournitures (dépense 2006 : 6,41 M€) - achat d’études, prestations de service et sous-traitance (dépense 2006 : 6,37 M€) Dépenses d’immobilier : 107 M€ Frais de maintenance et loyers : Les crédits destinés aux loyers s’élèvent à 37 100 000 € en AE et en CP et ceux consacrés aux charges et à l’entretien des locaux se montent à 29 050 000 € en AE et en CP. Loyers :
 
@@ -9290,7 +9021,6 @@ Ces crédits s’élèvent à 69 700 000 € en AE et 60 000 000 € en CP. Les 
 - suivre et piloter les parcours, les acquis et l'insertion des élèves et des étudiants, - promouvoir l'usage des technologies de l'information et de la communication pour l'enseignement, - outiller le pilotage et le dialogue de gestion renouvelés par la LOLF,
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 285 -->
 
 - moderniser la gestion des emplois et des ressources humaines (axe introduit en 2007). Les crédits informatiques 2008 seront consacrés aux projets suivants :
 
@@ -9338,7 +9068,6 @@ Ces crédits s’élèvent à 69 700 000 € en AE et 60 000 000 € en CP. Les 
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les opérations d’investissement (construction, rénovation et entretien) se répartissent entre le titre 5 (opérations sous maîtrise d’ouvrage État) et le titre 6 (opérations sous la maîtrise d’ouvrage d’une collectivité locale). La dotation prévue en 2008 au titre des immobilisations corporelles s’élève à 55 648 485 € en AE et 46 771 232 € en CP. Elle est répartie entre les conventions de développement signées avec les collectivités d’Outre-mer, les opérations de maintenance des établissements restés à la charge de l’État et les opérations d’investissement sur les bâtiments des services académiques et de l’administration centrale.
 
@@ -9366,7 +9095,6 @@ Les conventions de développement signées avec les collectivités territoriales
 Mesure d’économie au titre des investissements : - 1 000 000 €.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 287 -->
 
 <!-- tableau id=p287-t154 pages=287 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9403,7 +9131,6 @@ Sur ce titre sont imputés les contrats signés avec les départements et collec
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p288-t151 pages=288 -->
 - **Titre** : ACTION n° 09 : Certification
@@ -9431,7 +9158,6 @@ Les crédits (hors rémunérations des personnels affectés dans les services d�
 - Les dépenses de fonctionnement courant pour les examens représentent 38 326 477 € en AE et en CP dont 8 700 000 €, pour le Service interacadémique des examens et concours (le SIEC est chargé de l’organisation des examens et concours des 3 académies d’Île de France) et 29 626 477 € pour les académies. Les dépenses au titre des frais d’organisation regroupent principalement les fournitures, les locations de salles et la matière d’œuvre. Le poids de ces dépenses est plus élevé pour les examens de l’enseignement professionnel en raison de l’importance du coût de la matière d’œuvre. Ces dépenses sont en diminution de 1,8 M€ par rapport à la LFI 2007 en raison de la mise en œuvre progressive des recommandations de l’audit de modernisation sur les examens, qui préconisait un objectif de rationalisation des coûts de fonctionnement de 10 %.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 289 -->
 
 <!-- tableau id=p289-t151 pages=289 -->
 - **Titre** : Synthèse du coût des examens et coût par candidat inscrit, hors dépense de rémunération des personnels chargés de l’organisation des examens en rectorats (Chiffres de 2005)
@@ -9474,7 +9200,6 @@ Les crédits d’intervention de cette action couvrent les subventions allouées
 - Wallis et Futuna : 1,1 M€ - Polynésie Française : 4,1 M€ - Nouvelle-Calédonie : 4,2 M€
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Montant de la dépense 2006 : 9,08 M€ en CP - Wallis et Futuna : 1,02 M€ - Polynésie Française : 4,02 M€ - Nouvelle-Calédonie : 4,04 M€ Effectifs 2006 : 46 016 élèves.
 
@@ -9483,7 +9208,6 @@ Montant de la dépense 2006 : 9,08 M€ en CP - Wallis et Futuna : 1,02 M€ - P
 Mesure d’économie au titre des transports scolaires : - 1 000 000 €.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 291 -->
 
 # OPÉRATEURS
 
@@ -9515,7 +9239,6 @@ Budget prévisionnel 2007 (hors INRP, 254 ETP) : dont 169 emplois (ETPT) corresp
 - à des ajustements des emplois rémunérés par les opérateurs sur autres ressources : - 28 ETP.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p292-t143 pages=292 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS
@@ -9536,7 +9259,6 @@ Budget prévisionnel 2007 (hors INRP, 254 ETP) : dont 169 emplois (ETPT) corresp
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 293 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -9553,7 +9275,6 @@ Le CEREQ est un établissement public national placé sous la double tutelle du 
 - la mise en ligne, sur le site Web, récemment restructuré pour une meilleure qualité de service (nombre croissant d’internautes : 248 200 provenant de plus de 160 pays). Un contrat d’objectifs, signé en 2004 entre les ministères de tutelle et le CEREQ a fixé les axes prioritaires à développer par l’opérateur jusqu’en 2007.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 Un bilan de ce premier contrat d’objectifs a été réalisé en 2007, bilan qui permettra de fixer les axes prioritaires du prochain contrat d’objectifs (2008-2011).
 
@@ -9606,7 +9327,6 @@ Les dépenses de l’opérateur sont présentées hors taxes.
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 295 -->
 
 ### CENTRE INTERNATIONAL D’ÉTUDES PÉDAGOGIQUES (CIEP)
 
@@ -9628,7 +9348,6 @@ Le statut et les missions du Centre international d’études pédagogiques (CIE
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 ### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -9668,7 +9387,6 @@ L’Office national d’information sur les enseignements et les professions (ON
 - 28 délégations régionales implantées par académie, pour l’Ile-de-France une délégation recouvrant les 3 académies, placées sous la tutelle du recteur. La loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école (article 23) dispose : « L’orientation et les formations proposées aux élèves tiennent compte de leurs aspirations, de leurs aptitudes et des perspectives professionnelles liées aux besoins prévisibles de la société, de l’économie et de l’aménagement du territoire. Dans ce cadre, les élèves élaborent leur projet d’orientation scolaire et professionnelle avec l’aide des parents, des enseignants, des personnels d’orientation et des autres professionnels compétents. Les administrations concernées, les collectivités territoriales, les organisations professionnelles, les entreprises et les associations y contribuent. » L’ONISEP concourt à la réalisation de cet objectif en mettant à la disposition de la communauté éducative (élèves, étudiants, adultes en formation continue) la documentation nécessaire à l’information et à l’orientation sur tous supports (papier, numérique). Au total, plus de 7 millions de documents, tous supports confondus, sont diffusés chaque année (collections grand public, catalogues professionnels, fiches métiers,…). La refonte du site internet de l’établissement achevée en 2006 lui a permis de faire face à l’augmentation de sa fréquentation (plus de 11 millions de visiteurs en 2006, soit une progression de 57% par rapport à 2005). Le renforcement du service de diffusion assuré par l’ONISEP auprès des établissements d’enseignement s’est traduit par l’implantation de plus de 1500 « kiosques ONISEP » permettant à ses usagers d’accéder à l’information sur les métiers et les diplômes. Par ailleurs, il contribue à améliorer la connaissance des activités professionnelles et à définir les orientations générales ainsi que la politique de formation du personnel chargé de l’information sur les enseignements et les professions. L’établissement interviendra en appui à la délégation interministérielle à l’orientation chargée de coordonner les actions de l’État dans les domaines de l’information sur les métiers, de l’orientation scolaire et dans les établissements d’enseignement supérieur, de la préparation à l’emploi et de l’insertion professionnelle des jeunes. Il y participera notamment à travers l’organisation d’un parcours de découverte des différents métiers dont tout élève bénéficiera dès la classe de cinquième. Les actions innovantes conduites par l’établissement s’appuieront sur les axes définis le 27 mars 2007 par le délégué interministériel à l’orientation dans le cadre du schéma national de l’orientation et de l’insertion professionnelle :
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 297 -->
 
 - Qualifier tous les jeunes, - Orienter activement vers l’enseignement supérieur pour l’emploi, - Coordonner, évaluer, informer, - Mobiliser tous les acteurs.
 
@@ -9698,7 +9416,6 @@ Total
 [^39]: 39 194
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p298-t127 pages=298 -->
 - **Titre** : Dépenses de l’opérateur (En milliers d’euros)
@@ -9734,7 +9451,6 @@ Le CNED est un établissement public national placé sur la tutelle des ministre
 - compléter l’offre de formation en direction de l’enseignement supérieur en améliorant les partenariats avec les établissements d’enseignement supérieur ;
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 299 -->
 
 - améliorer et augmenter la capacité à répondre aux appels d’offres dans le domaine de la formation professionnelle en développant une capacité d’ingénierie réactive permettant d’élaborer dans des temps très courts des produits et services qui ne figurent pas au catalogue. Environ 269 000 usagers utilisent les services de formation du CNED, notamment pour :
 
@@ -9773,7 +9489,6 @@ Le CNED est un établissement public national placé sur la tutelle des ministre
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 La consolidation indicative des emplois porte sur les effectifs rémunérés par l’opérateur sur la subvention pour charges de service public et sur autres ressources. Ecart 2007/2008 emplois (ETP) rémunérés par l’opérateur : + 496 -  sur subvention pour charges de service public : + 505 correspondant d’une part, à l’extension en année pleine la mesure de transfert de 677 personnels enseignants réemploi sur l’opérateur CNED (+ 508 emplois ETPT)  et d’autre part, à la suppression de 3 emplois au 1er janvier 2008 -  sur autres ressources : - 9 SCEREN - SERVICE CULTURE, ÉDITIONS, RESSOURCES POUR L’ÉDUCATION NATIONALE
 
@@ -9782,7 +9497,6 @@ Le Centre national de documentation pédagogique (CNDP) et les Centres régionau
 - 1 centre national (CNDP) - 30 centres régionaux de documentation (CRDP) - 1 centre de documentation pédagogique en Nouvelle-Calédonie La mission du SCEREN est d’éditer, de produire et de diffuser des ressources pédagogiques, administratives ou culturelles aux professionnels de l’enseignement et de l’éducation. En ce sens, le SCEREN est un éditeur public pédagogique de l’Etat. L’objectif est de poursuivre la modernisation de son offre éditoriale en s'assurant d'une production et d’une diffusion des ressources éducatives au meilleur coût et de la satisfaction de l’usager. L’activité éditoriale du SCEREN est très importante. Le réseau édite chaque année environ 450 produits : ouvrages, imprimés, supports multimédia, à destination de la communauté éducative et principalement des enseignants pour leur préparation pédagogique ou pour un usage dans la classe. Les publications pédagogiques concernent des revues (représentant environ 50 numéros par an), des collections comme le “ référentiel de l’enseignement professionnel ”, “ enseigner au collège ”, “ lycée programme ”, etc. qui représentent au total environ 1 300 000 exemplaires sous brochures et environ 80 titres différents. Le CNDP édite, par ailleurs, des publications administratives pour le compte du ministère de tutelle, comme le Bulletin officiel de l’éducation nationale (BOEN), le Recueil des lois et règlements (RLR) et certains rapports de jury de concours. Un important service numérique et une base documentaire sont mis à la disposition des usagers qui peuvent accéder par exemple à une base de données sur les sujets d’examens de l’enseignement professionnel, sur les ressources culturelles et artistiques locales, sur les centres de documentation et d’information ou l’intégration ville-école. On dénombre plus d’un million et demi de visiteurs pour l’ensemble de ces bases et services numériques, et de nombreux usagers abonnés aux lettres d’information rattachées à certains de ces sites. Par ailleurs, dans le cadre du plan gouvernemental de prévention et de lutte contre la pandémie grippale, un plan de continuité pédagogique de 2 M€ sur 2007 et 2008 a été élaboré et sera mis en œuvre en cas de fermeture des écoles, collèges et lycées. Ce plan vise prioritairement à maintenir un lien pédagogique entre les enseignants et les élèves. Le CNDP a été chargé par le ministère de réaliser des séquences pédagogiques audio-visuelles qui seraient, dans cette hypothèse, diffusées sur un trimestre par voie télévisuelle et radiophonique.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 301 -->
 
 <!-- tableau id=p301-t144 pages=301 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -9829,7 +9543,6 @@ La consolidation indicative des emplois porte sur les effectifs rémunérés par
 L’INRP est un établissement public national placé sous la tutelle des ministres chargés de l’éducation et de l’enseignement supérieur et de la recherche dont le statut et les missions sont définis aux articles D.314-24 et suivants du code de l’éducation. Pour le PLF 2008, l’établissement est transféré de la mission interministérielle de la recherche et enseignement supérieur vers la mission interministérielle de l’enseignement scolaire. Il est rattaché à l’action n° 07 (établissements d’appui de la politique éducative) et reçoit à ce titre une subvention pour charges de service public.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2008 -->
 
 Cet établissement est organisé de la manière suivante :
 
@@ -9881,7 +9594,6 @@ Total
 [^15]: 15 551 Les ressources de l’opérateur sont présentées hors taxes
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 303 -->
 
 <!-- tableau id=p303-t140 pages=303 -->
 - **Titre** : Dépenses de l’opérateur (En milliers d’euros)
@@ -9907,7 +9619,6 @@ Les dépenses de l’opérateur sont présentées hors taxes Le budget prévisio
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -10042,7 +9753,6 @@ RECHERCHE SPATIALE
 RECHERCHE SPATIALE
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2008 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 305 -->
 
 <!-- tableau id=p305-t171 pages=305 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -10092,7 +9802,6 @@ Le programme est un programme support dont la finalité est de contribuer au pil
 - un pôle contrôle et évaluation qui comprend l’ action : « Evaluation et contrôle ».
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLF 2008 -->
 
 Ce programme comprend des crédits de rémunération de personnels non enseignants, de fonctionnement courant, de formation, d’action sociale, d’investissement, de communication, de maintenance, de conception et de développement des systèmes d’information
 
@@ -10111,7 +9820,6 @@ En PLF 2008, les crédits de personnels et de fonctionnement correspondant à la
 Les montants déversés en provenance du programme « Soutien de la politique de l’éducation nationale » n’enregistrent pas d’évolution significative entre la LFI 2007 et le PAP 2008, mis à part les crédits d’état major qui ne sont plus ventilés sur les autres programmes.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2008 Enseignement technique agricole Programme n° 143 309 -->
 
 ### PROGRAMME 143
 
@@ -10130,7 +9838,6 @@ Les montants déversés en provenance du programme « Soutien de la politique de
 <!-- /sommaire -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Enseignement technique agricole Programme n° 143 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10149,7 +9856,6 @@ L’enseignement technique agricole accueille environ 174 000 élèves au titre 
 - L’évaluation s’appuie pour une part variable sur le contrôle en cours de formation : un tiers des coefficients dans les formations technologiques, la moitié dans les formations professionnelles et la totalité dans les formations par unités capitalisables. Au total, l’enseignement agricole doit s’adapter en préservant ses spécificités. Il doit valoriser les moyens qui lui sont attribués, tout en veillant à préserver l’offre de formation dans ses domaines prioritaires (notamment production et transformation) et son maillage territorial. Dans ce cadre, les objectifs et indicateurs du PAP doivent permettre de refléter la mise en œuvre de l’ensemble de ses missions. Ainsi, les taux de réussite aux examens, d’insertion professionnelle -des jeunes en situation d’emploi 45 mois après l’obtention d’un diplôme- et de satisfaction des usagers et des stagiaires sont enregistrés au titre de la mission relative à la formation initiale scolaire. L’utilisation optimale des moyens consacrés à cette mission est retracée par l’objectif n° 2 et les trois indicateurs qui lui sont associés (dépense moyenne de formation par élève et par établissement public, taux d’heures d’enseignement délivrées devant moins de 11 élèves, pourcentage de lycées comptant moins de 200 élèves). L’engagement du MAP à promouvoir la formation tout au long de la vie se traduit par le développement de l’alternance et des dispositifs de validation des acquis de l’expérience dans le cadre des partenariats avec les branches professionnelles (un indicateur mesure spécifiquement la part des apprentis et des adultes dans le flux d’inscriptions à l’ensemble des diplômes et titres délivrés par le MAP).
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 143 Enseignement technique agricole 311 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10168,7 +9874,6 @@ L’enseignement technique agricole accueille environ 174 000 élèves au titre 
 Ministère de l’agriculture et de la pêche
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10203,7 +9908,6 @@ Ministère de l’agriculture et de la pêche
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 313 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10236,7 +9940,6 @@ Ministère de l’agriculture et de la pêche
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -10269,7 +9972,6 @@ Ministère de l’agriculture et de la pêche
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 315 -->
 
 <!-- tableau id=p315-t237 pages=315 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -10298,7 +10000,6 @@ Ministère de l’agriculture et de la pêche
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### PRÉSENTATION DES DÉPENSES FISCALES3
 
@@ -10319,7 +10020,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 143 Enseignement technique agricole 317 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -10349,7 +10049,6 @@ Action n°04 (0,30%)
 Action n°05 (0,33%)
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Enseignement technique agricole Programme n° 143 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -10360,7 +10059,6 @@ L’enseignement et la formation agricoles font partie intégrante du service pu
 -mise en œuvre de l’enseignement dans les établissements publics ; - mise en œuvre des enseignements dans les établissements privés ; - aide sociale aux élèves (enseignement public et privé) ; - évolution des compétences et dynamique territoriale ; - moyens communs à l’enseignement technique agricole, public et privé. L’action « évolution des compétences et dynamique territoriale » correspond pour l’essentiel à la maintenance et la modernisation par le MAP de son dispositif de certification et des pratiques pédagogiques en vue de garantir l'égalité de traitement des apprenants. Elle vise aussi à encourager la mobilité des apprenants et à garantir une mise en œuvre lisible et homogène sur l'ensemble du territoire des missions spécifiques confiées à l'enseignement agricole. Les établissements d’enseignement agricole, répartis sur l’ensemble du territoire, jouent ainsi un rôle important dans l’animation et le développement des territoires. Au cours de l’année scolaire 2006-2007, les établissements publics ont conduit, en partenariat avec les autres acteurs locaux, plus de 1 850 actions d’animation des territoires et plus de 800 actions d’expérimentation et de développement agricole. Ces actions ont mobilisé plus de 90 ETP et, dans plus de 60 % de ces actions, les élèves, apprentis ou stagiaires de la formation continue ont été impliqués. Enfin, ces mêmes établissements ont accueilli dans leurs locaux plus de 2 000 réunions ou manifestations diverses au cours de la même période. Comme les liaisons entre l’enseignement technique et l’enseignement supérieur, la mise en œuvre de ces missions spécifiques contribue à une meilleure synergie entre la formation, la recherche et le développement, un des axes importants du projet stratégique de la Direction générale de l’enseignement et de la recherche. Le financement de ces différentes missions intervient dans le contexte du partage des compétences avec les régions, notamment en matière de formation professionnelle continue et d'apprentissage.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 143 Enseignement technique agricole 319 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -10375,7 +10073,6 @@ ACTION n° 04 : Évolution des compétences et dynamique territoriale
 ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et privé
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Enseignement technique agricole Programme n° 143 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -10404,7 +10101,6 @@ Cette action regroupe :
 - Enseignement agricole privé à temps plein : Le code rural (art. L.813-8 et R.813-38) dispose que l'État verse une subvention de fonctionnement aux établissements privés d'enseignement. Cette subvention est déterminée en fonction des conditions de scolarisation (élèves externes, demi-pensionnaires et internes), du coût moyen des charges de personnels non-enseignants, des dépenses de fonctionnement en matériel et des dépenses pédagogiques supportées par l'État et les régions, avec, pour base de calcul, le niveau moyen par élève des dépenses correspondantes dans les établissements d'enseignement technique agricole publics. Le ministère assure la rémunération des enseignants liés à l’État par un contrat de droit public ainsi que celle des documentalistes intégrés à l’équipe pédagogique.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 143 Enseignement technique agricole 321 -->
 
 - Enseignement agricole privé du rythme approprié : On distingue deux types d'enseignement du rythme approprié, le rythme alternant (maisons familiales rurales) et le rythme dit « autre » (établissements rattachés à l’UNREP, à dominante médico-sociale). Ce dernier est plus tourné vers le monde professionnel et bénéficie de taux d'encadrement différents, sensiblement plus élevés, pour prendre en compte la spécificité des publics accueillis (divers handicaps). La subvention aux établissements du rythme approprié est calculée sur la base du nombre de postes de formateurs et du coût du poste de formateur. Le nombre de postes nécessaires est calculé sur la base de l'effectif constaté à la rentrée. Le critère pertinent est le niveau de formation de l'élève. Les élèves sont répartis par niveau de formation et en groupes de 18 élèves. Pour chaque niveau de formation est arrêté un taux d’encadrement. Le produit du nombre de groupes de 18 élèves par chacun des taux donne le nombre de postes. Le coût d’un poste est déterminé, pour chaque filière de formation, par référence au coût moyen des formateurs selon des paramètres fixés par un décret interministériel. ACTION n° 03 Aide sociale aux élèves (enseignement public et privé)
 
@@ -10425,7 +10121,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 - le développement des relations avec les branches professionnelles au moyen de conventions de coopération ;
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Enseignement technique agricole Programme n° 143 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - la poursuite des programmes « agriculture et développement durable » avec la mise en place de sites expérimentaux en région ;
 
@@ -10464,7 +10159,6 @@ Cette action regroupe les moyens humains et financiers affectés à la création
 - Observatoire national de l’enseignement agricole (ONEA) et enquêtes d’insertion L’ONEA, placé auprès du ministre chargé de l’Agriculture, a pour mission, selon les termes de son arrêté constitutif « d’analyser, de synthétiser et de diffuser les données sur la connaissance, le suivi et l’insertion professionnelle des élèves, des étudiants, des apprentis et des stagiaires de l’enseignement agricole tant public que privé […]. Il formule des propositions et des recommandations sur ses domaines de compétences. » Les moyens affectés à l’ONEA lui permettent de réaliser un rapport annuel et d’organiser des journées thématiques.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 323 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10496,7 +10190,6 @@ Précisions méthodologiques :
 - Commentaires : La cible 2009 est celle prévue au schéma prévisionnel national 2005-2009 des formations de l’enseignement agricole.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
@@ -10534,7 +10227,6 @@ Précisions méthodologiques :
 Précisions méthodologiques Source des données : enquête annuelle auprès des parents d’élèves, d’une part, et des élèves et étudiants, d’autre part, pour le taux de satisfaction des usagers et enquête annuelle auprès des stagiaires à l’étranger. Ces enquêtes sont réalisées avec un logiciel d’enquête en ligne : SPHINX. Mode de calcul :  Pour le taux de satisfaction des usagers, une grille de questionnement portant sur 6 domaines est proposée : l’accueil avant et au début de la formation, l’information, la prise en compte du projet de l’élève, la formation, la vie dans l’établissement et le suivi administratif et financier. Pour le taux de satisfaction des stagiaires à l’étranger, la grille de questionnement comprend 8 domaines : la préparation du stage, l’accueil et l’insertion sur le lieu de stage, les conditions matérielles et financières, l’encadrement sur le lieu de stage, l’adéquation entre la nature du stage et la formation, la valorisation du stage au retour, les acquis humains du stage et les acquis culturels du stage. Pour chaque domaine, une évaluation de 1 à 4 est attribuée (pas du tout satisfait ; plutôt non satisfait ; plutôt satisfait ; totalement satisfait). Par application d’un coefficient à chacun des domaines (coefficient 4,17 pour le taux de satisfaction des usagers et coefficient 3,125 pour le taux de satisfaction des stagiaires à l’étranger), un taux de satisfaction sur 100 est obtenu. Commentaires : Cette démarche d’enquête auprès des usagers constitue une nouveauté. Les valeurs prévisionnelles pour 2007 et 2008 ainsi que la valeur cible ont été établies à partir d’une première enquête effectuée à titre expérimental en mai 2007 sur une partie de la population visée par ces taux de satisfaction. En régime de croisière, cette enquête sera effectuée en janvier-février de chaque année. A l’issue de la prochaine enquête, en janvier-février 2008, il sera possible de bien « étalonner » cet indicateur, ce qui pourra amener à revoir les valeurs prévisionnelles 2008 et la cible pour 2011.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 325 -->
 
 ### OBJECTIF n° 2 : Optimiser la gestion de la formation initiale scolaire
 
@@ -10579,7 +10271,6 @@ Précisions méthodologiques :
 - Explications sur la construction de l’indicateur : l’enseignement devant moins de 11 élèves peut être imputable à trois causes : l’effectif classe entière ; l’effectif d’option ou de spécialité lorsqu’une classe est ouverte avec deux options ou spécialités comportant un tronc commun ; enfin, des dédoublements pour des travaux pratiques, la pluridisciplinarité ou les enseignements de mise à niveau. Les chiffres 2006 correspondent aux fiches de service des enseignants pour l’année scolaire 2006/2007.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 - Commentaires : L’objectif est de réduire globalement ce taux tout en prenant en compte la nécessité de maintenir certaines spécialités prioritaires avec des besoins non satisfaits de main d’œuvre qualifiée, notamment dans les domaines de la production agricole et des industries agroalimentaires, ou parce qu’elles se situent sur un territoire où il convient de maintenir des possibilités de formation sans imposer des déplacements excessifs aux élèves (cas des formations de niveau V en particulier). Le regroupement de spécialités différentes dans une même classe permet de concilier la nécessité de maintenir ces spécialités à faible effectif avec une diminution de l’indicateur.
 
@@ -10614,7 +10305,6 @@ Le premier axe d’action du MAP pour atteindre cet objectif réside dans l’ad
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 327 -->
 
 Précisions méthodologiques :
 
@@ -10625,7 +10315,6 @@ Précisions méthodologiques :
 - Commentaires : Les apprentis et adultes représentent une proportion importante des inscriptions, ce qui montre l’attractivité de ces diplômes et titres pour ces publics.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10665,7 +10354,6 @@ Précisions méthodologiques :
 Remarque méthodologique : la ventilation des crédits par catégorie d’emplois, telle que figurant au tableau ci-dessus, inclut les dépenses correspondant aux prestations sociales et allocations diverses, aux crédits de vacations et aux autres crédits divers du titre 2. La différence entre le solde des entrées-sorties et la variation des effectifs entre le PLF 2008 et la LFI 2007 s’explique par l’extension en année pleine des suppressions d’emplois 2007, par des transferts entre programmes et par des mesures de périmètre qui concernent notamment les maîtres d’internat - surveillants d’externat et le transfert des personnels techniques, ouvriers et de service (TOS) aux collectivités territoriales. Le programme comprend 16 750 ETPT pour une masse salariale globale de 837 250 704 €. Sur les 176 suppressions d’ETPT de titulaires qui seront réalisées au niveau ministériel, 42 le seront dans le cadre de ce programme, soit 108 départs définitifs (dont 74 enseignants : 45 dans le public et 29 dans le privé) sur un total de 375 pour l’ensemble du ministère de l’agriculture et de la pêche. Les hypothèses de sorties et d’entrées retenues doivent permettre d’atteindre cet objectif.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 329 -->
 
 <!-- tableau id=p329-t261 pages=329 -->
 - **Titre** : HYPOTHÈSES DE SORTIES
@@ -10715,7 +10403,6 @@ Les hypothèses de recrutements externes ont été déterminées a minima afin d
 Le GVT positif est estimé à 1,98% en 2008 ce qui représente une progression de la masse salariale de 12,9 M€ (hors CAS pensions).
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p330-t180 pages=330 -->
 - **Titre** : Le GVT négatif est estimé à -0,89% en 2008 ce qui représente une diminution de la masse salariale de –5,8 M€ (hors CAS pensions). Coûts moyens par catégorie d’emplois
@@ -10762,7 +10449,6 @@ L’action 01 regroupe les personnels affectés à la mise en œuvre de la forma
 L’impact en 2008 de la hausse du point fonction publique intervenue le 1er février 2007 (+0,8 %) est 0,3 M€ au titre de l’extension année pleine. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 178,2 M€ au titre des personnels civils (taux de 56,02 % dont 0,31 % pour les allocations temporaires). Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est de 2,383 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5 %, dont 0,1 % pour la rémunération sous plafond de sécurité sociale et 0,4 % pour la rémunération déplafonnée.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 331 -->
 
 ### PRINCIPALES MESURES CATÉGORIELLES (MONTANTS HORS CAS) AE = 4,269 M€ CP = 4,269 M€
 
@@ -10789,7 +10475,6 @@ Ces crédits alloués aux prestations sociales participent notamment aux dépens
 - 1.132.570 € au titre des crédits affectés aux congés de longue durée.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’ACTION SOCIALE INTERMINISTÉRIELLE : AE= 436 133 € CP= 436 133 €
 
@@ -10838,12 +10523,10 @@ Aides à la famille - Prestation pour la garde de jeunes enfants de moins de 3 a
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 333 -->
 
 CPER 2000-2006 : Les crédits ouverts au titre des CPER 2000-2006 ont tous été engagés et consommés avant le 31/12/2006. CPER 2007-2013 : Les 2 M€ constituent un montant prévisionnel : il s’agit, en effet, de fonds européens remboursés au MAP -via le Fonds social européen- pour la mise en œuvre des actions du programme « Égalité des chances », sous réserve de la validation des dossiers au niveau communautaire. Aucune action n’a été engagée en 2007 au titre de ces crédits CPER.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p334-t170 pages=334 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10880,7 +10563,6 @@ non couverts par des paiements au 31/12/2006
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés en 2008 sur AE antérieures à 2008 correspondent au versement des subventions aux établissements privés du temps plein et du rythme approprié pour l'année scolaire 2007-2008, pour lesquelles les AE doivent être engagées dès la rentrée 2007.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 335 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10911,7 +10593,6 @@ L’action 01 comprend 11 814 ETPT. Elle regroupe les personnels affectés à la
 Les dépenses de fonctionnement de cette action portent sur le recrutement et la formation continue des personnels des lycées agricoles. Pour réaliser l'ensemble des opérations liées à l'organisation des concours de recrutement des personnels enseignants et d'éducation, le Ministère prévoit de consacrer, pour les dépenses de logistique, 120 000 €. S'y ajoutent les crédits affectés aux frais de déplacement des membres de jurys, soit 60 000 €. Au titre de la formation continue des personnels des lycées agricoles, des crédits pilotés au niveau de l’administration centrale permettent la mise en œuvre d’actions de formation pour les enseignants et les personnels d’encadrement, organisées au niveau national ou régional (mise à jour des connaissances, formations didactiques, accompagnement à la prise de fonction…). Le Ministère prévoit de consacrer 760 000 € au titre de ces actions et des frais de déplacement des agents en formation. Cet effort conséquent permettra d'ouvrir les formations au-dessus du seuil aujourd'hui imposé de 12 stagiaires par formation et d'augmenter ainsi significativement l'efficacité du dispositif.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE : 800 000 € CP : 800 000 €
 
@@ -10938,7 +10619,6 @@ AE : 650 000 € CP : 650 000 € 600 élèves sont scolarisés dans les 4 lycé
 Elles sont mises en œuvre, soit par les établissements publics nationaux d’appui, soit par des établissements publics de l’enseignement supérieur agricole, soit par des établissements publics locaux d’enseignement et de formation professionnelle agricole. L’objectif est de soutenir des actions particulières développées par des établissements (exemples : innovation pédagogique et création d’outils multimédias, technologies de l’information et de la communication…) ou de conforter les différents réseaux thématiques de l’enseignement technique agricole (exemple : agriculture et développement durable…).
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 337 -->
 
 ### Réparation des accidents du travail des élèves et étudiants AE : 2 185 000 € CP : 2 185 000 €
 
@@ -10968,7 +10648,6 @@ Le financement des visites médicales des élèves mineurs devant travailler sur
 L’action 02 comprend 4 936 ETPT. Elle regroupe les personnels contractuels de droit public des établissements d’enseignement agricole privés. Pour cette action les autorisations d’engagement et les crédits de paiement des dépenses de personnel s’élèvent à 211 163 030 €.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11011,7 +10690,6 @@ L’article L. 813-8, tel qu’il résulte de l’article 4 de la loi n° 84-128
 La dotation en AE pour 2008 permet de couvrir l'engagement des subventions au titre de l'année scolaire 2008-2009.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 339 -->
 
 Les hypothèses suivantes sont retenues en ce qui concerne les AE : 1 / maintien, pour la rentrée 2008, année civile 2009, des effectifs constatés à la rentrée 2006, année civile 2007. 2 / maintien des parts à l’élève par rapport à l'année scolaire 2007-2008. Soit un total des subventions calculé de la manière suivante :
 
@@ -11043,7 +10721,6 @@ L’article L. 813-9, tel qu’il résulte de l’article 5 de la loi n° 84-128
 S’agissant des effectifs financés pour l’année scolaire 2007-2008 dans les collectivités d’outre-mer (Nouvelle Calédonie et Polynésie Française), il pourra être procédé à des ajustements pour respecter les conventions signées avec ces territoires.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p340-t113 pages=340 -->
 | Établissements pratiquant le rythme approprié autre et relevant de l’UNREP (partie rythme approprié) | 4ème 3ème | BEPA CAPA | Sde, Tale, BTA, BTSA | Total |
@@ -11082,7 +10759,6 @@ L’article L. 813-4 du Code rural prévoit qu’une subvention de fonctionnemen
 Les articles L. 813-10-2 et R. 813-56 à 59 du Code rural prévoient qu’une subvention de fonctionnement est versée aux organismes de formation (IFEAP, UNREP et ANFRA) qui offrent une formation pédagogique, de qualification et de perfectionnement aux enseignants et aux chefs d’établissement. Un contrat est conclu pour 5 ans avec ces organismes et un arrêté interministériel annuel prévoit le montant maximum alloué par organisme de formation. Le mode de calcul de la subvention intègre une part forfaitaire liée aux effectifs scolarisés et au nombre maximum de stagiaires en formation et une part variable liée aux déplacements. Pour 2008, la dotation prévue est de 2 559 000 €, présentée sur la base des volumes d'heures de formation autorisés en 2007 et de l'actualisation des taux.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 341 -->
 
 <!-- tableau id=p341-t160 pages=341 -->
 - **Titre** : ACTION n° 03 : Aide sociale aux élèves (enseignement public et privé)
@@ -11115,7 +10791,6 @@ Les bourses d’études et les aides financières diverses sont destinées à co
 - Aides particulières : elles regroupent le crédit complémentaire spécial et la remise de principe d’internat. Le crédit complémentaire spécial permet de répondre à des situations exceptionnelles qui n’ont pas, pour diverses raisons (nouveaux élèves, nouvelles situations familiales, cas particuliers), fait l’objet de décisions d’attribution de bourses au 1er trimestre de l’année scolaire. La remise de principe d’internat est établie en fonction de la composition de la famille et consiste en une réduction, totale ou partielle, des frais d’internat lorsque plusieurs enfants de la même famille sont internes ou demi-pensionnaires durant l’année scolaire dans des établissements d’enseignement public. Les prévisions pour 2008, réalisées à partir des effectifs de l’année scolaire 2006-2007, s’élèvent à un montant total de 79 350 000 €. Le fonds social lycéen (FSL) est destiné à faire face à des situations difficiles que peuvent connaître les lycéens ou leurs familles pour assumer les dépenses de scolarité et de vie scolaire. La dépense annuelle est répartie entre les régions au prorata du nombre de bourses de chaque région. Les crédits sont ensuite répartis par les DRAF entre les établissements selon les mêmes critères. En l’absence d’un fonds social pour les cantines, plus de 80 % de ces crédits permettront de régler des frais d’internat. En 2008, 11 000 élèves en bénéficieront pour un montant moyen de 150 €, soit un total de 1 650 000 €.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p342-t180 pages=342 -->
 - **Titre** : Au total, les crédits d’aide sociale aux élèves inscrits au PLF 2008 s’élèvent à 81 000 000 €. Évolution des effectifs boursiers de l’enseignement agricole :
@@ -11171,7 +10846,6 @@ Les bourses d’études et les aides financières diverses sont destinées à co
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 343 -->
 
 #### Montants des aides versées aux élèves de l’enseignement supérieur court (public/privé) :
 
@@ -11219,7 +10893,6 @@ Promotion de la formation professionnelle tout au long de la vie, apprentissage,
 - l’appui au développement de l’apprentissage, de la pédagogie de l’alternance, des formations d’apprentis juniors, - l’individualisation des parcours de formation et le développement de la validation des acquis de l’expérience (VAE), - la modernisation, l’appui à la démarche qualité, l’ingénierie, la mise en place d’études, l’enseignement à distance et les centres de ressources. Il est prévu un montant moyen de 4 360 € par établissement (EPLEFPA).
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Dispositifs capacitaires : ingénierie, paiements des établissements délivrant ces certificats capacitaires (pour deux dispositifs, la recette du montant des frais d’évaluation est perçue par redevance : décrets n° 99-1164 du 29/12/1999 et n° 2000-1039 du 25/12/2000). Pour l’ensemble des dispositifs capacitaires (délivrance de certificats à la possession des chiens dits « au mordant » tels que les pitbulls, activités liées aux animaux domestiques), cela représente environ 1 680 certificats au coût unitaire moyen de 91 €, soit 152 880 €. Moyens affectés aux missions spécifiques de l’enseignement agricole : insertion, adaptation pédagogique, animation et développement rural : AE : 1 140 000 €    CP : 1 140 000 € Les différents rapports publiés en 2007 ont mis en évidence l’importance de l’exercice de la mission d’animation et de développement des territoires par l’enseignement agricole. Cette mission inclut des actions culturelles et des actions d’expérimentation – démonstration conduites par les établissements, en particulier dans les exploitations et les ateliers technologiques. Ces crédits financeront, notamment la mise en œuvre, en lien avec la stratégie ministérielle pour le développement durable, d’un plan d’actions de l’enseignement agricole pour participer au programme français préparé à l’occasion de la décennie mondiale de l’UNESCO pour l’éducation en vue du développement durable. Des projets de développement durable seront mis en place dans les lycées, en lien notamment avec les conseils régionaux. Les programmes nationaux « Insertion et Égalité des chances » regroupent les moyens humains et financiers affectés à la mise en œuvre d’actions relatives à l’insertion sociale et professionnelle et éducatives concernant l’égalité des chances. Par ailleurs, sont financés :
 
@@ -11243,7 +10916,6 @@ Le MAP prévoit également de financer, dans les établissements, des séjours l
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 345 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11283,7 +10955,6 @@ Au titre des moyens de fonctionnement, il convient de distinguer, d’une part, 
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p346-t144 pages=346 -->
 - **Titre** : Coûts secrétariat :
@@ -11320,7 +10991,6 @@ Au titre des moyens de fonctionnement, il convient de distinguer, d’une part, 
 L’Observatoire National de l’Enseignement Agricole doit disposer dans le cadre de ses activités de moyens logistiques afin d’organiser des réunions régulières des membres de l’Observatoire (frais de déplacement), de réaliser des études sur des thématiques particulières et d’assurer la publication de son rapport annuel.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2008 Enseignement technique agricole OPÉRATEURS Programme n° 143 347 -->
 
 # OPÉRATEURS
 
@@ -11361,7 +11031,6 @@ Les emplois rémunérés par les opérateurs sont des agents contractuels de dro
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Enseignement technique agricole Programme n° 143 OPÉRATEURS PLF 2008 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -11387,7 +11056,6 @@ L’établissement public national de Rambouillet (EPN) est le seul opérateur f
 L’évolution des crédits entre 2006 et 2008 sur les titres 3 et 6 est due à l’intégration de trois EPN à l’enseignement supérieur agricole et au transfert des crédits correspondants sur le programme 142 « Enseignement supérieur et recherche agricoles ».
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2008 Enseignement technique agricole OPÉRATEURS Programme n° 143 349 -->
 
 ### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -11423,7 +11091,6 @@ Les ressources du CEZ provenant du MAP sont constituées, d'une part, d'une subv
 Ne sont pas inclus dans le tableau ci-dessus les agents mis à disposition et rémunérés par l’Etat : 51 en 2006 et 2007 et 50 en 2008.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11498,7 +11165,6 @@ RECHERCHE AGRICOLE
 RECHERCHE AGRICOLE
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 351 -->
 
 <!-- tableau id=p351-t184 pages=351 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -11529,7 +11195,6 @@ RECHERCHE AGRICOLE
 Les actions de ce programme intègrent l’ensemble des dépenses de personnel, fonctionnement et investissement liées à la gestion et à la mise en œuvre du dispositif d’enseignement technique agricole. L’action “moyens communs à l’enseignement technique agricole, public et privé”  regroupe les moyens humains et financiers affectés à la création, la rénovation et la délivrance des diplômes et titres, à l’inspection de l’enseignement agricole, aux enquêtes d’insertion et à l’observatoire national de l’enseignement agricole. Le caractère commun à l’enseignement public et privé, des formations et examens, ainsi que les activités transversales de l’inspection de l’enseignement agricole ou de l’observatoire national de l’enseignement agricole (fonctions d’état-major non déversées, en application d’une recommandation du comité interministériel d’audit des programmes) ont conduit à ne pas ventiler la majeure partie cette action entre les autres actions du programme. Cette action est abondée des crédits relatifs à la rémunération des inspecteurs de l’enseignement agricole inscrits sur l’action “mise en œuvre des enseignements dans les établissements publics” qui supporte l’ensemble des dépenses de personnel public du programme. Par ailleurs, les dépenses des moyens logistiques (frais de déplacement des membres des jurys et frais de fonctionnement  des services) relatives à la délivrance des diplômes et titres ont été redistribuées entre les actions “mise en œuvre des enseignements dans les établissements publics”, “mise en œuvre des enseignements dans les établissements privés” et “évolution des compétences et dynamique territoriale” au prorata du nombre de candidats inscrits aux examens. La part des moyens des directions départementales et régionales relevant exclusivement de l’organisation des examens a été ventilée vers les trois mêmes actions selon les modalités précédemment définies.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLF 2008 -->
 
 Les dépenses de personnel permanent affecté à l’aide sociale aux élèves d’une part et à la formation continue, l’apprentissage et l’animation territoriale d’autre part, ont été ventilées de l’action ‘’mise en œuvre des enseignements dans les établissements publics’’ vers les actions ‘’aides sociales aux élèves’‘ et ‘‘évolution des compétences et dynamique territoriale’’.
 

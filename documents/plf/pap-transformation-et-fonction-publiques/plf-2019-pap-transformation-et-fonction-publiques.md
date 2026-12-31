@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action et transformation publiques
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -136,7 +133,6 @@ En 2018, le Gouvernement a lancé un plan de rénovation des cités administrati
 ### Le projet de loi de finances pour 2019 ouvre ainsi 900 M€ d’autorisations d’engagement, qui confirment l’ambition du plan. Ils permettront de lancer les marchés de travaux nécessaires sur l’ensemble du territoire. Les 100 M€ de crédits de paiement permettront d’honorer les premiers décaissements.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Action et transformation publiques Mission 9 -->
 
 ### LE PROGRAMME 349 « FONDS POUR LA TRANSFORMATION DE L’ACTION PUBLIQUE »
 
@@ -167,7 +163,6 @@ Les modalités d’organisation et de pilotage des appels à projet seront défi
 * hors contribution de l’État au CAS pensions
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 <!-- tableau id=p010-t152 pages=10 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -202,7 +197,6 @@ L’ensemble des crédits du Fonds d’Accompagnement interministériel « Resso
 Enfin, en cohérence avec le principe général de ré-allocation des crédits du Grand plan d’investissement, la programmation pluriannuelle pourra être modifiée annuellement notamment dans le cas de ré-allocations vers ou depuis d’autres actions GPI.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Action et transformation publiques Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -222,7 +216,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -252,7 +245,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 348 -->
 
 # Rénovation des cités administratives et autres sites domaniaux multi- occupants
 
@@ -270,7 +262,6 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -295,7 +286,6 @@ Afin d’accélérer la transition énergétique du parc immobilier de l’État
 Ce programme a vocation à financer des opérations de restructuration immobilière, des bâtiments nouveaux, que ce soit via des acquisitions ou des constructions, et des travaux lourds relevant du propriétaire, prioritairement quand ils contribuent à la rénovation thermique (cf. Plan Climat) et à combattre l’obsolescence de ces ensembles immobiliers. Il s'agit pour l'essentiel de dépenses d'investissement, les dépenses de fonctionnement relevant de ce programme étant les dépenses connexes à celles précitées, principalement les études et audits.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-PROJET ANNUEL DE PERFORMANCES Programme n° 348 occupants 15 -->
 
 L'année 2018 permet de compléter la connaissance technique du parc immobilier des 54 cités administratives dans lesquelles des audits techniques et énergétiques ont été lancés, afin de permettre d'identifier les sites nécessitant des interventions lourdes ainsi que la nature de ces travaux (restructuration, gros entretien renouvellement, reconstruction éventuellement sur un nouveau site).
 
@@ -321,7 +311,6 @@ Compte tenu du caractère non pérenne du programme au-delà de cinq ans, et dan
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -362,7 +351,6 @@ Cet indicateur identifie donc le niveau de consommation d'énergie.
 S’agissant d’un nouveau programme dans le cadre d’une mission créée dans le PLF pour 2018, l'établissement des données de référence de l’indicateur, des prévisions et de la cible, est reporté en 2019 pour être documenté à partir des scénarios de réhabilitation/restructuration des cités administratives qui seront retenus. Les études accompagnant ces scénarios doivent en effet permettre d’identifier le potentiel d’amélioration de la performance énergétique et de réduction de la dépense publique immobilière. Dans ce contexte, les résultats provisoires des audits, première étape permettant aux équipes régionales de proposer des scénarios, disponibles au 31 août 2018 conduisent à identifier un besoin global de financement supérieur au montant prévisionnel du programme 348 sur le quinquennat, impliquant des choix à venir entre les différentes options. Ces choix devront en outre être affinés par cité administrative de manière à ce que le coût de chaque opération retenue bénéficie d'un retour sur investissement le plus favorable possible tant en matière d'économies d'énergie que d'un point de vue plus global d'optimisation de la dépense immobilière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 17 -->
 
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
@@ -399,7 +387,6 @@ Au 31 août 2018, le total des crédits engagés représente 1,6 M€, et couvre
 L'ensemble des études, audits et prestations intellectuelles engagés en 2018 et 2019, précédant et accompagnant la mise en œuvre des projets lourds de rénovation et/ou de construction des cités administratives qui auront été retenues dans le cadre du programme 348, permettront également de déterminer des indicateurs pertinents au regard de la réalisation des objectifs de ce programme. La consommation des AE engagées devraient s'approcher des 100 % au 31 décembre 2018.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -428,7 +415,6 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -455,7 +441,6 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -470,7 +455,6 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -503,7 +487,6 @@ Des prestations d’études et d’audits complémentaires seront réalisées po
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -542,7 +525,6 @@ Le montant des restes à payer au 31 décembre 2018 est évalué en fonction de 
 L'échéancier des CP à ouvrir pour les dépenses au titre des AE 2019 est établi en considération du calendrier d'engagement des AE, qui pourra s'étaler sur 2019 et 2020 en fonction de la complexité des caractéristiques techniques et juridiques des marchés de rénovation, voire de reconstruction, des cités administratives lancés en 2018 et en 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -585,7 +567,6 @@ Parallèlement, des études supplémentaires seront lancées en 2019 pour accomp
 L'ensemble des crédits de l'action 11 contribue au grand plan d'investissement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 12 51,7 %
 
@@ -624,7 +605,6 @@ L'action 12 identifie les dépenses de gros entretien et de réhabilitation port
 L'ensemble des crédits de l'action 12 contribue au grand plan d'investissement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 25 -->
 
 ACTION N° 13 46,1 %
 
@@ -663,7 +643,6 @@ Plusieurs opérations immobilières de rénovation des cités administratives de
 L'ensemble des crédits de l'action 13 contribue au grand plan d'investissement.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 349 -->
 
 # Fonds pour la transformation de l'action publique
 
@@ -681,7 +660,6 @@ L'ensemble des crédits de l'action 13 contribue au grand plan d'investissement.
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Fonds pour la transformation de l'action publique Programme n° 349 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -708,7 +686,6 @@ En 2019, le Gouvernement entend poursuivre cette dynamique de transformation et 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -738,7 +715,6 @@ Le premier appel à projets a donné lieu à 122 candidatures, pour 17 lauréats
 Le délai entre la fin de l’appel à projet et l’annonce officielle des résultats est consacré à l’instruction des projets par le secrétariat et le comité de pilotage du fonds ; des auditions de certains porteurs de projets sont conduites. Le délai est donc nécessairement fonction du nombre de projets déposés. Pour le premier appel à projets, où 122 candidats ont fait appel au FTAP, ce délai a été de 97 jours : fin de l’appel à projets le 15 mars, annonce officielle des lauréats le 20 juin. Les porteurs de projets ont néanmoins été prévenus individuellement plusieurs jours avant l’annonce officielle des résultats. En tout état de cause, le secrétariat du FTAP a pour objectif de réduire ce délai pour les prochains appels à projets, une durée incompressible étant néanmoins nécessaire à l’instruction des dossiers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 2
 
@@ -779,7 +755,6 @@ Précisions méthodologiques
 Source des données : direction du budget sur la base des dossiers des projets lauréats des appels à projets FTAP Mode de calcul : Économies annuelles pérennes (en M€) / Investissement total du FTAP (en M€) Cette méthode de calcul du rendement permet d’évaluer l’atteinte de la cible d’un euro d’économie annuelle pérenne pour chaque euro investi par le FTAP, fixée par le rapport du Grand plan d’investissement en septembre 2017. Remarque : le calcul de l’indicateur est réalisé sur la base des déclarations des porteurs de projets avant la réalisation effective des projets ; il pourra donc évoluer à l’avenir.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -788,7 +763,6 @@ Sur la base des réponses au premier appel à projets du FTAP, un peu plus d’u
 Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une prévision des porteurs de projets qui demande à être confirmée à l’issue de la réalisation du projet. Par ailleurs, la moitié du quantum d’économies ciblées pour les 17 premiers lauréats tient à deux projets, ce qui renforce la volatilité de la prévision.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -813,7 +787,6 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 33 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -836,7 +809,6 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -860,7 +832,6 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -887,7 +858,6 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -923,7 +893,6 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 Les prévisions de décaissement du programme 349 sont susceptibles de variations et devront être mises à jour à l’aune des contrats de transformation signés avec les lauréats.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -953,7 +922,6 @@ Des échanges ont actuellement lieu entre les 17 lauréats du premier appel à p
 L’ensemble des financements attribués sur l’année 2018 par le FTAP à des projets lauréats atteindra vraisemblablement 200 M€, même si l’ensemble de cette enveloppe ne sera pas consommée en 2018, chaque projet ayant un calendrier et un rythme de lancement spécifique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Budgétisation 2019
 
@@ -988,7 +956,6 @@ L’ensemble des crédits du programme « Fonds pour la transformation publique 
 Les dépenses du fonds de transformation de l’action publique s’inscrivent totalement dans la logique du Grand plan d’investissement en permettant de moderniser l’action publique, de réduire structurellement la dépense publique, et d’accélérer la transition énergétique.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 351 -->
 
 # Fonds d'accompagnement interministériel Ressources humaines
 
@@ -1006,7 +973,6 @@ Les dépenses du fonds de transformation de l’action publique s’inscrivent t
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1025,7 +991,6 @@ Le secrétariat du fonds sera assuré par la direction générale de l’adminis
 ### INDICATEUR 1.1 Efficience du fonds d’accompagnement interministériel « Ressources Humaines »
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Fonds d'accompagnement interministériel Ressources humaines OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 351 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1048,7 +1013,6 @@ Source des données: études qualitatives et quantitatives
 Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de chaque projet.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1073,7 +1037,6 @@ Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1088,7 +1051,6 @@ Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1119,7 +1081,6 @@ Le fonds fonctionnera sur la base d'un processus de sélection. Les projets sél
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 45 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1173,7 +1134,6 @@ Totaux 10 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

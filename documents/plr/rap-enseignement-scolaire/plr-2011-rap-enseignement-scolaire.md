@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -115,7 +114,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire Mission 9 -->
 
 #### MISSION
 
@@ -126,7 +124,6 @@ Bilan de la première année de la programmation pluriannuelle 10
 Récapitulation des crédits et des emplois 14
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,22 +138,18 @@ Le système éducatif connaît des transformations majeures visant à le rendre 
 - la mise en place d’un système d’évaluations régulières en CE1 et CM2. Incontestablement, les premiers effets en sont visibles : la proportion d’élèves relevant des programmes 140 et 139 maîtrisant les compétences du palier 1 du socle commun (fin de CE1) est ainsi passée entre 2010 et 2011 de 74,6 % à 78,3 % en français, et de 77,5 % à 78,6 % en mathématiques. L’inversion de tendance dans la pratique du redoublement se confirme, la proportion d’élèves entrant en sixième avec au moins un an de retard s’établissant à 12,2 % en 2011 contre 13,3 % en 2010 et 14 % en 2009. Le déploiement du « plan pour prévenir l’illettrisme et susciter le goût de la lecture » présenté le 29 mars 2010 a aussi contribué à ces progrès. Ces premiers effets positifs doivent nous conduire à maintenir notre niveau d’exigence. Le nombre d’élèves fragiles et à niveau insuffisant en français a baissé mais reste important. En mathématiques, si des évolutions positives sont observées dans les résultats des élèves, il est nécessaire de poursuivre le déploiement du « plan pour les sciences et les technologies à l’École » lancé en janvier 2011. La personnalisation des parcours se généralise aussi dans le second degré : au cœur des programmes personnalisés de réussite éducative (PPRE) installés dans les collèges en 2006, ce principe s’est étendu à l’ensemble du secondaire. Un accompagnement personnalisé est proposé depuis 2008 aux élèves de la voie professionnelle, depuis 2010 à ceux des lycées d’enseignement général et technologique et depuis la rentrée 2011, à ceux des classes de sixième. Ce même principe a inspiré la mise en place de l’accompagnement éducatif en 2007 (un tiers des collégiens bénéficie tous les soirs de cette offre éducative complémentaire) et du parcours de découverte des métiers et des formations en 2008. Dans les collèges enfin, un livret personnel de compétences, au service de la mise en œuvre du socle commun de connaissances et de compétences est renseigné par les enseignants. Des progrès importants sont à souligner. Le taux d’accès au baccalauréat a confirmé la progression amorcée en 2009 en atteignant l’an dernier 71,6 %. Obtenu en grande partie grâce à la mise en place du nouveau baccalauréat professionnel en trois ans, ce niveau historique montre que la diversification des parcours conduisant au niveau IV (baccalauréat) est aujourd’hui une réalité. Parallèlement, la consolidation de l’accès au baccalauréat général se poursuit avec, en 2011, 36,3 % de bacheliers généraux dans une génération, soit 1,8 point de plus qu’en 2010 ; quant à la voie technologique, rénovée en 2011, elle devrait bénéficier, à partir de 2013, de la recomposition et de la modernisation de ses séries.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Enseignement scolaire 11 -->
 
 LUTTER CONTRE LE DECROCHAGE SCOLAIRE ET PROPOSER DES REPONSES INNOVANTES AUX BESOINS SPECIFIQUES PERMETTRONT DE GARANTIR UNE REELLE EGALITE DE CHANCES. La poursuite des progrès accomplis suppose de veiller à ce qu’aucun élève ne quitte la formation initiale sans qualification. Dans le cadre de la stratégie « Europe 2020 », la France s’est engagée à réduire le nombre de « sortants précoces » à 9,5 %. Le plan « Agir pour la jeunesse » est en place depuis 2009 afin de lutter contre le décrochage scolaire. En assurant la maîtrise d’ouvrage nationale du Système interministériel d’échange d’informations (SIEI), la Direction générale de l’enseignement scolaire a permis, pour la première fois en 2011, que soient comptabilisés méthodiquement les effectifs des jeunes décrocheurs du système éducatif. 350 plates-formes de suivi et d’appui aux décrocheurs ont été déployées sur le terrain. La personnalisation se lit aussi dans la diversification des moyens d’accès aux diplômes (développement de l’apprentissage, prise en compte des acquis de l’expérience professionnelle). Cette personnalisation des parcours est à l’origine de l’élargissement des modalités de prise en charge des élèves handicapés dont la scolarisation en milieu ordinaire constitue une priorité. La prise en charge de ces élèves a augmenté de 80 % depuis la mise en œuvre de la loi de 2005, portant leur nombre à plus de 210 000. Plus de 90 % des élèves handicapés sont scolarisés à temps plein et plus d’un tiers bénéficie d’un accompagnement individuel. A la suite de la conférence nationale du handicap du 8 juin 2011, près de 2 000 assistants de scolarisation ont été recrutés à la rentrée 2011 et 2 300 autres doivent l’être à la rentrée 2012. L’École met aussi la personnalisation au service de l’égalité des chances en faisant plus pour les élèves qui ont davantage de besoins. Les écarts de résultats encore importants entre les élèves des RAR (Réseaux Ambition réussite) et ceux scolarisés en dehors de l’éducation prioritaire justifient la mise en œuvre, à la rentrée 2011, du programme ECLAIR (Écoles, collèges, lycées, pour l’ambition, l’innovation et la réussite) qui donne une nouvelle ambition à la politique d’éducation prioritaire qui concerne 18,5 % des écoliers et des collégiens. L’offre de places en « internat d’excellence » renforce aussi l’égalité des chances pour les élèves issus de milieux défavorisés ruraux ou urbains, motivés par leurs études. Le nombre de places est en augmentation constante et s’élève à 10 500 en 2011-2012. A la rentrée 2012, la capacité d’accueil devrait augmenter de plus de 2 000 places. Les internats d’excellence ont vocation à entrer en synergie avec le programme ECLAIR afin de développer conjointement les innovations et offrir aux familles une meilleure visibilité du dispositif. La responsabilisation est l’autre grand vecteur de progrès du système éducatif. Responsabiliser c’est croire en l’autonomie, c’est faire confiance, déléguer, et considérer que ceux qui sont au plus proche des élèves sont mieux à même d’apprécier les réponses à apporter à leurs difficultés. Pour répondre avec efficacité à la diversité des attentes et des besoins des jeunes qui lui sont confiés, le second degré doit évoluer dans son organisation et son fonctionnement vers davantage de responsabilité et d’autonomie. Ce principe s’est concrétisé dans la récente réforme des lycées d’enseignement général et technologique dont les dotations horaires intègrent dorénavant une part non négligeable d’heures non affectées, dont l’emploi est laissé à l’initiative du chef d’établissement après avis du conseil pédagogique. De même les 306 collèges, dont 9 relèvent de l’enseignement privé sous contrat, et les 28 lycées du programme ECLAIR déjà évoqué, sont, eux aussi, des laboratoires d’essai privilégiés de ces nouvelles marges d’initiative. En expérimentant, au plan de la pédagogie et des ressources humaines, ces établissements connaissent une véritable révolution : renforcées par des enseignants affectés sur des postes à profil, leurs équipes éducatives se voient encouragées à innover pour construire les réponses les plus adaptées à la réalité des élèves. Leur prise en charge est aussi marquée par un décloisonnement entre pédagogie et vie scolaire qui s’appuie sur la fonction nouvelle de « préfet des études ». LA LUTTE CONTRE L’ABSENTEISME DES ELEVES ET LA VIOLENCE SOUS TOUTES SES FORMES REPOSE SUR UNE RESPONSABILISATION ACCRUE DES ELEVES ET DES PARENTS. Responsabiliser c’est aussi mobiliser les élèves, les parents et les membres de l’institution pour le respect des connaissances, des compétences et des valeurs que l’Ecole est chargée de transmettre. L’Ecole a ses règles dont les manquements doivent être sanctionnés de façon adaptée au public pris en charge. La lutte contre l’absentéisme scolaire est ainsi une priorité : la mise en œuvre de la loi n° 2010-1127 du 28 septembre 2010 et de la circulaire ministérielle du 31 janvier « vaincre l’absentéisme » fait l’objet d’un suivi régulier. Les données de l’enquête nationale montrent une stabilité de l’absentéisme des collégiens et une baisse de celui des lycéens, surtout en lycée professionnel.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 Les établissements doivent aussi pouvoir assurer leurs missions d’instruction et d’éducation en toute sécurité, dans le calme et la sérénité. La lutte contre toutes les violences comprend le repérage et le traitement du harcèlement entre élèves. A la suite des assises des 2 et 3 mai 2011, des guides sur le harcèlement et le cyber-harcèlement ont été mis en ligne pour sensibiliser les équipes éducatives et les élèves. Un réseau de formateurs académiques est progressivement mis en place et des expérimentations sont engagées. Une campagne nationale de sensibilisation et d’information a été lancée début 2012 et un numéro national d’appel permet aux élèves victimes et à leurs parents d’être écoutés et orientés. La persistance d’un niveau trop élevé de violence justifie les mesures prises dès 2009, puis à la suite des états généraux sur la sécurité à l’école d’avril 2010. La mobilisation des équipes mobiles de sécurité (EMS) se poursuit efficacement. La mise en œuvre, depuis la rentrée 2011, de nouvelles procédures disciplinaires et de mesures de responsabilisation, définies dans le décret n° 11-728 du 24 juin 2011, doit permettre une meilleure compréhension de la sanction et réduire la durée des exclusions pour éviter des décrochages définitifs. Depuis la rentrée 2011 les établissements de réinsertion scolaire (ERS) accueillent des collégiens perturbateurs, exclus à plusieurs reprises de leur établissement (141 élèves sont accueillis dans 17 ERS, dont 5 relevant de l’enseignement privé sous contrat). L’objectif prévu est de disposer de 20 ERS à la rentrée 2012. La lutte contre l’absentéisme des élèves et la violence sous toutes ses formes s’appuie également sur un renforcement de la coéducation avec les parents favorisé par des actions comme la mallette des parents, les réseaux d’écoute, d’appui et d’accompagnement et les contrats locaux d’accompagnement scolaire. La participation aux activités des associations sportives favorise l’apprentissage de la responsabilité et la prise d’initiative. L’évolution de la proportion des d’élèves détenteurs d’une licence d’association sportive ne progresse pas encore à hauteur des objectifs fixés mais les mesures préconisées par la circulaire du 18 août 2010 sur le développement du sport scolaire (journée du sport scolaire, nominations de vice-présidents élèves et parents d’élèves dans les associations sportives d’établissement) se mettent progressivement en place. Les conseils des délégués pour la vie lycéenne permettent aux lycéens de participer à la vie de leur établissement. Le taux de participation à ces élections, désormais annuelles, est passé de 37 % en 2010 à 45 % en 2011 mais doit pouvoir progresser pour mieux préparer les lycéens à leurs responsabilités de citoyen. POUR AMELIORER L’EFFICACITE DE L’ECOLE, LES RESSOURCES HUMAINES DOIVENT ETRE VALORISEES ET LES INITIATIVES ENCOURAGEES PAR UNE PLUS GRANDE AUTONOMIE. L’autonomie dont disposent désormais tous les responsables du système éducatif doit leur permettre d’adapter ce service aux conditions sociales, économiques et territoriales de l’espace qu’ils dirigent. Cette autonomie constitue un levier effectif pour améliorer les performances de l’École et pour répondre à la nécessité de réussite de tous les élèves ; elle est aussi un engagement qui se traduit par la contractualisation. Les contrats entre l’administration centrale et les académies, entre les services académiques et les établissements, ont pour but de responsabiliser les signataires sur des objectifs précis et de les faire connaître aux usagers du service public. Le contrat qui sera passé, en 2012, entre le ministre et le recteur dans sept académies (Versailles, Créteil, Lille, Montpellier, Dijon, Poitiers et Strasbourg) doit être progressivement généralisé à l’ensemble des académies. Il s’appuie sur un dialogue de gestion et de performance rénové en 2011 qui permet de partager un diagnostic et de fixer des objectifs pluriannuels de résultats. Il a pour ambition de valider les stratégies académiques et d’explorer des modalités de gestion innovante dans le cadre national. Durant l’année 2011, la mise en place d’une politique de gestion des ressources humaines plus dynamique et s’inspirant du principe de la personnalisation s’est poursuivie notamment par la consolidation des axes du « Pacte de carrière » visant à améliorer la condition des personnels enseignants dans le cadre de la réforme du recrutement de ces personnels. La prise en compte des conditions d’exercice du métier d’enseignant dans les écoles et les établissements les plus exposés s’est traduite par la mise en œuvre d’une politique de ressources humaines volontariste à l’égard des personnels, exigeant d’eux plus d’innovation et d’attention au bénéfice des élèves (recrutement sur profil, encouragement à la stabilité des équipes, valorisation des parcours, création d’une indemnité spécifique). Les conditions de mobilisation du droit individuel à la formation (DIF) des enseignants ont été pérennisées dans une circulaire en novembre 2011 (formations éligibles, examen des demandes, conditions de rémunération et de financement). Le projet de réforme du système de l’appréciation de la valeur professionnelle des personnels enseignants a été finalisé. Il repose sur la nécessité d’accompagner les personnels dans l’accomplissement de leurs missions et la prise en compte de la réalité de l’investissement de chacun avec pour objectif d’assurer la réussite de chaque élève.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Enseignement scolaire 13 -->
 
 Dans un contexte fortement marqué par les évolutions, il convient de lire les résultats des indicateurs liés aux ressources humaines en prenant en considération les ajustements effectués pour fiabiliser les données et mettre en œuvre des politiques qui n’ont pu encore produire tous leurs effets. Ainsi, le nombre de postes vacants le jour de la rentrée scolaire bien qu’en augmentation à l’issue du bilan pluriannuel reste limité à moins de 1 % de l’ensemble des postes enseignants (indicateur 1.1 du programme 214). De la même manière, le taux de stabilité des équipes pédagogiques en établissement du réseau de l’éducation prioritaire en légère diminution reste néanmoins à un niveau élevé (indicateur 2.2 du programme 214). Enfin, un bilan pluriannuel positif est à souligner pour plusieurs indicateurs tels que celui du taux de rendement du remplacement (indicateur 6.3 du programme 141) ou ceux portant sur les sureffectifs disciplinaires dont le nombre se maintient à un niveau résiduel tandis que leur mobilisation reste importante (indicateurs 2.5 et 2.6 du programme 214). UNE NOUVELLE GOUVERNANCE ACADEMIQUE A ETE INTRODUITE POUR FAVORISER LA MODERNISATION DU MINISTERE. Les services administratifs ont contribué activement à la démarche de modernisation du ministère et à l’effort de rigueur et d’efficience auquel l’État s’est astreint. La réforme de l’organisation territoriale a redéfini la gouvernance du système éducatif en académie de manière à renforcer le pilotage et mieux articuler la pédagogie et la gestion. Le regroupement géographique des structures « rectorat / inspection académique chef lieu » a été poursuivi, entraînant une réduction des surfaces occupées, une baisse des coûts et une meilleure performance énergétique des bâtiments (indicateurs 3.3 et 3.4 du programme 214). D’autres économies ont pu être dégagées grâce à la rationalisation de la fonction achats du ministère, au renforcement du pilotage de la dépense et à l’harmonisation des pratiques de gestion des services. Ces mesures associées aux évolutions des outils informatiques ont amélioré la maîtrise des coûts de fonctionnement de l’administration du ministère (indicateur 3.1 du programme 214). Par ailleurs, les réformes relatives à l’organisation des examens et des concours ont permis de contenir les dépenses tout en améliorant les services rendus aux élèves : nouvelle organisation du baccalauréat, réforme de la voie professionnelle, mutualisation de la gestion des examens et des concours.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -211,12 +204,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 15 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -344,10 +335,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 19 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -442,14 +431,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 <!-- p. 22 -->
 
 # PROGRAMME 140
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré Programme n° 140 23 -->
 
 #### PROGRAMME 140
 
@@ -469,7 +456,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -482,7 +468,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 L’année 2011 a permis d’évaluer les résultats de la première cohorte d’élèves qui a connu toute la réforme du premier degré de 2008. Cette réforme majeure vise à diminuer le nombre d’élèves sortant de l’école primaire avec de graves difficultés et à diviser par deux d’ici 2013 le nombre de ceux ayant pris une année de retard durant leur scolarité dans le primaire. Elle s’appuie sur des programmes resserrés et recentrés sur les fondamentaux, sur la mise en œuvre de dispositifs d’accompagnement personnalisé (aide personnalisée, stages de remise à niveau pendant les vacances scolaires, accompagnement éducatif dans les écoles de l’éducation prioritaire) et sur la mise en place d’un système d’évaluations nationales en CE1 et CM2 en français et en mathématiques. L’instauration d’une véritable personnalisation des parcours doit permettre de remédier efficacement à la difficulté scolaire. Incontestablement, de premiers effets sont visibles : la proportion d’élèves maîtrisant les compétences du palier 1 du socle commun est ainsi passée entre 2010 et 2011 de 73,7 % à 77,4 % en français, et de 76,7 % à 77,8 % en mathématiques. Ces résultats encourageants sont confirmés par les progrès enregistrés aussi en CM2 avec un pourcentage d'élèves ayant de bons acquis ou des acquis très solides à l'évaluation nationale qui a augmenté de plus d’un point en français (de 72,1 % à 73,3 %), et surtout de plus de trois points en mathématiques (de 65,6 % à 68,8 %). Enfin, l’inversion de tendance dans la pratique du redoublement, déjà constatée en 2010, se confirme : la proportion d’élèves entrant en sixième avec au moins un an de retard s’établit à 12,6 % en 2011 contre 13,7 % en 2010 et 14,5 % en 2009. La mise en œuvre effective des programmes de 2008, la personnalisation des aides, le déploiement du « plan pour prévenir l’illettrisme et susciter le goût de la lecture » présenté le 29 mars 2010 (qui combine des actions de formation des enseignants et de mise à leur disposition de ressources avec des projets renforcés de promotion de la lecture comme l’opération « un livre pour l’été »), ont contribué à ces progrès. Ces premiers effets positifs de la réforme de l’école ne nous dispensent pas de continuer à faire preuve de vigilance et d’exigence. Le nombre d’élèves fragiles et à niveau insuffisant en français a baissé mais il est encore trop important. La réussite en maternelle étant essentielle dans la lutte contre les déterminismes sociaux, de nouveaux outils pédagogiques pour le suivi des besoins des élèves dès la grande section et de nouveaux repères pour assurer la progressivité des apprentissages seront mis à la disposition des enseignants à la rentrée 2012. Une attention renforcée sera portée à la phonologie et au vocabulaire en maternelle, à l’orthographe en élémentaire, et à l’enseignement de la compréhension. La formation des formateurs sera développée. En mathématiques, si des évolutions positives sont observées dans les résultats des élèves, la connaissance des nombres et de leur écriture et la maîtrise des opérations sont des priorités. Il est aussi nécessaire de poursuivre le déploiement du « plan pour les sciences et les technologies à l’école » lancé en janvier 2011. Enfin, dans le prolongement du rapport « Apprendre les langues-Apprendre le monde » du Comité stratégique des langues, la sensibilisation aux langues étrangères dès l’école maternelle sera systématisée. L’école doit continuer à faire plus pour les élèves qui ont le plus de difficultés ou des besoins différents. Les écarts de résultats encore importants entre les élèves des RAR (Réseaux ambition réussite), et ceux scolarisés en dehors de l’éducation prioritaire, notamment dans le domaine des mathématiques et des sciences, ont justifié la mise en œuvre à la rentrée 2011 du programme ECLAIR (Écoles, collèges, lycées, pour l’ambition, l’innovation et la réussite). Constitué essentiellement des écoles et établissements qui étaient auparavant classés en RAR, ce programme donne une nouvelle ambition à la politique d’éducation prioritaire. Le profilage des postes dans les écoles pour favoriser la constitution d’équipes stables et engagées au service de la réussite de tous les élèves, le développement des innovations et des expérimentations, doivent permettre l’amélioration sensible des résultats des élèves scolarisés dans les zones les plus défavorisées.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 Enseignement scolaire public du premier degré 25 -->
 
 Le ministère a aussi réaffirmé son attachement à la politique d’inclusion des élèves handicapés lors de la Conférence nationale du handicap du 8 juin 2011, avec notamment le recrutement d’assistants de scolarisation qualifiés, pour mieux répondre aux besoins d’accompagnement des élèves et la mise en place à la rentrée 2012, d’un  module de formation proposé aux enseignants des classes ordinaires pour les aider à mieux appréhender les besoins éducatifs particuliers de ceux-ci. L’efficacité de l’école passe enfin par un renforcement de la formation initiale et continue des professeurs. L’extension du master en alternance, le développement des dispositifs d’accueil des nouveaux enseignants par les académies, l’enrichissement des espaces de ressources et de formation en ligne, de nouveaux outils (comme la clé « Entrer dans le métier » diffusée à tous les lauréats du concours), doivent permettre une amélioration sensible de la professionnalisation des étudiants qui se destinent à l’enseignement et favoriser leur entrée dans la vie professionnelle. Enfin, la formation continue des enseignants doit devenir une véritable composante de la vie des circonscriptions.
 
@@ -516,7 +501,6 @@ Le ministère a aussi réaffirmé son attachement à la politique d’inclusion 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -549,7 +533,6 @@ Le ministère a aussi réaffirmé son attachement à la politique d’inclusion 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 27 -->
 
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -578,7 +561,6 @@ Le ministère a aussi réaffirmé son attachement à la politique d’inclusion 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -629,7 +611,6 @@ Le ministère a aussi réaffirmé son attachement à la politique d’inclusion 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 29 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -651,7 +632,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p030-t236 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -692,7 +672,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 31 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -744,7 +723,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p032-t230 pages=32 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -765,7 +743,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 140 Enseignement scolaire public du premier degré 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -801,7 +778,6 @@ Action n°06 (5,81 %)
 Action n°07 (0,30 %)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -822,7 +798,6 @@ ACTION n° 06 : Pilotage et encadrement pédagogique
 ACTION n° 07 : Personnels en situations diverses
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -870,7 +845,6 @@ Source : MENJVA – DGESCO – DEPP Champ : Enseignement public, France métropo
 Pour la compétence 3 « compétences sociales et civiques », on se reposera à terme sur les évaluations renseignées par les enseignants lorsque le livret personnel de compétences sera complètement déployé dans le primaire. Ce livret numérique, d’ores et déjà mis à la disposition de l’ensemble des  écoles, sera utilisé au cours de l’année scolaire 2012-2013 par les écoles volontaires avant d’être généralisé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
@@ -925,7 +899,6 @@ Source : MENJVA  - DEPP Champ : Enseignement public, France métropolitaine + DO
 Cet indicateur apprécie globalement la « fluidité » des parcours scolaires en élémentaire. Les données sont extraites des bases élèves établissements (BEE) qui alimentent les bases élèves académiques (BEA). La cible 2013 très volontariste de 8 % d’élèves entrant en sixième avec au moins un an de retard provient de la réforme de 2008, qui vise à diviser par deux ce pourcentage entre 2008 et 2013.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 37 -->
 
 #### INDICATEUR 1.5 : Taux de redoublement
 
@@ -954,7 +927,6 @@ Explication des valeurs cibles : les cibles 2013 sont volontaristes car liées �
 L’objectif 1 « Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire » est l’objectif central de ce programme. La réforme de l’école de 2008 a visé à diminuer le nombre d’élèves sortant de l’école primaire avec de graves difficultés et à diviser par deux le nombre de ceux ayant pris une année de retard dans leur scolarité primaire. Elle s’appuie sur des programmes resserrés et recentrés sur les fondamentaux, sur la mise en œuvre de dispositifs d’accompagnement personnalisé (aide personnalisée qui concerne 1,3 million d’élèves soit 26 % des effectifs du primaire, stages de remise à niveau pendant les vacances scolaires qui concernent 15 % des élèves de CM1-CM2, accompagnement éducatif dans les écoles de l’éducation prioritaire), et sur la mise en place d’un système d’évaluations régulières en CE1 et CM2 en français et en mathématiques. Les élèves de CE1 évalués en 2011 constituent la première cohorte qui a connu toute la réforme du premier degré. Il est ainsi possible de chercher à en mesurer les effets. L’indicateur 1.2 « Proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun » montre une amélioration sensible de leur niveau, cette proportion passant entre 2010 et 2011 de 73,7 % à 77,4 % en français, et de 76,7 % à 77,8 % en mathématiques. L’objectif 2011 est ainsi dépassé en français et quasiment atteint en mathématiques. La mise en œuvre effective des programmes de 2008, la personnalisation des aides, le déploiement du « plan pour prévenir l’illettrisme et susciter le goût de la lecture » présenté le 29 mars 2010 (qui combine des actions de formation des enseignants et de mise à leur disposition de ressources avec des projets renforcés de promotion de la lecture comme l’opération « un livre pour l’été »), expliquent certainement ces progrès. Ces résultats encourageants sont confirmés par l’indicateur 1.1 qui montre que la proportion d’élèves maîtrisant en fin d’école primaire les compétences de base passe dans la même période de 86,9 % à 87,6 % en français et de 89 % à 89,6 % en mathématiques même si la cible 2011 n’est pas tout à fait atteinte. Le fait que les élèves de CM2 concernés, entrés au CP en 2006, n’aient pas bénéficié entièrement des effets de la réforme de l’école (mise en place en 2008) peut expliquer ces progrès plus modestes. L’indicateur 1.3 permet lui aussi d’évaluer le niveau scolaire des élèves de CM2 en mesurant la proportion de ceux maîtrisant les compétences du socle commun (palier 2) : c’est le cas de 78,7 % d‘entre eux pour la compétence 1 (maîtrise de la langue française) et de 70,8 % pour la compétence 3 (principaux éléments de mathématiques et culture scientifique et technologique). Il est à noter que ces deux dernières valeurs ont été calculées par la DEPP en 2011 à l’aide de tests fiabilisés et sur le seul champ de l’enseignement public - l’enseignement privé faisant aussi l’objet d’une mesure spécifique - alors que le champ des valeurs 2009 et 2010 concernait le public et le privé et que la méthode reposait sur les attestations des enseignants. Ceci interdit la comparaison des valeurs 2010 et 2011 : le fait de passer de 86 % pour la compétence 1 en 2010 à 78,7 % en 2011 ne peut donc être interprété comme le signe d’une baisse du niveau des élèves, les champs étant différents.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Les valeurs de l’indicateur 1.3 reflètent le niveau d’exigence du socle commun. Il est supérieur à celui des compétences de base qui lui sont antérieures et ont un domaine plus restreint (l’indicateur 1.1 mesure la maîtrise des compétences de base en « mathématiques » l’indicateur 1.3 mesure celle des compétences en « mathématiques, culture scientifique et technologique »). En revanche, cet indicateur élaboré à l’aide de tests standardisés confirme l’exigence et la fiabilité des évaluations nationales de CM2 de 2011 : en effet la proportion d’élèves maîtrisant en fin de CM2 la compétence 1 (langue française) est de 78,7 % et peut être rapprochée du pourcentage d’élèves ayant de bons acquis ou des acquis très solides en français à l’évaluation nationale qui est de 73,3 % ; la proportion des élèves maîtrisant en fin de CM2 la compétence 3 (principaux éléments de mathématiques et culture scientifique et technologique) de 70,8 % est très proche du pourcentage d’élèves ayant de bons acquis ou des acquis très solides en mathématiques à l’évaluation de CM2 (68,8 %). On remarque qu’au CM2, avec 70,8 %, la proportion d’élèves maîtrisant la compétence 3 (« principaux éléments de mathématiques et culture scientifique et technologique ») est assez nettement inférieure à celle des élèves maîtrisant la compétence 1 (« langue française ») qui est de 78,7 %. Ce constat a conduit au lancement en janvier 2011 du « plan pour les sciences et les technologies à l’école » destiné à prévenir l’innumérisme, développer le goût des sciences et des technologies, encourager les vocations pour les carrières scientifiques et techniques. Ce plan insiste sur l’acquisition des automatismes de base pour les mathématiques (calcul mental, opérations) et la démarche expérimentale pour les sciences. Les indicateurs 1.4 « proportion d’élèves entrant en sixième avec un an de retard » et 1.5 « taux de redoublement » permettent de mesurer la fluidité des parcours scolaires. L’un des enjeux de la réforme de 2008 est précisément de faire baisser le nombre des redoublements souvent contre-productifs et injustes socialement car touchant beaucoup plus les élèves issus de milieux défavorisés (60 % des enfants de cadres ont leur baccalauréat « à l’heure » contre 22,5 % des enfants d’ouvriers). La mise en œuvre de dispositifs de prise en charge personnalisée des élèves (aide personnalisée, stages de remise à niveau, accompagnement éducatif) commence à produire des effets positifs. La tendance se confirme : la proportion d’élèves entrant en sixième avec au moins un an de retard s’établit à 12,6 % en 2011 contre 13,7 % en 2010 et 16,4 % en 2007. La baisse des taux de redoublement par niveau de classe est lente mais générale et régulière, le taux de redoublement au CP passant par exemple de 3,7 % en 2009 à 3,5 % en 2010 et à 3,4 % en 2011. Les cibles ont été fixées de manière très volontariste ; elles ne sont donc pas atteintes mais l’objectif de baisse structurelle des redoublements est en revanche bien atteint. Ces cibles permettent sur le terrain, en particulier aux IEN, de conduire des actions de sensibilisation auprès des directeurs d’écoles et des enseignants. OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
@@ -973,7 +945,6 @@ Les valeurs de l’indicateur 1.3 reflètent le niveau d’exigence du socle com
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 39 -->
 
 <!-- tableau id=p039-t113 pages=39 -->
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1023,7 +994,6 @@ Source : MENJVA – DEPP Champ : Enseignement public, France métropolitaine + D
 La cible  2013 avait été fixée à partir de l’enquête sur les compétences de base en français et en mathématiques (indicateur 2.3).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 *EP : éducation prioritaire
 
@@ -1074,7 +1044,6 @@ Source : MENJVA – DEPP Champ : Enseignement public, France métropolitaine + D
 Cet indicateur compare la « fluidité » des parcours scolaires en élémentaire entre les réseaux ambition réussite, les réseaux de réussite scolaire et le reste du secteur public. Il est construit à partir du flux d’élèves venant des écoles publiques de chacun de ces ensembles qui entrent en 6e hors SEGPA (section d’enseignement général et professionnel adapté) dans les établissements publics et privés, avec un âge supérieur à l’âge « normal ». *EP : éducation prioritaire *RRS : réseaux de réussite scolaire *RAR : réseaux ambition réussite
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 41 -->
 
 #### INDICATEUR 2.5 : Écarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
@@ -1117,12 +1086,10 @@ Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet i
 Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins particuliers est un objectif mesuré par des indicateurs concernant, d’une part, les réseaux de l’éducation prioritaire et, d’autre part, la scolarisation des élèves handicapés. Il s’agit de mesurer la capacité de notre système à contribuer à l’égalité des chances en offrant plus à ceux qui ont plus de difficultés ou des besoins différents.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 L’indicateur 2.1 mesure les écarts des pourcentages d’élèves maîtrisant en fin de CE1 les deux premières compétences du socle commun, entre « réseaux ambition réussite et hors éducation prioritaire » et entre « réseaux de réussite scolaire et hors éducation prioritaire ». Les valeurs de réalisation sont conformes aux prévisions (l’écart RAR-hors EP en langue française par exemple est de -18,5 points pour une prévision de -18) et les écarts sont comparables en langue française et en mathématiques. On constate une amélioration (réduction des écarts), exprimant la dynamique positive issue de la réforme de 2008. Au CM2, les écarts de réussite entre les élèves scolarisés en et hors éducation prioritaire, sont mesurés par deux indicateurs, le 2.2 qui mesure les écarts des pourcentages d’élèves maîtrisant, en fin d’année scolaire, les compétences 1 et 3 du socle commun (palier 2), et le 2.3 qui mesure les écarts des pourcentages d’élèves maîtrisant, en fin d’année scolaire, les compétences de base en français et en mathématiques. Pour ces deux indicateurs, la réalisation est très éloignée de la cible, sans doute trop ambitieuse. L’interprétation du premier d’entre eux est délicate car cet indicateur est calculé pour la première fois au RAP 2011 à partir des tests standardisés de la DEPP relatifs au socle commun, les taux élevés de réponses incomplètes n’ayant pas permis de le décliner selon le type d’écoles avant cette date. Plusieurs points doivent cependant être soulignés : les écarts de maîtrise des compétences 1 et 3 du socle commun entre les élèves de RAR (Réseaux ambition réussite) et ceux scolarisés hors éducation prioritaire, sont plus importants au CM2 qu’au CE1 et plus importants en mathématiques et sciences qu’en langue française. Ce constat des premiers effets de la réforme de 2008 semble confirmé par la comparaison des pourcentages d’élèves de RAR maîtrisant la langue française, qui sont supérieurs au CE1 (61,7 % contre 59,9 % en CM2). Le deuxième constat confirme le point faible que constituent encore les résultats de nos élèves en mathématiques et en sciences. Même s’il faut nuancer cette interprétation puisque les champs concernés (mathématiques au CE1, mathématiques, culture scientifique et technologie au CM2), ne sont pas exactement comparables, on constate de moindres résultats dans ce domaine ce qui justifie pleinement le lancement en janvier 2011 du « plan pour les sciences et les technologies à l’école » destiné à prévenir l’innumérisme, développer le goût des sciences et des technologies, encourager les vocations pour les carrières scientifiques et techniques. La comparaison des deux indicateurs concernant le CM2 (2.2 et 2.3) doit elle aussi être réalisée avec précaution : l’indicateur 2.3 « repose » en effet sur le concept de compétences de base, concept antérieur à la mise en place du socle commun. Les écarts plus importants entre les résultats des élèves de RAR et ceux scolarisés en dehors de l’éducation prioritaire, constatés par l’indicateur 2.2 (relatif au socle commun) sont le signe des exigences plus fortes de l’école avec la mise en place du socle commun. Permettre à tous les élèves de maîtriser des compétences d’un niveau plus élevé est donc un véritable défi. L’écart est encore important entre les élèves de RAR, très souvent issus des milieux les plus défavorisés, et ceux scolarisés en dehors de l’éducation prioritaire, notamment dans le domaine des mathématiques et des sciences. Le fait que les écarts de réussite mesurés par l’indicateur 2.3 (compétences de base) s’accroissent pour les élèves de RAR par rapport aux élèves scolarisés hors éducation prioritaire et diminuent (ce qui est une bonne chose) pour ceux scolarisés en RRS (réseaux de réussite scolaire), justifie pleinement la mobilisation des ressources, des talents et des énergies, que constitue la mise en œuvre à la rentrée 2011 du programme ECLAIR (Écoles, collèges, lycées, pour l’ambition, l’innovation et la réussite). Constitué essentiellement des écoles et établissements qui étaient auparavant classés en RAR, le programme ECLAIR donne une nouvelle ambition à la politique d’éducation prioritaire. Le profilage des postes dans les écoles pour favoriser la constitution d’équipes stables et engagées au service de la réussite de tous les élèves, le développement des innovations et des expérimentations, doivent permettre l’amélioration sensible des résultats des élèves scolarisés dans les zones les plus défavorisées. Cet effort est d’autant plus nécessaire que les premiers signes d’améliorations sont visibles, preuve qu’il est possible, en dépit des difficultés, de contrer une sorte de fatalité de l’échec scolaire. L’indicateur 2.4, qui mesure les écarts des pourcentages d’élèves entrant en 6e avec au moins un an de retard entre RAR et hors éducation prioritaire et RRS et hors éducation prioritaire, montre en effet une réduction du retard à l’entrée au collège des élèves scolarisés en éducation prioritaire, y compris en RAR. Le réalisé 2011 atteint quasiment la cible pour les RAR et la cible révisée mi 2011 pour les RRS. L’indicateur 2.5 montre qu’en dépit d’un contexte économique difficile la nation a tenu à affecter les moyens là où les difficultés sont les plus grandes en permettant aux écoles classées en RAR et en RRS de continuer à bénéficier de taux d’encadrement plus favorables. Le taux d’encadrement des élèves est de 22,2 en RAR contre 24,0 hors éducation prioritaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 43 -->
 
 L’indicateur 2.6 enfin, mesure l’évolution de la scolarisation des élèves handicapés dans le premier degré. L’apparente stabilité des chiffres rend très imparfaitement compte de l’effort engagé depuis le vote de la loi n° 2005-102 du 11 février 2005 « pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées » : en 2011-2012, 130 500 élèves handicapés sont scolarisés dans le premier degré (public et privé), soit plus de 50 % d’augmentation depuis 2005. Le ministère a réaffirmé son engagement dans la politique d’inclusion des élèves handicapés lors de la Conférence nationale du handicap qui s’est tenue le 8 juin 2011 avec notamment le recrutement d’assistants de scolarisation qualifiés qui permet de répondre avec plus de souplesse et de réactivité aux besoins d’accompagnement des élèves en situation de handicap. OBJECTIF n° 3 : Disposer d’un potentiel d’enseignants qualitativement adapté
 
@@ -1161,7 +1128,6 @@ Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet i
 Cet indicateur a été supprimé au PAP 2012 et remplacé par l’indicateur « Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés », jugé plus pertinent.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 3.3 : Taux de remplacement (congés pour maladie ou maternité)
 
@@ -1200,7 +1166,6 @@ Cet indicateur est une moyenne annuelle. A certaines périodes de l’année, lo
 Disposer d’un potentiel enseignant qualitativement adapté est l’une des conditions de la réussite des élèves. L’indicateur 3.1 mesure la « proportion d’enseignants inspectés au cours des cinq dernières années » l’inspection permettant de veiller à la mise en œuvre des orientations de la politique éducative mais aussi d’assurer un rôle de conseil et un suivi du déroulement de carrière des enseignants. La réalisation est quasi conforme à la cible. L’indicateur 3.2 mesure l’effort grandissant réalisé par l’éducation nationale en matière de « formation des personnels se consacrant à la grande difficulté scolaire ou au handicap », la personnalisation des parcours devant permettre à tous les élèves d’aller au plus loin de leurs capacités quelque soit le chemin emprunté. Le développement considérable de la scolarisation des élèves en situation de handicap depuis la loi du 11 février 2005 « pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées » fait de la formation et de l’accompagnement des enseignants les accueillant dans leur classe un enjeu majeur. Pour les seuls établissements relevant de l’éducation nationale, la part des enseignants se consacrant à la scolarisation des élèves en situation de handicap a progressé de 14,6 % de 2007 à 2011. Ces enseignants sont aussi mieux formés : la part du volume de formation destinée à la spécialisation des personnels se consacrant à la grande difficulté scolaire ou au handicap a augmenté passant de 24,9 % à 26,2 % entre 2010 et 2011 et dépassant même la cible 2013. Les décisions annoncées suite à la Conférence nationale du handicap du 8 juin 2011 renforceront encore cette tendance : mise en place à la rentrée 2012 d’un nouveau module de formation proposé aux enseignants des classes ordinaires pour les aider à mieux appréhender les besoins éducatifs particuliers des élèves en situation de handicap,  développement de l’accès aux ressources et des modules de formation à distance.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 45 -->
 
 Une augmentation du taux d’absence, à moyens réels de remplacement constants, explique la légère dégradation du taux de couverture des absences pour congés de maladie et de maternité pour l’année scolaire 2010-2011 (mesuré par l’indicateur 3.3) et la progression du taux de rendement du remplacement (mesuré par l’indicateur 3.4). OBJECTIF n° 4 : Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
@@ -1245,7 +1210,6 @@ Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet i
 Il permet de connaître la présence directe des maîtres dans des classes. C’est un indicateur qui est analysé et commenté chaque année lors des réunions bilatérales de rentrée avec les recteurs et les directeurs académiques des services départementaux de l’éducation nationale (ex IA-DSDEN). En revanche, il ne rend compte ni de l'activité des maîtres remplaçants (remplacement des absences ou des décharges de service) ni des autres modalités d'exercice des maîtres devant élèves : soutien par groupe ou individualisé, prise en charge de groupes en adaptation scolaire, interventions spécifiques (enseignement des langues vivantes, animations lecture, animations culturelles…).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 4.3 : Proportion d’écoles de une à trois classes
 
@@ -1266,7 +1230,6 @@ Cet indicateur a été supprimé au PAP 2012. ANALYSE DES RÉSULTATS
 Trois indicateurs mesurent le double objectif de la promotion d’un aménagement équilibré du territoire éducatif et de l’optimisation des moyens. Le nombre d’académies bénéficiant d’une dotation globale équilibrée (indicateur 4.1) augmente, atteignant à une académie près la cible fixée pour 2011. On progresse donc vers l’objectif d’équité qui consiste à ce que toutes les académies soient dotées en fonction de leurs besoins et de leurs contraintes territoriales et sociales particulières. La part du potentiel enseignant en responsabilité d’une classe progresse légèrement (83,6 %) mais reste inférieure à la cible de 85 %. Enfin, la proportion d’écoles de 1 à 3 classes continue de baisser comme les deux années précédentes, atteignant dès 2011 la cible initialement fixée pour 2013. Il faut y voir le résultat des efforts conjoints des services déconcentrés de l’éducation nationale et des municipalités pour rationnaliser la dépense publique dans le domaine de l’éducation, tout en assurant l’accueil des élèves dans des conditions d’encadrement satisfaisantes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1305,7 +1268,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Concernant les dépenses de personnel, le projet de loi de finances pour 2011 prévoyait pour le programme 140 « Enseignement scolaire public du premier degré » des crédits à hauteur de 17 992 044 010 € en AE=CP. Les crédits inscrits sur le titre 2 de ce programme en loi de finances initiale pour 2011 se sont finalement élevés à 17 992 044 010 € en AE=CP. Il n’y a aucun écart entre le PLF et la LFI. Hors dépenses de personnel, le projet de loi de finances pour 2011 prévoyait pour ce programme des crédits à hauteur de 49 210 092 € en AE=CP. Les crédits inscrits sur le hors titre 2 de ce programme en loi de finances initiale pour 2011 se sont finalement élevés à 49 337 851 € en AE et 49 334 190 € en CP. L’écart entre le PLF et la LFI s’explique à la fois par l’amendement n° II-26 adopté par l’Assemblée nationale en seconde délibération, (-39 741 M€ en AE et -43 402 € en CP) et par la réserve parlementaire (167 500 € en AE=CP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1338,7 +1300,6 @@ Des arrêtés de rattachement de fonds de concours et d’attributions de produi
 Concernant les crédits destinés aux dépenses de personnel, la réserve de précaution, calculée sur la base d’un taux de 0,5 %, s’est élevée à 89 960 220 € en AE=CP. Cette réserve a été intégralement levée en fin de gestion. Concernant les autres crédits, la réserve de précaution, calculée sur la base d’un taux de 5 %, conduisait à un montant théorique de 2 108 255 € en AE et 2 108 072 € en CP. Minorée de l’amendement n°II-26 adopté par l’Assemblée nationale (- 39 741 M€ en AE et - 43 402 € en CP) puis majorée par la mise en réserve de 299 254 € en AE et en CP au titre du « Fonds État Exemplaire », la réserve initiale s’est élevée à 2 367 768 € en AE et 2 363 924 € en CP. En cours de gestion, cette réserve a été annulée à hauteur de 47 % (soit 1 113 531 € en AE et en CP) par les lois de finances rectificatives pour 2011.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 49 -->
 
 Une somme de 19 656 € en AE et en CP a, en outre, été annulée dans le cadre du redéploiement du « Fonds État exemplaire » entre les ministères selon le mécanisme de compétition maximale. La réserve résiduelle (soit 1 234 580 € en AE et 1 230 737 € en CP) a été restituée pour couvrir les dépenses incompressibles du programme. Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 13 050 614 € en AE et 13 050 884€ en CP ont été mis en œuvre en 2011, afin de financer la mise en œuvre du droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire au titre du droit d’accueil de ces élèves prévu par la loi n° 2008-790 du 20 août 2008. La dépense afférente s’est élevée à 12 831 673 €. DÉPENSES DE PERSONNEL
 
@@ -1366,7 +1327,6 @@ Le plafond d'emplois du programme 140 a fait l'objet de plusieurs corrections en
 - une sous-consommation des emplois d'étudiants stagiaires en responsabilité, liée au démarrage de ce dispositif à la rentrée 2010 et à sa montée en charge progressive. Il convient de préciser que la correction technique du plafond d'emplois ministériel, liée à l'intégration des stagiaires en responsabilité, avait été calibrée sur la base des besoins en stagiaires pour l'année 2012 (soit 1 825 ETPT), la réforme de la formation des enseignants montant progressivement en charge à partir de l'année scolaire 2010-2011. Or, le nombre de postes offerts aux concours enseignants du premier degré pour l'année 2011, duquel découle directement le nombre de stagiaires, a, de fait, ramené le besoin en stagiaires pour l'année 2011 à 1 133 ETPT, soit un écart de 692 ETPT avec la budgétisation initiale. Par ailleurs, les 446 emplois de personnels administratifs prévus au titre de la création d’établissements publics de l’enseignement primaire n'ont pas été utilisés. 150 emplois ont été transférés en gestion sur cette dotation au programme 230 pour la création d’emplois d’infirmières. Ce transfert a été consolidé en LFI 2012
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p050-t113 pages=50 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -1407,7 +1367,6 @@ Les consommations retracées dans le premier tableau, exprimées en ETPT, intèg
 Les sorties du programme 140 sont légèrement inférieures à la prévision : 12 081 départs réalisés, soit un écart de -126 ETP par rapport à la LFI. Les départs en retraite des personnels relevant de la catégorie enseignants du premier degré ont été légèrement supérieurs à ceux prévus en LFI (9 600 départs prévus soit un écart de +268 ETP). Cette augmentation s'explique par deux phénomènes qui ont joué en sens inverse : d'une part l'augmentation des départs pour le motif « parents de trois enfants » au 1er juillet 2011, date à laquelle les nouvelles règles régissant ce dispositif, issues de la loi du 9 novembre 2010 portant réforme des retraites, sont entrées en vigueur et, d'autre part, la baisse des départs en retraite pour les autres motifs, laquelle peut notamment s’expliquer par le recul de l'âge d'ouverture des droits à pension et par le dispositif de décote.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 51 -->
 
 #### ENTRÉES RÉALISÉES EN 2011
 
@@ -1450,7 +1409,6 @@ Les enseignants du premier degré affectés en services déconcentrés sont, in 
 La répartition par action ci-dessus est issue des outils ministériels et notamment de la base SIRH.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p052-t137 pages=52 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1489,7 +1447,6 @@ La ligne « Changements de périmètre » correspond à la poursuite de l’int�
 (1) y compris charges sociales hors CAS Pensions. Les coûts de sortie constatés en 2011 sont inférieurs aux hypothèses de construction de la LFI 2011 en raison du nombre important de départs en retraite pour le motif « parents de trois enfants ». En effet, ce type de départs, plus précoces que la moyenne, a essentiellement concerné des agents qui détenaient un indice inférieur à l’indice moyen des agents partant en retraite pour le motif « ancienneté ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 53 -->
 
 #### MESURES GÉNÉRALES
 
@@ -1512,7 +1469,6 @@ Il ressort de la comparaison des dépenses de 2011 et 2010, une progression de l
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions. L’extension en année pleine (EAP) sur 2011 des mesures catégorielles réalisées en 2010 concerne principalement la revalorisation du début de carrière des enseignants, intervenue à la rentrée 2010. A noter que la consommation de crédits constatée au titre de la revalorisation des débuts de carrière n’atteint pas le montant budgétaire prévu en 2011, compte tenu de la proportion d’agents justifiant d’une ancienneté de services publics leur permettant d’être classés, en début de carrière, au-delà du troisième échelon de leur corps, échelon jusqu’auquel la revalorisation est prévue La montée en charge progressive de l’indemnisation du tutorat des étudiants explique une sous-consommation des enveloppes indemnitaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p054-t137 pages=54 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1557,7 +1513,6 @@ Le nombre de bénéficiaires correspond à la moyenne mensuelle du nombre de per
 L’ensemble des crédits d’action sociale du ministère de l’éducation nationale est ouvert sur le programme 214 « Soutien de la politique de l’éducation nationale » (cf. justification au premier euro de ce programme).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 55 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1566,7 +1521,6 @@ L’ensemble des crédits d’action sociale du ministère de l’éducation nat
 Les taux de consommation en AE et CP dépassent 99 % des crédits disponibles. Les dépenses de frais de déplacement se sont élevées à 12,2 M€ auxquels il faut ajouter 6,5 M€ consommés sur l’action 4 dans le cadre des dépenses liées à l’organisation de la formation continue des enseignants du premier degré et des directeurs d’école. Les dépenses de formation continue se sont élevées à 10,9 M€, soit 5,08 M€ de moins que le niveau prévu. Cet écart résulte pour l’essentiel d’un arbitrage des services académiques qui ont fait le choix de privilégier les dépenses de nature pédagogique (+5,3 M€). L’augmentation des dépenses d’intervention (+1 M€) s’explique notamment par la mise en place au cours de l’année 2011 du Plan numérique pour l’École, annoncé par le ministre le 25 novembre 2010. 1,8 M€ ont été versés à ce titre au Centre national de documentation pédagogique chargé de développer un portail de référencement des ressources pédagogiques de l’édition publique et privée qui permettra à des établissements et des écoles retenus dans le cadre d’un appel à projets, d’acquérir des ressources numériques pédagogiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1687,14 +1641,12 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^432]: 432 880
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 57 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1737,7 +1689,6 @@ Le montant des frais de déplacement imputés sur cette action concerne 350 ense
 Les crédits d’intervention prévus en LFI concernent la réserve parlementaire pour un montant de 0,11 M€. Les dépenses afférentes sont à hauteur de 0,10 M€. Les dépenses réalisées au-delà de ce montant correspondent au versement de subventions à des associations culturelles intervenant dans le cadre du temps scolaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 59 -->
 
 <!-- tableau id=p059-t147 pages=59 -->
 - **Titre** : ACTION n° 02 : Enseignement élémentaire
@@ -1775,7 +1726,6 @@ Les crédits de fonctionnement consommés sur cette action concernent les crédi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les transferts aux collectivités territoriales, soit 13,08 M€, concernent essentiellement les subventions versées aux communes au titre du droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire. Par convention, bien que le droit d’accueil s’adresse aux élèves des écoles maternelles et élémentaires, la totalité des dépenses est imputée sur l’action 02 (cf. analyse générale de l’exécution). Les transferts aux autres collectivités, soit 9,87 M€, correspondent essentiellement aux droits de reprographie, aux droits d’auteur et au Plan numérique pour l’École. Le solde (0,97 M€) correspond à des subventions accordées à des associations et des organismes soutenant les politiques éducatives développées dans l’enseignement élémentaire, notamment l’Académie des sciences pour l’opération « La Main à la Pâte », ainsi que des partenariats pour le financement de voyages scolaires et de classes culturelles transplantées qui permettent la fréquentation notamment de lieux culturels (musées, sites et monuments historiques,…). Ces dépenses comprennent également un transfert de 0,16 M€ au Centre national de documentation pédagogique (CNDP) pour l’édition et la diffusion de publications pédagogiques.
 
@@ -1799,7 +1749,6 @@ Un protocole d’accord, pour la période 2010-2011, a été signé le 8 décemb
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 61 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1834,7 +1783,6 @@ Les dépenses d’intervention concernent le versement de subventions à des ass
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1876,7 +1824,6 @@ Les crédits d’investissement (0,04 M€) consommés sur le titre 5 concernent
 Les crédits consommés sur le titre 6 correspondent à la subvention versée à la Polynésie Française (0,23 M€) et aux dépenses d’organisation de la formation des enseignants du 1er degré (0,56 M€).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 63 -->
 
 <!-- tableau id=p063-t151 pages=63 -->
 - **Titre** : ACTION n° 05 : Remplacement
@@ -1928,7 +1875,6 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » corres
 Les crédits d’intervention prévus en LFI (0,04 M€) concernent la réserve parlementaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p064-t173 pages=64 -->
 - **Titre** : ACTION n° 07 : Personnels en situations diverses
@@ -1952,7 +1898,6 @@ Les crédits d’intervention prévus en LFI (0,04 M€) concernent la réserve 
 Il s’agit d’imputations erronées. Ces dépenses, qui concernent les frais de déplacement des conseillers pédagogiques et des personnels de direction et d’inspection, relèvent de l’action 06 « Pilotage et encadrement pédagogique ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 65 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2157,7 +2102,6 @@ SANITAIRES ET SOCIALES
 SANITAIRES ET SOCIALES
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p066-t147 pages=66 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2202,7 +2146,6 @@ Ventilation des dépenses de l’action « Pilotage et encadrement pédagogique 
 Ventilation des dépenses de l’action « Personnels en situations diverses » : l’intégralité des dépenses de cette action est, dans un premier temps, additionnée aux dépenses de l’action « Personnels en situations diverses » du programme « Enseignement scolaire public du second degré ». L’ensemble de ces dépenses est ensuite ventilé sur plusieurs actions des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Vie de l’élève » au prorata des ETPT consommés sur les actions concernées. Pour le programme « Enseignement scolaire public du premier degré », les actions sur lesquelles sont ventilés des dépenses sont les suivantes : « Enseignement pré-élémentaire », « Enseignement élémentaire » et « Besoins éducatifs particuliers ».
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 67 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2238,7 +2181,6 @@ Modalités de déversement
 Ventilation des dépenses en provenance du programme « Soutien de la politique de l’éducation nationale » au prorata du poids des dépenses inscrites sur les actions constituant les actions de politique publique du programme « Enseignement scolaire public du premier degré » : Enseignement pré-élémentaire », « Enseignement élémentaire », « Besoins éducatifs particuliers » et « Formations des personnels enseignants ». Une partie des dépenses consacrées à la formation initiale des enseignants sur le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est ventilée sur l’action « Formation des personnels enseignants ». Les dépenses relatives à la rémunération des « délégués des préfets dans les quartiers », répartis au prorata des effectifs concernés sur les programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Soutien de la politique de l’Éducation nationale », sont ventilés sur la mission « Solidarité, insertion et égalité des chances » afin de rendre compte du coût total de cette politique publique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2278,7 +2220,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 69 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -2289,7 +2230,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 141
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré Programme n° 141 71 -->
 
 #### PROGRAMME 141
 
@@ -2309,7 +2249,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2322,12 +2261,10 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 L’enseignement scolaire public du second degré a enregistré en 2011 plusieurs progrès importants, fruits des politiques engagées ces dernières années. Après une longue période de stagnation un peu au-dessus des 60 %, le taux d’accès au baccalauréat, indicateur-phare du programme 141, a plus que confirmé la progression qu’il avait amorcée en 2009 puisqu’il a atteint l’an dernier 71,6 %. Obtenu en grande partie grâce à la mise en place du nouveau baccalauréat professionnel en trois ans, ce niveau historique montre que la diversification des parcours conduisant au niveau IV est aujourd’hui une réalité : ainsi, en se classant en 2011 comme la deuxième voie d’accès à ce niveau de diplôme, la voie professionnelle, parvenue au terme d’une mutation ambitieuse tant sur le plan de son architecture qu’en matière pédagogique, s’affirme comme voie d’excellence à part entière. Parallèlement, la consolidation de l’accès au baccalauréat général se poursuit avec un taux d’accès 2011 de 36,3 % pour les bacheliers généraux, soit 1,8 point de plus qu’en 2010 ; quant à la voie technologique, encore à la croisée des chemins, elle devrait bénéficier à son tour à partir de 2013 de la recomposition et de la modernisation de ses séries entreprises à la rentrée 2011. La réforme du lycée a permis de s’engager résolument vers l’objectif d’une égale excellence entre les voies générale, technologique et professionnelle. Dans les collèges, le déploiement du livret personnel de compétences, au service de la mise en œuvre du socle commun de connaissances et de compétences, est accompli. A cette phase technique indispensable succède à présent le temps des mutations pédagogiques. Les nouvelles pratiques qui se consolident aujourd’hui au collège n’ont pas pour seule fonction de servir un objectif de certification en fin de scolarité obligatoire. Elles portent une ambition nouvelle pour les relations entre l’élève et les savoirs et préfigurent, dans une logique de continuité des parcours, les futures modalités d’enseignement et d’évaluation au lycée. En langues vivantes, d’ailleurs, l’approche développée à la suite de l’introduction du Cadre européen commun de référence pour les langues (CECRL) irrigue déjà bien au-delà de la classe de 3e avec, dans le cadre de la réforme des lycées d’enseignement général et technologique, la mise en place depuis la rentrée 2010 de groupes de compétences dans les lycées et, pour la session 2013 du baccalauréat, de nouvelles épreuves écrites et orales. La poursuite des progrès accomplis suppose également de veiller à ce qu’aucun élève ne quitte la formation initiale sans qualification. Il s’agit là, d’ailleurs, d’une préoccupation de l’Union européenne qui s’est fixé dans le cadre de la stratégie « Europe 2020 » un objectif à terme de 10 %, au plus, de « sortants précoces », objectif auquel la France s’est engagée à contribuer en visant pour sa part une cible de 9,5 %. Le plan « Agir pour la jeunesse » lancé par le Président de la République est, depuis 2009, le cadre de la lutte contre le fléau du décrochage scolaire, phénomène complexe par la multiplicité de ses causes et de ses signes, qui compromet depuis des années les efforts consentis par la nation à la construction de l’avenir de ses jeunes. A cette vaste mobilisation interministérielle, l’éducation nationale prend une part essentielle. En assurant la maîtrise d’ouvrage nationale du Système interministériel d’échange d’informations (SIEI), la direction générale de l’enseignement scolaire a permis, pour la première fois en 2011, que soient déterminés méthodiquement les effectifs des jeunes décrocheurs du système éducatif, données de référence indispensables mais dont l’évaluation même, jusqu’alors, faisait débat. En outre, au-delà de cette responsabilité en matière de pilotage national, le ministère est aussi très largement impliqué dans la mise en place des 350 plates-formes de suivi et d’appui aux décrocheurs dont le fonctionnement repose en grande partie, dans les régions, sur les personnels des centres d’information et d’orientation, de la mission générale d’insertion ou des établissements publics locaux d’enseignement. Les plateformes ont pris 165 875 contacts, réalisé 89 884 entretiens et trouvé des solutions pour 58 254 décrocheurs. Ces chiffres traduisent l’ampleur de la tâche à accomplir tant sur le plan de la prévention du décrochage que de son traitement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 73 -->
 
 Parallèlement, et en parfaite cohérence avec ces stratégies, la personnalisation des parcours se généralise : au cœur des programmes personnalisés de réussite éducative (PPRE) introduits dans les collèges en 2006, ce principe s’est étendu progressivement à l’ensemble du second degré, en particulier sous la forme d’un accompagnement personnalisé proposé depuis 2008 aux élèves de la voie professionnelle, depuis 2010 à ceux des lycées d’enseignement général et technologique et, à compter de la rentrée 2011, à ceux des classes de sixième. Portée en filigrane par d’autres démarches installées ces dernières années dans les établissements, telles que l’accompagnement éducatif en 2007 et le parcours de découverte des métiers et des formations en 2008, cette personnalisation des parcours se lit aussi dans l’élargissement des modalités de prise en charge des élèves handicapés (ouverture d’unités localisées pour l’inclusion scolaire, recrutement d’assistants de scolarisation) tout comme dans la diversification des moyens d’accès aux diplômes (développement de l’apprentissage, prise en compte des acquis de l’expérience professionnelle). Il s’agit de la concrétisation d’une volonté politique forte : celle d’offrir à chacun un parcours individualisé, en cohérence avec son profil et ses aspirations. Enfin, pour répondre avec réactivité et efficacité à la diversité des attentes et des besoins des jeunes qui lui sont confiés, le second degré public doit aujourd’hui évoluer dans son organisation et son fonctionnement vers davantage de responsabilité et d’autonomie auxquelles aspirent légitimement les acteurs de terrain. Cet autre principe s’est concrétisé dans les récentes réformes des lycées professionnels et d’enseignement général et technologique dont les dotations horaires intègrent dorénavant une part significative d’heures dont l’utilisation est laissée à l’initiative du chef d’établissement, après consultation du conseil pédagogique. Plus transversalement, les 297 collèges et les 28 lycées du programme ECLAIR (Écoles, collèges et lycées pour l’ambition, l’innovation et la réussite) sont eux aussi des lieux privilégiés de ces nouvelles marges d’initiative. En innovant, tant sur le plan de la pédagogie que des ressources humaines, ces établissements engagent une véritable révolution : renforcées par des enseignants affectés sur des postes à profil, leurs équipes éducatives se voient encouragées à construire localement de nouvelles réponses qu’elles jugent les plus adaptées à la réalité des élèves. La prise en charge de ces derniers est en outre marquée par un décloisonnement entre pédagogie et vie scolaire, qui s’appuie à chaque niveau sur la fonction nouvelle de « préfet des études ». C’est par ces stratégies ambitieuses et innovantes, d’ores et déjà porteuses de résultats, que l’enseignement scolaire public du second degré participe aujourd’hui à la réussite de chacun.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 <!-- tableau id=p074-t216 pages=74 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2376,7 +2313,6 @@ INDICATEUR 2.1 Écarts des pourcentages d’élèves maîtrisant, en fin de troi
 INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 75 -->
 
 <!-- tableau id=p075-t123 pages=75 -->
 |  |  |
@@ -2397,7 +2333,6 @@ INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2442,7 +2377,6 @@ INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 77 -->
 
 <!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -2483,7 +2417,6 @@ INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2523,7 +2456,6 @@ INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 79 -->
 
 <!-- tableau id=p079-t254 pages=79 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -2561,7 +2493,6 @@ INDICATEUR 4.4 Écarts de pourcentages entre les jeunes en situation d’emploi 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2589,7 +2520,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 81 -->
 
 <!-- tableau id=p081-t236 pages=81 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2630,7 +2560,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2683,7 +2612,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 83 -->
 
 <!-- tableau id=p083-t230 pages=83 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2704,7 +2632,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2744,15 +2671,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 85 -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2806,14 +2730,12 @@ Action n°12 (10,99 %)
 Action n°13 (0,39 %)
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 141 Enseignement scolaire public du second degré 87 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
 Premier programme de la mission « Enseignement scolaire » par le volume des moyens qu’il déploie, soit environ 29,3 milliards d’euros, le programme 141 « Enseignement scolaire public du second degré » se caractérise également par la variété des publics qu’il touche : au travers de 13 actions, il couvre le collège, l’enseignement général et technologique en lycée, l’enseignement professionnel sous statut scolaire, l’apprentissage public, les classes préparatoires aux grandes écoles (CPGE) et les sections de technicien supérieur (STS). Il concerne également les adultes au travers de la formation continue et la validation des acquis de l’expérience. Le programme 141 finance la rémunération d’enseignants, de personnels contribuant au pilotage de leur action (personnels de direction et d’inspection) ainsi que d’autres personnels venant en appui (personnels d’orientation et personnels administratifs des collèges et lycées). Le collège accueille tous les élèves à l’issue de la scolarité élémentaire. S’il marque en principe la fin de la scolarité obligatoire, il est aussi un maillon intermédiaire essentiel du système éducatif. Cette double vocation se décline en plusieurs objectifs : faire acquérir à tous les élèves les connaissances et compétences du palier 3 du socle commun, les préparer à l’entrée dans la vie d’adulte et de citoyen, préparer leur orientation et les faire accéder à une poursuite d’études ultérieures ou à une formation diplômante. Les lycées offrent des voies de formation diversifiées : la voie générale et la voie technologique dans les lycées d’enseignement général et technologique (LEGT) et la voie professionnelle dans les lycées professionnels (LP). L’ensemble des séries est parfois regroupé dans des lycées polyvalents (LPO). Depuis la réforme de la voie professionnelle engagée à partir de la rentrée 2008, ces voies ont en commun d’offrir toutes trois un cursus conduisant au baccalauréat en trois ans après la classe de 3e. Dans un souci de sécurisation des parcours, des passerelles ont été introduites entre ces voies pour faciliter les éventuelles réorientations. Confiés respectivement aux départements et aux régions qui en assurent en particulier le fonctionnement matériel et l’entretien, les collèges et les lycées ont le statut d’établissements publics locaux d’enseignement (EPLE) : sous l’autorité d’un chef d’établissement, ils s’administrent librement et jouissent en particulier d’une marge autonomie dans les domaines pédagogique et éducatif. Ils se dotent d’un projet d’établissement, expression des priorités qu’ils se fixent pour contribuer à l’atteinte des objectifs nationaux et académiques. En matière d’organisation et d’action pédagogiques, le projet d’établissement s’appuie sur les propositions d’un conseil pédagogique. Implantées également dans les lycées, dont une des vocations est de préparer les élèves à une poursuite d’études dans l’enseignement supérieur, les CPGE et les STS constituent une offre diversifiée qui s’adresse à l’ensemble des bacheliers. Par ailleurs, des centres de formation d’apprentis (CFA) publics du ministère de l'Éducation Nationale ou des sections d’apprentissage (SA), rattachés le plus souvent à des lycées, proposent une offre de formation par alternance pouvant conduire aux diplômes de la voie professionnelle ainsi qu’à ceux de l'enseignement supérieur (BTS, DUT, licence professionnelle, master professionnel ou diplôme d'ingénieur). Des groupements d’établissements (GRETA) assurent des formations continues à des adultes, parfois en collaboration avec des CFA publics. Parallèlement, la validation des acquis de l’expérience (VAE) concourt à l’élargissement et à la diversification des modalités d’accès aux certifications professionnelles et aux diplômes de l’éducation nationale. Ce dispositif repose sur l’existence dans chaque académie d’un dispositif académique de validation des acquis (DAVA) qui associe plusieurs services et structures académiques, en particulier les GRETA. Pour répondre aux besoins éducatifs particuliers des élèves et permettre ainsi la réussite de tous, l’enseignement scolaire public du second degré agit dans plusieurs directions : prise en compte des élèves intellectuellement précoces, scolarisation en section d’enseignement général et professionnel adapté (SEGPA), mise en place de dispositifs spécifiques pour accueillir des élèves en voie de déscolarisation et désocialisation (dispositifs relais, établissements de réinsertion scolaire), poursuite du développement des unités localisées d’inclusion scolaire (ULIS) permettant une meilleure scolarisation des élèves handicapés, notamment en lycée professionnel.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 Enfin, mission essentielle et transversale de l’enseignement secondaire, l’orientation des élèves s’appuie en particulier sur un réseau de près de 600 centres d’information et d’orientation (CIO) où environ 3 800  conseillers d’orientation-psychologues assurent un rôle d’appui auprès des équipes éducatives, des élèves et de leurs familles. Leurs activités couvrent à la fois le conseil individuel, l’information des élèves, des équipes éducatives et des chefs d’établissements sur les transformations locales du système éducatif. Ils animent des échanges et des réflexions entre les partenaires du système éducatif, les parents, les jeunes, les décideurs locaux et les responsables économiques mettent à disposition du public toutes les ressources documentaires utiles pour l’orientation. Depuis 2011, ils participent à la lutte contre le décrochage scolaire au sein des plateformes interministérielles mises en place à cet effet. RÉCAPITULATION DES ACTIONS
 
@@ -2844,7 +2766,6 @@ ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 ACTION n° 13 : Personnels en situations diverses
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 89 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2882,7 +2803,6 @@ Tous les sous-indicateurs sont calculés selon le même procédé.
 L’évolution actuelle des résultats est liée à la mise en place des réformes du lycée professionnel (à partir de la rentrée 2009) et du lycée général et technologique (à partir de la rentrée 2010). Les chiffres de la session 2011 s’expliquent par la forte augmentation du nombre des bacheliers de la voie professionnelle liée au cumul de deux cohortes de candidats, ceux issus du baccalauréat professionnel en quatre ans et ceux issus du nouveau parcours en trois ans, ce qui se reproduira probablement en 2012. Valeurs 2009, 2010 et 2011 : les taux d'accès au baccalauréat sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or, ces données, diffusées par l'Insee, font souvent l'objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du recensement permanent de la population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Auparavant, les données utilisées étaient fondées sur le recensement de 1999, l'état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les années 2009, 2010 et 2011, sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). Avec le RPP, les données de population légales sont publiées trois ans après. La valeur du taux d'accès n'est définitive qu'à partir de ce moment-là et reste provisoire avant. Ainsi, on dispose en 2012 du taux d'accès au baccalauréat définitif pour 2009 (65,2 %), les taux d'accès des sessions suivantes étant provisoires.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.2 : Réussite des élèves issus de familles appartenant aux PCS défavorisées
 
@@ -2909,7 +2829,6 @@ Cet indicateur est destiné à vérifier, dans une optique de démocratisation d
 \2. Champ : Enseignement public, France métropolitaine + DOM Il s’agit du rapport entre le nombre d’enfants de familles appartenant aux PCS défavorisées en CPGE x 100 et le nombre total d’élèves de CPGE (classes préparatoires aux grandes écoles). 3. Champ : Enseignements public + privé, France métropolitaine + DOM Il s’agit du rapport entre le nombre d’enfants bacheliers de familles appartenant aux PCS défavorisées x 100 et le nombre total de bacheliers.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 91 -->
 
 #### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
@@ -2969,7 +2888,6 @@ Mode de calcul : Cet indicateur est calculé comme suit : proportion de diplôm�
 - dénominateur : population répartie par les mêmes tranches d'âge. Il s'agit d'un indicateur conjoncturel qui mesure le taux d'accès d'une population théorique et non le taux d'accès d’une génération réelle qui ne peut être calculé que lorsque celle-ci a atteint 18 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. Valeurs 2009, 2010 et 2011 : les taux d'accès au brevet sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or ces données, diffusées par l'Insee, font souvent l'objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement permanent de la population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Jusqu'à présent, les données utilisées étaient fondées sur le recensement de 1999, l'état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les valeurs 2009, 2010 et 2011 sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
@@ -3025,7 +2943,6 @@ Ainsi qu’il a été décidé en 2010, la DEPP a entrepris une démarche de fia
 Compétence 1 (champ France métropolitaine + DOM, public) : épreuve standardisée basée sur des seuils de niveau de maîtrise des compétences du socle fixés à l’automne 2011 par un groupe d’experts. La valeur obtenue est assortie d’un intervalle de confiance, calculé au seuil de risque de 5 %, dont il faut tenir compte pour interpréter d’éventuelles évolutions.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 93 -->
 
 Compétence 4 (B2i) : l’indicateur reste calculé à partir des remontées du B2i collège.
 
@@ -3073,7 +2990,6 @@ Source : MENJVA – DEPP
 Champ : Établissements du second degré public et privé dépendant du ministère de l’éducation nationale, France métropolitaine + DOM Mode de calcul : Cet indicateur apprécie la capacité des lycées d’enseignement général et technologique à conduire leurs élèves de seconde jusqu’à l’obtention du baccalauréat, même au prix d’un éventuel redoublement. Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, l’année scolaire considérée. Par exemple, un élève de seconde de 2010-2011 a 87,4 % de chance d’obtenir le baccalauréat, s’il rencontre dans sa scolarité au lycée, les mêmes conditions de passage en classe supérieure et de redoublement que celles constatées entre les années 2010-2011 et 2011-2012 et les mêmes conditions de réussite au baccalauréat que celles de la session 2011.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.9 : Taux d’accès à un bac professionnel des élèves de seconde professionnelle
 
@@ -3128,7 +3044,6 @@ Mode de calcul : 1. Il s’agit du rapport entre le nombre d’élèves inscrits
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 95 -->
 
 Commentaires techniques
 
@@ -3145,7 +3060,6 @@ En 2011, le taux d’accès au baccalauréat (indicateur 1.1) connaît une augme
 - en matière d’équité sociale, des tendances encourageantes sont visibles sur le taux d’accès au baccalauréat général des élèves de familles défavorisées, qui augmente d’un point et demi et, d’une manière plus modeste, sur la proportion de ces élèves parmi les élèves de CPGE (indicateur 1.2). Ces progrès, qui demandent à être poursuivis et amplifiés, notamment grâce aux apports de l’accompagnement personnalisé et du tutorat en lycée d’enseignement général et technologique, sont à mettre au crédit des divers dispositifs de soutien à l’ambition développés ces dernières années : PDMF, entretiens d’orientation en classe de 3e, « Cordées de la réussite », etc. Au collège, les progrès enregistrés sur le taux d’accès au brevet (indicateur 1.4) sont moindres (80,1 %) et la cible 2011 (81 %) n’est pas atteinte.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 L’enseignement au collège se réfère désormais au concept du socle commun de connaissances et de compétences introduit par l'article 9 de la loi du 23 avril 2005 d'orientation et de programme pour l'avenir de l'école. Le premier cycle de l’enseignement du second degré est ainsi appelé à se mobiliser pour faire en sorte qu’aucun élève n’achève la scolarité obligatoire sans maîtriser ce bagage fondamental dont la construction débute à l’école primaire.
 
@@ -3170,7 +3084,6 @@ Enfin, l’indicateur 1.11 traduit l’amélioration continue de la fluidité de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 97 -->
 
 <!-- tableau id=p097-t113 pages=97 -->
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3210,7 +3123,6 @@ Commentaires techniques
 Source : MENJVA – DEPP Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par des échantillons représentatifs d’élèves des deux types de collèges de l’éducation prioritaire et des autres collèges publics.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Il présente, pour le français comme pour les mathématiques, et pour chacun de ces échantillons, le rapport du nombre des élèves atteignant le seuil de compétences retenu au nombre total des élèves de l'échantillon. Construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves, cet indicateur est assorti d’intervalles de confiance à 95 % dont il faut tenir compte pour interpréter d’éventuelles évolutions.
 
@@ -3263,7 +3175,6 @@ Mode de calcul :
 Il s’agit ici de rendre compte de l’effort de compensation fait en direction des élèves de l’éducation prioritaire afin que ceux-ci bénéficient de conditions d’enseignement améliorées. L’indicateur compare le nombre d’élèves par division (classe) de chaque type de collège de l’éducation prioritaire au nombre d’élèves par division dans les autres collèges publics.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 99 -->
 
 #### INDICATEUR 2.5 : Évolution de la scolarisation et de la réussite scolaire des élèves handicapés du second degré
 
@@ -3287,7 +3198,6 @@ Source : MENJVA – DEPP Champ : Enseignement public (Établissements publics du
 Sous-tendu par une exigence d’égalité des chances, l’objectif 2 du programme 141 couvre deux questions essentielles : la réussite des élèves des établissements de l’éducation prioritaire et la scolarisation des élèves handicapés. Le paysage de l’éducation prioritaire a connu à la rentrée 2011 une profonde mutation, avec la disparition des « réseaux ambition réussite » (RAR) et la généralisation du programme « ECLAIR » (écoles, collèges et lycées pour l’ambition, l’innovation et la réussite »). Les résultats obtenus par les RAR pour leur dernière année d’existence confirment largement les conclusions du bilan national publié par la DGESCO en 2010 : si les chances d’accès au diplôme national du brevet s’y rapprochent de celles des établissements extérieurs au champ de l’éducation prioritaire (indicateur 2.3), l’objectif d’équité en matière de maîtrise des acquis scolaires fondamentaux reste à atteindre : l’indicateur 2.1, qu’une évolution méthodologique a permis de publier cette année pour la première fois en ce qui concerne la compétence 1 du socle commun (langue française), évalue à une trentaine de points l’écart, entre RAR et hors éducation prioritaire, des pourcentages d’élèves de 3e maîtrisant cette compétence. L’indicateur 2.2, qui évalue les mêmes types d’écarts pour les compétences de base en français et en mathématiques, conclut en français à un différentiel du même ordre mais sans tendance nette à la réduction des écarts. En mathématiques, cet écart est de l’ordre de 25 points ; la prise en compte de l’intervalle de confiance permet de conclure que la réalisation 2011 excède la cible fixée à 19 points d’écart, alors que l’indicateur vise un objectif de baisse. Ce constat justifie la nouvelle orientation prise en 2011 à l’issue de l’expérimentation conduite dans plus d’une centaine d’EPLE en 2010-2011 : sans rompre avec les acquis des RAR, le programme ECLAIR donne de nouvelles ambitions à la politique d’éducation prioritaire en recourant à de nouveaux leviers : décloisonnement entre pédagogie et vie scolaire permettant l’instauration d’un climat scolaire apaisé dans les établissements et dans les classes pour favoriser les apprentissages ; nomination d’un préfet des études par niveau au collège et en seconde en lycée garantie d’un suivi cohérent et personnalisé des élèves ; profilage des postes d’enseignants favorisant la constitution d’une équipe stable et engagée au service de la réussite de tous les élèves et des performances de l’EPLE ; développement des innovations et des expérimentations.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Par ailleurs, six ans après le vote de la loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, la scolarisation des élèves en situation de handicap dans le second degré s’est de nouveau consolidée en 2011. Désormais bien installée en collège et en lycée d’enseignement général et technologique, c’est dans les lycées professionnels qu’elle a connu ses avancées les plus récentes : dans ces établissements, l’augmentation de 50 % de la proportion d’élèves handicapés enregistrée en deux ans doit beaucoup au développement des unités localisées pour l’inclusion scolaire (ULIS). Au-delà de ce bilan quantitatif satisfaisant, la qualité des réponses apportées par l’institution s’améliore également, servie par une double stratégie :
 
@@ -3329,7 +3239,6 @@ Source : MENJVA – DEPP Champ : centres de formation d’apprentis et sections 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 101 -->
 
 Commentaires techniques
 
@@ -3354,7 +3263,6 @@ Stable pour le CAP, le taux d’accès par apprentissage augmente en 2010 pour l
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -3412,7 +3320,6 @@ Champ : Enseignements public + privé, France métropolitaine + DOM Mode de calc
 Ce taux est calculé comme suit : (Bacheliers  professionnels de la session N inscrits en STS public et privé l'année N / N+1) x 100 / (bacheliers professionnels session N). L'exploitation des différentes sources comporte des risques de double-comptes.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
 #### INDICATEUR 4.4 : Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi
 
@@ -3451,7 +3358,6 @@ Plus largement, les flux de poursuite en STS ou en IUT sont appelés à évoluer
 Enfin, les taux de poursuite considérés ne prennent actuellement en compte que les formations sous statut scolaire et n’intègrent pas les poursuites vers le niveau III par apprentissage, pourtant en plein essor ces dernières années : entre 2004-2005 et 2009-2010, en effet, la proportion de jeunes sous statut d’apprenti parmi ceux préparant un BTS est passée de 13,6 % à 20 % (source : DEPP – « Repères et références statistiques » édition 2011). Cette réalité est à prendre en compte pour interpréter l’évolution des différents taux de poursuite dans le supérieur, notamment le plus général d’entre eux (indicateur 4.1) ; une évolution de la méthodologie de calcul de l’indicateur devrait sans doute être envisagée.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### OBJECTIF n° 5 : Contribuer au développement de l’éducation et à la formation tout au long de la vie
 
@@ -3499,7 +3405,6 @@ Commentaires techniques
 Source : MENJVA – DGRH Champ : 2nd degré public, France métropolitaine + DOM Mode de calcul : Cet indicateur est obtenu par exploitation nationale des bases de gestion académiques.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 105 -->
 
 Il est construit comme suit :
 
@@ -3562,7 +3467,6 @@ Source : MENJVA – DEPP Champ : Enseignement public, France métropolitaine + D
 Les données de l’année N correspondent à la situation de l’année scolaire N-1/N.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3591,7 +3495,6 @@ Source : MENJVA – DGESCO
 Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet indicateur est construit à partir de la situation relative de la dotation effective de chaque académie par rapport à sa dotation théorique. Pour chaque académie, est calculé l'écart entre sa dotation effective (constatée) et ce que serait sa dotation théorique d'équilibre, exprimé en pourcentage du total de sa dotation. La situation relative de chaque académie en moyens d'enseignement et de suppléance est calculée par rapprochement de l'ensemble des moyens qui lui sont délégués et d’un calcul théorique de ses besoins Le calcul théorique des besoins d'enseignement est effectué par type d'établissement (collèges, lycées, lycées professionnels) et prend en compte le coût différencié des formations. Il prend en compte les caractéristiques territoriales et sociales de l'académie et tient compte de la « fluidité » des parcours des élèves.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 107 -->
 
 L’exercice annuel de répartition entre les académies des moyens attribués par la représentation nationale est un exercice délicat : il s’agit d’effectuer cette répartition en tenant compte à la fois de la totalité des moyens disponibles, des moyens déjà répartis, des évolutions démographiques globales et propres à chacune des académies ainsi que de leurs contraintes spécifiques. La dotation théorique d’une académie n’est donc pas une donnée uniforme puisqu’elle prend en compte ces contraintes spécifiques. Au moment où il est effectué (soit avec une anticipation de presque une année) l’exercice de répartition repose en grande partie sur des prévisions notamment pour ce qui est des évolutions démographiques (nationale et académiques), des flux d’élèves liés à la réussite aux examens, aux choix d’orientation… Les situations constatées en début d’année scolaire résultent, elles, des flux réels d’élèves. L’histoire même des académies, les écarts entre les prévisions et les réalités constatées (écarts qui se compensent ou se cumulent d’année en année) conduisent à des disparités de fait (de la sous-dotation à la sur-dotation) que depuis plusieurs années l’administration centrale s’efforce de réduire. Les académies pour lesquelles l'écart à la dotation théorique est supérieur à 2 % sont considérées comme relativement :
 
@@ -3633,7 +3536,6 @@ Commentaires techniques
 Source : MENJVA – DEPP Champ : Enseignement public, France métropolitaine Mode de calcul : Cet indicateur repose actuellement sur une enquête annuelle sur les heures d'enseignement non assurées réalisée par la DEPP sur un échantillon d'environ 1 000 établissements.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Les causes des heures d'enseignement non assurées sont liées à :
 
@@ -3681,7 +3583,6 @@ Source des données : MENJVA - DEPP Champ : Enseignement public, France métropo
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 109 -->
 
 Commentaires techniques
 
@@ -3700,7 +3601,6 @@ Il rapporte le pourcentage d'heures d'enseignement effectuées face à des struc
 Pour l’année 2011, le nombre d’académies bénéficiant d’une dotation équilibrée (indicateur 7.1) est de 24. Cet indicateur est affecté par la prise en compte dans l’analyse de la situation des académies des ETP de vacataires qui, depuis le 1er janvier 2011, sont intégrés dans le plafond d’emplois. A périmètre constant, la valeur 2011 de l’indicateur aurait été de 26, soit un point en-deçà de la cible (27). Si l’administration centrale a bien pour volonté de poursuivre l’effort de rééquilibrage pour plus d’équité dans les moyens alloués aux académies, elle doit également s’assurer, dans le cadre du dialogue de gestion avec les académies, de la soutenabilité de la contribution de chacune au schéma d’emploi 2011-2013, notamment en termes de gestion des ressources humaines. Cette préoccupation peut conduire à limiter les suppressions d’emplois dans les académies relativement bien dotées. De plus, l’exercice d’allocation des moyens repose en partie sur les prévisions d’effectifs d’élèves effectuées près d’un an avant la rentrée scolaire concernée. Les écarts entre les prévisions et le constat peuvent conduire à une modification de la situation relative d’académies se trouvant à la limite de la fourchette de plus ou moins 2 %. La part du potentiel d’enseignement consacré à l’activité d’enseignement en classe (indicateur 7.2), également influencée par la prise en compte des vacataires dans l’effectif, est en 2011 de 85,2 %. Hors changement de périmètre l’indicateur se serait établi à 85,7 %, au-dessus de la valeur 2010 mais légèrement en-deçà de la cible (86 %). Autre signe d’une mobilisation plus efficiente des ressources, la proportion d’établissements de moins de 200 élèves (indicateur 7.4) retrouve en 2011, pour les collèges, sa valeur de 2010 (5,7 %), inférieure à la cible 2011 et même 2013. S’agissant des lycées professionnels, en revanche, la valeur de réalisation 2011 (8,9 %) n’atteint pas la cible (8,5 %) et recule même par rapport à 2010 (8,1 %). L’effort de conciliation d’une offre scolaire de proximité et d’une dépense d’éducation maîtrisée paraît plus difficile à concrétiser : dans ce type d’établissements, la grande diversité des spécialités de formation rend cette rationalisation difficile, en particulier dans les académies à dominante rurale. De plus, il faut noter que la décision de fermeture d’un établissement public local d’enseignement relève d’une décision du préfet, sur proposition de la collectivité territoriale compétente. Toutefois, à défaut d’être obtenue par une réduction des établissements à faibles effectifs, l’optimisation du réseau des lycées professionnels progresse par le biais du pourcentage d’heures d’enseignement délivrées devant des groupes de 10 élèves ou moins (indicateur 7.5) qui s’établit en 2011 à 18,8 % en LP après avoir stagné plusieurs années à un niveau d’environ un point plus élevé ; cette tendance positive est d’ailleurs générale puisqu’elle touche à divers degrés la totalité des structures du second degré public, à l’exception des classes préparatoires aux grandes écoles où l’on constate une très légère dégradation : globalement, l’indicateur s’améliore, en variation relative, de plus de 7 % en un an et se place au-delà des attentes de la cible.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3751,7 +3651,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Concernant les dépenses de personnel, le projet de loi de finances pour 2011 prévoyait pour le programme 141 « Enseignement scolaire public du second degré » des crédits à hauteur de 29 282 954 828 € en AE=CP. Les crédits inscrits sur le titre 2 de ce programme en loi de finances initiale pour 2011 se sont finalement élevés à 29 262 954 828 € en AE=CP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 111 -->
 
 L’écart entre le PLF et la LFI s’explique par l’amendement n°II-139 adopté par l’Assemblée nationale, visant à diminuer les crédits destinés aux heures supplémentaires prévus dans le cadre de la loi du 21 août 2007 (TEPA) pour les réaffecter aux missions réalisées par les emplois vie scolaire et rémunérées sur le programme 230 « Vie de l’élève » (- 20 000 000 € en AE=CP).
 
@@ -3788,7 +3687,6 @@ Des arrêtés de rattachement de fonds de concours à hauteur de 108 372 € et 
 Les attributions de produits correspondent notamment à des recettes provenant de la rémunération de prestations fournies par les services académiques et centraux. Le fonds de concours correspond à une participation sur des fonds européens à la mise en place d’un espace numérique de travail en académie.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -3833,7 +3731,6 @@ Le plafond d'emplois du programme 141 a fait l'objet de plusieurs corrections en
 - intégration des étudiants stagiaires en responsabilité dans les effectifs de la catégorie d'emplois des enseignants du second degré, afin de recenser de manière exhaustive les moyens d'enseignement de ce programme (+2 967 ETPT) - dans la même logique, les effectifs de la catégorie enseignants du second degré ont été relevés de +2 900 ETPT, afin d'y intégrer les vacataires enseignants, recrutés pour faire face aux besoins de remplacement des établissements ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 113 -->
 
 - correction liée à la mise en œuvre de Chorus, qui modifie les modalités de décompte des agents rémunérés sur une base non indiciaire (+1 044 ETPT) La colonne "effet des mesures des corrections techniques" est ici renseignée à partir des constats de consommation d'emplois 2011. Les principaux facteurs d'explication de l'écart à la LFI sur la catégorie enseignants du second degré (-4 398 ETPT) sont :
 
@@ -3877,7 +3774,6 @@ Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l
 - les personnels administratifs, techniques et de service,
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - les personnels d’accompagnement et de suivi des élèves (conseillers d’orientation et personnels de laboratoire), - les personnels d’encadrement (personnels de direction, conseillers d’administration et inspecteurs pédagogiques régionaux).
 
@@ -3912,7 +3808,6 @@ Les entrées réalisées en 2011 sont inférieures de 831 ETP à la prévision c
 Les enseignants du second degré, personnels de direction et non enseignants affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires qui ne constituent pas des opérateurs de l'État et sont ici intégrés parmi les services régionaux. Dans la rubrique « Autres » figurent les enseignants affectés sur un poste adapté au centre national d'enseignement à distance (CNED) payés par les rectorats.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 115 -->
 
 <!-- tableau id=p115-t135 pages=115 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3966,7 +3861,6 @@ La répartition par action ci-dessus est issue des outils ministériels, et nota
 La ligne « Changements de périmètre du programme 2011/2010 »  correspond aux transferts d’emplois réalisés en 2011 de la mission enseignement scolaire vers la mission « Direction de l’action du gouvernement ». La ligne « Débasage/rebasage dépenses non reconductibles »  correspond aux retenues pour grèves (+59,1 M€), à la dépense de GIPA (-19,2 M€) et aux rétablissements de crédits (+2,1 M€) constatés en 2010.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La ligne « Autres » correspond aux retenues pour grèves (-22,4 M€) et aux rétablissements de crédits (-0,8 M€) constatés pour l’année 2011, ainsi qu'aux variations de la dépense entre 2010 et 2011 au titre de la suppression du traitement continué (-54,3 M€), de la NBI (-4,5 M€), du SFT (+2,2 M€), des indemnités hors GIPA (+24,9 M€), des HS et des exonérations de cotisations sociales (+34,4 M€), des vacataires enseignants (-13,3 M€) et autres vacations (+4.5 M€), de la rémunération des étudiants stagiaires en responsabilité (+8 M€) et du chômage (+4,3 M€).
 
@@ -4005,7 +3899,6 @@ L’extension en année pleine de la hausse de la valeur du point fonction publi
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 117 -->
 
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions. L’extension en année pleine sur 2011 des mesures catégorielles intervenues en 2010 concerne principalement la revalorisation du début de carrière des enseignants, les mesures relatives au tutorat des professeurs stagiaires et au suivi des étudiants et la création d’une indemnité pour fonctions d’intérêt collectif. A noter que la consommation de crédits constatée au titre de la revalorisation des débuts de carrière n’atteint pas le montant budgétaire prévu en 2011, compte tenu de la proportion d’agents justifiant d’une ancienneté de services publics leur permettant d’être classés, en début de carrière, au-delà du troisième échelon de leur corps, échelon jusqu’auquel la revalorisation est prévue. La montée en charge progressive de divers dispositifs (indemnité pour fonctions d’intérêt collectif, tutorat des étudiants), faisant l’objet d’une extension en année pleine, explique une sous-consommation des enveloppes indemnitaires. Les mesures nouvelles de l’année 2011 concernent principalement la revalorisation indemnitaire des personnels ATOSS. Parmi les mesures figurant dans le tableau ci-dessus, l’indemnisation des personnels enseignants, non enseignants et de direction affectés dans les établissements ECLAIR, entrée en vigueur à la rentrée 2011, a été mise en paye début 2012.
 
@@ -4031,7 +3924,6 @@ Il ressort, de la comparaison des dépenses de 2010 et 2011, une variation de la
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 8 978,6 M€, dont 8 933,5 M€ au titre des pensions civiles (taux de 65,39 %) et 44,9 M€ (taux de 0,33 %) au titre des allocations temporaires d’invalidité des personnels. Le coût de la hausse du taux de cotisation au compte d’affectation spéciale pensions civiles à compter du 1er janvier 2011 (soit 65,72 % au lieu de 62,47 % en 2010) s’est élevé à 442,9 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### COTISATIONS SOCIALES EMPLOYEUR
 
@@ -4069,7 +3961,6 @@ L’ensemble des crédits d’action sociale du ministère de l’éducation nat
 L’exécution 2011 se caractérise par des taux de consommation très élevés en AE (99,81 %) et en CP (99,68 %). Elle révèle une gestion contrainte des crédits du programme, qui a fait l’objet, comme en 2010, d’annulations de crédits au cours de l’année. Toutefois, le programme a bénéficié de la levée partielle de la réserve de précaution et de mesures de fongibilité asymétrique. Les dépenses liées au déplacement des personnels, notamment des enseignants en service partagé se sont élevées à 16,4 M€ (11,92 M€ en prévision). Le montant consommé (90,8 M€) au titre des crédits pédagogiques est supérieur à la prévision (86,7 M€), en raison notamment d’un financement à hauteur de 5,4 M€ du plan numérique pour l’École (voir ci-dessous). Les services ont procédé à la rationalisation de certains postes (notamment dépenses relatives à la formation continue des enseignants, à la mission générale d’insertion et à la validation des acquis d’expérience).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 119 -->
 
 #### Crédits pédagogiques : 90,8 M€
 
@@ -4121,7 +4012,6 @@ La subvention globalisée permet notamment de couvrir les dispositifs pédagogiq
 En outre, ces crédits financent une partie du coût des ateliers artistiques, des classes à projet artistique et culturel, des actions d’animation, d’aide à l’innovation et des actions internationales.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p120-t161 pages=120 -->
 - **Titre** : En 2010, à titre d’information et pour ces mêmes actions, les crédits pédagogiques consommés en EPLE à partir de la subvention de l’État ont concerné principalement les postes de dépense suivants :
@@ -4167,7 +4057,6 @@ Le montant de cette subvention inscrit en loi de finances 2011 recouvre des cré
 Le nombre d'élèves à la rentrée 2010-2011 était de 24 635, soit un coût moyen par élève de 260 €.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 121 -->
 
 #### Frais de déplacement
 
@@ -4198,7 +4087,6 @@ Les dépenses imputées sur les actions 08 et 12 correspondent à des frais de d
 Les dépenses imputées sur les autres actions, soit 0,5 M€, concernent des missions ponctuelles qui ont fait l’objet de remboursement auprès des personnels.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4319,14 +4207,12 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^1]: 1 311 110
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 123 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4367,7 +4253,6 @@ Par ailleurs, des subventions ont été versées à des associations, à des ét
 L’écart entre la prévision et la consommation s’explique par le fait que les dépenses liées aux classes relais et aux SEGPA ont été versées aux collèges supports dans le cadre des enveloppes globalisées (cf. action 6)
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 125 -->
 
 <!-- tableau id=p125-t147 pages=125 -->
 - **Titre** : ACTION n° 02 : Enseignement général et technologique en lycée
@@ -4415,7 +4300,6 @@ Cette dépense correspond à l’acquisition de logiciels et de matériels infor
 Les transferts aux collectivités territoriales correspondent d’une part à la subvention versée à la Polynésie Française à hauteur de 1,1 M€ pour ce qui concerne les dépenses liées à l’enseignement général et technologique en lycée (cf. autres coûts synthétiques transversaux) et d’autre part, aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 17,2 M€. Les transferts aux autres collectivités, correspondent à des subventions versées à des associations, à des établissements publics, à des GIP et à des organismes étrangers, notamment dans le cadre d’actions internationales.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Cette catégorie de dépense intègre également le financement, à hauteur de 0,2 M€, de la convention culture lycée signée avec France télévision pour la diffusion d’œuvres de théâtre, de musique, de danse et d’opéra ainsi que des œuvres documentaires portant sur les arts visuels et le patrimoine à destination des lycéens.
 
@@ -4452,7 +4336,6 @@ Frais de déplacement : 0,7 M€ (cf. coûts synthétiques transversaux). Les au
 Les transferts aux collectivités territoriales correspondent d’une part à la subvention versée à la Polynésie Française à hauteur de 2,6 M€ pour ce qui concerne les dépenses liées à l’enseignement professionnel sous statut scolaire (cf. autres coûts synthétiques transversaux) et d’autre part, aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 11,7 M€. Les transferts aux autres collectivités, à hauteur de 0,1 M€, correspondent à des conventions d’études et à des subventions versées à des GIP, associations et organismes qui apportent localement leur concours à des activités pédagogiques.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 127 -->
 
 <!-- tableau id=p127-t147 pages=127 -->
 - **Titre** : ACTION n° 04 : Apprentissage
@@ -4501,7 +4384,6 @@ Outre les efforts de rationalisation appliqués à ce poste de dépense, l’éc
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4547,7 +4429,6 @@ Les transferts aux collectivités territoriales correspondent d’une part à la
 Frais de déplacement : 0,2 M€ (cf. autres coûts synthétiques transversaux).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 129 -->
 
 <!-- tableau id=p129-t150 pages=129 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4588,7 +4469,6 @@ Il convient de noter que le niveau de consommation de crédits constaté sur cet
 Frais de déplacement : 0,1 M€ (cf. autres coûts synthétiques transversaux).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4629,7 +4509,6 @@ Ingénieurs pour l’école : Le dispositif « Ingénieurs pour l'école » (IPE
 Frais de déplacement : 1,1 M€ (cf. autres coûts synthétiques transversaux). Le solde des dépenses de fonctionnement, à hauteur de 0,1 M€, correspond à des dépenses pédagogiques liées à l’orientation, effectuées par les services déconcentrés.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 131 -->
 
 <!-- tableau id=p131-t150 pages=131 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4679,7 +4558,6 @@ Les dépenses d’intervention se répartissent entre les dispositifs suivants :
 Elles ont été réalisées sous forme de subventions essentiellement versées aux GIP-FCIP (2,8 M€).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p132-t147 pages=132 -->
 - **Titre** : ACTION n° 10 : Formation des personnels enseignants et d’orientation
@@ -4733,7 +4611,6 @@ L’écart entre la prévision et la consommation s’explique notamment par la 
 Polynésie Française : 0,2 M€ (cf. autres coûts synthétiques transversaux). Les autres dépenses d'intervention (0,4 M€) correspondent à des subventions aux EPLE et aux GIP ou, de façon plus marginale, à des subventions aux établissements publics à caractère scientifique, culturel et professionnel au titre du pilotage scientifique et pédagogique de sites consacrés à la formation continue des enseignants.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 133 -->
 
 <!-- tableau id=p133-t160 pages=133 -->
 - **Titre** : ACTION n° 11 : Remplacement
@@ -4777,7 +4654,6 @@ Frais de déplacement : 0,1 M€ (cf. autres coûts synthétiques transversaux).
 Frais de déplacement : 6,3 M€ (cf. autres coûts synthétiques transversaux).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4820,7 +4696,6 @@ Ces dépenses correspondent à des dépenses pédagogiques et à des mouvements 
 Il s’agit d’une dépense qui concerne les frais de déplacement des personnels.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 135 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5233,7 +5108,6 @@ SANITAIRES ET SOCIALES
 SANITAIRES ET SOCIALES
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p136-t171 pages=136 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5257,7 +5131,6 @@ SANITAIRES ET SOCIALES
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 137 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5297,14 +5170,12 @@ Ventilation des dépenses de l’action « Information et orientation » : dans 
 « Apprentissage », « Enseignement post-baccalauréat en lycée » et « Dispositifs spécifiques de scolarisation» du programme « Enseignement scolaire privé ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2011 -->
 
 Les dépenses de l’action « Pilotage et encadrement pédagogique » destinées aux autres missions des personnels d’inspection sont ventilées au prorata des ETPT d’enseignants consommés sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Enseignement post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Les dépenses destinées aux missions des personnels de direction ont été ventilées au prorata de la répartition des emplois de direction par niveau d’enseignement sur les actions : « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Enseignement post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Les dépenses destinées aux missions des personnels exerçant des fonctions administratives ont été ventilées au prorata du nombre d’établissements et de leur dotation moyenne en personnels inscrits sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Enseignement post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Ventilation des dépenses de l’action « Personnels en situations diverses » : l’intégralité des dépenses de cette action est, dans un premier temps, additionnée aux crédits de l’action « Personnels en situations diverses » du programme « Enseignement scolaire public du premier degré ». L’ensemble de ces dépenses est ensuite ventilé sur plusieurs actions des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Vie de l’élève » au prorata des ETPT consommés sur les actions concernées. Pour le programme « Enseignement scolaire public du second degré », les actions sur lesquelles sont ventilées des dépenses sont les suivantes : « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Enseignement post-baccalauréat en lycée », « Besoins éducatifs particuliers » et « Aide à l’insertion professionnelle ». ANALYSE DES RÉSULTATS
 
 L’exécution 2011 du programme avant ventilation des dépenses est inférieure de 0,25 % à la prévision inscrite en loi de finances. Des écarts apparaissent au niveau des actions entre les crédits inscrits en loi de finances initiale et la dépense constatée. Ces écarts qui découlent, pour l’essentiel, de contraintes techniques, n’ont pas été redressés dans le volet dépense de l’analyse des coûts. En effet, en raison de l’impossibilité technique actuelle d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’État, le montant de la dépense imputé sur l’action 5 « Enseignement post-baccalauréat en lycée » est considérablement sous évalué au profit de l’action 2 « Enseignement général et technologique en lycée ». Pour les mêmes raisons, la dépense sur les actions 6 «Besoins éducatifs particuliers » et 3 « Enseignement professionnel sous statut scolaire » semble sous exécutée. Les résultats obtenus après ventilation interne de la dépense font apparaître les mêmes écarts en proportion.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 139 -->
 
 <!-- tableau id=p139-t143 pages=139 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5343,14 +5214,12 @@ Modalités de déversement
 Ventilation des crédits en provenance du programme « Soutien de la politique de l’éducation nationale » au prorata du poids des crédits inscrits sur les actions constituant des actions de politique publique du programme « Enseignement scolaire public du second degré » : « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Enseignement post-baccalauréat en lycée », « Besoins éducatifs particuliers », « Aide à l’insertion professionnelle », « Formation continue des adultes » et validation des acquis professionnels » et « Formation des personnels d’enseignement et d’orientation ». Ventilation des crédits de l’action « Enseignement post-baccalauréat en lycée » : l’intégralité des dépenses réalisées ou ventilées sur cette action est in fine reventilée sur le programme « Formatons supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur ». Une partie des dépenses consacrées à la formation initiale des enseignants sur le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est reventilée sur l’action « Formation des personnels d’enseignement et d’orientation ». Les crédits relatifs à la rémunération des « délégués des préfets dans les quartiers », répartis au prorata des effectifs concernés sur les programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Soutien de la politique de l’Éducation nationale », sont ventilés sur la mission « Solidarité, insertion et égalité des chances » afin de rendre compte du coût total de cette politique publique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
 La faible variation des clés de répartition utilisées entre actions au sein des programmes et entre programmes (nombre d’ETPT par catégorie d’emplois, nombre d’emplois, effectifs d’élèves) ne permet pas de conduire une analyse détaillée des écarts de coûts constatés par rapport à la LFI. La sur-exécution de l’action 13 « Personnels en situations diverses » (125%) entraîne une modification du sens de déversement des crédits par rapport à la LFI, les crédits des personnels en situations diverses du programme « Enseignement scolaire public du second degré » se déversant ainsi dans le programme « Enseignement scolaire public du premier degré ». L'écart de la consommation des crédits sur l'action 10 "formation des personnels enseignants et d'orientation" entre 2010 et 2011 (+9 %) est liée au maintien de l'imputation des crédits relatifs aux enseignants stagiaires devant élèves sur cette action en dépit de la réforme de la mastérisation qui a entraîné la suppression de la catégorie "stagiaires" à la rentrée 2010. Les dépenses déversées sur le programme correspondent principalement aux dépenses du programme « Soutien de la politique de l’Éducation nationale » et représentent un montant de 1 005,2 M€. En raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’État, le montant des crédits consacrés à l’enseignement post-baccalauréat en lycée qui est reventilé vers le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est inférieur de près de 46 % au montant prévu dans l’analyse des coûts prévisionnelle en LFI 2011.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 141 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5393,7 +5262,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -5404,7 +5272,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 230
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 Programme n° 230 Vie de l’élève 145 -->
 
 #### PROGRAMME 230
 
@@ -5424,7 +5291,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l’élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5437,12 +5303,10 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 L’école est à la fois un service public qui doit accueillir ses usagers dans les meilleures conditions et une institution de la République chargée de transmettre des connaissances, des compétences et des valeurs. Comme toute institution, l’école a ses règles dont les manquements doivent être sanctionnés, de façon adaptée au public pris en charge. Leur champ est très vaste, allant de l’application de principes constitutionnels tel que le principe de laïcité au rappel de principes simples mais essentiels tel que le respect mutuel dû entre élèves, entre filles et garçons, entre élèves et adultes ou encore l’obligation de présence et d’assiduité. Cela implique que les établissements soient les lieux où les missions d’instruction et d’éducation (à la santé, au sport, aux arts et à la culture, au développement durable, à la sécurité routière, etc.) doivent pouvoir s’exercer en toute sécurité, dans le calme et la sérénité. La lutte contre l’absentéisme scolaire est une priorité d’action pour l’ensemble de l’institution scolaire. Les données de l’enquête nationale qui rend compte de l’absentéisme, constitué à partir de quatre demi-journées d’absence non justifiée par mois, montrent sur le mois de janvier 2011 une stabilité de l’absentéisme des collégiens et une baisse pour les lycéens, surtout en lycée professionnel. La mise en œuvre de la loi 2010-1127 du 28 septembre 2010, entrée en vigueur le 24 janvier 2011, et de la circulaire ministérielle du 31 janvier « vaincre l’absentéisme » fait l’objet d’un suivi régulier. Le programme national ECLAIR (Écoles, collèges, lycées pour l’ambition, l’innovation et la réussite) mis en place à la rentrée scolaire 2011 constitue un levier pour faire évoluer les pratiques quotidiennes au service de la réussite de tous les élèves. Le renforcement des liens entre pédagogie et vie scolaire permet notamment de donner un cadre propice aux apprentissages. Un meilleur suivi individualisé des élèves est assuré par les préfets des études, chargés d’un accompagnement tant pédagogique qu’éducatif La lutte contre toutes les violences comprend le repérage et le traitement du harcèlement entre élèves, sous ses différentes formes, au niveau de l’établissement. Il est souvent méconnu des adultes et peut être une cause d’absentéisme. A la suite des assises des 2 et 3 mai 2011, des guides sur le harcèlement et le cyber- harcèlement ont été mis en ligne pour sensibiliser les équipes éducatives et les élèves. Un réseau de formateurs académiques est progressivement mis en place et des expérimentations sont engagées avec l’appui du fonds d’expérimentation pour la jeunesse. Une campagne nationale de sensibilisation et d’information a été lancée début 2012 ; un numéro national d’appel permet aux élèves victimes, à leurs parents, d’être écoutés et orientés. La première enquête nationale de victimation, réalisée au printemps 2011 auprès de 18 000 collégiens, a permis de mieux cerner les atteintes dont les élèves se sentent victimes et permet de détecter des situations de harcèlement dans les cas de multi-victimations. Cependant l’enquête montre aussi que 93 % des collégiens déclarent se sentir bien au collège et que 86 % déclarent avoir de bonnes ou très bonnes relations avec leurs enseignants. L’enquête SIVIS sur les actes de violence déclarés par les chefs d’établissement a été modifiée, pour faire suite aux états généraux sur la sécurité à l’école d’avril 2010, notamment pour disposer d’une représentativité au niveau départemental. Les difficultés de collecte et de traitement de l’enquête de 2010-2011 conduisent à interpréter prudemment  les données. Les signalements en hausse pour les actes de violence graves concernent un nombre limité d’établissements et sont surtout constitués de violences verbales, en augmentation, alors que les violences physiques diminuent.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 230 Vie de l’élève 147 -->
 
 La persistance d’un niveau trop élevé de violence, au regard de l’exigence de calme et de sérénité, justifie les mesures prises dès 2009, puis à la suite des états généraux sur la sécurité à l’école d’avril 2010. La mobilisation des équipes mobiles de sécurité (EMS), placées sous la responsabilité directe des recteurs, se poursuit efficacement auprès des équipes éducatives sur le plan de la prévention et de la sécurité. La mise en œuvre, depuis la rentrée 2011, de nouvelles procédures disciplinaires et de mesures de responsabilisation, définies dans le décret n° 11-728 du 24 juin 2011, doit à la fois permettre une meilleure compréhension de la sanction et réduire la durée des exclusions pour éviter des décrochages précoces. Dans l’objectif de rétablir la sérénité à l’école, les établissements de réinsertion scolaire (ERS) ont été créés à la rentrée scolaire 2010-2011. Ils accueillent des collégiens perturbateurs, exclus de leur établissement scolaire. Au cours de l’année scolaire 2010-2011, 28 % des élèves avaient fait l’objet d’une exclusion et 38,2 % de deux exclusions ou plus. Les 11 ERS ouverts à la rentrée 2010 ont accueilli 152 élèves. 94 % d’entre eux ont poursuivi une formation générale ou professionnelle à la rentrée suivante. Depuis la rentrée 2011,152 élèves sont accueillis dans 17 ERS. L’objectif prévu est de disposer de 20 ERS à la rentrée 2012. La lutte contre l’absentéisme des élèves et la violence sous toutes ses formes s’appuie sur un renforcement de la coéducation avec les parents, favorisée par des actions comme la mallette des parents, qui concerne aujourd’hui 1 300 collèges, par les réseaux d’écoute, d’appui et d’accompagnement des parents et les contrats locaux d’accompagnement scolaire. La réussite des élèves implique que tous les acteurs du système éducatif se mobilisent autour d’une politique éducative globale qui permette aux élèves de s’approprier les règles de la vie collective, de se préparer à être des citoyens autonomes et responsables et de prendre progressivement des initiatives. La participation aux activités des associations sportives favorise, dès l’école primaire, ces apprentissages et la prise d’initiative des élèves. L’évolution de la proportion des d’élèves détenteurs d’une licence d’association sportive ne progresse pas encore à hauteur des objectifs fixés car les mesures instaurées ou préconisées par la circulaire du 18 août 2010 sur le développement du sport scolaire (journée du sport scolaire, nominations de vice-présidents élèves et parents d’élèves dans les associations sportives d’établissement) se mettent progressivement en place. Les conseils des délégués pour la vie lycéenne permettent aux lycéens de participer à la vie de leur établissement. Le taux de participation à ces élections, désormais annuelles en application de la réforme du lycée de janvier 2010, mesure l’implication personnelle et collective des lycéens, qui dépend souvent de la mobilisation des communautés éducatives. Ce taux est passé de 37 % en 2010 à 45 % en 2011 mais doit pouvoir progresser pour mieux préparer les lycéens à leurs responsabilités de citoyen. La personnalisation de la prise en charge des élèves permet à l'école républicaine d’être plus efficace et plus équitable. La scolarisation des élèves handicapés constitue une priorité fixée par la loi de 2005 : plus de 210 000 élèves handicapés sont scolarisés dans l’enseignement public et l’enseignement privé en 2011-2012, soit une augmentation de 80 % depuis 2006. Plus de 90 % le sont à temps plein. Les moyens humains d’accompagnement, notamment individuel, ont fortement augmenté, en raison de la forte hausse des prescriptions des maisons départementales des personnes handicapées : plus d’un tiers des élèves handicapés scolarisés bénéficie d’un accompagnement individuel. A la suite de la conférence nationale du handicap du 8 juin 2011, près de 2 000 assistants de scolarisation ont été recrutés à la rentrée 2011. Il s’agit de reconnaître la spécificité et l’importance de cet accompagnement. En 2011, la quasi-totalité des collèges s’est emparée du dispositif d’accompagnement éducatif. Ainsi, 5 200 collèges publics l’organisent, soit 98,8 % des collèges publics. Parmi eux, 1 068 relèvent de l’éducation prioritaire, 2 811 écoles élémentaires publiques de l’éducation prioritaire ont également mis en œuvre l’accompagnement éducatif. Cette forte mobilisation des établissements permet à 780 624 collégiens (dont 203 401 boursiers) et 165 059 écoliers de bénéficier tous les soirs de cette offre éducative complémentaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l’élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 L’aide aux devoirs représente 62,7 % des activités, les pratiques artistiques et culturelles 20 %, la pratique sportive 10,3 % et la langue vivante étrangère pour les collèges 7 %. L’aide aux devoirs est donc la pierre angulaire du dispositif, parmi les 3 692 136 heures consacrées à l’accompagnement éducatif. Elle est assurée par 54 467 intervenants dont 64,2 % d’enseignants. L’expérience de l’accompagnement éducatif, particulièrement visible après trois ans de mise en œuvre du dispositif, est perçue comme bénéfique et enrichissante par les chefs d’établissement et les intervenants. Une amélioration du comportement général des élèves est constatée pour 71 % des élèves, de leur réussite scolaire pour 70 % et de leur motivation pour 63 %. L’offre de places en « internat d’excellence » renforce l’égalité des chances pour les élèves issus de milieux défavorisés ruraux ou urbains, motivés par leurs études. Le nombre de places offertes est en augmentation constante depuis la mise en place de la mesure. Environ 6 200 places étaient offertes en 2010-2011. En 2011-2012, sur un peu plus de 10 500 places offertes,  près de 8 200 places sont implantées en établissements ayant une partie de leurs places labellisées et plus de 2 300 en établissements dont la totalité des places est labellisée. A la rentrée 2012, la capacité d’accueil devrait augmenter  de plus de 2 000 places. Les internats d’excellence ont vocation à entrer en synergie avec le programme ECLAIR afin de développer conjointement les innovations et d’offrir aux familles une meilleure visibilité du dispositif. Les partenaires de l’école, dont un nombre important s’engagent à respecter des objectifs fixés au niveau national sont largement impliqués dans les dispositifs mis en place. Afin de veiller à une bonne adéquation entre les objectifs nationaux inscrits dans les conventions pluriannuelles et ceux des projets académiques, les recteurs interviennent dans le cadre de la procédure de validation et d’évaluation des actions menées sur le terrain par ces associations. Le pilotage académique de la politique éducative de santé, dont les orientations nationales ont été présentées dans une circulaire ministérielle du 2 décembre 2011, prend appui sur des principes essentiels dont celui de la responsabilisation de l’ensemble des acteurs du système éducatif, qui doit notamment permettre de détecter dès que possible les difficultés d’apprentissage des élèves. Le renforcement du partenariat aux différents échelons et l’ouverture à de nouveaux partenaires sont également nécessaires. Enfin l’expérimentation « cours le matin, sport l’après-midi », qui permet d’aménager les rythmes scolaires, sera évaluée après trois ans de mise en œuvre. Engagée en 2010 dans 124 collèges et lycées, elle concerne 209 établissements en 2011-2012. Des effets positifs sont d’ores et déjà constatés par les chefs d’établissement, en particulier une amélioration de la motivation et de l’assiduité, le respect du cadre de vie et un climat scolaire positif. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5462,7 +5326,6 @@ L’aide aux devoirs représente 62,7 % des activités, les pratiques artistique
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 149 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5517,7 +5380,6 @@ L’aide aux devoirs représente 62,7 % des activités, les pratiques artistique
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5560,7 +5422,6 @@ L’aide aux devoirs représente 62,7 % des activités, les pratiques artistique
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 151 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5581,7 +5442,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p152-t236 pages=152 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5622,7 +5482,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 153 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5667,7 +5526,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p154-t137 pages=154 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -5689,7 +5547,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 155 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -5727,7 +5584,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l’élève Programme n° 230 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5760,7 +5616,6 @@ Action n°05 (1,29 %)
 Action n°06 (4,05 %)
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 230 Vie de l’élève 157 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5787,7 +5642,6 @@ ACTION n° 05 : Accueil et service aux élèves
 ACTION n° 06 : Actions partenariales
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5828,14 +5682,12 @@ Sources : MENJVA - DEPP – enquête SIVIS
 Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : L’enquête SIVIS est réalisée auprès d’un échantillon représentatif de 6 315 établissements du second degré et de presque 1 000 circonscriptions du premier degré (France métropolitaine et DOM). Jusqu’en 2009-2010, l’échantillon ne comportait que 950 EPLE et 200 circonscriptions : cette extension a été décidée à la suite des États généraux de la sécurité à l’école d’avril 2010 pour assurer une représentativité départementale. Cependant le taux de réponse s’est dégradé et la périodicité mensuelle et non plus trimestrielle de déclaration des incidents graves par les chefs d’établissement a également complexifié le traitement des données en 2010-2011. Enfin l’enrichissement de la nomenclature depuis la rentrée 2010 (consommation d’alcool, suicides et tentatives de suicide) conduit à une légère majoration des incidents déclarés (+0,4 point globalement). Les critères d’appréciation pour l’enregistrement d’un acte donné, notamment pour toutes les violences entre élèves, sont précisément définis et permettent de limiter la part de subjectivité des responsables d’établissement, qui ne peut être totalement écartée. Par l’atteinte grave qu’ils représentent pour l’institution scolaire, tous les incidents impliquant un personnel de l’établissement sont retenus. (*) Le sous indicateur relatif au premier degré a été renseigné par une enquête réalisée en 2009-2010 ; celle de 2010-2011 concerne les seuls établissements publics du second degré. Les données 2011 correspondent à la situation de l’année scolaire 2010-2011.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 159 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Pour accomplir sa mission, l’institution scolaire doit veiller au respect de l’obligation d’assiduité scolaire des élèves. Elle doit aussi s’assurer du respect des règles de vie scolaire et des conditions de sécurité nécessaires aux apprentissages. Ces deux grandes responsabilités engagent l’ensemble de la communauté éducative et conduisent l’école à soutenir les parents dans leur rôle primordial d’éducation. L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiée par mois mais les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité. En 2011, le taux d’absentéisme, mesuré au mois de janvier, est stable au collège, à 3,2 % ; il baisse au lycée d’enseignement général et technologique, de 7 % à 6,1 % et surtout au lycée professionnel, de 20 % à 14,3 %. Au lycée, les réalisations sont donc meilleures que les cibles 2011. La lutte contre le décrochage scolaire, qui mobilise les établissements dans une action de prévention et de lutte contre l’absentéisme, et le soutien apporté dans le cadre de l’accompagnement personnalisé, contribuent à expliquer la baisse de l’absentéisme des lycéens. La stabilité de l’absentéisme au collège masque une dégradation sensible dans les 10 % des collèges les plus touchés. Le taux d’absentéisme est plus élevé dans les collèges de l’éducation prioritaire (6,4 % pour 2,3 % hors éducation prioritaire en 2010). Il est donc nécessaire de poursuivre et de renforcer les actions des équipes éducatives pour mieux impliquer les parents dans la scolarité de leurs enfants, en particulier ceux qui sont éloignés de l’institution scolaire. Le dispositif de « La Malette des parents 6e », mis en œuvre depuis la rentrée 2010 dans un quart des collèges publics, est poursuivi et va être développé en 3e sur le thème de l’orientation ; une expérimentation est prévue dans six académies à partir d’avril 2012 pour les classes de cours préparatoire du programme ECLAIR. L’opération « ouvrir l’école aux parents pour réussir l’intégration » destinée à des parents d’élèves étrangers est actuellement implantée dans 27 académies et 64 départements ; elle concerne plus de 5 000 parents. Elle rencontre une forte adhésion tant de la part des formateurs que des parents et a démontré une amélioration dans les relations entre l’école et les familles. Par ailleurs, les dispositifs relais (classes et ateliers relais) contribuent à lutter contre le décrochage scolaire. Ils accueillent temporairement des élèves, en voie de déscolarisation et désocialisation. L’objectif est de réinsérer les jeunes dans un parcours de formation générale, technologique ou professionnelle. Un véritable engagement dans la démarche est demandé au jeune et à sa famille. La poursuite de scolarisation ou de formation est plutôt positive puisqu’à la sortie du dispositif relais, 82 % des élèves retournent en collège, 3 % des élèves en lycée professionnel, 2 % en CFA, 5% dans des structures relevant d’autres ministères, 1 % partent dans la vie active. La mise en œuvre de la loi du 28 septembre 2010 relative à la lutte contre l’absentéisme scolaire, entrée en vigueur le 24 janvier 2011, fait l’objet d’un suivi régulier. Entre le 1er septembre 2011 et le 31 janvier 2012, une enquête réalisée en février 2012 recense 46 492 premiers signalements et 31 845 avertissements. A la suite de ces démarches, on ne dénombre que 7 420 deuxièmes signalements et 408 demandes de suspension de la part des allocations familiales due au titre de l’enfant concerné, ce qui démontre la sensibilisation effective des élèves concernés et de leur famille. Sur les 115 élèves pour lesquels le versement d’allocations familiales était encore suspendu à la rentrée 2011 au titre d’absences constatées au cours de l’année scolaire 2010-2011, 66 ont vu leurs allocations rétablies entre le mois de septembre 2011 et le mois de janvier 2012.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 L’école doit lutter contre toute violence, celle des actes graves qui sont concentrés dans un nombre limité d’établissements, mais aussi les attitudes et comportements dont la répétition peut caractériser une situation de harcèlement. A la suite des États généraux de la sécurité à l’école, le ministère a fait évoluer l’enquête SIVIS pour améliorer le repérage des faits de violence et l’a complétée par une enquête nationale de victimation auprès de 18 000 élèves. L’indicateur 1.2 mesure la proportion d’actes de violence grave signalés. Les évolutions techniques de l’enquête SIVIS (extension de l’échantillon, extension des faits observés et mensualisation des réponses) conduisent à une prudence d’interprétation quant aux augmentations des incidents graves déclarés par les chefs d’établissement. La multiplication par six de l’échantillon dans le second degré a fait baisser le taux de réponse et l’enrichissement de la nomenclature (prise en compte de la consommation d’alcool, des suicides et tentatives de suicide) produit un léger effet de hausse des incidents. Les chefs d’établissement ont par ailleurs pu déclarer davantage d’incidents pour conforter la vigilance et l’autorité des équipes éducatives. Les résultats de l’enquête sont orientés à la hausse :
 
@@ -5846,7 +5698,6 @@ L’école doit lutter contre toute violence, celle des actes graves qui sont co
 - de 17,2 ‰ au LP en 2010 à 17,4 ‰ en 2011. Les actes graves déclarés dans SIVIS sont très fortement concentrés dans un nombre limité d’établissements, et cette concentration s’est accrue depuis 2007-2008. Au cours d’un trimestre donné, 48 % des établissements ne déclarent aucun incident grave mais un quart des établissements rassemblent 82 % des actes recensés (à comparer à un peu moins de 70 % en 2007-2008) ; 10 % des établissements en concentrent 58 % et un « noyau dur » de 5 % des établissements en concentre plus du tiers. Ces actes graves sont surtout des violences verbales (42 % au collège et au lycée professionnel et 31 % au LEGT). Les violences physiques sont moins nombreuses (33 % au collège, 27 % au LEGT et 26 % au LP) : entre 2007-2008 et 2010-2011, leur part a diminué de 5 points et leur niveau est passé de 4,2 pour 1 000 élèves à 3,9 ‰. Les garçons sont plus souvent victimes d’agressions physiques (73 % contre 55 % pour les filles). Les filles sont moins souvent impliquées, tant comme auteurs (19 %) que comme victimes (32 %) ; elles sont plus affectées par les violences à caractère sexuel (13 % contre 0,5 % pour les garçons). Les personnels sont victimes dans 45,2 % des actes déclarés ; cette proportion est stable sur trois ans et concerne à 68 % des enseignants. Il s’agit surtout d’agressions verbales (79 %). Les intrusions représentent 7,2 % des incidents graves dont 28 % interviennent sans manifestation de violence. La persistance d’actes de violence dans certains établissements justifie la poursuite des mesures de sécurisation prises dès 2009 puis à l’issue des états généraux sur la sécurité à l’école, en particulier la mise en place des référents police et gendarmerie dans les 53 établissements scolaires identifiés comme les plus exposés et celles des équipes mobiles de sécurité académiques (EMS), qui épaulent les équipes éducatives des établissements sur le plan de la prévention et de la sécurité. La réforme des procédures et sanctions disciplinaires, entrée en vigueur à la rentrée 2011, doit à la fois permettre une meilleure compréhension de la sanction et réduire la durée des exclusions pour éviter des décrochages précoces. Un premier état de sa mise en œuvre par les conseils de discipline, au premier trimestre de l’année scolaire 2011-2012, indique un recours important à la nouvelle sanction d’exclusion temporaire de la classe de 8 jours au plus (13 % des décisions rendues) au cours de laquelle l’élève reste dans l’établissement, une baisse importante (-35 %) du nombre d’exclusions temporaires de l’établissement dont la durée est désormais limitée à 8 jours et une baisse de 10 % des exclusions définitives par rapport au premier trimestre de 2010-2011. Cependant les mesures de responsabilisation sont encore peu développées, ce qui s’explique par la publication récente de l’arrêté (30 novembre 2011 au Journal officiel du 9 décembre 2011) instituant cette nouvelle forme de sanction. Le bilan de l’année 2010-2011 montre que les collégiens sont les plus concernés par les exclusions définitives multiples au cours de la même année scolaire : 81 % des 677 élèves qui ont fait l’objet de deux exclusions définitives ou plus dans l’année sont des collégiens. Les établissements de réinsertion sociale (ERS) apportent une réponse adaptée, tant pédagogique qu’éducative, aux élèves perturbateurs, exclus à plusieurs reprises de leur établissement scolaire.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 161 -->
 
 Les 11 ERS ouverts en 2010-2011 ont accueilli 152 élèves : la durée de séjour a été inférieure ou égale à 6 mois pour un peu plus de la moitié d’entre eux ; 41 % y sont restés pendant toute l’année scolaire. A la rentrée 2011, 92 élèves ont repris leurs études en collège, 3 en LEGT, 35 ont été inscrits en CAP et 8 en bac professionnel ; 6 ont été maintenus en ERS, 1 a été placé en centre éducatif renforcé et 2 en centre éducatif fermé. Les 17 ERS ouverts à la rentrée 2011 accueillent 141 élèves. Au-delà de la mesure des actes graves de violence, la première enquête nationale de victimation organisée par le ministère a porté sur le climat scolaire et les atteintes dont les élèves ont pu être victimes. Elle s’est déroulée au printemps 2011 dans 300 collèges publics de France métropolitaine auprès de 18 000 élèves. Les insultes, les vols de fournitures scolaires et les moqueries sont les atteintes les plus fréquentes. Très peu d’élèves déclarent des faits de violences graves telles que les menaces ou les blessures par arme. Cependant 5 % disent ne pas s’être rendus au collège au moins une fois par peur de la violence et 15 % ne s’y sentent pas en sécurité. Une situation de harcèlement  pourrait concerner les 6 % des élèves qui déclarent un nombre de victimations multiples : elle est plus fréquente en 6e qu’en 3e et touche plus souvent les garçons que les filles. La perception par les élèves du climat scolaire, dans leur relation aux apprentissages et aux adultes, a tendance à se dégrader au long des années collèges, tandis qu’à l’inverse le sentiment de sécurité s’accroît avec l’âge. L’écart entre les collégiens des réseaux ambition réussite et les autres concerne les faits de violence physique grave mais les situations de harcèlement n’y sont pas plus fréquentes. Pour le premier degré, une enquête de victimation et sur le climat scolaire a été réalisée auprès de 13 000 élèves du cycle 3 par l’Observatoire international de la violence à l’école pour l’Unicef France. Si plus de 9 élèves sur 10 déclarent ne pas avoir peur dans leur école, le harcèlement verbal ou symbolique concernerait près de 14 %, des élèves et le harcèlement physique 10 % des élèves, avec un harcèlement sévère à assez sévère pour la moitié d’entre eux. Le plan national d’action contre le harcèlement entre élèves engagé à l’issue des assises des 2 et 3 mai 2011 se poursuit début 2012 avec une campagne nationale qui permet aux élèves victimes, à leurs parents, d’appeler un numéro national d’appel chargé d’écouter et d’orienter. Deux guides ont été mis en ligne pour permettre la sensibilisation des équipes éducatives et des élèves au harcèlement et au cyber-harcèlement ; un réseau de formateurs académiques est progressivement mis en place et des expérimentations sont engagées avec l’appui du fonds d’expérimentation pour la jeunesse. Les cas de harcèlement avéré doivent être traités au niveau de l’établissement scolaire et la réforme des sanctions disciplinaires dans le second degré concourt à cet objectif :
 
@@ -5865,7 +5716,6 @@ Les 11 ERS ouverts en 2010-2011 ont accueilli 152 élèves : la durée de séjou
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -5888,7 +5738,6 @@ L'école a deux responsabilités complémentaires :
 - l'éducation à la santé, aux comportements responsables et à la citoyenneté est prise en charge par les équipes éducatives. Elle associe les parents et les partenaires de l'éducation nationale. L’institution scolaire doit veiller à la santé des élèves, pour leur épanouissement dans un double objectif de santé publique et de réussite scolaire. Les médecins et infirmiers scolaires ont une mission de dépistage, de prévention, d’éducation aux comportements responsables et de facilitation de l’accès aux soins, pour l’ensemble des élèves au cours de leur scolarité. Le bilan de santé dans la 6e année de l’enfant vise à détecter, de façon précoce, les troubles du langage et les pathologies susceptibles d’entraver les apprentissages. Il permet d’assurer le suivi des élèves pour lesquels un avis a été adressé à la famille L’indicateur du taux de réalisation des bilans de santé entre 5 et 6 ans concerne tous les élèves de cette tranche d’âge. Ce bilan, effectué par les médecins et les personnels infirmiers de l’éducation nationale, renseigne sur la proportion d’élèves qui ont bénéficié d’au moins un dépistage infirmier ou une visite médicale dans leur 6e année. Il permet d’assurer le suivi des élèves pour lesquels un avis a été adressé à la famille. Le taux de réalisation de l’année 2010-2011 est affecté, comme l’année précédente, par une grève administrative des médecins scolaires. Cependant les données sont disponibles pour 74 départements dans 27 académies, au lieu de 57 départements dans 20 académies en 2009-2010. Sur cette base plus large, le taux de réalisation baisse légèrement, de 72 % à 70,9 %, mais reste supérieur à celui de 2009. La cible 2011, même révisée de 82 % à 78 % n’est pas atteinte. Les autorités académiques mobilisent les personnels de santé pour la réalisation de ce bilan et rappellent la nécessaire collaboration entre les enseignants, les personnels éducatifs sociaux et de santé pour repérer de façon précoce les difficultés d’apprentissage de certains élèves. Cependant, si le taux de vacance des emplois d’infirmiers a baissé en 2011 par rapport à 2010, la détérioration est nette pour les emplois de médecins, en raison des difficultés de recrutement dans plusieurs académies ou départements. Les élèves des écoles en ECLAIR doivent bénéficier en priorité du bilan de santé dans leur 6e année : cet objectif a été fixé dans le projet annuel de performances de 2012, avec une cible de 100 % pour ces élèves en 2013. Afin de donner toute sa place à la politique éducative de santé dans les politiques académiques, la circulaire n° 2011-216 du 2 décembre 2011 présente les orientations nationales pour une politique éducative de santé dans les territoires académiques. Ces orientations s’appuient sur trois principes essentiels : la mise en œuvre systématique de la démarche de projet adaptée aux réalités et aux besoins spécifiques de chaque école ou établissement, la responsabilisation de l’ensemble des acteurs du système éducatif et l’ouverture à de nouveaux partenaires. Un programme d’actions précise les 7 objectifs prioritaires, qui doivent figurer dans le projet éducatif de chaque école ou chaque établissement après analyse de ses besoins.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 163 -->
 
 #### OBJECTIF n° 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective
 
@@ -5938,14 +5787,12 @@ Source : unions sportives. Champ : enseignement public, France métropolitaine +
 - l’UNSS (Union nationale du sport scolaire) pour les collèges et lycées, qui sont tenus de créer une association sportive d’établissement et d’adopter les dispositions statutaires obligatoires définies par décret en Conseil d’État. Cet indicateur a été supprimé au PAP 2012.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’école a pour mission de préparer les jeunes à devenir des citoyens responsables et autonomes. La participation des élèves à différentes instances ou activités, dans leur établissement scolaire, concourt à leur apprentissage de la responsabilité et de la vie collective, par les initiatives qu’ils peuvent prendre et les valeurs civiques qu’ils mettent en pratique. L'indicateur relatif à la participation des lycéens aux conseils des délégués pour la vie lycéenne, mis en place pour les impliquer personnellement et collectivement dans l’organisation de tous les aspects de leur vie d’élève, mesure la capacité des élèves à agir pour les autres ou au nom des autres. Les droits et libertés des lycéens ont été revus lors de la réforme des lycées dès janvier 2010 et de nouvelles modalités d’élection aux conseils des délégués pour la vie lycéenne (CVL) ont été mises en œuvre dès la rentrée 2010. Les dix membres lycéens des CVL sont désormais élus au suffrage universel direct par les élèves de l’établissement et l’instance est renouvelée par moitié chaque année. Lors des élections de novembre 2010, le taux de participation avait fortement baissé par rapport à 2008, de 47,9 % à 37 %, en raison du mouvement lycéen lié à la réforme des retraites. Lors des élections de l’automne 2011, la participation s’est élevée à 45 % mais reste en deçà de la cible 2011 fixée à 50 %. Le taux de participation continue d’être plus élevé dans les lycées professionnels (49,5 %) que dans les lycées d’enseignement général et technologique (41 %), en raison d’une proportion plus élevée de petits établissements parmi les LP, facilitant ainsi l’implication des élèves. Le nombre moyen de candidats par établissement (7,5 dont 7,6 en LEGT et 7,3 en LP), pour un nombre minimum de 5 sièges à renouveler chaque année, montre l’attractivité de l’instance et l’intérêt porté par les lycéens à cette élection. La proportion de CVL complets est revenue en 2011 au niveau de 2008 (85,8 % dont 87,7 % en LEGT et 83 % en LP). La progression plus faible qu’attendue du taux de participation peut être en partie expliquée par une moindre mobilisation les années où ne sont pas renouvelés les conseils académiques et le conseil national de la vie lycéenne (2010 puis 2012). Cependant une cible supérieure à 50 % paraît difficile à atteindre, même lors des années de renouvellement de l’ensemble des instances. Certains établissements, notamment des LEGT de centre-ville, ne favorisent pas assez la prise d’autonomie des élèves et leur participation active à la vie de l’établissement. Alors que le CVL est composé à parité fixe d’élèves et d’adultes, ces derniers sont souvent moins nombreux que les élèves à siéger. Il semble pourtant désormais acquis que la qualité des travaux du CVL, au regard de ses attributions, dépend largement du niveau d’implication des adultes, dont l’exemplarité et l’assiduité sont des conditions indispensables à une prise en compte effective des préoccupations des lycéens. Les CVL doivent être invités à donner plus souvent leur avis sur les sujets essentiels de la vie pédagogique des EPLE. L’élargissement des compétences des CVL, issu de la réforme du lycée, devrait favoriser la participation des lycéens aux élections de leurs représentants. Enfin les CVL sont composés en moyenne de 54 % de garçons et de 46 % de filles, alors que le conseil national ne compte encore que 5 filles titulaires sur les 30 représentants lycéens issus des CAVL. La participation aux activités des associations sportives favorise, dès l’école primaire, l’apprentissage de la responsabilité et de la vie collective ainsi que la prise d’initiative des élèves. Complémentaire des enseignements d’éducation physique et sportive, elle contribue au développement personnel de l’élève et à l’animation scolaire. L’apprentissage des responsabilités se fait à différents niveaux : dans le second degré, certains élèves se forment pour juger, arbitrer ou organiser les compétitions sportives scolaires. L’Union sportive de l’enseignement du premier degré (USEP) fédère 10 105 associations sportives actives dans 12 666 écoles publiques affiliées, soit 26 % de l’ensemble des écoles publiques. Si le nombre de rencontres sportives a fortement progressé en un an, de 26 638 à 34 184, le nombre d’élèves licenciés à l’USEP, 783 000 en 2011, baisse de 0,1 point par rapport à 2010 (de 15,9 % à 15,8 %) et cette baisse s’inscrit dans une évolution durable (16,4 % en 2008). La cible 2011 fixée à 18 % est donc loin d’être atteinte.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 165 -->
 
 L’Union nationale du sport scolaire (UNSS) fédère les associations sportives de tous les établissements publics locaux d’enseignement et établissements privés qui le souhaitent. En 2010-2011, avec 993 967 élèves licenciés, l’UNSS enregistre une progression de 10 818 licenciés, soit +1,1 % après une baisse de 2,3 % l’année précédente :
 
@@ -5975,14 +5822,12 @@ Source : MENJVA – DEPP - DGESCO
 Champ : enseignement des premier et second degrés publics et privés - France métropolitaine et DOM Mode de calcul : Le champ public et privé traduit la réalité des moyens mis en œuvre sur le programme 230 pour accompagner l’ensemble des élèves handicapés scolarisés, le programme 139 finançant les AVS-co dans l’enseignement privé. Les données permettant le calcul des deux sous indicateurs (a - AVS-i et b- AVS-co) sont recueillies via deux enquêtes spécifiques (premier et second degrés) effectuées par application WEB. Les données de 2011 portent sur la situation au début de l’année scolaire 2011-2012. Ces sous indicateurs sont établis comme suit : 100* (élèves handicapés intégrés dans une école du premier degré public ou privé ou dans un établissement du second degré public ou privé bénéficiant d'un auxiliaire de vie scolaire / nombre d'enfants handicapés intégrés dans une école du premier degré public ou privé ou dans un établissement du second degré public ou privé). Il s'agit d'élèves intégrés à temps plein ou à temps partiel. L'accompagnement par un auxiliaire de vie scolaire peut être à temps partiel même si l'élève est intégré à temps plein. Le sous-indicateur relatif à l’accompagnement collectif ne peut être renseigné pour 2011 car les deux enquêtes spécifiques (premier et second degrés) ont été notablement revues pour mieux apprécier au PAP 2012 la réponse aux besoins d’accompagnement des élèves handicapés scolarisés. Cependant le taux de réalisation de 2010 dépassait déjà la cible fixée pour 2011. Cet indicateur a été transformé au PAP 2012 pour rendre compte du taux de couverture des prescriptions par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) d’accompagnement individuel ou de mise à disposition de matériels pédagogiques.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’accompagnement des élèves handicapés, quelle que soit la forme qu’il revêt, doit s'organiser au point de rencontre du projet individualisé conçu pour chaque élève et du projet d'école ou d'établissement. Le projet personnalisé de scolarisation (PPS) est élaboré par une équipe pluridisciplinaire à partir des besoins identifiés de l’élève, en tenant compte des souhaits de l’enfant ou de l’adolescent et de ses parents. A la rentrée 2011, l’école scolarise plus de 210 000 élèves handicapés dans l’enseignement public et l’enseignement privé sous contrat, soit 80 % de plus qu’en 2006, année de mise en œuvre de la loi de 2005. Les prescriptions d’accompagnement individuel des commissions des droits et de l’autonomie des personnes handicapés au sein des maisons départementales des personnes handicapés (MDPH) concernent 36,3 % de ces élèves à fin décembre 2011. Elles ont augmenté de plus de 60 % en trois ans, de 17 200 en octobre 2008 à 28 000 fin 2011. La proportion d’élèves bénéficiant d’un accompagnement individuel a fortement progressé, de 30,6 % en 2010 à 33,6 % en 2011 : cela correspond à une augmentation de 60 000 à 70 000 élèves accompagnés. La hausse des prescriptions des MDPH est en effet toujours soutenue (+9,8 %) et l’institution scolaire s’est mise en capacité d’y répondre de façon réactive : fin 2010, 9,2 % des élèves bénéficiant de cette prescription étaient en attente d’accompagnement ; ils ne sont plus que 7,2 % à la fin de 2011. Pour répondre à cette demande croissante d’accompagnement individuel, les moyens humains alloués ont continué d’augmenter de façon importante. Aux 9 139 ETP d’auxiliaires de vie scolaire (AVS-i) et 14 534 ETP sur contrats aidés mobilisés, s’ajoutent 1 812 assistants de scolarisation recrutés depuis la rentrée 2011. En outre, 274 élèves sont accompagnés par des personnes ayant exercé des fonctions d’AVS-i et rémunérés par une association et 707 élèves par un personnel rémunéré par une collectivité territoriale. Le nombre d’élèves handicapés scolarisés en CLIS et en ULIS continue également de progresser (+3,5 % en CLIS et +15,2 % en ULIS). Ils étaient 67 587 à la rentrée 2011, soit 32 % des élèves handicapés scolarisés, qui bénéficient de l’aide de 2 166 ETP d’AVS-co au titre de l’accompagnement collectif dans ces structures.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 167 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6023,7 +5868,6 @@ Concernant les dépenses de personnel du programme 230 « Vie de l’élève »,
 - l’amendement n°II-145 adopté par le Sénat, destiné à préparer la revalorisation des carrières des personnels de médecine scolaire (+1 000 000 € en AE=CP). Hors dépenses de personnel, le projet de loi de finances pour 2011 prévoyait pour ce programme des crédits à hauteur de 2 179 732 470 € en AE et 2 115 214 140 en CP.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les crédits inscrits sur le hors titre 2 en loi de finances initiale pour 2011 se sont finalement élevés à 2 178 449 086 € en AE et 2 113 825 464 € en CP. L’écart entre le PLF et la LFI s’explique à la fois par l’amendement n°II-26 adopté par l’Assemblée nationale en seconde délibération afin de gager des ouvertures de crédits (-1 760 284 € en AE et -1 865 576 € en CP) et par la réserve parlementaire (+476 900 € en AE=CP).
 
@@ -6056,7 +5900,6 @@ Des arrêtés de rattachement de fonds de concours ont abondé les crédits HT2 
 Concernant le titre 2, la réserve de précaution, calculée sur la base d’un taux de 0,5 %, s’est élevée à 8 749 000 € en AE=CP. Cette réserve a été intégralement levée en fin de gestion.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 169 -->
 
 Hors titre 2, la réserve de précaution, calculée sur la base d’un taux de 0,5 % des crédits destinés aux dépenses de rémunérations (rémunérations des assistants d’éducation et des auxiliaires de vie scolaire collectifs, des contrats aidés, subvention versée à Pôle Emploi pour l’indemnisation des emplois jeunes,…) et de 5 % sur les autres crédits, conduisait à un montant théorique de 46 168 742 € en AE et 42 937 561 en CP. Minorée de l’amendement n°II-26 adopté par l’Assemblée nationale (1 760 284 € en AE et 1 865 576 € en CP) puis majorée par la mise en réserve de 244 390 € en AE=CP au titre du « Fonds État Exemplaire », la réserve initiale s’est élevée à 44 652 848 € en AE et 41 316 375 en CP. En cours de gestion, cette réserve a été annulée à hauteur de 2 % soit 1 M€ en AE=CP par la loi de finances rectificatives du 19 septembre 2011. Une somme de 16 052 € en AE et en CP a, en outre, été annulée dans le cadre du redéploiement du fonds État exemplaire entre les ministères selon le mécanisme de compétition maximale. La réserve résiduelle (soit 43 636 796 € en AE et 40 300 323 € en CP) a été restituée pour couvrir les dépenses incompressibles du programme. Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 22 228 547 €, ont été mis en œuvre en 2011 :
 
@@ -6088,7 +5931,6 @@ Le plafond d’emplois du programme 230 a fait l’objet de plusieurs correction
 - des vacances d’emplois de personnels médico-sociaux.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p170-t113 pages=170 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -6129,7 +5971,6 @@ Les 665 entrées réalisées au titre du primo-recrutement sur ce programme corr
 Les sorties du programme sont supérieures aux prévisions (+85 ETP). On constate une légère augmentation des départs en retraite (+47 ETPT), qui s'explique par des départs supplémentaires pour le motif "parent de trois enfants". La LFI ne contenait aucune mesure de schéma d'emplois sur le programme 230. Le solde négatif des entrées / sorties (-130 ETP) pour l'année 2011 s'explique par des facteurs conjoncturels (hausse des départs en retraite et entrées moins importantes que prévu).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 171 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6190,7 +6031,6 @@ La surconsommation d’emplois sur l’action 01 est due à un besoin d'encadrem
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La ligne « Débasage/rebasage dépenses non reconductibles » correspond à la dépense de GIPA 2010 (-1,0 M€), aux retenues pour grèves (2,2 M€) et aux atténuations de dépense liées aux rétablissements de crédits (+0,1 M€) réalisés au titre de 2010. Le solde de la catégorie « Autres » s’explique par les retenues pour fait de grève (-0,8 M€), les atténuations de dépenses liées aux rétablissements de crédits (-0,1 M€) réalisés en 2011, ainsi que les écarts 2010/2011 constatés sur les indemnités (+0,9 M€), les heures supplémentaires et les vacations effectuées par les personnels participant au dispositif d’accompagnement éducatif hors temps scolaire (-7,0 M€), l’écart sur la rémunération des stages en responsabilité M2 (+0,2 M€), l’écart sur les dépenses au titre du versement des allocations pour perte d’emploi (-3,1 M€), et l’économie générée par la suppression du dispositif du traitement continué (-1,8 M€).
 
@@ -6212,7 +6052,6 @@ L’extension en année pleine de l’augmentation du point fonction publique de
 Il ressort, de la comparaison des dépenses de 2010 et 2011, un GVT solde estimé à 0,90 %, ce qui représente pour le programme une progression de la masse salariale de 6,5 M€ (10,2 M€ CAS pensions compris), une fois déduit l’effet de la mise en œuvre de mesures catégorielles.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 173 -->
 
 <!-- tableau id=p173-t135 pages=173 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -6252,7 +6091,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 33,6 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 4,2 M€.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p174-t150 pages=174 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6299,7 +6137,6 @@ En 2011, une dotation de 2,4 M€ était prévue pour prendre en charge les frai
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 175 -->
 
 <!-- tableau id=p175-t170 pages=175 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6335,14 +6172,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le montant des AE non couvertes au 31/12/2011 correspond pour 56,72 M€ à la tranche 2012 de l’engagement ferme de l’État à l’égard des associations bénéficiant de conventions pluriannuelles d’objectifs (CPO) 2011-2013, et pour 16,84 M€ à la tranche 2013 de ces mêmes conventions.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 177 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6377,7 +6212,6 @@ L’État verse des frais de gestion à l’ASP en application de la convention 
 -1,5 M€ représentant 1 % des sommes versées par l’ASP aux EPLE ; - 0,2 M€ correspondant à 4,5 % des indemnisations versées par Pôle Emploi. Les subventions pour charge de service public correspondent à des imputations erronées qui concernent des dépenses relatives à l’organisation de la formation des personnels d’assistance éducative.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p178-t150 pages=178 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6396,7 +6230,6 @@ Les transferts aux collectivités territoriales, prévues en LFI 2011 à hauteur
 Les assistants d’éducation exercent des missions de surveillance et d’encadrement des élèves dans les EPLE. La LFI 2011 prévoyait une dotation de 1 201,83 M€ pour couvrir la rémunération des assistants d’éducation (hors auxiliaires de vie scolaire), directement versée par les EPLE. Le coût moyen annuel chargé d’un assistant d’éducation à temps plein s’est élevé en 2011 à 24 870 €, compte tenu des augmentations du SMIC intervenues le 1er janvier et le 1er décembre 2011. On constate une légère baisse des effectifs, de 49 114 ETPT en 2010 à 48 708 en 2011, soit -0,8%, conformément à la dotation prévue au PAP 2011. Les assistants d’éducation affectés à l’accompagnement éducatif sont intervenus dans 5 200 collèges publics (98,8 %), parmi lesquels 1 068 collèges publics de l’éducation prioritaire, et ont ainsi accompagné plus de 780 600 collégiens dans divers domaines (aide aux devoirs, sport, culture, langues vivantes). Dans le premier degré, 2 811 écoles élémentaires publiques de l’éducation prioritaire dont 821 écoles en RAR (87,1 %) et 1 990 écoles publiques en RRS (69,5 %) ont mis en place en 2011 le dispositif d’accompagnement éducatif au bénéfice d’environ 165 000 écoliers. Les contrats aidés (emplois de vie scolaire) : 153,1 M€ (hors frais de gestion) Ces dépenses concernent principalement la rémunération des contrats aidés qui s’élève à 151,1 M€  (les frais de gestion de 1,5 M€ sont imputés en fonctionnement). Par ailleurs, 2 M€ ont été affectés au règlement des contentieux concernant d’anciens contrats d’avenir (CAV), à la suite de condamnations prononcées par les conseils de prud’homme à l’encontre des EPLE employeurs. Les titulaires de contrats aidés assistent les directeurs d’école dans leurs fonctions, contribuent au bon fonctionnement de la vie scolaire et accompagnent les élèves handicapés en milieu scolaire ordinaire. La LFI 2011 prévoyait une dotation de 133,8 M€ pour rémunérer un effectif de 38 000 contrats aidés en moyenne annuelle. En 2011, près de 42 000 contrats aidés ont été rémunérés pour une dépense de 151,1 M€, soit un coût moyen annuel de 3 595 € par contrat. L’augmentation des effectifs résulte du recrutement de 4 000 nouveaux contrats au 1er octobre 2011 destinés plus particulièrement à l’assistance administrative aux directeurs d’école. L’augmentation de leur coût moyen s’explique par la hausse de la part de la rémunération laissée à la charge de l’employeur (de 20 % à 30 % à compter du 1er janvier 2011), par la progression de certains taux de cotisations (IRCANTEC : +0,03 %, accidents du travail- maladie professionnelle +0,01 %) et par la revalorisation du SMIC (+2 % au 1er décembre 2011).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 179 -->
 
 Sur l’ensemble des contrats aidés mobilisés en 2011, 25 800 ont été affectés à l’accompagnement des élèves handicapés. Ceux-ci devraient être progressivement remplacés par des assistants de scolarisation recrutés sous statut d’assistant d’éducation. L’indemnisation du chômage des emplois jeunes : 4,1 M€ (hors frais de gestion) Le dispositif d’indemnisation du chômage des emplois jeunes mis en place en 2003 est en constante diminution. A ce titre, 4,1 M€ ont été versés à Pôle Emploi en 2011. Les frais de gestion pour un montant de 0,2 M€ ont été imputés en dépenses de fonctionnement. Un effectif moyen annuel d’environ 400 anciens emplois jeunes a été indemnisé contre 530 en 2010.
 
@@ -6426,7 +6259,6 @@ Ces subventions sont versées aux EPLE sous forme de ressources globalisées. Il
 Frais de déplacement : 2,5 M€ (personnels itinérants de santé scolaire) Cf. coûts synthétiques transversaux.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p180-t150 pages=180 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6462,7 +6294,6 @@ Les dépenses d’intervention (3,6 M€) regroupent les subventions attribuées
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 181 -->
 
 Les dépenses de fonctionnement (11,1 M€) concernent l’acquisition de matériels pédagogiques adaptés (9,1 M€), l’accompagnement spécialisé des élèves handicapés (0,1 M€), les crédits destinés à la formation des auxiliaires de vie scolaire (0,7 M€) ainsi que les frais de déplacement (1,2 M€). Les achats de matériels pédagogiques adaptés : 9,1 M€ (13,3 M€ prévus en LFI) La dépense s’élève à 9,1 M€. 4,3 M€ ont été affectés à l’acquisition de matériels adaptés pour les élèves du premier degré et 4,8 M€ en faveur de ceux du second degré. Il convient d’ajouter une somme de 0,6 M€ imputée en dépenses d’intervention. Cela porte la dépense réelle à 9,7 M€. Au cours de l'année scolaire 2010-2011, dans l'enseignement public, 20 268 élèves ont bénéficié d'un équipement adapté, soit une augmentation de plus de 16 % par rapport à 2009-2010. L’accompagnement spécialisé des élèves handicapés : 0,1 M€ (0,3 M€ prévus en LFI) L’accompagnement spécialisé des étudiants handicapés accueillis dans les classes post-baccalauréat des établissements du second degré est pris en charge par le MENJVA. Mise en œuvre sur décision des commissions des droits de l’autonomie, cette prise en charge consiste à apporter, en plus d’une aide humaine, une aide spécialisée qui peut prendre plusieurs formes : interprétariat en langue française des signes, codage en langage parlé complété, aide au français écrit par un professionnel de la surdité, toute autre aide technique au travail personnel. La dépense totale s’élève à 0,8 M€, dont 0,7 M€ dépensé en titre 6.
 
@@ -6490,7 +6321,6 @@ La dépense pour immobilisations corporelles (28 010 €) concerne l’acquisiti
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les dépenses d’intervention concernent majoritairement la rémunération des AVS-Co, des assistants de scolarisation et le financement des associations recrutant d’anciens AVS-i. Le solde est constitué d’imputations erronées qui sont signalées en dépenses de fonctionnement.
 
@@ -6514,7 +6344,6 @@ Cette dépense recouvre le financement des conventions passées avec les associa
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 183 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6564,7 +6393,6 @@ Les bourses attribuées aux familles en 2011 se répartissent comme suit entre l
 - autres dispositifs : 24,6 M€.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p184-t114 pages=184 -->
 | Dispositif de bourses | Effectifs 2010/2011 (Métropole et DOM) | Prévisions d’effectifs 2011/2012 (Métropole et DOM) | Montant annuel des aides | Coûts prévisionnels PLF 2011 | Coûts constatés en 2011 |
@@ -6589,7 +6417,6 @@ Le coût total pour 2011 intègre la couverture des reports de charges de 2010 s
 En gestion 2011, la dépense relative aux fonds sociaux (29,6 M€) est inférieure à la prévision inscrite en LFI 2011 (34,1 M€).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 185 -->
 
 <!-- tableau id=p185-t147 pages=185 -->
 - **Titre** : ACTION n° 05 : Accueil et service aux élèves
@@ -6650,7 +6477,6 @@ En gestion 2011, une dépense de 8,5 M€ est constatée pour un effectif total 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Nouvelle-Calédonie
 
@@ -6685,7 +6511,6 @@ Subventions au titre des internats d’excellence : 4,6 M€ (y compris 0,1 M€
 En fonctionnement, seul le paiement d’une subvention de 0,33 M€ pour charge de service public est bien imputé, l’écart étant constitué d’imputations erronées. Le détail des actions partenariales menées en 2011 sera donc développé ci-dessous en tenant compte de cette somme.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 187 -->
 
 <!-- tableau id=p187-t150 pages=187 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6728,7 +6553,6 @@ Il permet d’accueillir des élèves en lycées et en collèges pendant les vac
 En 2011, ce dispositif a concerné plus de 700 établissements mobilisant environ 178 000 élèves (2 735 semaines).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Expérimentation « Cours le matin, sport l’après-midi » : 0,6 M€ en AE=CP
 
@@ -6789,10 +6613,8 @@ Plusieurs associations intervenant dans les champs de l’enseignement primaire 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 189 -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6857,7 +6679,6 @@ Actions partenariales
 Actions partenariales
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 191 -->
 
 <!-- tableau id=p191-t147 pages=191 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6896,7 +6717,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Sur la nouvelle action 6 « actions partenariales », créée au PLF 2011, sont imputées les conventions pluriannuelles d’objectif signées avec les associations.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p192-t143 pages=192 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -6927,7 +6747,6 @@ Ventilation d’une partie des dépenses des actions « Personnels en situations
 Les dépenses déversées sur le programme correspondent principalement aux dépenses du programme « Soutien de la politique de l’éducation nationale » et représentent un montant de 152,3 M€. Les dépenses 2010 n'ont pas fait l'objet d'un retraitement selon le périmètre des dépenses par actions de l'année 2011. Une partie des dépenses de l'action 1 « Pilotage et mise en œuvre des politiques éducatives » du programme 214 et de l'action 1 « Vie scolaire et éducation à la responsabilité » du programme 230 sont désormais retracées au sein de l'action 6 « Actions partenariales » créée dans le budget 2011. In fine, les écarts constatés en exécution 2011 par rapport à la loi de finances initiale se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 193 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6968,7 +6787,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 139
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés Programme n° 139 195 -->
 
 #### PROGRAMME 139
 
@@ -6988,7 +6806,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7001,7 +6818,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 Les objectifs du programme 139 « Enseignement privé du premier et du second degré » consistent à assurer la maîtrise des compétences de base exigibles au terme de la scolarité dans l’enseignement primaire et à conduire le maximum d’élèves aux niveaux de compétences attendus en fin de scolarité dans l’enseignement secondaire pour favoriser, soit une poursuite d’études dans l’enseignement supérieur, soit une insertion professionnelle. Cette ambition doit se traduire, notamment, par une meilleure prise en compte des besoins éducatifs des élèves les plus fragiles à tout moment de leur scolarité. Pour 2011, le taux de renseignement des indicateurs du programme 139 est stable, à 88 %. Sur les 25 indicateurs qui permettent d’apprécier la performance du programme, trois ne sont pas renseignés dans le rapport annuel de performance (RAP), dont deux du fait de leur construction : ainsi en est-il du taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur en 2011, dont le résultat sera disponible dans le projet annuel de performance (PAP) 2013. Le taux d’accès à un baccalauréat professionnel des élèves de seconde professionnelle est par ailleurs renseigné pour la première fois. En effet, la première cohorte d’élèves ayant effectué l’ensemble du nouveau parcours au lycée professionnel est scolarisée en classe de terminale à la rentrée 2011. Le premier objectif du programme 139 est d’amener les élèves de l’école primaire à un niveau permettant d’envisager une scolarité réussie au collège. Cet objectif constitue le socle du système éducatif. Il conditionne la qualité du déroulement ultérieur de la scolarité et, par conséquent, la réussite de l’insertion professionnelle des élèves. Ainsi, la première des réformes mises en œuvre fut celle du premier degré, en 2008, à travers des programmes recentrés sur les enseignements fondamentaux et la mise en œuvre de dispositifs d’accompagnement comme l’aide personnalisée et les stages de remise à niveau ; organisés lors des vacances scolaires, ils ont attiré plus de 34 000 élèves des écoles privées en 2011. Les évaluations régulières en CE1 et CM2 permettent également de mieux cibler les difficultés des élèves. Les effets positifs de la réforme apparaissent, notamment par la forte progression de la proportion d’élèves maîtrisant les compétences du palier 1 du socle commun, particulièrement en français (85,1 %, en hausse de 3,9 points). Le plan de prévention de l’illettrisme de 2010 a pu contribuer à ce progrès, en redonnant aux élèves le plaisir de la lecture tout en facilitant l’accès au livre, à travers l’opération « un livre pour l’été ». Mais de nouveaux progrès sont attendus, notamment par la poursuite du « plan pour les sciences et les technologies à l’École » ; mis en place depuis 2011, il vise à favoriser l’acquisition des automatismes et à développer le plaisir de la recherche dès le début de l’école primaire. Ces deux dispositifs participent à l’effort de consolidation des connaissances fondamentales des élèves tout en leur redonnant le goût d’apprendre.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 139 Enseignement privé du premier et du second degrés 197 -->
 
 Par ailleurs, l’apprentissage des langues vivantes doit être plus efficace. Le rapport « Apprendre les langues – Apprendre le monde », rendu en février 2012 par le Comité stratégique des langues, propose des pistes pour lutter contre un problème dont les conséquences sont encore ressenties à l’âge adulte. Les vertus de l’apprentissage des langues chez les jeunes enfants étant démontrées, la sensibilisation systématique des élèves de maternelle aux langues étrangères devrait améliorer, à terme, notre niveau global de compétences linguistiques. Le deuxième objectif du programme rassemble les indicateurs permettant d’apprécier le niveau des élèves en fin de scolarité et leur capacité à obtenir les diplômes correspondants. Cet objectif est au cœur des dernières réformes engagées. En effet, l’année 2011 a vu la poursuite de la mise en œuvre de la réforme du lycée professionnel en trois ans. Cette année, le taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle est renseigné pour la première fois depuis 2008. La signification réelle de ce taux d’accès (63,2 % en 2011) ne pourra être analysée qu’à l’occasion du prochain RAP et sera un témoin de la réussite de la réforme. Au lycée général et technologique, l’année 2011 aura été celle de la poursuite de la réforme avec la rénovation de la classe de première. Les élèves ont pu bénéficier de stages passerelles, de stages de remise à niveau et d’un accompagnement personnalisé, pour les aider à faire les meilleurs choix, en terme d’orientation ou de perfectionnement de leurs compétences, avant de commencer une année de terminale décisive pour leur parcours ultérieur.
 
@@ -7012,7 +6828,6 @@ Dans les collèges a été achevé le déploiement du livret personnel de compé
 La poursuite des progrès accomplis suppose également de veiller à ce qu’aucun élève ne quitte la formation initiale sans qualification. Il s’agit là, au demeurant, d’une préoccupation de l’Union européenne qui s’est fixé, dans le cadre de la stratégie « Europe 2020 », un objectif à terme de 10 %, au plus, de « sortants précoces », objectif auquel la France s’est engagée à contribuer en visant pour sa part une cible de 9,5 %. Le plan « Agir pour la jeunesse » décidé par le Président de la République est, depuis 2009, le cadre de la lutte contre le décrochage scolaire. A cette vaste mobilisation interministérielle, l’éducation nationale prend une part essentielle à travers la maîtrise d’ouvrage du Système interministériel d’échange d’informations (SIEI). Il a permis, pour la première fois en 2011, que soient déterminés méthodiquement les effectifs des jeunes décrocheurs du système éducatif.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 Au sein du programme, l’objectif 3 vise à accroître la réussite scolaire des élèves à besoins éducatifs particuliers. A cet égard, le ministère s’est fixé comme objectif d’intégrer les élèves à besoins spécifiques dans des établissements en milieu ordinaire. La deuxième Conférence nationale sur le handicap de juin 2011 a été l’occasion de rappeler la nécessité pour l’école d’être plus inclusive à l’égard des élèves handicapés. Des mesures ont été prises en ce sens, comme la possibilité donnée aux établissements d’enseignement privés, à partir de l’année 2012, de recruter des assistants de scolarisation pour effectuer des missions visant à l’inclusion des élèves handicapés. De plus, la mise en place d’un module de formation pour les enseignants des classes ordinaires les aidera, dès la rentrée 2012, à mieux appréhender les besoins éducatifs spécifiques de ces élèves.
 
@@ -7025,7 +6840,6 @@ Enfin, l’objectif 5 est plus directement lié aux moyens que l’État met à 
 Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse ou voient leurs résultats se maintenir. Ce bilan traduit les premiers effets des réformes pédagogiques engagées ces dernières années depuis le cours préparatoire jusqu’à la classe de terminale.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 139 Enseignement privé du premier et du second degrés 199 -->
 
 <!-- tableau id=p199-t190 pages=199 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -7065,7 +6879,6 @@ Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse o
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7108,7 +6921,6 @@ Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse o
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 201 -->
 
 <!-- tableau id=p201-t254 pages=201 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -7147,7 +6959,6 @@ Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse o
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7185,7 +6996,6 @@ Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse o
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 203 -->
 
 <!-- tableau id=p203-t254 pages=203 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -7221,7 +7031,6 @@ Au total, sur les 22 indicateurs renseignés, 90 % sont orientés à la hausse o
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7248,7 +7057,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 205 -->
 
 <!-- tableau id=p205-t236 pages=205 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7277,7 +7085,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7319,7 +7126,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 139 Enseignement privé du premier et du second degrés 207 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7370,14 +7176,12 @@ Action n°11 (2,33 %)
 Action n°12 (3,89 %)
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
 A la rentrée scolaire 2011, 17 % des élèves de France métropolitaine et des DOM étaient scolarisés dans l’enseignement privé, dont 875 034 (13,19 % des élèves) dans le premier degré et 1 181 158 (21 % des élèves) dans le second degré. Les effectifs du second degré incluent les élèves ayant suivi des enseignements post-baccalauréat dans les lycées. L’enseignement privé sous contrat regroupe essentiellement des établissements gérés par des associations régies par la loi de 1901 ; environ 95 % de ces établissements sont catholiques. Les autres sont soit confessionnels (juifs, protestants ou musulmans), soit laïques, soit des établissements d’enseignement des langues régionales ou des établissements d’enseignement adapté. Sous certaines conditions, les établissements d’enseignement privés peuvent souscrire un contrat d’association ou un contrat simple avec l’État conformément aux articles L. 442-5 et L. 442-12 du code de l’éducation. Les établissements signataires d’un contrat d’association (écoles, collèges et lycées) doivent mettre en place des structures pédagogiques qui respectent les programmes d’enseignement du public. Les établissements signataires d’un contrat simple (premier degré et enseignement adapté) peuvent, en revanche, adopter des structures pédagogiques originales s’éloignant du strict respect des programmes du public. Il résulte de ces dispositions que les finalités générales de l’enseignement primaire et secondaire public, telles que définies notamment par la loi d’orientation et de programme pour l’avenir de l’école du 23 avril 2005, s’appliquent à l’enseignement privé sous contrat. La structuration en cycles d’enseignement est identique. Sur le programme 139, les concours de l’État ont représenté, en 2011, plus de 7 Mds d’€ relevant essentiellement de dépenses de rémunération (89,4 %) et d’intervention (10,5 %), dont 83 % concernent les crédits relatifs au forfait d’externat. Cette aide versée aux établissements est calculée par rapport aux dépenses engagées dans l’enseignement public pour l’externat des élèves. Les établissements perçoivent également d’autres financements. Outre la participation des familles, les établissements perçoivent des départements et des régions (respectivement pour les collèges et les lycées), depuis 1986, la part « matériel » du forfait d’externat et, depuis le 1er janvier 2007, du fait du transfert aux collectivités territoriales des personnels techniques, ouvriers et de service, la part du forfait d’externat consacrée à la rémunération de ces personnels. Par ailleurs, les communes versent le forfait communal aux écoles primaires. En tant que propriétaires des locaux, les établissements doivent eux-mêmes en assurer la construction, les réparations et le gros équipement. La gestion de ce programme est fortement déconcentrée et conduite au niveau académique sous l’autorité des recteurs en liaison avec les directeurs académiques des services de l’éducation nationale. Toutefois, la répartition des moyens d’enseignement entre les académies est effectuée au niveau national après concertation avec l’ensemble des partenaires de l’enseignement privé
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 139 Enseignement privé du premier et du second degrés 209 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -7406,7 +7210,6 @@ ACTION n° 11 : Remplacement
 ACTION n° 12 : Soutien
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7455,7 +7258,6 @@ Source des données : MENJVA – DEPP Champ : enseignement public + privé jusqu
 En CM2, la réalisation de tests standardisés a permis à la direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de fiabiliser l’évaluation de la maîtrise des compétences 1 (« maîtrise de la langue française ») et 3 (« mathématiques et culture scientifique ») du socle commun par ces élèves dans les écoles privées (indicateur 1.2). Le recours à cette nouvelle procédure ne permet pas de comparer les résultats obtenus en 2011 avec ceux constatés en 2010, ni de conclure à un abaissement du niveau des élèves, même s’ils sont inférieurs aux prévisions.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 211 -->
 
 Mode de calcul :
 
@@ -7511,7 +7313,6 @@ Source : MENJVA - DEPP Champ : enseignement privé, France métropolitaine + DOM
 Cet indicateur apprécie globalement la « fluidité » des parcours scolaires en élémentaire. Les données sont extraites des bases élèves établissements (BEE) qui alimentent les bases élèves académiques (BEA). La cible 2013 très volontariste de 8 % d’élèves entrant en sixième avec au moins un an de retard découle de la réforme de 2008, qui vise à diviser par deux ce pourcentage entre 2008 et 2013.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.5 : Taux de redoublement
 
@@ -7548,7 +7349,6 @@ Ces résultats dans la maîtrise des compétences du socle commun ne peuvent êt
 Enfin, la tendance à la baisse du nombre d’élèves entrant en 6e avec au moins un an de retard (indicateur 1.4) se confirme (-1 point). Cette évolution traduit la diminution du nombre de redoublements des élèves, dont l’OCDE a questionné en juillet 2011 l’efficacité pour améliorer les compétences des élèves. S’inscrit dans ce cadre l’objectif de diminution par deux du nombre d’élèves ayant un an de retard à la fin de leur scolarité primaire. L’efficacité de la prise en charge des élèves en difficulté dès l’école primaire, à travers l’aide personnalisée ou les stages de remise à niveau suivis par 14,3 % des effectifs dans les écoles privées en 2011, est un instrument essentiel à la réussite de leur scolarité secondaire.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 213 -->
 
 #### OBJECTIF n° 2 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants
 
@@ -7596,7 +7396,6 @@ La fiabilisation entreprise en 2011 se poursuivra en 2012 pour les compétences 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -7642,7 +7441,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 215 -->
 
 Commentaires techniques
 
@@ -7694,7 +7492,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -7726,7 +7523,6 @@ Source : MENJVA – DEPP
 Champ : enseignements public + privé sous contrat, France métropolitaine + DOM. Mode de calcul : Il s’agit de la proportion de bacheliers dans une génération de personnes qui présenteraient, à chaque âge, les taux de candidature et de réussite observés l’année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d’âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents. C’est un indicateur qui mesure le taux d’accès d’une population théorique. Il ne s’agit pas du taux d’accès d’une génération réelle qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès réel d’une génération. Portant sur une classe d’âge, ce taux rend compte des résultats de l’ensemble des modes d’accès à ce diplôme (enseignement scolaire public, enseignement privé, sous contrat ou non, enseignement agricole public ou privé, candidatures libres (…). Cette déclinaison rend compte de la diversité des voies de formation empruntées pour accéder à cette certification ainsi que des évolutions des équilibres entre elles. Exemple d’interprétation pour le taux d’accès au baccalauréat de la session 2011 en France métropolitaine et DOM : l’indicateur vaut 71,6 %, cela signifie que si les taux de candidature et de réussite par âge observés à la session 2011 restaient inchangés à l’avenir, 71,6 % de la génération des jeunes âgés de 15 ans en 2010 obtiendraient le baccalauréat. Tous les sous indicateurs sont calculés selon le même procédé. L’évolution actuelle des résultats est liée à la mise en place des réformes du lycée professionnel (à partir de la rentrée 2009) et du lycée général et technologique (à partir de la rentrée 2010). Les chiffres de la session 2011 s’expliquent par la forte augmentation du nombre des bacheliers de la voie professionnelle liée au cumul de deux cohortes de candidats, ceux issus du baccalauréat professionnel en quatre ans et ceux issus du nouveau parcours en trois ans, ce qui se reproduira probablement en 2012.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 217 -->
 
 Valeurs 2009, 2010 et 2011 : les taux d’accès au baccalauréat sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or ces données, diffusées par l’INSEE, font souvent l’objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement permanent de la population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Jusqu’à présent, les données utilisées étaient fondées sur le recensement de 1999, l’état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les valeurs 2009, 2010 et 2011, sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). En conséquence, le dénominateur des taux d’accès tend à augmenter, ce qui fait diminuer le taux d’accès lui-même. Pour le taux d’accès au bac, la prise en compte de la nouvelle démographie conduit à une révision d’environ 1 point à la baisse au niveau national. L’écart peut être plus important pour certaines académies. Avec le RPP, les données de population légales sont publiées trois ans après l’année considérée. La valeur du taux d’accès n’est définitive qu’à compter de cette publication et reste provisoire auparavant. Ainsi, on dispose en 2012 du taux d’accès au baccalauréat définitif pour 2009 (65,2 %). Les taux d’accès des sessions suivantes sont provisoires.
 
@@ -7747,7 +7543,6 @@ Commentaires techniques
 \1. Sources: MENJVA – DEPP (et MESR – SIES pour le sous-indicateur 2) Champ : enseignements public et privé sous contrat, France métropolitaine + DOM. Mode de calcul : Cet indicateur est destiné à vérifier, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Il présente donc la proportion de bacheliers dans une génération de personnes qui présenteraient à chaque âge les taux de candidature et de réussite observés l’année considérée. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d’âge sont différents selon le baccalauréat pour tenir compte de parcours scolaires différents. On somme ensuite, pour chaque PCS (Professions et catégories sociales), le taux d’accès aux bacs généraux. Les origines sociales sont définies à partir de la nomenclature des PCS de l’INSEE ; la catégorie « Défavorisée » correspond principalement aux ouvriers, retraités ouvriers et employés, chômeurs n’ayant jamais travaillé, personnes sans activité professionnelle et PCS inconnue. Cet indicateur mesure le taux d’accès d’une population théorique. Il ne s’agit pas du taux d’accès d’une génération réelle qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès réel d’une génération. En outre, en l’absence de bases de données démographiques par PCS, les répartitions par PCS sont estimées sur les élèves entrés en 6e : jusqu’en 2009, il s’agissait des élèves entrés en 6e sept ans auparavant, méthode qui présente un biais si la structure des professions des parents évolue entre les classes de 6e et de terminale ; depuis 2010, il s’agit des élèves entrés en 6e à la rentrée précédant la session de baccalauréat (ex. rentrée 2010 pour baccalauréat 2011). Ce nouveau mode de calcul (appliqué pour déterminer les valeurs 2010 et 2011) a été également appliqué aux données démographiques actualisées pour recalculer la réalisation 2009 dont la valeur a augmenté par rapport au PAP 2011. Les taux d’accès au baccalauréat sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or ces données, diffusées par l’INSEE, font souvent l’objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement permanent de la population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Jusqu’à présent, les données utilisées étaient fondées sur le recensement de 1999, l’état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les valeurs 2009, 2010 et 2011 sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). 2. Source: MENJVA – DEPP Champ : enseignement privé sous contrat, France métropolitaine + DOM Mode de calcul : Il s’agit du rapport entre le nombre d’enfants de familles appartenant aux PCS défavorisées en CPGE x 100 et le nombre total d’élèves de CPGE. 3. Source des données : MENJVA – DEPP Champ : enseignements public et privé sous contrat, France métropolitaine + DOM Mode de calcul : Il s’agit du rapport entre le nombre d’enfants bacheliers de familles appartenant aux PCS défavorisées x 100 et le nombre total de bacheliers
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 2.9 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
@@ -7798,7 +7593,6 @@ Source : MENJVA – DEPP Champ : enseignement privé, hors SEGPA. France métrop
 Les cibles 2013, très volontaristes, traduisent l’ambition forte du système éducatif de recourir le moins possible au redoublement, dont l’efficacité est faible, et de mettre en place, dans le cadre de parcours fluidifiés, des modalités de remédiation et d’accompagnement des élèves en difficulté.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 219 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7823,7 +7617,6 @@ Cette performance globale recouvre cependant des disparités persistantes :
 - 6,5 % des élèves inscrits dans des classes préparatoires aux grandes écoles privées venaient en 2011 de familles appartenant aux professions et catégories socioprofessionnelles défavorisées. Cette proportion diminue de façon tendancielle depuis 2008, de l’ordre de 0,4 point par an, même si la baisse ralentit cette année (-0,2 point).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### OBJECTIF n° 3 : Accroître la réussite scolaire des élèves à besoins éducatifs particuliers
 
@@ -7854,7 +7647,6 @@ L’accueil de ces élèves est bien un enjeu fort pour lequel des moyens ont é
 Une meilleure prise en charge du handicap dans les établissements privés est rendue possible depuis le 1er janvier 2012 : la loi de finances pour 2012, du 28 décembre 2011, permet aux établissements privés sous contrat de recruter des assistants d’éducation pour exercer des fonctions d’aide à l’inclusion scolaire des élèves handicapés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 221 -->
 
 Enfin, il convient de rappeler que la proportion des élèves handicapés dans les établissements scolaires connait un plafond mécanique, lié à la part de ces élèves dans la population globale. C’est pourquoi le prochain RAP se proposera d’apprécier la capacité du système éducatif à satisfaire les demandes d’intégration des CLIS et ULIS validées par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH). Cette évolution apportera des éléments d’analyse plus qualitatifs à l’indicateur unique de l’objectif 3.
 
@@ -7902,7 +7694,6 @@ Sources : MENJVA – DEPP, MESR – SIES Champ : enseignement public + privé so
 * valeurs disponibles en juillet 2012 pour publication au PAP 2013
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 4.3 : Taux de poursuite des bacheliers professionnels vers un BTS
 
@@ -7945,7 +7736,6 @@ Sources : MENJVA–DEPP (numérateur) et INSEE (dénominateur). Champ :
 Le quatrième objectif du programme 139 propose d’analyser la poursuite d’études et l’insertion professionnelle des élèves à l’issue de leur parcours scolaire. Ses résultats sont donc en partie liés à la qualité de la scolarité des élèves depuis l’école primaire jusqu’au lycée. Ils sont des marqueurs pertinents de la qualité de la formation reçue et de son adéquation au marché du travail. Il est encore trop tôt pour apprécier pleinement les effets de la réforme du lycée général et technologique puisque l’année 2010-2011 a été celle de la découverte par les élèves de la classe de seconde rénovée. L’impact des stages de remise à niveau ou de l’accompagnement personnalisé sur la capacité des élèves à réussir des études dans l’enseignement supérieur ne pourra être étudié que les prochaines années.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 223 -->
 
 La valeur de réalisation du taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur en 2011 (indicateur 4.1) sera connue mi-2012 et disponible pour le PAP 2013. La dernière valeur constatée permet de relever une légère augmentation (+0,2 point) en 2010. La réforme du lycée général et technologique sera définitivement achevée à l’occasion de la rénovation des classes de terminale à la rentrée 2012. Ces effets sur la poursuite d’études supérieures seront donc étudiés plus finement en 2013. Les résultats de la filière technologique, à travers l’indicateur 4.2 « taux de poursuite des titulaires d’un baccalauréat technologique vers un BTS ou un DUT », viennent confirmer la nécessité de soutenir cette filière. En effet le taux de poursuite de ces bacheliers vers un BTS, qui constitue le prolongement logique d’une formation technologique, est en baisse constante depuis 2009 et s’établit à 42 % (-0,7 point) en 2011. Les nouvelles séries STI2D, STL et STD2A, proposées aux élèves à la rentrée 2011 en classe de première, avec la mise en œuvre dans chaque série d’enseignements technologiques en partie transversaux et en partie spécifiques, ainsi que la création d’un tronc commun d’enseignements généraux avec deux langues obligatoires, devraient dynamiser une filière qui souffre encore d’un déficit d’attractivité. A l’inverse, l’amélioration du taux de poursuite des titulaires d’un baccalauréat professionnel vers un BTS (18,8 %) révèle l’élévation du niveau d’ambition de ces élèves du fait de la rénovation de la voie professionnelle (indicateur 4.3). Enfin, les taux de poursuite considérés ne prennent actuellement en compte que les formations sous statut scolaire et n’intègrent pas les poursuites vers le niveau III par apprentissage, pourtant en plein essor ces dernières années : entre 2004-2005 et 2009-2010, en effet, la proportion de jeunes sous statut d’apprenti parmi ceux préparant un BTS est passée de 13,6 % à 20 % (source : DEPP – « Repères et références statistiques » édition 2011). Cette réalité est à prendre en compte pour interpréter l’évolution des différents taux de poursuite dans le supérieur, notamment le plus général d’entre eux (indicateur 4.1) ; une évolution de la méthodologie de calcul de l’indicateur devrait sans doute être envisagée. OBJECTIF n° 5 : Disposer d’un potentiel d’enseignants qualitativement adapté et promouvoir une répartition harmonieuse des moyens sur le territoire
 
@@ -7966,7 +7756,6 @@ Source : MENJVA – DAF Champ : enseignement privé sous contrat, France métrop
 La réalisation 2011 est calculée sur la base des inspections réalisées rapportées au nombre de maîtres contractuels ou agréés à titre définitif dans le premier et le second degré, à compter de l’année 2007.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 5.2 : Taux de remplacement (des congés maladie ou maternité)
 
@@ -8015,14 +7804,12 @@ Commentaires techniques
 Source : MENJVA - DEPP Champ : enseignement privé sous contrat, France métropolitaine + DOM Mode de calcul : Cet indicateur permet d’apprécier le degré de concentration du réseau des écoles ; il est établi annuellement. Il est construit à partir du nombre de classes permanentes dans les écoles maternelles et élémentaires. Il rapporte le nombre d’écoles ayant entre 1 et 3 classes permanentes au nombre total d’écoles (maternelles et élémentaires).
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 225 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Les indicateurs de cet objectif 5 sont renseignés sur la base de données spécifique à l’enseignement privé. Les indicateurs relatifs au taux d’inspection (5.1) et à la proportion d’écoles d’une à 3 classes (5.4) sont présentés pour la dernière fois dans un rapport annuel de performance. Les résultats du premier de ces indicateurs confirment que plus des deux tiers des maîtres des établissements d’enseignement privés sont inspectés sur une période de 5 ans. Cette proportion est stable depuis 2009. Par ailleurs, la proportion d’écoles d’une a trois classes diminue légèrement (-0,4 point), traduisant bien la recomposition de la structure des écoles privées sur le territoire national. La capacité des établissements privés à remplacer les maîtres absents est appréciée à travers l’indicateur 5.2, qui affiche un taux de remplacement stable par rapport à l’année précédente (97,9 %). Enfin, il apparaît que les moyens de l’enseignement privé sont répartis de manière plus équitable sur l’ensemble du territoire (indicateur 5.3). Parmi les académies, 20 se situent dans les limites admises pour définir un taux d’encadrement similaire entre elles. La prévision 2011 a donc été dépassée, ce qui permet d’envisager d’atteindre dès le prochain RAP la cible 2013 de 20 académies bénéficiant d’une dotation équilibrée.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8071,7 +7858,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Concernant les dépenses de personnel, le projet de loi de finances pour 2011 prévoyait, pour le programme 139 « Enseignement privé du premier et du second degrés », des crédits à hauteur de 6 335 469 799 € en AE=CP. Les crédits inscrits sur le titre 2 de ce programme en loi de finances initiale pour 2011 se sont finalement élevés à 6 339 469 799 € en AE=CP.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 227 -->
 
 L’écart entre le PLF et la LFI s’explique par :
 
@@ -8108,7 +7894,6 @@ Une somme de 1 898 € en AE et en CP a, en outre, été annulée dans le cadre 
 La réserve résiduelle (soit 5 088 315 € en AE et 5 029 955 € en CP) a été restituée pour couvrir les dépenses incompressibles du programme.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Une opération de fongibilité asymétrique à hauteur de 2 114 260 € en AE=CP a permis de financer sur le hors titre 2 les frais de gestion dus au titre du Régime de retraite des maîtres de l’enseignement privé (RETREP).
 
@@ -8134,7 +7919,6 @@ Le plafond d'emplois du programme 139 a fait l'objet de plusieurs corrections en
 - intégration des étudiants stagiaires en responsabilité dans les effectifs de la catégorie d'emplois des enseignants du premier degré et du second degré, afin de recenser de manière exhaustive les moyens d'enseignement de ce programme (+958 ETPT) - correction liée à la mise en œuvre de Chorus, qui modifie les modalités de décompte des agents rémunérés sur une base non indiciaire (+ 52 ETPT) - correction du socle du programme destinée à compenser des modalités de comptage inappropriées de l’outil de décompte ODE (+4 726 ETPT). La colonne « Effet des mesures des corrections techniques » est ici renseignée à partir des constats de consommation d'emplois 2011. Il convient de préciser que la répartition du plafond d'emplois du programme, entre les catégories enseignants du premier degré et enseignants du second degré a été modifiée en loi de finances pour 2012 (respectivement -2 400 ETPT et +2 400 ETPT), afin de corriger le désajustement constaté entre ces deux catégories d'emplois, suite à la correction technique du plafond d'emplois du programme. L'exécution du plafond d'emplois sur le programme 139 (-1 104 ETPT) s'explique principalement par l'importante sous-consommation des emplois de stagiaires en responsabilité (à hauteur de 792 ETPT), liée au démarrage de ce nouveau dispositif, et sa montée en charge progressive à compter de la rentrée 2010. Hors cet effet, la sous-consommation est ramenée à 312 ETPT. Elle est de même niveau que celle constatée lors de l'exercice 2010. L’écart important entre la prévision et la consommation 2011 sur la ligne « Cotisations et contributions sociales » est lié au niveau exceptionnellement bas du montant versé au titre du régime temporaire de retraite pour les enseignants du privé (RETREP). Ceci s’explique par une diminution du nombre d’entrées dans le régime, difficiles à prévoir dans le contexte de mise en œuvre de la réforme des retraites de 2010.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 229 -->
 
 <!-- tableau id=p229-t113 pages=229 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -8189,7 +7973,6 @@ Le solde des entrées/sorties sur le programme (-1 430 ETP) est en ligne avec le
 Les enseignants affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires qui ne constituent pas des opérateurs de l'État et sont ici intégrés parmi les services régionaux.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p230-t162 pages=230 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8242,7 +8025,6 @@ La ligne « Débasage/rebasage dépenses non reconductibles » correspond à la 
 La ligne « Autres » correspond aux variations de la dépense entre 2010 et 2011 au titre des cotisations  RETREP, AGFF et RAR (-61,8 M€), de la suppression du traitement continué (-18,0 M€), des heures supplémentaires (+7,1 M€), de la rémunération des stages en responsabilité des étudiants de master 2 (+2 M€), des indemnités hors GIPA (+9,4 M€), du chômage (-1,9 M€), de la NBI et des cotisations (-0,5 M€) et aux retenues pour grèves (-2,8 M€) au titre de 2011.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 231 -->
 
 <!-- tableau id=p231-t137 pages=231 -->
 | Catégorie d’emplois | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -8278,7 +8060,6 @@ Il ressort, de la comparaison des dépenses de 2010 et 2011, une variation de la
 Les coûts des mesures catégorielles figurant dans le tableau s’entendent hors CAS pensions. L’extension en année pleine sur 2011 des mesures catégorielles intervenues en 2010 concerne principalement la revalorisation du début de carrière des enseignants. La montée en charge progressive de divers dispositifs (indemnité pour fonctions d’intérêt collectif, tutorat des étudiants), faisant l’objet d’une extension en année pleine, explique une sous-consommation des enveloppes indemnitaires.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p232-t137 pages=232 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -8331,7 +8112,6 @@ Le chiffre mentionné sur la ligne « Allocations pour perte d'emploi » recouvr
 La ligne « Autres » comprend les principales prestations d’action sociale en faveur des personnels, soit une dépense de 2,0 M€ en 2010.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 233 -->
 
 #### ACTION SOCIALE – HORS TITRE 2
 
@@ -8346,7 +8126,6 @@ Ainsi, les crédits d’intervention concernant la réserve parlementaire, inscr
 De même, les dépenses de fonctionnement constatées sur les actions 2, 5 et 10 sont des frais de déplacement ou des honoraires médicaux qui auraient dû être imputés sur le titre 3 de l’action 12 « soutien ».
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -8467,14 +8246,12 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^588]: 588 234
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 235 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8526,7 +8303,6 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 237 -->
 
 <!-- tableau id=p237-t150 pages=237 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8572,7 +8348,6 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p238-t147 pages=238 -->
 - **Titre** : ACTION n° 07 : Dispositifs spécifiques de scolarisation
@@ -8624,7 +8399,6 @@ Les élèves inscrits dans les collèges et lycées privés sous contrat bénéf
 Le nombre d’élèves boursiers aura été, en 2011, d’environ 139 600, soit une augmentation de 1,01 % par rapport à 2010. Le nombre de boursiers croît plus rapidement que le nombre de collégiens et de lycéens inscrits dans des établissements d’enseignement privés, lui-même en hausse de 0,86% sur la même période
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 239 -->
 
 La dépense de bourses a été de 62,9 M€ en AE et de 63,2 M€ en CP, soit un écart de -0,8 M€ en AE et de -0,5 M€ en CP par rapport aux 63,7 M€ inscrits en LFI.
 
@@ -8656,7 +8430,6 @@ Par ailleurs, à la rentrée 2010, les taux des bourses de lycée, des bourses d
 La dépense des fonds sociaux pour 2011 s’est élevée à 1,8 M€, soit un écart de -1,2 M€ par rapport à la LFI.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p240-t151 pages=240 -->
 - **Titre** : ACTION n° 09 : Fonctionnement des établissements
@@ -8711,7 +8484,6 @@ L’écart constaté entre le montant inscrit en LFI et le niveau des CP consomm
 - une moindre dépense du forfait d’externat de 1,2 M€ et des crédits pédagogiques de 2,1 M€ et une baisse de la subvention versée au titre de l’accompagnement éducatif de 3,5 M€.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 241 -->
 
 #### Forfait d’externat : 611 M€ en AE et 610,6 M€ en CP (611,8 M€ prévus en LFI)
 
@@ -8757,7 +8529,6 @@ La participation de l’État au financement des dépenses pédagogiques des ét
 (*) Effectifs d’élèves hors Polynésie française
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Participation au plan de développement des usages du numérique à l’école : 1,6 M€
 
@@ -8792,7 +8563,6 @@ L’État verse des subventions aux associations soutenant et développant la pr
 Soixante-deux associations ont bénéficié de financements à titre exceptionnel.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 243 -->
 
 #### Le droit d’accueil : 0,2 M€
 
@@ -8832,7 +8602,6 @@ Dans le cadre de la convention n° HC 56-07 du 4 avril 2007 modifiée par avenan
 (Erreur d’imputation signalée dans l’analyse générale de l’exécution).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p244-t150 pages=244 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8875,7 +8644,6 @@ Au titre de la formation continue, les associations de formation des maîtres on
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 245 -->
 
 <!-- tableau id=p245-t173 pages=245 -->
 - **Titre** : ACTION n° 12 : Soutien
@@ -8917,7 +8685,6 @@ En 2011, une somme de 2 114 260 € a été allouée à l’Association pour la 
 Cette dépense a été financée par une mesure de fongibilité asymétrique.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9134,7 +8901,6 @@ Sou tien
 Soutien
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 247 -->
 
 <!-- tableau id=p247-t147 pages=247 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9181,7 +8947,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2011 -->
 
 Modalités de déversement
 
@@ -9222,7 +8987,6 @@ L’exécution 2011 du programme avant ventilation des crédits correspond globa
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2011 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 249 -->
 
 Modalités de déversement
 
@@ -9231,7 +8995,6 @@ Ventilation des dépenses de l’action « Enseignement post-baccalauréat en ly
 La faible variation des clés de répartition utilisées entre actions au sein des programmes et entre programmes (nombre d’ETPT par catégorie d’emplois, nombre d’emplois, effectifs d’élèves) ne permet pas de conduire une analyse détaillée des écarts de coûts constatés par rapport à la LFI. Les dépenses déversées sur le programme correspondent principalement aux dépenses du programme « Soutien de la politique de l’éducation nationale » et représentent un montant de 250,7 M€. Toutefois, il convient de préciser qu’en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’État, le montant des dépenses consacrées à l’enseignement post-baccalauréat en lycée qui est reventilé vers le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est proportionnellement très inférieur à ce qu’il était en analyse des coûts prévisionnelle (-47,5%). L'écart de la consommation des crédits sur l'action 10 "formation initiale et continue des enseignants" entre 2010 et 2011 (+5 %) est au maintien de l'imputation des crédits relatifs aux enseignants stagiaires devant élèves sur cette action en dépit de la réforme de la mastérisation qui a entraîné la suppression de la catégorie "stagiaires" à la rentrée 2010. In fine, les écarts constatés en exécution 2011 sur les coûts directs par rapport à la loi de finances initiale se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2011 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9282,7 +9045,6 @@ Cependant ces mécanismes comptables ne sont pas encore totalement appropriés p
 # PROGRAMME 214
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale Programme n° 214 253 -->
 
 #### PROGRAMME 214
 
@@ -9303,7 +9065,6 @@ Cependant ces mécanismes comptables ne sont pas encore totalement appropriés p
 <!-- /sommaire -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l’éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9322,7 +9083,6 @@ contribuer aux objectifs d’amélioration des résultats et du niveau de format
 - la nouvelle organisation du baccalauréat, qui prévoit la tenue des épreuves dans un calendrier plus resserré depuis la session 2009, permet chaque année un gain effectif de deux à trois semaines de cours, selon le niveau des classes ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 214 Soutien de la politique de l’éducation nationale 255 -->
 
 - la réforme de la voie professionnelle vise à diminuer le taux de jeunes quittant prématurément l’école sans diplôme et à élever le niveau de qualification. Avec l’arrivée de la première cohorte des élèves du cursus en trois ans, le nombre de candidats au baccalauréat professionnel de la session 2011 s’est accru de 35 % conduisant à une augmentation de 37 000 bacheliers ;
 
@@ -9339,7 +9099,6 @@ contribuer aux objectifs d’amélioration des résultats et du niveau de format
 MENVJA et la professionnalisation des gestionnaires conduisent au taux le plus efficient d’entre tous les départements ministériels : 7 agents gérants pour 1 000 agents gérés et payés. La réorganisation des services renforçant la mutualisation au niveau académique permet d’absorber l’effet du schéma d’emplois sur cet indicateur de productivité (cf. indicateur 2.3), dans le contexte d’une administration de l’éducation nationale dont les effectifs administratifs ont été réduits de 15 % depuis 2004. Par ailleurs, les élections professionnelles se déroulent désormais par voie électronique. Afin d’assurer la mise en œuvre de la loi du 5 juillet 2010 portant rénovation du dialogue social dans la fonction publique et instituant l’élection directe des comités techniques, le MENVJA a offert, pour la première fois en 2011, aux électeurs une solution de vote moderne et pratique. Ainsi, plus d’un million d’électeurs ont été appelés à participer à 4 scrutins en moyenne pour la constitution des comités techniques ministériels et académiques, commissions administratives paritaires nationales et déconcentrées.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l’éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 Objectif n°3 : « Optimiser les moyens des fonctions supports » Cet objectif composé de 4 indicateurs dont 3 transversaux à l’ensemble des ministères illustre l’engagement renouvelé des acteurs du programme et la cohérence des projets dans le processus général de modernisation des services de l’État. Ainsi, il est observé que la politique volontariste du MENVJA permet d’améliorer 70 % des sous-indicateurs par rapport à 2010. Ce bilan restitue les effets positifs :
 
@@ -9352,7 +9111,6 @@ Objectif n°3 : « Optimiser les moyens des fonctions supports » Cet objectif c
 - de la généralisation d’applications métier ministérielles (DT pour les frais de déplacement, IMAG’in pour les indemnités de jurys des examens et des concours, GAIA pour la formation des personnels, SAXO pour l’action sociale,…) interfacées avec Chorus. Ces applications ont permis de renforcer le pilotage de la dépense et d’harmoniser les pratiques de gestion des services. L’effet cumulé des mesures de rationalisation et le déploiement d’outils participent à la maîtrise des coûts de fonctionnement de l’administration du MENJVA (cf. indicateur 3.1). Les ressources du programme ont contribué par ailleurs à la mise en place du système interministériel d’échanges d’informations (SIEI) pour lutter contre le décrochage scolaire. Opérationnel depuis mai 2011 sur l’ensemble du territoire, cet outil a contribué à l’identification de 223 000 jeunes décrocheurs, débouchant ainsi sur près de 90 000 entretiens, dont les deux tiers se sont concrétisés par des solutions de formation.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 214 Soutien de la politique de l’éducation nationale 257 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9385,7 +9143,6 @@ Objectif n°3 : « Optimiser les moyens des fonctions supports » Cet objectif c
 #### INDICATEUR 3.4 Respect des coûts et délais des grands projets
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9424,7 +9181,6 @@ Objectif n°3 : « Optimiser les moyens des fonctions supports » Cet objectif c
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 259 -->
 
 <!-- tableau id=p259-t254 pages=259 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -9459,7 +9215,6 @@ Objectif n°3 : « Optimiser les moyens des fonctions supports » Cet objectif c
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9497,7 +9252,6 @@ Consommations sur le titre 1 : -101 953
 Consommations sur le titre 4 : -52 231
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 261 -->
 
 <!-- tableau id=p261-t254 pages=261 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -9531,7 +9285,6 @@ Consommations sur le titre 4 : -52 231
 Consommations sur le titre 4 : 1 278
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -9556,7 +9309,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 263 -->
 
 <!-- tableau id=p263-t236 pages=263 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9594,7 +9346,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p264-t237 pages=264 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9607,7 +9358,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 265 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9651,7 +9401,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p266-t137 pages=266-267 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -9723,7 +9472,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 267 -->
 
 <!-- tableau id=p267-t326 pages=267 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -9744,7 +9492,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l’éducation nationale Programme n° 214 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -9789,7 +9536,6 @@ Action n°09 (8,19 %)
 Action n°10 (0,35 %)
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 214 Soutien de la politique de l’éducation nationale 269 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -9840,7 +9586,6 @@ ACTION n° 09 : Certification
 ACTION n° 10 : Transports scolaires
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9900,7 +9645,6 @@ Pour le second degré : Le nombre de postes non pourvus est fourni début septem
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 271 -->
 
 Commentaires techniques
 
@@ -9931,7 +9675,6 @@ Pour les concours enseignants, seul un coût moyen est calculé. En effet, l’a
 La rentrée scolaire et l’organisation de la session des examens et des concours sont des événements majeurs du MENJVA. La qualité de la programmation et de la gestion des moyens humains et financiers dans les services centraux et déconcentrés est testée chaque année par douze millions d’élèves qui rejoignent les écoles, collèges et lycées, encadrés par un million d’agents. Les résultats des deux indicateurs attestent de la capacité des services à optimiser le fonctionnement du système éducatif. De nombreuses réformes pédagogiques et organisationnelles provoquent des variations des valeurs des indicateurs. Dans ce cadre, si les prévisions n’ont pas toutes été atteintes individuellement, le bilan global 2011 montre que le premier objectif du programme 214 « soutien de la politique de l’éducation nationale » est atteint. Indicateur 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public). Pour la première fois, le taux de l’indicateur du 1er degré a été calculé à partir de données automatisées. Le nombre de postes d’enseignants vacants à la rentrée scolaire 2011 s’élève à 1 001 pour 48 522 écoles d’enseignement public. Ce résultat ne peut être comparé avec ceux des années antérieures en raison des évolutions méthodologiques, ni avec celui, particulièrement favorable, de 2010 (aucun poste non pourvu) qui résultait d’une situation transitoire marquée par l’affectation simultanée devant élèves de deux contingents de lauréats de concours : ceux de la session 2009 et ceux de la session 2010, première session du recrutement des enseignants au niveau du Master. Le résultat est l’effet cumulé de la diminution de l’offre de recrutement dans le 1er degré en 2011 et de l’augmentation du nombre de départs à la retraite des mères de trois enfants. Au regard de l’ensemble des enseignants, le nombre de postes vacants représente 0,3 %.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Pour le 2nd degré, le nombre de postes d’enseignants vacants à la rentrée scolaire 2011 s’élève à 2 241 postes (contre 2 099 en 2010) pour près de 7 900 établissements publics. Toutefois, le résultat 2011 ne représente que 0,6 % de l’ensemble des postes d’enseignants grâce à la mobilisation du potentiel de remplacement (affectation à l’année de titulaires sur zone de remplacement – TZR) et au recours à des contractuels. En revanche, la durée moyenne de vacance de poste s’est améliorée : elle est inférieure à 15 jours (contre 17,3 jours en 2010). Les désajustements sont mieux anticipés avant la date de la rentrée scolaire et dès le premier jour d’absence, les services académiques mobilisant l’ensemble des dispositifs : recours aux titulaires remplaçants affectés à l’année et recrutement de contractuels. Indicateur 1.2 : Coût des examens des élèves et des concours de personnels par candidat présent. Si les résultats 2011 sont contrastés par rapport aux valeurs 2010 et aux prévisions 2011, ils illustrent toutefois la politique volontariste du MENJVA en termes de pilotage et d’organisation des examens et des concours. La constitution de services académiques intégrés (gestion administrative et financière) par regroupement des services gestionnaires des examens et des concours, soit au sein d’une inspection d’académie (IA), soit au rectorat, est ainsi un levier essentiel de maîtrise des coûts. Les objectifs fixés pour 2011 se sont révélés trop ambitieux. Toutefois, 2/3 des ratios 2011 sont inférieurs ou équivalents à ceux constatés en 2010 (Brevet, Baccalauréat, BTS et concours de recrutement des enseignants du 1er degré). Brevet : comme en 2010, le coût moyen 2011 (session 2010) s’élève à 3,2 € par candidat présent. Cette situation résulte principalement de la répartition des dépenses incompressibles sur un effectif plus important (+11 105 candidats présents), qui compense l’évolution naturelle de certains postes de dépenses (taux d’inflation 2011 : 2,1 %). CAP/BEP : le coût moyen par candidat présent 2011 (session 2010) est de 28,3 € (contre 26,4 € en 2010). Cette augmentation du coût individuel de 7 % résulte de l’effet cumulé de la baisse des candidats présents (-13 008) par rapport à la session précédente et de l'augmentation du coût de la matière d’œuvre (matières premières industrielles (aluminium, nickel, cuivre,…) et alimentaires (oléagineux, céréales,…), poste de dépense important pour les épreuves professionnelles. Baccalauréat : le coût moyen par candidat présent 2011 (session 2010) est estimé à 82,5 € (contre 83,1 en 2010). L’objectif de réduction du coût individuel est atteint (- 0,6 € par candidat présent). L’évolution du coût 2011 résulte principalement des effets cumulés :
 
@@ -9950,7 +9693,6 @@ Pour le 2nd degré, le nombre de postes d’enseignants vacants à la rentrée s
 - une évolution naturelle du coût de la matière d’œuvre (matières premières industrielles notamment) neutralisée par les économies réalisées. Le coût moyen minimum et maximum (calculé sur 5 académies) n’est pas représentatif en raison des modalités d’organisation spécifiques des BTS. En effet, la carte des compétences est révisée chaque année : les académies désignées « pilote d’organisation » et/ou « pilote des sujets d’examens » supportent donc des dépenses pour le compte de l’ensemble des académies.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 273 -->
 
 Concours de recrutement des personnels enseignants : les coûts par candidat présent aux concours de recrutement des personnels enseignants des premier et second degrés au titre de la session 2011 s’élèvent respectivement à 167 € (identique à la réalisation 2010) et 298 € (contre 243,3 € en 2010). Les coûts 2011 résultent des effets suivants :
 
@@ -9994,7 +9736,6 @@ A partir de 2009, le taux est calculé à partir des remontées d’informations
 En raison de ce changement de méthode de recensement, la cible 2013 a été redéfinie au PLF 2012 : 1,8 %.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 2.2 : Taux de stabilité des enseignants en établissement du réseau de l’éducation prioritaire
 
@@ -10070,7 +9811,6 @@ La date d’observation de cet indicateur est le mois de juin de l’année n po
 [^230]: 230 et 214 relevant de la mission interministérielle de l’enseignement scolaire (MIES). L’ensemble des personnels gérés (gestion administrative et financière) est en activité.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 275 -->
 
 #### INDICATEUR 2.5 : Mobilisation des surnombres disciplinaires
 
@@ -10113,7 +9853,6 @@ La qualité de la gestion des ressources humaines est également un objectif min
 Le taux de réalisation 2010 (déclaré en 2011) est supérieur à la situation 2009 (déclarée en 2010) et à la prévision 2011. Il s’élève à 1,5 % après ajustement lié aux dépenses réalisées auprès du secteur protégé. Cet accroissement correspond à une augmentation du nombre de bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées à hauteur de  3 169 personnes (contre 3 000 prévues initialement), du fait des recrutements et de la meilleure prise en compte des situations individuelles. D'après le retour des académies, il est constaté que ce taux d'emploi reste sous-évalué par rapport à la situation réelle en raison des réticences des personnels à se déclarer. Les efforts du MENJVA et du MESR sont poursuivis en matière de politique de recrutement et d'intégration des personnels handicapés. En dépit d’une offre de recrutement majorée de 25 % par an (soit 423 postes en 2008, 528 postes en 2009, 660 en 2010 et 825 postes en 2011), le nombre de recrutements reste faible (309 agents recrutés en 2011) en raison de la faiblesse du vivier des personnes handicapées titulaires d’un master 2, à la recherche d’un emploi. L’amélioration du taux est progressive et résulte des effets cumulés de plusieurs dispositifs (recensement, offre de recrutement, accompagnement de jeunes handicapés jusqu’à leurs études universitaires…). Le résultat 2010 s’inscrit pleinement dans la trajectoire fixée jusqu’en 2013 (cible actualisée en PAP 2012). Le ministère reste déterminé sur la poursuite de son action en faveur du handicap. C'est ainsi qu'au cours du premier semestre 2011, il a organisé des vidéoconférences avec les directeurs des ressources humaines et les correspondants handicap académiques.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Les priorités et les objectifs définis au plan national ont été rappelés. Il a été demandé à chaque DRH de les décliner dans un plan d'actions académique afin de progresser sur chacun des points suivants : recensement, recrutement, aménagements et accompagnement des personnels, maintien dans l'emploi et reclassements, formations, information, sensibilisation, positionnement des correspondants handicap au sein des équipes des ressources humaines, suivi des crédits FIPHFP. Ces plans d'actions académiques devraient permettre une mobilisation encore plus importante des interlocuteurs concernés ainsi qu'une appropriation des différents enjeux de ce dossier, adaptées au contexte local.
 
@@ -10130,7 +9869,6 @@ Le ratio (7 agents gérants pour 1 000 agents gérés) est identique à la prév
 Le nombre de sureffectifs disciplinaires pour l’année 2010/2011 s’élève à 1 544 ETP en juin 2011 (contre 1 427 ETP pour l’année 2009/2010) alors que la prévision actualisée avait été portée à un sureffectif inférieur à 1 300. Rapportés à l’ensemble de la population enseignante du 2nd degré, ces sureffectifs représentent une part résiduelle de 0,41 % (contre 0,37 % en 2010). L’année scolaire 2010-2011 a été marquée par les premiers effets de la mise en œuvre de la réforme du recrutement des enseignants. La réduction des délais entre le calibrage des concours et la prise de fonction des fonctionnaires stagiaires devrait être un facteur d’ajustement de la prévision aux besoins réels constatés d’enseignement par discipline. Toutefois, le nombre de sureffectifs disciplinaires 2011 résulte de la transition entre les anciennes et les nouvelles modalités de recrutement. Elle a conduit à un apport important de nouveaux enseignants relevant de la session 2009 et de la session 2010 (première année du recrutement au niveau du Master) à la rentrée scolaire 2010, tandis qu’étaient supprimés les emplois de stagiaires. L’effet frictionnel de cette réforme a été très largement anticipé, permettant de maîtriser autant que possible le risque d’accroissement du sureffectif, qui a ainsi été limité à 117 ETP de plus qu’en 2010.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 277 -->
 
 Le sureffectif des disciplines d’enseignement général et technique et celui de l’enseignement professionnel s’élèvent respectivement à 1 246 ETP (contre 1 166 en 2010) et à 298 ETP (contre 261 en 2010). La situation est très contrastée selon les disciplines :
 
@@ -10173,7 +9911,6 @@ Mode de calcul :
 Cet indicateur se compose pour l’administration centrale et les services déconcentrés (services académiques et vice-rectorats d’outre-mer) des dépenses relatives au fonctionnement courant (abonnements, fournitures de bureau, d’atelier, travaux d’impression et entretien des matériels…), au fonctionnement immobilier hors loyers (fluides, charges locatives, entretien des bâtiments et terrains, gardiennage, nettoyage et diverses taxes…), à la téléphonie et à l’équipement informatique (postes de travail, maintenance bureautique, fournitures informatiques et logiciels) rapportées aux effectifs suivants : personnes physiques émargeant sur le programme 214 et agents relevant d’autres programmes de la mission enseignement scolaire mais inducteurs de coûts de fonctionnement sur le programme 214 (inspecteurs, directeurs de Centres d’information et d’orientation – CIO -, conseillers d’orientation psychologues et personnels administratifs, techniques et ouvriers en fonctions dans les CIO d’État).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
@@ -10238,7 +9975,6 @@ Le périmètre des dépenses relève des programmes 214, 309 et marginalement, p
 Compte tenu de la mise en place récente de cet indicateur et dans l’attente de l’évolution des outils de collecte des données, les effectifs sont décomptés en  personnes physiques. Ils représentent les résidents administratifs permanents. Les personnels vacataires ne sont pas pris en compte.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 279 -->
 
 #### INDICATEUR 3.4 : Respect des coûts et délais des grands projets
 
@@ -10285,7 +10021,6 @@ Sources : SG-Directions MOA/STSI, SG – SAAM
 Projets informatiques : Le projet SIRHEN (SI des ressources humaines de l’éducation nationale) concerne l’ensemble des personnels gérés par le MEN, soit plus d’un million d’agents. Il intègre le développement de la paye, enjeu majeur pour l’opérateur national de paie (ONP). Le périmètre de gestion d’ « OCEAN » (système d’information des examens et concours) porte sur l’ensemble des examens, concours et certifications du MEN. La nouvelle application « CYCLADES » gèrera les candidats tout au long de leur cursus à compter de leur inscription (soit plus de 2,5 millions de candidats par an). L’application « CHOREGIE » concerne l’ensemble des chantiers relatifs à l’évolution des outils de gestion budgétaire et comptable en lien avec le projet interministériel « CHORUS ».
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Projets immobiliers : La réhabilitation des bâtiments pérennes de l’administration centrale du MENJVA porte sur la mise aux normes et la sécurité des sites. Les travaux visent un double objectif : respect des normes de performance immobilière (dont ratio 12m²/ agent), suivi des recommandations issues du Grenelle de l’environnement et amélioration des conditions de travail des personnels. La réhabilitation du site « Descartes » de l’administration centrale du MESR concerne principalement la mise aux normes électriques, la sécurisation des bâtiments, la rénovation thermique et la réfection des façades. Ce site comprend un bâtiment (Boncourt) classé aux monuments historiques. Cette opération est conduite par le Secrétariat général, placé sous la double tutelle des ministres de l’éducation nationale, de la jeunesse et de la vie associative et de l’enseignement supérieur et de la recherche. L’opération conduite à Poitiers permet de regrouper le rectorat, l’inspection académique de la Vienne et la DRONISEP dans trois bâtiments à réhabiliter sur le site unique « Guillaume VII le Troubadour » ; ceci en respectant la cible de 12 m² SUN / agent. Le regroupement du rectorat de Toulouse et de l’inspection académique de la Haute-Garonne est prévu sur un site unique dans le cadre de la fusion rectorat/inspection académique. Le regroupement des services du rectorat de Nancy-Metz et de l’inspection académique de la Meurthe et Moselle est prévu dans les anciens locaux de l’école des Mines de Nancy. Afin d’optimiser l’opération, d’autres services (CRDP, DRONISEP et des circonscriptions IEN nancéennes) sont intégrés dans le projet. Les opérations de regroupement des services des rectorats et inspections académiques de chef lieu avec le centre régional de documentation pédagogique (CRDP) pour les académies de Limoges et Nice amélioreront l’accueil du public et les conditions de travail des personnels, tout en respectant la norme d’occupation des locaux de 12 m² par agent.
 
@@ -10304,7 +10039,6 @@ Un objectif de réduction des coûts sur les trois fixés pour 2011 a été atte
 - L’écart-type à la moyenne s’élève en 2011 à 32,7 % contre une prévision de moins de 30 %. Il est inférieur d’un point à celui constaté en 2010. Comme les années précédentes, le niveau du ratio est impacté par le coût individuel de l’académie de Guyane qui connaît des surcoûts liés à sa superficie et à la dispersion des sites (dont écoles et EPLE). En excluant cette académie du périmètre de calcul, l’écart-type à la moyenne s’élève à 20 % (contre 17 % en 2010).
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 281 -->
 
 #### Indicateur 3.2 : Ratio d’efficience bureautique
 
@@ -10325,7 +10059,6 @@ Windows 7 entraîne une cohabitation de deux générations de serveurs bureautiq
 - des mesures s’inscrivant dans le Grenelle de l’environnement telles que la réalisation d’audits énergétiques, l’acquisition d’un outil de suivi des fluides, la généralisation de l’éclairage à basse tension et autres dispositifs de maîtrise de la consommation de l’énergie. La dépense réalisée au titre des travaux structurants s’élève à 7,3 M€. Elle couvre un ensemble de travaux réalisé au titre de grands projets de regroupement des services de rectorats et d’inspections académiques chef lieu (académies de Limoges, Nancy-Metz, Nice, Poitiers, Toulouse…). Indicateur 3.4 : Respect des coûts et délais des grands projets. Les prévisions de délais et de coûts pour la construction des grands projets informatiques et immobiliers ont dû être revues : sur les 10 projets de l’indicateur, la durée de réalisation de 7 d’entre eux a été allongée, dont 5 pour de grands projets immobiliers. En ce qui concerne l’indicateur économique, 3 projets ont fait l’objet d’une révision de coût supérieure à 5 %.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Projets informatiques :
 
@@ -10346,7 +10079,6 @@ Projets informatiques :
 - Le regroupement des services du rectorat de l’académie de Limoges, de l’inspection académique de la Haute-Vienne et du centre régional de documentation pédagogique (CRDP) : la livraison des locaux, initialement prévue en octobre 2011 est repoussée à l’été 2012. Les prévisions des projets concernant les académies de Nancy-Metz et de Nice sont respectées.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 283 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10393,7 +10125,6 @@ Concernant les dépenses de personnel, le projet de loi de finances pour 2011 pr
 - l’amendement n°II-145 adopté par le Sénat, destiné à préparer la revalorisation des carrières des personnels de médecine scolaire (-1 000 000 € en AE=CP) ;
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - l’amendement n°II-147 adopté par le Sénat, visant à alléger les suppressions de postes exigées de l’enseignement privé sans pénaliser l’enseignement public (-4 000 000 € en AE=CP) ;
 
@@ -10430,7 +10161,6 @@ Hors titre 2, des mouvements de crédits intervenus en gestion 2011, à hauteur 
 - la loi n°2011-900 du 29 juillet 2011 a annulé 3 832 949 € en AE=CP au titre de la contribution ministérielle à la politique de l’emploi.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 285 -->
 
 - les décrets n°2011-409 du 15 avril 2011, n°2011-1435 du 3 novembre 2011, n°2011-1581 du 17 novembre ont transféré 13 767 905 € en AE=CP, soit respectivement 13 393 692 € au profit du programme 150 « Formations supérieures et recherche universitaire » suite à la dissolution de l’Institut national de recherche pédagogique (INRP), 324 213 € au profit du programme 333 « Moyens mutualisés des administrations déconcentrées » afin d’assurer les dépenses de l’ensemble des moyens de fonctionnement et charges immobilières des directions départementales interministérielles, et 50 000 € vers le programme 129 « Coordination du travail gouvernemental » afin d’assurer la prise en charge par les services du Premier ministre de la direction interministérielle des systèmes d’information et de communication de l’État (DISIC).
 
@@ -10445,7 +10175,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 Concernant le titre 2, la réserve de précaution, calculée sur la base d’un taux de 0,5 %, s’est élevée à 6 717 325 € en AE=CP. Cette réserve a été intégralement levée en fin de gestion. Une opération de fongibilité asymétrique à hauteur de 2 000 000 € en AE=CP a été réalisée afin d’abonder les moyens académiques portant sur les frais de déplacement et sur les frais de changement de résidence. Hors titre 2, la réserve de précaution, calculée sur la base d’un taux de 5 %, représentait 38 640 827 € en AE et 36 624 406 € en CP. Minorée par l’amendement n°II-26 adopté par l’Assemblée nationale et la réduction au titre des dépenses de titre 2 des opérateurs (7 343 737 € en AE=CP), puis majorée par la mise en réserve (+3 145 119 € en AE=CP au titre du fonds État Exemplaire), la réserve initiale s’est élevée à 33 817 545 € en AE et 31 779 116 € en CP. En cours de gestion, cette réserve a été annulée à hauteur de 12 % (soit 3 832 949 € en AE et en CP) par les lois de finances rectificatives pour 2011. Une somme de 206 577 € en AE et en CP a, en outre, été annulée dans le cadre du redéploiement du fonds État exemplaire entre les ministères selon le mécanisme de compétition maximale. La réserve résiduelle (soit 29 778 019 € en AE et 27 739 590 € en CP) a été restituée pour couvrir les dépenses inéluctables du programme. Des opérations de fongibilité asymétrique à hauteur de 2 000 000 € en AE=CP ont été réalisées afin d’abonder les moyens académiques portant sur les frais de déplacement et sur les frais de changement de résidence.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p286-t143 pages=286 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -10493,7 +10222,6 @@ Le plafond d'emplois du programme 214 a fait l'objet d'une correction technique 
 Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l’effet en 2011 des mesures intervenues à la rentrée scolaire 2010 (2/3 d’année), l’effet des mesures intervenues à la rentrée scolaire 2011 (1/3 d’année) ainsi que l’impact des mesures intervenues en janvier 2011 en année pleine (créations, suppressions, transferts).
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 287 -->
 
 Les personnels du programme « Soutien de la politique de l’éducation nationale» participent à la conduite des politiques éducatives et leur évaluation, aux expertises et au fonctionnement des services exerçant des fonctions d’état-major (services centraux et déconcentrés) et à la gestion des ressources humaines. ENTRÉES RÉALISÉES EN 2011
 
@@ -10539,7 +10267,6 @@ Dans la rubrique « Autres » figurent les emplois de l'école supérieure de l'
 Les consommations par action font apparaître par rapport à la prévision une sous-consommation sur l’action 08 (Logistique, système d’information, immobilier) et une surconsommation sur l’action 01 (Pilotage et mise en œuvre des politiques éducatives et de recherche). Cette tendance est le reflet de l'évolution de l'organisation des services durant ces dernières années, qui traduit la volonté de développer les fonctions de pilotage et de contrôle de gestion.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p288-t137 pages=288 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -10579,7 +10306,6 @@ La ligne « Changements de périmètre du programme 2011/2010 » correspond aux 
 (1) y compris charges sociales hors CAS Pensions. Les coûts de sortie constatés en 2011 sont inférieurs aux hypothèses de construction de la LFI 2011 en raison du nombre important de départs en retraite pour le motif « parents de trois enfants ». En effet, ce type de départs, plus précoces que la moyenne, a essentiellement concerné des agents qui détenaient un indice inférieur à l’indice moyen des agents partant en retraite pour le motif « ancienneté ».
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 289 -->
 
 #### MESURES GÉNÉRALES
 
@@ -10621,7 +10347,6 @@ Les coûts des mesures catégorielles figurant dans le tableau s’entendent hor
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### COMPTE D’AFFECTATION SPECIALE DES PENSIONS
 
@@ -10663,7 +10388,6 @@ Le nombre de bénéficiaires correspond à la moyenne mensuelle du nombre de per
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 291 -->
 
 Le programme 214 « Soutien de la politique de l’éducation nationale » centralise l’ensemble des crédits d’action sociale du ministère de l’éducation nationale. Les dépenses correspondent principalement à des subventions à des associations ou mutuelles qui interviennent dans le domaine de l’action sociale ainsi qu’à la réservation de logements sociaux. La ligne « Autres » correspond en particulier au prêt à taux zéro.
 
@@ -10674,7 +10398,6 @@ Ces dépenses font l’objet de commentaires détaillés dans la justification a
 Il convient de signaler que le travail de fiabilisation des AE antérieures, entrepris l’an dernier par les services académiques et centraux, a été poursuivis en 2011 et a permis d’annuler un montant de 8 689 945 €.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -10795,14 +10518,12 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^74]: 74 879 885
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 293 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le montant des CP nécessaires en 2012 à la couverture des engagements non couverts au 31/12/2011 correspond à des opérations immobilières relatives aux constructions scolaires outre-mer à hauteur de 40 M€ et aux bâtiments administratifs à hauteur de 20 M€, à des projets informatiques pour 24 M€ et aux baux renouvelés en 2011 pour 13 M€. Ces opérations sont structurellement pluriannuelles et seront soldées au-delà de 2012.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -10852,7 +10573,6 @@ Les dépenses imputées sur le titre 6 de l’action 1 s’élèvent à 0,22 M�
 - l’achèvement des derniers projets relevant du dispositif «écoles numériques rurales » (0,25 M€ en AE et 0,33 M€ en CP), - des dépenses relatives au pilotage de la politique en faveur de l’usage des TICE (0,04 M€ en AE et CP), Les crédits non consommés sur l’action 1 qui concernent des subventions et transferts pour soutenir le développement des technologies et systèmes d’informations ont été redéployés vers l’action 8 en faveur de la sphère informatique.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 295 -->
 
 <!-- tableau id=p295-t147 pages=295 -->
 - **Titre** : ACTION n° 02 : Évaluation et contrôle
@@ -10884,7 +10604,6 @@ Ces dépenses concernent essentiellement :
 Ces crédits ont été consacrés au remboursement de la rémunération des personnels de l’Agence de services et de paiement (ASP) mis à disposition du ministère.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p296-t150 pages=296 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10930,7 +10649,6 @@ La dépense effectuée sur l’action 3, qui couvre l’ensemble des opérations
 La priorité a été donnée à l’accompagnement des réformes (notamment le recrutement des enseignants) et aux actions contre le harcèlement à l’école.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 297 -->
 
 <!-- tableau id=p297-t113 pages=297 -->
 | Rubriques | Montant 2011 (en M€) | Principales réalisations › - Campagne de recrutement (1,59 M€) |
@@ -10987,7 +10705,6 @@ La priorité a été donnée à l’accompagnement des réformes (notamment le r
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p298-t162 pages=298 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11032,7 +10749,6 @@ Les dépenses de titre 3 couvrent :
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 299 -->
 
 <!-- tableau id=p299-t150 pages=299 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11072,7 +10788,6 @@ Cette action retrace les subventions à des associations et autres organismes po
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11115,7 +10830,6 @@ Saint-Pierre-et-Miquelon, ou l’agent dont la résidence habituelle est dans un
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 301 -->
 
 #### 2/ Les concours de recrutement de personnels (10,71 M€)
 
@@ -11159,7 +10873,6 @@ Les dépenses en CP se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En 2011, 30 018 journées/stagiaires ont concerné 7 909 stagiaires au titre de la formation initiale (personnels d’encadrement notamment), la formation d’adaptation à l’emploi et la formation permanente. Le nombre de stagiaires progresse de 12 % par rapport à 2010.
 
@@ -11209,7 +10922,6 @@ La part imputée sur le hors titre 2 correspond principalement à des subvention
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 303 -->
 
 Le montant des dépenses liées aux aides bénéficiant directement aux agents s’élève à 25,50 M€.
 
@@ -11244,7 +10956,6 @@ Par ailleurs, l’État a participé à la réservation de logements sociaux à 
 Ce dispositif a été prévu pour accompagner la formation des étudiants inscrits en master 2 préparant les concours de professeurs des écoles et d’enseignants du second degré. La dépense constatée est inférieure à la prévision (18,1 M€ incluant les frais de gestion du CNOUS contre 25,3 M€ en LFI). En effet, la construction du budget a été établie sur l’hypothèse de 6 600 bourses au taux de 2 500 €, 300 bourses au taux de 700 € et 3 500 bourses au taux de 1 250 €. Les aides étant attribuées en fonction de la situation individuelle des étudiants éligibles, c’est en fait 4 406 bourses de 2 500 €, 177 bourses de 700 € et 3 264 bourses de 1 250 € qui ont été accordées, soit un taux moyen de 1 939 € contre 2 030 € prévus au PLF.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 D’autre part, le contingent d’aides accordées (7 847 au total) a été largement inférieur aux 10 400 aides budgétées. Cet écart tout à fait exceptionnel résulte des dispositions transitoires qui permettaient aux étudiants inscrits en master 1 d’en bénéficier également. Les bourses de mastérisation ne pouvant être attribuées qu’une seule fois dans un cursus universitaire, le nombre de bénéficiaires a donc été réduit en 2011. Un redéploiement des moyens ainsi restitués a été opéré vers l’action 4 (expertise juridique) afin de couvrir un contentieux scolaire exceptionnel et des remboursements d’indemnités versées par le fonds d’indemnisation des victimes de l’amiante (FIVA). 2/ Autres transferts 0,39 M€ ont été transférés à des établissements publics locaux d’enseignement au titre du remboursement de l’organisation d’épreuves de concours dans leurs locaux. ACTION n° 07 : Établissements d’appui de la politique éducative
 
@@ -11286,7 +10997,6 @@ Cf. partie « opérateur »
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 305 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11334,7 +11044,6 @@ Les frais de déplacement se sont élevés à 6,95 M€. Cette dépense est inf�
 - travaux d’impression : 1,40 M€.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La réduction des dépenses, tant par rapport à la prévision (-4,17 M€) que par rapport à l’exécution 2010 (-5,53 M€ à périmètre constant) est la conséquence d’une gestion rigoureuse des frais de fonctionnement permise notamment par la rationalisation des achats et le recours à la dématérialisation. 3/ Dépenses d’immobilier (181,33 M€ en AE et 138,36 M€ en CP) - Loyers (hors loyers budgétaires versés à France Domaine) :
 
@@ -11368,7 +11077,6 @@ La dépense 2011 est inférieure à la prévision (67,80 M€) en raison de la b
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 307 -->
 
 Même si elles restent supérieures à la prévision, les dépenses de fonctionnement immobilier (33,49 M€ en AE et 31,64 M€ en CP) sont en diminution de 5 % par rapport à 2010 (à périmètre constant, c’est-à-dire en incluant les charges locatives : cf. §2). L’exécution 2011 a été marquée par les éléments suivants :
 
@@ -11401,7 +11109,6 @@ Les dépenses informatiques imputées sur le titre 3 s’élèvent à 50,56 M€
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p308-t134 pages=308 -->
 - **Titre** : A) Les grands projets :
@@ -11460,7 +11167,6 @@ Au titre des autres projets pluriannuels d’évolution et de maintenance des sy
 La première phase du schéma directeur des infrastructures (SDI) a été mise en place avec la création des centres de services mutualisés. L’engagement opérationnel de cette première phase traduit en 2011 une baisse du coût d’exploitation mutualisée (5,76 M€ en 2011 contre 8,4 M€ en 2010).
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 309 -->
 
 Le surcoût du poste « exploitation et téléphonie de l’administration centrale » s’explique par les frais d’installation des nouveaux sites de l’administration centrale (Kerquessaud à Guérande et Suffren à Paris) et par le début de la migration des postes de travail vers un système d’exploitation plus performant, qui pèsent sur les dépenses d’infrastructure et de bureautique. D) Les technologies de l’information et de la communication pour l’éducation (TICE) :
 
@@ -11508,7 +11214,6 @@ Les opérations d’investissement se répartissent entre le titre 3 (cf. §3-in
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 1/ Les opérations immobilières : Le montant des opérations immobilières constaté en 2011 est de 46,37 M€ en AE et à 55,50 M€ en CP et se décline de la manière suivante :
 
@@ -11531,7 +11236,6 @@ Paris, le lycée Comte de Foix d’Andorre et le lycée de Saint-Pierre-et-Mique
 - des opérations d’investissement immobilier sur les internats d’excellence à hauteur de 1,51 M€ en AE et 4,08 M€ en CP.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 311 -->
 
 C/ Les dépenses immobilières relevant du propriétaire dans les bâtiments des services administratifs (15,20 M€ en AE et 14,35 M€ en CP) dont 2,98 M€ en AE et 1,42 M€ en CP pour l’administration centrale et 12,22 M€ en AE et 12,93 M€ en CP pour les services déconcentrés : Parmi les opérations de construction, rénovation, extension et mise aux normes des bâtiments administratifs, les principales dépenses ont porté sur les opérations suivantes :
 
@@ -11567,7 +11271,6 @@ Cf. détail dans Dépenses d’investissement – 1/ Les opérations immobilièr
 public – formation continue et insertion professionnelle) pour le fonctionnement de ces structures ou de missions d’assistance à maîtrise d’ouvrage.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p312-t151 pages=312 -->
 - **Titre** : ACTION n° 09 : Certification
@@ -11608,7 +11311,6 @@ Les dépenses de fonctionnement s’élèvent à 35,19 M€ (dont 9,19 M€ pour
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 313 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11653,7 +11355,6 @@ Ces dépenses, budgétées en titre 3 en LFI, correspondent à des subventions v
 Les crédits d’intervention couvrent les subventions versées au titre de la participation de l’État à la prise en charge des transports scolaires des élèves de Polynésie française, de Nouvelle-Calédonie, de Wallis-et-Futuna et de Saint-Pierre-et-Miquelon.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 L’État est compétent pour les transports scolaires à Wallis-et-Futuna (les subventions sont versées directement aux ménages), alors que pour la Polynésie, la Nouvelle-Calédonie et Saint-Pierre-et-Miquelon, la compétence est exercée par les territoires. Toutefois, dans tous les cas, l’État cofinance les transports scolaires avec les territoires et les collectivités locales. S’agissant de Saint-Pierre-et-Miquelon, le ministère prend en charge les transports des élèves de lycée entre les deux îles depuis 2008 sur la base d’une convention. 7,60 M€ en AE et en CP ont été consommés. Les dépenses se répartissent comme suit :
 
@@ -11670,7 +11371,6 @@ L’État est compétent pour les transports scolaires à Wallis-et-Futuna (les 
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 315 -->
 
 ## OPÉRATEURS
 
@@ -11694,7 +11394,6 @@ On observe un écart de 18,5 M€ entre le montant des SCSP prévu en LFI 2011 e
 - 1,7 M€ ont été attribués au CNDP au titre du « Musée national de l’éducation » (soit une SCSP de 2 M€ moins une mise en réserve de 0,3 M€). 3. une mise en réserve budgétaire de 3,9 M€ constituée sur la base des SCSP des CEREQ, CIEP, CNED ONISEP et SCEREN ; 4. le solde net de 0,9 M€ résultant de divers autres mouvements et ajustements, dont la réduction de la SCSP du SCEREN (-0,2 M€).
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 #### CONSOLIDATION DES EMPLOIS
 
@@ -11725,7 +11424,6 @@ On observe un écart de 18,5 M€ entre le montant des SCSP prévu en LFI 2011 e
 Enfin, il est rappelé comme indiqué au PAP 2012, que les 610 ETP mis à disposition du CNED et qui figuraient au titre des emplois rémunérés par ce programme doivent en fait être inscrits au titre des emplois rémunérés par les opérateurs.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 317 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -11754,7 +11452,6 @@ L’écart de -0,18 M€ entre le montant total de la SCSP prévu au titre des d
 -mise en réserve de 0,13 M€ au titre du programme 214 ; - mise en réserve de 0,05 M€ au titre du programme 155 (action 6 « Études, statistiques, évaluations et recherche »).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 Par ailleurs, on observe un écart de -0,9 M€ entre le montant total des subventions de l’État (SCSP) inscrites au titre de la LFI 2011 pour les programmes 214 et 155 (9,89 M€) et celui qui est inscrit au compte de résultat prévisionnel de l’établissement à la ligne budgétaire « subventions de l’État » (8,99 M€) :
 
@@ -11795,7 +11492,6 @@ Par ailleurs, on observe un écart de -0,9 M€ entre le montant total des subve
 (1) soumis à l’approbation du conseil d’administration Le compte financier 2011 du CEREQ fait apparaître, au titre des crédits de fonctionnement, des taux d’exécution par rapport aux crédits ouverts de 100,4 % en produits et de 93,0 % en charges (compte de résultat). L’établissement est parvenu à améliorer ses ressources grâce aux conventions signées avec le fonds d’expérimentation pour la jeunesse, au développement des enquêtes « Générations » et aux conventions d’études. La moindre réalisation des dépenses s’explique par un pilotage prudent, tout particulièrement si l’on considère la prévision de charges de personnel. Parallèlement, le taux d’exécution des crédits d’investissement s’établit à 94 % par rapport à la prévision budgétaire, l’établissement ayant réduit sa dépense de façon à préserver le fonds de roulement. Le compte de résultat dégage un excédent de 0,4 M€ (contre une prévision d’un déficit de -0,4 M€). Ce résultat s’explique surtout par la maîtrise des dépenses en cours d’exercice, avec des économies réalisées sur les enveloppes de personnel et de fonctionnement et par la limitation du nombre des études en raison du report de certains projets.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 319 -->
 
 La capacité d’autofinancement (CAF) permet de financer des investissements (renouvellement de matériels) et d’abonder le fonds de roulement (+0,47 M€) alors que les prévisions initiales envisageaient un prélèvement sur le fonds de roulement à hauteur de 0,35 M€. En fin d’exercice 2011, le fonds de roulement comptable du CEREQ s’élève à 3,4 M€. Le fonds de roulement de gestion ne représente en réalité que 2,5 M€ compte tenu des provisions obligatoires qui s’élèvent à 0,8 M€ (primes de départ à la retraite des personnels AFPA, travaux de sécurité sur les locaux et la climatisation, indemnités de perte d’emploi) et de l’amortissement net (0,1 M€). Le fonds de roulement de gestion représente 53 jours de fonctionnement, soit 23 jours effectivement mobilisables dès lors que les 30 jours de sécurité financière sont isolés.
 
@@ -11836,7 +11532,6 @@ La capacité d’autofinancement (CAF) permet de financer des investissements (r
 -deux emplois sous plafond ont été supprimés par rapport à 2010 ; - un emploi a été transféré à l’établissement en provenance du programme 150 de la mission « Recherche et enseignement supérieur » ; - le solde correspond à des gels d’emplois permettant de dégager des marges pour financer l’enquête « Génération » qui est financée, depuis plusieurs années, par prélèvement sur le fonds de roulement.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 #### CIEP - CENTRE INTERNATIONAL D’ÉTUDES PÉDAGOGIQUES (CIEP)
 
@@ -11851,7 +11546,6 @@ Le CIEP est l'opérateur public français de référence pour la coopération in
 \4. renforcer le pilotage du CIEP pour les fonctions budgétaires et financières, dépenses, patrimoine et communication. L’objectif pour l’établissement consiste à atteindre 70 % de ressources propres. En septembre 2011, l’établissement a créé une fonction de contrôle interne de la performance et d’aide au pilotage relative au calcul des coûts complets des productions de l’établissement et au suivi des indicateurs de performance. Le schéma pluriannuel de stratégie immobilière a été approuvé et sera soumis au conseil d’administration de l’établissement dont le ratio de performance immobilière est de 11,2 m2 par agent.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 321 -->
 
 <!-- tableau id=p321-t159 pages=321 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11901,7 +11595,6 @@ L’écart entre le montant des crédits de paiement inscrits en loi de finances
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 Le compte financier 2011 du CIEP fait apparaître, au titre des crédits de fonctionnement, des taux d’exécution par rapport aux crédits ouverts de 95 % tant en produits qu’en charges (compte de résultat). La diminution des produits 2011 de l’établissement (-1,017 M€, par rapport aux prévisions) s’explique par la réduction des subventions publiques, particulièrement de celles qui sont liées aux projets internationaux. La réalisation des charges de fonctionnement courant (-1,025 M€), inférieure aux prévisions, suit la baisse de l’activité du secteur international en raison de l’instabilité politique de certains États partenaires. Le taux d’exécution des investissements (72 %) s’explique essentiellement par la révision du plan d’acquisitions des immobilisations pour l’adapter à la conjoncture. Le compte de résultat dégage un excédent de 7 925 €, une capacité d’autofinancement (CAF) de 0,29 M€ qui a permis de financer partiellement des investissements (logiciels métiers, frais d’accès et d’installation au réseau Rubis, acquisition de matériels audiovisuels et informatiques) dont le montant total s’élève à 0,47 M€, le solde nécessitant un prélèvement sur le fonds de roulement (0,19 M€). Au 31 décembre 2011, le fonds de roulement d'un montant de 5,4 M€ et la trésorerie qui s’élève à 5 M€ montrent que l’établissement peut poursuivre sa transformation et développer ses ressources propres dans le cadre des objectifs stratégiques fixés par le contrat.
 
@@ -11931,7 +11624,6 @@ Afin de permettre à l’établissement d’assumer correctement ses missions en
 L’ajustement d’emplois a été effectué par transfert d’emplois du CNDP et du CNED vers le CIEP.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 323 -->
 
 #### CNED - CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE (CNED)
 
@@ -11948,7 +11640,6 @@ Le plan de modernisation du CNED engagé en 2009 visait à :
 - définir le positionnement stratégique et poursuivre la modernisation de l’établissement par la généralisation de l’utilisation des outils numériques pour la production des formations et leur mise en œuvre, - rationaliser l’activité de l’établissement par une simplification de l’offre de formation, par la mise en œuvre de synergies avec les autres opérateurs de l’éducation nationale à la fois sur le plan de la mutualisation des fonctions supports, par la mise en œuvre de projets pédagogiques communs et par l’optimisation de la gestion budgétaire et financière, - faire face à la concurrence de sorte que l’établissement d’être l’opérateur d’une politique d’e-learning pour la formation des élèves et des adultes en particulier en développant des coopérations avec d’autres institutions et établissements publics.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 Le projet de schéma pluriannuel de stratégie immobilière (SPSI) du CNED, élaboré dès 2010, indiquait les efforts de rationalisation des surfaces qu’il convenait de réaliser, concernant les 14 implantations de l’établissement. Ce projet est en cours de révision, compte tenu de l’éclatement géographique des sites, de la nomination d’un nouveau directeur général et des perspectives de modernisation du CNED -en cours d’examen avec la tutelle.
 
@@ -12000,7 +11691,6 @@ L’écart de 1,2 M€ entre le montant de la SCSP inscrit en loi de finances in
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 325 -->
 
 Le compte financier 2011 du CNED fait apparaître, au titre des crédits de fonctionnement, des taux d’exécution par rapport aux crédits ouverts de 103 % en produits et de 99,5 % en charges (compte de résultat). La plus value constatée au niveau des produits s’explique surtout par la comptabilisation en production immobilisée (6,8 M€) de la conception des formations afin de valoriser le patrimoine immatériel du CNED. La réalisation des charges de fonctionnement courant (134,95 M€) est inférieure aux prévisions (135,63 M€) en raison de la sous-consommation des dépenses de personnels. En revanche, les dépenses de fonctionnement (hors personnel) ont été plus élevées que prévues : 36,24 M€ contre 33,59 M€. En 2011, ont été réalisés un apurement global de créances devenues irrécouvrables sur la période 2003-2009 et un dégagement de projets informatiques inaboutis. Parallèlement, le montant des investissements (10,6 M€) excède les prévisions budgétaires (3,72 M€). Ces dépenses participent de la démarche de modernisation de l’établissement : acquisition informatique pour créer le site « English by yourself », amélioration de la gestion financière, immobilière et de la paie ; acquisition de logiciels dédiés à la relation clients et à la formation des usagers. Au compte de résultat, un excédent de 2,2 M€ (contre une prévision de déficit de 3 M€) résulte de l’effet conjugué de l’inscription nouvelle au budget du CNED d’une production immobilisée (7,23 M€) et d’opérations diverses en ressources telles que la reprise de provisions et la neutralisation des amortissements, ainsi que de dépenses de personnel relativement faibles La capacité d’autofinancement (CAF) de 10,01 M€ a autorisé pour partie le financement d’investissements, le solde ayant été assuré par un prélèvement sur le fonds de roulement à hauteur de 5,79 M€ (contre 3,07 M€ prévus au budget primitif). Le fonds de roulement comptable en fin d’exercice 2011 du CNED s’élève à 48 M€. Le fonds de roulement de gestion s’élève à 44,2 M€, en raison des provisions réglementaires à constituer (4,3 M€), correspondant à 118 jours de fonctionnement, soient 88 jours effectivement mobilisables.
 
@@ -12027,7 +11717,6 @@ Le compte financier 2011 du CNED fait apparaître, au titre des crédits de fonc
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p326-t137 pages=326 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12070,7 +11759,6 @@ L’établissement a été dissous au 1er janvier 2011 et intégré, à l’exce
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 327 -->
 
 <!-- tableau id=p327-t137 pages=327 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12101,7 +11789,6 @@ L’année 2011 a été également marquée par la publication du nouveau statut
 Le projet de schéma pluriannuel de stratégie immobilière a été profondément remanié afin de répondre aux objectifs de performance de la politique immobilière de l’État. Ainsi un nouveau SPSI, transmis à France Domaine fin 2011, est en cours d’examen.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p328-t159 pages=328 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12155,7 +11842,6 @@ La subvention de l’État pour l’exercice 2011, d’un montant total de 29,75
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 329 -->
 
 Le compte financier 2011 de l’ONISEP fait apparaître, au titre des crédits de fonctionnement, des taux d’exécution par rapport aux crédits ouverts de 105,7 % en produits et de 98,4 % en charges (compte de résultat). Les produits supplémentaires correspondent au remboursement de la taxe sur les salaires versée indûment en 2009 et 2010 (1,73 M€). A périmètre constant, hors remboursement exceptionnel de la taxe sur les salaires, l’évolution des produits de fonctionnement aurait été de +1,6 % par rapport à l’exercice 2010 en raison de l’augmentation des subventions autres que celles de l’État (+0,809 M€). Parallèlement, le taux d’exécution des investissements en dépenses s’établit à 123 %, ces dépenses ayant été permises par le produit exceptionnel du remboursement de la taxe sur les salaires. L’augmentation de 0,308 M€ entre le budget primitif et le compte financier a financé l’acquisition de matériel informatique pour accompagner la mise en œuvre des projets métiers dont le service d’administration éditoriale. Au compte de résultat un excédent de 3,18 M€ essentiellement lié au remboursement de la taxe sur les salaires, permet une capacité d’autofinancement de 4,27 M€ et un abondement du fonds de roulement de 2,68 M€. Le fonds de roulement comptable en fin d’exercice 2011 de l’ONISEP s’élève à 8,58 M€. Le fonds de roulement de gestion s’élève à 8,42 M€ en raison des provisions réglementaires à constituer (0,16 M€), correspondant à 76 jours de fonds de roulement, soit 46 jours effectivement mobilisables. Les stocks de l’ONISEP  représentent 1,71 M€ et correspondent à 20 % du fonds de roulement de gestion.
 
@@ -12186,7 +11872,6 @@ Le compte financier 2011 de l’ONISEP fait apparaître, au titre des crédits d
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. L’établissement a sous-consommé 41 ETP des emplois sous plafond par rapport aux prévisions 2011, le développement des plates-formes multimédia monorientationenligne.fr n’ayant pas encore atteint leurs capacités maximales d’utilisation. Tous les emplois hors plafond prévus dans les conventions établies avec l’établissement n’ont pas été consommés dans la mesure où ces conventions n’ont pas encore déployé tous leurs effets.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 #### SCEREN - SERVICE CULTURE, ÉDITIONS, RESSOURCES POUR L’ÉDUCATION NATIONALE
 
@@ -12214,7 +11899,6 @@ défis en matière de production et de diffusion des ressources éducatives ;
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 331 -->
 
 Les subventions de l’État inscrites au compte de résultat du SCEREN se décomposent ainsi :
 
@@ -12269,7 +11953,6 @@ Cette subvention a été abondée en gestion d’une SCSP complémentaire de 1,9
 - à la sous-consommation (-1,93 M €) des charges de personnel. Les investissements du SCEREN, constitués pour l’essentiel de logiciels métiers et de matériels informatiques et audio-visuels, ont été réévalués à la hausse en cours d’année d’environ 5 M€.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2011 -->
 
 Le CNDP a notamment investi dans un plan de relance commerciale du réseau avec l’achat de matériel informatique, de logiciels et l’aménagement d’une unité audiovisuelle. Par ailleurs, dans le cadre de la mise en œuvre de leurs schémas pluriannuels de stratégie immobilière (SPSI) les CRDP ont dû mener des travaux d’entretien et d’aménagement de leurs locaux (déménagement, obligation de mise en conformité aux normes de sécurité). Au compte de résultat, l’excédent de 8,29 M€ (prévision d’un déficit de 0,62 M€ au budget primitif 2011) s’explique essentiellement par l’attribution non programmée des SCSP au titre du Plan école numérique. La capacité d’autofinancement de 12,02 M€ a permis de financer des investissements à hauteur de 7,62 M€, le solde de 5,39 M€ ayant abondé le fonds de roulement. Le fonds de roulement comptable (hors stocks) du SCEREN est de 40,03 M€ en 2011, soit une baisse de 3,16 M€ par rapport à 2010. Ce fonds de roulement représente 95 jours de fonctionnement fin 2011, soit deux mois effectivement mobilisables.
 
@@ -12313,7 +11996,6 @@ Les dépenses relatives aux fonctions supports « Administration et logistique �
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. L’écart entre les emplois sous plafond de l’opérateur inscrits en loi de finances initiale 2011 (1 853 ETP) et ceux effectivement consommés (1 600 ETP) représente -253 ETP qui correspondent aux gels d’emplois permettant de financer l’activité des CRDP. Le nombre d’emplois en provenance d’autres programmes de la mission « Enseignement scolaire » diminue de 27 ETP entre 2010 et 2011 qui correspondent aux emplois mis à disposition du SCEREN par les rectorats.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 333 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -12448,7 +12130,6 @@ CONDUITE ET SOUTIEN DES POLITIQUES
 SANITAIRES ET SOCIALES
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p334-t171 pages=334 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -12491,7 +12172,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 335 -->
 
 <!-- tableau id=p335-t143 pages=335 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -12540,7 +12220,6 @@ Les crédits restants relèvent exclusivement de la mission « Enseignement scol
 Les crédits restants sont ventilés sur les actions des autres programmes qui retracent des politiques publiques et comportent donc encore des crédits après les différentes ventilations. Les crédits sont ventilés au prorata du poids des crédits inscrits sur les actions et des crédits ayant été reventilés sur celles-ci.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -12588,7 +12267,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2011 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 337 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -12599,7 +12277,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 143
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2011 Enseignement technique agricole Programme n° 143 339 -->
 
 #### PROGRAMME 143
 
@@ -12619,7 +12296,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -12632,7 +12308,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 La conduite du programme « enseignement technique agricole », en 2011, est marquée par la concrétisation de réformes importantes engagées les années précédentes et visant à inscrire plus fortement encore l’enseignement agricole dans les défis majeurs et les enjeux sociétaux auxquels auront à faire face les professionnels agricoles, formés aujourd’hui dans les établissements d’enseignement agricole. Ainsi, plus des deux tiers des mesures arrêtées dans le cadre du pacte renouvelé pour l’enseignement agricole issu des Assises organisées fin 2009, sont aujourd’hui mises en œuvre et conduisent à une rénovation des missions, à un renforcement de l’innovation et donc, à une meilleure attractivité du dispositif de formation professionnelle agricole. Cela se traduit par un accroissement significatif des effectifs élèves, avec une hausse de 1,4 % entre 2010 et 2011. Ce pacte permet en outre d’améliorer la gouvernance à tous les niveaux décisionnels, au travers d’une charte de pilotage nationale et régionale (portant sur l’organisation de l’année scolaire, le projet régional de l‘enseignement agricole, la définition de pôles de compétences et la représentation des apprenants dans les instances) et, au niveau local, par une meilleure prise en compte des orientations stratégiques des établissements (dialogues de gestion, conseil  de l’éducation et de la formation). La loi de modernisation de l’agriculture et de la pêche du 27 juillet 2010 a donné un cadre élargi à l’enseignement agricole en légitimant davantage la préparation aux métiers de l’agriculture, de l’alimentation, de la forêt, de l’environnement et des territoires. Ses missions ont ainsi été étendues au développement durable ainsi qu’à l’innovation agricole et agro-alimentaire prenant pour support les exploitations et les ateliers technologiques. Le texte législatif a été un catalyseur de l’innovation pédagogique, permettant ainsi pleinement aux établissements d’être de véritables laboratoires de nouvelles pratiques en matière de transmission des savoirs. L’ancrage territorial et la capacité des établissements à tisser des relations avec les acteurs du monde rural ont été des atouts décisifs à l’impulsion donnée par la loi de modernisation. Cette mobilisation réussie en termes de partenariat peut être appréciée au travers des indicateurs de pilotage. Ainsi, le nombre de conventions contractualisées entre un établissement et des partenaires locaux est de 82,3 en 2011 (contre 58,6 en 2009) et le nombre d’établissements ayant jumelé leurs exploitations avec les centres régionaux de l’Institut National de la Recherche Agronomique (INRA) et de l’Association de Coordination Technique Agricole (ACTA) au travers des réseaux mixtes technologiques (RMT) a doublé depuis 2009. Il convient de noter la forte mobilisation des exploitations et des centres de formation professionnelle dans le cadre des opérations (appelées « Certiphyto ») de délivrance de certificats concernant les produits phytosanitaires, une des mesures prévues par le plan Ecophyto 2018 convenu dans le prolongement du Grenelle de l’environnement. L’enseignement agricole s’inscrit également dans les grandes réformes des politiques de formation, avec en particulier, la rénovation de la voie professionnelle (avec l’ouverture en 2011 pour la première fois des classes de terminales professionnelles rénovées et des secondes professionnelles pour la deuxième vague de rénovation des filières « services » et « hippique »), la réforme du lycée (avec les nouveaux dispositifs offrant un accompagnement voire des parcours individualisés) et l’élévation du niveau de qualification des enseignants, avec un recrutement au niveau du « master ». Les indicateurs de pilotage du programme 143 sont globalement positifs avec un taux de réussite aux examens de près de 3% supérieur par rapport à 2010, un coût unitaire de formation à l’élève en baisse de 71 €, hors effet de l’évolution des coûts moyens de rémunération par agent et un taux d’insertion à 7 mois en nette progression, pour les titulaires du Brevet de Technicien Supérieur Agricole (BTSA, +6,4 points) malgré la conjoncture économique.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 143 Enseignement technique agricole 341 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12655,7 +12330,6 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 #### INDICATEUR 3.2 Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12706,7 +12380,6 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 343 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12749,7 +12422,6 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -12769,7 +12441,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 345 -->
 
 <!-- tableau id=p345-t236 pages=345 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12808,7 +12479,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -12847,7 +12517,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 347 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -12872,7 +12541,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Enseignement technique agricole Programme n° 143 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -12902,7 +12570,6 @@ Action n°04 (0,30 %)
 Action n°05 (0,39 %)
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 143 Enseignement technique agricole 349 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -12919,7 +12586,6 @@ ACTION n° 04 : Évolution des compétences et dynamique territoriale
 ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et privé
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12972,7 +12638,6 @@ Commentaires techniques
 Source des données : l’enquête du label d’intérêt général et de qualité statistique du conseil national de l’information statistique (CNIS) a été mise en place en 2009. Elle est réalisée chaque année sur un échantillon représentatif d’établissements d’enseignement agricole. Les personnes interrogées sont sorties l’année n-1 des formations par voie scolaire (apprentissage exclu). Elles sont interrogées sur leur situation au regard de l’emploi au 1er février de l’année n.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 351 -->
 
 Mode de calcul : sont prises en compte les réponses des personnes diplômées l’année n-1 d’une formation professionnelle (BTSA, Bac Pro, Brevet de Technicien Agricole, BTA, Certificat d’Aptitude Professionnelle Agricole, CAPA). Les réponses font l’objet d’un redressement statistique pour assurer la représentativité de l’échantillon. L’indicateur est le rapport des personnes en situation d’emploi (en emploi ou en stage de formation professionnelle dans le cadre d’un emploi) sur la population active (personnes en emploi, en recherche d’emploi, ou en stage de formation dans le cadre d’une recherche d’emploi). Ne sont pas pris en compte les poursuites d’étude (par voie scolaire ou apprentissage), les stages dans le cadre d’une formation par voie scolaire, les situations de non recherche d’emploi. 2. Insertion longue (45 mois jusqu’en 2009, 33 mois à partir de 2010)
 
@@ -12989,7 +12654,6 @@ Sources des données : l’enquête est effectuée auprès des diplômés de l�
 Les taux de réussite aux examens sont en hausse sensible et constante depuis 2006, passant de 79,1 % en 2006 à 86,0 % en 2011. Entre 2010 et 2011, l’augmentation du taux de diplômés est de +2,6 points. La plus forte progression concerne les baccalauréats des voies générale et technologique qui, après une session 2010 en baisse, remontent de +5,6 points en 2011. Avec la rénovation de la voie professionnelle (mise en place en 2009 de l’« épreuve de contrôle » en baccalauréat et première session en 2011 du BEPA rénové en contrôle continu durant le cycle de trois ans du baccalauréat), les filières professionnelles progressent dans tous les niveaux de diplômes. Enfin, pour les BTSA, la mise en place en 2011 d’une session de rattrapage dans quatre diplômes rénovés explique en partie l’avancée de +2,3 points. En matière d’insertion professionnelle, 2011 est la seconde année où est réalisée l’enquête d’insertion longue rénovée à 33 mois : un seul niveau de diplôme est donc interrogé chaque année (contre deux précédemment), ceci pour pouvoir mieux effectuer les relances et travailler à partir de taux de réponses plus significatifs. Avec la transformation du BEPA dans le cadre de la rénovation de la voie professionnelle, ils ne seront plus interrogés. Dès 2011, les BEPA, non rénovés, ont été exclus de l’enquête afin d’établir une valeur de référence pour le seul CAPA. Le taux de réponses à 33 mois semble en corrélation avec le niveau de diplôme : plus le niveau de qualification est élevé, plus les enquêtés acceptent de répondre. Ce taux de réponse passe ainsi de 62 % en 2010 (enquête sur les BTSA) à 48,4% en 2011 (enquête sur les CAPA). Pour l’enquête à 7 mois, qui concerne tous les diplômés, le taux de réponse continue à progresser, passant de 53,3 % en 2010 à 58,2% en 2011. Pour les CAPA interrogés en 2011, le taux d’insertion professionnelle à 33 mois est en baisse par rapport à la précédente enquête, qui ne s’appliquait pas au même périmètre (enquête à 45 mois concernant un double public, les CAPA mais aussi les BEPA). Il passe de 84,2 % en 2009, à 68,7 % en 2011. Une partie de l’évolution s’explique par la diminution de la durée d’interrogation après la sortie (33 mois au lieu de 45) : les enquêtés sont restés un an de moins dans la vie active. De nombreux travaux montrent que moins les jeunes sont qualifiés, plus leur insertion varie avec la conjoncture économique. Les diplômés du CAPA entrent dans cette catégorie de jeunes. Le taux d’insertion professionnelle à 7 mois montre la même tendance : seuls les BTSA progressent avec une avancée de +6,4 points, après une nette baisse en 2010. En valeur relative, les BTSA s’insèrent mieux en 2011 qu’en 2009. En ce qui concerne les diplômes du secondaire (CAPA, BEPA et baccalauréat professionnel), dans le contexte économique actuel, la baisse est d’autant plus sensible que le niveau de formation est bas : -1,8 points pour les bacheliers et -3,3 points pour les CAPA et BEPA (à noter que ces derniers seront exclus de l’enquête à compter de 2012).
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### OBJECTIF n° 2 : Développer et optimiser la mise en oeuvre des missions spécifiques de l’enseignement agricole
 
@@ -13027,7 +12691,6 @@ Source des données : enquêtes annuelles réalisées par les lycées auprès de
 Explications sur le calcul de l’indicateur : le taux de satisfaction est le nombre de réponses « très satisfait » et « satisfait », rapporté au nombre total de réponses recevables.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 353 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -13061,7 +12724,6 @@ Sources des données : Numérateur : crédits des BOP centraux et déconcentrés
 Explications sur la construction de l’indicateur : l’indicateur est calculé en totalisant les crédits du BOP déconcentré et les ETP valorisés au coût moyen de la catégorie NNE. Pour certaines de ces dépenses, des clés sont calculées pour évaluer la quote-part dédiée à la formation au sens strict. Les emplois au titre de la vie scolaire par exemple, ne sont pris en compte que partiellement pour exclure l’activité liée à l’hébergement et à la restauration des élèves internes et demi-pensionnaires.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 3.2 : Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
@@ -13089,7 +12751,6 @@ D’une part, l’augmentation des coûts moyens de rémunération des personnel
 D’autre part, l’impact effectivement lié au pilotage du programme (évolution du plafond d’emploi, attractivité des formations et des établissements et leur impact sur l’effectif d’élèves, augmentation des effectifs et du nombre moyen d’élèves par classe, etc.) conduit à une réduction de 71 € entre 2010 et 2011. Pour l’écart-type, l’évolution entre 2010 et 2011 est de -67 €, traduisant ainsi la réduction des écarts de coûts constatés entre établissements en particulier au travers de l’expertise des dotations et emplois dans chaque établissement afin de répartir au mieux la ressource humaine. S’agissant du pourcentage d’heures devant 10 élèves et moins, la baisse de la part des enseignements dispensés devant des groupes à faibles effectifs constatée en 2010 se poursuit en 2011. Le double flux d’élèves en classe de terminale professionnelle (élèves issus des nouvelles 2ndes professionnelles et des anciennes classes de BEPA 2e année) a contribué à maintenir à la baisse cet indicateur, les élèves des deux générations se retrouvant en effet dans les mêmes classes. Mais la poursuite de la baisse en 2011 montre aussi un effet permanent d’évolution des formations et un meilleur remplissage des classes en dehors de la double génération des terminales professionnelles.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 355 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13132,7 +12793,6 @@ L’écart entre le PLF et la LFI s’explique à la fois par l’amendement ado
 Des reports de crédits de 2010 sur 2011 ont été effectués, à hauteur de 57 385 670 € en AE et de 380 862 € en CP. Ces crédits ont été fléchés principalement sur les établissements d’enseignement privé du rythme approprié (35,2 M€ en AE), sur les établissements privés du temps plein (21,8 M€ en AE).
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -13165,7 +12825,6 @@ Le plafond d’emplois en ETPT du programme 143 – « Enseignement technique ag
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 357 -->
 
 <!-- tableau id=p357-t149 pages=357 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -13210,7 +12869,6 @@ En 2011, le nombre de recrutements réalisés s’est élevé à 692 ETP, supér
 Les agents rémunérés sur le programme 143 sont tous affectés dans des établissements d’enseignement technique agricole locaux publics ou privés.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p358-t135 pages=358 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -13274,7 +12932,6 @@ Les principaux facteurs d’évolution de la masse salariale sont :
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 359 -->
 
 Les coûts moyens indiciaires et indemnitaires (y compris les charges sociales, mais hors contributions au CAS Pensions) des agents sortants et entrants du programme sont détaillés dans le tableau ci-dessus. De manière transversale, les écarts entre prévision et réalisation sur les coûts d’entrée ou de sorties s’expliquent par les évolutions indemnitaires intervenues depuis 2009 – année de référence pour le calcul des PAP 2011 – au ministère chargé de l’agriculture. Le coût moyen d’entrée réalisé pour la catégorie « A – techniques » présenté ici n’est pas significatif. Le programme n’a connu qu’une entrée sur cette catégorie en 2011. Le coût moyen valorisable retenu pour cette catégorie est donc de 47 169 € (chiffre retenu pour le PAP 2012). Les écarts sur les coûts de sortie s’expliquent par le recul du départ effectif en retraite des agents.
 
@@ -13309,7 +12966,6 @@ L’utilisation de ces crédits a pour objectif la reconnaissance de l’engagem
 Concernant le programme 143, il s’agit principalement de la masterisation des enseignants (y compris les requalifications de postes) et du reclassement des enseignants contractuels.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p360-t137 pages=360 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -13357,7 +13013,6 @@ L’action sociale est gérée au niveau ministériel. Elle est retracée dans l
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 361 -->
 
 <!-- tableau id=p361-t170 pages=361 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -13393,7 +13048,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -13406,7 +13060,6 @@ Le montant des AE non soldées au 31/12/2010 s’explique par le décalage entre
 Les restes à payer s'élèvent à 308 205 297 € sur le programme 143 en 2011. Ils correspondent au solde restant à payer, au 31 décembre de l'année 2011, pour l'ensemble des opérations de dépense en cours.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 363 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -13467,7 +13120,6 @@ Formation continue des personnels :                                  AE : 581 45
 - au remboursement des frais de déplacement des agents (0,1 M€ en CP).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p364-t150 pages=364 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -13499,7 +13151,6 @@ La justification des dépenses présentée ci-dessous tient compte de ces correc
 Charges de pensions pour les emplois gagés des Centres de formation d’apprentis (CFA) et des Centres de formation professionnelle et de promotion agricoles (CFPPA) :            AE : 9 721 876 € CP : 9 898 886 € L’État prend en charge une partie de la contribution de ces centres au CAS pensions. Il convient de noter que, depuis 2006, 200 postes gagés ont été réintégrés dans le budget de l'État. Cet effort s'est poursuivi en 2011 à hauteur de 30 postes. Assistants d’éducation employés dans les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) :                   AE : 26 739 568 €           CP : 26 789 186 € Le ministère chargé de l’agriculture a souhaité financer 1 145 postes d’assistants d’éducation dans les Établissements publics locaux d’enseignement et de formation professionnelle (EPLEFPA) en 2011 ; l’objectif étant de doter chaque établissement des assistants d’éducation nécessaires pour garantir la sécurité des élèves, soit en moyenne un assistant d’éducation pour 70 élèves ou un assistant d’éducation pour 40 élèves internes. L'écart à la prévision (LFI 2011 : 26,1 M€ en AE=CP) s'explique par des opérations de fongibilité réalisées par les Directions Régionales de l’Alimentation, de l’Agriculture et de la Forêt (DRAAF) pour atténuer la charge pesant sur les établissements.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 365 -->
 
 Formation continue des personnels :                                                                AE : 811 718 €   CP : 827 727 € Au titre de la formation continue des personnels des lycées, CFA et CFPPA agricoles publics, des crédits permettent la mise en œuvre d’actions de formation pour les équipes enseignantes, administratives et de direction. Les assises de l’enseignement agricole ont souligné l’importance de la formation continue et l’effort entamé depuis plusieurs années se poursuivra autour des thèmes suivants :
 
@@ -13532,7 +13183,6 @@ Le financement des visites médicales des élèves mineurs devant travailler sur
 L'évolution des effectifs enseignants et de la carte des formations dans l'enseignement technique agricole public conduit à optimiser les services des enseignants affectés dans les EPLEFPA. La mise en place de services partagés entre deux établissements pour un enseignant permet de tirer le meilleur parti de ses compétences et de délivrer aux élèves et étudiants un enseignement de qualité. Toutefois, l'éloignement des EPLEFPA nécessite que l'enseignant en double service effectue des déplacements.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 0,1 M€ avaient été prévus en 2011 pour la prise en charge des frais de déplacement des enseignants titulaires et contractuels, sur la base des dispositions réglementaires en vigueur (décret n°90-437 du 28 mai 1990 modifié, décret n°2006-781 du 3 juillet 2006). L'écart à la prévision s'explique par le nombre d'enseignants concernés par cette mesure plus important que prévu.
 
@@ -13563,7 +13213,6 @@ Les établissements publics agricoles des COM (Pouembout-Nouvelle Calédonie, Op
 Les établissements publics agricoles des COM dépendent exclusivement du ministère chargé de l’agriculture pour leur fonctionnement. 732 élèves (soit un effectif en augmentation de 21 élèves par rapport à 2010) ont été scolarisés dans les quatre lycées agricoles concernés. La subvention par élève a été calibrée en tenant compte du coût de la vie dans les COM.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 367 -->
 
 Réparation des accidents du travail des élèves et étudiants :                 AE : 2 599 949 €              CP : 2 672 915 € Le ministère chargé de l’agriculture rembourse aux caisses de la Mutualité sociale agricole (MSA) les dépenses engagées par ces dernières et les prestations médicales générées par les accidents du travail des élèves et étudiants de l’enseignement et de la formation professionnelle agricoles. Les crédits ouverts en LFI (2,6 M€) ont été consommés. L'écart constaté entre AE et CP (0,1 M€) s'explique par le paiement d'engagements antérieurs à 2011.
 
@@ -13604,7 +13253,6 @@ Réparation des accidents du travail des élèves et étudiants :               
 Suite à des erreurs d’imputation, les crédits consommés en titre 3 correspondent en réalité à des dépenses de titre 6, l’intégralité de cette action ayant vocation à être exécutée en dépenses d’intervention. Ces crédits sont donc justifiés dans la partie relative aux dépenses d’intervention.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p368-t150 pages=368 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -13635,7 +13283,6 @@ En application du code rural et de la pêche maritime, les établissements d’e
 L’article L. 813-8 du code rural et de la pêche maritime, tel qu’il résulte de l’article 4 de la loi n° 84-1285 du 31 décembre 1984 portant réforme des relations entre l’État et les établissements d’enseignement agricole privé, dispose que « l’association ou l’organisme intéressé reçoit une subvention de fonctionnement versée par élève et par an qui tient compte des conditions de scolarisation et qui est déterminée en fonction du coût moyen des charges de personnel non enseignant et des dépenses (…) des formations correspondantes de l’enseignement agricole public ». L’État doit ainsi déterminer le coût moyen d’un élève dans l’enseignement agricole public et le prendre comme base de calcul pour la subvention versée aux établissements privés. La subvention de fonctionnement couvre, non seulement le fonctionnement des établissements, mais aussi la rémunération de leurs personnels non enseignants et non documentalistes. Son mode de calcul est prévu par le Code rural et de la pêche maritime (art. R. 813-38). La subvention dépend de deux paramètres : le nombre d’élèves répartis selon leur régime de scolarisation (externes, internes et demi-pensionnaires) et le montant par régime. Le code prévoit un écrêtage de la subvention au-delà de 45 élèves par classe. Les montants à l’élève externe, demi-pensionnaire et interne sont déterminés par référence au coût moyen de l’élève dans l’enseignement agricole public, sur la base d’enquêtes quinquennales réalisées par l’Inspection de l’enseignement agricole. La dotation en CP pour 2011 a été calibrée sur la base des taux 2011 de subvention à l'élève, tels que prévus au protocole d'accord du 5 mars 2009 (cf. tableau ci-après) et en tablant sur une augmentation des effectifs qui ne s'est pas réalisée, ce qui explique un décalage entre la dotation ouverte en LFI 2011 et le réalisé (d'environ 4,6 M€).
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 369 -->
 
 <!-- tableau id=p369-t155 pages=369 -->
 - **Titre** : Le tableau ci-dessous récapitule l’évolution des taux appliqués aux différentes catégories d’élèves, conformément au protocole d’accord de mars 2009 :
@@ -13658,7 +13305,6 @@ La dotation en AE pour 2011 a été calculée afin de permettre de couvrir l'eng
 L’article L. 813-4 du code rural et de la pêche maritime prévoit qu’une subvention de fonctionnement est versée aux fédérations nationales représentant les établissements privés de l’enseignement technique agricole. Les modalités de calcul de la subvention sont déterminées par des conventions annuelles passées avec chaque fédération.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le montant alloué est déterminé de manière forfaitaire, en fonction du nombre d’élèves par fédération, du nombre d’établissements affiliés à la fédération et du nombre de postes notifiés aux établissements affiliés à chaque fédération. L’exécution est conforme aux crédits ouverts en LFI (0,6 M€).
 
@@ -13693,7 +13339,6 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du code rural et de la pêche mariti
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 371 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -13737,7 +13382,6 @@ Les bourses d’études et les aides financières diverses prévues aux articles
 En 2011, les crédits affectés aux bourses d'études et aides financières diverses ont permis d'aider 50 712 élèves de l'enseignement secondaire agricole et 10 638 étudiants de l'enseignement supérieur court agricole. Les élèves boursiers représentent 35,4 % des effectifs scolarisés. Ils sont internes à 65,0 % dans l'enseignement secondaire technique.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les bourses sur critères sociaux ont représenté une dépense moyenne (en CP) de 2 213 € par étudiant boursier.
 
@@ -13796,7 +13440,6 @@ Aide au mérite 66 1800 118 800
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 373 -->
 
 La LFI était de 79,0 M€ en AE et en CP. L’écart entre cette dotation et la consommation fait apparaître une sous-exécution de 6,3 M€ en AE et de 5,3 M€ en CP, principalement due à une baisse des effectifs boursiers de l'enseignement technique. De plus, « l'effet crise » n'a que partiellement impacté cette ligne budgétaire, dans la mesure où les trimestres 1 et 2 de l'année 2011 étaient basés sur les revenus 2008. Les revenus 2009 ont eu un impact uniquement sur le dernier trimestre de l'année. « L’effet crise » pèsera surtout sur l’exécution 2012. Des ajustements ont été réalisés en région pour tenir compte des priorités identifiées en gestion et non couvertes par les dotations initialement prévues. Ainsi, une partie des crédits a été transférée vers le fonds social lycéen (0,5 M€ en AE et en CP). D'autres redéploiements ont par ailleurs été effectués. Fonds social lycéen : AE : 3 172 052 € CP : 3 199 854 €
 
@@ -13809,7 +13452,6 @@ L’écart entre AE et CP (0,03 M€) est dû aux dossiers qui n’ayant pu êtr
 - des aides techniques (ordinateur, loupe …). Le ministère en charge de l’agriculture constate, pour l'année 2011, une augmentation de 22,4 % du nombre de PPS pour les élèves en situation de handicap scolarisés dans les établissements d’enseignement agricole. L’écart entre la LFI (2,7 M€ en AE et en CP) et la consommation (3,2 M€ en AE et en CP) fait apparaître une sur-exécution de 0,5 M€ en AE et en CP principalement due à l'augmentation du nombre d'élèves en situation de handicap scolarisés dans l'enseignement agricole bénéficiant d'un accompagnement spécialisé. Des redéploiements effectués en région à hauteur de 0,5 M€ en AE et en CP ont permis de couvrir les besoins complémentaires apparus en cours de gestion, l’annulation de la mise en réserve résiduelle étant de 0,1 M€.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### BILAN DE LA CONSOMMATION DES CRÉDITS DE L’ACTION 3
 
@@ -13863,7 +13505,6 @@ Les montants retracés ci-dessus correspondent à des erreurs d’imputation en 
 L’observation de l’exécution 2011 fait apparaître des anomalies quant à l’imputation des dépenses par catégorie. L’imputation correcte aurait dû être la suivante :
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 375 -->
 
 <!-- tableau id=p375-t117 pages=375 -->
 | Catégorie | Libellé | AE | CP |
@@ -13914,7 +13555,6 @@ La dotation 2011 a permis le financement de différentes mesures :
 AE=CP). Les crédits consommés sur cette ligne budgétaire ont notamment permis de renforcer les actions dans les établissements dans des domaines comme l'animation et le développement culturel ainsi que l'éducation au développement durable. L’écart entre la LFI 2011 (1,7 M€ en AE=CP) et l’exécution fait apparaître une sur-consommation de 0,1 M€ en AE et 0,2 M€ en CP. Des redéploiements opérés en régions ont permis de compenser l’annulation de la réserve de précaution (0,1 M€ en AE=CP) et les besoins apparus en gestion (animation, développement culturel, éducation au développement durable notamment).
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Actions de coopération internationale: AE : 277 785 € CP : 277 785 €
 
@@ -13960,7 +13600,6 @@ L’observation de l’exécution 2011 fait apparaître des anomalies quant à l
 AE et 350 306 € en CP) résultent d’erreurs d’imputation et auraient dû être exécutées en catégorie 31.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 377 -->
 
 <!-- tableau id=p377-t139 pages=377 -->
 - **Titre** : L’imputation correcte de la catégorie 31 de l’action 5 aurait dû être la suivante :
@@ -14007,7 +13646,6 @@ Au titre des moyens de fonctionnement, les crédits ont permis d'assurer les dé
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### L’Observatoire National de l’Enseignement Agricole (ONEA) : AE=CP : 153 425 €
 
@@ -14027,7 +13665,6 @@ Les crédits qui ont été alloués à l'ONEA en 2011 lui ont permis de disposer
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 379 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -14070,7 +13707,6 @@ ENSEIGNEMENT SUPÉRIEUR ET
 RECHERCHE AGRICOLES
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p380-t147 pages=380 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -14107,7 +13743,6 @@ Modalités de déversement
 Les crédits relatifs à la rémunération des inspecteurs de l'enseignement agricole inscrits sur l’action « Mise en œuvre de l'enseignement dans les établissements publics » sont déversés dans l’action « Moyens communs à l’enseignement technique agricole, public et privé ». Les dépenses de moyens logistiques (frais de déplacement des membres des jurys et frais de fonctionnement des services) relatives à la délivrance des diplômes et titres sont redistribuées des actions « Mise en œuvre de l’enseignement dans les établissements publics » (indemnités de jury) et « Moyens communs à l’enseignement technique agricole, public et privé » (organisation des examens) entre les actions « Mise en œuvre de l'enseignement dans les établissements publics », « Mise en œuvre des enseignements dans les établissements privés » et « Évolution des compétences et dynamique territoriale » au prorata du nombre de candidats inscrits aux examens. Les moyens en personnel dans les EPLEFPA portés par l’action « Mise en œuvre de l'enseignement dans les établissements publics » se déversent dans l’action « Aide sociale aux élèves (enseignement public et privé) ». Les moyens de personnel et de fonctionnement  du Centre d’enseignement zootechnique (CEZ) de Rambouillet financés sur l’action « Mise en œuvre de l'enseignement dans les établissements publics » sont déversés à 90% sur l’action « Évolution des compétences et dynamique territoriale ». Une partie des crédits de l'institut EDUTER, institut pour l'éducation et le développement professionnel au sein d’AgroSup Dijon, est ventilée de l'action « Mise en œuvre de l'enseignement dans les établissements publics » vers les actions « Évolution des compétences et dynamique territoriale » et « Moyens communs à l'enseignement technique agricole, public et privé ».
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 381 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -14145,7 +13780,6 @@ Modalités de déversement
 Les déversements externes vers le programme correspondent à la part des moyens en personnel et en fonctionnement des services déconcentrés ainsi que de l’administration centrale et des moyens communs du ministère de l’alimentation, de l'agriculture et de la pêche (MAAP) – inscrits sur le programme « Conduite et pilotage des politiques de l’agriculture »- mobilisée pour la réalisation du programme « Enseignement technique agricole ».Sur les 1 059 ETPT des services déconcentrés et de l'administration centrale du MAAP mobilisés pour le programme, 55 % proviennent des DRAAF et 45 % de l’administration centrale. Ces évaluations sont issues d’enquêtes d’activités menées dans les structures concernées. Le programme bénéficie aussi d’une partie des moyens des établissements d’appui à l’enseignement technique agricole rattachés à des écoles supérieures inscrits sur le programme « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur » qui déverse une partie de ses crédits sur les actions « Mise en œuvre de l'enseignement dans les établissements publics » et « Évolution des compétences et dynamique territoriale ».
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -14171,7 +13805,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 383 -->
 
 <!-- tableau id=p383-t138 pages=383 -->
 |  |  |

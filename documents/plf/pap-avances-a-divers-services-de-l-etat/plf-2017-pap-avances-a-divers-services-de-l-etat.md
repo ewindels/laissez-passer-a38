@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -125,7 +122,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 Avances à divers services de l'État ou organismes gérant des services PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE publics Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -166,7 +162,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 L’objectif reste le strict respect des règles de durée pour toutes les avances accordées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 <!-- tableau id=p010-t150 pages=10 -->
 - **Titre** : Indicateur MZB.1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l'Etat (du point de vue du contribuable)
@@ -210,7 +205,6 @@ Source des données : Direction générale du Trésor.
 Les avances n’ont pas vocation à être renouvelées. Elles constituent un relais financier provisoire. Elles doivent respecter l’échéancier de remboursement établi lors de leur octroi initial.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES publics Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -234,7 +228,6 @@ Les avances n’ont pas vocation à être renouvelées. Elles constituent un rel
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -267,7 +260,6 @@ Une prévision de remboursement d’une partie de l’avance accordée en 2007 �
 Un remboursement de 50 M€ par FranceAgrimer correspondant à l’avance qui pourrait être accordée au Fonds européen d’aides aux plus démunis (FEAD) en 2016. Un remboursement de 100 M€ par FranceAgrimer correspondant à l’avance qui pourrait être accordée au FEAD en 2017. Le FEAD fait l’objet d’un cofinancement par des crédits de l’Union européenne, plafonné à 85%, et par des crédits budgétaires du programme 304 « Inclusion sociale et protection des personnes ». La prévision de dépenses au titre de la campagne 2017 s’élève en programmation initiale à 83,8 M€, financée à 71,3 M€ par des crédits de l’Union Européenne et à 12,8 M€ par des crédits de l’Etat. L’opérateur FranceAgriMer est chargé de la gestion du programme
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES publics Mission 13 -->
 
 FEAD. Suite à un audit préventif de gestion conduit par la Commission européenne début 2016 sur la mise en œuvre du nouveau programme opérationnel FEAD pour la programmation 2014-2020, les remboursements de l’Union Européenne ont été suspendus à compter du 1er trimestre 2016. Dans l’attente de la reprise des remboursements, attendus au cours du 1er semestre 2017 au regard des délais prévus par la procédure d’audit, la couverture des besoins du fonds, estimés à 113 M€ en 2017 au titre des campagnes 2016 et 2017, sera couvert par une avance du programme 823, en complément de la mobilisation temporaire de la trésorerie de l’opérateur. Les avances au FEAD seront remboursées au cours de gestion 2017, grâce aux remboursements de l’Union européenne.
 
@@ -284,7 +276,6 @@ Ligne n°5
 Il est fait l’hypothèse que l’enveloppe d’avance de 15M€ destinée aux remboursements des avances octroyées au titre de l’indemnisation des victimes du Benfluorex sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, à la fois concernant la dépense, qui pourra être inférieure, et concernant le remboursement, compte tenu de la durée variable des instances qui pourront être intentées en cas de subrogation de l’ONIAM.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -304,7 +295,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15M€ destinée aux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS publics Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -322,7 +312,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15M€ destinée aux 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -339,7 +328,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15M€ destinée aux 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -364,7 +352,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 Les avances font l’objet de décisions du ministre chargé des finances. Chaque décision prévoit le bénéficiaire, le taux de l’avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement de l’avance. L’Agence France Trésor est chargée de mettre en œuvre les avances décidées par le ministre en charge des finances. Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -391,7 +378,6 @@ Les avances font l’objet de décisions du ministre chargé des finances. Chaqu
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -416,7 +402,6 @@ Les avances font l’objet de décisions du ministre chargé des finances. Chaqu
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -429,7 +414,6 @@ Les avances font l’objet de décisions du ministre chargé des finances. Chaqu
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -443,7 +427,6 @@ Les avances font l’objet de décisions du ministre chargé des finances. Chaqu
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -477,7 +460,6 @@ Les avances font l’objet de décisions du ministre chargé des finances. Chaqu
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -509,7 +491,6 @@ Les retards de paiement devraient être résorbés d’ici la fin de l’année 
 Compte tenu des besoins constatés en 2016, 16 milliards d’euros de crédits ouverts apparaissent suffisants pour répondre au préfinancement des aides agricoles de l’Union Européenne.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l'État et gérant des services publics
 
@@ -526,7 +507,6 @@ Compte tenu des besoins constatés en 2016, 16 milliards d’euros de crédits o
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -553,14 +533,12 @@ Les conditions de recours à une avance du Trésor tiennent :
 - les taux d’intérêt des titres d’État de maturité à court et moyen terme sont actuellement négatifs. Or, octroyer une avance à taux négatif serait un coût pour l’État, et aurait un effet déresponsabilisant pour l’organisme bénéficiaire de l’avance. L’article 24 de la LOLF autorisant l’application d’un taux d’intérêt supérieur à celui des titres d’État de même échéance, l’Agence France Trésor applique un taux d’intérêt plancher de 0%, auquel s’ajoutent un prix du temps et des frais de gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Avances à des organismes distincts de l'État et gérant des services publics PROJET ANNUEL DE PERFORMANCES Programme n° 823 27 -->
 
 ### Pilotage et acteurs
 
 Les avances font l'objet de décisions du ministre chargé des finances. Chaque décision prévoit le bénéficiaire, le taux de l'avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement de l’avance. L'Agence France Trésor est chargée de mettre en oeuvre les avances décidées par le ministre en charge des finances. Le volet performance retrace la conformité de la mise en oeuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’Etat et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -587,7 +565,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -612,7 +589,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -625,7 +601,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -639,7 +614,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -667,7 +641,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -709,7 +682,6 @@ Il est proposé d’ouvrir des crédits pour un montant plafonné à 346,6 M€ 
 - enfin, une avance de moyen terme plafonnée à 11,6 M€ est accordée à l’Agence pour l’enseignement français à l’étranger (AEFE), qui a le statut d’ODAC, afin de pouvoir financer des investissements dans les établissements français à l’étranger. Cette avance se substitue depuis 2012 aux emprunts bancaires auparavant réalisées par l’AEFE. Aux termes de l’article 24 de la loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019, les ODAC ne peuvent s’endetter auprès d’un établissement de crédit ou émettre un titre de créance d’une durée supérieure à 12 mois.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l'État
 
@@ -726,7 +698,6 @@ Il est proposé d’ouvrir des crédits pour un montant plafonné à 346,6 M€ 
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des services de l'État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -749,7 +720,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 Les avances font l'objet de décisions du ministre chargé des finances. Chaque décision prévoit le bénéficiaire, le taux de l'avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement de l’avance. L'Agence France Trésor est chargée de mettre en oeuvre les avances décidées par le ministre en charge des finances. Le volet performance retrace la conformité de la mise en oeuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect de la règle de neutralité budgétaire des opérations pour l’Etat et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -776,7 +746,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -801,7 +770,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -814,7 +782,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -828,7 +795,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -862,7 +828,6 @@ Totaux 102 602 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -892,7 +857,6 @@ Le BACEA perçoit essentiellement en recettes des redevances de navigation aéri
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
@@ -909,7 +873,6 @@ Le BACEA perçoit essentiellement en recettes des redevances de navigation aéri
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -926,7 +889,6 @@ A titre dérogatoire, l’ONIAM bénéficie d’avances alors que la ressource p
 Les avances font l'objet de décisions du ministre chargé des finances. Chaque décision prévoit le bénéficiaire, sa durée maximale et le montant des sommes avancées. L'Agence France Trésor (AFT) est chargée de mettre en oeuvre les avances décidées par le ministre en charge des finances. Le volet performance ne retrace que la conformité aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect des conditions de durée des avances constitue la mesure de la performance de ce programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -953,7 +915,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -978,7 +939,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -991,7 +951,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1005,7 +964,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 49 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1039,7 +997,6 @@ Totaux 15 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ##### ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
 ###### RAPPORT RELATIF À L’ÉTAT ACTIONNAIRE
 
 <!-- p. 3 -->
-<!-- entete-page: 2018 -->
 
 ###### 2019
 
@@ -790,7 +788,6 @@ Thales finalise l’acquisition de Gemalto, pour 4,8 Md€, au terme d’un pro
 Capital Market Day d’Engie – présentation par le groupe de ses nouvelles priorités stratégiques. Le groupe confirme la poursuite de la transformation engagée depuis 2016, et son ambition de devenir le leader mondial de la transition zéro carbone compétitive des entreprises et des collectivités territoriales, en combinant son expertise dans les infrastructures et les solutions clients. 11 à 12 Md€ d’investissements de croissance sont prévus sur la période 2019-2021.
 
 <!-- p. 23 -->
-<!-- entete-page: # -->
 
 PACTE 22 mai 2019
 
@@ -1402,7 +1399,6 @@ FICHES ENTREPRISES
 # P A N O - R A M A SECTO-R I E L
 
 <!-- p. 34 -->
-<!-- entete-page: PANORAMA -->
 
 ###### SECTORIEL
 
@@ -1423,7 +1419,6 @@ Par ailleurs, pour mettre pleinement en œuvre les orientations définies par la
 La technologie EPR a été confortée par la mise en service, en Chine, du réacteur de Taishan 1 en décembre 2018 et par la première criticité du réacteur de Taishan 2 en mai 2019. Le projet de construction de 2 réacteurs EPR à Hinkley Point (Royaume-Uni) se poursuit selon le calendrier annoncé, avec la coulée du 1er béton nucléaire en juin 2019. Les calendriers de mise en service des réacteurs EPR d’Olkiluoto 3 en Finlande et de Flamanville 3 sont en revanche décalés.
 
 <!-- p. 36 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + edf.fr
 
@@ -1482,7 +1477,6 @@ A compter de 2019, l’État a décidé de percevoir à nouveau ses dividendes e
 Par ailleurs, pour mettre pleinement en œuvre les orientations définies par la PPE, le Gouvernement a demandé à la direction d’EDF de proposer les évolutions du groupe qui permettent de faire face aux défis d’investissements massifs auxquels l’entreprise est confrontée dans le nucléaire, les énergies renouvelables, les services énergétiques et les réseaux. Les propositions d’évolution, qui devront préserver l’intégrité du groupe, sont attendues d’ici fin 2019 dans le cadre du plan stratégique d’entreprise élaboré suite à la publication de la PPE.
 
 <!-- p. 37 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + rte-france.com
 
@@ -1513,7 +1507,6 @@ au 1er août 2018). Le résultat net de RTE s’établit en 2018 à 603M€, en 
 Pour répondre aux enjeux de la transition énergétique, RTE a maintenu un niveau d’investissement soutenu en 2018, à 1 447M€ (soit 97% du montant autorisé par la Commission de régulation de l’énergie). Les équilibres financiers de RTE sont préservés, avec une dette financière nette stable, à 8 904M€, et une notation financière inchangée (A perspective stable chez S&P).
 
 <!-- p. 38 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + enedis.fr
 
@@ -1588,7 +1581,6 @@ Le caractère stratégique du cycle fermé du combustible usé pour la France a 
 Le 9 avril 2019, Orano a réalisé avec succès sa première émission obligataire, d’un montant de 750M€, ce qui constitue une étape importante au regard de l’objectif de rétablissement de l’autonomie financière de l’entreprise.
 
 <!-- p. 40 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + sa.areva.com
 
@@ -1629,7 +1621,6 @@ Le 30 mai 2019, un ajustement du calendrier du projet a été annoncé, qui fera
 Les équipes d’Areva SA sont pleinement mobilisées pour la réussite de ce projet.
 
 <!-- p. 41 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + engie.com
 
@@ -1658,7 +1649,6 @@ Le groupe a atteint la plupart des objectifs de ce plan, à travers notamment un
 Les résultats financiers 2018 du groupe sont conformes aux prévisions publiées par la société ; le résultat net récurrent part du groupe atteint ainsi 2,46Md€ (contre une « guidance » donnée au marché entre 2,45 et 2,65Md€), en forte croissance organique par rapport à 2017. Les difficultés opérationnelles enregistrées sur les activités nucléaires du groupe en Belgique fin 2018 contribuent néanmoins à l’atteinte d’un EBITDA très légèrement moins haut qu’attendu, à 9,2Md€ (contre une indication entre 9,3 et 9,7Md€), même si les activités renouvelables, infrastructures et solutions clients (représentant au total une augmentation de 600M€ de l’EBITDA par rapport à 2017) ont permis de maintenir l’EBITDA à un niveau stable par rapport à 2017. La dette financière nette du groupe s’établit à 21,1Md€ au 31 décembre 2018, soit une réduction de 1,4Md€ par rapport à fin 2017, et de 3,7Md€ par rapport à fin 2016. Cette réduction s’explique principalement par les cessions des activités d’exploration-production (4,7Md€ en 2017) et de l’amont GNL (1,3Md€ en 2018). Le groupe a par ailleurs conclu la cession de sa participation dans la société thaïlandaise Glow (3,2Md€ début 2019). Le ratio dette financière nette / EBITDA s’établit ainsi à 2,3x, stable par rapport à 2017 et en ligne avec l’objectif d’un ratio inférieur à 2,5 x. Enfin, le dividende au titre de l’exercice 2018 a été fixé à 1,12€ par action, comprenant un dividende ordinaire de 0,75€ par action, augmenté de 0,05€ par rapport à 2017, et un dividende exceptionnel de 0,37€ par action visant à neutraliser, pour les actionnaires, l’effet de l’arrêt du paiement de l’acompte sur dividende traditionnellement versé en octobre, à compter de l’exercice fiscal 2019.
 
 <!-- p. 42 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + eramet.com
 
@@ -1689,7 +1679,6 @@ S’agissant de la division Alliages Haute Performance, l’exercice 2018 a ét�
 Eramet a par ailleurs adopté une feuille de route RSE définie pour la période 2018-2023, avec des objectifs ambitieux et mesurables qui répondent à la volonté d’Eramet d’être une entreprise citoyenne, engagée et contributive. Enfin, Eramet compte accélérer dans le domaine des métaux pour la transition énergétique.
 
 <!-- p. 43 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + framatome.com
 
@@ -1724,7 +1713,6 @@ S’agissant des constructions neuves, la mise en service commerciale du premier
 ###### L’année 2018 a confirmé le redressement finan-cier de Framatome avec un EBITDA à 462M€ et un cash-flow libre de 233M€, grâce en particulier à la performance de l’activité de fourniture de com-bustible et à la poursuite des efforts de réduction des coûts des fonctions supports.
 
 <!-- p. 44 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + groupe-lfb.com
 
@@ -1765,7 +1753,6 @@ le groupe emploie plus de 2 300 personnes dans le monde dont plus de 1 800 e
 Dans le cadre de ce recen-trage, le LFB a annoncé, le 1er avril 2019, la cession à Novartis de sa filiale de fabrication de médicaments de thérapies cellulaires et géniques, CELLforCURE.
 
 <!-- p. 46 -->
-<!-- entete-page: PANORAMA -->
 
 ###### SECTORIEL
 
@@ -1788,7 +1775,6 @@ Dans le secteur automobile, suite à l’arrestation de son PDG, une gouvernance
 Dans le domaine de la construction navale civile, l’État a pris en juillet 2018 le contrôle des Chantiers de l’Atlantique à la suite de l’exercice de son droit de préemption en juillet 2017. Les discussions de Fincantieri avec la Commission européenne se poursuivent pour obtenir l’autorisation nécessaire à la revente de 50% du capital, et au prêt de 1% du capital, à Fincantieri, conformément aux accords gouvernementaux franco-italiens de septembre 2017. Dans le naval de défense, les travaux entre Fincantieri et Naval Group ont abouti à la création d’une société commune transnationale, inédite dans ce domaine de souveraineté, qui se consacrera à la mise en commun d’achats et d’efforts de recherche et développement, et à la définition et la conduite de programmes communs en France et en Italie comme à l’export.
 
 <!-- p. 48 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + airbus.com
 
@@ -1823,7 +1809,6 @@ Avec 9,9Md€ de chiffre d’affaires dans les secteurs de la défense et de l�
 Dans le domaine des hélicoptères, Airbus Helicopters est le leader mondial sur les marchés civils et gouvernementaux avec un chiffre d’affaires 2018 de 6Md€. La conjoncture reste difficile avec la transformation des besoins pour l’Oil & Gas et les difficultés techniques rencontrées sur certains modèles. Le groupe continue cependant à investir pour renouveler largement sa gamme et à revoir son organisation pour préparer l’avenir.
 
 <!-- p. 49 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + safran-group.com
 
@@ -1860,7 +1845,6 @@ exclusivité les Boeing 737 et plus de la moitié des avions de la famille Airbu
 Enfin, Safran s’est engagé en 2018 sur des projets stratégiques de plus long terme, avec notamment la signature d’un accord de partenariat avec MTU Aerospace visant à réaliser un démonstrateur de moteur pour le futur avion de combat du SCAF, avec Boeing sur les groupes auxiliaires de puissance (APU) ou encore avec Bell Helicopter pour réaliser le système de propulsion hybride électrique de son futur taxi volant Nexus.
 
 <!-- p. 50 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + thalesgroup.com/fr
 
@@ -1895,7 +1879,6 @@ premiers groupes de l’aéronautique et de la défense au niveau mondial
 La finalisation de l’acquisition de Gemalto en mars 2019, soutenue par l’État compte tenu de son intérêt stratégique et patrimonial et des fortes complémentarités entre les deux groupes, marque le début d’une nouvelle transformation du groupe. L’ensemble combiné, atteignant 80 000 personnes (réparties dans 68 pays), formera un leader mondial de l’identité et de la sécurité digitales réalisant 49% de son chiffre d’affaires (19Md€) hors d’Europe, détenant plus de 20 000 brevets et réalisant plus de 1Md€ de R&D autofinancée.
 
 <!-- p. 51 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + naval-group.com
 
@@ -1938,7 +1921,6 @@ L’année écoulée a également été marquée par l’entrée minoritaire de 
 Enfin, le projet Poséidon de rapprochement stratégique avec Fincantieri dans le domaine des navires militaires de surface, annoncé lors du sommet franco-italien de Lyon le 27 septembre 2017, s’est matérialisé par la finalisation d’un plan industriel détaillé permettant de dégager des synergies sur des activités de R&D, d’achats, de commercialisation ainsi que sur la réalisation de programmes communs. Ces activités de coopération industrielle se concrétiseront par la création d’une joint venture 50/50 dédiée aux aspects opérationnels au second semestre 2019.
 
 <!-- p. 52 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + technicatome.com
 
@@ -1981,7 +1963,6 @@ Ce maintien des compétences passe par un suivi fin et à très long terme des c
 Le départ en opérations en mars 2019 du porte-avions Charles-de-Gaulle à l’issue de 18 mois d’arrêt technique majeur, ou encore la mise à l’eau du Suffren (premier exemplaire des sous-marins nucléaires d’attaque de nouvelle génération) en juillet 2019, sont autant de réussites auxquelles a contribué au premier rang Technicatome.
 
 <!-- p. 53 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + chantiers-atlantique.com/fr
 
@@ -2024,7 +2005,6 @@ Ce contexte favorable permet de garantir un carnet de commandes jusqu’en 2029,
 Après la livraison du navire EDGE pour Royal Caribbean International à l’automne 2018, la société a livré en février 2019, le 2e navire de la série Vista, Bellissima, série qui comprend 5 commandes pour le groupe MSC, client historique des Chantiers. Ce dernier a également commandé de nouveaux navires propulsés au gaz naturel liquéfié, une première pour les Chantiers.
 
 <!-- p. 54 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + snpe.com
 
@@ -2063,7 +2043,6 @@ La société a poursuivi ses efforts visant à lui assurer une profitabilité du
 Alors que le marché est actuellement très porteur, la société poursuit sa transformation et mène notamment un ambitieux investissement sur son site de Sorgues (projet « Phénix »), permettant d’assurer à l’État un approvisionnement pérenne et compétitif pour un type d’explosif particulièrement important pour la souveraineté nationale.
 
 <!-- p. 55 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + knds.com
 
@@ -2096,7 +2075,6 @@ avec un chiffre d’affaires de 2,3Md€ et des prises de commandes de 3,5Md€
 La lettre d’intention signée par les gouvernements français et allemands en juin 2018 à l’occasion du séminaire gouvernemental franco-allemand constitue un jalon majeur pour le programme de char du futur (Main Ground Combat System – MGCS) et pose les fondations de ce programme structurant pour l’avenir et l’intégration de KNDS.
 
 <!-- p. 56 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + group.renault.com
 
@@ -2137,7 +2115,6 @@ En mai 2019, Renault a reçu une offre de fusion de la part de Fiat Chrysler Aut
 Suite à l’arrestation de l’ancien PDG de Renault, la gouvernance de l’Alliance a été revue avec la création d’un conseil de l’Alliance composé des directeurs généraux de Renault, de Nissan et de Mitsubishi, et présidé par le président de Renault. Ce conseil a engagé l’approfondissement des projets industriels communs aux trois constructeurs pour renforcer la puissance de l’Alliance dans cette période de grandes mutations du secteur automobile.
 
 <!-- p. 57 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + monnaiedeparis.fr
 
@@ -2178,7 +2155,6 @@ Ce rendement résulte de l’implication de l’ensemble des personnels de l’e
 ###### Le début de l’année 2019 a vu le lancement de la collection « Pièce d’Histoire », en partenariat avec la Fondation du Patrimoine et la participation de Stéphane Bern, ainsi que la réalisation sous très faible préavis d’une médaille « Notre Dame de Paris » au profit de la reconstruction de la cathédrale.
 
 <!-- p. 58 -->
-<!-- entete-page: PANORAMA -->
 
 ###### SECTORIEL
 
@@ -2205,7 +2181,6 @@ En 2018 Dexia a poursuivi la rationalisation de son bilan et continué à simpli
 Orange a connu une année très solide et a confirmé son rôle majeur en France pour le développement des réseaux, qu’il s’agisse de la 4G pour les réseaux mobiles ou de la fibre pour les réseaux fixes. La conversion totale de son réseau en 4G devrait être atteinte en fin d’année 2019 et le taux de couverture de la population française s’établissait d’ores et déjà à 98,6% au 31 décembre 2018. L’entreprise a en outre renforcé son rôle en matière de contenus et de services aux entreprises.
 
 <!-- p. 60 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + bpifrance.fr
 
@@ -2262,7 +2237,6 @@ Bpifrance a enfin continué à développer l’activité de gestion des garantie
 Sur le plan financier, la comparaison des comptes 2018 de Bpifrance avec les années antérieures est rendu malaisée en raison du passage à la norme IFRS 9, qui modifie le bilan du groupe, et surtout le compte de résultat de Bpifrance Participations. Le bilan consolidé au 31 décembre 2018 s’élève à 76,7Md€ (72,4Md€ en 2017) ; le résultat net part du groupe s’établit à 1,02Md€ (1,36Md€ en 2017).
 
 <!-- p. 62 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + groupelaposte.com/fr
 
@@ -2319,7 +2293,6 @@ réseau commercial de proximité est le plus étendu pour une entreprise sur le 
 Le Gouvernement a proposé au Parlement de constituer un grand pôle financier public au service des territoires et d’unir les forces de la CDC et de La Poste dans leurs missions de service public et dans leurs interventions de développement économique territorial. L’article 151 de la loi PACTE permet désormais à la CDC de prendre le contrôle majoritaire du capital de La Poste, via l’apport des titres CNP qu’elle détient actuellement. Cette opération, qui devrait s’achever au 1er semestre 2020, permettra le rapprochement de CNP Assurances et de La Banque Postale, qui deviendra l’actionnaire majoritaire de CNP Assurances, permettant de renforcer les synergies de bancassurance entre les deux établissements financiers au service de leurs clients et la solidité économique et financière du groupe La Poste dans son ensemble et de renforcer la coopération de la CDC et de La Poste dans leurs actions au service de l’aménagement du territoire.
 
 <!-- p. 64 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + orange.com/fr/accueil
 
@@ -2364,7 +2337,6 @@ L’année 2018 a permis en outre à Orange de consolider sa position dans le do
 Orange Business Service a renforcé son positionnement de partenaire des entreprises dans leur transformation digitale, en acquérant les entreprises Enovacom, spécialiste de la santé électronique (e-santé), en février 2018, Business & Decision, spécialiste des données et du numérique, en juin 2018, et Basefarm Holding, spécialiste du cloud computing, en août 2018.
 
 <!-- p. 65 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + groupefdj.com/fr
 
@@ -2401,7 +2373,6 @@ Grâce à la mise en place d’un accord signé début 2018 avec la Confédérat
 ###### Le Groupe a poursuivi ses importants investissements dans les points de vente, notamment en système d’in-formation et en aménage-ments.
 
 <!-- p. 66 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + cnp.fr/le-groupe-cnp-assurances
 
@@ -2454,7 +2425,6 @@ Une progression significative en France (+5,2%).
 D’autre part l’État, la Caisse des Dépôts et La Poste ont annoncé leur intention de rapprocher CNP Assurances de la Banque Postale pour constituer un bancassureur public. Au premier semestre 2019, le vote et la promulgation de la loi PACTE puis l’octroi d’une dérogation par l’AMF ont permis la formalisation des accords entre les parties sur ce projet qui sera mis en œuvre début 2020. CNP sera alors intégrée au groupe La Poste, dont l’actionnaire majoritaire sera la Caisse des Dépôts et dont l’État restera un actionnaire important. Cela permettra de nombreuses synergies entre LBP et CNP, dans le respect du modèle multipartenarial de CNP, qui pourra continuer à développer ses liens avec d’autres réseaux que celui de la Banque Postale.
 
 <!-- p. 67 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + dexia.com/FR/le_groupe
 
@@ -2493,7 +2463,6 @@ Dexia, en 2018, a poursuivi la mise en œuvre de son plan de résolution ordonn�
 Afin de maîtriser les risques opérationnels, Dexia a poursuivi la mise en œuvre de plusieurs projets d’externalisation des services informatiques et des back-offices en procédant en 2018 au transfert des équipes en charge des back-offices.
 
 <!-- p. 68 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + sfil.fr
 
@@ -2528,7 +2497,6 @@ En outre, en 2018, SFIL a poursuivi la montée en puissance de son activité de 
 Enfin, en novembre 2018, l’État et la CDC ont annoncé avoir engagé des discussions en vue de transférer le contrôle de SFIL à la CDC. L’actionnariat de SFIL restera entièrement public. Les actionnaires de SFIL veilleront à ce que sa solidité financière soit préservée, sa base économique soit protégée et continueront à fournir à celle‑ci le soutien qui lui est nécessaire, conformément à la réglementation applicable. Cette opération, dont la réalisation est attendue pour début 2020, s’inscrit dans le contexte de la création d’un grand pôle financier public au service des territoires autour de la CDC, qui deviendra l’actionnaire majoritaire de La Poste (maison-mère de LBP) comme l’autorise l’article 151 de la loi « PACTE » n°2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. Les intérêts seront alignés et les dispositifs publics de financement des collectivités locales seront rationnalisés, conformément à une recommandation de la Cour des comptes.
 
 <!-- p. 69 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + francetelevisions.fr/groupe
 
@@ -2563,7 +2531,6 @@ De façon plus globale, et dans la ligne des orientations annoncées par le gouv
 Au plan financier, le groupe France Télévisions a rempli ses objectifs en 2018, en dégageant un résultat d’exploitation de +0,4M€ et un résultat net de +3,5M€, confirmant ainsi l’équilibre financier retrouvé depuis 2015.
 
 <!-- p. 70 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + radiofrance.fr
 
@@ -2596,7 +2563,6 @@ Le chantier de réhabilitation de la Maison de la Radio s’est poursuivi.
 ###### Au plan financier, l’objec-tif d’un retour progressif à l’équilibre d’ici 2018 a été tenu, avec un résultat net de 7,3M€, en excédent pour la première fois depuis 2015.
 
 <!-- p. 71 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + pro.arte.tv
 
@@ -2631,7 +2597,6 @@ ARTE a également renforcé ses collaborations à la fois avec les autres entrep
 ###### ARTE a maintenu un budget à l’équilibre, la totalité de la hausse des ressources ayant été affectée aux investissements directs dans les programmes qui ont été portés en priorité vers la création.
 
 <!-- p. 72 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + francemediasmonde.com/fr/
 
@@ -2662,7 +2627,6 @@ Les audiences de France Médias Monde sont en augmentation, avec 176 millions de
 ###### Sur le plan financier, France Médias Monde clôture l’exercice 2018 à l’équilibre.
 
 <!-- p. 73 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + rungisinternational.com/nous-connaitre/la-semmaris-entreprise-gestionnaire-du-marche
 
@@ -2691,7 +2655,6 @@ La Semmaris a poursuivi la transformation du Marché de Rungis avec la mise en �
 ###### L’année 2018 a été marquée par une évolution de l’actionnariat de la Semmaris avec l’entrée à son capital du Crédit Agricole Assurances.
 
 <!-- p. 74 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + ingroupe.com/fr/accueil.html
 
@@ -2728,7 +2691,6 @@ Le développement de l’électronique et de la biométrie dans les documents fa
 Dans ce contexte de très forte croissance du marché mondial, IN Groupe, avec le soutien de l’État actionnaire, poursuit un plan de développement ambitieux, visant 330M€ de chiffre d’affaires d’ici 2021. Pour cela, le groupe s’appuie sur une stratégie fortement orientée vers l’export (30,3% du chiffre d’affaires en 2018), vers des partenariats industriels et commerciaux (consortium avec Gemalto au Pérou) mais aussi vers des projets de croissance externe : rachat en 2014 de SPS (société développant des composants électroniques innovants pour cartes à puces et titres identitaires) et en 2017 des activités d’identité biométrique du groupe Thales. La récente refonte de son site industriel de Douai permet de donner au groupe les moyens de la croissance tout en améliorant sa compétitivité et le service rendu aux clients. La nouvelle marque commerciale IN Groupe, introduite en 2018, traduit l’ambition internationale et l’orientation technologique retenues par le groupe qui, tout en continuant de s’appuyer sur ses racines régalienne, poursuit le développement de produits et solutions technologiques de pointe à forte valeur ajoutée.
 
 <!-- p. 76 -->
-<!-- entete-page: PANORAMA -->
 
 ###### SECTORIEL
 
@@ -2751,7 +2713,6 @@ Le secteur du transport urbain, qui dégage des marges faibles en raison notamme
 Le trafic des grands ports maritimes en France métropolitaine a progressé de 2,7% en 2018 par rapport à 2017, en raison notamment des hausses des trafics de vrac solides (+8,5%). Le trafic de conteneurs continue de progresser à Marseille et à Dunkerque. Les situations sont toutefois contrastées entre les ports, du fait de la diversité de leurs modèles économiques, ce qui justifie un suivi étroit, au sein des instances de gouvernance, de leurs trajectoires financières. Dans le cadre du CIMER 2018, le Premier ministre a décidé la fusion des trois ports de l’axe Seine (Paris, Rouen et Le Havre) à l’horizon 2021. HAROPA, qui sera ainsi le premier port français, mettra en cohérence la stratégie des trois ports actuels, afin de renforcer leur compétitivité vis-à-vis des ports du Nord de l’Europe. Le Premier ministre a également annoncé le renforcement de la coopération sur les différents axes maritimes du pays (axe Nord et axe Méditerranée-Rhône-Saône), et a lancé une nouvelle stratégie nationale portuaire pour s’assurer de la coordination des différents systèmes portuaires.
 
 <!-- p. 78 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + airfranceklm.com
 
@@ -2794,7 +2755,6 @@ Un plan stratégique est en préparation courant 2019 pour une présentation au 
 L’État (14,3% du capital), est actionnaire historique d’Air France-KLM et dispose de 22,7% des droits de vote. L’État néerlandais détient depuis février 2019, 14% du capital et 12% des droits de vote. Suite à cette montée au capital, les ministres des finances des deux pays ont convenu de mettre en place un groupe de travail relatif à l’actionnariat des deux États.
 
 <!-- p. 79 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + parisaeroport.fr/homepage-groupe
 
@@ -2835,7 +2795,6 @@ ADP poursuit par ailleurs le déploiement de sa stratégie internationale : un d
 Enfin, la loi PACTE autorisant la privatisation et modifiant le régime juridique d’ADP (limitation dans le temps du droit d’ex-ploitation, assortie d’un transfert des actifs à l’État à l’issue d’une période de 70 ans à compter de la privatisation) a été promulguée en mai 2019, après confirmation par le Conseil constitutionnel de sa conformité à la Constitution. En parallèle une procédure de référendum d’initiative partagée, prévoyant la qualification d’ADP en service public national, est en cours.
 
 <!-- p. 80 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + sncf.com/fr
 
@@ -2872,7 +2831,6 @@ Cette réforme globale est assortie d’une nouvelle trajectoire économique pou
 L’État actionnaire soutient la stratégie du groupe SNCF : développement de l’usage du transport ferroviaire, performance sur les aspects fondamentaux (sécurité, qualité de service et information voyageur), augmentation de la satisfaction des clients et des collaborateurs, rigueur économique et engagement pour la transition écologique et solidaire.
 
 <!-- p. 81 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + sncf-reseau.fr
 
@@ -2909,7 +2867,6 @@ Les investissements ont augmenté de 5% par rapport à 2017, avec notamment 835 
 Les indicateurs financiers du groupe se sont dégradés en 2018, en raison de la grève qui a accompagné la réforme ferroviaire ainsi que de la dépréciation pour perte de valeur. Cette dernière résulte des nouvelles trajectoires de péages décidées dans le cadre de la réforme ferroviaire. Le chiffre d’affaires s’est établi à 6,3Md€, en diminution de 2,5% par rapport à 2017. Dans le même temps, le résultat opérationnel s’est établi à -2,8Md€, pour une marge opérationnelle de 1,6Md€. Cette différence s’explique par la dépréciation pour perte de valeur à hauteur de -3,4Md€. La dette financière nette augmente pour atteindre 49,6Md€. Le résultat net passe de –201M€ en 2017 à -4,8Md€ en 2018.
 
 <!-- p. 82 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + sncf.com/fr
 
@@ -2952,7 +2909,6 @@ La reprise d’une perte de valeur antérieurement constatée des rames TGV pour
 L’accélération de la stratégie pour fournir une offre porte- à-porte aux voyageurs. Dans ce cadre, SNCF a concrétisé un partenariat commercial et stratégique avec BlaBlaCar qui acquiert l’activité Ouibus afin de lui donner un nouvel élan. SNCF a également transformé son application SNCF avec l’Assistant SNCF, doté de nouvelles fonctionnalités telles que l’achat et la validation de tickets de bus, de trajets de taxis ou VTC, afin de faciliter les mobilités.
 
 <!-- p. 83 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + www.ratp.fr
 
@@ -2991,7 +2947,6 @@ L’ouverture des marchés historiques de la RATP à la concurrence, prévue à 
 Afin de préparer au mieux cette ouverture progressive à la concurrence, la RATP a poursuivi ses gains de compétitivité, en particulier sur le réseau du bus, premier réseau à s’ouvrir à la concurrence et a ouvert plusieurs chantiers importants de transformation (fonctions support, contrôle interne, etc.) Le développement des activités du groupe RATP en dehors de son périmètre historique continue à constituer un aiguillon de transformation précieux et contribue à promouvoir une culture concurrentielle au sein du groupe.
 
 <!-- p. 84 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + haropaports.com
 
@@ -3032,7 +2987,6 @@ Le port a mené d’importants projets d’investissement, et a notamment lancé
 Le grand port maritime du Havre est membre du groupement d’intérêt économique (GIE) HAROPA (Le Havre, Rouen et Paris). L’année 2018 marque un tournant pour l’axe Seine. Le Premier ministre a en effet annoncé, lors du comité interministériel de la mer du 15 novembre 2018, la fusion des trois ports de l’axe Seine pour le 1er janvier 2021. Cette intégration viendra parachever l’alliance des ports de l’axe Seine mise en place dans le cadre du GIE HAROPA.
 
 <!-- p. 85 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + gpmm.fr
 
@@ -3071,7 +3025,6 @@ Dans le cadre de ce projet stratégique, le GPMM s’attache à promouvoir les p
 Le Premier ministre a annoncé, lors du comité interministériel de la mer du 15 novembre 2018, la création d’un groupement d’intérêt économique (GIE) regroupant l’ensemble des ports de la façade méditerranéenne, dont le GPMM. L’association avec le port de Lyon sera étudiée avec la mise en œuvre de ce GIE. Un plan de performance logistique de l’axe Méditerranée-Rhône-Saône sera présenté d’ici la fin de l’année 2019, avec notamment un schéma portuaire fluvial.
 
 <!-- p. 86 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + dunkerque-port.fr
 
@@ -3110,7 +3063,6 @@ Le port a achevé en 2018 la mise en œuvre de son projet stratégique, avec 65M
 ###### Dans le cadre du comité interministériel de la mer, le Premier ministre a annoncé un renforcement des systèmes portuaires de la mer du Nord et de la Manche.
 
 <!-- p. 87 -->
-<!-- entete-page: FICHE D’IDENTITÉ -->
 
 En savoir + atmb.com + sftrf.fr
 

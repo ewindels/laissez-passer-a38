@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -88,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aide publique au développement
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -137,7 +134,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Aide publique au développement Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -159,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -184,7 +179,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Aide publique au développement Mission 11 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -196,7 +190,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -211,7 +204,6 @@ Au PLF 2016 les crédits complets de la mission « Aide publique au développeme
 En effet, après ventilation, les crédits de soutien, en provenance des programmes 218 et 309 de la Mission « Gestion des finances publiques et des ressources humaines », représentent une part marginale (0,15 % des crédits, comme au PLF 2015) du montant total des crédits du programme 110 « Aide économique et financière au développement ». Les crédits de masse salariale en provenance du programme 305 « Stratégie économique et fiscale » de la Mission « Economie » représentent 44 % des déversements externes du programme, mais seulement 0,32 % des crédits du programme 110 après ventilation.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 ANALYSE DES COÛTS Aide publique au développement Mission 13 -->
 
 ### Programme 209 « Solidarité à l’égard des pays en voie de développement »
 
@@ -249,7 +241,6 @@ La progression de 6,6 % entre crédits complets et crédits directs s’explique
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -274,7 +265,6 @@ Pour rappel, au PLF 2015: les clés de déversements des ETPT au sein du program
 De plus, les activités transversales et politiques exercées par les postes consulaires ont été supprimées car elles étaient non significatives. En revanche, pour les services de coopération et d’action culturelle, le système de déversements croisés a été maintenu. Ainsi, des déversements sont effectués du programme 209 « Solidarité à l’égard des pays en développement » vers l’action 7 « Réseau diplomatique » du programme 105.
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 110 -->
 
 # Aide économique et financière au développement
 
@@ -292,7 +282,6 @@ De plus, les activités transversales et politiques exercées par les postes con
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -305,7 +294,6 @@ Le programme 110 « Aide économique et financière au développement » du mini
 - d’autre part, dans un cadre bilatéral, en compensant l’AFD des annulations de dettes décidées en Club de Paris ou au titre des accords de Dakar I et II.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement PROJET ANNUEL DE PERFORMANCES Programme n° 110 17 -->
 
 La France s’assure ainsi d’une réelle complémentarité entre son action bilatérale et son action multilatérale, dans son rôle d’actionnaire, de financeur et de partenaire dans la mise en œuvre de projets conjoints. Il s’agit à la fois d’agir sur la définition des priorités et des stratégies au sein des institutions multilatérales, d’accroître la visibilité et la portée de notre aide bilatérale et de toucher des secteurs ou des pays difficilement accessibles pour un bailleur intervenant seul. En tant que gouverneur des Banques multilatérales de développement (BMD), le ministre des Finances et des Comptes publics est particulièrement impliqué dans la mise en œuvre de cette complémentarité.
 
@@ -320,7 +308,6 @@ La France s’assure ainsi d’une réelle complémentarité entre son action bi
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -374,7 +361,6 @@ En 2013 et 2014, la répartition géographique des interventions de chaque insti
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 19 -->
 
 <!-- tableau id=p019-t119 pages=19 -->
 |  | Afrique Pays les moins subsaharienne avancés (PMA) |
@@ -412,7 +398,6 @@ Deux indicateurs ont été retenus pour cet objectif :
 - le second analyse la capacité de l'AFD et de la Banque mondiale à mener des projets de qualité. Les sous-indicateurs mesurent le pourcentage de projets jugés satisfaisants ex post. S’agissant de l’AFD, le sous-indicateur est commun avec le programme 209.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'Etat
 
@@ -454,7 +439,6 @@ Les résultats présentés sont provisoires car seule une fraction des projets a
 Le 1 er   sous-indicateur est avant tout un indicateur de suivi. Il s’agit de la part (en nombre) de concours de l’AFD ayant fait l’objet d’un rapport d’achèvement de projet bénéficiant d’une notation qualité au moins satisfaisante. Afin de disposer d’un échantillon suffisamment représentatif de projets, l’indicateur est calculé sur une base glissante de trois ans. Ainsi, la valeur 2014 est par exemple basée sur les projets qui ont fait l’objet d’un rapport d’achèvement de projet en 2011, 2012, 2013 et 2014 (c'est-à-dire des projets qui ont été achevés entre le 01/10/2010 et le 30/09/2013). La cible de 85 % de projets jugés satisfaisants du point de vue de l’atteinte de leurs objectifs de développement doit être interprétée comme un minimum à atteindre. Au-delà de ce seuil, il est difficile d’anticiper une amélioration de la réalisation des projets dans la mesure où l’AFD intervient sur des problématiques et des géographies complexes, et des thématiques parfois innovantes qui nécessitent aussi un temps d’apprentissage.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 21 -->
 
 L’AFD a mis en place, fin 2014, un plan d’actions pour augmenter le taux de notation des projets achevés qui aujourd’hui atteint environ 50 %, en incluant les projets pour lesquels les rapports d’achèvement sont en cours de validation.
 
@@ -469,7 +453,6 @@ Les objectifs de 80 % pour le sous-indicateur 2.2.2 sont à la fois réalistes e
 Dans le cadre général des finalités françaises de l’aide publique au développement, il est cohérent d’aider les maîtres d’ouvrage des pays destinataires à faire aboutir leurs projets d’investissement grâce à des études en amont plus complètes et plus conformes aux standards internationaux, tout en recherchant une forte implication des technologies et du savoir-faire français.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -498,7 +481,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 23 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -525,7 +507,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -543,7 +524,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 25 -->
 
 ### DÉPENSES FISCALES1
 
@@ -566,7 +546,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -582,7 +561,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 27 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -614,7 +592,6 @@ Totaux 987 978 969 793 772 498 425 829 372 3 889 689 030
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Compte-tenu de nombreux engagements pluriannuels (s’agissant des fonds multilatéraux par exemple ou encore des bonifications pour les prêts aux États étrangers de l’Agence française de développement (AFD), le montant annuel des Crédits de paiement (CP) n’est jamais strictement égal au montant annuel des Autorisations d’engagement (AE) sur le programme 110 « Aide économique et financière au développement ». Les paiements peuvent effectivement s’étaler sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
@@ -659,7 +636,6 @@ Compte-tenu de nombreux engagements pluriannuels (s’agissant des fonds multila
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -685,7 +661,6 @@ La France est actionnaire des entités du groupe de la Banque mondiale (BM), du 
 Ces différentes participations et contributions permettent d'aider efficacement les pays en développement et de démultiplier l'impact des contributions françaises au-delà de ce que le seul effort bilatéral ne lui permettrait en renforçant l’effet de levier. Elles sont complétées par les contributions liées à la recapitalisation des Banques régionales de développement (BRD), imputées sur le programme 731 « Opérations en capital intéressant les participations financières de l’État ». A noter qu’en 2015, la France a décidé de devenir membre fondateur de la Banque asiatique d’investissement dans les infrastructures (« Asian Investment Infrastructure Bank » ou AIIB en anglais) en signant le 29 juin 2015 les statuts de cette banque dont la constitution résulte d’une initiative de la Chine. Cette décision doit être ratifiée par le Parlement. La prise de participation au capital de cette banque sera également imputée sur le programme 731.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Enfin, la France accorde des prêts aux institutions internationales de développement à des taux concessionnels, par exemple au FMI (pour le fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRCP) ou encore à la Banque mondiale dans le domaine de la lutte contre le changement climatique 1 (Clean Technologies Funds).
 
@@ -724,7 +699,6 @@ Créé à Beyrouth (Liban) en 2004, le METAC dessert dix pays du Moyen-Orient (A
 1 A compter du 1er janvier 2016 et dans un souci de clarification, il a été décidé de créer une sous-action « Bonifications des prêts à des institutions et fonds internationaux » au sein de l’action 1 du programme 110 regroupant notamment les bonifications des fonds Climat CTF et Fonds vert pour le climat (anciennement dans l’action 2).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 Africa Regional Technical Assistance Center ( AFRITAC) : 1,20 M€ de CP
 
@@ -749,7 +723,6 @@ La France est le 4e bailleur de fonds du Fonds multilatéral pour le protocole d
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVE
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Participation au « Facility for Investment Climate Advisory Services » (FIAS), programme d’appui à l’amélioration du secteur privé en Afrique : 2 M€ d’AE et 1 M€ de CP
 
@@ -772,7 +745,6 @@ FMI – Fonds fiduciaire pour la réduction de la pauvreté et pour la croissanc
 Le Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC) est le guichet de prêt concessionnel du Fonds monétaire international (FMI). Chacun des prêts octroyés, sous la forme d’une Facilité élargie de crédit (FEC), d’une Facilité de crédit de confirmation (FCC) ou d’une Facilité de crédit rapide (FCR), s’inscrit dans le cadre d’une stratégie globale de réduction de pauvreté. Le soutien de la France à ces facilités a pris jusqu’ici la forme de prêts concessionnels mis en œuvre par l’Agence française de développement (AFD) et la Banque de France. Le soutien de la France via l’AFD a fait l’objet de cinq accords internationaux successifs en 1988, 1995, 1999, 2001 et 2009 ; le dernier portant sur l’octroi par l’AFD d’un prêt concessionnel de 670 M DTS. De plus, par un accord de 2010, la Banque de France a consenti à un prêt concessionnel à hauteur de 1,3 Md DTS. Au total, avec 10,5 % des ressources totales en équivalent-don, la France est le troisième contributeur au financement du FRPC, derrière le Japon et le Royaume-Uni. S’agissant d’une opération menée par l’AFD pour le compte de l’État, en application de l’article R.513-29 du code monétaire et financier, l’État verse à l’AFD des bonifications, objet des crédits demandés, pour couvrir le coût de l’opération. Ce coût correspond à la différence entre le coût de la ressource levée par l’AFD sur les marchés financiers et le coût de la ressource prêtée au FMI en Droits de tirages spéciaux (DTS). L’estimation du montant de bonifications à verser à l’AFD dépend de l’évolution des taux d’intérêt et de change des différentes devises composant le DTS (euro, livre sterling, dollar, yen). Le coût prévu pour l’État en 2016 du financement des facilités de prêt concessionnel du FMI est de 15 M€ (AE=CP). Par ailleurs, le prêt de la Banque de France ne fait pas l’objet de bonifications.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 ENVIRONNEMENT - CLIMAT
 
@@ -789,7 +761,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 50,2 % de l’aide économique et financière du programme 110 est mise en œuvre par le biais de l’Association Internationale de développement (AID), du Fonds africain de développement (FAD) et du Fonds asiatique de développement (FAsD)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 1 - Participation au groupe de la Banque mondiale (CP : 345,90 M€)
 
@@ -806,7 +777,6 @@ Le groupe de la Banque mondiale réunit plusieurs entités qui mobilisent chacun
 La Banque mondiale comprend 188 pays membres et l’AID 172 ; il faut obligatoirement être membre de la BIRD (et donc du FMI) pour être membre de l’AID. Les actionnaires de la BIRD sont représentés par un Conseil des gouverneurs qui est l'organe de décision suprême de la Banque mondiale. Les gouverneurs, en général les ministres des finances ou du développement des pays membres, se réunissent deux fois par an. Les gouverneurs délèguent certains aspects de leur mandat à vingt-cinq administrateurs qui sont en poste au siège de la Banque et se réunissent plusieurs fois par semaine. Les six principaux actionnaires (Allemagne, Chine, États-Unis, France, Japon, Royaume-Uni) nomment chacun un administrateur. Les autres pays membres sont regroupés selon des modalités variables en « circonscriptions » et représentés par dix-neuf administrateurs. Le principe d’une troisième chaise pour l’Afrique subsaharienne au Conseil d'administration, accepté en 2008, est mis en œuvre depuis le 1er novembre 2010, ce qui a conduit à un élargissement du Conseil de 24 à 25 sièges. Le second volet de la réforme de la gouvernance de la Banque mondiale (dite « Voice II »), centré autour des grands pays émergents, a été acté aux comités de printemps 2010 dans la lignée du sommet du G20 de Pittsburgh, qui en avait précisé les principes. Il conduit à un nouveau transfert de 3,1 % des droits de vote au profit des pays en développement et en transition, qui porte leur voix à 47,2 %. A l’issue du rééquilibrage, la Chine deviendra le troisième actionnaire derrière les États-Unis et le Japon, passant devant l’Allemagne, la France et le Royaume-Uni. La France et le Royaume-Uni maintiennent leur parité à la BIRD, au cinquième rang ex-æquo avec 3,75 % des droits de vote et conservent tous deux une chaise désignée. Le Conseil exerce une surveillance et une responsabilité fiduciaire pour le compte des actionnaires notamment par l’intermédiaire du Comité d’audit. Ce Comité a pour mission d’aider le Conseil à remplir sa fonction de surveillance et à prendre ses décisions concernant la situation financière du groupe Banque mondiale, ses processus d’évaluation et de gestion des risques, l’efficacité de sa gouvernance et de ses contrôles internes, ainsi que ses politiques et procédures comptables. L’AID étant une entité autonome de la BIRD sur le plan juridique et financier (elle repose sur un accord propre, a la personnalité juridique et possède un capital propre composé des souscriptions versées par les membres au moment de leur adhésion), elle dispose de son propre Conseil d’administration, même si, de fait, les administrateurs de la BIRD sont également administrateurs de l’AID. Le Conseil est donc organisé de la même façon qu’à la BIRD. Après la dix-septième reconstitution, la France dispose actuellement de 3,57 % des droits de vote à l’AID, derrière les États-Unis, le Japon, l’Allemagne et le Royaume-Uni.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 ### Objectifs et missions
 
@@ -829,7 +799,6 @@ Le Fonds africain de développement (FAD) constitue le guichet concessionnel de 
 ### Objectifs et mission
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La BAfD a pour objectif de promouvoir la croissance économique durable en Afrique en vue de réduire la pauvreté. Elle accorde à ses clients, secteurs public et privé, des prêts non concessionnels, sur des durées allant jusqu’à 20 ans, incluant des différés d’amortissement allant jusqu’à 5 ans. Comme les autres Banques multilatérales de développement (BMD), elle bénéficie d’une notation « AAA », ce qui lui permet de se financer sur les marchés à des conditions très compétitives et d’en faire bénéficier ses pays-clients. Le FAD accorde des prêts à ses pays-membres africains (hors pays dits « à revenus intermédiaires ») à des taux très concessionnels (0,75 %) sur une période allant jusqu’à 50 ans, y compris un différé d’amortissement de 10 ans. Les prêts aux pays qui sont également éligibles au guichet BAfD (« financements mixtes ») encourent un taux d’intérêt de 1 % et portent sur une maturité de 30 ans avec une période de grâce allant jusqu’à 8 ans. Destinées à financer des projets de développement économique et de développement humain, les ressources du FAD sont allouées selon les critères de solvabilité, de Revenu national brut (RNB) par habitant et de performance des pays. De la même manière qu’à l’AID, ses ressources peuvent être allouées sous forme de prêts ou de dons, en fonction de la soutenabilité de la dette.
 
@@ -842,7 +811,6 @@ Fonds asiatique de développement (FAsD) : 46 M€ d’AE et 23,13 M€ de CP
 Le Fonds asiatique de développement (FAsD) constitue le guichet concessionnel de la Banque asiatique de développement (BAsD). Créée en 1966, la BAsD est une institution financière multilatérale pour le développement dont l’objectif est de soutenir le développement économique et social des pays d'Asie et du Pacifique en fournissant des prêts et de l'assistance technique. Le capital de la BAsD est détenu par 66 États membres, dont 47 de la zone Asie-Pacifique et 19 pays extérieurs. La BAsD accorde des dons et des prêts concessionnels à certains pays pauvres d'Asie via le Fonds asiatique de développement (FAsD). 60 % de ses opérations sont consacrés au financement des infrastructures, qui constitue une priorité pour la France. En 2014-2015, la BAsD a initié un travail approfondi avec ses actionnaires qui a débouché sur une réforme financière d’envergure, consistant à réintégrer une partie du bilan du FAsD (les prêts concessionnels) au sein du bilan de la BAsD. Cette « fusion » partielle, qui devrait entrer en vigueur au 1er janvier 2017, devrait permettre d’augmenter les capacités financières de la Banque tout en réduisant la pression sur les contributeurs au FAsD pour les prochaines reconstitutions. Elle a été rendue possible par les perspectives de « graduation » importantes dans la zone d’opération de l’institution : il est en effet projeté que dans les années à venir, le nombre de pays asiatiques très pauvres, et donc éligibles à des ressources très concessionnelles, se réduira rapidement. Les négociations pour la dixième reconstitution du FAsD (dit « ADF-XI ») ont été menées en 2011 et 2012 pour couvrir la période 2013-2016. Cette reconstitution avait été l’occasion pour la France de faire valoir ses priorités : priorité sur les infrastructures, nombre croissant de projets contre le changement climatique, 10 % des ressources du FAsD alloués à l’intégration régionale, prolongement du statut de post-conflit de l’Afghanistan, réflexions sur l’avenir du FAsD au regard des évolutions de la région ou encore réforme du cadre de mesure des résultats et des règles de passation des marchés. Les AE (92,57 M€) au titre de cette reconstitution, qui ont permis à la France de contribuer à hauteur de 2,8 % de la reconstitution, ont été engagées en 2012 pour une période de quatre ans. Le montant de CP demandé en 2016 sur cette ligne, soit 23,13 M€, correspond à la quatrième annuité au titre du « ADF-XI ». Les négociations pour la onzième reconstitution du FAsD se dérouleront entre fin 2015 et début 2016 et couvriront la période 2017-2020. Les AE demandées à cet effet s’élèvent à 46 M€. En effet, dans le cadre de la réforme évoquée ci-dessus, il est jugé que les ressources du FAsD, qui ne financera plus que des dons, pourront être réduites tout en répondant aux besoins des pays concernés de la région.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 ### 3 - Contribution aux fonds sectoriels (CP : 11,70 M€)
 
@@ -872,7 +840,6 @@ A cette fin, de manière bilatérale et selon des termes très préférentiels, 
 3 Avertissement : La présente réponse a été préparée sur la base des informations disponibles au 1 er août 2015 et des documents signés ou en vigueur avant cette date. Elle ne tient pas compte de l’annonce faite le 25 août 2015 par le Président de la République de rapprocher l’Agence française de développement du groupe Caisse des dépôts et consignations.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Tout d'abord, l'aide budgétaire globale accordée par la France permet aux États de faire face à des déséquilibres de leurs finances publiques et d'engager des réformes structurelles pour la réduction de la pauvreté dans le cadre de programmes validés par la communauté internationale.
 
@@ -903,7 +870,6 @@ Enfin, l’Agence française d’expertise technique internationale (AFETI), qui
 4 Services à l’étranger de la Direction générale du Trésor
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -922,7 +888,6 @@ Cette dotation finance les évaluations rétrospectives des actions bilatérales
 [^5]: 5 Au titre de la convention-cadre État/AFD de 2007, l’AFD ne peut engager d’opérations concernant une aide budgétaire globale tant que les crédits n’ont pas été mis à sa disposition par l’État. Il arrive donc qu’il y ait un décalage entre l’année de versement des crédits de paiement par l’État et celle du décaissement des aides correspondantes par l’AFD. En outre, l’assiette de calcul de la rémunération de l’AFD une année donnée ne correspond pas nécessairement aux AE et CP consommés cette même année.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 2 - Gestion des opérations de prêts (3,67 M€ en AE=CP)
 
@@ -951,7 +916,6 @@ Bonifications de prêts dans les États étrangers : 255,00 M€ d’AE et 180,0
 Les bonifications d’intérêt versées par l'État permettent d’abaisser le taux d'intérêt de la ressource financière proposée par l'AFD aux bénéficiaires de ses concours. Il s’agit d’un canal de financement des prêts bonifiés de l’AFD complémentaire des prêts spéciaux du Trésor octroyés à l’AFD via le programme 853 « Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans les États étrangers » du compte de concours financiers « prêts à des États étrangers ». En 2014, l’AFD a octroyé 3,6 Mds€ de prêts concessionnels dans les États étrangers, dont 2,9 Mds€ de prêts souverains et 0,7 Md€ de prêts à des contreparties non souveraines. En outre, 1,6 Md€ de prêts non comptabilisable en Aide publique au développement (APD) qui ne font pas appel à des crédits budgétaires de l’État, a été octroyé à des contreparties non souveraines, notamment par PROPARCO, filiale de l’AFD dédiée au soutien du secteur privé. L’AFD présente un encours de prêts dans 90 pays, sur l’ensemble des 110 pays de son champ d’intervention défini conjointement par les ministres de tutelle. Les AE demandées en 2016 s’élèvent à 255 M€, contre 250 M€ en 2015. Cette progression de 2 % s’explique essentiellement par l’engagement présidentiel, pris le 4 décembre 2013, de porter à 20 Mds€ le montant des financements de l’AFD en Afrique sur la période 2014-2018. Cette augmentation est également cohérente avec le Contrat d’objectif et de moyens (COM) 2014-2016 qui porte à 8,5 Mds€ le volume d’octroi de l’AFD en 2016. Le besoin de CP pour 2016, qui s’établit à 180 M€, correspond quasi exclusivement à la mise en œuvre d’engagements antérieurs à 2015.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 Fonds français pour l’environnement mondial (FFEM) : 21,98 M€ de CP
 
@@ -974,7 +938,6 @@ Expertise France a été créée le 1er janvier 2015 par fusion de 6 opérateurs
 6 ADETEF : Assistance au développement des échanges en technologies économiques et financières ADECRI : Agence pour le développement et la coordination des relations internationales qui intervient dans le domaine de la protection sociale FEI : France expertise internationale qui intervient dans le domaine de la gouvernance démocratique, des crises et de la sécurité ainsi que de la santé GIP Esther : Groupe d’intérêt public « Ensemble pour une solidarité thérapeutique hospitalière en réseau » qui intervient dans le domaine de la santé (VIH, Hygiène hospitalière, santé maternelle et infantile) GIP International : Groupe d’intérêt public qui intervient dans le domaine du travail, de l’emploi et de la formation GIP SPSI : Groupe d’intérêt public « Santé protection sociale internationale » qui intervient dans le domaine de la protection sociale chargé des Affaires étrangères et du développement international), est désormais l’opérateur public de référence pour l’expertise technique internationale française. Il a vocation à apporter aux pays partenaires une expertise pour la mise en place de politiques publiques dans de nombreux domaines (développement durable, finances publiques, gouvernance et droits humains, emploi, santé…). Il est prévu une dotation à l’établissement de 3,85 M€ (AE=CP) pour l’année 2016, dans la continuité de la subvention précédemment versée à ADETEF (4,2 M€ en 2014) et à Expertise France en 2015 (4 M€ en LFI 2015). Par ailleurs, 1 M€ de CP sera utilisé pour réaliser des paiements sur des opérations engagées par ADETEF en 2013, actuellement en cours et reprises par Expertise France et se terminant en 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Programme de renforcement des capacités commerciales (PRCC) : 13,635 M€ d’AE et 1,50 M€ de CP
 
@@ -996,7 +959,6 @@ La France met en œuvre des traitements de dette en faveur des Pays les moins av
 Ces traitements contribuent à rétablir la soutenabilité de la dette des pays en développement et permettent à ces pays de dégager des marges financières pour le financement de la réalisation des Objectifs du millénaire pour le développement (OMD) et pour les futurs Objectifs de développement durable (ODD) qui devraient être adoptés lors du Sommet de l’ONU fin septembre 2015. Plus largement, ces traitements de dette s’inscrivent dans le cadre international des principes applicables au financement du développement et notamment du programme d’action d’Addis-Abeba, adopté en juillet 2015. Les traitements de dette sont réalisés grâce aux crédits de l’action 3 du programme 110 et grâce à ceux du programme 852 « Prêts à des États étrangers pour consolidation de dettes envers la France ». La plupart de ces traitements sont décidés dans le cadre du Club de Paris, groupe informel de créanciers publics dont le rôle est de trouver des solutions coordonnées et durables aux difficultés de paiement de nations endettées et dont la Présidence et le Secrétariat sont assurés par la France. Dans certains cas, en particulier lorsqu’il s’agit des pays prioritaires de la politique de coopération et de développement française et des pays éligibles à l'initiative en faveur des Pays pauvres très endettés (initiative PPTE), la France peut décider d'aller au-delà des décisions prises dans le cadre du Club de Paris et de mettre en œuvre des traitements de la dette plus favorables.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 ### La compensation des annulations de dette bilatérale ou multilatérale
 
@@ -1017,7 +979,6 @@ Les accords de restructuration de dette peuvent donner lieu à l’annulation de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1046,7 +1007,6 @@ Pour les pays non éligibles à l'initiative PPTE, la France peut également leu
 La France a soutenu, dans le cadre du G7, l’Initiative d'annulation de la dette multilatérale (IADM) des pays éligibles à l'initiative PPTE ayant franchi le point d'achèvement. Une telle mesure s'inscrit dans la continuité de la mise en œuvre de l'initiative PPTE et vise à apporter aux pays éligibles, dont la vulnérabilité aux crises de balance des paiements est particulièrement forte, des marges supplémentaires permettant de réduire les risques d’une nouvelle crise de la dette. Elle concerne l’Association internationale de développement (AID), le Fonds africain de développement (FAD) et le FMI.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 Quant à la mise en œuvre de cette mesure, la France a mis l’accent sur le caractère additionnel des ressources mobilisées pour financer les annulations de la dette ainsi que sur la nécessité de préserver la capacité d'intervention des institutions financières internationales dans les pays pauvres. La France a également soutenu le principe d’un partage équitable de l’effort de financement de cette initiative.
 
@@ -1069,7 +1029,6 @@ Compensation des annulations de la dette multilatérale des Pays pauvres très e
 La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette des Pays pauvres très endettés (PPTE) envers le Fonds africain de développement (FAD) est mise en œuvre à travers l’Initiative d’annulation de la dette multilatérale (IADM). La France s’est engagée, comme ses partenaires, à compenser auprès de la Banque africaine de développement (BAfD) le coût de cette annulation, de sorte que sa capacité d’intervention dans les pays pauvres soit maintenue. Le FAD a demandé à ses bailleurs de s’engager jusqu’en 2026. Compte-tenu des AE antérieurement engagées par la France à hauteur de 318,5 M€ couvrant la période 2006-2023 (AE engagées en 2006, 2011 et 2012), un engagement complémentaire de 68,2 M€ a été nécessaire en 2014 pour prolonger de trois ans la période de contribution de la France (jusqu’en 2026). Les CP prévus en PLF 2016 s’établissent à 18,54 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 209 -->
 
 # Solidarité à l'égard des pays en développement
 
@@ -1087,7 +1046,6 @@ La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette d
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Solidarité à l'égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1106,7 +1064,6 @@ L’optimisation des moyens et l’amélioration de l’efficacité requièrent 
 Une attention particulière sera apportée aux enjeux de transparence et au dialogue avec l’ensemble des acteurs concernés. En 2013, la France a lancé un site internet pilote – transparence-aide.gouv.fr – sur la transparence de l’aide au Mali. Il regroupe l’ensemble des projets supérieurs à 100.000 euros menés par le ministère des Affaires étrangères et du Développement international (MAEDI) et par l’AFD. La France a décidé d’élargir cette initiative en avril 2015 à l’ensemble des 16 Pays Pauvres Prioritaires (PPP), offrant ainsi l’accès aux informations sur près de 500 projets. Le site intègre également un volet consacré à l’action de la France dans la lutte contre Ebola. La mise en œuvre du site s’inscrit dans le cadre de l’adhésion de la France à l’initiative internationale « Partenariat pour un gouvernement ouvert » (PGO) en avril 2014. La France a adopté en 2015 un plan d’action national (2015 – 2017) visant à une meilleure transparence des services publics. La présidence de l’initiative PGO échoira à la France à l’automne 2016, succédant à l’Afrique du Sud. La France poursuivra par ailleurs la mise en œuvre de ses engagements pris dans le cadre du standard commun en matière de transparence de l’aide lors de la Conférence de Busan (2011).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement PROJET ANNUEL DE PERFORMANCES Programme n° 209 49 -->
 
 L’amélioration de la complémentarité entre les canaux de mise en œuvre de l'aide (bilatérale, européenne et multilatérale) contribue à l’efficacité de notre politique. A ce titre, comme le prévoit la LOP-DSI, la stratégie de l’aide multilatérale de la France est en cours d’élaboration. Elle présentera les moyens d’optimiser le canal multilatéral envisagés par la France pour répondre aux enjeux de l’agenda de l’après-2015, de mieux articuler aide bilatérale et aide multilatérale, et d’améliorer leur pilotage.
 
@@ -1133,7 +1090,6 @@ Par ailleurs, le programme 209 contribue aux engagements pris par la France en t
 ### La prise en compte du climat dans la politique de développement de la France
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Solidarité à l'égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 En cette année cruciale pour le développement durable, qui conduira la communauté internationale à adopter l’Accord de Paris au cours de la Conférence Paris Climat 2015 (COP 21), les enjeux de l’environnement et du climat ont été intégrés dans le programme d’action résultant du sommet d’Addis-Abeba. La préservation des biens publics mondiaux est à ce titre clairement inscrite dans le mandat de la coopération française, en particulier la maîtrise du changement climatique et de ses conséquences, la biodiversité et la lutte contre la propagation des maladies contagieuses. Plus de la moitié des projets financés par l’AFD en 2014 ont des co-bénéfices climat conformément aux objectifs du contrat d’objectifs et de moyens de l’Agence.
 
@@ -1162,7 +1118,6 @@ La LOP-DSI inscrit le principe d’égalité entre les femmes et les hommes comm
 ### INDICATEUR 3.2 Concentration des subventions
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1189,7 +1144,6 @@ Enfin, l'effort de réduction de la maquette des objectifs et des indicateurs a 
 La lutte contre la pauvreté et la réduction des inégalités sont ainsi au centre de la politique de développement que mène la France. En juillet 2013, le comité interministériel de la coopération internationale et du développement (CICID) a rappelé que cette politique «  vise à participer à l'effort international de lutte contre la pauvreté extrême et à réduire les inégalités, en favorisant un développement économique équitable et riche en emplois, en préservant les biens publics mondiaux, en luttant contre le changement climatique et en promouvant la paix, la stabilité et les droits de l’homme ». Cette action s'est développée dans le cadre des Objectifs du Millénaire pour le Développement (OMD) qui arrivent à échéance en 2015. Des progrès considérables en vue de la réalisation de ces objectifs ont été réalisés et les efforts se poursuivront dans le cadre des Objectifs de Développement Durable  (ODD) à compter de 2016.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités
 
@@ -1213,7 +1167,6 @@ Précisions méthodologiques
 Sous-indicateur 1.1.1 « Part des engagements du FED sur les services sociaux et infrastructures » Source des données : Rapports annuels sur les politiques de développement et d’aide extérieure de l’aide européenne et leur mise en œuvre. Les services sociaux et infrastructures comprennent les secteurs suivants : éducation, santé, population, eau et assainissement, gouvernement et société civile, autres infrastructures sociales, hors aide budgétaire de la Commission européenne. Sous-indicateur 1.1.2 « Part des engagements du FED dans les pays pauvres prioritaires » Source des données : Rapports annuels sur les politiques de développement et d’aide extérieure de l’aide européenne et leur mise en œuvre. Sous-indicateur 1.1.3 « Part des engagements de l'AFD concourant directement à l'atteinte des Objectifs du Millénaire pour le Développement (OMD) en matière de lutte contre la pauvreté » Source des données : AFD. Le calcul de ce sous-indicateur se fonde sur une matrice de correspondance entre les cibles des OMD et la classification sectorielle du Comité d’Aide au Développement (CAD) de l’Organisation de coopération et de développement économique (OCDE) - codes-objet du Système de Notification des Pays Créanciers (SNPC) renseignés au niveau des projets. Les projets pris en compte concernent les activités de l’AFD dans les pays étrangers uniquement (hors Outre-mer). Sous-indicateur 1.1.4 « Part des projets de l’AFD ayant fait l’objet d’un rapport d’achèvement de projets dans les 12 mois, bénéficiant d’une notation qualité au moins satisfaisante » Source des données : AFD. Afin de disposer d’un échantillon suffisamment représentatif de projets, l’indicateur est calculé sur une base glissante et sur la base des projets achevés dans le courant des trois années antérieures. Sont retenus les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. Les projets conduits sur mandats spécifiques – ex- Fonds social de développement (relevant du Fonds de solidarité prioritaire), Initiative en faveur des pays pauvres très endettés (PPTE), aides budgétaires globales (ABG), sous participations Proparco et fonds d’études) - ne font pas l’objet d’un rapport d’achèvement de projet et ne sont donc pas pris en compte dans cette notation. Sous-indicateur 1.1.5 « Part des autorisations d’engagement de l’AFD en subventions et en prêts dans les Etats étrangers ayant un objectif genre » Source des données : AFD Le sous indicateur porte sur les subventions projets (subvention programme 209 y compris programme de renforcement des capacités commerciales  - PRCC et  microfinance) et les prêts (hors sous-participation) de l’AFD dans les états étrangers, ainsi que sur les contrats de désendettement et de développement - C2D, l’Initiative Santé Solidarité Sahel - I3S, les financements ONG.  Sont exclus du périmètre les aides budgétaires globales - ABG, les Fonds d'études et de renforcement des capacités -FERC, les Fonds de renforcement des capacités de gouvernance - FRCG, les lignes de crédit non affectées et les délégations de fonds. Sont retenues, les autorisations d’engagement de l’AFD qui reçoivent la note 1 ou 2 du marqueur CAD de l’OCDE sur l’égalité femmes-hommes. Tout projet visant à renforcer l’égalité femmes-hommes et l’autonomisation des femmes ou à réduire les discriminations et les inégalités fondées sur le sexe sera ainsi noté 1 ou 2. Il est important de souligner que ces marqueurs sont renseignés au début de l’instruction, et fixés au moment de l’octroi. Il s’agit d’indicateurs ex ante, qui mesurent le nombre de projets intégrant une problématique de genre dans les objectifs. Sous-indicateur 1.1.6 « Nombre d'infections évitées (VIH, tuberculose, paludisme) grâce à la contribution de la France au Fonds mondial de lutte contre le sida, la tuberculose et le paludisme »
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 53 -->
 
 Le sous-indicateur correspond à la Quote-part de la France dans la réalisation de l’indicateur clé de performance n°1 du Fonds mondial (nombre d’infections évitées). Sources des données  : Le Fonds Mondial de lutte contre le sida, la tuberculose et le paludisme Le calcul est : Nombre d’infections évitées tel que calculé par l’Indicateur de performance clé du Fonds mondial / quote-part de la France dans le financement du Fonds mondial pour le triennium en cours.
 
@@ -1252,7 +1205,6 @@ Les programmes mis en œuvre par le Fonds mondial de lutte contre le sida, la tu
 Les cibles ont été calculées à partir des cibles du FMLSTP pour la période 2012-2016 après application de la quote-part française et ventilation annuelle.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
 
@@ -1289,7 +1241,6 @@ Ce sous-indicateur figure dans le contrat d’objectifs et de moyens (COM) entre
 La stratégie de l’AFD et la cible ci-mentionnée figurent explicitement dans le rapport annexe à la loi d’orientation et de programmation relative à la politique de développement et de solidarité internationale, qui inscrit la lutte contre le changement climatique comme une priorité transversale de la politique d’aide au développement de la France.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 55 -->
 
 ### OBJECTIF N° 3 Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
@@ -1324,7 +1275,6 @@ Le MAEDI et l’AFD pour son compte accordent la priorité aux projets des ONG f
 Les prévisions et la cible du sous-indicateur 3.1.1 restent fixées à 80%, suivant le Conseil d'Administration de l'AFD. Les 20% restants correspondent à des projets d’intérêt général portant sur des thématiques plus globales ou sociétales (apport de compétences, renforcement de capacités, processus de dialogue, éducation au développement).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 3.2 Concentration des subventions
 
@@ -1351,7 +1301,6 @@ Ce sous indicateur figure dans le contrat d’objectifs et de moyens (COM) entre
 Les prévisions sont conformes à la décision du CICID du 31 juillet 2013 qui prévoit que les deux tiers des subventions mises en œuvre par l’AFD soient concentrées sur les pays pauvres prioritaires. Cette cible est reprise dans l’indicateur correspondant figurant dans le contrat d’objectifs et de moyens (COM) entre l’Etat et l’AFD pour la période 2014-2016 et a été reconduite par défaut pour 2017.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1384,7 +1333,6 @@ Les prévisions sont conformes à la décision du CICID du 31 juillet 2013 qui p
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1415,7 +1363,6 @@ Les prévisions sont conformes à la décision du CICID du 31 juillet 2013 qui p
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1438,7 +1385,6 @@ Les prévisions sont conformes à la décision du CICID du 31 juillet 2013 qui p
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1468,7 +1414,6 @@ Le FSP est l’instrument de l’aide projet du MAEDI issu de la réforme du dis
 - 15 % au reste du monde, prioritairement les pays en crise et en sortie de crise, ou en situation de fragilité (Afghanistan, Birmanie, Haïti et Irak notamment). Il intervient dans les domaines d’intervention prioritaires suivants : gouvernance, droits de l’Homme et État de droit, justice et sécurité. Un nouveau type de FSP a été créé en 2015, fusionnant le FSD (Fonds social de développement) et le FASCS (Fonds d’appui aux sociétés civiles du Sud) : le PISCCA (Projets innovants des sociétés civiles et coalitions d’acteurs), qui a vocation à soutenir des projets innovants de lutte contre la pauvreté et de structuration de la société civile. Les secteurs enseignement supérieur et recherche, culture et francophonie restent des thématiques d’intervention du FSP. L’axe transversal « Genre et développement » doit être envisagé et privilégié lors de l’élaboration de tout projet. Les actions en faveur de la jeunesse constituent une priorité pour notre aide au développement à travers le FSP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 61 -->
 
 ### Évolution et répartition des crédits du FSP
 
@@ -1509,7 +1454,6 @@ Le FSP est l’instrument de l’aide projet du MAEDI issu de la réforme du dis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 TOTAL 100 % 100 % 100 % 100 %
 
@@ -1545,7 +1489,6 @@ Contrats de désendettement et de développement (C2D) gérés par l’AFD pour 
 L’équivalent des créances de l’AFD annulées dans le cadre des C2D est inscrit au programme 209 au titre de compensation accordée à l’Agence. Le montant des autorisations d’engagement et des crédits de paiement prévus à ce titre pour 2016 s’élève à 51,82 M€ (cf. infra, partie JPE action 2 coopération bilatérale, C2D).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 63 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1599,7 +1542,6 @@ Cette diminution est répartie comme suit :
 - 33 ETPT en catégorie G3 ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - 32 ETPT en catégorie G4 ;
 
@@ -1633,7 +1575,6 @@ Cette diminution est répartie comme suit :
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 65 -->
 
 HYPOTHESES DE SORTIES
 
@@ -1670,7 +1611,6 @@ La rémunération des expatriés se décompose comme suit : traitement indiciair
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1700,7 +1640,6 @@ Ces 1 979 ETPT, sont regroupés au sein de l’action 8 et correspondent au pér
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 67 -->
 
 Socle ETPT
 
@@ -1744,7 +1683,6 @@ La prévision actualisée 2015, ainsi que celle de 2016 et la cible 2017 prennen
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p068-t142 pages=68 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1801,7 +1739,6 @@ La ligne « Autres variations des dépenses de personnel » (-1,42 M€) regroup
 (*) y compris charges sociales hors CAS Pensions
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 69 -->
 
 S'agissant des titulaires et CDI dans le réseau, les coûts d'entrée et de sortie sont impactés par un change-prix à la hausse, en raison notamment de l'évolution défavorable du change euro-dollar. La catégorie des CDD et volontaires internationaux a vu son coût d'entrée évoluer en raison d''une plus forte part d'embauche de volontaires internationaux. Concernant les militaires, les coûts d'entrée et de sortie reposent notamment sur des taux de primes actualisés.
 
@@ -1844,7 +1781,6 @@ Le GVT positif (ou effet de carrière) du programme 209 est évalué à +1,86 M�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le montant de la contribution employeur au CAS pensions s’élève à 165,02 M€ pour l’ensemble des programmes du périmètre ministériel, dont 137,68 M€ au titre des personnels civils et allocation temporaire d'invalidité, et 27,34 M€ au titre des personnels militaires. S’agissant du programme 209, la contribution totale est de 24,4 M€.
 
@@ -1885,7 +1821,6 @@ Les éléments détaillés figurent dans la justification au premier euro du pro
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 71 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1917,7 +1852,6 @@ Totaux 1 437 170 789 262 461 870 261 166 519 542 341 392
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1964,7 +1898,6 @@ Soutien aux actions dans le domaine de la gouvernance (317 133 € en AE=CP)
 Il s’agit de crédits liés aux interventions en matière de gouvernance qui sont imputés sur crédits de fonctionnement car ils ne répondent pas à au moins l’un des critères suivants :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
 - le bien ou la prestation est remis au destinataire final ;
 
@@ -2022,7 +1955,6 @@ Bourses (5 781 218 € en AE=CP)
 Il s’agit essentiellement de bourses de stage destinées à des ressortissants étrangers pour : - des formations organisées par l’École nationale d’administration (cycles longs ou courts, stages spécifiques) ; - une formation dans une autre structure publique (École nationale de la magistrature, Institut de la gestion publique et du développement économique) ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 -une immersion dans une institution française (Barreau de Paris, Cour de Cassation, Conseil d’État). Le nombre de bénéficiaires devrait s’élever environ à 1 700 en 2015.
 
@@ -2067,7 +1999,6 @@ Les crédits dédiés aux dons-projets s’élèvent à 325 M€ en AE, ce qui i
 Les autorisations d’engagement destinées aux instruments des dons-projets sont réparties comme suit : - 172 M€ pour les subventions projets de l’AFD, dont 48 M€ sont destinés à des projets en matière de réduction de la mortalité infantile et d’amélioration de la santé maternelle (OMD 4 et 5) dans le cadre de l’engagement pris par le président de la République, lors du sommet du G8 tenu à Muskoka (25-26 juin 2010) ; - 79 M€ pour les subventions aux ONG (gérées par l’AFD depuis 2010) ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 75 -->
 
 -34 M€ pour les projets FSP dont 20 M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5 (« engagements Muskoka ») ; - 45 M€ au titre de l’assistance technique.
 
@@ -2086,7 +2017,6 @@ Le Fonds Pacifique n’intervient que par cofinancements, sa participation ne po
 Contrats de désendettement et de développement (C2D) (51 820 000 € en AE=CP) En complément de l’Initiative en faveur des pays pauvres très endettés (IPPTE), qui a pour objectif de rendre la dette soutenable, la France s’est engagée en juin 1999 à Cologne à fournir un effort supplémentaire pour annuler la totalité de ses créances d’aide publique au développement vis-à-vis de ces pays. Cette décision se concrétise par un mécanisme bilatéral de refinancement par dons des échéances dues, formalisé dans un contrat de désendettement et de développement (C2D). Le pays bénéficiaire d’un C2D continue d’honorer sa dette mais, aussitôt le remboursement constaté, la France reverse la somme correspondante sur un compte spécifique de la banque centrale du pays pour financer des programmes de lutte contre la pauvreté sélectionnés d’un commun accord avec l’État partenaire. L’imputation budgétaire sur le programme 209 des C2D correspond aux seuls remboursements du capital des créances portées par l’AFD.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Pour 2016, les prévisions de décaissement des C2D ont été calculées sur le fondement des contrats signés et en cours d’exécution à la date d’établissement du projet de loi de finances (Congo, Cameroun, Tanzanie, Congo, Malawi, Honduras, Liberia, Côte d’Ivoire, Guinée, République Démocratique du Congo, Mozambique, Mauritanie, Bolivie et Mauritanie) et des besoins estimés par anticipation des nouveaux contrats qui seront signés d’ici la fin de l’année 2015 ou au cours de l’année 2016 (Cameroun, Guinée, République démocratique du Congo).
 
@@ -2117,7 +2047,6 @@ Le soutien du ministère au volontariat international d’échanges et de solida
 France Volontaires est au cœur du dispositif d’appui du ministère. Créée en janvier 2010, la plateforme qui regroupe pouvoirs publics, collectivités territoriales et monde associatif, a pour projet de promouvoir et de soutenir le développement des différentes formes d’engagement volontaire et solidaire à l’international. La plateforme inscrit son action dans une logique de structuration du secteur et de renforcement des capacités des acteurs. Espace de concertation et d’échanges privilégié, France Volontaires favorise les synergies entre acteurs et la mise en place de démarches pluri-acteurs innovantes. Elle contribue, notamment à travers son réseau d’espaces volontariat (REV), au renforcement des liens entre acteurs associatifs français et locaux et à l’amélioration de la qualité et de la sécurité des missions des volontaires.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 77 -->
 
 Un nouveau contrat d’objectifs et de performance pour la période 2014-2016 a été signé en mars 2014. L’objectif est de consolider le projet collectif porté par France Volontaires et de conforter la plateforme dans son rôle central d’animation et de soutien aux acteurs à travers différents axes d’intervention : la production et le partage de connaissances (évaluation, capitalisation, échanges de pratiques entre acteurs…) ; la reconnaissance du volontariat (communication, plaidoyer, contribution aux chantiers liés à l’agenda international : COP 21, post 2015...) ; l’évolution des modèles économiques des acteurs du volontariat, le renforcement de la coopération opérationnelle entre acteurs à travers le soutien aux démarches multi-acteurs. Dans un contexte budgétaire contraint, France Volontaires a également comme objectif de renforcer son efficacité et de diversifier ses sources de financement. France Volontaires est par ailleurs membre fondateur de l’Agence du service civique, instituée par la loi 2010-240 du 10 mars 2010 et apporte son concours au développement du volet international du service civique. Cet essor doit être réalisé en cohérence avec le rythme de la montée en charge du service civique, devenu universel depuis le 1 er juin 2015. En tenant compte de ce contexte et dans un double souci de simplification et d’amplification des dispositifs de volontariat international, le Ministère a lancé une évaluation de politiques publiques sur l’engagement citoyen international des jeunes. Dans l’attente des résultats de cette évaluation (disponibles à la fin de l’année 2015), l’enveloppe 2016 dédiée au Volontariat International demeure inchangée par rapport à 2015.
 
@@ -2136,7 +2065,6 @@ Cet instrument finance des opérations relevant de la souveraineté d’un État
 Fonds d’urgence humanitaire (FUH) (11 900 000 € en AE=CP)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le Fonds d’urgence humanitaire est le principal instrument financier du Centre de crise et de soutien (CDCS) pour répondre aux crises à caractère humanitaire. Les actions financées par le FUH sont de plusieurs ordres :
 
@@ -2171,7 +2099,6 @@ Ces crédits sont mis en œuvre au titre du soutien à la coopération décentra
 - développement rural, agriculture et sécurité alimentaire ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 79 -->
 
 - eau et assainissement, gestion des déchets ;
 
@@ -2198,7 +2125,6 @@ Filiale du groupe France Télévisions (75 %) et d’Arte France (25 %), Canal F
 CFI travaille au développement des médias du Sud (télévisions, nouveaux médias, journalisme) à travers un réseau de plusieurs centaines de partenaires en Afrique, en Asie et dans le monde arabe. Il associe ses partenaires à la conception et au financement des services qui leur sont proposés. CFI approche des thématiques diverses liées, entre autres, à l’atteinte des OMD, à la gouvernance démocratique, à la structuration économique du paysage audiovisuel, à la promotion de la création ou encore à la liberté d’expression. CFI développe depuis plus de deux ans des programmes d’assistance aux médias en période électorale et également d’accompagnement des chaînes vers leur passage au tout numérique. Depuis 2011, les actions de CFI ont été renforcées dans les pays du Maghreb et du pourtour méditerranéen. CFI contribue également à soutenir les professionnels, la société civile et les initiatives fragilisés et/ou menacés par la crise dans leur pays. La coopération de CFI dans ce domaine s’inscrit dans une volonté de l’État de consolider l’appui à la société civile, de soutenir l’émergence de la société de l’information et la libéralisation du paysage audiovisuel et d’accompagner les pays dans leur développement démocratique et technologique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 05 13,7 %
 
@@ -2222,7 +2148,6 @@ Le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMLSTP
 La France mène une politique active pour développer la francophonie multilatérale, qui est l’une des composantes de sa diplomatie d’influence. Elle est à l’initiative des principales orientations adoptées par l’Organisation internationale de la Francophonie (OIF) et les opérateurs de la francophonie. Le MAEDI demeure le premier contributeur de l’OIF (57 États et gouvernements membres ainsi que 23 membres observateurs). Il soutient les opérateurs francophones : l’agence universitaire de la Francophonie, l’association internationale des maires francophones et l’université Senghor d’Alexandrie qui interviennent dans les domaines de l’enseignement supérieur et de la coopération décentralisée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2261,7 +2186,6 @@ Contributions volontaires ONU (49 105 020 € en AE=CP)
 La France attache une importance primordiale au système des Nations Unies puisqu’il constitue un instrument d’influence essentiel de sa diplomatie. Acteur engagé du multilatéralisme, la France contribue à accroître la légitimité du système des Nations Unies dans son rôle de conception et de coordination des réponses aux enjeux globaux et aux menaces transfrontalières. Les contributions volontaires versées par la France sont destinées aux fonds et programmes ainsi qu’aux institutions spécialisées des Nations Unies.. Si certaines de ces contributions sont affectées à des thématiques ou à des zones géographiques prioritaires, la France privilégie en général l’autonomie dans l’utilisation des crédits afin de favoriser la maîtrise des mandats et une gestion raisonnée des ressources. Les contributions françaises visent prioritairement la lutte contre les pandémies, la coordination des aides au développement, la sécurité alimentaire et l’aide aux réfugiés. Elles s’inscrivent dans le cadre d’activités opérationnelles de développement, humanitaires et d'urgence conduites par les Nations Unies.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La répartition des contributions volontaires répond à une double exigence de priorisation sectorielle et de performance des activités des entités bénéficiaires. En 2015, cette rationalisation des contributions volontaires a abouti à concentrer les engagements de la France au profit de quatre bénéficiaires principaux : le Programme des Nations Unies pour le développement (PNUD), le Haut-Commissariat aux réfugiés (HCR), le Fonds des Nations unies pour l’enfance (UNICEF) et l’UNRWA (Office de secours et de travaux des Nations Unies pour les réfugiés de Palestine dans le Proche-Orient).
 
@@ -2286,7 +2210,6 @@ Les crédits visent à renforcer l’expertise française auprès des organisati
 Les crédits de cette ligne concourent également au financement de fonds fiduciaires de développement, qui, par la voie de leur cofinancement, permettent de mieux négocier les projets ou travaux qui intéressent la France. Il s’agit principalement : du fonds fiduciaire de la WBI (l'institut de formation de la Banque Mondiale), fonds multi-sectoriel destiné à soutenir ses activités de formation ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 83 -->
 
 du fonds fiduciaire France-PNUD, destiné à soutenir les activités du Programme des Nations unies pour le développement à travers le financement et la réalisation d'études, d'expertises et de séminaires portant sur des réflexions et des thématiques stratégiques et géographiques communes ;
 
@@ -2316,7 +2239,6 @@ La France avait obtenu lors de la négociation du 10 e FED une baisse de son eff
 Contrairement à d’autres programmes de développement multilatéraux, les contributions des États membres de l’UE au FED sont obligatoires. Le montant de l’enveloppe globale et les clefs contributives sont négociés, pour chaque FED, dans le cadre d’un accord interne. Les appels de fonds de la Commission européenne et la Banque européenne d’investissement (BEI) interviennent trois fois par an, sur la base d’un échéancier et d’un plafond budgétaire proposés par la Commission et adoptés par le Conseil à la majorité qualifiée. Les appels à contribution se fondent sur des prévisions de dépenses établies par la Commission en octobre de l’année n-1 et susceptibles d’être revues en cours d’année, dans la limite du plafond. Une fois la décision adoptée, le paiement est obligatoire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le montant total des autorisations d’engagement du 11 e FED est de 30 506 M€ (prix courants). Les projets au titre de ce nouveau fonds seront engagés après l’entrée en vigueur de l’accord interne du 11 ème FED et les contributions lui étant rattachées (i.e calculées sur la base de clés de répartitions révisées) seront appelées après épuisement des ressources du FED précédent.
 
@@ -2337,7 +2259,6 @@ Soixante-six PIN7 ont déjà été approuvés par les Etats membres pour l’Afr
 7Angola, Bénin, Guinée, Iles Salomon, Kiribati, Liberia, Malawi, Namibie, Papouasie Nouvelle Guinée, Seychelles, Comores, Fidji, Mali, Vanuatu, Zimbabwe, Ouganda, Kenya, Djibouti, Tanzanie, Ethiopie, Somalie, Cameroun, Botswana, Zambie, Lesotho, Swaziland, Côte d'Ivoire, Sierra Leone, Cap Vert, Sénégal, Mauritanie, Niger, Burkina Faso, Ghana, Togo, Nigéria, République Démocratique du Congo, Rwanda, Burundi, Tchad, Sao Tome y Principe, Gabon, Dominique, Antigua & Barbuda, Barbade, Grenade, St. Christophe et Nevis, Ste Lucie, St. Vincent and Grenadines, Haïti, Guyana, Suriname, Trinidad and Tobago, République Dominicaine, Jamaïque, Belize, Iles Cook, Iles Marshall, Micronésie, Nauru, Niue, Palau, Samoa, Timor Leste, Tonga, Tuvalu
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 85 -->
 
 Cinq PIR8 ont également été adoptés en 2014 pour un total de 3,344 Md€.
 
@@ -2366,7 +2287,6 @@ La France a également largement contribué à la redéfinition de la politique 
 8Afrique Centrale, Afrique de l’ouest, Afrique de l’est, australe et océan indien, Pacifique, Caraïbes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 08 11,8 %
 

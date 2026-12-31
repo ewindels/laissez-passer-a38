@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Politique des territoires
 
@@ -43,7 +42,6 @@ errata: []
 ###### 0,2 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 34
 
@@ -54,7 +52,6 @@ errata: []
 - Business France
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 5 -->
 
 ## Synthèse
 
@@ -71,7 +68,6 @@ Les dépenses d’intervention demeurent prépondérantes au sein de la mission 
 Les dépenses de fonctionnement courant et de personnel de la mission, imputées majoritairement sur le programme 112 qui porte le financement du Commissariat général à l’égalité des territoires (CGET), évoluent peu, de même que le montant des subventions pour charges de service public versées à l’EPIDe (opérateur qui n’est pas rattaché à la mission) et à Business France.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Comme les années précédentes, les crédits budgétaires de la mission ont été complétés, en part importante, par d’autres ressources. En effet, le modèle d’intervention des programmes 112 et 147 est en grande partie construit sur des dépenses fiscales qui, représentant un coût de 875 M€ (en nette hausse par rapport à 2015), sont supérieures aux crédits ouverts en LFI sur la mission. Les crédits du programme 162 sont par ailleurs complétés de crédits de fonds de concours en provenance de l’Agence de financement des infrastructures de transport de France (AFITF). L’ANRU, opérateur rattaché au programme 147 qui n’est financé ni par subvention pour charges de service public ni par taxe ou impôt affecté, bénéficie de ressources en provenance d’Action Logement (910 M€) et de la Caisse de garantie du logement locatif social (CGLLS) (30 M€).
 
@@ -82,7 +78,6 @@ Le programme 162, rattaché aux services du Premier Ministre, fait l’objet d�
 La mission ne présente pas de risque majeur de soutenabilité à court ou moyen terme. Toutefois, le montant des restes à payer demeurait, au 31 décembre 2016, à un niveau élevé sur les programmes 112 et 162, et les prévisions de remboursement d’exonération de cotisations en zones franches urbaines (ZFU) à l’Agence centrale des organismes de sécurité sociale (ACOSS) restent affectées de fortes incertitudes.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 7 -->
 
 Enfin, le niveau d’exécution des fonds de concours en provenance de l’Agence de financement des infrastructures de transport de France (AFITF) sur le programme 162 a été faible, conduisant à des reports sur 2017 importants et à l’immobilisation d’une ressource non utilisée. Le taux d’exécution pourrait être amélioré en veillant à un rattachement plus précoce dans l’année des crédits issus de fonds de concours et à une meilleure adéquation des rattachements aux besoins.
 
@@ -105,7 +100,6 @@ Par ailleurs, la recommandation suivante est formulée pour le programme 162 :
 \3. Améliorer le suivi des restes à payer sur le PEI Corse.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -128,7 +122,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 51 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 52
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 9 -->
 
 ## Introduction
 
@@ -143,7 +136,6 @@ Le CGET est également responsable du programme 147 – Politique de la ville, a
 Enfin, le programme 162 – Interventions territoriales de l’État (PITE), piloté par le secrétaire général du ministère de l’intérieur, soutient quatre plans gouvernementaux sur des territoires spécifiques, qui constituent les quatre actions du programme : l’amélioration de la qualité de l’eau en Bretagne, la mise en œuvre du « programme exceptionnel d’investissements en faveur de la Corse » (PEI Corse), la préservation du Marais poitevin et la réduction de l’exposition des populations de Martinique et de Guadeloupe à un pesticide, le chlordécone. Mis en place pour répondre à des situations jugées exceptionnelles, ce programme est dérogatoire à la loi organique du 1er août 2001 relative aux lois de finances (LOLF) : il regroupe quatre actions de nature différente, financées par un prélèvement « en base » sur les programmes contributeurs d’autres ministères et qui ne font l’objet d’aucune fongibilité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Une stabilisation du périmètre de la mission et des programmes
 
@@ -160,7 +152,6 @@ En 2016 comme en 2015, le contrôleur budgétaire et comptable ministériel (CBC
 La mission Politique des territoires était dotée en loi de finances initiale (LFI) pour 2015 de 661 M€ en AE et 705 M€ en CP, en baisse pour la deuxième année consécutive, dont plus de 60 % ouverts pour le programme 147 et plus de 30 % pour le programme 112. Les crédits exécutés se sont élevés à 625 M€ AE et 650 M€ CP.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 11 -->
 
 Ces crédits ne représentent toutefois qu’une fraction des dépenses consacrées aux politiques en faveur de la politique de la ville et de l’aménagement du territoire.
 
@@ -187,7 +178,6 @@ du territoire
 Source : Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’exercice 2016 s’est déroulé dans le cadre renouvelé de la loi n° 2014-173 de programmation pour la ville et la cohésion urbaine du 21 février 2014 instaurant une nouvelle géographie prioritaire. L’exercice 2016 constitue le premier exercice de mise en œuvre des « contrats de villes » 2015-2020, lesquels remplacent les contrats urbains de cohésion sociale, dont ils renforcent la dimension participative au bénéfice des 5 millions d’habitants des quartiers concernés.
 
@@ -196,7 +186,6 @@ L’exercice 2016 a été marqué également par le travail de préfiguration du
 Par ailleurs, l’exercice 2016 constitue la deuxième année de mise en œuvre de la nouvelle génération de CPER (2015-2020). Alors que la génération précédente (2007-2014) fait encore l’objet de paiements importants, les engagements sur la nouvelle s’accélèrent.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 13 -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -211,7 +200,6 @@ La baisse globale du montant des crédits inscrits en LFI par rapport à la prog
 [^1]: 1 L’arrêté du 13 juillet 2016 portant ouverture de crédits de fonds de concours n’ouvre que 350 000 € au bénéfice des actions Contrats de Ville. 2 Un amendement majorant a été adopté pour 195 750 € de réserve parlementaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Enfin, la dissolution de l’ACSé a conduit au transfert de la gestion financière du programme européen URBACT3 (dont le CGET assure une fonction d’autorité de gestion) à l’ANRU au 1er janvier 2016, tandis que la gestion financière du Fonds interministériel pour la prévention de la délinquance (FIPD) a été transférée au programme 122 – Concours spécifiques et administration, relevant du ministère de l’intérieur et de la mission Relations avec les collectivités territoriales.
 
@@ -224,7 +212,6 @@ Pour ces deux programmes (112 et 162), les dépenses sont très largement consti
 [^3]: 3 Programme européen d’échange d’expériences entre villes souhaitant partager leur savoir-faire en matière de développement et d’enjeux urbains.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 15 -->
 
 Comme demandé par le CBCM dans son avis sur la programmation initiale du PITE, la qualité de la programmation pourrait être améliorée en renforçant le suivi pluriannuel des restes à payer, tout particulièrement s’agissant de l’action 04 (PEI Corse), compte tenu de l’impact de ces restes à payer sur la ressource disponible du programme. La demande du CBCM de disposer d’une évaluation détaillée des restes à payer pluriannuels est en effet restée sans suite en 2016.
 
@@ -245,7 +232,6 @@ L’évolution tendancielle de la dépense est également fortement liée aux en
 Les différents mouvements de crédit intervenus en cours d'année ont réduit au final les crédits disponibles pour la mission de 8,53 M€ AE et de 26,25 M€ CP par rapport aux crédits disponibles en LFI.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t194 pages=16 -->
 - **Titre** : Tableau n° 2 : mouvements de crédit
@@ -277,7 +263,6 @@ La mise en réserve initiale a porté sur 8 % des crédits, à l’exception de 
 [^4]: 4 La LPFP 2014-2019 prévoit que le taux de mise en réserve est d’au moins 0,5 % pour les crédits de titre 2, d’au moins 6 % pour les autres. Elle prévoit que les subventions pour charge de service public versées aux opérateurs peuvent se voir appliquer un taux
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 17 -->
 
 31,68 M€ en AE et 31,75 M€ en CP, titre 2 compris5. Les crédits de 2015 reportés sur 2016 par l’arrêté du 29 mars 2016 sont relativement faibles (649 000 € en AE6 et 1,45 M€ en CP7). Ils ont immédiatement fait l’objet d’un « surgel » fin mars 2016 et sont venus abonder la réserve initiale. Le dégel de la quasi-totalité de cette réserve est intervenu en mai 2016, pour un montant de 31,58 M€ en AE=CP. Ce dégel avait pour objectif de permettre le financement des mesures du Comité interministériel à l’égalité et à la citoyenneté du 6 mars 20158, réaffirmées et complétées par le CIEC du 13 avril 2016.
 
@@ -288,7 +273,6 @@ Par ailleurs, plusieurs redéploiements internes ont été réalisés en gestion
 de mise en réserve réduit par rapport à ceux prévus dans le PLF. Il s’agit d’une faculté relevant du responsable de programme. 5 Elle est de 0,5 % sur le titre 2, soit 104 151 € en AE=CP. 6 Contribution au financement de la masse salariale portée par l’ANRU pour les opérations PIA. 7 649 000 € en AE et en CP au titre des interventions PNRU ; 1, 45 M€ en CP au titre de divers dispositifs du CGET (formation des acteurs politique de la ville, études, etc.) ainsi qu’au titre des engagements juridiques antérieurs à 2016 pris par les services déconcentrés (300 000 €). 8 60 mesures devant contribuer à améliorer la vie des habitants des quartiers prioritaires de la politique de la ville, devant conduire à la mobilisation de 50 M€ de crédits supplémentaires, notamment à travers le volet « La République au quotidien ». 9 Décision du CIEC de mars 2015, mise en œuvre par le décret n° 2015-1235 du 2 octobre 2015 portant modification du décret n° 2013-54 du 15 janvier 2013 relatif au montant de l'aide financière de l'Etat aux activités d'adultes-relais, qui porte à 18 823,09 euros le salaire versé contre 17 538,40 euros précédemment.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 septembre 2016, de l’estimation du montant de compensation dû au titre de 2016.
 
@@ -305,7 +289,6 @@ Au total, les crédits annulés ont représenté 12 % des crédits ouverts en LF
 [^10]: 10 316 postes sont actuellement pourvus par des fonctionnaires de catégorie A et B.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 19 -->
 
 Les mesures d’annulation ont porté notamment sur 4,6 M€ en AE=CP, programmés pour les CPER. Cette ressource, équivalant à un transfert en base réalisé par amendement parlementaire, n’avait pas été déléguée en région mais conservée au programme afin de constituer une réserve mobilisable pour couvrir des besoins complémentaires des RBOP. Les annulations ont également porté sur les dépenses « aléatoires » qui avaient été programmées en titre 2 (cf. infra), ainsi que sur la PAT, les évaluations, et des dispositifs du FNADT hors CPER (crédits non délégués).
 
@@ -318,7 +301,6 @@ Les annulations 2016 (effectuées par décrets d’avance) concernant le program
 Les crédits du programme 162, plus précisément de l’action 04 (PEI Corse), ont toutefois été complétés de crédits de fonds de concours en provenance de l’Agence de financement des infrastructures de transport de
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 France (AFITF), pour des montants équivalents à ceux de l’an passé (25 M€ en AE et 20 M€ en CP) et conformes à ce qui était prévu en LFI. Néanmoins, l’arrêté de rattachement des CP est intervenu par arrêté du 19 janvier 2017, soit après la fin de gestion ; l’intégralité des crédits concernés sera donc reportée sur 2017 (cf. infra).
 
@@ -346,7 +328,6 @@ Les crédits consommés de la mission s’élèvent à 624,27 M€ en AE et 650,
 Sur le programme 147, malgré les difficultés posées par la réintégration dans CHORUS de la chaîne de dépense des subventions portées autrefois par l’ACSé, le taux d’exécution du programme 147 se révèle tout à fait satisfaisant en 2016. Le montant de crédits consommés (392,14 M€ en AE11 et 390,70 M€ en CP) est inférieur de 4,3 % à la 11 Il s’agit d’un montant brut, ne tenant pas compte des reprises sur engagements antérieurs ayant eu lieu sur les dispositifs « collèges dégradés » et « emplois francs ». Le montant d’AE consommées indiqué par Chorus inclut ces soldes négatifs et s’établit à 389,60 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 21 -->
 
 consommation 2015. Sur un montant total de 395,24 M€ d’AE de crédits disponibles après annulations, 99,22 % ont donc été consommés. Les proportions sont identiques au niveau de la consommation des crédits de paiement12.
 
@@ -359,7 +340,6 @@ Même si ce retard en exécution ne peut pas s’expliquer exclusivement par des
 [^12]: 12 396,05 M€ de CP disponibles, et 390,70 M€ de CP consommés, soit 98,65 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.3 Une dépense en baisse, inférieure à la norme
 
@@ -376,7 +356,6 @@ Le programme a bénéficié, à compter de 2016, de davantage de crédits de fon
 Sur le programme 162, une diminution des dépenses exécutées est également observée entre 2015 et 2016 (- 15,9 % d’AE et - 17,2 % de CP consommés). Hors fonds de concours, en revanche, la diminution de la dépense est moins importante (- 7,05 % de CP consommés entre 2015 et
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 23 -->
 
 2016). La consommation des crédits de fonds de concours varie ainsi davantage d’une année sur l’autre, en fonction notamment du calendrier fluctuant de rattachement de ces crédits, et moins le noyau budgétaire du programme.
 
@@ -408,7 +387,6 @@ En outre, en plus des sommes supportées par le programme 112, les nouvelles « 
 [^13]: 13 Article 1635 sexies du code général des impôts et article 344 quindecies de son annexe 3.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.4 L’absence de risque majeur de soutenabilité
 
@@ -436,7 +414,6 @@ Les restes à payer sur le programme 112, en baisse depuis 2014, sont à nouveau
 [^14]: 14 Le retrait massif d’AE d’années antérieures sur le dispositif PER qui sera clôturé se traduira toutefois par une diminution des restes à payer de l’ordre de 15 / 20 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 25 -->
 
 Les restes à payer du programme 162 s’élevaient quant à eux à 209,66 M€ au 31 décembre 2016, quasiment stables par rapport à 2015. Ces RAP élevés, quoiqu’en nette diminution par rapport à 2014, concernent principalement l’action 04 (PEI Corse) du programme.
 
@@ -453,7 +430,6 @@ Le montant total de crédits inscrits en LFI 2017 est inférieur à celui inscri
 La principale problématique budgétaire sur le programme 147 est centrée sur le règlement de la dette de l’État vis-à-vis de l’ACOSS, au titre des exonérations de charges sociales en ZFU. La transformation du dispositif en ZFU-TE (territoires entrepreneurs) et l’extinction progressive du stock d’entreprises présentes dans l’ancien dispositif, à la faveur d’un basculement dans le droit commun porté par le CICE, devait permettre une réduction progressive du coût du remboursement à l’ACOSS de ces exonérations15. La volatilité des prévisions des Caisses de sécurité sociale a cependant considérablement perturbé la gestion infra-annuelle du CGET. Les estimations transmises par l’ACOSS ont ainsi évolué sensiblement en cours de gestion. Alors que le coût des exonérations était estimé à 31,59 M€ par le PLF 2016, l’estimation transmise par les Caisses est passée d’un montant de 38,30 M€ en juin à un montant de 56,08 M€ en septembre. Selon le CGET, l’annulation de crédits portée par le décret du 3 octobre 2016, d’un montant supérieur à 11,9 M€, n’a pas permis de réaliser l’ensemble des redéploiements internes nécessaires au remboursement intégral de la dette vis-à-vis de l’ACOSS et a justifié une ouverture de crédits en LFR 2016 (5 M€ en AE=CP).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 In fine, les dernières estimations au 4 janvier 2017 chiffrent à 56 M€ le coût total des exonérations sur l’année 2016. Sur ce montant, les versements effectués à l’ACOSS en 2016 se sont élevés à 42,06 M€ : un versement initial de 29,06 M€ en juin ; un versement complémentaire de 8 M€ en septembre suite à la réévaluation du coût des exonérations de charges sociales en ZFU réalisé par les caisses à cette période ; et un versement le 30 décembre 2016 des 5 M€ ouverts par la LFR à cet effet, lequel a permis de couvrir la quasi-totalité de la dette due au titre des exonérations 2015. Ainsi, les restes à payer au titre de l’année 2016 s’élèveraient à 19,41 M€16. Le montant définitif dû par l’État au 31 décembre 2016 ne sera connu qu’en avril 2017, lorsque les Caisses de sécurité sociale communiqueront leurs données définitives de l’exécution 2016.
 
@@ -462,7 +438,6 @@ Pour essayer d’améliorer la qualité de sa programmation budgétaire, le CGET
 [^15]: 15 Ce dispositif, supprimé par la LFR 2014, continue de s’appliquer pour les entreprises qui en bénéficiaient au 31 décembre 2014. 16 Soit le différentiel entre les paiements réalisés au titre de 2016 (37,06 M€) et le dernier chiffrage connu (56,01 M€ de coût pour 2016 ; 0,47 M€ du au titre de 2015). 17 Notamment identifier les raisons pour lesquelles les entreprises concernées ne basculent pas vers les exonérations de charges sociales de droit commun devenues plus avantageuses.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -502,7 +477,6 @@ Seuls les programmes 112 et 147 comportent des emplois et des dépenses de titre
 [^18]: 18 Les dépenses d’investissement de la mission sont d’un montant très limité et ne font pas l’objet d’un développement spécifique. En 2016, elles se sont élevées à 0,15 M€ AE et 0,32 M€ CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le plafond d’emplois 2016 résultait de plusieurs mouvements, et notamment de l’achèvement de la réforme organisationnelle liée à la création du CGET. Il intégrait, d’une part, le transfert entrant des agents de l’ACSé chargés du suivi du programme Urbact, qui auraient dû lui être rattachés dès 2015, mais avaient été maintenus à l’ACSé par la LFI 2015 (15 ETP). D’autre part, il comprenait le transfert sortant de 12 de ces mêmes ETP à l’ANRU, et de 8 ETP relatifs à la gestion de plusieurs dispositifs. Un schéma d’emploi de - 9 et l’extension en année pleine du schéma d’emploi n-1 à - 1 a conduit à fixer le plafond d’emplois du programme à 279 ETPT, contre 294 en 2015.
 
@@ -534,7 +508,6 @@ Le schéma d’emploi était fixé à - 9. Toutefois, les transferts sortants pr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 29 -->
 
 Les crédits ouverts pour les dépenses de personnel intégraient les effets des mesures de périmètre liées au transfert sortant de 8 ETP, à hauteur de 0,53 M€ (en revanche, la rémunération des agents du programme Urbact étant intégralement financée sur fonds européens, le transfert entrant puis sortant des effectifs a été sans impact sur le montant des crédits).
 
@@ -549,7 +522,6 @@ Enfin, le CGET continue à bénéficier de mises à disposition en nombre import
 Le programme 147 ne porte, au niveau du titre 2, que les dépenses de personnel liées aux emplois de délégués du préfet dans le cadre de la politique de la ville et d’un emploi de délégué du gouvernement19. Le schéma d’emploi assigné au programme prévoyait donc une diminution de 6 ETPT pour le programme 147. Ainsi, le plafond d’emploi ouvert en LFI sur le programme 147 était de de 319 ETPT, contre 325 en 2015. L’exécution se situe à 34 ETP,– ce qui s’explique par un transfert de 282 ETP vers un autre programme en cours de gestion.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les agents occupant les fonctions de délégués du préfet demeurent payés par leurs employeurs d’origine. Le programme 147 rembourse donc ces derniers des rémunérations versées. Alors que la LFI avait inscrit 20,83 M€ en AE=CP pour le financement de ces postes, l’exécution a porté sur 19,54 M€ (elle était de 19,8 M€ en 2015).
 
@@ -574,7 +546,6 @@ Les dépenses de fonctionnement courant du programme 112 s’élèvent à 12,45 
 [^19]: 19 Le montant inscrit en titre 2 dans Chorus, correspondant à l’exécution finale (1,42 M€) ne comprend que les versements de la prime spécifique de fonction attribuée aux délégués du préfet et la rémunération d’un agent contractuel au poste de délégué du gouvernement.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
 
 <!-- tableau id=p031-t194 pages=31 -->
 - **Titre** : Tableau n° 10 : dépenses catégorie 31 – programme 112
@@ -598,7 +569,6 @@ Les autres dépenses de fonctionnement sont les dépenses d’expertise (pour l�
 En 2017, il est prévu le retour du CGET, installé à Saint-Denis depuis la fusion, sur une implantation intramuros (regroupement des services du Premier ministre sur le site Ségur-Fontenoy). Cette perspective devrait permettre des économies grâce à une mutualisation accrue. Le rapport sur la création du CGET soulignait également que sa concrétisation devait permettre de confirmer les gains estimés par l’implantation temporaire à Saint-Denis.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les dépenses de titre 3 du programme 147 ne représentent que 29,07 M€ de CP consommés. La majorité de ces dépenses est composée de la subvention pour charge de service public allouée à l’EPIDe, opérateur rattaché à titre principal au programme 102 de la mission Travail et emploi. La dotation allouée à l’EPIDe avait été majorée, en LFI 2016, à 26,05 M€ (contre 22,15 M€ en LFI 2015) pour tenir compte de l’annonce du président de la République d’accroître de 570 les places disponibles dans les centres EPIDe. L’exécution 2016 s’élève à 25 M€ de CP, en raison du report de l’ouverture des deux centres de Nîmes et Toulouse.
 
@@ -626,7 +596,6 @@ Seul le programme 147 comprend des dépenses de guichet (adultes-relais) et des 
 [^20]: 20 Les dispositifs d’incitation prévus par l’action 02 (« Eau – agriculture en Bretagne ») s’inscrivent dans le cadre du Plan de lutte contre les algues vertes (PLAV) ; en 2016,
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 33 -->
 
 Les crédits se répartissent en 2016 entre les autres collectivités (46 %) et les collectivités territoriales (39 %), et, à titre plus minoritaire, les entreprises (15 %).
 
@@ -641,7 +610,6 @@ Les dépenses « discrétionnaires » liées à la politique de la ville ont con
 l’action 04 poursuivait la dernière phase de mise en œuvre du Programme exceptionnel d’investissements (PEI) en faveur de la Corse, instauré par la loi du 22 janvier 2002 ; la réalisation de l’action 06 s’inscrit quant à elle dans le cadre du document d’objectifs du site « Natura 2000 » ; l’action 08, « Plan chlordécone en Martinique et en Guadeloupe », a été consacrée en 2016 à la poursuite du troisième plan d’action 2014-2020. 21 Hors part de l’enveloppe portée directement par l’ACSé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 comme ceux portés au titre des projets de réussite éducative (66,31 M€ de CP consommés en 2016, contre 67,60 M€ en 2015).
 
@@ -654,7 +622,6 @@ Les dépenses au titre des CPER représentent plus de la moitié des dépenses d
 La diminution des CP sur le programme s’explique aux trois quarts par l’extinction progressive des paiements au titre des pôles d’excellence rurale (PER), qui ne font plus l’objet d’engagements depuis 2014. Un avenant de décembre 2015 à la convention initiale conclue avec l’ASP, chargée de délivrer cette aide, précise que l’achèvement des travaux doit intervenir au plus tard le 30 juin 2016, soit une date postérieure à ce qui était prévu dans le cahier des charges initial des PER (fin 2014), et la demande de versement du solde de la subvention le 31 mars 2017. Cet avenant prévoit également le versement de frais de gestion supplémentaires à l’ASP (pour un coût estimé à 44 k€).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 12 : dépenses d’intervention du programme 112
@@ -677,7 +644,6 @@ Deux « dossiers sensibles » étaient mentionnés par le CBCM dans son avis sur
 Les dépenses d’intervention portées par le programme 162 prennent essentiellement la forme de transferts au bénéfice de divers acteurs privés locaux (agriculteurs, pêcheurs…) : c’est le cas pour les actions 02, 06 et 08, venant financer exclusivement ou principalement des dispositifs d’aides incitatives ou d’accompagnement aux agriculteurs et aux pêcheurs. L’action 04 (PEI Corse) présente de ce point de vue une spécificité, dans la mesure où elle implique un transfert dont les bénéficiaires sont des maîtres d’ouvrage publics locaux (Collectivité Territoriale de Corse, collèges et lycées, etc.).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les actions 02, 06 et 08 se trouvent dans la première phase d’une nouvelle période de programmation (mesures agro-environnementales quinquennales pour les actions 02 et 06, 3ème plan d’actions 2014-2020 pour l’action 08), ce qui implique un nombre important de demandes d’aides déposés dans l’année (tendance accentuée par le contexte économique sensible, incitant parfois les agriculteurs à se tourner davantage vers les dispositifs d’aides). L’augmentation s’explique également par une absence de conventionnement avec l’ASP en 2015 qui s’était traduite par un moindre taux d’engagement. À l’inverse, l’évolution des dépenses exécutées sur l’action 04, en forte baisse en 2016 pour les raisons exposées supra, surcompense la hausse des dépenses sur les trois autres actions : au final, les dépenses d’intervention exécutées sur le PITE, d’un montant de 33,95 M€, sont en baisse de 10 % par rapport à 2015.
 
@@ -704,7 +670,6 @@ La mission ne compte, en 2016, plus que deux opérateurs (après la disparition 
 La clôture des comptes de l’agence a permis, fin 2015, de dégager un fonds de roulement ayant contribué au règlement de l’essentiel de la dette 2015 due à l’ACOSS au titre du remboursement des exonérations de charges en ZFU. Au terme d’un arbitrage de la direction du budget, le reliquat du fonds de roulement de l’ACSé affecté au programme 147 (6,69 M€) avait été reversé à la DGFiP.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 37 -->
 
 La gestion financière et comptable des crédits du programme a été basculée sous CHORUS, le progiciel « métier » de l’ACSé, GISPRO, étant interfacé avec le système d’information de l’Etat. Cette modification a demandé une réorganisation complète de la chaine de dépense. Alors que les missions d’ordonnancement étaient auparavant centralisées par l’ACSé, elles ont dû être réparties en 2016 auprès des services déconcentrés de l’Etat, selon les modalités propres à chaque département : en fonction de l’organisation choisie par le Préfet, les compétences « politique de la ville » ont été dévolues soit aux Préfectures, soit aux DDI, dont les agents ont dû être formés à GISPRO. Cette rebudgétisation a également entrainé une réintégration manuelle, dans CHORUS, des codes des 12 000 « tiers » utilisés sous GISPRO22. Ce « chantier des tiers », s’il a occasionné un décalage mensuel au niveau du rythme d’engagement des crédits, n’a pour autant pas perturbé l’exercice des missions du programme 147, la quasi-totalité des crédits disponibles ayant pu être engagés et consommés au 31 décembre 2016. Pour rappel, l’éparpillement des services prescripteurs caractérise la chaine de la dépense en matière de politique de la ville. Il rend complexe le pilotage national de la dépense. Concrètement, les dépenses d’interventions prennent la forme de 22 581 subventions annuelles, accordées à 11 089 porteurs de projets, responsables de 28 000 actions. 95 % des crédits sont exécutés au niveau des services déconcentrés. Les décisions d’attribution de subventions, leur modulation ainsi que le contrôle de leur utilisation, relèvent de la responsabilité des préfets de département.
 
@@ -713,7 +678,6 @@ Enfin, cette réintégration sous CHORUS a eu pour contrepartie de rendre moins 
 [^22]: 22 Ce « chantier des tiers » a représenté, selon le CGET, un « coût » agent de 4 ETPT et 3 vacataires à plein temps sur 2016. 23 Possibilité de diminuer la subvention de l’année N+1 du montant de crédits consommés non justifiés de l’année N. 24 Les services émettaient à l’encontre des bénéficiaires n’ayant pas justifié leur consommation des titres de recettes (de l’ordre de 15 M€ en 2015 selon le CGET), dont seule une partie était recouvrée (5 M€ approximativement).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 2.4.2 L’agence nationale pour la rénovation urbaine (ANRU)
 
@@ -741,7 +705,6 @@ Le financement de l’ANRU est donc majoritairement assuré par des ressources e
 [^25]: 25 Finalement exécutés à hauteur de 697 289 €.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 39 -->
 
 Le plafond d’emplois a été fixé par la LFI à 99 ETPT pour 201626, contre 79 pour la LFI 2015. Cette augmentation s’explique par le transfert à l’agence, suite à la dissolution de l’ACSé, de 9 ETPT pour assurer la gestion financière du programme URBACT27, ainsi que par des missions confiées dans le cadre du PIA (4 ETPT sous plafond) et d’une mission de préfiguration de la ville durable. Ce plafond d’emplois a été respecté, puisque les ETPT sous plafond sont de 92,79 au 31 décembre 2016 selon les chiffres qu’a bien voulu transmettre le CGET aux rapporteurs.
 
@@ -754,7 +717,6 @@ L’année 2016 est une année de transition pour l’ANRU, qui a travaillé à 
 Enfin, en ce qui concerne le pilotage de cet opérateur, l’ANRU n’a pas été concernée par la revue des opérateurs lancée par le gouvernement en mai 2015. Par ailleurs, aucun contrat d’objectifs et de performance n’a été signé depuis le 31 décembre 2012, date à laquelle le précédent contrat est arrivé à échéance. Suite aux nouvelles missions confiées à l’ANRU, l’arrêté ministériel du 7 août 2015 a fixé le règlement général applicable à 26 Et 12 ETP hors plafond. 27 15 ETPT selon l’amendement parlementaire du 13 novembre 2015. 28 La date limite des engagements du PNRU a été portée au 31-12-2015 par la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine. 29 Dans 32 % des quartiers d’intérêt national et 43 % des quartiers d’intérêt régional.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 l’Agence. Le cadre juridique d’intervention de l’Agence étant dorénavant stabilisé, un nouveau contrat d’objectif devrait être signé pour la période 2017-2019.
 
@@ -781,7 +743,6 @@ Les sommes versées en 2016 sont la somme de deux composantes :
 La subvention versée par le programme 112 n’a fait l’objet d’aucune mesure de régulation budgétaire (autre que la réserve). Dans la NEB 2015 comme dans le rapport relatif à la création du CGET, la Cour relevait que les crédits de l’opérateur pourraient être regroupés sur le programme 134, pour une unité de programmation et de suivi, dans la mesure où les montants versés par le CGET sont limités.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 41 -->
 
 ### 2.5 La mise en œuvre des programmes d’investissement d’avenir par l’ANRU
 
@@ -796,7 +757,6 @@ Les dépenses fiscales représentent davantage que les crédits LFI ouverts. Leu
 [^30]: 30 Les 793 M€ de subventions correspondent aux coûts de gestion estimés pour l’instruction, le suivi et le contrôle des dossiers. 31 Le programme 112 a par ailleurs bénéficié en 2016 d’un fonds de concours « PIA » de la Caisse des dépôts, d’un montant de 160 k€, pour un projet dans le cadre du fonds « transition numérique de l’État et modernisation de l’action publique ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 2.6.1 Les dépenses fiscales liées à la politique de la ville
 
@@ -809,7 +769,6 @@ Sur ces 13 dispositifs, 8 ont un coût estimé à moins de 5 M€. A l’inverse
 En 2016, les dépenses fiscales du programme 147 n’ont pas fait l’objet de modification majeure : aucune suppression de dépense fiscale n'est intervenue, ni aucune création. La principale modification par rapport à l’exercice 2015 consiste à subordonner le bénéfice d’avantages fiscaux à la signature de contrats de ville, pour l’abattement de taxe foncière sur les propriétés bâties dont peuvent bénéficier les bailleurs sociaux.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 43 -->
 
 Aucune évaluation n’a été conduite sur la base de l’article 23 de la LPFP 2014-2019. Seule une proposition a été présentée par le ministère de la ville, pour renforcer la conditionnalité de l’abattement de TFPB32, ouvert aux bailleurs sociaux. En effet, à l’heure actuelle, les bailleurs sociaux ayant signé un contrat de ville peuvent bénéficier de cette mesure fiscale, dont le produit doit, selon la loi, être réutilisé au profit de l’amélioration de la vie des habitants du quartier. Or, le texte législatif ne prévoit pas de sanction en cas de non-respect par les bailleurs des contreparties auxquelles ils se sont engagés via la signature de la convention d’utilisation de l’abattement.
 
@@ -822,7 +781,6 @@ Le PAP du PLF 2017 dénombre une vingtaine de dépenses fiscales rattachées au 
 [^32]: 32 L’instruction ministérielle du 12 juin 2015 prévoit l’élaboration d’une convention d’utilisation de l’abattement de TFPB signée entre l’État, les collectivités territoriales concernées et les bailleurs. Cette convention est annexée aux contrats de ville.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t206 pages=44 -->
 - **Titre** : Tableau n° 16 : principales dépenses fiscales du programme 112 (en M€)
@@ -845,12 +803,10 @@ La prorogation du dispositif d’exonération d’impôt sur les bénéfices des
 Le coût de cette dépense fiscale n° 220104 a connu une révision importante à la hausse entre le RAP 2015 et le PAP 2017 (+ 20 M€). Selon la DLF, cette évolution résulterait d’une meilleure connaissance du périmètre des bénéficiaires de la mesure (grâce à une meilleure appropriation par les entreprises du formulaire de déclaration). Le rythme d’évolution de cette dépense fiscale de + 5 M€/an (PAP 2017) correspondrait uniquement au coût de l’entrée d’une nouvelle génération d’entreprises dans le dispositif chaque année, estimé à partir des liasses fiscales déposées au titre des exercices clos en 2014.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 45 -->
 
 Par ailleurs, on observe également une augmentation des dépenses fiscales nationales et locales en faveur de la Corse, et en particulier du dispositif de taux particulier de TVA applicable à certains produits et services consommés ou utilisés en Corse (dépense fiscale 730306 : + 5 M€ entre 2015 et 2016). Pour autant, la pertinence de ces dépenses fiscales en augmentation en faveur de la Corse ne semble pas avoir fait l’objet d’une évaluation en 2016, alors qu’il s’agissait d’une recommandation formulée dans les NEB précédentes (recommandation qui est donc réitérée). Une telle évaluation demeure d’autant plus utile que les dépenses fiscales en question avaient vu leur utilité mise en doute par le rapport du Comité d’évaluation des dépenses fiscales de juin 2011.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -869,7 +825,6 @@ Aucun autre problème de régularité significatif n’a été relevé.
 [^33]: 33 Article 2 du décret n° 2004-1085 : « La délégation de gestion fait l’objet d’un document écrit qui précise la mission confiée au délégataire, les modalités d’exécution financière de la mission ainsi que les obligations respectives des services intéressés. »
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 47 -->
 
 Les quatre indicateurs de performance du programme 147 ont été modifiés pour tenir compte des réformes intervenues en matière de zonage de la politique de la ville (remplacement des ZUS par les quartiers prioritaires de la politique de la ville). Outre cet élément d’actualisation, ils n’ont pas fait l’objet de réforme depuis plusieurs exercices.
 
@@ -882,7 +837,6 @@ Les indicateurs soulignent que les objectifs cibles fixés pour 2016 n’ont ét
 [^34]: 34 L’écart entre les établissements REP+ situés à moins de 1 000 m d’un quartier prioritaire et l’ensemble des établissements a plus de 1 000 m de ces territoires
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
  Objectif 3 : Lutter contre les concentrations de pauvreté. Pour mesurer l’atteinte de cet objectif, l’indicateur retenu mesure l’écart entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations environnantes. Les données pour bâtir cet indicateur sont issues de l’INSEE. Cet indicateur mesure le phénomène de « ségrégation » des aires urbaines. L’écart enregistré n’a pas évolué entre le PAP 2016 et le PAP 2017 et demeure stable à 48 %, alors que l’objectif cible est d’atteindre 50 %.  Objectif n° 4 Améliorer la qualité de l’habitat pour les habitants des quartiers concernés par le PNRU. Cet objectif est mesuré par le taux de couverture des démolitions par des reconstructions. Les cibles de couverture des démolitions sont fixées par zones A, B, C et fixent un objectif de renouvellement d’autant plus élevé que la tension sur le marché de l’immobilier est forte (121 % pour la zone A, 87 % pour la zone B, 61 % pour la zone C). Les cibles prévues pour 2016 sont intégralement atteintes en 2016.
 
@@ -893,7 +847,6 @@ Une proposition de rénovation des indicateurs du DPT Ville avait été transmis
 -un objectif visant à « favoriser l’accès et le retour à l’emploi des jeunes », et s’appuyait sur un indicateur mesurant l’écart de taux d’emploi entre les QPV et les unités urbaines environnantes. La direction du budget y a émis un avis favorable, et les données de l’INSEE devraient permettre d’obtenir des estimations nationales ; - un objectif visant à réduire la délinquance dans les QPV, pour lequel la détermination des indicateurs est en cours de réflexion ; - un objectif visant à améliorer l’encadrement et le soutien aux élèves dans les établissements situés en QPV, dont l’un des indicateurs serait le taux de « scolarisation précoce » (scolarisation en maternelle des enfants de moins trois ans). La direction du budget a émis un avis défavorable à cet indicateur, au motif qu’il ne serait pas en phase avec l’objectif. Cet indicateur pourrait cependant correspondre à l’ambition générale de la politique de la ville, de réduire les inégalités des chances qui s’installent dès le plus jeune âge.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 49 -->
 
 La maquette de performance du programme 112, telle que modifiée en 2015, n’évolue pas en 2016 ni en 2017. Le premier indicateur (1.1) porte sur la PAT, et mesure les emplois créés ou maintenus et l’investissement par rapport aux subventions versées. S’il est pertinent dans son principe, il mesure l’effet des attributions décidées très en amont : ainsi en 2016, sont mesurés les effets des attributions de 2009 (date de clôture des dossiers). L’amélioration des résultats concernant l’emploi en 2016 résulte ainsi du fait que « d’importants dossiers ouverts en 2009 ont été effectivement réalisés (42 dossiers sur 65 ont été achevés) » (cf. PAP 2017) (12,7 emplois / 100 k€ de PAT en 2016, contre 10 en 2015). À l’inverse, la prévision 2017 (25 emplois créés / 100 k€ PAT), plus élevée que les résultats 2016 et au-delà de la cible, traduit en réalité un résultat inférieur à une réalisation complète des conventions signées au titre de 2010 (qui auraient abouti à 30 emplois / 100 k€). S’agissant du sous-indicateur relatif aux investissements réalisés, la cible 2017, initialement fixée à 35, a été révisée à 19 par le PAP 2016, cette diminution étant expliquée par les résultats attendus (« la diminution du montant total des investissements prévus entre les dossiers accordés en 2009 et en 2010 (respectivement 946 M€ et 717 M€) induit une réduction mécanique des prévisions de cet indicateur » - PAP 2016). Les résultats sont effectivement en baisse, et inférieurs à la cible initiale – pour 2016, ils devraient même être inférieurs à la cible révisée.
 
@@ -902,7 +855,6 @@ Le deuxième indicateur (1.2 : écart entre le taux de création d’entreprises
 S’agissant du troisième indicateur (2.1 : taux d'emplois directs créés dans les contrats de redynamisation des sites de défense), la diminution de l’objectif pour 2016 en PAP 2017 (80 % contre 85 %) traduirait un retard dans la réalisation des créations d’emploi. À l’inverse, les objectifs fixés pour le quatrième indicateur (2.2), relatif aux MSAP, devraient être quasiment atteints dès 2016, grâce à l’avancement de l’échéance de l’objectif des 1 000 MSAP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Comme en 2015, les indicateurs ne couvrent qu’une partie minoritaire des crédits du programme (environ 20 % des crédits hors titre 2 en 2016 – l’indicateur relatif à l’écart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire, notamment zones de revitalisation rurale, rendant surtout compte de l’effet des dépenses fiscales), ne concernant notamment pas les CPER, qui représentent la moitié des CP. La montée en charge des CPER 2015-2020 ainsi que les contrats de ruralité et pactes État-métropoles, rattachés au programme à compter de 2017, renforceront ce caractère minoritaire. À cet égard, le CGET a indiqué travailler à la construction d’indicateurs couvrant ces crédits, mesurant leur effet de levier sur l’investissement public.
 
@@ -911,7 +863,6 @@ Le dispositif de performance du programme 162 n’a fait l’objet d’aucune mo
 Sur le programme 162, tous les indicateurs, sauf un, présentent des résultats atteignant ou dépassant les cibles. A été noté également que les indicateurs de ce programme se stabilisent en 2016 : alors que, depuis 2013, certains indicateurs étaient modifiés chaque année (exemple : indicateur de l’action Eau en Bretagne), la création, mentionnée ci-dessus, d’un nouvel indicateur est en 2016 la seule modification apportée par le PAP 2016 au dispositif de performance.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 51 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -930,7 +881,6 @@ Quant à la recommandation n° 3, consistant à « évaluer la pertinence des d�
 Enfin, on peut relever qu’en perspective de la programmation 2017, le responsable du programme 162 a adressé dans le courant du 2ème semestre 2016, à chacun des responsables de BOP des quatre actions du programme, un courrier portant à leur connaissance l’ensemble des observations formulées par la Cour au titre de 2015.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 

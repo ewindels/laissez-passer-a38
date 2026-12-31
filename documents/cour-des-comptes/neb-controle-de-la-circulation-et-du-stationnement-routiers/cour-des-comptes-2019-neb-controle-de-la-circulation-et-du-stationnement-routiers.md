@@ -30,7 +30,6 @@ errata: []
 # Note d’analyse de l’exécution budgétaire2019
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 3 -->
 
 # Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Contrôle de la circulation et du stationnement routier
 
@@ -52,7 +50,6 @@ Programme 754 – Contribution à l’équipement des collectivités territorial
 ##### Programme 755 – Désendettement de l’État ; responsable : sous-directeur de la 5ème sous-direction à la direction du budget (DB).
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 5 -->
 
 # Synthèse
 
@@ -73,7 +70,6 @@ La dégradation des radars en 2018 et 2019, liée à la réforme de la limitatio
 Au-delà des conséquences à court terme de ces actes de vandalisme, la diminution de ces recettes a débuté dès le début 2018 et nécessite une analyse de plus long terme.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Une agence dont le prochain contrat d’objectifs et de performance devra prendre en compte la diversification des activités
 
@@ -84,7 +80,6 @@ L’anticipation de ces projets a conduit à des ouvertures de crédits supérie
 La signature de nouveau contrat d’objectifs et de performance devra être l’occasion de prendre en compte ces évolutions afin de garantir que le financement accordé par l’État reste dédié aux seules missions de sécurité routière.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 7 -->
 
 # RECOMMANDATIONS
 
@@ -97,7 +92,6 @@ Recommandation n° 2 (Direction du budget, délégation à la sécurité routiè
 #### Recommandation n° 4 (Délégation à la sécurité routière, direction du budget) : Définir une programmation différente en AE et en CP sur le programme 751 (réitérée).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 SOMMAIRE
 
@@ -120,7 +114,6 @@ INTRODUCTION ...................................................................
 4.1 L’exercice de la tutelle et l’élargissement des missions 41 4.2 Subventions versées à l’opérateur et poids de l’opérateur dans la mission .............................................................. 42 4.3 Des dépenses en diminution .......................................... 42 4.4 Un fonds de roulement qui continue à augmenter ......... 45
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 9 -->
 
 # Introduction
 
@@ -135,7 +128,6 @@ Ainsi, il n’est pas possible d’effectuer un lien entre les résultats de sé
 [^1]: 1 Loi n°2005-1719 du 30 décembre 2005
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’année 2019 a été marquée par plusieurs évolutions.
 
@@ -148,7 +140,6 @@ Enfin, la diversification progressive des missions de l’agence nationale de tr
 Après une présentation du CAS et des évolutions qui accentuent sa complexité, ce rapport analysera l’évolution des recettes et des dépenses du compte, puis de son opérateur, l’ANTAI.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 11 -->
 
 # 1 PRESENTATION GENERALE DU COMPTE D’AFFECTATION SPECIALE
 
@@ -171,7 +162,6 @@ Le CAS créé en 20062 avait initialement pour objectif, dans la suite du déplo
 [^3]: 3 Loi n°2010-1657 du 29 décembre 2010.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - Les dépenses sont réparties entre trois programmes : le programme 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routier, essentiellement consacré à la gestion du procès-verbal électronique (Pve) ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’État. Ce dernier programme est sans lien direct avec la sécurité routière, mais il a représenté plus de 47% des crédits de la section en 2019.
 
@@ -180,7 +170,6 @@ Le CAS créé en 20062 avait initialement pour objectif, dans la suite du déplo
 Source : Direction du budget
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 13 -->
 
 Outre la division du CAS en deux sections, dont l’une a un objet peu clair, la complexité est inhérente au périmètre même du CAS, qui ne comprend pas l’ensemble des recettes qui devraient s’y déverser et dont toutes les dépenses ne concernent pas la sécurité routière.
 
@@ -199,7 +188,6 @@ Si l’objet du CAS est bien d’identifier les dépenses de sécurité routièr
 Or, comme le montre le schéma n° 1, le CAS ne verse aucune recette à l’AFITF. Le rapport joint au PLF 2020, comme les deux précédents, entretient cette confusion, en consacrant sa première partie aux « Crédits du CAS affectés à l’AFITF ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 1.2.1.2 45 M€ du produit des autres amendes sont transférés au budget général avant son affectation au CAS
 
@@ -220,7 +208,6 @@ Le manque de lisibilité du CAS a suscité la création en LFI pour 2016 d’un 
 [^4]: 4 Elles en représentaient 24% en 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 15 -->
 
 -le document de politique transversale (DPT) sécurité routière ; - le rapport au parlement sur l’usage des crédits par l’AFITF et les collectivités locales ; - le CAS circulation et stationnement routiers ; - l’analyse du programme 207-  Sécurité et éducation routière, inclus dans la mission sécurité.
 
@@ -235,7 +222,6 @@ En ce qui concerne les recettes du CAS affectées aux collectivités locales par
 [^5]: 5 Pour les communes et EPCI de plus de 10 000 habitants, les délégations de crédits sont effectuées directement en fonction du nombre de contraventions émises sur leur territoire ; pour les communes et EPCI de moins
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ce rapport ne retrace pas non plus l’usage des crédits qui sont prélevés sur le produit versé aux communes d’Île-de-France, en faveur de la région Île-de-France (69,3 M€) et d’Île-de-France Mobilités (138,8 M€).
 
@@ -250,7 +236,6 @@ de 10 000 habitants, le conseil départemental arrête la liste des bénéficiai
 [^7]: 7 Travaux commandés par les exigences de sécurité routière : 58 % des dépenses ; aménagement de carrefours : 5 % ; aménagement de cheminement de piétons : 15 % ; acquisition et installation de radars pédagogiques : 2 % ; aménagement de sécurité en zone scolaire : 6 % ; création de parcs de stationnement : 8 % ; autres : 11 %.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 17 -->
 
 ## 1.3 Une gestion budgétaire peu contrainte
 
@@ -265,7 +250,6 @@ Le programme 751 - Structures et dispositifs de sécurité routière effectue un
 Par ailleurs on observe que le fonds de roulement de l’ANTAI, opérateur sous la responsabilité de la délégation à la sécurité routière, représente plus de huit mois d’activité. Il a pratiquement doublé en trois ans, sans que les mesures nécessaires aient été prises pour diminuer la subvention accordée par les programmes 751 et 753. Les règles de gestion du CAS, et notamment son solde budgétaire excédentaire, contribuent à expliquer cette situation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ## 1.4 Des indicateurs de performances qui ne reflètent pas les résultats de la politique de verbalisation automatisée
 
@@ -284,7 +268,6 @@ Deux évolutions législatives récentes tendent à étendre le champ d’applic
 [^8]: 8 La loi n°2014-58 du 27 janvier 2014 modifiée de modernisation de l'action publique territoriale et d'affirmation des métropoles (MAPTAM) a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités ont la maîtrise à compter du 1er janvier 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 19 -->
 
 -la loi mobilité9 ouvre la voie à un élargissement de l’usage des radars à la verbalisation d’infractions liées à la circulation en général, mais pas nécessairement à la sécurité routière : usage des voies réservées, respect des zones à faible émission, par exemple ; d’autre part  l’usage des Pve se diversifie, puisqu’ils peuvent sanctionner des nuisances nocturnes ou d’autres incivilités diverses.
 
@@ -299,7 +282,6 @@ L’ensemble de ces éléments montre que l’existence même du CAS, dans sa co
 [^9]: 9 Loi n° 2019-142 du 29 décembre 2019 d’orientation des mobilités 10 L’article 45 de la loi de finances pour 2016 organise la compensation des pertes de l’État par un prélèvement sur la fraction du produit des amendes forfaitaires radar à destination de la section 2.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La Cour préconise, depuis plusieurs années, que l’architecture du CAS connaisse une évolution significative. Elle recommande désormais sa suppression, sous réserve de conserver un document explicite présentant les recettes issues de la verbalisation automatisée et les dépenses de sécurité routière, afin d’apporter la lisibilité indispensable à la compréhension de la politique mise en œuvre. Il apparaît en effet opportun que l’ensemble de la politique de sécurité routière soit porté par le budget général, les produit des amendes de circulation et de stationnement lui étant réservé.
 
@@ -314,7 +296,6 @@ Dans ces conditions et bien que les projets de réponses du secrétaire généra
 [^11]: 11 Rapport d’information n°2 210 de la commission des finances de l’économie générale, et du contrôle budgétaire enregistré à la présidence de l’Assemblée nationale le 11 septembre 2019 relatif à la mise en œuvre de la loi organique relative aux lois de finances.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 # 2 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -335,7 +316,6 @@ Cette estimation était fondée sur six hypothèses :
 -4 700 équipements de contrôle en service à la fin de l’année ; - un taux de disponibilité des radars de 93% (indicateur de performance du CAS) ; - l’émission de 32,25 millions de messages d’infractions ; - un taux de transformation des messages d’infraction en avis de contravention de 64,64 %, soit 25,32 millions d’avis de contravention (indicateur de performance du CAS) ; - un taux de paiement, pour les véhicules immatriculés en France, de 79 % ;
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 23 -->
 
 -un taux de paiement, pour les véhicules immatriculés à l’étranger, de 64 %.
 
@@ -352,7 +332,6 @@ Le nombre de radars installés est connu de la DSR et pouvait sans doute être m
 [^13]: 13 Le délai moyen d'intervention pour les dégradations légères qui était supérieur à 8 jours ouvrés en 2018 et début 2019 a été progressivement réduit Il était de 6,37 jours ouvrés début mai 2019 et de 3,38 jours ouvrés en décembre 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette insuffisante prise en compte des retards dans l’installation des radars pour des motifs techniques (radars tourelles), juridiques ou politiques (externalisation de la conduite des voitures équipées de radars) était déjà soulignée par la Cour en 2018.
 
@@ -375,7 +354,6 @@ La faible disponibilité des radars explique que le nombre d’avis de contraven
 Enfin et indépendamment des conséquences de la dégradation des radars, une prévision des recettes pour 2019, issues des amendes forfaitaires radar, supérieure de plus de 11 % aux recettes de 2018 ne paraît pas réaliste. En effet, la NEB sur la gestion 2018 soulignait que le produit mensuel des amendes forfaitaires radars avait été inférieur au produit 2017 dès le mois de janvier (- 3,25 M€) et de manière significative dès les mois suivants (- 9 M€ en mars, -15,35 M€ en avril, -16,58 M€ en mai), avant même les dégradations liées à la réforme sur la limitation de la vitesse à 80 km/h. En 2018, les recettes exécutées étaient inférieures aux recettes prévues en LFI de plus de 26 %. Au moment de l’élaboration et surtout du vote du budget 2019, ces données étaient pour partie connues.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 25 -->
 
 La Cour indiquait en 2019 qu’il serait utile que la DSR effectue une étude pour comprendre ce phénomène, susceptible d’être lié à un plus grand respect des limitations de vitesse lorsque le parc de radar fonctionne normalement, et en tirer les conséquences budgétaires. Les effets du vandalisme sans précédent subis par les radars en 2018 et surtout en 2019 ne doivent pas faire écran à ce type de réflexion de moyen terme.
 
@@ -394,7 +372,6 @@ Les hypothèses budgétaires tiennent compte de trois éléments :
 [^14]: 14 Depuis cette date, le non-respect des règles du stationnement payant ne donne plus lieu à amende mais à un forfait post-stationnement, dont le règlement est directement reversé aux communes concernées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Compte tenu de ces éléments, il était attendu en LFI une diminution des recettes de 8,5 %, résultat d’une augmentation prévisionnelle de 2 % des amendes forfaitaires hors contrôle automatisé et d’une diminution de 17 % des amendes forfaitaires majorées. Les recettes issues des amendes forfaitaires majorées et des amendes forfaitaires hors radar se montaient à 831 M€ en LFI. Elles ont été exécutées à hauteur de 1 088 M€, soit une augmentation de 31% par rapport aux prévisions. Les évolutions ont été contraires aux prévisions puisque les amendes forfaitaires majorées ont augmenté quel que soit le mode de verbalisation (+ 9,3 % pour les AFM radars et + 8,3 % pour les autres AFM), alors que les amendes forfaitaires ont diminué de 5 %.
 
@@ -405,7 +382,6 @@ L’ensemble des constats sur les hypothèses de programmation des recettes pour
 Recommandation n° 3 : Accentuer les efforts de rationalisation de la programmation budgétaire engagés en 2016, en s’appuyant sur des prévisions de recettes prenant mieux en compte les informations disponibles au moment du vote de la loi de finances initiale (réitérée).
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 27 -->
 
 ### 2.1.2 Pour le programme 751-Structures et dispositifs de sécurité routière, des dépenses estimées en AE=CP qui ne rendent pas compte de la réalité
 
@@ -430,7 +406,6 @@ Les crédits du CAS ont été votés en LFI en AE = CP pour l’ensemble des pro
 -Programme 755 - Désendettement de l’État : 452,4 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La gestion du CAS a été affectée par deux types de mouvements, les reports annuels, qui ne présentent pas de particularité par rapport aux années antérieures, et les décisions en LFR.
 
@@ -449,7 +424,6 @@ Les mouvements en LFR appellent trois observations :
 [^15]: 15 La LFI prévoyait un montant de 1 036 M€ alors que les recettes définitives se sont élevées à 561 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 29 -->
 
 -les recettes de la section 2, telles qu’évaluées par la LFR, ont été légèrement surestimées (24 M€). Au moment de la rédaction de la présente NEB, les modalités de reprise de ces 24 M€ (sur les dépenses 2020 du programme 754 ou sur le solde du CAS) n’étaient pas connues ;
 
@@ -474,7 +448,6 @@ Les dépenses du comptes d’affectation spéciale ont diminué en 2019 de 5 % e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 2.3.1 Dépenses par titres
 
@@ -501,7 +474,6 @@ Le tableau suivant décompose les crédits par titre au sein de chacun des progr
 L’analyse de la consommation des crédits souligne la spécificité du programme 754, qui distribue en année n les crédits de l’année n-1. Le programme 751 - Structures et dispositifs de sécurité routière constate une forte consommation des crédits disponibles, supérieure à l’année précédente. (99,9 % en AE et 89,9 % en CP en 2019 contre 93,27 % en AE et 85,68 % en CP en 2018).
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 31 -->
 
 <!-- tableau id=p031-t191 pages=31 -->
 - **Titre** : Tableau n° 4 : Crédits disponibles/crédits consommés 2019 en M€
@@ -518,7 +490,6 @@ L’analyse de la consommation des crédits souligne la spécificité du program
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # 3 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -547,7 +518,6 @@ Le programme 751 comprend quatre actions.
 Les crédits de l’action 1 « Dispositifs de contrôle » ont été consommés en 2019 à hauteur de 189,06 M€ en AE et 168,55 M€ en CP, en augmentation par rapport à 2018 (+ 11 M€ en AE et + 26 M€ en CP). Les crédits dévolus à la maintenance ont été sollicités au-delà de la prévision initiale 2019 (57,5 M€ en AE contre 44,55 M€ prévus initialement en 2019), compte tenu du phénomène de dégradation des équipements déjà évoqués. Les crédits destinés au déploiement des radars ont été diminués. À la fin de l’exercice 2019, le parc de radars automatiques représente 4 094 unités, soit 334 radars de moins qu’en 2018 (4 428 radars au 31 décembre 2018). Les AE 2019 ont permis de procéder à la commande de 800 radars tourelles ; 375 étant déployés fin 2019. Par ailleurs, la mesure d’externalisation de la conduite des véhicules-radar, après la Normandie en 2018, a été étendue (marchés passés en 2019 et mise en œuvre effective en 2020) à trois régions limitrophes (Bretagne, Pays–de-la-Loire et Centre-Val de Loire).
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 33 -->
 
 L’action 2 « Subvention à l’ANTAI » s’est traduite par le versement de 82 M€ à l’ANTAI en 2019. L’exécution est en baisse de 10 M€ par rapport à la prévision initiale de 92 M€ en AE et en CP. Mais elle est en augmentation par rapport à 2018, malgré le niveau de trésorerie particulièrement élevé de l’agence, qui aurait permis une diminution plus importante de la subvention (cf. infra), d’autant que l’anticipation de la diminution de l’activité de l’agence était connue.
 
@@ -556,7 +526,6 @@ En 2019, ont été dépensés au titre de l’action 3 « Soutien au programme �
 L’action 4 « Fichier national du permis de conduire » a été consommée à hauteur de 34,27 M€ en AE et 31,12 M€ en CP en augmentation de 3 M€ par rapport à 2018. Ce sont les dépenses informatiques (17,85 M€ en AE et 14,94 M€ en CP) pour le maintien en condition opérationnelle et l’évolution du système national du permis de conduire, qui expliquent cette hausse, la baisse du nombre de messages d’infractions du contrôle automatisé, ayant automatiquement engendré une diminution du volume des lettres informant les conducteurs du retrait et de la restitution de leurs points de permis de conduire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le nombre de lettres de restitution et de retrait de points est un indicateur de performance du CAS. Il participe à la compréhension de l’évolution du comportement des conducteurs. Compte tenu de l’indisponibilité des radars, ses résultats ont été particulièrement dégradés en 2019. Le nombre de lettres de retrait a été de 8 599 535 lettres en 2019 contre 12 400 000 prévues (réalisé : 10 millions en 2018) ; les lettres de restitution de points ont elles aussi été inférieures aux prévisions : 9 376 375 lettres contre 11 740 000 prévues (réalisé 10,1 millions en 2018).
 
@@ -575,7 +544,6 @@ Le programme 754 porte des dépenses de titre 6 (dépenses d’intervention). Le
 [^16]: 16 Les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Des commandes ont été passées en fin d’année 2017, en 2018 et en 2019 afin d’assurer une couverture des premiers mois des années 2018, 2019 et 2020 et d’éviter toute rupture d’activité jusqu’au rattachement effectif des recettes. Par ailleurs, les marchés de maintenance et de fourniture des radars automatiques sont des marchés pluriannuels. Certains ayant des durées supérieures à dix ans (marché de fourniture des radars tourelles ou marché de fourniture des radars urbains par exemple), les engagements peuvent porter sur plusieurs années.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 35 -->
 
 Le programme 754 présente donc deux caractéristiques spécifiques.
 
@@ -607,7 +575,6 @@ Ces dépenses 2019 sont résumées dans le tableau ci-dessous :
 Source DGCL.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t204 pages=36 -->
 - **Titre** : Au 31 décembre 2019, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 425 679 258 € en AE et à 426 553 749 € en CP, correspondant aux éléments suivants :
@@ -636,7 +603,6 @@ Un mécanisme de compensation des pertes de recette est organisé par l’articl
 Le mode de compensation de l’État est prévu par l’article 45 de la loi de finances pour 2016, qui l’organise au sein du CAS, par prélèvement sur la fraction du produit des amendes radars fléchée vers le CAS. La loi précise que la perte nette de recettes pour l’État « correspond à la part du produit perçu par l'État, lors de la dernière année connue, au titre des amendes forfaitaires et amendes forfaitaires majorées relatives au stationnement payant » - c’est-à-dire le montant perçu par l’État au titre des amendes dressées en 2017. Ce montant avait été estimé à 95 M€. C’est pourquoi en 2018, une nouvelle subdivision dans la répartition des recettes du CAS avait été créée. Jusqu’en 2017 l’ensemble des recettes issues des amendes forfaitaires radar attribuées à la section 2 étaient destinées au programme 754 ; à compter de 2018 ces crédits ont été partagés entre les collectivités et l’État, afin de compenser la perte de recette issue de la réforme. La baisse des recettes forfaitaires radar n’a pas permis de respecter ce schéma.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 37 -->
 
 Jusqu’à la répartition des amendes de police au titre de l’année 2017, IDFM et la RIF percevaient respectivement 50 et 25 % du produit des amendes de police calculé à partir des amendes dressées sur le territoire de chaque commune éligible. Chacune d’entre elles acquittait une « contribution » venant minorer le produit théorique lui revenant au titre du programme 754, à hauteur de 75 %, au vu des compétences de IDFM et de la RIF en matière de transports. Le mécanisme de compensation défini à l’article L. 2334-25-1 du code général des collectivités locales vise à assurer à ces deux entités un montant de recettes égal au montant perçu en 2018, au titre des amendes de police 2017, soit la dernière répartition non affectée par la décentralisation du stationnement payant. Ainsi, il est déduit des sommes des polices des amendes perçues par les communes de plus de 10 000 habitants une « contribution » IDFM/RIF strictement égale aux montants versés par la commune en 2018.
 
@@ -653,7 +619,6 @@ Ces sommes complémentaires ne transitent pas par le programme 754. Bien qu’el
 M€ 2015 2016 2017 2018 2019
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t162 pages=38 -->
 |  |  |  |  |  |  |
@@ -675,7 +640,6 @@ Comme l’année précédente, mais dans des proportions plus importantes, le so
 Le solde cumulé, en diminution, reste par construction élevé, compte tenu des augmentations des recettes de la section 2 jusqu’en 2017.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 39 -->
 
 ### 3.3.2 Perspectives
 
@@ -701,7 +665,6 @@ L’ensemble des recettes issues des amendes de circulation et de stationnement 
 Le vandalisme qui a affecté les radars en 2018 et 2019 complique l’analyse prospective. Cependant, comme la Cour l’avait déjà constaté en 2018, la diminution des recettes des amendes était perceptible et continue dès le mois de janvier 2018, indépendamment des dégradations des radars. Cette constatation pose la question d’une éventuelle tendance à la baisse de ces recettes sur le moyen terme, au-delà du contexte particulier créé par une mesure de sécurité routière pas toujours bien comprise et d’un mouvement de protestation sociale générale. Les données sur les vitesses moyennes ne sont pas disponibles au moment de la rédaction de la NEB mais quel que soit le niveau de prise en compte de la norme dans le comportement des conducteurs, il est possible que leur attitude à l’approche d’un radar annoncé soit désormais plus prudente.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Par ailleurs le taux de paiement des amendes diminue régulièrement.
 
@@ -716,7 +679,6 @@ Le taux de paiement au stade de l’amende forfaitaire majorée (AFM), incluant 
 Si les recettes directes du CAS ne semblent pas menacées à court terme, compte tenu notamment du solde cumulé, une révision des mécanismes de financement prévus pour l’AFITF pourrait à terme être utilement envisagée.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 41 -->
 
 # 4 L’ANTAI
 
@@ -731,7 +693,6 @@ Le délégué à la sécurité routière a exercé en 2019, comme les années pr
 [^17]: 17 Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle ; loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Toutefois le fait que le nouveau contrat d’objectif et de performance, pour la période 2020-2023, soit toujours en cours d’élaboration semble traduire un certain manque d’anticipation.
 
@@ -750,7 +711,6 @@ Malgré des augmentations prévisionnelles en LFI, les dépenses de l’agence s
 [^18]: 18 Il convient de noter la tension qui existe depuis le décret du 5 juillet 2017 entre la volonté de la DSR de garder une mission principalement centrée par la sécurité routière à l’ANTAI et le développement des activités de l’agence hors sécurité routière.
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 43 -->
 
 <!-- tableau id=p043-t230 pages=43 -->
 - **Titre** : Tableau n° 9 : Évolution des dépenses de l’ANTAI (2015-2019) en M€
@@ -782,7 +742,6 @@ Ces dépenses intègrent les différents paliers d’évolution ou demandes de t
 La progression des dépenses du titre 2 de 3,1 M€ 2018 à 4 M€ en 2019 s’explique par la prise en charge en année pleine des nouveaux recrutements 2018 (+ 11 ETP), la création d’un emploi en 2019 et la comptabilisation sur le titre 2 des rémunérations des quatre agents rémunérés par le programmes 176 dans le cadre de la convention entre l'ANTAI et le ministère de l’Intérieur portant délégation de gestion financière.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Malgré ces dépenses à la baisse sur plusieurs années, le budget initial 2020 prévoit à nouveau une augmentation des dépenses très significative, supérieure de 28 % au réalisé 2019. Le budget 2020 anticipe le recrutement de huit personnes, une provision de 24,1 M€ pour l’acquisition du site du CNT à Rennes dans le cadre de la mise en œuvre de la clause d’option d’achat du nouveau bail conclu en 2018, et le développement important de projets dans le cadre de la loi LOM. Il conviendra cependant d’être vigilant sur les perspectives d’exécution dès le début de l’année car le fonds de roulement, en constante augmentation depuis plusieurs années, est désormais très élevé.
 
@@ -793,7 +752,6 @@ L’ANTAI a connu une augmentation de ses effectifs au cours des dernières ann�
 Il conviendra d’être vigilant pour que les nouvelles créations accordées en LFI pour 2020 (+ 6 emplois en plafond LFI) soient suivies des recrutements nécessaires, créés pour les projets avec le ministère de la transition écologique et solidaire (création d’infractions pour les zones à faible émission, voies réservées…) et pour renforcer l’expertise globale de l’agence et notamment sur la forfaitisation des délits.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 45 -->
 
 <!-- tableau id=p045-t198 pages=45 -->
 - **Titre** : Tableau n° 10 : Évolution du plafond d’emplois (2017-2020) en ETPT :
@@ -833,7 +791,6 @@ La masse salariale représente 4,1 % des dépenses de l’agence en 2019.
 en M€ 2016 2017 2018 2019
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Fonds de roulement
 

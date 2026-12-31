@@ -26,7 +26,6 @@ errata:
 
 <!-- p. 3 -->
 
-<!-- entete-page: Comité interministériel de prévention de la délinquance et de la radicalisation -->
 
 ## POLITIQUE DE PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION
 
@@ -3899,7 +3898,6 @@ Adresse postale : Place Beauvau 75008 Paris Site Internet : www.prevention-delin
 
 <!-- p. 195 -->
 
-<!-- entete-page: ANNEXES -->
 
 1.2 : les trois programmes d’actions de la stratégie nationale En 2015, le FIPD financera de manière quasi-exclusive des actions correspondant à la mise en œuvre des trois programmes d’actions de la stratégie nationale de prévention de la délinquance dans le cadre des plans locaux.
 

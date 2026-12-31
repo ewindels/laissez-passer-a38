@@ -212,7 +212,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Défense
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -266,7 +265,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -311,7 +309,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -413,10 +410,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -482,14 +477,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 144 : Environnement et prospective de la politique de défense
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -516,7 +509,6 @@ Pour la direction générale de la sécurité extérieure (DGSE), l’exercice 2
 Le plan d’action stratégique s’est poursuivi dans un contexte de réforme interne du Service et l’année 2023 a été par ailleurs marquée par l’achèvement de la procédure de consultation du nouveau siège et l’attribution du marché, dont la notification doit intervenir en 2024, au candidat retenu. La DRSD a investi dans de nouveaux outils afin de dynamiser le renseignement. Ainsi, son futur fichier de souveraineté a été testé en 2023 et sera prêt à être pleinement déployé, après une dernière phase de test pendant les jeux olympiques et paralympiques, à l’horizon 2025. Ensuite, la DRSD a modernisé ses activités de protection par la mise en place d’outils innovants lui permettant de faire face à l’accroissement permanent des demandes d’enquêtes qui lui sont adressées. Le Service prépare d’ores et déjà son emménagement, qui devrait avoir lieu en 2025, par un profond travail d’organisation des espaces et de répartition des équipes pour promouvoir une nouvelle manière de travailler au service d’un renseignement rapide et de qualité.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ##### Soutenir la recherche stratégique au profit des études de prospective et de stratégie de défense
 
@@ -565,7 +557,6 @@ En 2023, les principales études ont porté sur la préparation des évolutions 
 - des investissements des fonds d’investissement en capital-risque « Fonds innovation défense » et « DEFINVEST ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 Plus d’un milliard d’euros ont été investis pour les études amont, conformément aux ambitions de la LPM 2019-2025. La Commission européenne a octroyé fin 2023 les subventions des projets sélectionnés au titre de l’appel à projet 2022 du Fonds européen de défense (FEDef) ; les contrats d’accompagnement nationaux seront notifiés en 2024 et 2025.
 
@@ -586,7 +577,6 @@ Dans un environnement très instable, volatile et complexe, la DGRIS a assuré t
 - les dépenses de fonctionnement des missions et des représentations militaires auprès des organisations internationales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -611,7 +601,6 @@ Dans un environnement très instable, volatile et complexe, la DGRIS a assuré t
 ##### INDICATEUR 4.1 : Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -652,7 +641,6 @@ Dénominateur : nombre total d’avis émis dans cette même période.
 Dans la poursuite des efforts réalisés en 2022 et afin de continuer à faire face à l’accroissement continu des demandes reçues (+20 % en 2023), le Service s’est doté d’outils permettant d’accélérer et de rationaliser le traitement de ces demandes. Par ailleurs, de nouveaux processus et une nouvelle organisation du travail ont également été mis en place. C’est ainsi qu’en 2023, le Service atteint le taux de 98 % d’avis émis dans les délais réglementaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -705,7 +693,6 @@ Cet indicateur mesure le taux de progression des technologies nécessaires à la
 L’indicateur mesure la performance annuelle dans l’acquisition de ces technologies, sur la base d’un échantillonnage des différents domaines technologiques investigués (agrégats de science, recherche, technologie et innovation (S&T)). Les jalons des feuilles de route d’acquisition de ces technologies sont des étapes clés dans la progression technologique et sont exprimés en TRL (Technology Readiness Level) permettant de situer le niveau de maturité de la technologie sur une échelle allant de 1 à 7 ; le niveau 7 correspondant à une maturité suffisante pour une prise en compte éventuelle dans un programme d’armement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Cette méthodologie (TRL) est reconnue au niveau international dans le domaine des sciences et des technologies (S&T), utilisée par des organismes dont l’Agence européenne de défense, la Commission européenne, le Commissariat à l’énergie atomique et aux énergies alternatives, sur des domaines analogues aux études amont notamment dans les domaines de la recherche, de l’innovation, mais aussi ceux de l’industrie spatiale, de l’aéronautique de défense, etc.
 
@@ -752,7 +739,6 @@ Parmi les 11 jalons non validés :
 - 1 n’a pas été franchi et nécessite des essais complémentaires pour atteindre le niveau de maturité requis correspondant au TRL visé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 #### OBJECTIF 3 – Développer des capacités spatiales et de défense souveraines
 
@@ -817,7 +803,6 @@ Le calcul est basé sur la somme pondérée (SP) des passages de revue réalisé
 L’indicateur taux de progression est le rapport entre SP réalisée et SP prévue : I (%) = SPréalisée / SPprévue
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -852,7 +837,6 @@ Mode de calcul : cet indicateur mesure le délai écoulé entre la date à laque
 L’année 2023 a été marquée d’une part, par un volume de demandes industrielles significativement supérieur aux années antérieures avec un niveau croissant de complexité de la structure de licences, et, d’autre part, par un environnement RH contraint. Dans ce contexte, le délai moyen de traitement est resté globalement maîtrisé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits
 
@@ -921,7 +905,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -954,7 +937,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t136 pages=29 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1010,7 +992,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t315 pages=30 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1037,7 +1018,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1079,7 +1059,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t164 pages=32 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1121,7 +1100,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ## Justification au premier euro
 
@@ -1161,7 +1139,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t607 pages=34 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -1177,7 +1154,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t127 pages=35 -->
 | Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -1222,7 +1198,6 @@ L’année 2023 a été marquée d’une part, par un volume de demandes industr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1265,7 +1240,6 @@ Les rattachements de fonds de concours (7 M€ en AE/CP) et d’attributions de 
 - pour les seconds, de produits de cessions de biens mobiliers (0,2 M€ en AE/CP).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1279,7 +1253,6 @@ Les rattachements de fonds de concours (7 M€ en AE/CP) et d’attributions de 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1299,7 +1272,6 @@ En ce qui concerne l’ISAE Supaéro, l’opération « Rénovation de la foncti
 Les financements attendus de l’État par l’ENSTA Bretagne, soit 3 870 000 €, ont tous été reçus et le CPER 2015-2020 s’est clos avec tous les achats de recherche prévus.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t171 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1333,7 +1305,6 @@ Les financements attendus de l’État par l’ENSTA Bretagne, soit 3 870 000 �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1372,7 +1343,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 #### SOUS-ACTION
 
@@ -1417,7 +1387,6 @@ Les efforts sur le plan capacitaire se sont poursuivis en matière de renseignem
 L’OS « Activités opérationnelles » (AOP) porte les crédits d’alimentation, ainsi que les frais de déplacement et de transport des agents du Service.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t140 pages=42 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -1456,7 +1425,6 @@ L’exécution des crédits de l’OS FAS présente un écart par rapport à la 
 - des dépenses liées à la croissance des effectifs, des mesures consacrées à l’attractivité du Service, la fidélisation des agents et à la réorganisation interne du Service.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -1501,7 +1469,6 @@ L’écart entre la LFI et l’exécution sur les OB « Renseignement » et « A
 Le montant des AEANE à fin 2022 s’élevait à 1 184,3 M€, dont 1 095,3 M€ au titre du projet du nouveau siège du Service. Le décalage de l’engagement du marché principal entraîne un report en 2024 des AEANE correspondant à ce projet. Le Service a procédé au cours de l’année à un retrait d’affectation de 0,25 M€ (clôtures de TF) et à une affectation de 5,5 M€ sur un projet immobilier en cours.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 En complément, et à titre indicatif, le tableau ci-dessous récapitule les fonds de concours et les attributions de produits perçus. L’écart entre la prévision LFI et les montants perçus provient de projets reportés.
 
@@ -1545,7 +1512,6 @@ Ces mouvements ont porté la ressource disponible à 25,4 M€ en AE et 61,8 M�
 L’OS AOP comprend les crédits de fonctionnement liés aux déplacements des personnels de la DRSD par voie aérienne ainsi qu’une partie des missions en métropole.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t140 pages=45 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -1580,7 +1546,6 @@ L’OS FAS supporte les dépenses de fonctionnement courant directement liées �
 L’OS FAS présente une surconsommation de 0,6 M€ en AE (soit 23 %) et une sous-consommation de -0,04 M€ en CP (soit 2 %) par rapport à la programmation initiale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OB – Communication et relations publiques
 
@@ -1624,7 +1589,6 @@ La sous-consommation sur cette OB s’élève à 0,3 M€ en AE (-6 %) et à 0,4
 - une baisse des coûts de l’activité « Produits pétroliers opérationnels » suite à un effet prix favorable générant un rétablissement de crédit à 0,05 M€ en AE/CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ##### OB – Matériels de transport
 
@@ -1673,7 +1637,6 @@ L’écart entre les prévisions et les recettes perçues est lié à des ventes
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t140 pages=48 -->
 - **Titre** : ENGAGEMENTS ET ÉCHÉANCIERS DE PAIEMENT (EN M€)
@@ -1728,7 +1691,6 @@ L’écart entre les prévisions et les recettes perçues est lié à des ventes
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1778,7 +1740,6 @@ La direction générale des relations internationales et de la stratégie (DGRIS
 - le lancement des travaux et le financement des premières actions au profit de l’antenne « IRSEM Europe » à Bruxelles ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 - la signature d’une nouvelle convention avec le Centre interdisciplinaire sur les enjeux stratégiques de l’École normale supérieure (CIENS) formalisant le développement du centre ;
 
@@ -1820,7 +1781,6 @@ La DGRIS pilote et met en œuvre le programme « Personnalités d’avenir défe
 Au titre de l’aide à la publication, vingt-trois organismes ont été bénéficiaires de subventions s’échelonnant de 4 000 € à 30 000 € en 2023 et pour un montant total de 0,37 M€. La subvention de soutien au laboratoire de recherche de défense de 0,07 M€ a été versée à l’Institut français des relations internationales (seul bénéficiaire).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 #### SOUS-ACTION
 
@@ -1867,7 +1827,6 @@ Les crédits portés par l’opération stratégique « prospective et préparat
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 En AE, les principales évolutions entre les prévisions LFI et l’exécution s’expliquent :
 
@@ -1918,7 +1877,6 @@ Un triple objectif est poursuivi :
 - disposer des compétences industrielles et étatiques permettant de réaliser les programmes futurs, dans un cadre national ou en coopération ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 - susciter et accompagner l’innovation dans les domaines intéressant la défense, au travers de dispositifs de recherche coordonnés avec l’agence nationale pour la recherche (ANR), ou en favorisant la compétitivité et l’accès au marché de la défense aux PME/PMI et aux entreprises de taille intermédiaire (ETI).
 
@@ -1956,7 +1914,6 @@ Dans le domaine des hélicoptères de combat et des aéronefs de transport, l’
 Dans le domaine des missiles, les travaux d’études du programme futur missile antinavire/futur missile de croisière (FMAN/FMC) en coopération avec le Royaume-Uni se poursuivent nominalement. Dans le domaine de l’hypervélocité, l’année 2023 a été marquée par un essai en vol d’un démonstrateur.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OB - « Information et renseignement (hors espace) »
 
@@ -1981,7 +1938,6 @@ Les travaux de montée en maturité concernant les armes non cinétiques se sont
 L’année 2023 a vu la poursuite des investissements du « Fonds innovation défense », fonds d’investissement dont l’objectif est de prendre des participations dans des entreprises innovantes en phase de croissance, start-ups, PME et ETI développant des technologies duales et transverses intéressant le monde de la défense. 20 M€ ont été versés sur ce fonds. Le fonds a investi dans les entreprises XXII, qui développe une plateforme brevetée d’analyse de flux vidéos en temps réel grâce à de l’intelligence artificielle, Exotrail, qui développe un nouveau modèle de logistique spatiale, Microoled, qui développe des écrans miniatures intégrant la technologie OLED (Organic Light-Émitting Diode), et Greenerwave, leader européen des technologies de contrôle des ondes électromagnétiques.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ##### OB - « Naval »
 
@@ -2004,7 +1960,6 @@ Dans le domaine de la défense nucléaire, radiologique, biologique et chimique 
 Les travaux de la « Red Team » se sont poursuivis en 2023 avec une troisième saison, aboutissement d’une séquence exploratoire de trois années qui a permis de tester et d’évaluer des méthodes de prospective et des réalisations inédites au service de l’innovation de défense, en explorant de nouvelles menaces à l’horizon 2030-2060.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 En partenariat avec l’ANR, deux appels à projets thématiques ont été lancés en 2023 : l’un relatif à la gestion autonome de la trajectoire d’un véhicule terrestre en environnement complexe, pour lequel sept projets ont été sélectionnés et l’autre sur l’extension des zones conflictuelles aux fonds marins et à l’espace pour lequel sept projets ont été sélectionnés.
 
@@ -2049,7 +2004,6 @@ Par rapport à la LFI (340,4 M€ en AE/CP), la ressource a été modifiée en c
 - des mouvements internes au programme 10,46 M€ AE/CP ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 - un transfert entrant en provenance du programme 231 pour financer les bourses sur critères sociaux des étudiants (0,11 M€ en AE/CP).
 
@@ -2106,7 +2060,6 @@ Cette OB présente une surconsommation de 10,6 M€ en AE et en CP. Cet écart s
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t215 pages=58 -->
 - **Titre** : RÉPARTITION DES FONDS DE CONCOURS (EN €)
@@ -2146,7 +2099,6 @@ Cette OB présente une surconsommation de 10,6 M€ en AE et en CP. Cet écart s
 L’action « Relations internationales et diplomatie de défense » relève directement de la DGRIS au titre de ses responsabilités en matière de coordination de l’action internationale du ministère des Armées et de définition de sa stratégie d’influence internationale.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 Les crédits de cette action ont notamment permis de financer :
 
@@ -2194,7 +2146,6 @@ Les crédits de l’OS FAS comprennent notamment :
 - les frais de mutation du personnel relevant de la direction générale de l’armement affecté dans les missions de défense près des ambassades et plus généralement en poste permanent à l’étranger.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t127 pages=60 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN M€)
@@ -2232,7 +2183,6 @@ En 2023, les ressources allouées ont permis de financer :
 La sous-consommation sur l’OB (-1,0 M€ en AE et -0,82 M€) est liée principalement au report et annulation des projets menés dans le cadre du PMG7.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### SYNTHÈSE ACTION 08
 
@@ -2274,7 +2224,6 @@ La sous-consommation sur l’OB (-1,0 M€ en AE et -0,82 M€) est liée princi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2365,12 +2314,10 @@ La sous-consommation sur l’OB (-1,0 M€ en AE et -0,82 M€) est liée princi
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2433,7 +2380,6 @@ L’évolution à la hausse du schéma d’emploi des opérateurs du programme 1
 - IP Paris : +3 ETP (pour une cible fixée en PLF 2023 à 0 ETP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t157 pages=65 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2450,7 +2396,6 @@ L’évolution à la hausse du schéma d’emploi des opérateurs du programme 1
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2479,7 +2424,6 @@ Les principaux objectifs et indicateurs de l’opérateur ENSTA Bretagne sont d�
 Si la première année d’exercice du COP est conforme aux principaux objectifs, un point d’attention financier est apparu avec l’augmentation générale des prix et plus particulièrement des prix de l’énergie. L’ENSTA Bretagne a mis en place un plan général d’économies qui a porté ses fruits depuis 2022. 2023 est pour l’établissement une année importante dans l’exécution du nouveau plan État-Région et plus particulièrement de sa partie immobilière (plan de rénovation énergétique, rénovation de la résidence des élèves et construction d’un bâtiment d’essais pour la robotique) pour laquelle toutes les conventions ont été signées avec les collectivités et des avances perçues.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t165 pages=67 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2508,7 +2452,6 @@ Si la première année d’exercice du COP est conforme aux principaux objectifs
 L’ENSTA Bretagne a bénéficié d’un abondement de sa subvention pour charge de service public couvrant partiellement les augmentations salariales, les augmentations des bourses et a bénéficié d’une levée de la réserve.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2556,7 +2499,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Les dépenses d’investissement sont inférieures aux prévisions en raison d’un décalage à la fin de l’année 2023 de notifications de marchés immobiliers (rénovation de la résidence des élèves et construction du bassin d’essais de robotique). Les recettes et dépenses d’investissement conduisent à une augmentation du fonds de roulement de 2 457 k€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t151 pages=69 -->
 - **Titre** : TRÉSORERIE
@@ -2610,7 +2552,6 @@ Les dépenses d’investissement sont inférieures aux prévisions en raison d�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t141 pages=70 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2670,7 +2611,6 @@ Les dépenses d’investissement sont inférieures aux prévisions en raison d�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 L’excédent budgétaire provient de la hausse des recettes liée à la levée de la réserve en fin d’année 2023 et à une consommation des crédits de paiement d’investissement inférieure aux prévisions en raison de la passation tardive de marchés immobiliers.
 
@@ -2702,7 +2642,6 @@ L’école a conforté son positionnement dans le groupe des écoles dites A+ et
 Dans la continuité du contrat d’objectifs et de performance (COP) 2017-2021, le COP 2022-2026 d’ENSTA Paris est notamment construit autour d’axes transverses qui se traduisent par des engagements stratégiques au titre desquels se retrouvent la responsabilité sociétale et environnementale et la transformation numérique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ENSTA Paris a ainsi poursuivi son engagement pour l’introduction du numérique au profit des enseignements par des dispositifs de co-working, l’aménagement de salles co-modales et le développement d’un Système d’Information de gestion des vacations. Pour ajuster ses infrastructures à l’augmentation de ses effectifs, un bâtiment d’enseignement mutualisé (BEM) avec 6 écoles du plateau de Saclay a été inauguré en décembre 2023.
 
@@ -2725,7 +2664,6 @@ En termes d’infrastructures, l’école finalise actuellement le projet de dé
 Conformément au COP 2017-2021, ENSTA Paris a déployé une démarche qualité selon les exigences des normes ISO 9001 « Systèmes de management de la qualité » et ISO 21001 « Systèmes de management des organismes d’éducation/formation », certifiée AFNOR en mars 2022, couvrant à la fois les activités de formation du cycle ingénieur, les activités de recherche et le soutien à la vie étudiante. L’École poursuit l’ancrage de l’amélioration continue de ses processus conformément à l’objectif du COP 2022-2026 et a articulé, au sein d’un système de management intégré, l’ensemble de ses démarches de labellisation et de performance, notamment sa labellisation « Bienvenue en France » maintenue à un niveau 3* en juin 2023 pour l’accueil de ses étudiants internationaux et sa certification Haute Qualité Environnementale – Utilisation durable de ses installations d’enseignements confirmée à un niveau excellent en septembre 2023. Enfin, l’ENSTA Paris affirme depuis plusieurs année son engagement fort et constant au titre de sa responsabilité sociétale pour la prise en compte du handicap, l’égalité professionnelle Homme-femme, sa lutte contre les Violences Sexistes et Sexuelles, cordée de la réussite... Les objectifs du COP 2022-2026 lui ont permis d’aller plus loin en consolidant ces actions dans une démarche structurée de Responsabilité Sociétale et Environnementale. Une Politique de Responsabilité Sociétale et Environnementale a été validée en 2023 par le Conseil d’Administration et une labellisation DD-RS en a reconnu le déploiement efficace fin 2023 sur ses axes de gouvernance, d’enseignement notamment de transition écologique, de recherche en lien avec les ODD, mais aussi d’environnement et de politique sociale.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t165 pages=73 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2766,7 +2704,6 @@ La SCSP de 7 000 € au titre du P150 correspond au soutien dans le cadre de l�
 Le transfert de 1500 € sur le P231 non prévu en LFI correspond à une subvention perçue dans le cadre du dispositif cordées de la réussite. Sur le P192 a été effectué un versement du SCBCM MINEFI non prévu en LFI pour 106 381 €.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 Une dotation en fonds propres de 25 636 € a été reçue du P348, il s’agit de financements reçus dans cadre du plan Résilience 2 qui n’étaient pas connus lors de l’adoption de la LFI 2023
 
@@ -2814,7 +2751,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t151 pages=75 -->
 - **Titre** : TRÉSORERIE
@@ -2868,7 +2804,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t151 pages=76 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2928,7 +2863,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 La situation financière d’ENSTA Paris est saine, avec un solde budgétaire et un résultat comptable positifs sur 2023, et en amélioration par rapport à ceux votés au budget initial.
 
@@ -2962,7 +2896,6 @@ Le contrat d’objectifs et de performance 2022-2026, signé en avril 2022, a po
 \4. Travailler nos fondamentaux pour assurer l’avenir. En 2023, L’Institut Supérieur de l’Aéronautique et de l’Espace (ISAE SUPAERO) a poursuivi ses travaux avec l’École nationale de l’Aviation Civile (ENAC) et l’Office National d’Études et de Recherches Aérospatiales (ONERA), en vue de mieux mutualiser leurs forces complémentaires dans le domaine de l’ingénierie aérospatiale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 Le campus s’est enrichi avec la poursuite des opérations de travaux de rénovation énergétique liées au Plan de Relance Immobilier.
 
@@ -3009,7 +2942,6 @@ L’institut a mis en place sa nouvelle organisation afin de répondre aux enjeu
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Sur la SCSP MINARM, le montant final comprend un complément de dotation correspondant à la revalorisation du point d’indice, la prime pouvoir d’achat et les bourses sur critères sociaux pour 486 k€.
 
@@ -3061,7 +2993,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 Le résultat déficitaire de l’exercice traduit la difficulté de l’établissement à faire face aux évolutions de la masse salariale ainsi qu’à l’augmentation significative des coûts liés aux matières premières, à l’énergie et à l’inflation de manière générale.
 
@@ -3117,7 +3048,6 @@ Le résultat déficitaire de l’exercice traduit la difficulté de l’établis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t151 pages=81 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3177,7 +3107,6 @@ Le résultat déficitaire de l’exercice traduit la difficulté de l’établis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 Le tableau détermine la variation de trésorerie qui consiste en un prélèvement de la trésorerie à hauteur de 3.62 M€ (6.14 M€ en 2022) à l’issue de l’exercice.
 
@@ -3213,7 +3142,6 @@ L’ISAE a exécuté un schéma d’emplois de -2,4 ETP, pour une cible fixée e
 En 2023, l’ONERA présente un résultat net comptable de 4,0 M€ soit 6,6 M€ de plus que le budget initial voté en déficit (-2,6 M€) en raison, d’une part, d’une hausse de l’activité contractuelle qui fait plus que compenser le resserrement de la production immobilisée et d’autre part, d’une maîtrise de ses charges courantes.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 L’accroissement de l’activité contractuelle a conduit à dégager une capacité d’autofinancement supérieure aux prévisions (32,0 M€ vs 18,9 M€ budgétés) et qui reste en ligne la réalisation 2022 (33,7 M€), permettant ainsi de mieux financer les investissements nécessaires à l’évolution de l’activité.
 
@@ -3252,7 +3180,6 @@ En termes de prises de commandes, les nouveaux contrats enregistrés en 2023 con
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3300,7 +3227,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Une capacité d’autofinancement qui progresse de 13 M€ associée à un investissement inférieur au niveau budgété a permis de ne pas faire appel à la 2e tranche d’emprunt BEI, initialement budgétée en 2023 (21 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t151 pages=85 -->
 - **Titre** : TRÉSORERIE
@@ -3368,7 +3294,6 @@ Une capacité d’autofinancement qui progresse de 13 M€ associée à un inves
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t298 pages=86 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3410,7 +3335,6 @@ Une capacité d’autofinancement qui progresse de 13 M€ associée à un inves
 Quant à la trésorerie dite fléchée, les opérations suivies comme telles sont les travaux de renforcement du bâtiment de la soufflerie S1 à Modane-Avrieux, le plan de rénovation des souffleries ainsi que le programme de regroupement immobilier de l’Office.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t136 pages=87 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3442,7 +3366,6 @@ L’année 2023 poursuit la trajectoire 2022 avec le lancement de deux nouveaux 
 Au-delà des financements publics, l’École a également signé plusieurs partenariats avec des acteurs privés, comme la chaire Accélération Laser-Plasma haute cadence avec l’Institut Pierre Lamoure, la chaire sur l’architecture des systèmes complexes avec plusieurs industriels de la défense, la chaire sur l’IA de confiance avec le Crédit Agricole, la chaire avec le CEA-DAM dédiée à la physique des hautes densités d’énergie et de la fusion inertielle et la création du laboratoire commun COMHET dédié à la propulsion spatiale électrique, avec Safran et le CNRS.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 L’École polytechnique continue le déploiement de son plan climat avec des résultats notables sur la formation. En 2023, 100 % des étudiants auront été exposés dans leur parcours à ces thématiques. En outre, le plan de sobriété énergétique a permis de réduire la consommation de gaz de 20 % en 2023 et le deuxième bilan carbone de l’École est en cours de finalisation.
 
@@ -3488,7 +3411,6 @@ L’École polytechnique a lancé, à l’initiative du Gouvernement, une réfor
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Pour l’École polytechnique, la subvention a été notifiée pour un montant initial de 101 088 989 € dont 1 679 254 € de réserve. En cours d’année, le surgel notifié a porté la réserve à 1 940 100 €. La levée de la réserve en fin d’année a permis à l’École de recevoir le paiement des 1 940 100 € gelés. En outre, 2 350 000 € supplémentaires ont été octroyés à l’École pour compenser les mesures salariales. Finalement, la subvention allouée s’est élevée à 103 439 989 €.
 
@@ -3497,7 +3419,6 @@ En 2022, l’École a perçu 4 000 000 € de subvention d’investissement. La 
 En 2023, l’École a effectivement obtenu 5 835 k€ de subventions du Ministère de l’enseignement supérieur et de la recherche, contrairement à ce qui s’affiche dans le tableau ci-dessus. Ces fonds sont alloués à la rémunération des doctorants.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3543,7 +3464,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t151 pages=91 -->
 - **Titre** : TRÉSORERIE
@@ -3599,7 +3519,6 @@ Fin 2023, la trésorerie de l’École atteint 54 530 k€. Plus de 3/4 de la tr
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3659,7 +3578,6 @@ Fin 2023, la trésorerie de l’École atteint 54 530 k€. Plus de 3/4 de la tr
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 ##### Dépôts et cautionnements
 
@@ -3706,7 +3624,6 @@ Le différentiel de 33 ETPT (entre l’autorisation de la Loi de Finances et l�
 L’École a exécuté un schéma d’emplois de +15 ETP, pour une cible fixée en PLF 2023 à +11 ETP. L’exécution des emplois hors-plafond s’établit à 471 ETPT en 2023 (contre 431 ETPT en 2022).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 À noter que les apprentis avaient été comptabilisés précédemment à tort dans les contrats aidés.
 
@@ -3733,7 +3650,6 @@ Enfin, l’établissement public expérimental IP Paris va connaître des évolu
 L’année 2023 est la quatrième année d’exécution budgétaire de l’Institut Polytechnique de Paris. Le compte financier 2023 se caractérise par des recettes globalement en ligne avec le budget initial 2023 approuvé par le conseil d’administration en décembre 2022, mais des dépenses décalées sur 2024, notamment des dépenses fléchées correspondant au financement ExcellencES qui contribue pour environ 3 millions d’euros à l’excédent budgétaire en 2023.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t165 pages=95 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3783,7 +3699,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t141 pages=96 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3834,7 +3749,6 @@ La trésorerie qui s’élève à 14,3 M€ fin 2023 se répartit entre 8 M€ d
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t130 pages=97 -->
 - **Unité** : (en milliers d'euros)
@@ -3892,7 +3806,6 @@ La trésorerie qui s’élève à 14,3 M€ fin 2023 se répartit entre 8 M€ d
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t127 pages=98 -->
 - **Unité** : (en milliers d'euros)
@@ -3934,7 +3847,6 @@ L’IP Paris a exécuté un schéma d’emplois de +3 ETP, pour une cible fixée
 # PROGRAMME 178 : Préparation et emploi des forces
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3957,7 +3869,6 @@ En Afrique tout d’abord, la reconfiguration du dispositif militaire s’est po
 Au Proche et Moyen-Orient en second lieu, les répercussions du conflit israélo-palestinien ont eu des conséquences humanitaires et sécuritaires profondes, qui ont pesé sur l’engagement des forces françaises au Liban, en Jordanie, en Méditerranée orientale et en mer Rouge. À l’est de l’Europe ensuite, le rôle de nation-cadre de la France en Roumanie a impliqué le maintien d’un dispositif militaire robuste et crédible s’appuyant sur la base de Cincu, tout en réaffirmant sa présence en Estonie. L’ambition opérationnelle de SACEUR a nécessité des contributions régulières pour la police du ciel et le contrôle des espaces maritimes. En parallèle, les armées ont intensifié leur soutien aux forces armées ukrainiennes en conduisant des formations au combat terrestre, maritime et aérien, en France ou en Pologne, accompagnées de cessions d’équipements.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 Sur le territoire national enfin, que ce soit dans le cadre de la sécurisation de la coupe du monde de Rugby ou l’activation d’unités en alerte dans le sillage de l’attaque du Hamas en octobre, la mission Sentinelle aura connu deux périodes de renforcement de sa posture dissuasive.
 
@@ -3974,7 +3885,6 @@ Enfin, disposer d’une armée crédible, préparée aux conflits les plus longs
 Ainsi, par son envergure, son ampleur et sa nature, l’exercice ORION conduit en 2023 par les armées est sans équivalent depuis plusieurs décennies. Outre l’intérêt d’entraîner états-majors et composantes au combat de haute intensité dans un environnement complexe, il a démontré la capacité de la France à s’engager en urgence et massivement pour s’opposer à une politique du fait accompli partout où elle l’estime nécessaire, en déployant une force crédible, et au besoin en assumant le rôle de nation-cadre d’une coalition.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4011,7 +3921,6 @@ Ainsi, par son envergure, son ampleur et sa nature, l’exercice ORION conduit e
 ##### INDICATEUR 6.3 : Améliorer le soutien du combattant
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4057,7 +3966,6 @@ La capacité d’anticipation opérationnelle se maintient à un haut niveau de 
 De plus, un travail important de planification d’anticipation a été réalisé afin de développer les scénarios du pire, zone par zone et contribuer positivement au cycle du Groupe d’Anticipation Stratégique (GAS). Les conclusions de ce dernier sont ensuite veillées et suivies par le Centre de planification et de conduite des opérations (CPCO). Celui- ci s’appuie notamment pour cela sur ses interlocuteurs naturels aux niveaux ministériel et interministériel — MINARM : Direction du Renseignement Militaire (DRM), Direction générale des relations internationales et de la stratégie (DGRIS) ; MEAE : Direction de l’Afrique et de l’Océan Indien (DAOI), Centre d’analyse, de prévision et de stratégie (CAPS) — ainsi que sur ses liens avec les instituts de recherche.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 Cette année encore, le CPCO a poursuivi la révision des Stratégies Militaires Opérationnelles par zone, permettant une revue régulière des grands facteurs régionaux d’instabilité relativement aux intérêts de la France, augmentant encore notre appréciation globale de la situation et autorisant ainsi une meilleure anticipation des aléas.
 
@@ -4082,7 +3990,6 @@ Par ailleurs, d’après l’enquête de satisfaction diffusée auprès des bén
 La hausse quantitative et qualitative du service rendu consécutive à la réorganisation de la direction se confirme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 #### OBJECTIF 2 – Assurer la fonction stratégique de prévention
 
@@ -4130,7 +4037,6 @@ Actuellement et pour quelques temps, le théâtre le plus dimensionnant pour nos
 L’autre opération importante engageant les Forces Armées reste le Tchad où la France poursuit des activités de partenariat opérationnel après le désengagement du Niger.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 2.1.2 « Taux de réalisation en matière de formation des forces étrangères par les forces « pré-positionnées »
 
@@ -4165,7 +4071,6 @@ Commentaires techniques
 Les contrats opérationnels pris en référence sont ceux de la LPM 2019-2025.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 Ces sous-indicateurs traduisent la performance des armées, directions et services pour faire face, seuls ou dans un cadre interministériel, aux exigences de sécurité des Français. Ils permettent à la fois de mesurer le respect du contrat opérationnel mais aussi le degré d’implication des armées et leur efficacité dans une mission s’inscrivant dans un cadre interministériel.
 
@@ -4210,7 +4115,6 @@ Le taux de satisfaction du contrat opérationnel associé à la fonction straté
 À 90 %, le taux de satisfaction pour l’armée de l’air et de l’espace reste très élevé. Il baisse légèrement par rapport à 2022 en raison des difficultés rencontrées dans la disponibilité technique de certaines flottes (exemple : hélicoptère Puma pour la recherche et sauvetage), du développement de capacités en cours (exemple : lutte anti-drone) et des difficultés de ressources humaines (recrutement, fidélisation, formation). La posture permanente de sûreté aérienne (PPS-Air) est assurée. La capacité de lutte anti-drone aérien monte en puissance progressivement, au rythme des développements de systèmes et de la formation des opérateurs dans le but d’assurer le meilleur niveau de protection lors des JOP. La défense sol-air (DSA), sous tension en raison des engagements sur le flanc Est de l’Europe, bénéficie de son intégration au sein de la brigade aérienne de l’aviation de chasse réalisée à l’été 2023 qui permet progressivement d’optimiser les savoir-faire partagés entre les opérateurs et les équipages et d’améliorer l’entraînement en commun pour développer une culture de défense aérienne commune afin de gagner en efficacité opérationnelle.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Service de Santé des Armées
 
@@ -4233,7 +4137,6 @@ Les statistiques de couverture des zones de surveillance pour l’année 2023 so
 La réactivité du dispositif de la PPS-Air associée à une dispersion géographique des plots accueillants les intercepteurs sur le théâtre national (TN) permet un taux de réussite de 100 %.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 #### OBJECTIF 4 – Assurer la fonction stratégique intervention
 
@@ -4298,7 +4201,6 @@ Les états-majors d’armée et les directions centrales.
 L’armée de Terre honore intégralement sa contribution à l’échelon national d’urgence (ENU) avec un panel complet de capacités mises à disposition de l’état-major des Armées (troupes aéroportées, amphibie, montagne, segment de décision).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Marine nationale
 
@@ -4345,7 +4247,6 @@ Mode de calcul :
 L’indicateur mesure, pour chacune des composantes, la tenue du contrat opérationnel. La réalisation du contrat opérationnel s’entend comme l’aptitude des unités à être déployées dans le temps imparti, sur un nombre défini de théâtres.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 Engagement maximum prévu dans le cadre des opérations de gestion des crises :
 
@@ -4390,7 +4291,6 @@ Pour 2023, le dispositif santé de veille opérationnelle (DSVO), composante de 
 Le résultat reflète un taux élevé et constant depuis plusieurs années de disponibilité et répond à l’objectif fixé.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues
 
@@ -4426,7 +4326,6 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusion
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 #### INDICATEUR
 
@@ -4465,7 +4364,6 @@ Commentaires techniques
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4514,7 +4412,6 @@ Les données proviennent du service du commissariat des armées (coût de la fon
 En hausse de 106 € par rapport à 2022 (+5 %), le coût de la fonction restauration-hébergement s’établit à 2°450 € par agent soutenu. Il traduit l’impact de l’inflation sur le prix des denrées.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 #### INDICATEUR
 
@@ -4567,7 +4464,6 @@ Source des données :
 Les données proviennent de l’état-major des armées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4618,7 +4514,6 @@ Les données proviennent du service du commissariat des armées.
 L’évolution du taux d’équipement est conforme aux prévisions. En concertation avec les entreprises partenaires, le calendrier de livraison des principaux équipements commandés a été revu pour arrêter un nouveau plan de production davantage soutenable par les fournisseurs notamment pour les équipements de protection balistique.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4709,7 +4604,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t595 pages=118-120 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -4796,7 +4690,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4882,10 +4775,8 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t136 pages=122-123 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -4969,7 +4860,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t544 pages=123-124 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4998,7 +4888,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t287 pages=124 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5033,7 +4922,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -5083,7 +4971,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t136 pages=126 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -5134,7 +5021,6 @@ L’évolution du taux d’équipement est conforme aux prévisions. En concerta
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5162,7 +5048,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5255,10 +5140,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -5295,7 +5178,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t216 pages=132 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
@@ -5351,7 +5233,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t216 pages=133 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5388,7 +5269,6 @@ Décrets de virement Le solde des virements s’élève à -0,6 M€ en AE et -0
 - 5,9 M€ en AE/CP en provenance du programme 144 « Environnement et prospective de la politique de défense » pour le remboursement notamment des frais de déplacement avancés par la plateforme affrètement et transport du SCA.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Loi de finances de fin de gestion
 
@@ -5438,7 +5318,6 @@ Le rattachement des fonds de concours (60 M€ en AE et 65,3 M€ en CP) et des 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t171 pages=135 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5472,7 +5351,6 @@ Le rattachement des fonds de concours (60 M€ en AE et 65,3 M€ en CP) et des 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5529,7 +5407,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 #### SOUS-ACTION
 
@@ -5574,7 +5451,6 @@ Les crédits de fonctionnement et d’activités spécifiques (FAS) financent pr
 - les formations réalisées par la direction de l’enseignement militaire supérieur (DEMS) ou effectuées au profit des personnels de l’EMA et des organismes interarmées (OIA).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t154 pages=138 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €) AOP
@@ -5614,7 +5490,6 @@ L’écart entre la programmation et l’exécution s’explique par :
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 ###### OB « relations bilatérales et états-majors interalliés »
 
@@ -5659,7 +5534,6 @@ Les écarts s’expliquent principalement par :
 - la contribution OTAN pour les investissements (NSIP - +8,8 M€), pour laquelle le plafond de contribution a été atteint cette année contrairement aux années précédentes (les appels à contribution OTAN/NSIP correspondaient à 80 % du plafond les années précédentes) ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 - le décret de virement au profit du P144 pour la cyberdéfense (-11,1 M€).
 
@@ -5703,7 +5577,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 Niveau Description
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t114 pages=141 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -5746,7 +5619,6 @@ En CP, la sous-consommation s’explique par les mêmes raisons. Les surconsomma
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 Cette surconsommation s’explique par les surcoûts liés à l’effort en faveur de l’Ukraine, ainsi que par de la réallocation de l’OS AOP vers l’OS RENS.
 
@@ -5787,7 +5659,6 @@ Outre les activités courantes dédiées à la mise en œuvre et la gestion des 
 Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du ministère des Armées et se composent pour une large part de crédits de déplacement des personnels. Les crédits de l’OS FAS doivent permettre de garantir la disponibilité du matériel informatique des entités du ministère. L’essentiel des crédits de cette OS financent les dépenses de soutien des ressources humaines et de fonctionnement courant.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t167 pages=143 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €) AOP
@@ -5821,7 +5692,6 @@ La sous-consommation de l’OB « Déplacements et transports » (-1,5 M€ en A
 La sous-consommation de l’OB « Système d’informations et de commandement » (-1,1 M€ en AE et CP) s’explique par un transfert en AE et CP vers l’OS FAS, destiné à renforcer la capacité d’intervention dans les formations administratives de la DIRISI. L’OS FAS présente une surconsommation globale (+4 M€ en AE et +4,6 M€ en CP).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 La surconsommation de l’OB « Mobilités des personnels » (+0,1 M€ en AE et CP) s’explique par une hausse de la mobilité (mutation) du personnel civil sur l’exercice.
 
@@ -5854,7 +5724,6 @@ Les crédits liés à cette opération stratégique permettent à la DIRISI d’
 L’écart de consommation constaté sur l’OS EAC entre la LFI et les engagements (-3 % en AE et CP) s’explique essentiellement en AE par une priorisation sur l’OS EPM destinée à faire face au besoin d’acquisition du droit d’usage des licences WMWARE de virtualisation des serveurs (5,9 M€) et au financement du MCO DESCARTES ISR (6 M€). La surconsommation en AE constatée sur l’OB « Délivrer SIC » (+7,9 M€) s’explique par le financement du Plan de Renouvellement Bureautique (PRB). La sous-consommation en CP (-6 M€) est liée au fait qu’une grande partie des livraisons du plan de renouvellement bureautique (PRB) auront lieu en 2024.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 L’OB « DIRISI Restructuration » affiche une sous-consommation en CP de 11,5 M€ résultant d’engagements plus tardifs que prévu au cours de l’année 2023 n’ayant pas permis de consommer les crédits de paiements et de l’abandon de besoins devenus non pertinents du fait de la dynamique lancée sur l’hébergement Cloud.
 
@@ -5895,7 +5764,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 En AE, la surconsommation (+18,9 M€) relève principalement du financement du MCO DESCARTES - déploiement des services de communication et architecture des réseaux de télécommunications sécurisés - (notamment les périmètres POINCARE et SOCRATE) pour un montant de 12 M€ partiellement identifié à l’occasion des travaux de programmation de l’année 2022. Par ailleurs, le MCO du système ELINFO, élongation internet pour les Forces, a été engagé pour une durée de cinq ans. En CP, la surconsommation (+12,1 M€) résulte essentiellement des engagements complémentaires effectués en 2022 et qui n’avaient pas donné lieu à paiement.
 
@@ -5932,7 +5800,6 @@ Au titre de l’exercice budgétaire 2023, les principales mesures concernent la
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 L’agrégat équipement de l’OS " INFRA " affiche un écart négatif de 5,2 M€ en AE et de 1,2 M€ en CP. La sous consommation (-4,7 M€ en AE) sur l’OB « préparation opérationnelle des fonctions de commandement et de renseignement » relève de reports d’opérations sur l’exercice 2024 (maintenance lourde sur les sites de Six Fours et Bicêtre (1,2 M€), SECPRO DESCARTES (2,6 M€) et adaptation capacitaire du site de Bellecombe (1 M€)). L’OB « Réalisation des infrastructures des bases de défense » affiche une sous consommation en CP de 4,8 M€ résultant de blocage des travaux ou de retard de déploiement.
 
@@ -5996,15 +5863,12 @@ L’agrégat équipement de l’OS " INFRA " affiche un écart négatif de 5,2 M
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 [^96]: 96 181 489
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t303 pages=148 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Préparation des forces terrestres
@@ -6063,7 +5927,6 @@ L’agrégat équipement de l’OS " INFRA " affiche un écart négatif de 5,2 M
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 ##### Principales mesures de l’année
 
@@ -6078,7 +5941,6 @@ Les dépenses de fonctionnement sont réparties entre deux opérations stratégi
 L’OS « Activité opérationnelle » (AOP) regroupe l’ensemble des crédits dédiés au financement des activités d’entraînement, de préparation opérationnelle (PO) des forces terrestres (y compris les carburants opérationnels) et aux engagements opérationnels de type « missions intérieures » (MISSINT) et « missions opérationnelles » (MISSOPS). L’OS « Fonctionnement et activité spécifique » (FAS) regroupe l’ensemble des crédits liés au fonctionnement courant de l’armée de Terre, hors administration générale et soutien commun (AGSC).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t154 pages=150 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €) AOP
@@ -6108,7 +5970,6 @@ Les dépenses de carburants opérationnels en 2023 sont supérieures à la prév
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t140 pages=151 -->
 - **Titre** : FAS
@@ -6138,7 +5999,6 @@ Les dépenses d’équipement sont réparties entre trois opérations stratégiq
 Les crédits d’EPM permettent l’acquisition des rechanges, la contractualisation des marchés de soutien nécessaires à la maintenance des équipements et la constitution de stocks indispensables au soutien des engagements opérationnels actuels et futurs tant sur le territoire national qu’en opérations extérieures (OPEX) ou en mission opérationnelle (MISSOPS), ainsi qu’à la réalisation des activités de préparation opérationnelle. Ils couvrent trois milieux différents et complémentaires : terrestre (EPM-T), aérien (EPM-A) et naval (EPM-N).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t127 pages=152 -->
 | Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements sur TF | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommat./ prévisions (4) = (3) - (1) - (2) |
@@ -6165,7 +6025,6 @@ Le surcroît de consommation CP du TIGRE est principalement lié à l’engageme
 La forte variation de l’EPM terrestre (+250 M€) est, elle, principalement liée aux surcoûts OPEX et MISSOPS (+193,9 M€), ainsi que des commandes en anticipation de la LPM (+56,4 M€ pour des rechanges VBL, génie, Leclerc et VAB, lot outillage JAGUAR, MCO optiques, brouilleurs et radars) . La manœuvre de désengagement du Niger a notamment demandé un effort logistique important sur les pièces de rechange. La régénération du matériel fortement sollicité au Sahel est par ailleurs toujours en cours. La situation sur le flanc Est de l’Europe engendre un surcoût important, en raison du déploiement sur la mission AIGLE en Roumanie du segment de décision (notamment chars LECLERC +17,9 M€ et VBCI) mais aussi à cause d’un besoin de compléments logistiques (AIP LECLERC, GRIFFON et JAGUAR). L’augmentation couvre aussi les coûts de remise en état et d’acheminement dans le cadre des cessions de matériels aux Forces Armées Ukrainiennes (FAU) ainsi que l’acquisition de stocks de rechanges.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t140 pages=153 -->
 - **Titre** : Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
@@ -6197,7 +6056,6 @@ Par ailleurs, 115 M€ ont permis de couvrir des besoins prioritaires par antici
 Les paiements ont progressé de 151 M€, principalement liés aux avances versées sur les commandes supplémentaires réalisées en 2023 (+29,5 M€ pour des citernes, containers ISO 20 pieds, portes-engins blindés, rétrofit des mitrailleuses MIT50, matériel de guerre électronique et +47,4 M€ pour les munitions de 5,56, grenades à main, roquettes de 66 mm), les cessions à l’Ukraine et les missions extérieures et Aigle (obus de 81 mm, roquettes, obus de 105 mm, matériel type bastion wall, roquettes AT4CS). Le faible niveau de paiement s’explique aussi par le gel de crédits de paiement de fin d’année.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OPÉRATION STRATÉGIQUE : INFRA (INFRASTRUCTURES DE DÉFENSE)
 
@@ -6220,7 +6078,6 @@ Cette opération stratégique a vocation à réaliser les infrastructures spéci
 La moindre exécution en AE (-83,8 M€) est principalement due au report d’affectation sur le programme d’infrastructure PIAEEN23 (-68,5 M€) sur l’OB « préparation opérationnelle de milieu terrestre ». Sur l’OB « réalisation autres opérations d’adaptation des infrastructures terrestres » la baisse des engagements s’explique notamment par l’annulation ou le report d’opérations (construction d’un bâtiment CEPC au 5è RD, création d’un stand de tir STOE) et des coûts moindres que prévu (dépollution-déconstruction à Yzeure, infrastructure du camp du Larzac). En CP, la sous-exécution est principalement liée au gel des crédits en fin d’année, ainsi qu’à l’interruption du parcours de stand tir « Symphonie » pour des raisons environnementales.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t140 pages=155 -->
 - **Titre** : Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
@@ -6253,7 +6110,6 @@ L’écart constaté résulte d’un remboursement (20,8 M€) en provenance de 
 - de cessions onéreuses de matériels plus importantes que programmées.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t127 pages=156 -->
 - **Titre** : Synthèse ACTION 2
@@ -6324,7 +6180,6 @@ L’écart constaté résulte d’un remboursement (20,8 M€) en provenance de 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t250 pages=157 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS
@@ -6365,7 +6220,6 @@ L’écart constaté résulte d’un remboursement (20,8 M€) en provenance de 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t157 pages=158 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6414,7 +6268,6 @@ L’écart constaté résulte d’un remboursement (20,8 M€) en provenance de 
 En 2023, la Marine nationale a contribué aux six fonctions stratégiques (dissuasion, protection, prévention, connaissance-compréhension-anticipation, intervention et lutte informationnelle). Elle a participé à l’Action de l’État en Mer (AEM) en métropole et en outre-mer. Outre les missions permanentes de ses forces de présence et de souveraineté, la Marine s’est déployée sur six théâtres d’opérations maritimes :
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 - Atlantique nord et Baltique (ATLANT GRAND NORD) : en coopération avec les alliés, la Marine a contribué à contenir les activités sous-marines et de surface du compétiteur Russe. En appuyant la manœuvre de réassurance OTAN (Brillant Shield), elle contribue à illustrer la cohésion de l’Alliance.
 
@@ -6450,7 +6303,6 @@ L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 L’OS AOP présente une surconsommation de +140,9 M€ en AE et de +125 M€ en CP.
 
@@ -6484,7 +6336,6 @@ Les écarts entre la LFI et l’exécution, de +5,1 M€ en AE et de +5,2 M€ e
 Les principaux écarts entre la programmation et le réalisé du CARBOPS, s’expliquent par deux « soutages » du BRF Jacques CHEVALLIER pour un total d’environ 7 100 m³ en F76.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t127 pages=161 -->
 - **Titre** : FAS
@@ -6517,7 +6368,6 @@ L’écart entre la LFI et l’exécution est de -8,9 M€ en AE et -2,5 M€ en
 L’écart en CP s’explique principalement par le gel des crédits en fin d’année.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -6550,7 +6400,6 @@ L’écart sur l’OS « Dissuasion » de +421 M€ en AE s’explique principal
 L’opération stratégique « EPM » regroupe les ressources destinées aux opérations d’entretien des matériels de la force d’action navale, de l’aéronautique navale, des forces sous-marines, et des fusiliers marins et commandos, hors dissuasion.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 ###### OB « Démantèlement milieu naval »
 
@@ -6573,7 +6422,6 @@ L’écart de +41,6 M€ en AE s’explique par la prise en compte d’une parti
 L’écart s’explique par la prise en compte d’une partie des surcoûts OPEX couplée à une réduction du besoin global en AE (coût du premier contrat de préparation ATM3 revu à la baisse fin 2023)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p164-t140 pages=164 -->
 - **Titre** : Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
@@ -6611,7 +6459,6 @@ L’opération stratégique INFRA regroupe les ressources destinées à l’ense
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 Réalisation des infrastructures bases de défense
 
@@ -6664,7 +6511,6 @@ L’écart de -45,5 M€ en AE et -7,4 M€ en CP est liée à des décalages d�
 ##### Synthèse ACTION 3
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 
@@ -6718,7 +6564,6 @@ AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t167 pages=167 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Préparation des forces aériennes
@@ -6789,7 +6634,6 @@ AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Principales mesures de l’année
 
@@ -6806,7 +6650,6 @@ L’opération stratégique AOP regroupe les ressources dédiées au soutien dir
 L’opération stratégique FAS regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun et du soutien général des forces, réalisés par les bases de défense et financés par la chaîne interarmées du soutien.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -6832,7 +6675,6 @@ Pour l’OB « Mobilité des personnels » : l’augmentation se justifie princi
 Pour l’OB « Prestations intellectuelles » : une sous consommation est constatée suite à un effort en innovation porté sur des projets informatiques et non organisationnel, comme prévu initialement.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT OPÉRATION STRATÉGIQUE : dissuasion
 
@@ -6855,7 +6697,6 @@ Pour l’OB « Entretien des infrastructures de dissuasion » : la surconsommati
 Cette opération stratégique regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes (hors dissuasion).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 ##### Pour l’OB « Démantèlement milieu aérien » : la sous-consommation en AE s’explique par :
 
@@ -6885,7 +6726,6 @@ La sous-consommation en CP a pour origine un décalage de facturation des indust
 L’opération stratégique « EAC » regroupe les crédits destinés à l’acquisition des matériels d’environnement des forces aériennes dont les armements et munitions, les matériels aéronautiques d’environnement (groupes électrogènes, véhicules spécifiques de piste, …), les matériels terrestres et sols, les matériels informatiques, les programmes d’équipement en système d’informations logistiques et les matériels NRBC.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p172-t153 pages=172 -->
 | Nivea Description u | AE › LFI (1) | AE › Prévision FDC/AD P du PAP (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart utilisation/ prévision (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n /prévision (4) = (3) - (1) - (2) |
@@ -6911,7 +6751,6 @@ L’opération stratégique « INFRA » recouvre les dépenses pour la construct
 Pour l’OB « Préparation opérationnelle des fonctions de commandement et renseignement » : la sous-consommation en AE s’explique par la programmation de l’opération Commandement de l’Espace (CDE) déjà prévue sur tranche fonctionnelle (TF) . La sous-consommation en CP est liée à des décalages dans le calendrier de réalisation des travaux par rapport à la programmation initiale.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 Pour l’OB « Maintien et soutien des sites » : le réalisé en AE est en deçà de la programmation LFI du fait du report de plusieurs opérations majeures non matures.
 
@@ -6946,7 +6785,6 @@ La surconsommation en CP est la conséquence des paiements du reste à payer des
 Cet écart s’explique principalement par des recettes issues de cessions d’aéronefs inférieures aux attentes.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Synthèse ACTION 4
 
@@ -6998,7 +6836,6 @@ Cet écart s’explique principalement par des recettes issues de cessions d’a
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 <!-- tableau id=p175-t362 pages=175 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Logistique et soutien interarmées
@@ -7064,7 +6901,6 @@ Cet écart s’explique principalement par des recettes issues de cessions d’a
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -7083,7 +6919,6 @@ En 2023, le SSA poursuit la réalisation de ses deux programmes d’infrastructu
 En 2023, la consommation d’AE s’élève à 99,1 M€, soit 4,25 M€ d’affectation et 94,9 M€ hors TF. En CP, le montant consommé en 2023 est de 44,6 M€.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 Par OB, le montant des AE et des CP est réparti comme suit :
 
@@ -7128,7 +6963,6 @@ L’OB « Préparation opérationnelle de la fonction santé » porte les deux p
 - AUBAGNE CMA - Rénovation d’une partie de l’antenne d’Aubagne (COSI 445504 - AUBAGNE (13) - Quartier Vienot - Bât 11 : 1,3 M€ ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 - TARBES (65) - CMA -179 AM - Réhabilitation du bâtiment 0052 - Quartier Soult : 0,7 M€ ;
 
@@ -7169,7 +7003,6 @@ Elle a été marquée, à compter de l’été 2023, par la définition d’une 
 ##### OPÉRATION STRATEGIQUE : AOP (ACTIVITÉS OPÉRATIONNELLES)
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 L’OS AOP concerne l’essentiel de l’activité « cœur de métier » du SSA, notamment le fonctionnement hospitalier, les approvisionnements en produits de santé ainsi que les frais de formation pour le personnel médical et paramédical.
 
@@ -7210,7 +7043,6 @@ OB – Alimentation Cette opération budgétaire regroupe les achats de denrées
 Le dépassement en AE (+1 M€) et en CP (+1,3 M€) s’explique par l’inflation du prix des denrées alimentaires et l’application de la loi ÉGALIM au sein des établissements du SSA.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 ###### OB - Soutien santé - Fonctionnement et activités
 
@@ -7257,7 +7089,6 @@ L’OS FAS regroupe les activités support du fonctionnement des établissements
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 OB - Soutien courant des structures Cette opération budgétaire comprend les dépenses courantes d’infrastructure, l’entretien de l’immobilier et des espaces verts ainsi que les dépenses liées à l’énergie. En AE, la moindre consommation de -7,9 M€ s’explique par un report sur 2024 des engagements d’énergie couvrant les annuités 2025 et 2026.
 
@@ -7279,7 +7110,6 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t113 pages=182 -->
 | Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
@@ -7328,7 +7158,6 @@ Cette différence s’explique principalement par :
 - la fin de la garantie de financement à 100 % compensée en partie par la mise en œuvre en relais de la sécurisation modulée à l’activité (SMA) par le Ministère de la santé (composée à 70 % des recettes 2019 au tarif de l’année en cours et à 30 % d’une modulation à l’activité) et par l’augmentation des tarifs des activités de soins dans un contexte inflationniste.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 #### SOUS-ACTION
 
@@ -7369,7 +7198,6 @@ Les dépenses de fonctionnement sont réparties entre deux opérations stratégi
 L’opération stratégique AOP regroupe les crédits relatifs aux déplacements et transports des personnels ainsi que les crédits nécessaires à l’alimentation du personnel de la DGA servant dans les centres techniques. Les crédits relevant de l’opération stratégique FAS, destinés à financer les dépenses d’administration générale et de soutien commun ainsi que les dépenses d’entretien courant de l’infrastructure des organismes rattachés aux bases de défense représentent la proportion la plus importante de l’enveloppe allouée à la sous-action 05-82.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7407,7 +7235,6 @@ Ces surconsommations sont la conséquence de l’accroissement de l’activité 
 Cette OB est constituée pour partie de l’ameublement des logements familiaux en outre-mer et à l’étranger. La sous-consommation en AE s’explique par de moindres achats en ameublement au profit des familles outre-mer et à l’étranger en 2023, qui résulte d’un renouvellement plus important que prévu réalisé en 2022, suite au contexte sanitaire. L’écart en CP s’explique par un reliquat de paiements des années antérieures.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ###### OB « Communication et relations publiques »
 
@@ -7444,7 +7271,6 @@ Cette OB porte le contrat « GOLFEAU » de location pour 30 ans de logements fam
 Cette OS recouvre les crédits destinés au maintien en condition (MeC) de l’infrastructure des formations et unités rattachées aux bases de défense ainsi que celui de la DGA autres que les opérations élémentaires de type locatif courant, dont le financement est positionné sur l’OS FAS. Elle finance, hors opérations de maintenance lourde, les opérations individualisées de maintien en condition d’un montant inférieur à 0,5 M€ TTC relatives aux composants, installations et constituants techniques du patrimoine immobilier des formations et unités rattachées.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t127 pages=186 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -7495,7 +7321,6 @@ Elle finance ainsi :
 - les opérations de codification OTAN des matériels militaires, réalisées par le centre d’identification des matériels de la défense (CIMD) et en particulier, le projet SACRAL NG qui vise à renouveler le logiciel de gestion de la codification des articles de ravitaillement OTAN ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 - la certification de navigabilité des aéronefs militaires et étatiques par la direction de la sécurité aéronautique d’État (DSAé) ;
 
@@ -7543,7 +7368,6 @@ OB « Soutien pétrolier – activités » Les dépenses budgétaires imputées 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 OB Communications et relations publiques L’écart avec la prévision s’explique par le dynamisme des actions de relations publiques de la DSAé et des dépenses de documentation générale et d’abonnement.
 
@@ -7571,7 +7395,6 @@ Les crédits de cette opération stratégique permettent de financer l’entreti
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 ###### OB Applicatifs métiers Soutiens
 
@@ -7598,7 +7421,6 @@ Enfin, l’acquisition de véhicules métiers et les dépenses de fonctionnement
 Les dépenses de fonctionnement de la sous-action 84 sont concentrées uniquement sur l’OS « Activités opérationnelles » (AOP) et correspondent principalement aux prestations et fournitures nécessaires aux opérations de stockage et de maintenance des munitions et au développement du SIL.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p190-t154 pages=190 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €) AOP
@@ -7633,7 +7455,6 @@ Des difficultés lors de la passation des marchés d’éliminations de munition
 Cette opération stratégique regroupe l’intégralité des dépenses de la sous-action 84 se rapportant aux opérations d’entretien et de renouvellement du matériel roulant présent dans les dépôts.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 <!-- tableau id=p191-t140 pages=191 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -7674,7 +7495,6 @@ Le SCA réalise en outre le paiement de la solde et des frais de déplacement pa
 Ce service est également en charge du pilotage fonctionnel de la fonction « restauration – hébergement - loisirs » avec pour objectif la modernisation et la rationalisation de la restauration dans les armées. L’action du SCA s’inscrit dans une démarche dite de « bout en bout » (c’est-à-dire la mise en place d’une chaîne de soutien continue, de la conception à la fourniture des prestations) à l’ensemble des domaines de l’AGSC. Ceux-ci sont organisés selon une logique de fonctions (habillement, alimentation et restauration, hébergement, gestion de sites, condition du personnel, transport, solde, mobilité, achat de biens courants, conseil juridique, exécution financière) jusque dans les groupements de soutien de base de défense (GSBdD) rattachés hiérarchiquement au SCA depuis le 1er septembre 2014. Principales mesures de l’année
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le prolongement du projet « SCA 2022 », le SCA a mise en œuvre, dès 2023, la feuille de route (FDR) « Ambition SCA 2030 » qui place le service en capacité de rallier la vision stratégique du CEMA à horizon 2030 sur trois axes :
 
@@ -7711,7 +7531,6 @@ Dans ce contexte, l’année 2023 a été marquée par :
 Cette opération stratégique finance la majeure partie des dépenses « métier » des organismes du SCA (direction centrale, centres interarmées du soutien, plateformes commissariat, organismes opérateurs et GSBdD), ainsi que certaines dépenses au profit des aumôniers militaires, hors entretien programmé du personnel (EPP). Elle supporte également la manœuvre de transformation du service du commissariat des armées, notamment l’aménagement des espaces ATLAS, des Établissements Logistiques du Commissariat des Armées (ELoCA) de Châtres et d’Angers et les projets innovants du service. Enfin, elle inclut les dépenses liées à la mise en œuvre de la mesure du plan famille relative au Wifi gratuit en enceintes militaires.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -7752,7 +7571,6 @@ Cette OB supporte les coûts d’alimentation du personnel ayant-droit, quel que
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 OB « Communication et relations publiques » Cette OB supporte les frais de communication et relations publiques des organismes du SCA.
 
@@ -7781,7 +7599,6 @@ L’écart s’explique par la revalorisation des plafonds de remboursement des 
 ##### OPÉRATION STRATEGIQUE : EPP (ENTRETIEN PROGRAMMÉ DU PERSONNEL)
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 L’OS EPP recouvre les dépenses relatives à l’habillement du personnel militaire des armées, directions et services, au soutien de l’homme (vivres opérationnels et matériels de vie en campagne) ainsi qu’à l’acquisition et à la maintenance du matériel de restauration collective des cercles interarmées de base de défense et des centres de production alimentaires (CPA).
 
@@ -7809,7 +7626,6 @@ OB « Matériel de restauration collective » : Cette OB supporte l’ensemble d
 L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisition et à la maintenance des véhicules légers de la gamme commerciale (VLGC) destinés aux déplacements des unités et entités soutenues par les bases de défense.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 Elle comprend également les dépenses dédiées à l’achat et au maintien en condition opérationnelle du matériel de levage destiné aux ELOCA
 
@@ -7852,7 +7668,6 @@ L’action 5 « Logistique et soutien interarmées » reçoit une partie des cr�
 La sous-action 89 est destinée à financer les travaux d’infrastructure (construction et rénovation) d’organismes de soutien interarmées, d’une partie des bâtiments de la DGA, ainsi que l’infrastructure des bases de défense (BdD) à l’exclusion des dépenses d’entretien et des dépenses de maintien en condition des infrastructures des BdD transférées aux commandants de bases de défense.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t127 pages=197 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -7891,7 +7706,6 @@ La sous-consommation en CP s’explique principalement par :
 - la rénovation complète du réseau HT et adaptation du secours électrique à Villacoublay (0,1 M€).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ###### OB « Préparation opérationnelle des fonctions de commandement et de renseignement » :
 
@@ -7915,7 +7729,6 @@ SYNTHÉSE ACTION 5
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 <!-- tableau id=p199-t167 pages=199 -->
 - **Titre** : ACTION 06 – Surcoûts liés aux opérations extérieures
@@ -7953,7 +7766,6 @@ Le désengagement s’est accompagné d’une augmentation des surcoûts liés a
 Par ailleurs, dans un contexte de relations internationales chaotiques, le niveau de dépense est en hausse au Levant (opération Chammal), principalement en raison de l’augmentation des actions bilatérales avec le partenaire irakien et du renforcement du dispositif aérien (mise en place de Reaper). Traduisant l’engagement français dans le cadre d’une coalition de circonstance au Levant contre Daesh, l’opération Chammal, à dominante aéro-maritime, constitue le deuxième engagement militaire en 2023 en termes financiers, avec un surcoût total porté à 287,6 M€ (242,4 M€ en 2022).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 Au Liban (opération Daman), l’engagement de la France au sein de la FINUL est globalement stable dans ses principales caractéristiques, même si les dépenses sont en baisse par rapport à 2022, principalement en raison de la baisse des besoins en EPM terrestre après un effort particulier consenti en 2022.
 
@@ -7982,7 +7794,6 @@ Le transport stratégique se décompose en une phase de projection aérienne ou 
 - des transports terrestres (voie routière, voie ferrée), notamment s’agissant des pré et post acheminements.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 Les flux de soutien des OPEX en phase stabilisée (flux d’entretien) sont assurés majoritairement par la voie maritime et par la voie aérienne pour les besoins urgents. La logistique de certains matériels opérationnels, compte tenu de leur criticité et de leur maintien en condition opérationnelle, imposent par ailleurs des délais de transport très courts.
 
@@ -8032,7 +7843,6 @@ Les flux de soutien des OPEX en phase stabilisée (flux d’entretien) sont assu
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t132 pages=202 -->
 | Type de dépense par OB ou activité (détailler les dépenses liées à CAPES Francce) | + | Imputation | Imputation | Consommation |
@@ -8076,7 +7886,6 @@ Les flux de soutien des OPEX en phase stabilisée (flux d’entretien) sont assu
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t114 pages=203 -->
 |  |  |  |
@@ -8121,7 +7930,6 @@ Suite à une résolution de la 5e commission de l’AG de l’ONU (76/280 de 202
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t161 pages=204 -->
 - **Titre** : ACTION 07 – Surcoûts liés aux opérations intérieures
@@ -8160,7 +7968,6 @@ OB « Soutien aux forces » : Cette OB (20,5 M€) porte les dépenses d’alime
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 <!-- tableau id=p205-t141 pages=205 -->
 - **Titre** : BILAN FINANCIER DE L’ENSEMBLE DES DÉPENSES LIÉES AUX OPINT EN 2023 (PÉRIMÈTRE HORS TITRE 2)
@@ -8206,7 +8013,6 @@ OB « Soutien aux forces » : Cette OB (20,5 M€) porte les dépenses d’alime
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Synthèse ACTION 7
 
@@ -8279,7 +8085,6 @@ OS MISSINT 30 000 000 0 20 756 989 -9 243 011
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8330,7 +8135,6 @@ OS MISSINT 30 000 000 0 20 756 989 -9 243 011
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p208-t136 pages=208 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8355,7 +8159,6 @@ L’évolution à la hausse du schéma d’emploi des opérateurs du programme 1
 - École de l’air et de l’espace : +14 ETP (pour une cible fixée en PLF 2023 à 0 ETP).
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 ## Opérateurs
 
@@ -8374,7 +8177,6 @@ L’EAE a veillé à améliorer le quotidien des élèves et des enseignants/ins
 En outre, la mise en place d’équipements spécifiques dans le cadre de la formation militaire pour la préparation au combat, qui correspond au premier objectif stratégique du COP 2022-2026 avec la création de la 1re tranche de la Forward Operating Base (base opérationnelle avancée), représente l’un des investissements majeurs inscrit au plan pluriannuel d’investissement (PPI), revu deux fois par an, au printemps et l’automne.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p210-t165 pages=210 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8400,7 +8202,6 @@ En outre, la mise en place d’équipements spécifiques dans le cadre de la for
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -8455,7 +8256,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p212-t144 pages=212 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8518,7 +8318,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 <!-- tableau id=p213-t151 pages=213 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8575,7 +8374,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Ecole navale
 
@@ -8605,7 +8403,6 @@ Le compte financier permet de constater un résultat comptable positif, contrair
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -8651,7 +8448,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’investissement ont évolué à la baisse en raison de la révision du plan pluriannuel d’investissement, pour tenir compte d’un nouvel investissement significatif pour les prochaines années, ainsi que de reports sur l’exercice suivant.
 
@@ -8709,7 +8505,6 @@ La sous exécution de la masse salariale et de l’investissement par rapport au
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t151 pages=217 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -8769,7 +8564,6 @@ La sous exécution de la masse salariale et de l’investissement par rapport au
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 Ces tableaux retracent les opérations de TVA et les mouvements hors budget, pas d’observation particulière.
 
@@ -8795,7 +8589,6 @@ Ces tableaux retracent les opérations de TVA et les mouvements hors budget, pas
 # PROGRAMME 212 : Soutien de la politique de la défense
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8832,7 +8625,6 @@ Enfin, parmi les autres mesures catégorielles :
 - 34,8 M€ ont financé les mesures catégorielles du personnel militaire dont la poursuite de la mise en œuvre de la majoration de traitement indiciaire des militaires infirmiers et techniciens des hôpitaux des armées (MITHA), la poursuite du déploiement de la prime de commandement et de responsabilité militaire (PCRM) et de la prime de performance (PERF) au titre de la 2e marche NPRM, l’extension de l’indemnité d’installation en métropole et l’extension de l’indemnité spécifique de haute responsabilité (3e cohorte) ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 - 27,6 M€ ont été dédiés aux revalorisations du personnel civil dont des revalorisation d’IFSE pour les ingénieurs civils de la défense et attachés d’administration, la mise en œuvre de l’indemnité de maintenance des aéronefs et une enveloppe de revalorisation des agents sous contrat portée à 21,4 M€.
 
@@ -8861,7 +8653,6 @@ La politique immobilière : un effort toujours soutenu en faveur de l’amélior
 L’année est également marquée par la poursuite du programme « Hébergement » qui vise à améliorer les conditions de vie et de travail des ressortissants du ministère des Armées conformément à l’importance accordée à l’amélioration des conditions de vie en emprise militaire. Plus de 150 M€ de nouvelles opérations ont été engagées avec un effort particulier au profit des bâtiments destinés aux jeunes engagés. A titre d’illustration ont été notamment lancées la construction à Istres d’un bâtiment de 272 places au profit de l’armée de l’air et de l’espace, celle d’un bâtiment de 250 places à Brest à destination de la Marine ainsi qu’un bâtiment de 196 places à Poitiers pour l’armée de terre.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 ##### En matière de transition écologique : finalisation et lancement de la stratégie ministérielle de l’eau
 
@@ -8900,7 +8691,6 @@ La modernisation du service historique de la défense s’est poursuivie, appuy�
 ##### INDICATEUR 4.2 : Efficience de la fonction achat
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8944,7 +8734,6 @@ Parmi les 17 241 départs ciblés (17 826 en 2022), 51,2 % (53,1 % pour les femm
 Ces légères diminutions peuvent s’expliquer par plusieurs facteurs : les effets de la politique de fidélisation mise en place par les armées, l’arrivée des classes creuses, un marché de l’emploi dynamique, mais aussi des compétences directement transposables sur le marché du travail sans recours nécessaire à l’offre de Défense Mobilité (DM).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 Par catégories, les résultats sont satisfaisants s’agissant des officiers, sous-officiers et militaires du rang pour lesquels la durée de services permet de bénéficier d’un congé de reconversion. Néanmoins, l’offre de service de DM reste faiblement mobilisée par les plus jeunes des militaires du rang qui ne possèdent pas la durée de services nécessaire pour bénéficier de ce congé ou du financement d’une formation professionnelle, et dont les départs sont faiblement maîtrisés. Ces départs non anticipables (départs hors avis préalable, hors agrément, hors décision individuelle ou hors levier d’incitation) concernent majoritairement, en volume, les militaires les plus jeunes. DM cherche ainsi à optimiser son action au profit de cette population souvent fragile face au retour à l’emploi. En 2023, 50,2 % des militaires RDC ayant bénéficié d’un accompagnement de DM (51,4 % pour les femmes et 49,9 % pour les hommes) ont accédé à un emploi au plus tard six mois après leur départ de l’Institution. Ce taux est en légère augmentation de +1,8 % par rapport à l’année 2022 (48,4 %). Ce résultat s’explique par plusieurs facteurs :
 
@@ -8988,7 +8777,6 @@ Sources des données : sous-direction du pilotage des ressources humaines du min
 Périmètre : officiers (OFF) / sous-officiers (SOFF) / militaires du rang (MDR) sous contrats
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 Mode de calcul :
 
@@ -9015,7 +8803,6 @@ Pleinement mobilisée pour fidéliser les jeunes recrues, l’armée de l’Air 
 Pour les sous-officiers, le taux (87 %) est stable par rapport à 2022. La concurrence exercée par le secteur privé avec des rémunérations avantageuses proposées à des aviateurs formés et expérimentés a un impact sur la fidélisation dans certaines spécialités (comptables-finances, exploitation renseignement, SIC) et limite l’effet de la PLS. Néanmoins, une augmentation de la fidélisation est constatée dans les spécialités : « technicien interception et exploitation du signal », « technicien interception localisation et brouillage système », « technicien imagerie », « contrôleur des opérations aériennes », « moniteur simulateur de vol », « moniteur EPMS ».
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, malgré un résultat en baisse par rapport à 2022 s’agissant des militaires du rang (86 %), certaines spécialités (« conducteur routier », « information aéronautique » « gestionnaire RH » « SIC ») sont moins impactées que d’autres
 
@@ -9065,7 +8852,6 @@ Les évolutions de besoins représentent à eux seuls près de 55 % des dépasse
 Les délais supplémentaires sont principalement liés à la prise en compte des évolutions de besoins en cours de réalisation et à deux opérations (défaillance d’une entreprise, arrêt de chantier pour raison opérationnelle) qui génèrent à elles seules 30 % de l’écart calendaire.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 #### OBJECTIF 3 – Rationaliser le développement des projets informatiques
 
@@ -9121,7 +8907,6 @@ Les taux d’écart calendaire et budgétaire de réalisation et déploiement de
 - SPARTA a subi de nombreuses anomalies dans les livraisons industrielles entraînant la correction de celles-ci, ainsi que des difficultés d’intégration dans le socle technique du ministère, entraînant donc le ralentissement des incréments suivants.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux d’écart budgétaire réalisé, en diminution (-4,2 points), est dû à la baisse du coût du projet SOURCE SOLDE incrément 2.
 
@@ -9160,7 +8945,6 @@ Mode de calcul :
 Le ratio SUN / poste de travail s’élève à 12,3 m² pour 2023. Les travaux de fiabilisation des données dans le cadre de l’élaboration du schéma pluriannuel de stratégie immobilière (SPSI) d’administration centrale commandement Balard (ACCB) ont permis d’affiner ce résultat. L’écart par rapport aux 12,5 m² s’explique par une augmentation d’agents casernés sur le site de Balard. Cet indicateur n’est plus suivi depuis le PAP 2024. Il est remplacé par le coût de la maintenance du site de Balard.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 #### INDICATEUR
 
@@ -9219,7 +9003,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 - l’essoufflement du dispositif des gains achat promu par la DAE, qu’il conviendrait de renouveler ou d’amender. Dans ce contexte, la recherche d’économie reste un objectif important. Néanmoins, il ne s’agit que d’un critère parmi les 6 critères de la performance pilotés par le MINARM. L’objectif d’économie ne doit pas remettre en cause la sécurité des approvisionnements et la continuité de service (enjeux de résilience) qui constituent des objectifs prioritaires, ni freiner les ambitions en matière d’achat responsable.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -9388,10 +9171,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t136 pages=234-237 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -9556,10 +9337,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9723,7 +9502,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 <!-- tableau id=p241-t598 pages=241-245 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -9871,7 +9649,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t414 pages=245 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9905,7 +9682,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t157 pages=246 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9940,7 +9716,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t164 pages=247 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -9991,7 +9766,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p248-t136 pages=248 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -10021,7 +9795,6 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10060,7 +9833,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p250-t150 pages=250 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -10073,7 +9845,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 ## Justification au premier euro
 
@@ -10244,12 +10015,10 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 Les données d’exécution négative des sous-actions 56.02 et 57.02 correspondent à des remboursements par la société Naval Group et le SIAé de rémunérations avancées par le ministère des armées au titre du personnel mis à disposition de ces deux entités.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 <!-- tableau id=p255-t614 pages=255 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -10264,7 +10033,6 @@ Les données d’exécution négative des sous-actions 56.02 et 57.02 correspond
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p256-t113 pages=256 -->
 | Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -10308,7 +10076,6 @@ Les données d’exécution négative des sous-actions 56.02 et 57.02 correspond
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 <!-- tableau id=p257-t164 pages=257 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -10347,7 +10114,6 @@ Le solde des transferts s’élève à 0,1 M€ et recouvre les mesures suivante
 +0,04 M€ en provenance du programme 352 « Fonds pour l’accélération du financement des start-ups d’État ». Ce transfert est destiné au financement de la prolongation de deux entrepreneurs d’intérêt général dans le cadre du défi « Optiflex » organisé par le commissariat des armées ; +0,03 M€ en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » destinés au financement de la prime de développement des ingénieurs des mines affectés au ministère des armées ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 +0,02 M€ en provenance du programme 147 « Politique de la ville » au titre du financement de 0,25 ETPT mis à disposition par le ministère des armées pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 
@@ -10380,7 +10146,6 @@ Titre 2 Néant.
 Hors Titre 2 Néant.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -10426,7 +10191,6 @@ Hors Titre 2 Les rattachements de fonds de concours (8,4 M€ en AE/CP) et d’a
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Réserve de précaution
 
@@ -10461,7 +10225,6 @@ Deux mouvements de fongibilité asymétrique ont été réalisés en 2023 vers l
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t141 pages=261 -->
 - **Unité** : (en ETPT)
@@ -10522,7 +10285,6 @@ L’évolution entre les réalisations 2022 et 2023 s’établit à -2 302 ETPT 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p262-t237 pages=262 -->
 - **Titre** : RÉPARTITION DE L’EFFECTIF MOYEN RÉALISÉ PAR BOP
@@ -10571,7 +10333,6 @@ L’évolution entre les réalisations 2022 et 2023 s’établit à -2 302 ETPT 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 263 -->
 
 Le schéma d’emplois réalisé à fin 2023 s’élève à -2 515 ETP, soit un écart de -4 062 ETP par rapport aux prévisions du PAP 2023. Cet écart s’explique principalement par les difficultés inattendues rencontrées sur le recrutement de militaires du rang et la persistance de la dynamique de départs sur le personnel militaire, notamment sur les sous-officiers.
 
@@ -10664,7 +10425,6 @@ La catégorie « autres » correspond aux unités stationnées en province ou en
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 265 -->
 
 <!-- tableau id=p265-t274 pages=265 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -10695,7 +10455,6 @@ Il est calculé selon le périmètre suivant :
 - les effectifs des gérants comprennent les gestionnaires de la famille professionnelle GRH, identifiés selon la filière professionnelle à laquelle ils appartiennent, cette approche métier étant croisée avec le périmètre organique (les armées, directions et services). Il s’agit ainsi des effectifs gérants au titre des activités suivantes : recruter, administrer, former, politique RH, pilotage RH, statuts-réglementation et système d’information RH. En revanche, ne sont pas inclus dans le périmètre les gestionnaires de ressources humaines exerçant leur métier dans les domaines suivants : écoles, orientation/information, reconversion, liquidation de la paie et pension. En effet, la longueur et la spécificité des formations dispensées par les écoles de la défense, le caractère particulier du dispositif de reconversion ainsi que de la filière paye des militaires conduisent à exclure ces fonctions du périmètre de l’indicateur. L’unité retenue est l’ETP.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p266-t164 pages=266 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -10760,7 +10519,6 @@ La dépense nette totale exécutée en 2023, sur le périmètre hors CAS Pension
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 267 -->
 
 <!-- tableau id=p267-t296 pages=267 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -10806,7 +10564,6 @@ Les dépenses suivantes, propres à 2023, sont ajoutées au socle d’exécution
 - les mesures catégorielles (+155,4 M€, hors reports de charges, dont +15,3 M€ de mesure « 1 à 9 points ») ;
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLR – RAP – Budget général / Budget annexe -->
 
 - les mesures générales (+302,2 M€), dont +17,9 M€ de garantie individuelle du pouvoir d’achat, 65,3 M€ de revalorisations du SMIC, et +218,9 M€ de revalorisation de la valeur du point d’indice (au titre des revalorisations de 2022 et 2023) ;
 
@@ -10891,7 +10648,6 @@ Ces coûts estimés sont réalisés à partir des derniers coûts constatés (20
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLR – RAP – Budget général / Budget annexe -->
 
 Les mesures catégorielles exécutées en 2023 s’élèvent à 155,4 M€, dont :
 
@@ -10918,7 +10674,6 @@ L’écart de l’exécution avec la prévision LFI 2023 résulte de :
 - plusieurs reports de mise en paiement, notamment de la mesure « prime d’attractivité territoriale pour les HIA Bégin et Percy » ;
 
 <!-- p. 271 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 271 -->
 
 - la révision de la mesure « création du statut d’emploi de directeur territorial », reportée à 2024.
 
@@ -10955,7 +10710,6 @@ En 2023, les paiements s’élèvent à 107,6 M€ (contre 103,1 M€ en 2022). 
 - Le décalage à janvier 2024 du versement aux mutuelles du solde des transferts de solidarité (TS) relatifs à la protection sociale complémentaire (PSC) au titre de l’exercice 2022 et des acomptes de la gestion 2023 (-5,1 M€).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLR – RAP – Budget général / Budget annexe -->
 
 - L’agrégat « Autres », qui :
 
@@ -10964,7 +10718,6 @@ En 2023, les paiements s’élèvent à 107,6 M€ (contre 103,1 M€ en 2022). 
 - enregistre une diminution des dépenses (-2,7 M€), en particulier pour les dépenses d’entretien des immeubles de la Défense (-1,2 M€) et les actions sociales communautaires et culturelles/ASCC (-0,7 M€).
 
 <!-- p. 273 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 273 -->
 
 ### Dépenses pluriannuelles
 
@@ -11007,7 +10760,6 @@ Il s’agit d’un levier de transformation numérique du Service historique de 
 Le projet a été lancé en avril 2015. La fin du projet est estimée à avril 2024. La durée du projet fait l’objet d’une prolongation de 28 mois du fait du réajustement du planning opérationnel en raison de la crise sanitaire, du report de la recette des premiers livrables, du décalage de la reprise des données issues de l’outil actuel (THOT) et des retards sur les chantiers de conception technique et de réalisation.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
 
 ##### GAINS DU PROJET
 
@@ -11059,7 +10811,6 @@ Le projet Eurêka s’inscrit dans le cadre général de la transformation numé
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t130 pages=275 -->
 - **Titre** : Évolution du coût et de la durée
@@ -11101,7 +10852,6 @@ Le gain moyen annuel T2 (103 ETPT) correspond aux gains de productivité du pers
 Le gain total (+97,5 M€) correspond à l’ensemble des gains sur une durée de vie prévisionnelle de 17 ans.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ROC
 
@@ -11160,7 +10910,6 @@ L’estimation du gain moyen annuel HT2 sur la durée de vie du projet et du SI 
 - une meilleure fidélisation des incorporés entraînant des économies sur les frais d’incorporation, de paquetage et de formation initiale.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 277 -->
 
 Le gain moyen annuel T2 (47 ETP) correspond à la charge de travail économisée (gain de 2,5 M€ par an envisagé à partir de 2019) dans l’hypothèse du déploiement de la solution cible.
 
@@ -11205,7 +10954,6 @@ Pendant l’élaboration du devis initial, les spécifications de la refonte ind
 L’absence de gains financier s’explique par le fait que ce système d’information accompagne le déploiement de la 3e marche de la Nouvelle Politique de Rémunération des Miliaires (NPRM). Le système d’information ne génère pas de gain financier en lui-même.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLR – RAP – Budget général / Budget annexe -->
 
 ##### SOURCE-WEB
 
@@ -11258,7 +11006,6 @@ Lancé en janvier 2014, le projet est mis en service en décembre 2023. La duré
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet SOURCE-WEB au titre des actualisations des projets relevant du Top 50.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 279 -->
 
 L’estimation du gain moyen annuel HT2 (-0,4 M€) sur la durée de vie du projet et du SI est négative car il s’agit d’un nouveau SI ne remplaçant pas de SI historique. Il génère ainsi des coûts de fonctionnement, minorés toutefois des gains légèrement à la baisse en matière d’éditique.
 
@@ -11301,7 +11048,6 @@ Le projet SPARTA s’inscrit dans le projet de transformation numérique du mini
 Le projet a été lancé en février 2018. La fin du projet, correspondant au déploiement du dernier incrément d’enrichissement de la solution, est estimée à septembre 2025. L’augmentation du coût initial du projet est due à l’ajout d’une provision pour risques liée aux potentiels besoins de tierce maintenance d’exploitation (TME) sur les environnements d’intégration et de validation.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLR – RAP – Budget général / Budget annexe -->
 
 ##### GAINS DU PROJET
 
@@ -11347,7 +11093,6 @@ Le PPP Balard a été signé le 30 mai 2011 avec un groupement d’entreprises, 
 - la conception architecturale et technique ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 281 -->
 
 - la construction ou la rénovation de bâtiments (notamment celle du bâtiment Perret, inscrit à l’inventaire supplémentaire des monuments historiques) ;
 
@@ -11395,7 +11140,6 @@ Les travaux des deux phases (construction du bâtiment ministère et rénovation
 Les crédits programmés en 2023 ont porté sur le financement des différentes redevances (exploitation, mobilières et immobilières) et divers travaux d’adaptation des locaux.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t127 pages=282 lignes=AE|CP -->
 |  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
@@ -11417,7 +11161,6 @@ La surconsommation en CP (+5,5 M€) par rapport à la prévision totale s’exp
 La sous-exécution en AE des dépenses d’investissement (-1,4 M€) résulte du report d’opérations concernant les travaux d’ampleur réalisés au titre du contrat.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t171 pages=283 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11451,7 +11194,6 @@ La sous-exécution en AE des dépenses d’investissement (-1,4 M€) résulte d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -11497,7 +11239,6 @@ L’OS FAS comprend deux opérations budgétaires (OB), « Logement familial » 
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 285 -->
 
 ##### OB « Déplacement et transport »
 
@@ -11530,7 +11271,6 @@ La sous-consommation des crédits en AE (-7,8 M€) est due au report de prises 
 La surconsommation en CP (+11,4 M€) de cette OB qui finance les dépenses liées à l’entretien du logement des agents civils et militaires du ministère à faibles revenus, s’explique principalement par la prise en compte des factures issues de la dernière année de gestion des logements domaniaux en métropole par la société CDC Habitat.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -11573,7 +11313,6 @@ La sous-consommation en AE (-40,8 M€) et en CP (-29,5 M€) est principalement
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t208 pages=287 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
@@ -11626,7 +11365,6 @@ La sous-consommation en AE (-40,8 M€) et en CP (-29,5 M€) est principalement
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p288-t161 pages=288 -->
 - **Titre** : ACTION 05 – Systèmes d'information, d'administration et de gestion
@@ -11690,7 +11428,6 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 289 -->
 
 ##### Activité « Acquisition Matériels Serveurs et Stockage »
 
@@ -11713,7 +11450,6 @@ La surconsommation de 0,6 M€ en AE et 0,3 M€ en CP est due à l’augmentati
 La sous-consommation de 0,4 M€ en AE et 0,6 M€ en CP s’explique par le retard dans la réalisation du projet Plateforme de Gestion des Données de Référence (PGDR), solution devant permettre une gestion optimisée des référentiels de données des SI du ministère.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Activité « Information et communication »
 
@@ -11761,7 +11497,6 @@ L’activité, créée en 2022, est dédiée au projet SIRH Ministériel dont le
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 291 -->
 
 <!-- tableau id=p291-t136 pages=291 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
@@ -11807,7 +11542,6 @@ L’activité, créée en 2022, est dédiée au projet SIRH Ministériel dont le
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONTENU DE L’ACTION
 
@@ -11850,7 +11584,6 @@ L’action n° 6 « Politique des ressources humaines » finance l’ensemble de
 Cette sous-action regroupe l’ensemble des dépenses participant à la politique de reconversion du personnel militaire et du personnel civil du ministère.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 293 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -11887,7 +11620,6 @@ La surconsommation en AE (+0,2 M€) s’explique par un volume plus élevé de 
 La sous-consommation en CP (-0,1 M€) s’explique par la réalisation tardive de certains achats de soutien au dispositif de reconversion qui donneront lieu à paiement en 2024.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -11933,7 +11665,6 @@ Les principales mesures de l’année 2023 concernent la poursuite des actions d
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 295 -->
 
 ##### OB « Action Sociale – Accompagnement RH en faveur du handicap »
 
@@ -11958,7 +11689,6 @@ La sous-consommation en AE (-0,07 M€) et en CP (-0,1 M€) s’explique par de
 La sous-consommation en CP (-3,5 M€) de l’OB « Formation et instruction » est due à un décalage des paiements des dépenses d’apprentissage.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OB « Communication et relations publiques »
 
@@ -12000,7 +11730,6 @@ La sous-consommation en AE (-0,4 M€) et en CP (-0,6 M€) s’explique par le 
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 297 -->
 
 <!-- tableau id=p297-t167 pages=297 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Politique culturelle et éducative
@@ -12054,7 +11783,6 @@ Le budget est principalement consacré au soutien des musées d’histoire milit
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -12091,7 +11819,6 @@ Les dépenses de l’agrégat fonctionnement concernent principalement les subve
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 299 -->
 
 ##### OB « Patrimoine et actions culturelles »
 
@@ -12142,7 +11869,6 @@ Les dépenses de l’agrégat fonctionnement comprennent :
 L’OB « Déplacements et transports » La sous-consommation constatée en AE et en CP (-0,05 M€) est liée à une utilisation accrue des outils de visio-conférence.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLR – RAP – Budget général / Budget annexe -->
 
 ##### L’OB « Fonctionnement courant »
 
@@ -12185,7 +11911,6 @@ L’OB « Patrimoine et actions culturelles » La sur consommation en CP (+0,3 M
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 301 -->
 
 ##### CONTENU DE L’ACTION
 
@@ -12232,7 +11957,6 @@ L’opération stratégique « Fonction et activités stratégiques » (FAS) por
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OB « Accompagnement de la reconversion » et OB « Accompagnement de la réorientation professionnelle »
 
@@ -12255,7 +11979,6 @@ Cette OB porte les crédits des subventions versées au titre du FRED. Les écar
 Cette OB finance les frais de gestion liés à l’indemnisation chômage des personnels civils restructurés, confiée depuis 2011 à France Travail. Cette OB n’avait pas fait l’objet d’une programmation au PLF. Toutefois, la consommation de crédits constatée (+0,8 M€ en AE et en CP) est corrélée à des départs pour lesquels la facturation des frais de gestion n’était pas initialement prévue en 2023.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 303 -->
 
 ##### OB « Formation et instruction »
 
@@ -12294,7 +12017,6 @@ L’OB affiche un écart de +8,6 M€ sur la consommation en AE qui s’explique
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p304-t136 pages=304 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN €)
@@ -12345,7 +12067,6 @@ L’OB affiche un écart de +8,6 M€ sur la consommation en AE qui s’explique
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 305 -->
 
 ##### Contenu de l’action
 
@@ -12386,7 +12107,6 @@ Les dépenses de fonctionnement regroupent les crédits liés aux engagements co
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OB « Alimentation »
 
@@ -12419,7 +12139,6 @@ La sous-consommation en AE (-2,5 M€) s’explique principalement par l’annul
 La surconsommation en AE (+0,07 M€) s’explique par le recrutement de contractuels au sein de la DICOD qui a nécessité des besoins de formation plus importants que programmés.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 307 -->
 
 ##### OB « Prestations intellectuelles »
 
@@ -12467,7 +12186,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études e
 La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de demande de recours à des experts indépendants sur les projets menés en 2023 ainsi que l’arrêt d’activité de certains agents en cours d’année.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLR – RAP – Budget général / Budget annexe -->
 
 ##### SYNTHESE ACTION 11
 
@@ -12513,7 +12231,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 309 -->
 
 <!-- tableau id=p309-t181 pages=309 -->
 - **Titre** : ACTION 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
@@ -12542,7 +12259,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t181 pages=310 -->
 - **Titre** : ACTION 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
@@ -12582,7 +12298,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 311 -->
 
 <!-- tableau id=p311-t157 pages=311 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12630,7 +12345,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p312-t175 pages=312 -->
 - **Titre** : ACTION 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
@@ -12675,7 +12389,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 313 -->
 
 <!-- tableau id=p313-t376 pages=313 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
@@ -12704,7 +12417,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p314-t181 pages=314 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
@@ -12751,7 +12463,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 315 -->
 
 <!-- tableau id=p315-t253 pages=315 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12793,7 +12504,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p316-t157 pages=316 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12839,7 +12549,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 317 -->
 
 <!-- tableau id=p317-t157 pages=317 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12879,7 +12588,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p318-t167 pages=318 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 61 – Action sociale, chômage et pensions
@@ -12916,7 +12624,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 319 -->
 
 <!-- tableau id=p319-t181 pages=319 -->
 - **Titre** : ACTION 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
@@ -12953,7 +12660,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p320-t157 pages=320 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13009,7 +12715,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 321 -->
 
 <!-- tableau id=p321-t397 pages=321 -->
 - **Titre** : ACTION 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant"
@@ -13033,7 +12738,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p322-t167 pages=322 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 66 – Rayonnement et contribution extérieure
@@ -13087,7 +12791,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 323 -->
 
 <!-- tableau id=p323-t484 pages=323 -->
 - **Titre** : ACTION 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
@@ -13099,7 +12802,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p324-t157 pages=324 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13135,7 +12837,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 325 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13187,7 +12888,6 @@ La sous-consommation en AE et en CP (-0,3 M€) s’explique par une moindre de 
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLR – RAP – Budget général / Budget annexe -->
 
 Le MAE a bénéficié en fin de gestion d’une hausse de la SCSP à hauteur de 76 640 € pour faire face aux aléas de gestion liés à la préparation des Jeux olympiques et paralympiques de Paris 2024.
 
@@ -13225,7 +12925,6 @@ Le MA a également bénéficié d’un complément de SCSP de 80 397 € et d’
 ECPAD : L’année 2023 est marquée par de nombreux recrutements (51) et également des départs (43) dont certains n’étaient pas programmés notamment au troisième trimestre. Il est a noté qu’à fin 2023, l’établissement compte encore 2 postes militaires vacants et 20 postes civils dont les recrutements sont à ce jour en cours. Enfin, le niveau d’ETPT est également impacté par 5 effectifs à temps partiel tout au long de l’année et 2 congés parentaux en 2023.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 327 -->
 
 <!-- tableau id=p327-t136 pages=327 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -13256,7 +12955,6 @@ Le schéma d’emplois réalisé pour l’ensemble des opérateurs du programme 
 - +1 ETP pour le musée national de la marine (+4 ETP en prévision).
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -13298,7 +12996,6 @@ L’établissement a reçu une subvention pour charges d’investissement (SCI) 
 Dans le cadre de la participation de l’établissement à l’enrichissement de la plateforme Lumni Enseignement dédiée aux contenus pédagogiques à destination des professeurs, une subvention de 5 000 € a été versée par le ministère de l’Éducation nationale et de la Jeunesse.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 329 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -13353,7 +13050,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLR – RAP – Budget général / Budget annexe -->
 
 La trésorerie finale est de 14,1 M€ dont 7,0 M€ de trésorerie fléchée pour laquelle le décaissement de 4 M€ est prévu en 2024 dans le cadre de l’avancement des travaux du bâtiment vie.
 
@@ -13418,7 +13114,6 @@ La trésorerie finale est de 14,1 M€ dont 7,0 M€ de trésorerie fléchée po
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 331 -->
 
 <!-- tableau id=p331-t151 pages=331 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13473,7 +13168,6 @@ La trésorerie finale est de 14,1 M€ dont 7,0 M€ de trésorerie fléchée po
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLR – RAP – Budget général / Budget annexe -->
 
 L’année 2023 a été marquée par un schéma d’emplois de +8 ETP, soit 51 recrutements et 43 départs, en partie non programmés au troisième trimestre. Il est à noter qu’à fin 2023, l’établissement compte encore 2 postes militaires vacants et 20 postes civils dont les recrutements sont en cours. Enfin, le niveau d’ETPT est également impacté par 5 effectifs à temps partiel tout au long de l’année et 2 congés parentaux en 2023.
 
@@ -13505,7 +13199,6 @@ Le musée de l’air et de l’espace a poursuivi la mise en œuvre des opérati
 Le montant total de la subvention pour charges de service public (7,8 M€) prend en compte le montant prévu en LFI (7,7 M€) ainsi qu’un complément versé en fin de gestion pour permettre au MAE de financer des aléas liés au déroulement des Jeux olympiques et paralympiques 2024. Le montant total de la subvention pour charges d’investissement correspond la prévision LFI (13,2 M€).
 
 <!-- p. 333 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 333 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -13551,7 +13244,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p334-t151 pages=334 -->
 - **Titre** : TRÉSORERIE
@@ -13623,7 +13315,6 @@ A la fin de l’année 2023, la trésorerie globale du musée de l’air et de l
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 335 -->
 
 <!-- tableau id=p335-t307 pages=335 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13663,7 +13354,6 @@ A la fin de l’année 2023, la trésorerie globale du musée de l’air et de l
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p336-t151 pages=336 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13708,7 +13398,6 @@ Le musée poursuit son programme d’investissement à travers la conduite du pr
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 337 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13741,7 +13430,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p338-t141 pages=338 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13788,7 +13476,6 @@ Le niveau final de trésorerie s’élève à 11,3 M€ en 2023. Il se compose d
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 339 -->
 
 <!-- tableau id=p339-t130 pages=339 -->
 - **Unité** : (en milliers d'euros)
@@ -13867,7 +13554,6 @@ Le niveau final de trésorerie s’élève à 11,3 M€ en 2023. Il se compose d
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p340-t385 pages=340 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13907,7 +13593,6 @@ Le niveau final de trésorerie s’élève à 11,3 M€ en 2023. Il se compose d
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t151 pages=341 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13952,7 +13637,6 @@ Les deux premiers mois d’exploitation du site de Chaillot démontrent un attra
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13985,7 +13669,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 343 -->
 
 <!-- tableau id=p343-t141 pages=343 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14034,7 +13717,6 @@ Le niveau de trésorerie du musée national de la marine atteint 25,6 M€ au 31
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p344-t130 pages=344 -->
 - **Unité** : (en milliers d'euros)
@@ -14097,7 +13779,6 @@ Le niveau de trésorerie du musée national de la marine atteint 25,6 M€ au 31
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 345 -->
 
 <!-- tableau id=p345-t151 pages=345 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14152,7 +13833,6 @@ Le niveau de trésorerie du musée national de la marine atteint 25,6 M€ au 31
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, le musée national de la marine ne parvient pas à saturer son plafond d’emplois. Cette sous-exécution de 5 ETPT s’explique par des départs au sein du musée et des recrutements différés en fin d’année.
 
@@ -14200,7 +13880,6 @@ Le COP 2025-2030 est en préparation en vue d’une signature à l’automne 202
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 347 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -14233,7 +13912,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t141 pages=348 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14280,7 +13958,6 @@ Le niveau de la trésorerie de l’établissement augmente de 5,9 M€ pour atte
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 349 -->
 
 <!-- tableau id=p349-t130 pages=349 -->
 - **Unité** : (en milliers d'euros)
@@ -14331,7 +14008,6 @@ Le niveau de la trésorerie de l’établissement augmente de 5,9 M€ pour atte
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p350-t141 pages=350 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14386,7 +14062,6 @@ Le niveau de la trésorerie de l’établissement augmente de 5,9 M€ pour atte
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 351 -->
 
 Les effectifs réalisés sont en deçà de la prévision pour les emplois sous plafond (-5 ETPT) et hors plafond (-3 ETPT). Malgré les efforts déployés par l’établissement pour atteindre son plafond d’emplois, des départs non prévus et des arrivées retardées expliquent cette réalisation des emplois en 2023.
 
@@ -14397,7 +14072,6 @@ Le schéma d’emplois réalisé (SE) est de +21 ETP pour un SE prévisionnel (a
 # PROGRAMME 146 : Équipement des forces
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -14424,7 +14098,6 @@ Le système de forces « connaissance et maîtrise de l’information » a vu ce
 Dans le domaine « engagement-combat », l’effort de modernisation et de rénovation a été poursuivi avec la commande de 42 avions de combat Rafale, de 420 véhicules blindés Serval, de 2 frégates de défense aérienne rénovées, de 109 canons CAESAR NG (couvrant notamment le cas du recomplètement de cessions Ukraine) et plusieurs dizaines de milliers de munitions de 155 mm. Les principales livraisons ont porté sur 20 avions de combat, 1 SNA, 12 chars Leclerc rénovés, 274 engins SCORPION, plus de 200 missiles de tous types (MMP, Exocet, SCALP-EG RMV) et 8 660 nouveaux fusils d’assaut AIF. Dans le domaine « projection - mobilité - soutien », les livraisons d’avions de transport A400M, d’avions de ravitaillement en vol et de transport (MRTT) et d’hélicoptères NH-90 ont été complétées par la livraison du premier bâtiment ravitailleur de forces. 8 nouveaux NH-90 TTH ont par ailleurs été commandés au profit des forces spéciales.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 355 -->
 
 Dans le domaine « protection – sauvegarde » enfin, un effort particulier a été amorcé au profit de la défense sol-air et la lutte anti-drones avec à la fois la commande de premiers systèmes MICA VL et de missiles MISTRAL, et la livraison de 6 systèmes PARADE et de 100 fusils brouilleurs. Il a été complété par des commandes et des livraisons dans le domaine nucléaire, radiologique, bactériologique et chimique NRBC.
 
@@ -14447,7 +14120,6 @@ Les réalisations de l’année 2023 concourent ainsi directement à la poursuit
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14485,7 +14157,6 @@ Le taux de réalisation des livraisons valorisées donne le rapport entre le mon
 L’assiette de calcul prenant en compte des jalons spécifiques à chaque année, une moindre performance en N-1 ne préjuge pas de la performance des années suivantes.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 357 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -14574,7 +14245,6 @@ Système de forces « Engagement et Combat » :
 - EXCOCET : livraison d’un lot de missiles MM40 Block 3c ;
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLR – RAP – Budget général / Budget annexe -->
 
 - ARTEMIS (FTL) : livraison de 2 lots de Torpille F21 ;
 
@@ -14617,7 +14287,6 @@ Commentaires techniques
 Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux en phase de réalisation et identifiés dans les tableaux des fiches JPE.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 359 -->
 
 Mode de calcul : sur la gestion considérée, l’indicateur donne les évolutions cumulées depuis le 1er janvier des délais enregistrés pour les opérations d’armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d’opérations d’armement sélectionnées.
 
@@ -14665,7 +14334,6 @@ Le taux de progression atteint 80 % à fin 2023.
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -14710,7 +14378,6 @@ Mode de calcul : l’indicateur permet d’identifier les variations des devis d
 L’évolution annuelle brute des devis à terminaison enregistre en 2023 une augmentation de +0,02 %, traduisant une très faible variation des devis des programmes au cours de l’année 2023.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 361 -->
 
 ## Présentation des crédits
 
@@ -14903,7 +14570,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p364-t435 pages=364-367 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -15092,10 +14758,8 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 367 -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15283,7 +14947,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 371 -->
 
 <!-- tableau id=p371-t394 pages=371-374 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -15469,7 +15132,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p374-t610 pages=374-375 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15494,7 +15156,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t299 pages=375 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -15529,7 +15190,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p376-t136 pages=376 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -15580,7 +15240,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 377 -->
 
 <!-- tableau id=p377-t136 pages=377 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -15618,7 +15277,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -15814,10 +15472,8 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 381 -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p382-t628 pages=382 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
@@ -15833,7 +15489,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 383 -->
 
 <!-- tableau id=p383-t119 pages=383 -->
 |  |  |  |  |  |  |  |  |  |
@@ -15872,7 +15527,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2023 une au
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t164 pages=384 -->
 - **Titre** : ÉCHÉANCIERS DES PAIEMENTS (EN M€)
@@ -15920,7 +15574,6 @@ Report de crédits En AE, les reports de crédits s’élèvent à 24 577,6 M€
 Décrets de transfert Le solde des transferts s’élève à 4,8 M€ en AE et concerne principalement un transfert en provenance du programme 302 « Facilitation et sécurisation des échanges » pour l’acquisition de radars destinés à être implantés aux Antilles.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 385 -->
 
 ###### Décrets de virement
 
@@ -15968,7 +15621,6 @@ Les rattachements de fonds de concours (25,9 M€ en AE et 113,9 M€ en CP) et 
 371 M€ de CP supplémentaires ont été gelés sur le programme dans le cadre du pilotage de la fin de gestion.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p386-t171 pages=386 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -16002,7 +15654,6 @@ Les rattachements de fonds de concours (25,9 M€ en AE et 113,9 M€ en CP) et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 387 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 387 -->
 
 ### Justification par action
 
@@ -16051,7 +15702,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -16066,7 +15716,6 @@ La sous-action comprend le programme de missile M51 ainsi que le développement 
 Le missile M51 se décline actuellement en deux versions M51.1 et M51.2. Les travaux portant sur la troisième version (M51.3) ont été lancés en 2014. La préparation de la quatrième version (M51.4) a été engagée en 2022 et se déroule de façon nominale.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 389 -->
 
 <!-- tableau id=p389-t140 pages=389 -->
 - **Titre** : II - CIBLE
@@ -16117,7 +15766,6 @@ Dans sa logique incrémentale, le programme M51 prévoit que les lots livrés fa
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p390-t140 pages=390 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16170,7 +15818,6 @@ Le programme « Adaptation M51 des SNLE » a consisté à adapter les sous-marin
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 391 -->
 
 ###### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -16216,7 +15863,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p392-t140 pages=392 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16268,7 +15914,6 @@ III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel est MBDA France. Les principaux sous-traitants et coopérants sont Dassault, Roxel, Thales, IN SNEC (groupe SAFRAN), ASB et Daher Lhotellier.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 393 -->
 
 <!-- tableau id=p393-t181 pages=393 -->
 - **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -16318,7 +15963,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p394-t114 pages=394 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -16365,7 +16009,6 @@ III – ASPECTS FINANCIERS
 Sans objet
 
 <!-- p. 395 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 395 -->
 
 <!-- tableau id=p395-t140 pages=395 -->
 - **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
@@ -16420,7 +16063,6 @@ Pour la composante océanique :
 - les travaux et opérations du programme ASN4G visant à renouveler le missile ASMPA au delà de l’horizon 2030 dans le but d’assurer la crédibilité technique de la dissuasion;
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLR – RAP – Budget général / Budget annexe -->
 
 - des travaux d’infrastructure dédiés à la composante aéroportée ;
 
@@ -16475,7 +16117,6 @@ RES Mise en service 2018 2018 -
 Pour le programme ASN4G, l’échéancier commandes-livraisons sera défini lors du lancement de la phase de réalisation.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 397 -->
 
 <!-- tableau id=p397-t167 pages=397 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -16527,7 +16168,6 @@ Les principaux engagements 2023 ont couvert :
 - des travaux d’infrastructure dédiés à la composante aéroportée en particulier pour l’accueil des MRTT sur les bases aériennes de la dissuasion et l’accueil et le soutien des missiles ASN4G ;
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLR – RAP – Budget général / Budget annexe -->
 
 - les études scientifiques et technologiques dans le domaine de la propulsion nucléaire ;
 
@@ -16572,7 +16212,6 @@ II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Pour le M51, le maître d’œuvre est ArianeGroup (hors têtes nucléaires). Pour l’ASMPA, les travaux sont réalisés sous maîtrise d’œuvre MBDA France (hors têtes nucléaires). Pour les têtes nucléaires M51 et ASMPA, les travaux sont réalisés sous maîtrise d’ouvrage déléguée de la direction des applications militaires du CEA (CEA/DAM).
 
 <!-- p. 399 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 399 -->
 
 Pour les transports spéciaux, les travaux sont réalisés sous maîtrise d’œuvre des fournisseurs des véhicules, dont INEO Défense (groupe Équans).
 
@@ -16613,7 +16252,6 @@ Pour l’OB « Dissuasion : composante aéroportée », les engagements réalis�
 Le niveau de disponibilité opérationnelle des systèmes d’armes MSBS et ASMPA est conforme aux exigences fixées par le ministre des armées et la Présidence de la République.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -16663,7 +16301,6 @@ Pour les systèmes de transmissions nucléaires, le maître d’œuvre est Thale
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 401 -->
 
 Le programme ANUBIS a été lancé en réalisation en novembre 2023, conformément au calendrier prévu.
 
@@ -16712,7 +16349,6 @@ Les engagements 2023 ont couvert :
 Pour l’OB « Dissuasion : transmissions stratégiques », les écarts en engagements et paiements résultent d’aménagements contractuels intervenus en 2023.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLR – RAP – Budget général / Budget annexe -->
 
 Le niveau de disponibilité opérationnelle des systèmes de transmissions nucléaires en service est conforme aux attendus fixés par le ministre des armées et la Présidence de la République. Le calendrier des programmes en cours de réalisation (TRANSOUM, SYDEREC NG, TRANSAERO et ANUBIS) est conforme à la prévision.
 
@@ -16750,7 +16386,6 @@ Les principaux industriels concernés sont Naval Group et TechnicAtome.
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 403 -->
 
 <!-- tableau id=p403-t167 pages=403 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -16796,7 +16431,6 @@ Les écarts sur les engagements et les paiements résultent d’aménagements co
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t140 pages=404 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16873,7 +16507,6 @@ Les écarts sur les engagements et les paiements résultent d’aménagements co
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 405 -->
 
 <!-- tableau id=p405-t407 pages=405 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -16948,10 +16581,8 @@ Les engagements relatifs à la contribution du programme 146 au plan de relance 
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 407 -->
 
 <!-- tableau id=p407-t113 pages=407 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 12 947 513 6 210 972 13 703 538 30 517 883 9 363 079 57 206 482 2 645 752 1 206 127 123 463 578 55 327 847 32 075 031 53 399 326 17 738 443 117 842 990 163 991 571 28 869 135 6 107 472 14 990 965 |
@@ -16997,7 +16628,6 @@ Les engagements relatifs à la contribution du programme 146 au plan de relance 
 ##### OPÉRATION : COMMANDER ET CONDUIRE - ARTEMIS IA
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLR – RAP – Budget général / Budget annexe -->
 
 ##### NOM DES PEM : ARTEMIS IA PHASE 3 MÉTIER, ARTEMIS IA PHASE 3 SOCLE
 
@@ -17025,7 +16655,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre des marchés de réalisation et de soutien des configurations ARTEMIS.IA et des applications métier « renseignement » d’ARTEMIS.IA sont confiées à la joint-venture ATHEA (Thales Éviden).
 
 <!-- p. 409 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 409 -->
 
 <!-- tableau id=p409-t167 pages=409 -->
 - **Titre** : IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -17070,7 +16699,6 @@ L’échéancier des jalons « Configuration ARTEMIS.IA DR » et « Première ca
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p410-t154 pages=410 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17117,7 +16745,6 @@ Le système de commandement et de conduite des opérations aérospatiales (SCCOA
 Les performances principales de la phase 1 de SCCOA 4 concernent la disponibilité d’une couverture radar et radio sol-air H24-7J/7, la tenue de la situation aérienne et le contrôle des aéronefs militaires sur le territoire national, la capacité de commandement et de contrôle des opérations aériennes, ainsi que la coordination des feux sol-air. En outre, les systèmes doivent être adaptés aux évolutions liées à l’environnement aéronautique (sécurité des vols, évolutions réglementaires ou technologiques, etc.).
 
 <!-- p. 411 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 411 -->
 
 Les performances principales de la phase 2 de SCCOA 4 concernent la pérennisation et l’évolution des capacités du système de systèmes SCCOA et l’amélioration des capacités opérationnelles : homogénéisation des planchers de détection sur l’ensemble de la France, acquisition de nouveaux radars basse altitude PPS disposant d’une détection 3D, renforcement de la sécurité informatique et mise en place de passerelles multi-niveaux sécurisées.
 
@@ -17159,7 +16786,6 @@ II – CIBLE
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p412-t140 pages=412 -->
 - **Titre** : Étape 4 phase 1
@@ -17205,7 +16831,6 @@ Livraison du premier centre de détection et de contrôle rénové : les dernier
 Lancement en réalisation de l’incrément 2022 : retard de 2 mois dû aux derniers ajustements de périmètre.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 413 -->
 
 <!-- tableau id=p413-t140 pages=413 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17262,7 +16887,6 @@ Lancement en réalisation de l’incrément 2022 : retard de 2 mois dû aux dern
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p414-t113 pages=414 -->
 | PLF/PL Opérations C/L Avant 2022 R | 2022 | 2023 | Après 2023 | Cible totale |
@@ -17306,7 +16930,6 @@ Les commandes et livraisons de l’incrément 22 de SCCOA (SCCOA 5) n’étaient
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 415 -->
 
 <!-- tableau id=p415-t140 pages=415 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17361,7 +16984,6 @@ Les engagements et paiements 2023 sur l’activité SCCOA 5 sont plus élevés q
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLR – RAP – Budget général / Budget annexe -->
 
 Les écarts constatés par rapport aux prévisions correspondent aux ventilations internes au BOP réalisées au cours de l’année.
 
@@ -17404,7 +17026,6 @@ La cible initiale était basée sur la FEB EMAT 2015 et ne prenait en compte que
 [^2]: [2] Air Command and Control System.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 417 -->
 
 III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -17450,7 +17071,6 @@ Le calendrier des livraisons a été réaménagé pour tenir compte des retards 
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p418-t140 pages=418 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17502,7 +17122,6 @@ Nom du PEM : GÉOGRAPHIE NUMÉRIQUE
 L’opération GEODE 4D vise à renforcer les capacités d’élaboration des données géographiques et les capacités d’exploitation combinée des différentes données d’environnement géophysique (géographie, hydrographie, océanographie et météorologie : GHOM). Elle prend en compte le développement d’un système d’information (SI) d’environnement géophysique et la production de données géographiques.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 419 -->
 
 <!-- tableau id=p419-t140 pages=419 -->
 - **Titre** : II – CIBLE
@@ -17554,7 +17173,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p420-t154 pages=420 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17600,7 +17218,6 @@ En complément aux systèmes du domaine « commander et conduire » identifiés 
 CERBERE (centres d’entraînement représentatifs des espaces de bataille et de restitution des engagements) Cette opération vise à remplacer les systèmes CENTAURE (centre d’entraînement au combat et de restitution des engagements) et SYMULZUB (système pilote pour la simulation instrumentée du CENZUB). Elle offre la possibilité d’entraîner sur des terrains ouverts, boisés et urbanisés les unités lors des rotations au CENTAC (centre d’entraînement au combat) et au CENZUB (centre d’entraînement en zone urbaine), notamment les unités SCORPION avec leurs nouveaux modes d’action, aux côtés des intervenants de la 3e dimension. Elle permet également de mener une analyse après action et de contrôler le niveau opérationnel des unités avant leur projection.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 421 -->
 
 Autres opérations Il s’agit des opérations dédiées à des systèmes déjà en service comme les systèmes SCIPIO et CENTAURE pour l’entraînement interarmes des forces terrestres.
 
@@ -17645,7 +17262,6 @@ Le décalage de la composante CENTAC s’explique en particulier par des difficu
 Ce calendrier des livraisons (retardées) est conditionné par l’avancement des travaux de dépollution au CENZUB et au CENTAC.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t167 pages=422 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -17690,7 +17306,6 @@ Pour l’opération « AOA-CMI », les moindre paiements et engagements font sui
 Pour l’opération « Divers PEM (SIC21) », des retraits d’engagement sont intervenus fin 2022 et vont continuer dans le cadre des opérations de solde de marchés, le programme SIC21 étant clôturé.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 423 -->
 
 #### SOUS-ACTION
 
@@ -17731,7 +17346,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La majorité des travaux logiciels sont assurés par un groupement industriel (cotraitance Sopra Steria et Thales).
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p424-t167 pages=424 -->
 - **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -17780,7 +17394,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 425 -->
 
 <!-- tableau id=p425-t140 pages=425 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17836,7 +17449,6 @@ L’opération incrémentale CYBER [ex SSI (systèmes de sécurité de l’infor
 - le développement, la production et le soutien initial de produits de cybersécurité pour répondre aux besoins de protection d’informations sensibles et classifiées de Défense (chiffreurs...) ;
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLR – RAP – Budget général / Budget annexe -->
 
 - l’acquisition des moyens techniques nécessaires à la cyberdéfense des systèmes du ministère, dont les moyens techniques de lutte informatique défensive (MTLID).
 
@@ -17883,7 +17495,6 @@ L’acquisition de moyens techniques pour la lutte informatique défensive (MTLI
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 427 -->
 
 <!-- tableau id=p427-t114 pages=427 -->
 |  |  |  |
@@ -17942,7 +17553,6 @@ La baisse des engagements et des paiements est liée essentiellement au position
 Les moindres engagements 2023 correspondent au report début 2024 d’engagements initialement prévus en 2023.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17967,7 +17577,6 @@ L’incrément 1 de GESA, dont la réalisation a été lancée en juillet 2022, 
 Soutien à la connectivité multi milieux (AGORA) En complément des premiers éléments de mise en réseau et services de combat collaboratif prévus au niveau des plates-formes et des systèmes de communications, l’opération AGORA vise à assurer la cohérence d’ensemble des capacités de connectivité dans tous les milieux. Ces capacités doivent permettre l’interaction intelligente et permanente de tous les acteurs, qui sous-tend l’acquisition et le maintien par les armées de la supériorité opérationnelle face aux menaces actuelles et futures. Elle traite notamment les architectures de réseaux et des systèmes associés, la planification des réseaux ainsi que des adaptations de services nécessaires à la connectivité de bout en bout. Elle intègre également la mise en place des méthodes et moyens de validation du fonctionnement et des performances, ainsi que le renforcement de la maîtrise d’ouvrage permettant d’appréhender les problématiques de bout-en-bout.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 429 -->
 
 <!-- tableau id=p429-t140 pages=429 -->
 - **Titre** : II – CIBLE
@@ -18007,7 +17616,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p430-t140 pages=430 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -18058,7 +17666,6 @@ L’échéancier commandes-livraisons de l’opération AGORA sera défini au la
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 431 -->
 
 <!-- tableau id=p431-t140 pages=431 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18115,7 +17722,6 @@ NOM DES PEM : CONTACT (COMMUNICATIONS NUMÉRISÉES TACTIQUES ET DE THÉÂTRE), P
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE CONTACT
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLR – RAP – Budget général / Budget annexe -->
 
 Le programme CONTACT vise à doter les forces d’un réseau de radiocommunications tactiques haut débit, sécurisé et interopérable avec l’OTAN et de postes associés. Ce système contribue à la numérisation de l’espace de bataille. Il fournit une famille de postes radios sécurisés destinés à équiper différentes plates-formes (fantassins, blindés, aéronefs de combats, de renseignement et de transport, navires) en remplacement des systèmes existants (PR4G, SATURN). La première étape du programme couvre la réalisation du système pour les forces terrestres et navales (opérations amphibies) avec une première tranche de production composée de postes portatifs et de postes pour véhicules correspondant à l’équipement de deux brigades interarmes, la préparation opérationnelle et le soutien initial associés.
 
@@ -18149,7 +17755,6 @@ Le maître d’œuvre industriel du système CONTACT est Thales SIX GTS France.
 L’intégration des postes CONTACT dans les véhicules non SCORPION est réalisée pour le programme intégration CONTACT (PIC) par les maîtres d’œuvre industriels des véhicules (Arquus, Nexter, IVECO) associés à Thales, maître d’œuvre de la radio CONTACT.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 433 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -18203,7 +17808,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLR – RAP – Budget général / Budget annexe -->
 
 Le décalage des commandes CONTACT prévues en 2022 et réalisées en 2023 résulte du décalage de 2022 à 2023 de l’entrée en qualification de la version système CONTACT.
 
@@ -18251,7 +17855,6 @@ Sur l’activité CONTACT, les engagements 2023 ont couvert notamment :
 - la première tranche annuelle de soutien (suite à la livraison de la première version système CONTACT).
 
 <!-- p. 435 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 435 -->
 
 La hausse en engagements 2023 résulte principalement du décalage de 2022 à 2023 de la commande de tranches de production de postes radio relatives à l’incrément 2 de l’étape 2 du programme CONTACT, ainsi que de la commande de la première tranche annuelle de soutien.
 
@@ -18286,7 +17889,6 @@ Le programme DESCARTES Étape 1 comprend plusieurs composantes formant un ensemb
 - la modernisation du système de téléphonie ministérielle, SYMPHONIE (système modernisé de téléphonie) ;
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLR – RAP – Budget général / Budget annexe -->
 
 - la réalisation d’un système de téléphonie inter-sites spécifique au contrôle aérien, ICARE (interfaçage des communications des opérations aériennes aux réseaux) ;
 
@@ -18329,7 +17931,6 @@ L’étape 2 de DESCARTES, tant pour le programme d’armement que pour le progr
 Pour le programme d’armement, les cibles du 1er incrément de l’étape 2 ont été définies en 2023, lors de son lancement en réalisation. La cible des incréments ultérieurs, pour le programme d’armement comme pour le programme d’infrastructure, sera précisée lors du lancement en réalisation correspondant.
 
 <!-- p. 437 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 437 -->
 
 ###### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -18406,7 +18007,6 @@ Le délai de consolidation du besoin a légèrement décalé le lancement en ré
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLR – RAP – Budget général / Budget annexe -->
 
 L’évolution de l’échéancier des commandes/livraisons de l’incrément 2 de l’étape 1 du programme d’infrastructure DESCARTES résulte principalement de décalages suite à des impératifs opérationnels.
 
@@ -18417,7 +18017,6 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
 
 <!-- p. 439 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 439 -->
 
 <!-- tableau id=p439-t113 pages=439 -->
 | Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5)=(3)+(4)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/AD P du PAP (2) | CP › Consommatio n (3) | CP › Écarts Consommation/ prévisions (4)=(3)-(1)-(2) |
@@ -18470,7 +18069,6 @@ Les engagements du programme « Infrastructure DESCARTES » 2023 ont couvert not
 - Les travaux de sécurisation de sites relais isolés.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart sur les engagements 2023 par rapport à la LFI résulte principalement :
 
@@ -18509,7 +18107,6 @@ L’émergence du marché de l’écoute commerciale et des services associés d
 Le programme CELESTE a été lancé en phase de préparation en 2019.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 441 -->
 
 II – CIBLE
 
@@ -18601,7 +18198,6 @@ Le calendrier de CELESTE sera défini au lancement en réalisation.
 Le commande/livraison de CELESTE sera défini au lancement en réalisation.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLR – RAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -18648,7 +18244,6 @@ Pour l’opération CERES, les écarts en engagements correspondent au report en
 [^1]: [1] Renseignement d’Origine ÉlectroMagnétique
 
 <!-- p. 443 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 443 -->
 
 #### SOUS-ACTION
 
@@ -18669,7 +18264,6 @@ Les opérations récentes confirment le besoin de déploiements rapides de force
 Le maintien en condition opérationnelle des moyens SATCOM comprend le maintien à poste des satellites en orbite sur lesquels la France a acquis des ressources et le maintien en condition opérationnelle de l’ensemble des systèmes et équipements acquis dans le cadre des opérations décrites ci-dessus.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p444-t140 pages=444 -->
 - **Titre** : II – CIBLE
@@ -18711,7 +18305,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 445 -->
 
 <!-- tableau id=p445-t114 pages=445 -->
 | COMCEPT › SYRACUSE IV | Mise en service du satellite ATHENA-FIDUS › Fin de livraison des stations du segment sol COMCEPT › Lancement du stade de réalisation de la première étape › Lancement du premier satellite | mars 2014 décembre 2020 décembre 2015 octobre 2021 | mars 2014 décembre 2020 décembre 2015 octobre 2021 |
@@ -18766,7 +18359,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p446-t210 pages=446 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18808,7 +18400,6 @@ Pour SYRACUSE IV, les principaux engagements en 2023 ont couvert la poursuite de
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 447 -->
 
 #### SOUS-ACTION
 
@@ -18848,7 +18439,6 @@ L’organisation industrielle pour la réalisation des satellites optiques et du
 - le CNES, maître d’ouvrage délégué pour la réalisation des satellites et du segment sol mission ;
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLR – RAP – Budget général / Budget annexe -->
 
 - Airbus Defence and Space France, maître d’œuvre satellite et en charge de la réalisation du segment sol utilisateur ;
 
@@ -18899,7 +18489,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 449 -->
 
 <!-- tableau id=p449-t204 pages=449 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18936,7 +18525,6 @@ Les principaux engagements 2023 pour l’opération « IRIS » ont couvert les t
 Pour l’activité « SSO », des retraits d’engagement sont intervenus en 2023 dans le cadre des opérations de solde de marchés. Ces retraits d’engagement vont continuer, ainsi que sur l’opération « divers PEM ».
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -18976,7 +18564,6 @@ L’incrément 0 du programme ARES fait appel aux sociétés MOSS, CS Défense e
 L’organisation industrielle des incréments ultérieurs du programme sera définie à leur lancement en réalisation.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 451 -->
 
 IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 
@@ -19027,7 +18614,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p452-t140 pages=452 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19075,7 +18661,6 @@ L’opération OMEGA (opération de modernisation des équipements GNSS (global 
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 453 -->
 
 La production en série des équipements utilisant les services sécurisés GPS et Galileo ne fait pas partie du périmètre OMEGA, elle relève des programmes intégrateurs.
 
@@ -19109,7 +18694,6 @@ L’organisation industrielle de l’opération OMEGA repose sur une maîtrise d
 Les décalages constatés sur l’échéancier des récepteurs services ouverts GPS et Galiléo (P3TS) résultent d’une contractualisation des travaux plus tardive que prévue, ainsi que d’une réorganisation des lots de commandes et livraisons liée aux travaux techniques à réaliser.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p454-t167 pages=454 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -19156,7 +18740,6 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communicat
 ASTRIDE est un moyen de télécommunication (phonie et données) et de services complémentaires du réseau intégré de transmissions automatisées (RITA Valorisé). La phase 1 est achevée. La phase 2 permet notamment le raccordement des postes de commandement (PC) et d’abonnés fixes et mobiles. Les moyens ASTRIDE phase 2 fonctionnent avec l’ensemble des réseaux tactiques et permettent d’étendre ces capacités aux niveaux des PC de groupements tactiques interarmes (GTIA), en augmentant les élongations et les débits utilisables. L’incrément 3 d’ASTRIDE vise le parachèvement de la bascule du réseau ASTRIDE en IP (Internet Protocol) et la capacité de déploiement d’un réseau de zone. Il lance le remplacement des systèmes acquis par les opérations RITA 2G et ASTRIDE phase 1 obsolescents en 2025. Il assure également la rénovation ou le remplacement des systèmes acquis dans le cadre d’ASTRIDE phase 2. MELCHIOR
 
 <!-- p. 455 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 455 -->
 
 Le programme MELCHIOR vise à doter les forces de moyens de communications hautes fréquences (HF), constitués de réseaux radio tactiques (en version caisson, station embarquée sur véhicule ou station portable). Ces moyens permettent la diffusion des renseignements recueillis et la transmission des ordres de bout en bout, tout en garantissant l’interopérabilité avec les réseaux des armées comme des alliés dans des modes de fonctionnement discrets, protégés du brouillage et sécurisés. Il permet des communications de très grande élongation et sa version système 2 (VS2) offre une capacité de messagerie plus sécurisée.
 
@@ -19197,7 +18780,6 @@ Le maître d’œuvre industriel de l’opération est Thales SIX GTS France. IV
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p456-t418 pages=456 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -19237,7 +18819,6 @@ Nivea
 u Description
 
 <!-- p. 457 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 457 -->
 
 <!-- tableau id=p457-t114 pages=457 -->
 |  |  |  |  |  |  | (5)=(3)+(4)-(1)-(2) |  | PAP (2) |  |  |
@@ -19288,7 +18869,6 @@ Les principaux engagements 2023 ont couvert notamment :
 Pour ASTRIDE, l’écart constaté en paiements entre le PLF et le PLR est principalement dû au report de charges sortant. Pour MELCHIOR, l’écart constaté sur les engagements et paiements pour 2023 résulte principalement de la prise en compte des hausses économiques.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -19327,7 +18907,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le 3e système ALSR, qui servira au développement de l’intégration des capacités complémentaires, sera livré en 2025, en application de la LPM24-30.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 459 -->
 
 <!-- tableau id=p459-t140 pages=459 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -19381,7 +18960,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements 2023 ont couvert des hausses économiques. Les écarts en engagements et paiements résultent du report de la commande des capacités complémentaires de 2023 à 2024.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -19429,7 +19007,6 @@ Le marché de réalisation a été confié à un groupement industriel constitu�
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 461 -->
 
 <!-- tableau id=p461-t167 pages=461 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -19472,7 +19049,6 @@ OPÉRATION : RENSEIGNER, SURVEILLER, ACQUERIR ET RECONNAITRE - DRONES AÉRIENS N
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLR – RAP – Budget général / Budget annexe -->
 
 ###### SDT : système de drones tactiques
 
@@ -19504,7 +19080,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 SDT : Le maître d’œuvre industriel est la société SAFRAN Électronics & Defense.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 463 -->
 
 ###### SDAM
 
@@ -19554,7 +19129,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLR – RAP – Budget général / Budget annexe -->
 
 Le décalage des livraisons SDT résulte d’un retard annoncé par l’industriel pour prendre en compte les recommandations du BEAé (Bureau enquêtes accidents pour la sécurité de l’aéronautique d’État), suite des conséquences du crash de fin 2019 et des difficultés techniques rencontrées en 2023 dans la conception et la qualification des vecteurs. Compte tenu de ces retards cumulés, la commande des systèmes suivants, prévue initialement en 2023, a été reportée. Suite aux difficultés techniques et calendaires rencontrées par l’industrie sur le programme SDT, la DGA a mis en place une organisation dédiée pour maîtriser les risques correspondants. L’échéancier de l’opération SDAM sera établi lors du lancement de la réalisation.
 
@@ -19605,7 +19179,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 465 -->
 
 L’évolution des restes à payer à fin 2022 prend en compte les derniers éléments contractuels à jour de l’opération.
 
@@ -19654,7 +19227,6 @@ HAWKEYE (avion de guet embarqué) : mise à niveau Les avions de guet aérien em
 L’opération de mise à niveau comprend essentiellement l’intégration de l’IFF NG (mode 5/S), la rénovation du dispositif de détection passive (ESM), la mise en conformité des simulateurs de vol et tactique ainsi qu’une évolution de moyens de communication (dont IDM, JSAT et L22). Pour la part avionique, les travaux portent sur les seules obsolescences et évolutions de réglementations OACI.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLR – RAP – Budget général / Budget annexe -->
 
 HAWKEYE remplacement E-2C par E-2D L’opération vise à remplacer la flotte actuelle des avions de guet aérien embarqué (AGE) E-2C Hawkeye par l’E-2D Advanced Hawkeye afin de conserver pour la période 2030-2060 la capacité de guet aérien embarqué sur porte-avions, tout en lui apportant les modifications nécessaires pour s’adapter aux missions et aux menaces prévisibles et garantir l’interopérabilité avec les moyens de l’OTAN et ceux de la marine américaine. Cette capacité sera réalisée par le développement et la livraison de trois aéronefs par l’U.S. Navy dans leur configuration « de série », et par le développement et la réalisation d’un premier standard de francisation leur permettant d’assurer l’ensemble des missions.
 
@@ -19690,7 +19262,6 @@ Les infrastructures Hawkeye feront l’objet d’un dossier de consultation pend
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 467 -->
 
 <!-- tableau id=p467-t114 pages=467 -->
 |  | Commande de la mise à niveau OACI de l’avionique a minima | décembre 2015 | novembre 2015 | correction d’erreur au PLF |
@@ -19741,7 +19312,6 @@ Le report des livraisons des mises à niveau Hawkeye est lié aux retards de liv
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p468-t140 pages=468 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19798,7 +19368,6 @@ Elle est composée de :
 L’opération ROEM Tactique vise à doter le commandement d’une capacité d’appui électronique tactique via le système tactique de ROEM interarmées (SYMETRIE).
 
 <!-- p. 469 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 469 -->
 
 ###### II – CIBLE
 
@@ -19834,7 +19403,6 @@ La maîtrise d’œuvre du système tactique de ROEM interarmées est confiée �
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 PLR – RAP – Budget général / Budget annexe -->
 
 réalisation du 1er incrément phase A
 
@@ -19887,7 +19455,6 @@ Le nombre de cellules ROEM tactiques à commander a augmenté pour s’ajuster a
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 471 -->
 
 <!-- tableau id=p471-t140 pages=471 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19932,7 +19499,6 @@ NOM DES PEM : SDCA RÉNOVATION, SDCA InteropÉrabilitÉ/LdD, SDCA Remplacement I
 Les avions SDCA (système de détection et de commandement aéroporté) sont des avions de type E-3F (AWACS), acquis entre 1987 et 1992 et mis en œuvre par l’armée de l’air et de l’espace. Les améliorations (radar, communications…) apportées lors de leur rénovation permettent de conserver l’interopérabilité avec les alliés, les centres de commandement interarmées ou alliés et avec les autres aéronefs français ou alliés.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLR – RAP – Budget général / Budget annexe -->
 
 La rénovation à mi-vie du système de mission comprend notamment l’ajout de consoles de mission, le remplacement des calculateurs, la mise à jour des logiciels et des consoles de surveillance et de contrôle, l’intégration d’un interrogateur IFF Mode S et Mode 5 (interopérabilité alliée), un nouveau système de préparation de mission ainsi que la mise à hauteur du simulateur de mission. Les évolutions réglementaires, applicables en 2020, rendent nécessaire une rénovation de l’avionique. Cette rénovation traite également les obsolescences des équipements de l’avionique (centrales à inertie, pilote automatique). Le lancement des travaux a eu lieu en juillet 2017.
 
@@ -19968,7 +19534,6 @@ Air France Industries est le maître d’œuvre industriel avec Bœing en sous-t
 Pour la phase 1, le maître d’œuvre industriel est Air France Industries (en charge des chantiers d’intégration des kits de modification sur avion) agissant comme mandataire avec Communication & Security (ex-Thales Communication & Security) (en charge du développement des kits de modification) agissant comme sous-traitant. La phase 2 n’est pas encore lancée en réalisation. Les aspects industriels et commerciaux de la phase 2 seront connus au lancement de la réalisation.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 473 -->
 
 ###### SDCA Remplacement
 
@@ -20052,7 +19617,6 @@ Nivea
 u Description
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p474-t114 pages=474 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -20104,7 +19668,6 @@ NOM DES PEM : MURIN, RENO SAIM
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 475 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 475 -->
 
 ###### Radar MURIN (Moyen Utilisé pour le Renseignement dans les INtervalles)
 
@@ -20154,7 +19717,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLR – RAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -20208,7 +19770,6 @@ La commande des études d’architecture et de la réalisation des prototypes ex
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 477 -->
 
 <!-- tableau id=p477-t167 pages=477 -->
 - **Titre** : COÛTS SYNTHÉTIQUES 5.1 - Tableau des autorisations d’engagements et crédits de paiement de l’année 2023 (en M€)
@@ -20249,7 +19810,6 @@ La commande des études d’architecture et de la réalisation des prototypes ex
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p478-t167 pages=478 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Projection - mobilité - soutien
@@ -20296,7 +19856,6 @@ La commande des études d’architecture et de la réalisation des prototypes ex
 Les engagements relatifs à la contribution du programme 146 au plan de relance ont principalement couvert les hausses économiques. Les paiements relatifs à la contribution du programme 146 à ce plan concernent principalement les huit hélicoptères Caracal commandés en 2021.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 479 -->
 
 <!-- tableau id=p479-t157 pages=479-480 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -20354,7 +19913,6 @@ Les engagements relatifs à la contribution du programme 146 au plan de relance 
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -20383,7 +19941,6 @@ Le programme est découpé en étapes. L’étape 1, en phase de réalisation, c
 - de 5 surfaces de maintenances réparties dans 3 hangars de maintenance (HM 18 et HM 19 à doubles travées et HM 19 bis à simple travée).
 
 <!-- p. 481 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 481 -->
 
 L’étape 2 vise à couvrir le complément d’infrastructures nécessaire à l’accueil de 35 A400M :
 
@@ -20426,7 +19983,6 @@ La réalisation du programme, selon une approche de type commercial, est confié
 (*) Date contractuelle issue de l’étalement des livraisons négocié en 2014 pour respecter le cadrage défini par la loi de programmation militaire 2014-2019. Une évolution est en cours pour prendre en compte les orientations de la LPM 2024-2030 et visant une cible de 35 avions en 2030.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p482-t140 pages=482 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20482,7 +20038,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 483 -->
 
 <!-- tableau id=p483-t154 pages=483 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20524,7 +20079,6 @@ Avions gouvernementaux (AUG) Des travaux d’adaptation de la flotte sont prévu
 L’opération EPC a pour objet l’acquisition d’ensembles de parachutage du combattant en cohérence avec le retrait progressif des actuels EPI (ensembles de parachutage individuels). L’EPC améliore les performances de largage, la sécurité des personnes et l’ergonomie.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 PLR – RAP – Budget général / Budget annexe -->
 
 ###### C130 Complément capacitaire
 
@@ -20564,7 +20118,6 @@ Le titulaire du marché principal, comprenant le développement, la modernisatio
 L’acquisition des aéronefs est réalisée dans le cadre d’un contrat d’État à État de type FMS (foreign military sales).
 
 <!-- p. 485 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 485 -->
 
 Le maître d’œuvre industriel du C-130J est la société américaine Lockheed Martin.
 
@@ -20627,7 +20180,6 @@ Le retard de livraison du 1er C130 modernisé résulte principalement d’opéra
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 PLR – RAP – Budget général / Budget annexe -->
 
 L’évolution des échéanciers de commandes-livraisons HUG prend en compte les décisions de la LPM 2024 – 2030.
 
@@ -20666,7 +20218,6 @@ L’échéancier commande-livraison des opérations ATASM et MEDEVAC sera défin
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 487 -->
 
 <!-- tableau id=p487-t140 pages=487 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20719,7 +20270,6 @@ Les principaux écarts résultent :
 - pour EPC : du traitement des derniers actes contractuels avant la clôture programmatique de l’opération.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -20776,7 +20326,6 @@ Livraison du 3 200e
 véhicule std 2 septembre 2022 juin 2022 -3
 
 <!-- p. 489 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 489 -->
 
 <!-- tableau id=p489-t154 pages=489 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20828,7 +20377,6 @@ Le lancement en réalisation de l’opération VLTP NP SAN a eu lieu en 2023, da
 Les engagements 2023 ont principalement couvert la commande de 103 véhicules de type VLTP NP SAN et des études de levée de risques pour la préparation du VLTP Protégé segment haut.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 PLR – RAP – Budget général / Budget annexe -->
 
 L’augmentation des engagements en 2023 est due à la commande de VLTP NP SAN, intégralement réalisée en 2023. Les moindres paiements observés sur l’activité sont liés à des moindres engagements lors de précédentes étapes du programme.
 
@@ -20863,7 +20411,6 @@ La cible de l’opération Infrastructures HIL sera définie lors du lancement e
 La maîtrise d’œuvre du programme HIL est assurée pour le développement, la réalisation et le soutien par AIRBUS Helicopters ; MBDA agit en cotraitant pour les travaux relatifs à l’intégration du missile ANL.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 491 -->
 
 <!-- tableau id=p491-t167 pages=491 -->
 - **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -20912,7 +20459,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p492-t140 pages=492 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -20963,7 +20509,6 @@ La rénovation des COUGAR a consisté à :
 - répondre aux évolutions de la réglementation aérienne (mise à niveau des équipements de bord et de l’avionique), afin de pouvoir rejoindre de manière autonome la zone de crise ou l’espace de bataille.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 493 -->
 
 Cette rénovation confère aux COUGAR une vingtaine d’années de potentiel d’utilisation supplémentaire pour un budget de l’ordre de 30 % de celui d’une acquisition d’hélicoptères neufs en remplacement.
 
@@ -21004,7 +20549,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p494-t167 pages=494 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -21053,7 +20597,6 @@ Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et
 - le NFH remplace les LYNX et les SUPER FRELON retirés du service actif de la Marine Nationale. Ses principales missions sont la protection de force navale avec des capacités de lutte anti-sous-marine et anti- navire à partir de frégates, le transport à partir de la terre ou de bâtiments, le service public, la sauvegarde et le sauvetage ;
 
 <!-- p. 495 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 495 -->
 
 - le TTH remplace progressivement les PUMA de l’armée de terre. Ses missions principales sont le transport tactique de matériel (jusqu’à deux tonnes et demi) et l’héliportage de quatorze à vingt commandos. Les missions secondaires sont l’appui feu, le parachutage, l’évacuation de blessés et l’appui au commandement (poste de commandement volant).
 
@@ -21089,7 +20632,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p496-t140 pages=496 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21139,7 +20681,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 497 -->
 
 <!-- tableau id=p497-t140 pages=497 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21195,7 +20736,6 @@ II - CIBLE
 L’ensemble des cibles PEM présentées sont atteintes.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 PLR – RAP – Budget général / Budget annexe -->
 
 III – ASPECTS FINANCIERS
 
@@ -21245,7 +20785,6 @@ Pour l’opérations « AOA-PMS », les principaux engagements 2023 ont couvert 
 Les écarts en engagements et paiements pour l’opération « AOA-PMS » sont liés aux arbitrages effectués en 2023.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 499 -->
 
 #### SOUS-ACTION
 
@@ -21298,7 +20837,6 @@ La commande des huit CARACAL avait été décidée dans le cadre du plan de sout
 La commande des 4 hélicoptères de manœuvre supplémentaires n’est plus prévue à ce jour, conformément aux décisions de la LPM 2024-2030.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p500-t140 pages=500 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21347,7 +20885,6 @@ Les principaux engagements 2023 ont couvert des travaux d’expertise et d’ess
 Les écarts en engagements et paiements résultent des décisions de la LPM 2024-2030 décrites au paragraphe IV.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 501 -->
 
 #### SOUS-ACTION
 
@@ -21388,7 +20925,6 @@ Le calendrier sera défini lors du lancement en réalisation de chaque incrémen
 L’échéancier des commandes-livraisons sera défini lors du lancement en réalisation de chaque incrément.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p502-t181 pages=502 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -21433,7 +20969,6 @@ OPÉRATION : MAINTENIR LE POTENTIEL AMI ET AUTRE – AUTRES OPÉRATIONS NOM DU P
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 503 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 503 -->
 
 FoMEDEC (formation modernisée et entraînement différencié des équipages de chasse) L’opération relève d’un double objectif :
 
@@ -21488,7 +21023,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le contrat FoMEDEC initialement attribué à la société Babcock Mission Critical Services France (BMCS Fr) a été transféré à compter du 1er novembre 2018 à la société Cognac Formation Aéro (CFA).
 
 <!-- p. 504 -->
-<!-- entete-page: 504 PLR – RAP – Budget général / Budget annexe -->
 
 Le CPE Dax a été confié à la société HELIDAX.
 
@@ -21533,7 +21067,6 @@ La livraison des 9 PC-21 s’est échelonnée entre janvier et mars 2023 ; le de
 Les échéanciers de commandes et de livraisons de l’opération MENTOR étape 2 seront définis en 2024, lors de son lancement en réalisation.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 505 -->
 
 <!-- tableau id=p505-t181 pages=505 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -21585,7 +21118,6 @@ Les principaux engagements 2023 ont couvert notamment :
 Pour l’opération FoMEDEC, les écarts en engagements et paiements résultent d’aménagements contractuels intervenus en 2023.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’opération AOA-PMS, l’écart en engagements s’explique par la notification anticipée du marché de maintien en condition opérationnelle et de maîtrise technique Alphajet.
 
@@ -21630,7 +21162,6 @@ L’objectif de ce programme est de réaliser les infrastructures d’accueil de
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 507 -->
 
 ###### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21680,7 +21211,6 @@ L’industriel retenu pour la réalisation des MRTT est Airbus Defence and Space
 Les échéanciers de commandes et de livraisons de l’ensemble 3 du programme d’infrastructure MRTT seront établis lors du lancement de sa réalisation.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 PLR – RAP – Budget général / Budget annexe -->
 
 La partie infrastructure du centre de formation a été livrée au cours du second semestre 2023. Des travaux liés à l’installation du simulateur restent à réaliser pour une livraison finale, prévue au cours du premier semestre 2024.
 
@@ -21731,7 +21261,6 @@ Pour l’opération « réaliser l’infrastructure d’accueil MRTT », les éc
 Pour l’opération « MRTT », les écarts en engagements et paiements font suite à l’anticipation de la commande de l’incrément 1 du standard 2, de la conversion au standard 1 des deux derniers A330-200 et de la notification d’un marché pour l’acquisition de moteurs de rechange, dans le but de répondre au besoin opérationnel.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 509 -->
 
 #### SOUS-ACTION
 
@@ -21774,7 +21303,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le premier BRF a été livré en juin 2023.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p510-t140 pages=510 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21830,7 +21358,6 @@ Les principaux engagements 2023 ont couvert le paiement de hausses économiques 
 L’augmentation des paiements 2023 résulte principalement de la prise en compte du solde entrant de la gestion 2022.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 511 -->
 
 <!-- tableau id=p511-t181 pages=511 -->
 - **Titre** : COÛTS SYNTHÉTIQUES 5.1 - Tableau des autorisations d’engagements et crédits de paiement de l’année 2023 (en M€)
@@ -21870,7 +21397,6 @@ L’augmentation des paiements 2023 résulte principalement de la prise en compt
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p512-t167 pages=512 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Engagement et combat
@@ -21924,7 +21450,6 @@ L’augmentation des paiements 2023 résulte principalement de la prise en compt
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 513 -->
 
 <!-- tableau id=p513-t157 pages=513-514 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -22013,7 +21538,6 @@ L’augmentation des paiements 2023 résulte principalement de la prise en compt
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -22024,7 +21548,6 @@ OPÉRATION : MISSILE DE CROISIÈRE NAVAL (MDCN)
 Nom du PEM : MDCN
 
 <!-- p. 515 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 515 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -22073,7 +21596,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p516-t167 pages=516 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -22118,7 +21640,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’avion Rafale est un appareil polyvalent capable d’effectuer les missions suivantes : dissuasion nucléaire, pénétration et attaque au sol par tous les temps, attaque à la mer, défense et supériorité aérienne, intervention à long rayon d’action avec ravitaillement en vol, reconnaissance tactique et stratégique.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 517 -->
 
 Le périmètre du programme Rafale comprend la fourniture des avions, avec leurs équipements de mission et leur stock de rechanges initial. Il comprend également des moyens de maintenance et deux centres de simulation avec leurs infrastructures associées.
 
@@ -22154,7 +21675,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 L’architecture industrielle du programme est confiée à Dassault Aviation. La cellule est développée et produite par Dassault Aviation, les moteurs par SAFRAN, le radar par Thales, les contre-mesures en coopération Thales-MBDA et l’optronique secteur frontal en coopération Thales-SAFRAN pour la deuxième tranche de production Rafale et par Thales pour les tranches de production Rafale ultérieures. Les travaux relatifs aux standards F3-R et F4 ont été confiés aux industriels déjà en charge des standards précédents : Dassault Aviation, MBDA, SAFRAN et Thales.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p518-t167 pages=518 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -22193,7 +21713,6 @@ Le standard F4.1 a été qualifié avec 1 mois d’avance.
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 519 -->
 
 <!-- tableau id=p519-t167 pages=519 -->
 - **Titre** : V - ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -22251,7 +21770,6 @@ Le standard F4.1 a été qualifié avec 1 mois d’avance.
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 PLR – RAP – Budget général / Budget annexe -->
 
 L’évolution des restes à payer à fin 2022 prend en compte les derniers éléments contractuels à jour de l’activité.
 
@@ -22292,7 +21810,6 @@ Les principaux engagements 2023 concernent essentiellement :
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 521 -->
 
 #### SOUS-ACTION
 
@@ -22325,7 +21842,6 @@ Lancé en réalisation fin 2021, l’incrément 0 de l’étape 2 du programme C
 La LPM a prévu de lancer directement l’acquisition de 109 CAESAR NG neufs. La commande a été notifiée fin 2023. Cette commande intègre aussi des mesures liée à l’« économie de guerre ». Suite à la cession de 18 CAESAR à l’Ukraine au premier semestre 2022, l’incrément 1 de l’étape 2, lancé mi 2022, consiste en l’acquisition en urgence opérations de 18 CAESAR permettant le recomplétement en 2024 du parc de 76 CAESAR en service.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Munitions Gros Calibre (MGC)
 
@@ -22379,7 +21895,6 @@ Le maître d’œuvre industriel de l’opération RMV SCALP EG est la société
 La maîtrise d’œuvre industrielle est confiée à la société MBDA.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 523 -->
 
 ###### CAESAR
 
@@ -22441,7 +21956,6 @@ L’opération MGC, non prévue au PAP 2023, a été lancée en réalisation en 
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 PLR – RAP – Budget général / Budget annexe -->
 
 L’échéancier commandes/livraisons de l’opération FMC sera défini lors du lancement en réalisation. Deux reports de livraison de 2022 vers 2023 sont inclus dans les 11 livraisons réalisés en 2023 de PDL NG.
 
@@ -22467,7 +21981,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 525 -->
 
 <!-- tableau id=p525-t140 pages=525 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22534,7 +22047,6 @@ L’évolution des restes à payer à fin 2022 prend en compte les derniers él�
 - Pour l’opération MGC incréments 0, les commandes de lots de munitions 155 mm pour CAESAR, non prévues lors du PLF 2023 ;
 
 <!-- p. 526 -->
-<!-- entete-page: 526 PLR – RAP – Budget général / Budget annexe -->
 
 - Pour l’opération, AOA EC, l’acquisition de munitions (hors MGC).
 
@@ -22567,7 +22079,6 @@ Le Système de combat aérien futur (SCAF) devra permettre à la marine national
 Il s’agit dans un premier temps de préparer cette capacité en évaluant des concepts d’emploi et en démontrant le potentiel et la disponibilité de technologies critiques. Le « NGWS within a FCAS » est un projet emblématique du renforcement de la coopération franco-allemande dans le domaine de la défense. Après la déclaration franco-allemande du CFADS de juillet 2017, cette coopération a été marquée par la signature en avril 2018 d’un besoin opérationnel commun de haut niveau. Une Lettre d’Intention (LoI) a été signée le 19 juin 2018, complétée par une seconde LoI relative à l’intégration de l’Espagne, le 14 février 2019, entre le ministère des armées de la République française, le ministère fédéral de la défense de la République Fédérale d’Allemagne et le ministère de la défense du Royaume d’Espagne.
 
 <!-- p. 527 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 527 -->
 
 Un accord-cadre de coopération a ensuite été conclu le 17 juin 2019 entre ces mêmes partenaires.
 
@@ -22601,7 +22112,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p528-t140 pages=528 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22641,7 +22151,6 @@ Maintien des capacités du porte-avions Charles De Gaulle (ATM3) Dans le cadre d
 Porte-avions NG (PA NG) ; L’opération vise à disposer d’un porte-avions successeur au porte-avions Charles De Gaulle disponible avant le retrait de service de ce dernier. Des études préparatoires ont été lancées en octobre 2018. Une nouvelle phase de travaux (études de levée de risques, avant-projet sommaire) a débuté début 2021 à la suite de l’annonce fin 2020 par le Président de la République du choix d’une propulsion nucléaire. En 2023, une nouvelle phase de travaux (avant-projet détaillé) a débuté. Elle vise à permettre le lancement en réalisation de l’opération en 2025.
 
 <!-- p. 529 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 529 -->
 
 ###### Infra accueil PA NG
 
@@ -22681,7 +22190,6 @@ L’organisation industrielle sera définie ultérieurement. IV - CALENDRIER - D
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 PLR – RAP – Budget général / Budget annexe -->
 
 Les décalages des lancements (respectivement de 3 mois et 1 mois) de l’ATM3 et de l’opération d’infrastructure PA NG ont permis de terminer les négociations des marchés correspondants dans des dispositions plus favorables, ceci sans incidence sur le calendrier des opérations et permettant de sécuriser les dates de début de chantier ATM3 PA CdG et de disponibilité des infrastructures PA NG respectivement.
 
@@ -22733,7 +22241,6 @@ Les décalages des lancements (respectivement de 3 mois et 1 mois) de l’ATM3 e
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 531 -->
 
 Pour l’opération de maintien des capacités du PA CDG (ATM3), les principaux engagements prévus en 2023 concernent la poursuite de la phase de préparation et le lancement de la phase de réalisation du maintien des capacités du PA CDG en vue de son ATM3.
 
@@ -22766,7 +22273,6 @@ Le VBCI est un véhicule blindé à 8 roues motrices se déclinant en deux versi
 - véhicule poste de commandement (VPC) : destiné à assurer l’accueil, le transport et la protection des moyens de commandement de ces mêmes unités d’infanterie, mais également des unités dotées de chars Leclerc.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 PLR – RAP – Budget général / Budget annexe -->
 
 Le VCI est équipé d’une tourelle moyen calibre de 25 mm et d’une mitrailleuse de 7,62 mm. Il peut embarquer, outre le pilote et le radio/tireur, un groupe de combat de neuf hommes équipés FELIN. Le VPC est équipé d’une tourelle d’auto-défense 12,7 mm téléopérée et du système d’information régimentaire (2 postes SICS) avec cinq servants.
 
@@ -22806,7 +22312,6 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 533 -->
 
 <!-- tableau id=p533-t167 pages=533 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -22853,7 +22358,6 @@ Les écarts en matière d’engagements sont liés à des retraits d’engagemen
 ##### NOM DU PEM : TIGRE
 
 <!-- p. 534 -->
-<!-- entete-page: 534 PLR – RAP – Budget général / Budget annexe -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -22894,7 +22398,6 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 535 -->
 
 <!-- tableau id=p535-t119 pages=535 -->
 | Lancement du stade d’élaboration | mai 2018 | mai 2018 |
@@ -22948,7 +22451,6 @@ Le calendrier de commandes et de livraisons du TIGRE standard 3 sera mis à jour
 Les engagements 2023 ont couvert principalement les besoins liés au paiement des hausses économiques.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -22998,7 +22500,6 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 537 -->
 
 V – ASPECTS FINANCIERS
 
@@ -23047,7 +22548,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération EXOCET permet de conserver les capacités de lutte anti-navire procurées par le système de missiles EXOCET, décliné en versions air-mer (AM39), mer-mer (MM40) et depuis les sous-marins (SM39), et permet en particulier de maintenir voire d’améliorer sa robustesse face aux nouvelles menaces ainsi que sa mise en œuvre à partir de nouvelles plates-formes.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 PLR – RAP – Budget général / Budget annexe -->
 
 Pour cela, elle :
 
@@ -23095,7 +22595,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 539 -->
 
 <!-- tableau id=p539-t119 pages=539 -->
 | Commande de 35 MM40 Block 3c * › Commande de 40 kits SM39 Block 2 Mod 2 | décembre 2011 novembre 2013 | décembre 2011 novembre 2013 |  |
@@ -23143,7 +22642,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p540-t140 pages=540 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -23188,7 +22686,6 @@ Les huit frégates multi-missions (FREMM) sont des frégates de premier rang, de
 Sur les huit FREMM, six sont en version anti sous-marine (FREMM ASM) et disposent d’une capacité de frappe dans la profondeur (Missiles de Croisière Naval – MdCN) et deux disposent d’une capacité renforcée de défense aérienne (FREMM DA). Les 8 FREMM mettent en œuvre des capacités de lutte anti-navires (radar et missiles mer-mer), de lutte sous-marine (sonar et torpilles MU 90), ainsi que des capacités d’autodéfense anti-aérienne pour les FREMM ASM (Aster 15) ou de défense aérienne pour les FREMM DA (Aster 30).
 
 <!-- p. 541 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 541 -->
 
 Ces frégates embarquent l’hélicoptère NH90.
 
@@ -23253,7 +22750,6 @@ novembre
 Livraison de la frégate juin 2015 juin 2015 n° 2 (version ASM)
 
 <!-- p. 542 -->
-<!-- entete-page: 542 PLR – RAP – Budget général / Budget annexe -->
 
 Livraison de la frégate n° 6 (version ASM)
 
@@ -23305,7 +22801,6 @@ Nota  : Concernant les infrastructures FREMM, chaque site comporte 7 installatio
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 543 -->
 
 <!-- tableau id=p543-t140 pages=543 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -23351,7 +22846,6 @@ Le programme d’infrastructure Accueil et Soutien des SNA Barracuda (ASB) consi
 - Phase 2 : adaptation progressive de Toulon comme port base et port d’entretien courant pour l’ensemble des sous-marins de la série et capacité d’entretien courant à Brest ;
 
 <!-- p. 544 -->
-<!-- entete-page: 544 PLR – RAP – Budget général / Budget annexe -->
 
 - Phase 3 : acquisition de la capacité d’entretien majeur pour les SNA de type Suffren à Toulon intégrant la refonte et l’adaptation de l’installation nucléaire de base secrète (INBS) Missiessy à Toulon.
 
@@ -23395,7 +22889,6 @@ Une organisation étatique spécifique à chaque ensemble a été établie avec 
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 545 -->
 
 <!-- tableau id=p545-t154 pages=545 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -23456,7 +22949,6 @@ Le décalage sur l’INBS est la conséquence du retard sur la livraison finale 
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’opération SNA Barracuda, l’écart sur les engagements de 2023 est lié au report début 2023 d’engagements prévus fin 2022 au moment de l’élaboration du PLF23. Pour l’opération INBS Missiessy, l’écart sur les paiements de 2023 est une conséquence directe de l’annulation partielle de la réserve de précaution.
 
@@ -23499,7 +22991,6 @@ L’AIF a la capacité de tirer tous types de munitions de calibre 5,56 mm au st
 Le missile ANL est destiné à équiper les hélicoptères de la marine nationale. Il permet de traiter les cibles navales de petite taille, rapides et manœuvrantes évoluant dans un environnement complexe.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 547 -->
 
 ###### Divers PEM
 
@@ -23556,7 +23047,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 PLR – RAP – Budget général / Budget annexe -->
 
 Revue finale de présentation en qualification
 
@@ -23608,7 +23098,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 549 -->
 
 <!-- tableau id=p549-t140 pages=549 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -23663,7 +23152,6 @@ Pour les AOA EC, l’écart est notamment dû à l’augmentation des commandes 
 ##### NOM DES OPÉRATIONS D’INVESTISSEMENT : SCORPION, RMV LECLERC ET INFRA SCORPION ÉTAPE 1
 
 <!-- p. 550 -->
-<!-- entete-page: 550 PLR – RAP – Budget général / Budget annexe -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE SCORPION
 
@@ -23692,7 +23180,6 @@ INFRA SCORPION Étape 1 L’objectif de ce programme est, dans cette première �
 Les 3 premiers ensembles de cette première étape ont été lancés en réalisation respectivement en 2015, 2018 et 2020. L’ensemble 4 a été lancé en réalisation en avril 2022 et concerne les formations suivantes : 4e RE de Castelnaudary, 1er RCP de Pamiers, 1er REC de Carpiagne, 68e RAA/RMED de Cisat-Beligneux, 17e RGP de Montauban, 1er REG de Laudin. L’ensemble 5 a été lancé en réalisation fin 2023. Les sites identifiés pour l’ensemble 5 sont le 3e RAMa de Canjuers, le 1er RIMa d’Angoulême, le 3e RH de Metz, et le 13e RG de Valdahon.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 551 -->
 
 <!-- tableau id=p551-t140 pages=551 -->
 - **Titre** : II - CIBLE
@@ -23736,7 +23223,6 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p552-t114 pages=552 -->
 | RMV LECLERC | Livraison du premier char Leclerc rénové | décembre 2022 | décembre 2022 |
@@ -23788,7 +23274,6 @@ Les écarts sont les suivants :
 - le report de la livraison de six Leclerc rénovés post-2023.
 
 <!-- p. 553 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 553 -->
 
 <!-- tableau id=p553-t167 pages=553 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -23844,7 +23329,6 @@ Les engagements en 2023 ont couvert :
 - Pour la RMV Leclerc, la commande du développement des nouveaux viseurs du char.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’opération SCORPION, les écarts en engagements sont liés au report en 2024 d’une partie des engagements de hausses économiques. Les écarts en paiements sont liés à l’augmentation des livraisons décrite au paragraphe 4.1 et au solde entrant de la gestion 2022, payé début 2023.
 
@@ -23877,7 +23361,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la rénovation des M2000D est la société Dassault Aviation en cotraitance avec MBDA France et Thales en sous-traitants. Le SIAé intervient également, notamment sur les chantiers de rénovation des avions.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 555 -->
 
 <!-- tableau id=p555-t167 pages=555 -->
 - **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
@@ -23937,7 +23420,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p556-t210 pages=556 -->
 - **Titre** : Fonds de concours et attributions de produits
@@ -23974,7 +23456,6 @@ Véhicules forces spéciales (VFS) L’objectif de ce programme est de doter les
 - petits véhicules aéro-largables de type Fardier et leurs remorques.
 
 <!-- p. 557 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 557 -->
 
 ###### FLF Rénovation :
 
@@ -24009,7 +23490,6 @@ Le « PEM SNA : évolutions », lancé en 2022, est affiché de façon individua
 La cible de 4 démantèlements SNA ne prend en compte que les objectifs des incréments déjà lancés en réalisation. III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 558 -->
-<!-- entete-page: 558 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Véhicules forces spéciales (VFS)
 
@@ -24080,7 +23560,6 @@ Le décalage du jalon de livraison du 1er VLFS résulte de difficultés techniqu
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 559 -->
 
 La commande en 2023 de l’ensemble des VLFS et PLFS restants, réunissant les commandes initialement prévues de 2022 à 2024, résulte d’une recherche d’optimisation industrielle et financière du programme. Les écarts en livraison en 2023 sur le programme VFS s’expliquent par des difficultés rencontrées dans la chaîne d’approvisionnement à cause du contexte géopolitique.
 
@@ -24102,7 +23581,6 @@ Concernant le programme VBL, les retards de livraison sont principalement dus à
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 PLR – RAP – Budget général / Budget annexe -->
 
 Total 227 280 332 400 000 376 723 579 39 010 356 188 053 603 147 856 132 400 000 137 822 295 -10 433 837
 
@@ -24172,7 +23650,6 @@ Les principaux engagements 2023 ont couvert :
 Pour l’opération VFS, les moindres paiements 2023 font suite à la notification tardivement dans l’année de la commande globale et aux retards de livraison décrits au 4.2. Les engagements plus importants sont liés à la commande globale des PLFS et VLFS, également décrite au 4.2.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 561 -->
 
 Pour l’opération VBL, les écarts en engagements et paiements 2023 s’expliquent par des prestations techniques reportées de 2022 vers 2023
 
@@ -24205,7 +23682,6 @@ La cible de l’opération sera déterminée au lancement en réalisation.
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 562 -->
-<!-- entete-page: 562 PLR – RAP – Budget général / Budget annexe -->
 
 Les études de concepts nationaux, lancés en 2015, ont été réalisés pour la France par l’industrie (Nexter Systems, MBDA, Sera Ingénierie dans le cadre d’un contrat confié à l’institut franco-allemand de Saint-Louis) et pour l’Allemagne par la société IABG.
 
@@ -24246,7 +23722,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 MBDA France assure la maîtrise d’œuvre industrielle du MHT.
 
 <!-- p. 563 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 563 -->
 
 La maîtrise d’ouvrage est déléguée à l’Organisation Conjointe de Coopération en matière d’Armement (OCCAr).
 
@@ -24298,7 +23773,6 @@ L’échéancier du programme MAST-F sera mis à jour en cohérence avec cette h
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p564-t140 pages=564 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -24339,7 +23813,6 @@ Le périmètre de l’étape 2 sera défini à son lancement en réalisation. Il
 Le programme d’infrastructure « Accueil du système de lutte anti-mines du futur (SLAMF) à Brest/étape 1 », vise à réaliser les infrastructures nécessaires à la mise en œuvre, au stockage, et à la maintenance des MLCM à Brest : bâtiment tertiaire (accueil du centre d’opérations à terre, du simulateur…), ouvrages maritimes, hangar.
 
 <!-- p. 565 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 565 -->
 
 <!-- tableau id=p565-t140 pages=565 -->
 - **Titre** : II - CIBLE
@@ -24403,7 +23876,6 @@ Le décalage du lancement en réalisation de l’étape 2 de l’opération d’
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: 566 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le cadre de l’étape 1 (*), trois MLCM neufs et la mise à hauteur du prototype ont été commandés avant 2022 via la coopération franco-britannique mise en œuvre sous couvert de l’OCCAr. Le décalage des livraisons MLCM et SEDGM résulte de retards industriels.
 
@@ -24437,7 +23909,6 @@ Les échéanciers de l’étape 2 du programme SLAMF seront établis lors de son
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 567 -->
 
 <!-- tableau id=p567-t114 pages=567 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -24485,7 +23956,6 @@ PATMAR futur L’opération PATMAR futur vise à renouveler les capacités de pa
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 PLR – RAP – Budget général / Budget annexe -->
 
 * L’opération ATL2 Rénovation concerne 22 appareils. Initialement, 15 appareils à rénover et 7 traitements d’obsolescence. La LPM2019-2025 a porté le nombre de rénovations à 18 pour 4 traitements d’obsolescence. ** En 2020, il a été décidé d’abandonner les travaux de traitement d’obsolescence des 4 appareils non rénovés.
 
@@ -24547,7 +24017,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 569 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 569 -->
 
 <!-- tableau id=p569-t154 pages=569 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -24601,7 +24070,6 @@ Le système de missile moyenne portée (MMP) est destiné à équiper les unité
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 PLR – RAP – Budget général / Budget annexe -->
 
 Les cibles en quantité de munitions (confidentielles) ont été augmentées en 2023.
 
@@ -24644,7 +24112,6 @@ Les munitions MMP (cibles confidentielles) sont livrées en lots chaque année. 
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 571 -->
 
 <!-- tableau id=p571-t140 pages=571 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -24694,7 +24161,6 @@ Les FDI sont des frégates de combat polyvalentes, capables de contribuer à l�
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 PLR – RAP – Budget général / Budget annexe -->
 
 ###### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -24739,7 +24205,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 573 -->
 
 <!-- tableau id=p573-t140 pages=573 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -24787,7 +24252,6 @@ COÛTS SYNTHÉTIQUES
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 574 -->
-<!-- entete-page: 574 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p574-t113 pages=574 -->
 | Niveau | AEANE fin 2022 | Retrait sur affectation | Affectation 2023 | Total | Engagement 2023 sur TF | AEANE fin 2023 |
@@ -24838,7 +24302,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 575 -->
 
 <!-- tableau id=p575-t379 pages=575-576 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -24889,7 +24352,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 576 -->
-<!-- entete-page: 576 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -24904,7 +24366,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le site d’élimination de chargements d’objets identifiés anciens (SECOIA) assurera la destruction des munitions chimiques anciennes collectées par la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) du ministère de l’intérieur. Cette installation effectue la destruction des munitions et des composés toxiques sans aucune intervention humaine directe. Les déchets et effluents générés par le procédé de destruction sont traités dans le strict respect de la réglementation en vigueur.
 
 <!-- p. 577 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 577 -->
 
 Outre la réalisation de l’installation, l’activité autour de SECOIA comprend :
 
@@ -24952,7 +24413,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p578-t167 pages=578 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -24996,7 +24456,6 @@ Les engagements en 2023 ont couverts :
 OPÉRATION : ASSURER LA SURETÉ DES APPROCHES : Patrouilleur futur NOM DU PEM : patrouilleur futur
 
 <!-- p. 579 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 579 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE Patrouilleur Futur
 
@@ -25024,7 +24483,6 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composante
 (*) Il a été décidé en 2017 d’acquérir hors de l’opération (sur l’AOA Protection et Sauvegarde) un troisième PAG destiné à équiper Fort-de-France en remplacement d’un P400. III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 580 -->
-<!-- entete-page: 580 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Patrouilleur futur
 
@@ -25050,7 +24508,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le lancement en réalisation des patrouilleurs hauturiers en 2023 concerne la commande de 7 PH relative à l’étape 1.
 
 <!-- p. 581 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 581 -->
 
 <!-- tableau id=p581-t140 pages=581 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -25106,7 +24563,6 @@ Les échéanciers de commandes-livraisons des futures étapes du programme Patro
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 PLR – RAP – Budget général / Budget annexe -->
 
 Les engagements en 2023 ont couvert :
 
@@ -25143,7 +24599,6 @@ Missile MICA, clos depuis 2010, dernière description présentée au RAP 2018.
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 583 -->
 
 III - ASPECTS COMMERCIAUX ET INDUSTRIELS
 
@@ -25188,7 +24643,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 PLR – RAP – Budget général / Budget annexe -->
 
 Les écarts pour les missiles de combats NG et les MICA NG d’entraînements résultent soit de commandes supplémentaires conformément aux décisions de la LPM 24-30, soit de livraisons de lots réparties sur plusieurs années.
 
@@ -25241,7 +24695,6 @@ Les engagements en 2023 ont couverts :
 - Pour l’opération « MIDE » : des hausses économiques ;
 
 <!-- p. 585 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 585 -->
 
 - Pour l’opération « Successeur MICA » : des prestations d’expertise et d’essais.
 
@@ -25276,7 +24729,6 @@ Elle est structurée en incréments, chacun constituant une opération d’armem
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: 586 PLR – RAP – Budget général / Budget annexe -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -25326,7 +24778,6 @@ Suite à des difficultés rencontrées dans le développement, le premier Falcon
 V – ASPECTS FINANCIERS
 
 <!-- p. 587 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 587 -->
 
 <!-- tableau id=p587-t140 pages=587 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -25379,7 +24830,6 @@ Pour l’activité « AVSIMAR » :
 Pour l’activité « réaliser l’infrastructure d’accueil AVSIMAR », les écarts en engagements et paiements résultent d’un décalage des travaux préalables à la réalisation des infrastructures ainsi que les hausses économiques associées, sans impact sur le planning général de l’opération.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -25418,7 +24868,6 @@ Au titre des autres opérations, la sous-action comprend également l’acquisit
 <!-- /tableau -->
 
 <!-- p. 589 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 589 -->
 
 La cible de l’opération BSAH a été fixée en 2019.
 
@@ -25461,7 +24910,6 @@ Les échéanciers de commandes-livraisons des opérations CHOF et MFM seront dé
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: 590 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p590-t140 pages=590 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -25512,7 +24960,6 @@ Les engagements en 2023 ont couvert :
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 591 -->
 
 #### SOUS-ACTION
 
@@ -25557,7 +25004,6 @@ La cible du système SAMP-T a été atteinte avant 2020. Les cibles des missiles
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 592 -->
-<!-- entete-page: 592 PLR – RAP – Budget général / Budget annexe -->
 
 Le programme FSAF est un programme en coopération franco-italienne, intégré à l’OCCAr depuis 1999, et confié au GIE Eurosam formé par Thales et MBDA (France et Italie). Le financement des travaux communs (développement, industrialisation, logistique) est paritaire.
 
@@ -25601,7 +25047,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 593 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 593 -->
 
 <!-- tableau id=p593-t114 pages=593 -->
 |  | Livraisons | PLR › PLF › PLR | 1 lot | 1 lot |
@@ -25655,7 +25100,6 @@ La commande de missiles Aster (Aster 15 et 30 pour FDI et Aster 30 B1NT), initia
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 PLR – RAP – Budget général / Budget annexe -->
 
 Total écarts 659,51 -609,38 -2,99 -25,69 64,12 14,69 50,13
 
@@ -25688,7 +25132,6 @@ L’opération consiste à la rénovation des deux Frégates de Défense Aérien
 L’opération d’armement défense surface-air basse couche doit permettre de renouveler et moderniser les capacités DSA au profit des armées de Terre, de l’Air et de l’Espace et de la Marine Nationale. Elle participe à l’un des objectifs majeurs de la LPM 24-30. Les priorités définies avec les armées portent sur le renouvellement de la composante de courte portée CROTALE pour l’armée de l’air et de l’espace, la création d’une composante de DSA d’accompagnement de la manœuvre terrestre mobile et protégée pour l’armée de terre et l’autoprotection des bâtiments de second rang de la Marine Nationale.
 
 <!-- p. 595 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 595 -->
 
 L’incrément 0 de l’opération DSABC prévoit de recompléter rapidement le stock de munitions Mistral en s’inscrivant dans la démarche d’économie de guerre et d’acquérir de manière réactive deux systèmes VL MICA.
 
@@ -25732,7 +25175,6 @@ La maîtrise d’œuvre industrielle est partagée entre NAVIRIS (joint-venture 
 L’opération RMV FDA se déroulera concomitamment de l’exécution du contrat de soutien « FRG23 » dont le titulaire est Chantiers de l’Atlantique.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Défense surface-air basse couche
 
@@ -25793,7 +25235,6 @@ Les objectifs de livraison des CMM 1 à 3 ont été précisés pour prendre en c
 <!-- /tableau -->
 
 <!-- p. 597 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 597 -->
 
 V – ASPECTS FINANCIERS
 
@@ -25824,7 +25265,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 598 -->
-<!-- entete-page: 598 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p598-t140 pages=598 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -25869,7 +25309,6 @@ Pour l’opération « CINABRE », les écarts en engagements et paiements sont 
 <!-- /tableau -->
 
 <!-- p. 599 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 599 -->
 
 #### SOUS-ACTION
 
@@ -25913,7 +25352,6 @@ La maîtrise d’œuvre de la nouvelle architecture sécurisée du centre de té
 <!-- /tableau -->
 
 <!-- p. 600 -->
-<!-- entete-page: 600 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p600-t154 pages=600 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -25970,7 +25408,6 @@ Les engagements en 2023 ont couvert :
 - les premiers travaux de préparation de l’incrément 1. L’écart en engagement pour e-SAN est lié aux décalages de l’étude « architecture de bout-en-bout ». L’écart en paiements est dû à l’accélération des travaux d’étude liée à l’analyse d’impact HDS (Hébergement de données de Santé).
 
 <!-- p. 601 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 601 -->
 
 L’écart sur AOA-PS résulte d’opérations d’apurement de marchés historiques, les besoins étant désormais pris en compte dans le cadre du PEM e-SAN.
 
@@ -26015,7 +25452,6 @@ Nivea
 u Description
 
 <!-- p. 602 -->
-<!-- entete-page: 602 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p602-t114 pages=602 -->
 |  |  |  |  |  |  | (5)=(3)+(4)-(1)-(2) |  |  |  |  |
@@ -26056,7 +25492,6 @@ Face à une menace qui se fait prégnante tant sur le territoire national qu’e
 L’incrément 0, en complément des moyens existants ou en cours d’acquisition, vise prioritairement à fournir des moyens de lutte anti-drones au profit des dispositifs de sûreté aérienne mis en œuvre en métropole, ainsi qu’au profit des forces en opérations. L’incrément 1 renforce substantiellement les moyens de lutte anti-drones dans ses différents aspects, en particulier la protection de site avec l’acquisition de systèmes PARADE (Protection déployAble modulaiRe Anti-DronEs), et participe à la contribution du ministère à l’enjeu de la protection de la Coupe du Monde de rugby 2023 et des Jeux Olympiques et Paralympiques 2024.
 
 <!-- p. 603 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 603 -->
 
 Les futurs incréments permettront d’augmenter les capacités de protection et mettront l’accent sur la LAD en mobilité et la montée en puissance de nouveaux effecteurs, en particulier à énergie dirigée.
 
@@ -26125,7 +25560,6 @@ L’incrément 1 s’appuie principalement sur le marché PARADE dont la maîtri
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: 604 PLR – RAP – Budget général / Budget annexe -->
 
 La commande de 100 fusils brouilleurs supplémentaires est prévue en cohérence de la LPM 24-30.Le retard de la commande et de la livraison des moyens LAD Marine s’explique par le décalage des conclusions de l’expérimentation préalable du démonstrateur, dont les essais n’ont pu être finalisés que fin 2023.
 
@@ -26158,7 +25592,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 605 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 605 -->
 
 <!-- tableau id=p605-t114 pages=605 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -26211,7 +25644,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 606 -->
-<!-- entete-page: 606 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p606-t161 pages=606 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Préparation et conduite des opérations d'armement
@@ -26254,7 +25686,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 607 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 607 -->
 
 #### SOUS-ACTION
 
@@ -26297,7 +25728,6 @@ ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 608 -->
-<!-- entete-page: 608 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’OS AOP (OB Activité des personnels et OB Essais et expérimentations) :
 
@@ -26334,7 +25764,6 @@ Pour l’OS DHDB (OB Environnement des programmes d’armement) : Les CP de l’
 <!-- /tableau -->
 
 <!-- p. 609 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 609 -->
 
 <!-- tableau id=p609-t119 pages=609 -->
 |  |  |  |  |  |  |  |  |  |
@@ -26388,7 +25817,6 @@ Cette sous-action regroupe les activités visant à assurer la disponibilité de
 - EMPIRE/SECPRO : mise à hauteur de la protection défense passive et active des emprises de la DGA (hors Balard)
 
 <!-- p. 610 -->
-<!-- entete-page: 610 PLR – RAP – Budget général / Budget annexe -->
 
 Ces moyens contribuent également au soutien à l’exportation des programmes nationaux. Les principales structures bénéficiaires de cette sous action sont les centres d’expertise et d’essais de la DGA.
 
@@ -26407,7 +25835,6 @@ DGA Maîtrise NRBC En 2023, DGA Maîtrise NRBC a fourni l’assistance à maîtr
 DGA Techniques aéronautiques En 2023, DGA Techniques aéronautiques a réalisé des prestations techniques liées aux programmes d’armement, notamment la reprise des activités de certification d’aérolargage en C130J, la fin des essais de qualification du nouveau Système de Mise à Terre des Chuteurs Opérationnels (SMTCOPS), des expertises et essais de vulnérabilité aux agressions électromagnétiques (notamment sur programmes FSAF et Scorpion : GRIFFON), les travaux d’évaluation de capteurs optroniques destinés au système de lutte anti-drone, les activités de qualification en environnement des missiles AASM1000 et MMP ainsi que des prestations destinées à la prolongation de la durée de vie du RAFALE et au suivi en fatigue des flottes en service
 
 <!-- p. 611 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 611 -->
 
 ###### DGA Techniques hydrodynamiques
 
@@ -26449,7 +25876,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 612 -->
-<!-- entete-page: 612 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p612-t446 pages=612-613 -->
 - **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
@@ -26498,7 +25924,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 613 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 613 -->
 
 Les principaux engagements 2023 ont couvert :
 
@@ -26535,7 +25960,6 @@ Justification des écarts 2023 :
 <!-- /tableau -->
 
 <!-- p. 614 -->
-<!-- entete-page: 614 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p614-t140 pages=614 -->
 - **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -26584,7 +26008,6 @@ Justification des écarts 2023 :
 <!-- /tableau -->
 
 <!-- p. 615 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 615 -->
 
 <!-- tableau id=p615-t152 pages=615 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -26627,7 +26050,6 @@ Elle contient actuellement les opérations :
 <!-- /tableau -->
 
 <!-- p. 616 -->
-<!-- entete-page: 616 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p616-t140 pages=616 -->
 - **Titre** : Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -26671,7 +26093,6 @@ Cette sous-action regroupe principalement les dépenses au profit de la directio
 Les besoins du SGDSN portent sur l’acquisition de produits de sécurité de haut niveau, dont les téléphones chiffrant nouvelle génération, les chiffreurs, les produits de sécurité et les MCO (maintien en condition opérationnelle) associés dans le cadre des opérations MOBS, BABYLONE, PMPS IP et TEOREM. L’ANSSI (Agence Nationale de Sécurité des Systèmes d’Information) intervient dans le co-pilotage des projets et désigne un officier de programme pour l’interministériel.
 
 <!-- p. 617 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 617 -->
 
 <!-- tableau id=p617-t140 pages=617 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement année 2023 (en €)
@@ -26723,7 +26144,6 @@ De par sa nature, cette sous action n’est pas dotée en LFI. COÛTS SYNTHÉTIQ
 <!-- /tableau -->
 
 <!-- p. 618 -->
-<!-- entete-page: 618 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p618-t154 pages=618 -->
 - **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
@@ -26767,7 +26187,6 @@ La présente action a été créée à la fin de l’année 2022, postérieureme
 - ou de financer l’acquisition d’équipements ou de prestations par l’État français au profit de l’Ukraine.
 
 <!-- p. 619 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 619 -->
 
 Ce dispositif permet de soutenir le partenaire sans amputer la capacité opérationnelle des armées françaises.
 
@@ -26827,7 +26246,6 @@ Les engagements hors AIG ont porté notamment sur :
 - l’acheminement vers l’Ukraine de matériels cédés ;
 
 <!-- p. 620 -->
-<!-- entete-page: 620 PLR – RAP – Budget général / Budget annexe -->
 
 - des prestations de formation ;
 
@@ -26836,7 +26254,6 @@ Les engagements hors AIG ont porté notamment sur :
 - voire, exceptionnellement, l’acquisition d’équipements en vue de cession (cas de micro-drones).
 
 <!-- p. 621 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 621 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -26884,7 +26301,6 @@ Les engagements hors AIG ont porté notamment sur :
 <!-- /tableau -->
 
 <!-- p. 622 -->
-<!-- entete-page: 622 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p622-t136 pages=622 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT

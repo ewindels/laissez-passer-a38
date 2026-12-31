@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -136,7 +135,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -149,7 +147,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Avances aux collectivités territoriales Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -178,7 +175,6 @@ Ce compte de concours financiers est composé de trois sections :
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -202,7 +198,6 @@ Ce compte de concours financiers est composé de trois sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -239,7 +234,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -267,7 +261,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -306,7 +299,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -331,7 +323,6 @@ Placé sous la responsabilité du Directeur général du Trésor, ce programme e
 Le programme 832 n’a pas été sollicité en 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 17 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -376,7 +367,6 @@ Le programme 832 n’a pas été sollicité en 2020.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -426,7 +416,6 @@ Le programme 832 n’a pas été sollicité en 2020.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -465,7 +454,6 @@ Le programme 832 n’a pas été sollicité en 2020.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -502,7 +490,6 @@ Le programme 832 n’a pas été sollicité en 2020.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -543,7 +530,6 @@ Aucune avance n’a été octroyée au titre de l’année 2020.
 Aucune avance n’a été octroyée au titre de l’année 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -581,7 +567,6 @@ Aucune avance n’a été octroyée au titre de l’année 2020.
 ## AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -616,7 +601,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ### INDICATEUR 2.1 Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements OBJECTIFS ET INDICATEURS DE PERFORMANCE communes établissements et divers organismes Programme n° 833 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -665,7 +649,6 @@ Commentaires techniques
 Cet objectif vise la mise à disposition des fonds des avances de TICPE et de frais de TFPB aux départements, et des avances de TICPE et de frais de TH, CFE, CVAE aux régions, à une date certaine (au 20 de chaque mois ou au 25 pour le mois de janvier ou le premier jour ouvré suivant).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’indicateur est ainsi déterminé : 100 – le pourcentage du nombre des avances mensuelles à verser revenant aux bénéficiaires ayant un SIRET mises à disposition hors délai.
 
@@ -676,7 +659,6 @@ Le nombre des avances hors délai résulte d’une enquête annuelle auprès des
 Malgré le confinement sanitaire, cet indicateur a été maintenu à son niveau de 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 27 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -721,7 +703,6 @@ Malgré le confinement sanitaire, cet indicateur a été maintenu à son niveau 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -760,7 +741,6 @@ Malgré le confinement sanitaire, cet indicateur a été maintenu à son niveau 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 29 -->
 
 <!-- tableau id=p029-t226 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -778,7 +758,6 @@ Malgré le confinement sanitaire, cet indicateur a été maintenu à son niveau 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -813,7 +792,6 @@ L’ouverture en LFI, chaque année, de ces 3 Md€ a pour but de disposer d’
 Hors marge prudentielle, l’écart de 1,8 Md€ provient essentiellement d’une surestimation des prévisions concernant la CFE (1 Md€), les taxes foncières (641 M€) et la CVAE (242 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -826,7 +804,6 @@ Hors marge prudentielle, l’écart de 1,8 Md€ provient essentiellement d’u
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -863,7 +840,6 @@ Hors marge prudentielle, l’écart de 1,8 Md€ provient essentiellement d’u
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -911,7 +887,6 @@ Une description des principaux prélèvements sur fiscalité est présentée au 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant de 88 816 € apparaissant en dépense de fonctionnement (titre 3) correspond à une erreur de ventilation des crédits par la DDFIP de Mayotte qui n'a pu être corrigée avant la clôture des comptes de l’État. Comme l'ensemble des dépenses du programme 833, ce montant devait être enregistré en crédits en titre 7 (Dépenses d’opérations financières).
 
@@ -941,7 +916,6 @@ Cette action finance la compensation au profit des départements du transfert de
 L’action finance également une compensation versée au département de Mayotte en contrepartie des charges nouvelles résultant pour cette collectivité du processus de départementalisation (RSA, financement des formations sociales initiales et des aides aux étudiants inscrits dans ces formations et gestion et financement du fonds de solidarité pour le logement).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 ### ACTION
 
@@ -983,7 +957,6 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p036-t182 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1014,7 +987,6 @@ Ces nouvelles ressources sont réparties entre les régions au prorata de ce que
 19
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1043,7 +1015,6 @@ La stratégie de performance s'articule autour de la rapidité de mise en œuvre
 ### INDICATEUR 1.2 Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 834 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1094,7 +1065,6 @@ Indicateur 1.2 – Taux de remboursement des crédits par les collectivités bé
 Le taux 2020 représente les remboursements effectués par les départements ayant in fine renoncé au bénéfice de ces avances alors qu’ils en avaient fait initialement la demande. Ce remboursement s’explique par la bonne tenue de leurs recettes de DMTO constatée en fin d’année 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1129,7 +1099,6 @@ Le taux 2020 représente les remboursements effectués par les départements aya
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES conséquences économiques de l'épidémie de covid-19 Programme n° 834 41 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1170,7 +1139,6 @@ Le taux 2020 représente les remboursements effectués par les départements aya
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1193,7 +1161,6 @@ Le taux 2020 représente les remboursements effectués par les départements aya
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 834 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1226,7 +1193,6 @@ Le taux 2020 représente les remboursements effectués par les départements aya
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1265,7 +1231,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 La discordance entre les montants des AE (351 878 894 €) et des CP (352 164 812 €) en 2020 s'explique par une erreur d'enregistrement d'une opération comptable.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 834 45 -->
 
 ### JUSTIFICATION PAR ACTION
 

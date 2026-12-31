@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -131,7 +130,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Travail et emploi 9 -->
 
 ##### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -176,12 +174,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Travail et emploi 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -234,7 +230,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -295,14 +290,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Travail et emploi 13 -->
 
 <!-- p. 14 -->
 
 # PROGRAMME 133
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Développement de l’emploi Programme n° 133 15 -->
 
 ##### PROGRAMME 133
 
@@ -321,7 +314,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement de l’emploi Programme n° 133 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -354,7 +346,6 @@ Les actions engagées en matière de soutien aux activités d’utilité sociale
 - le déploiement de l’activité du fonds de cohésion sociale dans 20 des 39 fonds territoriaux France-active a permis d’augmenter de 125% le nombre d’emplois consolidés au sein d’entreprises solidaires grâce à l’effet levier de la garantie ainsi accordée, - la contribution du fonds de cohésion sociale au montage innovant de mécanismes de garantie et de financement des associations a mobilisé la participation de 3 réseaux bancaires (Crédit coopératif, Caisse d’Epargne, Crédit Mutuel).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 133 Développement de l’emploi 17 -->
 
 Plus généralement, ce programme permet de développer des actions d’ingénieries techniques et financières stimulant une offre d’activité à la fois créatrice de valeur économique et non délocalisable (activités de service). Elles offrent aussi des perspectives renouvelées d’insertion et de lutte contre le chômage.
 
@@ -387,7 +378,6 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 - INDICATEUR 4.1 : Taux d’insertion dans l’emploi durable, six mois après la sortie d’une structure d’insertion - INDICATEUR 4.2 : Effet de levier des concours de la mission "travail et emploi" dans les structures IAE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -422,7 +412,6 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 19 -->
 
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -453,7 +442,6 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -490,7 +478,6 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 21 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -507,7 +494,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -540,7 +526,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 23 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -587,7 +572,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p024-t137 pages=24 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -598,7 +582,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 25 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -658,15 +641,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 25 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p026-t625 pages=26-27 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -688,7 +668,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 27 -->
 
 ##### EVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -697,7 +676,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Objectif visé L’article 199 sexdecies du code général des impôts, accorde une réduction d’impôt sur le revenu au titre des sommes versées pour l’emploi d’un salarié à domicile par un particulier. Le montant de la réduction d’impôt est égal à 50 % des sommes effectivement restées à la charge du particulier, dans la limite de 12 000 € déclarés. Ce plafond peut être porté à 20 000 € pour certaines catégories de contribuables (invalides et personnes ayant à charge une personne invalide ou un enfant handicapé). Il peut, par ailleurs, être majoré de 1 500 € pour chaque enfant à charge, pour chaque membre du foyer fiscal âgé de plus de 65 ans et lorsque le contribuable rémunère un salarié au domicile d’un ascendant bénéficiaire de l’allocation personnalisée d’autonomie (APA) lorsque ce dernier est âgé de plus de 65 ans. Pour les contribuables faisant partie de la population active, et à compter de l’imposition des revenus de 2007, cet avantage fiscal pourra prendre la forme d’un crédit d’impôt. L’objectif de cette dépense fiscale est d’accroître, la demande pour les services à la personne en abaissant le coût de ces derniers pour les ménages. Ces services constituent en effet en raison notamment des évolutions démographiques, un important gisement d’emplois peu délocalisables. La réduction d’impôt contribue ainsi à diminuer les freins à la création d’emplois, faisant jouer à la dépense fiscale un rôle d’amorçage. La dépense fiscale concourt en outre à d’autres objectifs essentiels de politique publique : la prise en charge de la dépendance par l’aide au financement de services à domicile ; la politique familiale et le soutien à l’activité professionnelle des ménages par l’aide au financement de la garde d’enfants. Coût pour les finances publiques et nombre de bénéficiaires Le coût de la dépense fiscale est évalué à 2,1 milliards d’euros en 2007, contre 1,86 milliard en 2005. La progression de l’emploi dans le secteur des services à la personne est sensible. En 2005, 680 millions d’heures au domicile des particuliers ont été travaillées, soit une progression de 5 % par an (source Dares,  Première synthèses, mai 2007). Plus de trois quarts des heures de travail (516 millions) ont été réalisées par des salariés embauchés directement par les particuliers employeurs et près d’un quart par des salariés employés par des organismes prestataires agréés. En 2005, 1,1 million de salariés travaillaient au domicile de particuliers (+ 6 % par rapport à 2004). Le nombre de salariés du secteur des services à la personne était proche de 1,4 million si l’on y inclut aussi les assistants maternels gardant les enfants à leur domicile. Le coût fiscal de la dépense rapportée au nombre d’emplois créés au domicile des particuliers s’élevait ainsi à 1700 €. Près de 1,8 million de particuliers (soit + 4 % par rapport à 2004) étaient employeurs directs de salariés à leur domicile. Le coût de la dépense fiscale par particulier employeur s’élevait ainsi en 2005 à environ 1000 €.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement de l’emploi Programme n° 133 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 Appréciation de la pertinence et du degré d’atteinte de l’objectif La réduction d’impôt au titre de l’emploi par les particuliers d’un salarié à domicile s’est accompagnée de nombreuses créations d’emplois. Jusqu’à sa transformation en crédit d’impôt pour la déclaration des revenus de 2007, la réduction d’impôt avait des limites en termes d’équité et d’efficacité à la création d’emplois. En effet, les ménages actifs non imposables ou qui payent peu d’impôt n’étaient pas incités à devenir employeurs de salariés à domicile puisque l’avantage fiscal sous cette forme était croissant avec l’impôt payé (croissant avec le revenu et décroissant avec le nombre de personnes à charge). Avec sa transformation en crédit d’impôt, il est devenu strictement proportionnel au coût réel supporté par le particulier-employeur. L’équité de la mesure en est accrue puisque l’incitation s’adresse désormais indistinctement à tous ceux qui ont un besoin de service à domicile sans considération du niveau de leur revenu et de taille de leur famille. Il s’agit d’un renforcement de la solvabilisation de la demande.
 
@@ -708,7 +686,6 @@ Objectif visé La fourniture des services à domicile, rendus aux personnes phys
 -d’une part, de favoriser la création d’emplois dans le secteur des services à la personne en solvabilisant la demande des particuliers ; - d’autre part, d’encourager la structuration des emplois du secteur, en ne défavorisant pas le recours à des organismes agréés par rapport au recrutement direct par les particuliers. Coût pour les finances publiques et nombre de bénéficiaires Le coût de la dépense fiscale est évalué à 500 millions d’euros en 2007, contre 360 millions en 2005 et 450 millions en 2006, soit une augmentation de 39 % en deux ans.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 133 Développement de l’emploi 29 -->
 
 Il existe deux modalités principales d’interventions des organismes agréés de services à la personne :
 
@@ -717,7 +694,6 @@ Il existe deux modalités principales d’interventions des organismes agréés 
 Appréciation de la pertinence et du degré d’atteinte de l’objectif Le développement des structures agréées est incontestable. Il constitue l’une des voies qui permet la professionnalisation du secteur des services à la personne et l’amélioration de la qualité des emplois offerts puisque les salariés des organismes prestataires travaillent très majoritairement en contrat à durée indéterminée (74 %). En outre, le développement des structures agrées permet le développement d’activités nouvelles. Ainsi, au delà de l’assistance aux personnes âgées et dépendantes qui représente plus de 40 % de l’activité des entreprises privées agréées, le soutien scolaire et les activités telles que les prestations d’assistance informatique et Internet à domicile ou le petit bricolage représentent désormais 40 % de leur activité mandataire et 21 % de leur activité prestataire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement de l’emploi Programme n° 133 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -738,7 +714,6 @@ Action n°01 (75,93%)
 Action n°02 (24,07%)
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 133 Développement de l’emploi 31 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -749,7 +724,6 @@ ACTION n° 01 : Baisse du coût du travail pour faciliter le développement de t
 ACTION n° 02 : Promotion de l’activité
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement de l’emploi Programme n° 133 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -790,7 +764,6 @@ Commentaires techniques : Source des données : INSEE et DARES Périmètre des d
 Commentaires techniques : Source des données : DARES-IRCEM
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 133 Développement de l’emploi 33 -->
 
 Périmètre des données : L’emploi dans le secteur des services à la personne est estimé par la DARES à partir des statistiques collectées par l’IRCEM sur le champ des particuliers employeurs, des assistantes maternelles et des effectifs des organismes prestataires agréés transmis par les DDTEFP à la DARES. Ces emplois sont dans leur grande majorité des emplois à temps partiel. Les secteurs concurrentiels sont définis à partir de la nomenclature économique de synthèse au niveau 16 (secteurs EB à EP de la NES16). Les chiffres 2005 sont calculés à la fin du second  trimestre 2005. Les données fournies par l’IRCEM pour l’année (n) sont disponibles en septembre de l’année (n+1). Les données de l’année 2007 seront donc disponibles en septembre 2008. Evolution de l’indicateur dans le PAP 2008 : dans le PAP joint au projet de loi de finances pour 2008, les sous indicateurs ont été remplacés par un seul sous indicateur portant sur le « nombre d’heures travaillées dans le secteur des services à la personne ». ANALYSE DES RÉSULTATS
 
@@ -809,7 +782,6 @@ En 2007, le secteur des hôtels, cafés et restaurants a connu une forte croissa
 Commentaires techniques : Source des données : ACOSS-DARES Périmètre des données : l’indicateur mesure le nombre de bénéficiaires de l’ACCRE et intègrera dès que possible les emplois créés par ces bénéficiaires au-delà de leur propre emploi. Fiabilité des données : les données sont consolidées par l’ACOSS et retraitées par la DARES, elles présentent donc une bonne fiabilité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement de l’emploi Programme n° 133 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 2.2 : Taux de survie ou de pérennité, à 3 ans, des entreprises créées grâce aux mesures "emploi" (ACCRE, EDEN) ou de structures accompagnées par les dispositifs locaux d’accompagnement (DLA)
 
@@ -827,7 +799,6 @@ Commentaires techniques : Source des données : pour les entreprises créées gr
 La promotion d’activités nouvelles par leur accompagnement constitue un objectif structurant des politiques de l’emploi : il vise à créer et favoriser le développement des activités portées par les petites entreprises et les structures de l’économie sociale, ces activités étant elles-mêmes créatrices d’emploi. Les exonérations de charges sociales (ACCRE) apparaissent relativement efficaces en termes d’incitation à la création d’entreprises : Ainsi, le nombre d’emplois créés par les demandeurs d’emploi bénéficiant de la mesure ACCRE en 2007 est de 110 787 emplois contre 80 344 en 2006, soit une progression de 40 %. Les résultats sont donc encourageants. Toutefois, ces exonérations seules ne suffisent pas à l’accompagnement. Une enquête DARES (premières synthèse, février 2008) estime que les aides (ACCRE, EDEN) jouent en elles-mêmes un rôle important en matière de taux de survie mais que leur efficacité est accrue par l’intervention corrélée d’un organisme chargé de la distribution de ces aides notamment en matière de structuration de son projet. Les dispositifs locaux d’accompagnement visent à assurer une consolidation technique et financière des employeurs associatifs et de l’insertion par l’activité économique. La pertinence du dispositif peut s’apprécier à l’ampleur des partenariats créés depuis 2003, avec la Caisse des dépôts et consignations notamment, mais également avec les collectivités territoriales qui interviennent à hauteur de 14 % dans le financement du dispositif contre 9 % en 2006, ainsi qu’avec de nombreux établissements bancaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 133 Développement de l’emploi 35 -->
 
 ##### OBJECTIF n° 3 : Améliorer l’efficience dans la délivrance des aides aux chômeurs créateurs ou repreneurs d’entreprise
 
@@ -863,7 +834,6 @@ L’indicateur relatif à la part des aides aux chômeurs et repreneurs d’entr
 Commentaires techniques : Source des données : CNASEA – DARES Périmètre des données :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement de l’emploi Programme n° 133 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Pour les dispositifs EI, ETTI et AI, les modalités de calcul actuel de l’indicateur (cf. supra) ne permettent d’obtenir que des chiffres d’insertion dans l’emploi durable immédiatement à la sortie de la structure (et non pas 6 mois après comme prévu dans le libellé de l’indicateur). Pour les ACI, dont les salariés en insertion bénéficient de contrats aidés, le chiffre 2006 correspond bien à la définition de l’indicateur puisqu’il est obtenu par l’exploitation d’une enquête auprès de l’ensemble des personnes sortants de contrats aidés 6 mois après leurs sorties. Fiabilité des données : Avant 2005, les données d’insertion dans l’emploi durable à l’issue d’un passage en IAE étaient obtenues par le biais d’une enquête statistique de la DARES auprès de l’ensemble des structures. Compte tenu des délais nécessaires à l’exploitation de l’enquête les données étaient disponibles deux ans après. Les chiffres d’insertion dans l’emploi durable à l’issue d’un passage en AI continuent d’être obtenus à l’issue de cette enquête. Depuis 2005 pour les EI et 2006 pour les ETTI, ces chiffres sont obtenus par le biais d’une exploitation statistique des bases de données du CNASEA. Le paiement des aides aux structures de l’IAE étant assuré depuis 2005 par le CNASEA. Pour obtenir les versements, les structures doivent notamment fournir des informations sur les salariés accueillis et sur leur devenir à leur sortie de la structure. Ces données informatisées sont donc plus fiables. Pour 2007, la DARES devrait être en mesure d’exploiter les bases de données du CNASEA pour obtenir également des chiffres pour les AI. Il convient par ailleurs de noter que, pour les ETTI, il n’est pas possible de comparer les chiffres 2005 et les chiffres 2006 obtenus par des méthodes différentes. Motifs de non disponibilité des données 2007 : compte tenu de leur caractère encore parcellaire, les données de réalisation 2007 n’ont pu être fournies. Elles seront disponibles lors de l’élaboration du PAP 2009.
 
@@ -885,7 +855,6 @@ Commentaires techniques : Source des données : CNASEA Périmètre des données 
 Les chiffres sont, compte tenu des modalités de réalisation de l’enquête actuelle, fournis avec un décalage de deux ans. Les résultats en termes d’insertion dans l’emploi sont comparables à ceux obtenus pour les bénéficiaires de contrats aidés. Les salariés de ces structures sont particulièrement éloignés de l’emploi.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -920,7 +889,6 @@ Les chiffres sont, compte tenu des modalités de réalisation de l’enquête ac
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -950,7 +918,6 @@ Les chiffres sont, compte tenu des modalités de réalisation de l’enquête ac
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 39 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -989,7 +956,6 @@ Les crédits de dépenses d’intervention de cette action financent :
 -la compensation des mesures d’exonérations de cotisations patronales de sécurité sociale ciblées sur certains secteurs (1.) ; - l’aide à l’emploi dans le secteur des hôtels, cafés, restaurants (HCR) (2.). Le niveau de dépenses apparaît conforme aux prévisions de la LFI pour les transferts aux ménages. En revanche, l’enveloppe prévisionnelle des transferts aux entreprises a été dépassée. Les éléments de justification sont détaillés ci-dessous.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 1. COMPENSATION DES MESURES D’EXONÉRATIONS DE COTISATIONS PATRONALES DE SÉCURITÉ SOCIALE CIBLÉES SUR CERTAINS SECTEURS
 
@@ -1010,7 +976,6 @@ Mise en place par la loi du 26 décembre 1996, elle concerne les entreprises art
 -2,70 M€ AE et CP au titre des versements annuels prévus dans les conventions signées entre l’Etat et les différents organismes de sécurité sociale concernés ; - 0,31 M€ en AE et CP au titre de régularisation de dettes antérieures. Le montant exact de la compensation due par l’Etat au titre des zones franches corses n’est pas connu, mais il est estimé à 0,4 M€ par les organismes concernés (ACOSS et CCMSA).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 41 -->
 
 ##### 1.3 Exonération applicable aux gains et rémunérations des correspondants locaux de presse
 
@@ -1033,7 +998,6 @@ Elles financent la compensation des mesures suivantes d’allégements de cotisa
 -224,7 M€ en AE et en CP au titre de la compensation de la réduction de 15 points de cotisations patronales pour les particuliers employeurs ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 -169,5 M€ au titre de la compensation de l’exonération totale des cotisations patronales de sécurité sociale des employés des associations ou entreprises de services à la personne agréées.
 
@@ -1050,7 +1014,6 @@ Ces crédits financent trois types d’aides à l’emploi dans le secteur des h
 - le nombre de mandatements effectués par l’Unedic sur l’année 2007 révèle également la montée en charge de ce dispositif. Ainsi, en 2007, le nombre de mandatements moyens mensuels effectués était de 472 348 contre 450 431 en 2006. Les mandatements sont les actes de paiement réalisés par l’Unedic pour chaque salarié. Dans certains cas, un seul mandatement peut regrouper plusieurs versements mensuels de l’aide. Ainsi, le nombre de mandatements diffère du nombre de bénéficiaires exprimés en ETP. En outre, en raison d’un décalage d’un trimestre entre la demande d’aide et le paiement effectif, les mandatements de 2007 concernent la période travaillée du 4ème trimestre 2006 au 3ème trimestre 2007.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 43 -->
 
 - le niveau de prime versée apparaît également, au regard des données partielles de l’Unedic à ce stade, supérieur à la prévision de la LFI (111,47 €). Pour les aides versées au titre des déclarations de l’année 2007 (données encore partielles pour le 4ème trimestre), le montant moyen de la prime s’élève à 126,53 €.
 
@@ -1087,7 +1050,6 @@ Les dépenses de fonctionnement de cette action correspondent à la subvention v
 - 0,99 M€ au titre des actions de professionnalisation et de certification. 0,036 M€ ont été affectés à des dépenses d’investissement. A noter une surconsommation d’AE de 0,14 M€ qui provient de dépenses d’intervention imputées par erreur en dépenses de fonctionnement. Il s’agit des lignes « conventions pour la promotion de l’emploi » (0,10 M€) et « dispositifs locaux d’accompagnement » (0,04M€) dont la justification se trouve ci-dessous. 2. Par ailleurs, 717 843 € de crédits de paiement ont été versés au titre de la rémunération des mandataires pour le dispositif d’encouragement au développement d’entreprises nouvelles (EDEN).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p044-t163 pages=44 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1121,7 +1083,6 @@ L’encouragement au développement d’entreprises nouvelles est un dispositif 
 - complexité d’un dispositif ayant changé de nature plusieurs fois au cours des dernières années.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 45 -->
 
 ##### 1.2. Chèques conseils
 
@@ -1140,7 +1101,6 @@ Elle a été instituée par l’article 16-1 de la loi n°2003-721 du 1er août 
 Sur ce territoire, l’ACCRE est une aide au montage, au soutien financier et à l’accompagnement post-création en faveur de publics spécifiques. Ce dispositif n’est plus budgété dans le cadre du programme 133, mais il reste un niveau résiduel de dépenses, à hauteur de 0,41 M€ en AE et 0,26 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 2. CRÉATION D’UN ENVIRONNEMENT FAVORABLE AU DÉVELOPPEMENT DES SERVICES À LA PERSONNE, DES ACTIVITÉS D’UTILITÉ SOCIALE ET DES NOUVELLES FORMES D’EMPLOI
 
@@ -1161,7 +1121,6 @@ Les DLA sont des structures qui assurent des services d’accompagnement profess
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études réalisées par la délégation générale à l’emploi et à la formation professionnelle. En LFI 2007, il était alloué 0,94 M€ en AE et en CP à ce dispositif. La consommation des crédits a été, sur l’année 2007, de 0,69 M€ en AE et 0,55 M€ en CP. Ces crédits ont permis de financer des subventions et des marchés auprès de cinq organismes en 2007.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 47 -->
 
 ##### 2.4. Subventions de promotion de l’emploi
 
@@ -1182,7 +1141,6 @@ Les entreprises d’insertion bénéficient d’une aide au poste et les entrepr
 Ce fonds est destiné à soutenir et à développer les structures d’insertion par l’activité économique. A ce titre, il peut être mobilisé pour quatre types d’actions : aides à la consolidation, au développement et au démarrage, ainsi que des études, de l’appui conseil et de l’ingénierie. Il était prévu d’allouer 21M€ en AE et en CP à ce dispositif en LFI 2007. La consommation des crédits a été de 16,86 M€ en AE et en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement de l’emploi Programme n° 133 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Comme pour les entreprises d’insertion, la différence entre les avances versées et la dépense réelle effectuée par le CNASEA est de nature à expliquer la sous-consommation de cette ligne. La dépense du CNASEA s’élève ainsi à 19,21 M€. Cet écart est principalement dû au calendrier de gestion qui entraîne une forte accélération de la dépense en fin d’année (plus d’un tiers de la dépense est réalisée au cours du mois de décembre).
 
@@ -1199,7 +1157,6 @@ Les ACI s’adressent aux publics en grande difficulté, les plus éloignés de 
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les crédits prévus en LFI 2007 s’élevaient à 25 M€ en AE et en CP. La consommation 2007 se monte à 22,5 M€ en AE et CP correspondant aux versements prévus dans les conventions signées entre l’Etat et les différents organismes de sécurité sociale concernés. Le niveau de dépense hors régularisations n’est pas révélateur du nombre de bénéficiaires réel de la mesure au cours de l’année, les paiements effectués au titre des conventions avec les différents organismes étant basés sur les crédits ouverts en début d’année et non sur les paiements effectués par les organismes de sécurité sociale en cours d’année. Ces paiements constituent des avances de trésorerie  en attendant la facture définitive, connue l’année suivante. Le montant réel de la compensation à l’ACOSS et à la CCMSA est estimé à 14,4 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 133 Développement de l’emploi 49 -->
 
 ## OPÉRATEURS
 
@@ -1227,7 +1184,6 @@ Les structures agréées au titre de l’aide sociale bénéficient d’une exon
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement de l’emploi Programme n° 133 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1279,7 +1235,6 @@ Le montant inscrit en « ressources propres et autres » correspond à des annul
 L’agence nationale des services à la personne (ANSP), unique opérateur du programme, a été instituée par la loi n° 2005 – 841 du 26 juillet 2005 relative au développement des services à la personne et à diverses mesures en faveur de la cohésion sociale et par le décret n° 2005 – 1281 du 14 octobre 2005. Il s’agit d’un établissement public administratif placé sous la tutelle du ministre de l’économie, de l’industrie et de l’emploi. Missions de l’ANSP L’agence est chargée de promouvoir le développement et la qualité des services à la personne. Sur le plan administratif, elle coordonne l’activité de l’ensemble des services concernés par le secteur des services à la personne.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 133 Développement de l’emploi 51 -->
 
 L’agence suit la mise en œuvre du programme d’action relatif aux services à la personne. Ainsi, elle :
 
@@ -1298,7 +1253,6 @@ L’agence suit la mise en œuvre du programme d’action relatif aux services �
 - réseau des délégués territoriaux : 0,27 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement de l’emploi Programme n° 133 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1351,7 +1305,6 @@ Promotion de l’activité
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 133 Développement de l’emploi 53 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1389,12 +1342,10 @@ Le programme reçoit exclusivement des dépenses déversées à partir du progra
 Les dépenses des actions 1 et 2 du programme « Développement de l’emploi » représentent respectivement 7 et 2,3% des dépenses exécutées de la mission Travail et Emploi. Les dépenses en provenance du programme « Conception, gestion et évaluation des politiques de l’emploi et du travail » sont ventilées dans les actions du programme « Développement de l’emploi » selon une clé de répartition basée sur les effectifs. La répartition, entre les actions de ce programme, des dépenses de rémunération en provenance de l'action "miroir" du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" est indicative, les personnels œuvrant pour l’intégralité de ce programme. Cette ventilation entre les actions est effectuée sur la base des données de personnel issues de l’outil de gestion intégrée des ressources humaines Synergie RH. Après ventilation interne et externe, les ETPT rattachés au programme 133, à l’issue de l’exécution 2007, se montent à 628, et se répartissent comme suit : 20 au titre de l’action 1
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement de l’emploi Programme n° 133 ANALYSE DES COÛTS PLR 2007 -->
 
 608 au titre de l’action 2. Les modalités de déversement du programme « Conception, gestion et évaluation des politiques de l'emploi et du travail » vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme « Conception, gestion et évaluation des politiques de l'emploi et du travail » du rapport annuel de performances.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 133 Développement de l’emploi 55 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1422,7 +1373,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 - du solde des charges constatées d’avances 2006 moins celle de 2007 ; -des provisions pour charges 2007 nettes des reprises 2007. Du fait de la difficulté d’affecter les charges à payer ainsi que les provisions pour charges du programme aux actions, leur montant a été réparti au prorata du montant exécuté par action. Les coûts directs du programme sont supérieurs aux montants de l’exécution 2007, respectivement de 24% et de 6% sur les actions 1 et 2. En effet, le montant des charges à payer en 2007 (407 M€) a été plus faible que celui de 2006. De plus, les reprises sur provisions 2007 (108 M€) ont été très fortes par rapport aux provisions pour charges 2007 (96M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement de l’emploi Programme n° 133 ANALYSE DES COÛTS PLR 2007 -->
 
 Le montant des charges comptables a ainsi diminué le montant des coûts directs de 241 M€ de l’ensemble du programme. Les coûts complets intègrent les coûts directs ainsi que les déversements internes et externes. Ceux-ci représentent 0,2% des coûts complets de l’action 1 et 13% de ceux de l’action 2.
 
@@ -1431,7 +1381,6 @@ Le montant des charges comptables a ainsi diminué le montant des coûts directs
 # PROGRAMME 102
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Accès et retour à l’emploi Programme n° 102 59 -->
 
 ##### PROGRAMME 102
 
@@ -1450,7 +1399,6 @@ Le montant des charges comptables a ainsi diminué le montant des coûts directs
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1463,7 +1411,6 @@ Le montant des charges comptables a ainsi diminué le montant des coûts directs
 L’objectif du programme est tout à la fois de lutter contre l’exclusion durable du marché du travail et de satisfaire à l’objectif européen d’amélioration des taux d’emploi, notamment des moins de 25 ans et des plus de 50 ans. Globalement, le taux de chômage a diminué de 8% en 2007 pour atteindre 7,5 % pour la France métropolitaine au quatrième trimestre 2007. Les actions mises en œuvre par l’Etat, dans le cadre de ce programme poursuivent deux grands objectifs : favoriser le retour à l’emploi de l’ensemble de la population en mobilisant le service public de l’emploi mais également faciliter l’accès ou la reprise d’emploi des publics qui en sont le plus éloignés. Les contrats aidés constituent l’un des outils privilégiés d’insertion dans l’emploi. Après une forte montée en charge en 2006, le nombre d’entrées dans les contrats aidés du secteur non marchand s’est stabilisé en 2007, signe d’une appropriation désormais effective de ces dispositifs par l’ensemble des acteurs impliqués dans leur gestion. Dans le même temps, le nombre d’entrée en contrats initiative emploi (contrats aidés marchands) est resté conforme aux objectifs fixés en début d’année et le contrat d’insertion revenu minimum d’activité (CI-RMA) a poursuivi une progression mesurée. Les résultats en matière d’insertion dans l’emploi durable à l’issue des contrats ne sont pas négligeables au regard des caractéristiques des bénéficiaires concernés. Des voies d'amélioration existent néanmoins, qui pourraient faire l'objet de modifications législatives en 2009. En 2008, des nouvelles modalités de pilotage destinées à renforcer l’accompagnement et la formation des salariés en contrats aidés (conclusion d’une convention avec l’agence nationale pour l’emploi (ANPE) et l’Education nationale, expérimentation dans les conseils généraux) ont été mises en place. S’agissant des objectifs d’insertion des jeunes dans l’emploi, les objectifs de performance concernent principalement les jeunes sortis du système scolaire sans qualification. D’importants chantiers ont été engagés en 2007 visant à renforcer l’offre de service des missions locales, chargées d’accompagner les jeunes jusqu’à l’emploi, en modernisant leur financement par l’Etat et leur processus de gestion. La forte mobilisation du réseau des missions locales a permis d’atteindre les objectifs d’entrées en contrat d’insertion dans la vie sociale (160 000 jeunes par an) et de cibler les mesures sur les jeunes les moins qualifiés (50% peu ou pas qualifiés). La pleine réussite de cette politique repose sur la dynamique de rapprochement des réseaux ANPE-UNEDIC et missions locales, et sur l’appropriation progressive des dispositifs en faveur de la construction des parcours d’insertion. L’objectif est d’améliorer encore les taux de sortie vers l’emploi des jeunes entrés dans le CIVIS. Pour répondre aux besoins spécifiques des jeunes diplômés, le ministère expérimente, de 2007 à 2009, le placement dans l’emploi durable par des prestataires privés, de jeunes diplômés rencontrant des difficultés face au marché du travail. Ce dispositif concerne dix régions et 3000 jeunes en ont bénéficié en 2007. Ce dispositif novateur fait l’objet d’une évaluation de la DARES qui permettra, à terme, de mesurer l’efficacité de ce type d’accompagnement. Au total, pour favoriser l’accès ou le retour à l’emploi, il convient d’optimiser le fonctionnement du service public de l’emploi (par la fusion ANPE-UNEDIC et la rénovation de l’offre de service du service public de l’emploi), et d’améliorer la qualification des actifs, grâce à un accompagnement adapté des bénéficiaires de contrats aidés et à la politique de formation en alternance.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 102 Accès et retour à l’emploi 61 -->
 
 S’agissant plus précisément de la poursuite de l’objectif d’amélioration de l’efficacité du service public de l’emploi, la recherche d’une meilleure intégration des actions en faveur des usagers du service public de l’emploi s’est poursuivie en 2007, notamment à la faveur de la mise en œuvre de la convention tripartite liant l’Etat, l’Unédic et l’ANPE, passant entre autres mesures par la mise en place des premiers guichets uniques Assédic / ANPE et le rapprochement effectif, au sein d’un groupement d’intérêt économique commun, des systèmes d’information opérationnels des deux institutions. Le bilan qui en a été dressé au printemps 2007 a fait apparaître que plusieurs des engagements pris dans le cadre de cette convention avaient été tenus et dans certains cas dépassés s’agissant des résultats opérationnels qui étaient attendus. Il en va ainsi de la réduction des délais à moins de sept jours entre l'inscription comme demandeur d'emploi à l’Assédic et le premier entretien professionnel avec un conseiller emploi de l’ANPE. De même, l’outil partagé de diagnostic de la distance à l’emploi a pu être complètement déployé sur l’ensemble du territoire. Au-delà des effets recherchés par l’optimisation des moyens d’action et d’intervention dont disposent l’Unédic et l’ANPE, le renforcement de la coordination de la diversité des acteurs du service public de l’emploi a également été recherché, notamment au premier semestre, par la poursuite du déploiement des maisons de l’emploi, chargées en particulier de veiller à l’articulation sur le territoire des politiques conduites par l’ensemble des acteurs et opérateurs présents au niveau des bassins d’emploi. Forts des avancées positives de cette première étape de « rapprochement sur le terrain » des deux réseaux, telle que retenue en 2005 par la loi de programmation pour la cohésion sociale, et prenant la pleine mesure des limites de l’exercice amorcé, la voie d’une fusion opérationnelle des réseaux des Assédic et de l’ANPE au sein d’un opérateur unique, aux missions confortées et aux moyens assurés par un financement conjoint de l’Etat et des partenaires sociaux gestionnaires de l’assurance chômage, a été retenue au second semestre. L’objectif est à la fois de simplifier les démarches des demandeurs d’emploi en mettant en place des plateformes polyvalentes uniques, de proposer  une offre de service unifiée (aux demandeurs d’emploi indemnisés comme non indemnisés) et de redéployer davantage de moyens humains au service direct des usagers (demandeurs d’emploi et entreprises qui recrutent). Cette volonté politique forte a donné lieu à l’élaboration d’un projet de loi, soumis à l’examen de la représentation nationale en décembre 2007. Discutée en janvier 2008, la loi a été promulguée le 13 février 2008. C’est  la première étape d'une réforme du service public de l'emploi et du marché du travail ambitieuse qui débutera en 2008 et se poursuivra en 2009 pour produire tous ses effets à partir de 2010. Les grandes étapes de cet ambitieux chantier ont été fixées avec les partenaires sociaux lors de la conférence sociale du 19 décembre dernier, tenue sous la présidence de M. le Président de la République. . RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1480,7 +1427,6 @@ S’agissant plus précisément de la poursuite de l’objectif d’amélioratio
 - INDICATEUR 3.1 : Productivité de l’ANPE (rapport entre l’ensemble des services produits par l’ANPE et les ressources mises en oeuvre pour les réaliser) - INDICATEUR 3.2 : Délai moyen de satisfaction d’une offre déposée auprès de l’ANPE - INDICATEUR 3.3 : Taux de sorties durables (supérieures à 6 mois) de la liste des demandeurs d’emploi 18 mois après leur inscription sur la liste - INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l’emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 - INDICATEUR 3.5 : Nombre de mises en relation effectuées par l’ANPE rapporté au nombre de mises en relation positives - INDICATEUR 3.6 : Proportion des entreprises qui ont été satisfaites des candidats qui leur ont été adressés par l’ANPE
 
@@ -1501,7 +1447,6 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 - INDICATEUR 6.1 : Taux de sortie du chômage supérieure à 3 mois des demandeurs d’emplois travailleurs handicapés - INDICATEUR 6.2 : Taux de maintien dans l’emploi des travailleurs handicapés
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1556,7 +1501,6 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l’emploi Programme n° 102 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1603,7 +1547,6 @@ dans un délai inférieur à un an ; dont jeunes sans qualification (niveaux VI,
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 65 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1620,7 +1563,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l’emploi Programme n° 102 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p066-t237 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1656,7 +1598,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 67 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1703,7 +1644,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l’emploi Programme n° 102 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1752,15 +1692,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 69 -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l’emploi Programme n° 102 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 69 -->
 
 <!-- tableau id=p069-t370 pages=69 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -1777,7 +1714,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l’emploi Programme n° 102 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1798,7 +1734,6 @@ Action n°01 (47,42%)
 Action n°02 (52,58%)
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 102 Accès et retour à l’emploi 71 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -1809,7 +1744,6 @@ ACTION n° 01 : Indemnisation des demandeurs d’emploi et rapprochement de l’
 ACTION n° 02 : Mise en situation d’emploi des publics fragiles
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1832,7 +1766,6 @@ Commentaires techniques : Source des données : DG-ANPE Périmètre des données
 Les deux principaux opérateurs du service public de l’emploi, l’Agence nationale pour l’emploi (ANPE) et l’Unédic, se sont engagés ces dernières années, notamment dans le cadre de la loi de programmation pour la cohésion sociale du 18 janvier 2005 et de la convention tripartite Etat/ANPE/Unédic du 5 mai 2006, dans un rapprochement et une mise en synergie de leurs moyens respectifs. L’une des finalités poursuivies est de réduire les délais entre l’inscription sur la liste des demandeurs d’emploi et le premier entretien dans le cadre du projet personnalisé d’accès à l’emploi (PPAE). La progression du nombre de guichets uniques recouvre toutefois une architecture d’ensemble relativement hétérogène. Ainsi, différentes configurations de guichets uniques ont été parallèlement déployées. Les différentes configurations renvoient pour une part à des sites d’accueil communs ou contigus, voire seulement à l’accueil d’agents de l’ANPE en antenne Assédic ou d’agents Assédic en agence locale pour l’emploi, qui représentent au total plus de 55% du réseau Assédic, mais également à des sites distants de moins de 200 mètres qui couvrent 22% du réseau. Au total, la mise en place progressive de ces guichets uniques fait apparaître une très forte montée en charge de ce dispositif entre 2006 et 2007 pour couvrir, à la fin 2007 et dans une acception très large (retenue par les opérateurs eux-mêmes), plus de 75% du réseau des antennes Assédic. En revanche, le nombre de sites entièrement communs demeure modeste (moins d’une dizaine à fin 2007). S’agissant des guichets uniques ANPE-Assedic situés dans des maisons de l’emploi, la montée en charge est à rapprocher du nombre de maisons de l’emploi conventionnées (ce nombre de maisons de l’emploi est passé de 85 à
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 73 -->
 
 183 en 2007). D’une façon générale, le rythme des installations de l’ANPE et des Assedic dépend des projets immobiliers concertés des maisons de l’emploi qui vont se concrétiser au cours de l’année 2008 et au-delà. L’amélioration et la simplification du service rendu à l’usager par ce dispositif est notable : près de la moitié des structures déclinées en guichet unique réalisent plus de 80% des inscriptions sur la liste et le premier entretien dans la même journée. C’est pourquoi un indicateur davantage ciblé sur le rapprochement de ces deux démarches a été inscrit  dans le PAP 2008, année de transition avant la mise en place de l’opérateur unique. Enfin, la loi du 13 février 2008 portant réforme de l’organisation du service public de l’emploi institue, à partir des réseaux de l’ANPE et de l’Unédic, un opérateur unique pour l’accueil, le placement, le service des prestations d’indemnisation et l’accompagnement des demandeurs d’emploi. OBJECTIF n° 2 : Favoriser le retour à l’emploi des demandeurs d’emploi en mobilisant diverses mesures incitatives
 
@@ -1861,7 +1794,6 @@ Commentaires techniques : Source des données : DARES Périmètre des données :
 Commentaires techniques : Source des données : ANPE-DARES Périmètre des données : Champ : France métropolitaine Les données fournies diffèrent de la définition initiale du périmètre de l’indicateur : il s’agit de taux de sorties supérieures à trois mois de la liste de l’ANPE. En effet, les données relatives au retour à l’emploi durable ne sont pas disponibles. L’élargissement de l’enquête sortants ANPE-DARES permettra d’obtenir des résultats à partir de juillet 2008. L’indicateur fourni est la moyenne sur les douze derniers mois des taux de sorties mensuels de plus de trois mois calculés à partir du ratio ci-dessous pour le taux de sortie d’un mois donné. Numérateur : nombre de sorties au cours du mois M des bénéficiaires de l’ASS sans réinscription dans les 90 jours suivant leur sortie. Dénominateur : stock de bénéficiaires de l’ASS du mois M-1. Période de référence couverte : la valeur inscrite pour 2007 est le taux moyen sur les douze derniers mois arrêté à mars 2007. Fiabilité des données : les données fournies sont fiables, étant collectées à partir du fichier historique statistique et retraitées par la DARES. Cependant, leur stabilisation requiert une année de recul.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 2.3 : Contrôles des demandeurs d’emploi indemnisés effectués par la DDTEPP
 
@@ -1893,7 +1825,6 @@ Commentaires techniques : Source des données : DARES Périmètre des données :
 Les politiques dont cet objectif rend compte visent à favoriser le retour à l’emploi par des mesures incitatives, notamment l’intéressement et le contrôle de la recherche d’emploi. La part d’allocataires de l’allocation spécifique de solidarité (ASS) qui bénéficient de l’intéressement, incitation financière à la reprise d’emploi,  n’a quasiment pas évoluée entre 2006 et 2007. En ce qui concerne les contrôles des demandeurs d’emploi indemnisés effectués par les DDTEFP, on constate en 2007 une hausse dans la réalisation des contrôles par rapport à l’année 2006. Il convient en outre de préciser qu’un premier contrôle est effectué par les services de l’ANPE qui peuvent décider de la radiation ou de la suspension des demandeurs d’emploi qui ne respecteraient pas leurs obligations en matière de recherche d’emploi.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 75 -->
 
 ##### OBJECTIF n° 3 : Améliorer l’efficacité du service public de l’emploi dans l’intermédiation entre offre et demande d’emploi
 
@@ -1934,7 +1865,6 @@ Commentaires techniques : Source des données : DG-ANPE Périmètre des données
 Commentaires techniques : Source des données : DG-ANPE Périmètre des données : Numérateur : pour un mois donné, nombre de demandeurs d’emploi sortis depuis plus de 6 mois du chômage, 18 mois après l’inscription sur la liste Dénominateur : nombre total de demandeurs d’emploi de la cohorte mensuelle
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Le résultat annuel est égal au rapport entre la somme des numérateurs correspondant aux cohortes mensuelles de juillet n-2 à juin n-1 inclus et la somme du nombre de demandeurs d’emploi des cohortes de juillet n-2 à juin n-1 inclus. L’indicateur est désormais calculé à partir de l’inscription sur les listes et non plus à partir du premier entretien. La série a été reconstruite de manière à disposer de résultats 2005, 2006 et 2007 ayant pour base le même périmètre. Les résultats sont donc totalement comparables entre eux. Fiabilité des données : les données, collectées dans le fichier historique de l’ANPE, sont de bonne qualité.
 
@@ -1977,7 +1907,6 @@ Commentaires techniques : Source des données : baromètre ANPE Périmètre des 
 L’action de l’ANPE en faveur des demandeurs d’emploi en 2007 traduit la poursuite des efforts réalisés en 2006 et a notamment pour objet de permettre à chaque demandeur d’emploi de disposer, dès le quatrième mois de chômage, d’un référent qui le suit dans la durée, s’engage avec lui dans le suivi des actions, dans l’analyse de sa progression et de ses difficultés, et propose lors de chaque entretien des conseils personnalisés. Le dispositif de suivi mensuel personnalisé concerne l’ensemble des demandeurs d’emploi des catégories 1, 2, 3 (immédiatement disponibles) hors intermittents du spectacle et complète l’ensemble des actions mises en œuvre par l’ANPE. Au total, près de 19 millions d’entretiens ont été réalisés par les agents de l’ANPE en 2007, soit 10,7% de plus que l’année précédente. Parallèlement, les contacts avec les entreprises ont progressé de 9,9%. Dans ce cadre, l’ANPE a enregistré près de 3,7 millions d’offres d’emploi et a réalisé 2.108.733 mises en relation suivies d’un recrutement (mises en relation positives), ce qui représente une progression de 18,4 % par rapport à 2006. En adéquation avec ces chiffres, les taux de sorties durables de la liste des demandeurs d’emploi inscrits depuis 18 mois sont en augmentation régulière depuis 2004. Ces résultats reposent sur plusieurs actions complémentaires :
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 77 -->
 
 - des contacts plus fréquents avec les entreprises ;
 
@@ -2007,7 +1936,6 @@ L’action de l’ANPE en faveur des demandeurs d’emploi en 2007 traduit la po
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p078-t113 pages=78 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
@@ -2048,7 +1976,6 @@ Commentaires techniques : Source des données : DARES Motifs de non disponibilit
 Commentaires techniques : Source des données : DARES à partir des données de base collectées par l’Unédic. Périmètre des données : 1er sous indicateur : à partir de 2006, les données prennent en compte les contrats de professionnalisation qui bénéficient d’une prise en charge au titre du SEJE. Fiabilité des données : les données fournies, retraitées par la DARES, sont fiables. Evolution de l’indicateur dans le PAP 2008 : cet indicateur a été abandonné dans le PAP joint au projet de loi de finances pour 2008, suite à la fusion du SEJE avec le contrat initiative emploi (CIE)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 79 -->
 
 Motifs de non disponibilité des données : les données portant sur la part des jeunes en ZUS dans les effectifs en SEJE ne sont pas disponibles, le géocodage des informations ayant été suspendu. ANALYSE DES RÉSULTATS
 
@@ -2059,7 +1986,6 @@ Les contrats aidés constituent l’un des outils privilégiés d’accès ou de
 - des conventions spécifiques sont conclues au niveau régional entre les services de l’Education nationale et de l’ANPE afin de développer l’accompagnement et la formation des salariés en contrats aidés dans les établissements publics locaux d’enseignement. Ces actions préfigurent la réforme des contrats aidés qui devrait être proposée au Parlement en 2009. Le principal enjeu réside dans la mise en place d’un pilotage par la performance centré sur le ciblage des publics en entrée de dispositif et sur l’amélioration des résultats d’insertion dans l’emploi par le développement de l’offre de service de l’opérateur unique en matière d’accompagnement. S’agissant enfin du dispositif « soutien à l’emploi des jeunes en entreprise », 430.000 jeunes en ont bénéficié depuis juillet 2002, dont 130.000 sont aujourd’hui encore dans le dispositif. Cependant, du fait de l’absence de condition pour pouvoir embaucher en soutien à l’emploi des jeunes en entreprise (SEJE), des effets d’aubaines ont pu être déplorés, ce qui a conduit à supprimer la mesure en 2008. Afin de permettre un accès des jeunes non qualifiés à l’emploi dans le secteur marchand le nombre de CIE a été augmenté et le ciblage en faveur de ces publics renforcé.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### OBJECTIF n° 5 : Accompagner vers l’emploi les jeunes les plus en difficulté
 
@@ -2092,7 +2018,6 @@ Commentaires techniques : Source des données : DARES (Parcours III) Périmètre
 Depuis l’entrée en vigueur du plan de cohésion sociale, les missions locales sont reconnues comme membres concourant au Service public de l’emploi (L 311-10-2). A ce titre elles mettent en œuvre le CIVIS (Contrat d’insertion dans la vie sociale), destiné à accompagner 800 000 jeunes, de 16 à 25 ans, vers l’emploi durable pour les 5 ans du plan (160 000 jeunes/an) et à résorber les écarts dans l’accès au marché du travail. Conformément à sa vocation, le dispositif accueille des jeunes en difficulté d’accès à l’emploi (91 % des jeunes bénéficiaires du CIVIS ont un niveau inférieur au Baccalauréat), bien que la part des jeunes sans diplôme (infra V) ou résidant en ZUS dans les entrées en CIVIS évolue légèrement à la baisse. 225.000 jeunes sont aujourd’hui sortis du dispositif, dont 50% en emploi (CDD ou CDI). Quant au taux de sorties en emploi durable sous un an, il progresse légèrement en 2007 par rapport à 2006.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 81 -->
 
 La durée moyenne de parcours est d’environ 18 mois, ce qui s’explique notamment par les faibles niveaux d'entrée des jeunes en parcours. De plus, pour sécuriser financièrement les parcours d’insertion des jeunes majeurs et éviter les ruptures, l’Etat a mis en place une allocation dont bénéficient 40% des jeunes. Dans le prolongement de l’année 2007, l’objectif poursuivi par l’Etat en 2008 consiste à augmenter les sorties vers l’emploi durable tout en maintenant à l’entrée la prépondérance des publics de faible niveau de qualification. OBJECTIF n° 6 : Accompagner les travailleurs handicapés pour favoriser leur accès ou leur maintien dans l’emploi
 
@@ -2123,7 +2048,6 @@ Commentaires techniques : Source des données : AGEFIPH Périmètre des données
 Dans le prolongement de la loi n° 2005-12 du 11 février 2005 relative à l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, l’Etat, le service public de l’emploi et l’Association chargée de gérer le fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) se sont mobilisés pour l’accès et le maintien dans l’emploi. Les circulaires du 15 janvier 2007 relatives à l’emploi et à l’orientation des travailleurs handicapés ont réaffirmé le rôle de pilote de l’Etat à tous les niveaux territoriaux. De plus, la lisibilité de ces politiques a été renforcée par la définition des grands axes stratégiques de la convention d’objectifs Etat-Agefiph pour 2008-2010. Afin de renforcer l’efficacité des politiques d’insertion dans l’emploi des travailleurs handicapés, l’année 2007 a été consacrée à l’amélioration du partenariat et à l’évaluation de l’action de certains organismes ou dispositifs. De nouveaux partenariats ont été organisés, notamment avec les Maisons départementales des personnes handicapées (MDPH). La circulaire DGEFP du 30 octobre 2007 a ainsi précisé les modalités de participation des acteurs du SPE (ANPE, AFPA) aux travaux de la MDPH afin d’offrir aux personnes handicapées un parcours vers l’emploi. Une évaluation des plans départementaux d’insertion professionnelle des travailleurs handicapés (PDITH) confirme la la plus value de cet outil piloté par l’Etat car il permet une meilleure complémentarité des actions menées en faveur de cette insertion. Par ailleurs, l’Etat et l’Agefiph ont procédé en 2007 à un audit de qualité de l’ensemble des organismes de placement spécialisés Cap Emploi, afin de s’assurer que l’organisation et le fonctionnement de ces organismes conduit bien à une mise en œuvre performante de leur offre de service. L’accès et le maintien dans l’emploi impliquent aussi d’accompagner la mise en œuvre et l’appropriation des réformes introduites par la loi du 11 février 2005, notamment l’obligation d’emploi des travailleurs handicapés (OETH), la reconnaissance de la lourdeur du handicap, l’obligation de négocier sur l’emploi des travailleurs handicapés. L’impact des évolutions organisationnelles et des grandes réformes introduites par la loi du 11 février 2005 n’est pas encore pleinement mesurable. C’est le cas pour la réforme de l’OETH dont les conséquences ne seront perceptibles qu’à travers la déclaration annuelle obligatoire d'emploi des travailleurs handicapés de 2006 (disponible en 2008). Toutefois, une dynamique nouvelle des entreprises semble apparaître en matière de respect de l’OETH. Cet élément pourrait expliquer l’évolution positive du taux de sorties du chômage des demandeurs d’emploi handicapés (6,5 % en 2007 contre 6% en 2006). L’accès aux dispositifs de droit commun à la main de l’ANPE, de l’AFPA a été promu et une meilleure insertion dans le milieu ordinaire de travail a été recherchée. Il s’agit notamment de la mise en œuvre des contrats aidés du plan de cohésion sociale, et de l’accompagnement de la mutation des entreprises adaptées depuis leur passage dans le milieu ordinaire de travail. Les contrats du plan de cohésion sociale ont été de nouveau mobilisés en 2007. La baisse programmée  de la part des travailleurs handicapés (dont bénéficiaires de l’allocation adultes handicapés) dans les entrées en contrats aidés (10% en 2007 contre 11% en 2006) a été compensée par la mise en place par l’Agefiph d’un dispositif spécifique, la prime initiative emploi (PIE). Cet outil fortement incitatif a permis l’augmentation de 11% du nombre de placements dans l’emploi réalisés par les Cap Emploi en 2007 (53 800). Comme dans les années précédentes, les entreprises adaptées, qui contribuent à l’accès à l’emploi de plus 20.000 travailleurs lourdement handicapés, ont été accompagnées dans leur mutation depuis leur passage dans le milieu ordinaire de travail. Le circuit de la dépense publique a été amélioré par le transfert au CNASEA de la gestion de l’aide au poste à compter de janvier 2007. La subvention spécifique, aide structurelle, a été mobilisée notamment pour soutenir les entreprises  en difficultés dans le cadre du plan national de soutien à ces structures mis en place en 2006. La conclusion de chartes régionales de maintien dans l’emploi a été encouragée conformément au protocole national signé en 2006 par la DGEFP, la Direction générale du travail (DGT), la Caisse nationale d’assurance maladie (CNAM), la Mutualité sociale agricole (MSA) et l’AGEFIPH. En octobre 2007, 10 chartes régionales de maintien dans l’emploi avaient été signées ou étaient en attente de signature avec les conseils régionaux. L’indicateur relatif au taux de maintien dans l’emploi du PAP 2007 a été supprimé dans le PAP 2008 car il est le reflet de l’activité de l’Agefiph et non de l’Etat.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2154,7 +2078,6 @@ Dans le prolongement de la loi n° 2005-12 du 11 février 2005 relative à l’�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p084-t170 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2183,7 +2106,6 @@ Dans le prolongement de la loi n° 2005-12 du 11 février 2005 relative à l’�
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 85 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -2227,7 +2149,6 @@ Les dépenses de fonctionnement courant représentent les frais de gestion factu
 La différence constatée entre la LFI et l’exécution de la dépense résulte d’une augmentation du nombre d’aides versées par rapport aux estimations initiales. Les éléments précis de justification de ces frais de gestion sont retracés dans la partie relative à la justification au premier euro des différentes mesures pour lesquelles l’Unédic et la CNAF assurent le versement des aides de l'Etat aux bénéficiaires (volet dépenses d’intervention de la justification au premier euro de l'action « Indemnisation des demandeurs d'emploi et rapprochement de l'offre et de la demande d'emploi » du programme 102 « Accès et retour à l'emploi ») :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2259,7 +2180,6 @@ Des crédits budgétaires ont été versés, à hauteur de 25 M€, pour complé
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 87 -->
 
 Les crédits d’intervention se décomposent en moyens consacrés à la participation de l’État : 1. au financement du régime de solidarité d'indemnisation du chômage (fonds de solidarité) ; 2. au financement des allocations temporaire d’attente (ATA) ; 3. au financement du régime provisoire des intermittents 4. à l'indemnisation de certaines catégories de publics ; 5. au financement de la prime de retour à l’emploi (PRE) au profit des bénéficiaires du RMI et de l’API. 6. à l'indemnisation des chômeurs en formation (AFF) ; 7. au financement des maisons de l'emploi ; 8. à des opérations spécifiques d’accompagnement des jeunes vers l’emploi. Le total des crédits inscrits en LFI 2007 s’élevait à 1 277,9 M€ en autorisations d’engagement et 1 256,4 M€ en crédits de paiement. La consommation s’élève à 2 053,9 M€ en autorisations d’engagement et 2 009 M€ en crédits de paiement, les crédits supplémentaires ayant été ouverts par le décret n° 2007-1529 du 25 octobre 2007.
 
@@ -2290,7 +2210,6 @@ L’exécution 2007 s’établit en-deçà de la dépense prévue en LFI, du fai
 Dans le cadre de la LFI 2007, le coût de l’activation de l’ASS avait été intégré directement au sein des dépenses estimées de l’ASS. Le suivi précis de la gestion a conduit à distinguer les deux sources de dépenses.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le retour à l’activité d’un nombre plus important de bénéficiaires de l’ASS que celui estimé initialement a conduit à une dépense réelle dynamique. L’intéressement ASS (prime de retour à l’emploi au bénéfice des allocataires de l’ASS) :
 
@@ -2351,7 +2270,6 @@ La hausse des dépenses d’AER est consécutive à une augmentation importante 
 L’AI, financée par le fonds de solidarité, a été remplacée par l’allocation temporaire d’attente en 2006. Toutefois, certains bénéficiaires de l’AI entrés dans le dispositif avant sa disparition ont pu faire valoir leur droit en 2007.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 89 -->
 
 <!-- tableau id=p089-t156 pages=89 -->
 - **Titre** : Les allocations intermittents :
@@ -2402,7 +2320,6 @@ L’écart entre la LFI et la consommation (2,7 M€) s’explique par une mont�
 Ce fonds spécifique institué de façon provisoire permet aux personnes n’ayant pas la durée nécessaire à l’ouverture des droits au chômage au titre du régime des annexes VIII et X, mais remplissant certaines conditions, d’obtenir une allocation mensuelle. Il a été remplacé par de nouvelles allocations destinées aux intermittents du spectacle non indemnisés par l’assurance chômage sous conditions de ressources et d’activité antérieure. Ces nouvelles allocations sont financées par le Fonds de solidarité. Les crédits inscrits en LFI 2007 s’élèvent à 46 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses se sont établies à  54,22 M€ en autorisations d’engagement et en crédits de paiement. Les éléments de justification sont fournis ci après.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p090-t219 pages=90 -->
 | Fonds intermittents | Dépenses 2007 |
@@ -2430,7 +2347,6 @@ La prime de retour à l’emploi (PRE), créée par la loi n°2006-339 du 23 mar
 ─ la prise en charge sur le budget 2007 des dépenses de la PERE 2006 au titre des bénéficiaires de l’ASS à hauteur de 13,95 M€ ; ─ une avance à la CNAF et à la CCMSA de 186,05 M€, établie sur le nombre de bénéficiaires estimé de la prime plus important que prévu, pour la prise en charge des dépenses de la PRE au titre de l’année 2007.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 91 -->
 
 ##### 6. PARTICIPATION DE L’ETAT À L’INDEMNISATION DES CHÔMEURS EN FORMATION (ALLOCATION DE FIN DE FORMATION) :
 
@@ -2459,7 +2375,6 @@ Les maisons de l’emploi sont des lieux de mobilisation et de coopération des 
 ─ le fonctionnement de 184 maisons de l’emploi conventionnées en 2005-2007 (dont 18 en 2005, 64 en 2006 et 102 en 2007) à hauteur de 67,88 M€ en autorisations d’engagement et 49,04 M€ en crédits de paiement ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ─ l’investissement de 108 maisons de l’emploi conventionnées en 2005-2007 (dont 17 en 2005, 24 en 2006 et 67 en 2007) à hauteur de 16,61 M€ d’autorisation d’engagement et 2,26 M€ de crédits de paiement;
 
@@ -2502,7 +2417,6 @@ Ces dépenses retracent les frais de gestion facturés par l'Unédic pour la ges
 ─ la consommation finale s’élève à 4,51 M€ au titre du financement du SEJE, soit un montant quasi équivalent à la LFI. Les éléments de justification de ces frais de gestion sont retracés dans la partie relative à la justification au premier euro de la mesure SEJE (volet dépenses d’intervention de la justification au premier euro de l'action « Mise en situation d’emploi des publics fragiles» du programme 102 « Accès et retour à l'emploi ») ; ─ un montant de 3,51 M€ en autorisations d’engagement a été imputé, par erreur, sur les dépenses de fonctionnement (titre 3)  au lieu des dépenses d’intervention (titre 6) des mesures suivantes :
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 93 -->
 
 - missions locales (1,06 M€)
 
@@ -2525,7 +2439,6 @@ Ces dépenses regroupent :
 ─ 34,45 M€ au titre de la subvention due pour la gestion 2007. Un volume de 601 équivalent temps plein ont participé à la gestion des dispositifs pour le compte de la mission travail et emploi ; ─ 6,74 M€ au titre du solde de la subvention due pour la gestion 2006 ; ─ 12,02 M€ ont permis d’apurer des dettes arriérées. Des éléments de justification complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 154 « gestion durable de l’agriculture, de la pêche et développement rural » de la mission « Agriculture, pêche, forêt et affaires rurales », ainsi que dans la partie « opérateurs » du présent programme, notamment s'agissant du détail des mesures et dispositifs pour lesquels le paiement des aides aux bénéficiaires est confié au CNASEA dans le cadre de la convention du 28 janvier 1992. 2. AFPA (fonctionnement) : La subvention pour charges de service public versée en 2007 au titre du financement de l’action d'accompagnement individualisé vers l'emploi des publics spécifiques (programme d’activité subventionné à destination des publics spécifiques relevant de la solidarité nationale) de l'AFPA s’élève à 52,04 M€ en autorisations d’engagement et en crédits de paiement, conformément à la LFI. Pour une présentation détaillée de l’AFPA, se reporter au programme 103 « Accompagnement des mutations économiques, sociales et démographiques » de la mission « Travail et emploi ». 3. ’Établissement public d’insertion de la défense (EPIDe) : Mis en place par l’ordonnance n°2005-883 du 2 août 200, l’établissement public d’insertion de la défense (EPIDe) est un établissement public administratif chargé de l’organisation et de la gestion du dispositif d’accompagnement à l’insertion sociale et professionnelle des jeunes sans diplôme ou sans titre professionnelle. La contribution du ministère de l’emploi  prévue en LFI 2007 pour le financement des frais de fonctionnement de l'EPIDe s’élevait à 50 M€ en autorisations d’engagement et en crédits de paiement. Les crédits consommés s’élèvent à 57,16 M€ en autorisations d’engagement et en crédits de paiement. Le complément de crédits octroyé a permis de couvrir des dépenses initiées en 2006 par l’opérateur et liquidées en 2007.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p094-t364 pages=94 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2553,7 +2466,6 @@ Les crédits de dépenses d’intervention de cette action se répartissent en d
 ─ sous-action 1 : « construction de parcours vers l’emploi durable » ─ sous-action 2 : « accompagnement des publics les plus en difficulté » Un volume de 3 077,11 M€ en autorisation d’engagement et 3 304,58 M€ en crédits de paiement étaient prévus en LFI 2007 pour le financement des mesures d’intervention de cette action. La dépense est de 3 474,15 M€ en autorisation d’engagement et 3 485,17 en crédits de paiement, soit un dépassement de 400 M€ en autorisation d’engagement et de 180 M€ en crédits de paiement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 95 -->
 
 ##### SOUS ACTION 1: CONSTRUCTION DE PARCOURS VERS L'EMPLOI DURABLE
 
@@ -2588,7 +2500,6 @@ La justification de l’emploi des crédits se décline de la façon suivante :
 Les crédits concernent les embauches en CIE intervenues avant l’entrée en vigueur de la loi de programmation pour la cohésion sociale. La durée de l’aide de l’Etat aux employeurs de CIE était alors fixée à 36 ou 60 mois en fonction des caractéristiques des publics embauchés. Un montant de 142,59 M€ étaient prévus en LFI 2007 pour couvrir le coût en 2007 des embauches réalisées en contrats d’initiative emploi de 2003 à 2005. La dépense s’est élevée à 97,01 M€. La sous-consommation s’explique par des taux de rupture plus élevés que prévu. Ainsi, le volume de sorties anticipées est-il plus important. Les éléments de justification de la dépense sont les suivants :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p096-t139 pages=96 -->
 - **Titre** : Crédits consommés :
@@ -2616,7 +2527,6 @@ Les crédits concernent les embauches en CIE intervenues avant l’entrée en vi
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 97 -->
 
 ###### 1.5 Aide de l'Etat aux employeurs de contrats emplois solidarité (CES) :
 
@@ -2651,7 +2561,6 @@ Les crédits prévus en LFI 2007 au titre des emplois jeunes s’élevaient à 2
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 2. CONTRATS AIDÉS DU PLAN DE COHÉSION SOCIALE: CIE ET CAE
 
@@ -2675,7 +2584,6 @@ La loi de programmation pour la cohésion sociale a opéré une simplification d
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 99 -->
 
 Coût des entrées 2006 Le montant moyen mensuel de l’aide versée aux employeurs de CIE s’est élevé à 362,86 €, correspondant à un taux de prise en charge de 31,32 % du SMIC horaire, sur la base de 32 heures hebdomadaires de travail. La durée moyenne des contrats est de 12,58 mois selon la répartition suivante :
 
@@ -2704,7 +2612,6 @@ En LFI 2007, les contrats d’accompagnement dans l’emploi étaient dotés de 
 - durée de 6 mois : 50,92 % - durée de 12 mois : 40,11 % - durée de 18 mois : 1,62 % - durée de 24 mois : 7,33 %
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p100-t140 pages=100 -->
 - **Titre** : Le niveau de consommation en 2007 des CAE signés en 2005 est légèrement inférieur au montant prévu en LFI, en raison d’un taux de rupture plus important que prévu en LFI explique l’écart observé.
@@ -2739,7 +2646,6 @@ Coût des entrées 2007 Le montant moyen mensuel de l’aide versée aux employe
 Le montant des crédits inscrits en LFI 2007 pour le financement des dépenses liées au SEJE s’élève à 318,13 M€. La consommation est de 302,86 M€, soit un écart de 15 M€ par rapport aux prévisions. Ces crédits ont couvert le coût, en 2007, des entrées constatées entre 2004 et 2007. Conçu à l’origine en faveur des jeunes sans qualification (niveau VI et Vbis), le SEJE a été étendu en cours d’année 2006 (loi du 21 avril sur l’accès des jeunes à la vie active en entreprise) aux jeunes diplômés en difficulté bénéficiant d’un CIVIS, ainsi qu’aux jeunes résidents de ZUS, sans condition de diplôme. L’élargissement des publics a eu un impact positif sur le nombre d’entrées dans le dispositif (70 000) mais explique la non-atteinte des objectifs initiaux
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 101 -->
 
 (19,2% au lieu de 40% de jeunes sans qualification). Ce constat a conduit à supprimer le dispositif en 2008 et à favoriser l’accès des jeunes non-qualifiés à l’emploi dans le secteur marchand dans le dispositif CIE dont le nombre de contrats a été augmenté. La justification de l’emploi des crédits se décline de la façon suivante : Le SEJE a fait l’objet d’une réforme au second semestre 2006 visant à élargir le champ des bénéficiaires de ce dispositif. La prime mensuelle dont bénéficient les employeurs a été portée à 400 € la première année et 200 € la seconde année (auparavant, le coût mensuel moyen était de 225 €). En revanche, la durée des conventions a été ramenée à deux ans (contre 3 ans avant la réforme, durée qui reste applicable pour les contrats conclus jusqu’au 30 juin 2006). Consommation 2007 :
 
@@ -2760,7 +2666,6 @@ Par ailleurs, les frais de gestion s’élèvent à 4,51 M€ (cf. volet « Dép
 - 50% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant les secondes et troisième années. Pour les ateliers et chantiers d'insertion (ACI) qui sont des employeurs spécifiques en matière d'insertion professionnelle et disposent d'un savoir faire reconnu pour l'accompagnement de ces publics, l'aide spécifique de l'Etat n'est pas dégressive : elle est égale à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant toute la durée d'exécution des contrats. En outre, le décret n° 2006-266 du 8 mars 2006 modifiant le décret n° 2005-916 du 2 août 2005 relatif à l'aide de l'Etat afférente au contrat d'avenir porte le niveau de l'aide spécifique de l'Etat à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant les six premiers mois d'exécution des contrats d’avenir conclus avant le 31 décembre 2007. En LFI 2007, ce dispositif était doté de 623,46 M€ en AE et en CP. La consommation des crédits en 2007 s’est élevée à 536,76 M€ en AE et en CP. Par année d’entrée dans le dispositif, la justification se décline de la façon suivante :
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Coût des entrées 2005 Le coût en 2007 des contrats signés en 2005 s’est élevé à 36,88 M€, soit un montant légèrement supérieur au montant prévu en LFI (35,44 M€). L’écart s’explique par un nombre d’entrées légèrement supérieur aux prévisions, ainsi que par un coût unitaire légèrement supérieur à l’estimation de la LFI.
 
@@ -2793,7 +2698,6 @@ Coût des entrées 2005 Le coût en 2007 des contrats signés en 2005 s’est é
 - Activation des contrats d’avenir et CI-RMA en faveur des bénéficiaires du RMI. Le décret n°2007-208 du 19 février 2007 relatif à la prime de cohésion sociale afférente au contrat d’avenir et à la prise en charge par l’Etat d’une partie de l’aide activée dans le cadre du contrat d’avenir et du contrat insertion-revenu minimum d’activité prévoit la prise en charge par l’Etat d’une partie du coût de l’activation des contrats CAV et CI-RMA. Le montant des aides versées par les collectivités débitrices des allocations du RMI est minoré de 12% ; le montant correspondant à cette part de 12% est pris en charge par l’Etat.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 103 -->
 
 <!-- tableau id=p103-t166 pages=103 -->
 - **Titre** : La consommation s’élève à 10,77 M€ en autorisations et en crédits de paiement, financé par fongibilité au sein du programme. Les éléments de justification de la dépense sont les suivants :
@@ -2831,7 +2735,6 @@ Un total de 224,09 M€ en autorisations d’engagement et de 229,07 M€ en cr�
 Cette allocation est servie au jeune inscrit dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles il ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation. Un total de 60 M€ étaient prévus en LFI 2007 au titre de cette allocation en autorisations d’engagement et en crédits de paiement. La dépense s’élève à 47,28 M€, soit une économie de 13 M€ par rapport aux prévisions, bien que le nombre de jeunes bénéficiaires aie été très supérieur à celui prévu (149 139 jeunes contre 100 000). Le montant moyen prévisionnel a été plus faible que prévu (317 euros contre 600 euros).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ###### 1.2 Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
 
@@ -2856,7 +2759,6 @@ Ce fonds est destiné à financer des actions complémentaires à l’accompagne
 - le financement d’actions éducatives – le soutien à l’innovation, l’expérimentation, et l’évaluation des bonnes pratiques. La dépense comptabilisée s’élève à 20,29 M€ en autorisations d’engagement et 23,14 M€ en crédits de paiement. 0,63 M€ en autorisations d’engagement ont été comptabilisé en titre 3 au lieu du titre 6, en raison d’une erreur d’imputation. Cette faible consommation s’explique en partie par la mise en œuvre tardive dans l’année des projets FIPJ. Le bilan du FIPJ est en cours de finalisation, compte tenu du délai lié au mécanisme de conventionnement des projets. 25% des crédits engagés le sont sur des aides directes, le reste l’étant sur des aides indirectes.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 105 -->
 
 ###### 1.4 Le programme trajectoire d’accès à l’emploi (TRACE)
 
@@ -2893,7 +2795,6 @@ Les crédits d’intervention en faveur de l’emploi des personnes handicapées
 Il s’agit d’une subvention spécifique ayant vocation, en termes de fonctionnement, à compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées à efficience réduite. Elle est complémentaire à l’aide au poste qui a réformé la garantie de ressources des travailleurs handicapés en Atelier protégé. Le montant inscrit en LFI 2007 pour le financement de cette subvention s’élève à 47,37 M€ en autorisations d’engagement et en crédits de paiement. La dépense comptabilisée au titre des interventions (titre 6) s’élève à 36,77 M€ en autorisations d’engagement et 37,89 en crédits de paiement. Par ailleurs, 1,55 M€ d’autorisations d’engagement ont été comptabilisées en titre 3, par erreur d’imputation, soit une dépense totale de 38,32 M€ en autorisations d’engagement et 37,89 M€ en crédits de paiement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p106-t142 pages=106 -->
 - **Titre** : Les éléments de justification de la dépense sont les suivants :
@@ -2926,7 +2827,6 @@ Cette aide au poste est une compensation salariale liée à l’emploi des perso
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 107 -->
 
 ## OPÉRATEURS
 
@@ -2966,7 +2866,6 @@ Cette aide au poste est une compensation salariale liée à l’emploi des perso
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2979,7 +2878,6 @@ a) Missions de l’opérateur : La loi n°82-939 du 4 novembre 1982 relative à 
 - de l’aide versée aux employeurs qui ont conclu un contrat d’avenir ou un contrat insertion - revenu minimum d'activité lorsqu’elle prend la forme d’une activation de l’allocation spécifique de solidarité perçue par le bénéficiaire de ce contrat. Elle a également prévu la transformation de l’allocation d’insertion en allocation temporaire d’attente. Le financement de cette allocation ne sera plus à la charge du Fonds de solidarité mais à la charge directe de l’État. Enfin, la loi n°2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a confié au Fonds de solidarité la charge de la prime de retour à l’emploi et des primes forfaitaires mensuelles d’intéressement, versées aux bénéficiaires de l’Allocation de solidarité spécifique qui reprennent sous certaines conditions une activité professionnelle. Pour financer ces mesures, le Fonds de solidarité reçoit la contribution exceptionnelle de solidarité (1 % payé par les agents du secteur public) qu’il collecte. Il perçoit en outre une subvention de l’État qui complète ladite contribution à hauteur du montant de financement nécessaire pour assurer le versement des allocations. Enfin, le Fonds de solidarité est en charge du versement à l’Unédic des sommes correspondantes aux allocations de solidarité (allocation de solidarité spécifique, allocation d’insertion, allocation équivalent retraite, allocation pour les chômeurs créateurs repreneurs d’entreprise-ASS), versées aux bénéficiaires par les Assédic. b) Action à laquelle l’opérateur est rattaché : L’activité du Fonds de solidarité se rattache à l’action 1 « Indemnisation des demandeurs d'emploi et rapprochement de l’offre et de la demande d’emploi » du programme 102 « Accès et retour à l’emploi » de la mission Travail et emploi. c) Nature des liens avec l’opérateur : La tutelle de l’établissement est exercée par le ministère en charge du travail et de l’emploi, le ministère en charge de l’économie et le ministère en charge du budget.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 109 -->
 
 <!-- tableau id=p109-t160 pages=109 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3051,7 +2949,6 @@ Le Fonds de solidarité a, par ailleurs, remboursé une avance du trésor faite 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2007 -->
 
 ##### AGENCE NATIONALE POUR L’EMPLOI (ANPE)
 
@@ -3078,7 +2975,6 @@ Programme 102 « Accès et retour à l’emploi »
 - Proportion des entreprises qui ont été satisfaites des candidats qui leur ont été adressés par l’ANPE
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 111 -->
 
 <!-- tableau id=p111-t160 pages=111 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3144,7 +3040,6 @@ Total
 Dépenses réalisées par l’opérateur, hors charges calculées.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p112-t137 pages=112 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3167,7 +3062,6 @@ a) des dépenses de transfert relevant du programme 102 « Accès et retour à l
 c) de dépenses de transfert relevant du programme 133 « développement de l’emploi » pour un montant de 166 M€ en AE et CP. A cette fin, le CNASEA a bénéficié d'une subvention pour charges de service public de 53,21 M€ qui correspond :
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 113 -->
 
 ─ pour 34,45 M€ aux frais de gestion dus au titre de la gestion 2007. Cette subvention correspond à 90% de la subvention prévue en LFI. Un versement complémentaire au titre de 2007, équivalent au solde de la subvention due (au regard du volume d’entrées en mesures constaté) interviendra courant 2008 ;
 
@@ -3199,7 +3093,6 @@ c) de dépenses de transfert relevant du programme 133 « développement de l’
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p114-t160 pages=114 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3213,7 +3106,6 @@ c) de dépenses de transfert relevant du programme 133 « développement de l’
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 102 Accès et retour à l’emploi 115 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3266,7 +3158,6 @@ Mise en situation d’emploi des publics fragiles
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3304,12 +3195,10 @@ Le programme reçoit exclusivement des dépenses déversées à partir du progra
 Les dépenses des actions 1 et 2 du programme "Accès et retour à l’emploi" représentent respectivement 23 et 27% des dépenses exécutées de la mission Travail et Emploi. Les dépenses en provenance du programme " Conception, gestion et évaluation des politiques de l’emploi et du travail " sont ventilées dans les actions du programme " Accès et retour à l’emploi " selon une clé de répartition basée sur les effectifs. La répartition, entre les actions de ce programme, des dépenses de rémunération en provenance de l'action "miroir" du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" est indicative, les personnels œuvrant pour l’intégralité de ce programme. Cette ventilation entre les actions est effectuée sur la base des données de personnel issues de l’outil de gestion intégrée des ressources humaines Synergie RH.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 102 Accès et retour à l’emploi 117 -->
 
 Après ventilation interne et externe, les ETPT rattachés au programme 102, à l’issue de l’exécution 2007, s’élèvent à 2 904, et se répartissent comme suit : 880 au titre de l’action 1 2 024 au titre de l’action 2. Les modalités de déversement du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" du rapport annuel de performances.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3347,7 +3236,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 # PROGRAMME 103
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 121 -->
 
 ##### PROGRAMME 103
 
@@ -3366,7 +3254,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3379,7 +3266,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 Les politiques d'accompagnement des mutations économiques reposent sur des actions spécifiques en direction des entreprises, des branches professionnelles, des territoires et de l'ensemble des actifs, salariés et demandeurs d’emploi. Elles sont menées dans un souci de cohérence globale et de pertinence opérationnelle à l'échelon territorial. Ainsi, l’Etat, dans un cadre interministériel, s’est doté d’outils de veille, lui permettant de partager ses analyses avec les acteurs concernés au niveau local. L’Etat favorise le développement de la gestion prévisionnelle des compétences et des âges dans les entreprises et les branches. Il aide à la structuration des initiatives des partenaires sociaux en la matière grâce aux outils de la politique contractuelle. Ces actions visent également, en cohérence avec la stratégie européenne de Lisbonne, à augmenter le taux d’emploi des seniors, notamment en limitant le recours aux préretraites financées par l’Etat et en incitant, dans le cadre du plan national d’action concerté des seniors (2006-2010), les entreprises à maintenir dans l’emploi et à recruter des salariés de plus de cinquante ans. En outre,  lorsqu’à l’occasion de restructurations, les licenciements ne peuvent être évités, le reclassement et la reconversion des salariés licenciés ont été encouragés par la mobilisation du service public de l’emploi et la mise en œuvre des mesures de reclassement et de reconversion professionnelle, dans le cadre de plans de sauvegarde de l’emploi. L’obligation légale de revitalisation faite aux entreprises de 1000 salariés (article L321-17 du code du travail dont les conditions de mise en œuvre ont été précisées par le décret n°2005-1084 du 31 août 2005) qui se réorganisent dans un bassin d’emploi fragilisé ainsi que le développement progressif des accords de gestion prévisionnelle des emplois et des compétences dans les entreprises de plus de 300 salariés ont porté leurs fruits. Ainsi, le taux de création d’emplois associé aux conventions de revitalisation est de 57,6% en 2007. Ces outils contribuent à garantir la cohésion sociale et à maintenir l’employabilité des actifs, dans le cadre d’une économie de plus en plus fondée sur l’innovation et les compétences. L’ensemble de ces mesures permet donc de prévenir et d’atténuer efficacement l’impact des restructurations et de faire face à un marché du travail en perpétuelle évolution. C’est ainsi que dans un souci d’anticipation, l’Etat prône la sécurisation des trajectoires professionnelles grâce au développement des compétences et l’accès à une qualification reconnue, de nature à faciliter à la fois le maintien en activité ainsi que l'accès et le retour à l’emploi. L’Etat dispose de plusieurs outils pour favoriser cette sécurisation des parcours professionnels : notamment contrats en alternance, validation des acquis de l’expérience et accès aux savoirs de base. L’accès aux contrats en alternance, qu’il s’agisse de l’apprentissage ou des contrats de professionnalisation, s’est fortement développé, avec au total 442 000 entrées (contre 413 000 entrées en 2006).  Au-delà de ces aspects quantitatifs, le ministère de l’emploi a pour objectif d’améliorer la qualité des contrats. Ainsi, en 2007, la médiation entre les apprentis et les employeurs a été renforcée  afin d’éviter les ruptures accidentelles. La validation des acquis de l’expérience constitue une voie privilégiée de reconnaissance des qualifications.  A cet égard, les travaux du comité interministériel pour le développement de la VAE, créé en 2006 et regroupant 14 départements ministériels, ont permis de dépasser les objectifs fixés par le Premier ministre,  notamment en facilitant les démarches administratives des demandeurs. S’agissant des formations professionnelles diplômantes, l’Etat, au travers de son opérateur AFPA, a amélioré la qualité des parcours de formation, ce qui a permis d’accroître encore le taux de réussite aux examens. La  sécurisation des parcours professionnels passe enfin pour certains de nos concitoyens,  par des actions menées en faveur de l’acquisition de compétences clés définies à l’échelon européen, comme les savoirs de base nécessaires (circulaire DGEFP n° 2008/01 du 3 janvier 2008 relative à la politique d’intervention du ministère chargé de l’emploi en faveur de l’accès aux compétences clés des personnes en insertion professionnelle). En définitive, tant pour ce qui concerne l’anticipation des mutations économiques que la formation continue, l’action de l’Etat vise à conjuguer la nécessaire adaptation de notre économie aux exigences de la mondialisation et la sécurisation des parcours individuels.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3420,7 +3306,6 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 - INDICATEUR 7.1 : Taux de réussite à l’examen à l’issue d’une formation de l’AFPA et des centres agréés (uniquement pour le titre professionnel) - INDICATEUR 7.2 : Proportion des personnes ayant acquis un titre du ministère par la voie de la VAE - INDICATEUR 7.3 : Proportion de personnes qui obtiennent le titre par la voie de la VAE au bout de deux ans
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3453,7 +3338,6 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 127 -->
 
 <!-- tableau id=p127-t254 pages=127 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -3482,7 +3366,6 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3510,7 +3393,6 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 129 -->
 
 <!-- tableau id=p129-t254 pages=129 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -3536,7 +3418,6 @@ l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3553,7 +3434,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 131 -->
 
 <!-- tableau id=p131-t237 pages=131 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3589,7 +3469,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3697,7 +3576,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p134-t242 pages=134 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -3716,7 +3594,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 135 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3784,15 +3661,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 135 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques CRÉDITS DU PROGRAMME Programme n° 103 137 -->
 
 <!-- tableau id=p137-t131 pages=137 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -3809,7 +3683,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3830,7 +3703,6 @@ Action n°01 (17,56%)
 Action n°02 (82,44%)
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 139 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -3849,7 +3721,6 @@ Le programme « Accompagnement des mutations économiques, sociales et démograp
 - de l'utilisation de la validation des acquis de l'expérience pour favoriser la prise en compte des compétences déjà acquises par les personnes et limiter les coûts de formation. Un certain nombre d’instances regroupent l’ensemble des acteurs de l’emploi et de la formation professionnelle comme le conseil supérieur de l’emploi et le conseil national de la formation professionnelle tout au long de la vie. Collectivités territoriales, partenaires sociaux, élus, chambres consulaires… contribuent ainsi au dialogue autour des enjeux du développement des compétences sur les territoires. La mise en œuvre du programme s’appuie également sur l’intervention d’opérateurs comme l’AFPA, le centre INFFO et le GIP EEFF (auparavant dénommé Agence Léonardo-Socrates).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES ACTIONS
 
@@ -3858,7 +3729,6 @@ ACTION n° 01 : Anticipation des mutations et gestion active des ressources huma
 ACTION n° 02 : Amélioration de l’accès des actifs à la qualification
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 141 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3891,7 +3761,6 @@ Commentaires techniques : Source des données : SI PACTOLE / DRTEFP-DGEFP / Miss
 Pour assurer la transparence, l’utilisation conforme des fonds consacrés à la formation professionnelle et l’effectivité du droit la régissant, trois types de contrôles doivent être réalisés : des contrôles de collecteurs, d’entreprises et d’organismes de formation.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 En 2007, les services du ministère en charge du contrôle de la formation professionnelle ont centré leur effort sur la définition de nouvelles  méthodologies pour suivre l’activité des organismes collecteurs des fonds de la formation continue (OPCA) et de l’apprentissage (OCTA), afin de prendre en compte le nouveau paysage créé par les modifications législatives dans ces domaines. Par rapport à l’année 2006, les contrôles de la bonne utilisation des crédits de la formation professionnelle sont en augmentation, tant du point de vue des entités contrôlées que de la masse financière concernée, ce qui montre que les entités choisies sont pertinentes.
 
@@ -3927,7 +3796,6 @@ Commentaires techniques : Source des données : SI EDEC – DRTEFP-DGEFP / Missi
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 143 -->
 
 Commentaires techniques : Source des données : SI EDEC - DRTEFP-DGEFP / Mission du développement de l'emploi et des compétences Périmètre des données : Par « premiers niveaux de qualification », on entend : les salariés appartenant aux catégories socioprofessionnelles (CSP) ouvriers (qualifiés et non qualifiés) et employés bénéficiaires d’EDEC durant l’année n. Les données sont rattachées à l’année de réalisation des actions aidées. Cet indicateur n’est pertinent que s’il est circonscrit à la prise en compte de la part des aides aux actions en faveur du développement des compétences (ADEC). En effet, il ne peut s’appliquer à la part du volet prospectif du dispositif EDEC (contrat d’étude prospective et appui technique) dans la mesure où le champ dans lequel la part des PNQ ne constitue pas un critère de pertinence de l’intervention publique. Par « seniors » on entend les personnes expérimentées de 45 ans et plus. A noter que les PNQ et les seniors ne couvrent pas l’ensemble des publics mais sont prioritaires. De plus, ces deux catégories ne sont pas exclusives l’une de l’autre. L’intitulé de l’indicateur 2.2. ne correspond pas à une consolidation des deux sous-indicateurs. Fiabilité des données : la collecte des données s’effectue manuellement à partir des conventions signées par les services déconcentrés, en ce qui concerne la variable « nombre de conventions ». Un système d’information (SI EDEC) a été mis en place en 2006 et développé en 2007. L’appropriation de ce SI par les services étant avérée, la fiabilité de la valeur pourra donc être considérée comme satisfaisante. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
@@ -3946,7 +3814,6 @@ Commentaires techniques : Source des données : SI EDEC - DRTEFP-DGEFP / Mission
 A travers la politique contractuelle d’anticipation des mutations économiques, il s’agit de rallier un partenariat le plus conséquent possible autour de l’Etat et des partenaires sociaux (Etat, OPCA, entreprises, collectivités territoriales…) pour développer des projets (diagnostics partagés et plans d’Actions de Développement de l’Emploi et des Compétences) afin d’anticiper les effets négatifs sur l’emploi des mutations économiques et plus particulièrement l’emploi des salariés les plus fragilisés par ces mutations (Bas Niveaux de Qualifications et seniors…). Lié à la sécurisation des parcours professionnels, ce thème qui est depuis quelques temps au cœur du dialogue social vient d’être confirmé dans l’Accord National Interprofessionnel du 11 janvier 2008 comme un enjeu majeur de la modernisation du marché du travail (articles 6, 7, 8 et 9 de l’ANI portant sur la Gestion Prévisionnelle des Emplois et des Compétences, la mobilité, le développement des compétences…). Effet de levier de l’investissement de l’Etat autour des actions de sauvegarde de l’emploi et de développement des compétences dans des secteurs ou des territoires menacés par des mutations économiques (indicateurs 2.1.) Compte tenu de l’ampleur des mutations et des besoins d’anticipation en direction des plus fragiles (près de 50 % des salariés ont un niveau V de qualification et certains sont âgés), l’objectif premier est de démultiplier (cofinancement recherché de 71 % en 2007) les moyens mobilisables par l’Etat sur des projets de sauvegarde de l’emploi de ces publics dans les branches ou les entreprises et notamment les PME. Le démarrage des Contrats de Projets en 2007 (période 2007–2013) a permis une nouvelle progression de cet effet levier par rapport à 2006 avec un taux de cofinancement de 70 %, ce qui correspond à l’objectif escompté. Le démarrage un peu tardif (avril 2007) de la plupart de ces contrats de projets a été préjudiciable et représente 1 ou 2 % en matière d’effet levier. Part des premiers niveaux de qualification (PNQ) et des salariés expérimentés (45 ans et plus) parmi l’ensemble des publics bénéficiaires de la politique contractuelle (indicateurs 2.1.) Les bas niveaux de qualification et les seniors sont ceux qui ont le moins accès aux actions de qualification et à la formation professionnelle continue.  Selon les secteurs, cette inégalité est de l’ordre de 15 à 40 points de moins (en pourcentage) que les autres salariés. Au-delà de leur fragilité face aux mutations, ces publics sont ceux qui retrouvent le plus difficilement un emploi en cas de crise. A travers des objectifs ambitieux, il s’agit d’atténuer l’excessive fragilité de ces publics et de conforter leur emploi avant que des situations de crise ne surviennent. Concernant les bas nivaux de qualification, l’objectif qu’ils représentent 78 % des bénéficiaires de telles actions d’anticipation est atteint en 2007. Les seniors représentent quant à eux 30 % des bénéficiaires, ce qui constitue une progression sensible (27% en 2006). Malgré cette progression effective, il reste très difficile d’inverser les pratiques conventionnelles qui retenaient, jusqu’à peu, systématiquement la préretraite comme solution pour les seniors face à la crise. Toutefois, la prise de conscience généralisée, les efforts produits par l’ensemble des partenaires sociaux, la relance de cette politique seniors par le Gouvernement devraient permettre une nouvelle progression en 2008 et 2009.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### Impact des actions auprès des entreprises de moins de 250 salariés (indicateur 2.3.)
 
@@ -3965,7 +3832,6 @@ Concernant la taille des entreprises bénéficiaires, l’objectif de 82 % prove
 Commentaires techniques : Source des données : DRTEFP-DGEFP / Mission fonds national de l'emploi Périmètre des données : Numérateur : nombre de créations d’emplois (CDD – CDI – intérim – créations d’entreprises) à échéance des conventions Dénominateur : nombre d’emplois supprimés sur le bassin dans le cadre du PSE ayant donné lieu à conventionnement Les premières conventions ne sont arrivées à échéance qu’au début de l’année 2007. Fiabilité des données : les données sont remontées par les DDTEFP sous format Excel de façon normalisée sur la base d’une circulaire de 2006 à partir des conventions. Le système d’information automatisé SI-PSE sera opérationnel au premier trimestre 2008, ce qui permettra de disposer pour l’année 2008 de données partielles en flux. En 2006, la réalisation a été calculée sur l’ensemble des conventions de revitalisation arrivées à échéance. Or la DGEFP ne disposait pas de l’ensemble des bilans pour ces conventions. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 145 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3996,7 +3862,6 @@ Commentaires techniques : Source des données : DRTEFP-DGEFP / Mission fonds nat
 Commentaires techniques : Source des données : DRTEFP- DGEFP / Mission fonds national de l'emploi Périmètre des données : Numérateur : nombre de salariés ayant adhéré à une cellule de reclassement conventionnée avec l’Etat (FNE) ou non. Dénominateur : nombre de salariés reclassés au bout de 12 mois (reclassement = CDI, CDD de plus de 6 mois, CTT de plus de 6 mois, formation longue de plus de 300 heures). Fiabilité des données : les données concernant le reclassement des bénéficiaires d’une cellule de reclassement correspondent aux résultats de reclassement dans le cadre des cellules conventionnées par l’Etat. En 2007, le chiffrage intégrant les cellules non conventionnées s’avère impossible. Cette donnée est donc plus restreinte que la composante initiale de l’indicateur.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Les données sont remontées par les DDTEFP sous format Excel de façon normalisée sur la base d’une  circulaire de 2006 à partir des conventions. Le système d’information automatisé SI-PSE sera opérationnel au premier trimestre 2008, ce qui permettra de disposer pour l’année 2008 de données partielles en flux. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
@@ -4025,7 +3890,6 @@ La présence d’une cellule de reclassement dans 82% des plans de sauvegarde de
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 147 -->
 
 Commentaires techniques : Source des données : traitement DARES  après enquête IPA du Ministère de l’éducation national (MEN). Périmètre des données : Situation en février de l'année n des sortants d'apprentissage au cours de l'année scolaire n-2/n-1 (sept mois après la sortie du dispositif). Numérateur : sortants occupant un emploi en CDI, CDD ou en formation en alternance. Dénominateur : Total sortants, tous types de situation confondus. Fiabilité des données : bonne, chaque année le MEN interroge environ 40 % des effectifs d’apprentis sortis du système scolaire. Indicateur stable depuis 2006 et maintenu en 2008.
 
@@ -4068,14 +3932,12 @@ Commentaires techniques : Source des données : fichiers SIREN de l’Insee tran
 Commentaires techniques :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Source des données : DARES Périmètre des données : Numérateur : nombre de sortants de contrats de professionnalisation embauchés en CDI ou, pour plus de 6 mois, en CDD, mission d’intérim, ou en passe d’être embauchés dans le mois qui suit la sortie Dénominateur : nombre de sortants du dispositif Fiabilité des données : Cet indicateur repose sur une enquête rapide effectuée par les OPCA auprès des employeurs utilisateurs du contrat de professionnalisation. La qualité de l’information dépend des moyens mis en œuvre par les OPCA et également de l’information détenue par l’employeur sur le devenir du jeune. Il ne sera pas possible de distinguer l’emploi durable (CDI ou CDD effectivement de plus de 6 mois). Motifs de non disponibilité des données : le système d’information EXTRAPRO permettant de disposer de l’ensemble des données n’est pas complètement opérationnel. Dans un premier temps, la première livraison de l’indicateur portera sur une sous partie des contrats de professionnalisation. Indicateur stable depuis 2006 et maintenu dans le PLF 2008. ANALYSE DES RÉSULTATS
 
 Les entrées en contrats en alternance ont connu une forte hausse en 2007, notamment grâce au développement du contrat de professionnalisation. La tendance à l’augmentation des entrées en contrat d’apprentissage s’est confirmée, avec 276 000 entrées  (+ 2 % entre 2006 et 2007). A la fin du mois de décembre 2007, on compte 416 000 apprentis dans les entreprises. Afin d’améliorer la qualité des contrats d’apprentissage et d’éviter les ruptures, la médiation entre les apprentis et les employeurs a été renforcée : un premier bilan du déroulement du contrat, organisé par le centre de formation des apprentis, doit obligatoirement avoir lieu après les deux premiers mois (loi du 18 janvier 2005) ; par ailleurs, un médiateur consulaire a été institué pour tenter de régler les éventuels différends entre apprenti et employeur afin d’éviter les ruptures (loi du 2 août 2005). Les différents acteurs s’approprient ces mesures, les premiers médiateurs consulaires sont d’ores et déjà en poste et l’impact sur les ruptures devrait être visible en 2008. Le principal levier d’action de l’Etat reste le fonds national de développement et de modernisation de l’apprentissage, qui permet notamment, à travers des conventions d’objectifs et de moyens, de développer et de valoriser l’apprentissage en collaboration avec les conseils régionaux. En 2007, ce sont ainsi 245 millions d’euros qui y sont consacrés, contre 197 millions en 2006 et 117 millions en 2005. Le contrat de professionnalisation a connu une hausse très importante de ses entrées en 2007 (+ 17% par rapport à 2006), dépassant désormais nettement les résultats enregistrés pour les quatre anciens contrats d’insertion en alternance. Près de 166 000 personnes sont entrées en contrat de professionnalisation en 2007, ce qui porte leur nombre à 202 000 personnes, dont 173 000 jeunes. L’essor du contrat de professionnalisation pour les jeunes ne doit pas occulter le développement très important du recours au contrat de professionnalisation pour les adultes, avec 26 000 entrées en 2007, soit plus de trois fois le volume d’entrées généralement constaté pour l’ancien contrat de qualification adulte. Afin de permettre le développement du contrat de professionnalisation au bénéfice des adultes (seniors, salariés en reconversion), la loi de finances pour 2008 a prévu de comptabiliser les salariés adultes bénéficiaires de contrats de professionnalisation dans le quota de salariés en alternance dans les entreprises de plus de 250 salariés, introduit par la loi du 31 mars 2006 pour l’égalité des chances (obligation de compter parmi ses effectifs au moins 3 % de salariés en alternance en 2008 pour éviter une majoration de 0,1 point de la taxe d’apprentissage).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 149 -->
 
 ##### OBJECTIF n° 6 : Favoriser l’accès à l’emploi par le développement de parcours qualifiants
 
@@ -4104,7 +3966,6 @@ Commentaires techniques : Source des données : OSIA système d’information de
 Commentaires techniques : Source des données : SI ALGORA AFPA-DGEFP / Mission des politiques de formation et de qualification Périmètre des données : Numérateur : nombre de personnes entrées en formation qualifiante année N Dénominateur : nombre de personnes entrées en APP au cours de l'année N-1 L'APP (atelier pédagogique personnalisé) a pour mission principale de proposer des prestations d'acquisitions ou de remise à niveau des savoirs dans les domaines de la culture générale et de l'apprentissage technologique de base. L'entrée en formation qualifiante n'est donc pas sa vocation première. La notion de « formation qualifiante (ou pré-qualifiante) » s’entend comme une formation débouchant sur une certification professionnelle reconnue. Compte tenu des publics cibles des APP (personnes sorties du système scolaire sans qualification - le plus souvent infra V - accédant difficilement à l’offre de formation professionnelle pour des raisons d’isolement géographique ou de grandes difficultés sociales, détenus…), la faiblesse du taux d’accès à une formation qualifiante est structurelle. Fiabilité des données : La collecte des données s’effectue à travers les enquêtes réalisées par chaque APP auprès de leurs anciens bénéficiaires puis saisie dans le système d’information ALGORA (entretiens téléphoniques, envoi de courrier, entretiens sur place). L’enquête auprès des bénéficiaires est effectuée 6 mois après leur sortie des APP. Les données sont issues des formations APP et sont calculées à partir du nombre d’entrées annuelles en APP, et de la situation des personnes à l’entrée en APP et du taux d’entrées en formation qualifiante 3 à 6 mois après la sortie d’APP. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 6.3 : Taux de placement dans l’emploi durable (CDI ou CDD de plus de 6 mois) des stagiaires de l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’emploi
 
@@ -4125,7 +3986,6 @@ L’Etat contribue à la sécurisation des parcours professionnels des personnes
 - des actions de formation qualifiante de l’AFPA dont une partie conduit au titre professionnel. Le dispositif APP propose des formations de remise à niveau dans les domaines de la culture générale et des savoirs de base. 13 % des personnes qui ont suivi une formation en APP ont pu ensuite accéder à une formation qualifiante leur offrant des perspectives en matière d’insertion professionnelle. Ce taux demeure assez stable par rapport aux exercices précédents. La performance devrait être améliorée par le renforcement du partenariat institutionnel entre les acteurs territoriaux (Etat, orienteurs, prescripteurs, conseils régionaux, OPCA). A compter de 2009, la DGEFP entend reconfigurer son action en matière de savoirs de base en s’appuyant sur les recommandations européennes sur les compétences-clés pour l’éducation et la formation tout au long de la vie dans le cadre de la stratégie de Lisbonne et en réorientant les moyens financiers sur les seules personnes ayant un projet d’insertion professionnelle. Les actions qualifiantes de l’AFPA ont renforcé leur efficacité en matière d’insertion dans l’emploi par rapport aux exercices précédents. Les performances sont particulièrement élevées pour les titulaires du titre professionnel qui voient leur taux d’insertion accru de 7 points par rapport à 2006. S’agissant de l’indicateur 6.1, il pourrait être utile de comparer ce taux de placement dans l’emploi durable (CDI ou CDD de plus de 6 mois) des stagiaires AFPA 6 mois après leur sortie de la formation aux performances d’autres organismes de formation, à publics, niveaux et spécialités de formation comparables. Une enquête, confiée à la DARES, pourrait être diligentée en ce sens. Concernant l’indicateur 6.3 relatif au taux de placement dans l’emploi durable (CDI ou CDD de plus de 6 mois) des stagiaires de l’AFPA ayant obtenu un titre professionnel délivré par le ministère de l’emploi, on note une évolution positive de ce taux. La comparaison de ce taux avec celui affiché par l’indicateur 6.1 montre que l’obtention d’un titre professionnel du ministère chargé de l’emploi facilite le placement dans l’emploi.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 151 -->
 
 ##### OBJECTIF n° 7 : Favoriser l’accès à la certification par la voie de la formation et de la VAE
 
@@ -4156,7 +4016,6 @@ Commentaires techniques : Source des données : OSIA SI de l’AFPA et exploitat
 Commentaires techniques : Source des données : VALCE SI de l’AFPA et exploitation ad hoc des PV d’examen des centres agréés AFPA-DGEFP / Mission des politiques de formation et de qualification Périmètre des données : Numérateur : nombre de personnes ayant obtenu un titre professionnel par VAE, à l’AFPA et dans les centres agréés Dénominateur : nombre de personnes ayant obtenu un titre professionnel (formation et VAE), à l’AFPA et dans les centres agréés Période de référence couverte si les données sont partielles : Délai de 6 mois en n+1 Fiabilité des données : Cet indicateur est produit grâce au nouveau SI de l’AFPA VALCE, qui permettra de renseigner l’indicateur au-delà des seuls candidats AFPA dès 2009. Motifs de non disponibilité des données : Le résultat «  réalisation 2007 » indiqué ci-dessus ne concerne que les candidats accueillis à l’AFPA, ceux des centres agréés n’étant pas disponibles à ce jour. Il convient toutefois de signaler que les candidats VAE de l’AFPA représentaient 87% de l’ensemble en 2006. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 7.3 : Proportion de personnes qui obtiennent le titre par la voie de la VAE au bout de deux ans
 
@@ -4173,7 +4032,6 @@ Commentaires techniques : Source des données : SI VALCE / - AFPA-DGEFP-Mission 
 Le ministère agit à un double titre : comme autorité certificatrice et comme vecteur d’une action interministérielle concertée pour promouvoir la VAE. Les indicateurs de performance retenus mesurent à la fois l’attractivité de la certification, son adaptation aux besoins du marché du travail, l’efficacité de l’organisation de l’offre de VAE. La reconnaissance des compétences par l’accès à une qualification reconnue est l’un des facteurs de sécurisation des parcours professionnels, notamment pour ceux qui sont les plus éloignés de la qualification. Le ministère en charge de l’emploi, par le dispositif du titre professionnel, développe une politique de certification spécifiquement accessible à ce public. Les compétences attestées par les titres résultent d’apprentissage de formation ou de l’expérience professionnelle (VAE). L’accès aux titres professionnels a connu à l’AFPA une croissance importante en 2007 : 41 682 contre 38 629 en 2006. Ce bon résultat s’explique par les efforts réalisés tant pour améliorer la qualité des parcours de formation (taux de réussite aux examens en hausse) que par une organisation plus fluide et réactive des jurys de VAE (intensification des publics accueillis et parcours plus rapides). S’agissant du taux de réussite à l’examen à l’issue de formation de l’AFPA, sa valeur pour 2007 (81,2 %) est inférieure de 4,3 points à la prévision des PAP pour 2007 et 2008 (85,5 %). L’exigence accrue des jurys, liée indirectement à la réforme de 2006 sur la délivrance des titres professionnels (arrêté du 9 mars 2006 relatif aux conditions de délivrance du titre professionnel du ministère chargé de l’emploi), explique en grande partie cette différence.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 153 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4206,7 +4064,6 @@ Le ministère agit à un double titre : comme autorité certificatrice et comme 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p154-t170 pages=154 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4235,7 +4092,6 @@ Le ministère agit à un double titre : comme autorité certificatrice et comme 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 155 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -4266,7 +4122,6 @@ Les dépenses de fonctionnement courant prévues pour l’action couvrent les fr
 - préretraites progressives : 1,63 M€. Les dépenses de fonctionnement sont différentes en AE et en CP à la suite d’une erreur imputation de 1869 € sur la ligne chômage partiel/ La dépense réelle de fonctionnement pour 2007 est de 4 251 349 € en AE et en CP. L’écart par rapport à la LFI est lié au moindre volume de bénéficiaires dans les mesures. Les éléments de justification de ces frais de gestion sont retracés dans la partie « Dépenses d’intervention » relative à la justification au premier euro des différentes mesures de l’action « Anticipation des mutations et gestion active des ressources humaines » du programme 103 « Accompagnement des mutations économiques, sociales et démographiques » dont la gestion est assurée par l’Unedic.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p156-t150 pages=156 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4307,7 +4162,6 @@ Les crédits en faveur du développement de l’emploi et des ressources humaine
 L’aide au conseil et à la GPEC vise à inciter et à aider les petites et moyennes entreprises à développer et à organiser les actions d’anticipation en matière de gestion des ressources humaines. Ce dispositif repose sur deux types d’outils : les conventions avec une ou plusieurs entreprises et les conventions avec un ou plusieurs organismes professionnels ou interprofessionnels. La très grande partie des crédits est déconcentrée dans le cadre des budgets opérationnels de programme territoriaux (BOPT) dont les responsables sont les directeurs régionaux du travail, de l’emploi et de la formation professionnelle (DRTEFP). La dotation LFI 2007 prévoyait un financement à hauteur de 16 M€. La consommation 2007 s’est élevée à 14,68 M€ en AE et 13,63 M€ en CP Pour 2007, il a été décidé d’orienter particulièrement la mesure vers l’élaboration de plans d’actions GPEC et d’appui technique. Ces actions sont plus longues et difficiles à mettre en place que les démarches de sensibilisation des entreprises à la GPEC et explique pour partie la sous consommation par rapport à la dotation LFI, bien qu’elle soit supérieure à la consommation 2006.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 157 -->
 
 ##### 1.2 L’aide au remplacement des salariés partis en formation
 
@@ -4338,7 +4192,6 @@ Cette mesure a été instituée par l’article 7 de la loi pour l’égalité s
 Les engagements de développement de l’emploi et des compétences (EDEC) et la gestion prévisionnelle des emplois et des compétences (GPEC) contribuent à élaborer des diagnostics, des analyses prospectives et une nécessaire anticipation sur l’évolution des emplois et des qualifications. Ils visent à favoriser le maintien et le développement des compétences des salariés. Ce dispositif est mobilisé dans le cadre des pôles de compétitivité. La très grande partie des crédits est déconcentrée dans le cadre des budgets opérationnels de programme territoriaux (BOPT). La LFI 2007 avait prévu un montant d’AE et de CP de 51,79 M€ dont 20,16 M€ sont contractualisés dans le cadre des contrats de projets conclus entre les régions et l’Etat (CPER). La consommation s’est élevée à 39,43 M€ en AE (dont 11,90 M€ de crédits fléchés CPER) et 34,45 M€ en CP (dont 8,93 M€ de CPER). Plusieurs raisons expliquent cet écart. Premièrement, la signature tardive de certains CPER a eu pour conséquence de retarder l’engagement et la réalisation des actions prévues. Deuxièmement, la difficile mobilisation des crédits dans le cadre de la nouvelle programmation du fonds social européen a également perturbé la mise en œuvre de certains projets, s’agissant d’une mesure faisant appel à des cofinancements. Troisièmement, le renouvellement des outils de la politique contractuelle en 2006, a nécessité un temps d’appropriation qui a pu ralentir le rythme de la dépense.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 2. DISPOSITIFS DE MESURES D’ÂGES
 
@@ -4353,7 +4206,6 @@ Les crédits destinés à financer les mesures d’âges se montaient à 322,41 
 - 256,23 M€ d’allocations et de frais de gestion au titre de l’année (219,65 M€ de crédits budgétaires et 36,58 M€ de fonds de concours des entreprises, justifiés comme suit : Malgré un coût des allocations inférieur à ce qui était attendu, la participation de l’Etat a donc dépassé les prévisions de 66,91 M€, hors apurement de la dette de l’Etat à l’Unedic.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 159 -->
 
 Cet écart avec les prévisions s’explique essentiellement par :
 
@@ -4392,7 +4244,6 @@ La loi de finances rectificative pour 2007 a ouvert 200 M€ en AE et 197 M€ e
 Les CATS constituent un dispositif de préretraite réservé, lorsqu’il y a participation financière de l’Etat, à des salariés âgés de plus de 57 ans ayant travaillé pendant plus de 15 ans dans des conditions particulières de pénibilité ou ayant été reconnus travailleurs handicapés. Pour ouvrir droit à l’aide de l’Etat, cette cessation d’activité doit être organisée par un accord de branche et d’entreprise, avec des engagements sur la fixation de la durée du travail à 35 heures et sur des dispositions relatives à la gestion prévisionnelle des emplois et compétences. Les crédits relatifs aux CATS s’élevaient à 181,21 M€ en AE comme en CP.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p160-t217 pages=160 -->
 - **Titre** : La dépense au titre de l’année 2007 a été de 233,88 M€ en AE et en CP, justifiée comme suit :
@@ -4426,7 +4277,6 @@ Les crédits d’intervention prévus en LFI 2007 pour les instruments d'accompa
 L’ATD favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans et cofinancée par l’ancienne entreprise au minimum à 25 % sous forme de fonds de concours. Les crédits ouverts en LFI s’élevaient à 12,84 M€. La dépense de l’Etat  au titre de l’ATD s’est élevéet à 8,72 M€ en AE et à 8,30 M€ en CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 161 -->
 
 ##### 3.2 L’allocation spéciale pour privation partielle d’emploi
 
@@ -4461,7 +4311,6 @@ Elle permet de prévenir les conséquences sociales des restructurations d’ent
 - la modification du régime des cellules de reclassement qui donnent désormais lieu à un paiement en lien avec les résultats de reclassement, dans un souci de rationalisation financière de la mesure. 3.4. Les conventions de reclassement personnalisé (CRP) et les contrats de transition professionnelle (CTP) L’article 74 de la loi de programmation pour la cohésion sociale a créé le principe des conventions CRP, suivi par la conclusion d’un accord avec les partenaires sociaux en date du 5 avril 2005. Les CRP permettent un accompagnement renforcé vers l’emploi pour une période de 8 mois pour les licenciés pour motif économique dans les entreprises de moins de 1000 salariés. Parallèlement, une expérimentation du CTP a été lancée en 2006 sur 7 bassins d’emploi sur lesquels il se substitue à la CRP. Cette expérimentation a été prolongée jusqu’en en mars 2009. Une filiale de l’AFPA, TRANSITIO, est chargée de sa mise en œuvre.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La LFI a  prévu à 20,08 M€ pour cette mesure. La dépense s’est élevé à 19,42 M€ en AE et 19,03 M€ en CP, dont :
 
@@ -4500,7 +4349,6 @@ Les crédits de fonctionnement LFI 2007 prévus au titre de l’action 2 s’él
 Les missions de l’AFPA sont présentées dans la partie « Opérateurs » du projet annuel de performances. La subvention pour charges de service public à l’AFPA est versée à partir des programmes 102 « Accès et retour à l’emploi » et 103 « accompagnement des mutations économiques, sociales et démographique ». Pour le seul programme 103, la subvention pour charges de service public prévue en LFI 2007 s’élevait à 166,05 M€ en AE et 154,05 M€ en CP. La dépense 2007 s’établit à 144,53 M€ en AE et à 132,18 M€ en CP.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 163 -->
 
 Cette partie de la subvention à l’AFPA se décompose en :
 
@@ -4537,7 +4385,6 @@ Le PLF 2007 prévoyait une subvention de 434,67 M€ finançant à titre princip
 - Enseignement à distance HTS : 3,44€ ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Formations ouvertes et à distance HTS : 6,07€.
 
@@ -4570,7 +4417,6 @@ Le Centre INFFO constitue l’échelon national de l’information et de la docu
 - de développer et de diffuser des supports d’information, de formation et de documentation à destination de l’ensemble des acteurs de la formation professionnelle, lesquels ont vocation à accueillir, informer, conseiller, orienter ou assister le public final. L’exécution est conforme au montant prévisionnel de la subvention du Centre INFFO pour un montant de 4,767 M€.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 165 -->
 
 ##### 3. L’AGENCE SOCRATES / LEONARDO (DEVENU EN 2007 GROUPEMENT D’INTÉRÊT PUBLIC EUROPE ÉDUCATION FRANCE FORMATION, « 2E2F »)
 
@@ -4612,7 +4458,6 @@ Les crédits d’intervention prévus en LFI 2007 pour cette action se montaient
 La LFI 2007 prévoyait un besoin de financement à hauteur de 1 319,35 M€ en autorisations d’engagement et en crédits de paiement. Le coût final de ces mesures s’est élevé à 1 261,85 M€ en AE et 1 262,37 M€ en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les crédits en faveur du développement de l’alternance financent les différentes aides liées aux :
 
@@ -4654,7 +4499,6 @@ Les contrats d’apprentissage ont pour but de permettre à leur bénéficiaire 
 - les régularisations de dettes antérieures pour 20,23 M€ en AE et CP. Il convient de signaler que le niveau de dépense ne constitue pas le coût réel de la mesure au cours de l’année. Les paiements effectués aux organismes constituent des avances de trésorerie dont le montant est basé sur les crédits ouverts en début d’année. Le coût réel définitif du dispositif pour 2007 sera donc connu en 2008. Les crédits restant disponibles par rapport à la LFI ont été utilisés au paiement d’autres dépenses obligatoires (mesures d’âges et rémunération des stagiaires notamment) dont le règlement devait intervenir avant celui des exonérations. 0,23 M€ en AE et 0,19 M€ en CP ont également été dépensés au titre des derniers contrats d’apprentissage donnant lieu à une prime.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 167 -->
 
 ##### 1.2 Les contrats de professionnalisation
 
@@ -4692,7 +4536,6 @@ Les contrats de professionnalisation sont mis en œuvre par la loi n°2004-391 d
 La dépense 2007 se monte à 358,81 M€ en AE et CP. Comme pour les contrats d’apprentissage, le niveau de dépense de l’année ne reflète pas le coût réel de la mesure. Les paiements sont effectués au titre des conventions signées avec les différents organismes et sont basés sur les crédits ouverts en début d’année. Ils constituent de simples avances de trésorerie en attendant de connaitre, l’année suivante, le coût réel de la mesure pour les organismes de sécurité sociale. La différence entre la prévision budgétaire et le coût réel est répercutée l’année suivante.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le coût définitif des décaissements effectués par les caisses de sécurité sociale au titre de l’année 2007 sera connu en 2008. Les crédits restant disponibles par rapport à la LFI ont été redéployés vers d’autres dépenses obligatoires (mesures d’âges et rémunération des stagiaires notamment) dont le règlement devait intervenir avant celui des exonérations.
 
@@ -4717,7 +4560,6 @@ Le PACTE a été créé par l’ordonnance n° 2005-901 du 2 août 2005 relative
 Les primes liées aux derniers contrats de qualification « adultes » en cours a donné lieu à une dépense non prévue en LFI de 0,36 M€ en AE et CP en 2007.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 169 -->
 
 ##### Tableau récapitulatif des entrées annuelles dans les différents dispositifs de développement de l’alternance
 
@@ -4774,7 +4616,6 @@ L’Etat assure la rémunération des demandeurs d’emploi non indemnisés par 
 - 1,774 M€ au titre de la rémunération des stagiaires à Mayotte. La dépense s’est établie à 225,27 M€ en AE et 225,23 M€ en CP, et se décompose de la façon suivante :
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - 151,94 M€ au titre de la rémunération des stagiaires accueillis dans les stages agréés par l’Etat, soit 55,19 M€ au-delà des crédits LFI. Ce niveau de dépenses pour les stages agréés par l’Etat est lié à la fois à un effet volume (le nombre de « mois / stagiaires » a été plus important qu’attendu : 118 658 contre 100 400) mais également à une rémunération moyenne supérieure aux prévisions (1 203 € contre 996 €) ;
 
@@ -4803,7 +4644,6 @@ Le dispositif « Objectif cadre » vise à favoriser l’accès des salariés et
 - du dispositif FORE (formations ouvertes et ressources éducatives).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques JUSTIFICATION AU PREMIER EURO Programme n° 103 171 -->
 
 ##### Les ateliers de pédagogie personnalisée (APP)
 
@@ -4832,7 +4672,6 @@ Il permet aux publics les plus éloignés de l’emploi d’avoir accès aux nou
 L’État assure le paiement du fonctionnement des actions de formation à Mayotte au titre des actions qualifiantes et pré qualifiantes pour un montant prévisionnel de 4,232 M€. La dépense 2007 se monte à 3,22 M€ en AE et 3,21 M€ en CP, du fait du moindre nombre de stagiaires qu’attendus.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 3. LA VALIDATION DES ACQUIS DE L’EXPÉRIENCE (VAE)
 
@@ -4867,7 +4706,6 @@ Les dotations de décentralisation, qui compensent aux régions les compétences
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OPÉRATEURS Programme n° 103 173 -->
 
 ## OPÉRATEURS
 
@@ -4906,7 +4744,6 @@ Les dotations de décentralisation, qui compensent aux régions les compétences
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4931,7 +4768,6 @@ Par convention, cet opérateur est rattaché, pour sa description fonctionnelle,
 - d'adapter l’opérateur AFPA au nouveau contexte institutionnel créé par la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, qui confie aux régions, au plus tard le 1er janvier 2009, les compétences de l’Etat en matière d’actions de formation qualifiante, et des services associés à ces actions, des demandeurs d’emploi jeunes et adultes, - de renforcer le rôle de l’AFPA, composante essentielle du service public de l’emploi et membre participatif aux maisons de l’emploi par la loi de programmation pour la cohésion sociale du 18 janvier 2005, dans la mise en œuvre des politiques publiques de l’Etat en matière de dispositifs de retour à l’emploi durable via le service intégré ANPE/AFPA d’appui à la construction du projet professionnel du demandeur d’emploi, - de développer l’offre de certification et la politique de validation des acquis de l’expérience ainsi que l’accompagnement des programmes du plan de cohésion sociale au profit de publics spécifiques relevant de la solidarité nationale,
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OPÉRATEURS Programme n° 103 175 -->
 
 - d'accentuer son rôle d’opérateur auprès des branches professionnelles et des entreprises pour former les actifs tout au long de leur vie professionnelle en s’inscrivant comme acteur à part entière de la mise en œuvre de l’accord national interprofessionnel du 5 décembre 2003 relatif à l’accès des salariés à la formation tout au long de la vie professionnelle. d) Performance : 1/ dans le cadre du PAP 2007 : Programme 102 « Accès et retour à l’emploi » - objectif : améliorer l’efficacité du service public de l’emploi dans l’intermédiation entre offre et demande d’emploi - Indicateur 3.4 : taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA Programme 103 «Accompagnement des mutations économiques, sociales et démographiques » - objectif : faciliter l'accès à l’emploi par le développement de parcours qualifiants - indicateurs : 6.1 : taux de placement dans l’emploi (CDI ou CDD de plus de 6 mois) des stagiaires de l’AFPA, 6 mois après leur sortie de la formation 6.3 : taux de placement dans l’emploi (CDI ou CDD de plus de 6 mois), 6 mois après leur sortie de la formation, des stagiaires de l’AFPA, ayant obtenu un titre professionnel délivré par le ministère de l’emploi - objectif : favoriser l’accès à la certification par la voie de la formation ou de la VAE Indicateur : 7.1 b : taux de réussite à l’examen à l’issue d’une formation de l’AFPA (uniquement pour le titre professionnel) 2/ dans le cadre du contrat de progrès 2004/2008 (liste non exhaustive) : 2.1- Les indicateurs de résultats relatifs à l’activité de l’AFPA 1 - taux de certifiés à l’issue d’une formation ; 2 - taux de réussite à l’examen (proche de l’indicateur 7.1 du programme 103) ; 3 - taux d’accès à la certification pour les candidats à la validation des acquis d’expérience ; 4 - taux de placement dans l’emploi (indicateur 6.1 du programme 103) ; 5 - taux d’entrée en formation des stagiaires dans un délai de quatre mois suivant l’initialisation du service d’appui à la définition du projet de formation (S2) ; 6 - taux d’abandon en cours de formation. 2.2 - Les indicateurs relatifs au service intégré d’appui au projet professionnel entre l’ANPE et l’AFPA 7 - taux de demandeurs d’emploi orientés par l’ANPE vers l’AFPA pour construire un projet de formation ciblé sur les métiers en tension ; 8 - taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA (indicateur 3.3 du programme 102). 2.3 – Les indicateurs relatifs à l’évolution de l’AFPA 9 - taux d’encadrement des formations ; 10 - réduction des effectifs dans les emplois cibles ; 11 – taux annuel de progression de la part des formations de salariés dans l’activité de l’AFPA en chiffre d’affaires ; 12 – taux annuel de progression de la part des formations financées par l’Union européenne, l’Etat déconcentré, les CPER et les collectivités territoriales. e) Justification au premier euro (coûts unitaires 2007) :
 
@@ -4942,7 +4778,6 @@ Par convention, cet opérateur est rattaché, pour sa description fonctionnelle,
 - coût d’une heure de formation présentielle : 9,312 € par stagiaire
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 OPÉRATEURS PLR 2007 -->
 
 - coût d’une heure d’enseignement à distance : 3,44 € par bénéficiaire - coût d’un parcours de préparation à l’accès aux contrats aidés : 1253,96 € - coût d’une nuitée dans un hébergement AFPA : 2,94 € par stagiaire, - coût d’un repas : 5,14 € par stagiaire.
 
@@ -4991,7 +4826,6 @@ Les « autres ressources et dotations » comprennent les subventions reçues des
 Les « ressources propres et autres » comprennent la ressource extra – budgétaire de 175 M€ perçue en 2007 par l’AFPA et le chiffre d’affaire de l’AFPA réalisé sur le marché privé.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques OPÉRATEURS Programme n° 103 177 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -5024,7 +4858,6 @@ S’agissant d’une dépense de transfert, les dépenses de rémunération des 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5083,7 +4916,6 @@ Amélioration de l’accès des actifs à la qualification
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques ANALYSE DES COÛTS Programme n° 103 179 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5126,12 +4958,10 @@ Le programme reçoit exclusivement des dépenses déversées à partir du progra
 Les dépenses des actions 1 et 2 du programme "Accompagnement des mutations économiques, sociales et démographiques" représentent respectivement 5,7 et 26 % des dépenses exécutées de la mission Travail et Emploi. Les dépenses en provenance du programme " Conception, gestion et évaluation des politiques de l’emploi et du travail " sont ventilées dans les actions du programme " Accompagnement des mutations économiques, sociales et démographiques " selon une clé de répartition basée sur les effectifs. La répartition, entre les actions de ce programme, des dépenses de rémunération en provenance de l'action "miroir" du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" est indicative, les personnels œuvrant pour l’intégralité de ce programme. Cette ventilation entre les actions est effectuée sur la base des données de personnel issues de l’outil de gestion intégrée des ressources humaines Synergie RH.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Accompagnement des mutations économiques, sociales et démographiques Programme n° 103 ANALYSE DES COÛTS PLR 2007 -->
 
 Après ventilation interne et externe, les ETPT rattachés au programme 103, à l’issue de l’exécution 2007, se montent à 1846, et se répartissent comme suit : 718 au titre de l’action 1 1 128 au titre de l’action 2. Les modalités de déversement du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" du rapport annuel de performances.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2007 Accompagnement des mutations économiques, sociales et démographiques ANALYSE DES COÛTS Programme n° 103 181 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5165,7 +4995,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 # PROGRAMME 111
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 183 -->
 
 ##### PROGRAMME 111
 
@@ -5186,7 +5015,6 @@ Les coûts directs agrègent tant l’exécution budgétaire que l’exécution 
 <!-- /sommaire -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5205,7 +5033,6 @@ Dans le prolongement de la démarche engagée en 2006, le plan de modernisation 
 - Le ministère du travail a renforcé en 2007 sa politique de recherche en santé et sécurité au travail en s’appuyant sur les appels à projets de recherche portés par les agences publiques (ANR et AFSSET). Les partenariats avec les organismes de prévention que sont l’InVS et l’INRS se sont aussi poursuivis au cours de l’année écoulée.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 185 -->
 
 - La réforme des instances de pilotage de la prévention des risques professionnels s’est concrétisée au niveau local avec la création, par le décret n°2007-761 du 10 mai 2007, des comités régionaux de prévention des risques professionnels (CRPRP).
 
@@ -5220,7 +5047,6 @@ Dans le prolongement de la démarche engagée en 2006, le plan de modernisation 
 - Il convient enfin de souligner que des méthodes de travail visant à mieux articuler la production normative et son application sur le terrain se sont accentuées en 2007 : c’est ainsi qu’ont été consolidés les organisations, groupes de travail, dispositifs de liaison entre l’administration centrale du ministère et les services déconcentrés sur des dossiers importants dans le domaine des relations du travail. Il en résulte un cadre d’intervention mieux défini pour l’inspection (avec, par exemple, les fiches relatives aux sociétés européennes, à l’égalité de rémunération, au temps de travail effectif, aux procès-verbaux d’audition dans le cadre des enquêtes de travail dissimulé), mais aussi une analyse opérationnelle et une exploitation des informations données par l’inspection sur l’application du droit, notamment à travers les aperçus quadrimestriels. En ce qui concerne le dialogue social et la démocratie sociale, il faut souligner l’importante réforme de modernisation du dialogue social, promulguée le 31 janvier 2007 après un vote consensuel du Parlement. Ce texte qui tend à un changement en profondeur des relations entre les partenaires sociaux et l’Etat, en subordonnant à toute réforme en matière de relations individuelles et collectives du travail, une saisine des partenaires sociaux, s’inscrit dans la continuité des actions menées en matière de dialogue social. Par ailleurs, l’administration a poursuivi son effort pour améliorer le délai d’extension des accords de branche. Celui-ci est passé de 161 à 145 jours entre 2006 et 2007. Trois conférences tripartites ont été organisées à l’automne 2007. Deux l’ont été sous l’égide du ministre du travail, des relations sociales et de la solidarité, la troisième a été présidée par la ministre de l’économie, des finances et de l’emploi :
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 - conférence sur les conditions de travail qui a débouché sur une série de décisions visant à améliorer l’implication et la coordination des acteurs de la prévention à l’intérieur et à l’extérieur de l’entreprise et à mieux prendre en charge les affections les plus graves (cancers professionnels, troubles musculo-squelettiques, risques psychosociaux), - conférence sur l’égalité professionnelle hommes-femmes au terme de laquelle les entreprises de plus de 50 salariés devront toutes avoir mis en place un plan de résorption des écarts salariaux d’ici fin 2009, date à partir de laquelle des sanctions administratives pourront être prononcées. Des mesures d’accompagnement des entreprises seront mises en place pour faciliter l’atteinte de cet objectif, - conférence sur l’emploi, les salaires et le pouvoir d’achat, dont l’une des suites immédiates a été la loi sur le pouvoir d’achat portée par le ministre du travail et qui a lancé des travaux sur la réforme de la fixation du SMIC et la mise en place d’un dispositif de conditionnalité des allègements de charges aux négociations salariales. En matière de lutte contre le travail illégal, on constate en 2007 une augmentation des contrôles pour ce qui concerne l’inspection du travail et un renforcement des actions concertées (de 18,92% à 22%) entre les différents services de l’Etat, conformément aux objectifs du PAP.
 
@@ -5229,7 +5055,6 @@ Dans le prolongement de la démarche engagée en 2006, le plan de modernisation 
 Au total, les objectifs fixés dans les différentes actions du programme 111 ont été globalement atteints dans le courant de l’année 2007. Les différents indicateurs de performance du programme témoignent de l’effort à tous les niveaux territoriaux. Toutefois certains indicateurs, jugés non significatifs,  n’ont pas été maintenus dans le PAP 2008. Il n’en reste pas moins que la mobilisation des acteurs de la « politique du travail » doit être maintenue et articulée autour des priorités suivantes : La poursuite du plan de modernisation et de développement de l’inspection du travail permettra de donner de la consistance à la notion d’ « autorité centrale » de l’inspection du travail sous le double aspect de l’animation et du soutien. De ce point de vue, le fonctionnement du Conseil national de l’inspection du travail, l’accompagnement des projets régionaux de modernisation et de développement de l’inspection ainsi que la montée en pleine charge du système d’information de l’inspection du travail constituent des enjeux majeurs. L’accord national interprofessionnel du 11 janvier 2008 sur la modernisation du marché du travail constitue une illustration marquante de l’application loi du 31 janvier 2007 relative à la modernisation du dialogue social. Premier pas vers la flexicurité, il met en place des mesures visant à faciliter l’entrée dans l’entreprise (durée des périodes d’essai, contrat à objectif défini …) et des mesures visant à sécuriser les fins de contrat et améliorer le retour dans l’emploi (rupture conventionnelle du contrat de travail, dont l’homologation incombera aux directeurs départementaux du travail, portabilité de certains droits en cas de rupture du contrat de travail …). L’accord fera l’objet d’une transposition législative en 2008. Les partenaires sociaux ont également été invités à proposer de nouvelles règles pour la définition de la représentativité syndicale et à réfléchir à de nouveaux modes de financement.  Dans ce contexte les élections prud’homales du 3 décembre 2008, dont la préparation mobilise particulièrement le ministère, constituent un enjeu majeur. La mise en œuvre du plan santé au travail sera poursuivie, notamment à travers l’action de l’AFSSET et en application de son contrat d’objectifs et de moyens. Elle s’appuiera notamment sur l’organisation des travaux des organismes experts de son réseau en vue de l’application du règlement communautaire « Reach » sur les substances chimiques, chantier impliquant également les ministères en charge de la santé et de l’environnement et où il appartiendra au ministère chargé du travail de faire valoir les exigences propres à la santé des travailleurs. Lors de sa séance du 25 septembre 2007, le conseil d’administration de l’AFSSET a adopté le protocole conclu entre les ministères, l’agence et le BERPC concernant l’application du règlement « Reach ». La modernisation des instances de pilotage en matière de santé et de sécurité se poursuivra en 2008. Après la création en 2007 des comités régionaux de prévention des risques professionnels, le conseil supérieur de la prévention des risques professionnels sera réformé.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 187 -->
 
 A l’issue de la conférence tripartite sur les conditions de travail du 4 octobre 2007, le ministre du travail a en effet décidé la transformation de ce conseil en comité d’orientation sur les conditions de travail (COCT). Cette instance permanente qui aura notamment pour mission de proposer des orientations et des recommandations en matière d’amélioration des conditions de travail et de prévention des risques professionnels sera mise en place au cours de l’année 2008. En ce qui concerne la lutte contre le travail illégal, la création de la délégation nationale de lutte contre la fraude permettra d’inscrire cette activité dans un cadre plus largement concerté, en lien avec la lutte contre les fraudes fiscales et surtout sociales. 2008 sera enfin l’année de la présidence française de l’Union européenne. La Direction générale du travail portera quatre conférences (mobilité des travailleurs, conditions de travail, dialogue social transnational et lutte contre le travail illicite) et assurera trois réunions institutionnelles (réunion des directeurs généraux du travail, réunion des directeurs généraux santé et sécurité au travail, comité des hauts responsables de l’inspection du travail). Plusieurs directives comme celles relatives au temps de travail ou à l’intérim pourraient également connaître une évolution pendant ce semestre de la présidence française. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5260,7 +5085,6 @@ dans les entreprises
 - INDICATEUR 6.1 : Part des interventions conjointes (deux services ou plus) dans l’ensemble des actions de lutte contre le travail illégal - INDICATEUR 6.2 : Montant des cotisations rappelées pour travail illégal
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5305,7 +5129,6 @@ dans les entreprises
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail CRÉDITS DU PROGRAMME Programme n° 111 189 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5342,7 +5165,6 @@ dans les entreprises
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5360,7 +5182,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail CRÉDITS DU PROGRAMME Programme n° 111 191 -->
 
 <!-- tableau id=p191-t237 pages=191 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5393,7 +5214,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5442,7 +5262,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail CRÉDITS DU PROGRAMME Programme n° 111 193 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -5506,15 +5325,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail CRÉDITS DU PROGRAMME Programme n° 111 193 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 195 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5541,7 +5357,6 @@ Action n°03 (6,05%)
 Action n°04 (0,00%)
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -5564,7 +5379,6 @@ Le droit du travail s'est construit autour de la loi, le droit conventionnel jou
 Sous la responsabilité de la Délégation interministérielle à la lutte contre le travail illégal (DILTI), les comités opérationnels (COLTI) coordonnent dans chaque département la lutte contre le travail illégal menée conjointement par les inspections du travail, le Parquet, la police, la gendarmerie, l’URSSAF et les services fiscaux. Leurs interventions conjointes ont pour objet de détecter des situations de travail illégal, dont le volume tend à augmenter et les formes à se renouveler, de prendre les sanctions et mesures correctives nécessaires et d’alerter les acteurs sur leurs risques. La responsabilité du programme incombe au directeur général du travail. Il s’appuie pour ce faire sur un réseau unique de services déconcentrés organisés en directions régionales et départementales du travail, de l’emploi et de la formation professionnelle (DRTEFP et DDTEFP), qui constituent les unités opérationnelles du programme. Les budgets opérationnels de programme territoriaux sont établis à l’échelon régional, où la coordination et l’animation reviennent aux comités techniques régionaux et interdépartementaux (CTRI). Les 521 sections d’inspection du travail constituent l’échelon territorial d’intervention dans l’entreprise.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 197 -->
 
 ##### RÉCAPITULATION DES ACTIONS
 
@@ -5577,7 +5391,6 @@ ACTION n° 03 : Dialogue social et démocratie sociale
 ACTION n° 04 : Lutte contre le travail illégal
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5602,7 +5415,6 @@ Commentaires techniques : Indicateur de synthèse : Précisions méthodologiques
 Le volume total des contrôles en entreprises réalisés par les agents de l’inspection du travail et saisi dans le système d’information est en 2007 globalement stable par rapport à 2006. En effet, les 190 postes d’inspecteurs et de contrôleurs du travail créés en 2007 dans le cadre du plan de modernisation et de développement de l’inspection du travail (PMDIT) n’aboutiront à une réelle montée en charge des effectifs de contrôle qu’à partir du 1er trimestre 2008, une fois achevée la formation initiale des agents ainsi recrutés.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 199 -->
 
 En incluant les contrôles effectués au titre de l’évaluation des risques professionnels (qui figurent parmi les priorités du PAP 2008), le volume des contrôles sur les priorités nationales augmente en réalité légèrement, de 27,9 % en 2006 à 31,8 % en 2007. Cette augmentation globale marque toutefois des évolutions différenciées selon les priorités. Les deux priorités portant  sur la santé et la sécurité au travail (évaluation des risques professionnels et prévention des risques différés) ont ainsi représenté 16,08 % des contrôles en 2007, contre 13,13 % en 2006. Ce résultat est la conséquence de l’achèvement de la mise en place du plan « Santé au travail » lancé en 2005 et dont l’une des mesures principales visait précisément au renforcement de l’efficacité du contrôle du respect de la réglementation par une présence accrue des services de l’Etat sur le terrain. La part des contrôles portant sur la situation des salariés en situation de précarité connaît, à l’inverse, un très léger fléchissement ; l’ouverture, au mois de juillet, d’une négociation sur la modernisation du marché du travail portant notamment sur le contrat de travail peut expliquer cette évolution dans l’attente des conclusions de la négociation. OBJECTIF n° 2 : Contribuer à la prévention et à la réduction des risques professionnels
 
@@ -5633,7 +5445,6 @@ Commentaires techniques : Il s’agit du nombre d’accidents avec arrêt de tra
 Commentaires techniques : L’indicateur évalue l’efficacité des contrôles de l’inspection du travail portant sur la « démarche d’évaluation des risques dans les entreprises », obligation légale depuis 1991, réaffirmée et précisée par le décret de 2001 créant le « document unique d’évaluation ». Sources des données : MTRSFS
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5666,7 +5477,6 @@ Commentaires techniques : Source des données : ANACT ANALYSE DES RÉSULTATS
 Ces indicateurs ont été abandonnés dans le PAP 2008 car jugés non significatifs.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 201 -->
 
 ##### OBJECTIF n° 4 : Garantir l’effectivité du droit du travail
 
@@ -5707,7 +5517,6 @@ Commentaires techniques : Indicateur issu d’une enquête annuelle générale d
 Commentaires techniques : L’indicateur mesure les conséquences des actions de contrôle menées dans les entreprises sur la situation des salariés en situation de précarité. Sources des données : MTRSFS
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5750,7 +5559,6 @@ Commentaires techniques : L’indicateur mesure la qualité du processus d’ext
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 203 -->
 
 Commentaires techniques : L’indicateur mesure l’impact des actions entreprises pour améliorer l’implantation des représentants élus (délégués du personnel) dans les petites entreprises. Sources des données : MTRSFS ANALYSE DES RÉSULTATS
 
@@ -5781,14 +5589,12 @@ Commentaires techniques : Source des données : Délégation interministérielle
 Commentaires techniques : L’indicateur suit le montant des cotisations sociales appelées par les URSSAF à la suite des contrôles pour travail illégal. Sources des données : MTRSFS / ACOSS
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
 Indicateur 6.2 : les résultats ne sont pas connus. Ces indicateurs ne sont pas reconduits dans le PAP 2008 car l’impact de la lutte contre le travail illégal ne peut pas se déduire uniquement d’un montant brut de cotisations rappelées.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 205 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5814,7 +5620,6 @@ Indicateur 6.2 : les résultats ne sont pas connus. Ces indicateurs ne sont pas 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p206-t170 pages=206 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5844,7 +5649,6 @@ Indicateur 6.2 : les résultats ne sont pas connus. Ces indicateurs ne sont pas 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 207 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -5885,7 +5689,6 @@ Cette catégorie regroupe les deux subventions pour charge de service public à 
 Les crédits d’intervention de cette action couvrent les études liées à la connaissance des risques professionnels ainsi que le Fonds pour l’amélioration des conditions de travail (FACT). L’année 2007 a été marquée par un fort développement de l’implication de la direction générale dans le champ « santé et sécurité au travail », dans le cadre de la poursuite du « Plan santé au travail ».
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Néanmoins une sous-consommation des crédits peut être constatée qui est imputable aux perturbations provoquées par le changement de mode de gestion du FACT en fin d’année 2007. En 2008, la gestion du FACT sera confiée à l’ANACT. ACTION n° 02 : Qualité et effectivité du droit
 
@@ -5922,7 +5725,6 @@ Les dépenses de fonctionnement de cette action sont réalisées dans le cadre d
 Les crédits d’intervention de cette action financent à titre essentiel la formation des « conseillers prud’hommes » et la prise en charge des « conseillers du salarié ». Si la consommation des AE correspond quasi-totalement au calibrage effectué en LFI, un faible décrochage peut être constaté au niveau des CP. Il s’agit d’un décalage purement technique sur la ligne « conseillers prud’hommes » provenant du fait que le responsable de programme est tenu d’engager dès le début de gestion l’intégralité des AE ouvertes à ce titre alors même que les CP ne peuvent être versés que sur présentation des documents permettant d’attester la réalité du service fait. Une partie des formations prud’homales ayant lieu en fin d’année, elles ne peuvent être prises en compte sur l’année N mais devront en tout état de cause être financées sur les CP de l‘année N+1.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 209 -->
 
 <!-- tableau id=p209-t147 pages=209 -->
 - **Titre** : ACTION n° 03 : Dialogue social et démocratie sociale
@@ -5959,7 +5761,6 @@ En programmation initiale LFI, l’action 3 ne comportait que des crédits d’i
 Les crédits d’intervention de l’action 3 ont financé les opérations nécessaires au paiement des formations syndicales dans le cadre des conventions triennales 2005-2007, ainsi que les dispositifs élaborés pour le développement de la négociation collective dans le prolongement de la loi du 4 mai 2004 relative, notamment, au dialogue social. Le taux de consommation constaté par rapport aux prévisions met en évidence la forte implication du programme dans la mise en œuvre des orientations gouvernementales et parlementaires visant à la dynamisation du dialogue social.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -6001,7 +5802,6 @@ Précisions méthodologiques : Hors emplois de l’AFSSET, opérateur secondaire
 Les crédits présentés ci-dessus retracent les subventions pour charges de service public de l’ANACT et de l’AFSSET financées par le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail »). L’AFSSET étant en 2007 opérateur principal de la mission « Écologie et développement durable », la présentation de ses emplois est détaillée dans le programme « Prévention des risques et lutte contre les pollutions ». L’AFSSET reçoit également une subvention financée par le programme « Veille et sécurité sanitaires » de la mission « Sécurité sanitaire ».
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -6044,7 +5844,6 @@ Commentaires techniques :
 Le résultat 2007 est déficitaire de 402 938 euros. Ce déficit s’explique notamment par une forte augmentation des dépenses d’études et d’intervention. La capacité d’autofinancement diminue par rapport à 2006 mais reste cependant positive et contribue à la stabilité du fonds de roulement. Celui ci reste à un niveau suffisant pour couvrir un peu plus de 2,5 mois de dépenses. La situation financière de l’ANACT demeure donc saine et permet de dégager des marges de manœuvre.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 213 -->
 
 <!-- tableau id=p213-t141 pages=213 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6068,7 +5867,6 @@ L’ANACT participe à la mise en œuvre de l’action 1 « Santé et sécurité
 - l’accompagnement des entreprises sur le changement. Le quatrième contrat de progrès a été mis en chantier en 2007, sa rédaction finale aura lieu dans le courant de l’année 2008. Outre ces objectifs, le réseau s’est vu confier par son actuel contrat de progrès une nouvelle priorité transversale et volontariste sur la gestion des âges tout au long de la vie professionnelle, concrétisée en particulier par la création du centre de ressources national ATEON (âge, travail, emploi, observatoire national). Cette priorité accrue de sensibilisation et d’accompagnement des entreprises et des branches sur la thématique de la gestion des âges est en cohérence avec la réforme des retraites et le souhait de voir reculer l’âge de cessation d’activité. Le Plan gouvernemental 2006-2010 d’action concertée pour l’emploi des seniors, adopté par le Gouvernement après consultation des partenaires sociaux, renforce l’action de l’ANACT et de son réseau en la matière. Pour 2005, l’activité opérationnelle du réseau a représenté 26 000 jours/an réalisés par 170 intervenants dont 80 % dans les ARACTs. L’activité de transfert du réseau s’est développée, associant les entreprises et d’autres partenaires dans le cadre annuel de la semaine pour la qualité de la vie au travail, la diffusion de plus en plus large de la revue «Travail et Changement », les lettres électroniques de l’ANACT et des ARACTs, la constitution depuis 2005 de bases de cas d’entreprise, et depuis 2006, le développement des éditions. Le réseau ANACT est depuis le 1er janvier 2006 opérateur du programme 111 du budget de l’Etat (sur lequel figure la subvention de l’ANACT) et du programme 103 (sur lequel s’inscrivent les financements déconcentrés des ARACTs contractualisés dans les CPER). Il a été décidé à l’issue des conférences « conditions de travail » de 2007 que la gestion du Fonds d’amélioration des conditions de travail (FACT) sera transférée à l’ANACT à partir de l’année 2008.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6133,7 +5931,6 @@ Lutte contre le travail illégal
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail ANALYSE DES COÛTS Programme n° 111 215 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6166,7 +5963,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6196,7 +5992,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les dépenses des actions 1, 2, 3 et 4 du programme "Amélioration de la qualité de l’emploi et des relations du travail" représentent chacun moins de 1% des dépenses exécutées de la mission Travail et Emploi. Les dépenses en provenance du programme " Conception, gestion et évaluation des politiques du Travail et de l’Emploi " sont ventilées dans les actions du programme " Amélioration de la qualité de l’emploi et des relations du travail " selon une clé de répartition basée sur les effectifs. La répartition, entre les actions de ce programme, des dépenses de rémunération en provenance de l'action "miroir" du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" est indicative, les personnels œuvrant pour l’intégralité de ce programme. Cette ventilation entre les actions est effectuée sur la base des données de personnel issues de l’outil de gestion intégrée des ressources humaines Synergie RH. Après ventilation interne et externe, les ETPT rattachés au programme 111, à l’issue de l’exécution 2007, se montent à 5029, et se répartissent comme suit : 1543 pour l’action 1, 1730  pour l’action 2, 1433 pour l’action 3 et 323 pour l’action 4. Les modalités de déversement du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme "Conception, gestion et évaluation des politiques de l'emploi et du travail" du rapport annuel de performances.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2007 Amélioration de la qualité de l’emploi et des relations du travail ANALYSE DES COÛTS Programme n° 111 217 -->
 
 Les charges comptables constituent la somme des :
 
@@ -6211,7 +6006,6 @@ Les charges comptables constituent la somme des :
 # PROGRAMME 155
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 219 -->
 
 ##### PROGRAMME 155
 
@@ -6232,7 +6026,6 @@ Les charges comptables constituent la somme des :
 <!-- /sommaire -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6245,7 +6038,6 @@ Les charges comptables constituent la somme des :
 Au cours de l’année 2007, le programme 155 a poursuivi les efforts déjà entrepris pour assurer auprès des autres programmes de la mission un appui efficace en termes de gestion des moyens de personnels et de fonctionnement. Les prévisions d’évolution des indicateurs définis en 2007 ont été globalement atteintes sur les quatre axes de performance, à caractère transversal et pluriannuel, dont s’est doté le programme : Axe 1 : le développement du pilotage stratégique Axe 2 : la rénovation de la gestion des ressources humaines Axe 3 : la qualité de l’évaluation Axe 4 : l’amélioration de l’accueil et de l’information des publics En vue d’améliorer le pilotage des services, l’année 2007 a été marquée par le développement et l’extension des savoir-faire et des procédures en matière financière et de gestion des ressources humaines dans et entre les services centraux et les services déconcentrés. De nouveaux outils ont été mis à la disposition des services, des projets sont en cours de conception et de développement, d’autres en phase de déploiement et d’appropriation ou encore de perfectionnement par retour d’expérience. Ces outils ont pour vocation de fiabiliser l’information reçue et d’en fluidifier sa transmission en s’appuyant sur différents leviers comme le dialogue de gestion et le contrôle interne. L’harmonisation des techniques et l’échange des bonnes pratiques ont fait l’objet d’une attention particulière qui a permis d’optimiser la gestion des moyens de l’ensemble de la mission par la rationalisation des achats et le suivi actif des parcs mobiliers, immobiliers, informatiques et automobiles. Ainsi, les dépenses de fonctionnement courant par agent sont en baisse significative pour la quatrième année consécutive. La modernisation de la gestion des ressources humaines s’est adossée, comme en 2006, au schéma stratégique de gestion des ressources humaines. Actualisé en mai 2007, ce schéma fixe les orientations et les perspectives d’une politique globale d’emploi et de valorisation des ressources humaines de la mission Travail et Emploi, portant notamment sur l’évolution des métiers, des compétences et la gestion prévisionnelle des emplois dans un cadre d’élargissement de la déconcentration de la gestion et de la mutualisation des moyens. La mise en oeuvre du plan de modernisation et de développement de l’inspection du travail a donné lieu, sur le volet ressources humaines, au renforcement des missions de contrôle et à la réduction des écarts dans la répartition des effectifs entre régions. Pour mesurer l’impact de ces évolutions en matière de gestion des ressources humaines, de nouveaux indicateurs ont été construits s’appuyant sur les priorités définies dans le programme 155 et ont été introduits dans le projet annuel de performance 2008. La direction de l’animation de la recherche, des études et des statistiques a entrepris depuis 2006 de développer les travaux d’évaluation des politiques publiques, rejoignant ainsi les recommandations de la Cour des comptes et du Conseil d’orientation pour l’emploi. Concomitamment, elle a cherché à accroître la pertinence et la qualité des travaux qu’elle réalise ou finance tout en maintenant un degré équivalent de satisfaction des utilisateurs des données produites, tant au niveau régional que national. Dans ce cadre, outre la reconduite des opérations statistiques conjoncturelles permanentes, elle a mené de nombreuses enquêtes sur les différents dispositifs lancés en 2007 (contrat nouvelle embauche, contrats aidés…). Enfin, trois grandes campagnes nationales d’information ont été engagées en 2007 concernant l’emploi des seniors, « l’apprentissage » et « les troubles musculo-squelettiques ». La délégation à l’information et à la communication s’est également attachée à assurer une meilleure qualité de l’information des publics notamment par la réorganisation, l’entretien et la maintenance des sites internet et intranet en tenant compte de la modification du périmètre du ministère.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 155 221 -->
 
 En 2007 les services ont progressé dans leur appropriation des nouveaux modes de gestion développés en application de la loi relative aux lois de finances. Toutefois, les systèmes d’information interministériels, même si des améliorations ont été constatées au cours de l’année, ne permettent pas encore une gestion optimale du programme, en particulier sur la masse salariale et le décompte des emplois. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6280,7 +6072,6 @@ Comité Technique Paritaire Régional (CTPR)
 - INDICATEUR 7.1 : Dépenses de fonctionnement courant par agent
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6313,7 +6104,6 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail CRÉDITS DU PROGRAMME Programme n° 155 223 -->
 
 <!-- tableau id=p223-t254 pages=223 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -6342,7 +6132,6 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6389,7 +6178,6 @@ Comité Technique Paritaire Régional (CTPR)
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail CRÉDITS DU PROGRAMME Programme n° 155 225 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6411,7 +6199,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p226-t237 pages=226 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6452,7 +6239,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail CRÉDITS DU PROGRAMME Programme n° 155 227 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6509,7 +6295,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p228-t290 pages=228 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -6528,7 +6313,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 155 229 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6564,7 +6348,6 @@ Action n°06 (4,90%)
 Action n°07 (0,88%)
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -6597,7 +6380,6 @@ ACTION n° 06 : Études, statistiques, évaluation et recherche
 ACTION n° 07 : Fonds social européen - Assistance technique
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 231 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6635,7 +6417,6 @@ Commentaires techniques : Le taux de délégations de crédits effectives sur le
 Commentaires techniques : Ill s’agit, pour le réalisé 2007, des crédits délégués aux responsables de BOP territoriaux, auxquels sont ajoutés les crédits pilotés, rapportés à ll’ensemble des crédits ouverts en titre 6. Les crédits pilotés (2475,58 M€) concernent les programmes 102 et 103. Il s’agit de crédits relatifs : -à l’insertion par l’activité économique (IAE), -à l’enveloppe unique régionale (EUR) qui comporte le contrat d’accompagnement dans l’emploi (CAE), le contrat initiative emploi (CIE) et le contrat d’avenir, -à l’allocation servie aux bénéficiaires d’un contrat d’insertion dans la vie sociale (CIVIS), - à l’aide au poste des entreprises adaptées accueillant des travailleurs handicapés. Les crédits pilotés sont inscrits dans les BOP d’administration centrale, mais dont la mise en œuvre opérationnelle est confiée aux DRTEFP et DDTEFP dans le cadre du service public de l’emploi, alors que les paiements sont effectués par un opérateur (CNASEA).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 1.3 : Nombre d’opérateurs placés sous un contrat d’objectif comportant des indicateurs d’efficience
 
@@ -6675,7 +6456,6 @@ Commentaires techniques : Source des données : enquête spécifique Les donnée
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 233 -->
 
 Commentaires techniques : Sources des données : enquêtes spécifiques Moyenne pondérée du taux de satisfaction des formations, réalisée sur la base des questionnaires d’évaluation remplis par les stagiaires à l’issue des formations. Comme indiqué dans les commentaires du RAP 2006, cet indicateur a été abandonné ne pouvant être étendu à l’ensemble de l’offre de formation de la mission ministérielle.
 
@@ -6704,7 +6484,6 @@ La mission Travail et Emploi a organisé ses processus d’affectation des perso
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques : Source des données : DAGEMO L’indicateur met en évidence les déséquilibres territoriaux dans la répartition des agents et les régions sur lesquelles le ministère doit faire porter son effort de réduction des écarts. ANALYSE DES RÉSULTATS
 
@@ -6727,7 +6506,6 @@ Commentaires techniques : Source des données : DAGEMO Les sujets stratégiques 
 L’objectif poursuivi a été atteint puisque tous les CTPR de métropole ont eu à connaître durant la période de référence de l’un ou l’autre de ces sujets. La rénovation du dialogue social interne reste un enjeu essentiel de la mission ministérielle. Elle s’est traduite notamment par :
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 235 -->
 
 la tenue régulière des instances paritaires  (programmation des réunions, envoi des documents dans les délais, production du compte rendu d'une réunion sur l'autre...) ; l’organisation de rencontres régulières et programmées de concertation sociale en complément des instances paritaires ; l’amélioration de l’information transmise aux organisations syndicales (bilan social, formation…) ; l’approfondissement du dialogue social au niveau régional, avec l’inscription à l’ordre du jour des instances paritaires des sujets stratégiques auxquels renvoie l’indicateur 4.1 OBJECTIF n° 5 : Améliorer l’accueil et l’information des publics
 
@@ -6758,7 +6536,6 @@ Réponse à la question : « Pour chacun des organismes que vous avez contactés
 L’indicateur relatif à la part des personnes déclarant bien connaître les grandes orientations du ministère pour lutter contre le chômage est en recul par rapport aux années précédentes et en deçà de la prévision 2007. Cet indicateur, construit sur la base d’une enquête menée par vagues successives, n’a fait l’objet en 2007 que d’une seule vague. Par ailleurs, cette thématique est passée au second plan auprès des personnes interrogées, dans un contexte politique particulièrement dense. Dans ces conditions, le résultat obtenu ne semble pas significatif au regard de la tendance constatée depuis 2005. La réalisation 2007 de l’indicateur relatif au taux de satisfaction des usagers suite à un contact avec les services du ministère connaît une légère inflexion par rapport à la prévision annoncée dans le PAP 2007. Elle reste toutefois dans les mêmes proportions que les années précédentes et n’est pas de nature à remettre en cause la cible 2009.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### OBJECTIF n° 6 : Accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluations
 
@@ -6790,7 +6567,6 @@ Commentaires techniques : Source des données : Indicateur calculé par un prest
 Le taux de satisfaction des travaux nationaux est calculé à partir de l’enquête menée depuis 2006, par la DARES, auprès d’un panel de décideurs publics (parlementaires, centres d’aide à la décision…) et partenaires de la DARES (directions d’administration centrale, partenaires sociaux,…). En 2007, la taux de satisfaction de 72% est conforme à la prévision même s’il convient de noter que le taux de réponse à l’enquête est assez faible (15%). La prévision 2007 du taux de satisfaction des travaux régionaux était issue d’une extrapolation du résultat d’une enquête menée en 2006 par la région Lorraine, seule région ayant pu procéder à une collecte fiable. En 2007, le résultat comprend – pour la première fois - l’ensemble des régions, ce qui peut expliquer l’écart avec la prévision. La cible retenue pour 2009 correspond à la stabilisation du taux affiché dans le RAP 2006. Néanmoins, l’amélioration du mode de réalisation de l’enquête régionale en 2008 devrait conduire à un ajustement de la cible pour 2009. Le nombre de retombées médias, retenu comme indicateur de la notoriété des travaux d’études, de statistiques et de recherche de la DARES, est resté stable à 2550 entre 2006 et 2007, (le nombre de retombées médias se serait élevé à 2800 si l’on avait inclus la polémique sur les chiffres du chômage).
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 237 -->
 
 Le chiffre de 4173 retombées médias est également avancé pour 2007. Il correspond à l’élargissement du périmètre de recensement de ces retombées (cf. commentaires techniques). Ce chiffre est mentionné car il servira de référence pour les années futures. OBJECTIF n° 7 : Optimiser la gestion des moyens de fonctionnement
 
@@ -6809,7 +6585,6 @@ Commentaires techniques : Source des données : DAGEMO ANALYSE DES RÉSULTATS
 Les dépenses de fonctionnement courant par agent de la mission Travail et Emploi ont connu depuis 2005 une baisse très significative (- 22 % en 3 ans) soit une économie de près de 1000 euros par agent. Comme pour les années précédentes, cette réduction des dépenses résulte des effets de la politique d’achat (sur la téléphonie, le mobilier, les frais de correspondance, les véhicules) et de la mise en œuvre d’actions de mutualisation (notamment sur le matériel informatique et la téléphonie). Toutefois cet exercice tend à atteindre ses limites en 2007 avec un tassement relatif dans la baisse des dépenses de fonctionnement courant. Ce constat s’explique par l’atteinte d’un plancher de dépenses incompressibles qui implique une gestion très tendue des moyens. Compte tenu des aléas susceptibles d’intervenir en cours d’année, des ajustements et des arbitrages sont rendus nécessaires au détriment de certains postes de dépenses. Ces pratiques, si elles venaient à se généraliser, pourraient générer une détérioration des conditions de travail et une obsolescence des équipements.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6846,7 +6621,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Sur le titre 2, un mouvement de fongibilité asymétrique vers le titre 6  de 3 459 932 € a été opéré afin d’assurer la rémunération des médecins des ex-COTOREP et la compensation des départs en retraite d’agents de l’Etat mis à disposition des maisons départementales des personnes handicapées et non remplacés. Ce mouvement a réduit d’autant le volume des crédits ouverts. Le solde non consommé sur ce titre a été ainsi ramené à 2 457 217 €.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 239 -->
 
 <!-- tableau id=p239-t143 pages=239 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -6881,7 +6655,6 @@ Le plafond d’emplois autorisés s’élevait pour 2007 à 10 457 ETPT annuels 
 Les sorties prévues en 2007 ont été estimées à 419 : - 243 départs définitifs (retraites, démissions…), - 176 autres départs (mutations, détachements…). Au terme de l’exercice budgétaire, les départs définitifs se sont élevés à 372 (dont 227 retraites) et les autres sorties à 294 soit un total de sorties s’élevant à 666.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### LES ENTRÉES RÉALISÉES EN 2007
 
@@ -6911,7 +6684,6 @@ En 2007, la mission Travail et Emploi a bénéficié d’une ressource humaine d
 - assurant un soutien structurel à la création de l’emploi, - visant à lutter contre le chômage et l’exclusion durable du marché du travail, - visant à prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires de gérer au mieux leur nécessaire reconversion, - visant à améliorer les conditions de l’emploi et de travail des salariés du secteur concurrentiel. Ils exercent ces fonctions soit en travaillant directement pour les programmes de politique, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien aux programmes de politiques publiques de la mission. Ils exercent également, des activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 241 -->
 
 ##### ÉLÉMENTS SALARIAUX
 
@@ -6928,7 +6700,6 @@ Le GVT est estimé à 1,1 %. AUTRES ÉLÉMENTS
 Le compte d’affectation spéciale des pensions : En 2007, le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 116 M€ dont 115,35 M€ au titre des fonctionnaires civils (taux de 50,74%). En outre, le montant de la contribution employeur au titre des allocations temporaires d’invalidité des personnels civils a été de 0,702 M€ (taux de 0,31%) En 2007, les prestations sociales versées aux agents ont représenté 5,5 M€, dont 1,77 M€ au titre des dépenses d’action sociale. Ces dépenses recouvrent les actions ministérielles et interministérielles. Il s’agit, par exemple, d’aides financières et de secours à des agents rencontrant des difficultés financières exceptionnelles.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p242-t170 pages=242 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6957,7 +6728,6 @@ Le compte d’affectation spéciale des pensions : En 2007, le montant de la con
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 243 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -6997,7 +6767,6 @@ Constitués d’une partie des effectifs de la Direction générale à l’emplo
 Constitués d’une partie des effectifs de la Direction générale à l’emploi et à la formation professionnelle (DGEFP), de ceux des services déconcentrés affectés en Direction régionale du travail, de l’emploi et de la formation professionnelle
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 (DRTEFP) ou en Direction départementale du travail, de l’emploi et de la formation professionnelle (DDTEFP), les effectifs de l’action 3 contribuent aux politiques publiques visant à prévenir et prévoir l’impact des restructurations économiques. Leur nombre représente 13 % du plafond d’emplois constatés pour 2007, soit 1 351 ETPT annuels. ACTION n° 04 : Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail »
 
@@ -7033,7 +6802,6 @@ Constitués des agents chargés des fonctions d’état major et de soutien, des
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 245 -->
 
 Précisions méthodologiques - l’infocentre interministériel INDIA ne permet pas de présenter les AE ventilées par unité de budgétisation et bloc de dépenses ;
 
@@ -7064,7 +6832,6 @@ Précisions méthodologiques - l’infocentre interministériel INDIA ne permet 
 (1) : Les outils disponibles ne permettent pas de reconstituer les consommations en AE des unités ayant servi à la budgétisation Il s’agit des dépenses relatives aux loyers et aux loyers budgétaires, à l’entretien, à la maintenance et à l’aménagement des locaux (y compris le câblage), à l’entretien des terrains, au nettoyage des locaux, aux fluides (eau, électricité, gaz, fuel, chauffage urbain et réseau de climatisation), et aux autres dépenses immobilières (gardiennage, charges connexes aux loyers, impôts relatifs à l’immobilier). Ces dépenses représentent 34% des crédits de fonctionnement du programme hors FSE. Leur importance s’explique par le poids des surfaces louées par le ministère : 49 % des surfaces occupées sont en location. Les dépenses de loyer s’élèvent en 2007 à 40,77 M€ en autorisations d’engagement et en crédits de paiement. L’année 2007 est aussi marquée par la prise en compte dans le poste « loyers » des loyers budgétaires pour un montant total de 2,44 M€.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les crédits affectés à ces dépenses sont rapportés aux m² occupés par les services de la mission (295 436 m² de surface utile brute). Le ratio ainsi établi s’élève à 216 € /m² en 2007 (contre 189 €/m² pour 2006). Cette progression résulte, d’une part, de l’augmentation régulière des loyers (incidence de l’augmentation de l’indice de la construction : +4,5% en 2007 source :INSEE) et de la prise en compte des loyers budgétaires et, d’autre part, de la diminution des surfaces occupées par le ministère. La réduction du volume du parc immobilier de la mission relève d’une volonté de rationalisation du parc avec des opérations de regroupement de services (DR et DDTEFP) et d’une modification du périmètre avec le transfert aux « Maisons départementales pour personnes handicapées » des sites détachés des ex-COTOREP de l’Etat.
 
@@ -7102,7 +6869,6 @@ Projets d’infrastructures - le changement de prestataire en charge de l’info
 - les dépenses de communication externe (information du public, campagnes nationales de communication, publications, relations publiques, prestations de services audiovisuel et multimédia, travaux d’impression, développement et maintenance du site internet, organisation de colloques et séminaires, frais de participation à des salons). Ces dépenses représentent 15,06 M€ de CP, dont 5,9 M€ ont été consacrés à trois campagnes nationales (poursuite de la campagne nationale de promotion de l’apprentissage, de la campagne d’information pour l’emploi des seniors et lancement de la campagne d’information sur les troubles musculo-squelettiques). 1,9 M€ ont été consommés pour l’évolution de la plate forme téléphonique « Info emploi service » (rebaptisée « Travail info service ») et 0,4 M€ ont été consacrés à six colloques organisés en 2007.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 247 -->
 
 - le remboursement des rémunérations des agents mis à disposition de la mission notamment par ses grands opérateurs (CNASEA, ANPE, AFPA…) pour 5,35 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -7146,7 +6912,6 @@ L’Institut national du travail, de l’emploi et de la formation professionnel
 (1) : Les outils disponibles ne permettent pas de reconstituer les consommations en AE des unités ayant servi à la budgétisation En 2007, les CP ont été consacrés à l’achèvement d’opérations importantes : relogement de trois directions départementales, extension des locaux de la direction départementale du Pas-de-Calais et regroupement de la direction régionale de Bretagne et de la direction départementale d’Ille et Vilaine. En outre, la mission a mené comme chaque année plusieurs opérations de rénovation ou d’adaptation des locaux, afin notamment d’améliorer les conditions d’accueil du public et de moderniser son parc immobilier.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’écart entre la prévision et la réalisation correspond, d’une part, à la mise en réserve de crédits du programme (2 M€ en AE et CP pour cette unité de budgétisation qui ont donné lieu à annulation en fin de gestion) et, d’autre part, au retard qu’ont connu certains projets.
 
@@ -7186,7 +6951,6 @@ L’écart entre la prévision et la réalisation correspond, d’une part, à l
 La consommation d’AE sur les trois premières lignes du tableau relève d’erreurs d’imputation. A ce titre, la réalisation 2007 est sous-estimée (crédits d’intervention consommés en 2007 : 7,685 M€ en autorisations de programme et crédits de paiement. 1,06 M€ étaient prévus pour financer le fonctionnement du groupement d’intérêt public pour le développement de l’assistance technique et de la coopération internationale (GIP-Inter). Cependant, compte tenu du contexte budgétaire contraint du programme et d’une dépense globale actualisée du GIP-Inter revue sensiblement à la baisse, il a été décidé de ramener la subvention au titre de 2007 à 0,30 M€. Le volume des dépenses d’intervention correspond également au versement de subventions de fonctionnement aux « maisons départementales des personnes handicapées » (MDPH) pour un montant de 7,385 M€ dont 3,46 M€ issus d’une opération de fongibilité asymétrique à partir du titre 2 destinée à assurer la rémunération des médecins des ex-COTOREP, ainsi que la compensation des départs en retraite d’agents de l’Etat mis à disposition des MDPH et non remplacés.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 249 -->
 
 <!-- tableau id=p249-t160 pages=249 -->
 - **Titre** : ACTION n° 06 : Études, statistiques, évaluation et recherche
@@ -7220,7 +6984,6 @@ Les crédits de fonctionnement de l’action 6 sont consommés par la Direction 
 - développement et mise à disposition de travaux de recherche et d’études : exploitation de l’enquête « Conditions de travail 2005 », recherche sur la mobilité professionnelle, sur la négociation d’entreprise et l’expérimentation de l’accompagnement des jeunes diplômés.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La DARES a réalisé la majeure partie de son programme de travail 2007, notamment en ce qui concerne les opérations statistiques permanentes et les travaux d’évaluation des politiques publiques. L’écart en CP entre la prévision et l’exécution est lié au report sur 2008 de certaines opérations initialement prévues (enquête auprès des bénéficiaires de politiques d’emploi, évaluation des effets de la politique de la ville, évaluation des Maisons de l’emploi,…) ainsi qu’à l’annulation de certaines opérations (étude sur la mesure du volume du travail étranger en France). Ces reports s’expliquent essentiellement par la montée en charge plus lente que prévue de certains dispositifs, les difficultés d’accès aux données nécessaires au lancement des études prévues et la complexité du processus d’élaboration scientifique de certains appels d’offres. Les services prospective, évaluation et statistiques (SEPES), situés au sein des DRTEFP, ont mobilisé 1,4 M€ en AE et 1,26 M€ en CP pour apporter leurs compétences techniques d’expertise statistique, d’analyse socio-économique et d’évaluation aux DRTEFP et aux DDTEFP, et assurer la qualité des remontées statistiques administratives.
 
@@ -7253,7 +7016,6 @@ Ces crédits concernent les subventions versées au CEE et au CEREQ, établissem
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 251 -->
 
 ##### EFFECTIFS
 
@@ -7287,7 +7049,6 @@ L’action 07 ne verse aucune subvention pour charges de service public. La cons
 L’action 07 ne finance aucune dépense d’intervention. La consommation relève d’erreurs d’imputation en cours de gestion 2007.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -7330,12 +7091,10 @@ Précisions méthodologiques : A compter du 1er janvier 2007, la masse salariale
 En raison d’erreurs d’imputation, des dépenses relevant de crédits d’intervention (titre 6) ont été affectées à des dépenses de subventions pour charges de service public (titre 3) à hauteur de 848 338 euros (en CP).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 253 -->
 
 Le programme 155 finance les opérateurs suivants : le Centre d’études de l’emploi (CEE), l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP) et le Centre d’études et de recherches sur l’emploi et les qualifications (CEREQ).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -7381,7 +7140,6 @@ Total
 [^17]: 17 957
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 255 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -7424,7 +7182,6 @@ A compter du 1er janvier 2007, la masse salariale correspondant aux rémunérati
 En 2007, les subventions versées à l’Institut se sont élevées à 17 M€ en autorisations d’engagement et en crédits de paiement : - 15,5 M€ au titre du fonctionnement normal de l’établissement ; - 1,5 M€ destinés à la rénovation et à la mise aux normes de sécurité des bâtiments de l’Institut dans un contexte d’augmentation du nombre d’inspecteurs et de contrôleurs du travail à former dans le cadre de la mise en œuvre du Plan de modernisation et de développement de l’inspection du travail (PMDIT). Les dépenses 2007 se sont élevées à 17,3 M€ comprenant 6,5 M€ de dépenses de personnel et 10,4 M€ de dépenses de fonctionnement dont près de 65 % de coût direct pour la formation initiale et continue des agents de la mission. Le budget initial de l’établissement a été réactualisé en cours d’année pour permettre le paiement de charges de la gestion 2006, dont le report est lié à la mise en place de l’EPA, notamment en matière de dépenses de personnel. Les efforts de l’INTEFP ont permis de régulariser les comptes de l’opérateur et de présenter en fin d’exercice une situation financière assainie. Il est à noter qu’une partie des dépenses d’investissement n’a pu être réalisée notamment en matière d’’acquisition de locaux et de projets informatiques.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2007 -->
 
 ##### CENTRE D’ÉTUDE DE L’EMPLOI
 
@@ -7458,7 +7215,6 @@ Missions du centre d’études de l’emploi (CEE) : Créé par le décret n°86
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 257 -->
 
 <!-- tableau id=p257-t140 pages=257 -->
 - **Titre** : DÉPENSES DE L’OPÉRATEUR
@@ -7489,7 +7245,6 @@ En 2006, seuls les emplois (en ETP) rémunérés à partir de la subvention vers
 Financement de l’Etat En 2007, la subvention de l’Etat au CEE a été arrêtée à 6,266 M€. Ressources de l’opérateur L’écart entre la prévision et la réalisation en dépenses de personnel s’explique par l’augmentation du point d’indice, celle des pensions civiles et le recrutement de personnels au coût plus important. Consolidation des emplois La subvention accordée au CEE par la mission Travail et Emploi a permis le financement de 68,08 ETPT en 2007. L’écart entre le budget prévisionnel et la réalisation s’explique par la forte variation des emplois financés sur la base de conventions pluriannuelles.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7600,7 +7355,6 @@ SANITAIRES ET SOCIALES
 ##### SANTE ET SOLIDARITES
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 259 -->
 
 <!-- tableau id=p259-t171 pages=259 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7639,7 +7393,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Présentation des moyens de gestion de politique : Le programme « Conception, gestion et évaluation des politiques de l’emploi et du travail » regroupe l’ensemble des moyens de personnel (10 407 équivalents temps plein travaillé), de fonctionnement, d’investissement, de statistiques et d’études, d’évaluation et de recherche de l’ensemble de la mission Travail et Emploi.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2007 -->
 
 Ces moyens de soutien sont majoritairement composés de crédits de personnels (71%) et représentent une part relativement modeste des crédits de la mission (6%). L’affectation de ces moyens à ce programme se justifie par : la polyvalence des agents au sein des services déconcentrés, puisqu’un réseau unique (22 Directions régionales de l’emploi, du travail et de la formation professionnelle, 97 Directions départementales de l’emploi, du travail et de la formation professionnelle en métropole, 6 Directions du travail, de l’emploi et de la formation professionnelle) met en œuvre les quatre programmes de politique publique de cette mission. Ces moyens sont répartis sur les sept actions qui composent le programme : Quatre actions miroir de gestion de politique : Ces actions correspondent aux moyens de personnels des programmes « Développement de l’emploi », « Accès et retour à l’emploi », « Accompagnement des mutations économiques, sociales et démographiques » et «Amélioration de la qualité de l’emploi et des relations du travail » et constituent les miroirs des programmes du même nom. Elles retracent les moyens en personnels associés à ces programmes de politique. Deux actions de fonction de soutien et d’appui aux programmes de politiques :
 
@@ -7648,7 +7401,6 @@ Ces moyens de soutien sont majoritairement composés de crédits de personnels (
 - L’action « études, statistiques, évaluation et recherche » qui comporte l’ensemble des moyens mobilisés pour cette action : les crédits de personnels (y compris ceux relatifs aux agents de l’INSEE, qui font l’objet d’une délégation de gestion entre le ministère et l’institut), les dépenses de fonctionnement liées à l’action ainsi que les subventions pour charges de service public de deux opérateurs, le Centre d’études et de recherches sur les qualifications (CEREQ) et le Centre d’études de l’emploi (CEE). Une action technique qui accueille les crédits d’assistance technique rattachés par voie de fonds de concours au titre du fonds social européen (FSE). Modalités de rapprochement et de ventilation des crédits : Modalités de rapprochement et de ventilation des crédits du programme dans les actions : Les crédits de personnel sont ventilés sur l’ensemble des actions miroirs et les deux actions de fonctions soutien et d’appui au programme en lien avec les effectifs que la mission Travail et Emploi a affecté sur les programmes, respectant les priorités ministérielles de l’année 2007 (plan de modernisation de l’Inspection du travail par exemple). Par ailleurs, les crédits de fonctionnement et d’investissement de l’ensemble des services (hors études, statistiques, évaluation et recherche) sont inscrits sur l’action « soutien ». Les moyens de fonctionnement relatifs aux travaux d’études, de statistiques, d’évaluation et de recherche figurent à l’action « études, statistiques, évaluation et recherche ».
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 261 -->
 
 Modalités de rapprochement et de ventilation des crédits de l’action soutien et de l’action études, statistiques, évaluation et recherche dans les actions miroirs Les crédits des personnels associés aux fonctions de soutien et d’appui (actions « soutien » et « études, statistiques, évaluation et recherche ») sont, dans un deuxième temps intégralement ventilés dans les actions miroirs des programmes de politique, au prorata des effectifs constatés des quatre programmes de politique. La même méthode est retenue pour les crédits de fonctionnement, d'investissement et d’études de la mission car la grande majorité de ces crédits (80 %) - dont le montant est faible par rapport à ceux de la mission - sont rapportables aux effectifs. Les crédits de l’assistance technique du Fonds social européen ne sont pas ventilés sur les actions miroirs en raison de leur spécificité.
 
@@ -7672,7 +7424,6 @@ Les écarts à la prévision après ventilation interne sont faibles et s’expl
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p262-t113 pages=262 -->
 |  |  |
@@ -7691,7 +7442,6 @@ Les écarts à la prévision après ventilation interne sont faibles et s’expl
 Seules les dépenses de l’assistance technique du Fonds social européen, imputées sur l’action 7, ne sont pas ventilées sur les autres programmes de la mission en raison de leur spécificité du fait qu’ils concourent aux objectifs du programme technique 036 accueillant les crédits d’intervention du fonds social européen.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2007 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 263 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -7731,7 +7481,6 @@ Le coût direct est composé des charges décaissées et des charges comptables 
 - solde des charges à payer de 2007 moins celles de 2006 ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2007 -->
 
 - solde des charges constatées d’avances 2006 moins celles de 2007 ;
 

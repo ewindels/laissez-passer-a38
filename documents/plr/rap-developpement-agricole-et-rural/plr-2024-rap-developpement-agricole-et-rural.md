@@ -104,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -119,7 +118,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -138,7 +136,6 @@ Les moyens du compte d’affectation spéciale « développement agricole et rur
 - Le programme 776 pour le volet « recherche appliquée et innovation en agriculture » : il a pour objectif d’orienter les structures chargées de la recherche appliquée en agriculture vers la conception et la mise à disposition d’innovations finalisées nécessaires à la transition agroécologique et à la conduite des projets répondant aux enjeux prioritaires définis dans le PNDAR. En particulier, il soutient les projets contribuant à la reconception des systèmes agricoles classiques et/ou permettant la substitution d’intrants fossiles et de synthèse par des solutions fondées sur les principes de l’agroécologie. Il mobilise principalement le réseau des instituts techniques agricoles (ITA), en encourageant les dynamiques inter-instituts, ainsi que l’ensemble des acteurs du continuum « recherche, enseignement et développement » dans le cadre de projets partenariaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En 2024, le CASDAR était doté d’un budget de 146 millions d’euros en AE et en CP ouverts en LFI, auxquels se sont ajoutés des reports de 2023, à hauteur de 29,8 M€ en AE et de 113,8 M€ en CP (arrêté du 8 mars portant report de crédits). A l’été 2024, le plafond de dépense du CASDAR a été revu à la baisse, avec une exécution plafonnée à 158,2 M€ en AE et de 154,4 M€ en CP.
 
@@ -163,7 +160,6 @@ De nouvelles orientations ont été définies pour le programme national de dév
 Les principales réformes associées ont été engagées et mises en œuvre :
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 - Les priorités ont été recentrées sur un nombre volontairement réduit de neuf thèmes et enjeux prioritaires. L’intégralité des programmes et des projets ont été évalués et mis en œuvre en fonction de ces neuf thèmes et enjeux prioritaires, qui ont tous été investis ;
 
@@ -176,7 +172,6 @@ Les principales réformes associées ont été engagées et mises en œuvre :
 - Un chantier a été lancé pour mieux mesurer l’impact des travaux conduits dans le cadre du PNDAR, en transposant la méthode ASIRPA (méthode basée sur l’analyse de l’impact sociétal et de la recherche), développée par l’institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE), aux projets soutenus par le CASDAR. Une dizaine d’études de cas ont été conduites depuis 2022 : elles permettent d’objectiver et de mettre en évidence les impacts ex-post du soutien par le CASDAR, sur les neuf secteurs et territoires concernés par ces études. Enfin, en 2025, un guide méthodologique sera rédigé pour pouvoir multiplier les études de cas, qui seront à l’avenir coordonnées par des acteurs variés du développement agricole. A l’issue sera réalisée une méta-analyse transversale, dans le but d’évaluer le caractère non substituable des dispositifs financés par le CASDAR.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -201,7 +196,6 @@ Les principales réformes associées ont été engagées et mises en œuvre :
 Le solde comptable au 31 décembre 2024 s’élève à 142 506 415,82 €, en hausse par rapport à 2023 (+8 231 578,01 €). Cette hausse est inférieure à ce qui était constaté entre 2022 et 2023 (+13 187 025 €). Elle s’explique notamment par le niveau élevé de recettes en 2024.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -218,7 +212,6 @@ Compte tenu du compte prévisionnel de l’agriculture pour 2023 publié par l�
 Ces crédits supplémentaires n’ont pas fait l’objet d’une ouverture en cours de gestion.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -252,7 +245,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -274,7 +266,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -306,7 +297,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 775 : Développement et transfert en agriculture
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -329,7 +319,6 @@ L’orientation stratégique essentielle du PNDAR 2022-2027 est de « contribuer
 - « Nombre d’agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE-30 000).
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -340,7 +329,6 @@ L’orientation stratégique essentielle du PNDAR 2022-2027 est de « contribuer
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -371,7 +359,6 @@ Sources des données : La base de données RD-Agri est gérée par l’ACTA. Le 
 L’indicateur « nombre de documents de diffusion de connaissances inscrits dans la base de données RD-Agri, par le réseau des chambres d’agriculture, le réseau des ONVAR et les GIEE » passe de 4 300 documents fin 2021 à 7 989 documents fin 2024, ce qui est légèrement supérieur à l’objectif cible du PAP 2024 (7000). Une analyse fine des résultats montre que les ONVAR ont déposé moins de documents au 06/02/2025 qu’en 2023 (81 vs 248). On peut supposer que les ONVAR vont encore déposer des documents produits en 2024 d’ici le 31 mai 2025, date à laquelle sera comptabilisé, pour chaque organisme porteur de programme bénéficiaire du CASDAR, le nombre de livrables déposés sur RD-AGRI. Cet indicateur de performance par programme conditionne en effet depuis 2023 le déblocage de la réserve de performance représentant jusqu’à 4 % du montant de la subvention CASDAR au programme. En tendance, l’augmentation régulière du nombre de documents déposés sur RD-Agri depuis 2022, début de l’actuelle programmation PNDAR-CASDAR, reflète les résultats des travaux menés dans le cadre des programmes financés par le programme 775.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 #### INDICATEUR
 
@@ -396,7 +383,6 @@ Sources des données : Les DRAAF labellisent chaque année les nouveaux GIEE et 
 Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE-30 000) passe de 19 000 agriculteurs fin 2020 à plus de 31 600 fin 2024. Cette augmentation du nombre d’agriculteurs en transition agro-écologique (plus de 12 600 en 4 ans) est le résultat des travaux menés par les bénéficiaires du programme 775 (Chambres d’agriculture et ONVAR) et des services déconcentrés du ministère chargé de l’agriculture (DRAAF/DAAF) qui gèrent les appels à projets GIEE-30 000.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -435,7 +421,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -484,7 +469,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -506,7 +490,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -541,7 +524,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -577,12 +559,10 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Le montant du reste à payer du programme 775 au 31 décembre 2024 est de 24 592 567 €. La part relevant d’appels à projets est de 5 521 353,2 € soit 22,4 %. Le reste relève des programmes annuels qui sont payés en année n+1 au vu d’un compte rendu de réalisation du programme de l’année n, d’actions d’accompagnement de programmes et de crédits de la fonction support du programme 775 (frais de fonctionnement et de contrôle de l’affectation des crédits).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -612,7 +592,6 @@ Un retrait d’engagement juridique sur année antérieure a été opéré sur c
 Un retrait d’engagement juridique sur année antérieure a été opéré sur ce dispositif pour 315 064 €.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -643,7 +622,6 @@ Les crédits de cette sous-action financent habituellement les actions support d
 - 3 360 € en CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t157 pages=30 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -658,7 +636,6 @@ Les crédits de cette sous-action financent habituellement les actions support d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -695,7 +672,6 @@ Les crédits de cette sous-action financent habituellement les actions support d
 # PROGRAMME 776 : Recherche appliquée et innovation en agriculture
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -718,7 +694,6 @@ Dans ce cadre, le programme 776 a financé en 2024 des actions de recherche appl
 En 2024, la troisième tranche du financement des programmes pluriannuels des ITA et inter-instituts s’est élevée à 49 M€. Ce mode de financement concerne des actions de recherche appliquée structurantes à moyen et long termes développées par les ITA. L’instruction de ces programmes par la DGER a permis de s’assurer que les actions ont été mises en œuvre conformément aux programmes pluriannuels et aux orientations du PNDAR.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 Depuis 2022, le paysage des appels à projets a été simplifié avec la mise en place d’un nombre plus limité d’appels (« Connaissance », « Co-innovation » et « Démultiplication ») et avec des modalités administratives et financières communes afin d’assurer leur lisibilité vis-à-vis des acteurs de la recherche et du développement agricole et d’en diminuer les coûts de gestion. L’instruction, avec l’organisation de jurys indépendants composés d’experts, a été déléguée par le Ministère de l’Agriculture et de la souveraineté alimentaire à FranceAgriMer. Ces appels à projets ont été reconduits pour une troisième année en 2024 et renforcés pour un montant total de 31,6 M€ de subvention attribué en 2024.
 
@@ -739,7 +714,6 @@ L’effet levier constitué par le financement du programme 776 vise également 
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -775,7 +749,6 @@ Les ITA participent à 9 projets financés : 2 sur la destination « Farm to For
 Bien que le taux de succès et les montants mobilisés soient inférieurs à la cible 2024 et aux résultats obtenus sur les années précédentes, il convient cependant de toujours considérer la variabilité intra-annuelle des résultats issus des appels à projets du Programme Cadre de Recherche et d’Innovation européen dans l’analyse des résultats passés et la projection des résultats sur les années à venir.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 En outre, il convient de noter que ces données ne reflètent pas la totalité du bilan 2024 : 5 projets déposés par les ITA sont encore en attente de réponse (dont 1 projet sur liste de réserve) sur les 31 projets déposés.
 
@@ -812,7 +785,6 @@ La diffusion des travaux et de leurs résultats auprès des agriculteurs, des co
 L’indicateur pour l’année 2024 enregistre pour la deuxième année une diminution par rapport à l’année précédente. La perte de vitesse des supports traditionnels sur papier se poursuit avec une baisse notable des ouvrages et brochures techniques (-30 % par rapport à 2023 et -65 % depuis 2022). La publication d’articles dans la presse nationale est équivalente à celle de l’année dernière, tandis que les articles numériques ont légèrement diminuée. Ceci peut s’expliquer par le fait que plusieurs instituts ont revu leur stratégie de publication à l’occasion de la refonte de leur site internet en privilégiant la qualité des articles mis en ligne à la quantité avec des articles plus conséquents.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 On note également une augmentation de 26 % du nombre d’articles scientifiques publiés dans des revues à comité de lecture à portée nationale et internationale. Cette évolution globale à la baisse traduit aussi sans doute le tournant pris par les instituts techniques, qui privilégient de nouveaux supports de communication, en particulier les réseaux sociaux pour mettre en valeur leurs résultats.
 
@@ -842,7 +814,6 @@ Le sous-indicateur 2 correspond au nombre annuel de sessions sur les sites inter
 Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer directement sur les résultats obtenus auprès des conseillers agricoles, des techniciens et des agriculteurs, fluctuent d’une année à l’autre. En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière était attendue. La fréquentation des rencontres et journées techniques a été légèrement inférieure à 2023 malgré un nombre plus important d’évènements proposés. Ceci est à relier au fait qu’en 2023 ont eu lieu une ou deux manifestations exceptionnelles de grande ampleur (par ex. Désherb’Avenir) qui n’ont pas été reproduites en 2024. Le nombre de sessions de formation dispensées a connu un tassement par rapport à 2023 qui était une année particulièrement faste par rapport à 2022 (+31 %). Les sites internet sont des vecteurs incontournables de diffusion et transfert des références acquises par le réseau des ITA. L’indicateur relatif à la fréquentation des sites internet est lié aux outils de suivi mis en place. Cet indicateur a connu une progression en 2024 de l’ordre de 9 %, ce qui témoigne ici également de la capacité du réseau à communiquer. Plusieurs instituts ont opéré des changements en profondeur de leurs sites internet et revu leur stratégie de publication, qui semble payante puisque le nombre de sessions a progressé.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits
 
@@ -881,7 +852,6 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -931,7 +901,6 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -953,7 +922,6 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -990,7 +958,6 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 Les crédits de la LFI 2024 d’un montant de 78 070 000 € en AE et en CP ont été complétés, en cours de gestion, à hauteur de 20 356 702 € en AE et de 79 015 489 € en CP au titre des reports de crédits 2023 sur 2024 ouverts par arrêté du 8 mars 2024 portant report de crédits.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1026,7 +993,6 @@ Les crédits de la LFI 2024 d’un montant de 78 070 000 € en AE et en CP ont 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les restes à payer au 31 décembre 2024 s’élèvent à 67 583 936 € contre 56 253 500 € en 2023. Leur hausse est liée à l’augmentation du plafond au bénéfice des projets pluriannuels.
 
@@ -1035,7 +1001,6 @@ Aussi, ils correspondent à hauteur de 57 095 408 € soit 84,48 % au restant d�
 La part des soldes des programmes annuels dont les programmes Inter instituts des ITA représente 13,95 % soit 9 430 037 €, celle des actions d’accompagnement est de 1,25 % soit 844 851 €. Le reliquat des dépenses de fonctionnement est de moins de 1 % et s’élève à 213 640 €.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ### Justification par action
 
@@ -1071,7 +1036,6 @@ La sous-exécution est de 7 249 988 € en AE et de 78 141 734 € en CP soit un
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La mise en œuvre des nouvelles orientations de la programmation PNDAR 2022-2027 s’articule autour de 9 thèmes prioritaires, contre 21 pour le PNDAR précédent. L’ensemble des dispositifs du PNDAR, dont les programmes pluriannuels et les appels à projets, sont orientés pour servir ces priorités thématiques, avec des démarches contribuant à la reconception des systèmes et/ou à la recherche d’alternatives, et qui soient autant que possible multi-acteurs, inter-filières et territorialisées.
 
@@ -1110,7 +1074,6 @@ Au titre des dispositifs engagés les années antérieures à 2024, il a été p
 - 10 711 753 € au titre des soldes des programmes annuels et des programmes inter-instituts ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 - 412 083 € pour le solde d’actions d’accompagnement ;
 
@@ -1152,7 +1115,6 @@ L’exécution de 100 389 € en AE et de 72 430 € en CP couvre :
 - les frais d’organisation de séminaires techniques dans le champ du développement agricole et rural : 58 252 € en AE et 54 733 € en CP ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - les frais de logistique inhérents à la gestion et à la mise en œuvre des programmes de développement agricole et rural des instituts et des appels à projets pour 333 € en AE et en CP : organisation de réunions techniques, frais de déplacements des personnels DGER et du Conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER) ;
 
@@ -1161,7 +1123,6 @@ L’exécution de 100 389 € en AE et de 72 430 € en CP couvre :
 - les dépenses de formations ou d’études dans le champ du développement agricole et rural permettant une amélioration des missions menées dans le cadre du programme : 38 792 € en AE et 5 392 € en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1197,7 +1158,6 @@ Enfin, un montant de 900 000 € en AE et de 870 352 € en CP est venu complét
 Le montant corrigé des REJB est de 149 656,90 € ou 134 151,60 € réfactions déduites. Par ailleurs, il y a eu une erreur d’imputation, ces montants correspondants à des transferts et non à de la SCSP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Cela correspond à des actions de diffusion des connaissances portées par INRAE, notamment par l’organisation de séminaires techniques, ainsi qu’au versement de soldes de projets d’années antérieures relatifs aux actions du domaine de la « semences et sélection végétales ».
 

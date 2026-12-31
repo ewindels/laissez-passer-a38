@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -106,7 +105,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Mission Ville et logement 7 -->
 
 ### MISSION
 
@@ -117,7 +115,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Ville et logement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ Dans le cadre de la programmation des dépenses de l’État pour la période 20
 Le budget de la mission prend en compte l’incidence des mesures liées à la révision générale des politiques publiques (RGPP) et au projet de loi de mobilisation pour le logement et la lutte contre l’exclusion. Ces réformes produiront leurs effets de 2009 à 2011. Elles concerneront la politique du logement et celle de la ville.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Ville et logement 9 -->
 
 ### a) les réformes dans le cadre de la politique du logement :
 
@@ -169,12 +165,10 @@ Les 4 avril et 11 juin, les CMPP ont retenu les orientations suivantes :
 - mieux cibler les territoires prioritaires afin d’éviter le « saupoudrage » des moyens. En premier lieu, l’État va concentrer, dans le cadre du plan « espoir banlieues », ses moyens dits de « droit commun » sur les quartiers prioritaires de la politique de la ville, afin que leurs habitants voient concrètement un changement de leurs conditions de vie, en particulier, à travers la qualité du service rendu aux habitants. Cet effort majeur de l’Etat sera coordonné avec celui des collectivités locales. L’État donnera des moyens financiers accrus aux communes pauvres dont la population rencontre de grandes difficultés sociales et économiques. Ainsi, les maires et les présidents d’établissements publics de coopération intercommunale, proches des habitants, auront les moyens d’agir. Des mesures consistant à renforcer la solidarité financière en faveur des communes pauvres par l’augmentation des moyens de la dotation de solidarité urbaine et de cohésion sociale et par la création d’une nouvelle dotation de développement urbain vont entrer en vigueur en 2009. Enfin, les moyens de la politique de la ville feront l’objet, à l’occasion de la renégociation de l’actuelle génération de contrats urbains de cohésion sociale, d’une plus grande concentration géographique et temporelle dans les quartiers les plus en difficulté, où la solidarité locale est insuffisante. Par ailleurs, les compétences des acteurs de la politique de la ville ont été redéfinies ou sont sur le point de l’être pour plus de lisibilité et d’efficacité. Le Conseil interministériel des villes devient, sous l’autorité du Premier ministre, le lieu de décision et de suivi des résultats obtenus sur le terrain par les ministres, quartier par quartier. La Délégation interministérielle à la ville (DIV) en assure le secrétariat permanent pour en suivre les travaux. La redéfinition des missions et de l’organisation de la DIV sera prochainement achevée. Les missions de l’Agence pour la cohésion sociale et l’égalité des chances (ACSé) ont été recentrées sur son rôle de mise en œuvre de la politique en faveur des quartiers défavorisés. À ce titre, l’ACSé reprend, à compter de 2009, la plupart des missions de gestion assurées jusqu’alors par la DIV. En revanche, les missions exercées par l’ACSé pour le compte du ministère de l’Immigration en matière d’accueil des primo-arrivants (en particulier sur l’apprentissage de la langue) seront regroupées avec celles de l’Agence nationale d’accueil des étrangers et des migrants (ANAEM) en vue de créer un opérateur unique chargé de la politique d’intégration. Les échelons régionaux de l’ACSé ainsi reconfigurée seront intégrés dans les services de l’État chargés de la cohésion sociale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Ville et logement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 Le renforcement de l’organisation territoriale de l’État se traduira également par la création dans le cadre du plan espoir banlieues de 350 postes de « délégués du préfet » qui, prolongeant l’expérience de quelques 230 délégués de l’État, auront pour mission de coordonner l’action des services de l’État dans les quartiers prioritaires, sous l’autorité du Préfet. Enfin, un programme national de requalification des quartiers anciens dégradés (PNRQAD) est mis en place par le projet de loi de mobilisation pour le logement et de lutte contre l’exclusion, qui sera soumis au Parlement à l’automne 2008. Ce programme, qui concerne les quartiers présentant une part élevée d’habitat indigne et une situation économique et sociale de ses habitants difficile, sera mis en œuvre par l’ANRU et l’ANAH, en partenariat avec les acteurs locaux concernés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Ville et logement 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -200,7 +194,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Ville et logement Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -230,7 +223,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Ville et logement 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -265,7 +257,6 @@ Avertissement
 # PROGRAMME 177
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 15 -->
 
 ### PROGRAMME 177
 
@@ -284,7 +275,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -303,7 +293,6 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 -la prévention de l’exclusion, - l’action en faveur des plus vulnérables, - la conduite et l’animation de la politique de lutte contre l’exclusion, - les actions visant à résoudre les difficultés subsistant pour un certain nombre de rapatriés, - l’achèvement de l’effort de solidarité nationale envers les rapatriés. L’année 2009 sera marquée par la poursuite du renforcement des dispositifs d’hébergement et de logement adapté suite au vote, le 5 mars 2007, de la loi instituant le droit au logement opposable (DALO) qui sera complétée par des dispositions du projet de loi de mobilisation pour le logement, par la généralisation du Revenu de Solidarité Active (RSA), et par la poursuite de la mise en place du Plan d’action renforcé en faveur des sans abri (PARSA) et des mesures décidées en février 2008 suite à la mission confiée à Monsieur Etienne Pinte, député. Le dispositif d'Appui social individualisé (ASI) est supprimé, progressivement, en cohérence avec la mise en place de mesures d'accompagnement global et personnalisé des personnes en difficulté professionnelle et sociale, suite aux travaux du Grenelle de l'insertion et de la généralisation du RSA.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables PROJET ANNUEL DE PERFORMANCES Programme n° 177 17 -->
 
 <!-- tableau id=p017-t201 pages=17 -->
 - **Titre** : Les objectifs transversaux du DPT Inclusion sociale pour 2009 sont repris pour information dans ce programme en tant que programme référent. Il s’agit des objectifs n°3 et n°6. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -335,7 +324,6 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -366,7 +354,6 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -395,7 +382,6 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -413,7 +399,6 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 21 -->
 
 ### DÉPENSES FISCALES1
 
@@ -451,7 +436,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p022-t137 pages=22-23 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
@@ -517,10 +501,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -547,7 +529,6 @@ Action n°03 (2,34%)
 Action n°04 (3,40%)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 177 25 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -562,7 +543,6 @@ Depuis une dizaine d’années, le traitement des phénomènes durables de pauvr
 - favoriser la mobilisation de tous les acteurs et l’évaluation par les personnes en situation de pauvreté. En 2007, l’instauration d’un droit au logement opposable par la loi du 5 mars 2007, le développement d’un mode plus pérenne d‘hébergement - l’hébergement de stabilisation - et le renforcement du dispositif de logement adapté-les maisons-relais- sont venus compléter ces dispositions générales afin d’apporter des réponses à une crise du logement qui se traduit par l’impossibilité pour des couches de plus en plus importantes de la population d’accéder à un logement autonome, particulièrement dans les grandes agglomérations à loyers élevés. En 2009, le Revenu de Solidarité Active (RSA), issu des travaux de la commission « famille vulnérabilité pauvreté » de 2005, enrichi de la phase expérimentale qui s’est développée dans 34 départements durant deux ans, constituera le socle de la réforme des minima sociaux sur la base de la loi « généralisant le revenu de solidarité active et réformant les politiques d’insertion ». Le RSA, conçu de telle sorte qu’une augmentation des revenus se traduise toujours par une amélioration des ressources visera également, par une redynamisation des dispositifs d’accompagnement des personnes aux faibles revenus, en simplifiant leur accès aux services, à optimiser l’accès à l’emploi de ceux qui en sont durablement éloignés. Acteurs et pilotage du programme
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Le pilotage du programme ainsi que l’animation interministérielle et interpartenariale des politiques de lutte contre l’exclusion sont confiés à la direction générale de l’action sociale (DGAS). Elle les exerce, notamment, à travers le secrétariat du comité interministériel de lutte contre l’exclusion (CILE) et du conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE). La Mission interministérielle aux rapatriés participe également au pilotage du programme. La DGAS est responsable du document de politique transversale (DPT) “ inclusion sociale ” annexé au projet de loi de finance pour 2006. Modalités de gestion du programme
 
@@ -577,7 +557,6 @@ ACTION n° 03 : Conduite et animation de la politique de lutte contre l’exclus
 ACTION n° 04 : Rapatriés
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 177 27 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -598,7 +577,6 @@ A l’ensemble de ces situations, il convient d’apporter des réponses adéqua
 - offrir un accompagnement social global et individualisé visant à permettre l’accès à une insertion sociale de qualité et à une insertion professionnelle durable pour des populations souvent très marginalisées : actions de mise au travail ou d’insertion par l’activité économique pour des personnes hébergées;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 - mettre à disposition des personnes à la rue des plates-formes d’accueil et d’orientation (n° vert sans abri “ 115 ”, équipes mobiles, accueils de jour et services d’accueil et d’orientation - SAO) ou assurer un accueil spécialisé aux personnes connaissant des problèmes de santé qui ne justifient pas d’une hospitalisation (lits “ halte soins santé ”) et aux victimes des réseaux de traite (accueil sécurisant) ;
 
@@ -615,7 +593,6 @@ A l’ensemble de ces situations, il convient d’apporter des réponses adéqua
 La DGAS est compétente pour tout le dispositif d’accueil généraliste, d’aide au logement temporaire, CHRS, places d’urgence et de stabilisation, pour la veille sociale, ainsi que les maisons-relais et différents dispositifs d’accompagnement renforcé. Un plan triennal d’action en faveur de l’hébergement d’urgence adopté au CILE du 12 mai 2006 a amélioré les conditions d’accueil, notamment, en prévoyant la pérennisation de 5000 places hivernales dont  500 places en 2006 (7 régions) et  2000 places en 2007 (France entière).  Ce plan a été complété par la mise en œuvre du programme d’action renforcé pour les sans-abri (PARSA – janvier 2007) qui modifie sensiblement le traitement de l’urgence sociale dans son volet hébergement. Le PARSA vise, en effet, à construire un dispositif nouveau composé de places d’hébergement restructurées et de solutions nouvelles d’hébergement et de logement. A des objectifs quantitatifs de créations de places, notamment par transformation de places d’urgence, s’ajoutent des objectifs qualitatifs comme l’extension des horaires d’ouverture dans les centres d’hébergement d’urgence et une action de soutien aux métiers du secteur. Pour compléter le dispositif d’hébergement et faciliter l’accès au logement, le PARSA prévoit la création de 9 000 places en maison-relais (au total le PARSA prévoit 12 000 places dont 3 000 existant au préalable). Ces actions ont été prolongées et renforcées en 2008 par le plan d‘action adopté suite à la mission confiée au député Etienne Pinte. Un délégué général à la coordination de l’hébergement et de l’accès au logement a été nommé, un programme d’humanisation du parc d’hébergement est en cours ainsi que des diagnostics locaux des besoins d’hébergement et d’accès au logement. Ce plan d'action vise aussi à prévenir l'errance à la sortie des établissements de soins, de prison et, pour les jeunes, à la fin d'une prise en charge par l'aide sociale à l'enfance. Le plan prévoit aussi la mise en cohérence, avant la fusion prévue dans le projet de loi de mobilisation pour le logement, des schémas de l'accueil, hébergement et insertion avec les Plans départementaux d'action pour le logement des personnes défavorisées. Enfin il vise à développer l’accès au logement notamment  via la mobilisation du parc privé (intermédiation locative) et la levée des obstacles au développement des maisons relais. La loi instituant un droit au logement opposable (dite loi DALO) prévoit un quota de places d’hébergement par nombre d’habitants, crée des catégories de publics « super-prioritaires » pour l'accès au logement social, dont les personnes hébergées dans des structures collectives ou logées dans des structures de logements adaptés, et instaure un principe de continuité dans la prise en charge des personnes sans abri (circulaire DGAS du 19 mars 2007 relative au principe de continuité dans la prise en charge des sans abri prise en application de l’article 4 de la loi DALO). Un projet de loi de mobilisation pour le logement et de lutte contre l’exclusion a été présenté par le Ministre du logement et de la ville au conseil des ministres du 28 juillet 2008 pour compléter la loi DALO.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 177 29 -->
 
 La mise en œuvre de ces différents dispositifs est majoritairement confiée à des opérateurs associatifs avec lesquels la DGAS ou les services déconcentrés du ministère concluent des conventions. ACTION n° 03 Conduite et animation de la politique de lutte contre l’exclusion
 
@@ -628,7 +605,6 @@ La diversité et la complémentarité des intervenants représentent une des car
 Au niveau national, la DGAS s’appuie sur le conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE) et le comité interministériel de lutte contre l’exclusion (CILE), la commission professionnelle consultative du travail social et de l’intervention sociale (CPC) et le conseil supérieur du travail social (CSTS). Par ailleurs, la DGAS participe aux travaux et réflexions du conseil national de la vie associative et à la gestion des ressources du conseil national de développement de la vie associative et apporte un soutien financier aux principales associations têtes de réseau intervenant dans le champ social. Le secteur associatif est un acteur essentiel des politiques de lutte contre l’exclusion. Qu’elles agissent en tant que gestionnaires d’établissements ou services sociaux ou médico-sociaux (au sens de la loi n°2002-2 du 2 janvier 2002 rénovant l’action sociale et médico-sociale) ou à travers des actions de solidarité, les associations représentent un moyen d’intervention irremplaçable au contact des populations en difficulté. Dans le cadre du dispositif interministériel du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), la DGAS financera en 2009 1488 postes qui constituent des aides au projet associatif par  l’emploi de professionnels qualifiés. Ceux-ci font l’objet de cofinancements au niveau local, contribuant à l’animation de territoires notamment par les centres sociaux et les foyers de jeunes travailleurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 04 Rapatriés
 
@@ -645,12 +621,10 @@ Lors de leur arrivée en métropole, les rapatriés exerçant outre-mer une acti
 La loi du 23 février 2005 a adapté et revalorisé l’allocation de reconnaissance mise en place en 2003,  qui  assure maintenant un complément de revenu régulier aux anciens supplétifs et à leurs conjoints survivants. Elle a également institué une allocation forfaitaire en faveur des enfants de supplétifs, orphelins de père et mère. L’allocation de reconnaissance versée aux ancien supplétifs ou à leurs veuves est  entré en ‘’régime de croisière’’ ; la seconde tranche de bénéficiaires de l’allocation aux orphelins (capital) sera mise en paiement en 2009 . Les dispositifs d’aides diverses dédiées au logement et à l’insertion professionnelle des enfants seront poursuivis en 2009. Enfin, sur instruction du Gouvernement, la mission interministérielle aux rapatriés a engagé, dès 2008, un plan ambitieux, associant  acteurs publics, associatifs et privés, visant à placer, sur le marché de l’emploi, les enfants d’anciens supplétifs dans une situation identique à celle de l’ensemble des demandeurs d’emploi. Public bénéficiaire : La population des anciens harkis et membres des formations supplétives et leurs familles rapatriées était estimée à 11.200 personnes au 31 décembre 2005 ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 177 31 -->
 
 Organisation et principaux moyens d’intervention : A la demande de la Mission interministérielle aux rapatriés, les préfets mettent en œuvre les actions en faveur des harkis et de leurs familles, en liaison avec les services territoriaux de l’Office national des anciens combattants (ONAC) et mobilisent les différents acteurs (services de l’Etat, ANPE, AFPA, Missions locales, organisations professionnelles, etc.). Les crédits destinés au financement de l’allocation de reconnaissance sont inscrits au programme 177, puis délégués aux préfets par imputation au compte d’affectation spéciale “ pensions ”( programme 743 “ pensions militaires d’invalidité et des victimes de guerre et autres pensions ”). Sur l’ensemble de son action, la mission interministérielle aux rapatriés bénéficie du concours du Service central des rapatriés (ministère de l’intérieur) localisé à Agen, pour la gestion comptable (engagement, délégations des crédits déconcentrés, mandatement des aides imputées au budget central), l’instruction des dossiers relatifs à l’allocation aux orphelins, l’expertise sur le statut de rapatrié et la conservation  des archives.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -687,7 +661,6 @@ La domiciliation consiste à fournir une adresse pour les démarches d'accès au
 Source des données : La loi DALO du 5 mars 2007 a confié à l’Etat la responsabilité de l’ensemble du service de domiciliation. La circulaire du 25 février 2008 a, entre autres,  donné consigne aux préfets et aux DDASS d’assurer une bonne couverture territoriale du service. Les  DDASS, pilotes uniques du service de domiciliation, fournissent à la DGAS un état annuel des CHRS, ainsi que des CIAS et CCAS des communes de plus de 15000 habitants qui assurent effectivement la domiciliation des personnes sans domicile. Ces chiffres sont alors rapportés au nombre de CHRS, CCAS et CIAS concernés.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 33 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
 
@@ -725,7 +698,6 @@ Le public visé par ce sous-indicateur concerne les personnes de plus de 18 ans 
 Précisions méthodologiques : Les « 115 » constituent une porte d'entrée parmi d'autres dans le dispositif d'hébergement. Le niveau de précision des réponses ne pourra être interprété qu'avec prudence car les « 115 » disposent, selon les départements, de moyens très différents pour répondre de façon adaptée aux demandes d'hébergement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Malgré ses limites (les performances identiques entre deux « 115 » pouvant  s'expliquer par des raisons très différentes telles que l'importance relative de la demande, les moyens matériels et humains mis à la disposition des écoutants, l'importance du parc d'hébergement ou encore le positionnement du rôle du 115 - a-t-il réellement le pouvoir d'attribuer des places ? Sur tout ou partie du parc ?),  cet indicateur a le mérite d'être un indicateur de résultat qualitatif de l’offre d’hébergement offerte via les 115. Source des données : Les données synthétisées pour la production de l'indicateur sont des données anonymisées. Elles seront conservées année après année puisque l'objectif est d'apprécier l'évolution de l'indicateur au fil du temps. Le comité de pilotage de l'Observatoire des 115, animé par la Direction Générale de l'Action Sociale, Sous-Direction des politiques de lutte contre l'exclusion, valide la synthèse des données collectées par l'Observatoire national des 115. Collecte faite par l’Observatoire national des 115 auprès de « 115 » volontaires. Le choix a été fait d'un certain nombre de « sites sentinelles » qui disposeront chacun d'un système automatisé de gestion et d'information.
 
@@ -755,7 +727,6 @@ Précisions méthodologiques sous- indicateur 1 : Cet indicateur mesure la bonne
 Précisions méthodologiques : Nouvel indicateur. Cet indicateur vise à mesurer l’adéquation des pratiques d’accueil dans les maisons relais au regard du public cible défini pour ce dispositif (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans).  La situation des personnes concernées s’apprécie à la date d’entrée dans la maison relais. Les données de base seront saisies dans le système d’information politiques publiques (SIPP) par les DDASS sur la base des informations qui seront collectées directement auprès des organismes gestionnaires de maisons relais.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 35 -->
 
 ### INDICATEUR 2.5 : Proportion de la dépense d’hôtel par rapport aux dépenses d’hébergement d’urgence (HU) et par rapport aux dépenses d’hébergement (HU - HI)
 
@@ -796,7 +767,6 @@ Précisions méthodologiques : Nouvel indicateur. Le nouveau système d’inform
 Précisions méthodologiques : Il s’agit d’améliorer la fluidité dans les dispositifs d’hébergement afin que les personnes hébergées grâce à l’ALT puissent accéder à une solution de logement durable dans des délais raisonnables. L’entrée dans le logement pour ces personnes devrait être facilitée par les dispositions de la loi de cohésion sociale qui a acté l’accès prioritaire aux logements sociaux pour les personnes sortant d’hébergement temporaire ou en insertion professionnelle. La durée des séjours dans le dispositif ALT renseigne sur la mise en œuvre de cette fluidité. Source des données : Les CAF recueillent les données de base auprès des organismes ; elles font une synthèse départementale et la communiquent aux DDASS et à la CNAF qui établit les statistiques par département, par région et au plan national et les transmet à la DGAS. Ces données sont communiquées aux services déconcentrés (DRASS et DDASS) par la DGAS à la fin du premier semestre de l'année n+1.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 3 : Promouvoir la prise en compte de la lutte contre l’exclusion par les différents acteurs concernés, développer l’évaluation des politiques mises en oeuvre et favoriser le partenariat associatif
 
@@ -821,7 +791,6 @@ Cet indicateur vise à évaluer la mise en œuvre des mesures décidées dans le
 La collecte s’organise dans le cadre de l’animation du Comité permanent du CILE. Deux tableaux de bord distincts de suivi des mesures du CILE et du Rapport national de stratégie Protection sociale/inclusion sociale, volet inclusion sociale (PNAI) sont tenus par la DGAS à partir de l’agrégation de données fournies par les ministères pilotes, dont la DGAS. Sources des données : Tableaux de bord de la DGAS renseignés par les membres du Comité Permanent du CILE, composé de représentants de toutes les administrations concernées par la situation des personnes en difficulté sociale et professionnelle.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 37 -->
 
 ### INDICATEUR 3.2 : Proportion de conventions partenariales signées avec des associations nationales intervenant auprès des publics défavorisés ou dans un cadre de prévention sociale incluant des indicateurs d’évaluation
 
@@ -840,7 +809,6 @@ Il s’agit en systématisant la référence à des critères d’évaluation de
 La qualification des professionnels qui prennent en charge les personnes exclues, en situation de maltraitance ou de perte d'autonomie, handicapées ou inadaptées revêt un caractère tout à fait déterminant en termes de qualité de l’accompagnement des projets individuels de ces personnes fragiles mais aussi en terme de diversification des parcours professionnels.  Sur ce  dernier point, la favorisation de la diversité des voies d’accès aux certifications (validation des acquis de l’expérience notamment) participe de la volonté de disposer de professionnels motivés par les métiers du social.  Les régions ont, depuis le 1er janvier 2005, la responsabilité de recenser les besoins et de planifier l’offre de formations sociales.  Elles assurent en lieu et place de l’État une partie de la réponse à ces besoins en finançant les formations initiales. Les employeurs continuent d’assurer le financement des formations continues qui sont également une voie importante d’accès à la qualification dans le secteur social et médico-social. Dans ce cadre décentralisé l’État doit, s’il veut rester pertinent, disposer d’une vision globale des besoins et de leur évolution et, afin d’y répondre au mieux, travailler en étroit partenariat avec les régions et les partenaires sociaux. L’un des principaux enjeux pour l’avenir dans le champ des formations sociales est d’assurer l’attractivité des métiers. En effet, le secteur, déjà confronté à des difficultés de recrutement, devra faire face dans les prochaines années à des départs massifs en retraite alors même que la tendance au développement de l’emploi observée depuis plusieurs années ne semble pas devoir faiblir ou s’inverser. Dans ce contexte, les diplômes de travail social ont fait l’objet, sur la période récente, d’un important chantier de rénovation visant à intégrer les profondes mutations de l’action sociale et à satisfaire à l’objectif d’accessibilité par la validation des acquis de l’expérience (VAE). Il importe d’offrir de larges possibilités de mobilité et de carrière aux personnes qui souhaitent s’engager dans une profession sociale. La pertinence de l’action de l’État dépend également de l’adaptation de l’intervention sociale aux besoins des usagers. Le mode de construction des certifications mis en place dans le cadre de la commission professionnelle consultative de l’intervention sociale et du travail social y contribue car il permet d’associer étroitement les professionnels de terrain. Il appartient à l'État, dans le cadre des diplômes de travail social qu'il crée et organise, de déterminer les compétences professionnelles nécessaires à l'exercice des métiers du travail social et de garantir ainsi une qualification adaptée à la prise en charge et à l'accompagnement de personnes en situation de fragilité.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 4.1 : Part de la certification en travail social délivrée par les DRASS, centres d’examen à l’issue d’une VAE (validation des acquis de l’expérience)par rapport au nombre total de diplômes de travail social qu’elles délivrent
 
@@ -871,7 +839,6 @@ Précisions méthodologiques : L’indicateur retenu permet de mesurer d’une p
 Précisions méthodologiques : L’indicateur décrit l’évolution du paiement des plans d’apurement des dettes, l’objectif étant le paiement de l’ensemble des plans d’ici fin 2008. Source des données : CNAIR (Commission nationale d’aide aux désendettement des rapatriés réinstallés dans une profession non salariée). Mode de calcul : Nombre de plans payés par la Mission Interministérielle aux Rapatriés comparé au nombre de dossiers pour lesquels une aide financière de l’État a été accordée. Périodicité de la mesure : annuelle.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 39 -->
 
 ### INDICATEUR 5.2 : Taux cumulé du nombre de bénéficiaires de l’allocation aux enfants de harkis orphelins par rapport au nombre de personnes éligibles à la date de dépôt des demandes.
 
@@ -900,7 +867,6 @@ La cohésion sociale est la capacité d’une société à assurer le bien-être
 Précisions méthodologiques : Cet indicateur est calculé comme l’écart entre le seuil de pauvreté et le niveau de vie médian des ménages au-dessous du seuil de pauvreté, exprimé en % du seuil de pauvreté (60 % du niveau de vie médian). Numérateur : seuil de pauvreté - niveau de vie médian de la population pauvre Dénominateur : seuil de pauvreté
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 En effet, dénombrer les personnes vivant dans des ménages dont le niveau de vie se situe en dessous du seuil de pauvreté ne renseigne pas sur la situation de ces personnes. Il peut exister un écart très important entre leur situation et celle des personnes vivant au-dessus du seuil de pauvreté ou bien un continuum de situations sans fracture réelle. Pour mesurer la distance qui sépare le niveau de vie des personnes vivant sous le seuil de pauvreté monétaire de celui du reste de la population, on utilise donc la notion d’intensité de la pauvreté. Plus cet indicateur est élevé et plus la pauvreté est dite intense, au sens où le niveau de vie des plus pauvres est très inférieur au seuil de pauvreté. Champ : personnes vivant en France métropolitaine dans un ménage dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux
 
@@ -917,7 +883,6 @@ En effet, dénombrer les personnes vivant dans des ménages dont le niveau de vi
 Précisions méthodologiques : Cet indicateur est calculé comme l’écart entre le seuil de pauvreté et le niveau de vie médian des ménages au-dessous du seuil de pauvreté, exprimé en % du seuil de pauvreté (60 % du niveau de vie médian). Numérateur : seuil de pauvreté - niveau de vie médian de la population pauvre de moins de 18 ans Dénominateur : seuil de pauvreté En effet, dénombrer les personnes vivant dans des ménages dont le niveau de vie se situe en dessous du seuil de pauvreté ne renseigne pas sur la situation de ces personnes. Il peut exister un écart très important entre leur situation et celle des personnes vivant au-dessus du seuil de pauvreté ou bien un continuum de situations sans fracture réelle. Pour mesurer la distance qui sépare le niveau de vie des personnes vivant sous le seuil de pauvreté monétaire de celui du reste de la population, on utilise donc la notion d’intensité de la pauvreté. Plus cet indicateur est élevé et plus la pauvreté est dite intense, au sens où le niveau de vie des plus pauvres est très inférieur au seuil de pauvreté. Champ : personnes de moins de 18 ans, vivant en France métropolitaine dans un ménage dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -940,7 +905,6 @@ Précisions méthodologiques : Cet indicateur est calculé comme l’écart entr
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p042-t173 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -963,7 +927,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1002,7 +965,6 @@ Les allocations et aides sociales relevant de cette sous-action sont versées au
 - de la prise en charge de frais de séjour en établissement d’hébergement pour personnes handicapées sans domicile fixe et du versement de l’allocation compensatrice de tierce personne pour un coût moyen mensuel en 2009 de 1.537 € par mois. Le nombre de bénéficiaires est estimé à 871 pour 2008 (958 en 2007). Le montant des besoins pour 2009 est estimé à 16,06 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Le montant global des crédits demandés pour le financement, en 2009, des allocations et aides sociales versées aux personnes âgées et handicapées pour 2009 est donc de 50 M€, contre 41,07 M€ en 2008. Cet abondement permet également d’intégrer les crédits jusqu’ à présent retracés dans un fonds de  concours à hauteur de 2 M€. Les dispositifs en faveur des jeunes : 12,04 M€ (AE = CP) dont 10,76 M€ pour les points d’accueil et d’écoute jeunes (PAEJ) et 1,28 M€  pour les autres actions d’insertion en faveur des jeunes les plus en difficulté.
 
@@ -1035,7 +997,6 @@ Les interventions financées par cette action sont les suivantes :
 La veille sociale recouvre les missions remplies par les plates-formes de veille sociale : n° vert sans abri “ 115 ”, samu sociaux et autres équipes mobiles, accueils de jour et services d’accueil et d’orientation (SAO). La veille sociale permet de réaliser le premier contact et le premier accueil des personnes sans abri, de leur procurer des aides matérielles (douche, vestiaire, restauration..) et une orientation vers un hébergement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 45 -->
 
 Une enquête DGAS réalisée en 2005 et actualisée en 2007 permet de connaître le nombre et le coût moyen annuel pour l'État en 2007 de chaque type de structures faisant partie des plates-formes de veille sociale :
 
@@ -1070,7 +1031,6 @@ La dotation permet de financer :
 - d'une part, l'aide aux organismes logeant à titre temporaire des personnes défavorisées (ALT1) : le nombre d'organismes conventionnés à l’ALT en 2007 est de 1689, dont 1 389 associations et 300 organismes divers, essentiellement des CCAS. En 2007, les crédits ont permis de mobiliser 27 688 logements (enquête CNAF), dans leur grande majorité à l’année. 102 000 ménages ont bénéficié de cette aide. L'aide attribuée aux organismes est destinée à couvrir le loyer et les charges (au moins partiellement). Elle est forfaitaire, selon un barème variant en fonction de la taille du logement et de son implantation (3 zones). En application de l'article R 851-5 du code de la Sécurité sociale, ce barème mensuel est fixé par arrêté conjoint des ministres de la sécurité sociale, du budget et du logement. La fourchette, pour 2009, ira de 225,92 € par mois pour une chambre individuelle en zone 3 à 409,74 € pour un logement de plus de 5 pièces en zone 1 (forfait charges inclus).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - d'autre part, l'aide aux communes gérant des aires d'accueil des gens du voyage (ALT2) : l'aide est forfaitaire et varie en fonction du nombre d'emplacements installés. L’évaluation des besoins pourra être ajustée en fonction du rythme effectif de montée en charge du dispositif dans le cadre des schémas départementaux d’accueil des gens du voyage (4 622 en 2005, 11 112 en 2007, prévision : 13 460 en 2008) Le montant forfaitaire est en 2008 de 132,45€ par mois, par emplacement, 50% étant à la charge de l’État. En 2009, les moyens affectés à l'ALT seront de 41 656 000 €. Conformément aux recommandations établies en janvier 2008, issues de la Mission confiée à Monsieur Etienne Pinte, député, ce programme est abondé à hauteur de 2 562 300 €, au titre de l’intermédiation locative. Celle-ci permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages prioritaires DALO. Il est prévu de mobiliser 300 logements en 2009 au coût de 8541 € par logement (selon l’estimation de l’ANAH), soit au total 2 562 300 €. La dépense couvrira le différentiel de loyer entre un loyer social et le prix du marché (pour environ les trois-quarts de son montant), ainsi que des charges de fonctionnement pour les opérateurs, la prospection de logements et l’accompagnement des ménages bénéficiaires. Cette mesure est la contrepartie de la diminution de la capacité en chambre d’hôtels au titre de l’hébergement d’urgence, à raison de 650 places en 2009 (cf. ci-dessus). L’aide alimentaire et secours d’urgence : 15 127 558 € (AE = CP) 5 127 558 € seront délégués aux DRASS et DDASS comme en 2008 pour la mise en œuvre locale de l’aide alimentaire : conservation des produits dans le respect des règles d’hygiène et de sécurité alimentaire, traçabilité, comptabilité matière, accueil et accompagnement du public bénéficiant de cette aide, achats complémentaires, transport, actions socio-éducatives… 10 000 000 € supplémentaires seront mis à disposition des grands réseaux associatifs de distribution d’aide alimentaire désignés par le Gouvernement (Fédération Française des banques alimentaires, Secours populaire, Restaurants du cœur, ANDES, Croix-Rouge). Ces crédits supplémentaires, qui transiteront par l’établissement national des produits de l’agriculture et de la mer (France AgriMer qui résulte de la fusion de 5 offices agricoles à compter du 1er janvier 2009) chargé d’élaborer les appels d’offre alimentaire, permettront de compléter les denrées financées par le programme européen d’aide alimentaire par des produits à base de viande, poisson, fruits et légumes, dont l’étude ABENA en 2006 a montré que les bénéficiaires de l’aide alimentaire n’en consommaient pas suffisamment. Le projet de loi de finances pour 2009 prévoit donc un abondement de ce programme pour soutenir l’action de ces grands réseaux associatifs de distribution d’aide alimentaire. Cet abondement de 10 000 000 € montre l’engagement fort du Gouvernement pour assurer un financement pérenne de l’aide alimentaire, cet abondement important étant d’ores et déjà intégré dans la programmation pluriannuelle sur la période 2009 – 2011. L'ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à environ 3 millions de bénéficiaires se traduisant par la fourniture d’environ 700 millions de repas par an.
 
@@ -1079,7 +1039,6 @@ La dotation permet de financer :
 Il s'agit d'une mission propre de l'État (article 121-9 du CASF) qu'il réalise par le biais de subventions versées à des associations spécialisées. L'ampleur des actions menées varie fortement suivant l'importance du phénomène dans le département. Les sommes attribuées permettent selon les cas d'organiser des actions ponctuelles à visée de sensibilisation et de prévention (location de salles, prestation d'intervenants), ou des actions plus régulières de contacts et d'aide aux personnes prostituées (temps partiel d'intervenant social, véhicule, local d'accueil). Le montant des subventions versées va de quelques milliers d'euros pour une action très ponctuelle à 145 000 € pour des actions régulières avec salariés dans un département très urbanisé. Les services pérennes et professionnalisés sont passés en 2007 sous statut CHRS et émargent désormais dans l'unité de budgétisation correspondante.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 47 -->
 
 Les dispositifs développant des modes de logement adaptés : 59 720 768 € (AE=CP) dont 53 996 272€ (AE=CP) pour les maisons-relais et 5 724 496 € (AE=CP) pour l’aide à la gestion locative sociale (AGLS).
 
@@ -1100,7 +1059,6 @@ En 2009, les crédits insertion et accompagnement social financeront principalem
 - centres d’adaptation à la vie active : 3,6 M€ correspondant au financement total ou partiel de 26 structures qui ont vocation à relever à terme des CHRS.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p048-t151 pages=48 -->
 - **Titre** : ACTION n° 03 : Conduite et animation de la politique de lutte contre l’exclusion
@@ -1137,7 +1095,6 @@ Les dépenses d’intervention concernent : L’ingénierie, l’animation et l�
 - Ces crédits permettent également de financer des actions d’animation, d’évaluation d'impact des politiques publiques menées et d’élaboration d’outils de gouvernance : 1 400 000 € (AE = CP) La mesure de la performance appelle un suivi quantitatif et qualitatif des dispositifs de lutte contre l'exclusion. Il convient de procéder à des mesures périodiques de leur mise en œuvre et de l'effet qu'ils produisent tant sur les publics que sur l'offre globale de prise en charge proposée sur le territoire. Les différents outils qui seront financés dans ce cadre concernent l’incitation au développement de formules de coopération, l’appui à la réalisation de schémas, le développement de la participation des usagers, notamment. Une partie de ces crédits (700 000 €) permettra également la mise en place de 23 nouvelles chartes territoriales de cohésion sociale qui sont un outil privilégié de la territorialisation des politiques publiques. Elles ont pour objectif de mettre en cohérence sur les territoires les dispositifs d’action sociale mis en place par l’État et ses partenaires locaux, notamment les collectivités locales. Le coût unitaire moyen d’aide à l’ingénierie (diagnostic territorial, plan d’action des chartes) s’élève à 30.000 euros par charte.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 49 -->
 
 - Enfin ces crédits concernent le soutien financier aux fédérations locales des centres sociaux : 426 857 € (AE = CP) Les crédits attribués aux fédérations régionales et départementales des centres sociaux sont destinés à soutenir la mission confiée par la DGAS à la Fédération des centres sociaux et socioculturels de France (FCSF) qui est d’accompagner la démarche de développement des centres sociaux en termes de croissance du parc des équipements et d’amélioration de leur qualité. Ces crédits sont ainsi consacrés au soutien, à la structuration et au fonctionnement des fédérations locales mais également à la réalisation de missions prioritaires et au développement d'actions ou projets spécifiques. C’est ainsi que le réseau fédéral de la FCSF est soutenu dans sa mission d'accompagnement et de qualification des centres sociaux : aide à la définition du projet social, appui au diagnostic, aide méthodologique, développement de l’ingénierie de formation des acteurs bénévoles et professionnels responsables des centres sociaux, maillage territorial, mobilisation des habitants. Cet appui agit sur la capacité des centres sociaux à intervenir dans la mise en œuvre des politiques de prévention, de lutte contre les exclusions et les discriminations. 15 régions pourvues de fédérations locales perçoivent ces crédits. La subvention moyenne s’établit à 28 457 € par centre. Elle est calculée en fonction du nombre de centres sociaux reconnus et agrées par la FCSF, des crédits ouverts en LFI, soit 426 857 €, et du nombre de régions concernées (15).
 
@@ -1160,7 +1117,6 @@ La qualification en travail social recouvre des actions de développement des re
 Ce montant correspond à des reliquats des contrats de plan État / Région 2000-2006. Frais de justice : 2000 € (AE=CP)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p050-t151 pages=50 -->
 - **Titre** : ACTION n° 04 : Rapatriés
@@ -1186,12 +1142,10 @@ Les crédits d’intervention de cette action recouvrent les dépenses suivantes
 - pour une sortie en capital de 30.000 € . Les options en capital (20.000 € et 30.000 €) des bénéficiaires de la loi ont été réglées entre 2005 et 2007. Les montants actualisés au 1er octobre 2007, s’élèvent à 2940 € pour la rente revalorisée et 1951€ pour la rente maintenue; une actualisation devrait intervenir en octobre 2008 . Compte tenu de ces éléments, la prévision de dépense pour 2009 s’établit comme suit : Option 1 (rente revalorisée) : 680 bénéficiaires*2940 = 1 999 200€ Option 2 (rente maintenue) : 4900 bénéficiaires*1951 = 9 559 900€
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 51 -->
 
 Le montant prévisionnel est donc de 11 559 100 €, mais compte tenu du versement à termes échus, le report des arrérages revalorisés au 1eroctobre du 4ème trimestre  (2008 sur 2009 et 2009 sur 2010) conduit  une dépense globale pour 2009  de 12 M€ Le versement de cette allocation est financé sur avance remboursable du CAS pensions imputée sur le programme 743 “pensions militaires d’invalidité et des victimes de guerre et autres pensions”. La loi du 23 février 2005 a également prévu, sous certaines conditions, le versement aux orphelins d’anciens supplétifs d’un capital de 20.000 €  par fratrie. Il a été prévu de servir cette allocation en 2008 et 2009, selon  l’année de naissance de l’ancien supplétif décédé. 2150 demandes ont été déposées avant la date limite du 18 mai 2007,  sur lesquelles 1480 ont été reconnues éligibles dont 970 au titre de 2008 et 510 au titre de 2009. Les attributions afférentes aux droits ouverts au titre de 2008 sont actuellement en cours d’instruction et de paiement. Compte tenu des éléments qui précèdent, l’estimation de dépense 2009 à ce titre s’établit à  10,2 M€ Ces dépenses constituent un transfert aux ménages Plan Harkis : 3,5 M€ La politique en faveur des harkis et de leurs familles comporte - outre l’allocation de reconnaissance et l’allocation au orphelins cités plus haut – des aides au logement, des actions en faveur de l’insertion professionnelle des enfants et des actions diverses à caractère social. Le dispositif d’aide au logement, mis en place par la loi du 11 juin 1994, a été prolongé jusqu’au 31 décembre 2009 par la loi du 23 février 2005. Il comprend trois mesures: une aide à l’amélioration de l’habitat pouvant atteindre 7622 €, une aide à l’acquisition de la résidence principale d’un montant de 12.196 €,  une aide exceptionnelle au titre du désendettement immobilier. Sur la base des demandes observées sur les exercices antérieurs, une décroissance du besoin est anticipée qui conduit à une dépense sur 2009 estimée à 1 M€. S’agissant de l’insertion professionnelle, le Président de la République a demandé qu’un plan national ambitieux soit engagé dès 2008, en vue de placer les enfants de harkis, vis-à-vis de l’accès à l’emploi, dans une situation identique à celle de l’ensemble des demandeurs d’emploi.  A ce titre seront engagés des crédits permettant l’octroi de bourses et d’aides à la formation professionnelle et la mise en place d’un dispositif d’accompagnement renforcé vers l’emploi associant  acteurs publics, organisations professionnelles et  agents économiques concernés; 1,8 M€ sont prévus à ce titre. A ces mesures doivent être ajoutées le versement de l’aide spécifique au conjoint survivant des harkis décédés (0,5 M€) et des aides et secours divers délivrés par les préfets  (0,2 M€). Ces dépenses constituent un transfert aux ménages. Remboursement article 46 : Aucun financement n'est prévu à ce titre en raison du règlement du solde des dossiers sur l'exercice 2008.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OPÉRATEURS PLF 2009 -->
 
 ## OPÉRATEURS
 
@@ -1226,7 +1180,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables OPÉRATEURS Programme n° 177 53 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -1244,7 +1197,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1314,7 +1266,6 @@ Rapatriés
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 55 -->
 
 ### OBSERVATIONS
 
@@ -1341,7 +1292,6 @@ La diminution des déversements entre les ventilations effectuées en PLF 2009 e
 # PROGRAMME 147
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 Politique de la ville Programme n° 147 57 -->
 
 ### PROGRAMME 147
 
@@ -1360,7 +1310,6 @@ La diminution des déversements entre les ventilations effectuées en PLF 2009 e
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1379,7 +1328,6 @@ Conformément aux préconisations formulées, en décembre 2007, par le Comité 
 qui, dès 2008, a pu ainsi mettre rapidement à disposition des acteurs locaux les moyens destinés à soutenir les programmes d’action des CUCS et renforcer le suivi des dispositifs spécifiques au service de ces contrats (PRE, adultes relais...). Parallèlement, en 2008, la politique de la ville a connu une nouvelle dynamique avec le plan espoir banlieues dont les grandes orientations avaient été définies par le Président de la République dans son discours du 8 février 2008. La finalisation opérationnelle de ce plan a été actée lors du comité interministériel des villes (CIV) du 20 juin 2008. Il prévoit, en plus de nombreuses mesures d’application immédiates, la mobilisation prioritaire et ciblée des politiques de droit commun de tous les ministères concernés : emploi, santé, éducation, justice, culture, intérieur, jeunesse et sports… Des plans d’action spécifiques pour les quartiers ont été validés avec des objectifs précis qui feront l’objet d’un suivi à un niveau interministériel. Un suivi particulier de la mise en œuvre de ces mesures dans les programmes d’action des CUCS sera effectué. Le suivi du document de politique transversale (DPT) «  ville » restera, par ailleurs, un élément fort de l’animation interministérielle. En 2009, l’évaluation locale des CUCS devra permettre leur réorientation, pour concentrer les moyens sur les quartiers les plus en difficulté, conformément aux orientations arrêtées par le conseil de modernisation des politiques publiques. Le renforcement de l’organisation territoriale de l’État se traduira également par la création dans le cadre du plan espoir banlieues de 350 postes de « délégués du préfet » qui, prolongeant l’expérience positive de quelques 230 délégués de l’État, auront pour mission de coordonner l’action des services de l’État dans les quartiers prioritaires, sous l’autorité directe du Préfet. Le programme national de rénovation urbaine, mis en œuvre par l’agence nationale de la rénovation urbaine (ANRU), vise à restructurer, dans un objectif de mixité sociale et de développement durable, les quartiers où le cadre bâti est le plus dégradé. Pour 2009 et les années suivantes, ses crédits inscrits jusqu’alors sur le programme « Rénovation urbaine » (202), seront essentiellement constitués d’une partie du produit de la participation des employeurs à l’effort de construction dans le cadre du recentrage des emplois du 1% logement sur les axes prioritaires de la politique du logement. Après 5 ans d’existence, la mission de l’ANRU évolue. Alors que l’ensemble des projets sera conventionné à la fin de l’année 2008, les enjeux actuels portent sur le cadrage final du programme, son suivi et son évaluation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 147 Politique de la ville 59 -->
 
 Il s’agira en 2009 de donner à lire de manière explicite l’ensemble du programme tel qu’il résultera des conventions signées et des projets locaux. La mise en œuvre des points d’étapes permettant de réexaminer les projets locaux à deux ans sera ainsi lancée en 2009, à la suite du travail expérimental mené en 2008. Les modifications du règlement général de l’agence et du règlement financier ont apporté des progrès concernant la fluidité financière des opérations. Il s’agit aujourd’hui de s’assurer que les délais prévus soient bien respectés. La réflexion actuellement engagée sur la délégation élargie aux délégués territoriaux s’inscrit dans cette logique. Par ailleurs, l’agence participera à la mise en œuvre du programme national de requalification des quartiers anciens dégradés prévu par le projet de loi de mobilisation pour le logement et de lutte contre l’exclusion qui sera soumis au Parlement à l’automne 2008. Quant aux mesures d’amélioration du cadre de vie issues de la dynamique  « espoir banlieue » dans les champs de la mobilité et de la gestion urbaine de proximité, elles seront initiées dès le début de l’année 2009.
 
@@ -1417,7 +1365,6 @@ Il s’agira en 2009 de donner à lire de manière explicite l’ensemble du pro
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1448,7 +1395,6 @@ Il s’agira en 2009 de donner à lire de manière explicite l’ensemble du pro
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 61 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -1477,7 +1423,6 @@ Il s’agira en 2009 de donner à lire de manière explicite l’ensemble du pro
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1499,7 +1444,6 @@ Il s’agira en 2009 de donner à lire de manière explicite l’ensemble du pro
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 63 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1547,7 +1491,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p064-t162 pages=64 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
@@ -1588,7 +1531,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 147 Politique de la ville 65 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1615,7 +1557,6 @@ Action n°03 (7,81%)
 Action n°04 (1,88%)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique de la ville Programme n° 147 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1628,7 +1569,6 @@ Conçus, à l’origine, comme des quartiers bénéficiant de toutes les fonctio
 Le responsable de ce programme est le délégué interministériel à la ville et au développement social urbain. Au niveau local, les préfets sont appuyés, en fonction des caractéristiques des territoires concernés par six préfets délégués à l’égalité des chances ou par les sous préfets chargés de la politique de la ville. En outre, 350 délégués du préfet à plein temps seront nommés en 2009. Les préfets, représentants de l’État, sont également les délégués territoriaux des deux établissements publics qui concourent principalement à la mise en œuvre du programme : l’Agence nationale pour la rénovation urbaine (ANRU) et l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSÉ)
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 147 Politique de la ville 67 -->
 
 L’ANRU a été créée par la loi du 1er août 2003 afin de simplifier et d’accélérer les procédures de financement des opérations de rénovation urbaine en mutualisant les contributions financières de l’État, de l’Union d’économie sociale pour le logement (UESL), de la Caisse de dépôts et consignations (CDC) et de la Caisse de garantie du logement locatif social (CGLLS) au titre des bailleurs sociaux (USH). L’agence est au service des collectivités locales responsables des projets qui obtiennent dans le cadre de conventions pluriannuelles, une garantie de financement dans la durée pour la restructuration des quartiers en difficulté de leur territoire. L’ACSÉ, créée par la loi n°2006-396 du 31 mars 2006 et mise en place courant 2007, est notamment chargée des opérations en faveur des habitants des quartiers prioritaires de la politique de la ville. En raison de la nature partenariale de cette politique, de nombreux acteurs locaux participent à sa mise en œuvre. Ainsi, les collectivités locales, les CAF, les bailleurs sociaux et les partenaires associatifs sont largement impliqués, chacun dans leurs compétences, dans la réalisation effective des objectifs du programme. Ce programme participe au document de politique transversale consacré à la politique de la ville qui rend compte de la mobilisation de chacun des ministères concernés (emploi, santé, transports, éducation, sécurité, culture….). Enfin, les objectifs de ce programme mobilisent des moyens de l’Union Européenne. Les modalités de gestion et les opérateurs du programme
 
@@ -1645,7 +1585,6 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique de la ville Programme n° 147 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1664,7 +1603,6 @@ Les travaux de l’Observatoire national des ZUS montrent d’importantes dispar
 L’action «revitalisation économique et emploi» vise à renforcer la mixité fonctionnelle des quartiers les plus fragiles par leur développement économique et à favoriser l’insertion professionnelle de leurs habitants.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 147 Politique de la ville 69 -->
 
 ### Développement économique
 
@@ -1675,7 +1613,6 @@ Le développement économique de ces quartiers doit faciliter leur recomposition
 La finalité est d’offrir un parcours individualisé vers l’emploi (formation, qualification et aide à la recherche d’emploi) aux habitants des quartiers prioritaires les plus éloignés du marché du travail. Bien souvent, une partie de cette population ne bénéficie pas des prestations du service public de l’emploi (SPE). L’enjeu est donc, en premier lieu, de créer des structures ou dispositifs « passerelle », permettant d’assurer des permanences continues au sein des quartiers et d’organiser un relais efficace avec les membres du SPE et la sphère de l’insertion par l’économique. Ces structures « passerelle » doivent permettre une meilleure mobilisation des politiques dites « de droit commun » (emplois aidés, formations qualifiantes, etc.) en faveur des habitants des quartiers prioritaires. Le programme finance ainsi différents dispositifs d’insertion qui permettent aux jeunes (16-25 ans) très éloignés de la qualification et de l’emploi de s’insérer dans le monde professionnel : il s’agit par exemple des financements accordés à l’établissement public d’insertion de la défense, aux écoles de la deuxième chance (E2C) ou aux contrats d’insertion dans la vie sociale. Cette action vise aussi, notamment à travers les projets de rénovation urbaine, à favoriser le développement de l’insertion par l’économie. Les initiatives à mener doivent notamment conduire au renforcement du recours aux clauses d’insertion, à des marchés passés avec des entreprises d’insertion par l’économique, au soutien des régies de quartiers, au développement des liens avec les maisons de l’emploi, les plans locaux pour l’insertion et l’emploi, et les missions locales. Le volet emploi du plan « espoir banlieues » doit susciter un engagement national pour l’emploi des jeunes des quartiers par de grandes entreprises. Cinquante trois entreprises se sont engagées sur des objectifs de recrutement pour la période 2008-2010 (40 741 emplois, 9 007 contrats de travail en alternance, 36 051 stages). Cet engagement a vocation à être étendu à l’ensemble des entreprises volontaires, sur le principe d’une adhésion continue. En complément des actions menées dans le cadre du présent programme, le plan « espoir banlieues » prévoit une expérimentation, sur trois ans et dans trente cinq départements, d’un contrat d’autonomie en faveur des jeunes de moins de 26 ans, résidant dans des quartiers prioritaires (ZUS et CUCS) et rencontrant des difficultés particulières d’accès à l’emploi. Cette action est détaillée dans le document de politique transversale consacré à la politique de la ville et dans le projet annuel de performance 2009 du programme 102 « Accès et retour à l'emploi ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique de la ville Programme n° 147 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 03 Stratégie, ressources et évaluation
 
@@ -1694,7 +1631,6 @@ Les missions de l’ACSÉ (définies dans la partie « opérateurs » du présen
 Le fonctionnement du conseil national des villes (CNV), instance de consultation qui concourt à la définition de la politique nationale de la ville par ses propositions d’orientations et de projets, est pris en charge par la DIV. Au niveau régional, la politique de la ville est animée par le préfet de région, responsable du budget opérationnel de programme et au plan technique par les services du SGAR ; une enveloppe spécifique est mise à disposition pour financer ces actions d’animation (rencontres, formation, échanges d’expériences..). Le préfet est en outre délégué de l’ACSÉ au niveau régional, et exercera dès 2009 son autorité sur les directions régionales de l’agence. Au niveau départemental, elle est mise en œuvre par le préfet de département délégué territorial de l’ANRU et de l’ACSÉ ; le pilotage des CUCS est assuré par une instance politique réunissant l’ensemble des partenaires et par une instance de mise en œuvre technique, communément appelée « maîtrise d’œuvre urbaine et sociale » ou « direction de projet » ; cette structure, cofinancée par l’État et la collectivité locale, est chargée de la préparation et de l’exécution des décisions du comité de pilotage politique. Les préfets délégués à l’égalité des chances, les sous-préfets chargés de mission pour la politique de la ville et les délégués du préfet renforcent la mobilisation de l’État au plus près des habitants des quartiers défavorisés. Les instances chargées de l’animation s’appuient, dans l’exécution de leur mission, sur les centres de ressources dédiés à la politique de la ville. Créé en 1993, le centre de ressources de la DIV a vocation à être un lieu d’information, de capitalisation des connaissances et des savoir-faire. Il participe à la qualification et à l’animation du réseau des partenaires et des acteurs de la politique au plan national. Ce centre de ressources est également un centre de documentation assurant le dépôt légal des textes officiels. Il dispose de bases cartographiques et statistiques relatives à la géographie prioritaire, thématique et territoriale à disposition dans le système d’information géographique de la DIV. Enfin, il apporte son soutien au développement des centres de ressources locaux. Les 18 centres de ressources régionaux sont des structures supports de la politique de la ville, financés par l’État et d’autres partenaires (collectivités, Caisse des dépôts et consignations, etc.). Ils s’adressent à tous les acteurs de la politique de la ville: chefs de projet, agents des services de l’État et des collectivités locales, agents d’organismes publics, élus locaux, responsables associatifs. Ils participent à l’animation de la politique de la ville dans les régions : diffusion de l’information, formation et qualification des acteurs, organisation de rencontres, capitalisation des expériences. Capables de travailler sur les champs social et urbain, ils permettent d’accompagner la mise en œuvre des contrats urbains de cohésion sociale et sont un interlocuteur privilégié de l’ACSÉ et de l’ANRU. Évaluation de la politique de la ville
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 147 Politique de la ville 71 -->
 
 Cette sous-action permet de financer le fonctionnement de l’Observatoire national des zones urbaines sensibles (ONZUS) créé par la loi du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine. Cet observatoire assure le suivi des indicateurs socio-économiques définis par cette loi ; il produit à cet effet un rapport annuel. Son travail permet de nourrir le dialogue de gestion entre la DIV et les responsables des budgets opérationnels de programme et les opérateurs que sont l’ANRU et l’ACSÉ. Un renforcement de l’équipe de l’Observatoire national des zones urbaines sensibles et de son activité est en cours afin de concevoir et d’approfondir les indicateurs de la politique de la ville, notamment dans le cadre du document de politique transversale, et de mener des enquêtes spécifiques nécessaires pour une meilleure connaissance des quartiers. A partir de 2009, les travaux d’observation de l’ONZUS seront étendus à l’ensemble des quartiers prioritaires des CUCS. Adossée notamment à ces travaux d’observation, l’évaluation nationale de la politique de la ville doit permettre d’en apprécier les résultats ; cette évaluation nationale sera aussi alimentée par les évaluations des dispositifs spécifiques sous la responsabilité des opérateurs. Par ailleurs, les CUCS font l’objet d’une évaluation systématique permettant aux acteurs locaux de réorienter leurs choix et leurs actions ; ces travaux d’évaluation sont cofinancés sur les enveloppes d’intervention mises à disposition des acteurs locaux. ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
 
@@ -1707,14 +1643,12 @@ L’action 4 recouvre l’ensemble des champs qui concourent à l’amélioratio
 Le programme de rénovation urbaine, mis en œuvre par l’ANRU, a été créé par la loi d’orientation et de programmation pour la ville et la rénovation urbaine du 1er août 2003. Il prévoit, dans un objectif de développement durable et de mixité sociale, le financement de projets globaux de requalification des quartiers. Ces projets portent, notamment, sur l’amélioration des conditions de vie dans les quartiers, le renouvellement de l’offre de logements sociaux, le renforcement de la mixité sociale dans les ZUS et la réduction de la spécialisation fonctionnelle de ces quartiers. En fonction des projets établis par les acteurs locaux, ce programme doit permettre sur la période 2004-2013 la production et la démolition de logements locatifs sociaux ainsi que des réhabilitations et des résidentialisations. Il doit aussi permettre le financement des projets relatifs à l’aménagement urbain et la requalification des espaces de proximité, à la création, la réhabilitation et la démolition d’équipements publics ou collectifs, à la réorganisation du foncier permettant l’émergence d’une offre d’habitat diversifiée et le développement de l’activité économique. L’ingénierie de projet est également financée. Les projets de rénovation urbaine sont financés dans le cadre de conventions pluriannuelles passées avec l’ANRU qui garantissent aux acteurs locaux leur financement dans la durée.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique de la ville Programme n° 147 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Les territoires visés par ce programme sont les quartiers classés en zones urbaines sensibles et, à titre exceptionnel et après avis conforme du maire ou du président de l’EPCI concerné et accords du ministre chargé de la ville et de celui chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables. L’amélioration du cadre de vie
 
 Ce volet prévoit la mise en œuvre de mesures décidées lors du CIV du 20 juin 2008 relatif à la mise en place de la dynamique « espoir banlieues ». Une première sous-action cible la qualité de service en termes de mobilité. L’objectif est d’inciter les différents acteurs (autorités organisatrices de transport, collectivités, associations, employeurs, …) à proposer des solutions répondant aux besoins de desserte des bassins d’emploi depuis les quartiers fragiles, à travers l’amélioration de l’offre locale, notamment par une meilleure adéquation géographique et temporelle des transports en commun. Une seconde sous-action vise l’amélioration de la gestion urbaine de proximité (GUP) qui correspond à l’ensemble des services liés à l’habitat et au cadre de vie : les services locatifs rendus par les bailleurs (nettoyage, entretien quotidien,…) et les services urbains rendus par les collectivités locales (espaces verts, éclairage public, enlèvement des ordures et des encombrants,…). L’objectif est de permettre au préfet de dresser un diagnostic de la situation des quartiers d’habitat social par tout moyen mis à sa disposition et, dans le cas d’une situation critique, de proposer un plan d’urgence avec obligation de mise en œuvre, en articulation avec d’autres leviers (exonération de taxe foncière sur les propriétés bâties et conventions d’utilité sociale, conventions GUP dans le cadre des projets de rénovation urbaine, mise en place de sanctions et d’expérimentations…). Enfin, un appel à projets sera lancé en 2009 pour initier, dès l’année suivante, la reconstruction-démolition d’une trentaine de collèges parmi les plus dégradés, en accord avec les acteurs locaux et les équipes éducatives.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1746,7 +1680,6 @@ Sources des données : Fichiers SIRENE, INSEE et recensement des populations (RG
 - le nombre d’établissements dans les quartiers classés en ZFU est obtenu à partir d’un comptage dans le répertoire SIRENE des établissements. Les établissements ont été localisés en fonction de leur adresse. Certains établissements n’ont pas pu être localisés avec précision au sein de la commune aussi un redressement statistique a été effectué pour prendre en compte ces cas de non-localisation.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 1.2 : Écart entre l’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines correspondantes
 
@@ -1767,7 +1700,6 @@ Sources des données : fichiers SIRENE, INSEE. Estimations DIV - Observatoire na
 Instauré dans le cadre du plan de cohésion sociale et de la loi de programmation pour la cohésion sociale du 18 janvier 2005 (articles 128-132), le programme « réussite éducative » est spécifiquement dédié aux enfants de 2 à 16 ans les plus fragilisés et à leurs familles vivant sur les territoires en ZUS ou scolarisés dans les établissements de l’éducation prioritaire. Dans son principe, le programme «  réussite éducative » permet de réaliser, avec des interventions inscrites dans la durée qui donnent une place prépondérante aux parcours individuel, un accompagnement des jeunes qui porte sur toutes les dimensions (la santé, la scolarité, l’éducation, la culture, les sports…) et qui contribue à un développement harmonieux depuis l’école maternelle et jusqu’au terme de la scolarité obligatoire. Ces interventions sont proposées et mises en œuvre par une équipe pluridisciplinaire qui réunit sous la forme d’un réseau coordonné, des professionnels de différentes spécialités (enseignement, éducation, animation, santé, culture, sports…) et des intervenants du mouvement associatif. Les parents sont systématiquement associés. Ils peuvent aussi être aidés directement sous la forme d’un accompagnement ou d’une aide financière adaptée en complément des aides sociales qui sont mobilisées en priorité. Ce programme vise en priorité à améliorer la réussite scolaire des enfants relevant de l’obligation scolaire. Cette amélioration est mesurée par plusieurs indicateurs (voir tableau ci-après) en termes de réduction des écarts entre établissements en ZUS et établissements hors ZUS.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 75 -->
 
 ### INDICATEUR 2.1 : Évolution des chances de "réussite scolaire" des élèves des ZUS
 
@@ -1811,7 +1743,6 @@ Sources des données :
 Le dispositif des « adultes-relais » est destiné à renforcer le lien social dans les quartiers prioritaires et à conforter le rôle des adultes et la fonction parentale. Les missions de ces adultes-relais sont d’améliorer les relations entre les habitants des quartiers défavorisés et  les services publics ainsi que les rapports sociaux  dans les espaces publics ou collectifs. Ils contribuent ainsi à prévenir et à réguler les conflits de la vie quotidienne par le dialogue, l’écoute et la négociation entre la population, les usagers et les institutions. Un « adulte-relais » peut être engagé par une collectivité territoriale, un établissement local d’enseignement, un établissement public de santé, une association, un office public et un organisme d’habitation à loyer modéré (HLM), un office public d’aménagement et de construction (OPAC), ou une personne morale de droit privé chargée de la gestion d’un service public.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 3.1 : Indice de satisfaction relatif aux interventions des adultes relais-médiateurs de ville
 
@@ -1850,7 +1781,6 @@ Précisions méthodologiques :
 Source de données : délégation interministérielle à la ville – agence nationale de cohésion sociale système GIS.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 77 -->
 
 Explications sur la construction de l’indicateur : sont comptabilisés les crédits qui concourent aux objectifs définis dans chacun des contrats urbains de cohésion sociale, selon les orientations prioritaires fixées lors du comité interministériel à la ville du 9 mars 2006 que sont l’habitat et le cadre de vie, l’accès à l’emploi et le développement économique, la réussite éducative, la santé ainsi que la citoyenneté et la prévention de la délinquance. Sont également comptabilisés les crédits consacrés aux actions transversales menées en matière d’intégration, de lutte contre  les discriminations et d’égalité des chances. Les communes couvertes par un CUCS peuvent avoir des quartiers classés en catégories 1, 2 ou 3 :
 
@@ -1893,7 +1823,6 @@ Source de données : délégation interministérielle à la ville et centres de 
 - sous-indicateur 3 : évolution annuelle du nombre de participants aux activités des centres de ressources régionaux (conférences, formations, groupes de travail,…). En 2006 le nombre de participants aux activités dans les 13 centres déjà en activité en début d’année peut être estimé à 11 400, il progresse en 2007 de 24 %, croissance qui devrait se poursuivre à un rythme plus modéré les années suivantes sous l’effet d’une extension du réseau (implantation de nouveaux CDR), et d’une stabilisation progressive de la fréquentation des CDR les plus anciens). Sur la période 2006-2010 la cible est une progression moyenne de 14 % par an.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 5 : Améliorer la qualité de l’habitat pour les habitants des quartiers concernés par le PNRU et maintenir l’offre de logements sociaux dans le cadre du PNRU
 
@@ -1920,7 +1849,6 @@ Sources des données : délégation interministérielle à la ville - agence nat
 - La valeur cible est de 96 : l’offre locative doit être reconstituée à raison d’une reconstruction par démolition, hormis dans certains cas particuliers de marché de l’habitat détendu, dont les critères ont été définis par le CA de l’agence.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 79 -->
 
 ### INDICATEUR 5.2 : Respect de la programmation pour l’amélioration de l’habitat
 
@@ -1982,7 +1910,6 @@ Sources des données : INSEE - enquête permanente sur les conditions de vie (ja
 - l’indicateur final est ainsi compris entre - 5 et + 5. Une valeur positive indique une meilleure opinion des habitants des quartiers en ZUS sur l’environnement de leur logement. Une valeur négative indique une opinion plus négative de la part des habitants des ZUS par rapport aux habitants des autres quartiers des agglomérations.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Lecture : la réalisation 2007 correspond à une situation où en moyenne 40 % des habitants des ZUS et 33 % des habitants des unités urbaines correspondantes déclarent leur quartier concerné par chacun des 5 problèmes cités. L’évolution de l’indicateur entre 2006 et 2007 provient essentiellement de l’augmentation plus prononcée pour les habitants des ZUS de la perception des problèmes de bruit et de pollution. Les nuisances temporaires provoquées par les chantiers de rénovation contribuent sans doute au maintien de l’écart entre les perceptions des habitants des quartiers en ZUS et des autres quartiers. OBJECTIF n° 6 : Concentrer la mise en oeuvre du programme de rénovation urbaine sur les secteurs les plus fragiles
 
@@ -2015,7 +1942,6 @@ Sources des données : délégation interministérielle à la ville - agence nat
 Le CA de l’ANRU a décliné des propositions qui doivent entrer dans un budget global de 12 milliards d’euros, générant un investissement global de 40 milliards d’euros. Chaque projet est décliné en opérations et se voit attribuer une enveloppe référentielle de crédits (subvention ANRU, prêts CDC, collectivités locales…). Un des enjeux majeurs correspond à l’achèvement de la programmation générale au regard des 530  quartiers initialement prévus et à la signature de l’ensemble des conventions concernant les quartiers prioritaires avant la fin de l’année 2008. Dès lors, le programme sera entré en phase opérationnelle. L’objectif sera de mener à bien l’ensemble des projets sans dépassement  de délais et de coûts.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 81 -->
 
 ### INDICATEUR 7.1 : Part des opérations programmées dont l’engagement est retardé
 
@@ -2055,7 +1981,6 @@ Sources des données : délégation interministérielle à la ville - agence nat
 - chaque année, l’indicateur sera calculé en évolution cumulée depuis l’année de base (indice base 100 en 2005) et comparé à l’évolution de l’ICC sur la même base (l’indice base 100 est égal à la moyenne de l’ICC sur les 4 trimestres 2005, soit 1289,0). L’indicateur est donné en écart par rapport à l’évolution de l’ICC : la valeur de l’ICC de référence est la suivante : 2005 : 1289 (base=100) 2006 : 1378,8 (107,0) 2007 : 1421,0 (110,2) - l’objectif est de s’assurer que les coûts des opérations principales du PNRU (constructions, démolitions, réhabilitations) évoluent au maximum, sur la durée du programme, au rythme de l’ICC. Lecture : en 2007, le coût des opérations de construction de logement social a connu une évolution cumulée par rapport à 2005 supérieure de 0,2 points à celle de l’ICC sur la même période.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 7.3 : Taux d’engagement des programmations annuelles (en cumul)
 
@@ -2070,7 +1995,6 @@ Sources des données : délégation interministérielle à la ville - agence nat
 Précisions méthodologiques : Indicateur nouveau Source des données : système d’information de l’ANRU. Explications sur la construction de l’indicateur : Les délais de mise en œuvre sont mesurés par le cumul des montants des DAS (décisions attributives de subvention) au 31 décembre de l’année de référence rapporté au cumul des subventions programmées jusqu’à cette date dans les conventions signées. L’indicateur est donc un pourcentage qui doit atteindre 100% en fin de programme et qui doit évoluer à la hausse, traduisant un raccourcissement des délais d’engagement du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2110,7 +2034,6 @@ Précisions méthodologiques : Indicateur nouveau Source des données : système
 Les projets initialement prévus dans la génération 2007-2013 des CPER n’ont pas été commencés et ne devraient pas générer de dépense en 2009.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2155,7 +2078,6 @@ Action 4 14,00 0,67% 5,00 5,00 4,00
 Le programme 147 est composé à plus de 58 % de crédits gérés par l’ACSÉ (soit 92% des crédits hors exonérations ZFU et hors ÉPIDe). La répartition des crédits entre les actions telle qu’elle est présentée dans ce PAP doit être considérée comme un objectif d’orientation des crédits fixé à l’Agence. La présentation des dépenses doit donc être lue à double niveau, du point de vue de l’État dans la partie ci-dessous et du point de vue des agences, l’ACSÉ et l’ANRU, dans le volet « opérateurs » du présent document.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 85 -->
 
 <!-- tableau id=p085-t173 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2178,7 +2100,6 @@ Le programme 147 est composé à plus de 58 % de crédits gérés par l’ACSÉ 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2210,7 +2131,6 @@ Les crédits consacrés au financement du volet « prévention et développement
 Les projets portant sur la citoyenneté et la prévention de la délinquance ont pour objectif le renforcement de la médiation familiale et le soutien à la parentalité, la prévention de la délinquance juvénile, l’amélioration de l’accès au droit et à la justice de proximité, ainsi que la lutte contre les discriminations. Les projets portant sur le développement social des quartiers urbains visent à réduire la vulnérabilité sociale des habitants par une adaptation de l’offre de services à leurs besoins : maîtrise de la langue, accès aux soins, accompagnement scolaire, sport, loisirs et culture. Les crédits ainsi versés à l’ACSÉ lui permettent de financer le développement social des quartiers urbains, dans le cadre des contrats urbains de cohésion sociale (CUCS) et de développer certains dispositifs spécifiques tels que le programme de réussite éducative, les adultes relais, le service civil volontaire ou encore une aide à la gestion urbaine de proximité. L’ACSÉ sera également chargée de développer les projets relevant du plan «espoir banlieues» correspondant à cette thématique. En matière d’éducation, il s’agit du développement du « busing », de la création d’internats d’excellence, de l’accompagnement des lycéens et des étudiants pour faciliter l’accès et la réussite des jeunes des quartiers dans les classes préparatoires aux grandes écoles.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 87 -->
 
 Ces dispositifs sont gérés par la DIV dans les collectivités d’outre-mer.
 
@@ -2258,7 +2178,6 @@ Des crédits de paiement sont prévus pour apurer les restes à payer sur les op
 L’Établissement public d’insertion de la défense (EPIDE) a été créé par ordonnance n°2005-883 du 2 août 2005. Il est chargé d’assurer l’insertion sociale et professionnelle de jeunes adultes volontaires sans qualification ni emploi ou en voie de marginalisation sociale. Déployé sur l’ensemble du territoire national, il s’adresse notamment aux populations des zones urbaines sensibles, rendant possibles des solutions de qualification ou d’accès à l’emploi. A ce titre, il s’inscrit pleinement dans le cadre des dispositifs de « 2ème chance » du Plan «espoir banlieues». La contribution du Ministère du Logement et de la Ville à cet établissement s’élève à 26 M€ en autorisations d’engagement et en crédits de paiement pour 2009. Cette somme permettra de financer le fonctionnement de 22 centres, 2 532 volontaires devraient être accueillis en fin d’année 2009. Une présentation de cet opérateur peut être consultée dans le projet annuel de performance du programme 102 de la mission « travail et emploi », auquel il est rattaché à titre principal.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p088-t253 pages=88 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2283,7 +2202,6 @@ Dans le cadre du plan «espoir banlieues», 3 M€ (AE=CP) sont prévus pour les
 Bénéficient d’une exonération de cotisations patronales de sécurité sociale (hors cotisations pour accident du travail et maladie professionnelle), de cotisations au titre du fonds national d’aide au logement et de versement « transport », les entreprises employant au plus 50 salariés au 1er janvier 1997 (ZFU 1997), au 1er janvier 2004 (ZFU 2004) ou à la date de leur création ou de leur implantation avant le 1er janvier 2008 (ZFU 1997) ou le 1er janvier 2009 (ZFU 2004). L’exonération s’applique aux salaires des employés recrutés en CDI ou CDD présents à la date de création ou d’implantation de l’entreprise en ZFU, transférés en ZFU avant le 1er janvier 2008 (ZFU 1997) ou le 1er janvier 2009 (ZFU 2004) ou embauchés dans les cinq ans qui suivent la création ou l’implantation de l’entreprise dans la zone. L’exonération est de 100 % pendant cinq ans sur la fraction de la rémunération inférieure à 140 % du SMIC (exonération limitée à 50 % pour les emplois transférés – ZFU 1997). A compter de 2009, une plus grande efficience des dépenses de l’État sera recherchée par un recentrage de ce dispositif d’exonération sur les publics les plus éloignés de l’emploi, à savoir ceux qui sont les moins bien rémunérés, afin d’inciter les entreprises à recruter ces personnes en priorité. Les exonérations fiscales et sociales applicables aux établissements implantés dans les ZRU sont assez proches de celles applicables dans les ZFU. L’exonération des cotisations sociales patronales dure 12 mois (au lieu de 5 ans d'exonération totale en ZFU). L’exonération totale d’impôt sur les bénéfices y dure 24 mois (au lieu de 5 ans en ZFU), cette période étant suivie de 3 ans d’abattements dégressifs (contre 9 ans en ZFU). Les établissements peuvent également bénéficier d’exonérations de taxe professionnelle et de taxe foncière sur les propriétés bâties. Conformément à l’article L.139-2 du code de la sécurité sociale, l’État doit compenser les exonérations accordées par les organismes de sécurité sociale. En prenant en compte l’impact du recentrage du dispositif, le montant de la dépense pour 2009 est estimé à 250 M€ (en AE=CP), dont 239 M€ au titre des ZFU et 11 M€ au titre des ZRU. Le pilotage et la gestion de ces crédits sont assurés par la DIV. d) Partenariat national associations : 0,6 M€ (en AE=CP) 20% des crédits consacrés au partenariat national associations sont orientés dans les domaines liés à la revitalisation économique et à l’emploi. La DIV apporte son soutien financier à une vingtaine d’associations dites « têtes de réseau » ou fédérations nationales intervenant dans ce champ. e) Mesures expérimentales : 1,5M€ (en AE=CP) 50% de l’enveloppe prévue pour le suivi de projets innovants bénéficiera à des projets dans le domaine de l’emploi et du développement économique. f) Volet « travaux d’aménagement » des contrats urbains de cohésion sociale  (5 M€ en crédits de paiement) Des crédits de paiement sont prévus pour apurer les restes à payer sur les opérations d’investissement engagées antérieurement et relevant de l’action «Développement économique », soit 20% de l’enveloppe totale consacrée à cet objet qui s’élève à 25 M€ en crédits de paiement. Ces opérations de faible ampleur ne relèvent pas de la rénovation urbaine ; elles ont pour objet de favoriser le développement économique et l’insertion professionnelle des habitants des quartiers prioritaires. Il s’agit, à titre d’exemple, de locaux dédiés aux missions locales, aux pépinières d’entreprise, au changement d’usage de pièces d’habitation en bureaux… La DIV assure la gestion de ces crédits qui seront délégués aux responsables de BOP. ACTION n° 03 : Stratégie, ressources et évaluation
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 89 -->
 
 <!-- tableau id=p089-t525 pages=89 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -2310,7 +2228,6 @@ Les crédits nécessaires au financement de cette action se décomposent en moye
 Ces dépenses recouvrent l’ensemble des frais de fonctionnement de la Délégation interministérielle à la Ville (y compris ceux de l’Observatoire National des Zones Urbaines Sensibles) et du Conseil National des Villes.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Ces crédits financent :
 
@@ -2346,7 +2263,6 @@ Dans le cadre du plan «espoir banlieues» et conformément aux orientations fix
 Le montant des crédits demandés au titre de petites dépenses d’investissement nécessaires au fonctionnement de la DIV telles que l’exploitation des applications « métiers » et de gestion, du réseau de télécommunications, l’acquisition de matériels informatiques et de logiciels ou le renouvellement du parc automobile est estimé à 192 230 € en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 91 -->
 
 <!-- tableau id=p091-t165 pages=91 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2360,7 +2276,6 @@ Le montant des crédits demandés au titre de petites dépenses d’investisseme
 Ces crédits d’intervention relevant de l’action 03 se décomposent en moyens consacrés : 1- au financement du volet « Ingénierie » des contrats urbains de cohésion sociale : (18,9 M€ en AE=CP) (Transferts aux collectivités territoriales et aux autres collectivités) Les crédits inscrits au titre de l’ingénierie des contrats urbains de cohésion sociale (CUCS) sont gérés par l’ACSÉ, ils s’élèvent à 18 900 000 € (AE=CP) pour 495 CUCS. Tout contrat urbain de cohésion sociale doit être doté d’un dispositif de direction et de conduite du projet, communément appelé « équipe-projet » ou « maîtrise d’œuvre urbaine et sociale ». L’équipe-projet a pour mission de promouvoir et d’animer, par son rôle d’interface entre les différents partenaires, le projet global mis en œuvre dans le cadre du contrat urbain de cohésion sociale. Elle doit à la fois constituer un relais auprès des habitants et des associations, une interface avec les autres professionnels des différentes institutions, et un support technique à la préparation des décisions politiques prises dans le cadre du comité de pilotage réunissant les partenaires du contrat devant lequel elle doit rendre compte. Dans le cadre des contrats urbains de cohésion sociale intercommunaux, l’assiette de la subvention peut également intégrer le financement d’une direction de projet coordonnant l’intervention des différentes équipes « quartier ». 2- au financement d’actions d’ingénierie et d’animation en matière de politique de la ville : (7 M€ en AE=CP). (Transferts aux collectivités territoriales et aux autres collectivités) a- le financement de centres de ressources régionaux : 2,5 M€ Au regard des activités de ces structures supports de la politique de la ville (diffusion de l’information, formation, capitalisation des expériences, etc.), les crédits nécessaires au financement des dix huit centres de ressources sont estimés à 2,5 M€ en autorisations d’engagement et crédits de paiement. La participation versée à chaque centre de ressources varie entre 30000 € et 400000 € en fonction de sa taille, de son dynamisme et des actions programmées. b- l’animation régionale et l’évaluation de la politique de la ville : 4,5 M€ Les résultats obtenus localement par la politique de la ville doivent faire l’objet d’un suivi permanent. C’est d’ailleurs un enjeu majeur pour l’année 2009 qui est, d’une part, une année de bilan intermédiaire pour les contrats urbains de cohésion sociale et d’autre part, une année de réflexion et de mise en œuvre de la révision géographique des quartiers concernés par la politique de la ville. Il est donc nécessaire de prévoir des crédits pour permettre de recourir à un prestataire extérieur sur ce sujet. En outre, les services régionaux assurent l’animation des réseaux en matière de politique de la ville. L’État subventionne une partie de ces dépenses d’évaluation qui devraient s’élever à 4,5 M€ en autorisations d’engagement et crédits de paiement. La DIV assure le pilotage de ces crédits qui seront délégués aux responsables de BOP. c- le financement des opérations de pilotage, de ressources et d’évaluation menées par l’ACSÉ : 3,4 M€ L’ACSÉ dispose de crédits d’intervention pour financer des actions visant la capitalisation et la diffusion des expériences par la formation et l’accompagnement des collaborateurs de l’agence.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
@@ -2396,7 +2311,6 @@ Pour 2009 et les années suivantes, les moyens d’intervention de l’Agence na
 Qualité de service dans les transports Le désenclavement des quartiers fait partie des mesures prévues dans le plan « espoir banlieues ». Un appel à projets pour développer les transports de proximité et améliorer la qualité de service est prévu. Le coût de cette mesure représente 5 M€ par an. Gestion urbaine de proximité Dans le cadre du plan « espoir banlieues », un financement complémentaire de 4 M€ est également prévu en matière de matière de gestion urbaine de proximité, il permettra d’établir des diagnostics précis de gestion des quartiers. Ces diagnostics permettront de renforcer l’exigence vis-à-vis des mairies et des gestionnaires de l’habitat en matière de qualité du cadre de vie. Ils seront mis en œuvre par l’ACSÉ sur une centaine de sites, pour un coût unitaire moyen de 40000 €.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 93 -->
 
 ## OPÉRATEURS
 
@@ -2431,7 +2345,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -2450,7 +2363,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 95 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2459,7 +2371,6 @@ Avertissement
 Les crédits alloués à l’ACSÉ sont dédiés principalement au financement d’actions territorialisées, en particulier des actions inscrites dans les contrats urbains de cohésion sociale, qu’il s’agisse des crédits destinés aux programmes phares, coordonnés au niveau national (réussite éducative, adultes relais, opération Ville-Vie-Vacances,…) ou de crédits d’utilisation plus diversifiée en fonction des projets locaux. Une part de ces crédits sera destinée à des projets spécifiques décidés dans le cadre du plan « espoir banlieues » (« busing », internat d’excellence, écoles de la deuxième chance, classes préparatoires, gestion urbaine de proximité, qualité de services dans les transports). L’établissement assure en outre la gestion du service civil volontaire et de postes FONJEP. Présentation de l’opérateur ACSÉ : L’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSÉ) a été créée par la loi n°2006-396 du 31 mars 2006 pour l’égalité des chances (articles 38 et 39) ; le décret n°2006-945 du 28 juillet 2006 en fixe l’organisation administrative et financière. Jusqu’en 2008, l'ACSÉ était placée sous la tutelle du ministre chargé du logement et de la ville et du ministre chargé de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. Dans le cadre des orientations arrêtées par le comité pour la modernisation des politiques publiques (CMPP), elle sera désormais placée sous la tutelle unique du ministre chargé du logement et de la ville. Les orientations relatives au fonds interministériel pour la prévention de la délinquance (FIPD), dont la gestion est confiée à l’ACSÉ, sont fixées par le Comité Interministériel pour la prévention de la délinquance (CIPD). Son activité relève désormais uniquement du programme n°147 « Politique de la ville » dont elle est l’un des opérateurs principaux. Pour permettre la mise en place des dispositifs spécifiques dont la gestion est confiée à l’ACSÉ, le législateur a prévu une organisation fortement déconcentrée : délégué de l’agence dans la région et le département, le préfet décide de l’attribution des subventions, en suit l’exécution et en évalue les résultats. Il dispose en propre à cet effet d’une enveloppe de crédits délégués dont il est l’ordonnateur secondaire. L’outil informatique et comptable de l’Agence permet de suivre et d’améliorer le suivi de ces financements. Les procédures d’attribution des subventions sont simplifiées pour assurer des versements plus rapides aux bénéficiaires. L’utilisation d’une nomenclature commune par thématiques a favorisé le suivi et l’analyse des données financières ; un système de contrôle de gestion homogène sera développé au cours de l’exercice 2009 pour favoriser à terme l’agrégation des indicateurs et les évaluations des dispositifs qui lui sont confiés. En 2009, conformément aux décisions du CMPP, les services régionaux de l’ACSÉ seront en outre intégrés aux directions régionales chargées de la cohésion sociale, sous l’autorité des préfets. ACTION n°01 : prévention et développement social. Les crédits relevant de cette action concernent le financement des dispositifs et des programmes d’interventions en matière d’éducation et de santé, de citoyenneté et de lien social, de justice et de prévention de la délinquance, de prévention des discriminations et de promotion de la diversité. Une partie importante des crédits relève des grands programmes coordonnés au niveau central par la direction générale de l’ACSÉ (Adultes-relais, réussite éducative, service civil volontaire, postes FONJEP), mais dont la mise en œuvre s’effectue au niveau local, de même que pour les autres actions thématiques développées dans le cadre des CUCS.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 ### 1.1 – Éducation et accès aux savoirs de base : 112,1 M€
 
@@ -2478,7 +2389,6 @@ Les projets financés au titre de cette thématique sont destinés :
 - au financement d’autres projets visant l’accès à l’éducation des populations vulnérables (9,1 M€) : il s’agit de permettre une optimisation, une articulation et une cohérence des offres éducatives locales aux besoins identifiés, notamment en ce qui concerne les contrats d’accompagnement à la scolarité (CLAS) et l’accompagnement scolaire et éducatif développé par l’éducation nationale dans le cadre du plan « espoir banlieues ». Dans ce cadre, 2,1 M€ sont réservés au financement de l’opération « école ouverte » en complément des moyens mobilisés par le ministère de l’éducation nationale. En 2009, environ 3.000 semaines d’ouverture seront financées à ce titre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 97 -->
 
 ### 1.2 – Santé et accès aux soins : 19,5 M€
 
@@ -2511,7 +2421,6 @@ Les crédits sont affectés :
 - au financement du programme « Ville, vie, vacances » (10 M€) qui permet aux jeunes les plus en difficulté de bénéficier d’activités culturelles, sportives et de loisirs pendant les vacances scolaires. A ce titre, ce programme est un dispositif intégré de la prévention de la délinquance, qui a pour opérateurs des associations, des centres sociaux et maisons de jeunes ou des services municipaux. L’État (crédits de la mission « Ville et logement ») consacre, en moyenne, chaque année une enveloppe de 750 € par projet. Le nombre de projets financés en 2008 est de l’ordre de 13.500, et est reconduit en 2009.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 - au financement de 500 postes d’animateurs associatifs (5,60 M€) dont la gestion est confiée à l’association « fonds jeunesse éducation populaire ». Le FONJEP, comme le mentionne ses statuts, a pour but principal de faciliter la rétribution des personnels permanents remplissant des fonctions d’animation ou de gestion qui sont employés par des mouvements de jeunesse, des associations d’éducation populaire, des organismes de droit privé à but non lucratif concourant à l’action sociale. Ces aides aux projets associatifs, qui créent ou soutiennent des emplois, lorsqu'elles sont financées par l'État, sont désignées par l'appellation "postes FONJEP". A ce titre, l’État verse une subvention de 7.442 € par poste (dont 61 € de frais de gestion).
 
@@ -2530,7 +2439,6 @@ Les crédits sont affectés au financement :
 - d’actions citoyennes (4,59 M€). Il s’agit notamment d’actions favorisant la mise en place de projets à dimension civique et citoyenne, en matière d’éducation au respect, de promotion de l’égalité, du vivre ensemble, de rappel des droits et des devoirs et d’actions de solidarité en direction d’associations œuvrant dans le champ de l’exclusion, de l’environnement ou de l’humanitaire. Ces actions permettent le développement de la citoyenneté chez les jeunes, favorisent la prise d’initiatives, la participation et l’exercice des responsabilités autour de la formation et de la vie associative, ou visent à promouvoir la participation institutionnelle des habitants au sein de leur cité.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 99 -->
 
 ### 1.6– Prévention de la délinquance et justice : 17,02 M€
 
@@ -2549,7 +2457,6 @@ A cette action « prévention et développement social » sont également rattac
 Les projets visent à favoriser le développement économique des territoires prioritaires, à renforcer la mixité fonctionnelle des quartiers les plus fragiles et à favoriser l’insertion professionnelle de leurs habitants. Les crédits consacrés à l’emploi et au développement économique s’élèvent à 30 M€ et se décomposent en moyens consacrés : -au financement du volet « développement économique et emploi » des contrats urbains de cohésion sociale (27 M€) afin d’accompagner des actions portées par les communes et les associations. Il s’agit de déployer des dispositifs articulés avec le droit commun permettant notamment de faciliter l’accueil de proximité des personnes en recherche d’emploi dans les quartiers, de développer les actions de parrainages, de renforcer les actions d’intermédiation à l’emploi avec les entreprises (prospection, accompagnement, forums…) et d’encourager la création d’activité. -au financement et développement des Ecoles de la 2ème Chance (E2C) dans le cadre de la mise en œuvre du Plan « espoir banlieue » (3 M€). Les E2C sont des structures partenariales de statut privé, créées par les collectivités territoriales et consulaires, dans un objectif d’insertion professionnelle. L’objectif est d’offrir aux jeunes (16-25 ans) qui ont quitté le système éducatif sans qualification ou qui sont exclus du marché du travail et du circuit de la formation, la possibilité d’acquérir un diplôme dans un cadre innovant alternant formation théorique et stages en entreprises ACTION n° 03 : Stratégie, ressources et évaluation Les crédits sont affectés : -au financement du volet « ingénierie » des contrats urbains de cohésion sociale : 18,9 M€ Tout contrat urbain de cohésion sociale doit être doté d’un dispositif de direction et de conduite du projet, communément appelé « équipe-projet » ou « maîtrise d’œuvre urbaine et sociale ». L’équipe-projet a pour mission de promouvoir et d’animer, par son rôle d’interface entre les différents partenaires, le projet global mis en œuvre dans le cadre du contrat urbain de cohésion sociale. Elle doit à la fois constituer un relais auprès des habitants et des associations, une interface avec les autres professionnels des différentes institutions, et un support technique à la préparation des décisions politiques prises dans le cadre du comité de pilotage réunissant les partenaires du contrat devant lequel elle doit rendre compte. Dans le cadre des contrats urbains de cohésion sociale intercommunaux, l’assiette de la subvention peut également intégrer le financement d’une direction de projet coordonnant l’intervention des différentes équipes « quartier ». Le montant de la participation de l’Etat au financement de ces « maîtrises d’œuvre » est estimé à 18,9 M€. -au financement de la formation et de l’accompagnement des acteurs (3,4 M€) mobilise des moyens dédiés au pilotage de son action dans les champs de la formation  pour professionnaliser les agents de l’ACSÉ ou les acteurs pris sous contrat pour diriger et animer colloques et réunions, pour monter des documentations ou participer à des diagnostics.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 - au financement de la subvention pour charges de service public (21,55 M€) : cette dotation est destinée à couvrir l’essentiel des dépenses de fonctionnement (personnel et fonctionnement courant) de l’agence nationale pour la cohésion sociale et l’égalité des chances.
 
@@ -2580,7 +2487,6 @@ Dans le cadre de la mise en œuvre du Plan « espoir banlieues » , pour un mont
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 101 -->
 
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
@@ -2639,14 +2545,12 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 Pour le budget primitif 2008, la prévision est un effectif de 323 ETP, manifestant un effort de l’agence de maîtrise de ses emplois. Pour 2009, les décisions du Comité de modernisation des politiques publique prévoient la création d’un nouvel opérateur chargé des politiques d’immigration constitué sur la base de l’ANAEM, et qui reprendra les missions exercées antérieurement par l’ACSE au bénéfice des primo-arrivants. La création effective de ce nouvel opérateur aura lieu en 2009. 60 ETP de l’ACSÉ lui sont transférés à ce titre. Les modalités de ce transfert restent à conclure. ANRU - AGENCE NATIONALE POUR LA RÉNOVATION URBAINE
 
 L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement public à caractère industriel et commercial (EPIC) (décret n°2004-123 du 9 février 2004), créé dans le but de simplifier l'ensemble des procédures et des financements du secteur de la rénovation urbaine. Elle apporte, dans le cadre du programme national de rénovation urbaine (PNRU), son soutien aux collectivités, aux établissements publics et organismes privés ou publics conduisant des opérations de restructuration urbaine, tant en matière de construction ou réhabilitation de logements sociaux que d’aménagement des quartiers prioritaires de la politique de la ville. Le cadre de mise en œuvre du PNRU a été fixé par la loi d’orientation et de programmation pour la ville et la rénovation urbaine (loi n° 2003-710 du 1er août 2003), modifiée dans le cadre du plan de cohésion sociale et de la loi du 13 juillet 2006 portant engagement national pour le logement. Les territoires visés sont les quartiers classés en zones urbaines sensibles et, à titre exceptionnel, et après avis conforme du maire ou du président de l’EPCI concerné et accord du ministre chargé de la ville et du ministre chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables. Au 1er juin 2008, ce sont 331 projets globaux qui ont été approuvés par l’agence  et 269 conventions signées, soit 174 quartiers prioritaires, ce qui représente 36 milliards d’euros de travaux programmés sur les cinq prochaines années concernant une population de 3,02 millions d’habitants. Ces projets sont financés par une participation de l’ANRU d’environ 10 milliards d’euros. Ces projets correspondent à la construction de 121 734 constructions de logements sociaux, à 273 211 réhabilitations de logements sociaux, à 128 798 déconstructions de logements sociaux et à 300 601 résidentialisations. Les règles appliquées par l’ANRU pour déterminer le montant de sa participation au financement des projets sont précisées dans son règlement général approuvé par son conseil d’administration le 16 janvier 2007, publié au Journal officiel. L’ANRU mutualise les contributions financières de l’État, de l’Union d’économie sociale pour le logement (UESL), de la Caisse de dépôts et consignations (CDC) et de la Caisse de garantie du logement locatif social (CGLLS) au titre des bailleurs sociaux (USH). Si, en 2009 et dans les années suivantes, l’origine des moyens d’intervention de l’ANRU est largement modifiée par rapport aux exercices antérieurs (une part essentielle de ses ressources étant désormais constituée d’une partie du produit de la participation des employeurs à l’effort de construction), il convient de souligner que les moyens financiers mis à disposition de l’Agence lui permettront d’honorer les engagements pris dans la cadre du Programme national de rénovation urbaine. L’agence est sous la tutelle du ministre chargé de la politique de la ville. Une convention signée en 2006 entre la délégation interministérielle à la ville et l’ANRU fixe les objectifs en matière de rénovation urbaine et précise les modalités techniques de cette tutelle. L’agence participera également à la mise en œuvre du programme des quartiers anciens dégradés (PNRQAD), qui a pour objectif de traiter les quartiers anciens concentrant les situations d’habitat indigne, sociales et urbaines les plus difficiles au moyen d’une action globale et intégrée de transformation durable. Ce programme prévoit la production de plus de 90 000 logements de qualité ; la réalisation d’environ 50 000 logements locatifs conventionnés dont 5 000 places de logements adaptés ou d’hébergement ; la réhabilitation d’environ 60 000 logements privés ; le traitement d’immeubles en recyclage foncier portant sur environ 30 000 logements très dégradés ; les travaux d’aménagement de proximité et d’équipements publics ; les actions d’ingénierie avec l’aide à la conduite générale de projet par les communes ou EPCI. Les coûts moyens constatés dans le cadre des « projets quartiers anciens » du PNRU sont d’environ 26 M€ de subvention par projet pour un investissement global d’environ 90 M€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2009 OPÉRATEURS Programme n° 147 Politique de la ville 103 -->
 
 Les moyens financiers alloués à la mise en œuvre de ce programme s’élèveraient à hauteur de 2 milliards 500 millions d’euros, qui seraient pris en charge par l’Agence nationale de l’habitat et la participation des employeurs à l’effort de construction. Ces subventions seraient complétées à l’échelle du programme national.
 
@@ -2674,7 +2578,6 @@ Le cadre de ce programme est celui fixé par la loi du 1er août 2003 précitée
 L’ANRU mutualise les contributions financières de l’État, de l’Union d’économie sociale pour le logement (UESL), de la Caisse de dépôts et consignations (CDC) et de la Caisse de garantie du logement locatif social (CGLLS) au titre des bailleurs sociaux (USH). En 2009 et dans les années suivantes, l’origine des moyens d’intervention de l’agence est modifiée par rapport aux exercices antérieurs. Ses ressources seront désormais principalement constituées d’une partie du produit de la participation des employeurs à l’effort de construction ; au titre du programme national de rénovation urbaine, 785 M€ doivent ainsi être mis à disposition de l'agence en  2009. Ces moyens permettront à l'ANRU d’honorer les engagements pris dans la cadre du programme national de rénovation urbaine auprès des porteurs de projets et les maitres d'ouvrages, conformément aux conventions pluriannuelles signées. Le programme national de rénovation des quartiers anciens dégradés prévoit par ailleurs une participation sur ressources de la participation des employeurs à l’effort de construction qu’il reste à déterminer.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2009 -->
 
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
@@ -2733,7 +2636,6 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 105 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2799,7 +2701,6 @@ Rénovation urbaine et amélioration du cadre de vie
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLF 2009 -->
 
 ### OBSERVATIONS
 
@@ -2834,7 +2735,6 @@ La ventilation a été effectuée au prorata des ETP de la délégation intermin
 En outre, les moyens de fonctionnement concourant aux fonctions de soutien mobilisés par ce programme ont été ventilés au prorata des ETP (1,5 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 107 -->
 
 COMMENTAIRES SUR LES RÉSULTATS OBTENUS :
 
@@ -2845,7 +2745,6 @@ La ventilation en interne au programme porte sur 46,2 M€ soit 6% des crédits 
 # PROGRAMME 109
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2009 Aide à l’accès au logement Programme n° 109 109 -->
 
 ### PROGRAMME 109
 
@@ -2863,7 +2762,6 @@ La ventilation en interne au programme porte sur 46,2 M€ soit 6% des crédits 
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Aide à l’accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2898,7 +2796,6 @@ En outre, l’État apporte son soutien au fonctionnement des associations qui, 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 109 Aide à l’accès au logement 111 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2925,7 +2822,6 @@ En outre, l’État apporte son soutien au fonctionnement des associations qui, 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2950,7 +2846,6 @@ En outre, l’État apporte son soutien au fonctionnement des associations qui, 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 109 Aide à l’accès au logement 113 -->
 
 <!-- tableau id=p113-t237 pages=113 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2964,7 +2859,6 @@ En outre, l’État apporte son soutien au fonctionnement des associations qui, 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2994,7 +2888,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 109 Aide à l’accès au logement 115 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3015,7 +2908,6 @@ Action n°01 (99,83%)
 Action n°02 (0,17%)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3038,7 +2930,6 @@ Le pilotage du programme est assuré, au niveau national, par le Directeur gén�
 La mise en œuvre de ce programme implique de multiples acteurs. À cet égard, la loi du 13 août 2004 relative aux libertés et responsabilités locales a renforcé l’intervention des collectivités locales dans le domaine du logement. Le paiement des aides personnelles au logement est assuré par les caisses d’allocations familiales et les caisses de mutualité sociale agricole. De nombreuses associations participent à la mise en œuvre, au plan national comme au plan local, de la politique du logement en faveur des personnes en difficulté d’insertion (accompagnement social, accueil d’urgence, médiation bailleurs-locataires).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 109 Aide à l’accès au logement 117 -->
 
 Les crédits relatifs aux aides personnelles au logement ainsi qu’au fonctionnement des associations nationales seront gérés au sein d’un BOP central. Il en est de même pour les crédits destinés à soutenir le fonctionnement des ADIL.
 
@@ -3051,7 +2942,6 @@ ACTION n° 01 : Aides personnelles
 ACTION n° 02 : Accompagnement des publics en difficulté
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3086,7 +2976,6 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 Le financement des prestations au titre de 2007 s’est élevé à près de 14,50 Md€ , dont près de 4,9 Md€ en provenance du budget de l’État.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 109 Aide à l’accès au logement 119 -->
 
 Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement. Tableau 1 : financement des aides personnelles au logement en 2007 (compte financier du FNAL arrêté au 31/12/2007)
 
@@ -3134,7 +3023,6 @@ Au 1er janvier 2006, le fonds national de l’habitation (FNH) et le fonds natio
 La loi du 13 août 2004 relative aux libertés et responsabilités locales a donné le cadre de nouvelles responsabilités aux collectivités territoriales dans le domaine du logement : administration par le Département du fonds de solidarité pour le logement, possibilité pour les groupements intercommunaux ou les départements de devenir délégataires des aides à la pierre. La loi portant engagement national pour le logement (ENL) du 13 juillet 2006 et la loi instituant le droit au logement opposable (DALO) du 5 mars 2007 marquent une accélération dans la mise en œuvre du volet logement du plan de cohésion sociale, en proposant toute une série de mesures pour développer l’offre de logements, l’accession à la propriété, le logement locatif, les hébergements d’urgence… L’État, qui est un acteur majeur du droit au logement aux côtés des collectivités territoriales, doit s’impliquer dans le financement et la mise en œuvre des dispositifs destinés à promouvoir l’accès au logement des personnes qui, sans intervention publique, en seraient exclues : mise en œuvre des plans départementaux pour le logement des personnes défavorisées, pour lutter contre les exclusions, assurer les hébergements d’urgence et accompagner  les personnes en situation de précarité financière et sociale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Le rôle des associations, aux côtés de celui joué par les pouvoirs publics, est déterminant pour promouvoir l’insertion par le logement des personnes en difficulté. Celles-ci disposent, en effet, de nombreuses possibilités d’intervention : accompagnement social lié au logement, gestion de places d’accueil et d’hébergement d’urgence et temporaire, médiation locative, maîtrise d’ouvrage de logements d’insertion…
 
@@ -3155,7 +3043,6 @@ Au 30 juin 2008, les ADIL bénéficient du soutien financier de l’État mais a
 Le montant global de la participation de l’État au budget de fonctionnement de l’ANIL et des ADIL s’est élevé en 2008 à 6,2 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 121 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3199,7 +3086,6 @@ Précisions méthodologiques : Source des données : ministère du logement et d
 - étudiants boursiers ; loyer de référence = loyer-plafond 2003; charges de référence : 75 euros en 2003; revenu égal au revenu minimum pris en compte pour le calcul de l’aide des étudiants boursiers.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Les évolutions attendues pour 2008 varient selon les catégories de bénéficiaires :
 
@@ -3246,7 +3132,6 @@ L’objectif est de maintenir le ménage dans le logement en suspendant l’effe
 4/ Depuis 2008 peut se rajouter un quatrième levier d’action prévu par la loi portant engagement national pour le logement (décret d’application nécessaire). Il s’agit d’une commission pouvant être créée à l’initiative du comité responsable du PDALPD afin de mieux coordonner l’instruction des différentes aides susceptibles d’être mobilisées par l’Etat et le conseil général : principalement aides personnelles au logement et aides du fonds de solidarité pour le logement (aides aux personnes et accompagnement social).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 123 -->
 
 ### INDICATEUR 2.2 : Pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
@@ -3285,7 +3170,6 @@ Le réseau des 75 ADIL a pour mission d’apporter aux usagers une information p
 La participation financière de l’État est essentielle pour le fonctionnement des ADIL, en partenariat avec le Conseil général. Cette démarche conjointe État / Conseil général a un effet d’entraînement auprès des institutions qui, au plan local, jouent un rôle dans le domaine du logement (communes ou groupements de communes, établissements publics de coopération intercommunale, caisse d’allocations familiales, organismes HLM, représentants d'organismes bancaires ou des usagers).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 3.1 : Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
@@ -3310,7 +3194,6 @@ La variation des résultats est trop faible pour faire apparaître un taux de di
 Même si les demandes de renseignements et d'informations par téléphone demeurent toujours prépondérantes, l'objectif des 75 ADIL est néanmoins de privilégier l'information du public sous la forme d'un rendez-vous et d'un contact direct personnalisé afin d'obtenir un échange de grande qualité  et de  présenter  une information la plus fiable et complète possible, rompant ainsi avec le relatif anonymat d'un simple échange téléphonique.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 125 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3331,7 +3214,6 @@ Même si les demandes de renseignements et d'informations par téléphone demeur
 Les emplois œuvrant pour le programme « Aide à l’accès au logement » devraient être au nombre de 535 ETPT en 2009. Ces emplois ainsi que la masse salariale correspondante sont comptabilisés dans l’action Soutien du programme « Développement et amélioration de l’offre de logement ».
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p126-t170 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3368,7 +3250,6 @@ non couverts par des paiements au 31/12/2007
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Compte tenu de leur nature, les dépenses relevant du présent programme sont inscrites et exécutées en AE=CP.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 127 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3412,7 +3293,6 @@ Conformément à l’article L. 351-7 du code de la construction et de l’habit
 Pour 2009, la contribution de l’État s’élève à 4 937 M€. Elle a été déterminée en tenant compte de l’évolution tendancielle des prestations et du montant prévisionnel des ressources du FNAL.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Charges du FNAL en 2009 L’évolution des prestations supportées par le FNAL dépend du niveau d’augmentation des dépenses de logement et de la situation économique des ménages (évolution du revenu et du chômage). Le montant prévu des prestations tient également compte :
 
@@ -3464,7 +3344,6 @@ L’action Accompagnement des publics en difficulté regroupe les aides accordé
 Depuis 1975, l’État apporte son soutien au fonctionnement de l’Agence nationale pour l’information sur le logement (ANIL) et des agences départementales d’information sur le logement (ADIL). Le nombre des ADIL est passé de 68 en 2006 à 75 en 2008, et devrait être porté à 78 en 2009.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 129 -->
 
 La subvention annuelle que l’État verse à l’ANIL, tête du réseau des ADIL, est forfaitaire. La subvention que perçoit chaque ADIL englobe :
 
@@ -3479,7 +3358,6 @@ En 2009, la dotation demandée, d’un total de 6,82 M€ en AE=CP, permettra de
 L’État (DGALN) apporte, chaque année, son soutien financier à environ 30 fédérations ou associations qui concourent, sur le plan national, à la mise en œuvre des politiques du logement. Plusieurs d’entre elles sont signataires d’une convention d’objectifs pluriannuelle. Il s’agit pour l’essentiel d’organismes promouvant l’insertion par le logement des personnes défavorisées, aidant au logement des personnes handicapées ou participant à la défense des droits des locataires. La dotation demandée permettra de verser une subvention moyenne de 50 000 €. Le montant global de la dotation demandée est de 1,48 M€ en AE=CP, pour 2009, en progression à périmètre constant. En effet, il faut noter que la subvention apportée par l’Etat au groupement d’intérêt public « habitat et interventions sociales », auparavant supportée par ce programme, le sera désormais par le programme 135 « développement et amélioration de l’offre de logement ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3533,7 +3411,6 @@ Accompagnement des publics en difficulté
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 131 -->
 
 ### OBSERVATIONS
 
@@ -3556,7 +3433,6 @@ Les déversements du programme « Développement et amélioration de l’offre d
 # PROGRAMME 135
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement Programme n° 135 133 -->
 
 ### PROGRAMME 135
 
@@ -3575,7 +3451,6 @@ Les déversements du programme « Développement et amélioration de l’offre d
 <!-- /sommaire -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Développement et amélioration de l’offre de logement Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3606,7 +3481,6 @@ En 2009, l’enjeu majeur pour la mise en œuvre de ces politiques, et plus part
 ### L’action de l’État doit concourir, soit par une programmation adaptée des aides qu’il délivre en direct, soit par la signature de conventions de délégations de compétences adaptées aux enjeux des territoires, à répondre le mieux
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement PROJET ANNUEL DE PERFORMANCES Programme n° 135 135 -->
 
 possible, au titre de la solidarité nationale, aux besoins exprimés. La réalisation de cet objectif nécessite une connaissance accrue des marchés du logement mais aussi une plus grande maîtrise de l’ingénierie sociale qu’il convient de développer au sein des services de l’État. A ce titre, ils bénéficieront d’un renforcement en personnel qualifié de catégorie A.
 
@@ -3631,7 +3505,6 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Développement et amélioration de l’offre de logement Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ### OBJECTIF 2 Mieux répartir les logements sociaux au sein des agglomérations
 
@@ -3656,7 +3529,6 @@ INDICATEUR 2.1 Pourcentage de logements locatifs sociaux financés dans les comm
 ### INDICATEUR 6.1 Consommation énergétique globale des bâtiments
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 137 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3691,7 +3563,6 @@ INDICATEUR 2.1 Pourcentage de logements locatifs sociaux financés dans les comm
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3722,7 +3593,6 @@ INDICATEUR 2.1 Pourcentage de logements locatifs sociaux financés dans les comm
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 139 -->
 
 <!-- tableau id=p139-t237 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3746,7 +3616,6 @@ INDICATEUR 2.1 Pourcentage de logements locatifs sociaux financés dans les comm
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### DÉPENSES FISCALES7
 
@@ -3946,15 +3815,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p144-t529 pages=144 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
@@ -3978,7 +3844,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 145 -->
 
 <!-- tableau id=p145-t137 pages=145 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -4023,7 +3888,6 @@ Le dispositif du prêt à 0% est adapté à l’objectif de solvabilisation des 
 La dépense étant décalée d’un an par rapport au versement du prêt et étalée sur cinq ans, la dépense indiquée une année donnée ne correspond pas aux prêts émis cette même année.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### EFFICIENCE
 
@@ -4053,7 +3917,6 @@ Cette mesure a contribué à la création d'emplois et d’entreprises dans ce s
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 147 -->
 
 La dépense liée au dispositif créé en 1998 pour le logement social et étendu en 1999 à l’ensemble des logements croît régulièrement depuis 2000. La brusque montée de la dépense en 2005 est due principalement à l’anticipation de l’arrêt du dispositif en 2006 avant qu’il ne soit reconduit jusqu’en 2010.
 
@@ -4066,7 +3929,6 @@ La mesure a permis de cumuler des retombées sur le secteur d’activité et des
 D'une manière générale, on peut dire que la dépense budgétaire est nécessairement bornée dans son montant (enveloppe prédéfinie), correspond plus exactement à son objet (approbation du dossier en amont), mais l’instruction de l’ensemble des dossiers constitue un frein au succès de la mesure lorsqu’elle s’adresse à un public large comme c’est le cas. Cette instruction génèrerait également des coûts de gestion pour l’Etat. La dépense fiscale ne permet pas de maîtriser absolument le coût a priori. L’absence de contrôle exhaustif peut conduire à laisser bénéficier indûment certains contribuables de l’aide fiscale. Du point de vue du bénéficiaire final, c’est-à-dire la personne physique réalisant les travaux, l’aide sous forme de TVA à taux réduit permet une diminution immédiate de la charge à payer, ce qui serait difficilement le cas d’une dépense budgétaire versée après instruction. Cette diminution immédiate est de nature à renforcer l’effet de la mesure sur la demande de travaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4099,7 +3961,6 @@ Action n°05 (22,06%)
 Action n°06 (2,81%)
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 135 Développement et amélioration de l’offre de logement 149 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4114,7 +3975,6 @@ Les commissions de médiation peuvent être saisies par les demandeurs depuis le
 La politique d’accession sociale à la propriété s’appuie sur des prêts ouvrant droit à des aides de l’État : nouveau prêt à 0%, prêt à l’accession sociale, prêt social de location-accession. L’absence d’intérêt perçu sur les prêts à 0% est compensée aux établissements de crédit sous forme de subventions, pour les prêts émis avant le 1er février 2005, et de crédits d’impôt, pour les prêts émis à compter de cette date. Le prêt à l’accession sociale (PAS) donne la possibilité aux ménages disposant de ressources modestes d’accéder au crédit immobilier dans de bonnes conditions. En effet, ces prêts bénéficient de la garantie de l’État, permettant aux établissements de crédit adhérant aux dispositifs de proposer des taux d’intérêt accessibles aux plus modestes. De plus, ils ouvrent droit à l’aide personnalisée au logement aux ménages qui remplissent les conditions de ressources. Les prêts sociaux de location-accession (PSLA) font bénéficier les opérations de construction d’une TVA à 5,5 % au lieu de 19,6 %. Le pilotage du programme est confié, au niveau national, au directeur général de l’aménagement, du logement et de la nature. Les directeurs régionaux et départementaux sont chargés de le mettre en œuvre au niveau territorial, sauf en ce qui concerne l’accession à la propriété et la réglementation qui restent des compétences de niveau central.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Les crédits du programme seront gérés soit dans le cadre d’un BOP central  soit dans le cadre de BOP régionaux (logement locatif social, par exemple). L’agence nationale de l’habitat (ANAH), établissement public administratif dont les ressources proviendront principalement, à compter de 2009, de la participation des employeurs à l’effort de construction (PEEC) et à titre complémentaire, de la taxe sur les logements vacants (TLV) et de la contribution de l’Etat à ses dépenses de fonctionnement, a vocation à intervenir sur l’ensemble du parc privé (propriétaires occupants et propriétaires bailleurs, sauf pour l’outre-mer où elle n’intervient que sur le parc des propriétaires bailleurs). Les aides de l’agence, versées sous forme de subventions, sont destinées à faciliter le financement de travaux d’amélioration des logements. La caisse de garantie du logement locatif social (CGLLS), établissement public administratif soumis à la réglementation applicable aux établissements de crédit, gère un fonds de garantie de prêts au logement social. Elle accorde également des concours financiers aux organismes d’HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation. Sur le plan de la politique réglementaire, il revient à l’État de définir la réglementation applicable au logement. Outre ses aspects financiers (par exemple, caractéristiques et conditions d’octroi des aides décrites ci-dessus), la réglementation relative à l’habitat vise à sécuriser les rapports entre personnes (rapports locatifs, droit de la copropriété, réglementation des loyers dans le parc social…), à garantir la qualité technique des constructions (par exemple, définition des réglementations de sécurité et d’accessibilité) et à promouvoir la prise en compte du développement durable (limitation des rejets de gaz  à effet de serre, prise en compte des effets des matériaux sur la santé des occupants…). La maîtrise de l'impact environnemental des bâtiments, et tout particulièrement la maîtrise de la consommation énergétique et la diminution des émissions de gaz à effet de serre, constituent plus que jamais des sujets essentiels, dont l'importance a été réaffirmée à l'occasion du Grenelle de l'environnement. La mise en œuvre des mesures issues du Grenelle de l’environnement impactera le programme DAOL, en particulier en ce qui concerne les mesures liées à l’éco-construction. Les indicateurs seront modifiés pour traduire les objectifs de consommation fixés et la part relative des programmes HQE (haute qualité environnementale) et THQE (très haute qualité environnementale).
 
@@ -4135,7 +3995,6 @@ ACTION n° 05 : Soutien
 ACTION n° 06 : Délégués du préfet dans les quartiers
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 135 Développement et amélioration de l’offre de logement 151 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4154,7 +4013,6 @@ L’action « construction locative et amélioration du parc » concerne les sub
 L’amélioration des logements du parc privé relève, pour l'essentiel, de l'agence nationale de l'habitat (ANAH), établissement public administratif, qui reçoit à ce titre une subvention de l’État pour ses dépenses de fonctionnement (notamment, dépenses en personnel). Les ressources de l’ANAH sont principalement, à compter du 1er janvier 2009, alimentées par la participation des employeurs à l’effort de construction (PEEC) et par le produit de la taxe sur les logements vacants (TLV). L'ANAH verse à la fois des aides à destination des propriétaires bailleurs qui réalisent des travaux d’amélioration et des primes à l’amélioration de l'habitat (PAH) destinées aux propriétaires occupants sous conditions de ressources.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Depuis déjà plusieurs années, l’ANAH articule ses activités autour des priorités suivantes :
 
@@ -4185,7 +4043,6 @@ Depuis le 1er février 2005, le nouveau prêt à 0% (NPTZ) a succédé au prêt 
 Le prêt à l’accession sociale (PAS) est destiné à des ménages dont les revenus sont inférieurs à des plafonds de ressources plus faibles que ceux appliqués au nouveau prêt à 0%. Le PAS est distribué par les établissements de crédit adhérant au dispositif de garantie de l’accession sociale à la propriété. Ce mécanisme permet d’indemniser les établissements prêteurs des pertes qu’ils supportent en cas d’insolvabilité de leurs emprunteurs. La sécurisation apportée par ce dispositif permet de ne pas exclure du crédit immobilier les ménages qui disposent de ressources modestes.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 135 Développement et amélioration de l’offre de logement 153 -->
 
 Le prêt social de location-accession (PSLA) est dédié au financement des opérations de location-accession. Il ouvre droit à l’application d’un taux réduit de TVA et à une exonération de taxe foncière sur les propriétés bâties pendant 15 ans. Les ménages, bénéficiaires de ce dispositif, peuvent devenir propriétaires d’un logement neuf après une phase locative à loyer modéré, au cours de laquelle ils peuvent mesurer leur capacité de remboursement. Des garanties de rachat du logement et de relogement sont également apportées aux ménages pour les protéger contre les accidents de la vie. Le crédit d’impôt sur le revenu au titre des intérêts d’emprunts supportés pour l’acquisition ou la construction de l’habitation principale correspond à un crédit d’impôt sur le revenu portant sur les intérêts d’emprunt supportés, pendant les cinq premières années, pour l’acquisition ou la construction d’une résidence principale. Institué par la loi n°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat (loi TEPA) et codifié à l’article 200 quaterdecies du code général des impôts, il est destiné à toutes les personnes qui contractent un emprunt pour acheter leur résidence principale, qu’elles soient ou non imposables sur le revenu. Le projet de loi de finances pour 2009 inclut une mesure modifiant ce crédit d’impôt en faveur des ménages acquérant un logement dont la performance énergétique est supérieure à celle imposée par la réglementation thermique. Toutefois, son impact financier n’est pas indiqué car seules les dépenses fiscales adoptées sont présentées dans les projets annuels de performance. Il convient de souligner que les aides personnelles au logement constituent, elles aussi, un outil important de la politique menée en faveur de l’accession sociale à la propriété puisqu’elles permettent de diminuer les mensualités de remboursement des ménages les plus modestes (voir programme « aide à l’accès au logement »). ACTION n° 03 Lutte contre l’habitat indigne
 
@@ -4202,7 +4059,6 @@ S'agissant du dispositif de lutte contre le saturnisme instauré dans le cadre d
 Les dispositions de l’ordonnance du 15 décembre 2005 relative à la lutte contre l’habitat insalubre ou dangereux et de la loi du 13 juillet 2006 portant « engagement national pour le logement » ont modernisé les procédures et les dispositifs de lutte contre l’insalubrité. Les actions financées à ce titre sont très proches de celles consacrées à la lutte contre le saturnisme (financement des diagnostics d'insalubrité, de l'accompagnement social des ménages, des travaux réalisés par l'État en substitution des propriétaires et contrôle de ces travaux). En outre, sont subventionnables les mesures exécutées d'office visant à empêcher toute occupation de locaux faisant l'objet d'un arrêté d'insalubrité avec interdiction d'habiter.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Enfin, dans un souci de sécurisation juridique des procédures, est introduite une définition de l’insalubrité irrémédiable, notion qui nécessite la réalisation d’évaluations de coûts de travaux. Dans ce cadre, des subventions sont accordées aux communes pour des opérations dites de résorption de l’habitat insalubre (RHI). Ces opérations visent à acquérir et à démolir ou à requalifier les logements insalubres puis à produire, à leur place, des logements locatifs sociaux.
 
@@ -4225,7 +4081,6 @@ La finalité de cette politique est de faire progresser la qualité du bâti en 
 -conduite des études et recherches techniques et socio-économiques nécessaires à la prise en compte des besoins des habitants et usagers des bâtiments, à la connaissance technique et à l'élaboration de la doctrine ; - concertation et dialogue avec l'ensemble des partenaires professionnels et les représentants des usagers ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 135 Développement et amélioration de l’offre de logement 155 -->
 
 -détermination des positions françaises en vue de la définition et du développement des politiques européennes, notamment à travers la production de normes ; - élaboration de la réglementation technique ; - promotion de la qualité et de l'innovation dans la construction, soutien aux associations œuvrant dans ce domaine et actions de communication (publications, colloques et séminaires…). ACTION n° 05 Soutien
 
@@ -4256,7 +4111,6 @@ Un certain nombre de dépenses concourent globalement à la mise en œuvre de la
 L’action comprend, en outre, les moyens de fonctionnement de la MIILOS et une partie des moyens de fonctionnement de la DIDOL.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Développement et amélioration de l’offre de logement Programme n° 135 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 06 Délégués du préfet dans les quartiers
 
@@ -4265,7 +4119,6 @@ L’action comprend, en outre, les moyens de fonctionnement de la MIILOS et une 
 Cette nouvelle action de soutien regroupe les emplois et la masse salariale correspondant aux délégués du préfet dans le cadre du plan espoir banlieue. Ces agents sont des fonctionnaires de l’État choisis par les préfets pour animer la politique de la ville et les réseaux de services publics locaux dans les quartiers prioritaires de la politique de la ville. Ces délégués du préfet se consacreront à 350 quartiers prioritaires identifiés. Correspondants de proximité des élus, des chefs de projet et des associations œuvrant sur les quartiers, ils seront un point d’entrée privilégié pour tous les dispositifs de la politique de la ville. De plus, ils sont des vecteurs de connaissance des quartiers, reconnus par les préfectures et les services déconcentrés de l’État.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 157 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4300,7 +4153,6 @@ Précisions méthodologiques :
 - Sous-indicateur 1-1-2 « Taux de mobilité dans le parc social ». Le taux de mobilité correspond aux emménagements dans les logements locatifs proposés à la location en service depuis au moins un an / les logements locatifs loués ou proposés à la location depuis au moins un an. Les premières mises en location ne sont pas comptabilisées. Ce sous-indicateur est renseigné à partir de l’enquête sur le parc locatif social (EPLS), enquête réalisée chaque année et dont les données sont disponibles à compter de l’année N+2. Pour mémoire, le taux de mobilité était de 9,5% en 2005. Le réalisé 2006 est une donnée provisoire, inscrite au niveau de la valeur 2005 à ce stade.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Le taux de mobilité , particulièrement bas, reflète la situation actuelle de forte tension sur le parc social et de « captivité » de ses occupants ; cette tension se traduit par des difficultés d’accès accrues pour les ménages demandeurs. Un des enjeux fondamentaux pour l’Etat est donc de réintroduire la fluidité nécessaire sur tous les segments du marché du logement. L’augmentation du taux de mobilité attendue doit traduire cette fluidité retrouvée. Pour mémoire, on peut rappeler que le parc privé, qui comporte une proportion nettement supérieure de petits logements et qui joue par conséquent un rôle primordial dans le démarrage des parcours résidentiels des jeunes adultes, et qui est de plus caractérisé par des loyers supérieurs à ceux du parc social, connaît de façon structurelle des taux de rotation largement supérieurs à ceux du parc social. Source des données : Ministère du logement et de la ville.
 
@@ -4359,7 +4211,6 @@ Source des données : Agence nationale de l’habitat (ANAH).
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 159 -->
 
 Précisions méthodologiques :
 
@@ -4397,7 +4248,6 @@ L’objectif de 100% affiché est un objectif minimum. L’objectif prioritaire 
 Source des données : ministère du logement et de la ville.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 3 : Lutter contre le logement indigne
 
@@ -4436,7 +4286,6 @@ La population française vieillit et cette évolution nécessite de procéder à
 Les problématiques liées au vieillissement et au handicap sont encore insuffisamment prises en compte dans l’habitat. Les pouvoirs publics doivent donc inciter les constructeurs à produire des logements mieux adaptés aux besoins des personnes concernées. Les efforts en vue de l’adaptation du parc existant doivent également être poursuivis ; dans ce cadre, les aides de l’ANAH constituent un véritable levier, les interventions développées en faveur du logement des personnes âgées et des personnes handicapées faisant partie des toutes premières priorités de cet établissement.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 161 -->
 
 Il convient de souligner que la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées favorisera l’accessibilité des logements des personnes handicapées.
 
@@ -4481,7 +4330,6 @@ Plus récemment, la loi du 13 juillet 2006 portant engagement national pour le l
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Précisions méthodologiques :
 
@@ -4526,7 +4374,6 @@ Cette hausse tendancielle est liée à deux types de causes :
 Produite par la DGALN, la réglementation thermique applicable lors de la construction ou lors de travaux sur les bâtiments existants est un des moyens utilisés pour diminuer cette consommation. La réglementation technique 2005 est applicable aux bâtiments neufs dont le permis de construire est postérieur au 1er septembre 2006 et une réglementation, éléments par éléments, lors du remplacement de fenêtres ou de chaudières, par exemple, a été mise en place en 2006.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 163 -->
 
 Cet objectif sera maintenu avec l’application des mesures liées au Grenelle de l’environnement, mais les indicateurs associés seront modifiés en fonction des arbitrages rendus, en particulier en matière d’écoconstruction.
 
@@ -4550,7 +4397,6 @@ Les données correspondant au réalisé de l’année N sont disponibles en juin
 En ce qui concerne le sous-indicateur 6-1-2 (« Consommation énergétique globale tous usages confondus (chauffage, eau chaude sanitaire et usages spécifiques), des bâtiments d'habitation et tertiaires, corrigée des variations climatiques »), comme à chaque publication des consommations, les valeurs des consommations relatives aux deux années antérieures à la dernière année connue (soit 2004 et 2005) ont été affinées et ont sensiblement évolué à la hausse (+ 2 à 3 %). Les données prévisionnelles ont donc été ajustées, à l’exception de la cible. Unité de mesure : consommation d’énergie en Twh corrigée du climat, y compris énergies renouvelables autres que hydrauliques, éoliennes et photovoltaïques (énergies renouvelables thermiques, EnRt). Sources des données : observatoire de l’énergie - ministère de l’économie, des finances et de l’emploi.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4593,7 +4439,6 @@ Les crédits de titre 2 du programme « Développement et amélioration de l’o
 - d’autre part, à la rémunération des délégués de l’État dans les quartiers (22,4 M€).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 165 -->
 
 Pour 2009, le programme « Développement et amélioration de l’offre de logement » (DAOL) comprend 3.159 ETPT avant transfert, soit 3.505 ETPT après transfert (dont 1 312 de catégorie A, 1 234 de catégorie B et 959 de catégorie C). Sont opérées les mesures suivantes :
 
@@ -4640,7 +4485,6 @@ Le GVT positif est estimé à 1,34% des rémunérations principales de l'ensembl
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -4679,7 +4523,6 @@ La destination des logements est encadrée en termes de plafond de loyer et de r
 - permettre l’accès des ménages cumulant difficultés économiques et sociales à un logement pérenne en produisant 60 000 logements entre 2007 et 2009 (soit près de 38 000 logements supplémentaires par rapport à la production constatée jusqu’ici). La construction de ces logements ouvre droit à un prêt locatif aidé d’intégration (PLAI)9 et à une subvention moyenne de l’État de 12 000 euros par logement ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 167 -->
 
 - réamorcer les parcours résidentiels dans les zones dont le marché immobilier est tendu grâce à des logements bénéficiant d’un prêt locatif social (PLS)1. Ceux-ci ne font pas l’objet d’une subvention budgétaire de l’État mais bénéficient d’aides fiscales et d’aides de circuit. Fin 2007, près de 425 000 logements (PLUS, PLAI et PLS) avaient été financés ou agréés depuis 2003. Les crédits ouverts pour 2008 devraient permettre la production de plus de 100 000 logements PLUS et PLAI et l’agrément de plus de 40 000 logements PLS. La dotation 2009 a été calculée pour assurer le financement de 120 000 logements dont 20 000 PLAI destinés aux publics les plus modestes et 42 000 PLS.
 
@@ -4726,7 +4569,6 @@ projet de loi de finances
 [^9]: 9 Les logements locatifs aidés sont communément désignés par le prêt qui a contribué à leur financement.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p168-t173 pages=168 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4749,12 +4591,10 @@ projet de loi de finances
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 169 -->
 
 On constate sur la trajectoire 2009-2011, une nette baisse des restes à payer sur ce programme. L’échéancier des crédits de paiement nécessaires au-delà de 2009 repose à ce stade sur les estimations qui résultent des négociations budgétaires menées dans le cadre d’une approche triennale. Des indications plus précises sont fournies dans le volet justification des crédits par action du présent document avec notamment, le détail par sous-action présentant un paiement pluriannuel de ce reste à payer prévisionnel. Le solde des engagements sur années antérieures devrait faire en 2009 l’objet d’une annulation pour régularisation à hauteur d'environ 329 M€ correspondant aux engagements de l'ANAH antérieurs au 1er janvier 2009 suite à la rénovation du « 1 % logement » prévue dans la loi de mobilisation pour le logement.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4800,7 +4640,6 @@ TRANSFERTS AUX ENTREPRISES
 En 2009, la production de 120 000 logements locatifs sociaux nouveaux devrait être financée, conformément aux engagements du Premier ministre.  58 000 prêts locatifs à usage social (PLUS) et 20 000 prêts locatifs aidés d’intégration (PLAI) seront financés par l’Etat. 32 000 prêts locatifs sociaux (PLS) seront agréés. Enfin, l’association Foncière Logement sera chargée de subventionner 10 000 logements nouveaux. Cet effort reste ambitieux par rapport aux réalisations 2005, 2006 et 2007 (près de 100 000 logements pour ces deux dernières années hors Foncière et hors ANRU).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 171 -->
 
 Ces éléments se doublent d’un fléchage social, géographique et fonctionnel de la production afin de mieux adapter l’offre à la demande. L’effort appuyé en direction des ménages les plus défavorisés (20 000 PLAI) est conforme aux objectifs qualitatifs posés par la loi du 5 mars 2007 instituant le droit au logement opposable et s’exprimera également par la réalisation de certains de ces logements dans des structures collectives pour les personnes à la recherche d’une réponse intermédiaire entre hébergement et logement autonome. Pour accompagner ces publics, les crédits d’accompagnement et d’ingénierie sociale augmentent considérablement (de 3 à 7 M€) pour une plus grande efficacité dans la prise en charge des personnes. La production sera dès 2009 concentrée dans les zones les plus tendues du territoire. A cet effet, la ligne surcharge foncière a vocation à permettre l’équilibre des opérations pour compenser le coût important du foncier. Cette production sera réorientée vers des logements de 2 à 3 pièces pour mieux tenir compte des évolutions de la société française alors que celle ci était jusqu’à maintenant tournée vers des 3 à 4 pièces, rejetant trop de ménages du parc locatif social ou amenant à de nombreuses sous occupations de logements sociaux. Parallèlement, des logements pour les familles nombreuses seront également proposés. Ce programme prévoit, en outre, des interventions en matière de réhabilitation et de démolition de logements sociaux. Les actions d'hébergement (mise aux normes) seront désormais financées par l’Agence nationale de l’habitat, il en est fait mention dans la partie « opérateur » du présent document. Pour mener à bien ce programme, une dotation de 550 M€ en AE est inscrite au présent programme. Cette enveloppe budgétaire, essentielle à l’État pour appuyer directement son effort sur la demande de logements sociaux la plus urgente ne sera pas exclusive. Elle s’accompagne d’actions et de financements innovants. Ainsi la trésorerie dont disposent de nombreux organismes de logement social sera réinvestie dans la production et la réhabilitation de logements sous le contrôle de la Caisse de garantie du logement social, opérateur principal de ce programme. C’est également sous son contrôle que seront instaurés des mécanismes de solidarité financière permettant une mutualisation des moyens entre organismes de logement social afin de permettre aux bailleurs sociaux les plus concernés de renforcer leur effort de construction nonobstant leur situation financière. L’effort de l’État n’est pas uniquement budgétaire mais également fiscal. Quant aux collectivités territoriales, elles participent également à ce programme. Conformément à l'article 61 de la loi du 13 août 2004 relative aux libertés et responsabilités locales, les conseils généraux et certains EPCI peuvent signer avec l'État une convention de délégation de compétence pour l'attribution des aides au logement. Un avenant annuel précisant les objectifs et les moyens qui les servent est élaboré entre les cocontractants. Pour plus de lisibilité du présent document, le parti a été pris de traiter dans une même unité de justification prenant en compte le bénéficiaire final des subventions l’ensemble des crédits devant être consacrés au financement du parc locatif social, qu’ils soient versés directement par l’État aux organismes HLM ou par l’intermédiaire des collectivités délégataires de cette compétence.
 
@@ -4821,7 +4660,6 @@ Ces éléments se doublent d’un fléchage social, géographique et fonctionnel
 Le montant de la dotation demandée en CP est de 546,81 M€. Elle permettra d’honorer les engagements antérieurs mais aussi de couvrir, à hauteur de 10 %, les AE mises à disposition, en 2008, des collectivités territoriales délégataires de compétence.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p172-t118 pages=172 -->
 | Parc locatif social | Titre 6 – catégorie 62 |
@@ -4860,7 +4698,6 @@ En application de la loi du 5 juillet 2000, un schéma d’accueil des gens du v
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 173 -->
 
 <!-- tableau id=p173-t151 pages=173 -->
 - **Titre** : ACTION n° 02 : Soutien à l’accession à la propriété
@@ -4896,7 +4733,6 @@ L’action « Soutien à l’accession à la propriété » regroupe les crédit
 Depuis le lancement du nouveau prêt à 0% (NPTZ), l’État n’a plus à compenser sur crédits budgétaires que les frais financiers générés par les prêts souscrits avant février 2005. Cette compensation est assurée par le versement de subventions aux organismes prêteurs. Toutefois, de nouvelles AE sont ouvertes en loi de finances pour des raisons générales aux prêts immobiliers et particulières au prêt à 0%. Pour les prêts immobiliers, un certain délai sépare l'émission de l'offre de la mise en force du prêt : l'offre doit d'abord être acceptée par l'emprunteur, puis s’écoulent les délais inhérents à la signature de l'acte authentique de vente et, enfin au déblocage effectif des fonds qui, dans le cas de construction ou d'acquisition amélioration, suit le rythme de réalisation des travaux. Ces travaux peuvent s'étaler sur plusieurs années (3 ans maximum pour les prêt à 0%, mais des prolongations peuvent être accordées) ; un éventuel litige avec le constructeur peut là encore être source de retards (parfois de plusieurs années) jusqu'à l'intervention d'une décision judiciaire définitive ; enfin le projet peut être finalement abandonné, auquel cas l'offre ne sera jamais suivie d'une mise en force Pour les prêts à 0% en particulier, s'ajoute un délai technique entre l'émission de l'offre du prêt et le versement de la subvention. Aucun délai réglementaire ne sépare l'acceptation de l’offre de la mise en force du prêt. En revanche, la mise en force, qui déclenche le versement de la subvention, doit être déclarée dans un délai maximal de 120 jours. En cas de dépassement, l'établissement de crédit perd tout droit à subvention passé un retard de 6 mois. Le versement aux organismes prêteurs de cette subvention est opéré en 2 temps : 50% l’année où le prêt est mis en force, le solde l’année suivante. Le fait générateur de la subvention de l’État est non pas le premier déblocage de fonds mais le second. Jusqu’en 2008, de nouvelles AE étaient ouvertes, pour des montants très limités, pour ceux des prêts à 0% émis avant février 2005 qui étaient mis tardivement en force. Ce n’est plus nécessaire à partir de 2009 : le montant très faible de prêts qui pourrait éventuellement être encore mis en force en 2009 sera pris en charge par le fonds de roulement de l’Etat auprès de la Société de Gestion du Fonds de Garantie à l’Accession Sociale (SGFGAS), société chargée du suivi du dispositif. Il reste encore des CP en 2009, pour un montant de 70 000€, correspondant au solde de subvention pour les prêts mis en force l’an dernier. ACTION n° 03 : Lutte contre l’habitat indigne
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p174-t284 pages=174 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -4936,7 +4772,6 @@ L’action 3 est maintenue en 2009 afin d’assurer la transition de la gestion 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 175 -->
 
 ### Contentieux de l’habitat
 
@@ -4969,7 +4804,6 @@ La définition, la mise en œuvre et l'évaluation de la politique technique de 
 - au titre de la prévention des risques domestiques et des risques naturels : élaboration de guides pour des travaux de confortement dans les bâtiments existants. Au total, 6,28 M€ seront consacrés à ces actions. Par ailleurs, le ministère chargé du logement contribuera à la mise en oeuvre des actions prévues dans le cadre du programme de recherche sur l’énergie des bâtiments (PREBAT) ; cette contribution est estimée à 1,7M€ en AE. Ces expérimentations ont pour objectif d’amener les professionnels de la construction à mettre au point des solutions techniques propres à favoriser la maîtrise de l’énergie dans les logements et les bâtiments. Pour mémoire, le secteur du bâtiment représente 45% de la consommation de l’énergie en France et 25% des émissions de CO2 liées à l’activité humaine.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Au total, une dotation de 7,98 M€ en AE sera consacrée en 2008 au financement des démarches liées à la politique technique et à la qualité de la construction. En CP, la dotation prévue s'élève à 7,98 M€. Elle permettra de couvrir, à hauteur d'environ 20%, les engagements 2009. Le solde sera consacré à la couverture des engagements antérieurs.
 
@@ -5004,7 +4838,6 @@ Il ne sera traité dans cette partie que des 3.155 ETPT qui ressortent formellem
 -le financement du logement (aides personnelles au logement, aides à la construction et à la réhabilitation des logements sociaux, financement de l’accession à la propriété, fiscalité du logement …) ; - la politique sociale du logement (logement des personnes défavorisées, accueil des gens du voyage, lutte contre le logement indigne) ; - le droit de l’habitat (rapports bailleurs-locataires, droit de la copropriété…) ; - la réglementation applicable aux organismes constructeurs de logements sociaux ; - la politique technique de la construction.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 177 -->
 
 Il convient d’indiquer qu’une partie des personnels des DDEAL instruisent, pour le compte de l’agence nationale de l’habitat (Anah), les dossiers de demande d’aide présentés par les propriétaires. Ces effectifs, en raison de l’évolution des missions de l’Anah, seront de facto probablement en augmentation. De plus, depuis la loi du 13 août 2004 relative aux libertés et responsabilité locales, les services habitat des DDEAL peuvent être mis à la disposition des départements et des EPCI signataires d’une convention de délégation de compétence en matière d’aides publiques au logement. Plus de 86,3 % des effectifs de la mission devraient être affectés à la politique du logement ; à titre indicatif, leur répartition serait la suivante :
 
@@ -5035,7 +4868,6 @@ La dotation de  4 M€ en autorisations d’engagement va permettre de financer 
 -Un système d’information sur le parc de logements ainsi que sur sa structure, ses évolutions, son occupation, les recettes et dépenses des producteurs et des consommateurs de logement ainsi que sur les aides versées par les pouvoirs publics est nécessaire au pilotage de la politique du logement. Les évolutions en cours et attendues (délégations des aides à la pierre, conventionnement global des bailleurs sociaux,…) rendent plus cruciale encore la mobilisation de données externes, notamment sur le parc privé (loyers, transactions, financement de l’accession). Ces investissements représentent un montant global de 0,65 M€ : - 0,5 M€ sont nécessaires à la collecte et au traitement annuels de données (0,1 M€ pour la participation de la DGUHC à l’observatoire du financement du logement, 0,1 M€ pour la fiabilisation des comptes HLM et 0,3 M€ pour la réalisation et l’exploitation des enquêtes sur les loyers du parc privé en province) ; - 0,15 M€ pour l’amélioration du système d’information et de suivi des opérations de logement locatif social (agrément, mise en place du financement, ouverture du chantier le cas échéant, achèvement et mise en service). L’appui méthodologique aux services déconcentrés (marchés locaux de l’habitat, repérage et diagnostic des situations de mal logement, diffusion des bonnes pratiques en matière d’ingénierie sociale) et la mise en place d’outils d’évaluation (investissement locatif, accession sociale) ont un coût estimé à 0,2 M€.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La réalisation d’une dizaine d’expertises pour la mise au point, l’application et le suivi des mesures de politique du logement. Le coût unitaire est estimé à 20 000 euros. La dépense totale est de 0,2 M€.
 
@@ -5068,7 +4900,6 @@ Les actions de communication correspondent aux éditions, publications, périodi
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 179 -->
 
 ### Formations nationales et interrégionales
 
@@ -5092,7 +4923,6 @@ L'application destinée aux commissions départementales des aides publiques au 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### Externalisation de certaines prestations
 
@@ -5110,7 +4940,6 @@ L’application des mesures de la loi du 5 mars 2007 instituant le droit au loge
 Comme il l’a été évoqué dans la précédente action au titre des effectifs, 350 ETP du programme sont identifiés dans la présente action. Ces 350 ETP sont les délégués des préfets pour les quartiers dans le cadre de la mise en œuvre du plan "respect et égalité des chances". Le présent programme contribue à raison de 1 ETP. Cette action a été créée avant tout pour des raisons pratiques de suivi de la dépense et de gestion des personnels. Les prévisions budgétaires ont été construites à partir d’une hypothèse de transfert global affecté initialement au programme. Il s’agira ensuite d’opérer un transfert en gestion des crédits et des ETP vers les ministères selon leur contribution réelle. Ce circuit méritait donc la construction d’une action spécifique.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 181 -->
 
 ## OPÉRATEURS
 
@@ -5145,7 +4974,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2009 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -5164,7 +4992,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 183 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -5175,7 +5002,6 @@ Avertissement
 L’agence nationale de l’habitat (Anah) est un établissement public administratif doté de la personnalité morale et de l’autonomie financière. Elle est placée sous la tutelle conjointe du ministre chargé du logement et du ministre chargé des finances. Créée en 1971, elle a pour mission de promouvoir le développement et la qualité du parc existant de logements privés et, à partir de 2009, l’amélioration des structures d’accueil et d’hébergement. Elle participe également aux actions nécessaires à la lutte contre l’habitat indigne. En vue de la réalisation de ces missions, elle encourage et facilite l'exécution de travaux de réparation, d'assainissement, d'amélioration et d'adaptation d'immeubles d'habitation, ainsi que l'exécution de travaux de transformation en logements de locaux non affectés à l'habitation, dès lors que ces logements sont utilisés à titre de résidence principale. Depuis la loi portant engagement national pour le logement (ENL) du 13 juillet 2006, elle peut mener des actions d'assistance, d'étude ou de communication ayant pour objet d'améliorer la connaissance du parc privé existant et des conditions de son occupation et de faciliter l'accès des personnes défavorisées et des ménages à revenus modestes ou intermédiaires aux logements locatifs privés. Les articles L.321-1 et suivants et R.321-1 à R.321-36 du code de la construction et de l’habitation (CCH) définissent l’organisation et le fonctionnement de l’Anah ainsi que certaines règles d’attribution des subventions. Ce dispositif réglementaire est complété par le règlement général de l’agence approuvé par un arrêté interministériel du 17 octobre 2006 qui précise les conditions d’attribution, de versement et de remboursement des aides. Pour effectuer ces missions, elle accorde des aides financières sous forme de subventions aux propriétaires privés, propriétaires bailleurs ou propriétaires occupants sous conditions de ressources, qui réalisent des travaux d’amélioration des immeubles ou des logements construits depuis plus de 15 ans, sauf exceptions, ou qui transforment en logements des locaux non initialement destinés à cet usage. Les propriétaires ayant réhabilité leur logement et ayant reçu une subvention s’engagent à occuper celui-ci ou à le donner en location, pendant neuf ans, à titre de résidence principale. Les travaux permettent d’améliorer l’habitat en matière de sécurité, de salubrité, d’équipement, d’accessibilité et d’adaptation aux personnes handicapées physiques. Les travaux destinés à économiser l’énergie, à améliorer l’isolation acoustique et, de façon générale, à favoriser la prise en compte du développement durable dans l’habitat peuvent également faire l’objet d’aides de l’Anah. En outre, l’Anah est amenée à contribuer activement à la réalisation du financement de  logements à loyers maîtrisés et à la remise sur le marché de logements vacants. Depuis la loi ENL et, de manière opérationnelle depuis le 1er octobre 2006, l’agence peut conclure avec tout bailleur une convention par laquelle ce dernier s’engage à respecter des conditions de loyers et de ressources des locataires et, le cas échéant, des modalités de choix de ceux-ci. Précédemment cette compétence était exercée par l’État, indépendamment de l’agence, pour les seules conventions permettant l’ouverture au droit à l’Aide Personnalisée au logement (APL) pour le locataire et uniquement si le logement était subventionné par l’Anah. L’agence attribue également des subventions d’ingénierie (OPAH, PIG…) aux collectivités locales et à leur groupement pour la mise en place de dispositifs opérationnels visant à mobiliser les propriétaires, dans le cadre de projets de territoires ou de programmes thématiques, sur la réalisation d’actions visant à la mise en œuvre des priorités gouvernementales en matière d’habitat privé. A partir de 2009, l’agence assurera la gestion de l’ensemble des crédits relatifs à la lutte contre l’habitat indigne et notamment les crédits relatifs à la mise en œuvre, par le préfet, de ses pouvoirs de police. Ces crédits sont mobilisables, à tout moment, à la demande du représentant de l’État pour l’exercice de ses missions.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2009 -->
 
 Depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales, les établissements publics de coopération intercommunale (EPCI) et les départements peuvent conclure une convention avec l’État par laquelle celui-ci leur délègue la compétence pour décider de l’attribution des aides publiques au logement, notamment les aides en faveur de la rénovation de l’habitat privé. Les EPCI et les départements qui sollicitent cette délégation de compétence doivent également conclure avec l’Anah une convention déterminant les conditions de gestion par l’agence, ou, à leur demande, par l’EPCI ou le département, des aides destinées aux propriétaires privés. Cette convention peut prévoir la gestion par l’agence, au nom et pour le compte de l’EPCI ou du département, des aides destinées à l’habitat privé qu’ils apportent sur leur budget propre. Le rôle de l’agence, en tant que chargée de la mise en œuvre de la politique de l’État en matière d’habitat privé, s’est trouvé renforcé par la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale. Ce texte souligne que le parc privé participe à la mise en œuvre du droit au logement opposable et précise notamment que le représentant de l’État peut proposer aux demandeurs reconnus prioritaires par la commission de médiation des logements du parc privé conventionnés avec l’ANAH, d’un niveau de loyer social ou très social pour lesquels les bailleurs se sont engagés sur des conditions spécifiques d’attribution et ceux donnés à bail à un organisme public ou privé en vue de leur sous-location, meublée ou non. En 2007, 131 340 logements ont été réhabilités avec les aides de l’Anah : 57 891  logements par les propriétaires occupants, 24 361 logements par les syndicats de copropriétaires et 49 088 par les propriétaires bailleurs. Parmi ces logements, 33 750 ont fait l’objet d’un loyer maîtrisé après travaux (dont 12 657 en loyer conventionné et 18 634 en loyer intermédiaire). Plus de 10 000 logements ont été remis sur le marché. Ces résultats ont été obtenus pour près de 85% avec le concours des collectivités locales et de leur groupement dans le cadre des dispositifs opérationnels (OPAH, PIG, …) et des délégataires de compétence qui décident de l’attribution de la moitié du budget d’intervention de l’Anah. Le partenariat entre l’État et les collectivités a donc vocation à se renforcer. L’Anah, dont l’activité s’inscrit majoritairement dans l’action « Construction locative et amélioration du parc », est ainsi un acteur majeur des politiques menées dans le cadre du programme. A cet égard, parmi les indicateurs de performance retenus, plusieurs mesureront l’impact des aides accordées par l’Anah, qu’il s’agisse de produire des logements à loyers maîtrisés, de contribuer à la lutte contre l’insalubrité ou le « risque plomb » ou de participer aux démarches visant à promouvoir un habitat adapté et conforme aux exigences du développement durable. Pour l’ensemble de son action l’ANAH bénéficiera, à compter de 2009, du concours du « 1% Logement » (Participation des employeurs à l’effort de construction) à raison de 480 M€ dans le cadre des objectifs stratégiques contenus dans le projet de loi « mobilisation pour le logement » dont l’adoption permettra la mutualisation des moyens financiers des divers acteurs du logement.
 
@@ -5186,7 +5012,6 @@ Les principales orientations de l’Anah pour l’exercice 2009 sont les suivant
 - le développement d’un parc privé à vocation sociale, - la lutte contre le logement indigne et les copropriétés dégradées, - l’adaptation des logements aux besoins des personnes âgées et handicapées, - l’humanisation des centres d’hébergement, - la lutte contre la précarité énergétique dans le cadre du « Grenelle » de l’environnement. L’Anah pourra également participer au programme national de requalification des quartiers anciens dégradés.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 185 -->
 
 <!-- tableau id=p185-t148 pages=185 -->
 - **Titre** : Pour 2009, le programme prévisionnel de l'Anah sera le suivant au titre des compétences classiques de l’opérateur (en AE) :
@@ -5245,7 +5070,6 @@ La production de logements à loyers maîtrisés reste un objectif prioritaire d
 - des propriétaires bailleurs afin de libérer une offre supplémentaire dans les zones de marché les plus tendues, notamment par le recentrage de la prime incitative de sortie de la vacance des logements, - des collectivités territoriales en accompagnant mieux l’ingénierie des programmes sociaux thématiques (PST),
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2009 -->
 
 - des opérateurs en les mobilisant au travers d’un nouveau dispositif d’assistance à maîtrise d’ouvrage spécifiquement dédié aux ménages très défavorisés.
 
@@ -5262,7 +5086,6 @@ La lutte contre l’habitat indigne représente également une intervention maje
 - des autres mesures (3,8 M€) qui visent à mettre en œuvre, à tous les stades de la procédure, telles que la mise en place de prestations d'accompagnement social et juridique des ménages, les frais de prestations juridiques et d’actes administratifs relatifs à la conservation des hypothèques, la mise en œuvre d’actions correctives sur les chantiers… Pour la mise en œuvre des pouvoirs de police du Préfet, l’Anah devra provisionner les crédits nécessaires et en assurer l’exécution. Le tableau suivant récapitule les objectifs et coûts prévisionnels pour 2009 :
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 187 -->
 
 <!-- tableau id=p187-t113 pages=187 -->
 |  |  |  |  |
@@ -5295,7 +5118,6 @@ En matière d’hébergement, 30 M€ seront consacrés à l’humanisation des 
 - suppression des dortoirs et restructuration en vue de constituer des chambres ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2009 -->
 
 - tous travaux d’amélioration et de mises aux normes nécessaires.
 
@@ -5337,7 +5159,6 @@ D'un total de 613 M€, le coût de ce programme sera couvert par le produit de 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 189 -->
 
 <!-- tableau id=p189-t131 pages=189 -->
 - **Titre** : Tableau de financement abrégé (En milliers d’euros)
@@ -5371,7 +5192,6 @@ La caisse de garantie du logement locatif social (CGLLS) a été créée par la 
 - contribuer à la prévention des difficultés financières et au redressement des organismes d’HLM et des sociétés d’économie mixte en difficulté, pour ce qui concerne leur activité locative sociale. La loi n°2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine a élargi la mission de la CGLLS à l’aide à la réorganisation et au regroupement des bailleurs HLM. Elle s’est vue par ailleurs donner la possibilité de financer des actions de formation et de soutien technique aux opérations de renouvellement urbain. Les missions de la CGLLS sont financées par des cotisations instaurées par voie législative, qui relèvent d’un principe de mutualisation des ressources des bailleurs HLM et des SEM. La CGLLS collecte une cotisation assise sur les loyers perçus par les organismes d’HLM et par les SEM destinée à financer ses missions initiales, dont le produit s’élève à 73,1 M€ en 2008. Elle collecte également une cotisation additionnelle destinée à financer les missions nouvelles que lui a confiées la loi du 1er août 2003 ainsi qu’à contribuer au financement de l’agence nationale pour la rénovation urbaine (ANRU). Le produit de la cotisation additionnelle s’est élevé à 53,5 M€ en 2007. Le conseil d’administration de la CGLLS comprend quatre représentants de l’État, le directeur général de l’Agence nationale pour la rénovation urbaine (ANRU), trois représentants de l’union sociale pour l’habitat (USH), un représentant de la fédération nationale des SEM et une personnalité qualifiée désignée par le ministre chargé du logement après avis des représentants de l’USH. Le président est élu parmi les représentants de l’USH. La tutelle de l’État s’exerce donc principalement à travers la présence de ses représentants au conseil d’administration ; de plus, le directeur général, chargé de la conduite opérationnelle de l’établissement, est nommé par arrêté ministériel. Certaines décisions prises par le conseil d’administration sont par ailleurs soumises à l’approbation expresse des administrations de tutelle. La CGLLS dispose de ses propres mécanismes de contrôle puisqu’en plus du contrôle interne a été institué un comité d’audit. Enfin, la CGLLS est soumise au contrôle de la commission bancaire en tant qu’institution financière spécialisée. Chiffres clés de l’activité de la CGLLS en 2007 :
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2009 -->
 
 - Aides au rétablissement de l’équilibre des organismes en difficulté : fin 2007, 46 organismes (contre 44 l’année précédente) étaient suivis par la CGLLS.
 
@@ -5413,7 +5233,6 @@ La caisse de garantie du logement locatif social (CGLLS) a été créée par la 
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 191 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5480,7 +5299,6 @@ Délégués du préfet dans les quartiers
 ### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉCOLOGIE, DE l’ENERGIE, DU DEVELOPPEMENT DURABLE ET DE L’AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p192-t184 pages=192 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5518,7 +5336,6 @@ L’action « Soutien » du programme regroupe également les crédits d’étud
 Le regroupement de l’ensemble de ces crédits (personnel et fonctionnement) au sein d’une action de soutien répond à un souci de mutualisation des moyens et de simplification en termes de gestion des crédits. Dans le cadre d’une comptabilité d’analyse des coûts, cette action de soutien a vocation à être déversée entièrement sur les autres actions du programme mais également sur les actions des programmes « Aide à l’accès au logement » et « Politique de la ville ».
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2009 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 193 -->
 
 ### - du programme de soutien « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire » rattaché au ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire
 

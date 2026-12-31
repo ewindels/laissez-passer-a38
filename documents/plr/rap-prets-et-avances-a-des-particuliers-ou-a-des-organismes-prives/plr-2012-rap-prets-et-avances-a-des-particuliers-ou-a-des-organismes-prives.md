@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -135,7 +132,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 - aux « Prêts et avances au Fonds de prévention des risques naturels majeurs » (ligne de recette n° 08 et programme n° 865).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -162,7 +158,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -180,7 +175,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -212,7 +206,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -235,7 +228,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -255,7 +247,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l’État
 
@@ -273,7 +264,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -298,7 +288,6 @@ Le programme, anciennement dénommé “ Prêts et avances à des particuliers o
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances pour le logement des agents de l’État 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -327,7 +316,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,15 jours en 2011. Cette nette amélioration s’explique principalement par l’assimilation en 2012, après une première année de fonctionnement, d’un nouveau circuit de gestion mis en place le 1er janvier 2011 lors de la bascule du programme sous le progiciel CHORUS et permet de revenir à un résultat similaire à celui de 2011. La DGFiP conserve son rôle de service prescripteur mais n’effectue plus directement l’engagement et l’ordonnancement. Ces actions sont prises en charge par le centre de services partagés (CSP) de la DRESG (direction des résidents à l’étranger et des services généraux).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -364,7 +352,6 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 19 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -399,7 +386,6 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -417,7 +403,6 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -440,7 +425,6 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -561,7 +545,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^3]: 3 668
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -595,7 +578,6 @@ Les différents départements ministériels adressent les demandes de chaque fon
 19 dossiers de prêts à l’amélioration de l’habitat ont été octroyés sur l’exercice 2012 pour un montant total de 19 622,10 € contre 22 dossiers en 2011 et 22 622,38 €. Ces résultats confirment la tendance à la baisse constante de ce dispositif.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p024-t147 pages=24 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -635,7 +617,6 @@ Cet accroissement de l’exécution budgétaire pour ce dispositif rompt avec un
 Les dépenses liées à ce dispositif se distinguent par leur nature difficilement prévisible, les besoins budgétaires étant liés aux mouvements d’affectation des agents de l’État à l’étranger. Cette caractéristique a été confirmée en 2012, où de très nombreux dossiers ont été soumis à validation à compter du second semestre.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -653,7 +634,6 @@ Les dépenses liées à ce dispositif se distinguent par leur nature difficileme
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -676,7 +656,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -723,12 +702,10 @@ L'indicateur est élaboré sur la base du suivi des remboursements sur trois exe
 Dans un contexte économique dégradé, les prêts du fonds de développement économique et social (FDES) octroyés en 2012 génèrent un effet de levier qui permet à un euro public investi de mobiliser 4,5 euros privés. Ce niveau est certes inférieur à la réalisation de 2011 et à la cible, mais reste élevé (identique au niveau 2009).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 La sinistralité des prêts accordés en 2009 est supérieure au niveau initialement ciblé. Le taux de remboursement s’élève à 45 %. Ce niveau s’explique par le fait (i) que les prêts ont été accordés en 2009 dans un contexte économique et financier particulièrement difficile et (ii) qu’une reprise de l’économie plus forte que celle constatée aujourd’hui avait été anticipée lors de la réalisation des plans d’affaires en 2009. Cette double difficulté, liée au contexte économique tendu au moment de l’octroi du prêt et de son remboursement, a augmenté le niveau de sinistralité des prêts.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -763,7 +740,6 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -790,7 +766,6 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -807,7 +782,6 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -828,7 +802,6 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -849,7 +822,6 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -970,14 +942,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^12]: 12 272 100
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2012 s’élève à 22,27 M€. Il correspond à (i) un prêt engagé en 2012 et dont le versement sera effectif en 2013 pour un montant de 10 M€, (ii) un prêt d’un montant de 3,3 M€ engagé en 2009 et qui n’a pas encore fait l’objet de versement, mais qui est toujours susceptible d’être versé, a priori post 2013 et (iii) deux autres prêts engagés en 2010 et 2011 à hauteur de 8,97 M€, qui seront désengagés en 2013, en raison de l’extinction des possibilités de décaissements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1003,7 +973,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2012 s�
 Les prêts pour le développement économique et social sont octroyés par le CIRI (Comité interministériel de restructuration industrielle) et les CODEFI (Comités départementaux d’examen des problèmes de financement des entreprises). Le CIRI et les CODEFI ont un rôle de médiation permettant d’accompagner les entreprises en difficulté dans leurs négociations financières avec leurs principaux partenaires économiques (banques, investisseurs, clients, fournisseurs, assurance-crédit…), sur la base d’un plan d’affaires crédible. Cette action de médiation forme l'activité principale du secrétariat général du CIRI et de la structure permanente des CODEFI. Mais l'octroi d'un financement public, par le biais d'un prêt pour le développement économique et social, permet dans certains cas, de trouver une solution globale de financement assurant la pérennité de l'entreprise. Le prêt n'est alors utilisé que pour finaliser un protocole d'accord avec les partenaires privés de l'entreprise. Il n’a pas vocation à se substituer aux financements bancaires mais a pour but de faciliter l’accès au crédit. Les prêts sont accordés aux mêmes conditions d’intérêt et de garanties que ceux des apporteurs de fonds privés. Le montant des AE des prêts engagés en 2012 s’élève à 21,9 M€ et 11,9 M€ ont déjà été versés. L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme. En effet, les prêts octroyés annuellement sont peu nombreux et de montants très variables (de l’ordre de 100 000 € jusqu’à plusieurs millions d’euros). Chaque demande fait l’objet d’un examen approfondi et seuls les dossiers répondant à des critères précisément définis (nécessité d’un apport public, perspectives réelles de redressement de l’entreprise, apport concomitant de fonds privés avec un effet de levier conséquent, etc.) sont retenus.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -1021,7 +990,6 @@ Les prêts pour le développement économique et social sont octroyés par le CI
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1046,7 +1014,6 @@ Le contrat de prêt comporte des clauses de remboursement anticipé en cas de no
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1077,7 +1044,6 @@ En 2012, deux prêts ont été engagés qui n’avaient pas pu être comptabilis
 Un de ces deux prêts a été conclu avec la société SynergEthic pour un montant de 2 M€. Or le Tribunal de Commerce de Versailles a prononcé en juin 2012 la liquidation de cette entreprise et il a été mis fin au contrat. Aucun versement n’a été effectué. Seul le contrat conclu avec Veleance, pour un montant de 0,3 M€ a été pris en compte pour le calcul de l’indicateur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1112,7 +1078,6 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 41 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1139,7 +1104,6 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p042-t236 pages=42 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1156,7 +1120,6 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 (*) y.c. FDC et ADP
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 43 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1177,7 +1140,6 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1198,7 +1160,6 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1234,14 +1195,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2012 s’élève à 101,65 M€. Il correspond à des prêts engagés en 2010, 2011 et 2012, et dont le versement sera effectif en 2013. Un prêt d’un montant de 100 M€ a été engagé en 2010 et n’a pas encore fait l’objet de versement, compte tenu d’échanges préliminaires avec la Commission européenne. Il est envisagé de mettre fin au contrat. Hors ce prêt, 1,65 M€ devraient être versés en 2013 (report de CP demandé), sur deux contrats.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1279,7 +1238,6 @@ Deux autres prêts ont été instruits et actés avant le 31 décembre 2011, mai
 En 2012, compte tenu des difficultés rencontrées par le marché du véhicule électriques, les sociétés E4V et Veleance n’ont pas pu concrétiser les augmentations de capital prévues par les contrats conclus avec l’État et dont la réalisation conditionne des versements de leurs prêts. Un report de CP, d’un montant de 1,65 M€, a donc été demandé.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 865 -->
 
 # Prêts et avances au Fonds de prévention des risques naturels majeurs
 
@@ -1296,7 +1254,6 @@ En 2012, compte tenu des difficultés rencontrées par le marché du véhicule �
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1319,7 +1276,6 @@ Ainsi, dans chaque contrat d’assurance multirisque habitation, multirisque ent
 Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à des besoins ponctuels importants de trésorerie du FPRNM, notamment en matière de programmes d’ampleur d’expropriations et d’acquisitions amiables, comme cela a été prévu suite à la tempête Xynthia. C’est pourquoi, la mise en place d’un dispositif de prêts et avances, prévu à l’article L. 561-3 du code de l’environnement, est apparu indispensable.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 865 Prêts et avances au Fonds de prévention des risques naturels majeurs 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1352,7 +1308,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1379,7 +1334,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 865 Prêts et avances au Fonds de prévention des risques naturels majeurs 53 -->
 
 <!-- tableau id=p053-t236 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1397,7 +1351,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 (*) y.c. FDC et ADP
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1417,7 +1370,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 55 -->
 
 <!-- tableau id=p055-t170 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1453,14 +1405,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au 31 décembre 2012, le solde des engagements non couverts par des crédits de paiement s’élève à 35 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 57 -->
 
 ### JUSTIFICATION PAR ACTION
 

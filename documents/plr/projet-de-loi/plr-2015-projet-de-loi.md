@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 20
 
@@ -90,7 +89,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
@@ -101,7 +99,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE
 
@@ -120,7 +117,6 @@ Parmi les principales économies émergentes, les situations sont contrastées. 
 Le commerce mondial a nettement ralenti en 2015 (+ 2,1 % après + 3,6 %) en lien avec la contraction des importations dans les économies émergentes, plus forte que ce qu’aurait suggéré l’évolution de la demande intérieure de ces pays. Compte tenu de la structure des exportations françaises, la demande étrangère adressée à la France a moins ralenti que le commerce mondial, et augmente de + 3,4 % en 2015, contre + 3,9 % en 2014.
 
 <!-- p. 10 -->
-<!-- entete-page: 8 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. LA SITUATION EN FRANCE
 
@@ -135,7 +131,6 @@ Malgré le ralentissement de la demande mondiale, les exportations ont connu un 
 Les prix à la consommation sont restés stables en 2015 (+ 0,0 %), après une hausse de + 0,5 % en moyenne annuelle en 2014, sous l’effet notamment de la baisse des prix des produits énergétiques due à la baisse du prix du pétrole observée fin 2014 et à l’été 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
 
 ## II. EN 2015, LE DÉFICIT PUBLIC POURSUIT SA BAISSE
 
@@ -168,7 +163,6 @@ Le déficit structurel est inférieur à l’objectif de 2,1 % voté en loi de p
 Comme l’illustre le graphique suivant, le déficit structurel est, en 2015, à son plus bas niveau depuis le début des années 2000.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le tableau ci-après récapitule l’ensemble des éléments expliquant la réduction du déficit nominal en 2015 et détaille les différentes composantes expliquant celle du déficit structurel.
 
@@ -191,7 +185,6 @@ Le tableau ci-après récapitule l’ensemble des éléments expliquant la rédu
 [^1]: 1 Le solde structurel est le solde public nominal corrigé des variations conjoncturelles et déduction faite des mesures temporaires et ponctuelles. 2 Le solde nominal (ou solde effectif) correspond au solde public au sens du traité de Maastricht, non corrigé des fluctuations liées à la conjoncture économique.
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
 #### 2. UNE GESTION SÉRIEUSE DU BUDGET DE L’ÉTAT
 
@@ -229,7 +222,6 @@ Les recettes du budget général (nettes des remboursements et dégrèvements et
 Les encaissements de recettes fiscales nettes sont en hausse de 1,0 milliard € par rapport au niveau de la loi de finances initiale et de 1,4 milliard € par rapport aux prévisions de la loi de finances rectificative de décembre 2015. Les recettes d’impôt sur le revenu sont ainsi légèrement supérieures à la prévision initiale (+ 0,4 milliard €) et celles d’impôt sur les sociétés légèrement inférieures (- 0,2 milliard €). L’impact sur les recettes de la meilleure appropriation par les sociétés du dispositif du Crédit d’impôt Compétitivité Emploi (CICE) et la mise en œuvre de la mesure de suramortissement a été contrebalancé par une évolution des bénéfices plus dynamique qu’escomptée. Les recettes de taxe sur la valeur ajoutée sont en légère moins-value par rapport à la loi de finances initiale (- 0,8 milliard €), essentiellement du fait d’une inflation moindre que prévu.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les autres recettes fiscales sont en plus-value de 1,7 milliard € par rapport à la prévision initiale, en raison notamment du dynamisme des droits de succession.
 
@@ -265,7 +257,6 @@ Les recettes non fiscales s’établissent au 31 décembre 2015 à 14,4 milliard
  pour + 0,7 milliard €, les comptes d’affectation spéciale qui présentent un solde d’exécution de + 1,3 milliard €.  pour + 1,1 milliard €, les comptes de concours financiers qui sont quasiment en équilibre pour une prévision initiale de - 1,0 milliard € essentiellement en raison du solde du compte de « Prêts à des États étrangers », supérieur de 0,7 milliard € à la prévision initiale, en raison du report de refinancement de dette d’un État étranger.  enfin, les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde conforme aux prévisions.
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
 <!-- tableau id=p015-t120 pages=15 -->
 - **Titre** : COMPTES SPÉCIAUX DE LA PRÉVISION À L’EXÉCUTION
@@ -319,7 +310,6 @@ Les recettes non fiscales s’établissent au 31 décembre 2015 à 14,4 milliard
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 14 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 3. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
@@ -383,7 +373,6 @@ Les recettes non fiscales s’établissent au 31 décembre 2015 à 14,4 milliard
 (1) Dette notifiée Source : Insee, Comptes Nationaux publiés le 17 mai 2016 selon les principes du système européen des comptes 2010.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 15 -->
 
 <!-- tableau id=p017-t079 pages=17 -->
 | III. ÉLÉMENTS D’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE |
@@ -406,7 +395,6 @@ La loi de finances rectificative a également intégré en prévision pour le bu
  une hausse des recettes non fiscales : + 0,5 milliard € ;  une évaluation supplémentaire des fonds de concours : + 0,9 milliard € ;  une diminution des prélèvements sur recettes de l’État : - 1,0 milliard €. Enfin, la prévision des recettes des comptes spéciaux est ajustée à la baisse de 2,6 milliards € essentiellement du fait de la clôture du compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'État ».
 
 <!-- p. 18 -->
-<!-- entete-page: 16 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p018-t141 pages=18 -->
 - **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2015 ont évolué comme suit :
@@ -445,7 +433,6 @@ La loi de finances rectificative a également intégré en prévision pour le bu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 17 -->
 
 <!-- tableau id=p019-t104 pages=19 -->
 - **Titre** : 2- ÉVOLUTION DES CRÉDITS
@@ -496,7 +483,6 @@ S’agissant du budget général, les modifications de crédits nettes des rembo
 Au titre des comptes spéciaux, la loi de finances rectificative a également procédé à des ouvertures de crédits supplémentaires à hauteur de 2 milliards € en AE et en CP, ainsi qu’à des annulations de crédits à hauteur de 5,8 milliards € au titre des AE et 6 milliards € au titre des CP, essentiellement pour le compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État ».
 
 <!-- p. 20 -->
-<!-- entete-page: 18 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### 2.1.2 Les décrets d’avance
 
@@ -521,7 +507,6 @@ Ce décret a annulé des crédits d’un montant de 608 millions € en AE et 66
 Il a contribué à corriger l’impact sur la trajectoire des finances publiques du net recul de l’inflation, qui réduit le rendement des mesures d’économies déjà adoptées. Comme le prévoyait le programme de stabilité d’avril 2015, il était destiné à mettre en œuvre la part concernant l’État prévue par le plan d’économies de 4 milliards € sur l’ensemble des administrations publiques.
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 19 -->
 
 <!-- tableau id=p021-t137 pages=21 -->
 - **Titre** : 3- ÉVOLUTION DES SOLDES
@@ -550,7 +535,6 @@ Il a contribué à corriger l’impact sur la trajectoire des finances publiques
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 20 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p022-t094 pages=22 -->
 | B - LES MESURES RÉGLEMENTAIRES |
@@ -571,12 +555,10 @@ Le projet de loi de règlement comporte des ouvertures et des annulations de cr�
 * *   *
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 21 -->
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificative par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ##### MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 
@@ -614,7 +596,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 23 -->
 
 ##### RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
 
@@ -640,7 +621,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 24 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### 2. ANALYSE DE L’EXÉCUTION A - LE DÉFICIT BUDGÉTAIRE 2015 S’EST AMÉLIORÉ PAR RAPPORT À L’EXERCICE
 
@@ -675,7 +655,6 @@ Cette évolution recouvre principalement :
 Pour leur part, les fonds de concours (5,1 milliards €) augmentent de 38,6 % par rapport à 2014 (3,7 milliards €).
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 25 -->
 
 <!-- tableau id=p027-t148 pages=27 -->
 - **Titre** : 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 280,1 milliards € contre 274,3 milliards € en 2014 (+ 2,1 %).
@@ -697,7 +676,6 @@ Pour leur part, les fonds de concours (5,1 milliards €) augmentent de 38,6 % p
 (1) Recettes nettes des remboursements et des dégrèvements (2) IR net = IR brut - remboursements et dégrèvements d'IR et restitutions relatives à la prime pour l'emploi (PPE) (3) Hors CSB L'impôt sur le revenu net est stable à 69,3 milliards € contre 69,2 milliards € en 2014. Les recettes nettes d'impôt sur les sociétés, hors contribution sociale sur les bénéfices, s’établissent à 33,5 milliards € au lieu de 35,3 milliards € en 2014, en baisse de 5,0 % en raison principalement de la montée en charge du crédit d’impôt pour la compétitivité et l’emploi (CICE) qui se traduit par une hausse des remboursements et dégrèvements (26,2 milliards € contre 22,0 milliards € en 2014). La taxe sur la valeur ajoutée nette passe de 138,4 milliards € en 2014 à 141,8 milliards € en 2015, soit une plus-value de 3,4 milliards € (+ 2,5 %). La taxe intérieure de consommation sur les produits énergétiques s'élève à 13,8 milliards € contre 13,2 milliards € en 2014, soit une augmentation de 4,2 %. Le montant des autres recettes fiscales nettes s'élève à 21,7 milliards € contre 18,2 milliards € en 2014. Parmi celles-ci, les recettes assises sur les successions et les donations augmentent de 18,9 % (12,3 milliards € contre 10,3 milliards € en 2014), soutenues par les recettes perçues au titre de l’action du STDR.
 
 <!-- p. 28 -->
-<!-- entete-page: 26 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### 1.3 Les recettes non fiscales s’élèvent à 14,4 milliards € en augmentation par rapport à 2014
 
@@ -716,7 +694,6 @@ Les recettes non fiscales s’élèvent à 14,4 milliards €, supérieures de 0
 - Le poste « Divers » s’élève à 2,7 milliards € (3,2 milliards € en 2014) imputable essentiellement à l’absence de reversement de la Compagnie française d’assurance pour le commerce extérieur (COFACE) contre 0,7 milliard € en 2014.
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 27 -->
 
 \2. LES DÉPENSES 2.1 En 2015, les dépenses du budget général nettes des R&D y compris les fonds de concours et attributions de produits s’élèvent à 301,6 milliards € se situant à un niveau inférieur à la prévision révisée fin décembre (302,4 milliards €), témoignant ainsi de la poursuite de la maîtrise des dépenses publiques. DÉPENSES DU BUDGET GÉNÉRAL PAR TITRE (A PERIMETRE COURANT) (Y COMPRIS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS, HORS R&D)
 
@@ -766,7 +743,6 @@ Le montant des dépenses de fonctionnement hors R&D (titre 3) s’établit en 20
  les dépenses de fonctionnement de l’État (25,3 milliards € contre 26,8 milliards € en 2014) ;  les subventions pour charges de service public (26,3 milliards € en 2015 après 25,9 milliards € en 2014). Les charges de la dette de l’État (titre 4) atteignent 42,1 milliards € en 2015 contre 43,2 milliards € en 2014, cette baisse significative étant due à une inflation plus faible qu’anticipée et au maintien à un niveau très bas des taux d’intérêt à court terme.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les dépenses d’investissement (titre 5) s’établissent en 2015 à 10,9 milliards € après 11,1 milliards € en 2014. Elles sont constituées pour la quasi-totalité (9,0 milliards €) par des dépenses pour immobilisations corporelles de l’État.
 
@@ -811,7 +787,6 @@ Les comptes de commerce restent stables avec un solde excédentaire de 0,2 milli
 Les opérations des comptes de commerce sont concentrées sur le compte « Gestion de la dette et de la trésorerie de l’État » qui s’élèvent à 44,3 milliards € en dépenses et 44,4 milliards € en recettes soit un excédent de 0,1 milliard €.
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 29 -->
 
 Les comptes d’opérations monétaires sont en déficit de 2 milliards € imputable aux opérations réalisées avec le FMI. Hors FMI, ces comptes n’enregistrent aucune évolution significative.
 
@@ -820,7 +795,6 @@ Les comptes d’opérations monétaires sont en déficit de 2 milliards € impu
 En 2015, le budget de l’État compte deux budgets annexes : « Contrôle et exploitation aériens » (BACEA) et « Publications officielles et information administrative » (BAPOIA). Le montant des recettes courantes du BAPOIA s’élève à 195,8 millions € pour une dépense de 162,1 millions € (hors opérations en capital), soit un excédent d’exploitation de 33,7 millions € constaté en fin de gestion au lieu de 25 millions € en 2014. S’agissant de la mission « Contrôle et exploitation aériens », l’exercice 2015 s’achève sur un excédent d’exploitation de 124,1 millions € contre 23 millions € en 2014. Cette évolution provient essentiellement d’une augmentation de 110 millions € des recettes, soit + 5,8 %. Les dépenses pour leur part, sont en hausse de 9 millions €.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p032-t110 pages=32 -->
 - **Titre** : E - LES EFFECTIFS
@@ -854,7 +828,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2015 s
  par les conséquences des créations nettes d’emplois à hauteur de + 546 ETPT. Il s’agit de l’effet en ETPT sur 2015 des 2 584 diminutions d’emplois (en ETP) réalisées en 2014 et des 6 934 créations d’emplois (en ETP) réalisées en 2015, en tenant compte du rythme effectif des entrées et sorties.  par l’effet des transferts d’emplois et des mesures de périmètre (- 3 060 ETPT) en loi de finances initiale. Les transferts et mesures de périmètre intervenus en LFI concernent principalement les ministères de la défense (- 1 855 ETPT) et de l’écologie, développement durable et énergie (- 2 040 ETPT).  par des corrections techniques, qui n’ont pas d’effet sur les effectifs réels à hauteur de -2 034 ETPT. En ETP, l’évolution des effectifs entre le 31 décembre 2014 et le 31 décembre 2015 a en revanche été de + 6934 ETP à périmètre constant. Cette évolution est due aux mesures exceptionnelles prises en cours d’année afin d’assurer la sécurité des Français. Le Conseil de Défense du 13 avril 2015 a ainsi décidé de supprimer les réductions d’effectifs qui étaient prévues pour 2015 dans la loi de programmation militaire (– 7500). La mise en œuvre du plan de lutte contre le terrorisme a en outre conduit à renforcer les moyens des Ministères de la Défense et de la Justice. En dehors de ces mesures exceptionnelles, le nombre d’emplois dans la fonction publique est en baisse de 1122 ETP, ce qui est en ligne avec l’objectif qui avait été fixé au moment de l’établissement du budget 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 31 -->
 
 L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
@@ -869,7 +842,6 @@ Le compte général de l’État et le rapport de présentation annexés au proj
 Le résultat patrimonial retrace, outre les flux budgétaires, d’autres opérations sans impact budgétaire. Ainsi, les comptes de l’État 2015 retracent la poursuite d’un ensemble de mesures de soutien à l’économie avec notamment la montée en puissance du crédit d’impôt pour la compétitivité et l’emploi (CICE) et des programmes d’investissements d’avenir (PIA). Le CICE, un des leviers majeurs du Pacte de responsabilité et de solidarité, a représenté pour les entreprises 16,3 milliards € de réduction d’impôt sur les sociétés, soit 6,6 milliards € de plus qu’en 2014. Une partie des créances n’a pas été encore remboursée ou imputée sur l’impôt sur les sociétés, et reste inscrite au passif du bilan de l’État. L’exercice 2015 est également marqué par la réforme de la contribution au service public de l’électricité (CSPE) et par l’attribution par l’Autorité de régulation des communications électroniques et des postes de fréquences (ARCEP) des autorisations d’exploitation des fréquences dans la bande 700 MHz à quatre opérateurs de téléphonie mobile pour une durée de 20 ans. La réforme de la CSPE permettra de stabiliser la fiscalité portant sur l’électricité en contrepartie d’une contribution plus importante des énergies carbonées au financement de la transition énergétique. Elle se traduit en 2015 par l’engagement de l’État à verser sur 5 ans un montant total de 5,9 milliards € pour compléter la compensation des charges de service public de l’électricité supportées par EDF depuis 2002 (engagement qui se traduit par une dette de l’État à l’égard d’EDF). Les redevances fixes au titre de l’utilisation des fréquences de la bande 700 MHz représentent une créance de 2,8 milliards € payable en quatre fois jusqu’en 2018 par les opérateurs qui ont acquis les fréquences fin 2015. Dans les comptes de l’État, le produit est étalé sur 20 ans, ce qui correspond à la durée de l’autorisation d’exploitation. Le résultat patrimonial est également impacté par l’évolution de la valeur des participations de l’État, et notamment par la dépréciation de certaines d’entre elles en 2015 (cf infra).
 
 <!-- p. 34 -->
-<!-- entete-page: 32 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### 2. ÉVOLUTION DE LA STRUCTURE DE L’ACTIF ET DU PASSIF DE L’ÉTAT
 
@@ -915,7 +887,6 @@ Par ailleurs, les provisions pour risques et charges augmentent de 1,5 milliard 
 La hausse de la trésorerie passive de 6,7 milliards € provient de la hausse des fonds déposés par les correspondants du Trésor.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 33 -->
 
 #### 3. ÉVOLUTION DE LA STRUCTURE DU COMPTE DE RÉSULTAT
 
@@ -956,7 +927,6 @@ Les charges d’intervention nettes (charges d’intervention diminuées des pro
 travers de la dotation globale de fonctionnement (en baisse de - 3,5 milliards € en 2015), du fonds de compensation de la TVA (FCTVA) et des autres mécanismes de compensation ;
 
 <!-- p. 36 -->
-<!-- entete-page: 34 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
  les aides accordées aux ménages (26 % du montant) au titre de l’aide au logement, de l’Allocation pour adultes handicapés, des pensions d’invalidité et des dispositifs de lutte contre la pauvreté, ou encore des bourses étudiantes et autres dispositifs de redistribution ;  le financement des autres collectivités (17 % du montant) englobe les régimes spéciaux de retraite
 
@@ -993,7 +963,6 @@ opérations d’inventaire (provisions, dépréciations, amortissements par exem
 générateur (- 4,2 milliards €).
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 35 -->
 
 #### 5. LES ENGAGEMENTS HORS BILAN
 
@@ -1025,7 +994,6 @@ La diminution de la dette garantie par l’État (- 7 milliards €) est princip
  à la garantie de la France accordée au Fonds européen de stabilité financière (FESF) en diminution de 4 milliards € ;  à la nouvelle répartition de la garantie de Dexia entre la France (45,59 %) et la Belgique (51,41 %) (- 5 milliards €) ;  à l’augmentation globale de l’encours de dette garantie au titre de l’UNEDIC (+ 3,4 milliards €) due à la création de 5 nouveaux emprunts obligataires en 2015 portant sur un montant de 6 milliards € ; par ailleurs, 2 emprunts obligataires représentant 2,7 milliards € en principal sont arrivés à maturité en 2015. La hausse des engagements liés aux aides au logement résulte principalement de l’évaluation de l’engagement relatif à l’ALF dont la prestation, incluse jusqu’à lors dans le périmètre de la sécurité sociale, sera désormais financée par l’État à compter de 2016, générant un impact de + 21 milliards €.
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 36 -->
 
 DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001 La loi organique 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 en ce qu’elles concernent la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement :
 
@@ -1048,7 +1016,6 @@ V – [:] peut également comporter toutes dispositions relatives à l’informa
 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 37 -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ;
 
@@ -1061,12 +1028,10 @@ V – [:] peut également comporter toutes dispositions relatives à l’informa
 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 39 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 41 -->
 
 # PROJET DE LOI
 
@@ -1085,7 +1050,6 @@ V – [:] peut également comporter toutes dispositions relatives à l’informa
 Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2015, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre des finances et des comptes publics et le secrétaire d’État, chargé du budget qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 43 -->
 
 #### Article liminaire :
 
@@ -1118,7 +1082,6 @@ Le présent article met en œuvre cette disposition, en comparant les soldes pub
 En 2015, le déficit public s’est réduit de 0,4 point de PIB pour atteindre 3,6 %, après 4,0 % en 2014. Cette évolution est le résultat d’un effort structurel de 0,4 point de PIB, porté essentiellement par la maîtrise de la dépense publique (croissance de 0,9 % en valeur hors crédits d’impôt, après 1,0 % en 2014), notamment sous l’effet du plan d’économies de 50 milliards € mis en œuvre depuis 2015. L’effort en dépense de 0,5 point de PIB a été amoindri par les mesures nouvelles de réduction des prélèvements obligatoires (-0,1 point de PIB), qui concernent notamment les mesures du Pacte de responsabilité et de solidarité ainsi que le CICE. L’ajustement structurel s’est donc établi en 2015 à 0,4 point de PIB.
 
 <!-- p. 46 -->
-<!-- entete-page: 44 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 La croissance de l’activité (1,3 % en volume(1)) a été légèrement supérieure à la croissance potentielle (1,1 % en 2015), le déficit conjoncturel s’est donc réduit de 0,1 point de PIB par rapport à 2014.
 
@@ -1131,7 +1094,6 @@ Par rapport à l’annuité 2015 de la LPFP 2014-2019, le solde public 2015 s’
 (2)  L’effet du CICE sur le solde en comptabilité national se chiffre à la créance tandis que le coût mesuré au sens de l’effort en prélèvements obligatoires est le montant budgétaire restitué ou imputé. Un terme mesurant l’écart entre ces deux mesures, ou clé en crédits d’impôts, apparaît alors dans la décomposition de l’ajustement structurel.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 45 -->
 
 #### Article 1er
 
@@ -1186,7 +1148,6 @@ I – Le résultat budgétaire de l’État en 2015, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 46 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1195,7 +1156,6 @@ Le I de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relati
 Les résultats définitifs de l’exécution de la loi de finances de l’année 2015 présentés dans le présent article sont à rapprocher de l’article 49 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 47 -->
 
 #### Article 2
 
@@ -1238,7 +1198,6 @@ Le tableau de financement évalue le besoin de financement de l’État et les r
 Le besoin de financement de l’État s’établit in fine à 189,1 milliards € en 2015. Il est inférieur de 3,2 milliards € à celui projeté en loi de finances initiale pour 2015 (LFI), en raison notamment d’un déficit budgétaire moins élevé que prévu. Ainsi, le déficit budgétaire a atteint 70,5 milliards €, soit une amélioration de 3,9 milliards € par rapport à la LFI. Les amortissements de la dette à moyen et long termes se sont élevés à 116,4 milliards €, en baisse de 0,1 milliard € par rapport à la prévision de la LFI, en raison de l’impact de la baisse de l’inflation sur les suppléments d’indexation versés à l’échéance. Les autres besoins de trésorerie sont de 2,0 milliards €, contre 1,3 milliard € en LFI.
 
 <!-- p. 50 -->
-<!-- entete-page: 48 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les ressources de financement comprennent en premier lieu 187,0 milliards € d’émissions de dette à moyen et long termes nettes des rachats, dans le respect du programme d’émission prévu en LFI. Un montant de 0,8 milliard € versé en 2015 par le compte d’affectation spéciale des Participations financières de l’État (CAS PFE) a été utilisé par la Caisse de la dette publique (CDP) pour amortir des titres d’État.
 
@@ -1247,7 +1206,6 @@ La baisse des taux à moyen-long terme a occasionné la réception en trésoreri
 La variation nette de la dette négociable de l’État d’une durée supérieure à un an s’établit à 72,9 milliards € sur l’année 2015, soit un niveau conforme au plafond fixé par la loi de finances initiale et maintenu inchangé dans la loi de finances rectificative du 29 décembre 2015.
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 49 -->
 
 #### Article 3
 
@@ -1296,7 +1254,6 @@ Tableau des charges nettes
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 50 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t130 pages=52 -->
 - **Titre** : Tableau des produits régaliens nets
@@ -1340,7 +1297,6 @@ II. – Le résultat comptable de l’exercice 2015 est affecté au bilan à la 
 3
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 51 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1405,7 +1361,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2015 est appr
 6
 
 <!-- p. 54 -->
-<!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Conformément au III de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement approuve le compte de résultat de l’exercice établi à partir des ressources et des charges constatées dans les conditions prévues à l’article 30.
 
@@ -1434,7 +1389,6 @@ Le compte de résultat et le bilan font l’objet d’analyses détaillées dans
 Le compte général de l’État, défini au 7° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité. Il est soumis à une procédure de certification par la Cour des comptes.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 53 -->
 
 #### Article 4
 
@@ -1482,7 +1436,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 54 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t088 pages=56 -->
 | D ésignatio n des m issio ns et des pro gram m es › C ult ure | A uto risatio ns d'engagem ent co nso m m ées (en euro s) › 2 5 8 8 12 6 19 6 ,9 9 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 2 0 8 5 0 14 1,8 9 |
@@ -1530,7 +1483,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 55 -->
 
 <!-- tableau id=p057-t089 pages=57 -->
 | D ésignatio n des m issio ns et des pro gram m es › E ns e igne m e nt s c o la ire | A uto risatio ns d'engagem ent co nso m m ées (en euro s) › 6 6 3 7 4 2 16 8 3 9 ,5 1 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 7 7 6 4 0 3 9 6 ,2 2 |
@@ -1579,7 +1531,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p058-t088 pages=58 -->
 | D ésignatio n des m issio ns et des pro gram m es › R e c he rc he e t e ns e igne m e nt s upé rie ur | A uto risatio ns d'engagem ent co nso m m ées (en euro s) › 2 5 8 0 5 18 0 3 9 6 ,8 9 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 5 0 8 0 9 2 4 3 ,9 4 |
@@ -1630,7 +1581,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 57 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2015 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -1680,7 +1630,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- p. 60 -->
-<!-- entete-page: 58 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p060-t091 pages=60 -->
 | D ésignatio n des m issio ns et des pro gram m es › D ire c t io n de l'a c t io n du G o uv e rne m e nt | D épenses (en euro s) › 1 14 0 5 0 9 10 7 ,9 8 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 13 4 7 5 3 8 1,0 6 |
@@ -1730,7 +1679,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 59 -->
 
 <!-- tableau id=p061-t089 pages=61 -->
 | D ésignatio n des m issio ns et des pro gram m es › Im m igra tio n, a s ile e t int é gra t io n | D épenses (en euro s) › 6 7 7 5 16 7 8 2 ,18 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 13 4 6 8 9 ,0 7 |
@@ -1782,7 +1730,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 60 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t088 pages=62 -->
 | D ésignatio n des m issio ns et des pro gram m es › R e m bo urs e m e nt s e t dé grè v e m e nt s | D épenses (en euro s) › 10 3 18 5 2 6 6 4 5 3 ,4 3 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires › 1 7 9 3 9 3 2 6 8 3 ,3 0 | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 3 9 7 7 4 0 2 2 9 ,8 7 |
@@ -1822,7 +1769,6 @@ Des ouvertures de crédits complémentaires, sur le programme « Remboursements 
 La présente loi contient des données relatives aux autorisations d'engagement et aux crédits de paiement consommés durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements.
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 61 -->
 
 #### Article 5
 
@@ -1870,7 +1816,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2015 sont
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1891,7 +1836,6 @@ En ce qui concerne les budgets annexes et conformément au 5° de l’article 54
 Les ouvertures et annulations de crédits complémentaires liées à la fongibilité entre titres ne sont pas présentées dans le présent article. Ces mouvements apparaissent dans les comptes des budgets annexes développés dans l’annexe « Comptes des recettes et des dépenses des budgets annexes ».
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 63 -->
 
 #### Article 6
 
@@ -1941,7 +1885,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 2
 
 <!-- p. 66 -->
-<!-- entete-page: 64 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p066-t088 pages=66 -->
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -1986,7 +1929,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 65 -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2029,7 +1971,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, p
 4
 
 <!-- p. 68 -->
-<!-- entete-page: 66 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p068-t098 pages=68 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2074,7 +2015,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, p
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 67 -->
 
 <!-- tableau id=p069-t094 pages=69 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › M ajorations du découvert |
@@ -2143,7 +2083,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, p
 6
 
 <!-- p. 70 -->
-<!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 IV. Les soldes arrêtés au III sont reportés à la gestion 2016 à l’exception :
 
@@ -2174,7 +2113,6 @@ Le solde débiteur de 109 987 447,45 € concernant le compte d’opérations mo
 Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 71 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 69 -->
 
 #### Article 7
 
@@ -2215,7 +2153,6 @@ Ce compte retrace :
 *  les versements au profit du budget général pour un montant qui ne peut être inférieur à 15% du produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences libérées par les ministères affectataires, à compter du 1er janvier 2009. Ces versements ne s’appliquent pas au produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences libérées par le ministère de la défense jusqu’au 31 décembre 2019 et par le ministère de l’intérieur jusqu’au 31 décembre 2018.
 
 <!-- p. 72 -->
-<!-- entete-page: 70 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Selon les dispositions du I de l’article 47 de la loi de finances initiale pour 2016 (n° 2015-1785 du 29 décembre 2015), le compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État » est clos au 31 décembre 2015.
 
@@ -2224,7 +2161,6 @@ Cette clôture est en cohérence avec les évolutions de périmètre suite à l�
 Conformément au 4° du IV de l’article 37 de loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’État » à un montant de 197 230,89 € apuré par la présente loi.
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 71 -->
 
 #### Article 8
 
@@ -2253,7 +2189,6 @@ En conséquence, le compte de commerce « Liquidation d’établissements public
 Conformément au 4° du IV de l’article 37 de loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte de commerce intitulé « Liquidation d’établissements publics de l’État et liquidations diverses » à un montant de 17 496 855,93 € apuré par la présente loi.
 
 <!-- p. 74 -->
-<!-- entete-page: 72 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 1
 
@@ -2278,7 +2213,6 @@ Les comptables de fait des deniers publics de l’État ont produit à la Cour d
 Le présent article a pour objet de proposer au Parlement de reconnaître les dépenses en cause d’utilité publique, afin de leur donner un fondement en tant que charges budgétaires de l’État, sans préjudice de l’appréciation que la Cour des comptes fera de la réalité et de la régularité des opérations comptables.
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 73 -->
 
 #### Article 10
 
@@ -2309,7 +2243,6 @@ Cette situation est de nature à fragiliser l’OFDT et à placer les agents pub
 Le présent article a pour objet de proposer au Parlement de dégager de toute responsabilité pécuniaire les agents publics ayant procédé aux opérations de dépense et de recette effectuées au nom de l’OFDT, du seul fait de l’absence d’arrêté d’approbation des modifications ou renouvellements de la convention constitutive du groupement pour la période antérieure au 4 juin 2010 et pour la période comprise entre le 4 juin 2013 et le 23 septembre 2015.
 
 <!-- p. 76 -->
-<!-- entete-page: 74 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Fait à Paris, le 25 mai 2016
 

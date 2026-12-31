@@ -80,7 +80,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - IV - L’ÉVOLUTION DE LA DÉPENSE TOTALE SUR MOYENNE PÉRIODE — p. 59
@@ -116,7 +115,6 @@ La rigidité structurelle des dépenses de la mission Aide publique au développ
 [^1]: 1 En incluant le programme 365, l’évolution est de +8% en AE et -9% en CP par rapport à 2021, année de création du programme marquée par un apport exceptionnel en fonds propres pour l’Agence française de développement. L’évolution des AE résultant largement du mode de reconstitution des fonds multilatéraux, la croissance régulière des CP illustre mieux la dynamique budgétaire de la mission. 2 Plus de 20 autres programmes portent des crédits comptabilisés en APD, alors qu’une minorité (entre 5% et 10%) des dépenses de la mission Aide publique au développement n’y sont pas éligibles.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Depuis 2017, la politique d’aide publique au développement connaît une croissance inédite, traduction de la volonté présidentielle de porter le montant global d’APD à 0,55% du revenu national brut (RNB) d’ici 2022. Cette cible, confirmée par la loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, a été atteinte. Entre 2017 et 2022, à périmètre constant, les dépenses de la mission APD ont quasiment doublé (+96 % en CP).
 
@@ -181,7 +179,6 @@ Outre les quatre programmes budgétaires (110, 209, 365 et 370), deux ressources
 [^3]: 3 Le reliquat (5 %) des crédits correspond aux dépenses de personnel concourant au programme. 4 Une circulaire de la Première ministre, en date du 22 novembre 2022 (publiée sur Légifrance), précise les modalités de mise en œuvre de ce mécanisme. L’absence de crédits programmés en 2022 s’explique par le dénouement récent, ou à venir, des procédures judiciaires éligibles au dispositif de restitution. 5 Cette part est en hausse (45 % en 2021), sous l’effet de la forte croissance de la mission APD. Un document de politique transversale, Politique française en faveur du développement, qui recouvre 26 programmes relevant de 15 missions, récapitule l’ensemble des moyens mobilisés. Parmi les principales dépenses hors mission APD, figurent : la part de la contribution française au budget de l’UE finançant l’APD européenne, les frais d’accueil des demandeurs d’asile ou encore les frais de formation en France d’étudiants étrangers.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - la taxe de solidarité sur les billets d’avion (TSBA), instaurée en 2006, qui retrouve son niveau antérieur à la crise sanitaire (210 M€ en 2022, contre 150 M€ en 2021 et 92 M€ en 2020) ;
 
@@ -256,7 +253,6 @@ S’agissant du programme 209, la hausse des crédits résulte principalement de
 [^6]: 6 Les crédits du programme 110 votés en LFI ont été majorés par des reports de crédits non consommés en 2021 de 51,1 M€ en AE et de 14,8 M€ en CP. Un transfert de 1,2 M€ et un virement de 0,5 M€ en AE=CP ont également été opérés en gestion. 7 La reconstitution des ressources de ces fonds intervient tous les trois ou quatre ans. Elle se traduit par un volume d’AE à engager en une fois et un calendrier défini de décaissement en CP sur plusieurs années.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - l’accroissement de l’aide humanitaire multilatérale (180,5 M€, +46 %), via les contributions volontaires aux agences humanitaires ;
 
@@ -292,7 +288,6 @@ Sur le programme 209, la rigidité de la budgétisation procède également :
 [^8]: 8 En complément de la LFI, le programme 209 a bénéficié de reports de 0,5 M€ en AE et 1,7 M€ en CP, principalement au titre de la gestion et sortie de crise. En cours d’année, des mouvements réglementaires – des virements de crédit pour 0,5 M€ et des transferts (entrants et sortants) à hauteur de 1,1 M€ en AE=CP – ont également concerné le programme 209.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 - des moyens alloués aux « opérateurs »9, principalement l’AFD, Expertise France (intégré au groupe AFD le 1er janvier 2022), France Volontaires et Canal France International.
 
@@ -315,7 +310,6 @@ Cette différence de traitement, sans justification, a été levée en LFI pour 
 [^9]: 9 Ce ne sont pas des opérateurs au sens de la LOLF. 10 Ce mécanisme de couverture n’a toutefois pas été mis en œuvre pour deux dispositifs du programme 110, AFAWA (Affirmative Finance Action for Women in Africa) et « Initiatives en faveur des femmes ». 11 En 2022, seuls l’aide-projet AFD et le loyer de la Maison de la Francophonie ont fait l’objet d’une budgétisation AE≠CP sur le programme 209.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -334,7 +328,6 @@ D’une manière générale, les dépenses contraintes du programme13 – soit 9
 [^12]: 12 Arrêté du 17 mars 2022 portant report de crédits : sur le P110, annulation pour 2021 et ouverture pour 2022 de 51,1 M€ en AE et 14,8 M€ en CP. 13 Engagements antérieurs pluriannuels, comme les contributions de la France aux grands fonds multilatéraux des banques régionales de développement, et dépenses forcées (bonifications des prêts de l’AFD, par exemple).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 En fin de gestion, 49,8 M€ de la réserve de précaution ont été dégelés, soit 3,3 % des crédits ouverts en LFI, pour faire face au besoin d’abondement du compte de réserve de l’AFD16 (cf. infra 2.2). Un montant de 82,6 M€ d’AE et 24,6 M€ de CP a ensuite été annulé en loi de finances rectificative (LFR) du 1er décembre 202217.
 
@@ -359,7 +352,6 @@ Sur le programme 110, les crédits exécutés ont été sous-consommés à haute
 [^14]: 14 Dispositifs d’aides budgétaires globales, Conservation international, Fonds d’adaptation, FEXTE et FASEP. 15 Protocole de Montréal, bonifications Fonds vert pour le climat, etc. 16 Mécanisme d’indemnisation de l’AFD par l’État, visant à compenser les pertes liées aux prêts souverains que l’Agence octroie (cf. infra). 17 Décret du 8 décembre 2022 portant répartition des crédits ouverts et annulés par la LFR du 1er décembre 2022. 18 Arrêté du 1er février 2022 portant report de crédits : sur le P209, annulation pour 2021 et ouverture pour 2022 de 227 840 € en AE et 291 505 € en CP ; Arrêté du 16 mars 2022 portant report de crédits : sur le P209, annulation pour 2021 et ouverture pour 2022 de 173 512 € en AE et 1 362 158 € en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le solde des crédits disponibles en fin de gestion – hors reports éventuels sur 2023 – est sensiblement inférieur au montant des crédits ouverts par la LFI (96% en AE et 98% en CP).
 
@@ -386,7 +378,6 @@ Sur l’ensemble de la mission, les pratiques de régulation budgétaire n’ont
 [^19]: 19 Ce doublement s’inscrit dans le mécanisme de solidarité de l’initiative Food & Agriculture Resilience Mission (FARM).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### 1 - Une régulation budgétaire pour gérer les imprévus
 
@@ -409,7 +400,6 @@ En gestion, les dépenses supplémentaires liées aux situations de « non-budg�
 [^20]: 20 100 M€ versés en 2021 sur les 160 M€ de dépenses nouvelles pour 2020-2022 dans le cadre de l’initiative ACT-A, 125 M€ versés en 2021 sur les 250 M€ prévus dans le cadre du renforcement de contribution de la France à ACT-A, 10 M€ consacré à l’engagement humanitaire de la France envers la Syrie (40 M€ étaient budgétisés dans le PLF 2021), 100 M€ dans le cadre de la réponse humanitaire en Afghanistan, 50 M€ supplémentaires en faveur du FMSTP et une compensation de 59,7 M€ au FSD liée à la baisse des recettes de la TSBA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les redéploiements, à hauteur de 136,5 M€ en CP, ont notamment été prélevés sur :
 
@@ -450,7 +440,6 @@ Sur le programme 110, les crédits non consommés au 31 décembre 202223 s’él
 [^21]: 21 Solde positif constaté de 18,8 M€ en fin d’exercice 2022 sur le FSD. 22 Le premier engagement sur l’Ukraine avait nécessité un dégel technique de 15 M€ en AE. 23 Hors blocage d’AE et retrait d’AE sur les exercices antérieurs.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t199 pages=23 -->
 - **Titre** : détail des crédits non consommés sur le programme 110
@@ -491,7 +480,6 @@ Le P110 a fait l’objet de trois retraits d’engagements juridiques basculés 
 Sur le programme 209, les crédits non consommés hors titre 2 s’élèvent à 9,2 M€ en AE et 6,7 M€ en CP, soit respectivement 0,31 % et 0,23% des crédits disponibles. Hors fonds de concours, les crédits non consommés sont de 6 M€ en AE et 3,5 M€ en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En fin d’exercice, un reliquat de crédits de titre 2 de 7,5 M€ s’explique notamment par la non mise en œuvre de la convergence de l’indemnité de résidence à l'étranger entre les agents titulaires et contractuels à l’étranger, du fait de la publication de l’arrêté le 28 décembre 2022.
 
@@ -512,7 +500,6 @@ L’annexe n° 4 détaille les dépenses obligatoires de la mission en 2022.
 [^24]: 24 Il est régi par des tableaux annexés aux instruments de souscription engageant l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### F - La volatilité de la contribution au Fonds européen pour le développement
 
@@ -525,7 +512,6 @@ Un suivi renforcé des contributions résiduelles du FED sur crédits budgétair
 [^25]: 25 La contribution française au FED a été revue à la hausse (+1 M€) en cours de gestion, du fait de reliquats moins importants sur les fonds désengagés des 8e et 9e FED. 26 La décision du Conseil de l’UE du 12 juillet 2022 relative à la mobilisation des fonds désengagés du 10e et 11e FED (600 M€) vise à soutenir les pays d’Afrique, des Caraïbes et du Pacifique touchés par la crise alimentaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -538,7 +524,6 @@ LFI et exécution 2018-2022 (AE, Md€)
 Source : Cour des comptes, d’après données Chorus
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 LFI et exécution 2018-2022 (CP, Md€)
 
@@ -549,7 +534,6 @@ L’exercice 2022 se situe dans le prolongement de la tendance constatée dans l
 Après neutralisation de ces deux années exceptionnelles, l’exercice 2022 est caractérisé par une architecture de dépenses similaire à celle qui prévalait en 2019, à savoir une sous-exécution d’un rapport de 0,92 en AE entre les crédits exécutés et ceux votés en LFI (contre 0,88 en 2019). Cette sous-exécution est beaucoup moins prégnante en CP, le rapport étant de 0,99 en 2022 (contre 0,97 en 2019). Toutefois, si l’architecture des dépenses est quasiment inchangée entre ces deux années, le volume des dépenses a été multiplié par 1,7 en AE et 1,53 en CP. Cette tendance de hausse continue, constatée depuis 2018, interroge la soutenabilité à moyen terme des engagements français en matière d’APD (cf. infra 1.4.2).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### A - Une trajectoire pluriannuelle rehaussée en 2020, respectée
 
@@ -577,7 +561,6 @@ Pour le programme 110, l’augmentation exceptionnelle des AE – près du doubl
 S’agissant du programme 209, les CP exécutés en 2022 – 3 088,5 M€ dont 5% de dépenses de personnel – dépassent le montant voté en LFI, en raison notamment des engagements politiques consécutifs à la guerre en Ukraine.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 #### B - Hors effet de périmètre, l’équilibre entre les grandes composantes de la dépense est préservé
 
@@ -590,7 +573,6 @@ En 2022, les dépenses de la mission sont très majoritairement des dépenses d�
 Il résulte de ces changements de périmètre, en 2021 comme en 2022, une augmentation optique des dépenses de fonctionnement. A périmètre constant – après neutralisation du programme 365 –, l’équilibre entre les grandes composantes de la dépense est respecté sur la période 2018 à 2022 (cf. graphique n°7) : dépenses d’intervention (81 %), suivies des dépenses d’opérations financières (16 %), des dépenses de personnel (3 %) et des dépenses de fonctionnement (1 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### dépenses 2018-2022 de la mission par titre à périmètre constant (CP, en Md€)
 
@@ -619,7 +601,6 @@ Seul le programme 209 comporte une dépense en titre 2. Avec une masse salariale
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Les crédits de titre 2 votés en LFI 2022 pour la mission étaient de 157,7 M€, dont 15,2 M€ de crédits CAS « Pensions ».
 
@@ -638,7 +619,6 @@ L’arrêt du programme Action publique 2022 en 2021 a contraint le MEAE à stab
 [^27]: 27 Cf. la note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État, qui regroupe plus de 90 % des crédits de titre 2 gérés par le ministère.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le schéma d’emplois, qui était nul en 2021, n’a donc eu aucun impact sur celui de 2022. En gestion 2022, hors transferts et toutes catégories d’emploi confondues, la fixation du schéma d’emplois à 0 a été respectée en gestion 2022.
 
@@ -671,7 +651,6 @@ Le programme 365 est celui qui comporte le plus gros volume de dépenses de fonc
 [^28]: 28 Évaluations préalables à la réalisation de projets et évaluations des opérations relevant de l’APD, qui ne fonctionnent pas en AE=CP. La réalisation des évaluations prévues en programmation peut connaître des aléas (caractère infructueux des appels d’offres, report de l’évaluation, retard dans sa réalisation…). 29 Compte 31 « dépenses de fonctionnement autres que de personnel ».
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Pour rappel, les crédits du programme 365 sont destinés à apporter des capitaux en fonds propres à l’AFD, pour couvrir les prêts de ressources à condition spéciale (RCS) octroyés par l’État à l’Agence. L’entrée en vigueur du règlement européen « CRR2 »30 en juin 2021 impose une limite d’exposition sur un périmètre géographique donné à 25 % des fonds propres de l’AFD, pour le calcul du ratio grands risques auquel elle est soumise. En conséquence, les RCS ne peuvent plus être considérés comme des fonds propres.
 
@@ -696,7 +675,6 @@ En 2022, les dépenses d’intervention représentent 68,8 % de la mission en AE
 [^30]: 30 En 2018, le Parlement européen a adopté le « paquet bancaire » pour compléter la mise en œuvre de Bâle III dans la zone Euro. Il amende et complète le cadre existant sur la gouvernance des établissements, la mesure de leurs risques, le niveau de fonds propres exigés et la gestion des rétablissements et résolutions bancaires. Les nouvelles exigences, dont le CRR2, s’appliquent à tous les établissements bancaires de la zone Euro.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t138 pages=34 -->
 - **Titre** : répartition des dépenses d’intervention (en CP)
@@ -726,7 +704,6 @@ Le programme 110 a vu ses dépenses d’intervention plus que doubler en AE et a
 - les contributions ponctuelles liées aux crises (Liban, FIF, etc.).
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 #### F - Des dépenses d’opérations financières en sensible augmentation
 
@@ -762,7 +739,6 @@ Dans les deux cas, la programmation 2023 a intégré la nécessité d’honorer 
 [^31]: 31 Pour mémoire, le programme 365 avait inscrit des dépenses de titre 7 en LFI mais qui ont été exécutées en titre 3 (cf. 1.3.4).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - La soutenabilité à moyen terme : un respect incertain des engagements français
 
@@ -791,7 +767,6 @@ Dès lors, les dépenses discrétionnaires demeurent limitées. Sur le programme
 [^32]: 32 Les dépenses juridiquement obligatoires représentent, respectivement, 92% et 23% des CP des programmes 110 et 209 en 2022 ; en complément, 71% des CP du programme 209 sont considérées comme politiquement sensibles. 33 477 M€ en LFI 2022, répartis ainsi : 297 M€ en crédits de gestion et sortie de crise et 180 M€ de contributions volontaires aux Nations Unies.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### 2 - Des engagements sans précédent, qui fragilisent la soutenabilité de la mission
 
@@ -808,7 +783,6 @@ Dans un contexte économique international dégradé et inflationniste, l’obje
 [^34]: 34 FEXTE (Fonds d’expertise technique et d’échanges d’expériences) : 30 M€ en AE et 18 M€ en CP ; FASEP (Fonds d’études et d’aide au secteur privé) : 25 M€ en AE et 33 M€ en CP. 35 La contribution française est portée par le programme 110 et par le FSD (s’agissant des bonifications de prêt). Dans ce cadre, 419 M€ de CP étaient prévus sur le programme 110 en programmation initiale 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 À moyen terme, la croissance significative des crédits de la mission est amenée à se poursuivre : plus de 3,1 Md€ de CP supplémentaires, par rapport à 2022, devraient être budgétés d’ici à 2027 (hors programme 365).
 
@@ -835,7 +809,6 @@ La croissance rapide de la mission Aide publique au développement renforce la n
 [^36]: 36 Rapport de la Commission des affaires étrangères du Sénat sur le PLF 2023 (senat.fr/rap/a22-117-4/a22-117-41.pdf).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 « Pour mieux évaluer l’impact de l’action de la France et renforcer ainsi la transparence sur l’utilisation des moyens engagés »37, l’article 12 de la loi de programmation du 4 août 2021 institue une commission indépendante d’évaluation de l’APD, placée auprès de la Cour des comptes. Cette commission n’a à ce jour pas été créée, malgré la publication d’un décret régissant ses modalités de fonctionnement38.
 
@@ -858,7 +831,6 @@ Au sein de la mission, en PLF 2022, les dépenses identifiées comme favorables 
 [^37]: 37 Extrait du communiqué de presse du Conseil des ministres du 16 décembre 2020 présentant le projet de loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales. 38 Décret du 6 mai 2022, relatif aux modalités de fonctionnement de la commission d'évaluation de l’APD. 39 Le FEM finance des projets dans le cadre de cinq conventions internationales majeures dans le domaine de l'environnement : les trois conventions issues de la conférence de Rio de 1992 (changements climatiques, diversité biologique, lutte contre la désertification) ainsi que les conventions sur les polluants organiques persistants et le mercure. 40 Aide-projet, aide budgétaire, projets financés dans le cadre des contrats de désendettement et de développement, Fonds français pour l’environnement mondial (instrument créé en 1994, dont l’objectif est de préserver l’environnement dans les pays en développement), programme pour le renforcement des capacités commerciales.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 « dépenses vertes41 » du budget de l’État (hors mission « plan de relance » et impacts exceptionnels sur le programme 345 « Service public de l’énergie »). En PLF 2023, leur poids est légèrement inférieur à celui du PLF 2021 (respectivement, 5,55 % et 5,57 %).
 
@@ -873,7 +845,6 @@ En programmation, les dépenses favorables à l’environnement de la mission on
 [^41]: 41 Une dépense est dite « verte » lorsqu’elle est favorable à l’environnement sur au moins un axe environnemental sans être défavorable par ailleurs.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : évolution annuelle par typologie de dépenses vertes
@@ -906,7 +877,6 @@ La cotation de 2 s’applique aux dépenses sans objet environnemental, mais qui
 [^42]: 42 Le FIDA est une institution financière internationale placée sous l’égide de l’ONU. Depuis sa création en 1987, il a octroyé 23,2 Md$ sous la forme de prêts à faible taux d’intérêt et de dons. 43 Axes environnementaux inspirés de la taxonomie verte des activités au niveau européen.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En l’état, le niveau de cotation des dépenses recensées comme éligibles mériterait d’être plus ambitieux, une fraction du don-projet satisfaisant a priori aux critères de la cotation 3. D’ailleurs, dans son rapport d’activité et de responsabilité sociétale pour 2022, le groupe AFD revendique le plein alignement de ses actions avec les Objectifs de développement durable (ODD) des Nations Unies, et notamment le pilier « planète » de l’Agenda 2030.
 
@@ -927,7 +897,6 @@ Les cotations « vertes » des actions des programmes 110 et 209, bien qu’elle
 [^44]: 44 Fonds vert climat, Fonds d’adaptation, FEM, FMPM, FFEM.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -960,7 +929,6 @@ Les priorités thématiques et géographiques fixées par le CICID sont déclin�
 L’atteinte de l’objectif 1 « Contribuer à la mise en œuvre des ODD, en concentrant l’aide sur les pays prioritaires et les priorités stratégiques françaises » est mesurée au moyen de quatre indicateurs. Deux d’entre eux mettent l’accent sur les zones géographiques prioritaires (Afrique subsaharienne, PMA et Moyen-Orient). Les deux autres intègrent les priorités thématiques du CICID : le climat, pour lequel est engagé prioritairement le programme 110, et la santé45.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’objectif 2 « Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement » est suivi par trois indicateurs :
 
@@ -989,7 +957,6 @@ La DGT indique ne pas utiliser ces indicateurs en gestion. Néanmoins, elle tien
 [^45]: 45 Même si le programme 110 ne finance pas principalement de dispositifs « santé », comme c’est le cas du programme 209.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1016,7 +983,6 @@ Concernant l’objectif 4 et son indicateur intitulé « part de rémunération 
 [^46]: 46 Le MEAE confirme la disparition programmée des indicateurs de l’objectif 3 d’ici 2026, date à laquelle le FED sera remplacé par le NDICI.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Par ailleurs, le MEAE fait savoir que la démarche de performance au sein de la direction générale de la mondialisation (DGM) est complétée par un dispositif d’évaluation dont le travail d’analyse est externalisé à des cabinets d’évaluation privés47, afin d’en garantir l’indépendance et de permettre une approche plus qualitative et stratégique.
 
@@ -1037,7 +1003,6 @@ Institué en 2015 par le biais d’une convention signée entre l’État et l�
 [^47]: 47 Le MEAE cite une évaluation menée en 2021-2022 par le cabinet Technopolis sur l’aide alimentaire programmée, pour rendre compte des moyens mobilisés et éclairer la réflexion sur son évolution opérationnelle dans le contexte d’augmentation budgétaire. Cet objet d’étude participe aux objectifs de la France rappelés dans la Stratégie internationale de la France pour la sécurité alimentaire, la nutrition et l’agriculture durable 2019-2024, et notamment son objectif 5 : « renforcer les actions d’assistance alimentaire aux populations vulnérables et améliorer leur résilience ». 48 Convention relative au compte de réserve, signée le 8 juin 2015 entre l’AFD et l’État, pour une durée indéterminée.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1070,7 +1035,6 @@ Fondé sur des prévisions par nature volatiles54, le besoin du calibrage du com
 [^49]: 49 Pour chaque prêt bonifié accordé par l’État, la bonification comprend une « prime de risque », qui alimente le compte de réserve de l’AFD. 50 Brésil, Chine, Inde, Indonésie, Mexique, Turquie et – hors prêts bonifiés – Afrique du sud. 51 Par exemple, le taux de provision atteint 100 % dans le cas d’un « douteux compromis » (impayés d’une durée supérieure à 15 mois). 52 Cet abondement a été couvert par le dégel d’une partie de la réserve de précaution du programme 110, cf. supra. 53 La doctrine Lagarde limite l’allocation des prêts souverains aux pays considérés par le FMI comme à risque élevé ou modéré de surendettement (en pratique, une vingtaine de pays d’Afrique subsaharienne – dont la Zambie et le Mali –, ainsi qu’Haïti). De tels prêts ont pu être octroyés par dérogation, parfois contre l’avis du ministère chargé de l’économie et des finances, après arbitrage interministériel. 54 Les prévisions de calibrage du compte de réserve – issues notamment des estimations de pertes attendues par l’AFD sur l’ensemble de son portefeuille de prêts souverains – sont basées sur des hypothèses mouvantes, dont certaines échappent à tout contrôle de l’État ou de l’AFD.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### III - Le renchérissement pour l’État de l’activité de prêts de l’AFD
 
@@ -1083,7 +1047,6 @@ En 2022, la remontée des taux d’intérêt a entraîné une forte augmentation
 [^55]: 55 La DGT relève des dégradations pouvant être déjà anticipées début 2023 : Cuba et Ghana, et surtout Sri Lanka qui atteindra les 18 mois d’impayés, ce qui suppose une provision à 100 % de l’encours. 56 Les crédits sont versés au rythme des remboursements par le bénéficiaire, pour couvrir le différentiel avec un remboursement aux taux de marché. Le montant de CP pour l’année N+1 est déterminé à partir des prévisions pluriannuelles de décaissement élaborées par l’AFD sur la base de la consommation des AE notifiées en année N et les années précédentes et de l’estimation des AE qui seront allouées en N+1.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1104,7 +1067,6 @@ Surtout, l’exposition de la budgétisation du programme 110 à l’évolution 
 [^57]: 57 À titre d’exemple, selon la DGT, entre décembre 2020 et juin 2022, le coût de bonification d’un prêt accordé à un pays moins avancé de 100 M€ a plus que quadruplé (de 7 M€ à 31 M€), à la suite d’une hausse du taux d’intérêt de -0,1 % à 2,3 %. 58 Pour la DGT, l’État veille au bon emploi des crédits de bonification « (i) par le calibrage de ces crédits sur chaque opération au niveau nécessaire pour générer de l’APD (sans sur marge) ; (ii) par une doctrine interdisant la bonification dans les géographies où elle n’est pas nécessaire (grands émergents) ; (iii) par une position constante de refus de principe des opérations bonifiées ne générant pas d’APD ». 59 L’équivalent-don mesure le degré de concessionnalité d’un prêt. Il est évalué selon plusieurs paramètres, dont l’équivalent taux fixe du prêt (qui est octroyé avec un taux variable) et la catégorie de revenu du pays bénéficiaire. 60 Le seuil minimum d’équivalent-don est de 10% pour les pays à revenu intermédiaire tranche supérieure (PRITS), 15% pour les pays à revenu intermédiaire tranche inférieur (PRITI) et 45% pour les PMA.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t069 pages=52 -->
 |  |
@@ -1130,7 +1092,6 @@ Surtout, l’exposition de la budgétisation du programme 110 à l’évolution 
 Source : Cour des comptes, d’après données Chorus
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### dépenses budgétaires et fiscales par programme (en M€)
 
@@ -1147,7 +1108,6 @@ Historiquement, les opérateurs de l’État étaient identifiés dès lors qu�
 [^62]: 62 Prélèvement libératoire à taux réduit sur les produits de placements à revenus fixes (revenus de capitaux mobiliers) dans le cadre d’un mécanisme d’épargne solidaire (n° 140308), au bénéfice des ménages, issu de l’article 12 de la loi n°2007-1822 du 24 décembre 2007 de finances pour 2008. Le taux est de 5 % au lieu de 12,8 %, auquel s’ajoutent les prélèvements sociaux. 63 Loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques.
 
 <!-- p. 55 -->
-<!-- entete-page: 55 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -1184,7 +1144,6 @@ Les crédits des actions du programme 209 destinés à la coopération bilatéra
 [^64]: 64 Source : Jaune « opérateurs » 2022. 65 Rapport annuel sur le groupe AFD et la société de promotion et de participation pour la coopération économique (PROPARCO). 66 Rapport sur les relations entre l’État et ses opérateurs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Cette dernière constatation vaut également pour le programme 110, qui délègue à l’AFD et à Expertise France la mise en œuvre des crédits d’aide bilatérale, en particulier des crédits de bonification. En 2022, le programme 110 a versé en crédits de paiement 26,85 M€ pour le fonctionnement et 419,19 M€ pour les dépenses d’intervention68.
 
@@ -1201,7 +1160,6 @@ Pour le programme 110, et à compter de 2023, en sus du travail de conciliation 
 [^67]: 67 Les seules catégories de crédits à destination des opérateurs autorisées par la LOLF depuis 2022 sont : les subventions pour charge de service public (fonctionnement), les subventions d’investissement (investissement), les transferts (intervention) et les dotations en fonds propres (opérations financières). 68 Il subsiste un écart d’appréciation entre la Cour et la DG Trésor au sujet de la nature des crédits délégués. 69 Il s’agit des crédits corrigés, une fois les 190 M€ du programme 165 soustraits.
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -1218,7 +1176,6 @@ Entre 2017 et 2019, le FSD a perçu 738 M€ de taxes affectées (528 M€ de TT
 [^70]: 70 S’y sont ajoutés 270 M€ directement affectés à l’AFD – rebudgétisés à partir de 2019 – portant à plus d’1 Md€ le montant des ressources employées hors du budget de l’État pour l’aide publique au développement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le Fonds de solidarité pour le développement (FSD)
 
@@ -1237,7 +1194,6 @@ Dès lors, la réintégration au budget général de l’État de l’intégrali
 [^71]: 71 Création par la LFR du 30 décembre 2005 pour recevoir le produit de la TSBA, afin de contribuer au financement des pays en développement et de tendre à réaliser les objectifs de développement durable. Une part du produit de la TTF est également affectée au FSD depuis la LFR du 14 mars 2012. 72 Il s’agit du décret du 5 décembre 2016, qui inclut, en annexe, la liste des bénéficiaires des dépenses du FSD. Il a permis notamment de transférer l’intégralité du paiement de l’IFFIm au FSD à partir de 2017. 73 La couverture des dépenses du FSD a nécessité des virements entre programmes et l’ouverture de crédits à hauteur de 41,4 M€ en LFR 4 pour 2020 et 59,7 M€ en LFR 2 pour 2021. 74 En 2022, le FSD a perçu 760 M€, dont 738 M€ correspondant au plafond annuel affecté de la TSBA et de la TTF et 22 M€ versés par la DGAC au titre de 2021, auxquels s’ajoute un reliquat de 19 M€ de l’année 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: 59 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -1267,14 +1223,12 @@ La hausse de la dépense totale est principalement portée par les crédits budg
 [^75]: 75 Le MEAE avance que les critères de la loi organique pour l’affectation d’une taxe – l’existence d’une personnalité juridique pour le tiers à qui elle est affectée (l’AFD) et l’exercice par celui-ci d’une mission de service public (la TTF s’appuie sur des activités mondialisées qui provoqueraient des externalités négatives sur les biens publics mondiaux) – sont remplis. Néanmoins, ni le lien entre transactions financières et externalités négatives, ni le lien entre financement de l’AFD et impact bénéfique sur le climat, ne sont établis de manière systématique. 76 Si l’impact de la crise sanitaire a fortement réduit les ressources affectées au FSD en 2020 et 2021, le plafond de taxes affectées au FSD n’a pas évolué depuis 2018.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### évolution de la dépense totale depuis 2017 (en M€)
 
 Source : Cour des comptes, d’après Chorus, MEAE, DGT
 
 <!-- p. 61 -->
-<!-- entete-page: 61 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -1291,7 +1245,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1. publications de la Cour des comptes en lien avec la NEB
 
@@ -1346,7 +1299,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t138 pages=66 -->
 - **Titre** : exécution par titre
@@ -1417,7 +1369,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 3. les mouvements en cours de gestion
 
@@ -1500,7 +1451,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Annexe n° 4. les dépenses d’intervention
 
@@ -1580,7 +1530,6 @@ M€ en AE=CP) ;
 Pour le programme 110, les dépenses obligatoires correspondent (i) à des engagements internationaux souscrits par la France et dont le calendrier de versement est connu à l’avance et (ii) au versement à l’AFD des crédits de bonifications de prêts engagés par le passé (CP) et d’AE. Ces dépenses obligatoires représentent 94,7 % des AE et 91,7 % des CP en exécution 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les dépenses discrétionnaires sont programmées en début d’année. Ces dépenses sont constituées essentiellement :
 
@@ -1632,7 +1581,6 @@ ANNEXES
 *Le montant correspondant est formellement du titre 7 mais il est exécuté en titre 3 (cf. 1.3.4). Source : Cour des comptes, d’après les ministères, données Chorus et documents budgétaires
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Campus France et le CIRAD sont des opérateurs « lolfiens », rattachés respectivement aux programmes 158 et 172. Le programme 209 prévoyait en LFI le transfert à Campus France du financement à titre principal des bourses de stage (6,3 M€) et des frais de mission pour des échanges d'expertise (2,4 M€). Il était également prévu en LFI une dotation de 1 M€ en AE=CP au CIRAD pour contribuer au financement du projet Coopération et « monde d’après »77. Dans les deux cas, les versements opérés par le programme ont été sensiblement inférieurs.
 
@@ -1677,7 +1625,6 @@ La programmation pluriannuelle des ressources budgétaires allouées à l’AFD 
 [^81]: 81 Le COM appelle un équilibre économique soutenable fondé sur une claire distinction entre les activités bilatérales régies par un principe de juste rémunération et celles réalisées sur financement de bailleurs étrangers (en particulier européens). 82 Ce mécanisme semble bénéficier d’un important effet de levier : pour 1€ français dépensé 23 € sont récupérés et mis en œuvre par l’opérateur sur financements européens. 83 Source : PAP de la mission APD pour 2023.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La convention-cadre acte une programmation annuelle pour les subventions (don-projet) sur le programme 209, qui inclut notamment une ventilation par pays et la vérification du respect des grands équilibres sectoriels définis dans le COM.
 
@@ -1716,7 +1663,6 @@ Les crédits alloués par le programme 110 à l’AFD sont destinés à mettre e
 [^85]: 85 Pour chaque opération, des conventions sont signées entre l’État et l’AFD afin d’en définir le cadre juridique et leur mise en œuvre. Les consommations de CP sont réalisées à réception des factures de l’AFD. 86 Les opérations « pour compte propre » sont instruites selon les orientations fixées par le CICID, le COM, le co-secrétariat du CICID et les stratégies de l’Agence élaborées en lien et approuvée par les tutelles. L’AFD octroie des prêts bonifiés dans la limite des AE disponibles et appelle les CP correspondant à chaque prêt trimestriellement sur toute la durée de vie des prêts.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t149 pages=78 -->
 - **Titre** : Annexe n° 7. recettes et dépenses du Fonds de solidarité pour le développement

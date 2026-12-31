@@ -106,7 +106,6 @@ En 2013, la mission AAFAR présente une exécution légèrement inférieure aux 
 La combinaison de l’absence d’événement climatique ou sanitaire majeur et de la relative modicité du refus d’apurement communautaire (46 M€) a permis qu’aucune ouverture supplémentaire de crédits de paiement n’ait été nécessaire en décret d’avance ou en LFR. Seules deux modestes ouvertures d’AE sont intervenues : en LFR (3,39 M€ sur le programme 154) et en décret d’avance (2,26 M€ sur le programme 215).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 5 -->
 
 Le respect de l’enveloppe initiale n’a néanmoins été possible que grâce à la levée partielle de la mise en réserve sur le programme 154. Le schéma de fin de gestion, qui a vu la mission contribuer à l’équilibre budgétaire général en LFR (-41,61 M€ en AE et -75,52 M€ en CP), a nécessité la mobilisation de la trésorerie des opérateurs à hauteur de 23 M€ et le décalage en 2014 du paiement de 30,7 M€ de compensation aux banques pour les  prêts bonifiés.
 
@@ -123,7 +122,6 @@ Il en est de même des dépenses fiscales qui s’élèvent à 2,951 Md€ en 20
 Les opérateurs sont une composante essentielle de la mission AAFAR : 67 % des crédits de paiement du programme 154 et 87 % de ceux du programme 149 leur bénéficient ou transitent par leur intermédiaire. Leur masse salariale (925 M€) est équivalente au titre 2 de la mission (924 M€). Leurs dépenses de personnel et de fonctionnement, sans être hors de contrôle, sont plus dynamiques que celles de la mission et certains d’entre eux sont en difficulté financière. Si le MAAF assure un suivi assez serré des opérateurs de la mission, il peine encore à disposer rapidement de leurs données d’exécution et, pour les dispositifs d’intervention « transparents » à avoir une pleine connaissance des engagements que ces opérateurs prennent au nom de l’Etat.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## II - Des recommandations 2011 et 2012 qui ne sont que partiellement mises en œuvre
 
@@ -136,7 +134,6 @@ Si la gestion des crédits de la mission est globalement conforme aux règles bu
 La démarche de performance reste peu corrélée avec la démarche de programmation budgétaire. En outre, deux des trois indicateurs principaux de la mission sont peu représentatifs des crédits engagés. Enfin, les cibles fixées apparaissent souvent plus comme des prévisions de tendance que comme des objectifs volontaristes.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 7 -->
 
 Si l’exécution 2013 a été conforme au plafond défini dans le triennal 2013-2015, c’est au prix de décalages de paiements, qui devraient avoir un impact sur la gestion 2014. Surtout, l’exécution 2014 est d’ores et déjà compromise par un certain nombre d’impasses budgétaires. En particulier, le refus d’apurement communautaire sera au moins de 406,7 M€ en 2014.  En sus de ce montant, les sommes encore en discussion avec la commission et susceptibles d’avoir un impact budgétaire sur l’exercice 2014 s’élèvent à 1,4 Md€.
 
@@ -179,7 +176,6 @@ Comme en 2012, la mission AAFAR, par nature sensible aux crises climatiques et s
 Les crédits de la mission AAFAR ne représentent qu’une part minoritaire des concours publics à l’agriculture. Aux crédits budgétaires ouverts à la mission (3,35 Md€) s’ajoutent les concours de l’Union européenne (9,4 Md€) et des dépenses fiscales évaluées à 3,03 Md€ en LFI 2013 mais dont le chiffrage est incertain et le périmètre imparfait.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 9 -->
 
 Les opérateurs sont une composante essentielle de la mission : 67 % des crédits de paiement du programme 154 et  87 % de ceux du programme 149 leur bénéficient ou transitent par leur intermédiaire.
 
@@ -196,7 +192,6 @@ Le respect de l’enveloppe initiale n’a néanmoins été possible que grâce 
 [^1]: 1 Il s’agit de la partie des aides agricoles et structurelles avancées par l’Etat aux bénéficiaires mais que la Commission refuse de rembourser lorsqu’elle estime que celles-ci ont été indûment versées au regard de la réglementation communautaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 23 M€ et le décalage en 2014 du paiement de 30,7 M€ de compensation aux banques pour les  prêts bonifiés.
 
@@ -238,7 +233,6 @@ Le respect de l’enveloppe initiale n’a néanmoins été possible que grâce 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le schéma de fin de gestion, qui a vu la mission contribuer à l’équilibre budgétaire général en LFR (-41,61 M€ en AE et -75,52 M€ en CP), a nécessité la mobilisation de la trésorerie de l’Agence de services et de paiement (ASP) pour 15 M€ et de FranceAgriMer (FAM) pour 8 M€. Par ailleurs, le paiement aux banques de 30,7 M€ de compensation pour les  prêts bonifiés a été décalé en 2014. Enfin, l’Office national des forêts (ONF) a reversé au MAAF une partie (6,7 M€) de sa subvention pour charge de service public.
 
@@ -255,7 +249,6 @@ De nombreux changements de périmètre, tous prévus par la LFI 2013, ont affect
 Le travail de budgétisation de la mission AAFAR souffre d’un vice récurrent. Comme les années précédentes, la programmation des crédits de la mission n’a pas doté le fonds national de gestion des risques en agriculture ni, comme la Cour l’a déjà regretté, le refus d’apurement communautaire. Or,  si le refus d’apurement est d’un niveau très variable selon les années, son occurrence est en revanche récurrente.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 13 -->
 
 <!-- tableau id=p013-t191 pages=13 -->
 - **Titre** : Refus d’apurement communautaire de 2009 à 2013
@@ -278,7 +271,6 @@ S’agissant des crédits du titre 2, la budgétisation se fonde sur les hypoth�
 La maquette budgétaire, qui comporte l’existence d’un programme support 215, a pour conséquence que les responsables des programmes 154 et 149 ne disposent pas des crédits des personnels qui concourent à la mise en œuvre des politiques dont ils ont la charge. Le programme 206 comporte les crédits de personnel et de fonctionnement des services déconcentrés qui mettent en œuvre ses politiques, mais pas ceux de la direction générale de l’alimentation (à l’exception des crédits de communication). De même au sein du programme 154, les subventions pour charges de service public sont regroupées dans l’action 15 « Moyens de mise en œuvre des politiques publiques et gestion des interventions » alors qu’elles devraient être réparties entre les différentes actions3.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### C - Une gestion des crédits marquée par une application critiquable de la réserve de précaution
 
@@ -291,7 +283,6 @@ Quelques exonérations de gel ont été réalisées et ont conduit au report du 
 [^3]: 3 Ces différents points ont d’ailleurs fait l’objet de critiques de la commission des finances du Sénat lors de son examen du PLF 2014
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
 - **Titre** : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
@@ -315,7 +306,6 @@ Les annulations intervenues en LFR ont conduit, pour le programme 154, à la mob
 Il convient de signaler une opération un peu singulière sur le programme 149. L’ONF a bénéficié en décembre 2013 d’une mesure de remboursement gracieux de la TVA qu’il avait versée en 2007 sur le versement compensateur pour un montant de 23,1 M€. En contrepartie de cette mesure, qui a permis à l’ONF de limiter les tensions sur sa trésorerie, l’établissement a reversé à l’Etat la partie de sa subvention au-delà du point d’équilibre de son compte de résultat, soit 6,7 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La Cour recommande d’adopter un programme qui n’anticipe pas la levée d’une partie de la réserve de précaution.
 
@@ -338,7 +328,6 @@ Toutefois, le respect de l’enveloppe de titre 2 n’a été possible, pour le 
 Les réductions d’effectifs se font essentiellement grâce à l’optimisation des fonctions supports de proximité. Les créations d’emplois pour les enseignants portés par les programmes 142 et 143 ont pour conséquence des suppressions d’emplois importantes sur les secteurs
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 17 -->
 
 « non prioritaires ». C’est en conséquence le programme 215 qui supporte l’essentiel (69 % en 2013) des réductions d’effectifs du MAAF.
 
@@ -370,7 +359,6 @@ La budgétisation des crédits sur le titre 2 se fait toujours au plus juste : l
 Toutefois, la mesure récurrente de fongibilité asymétrique destinée à financer le remboursement des personnels mis à disposition n’a pu être financée que partiellement, d’où un report de charges de 0,6 M€ en AE et de 1,3 M€ en CP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 3. Un pilotage renforcé, mais encore à améliorer pour le suivi des opérateurs
 
@@ -389,7 +377,6 @@ Les autres dépenses de fonctionnement sont, en LFI, essentiellement portées pa
 Le tableau qui suit retrace l’évolution de 2011 à 2013 des dépenses de fonctionnement, à périmètre constant,  retraitées en en retirant le refus d’apurement communautaire de la mission AAFAR.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 19 -->
 
 Autres dépenses de fonctionnement (hors refus d’apurement) en
 
@@ -418,7 +405,6 @@ Les dépenses d’intervention représentent la moitié des crédits de la missi
 Sur un total de 1,67 Md€ de dépenses d’intervention en 2013, 1,31 Md€ peuvent être considérées comme des dépenses de guichet et 360 M€ comme des dépenses discrétionnaires (les données fournies par le
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 MAAF ont été retraitées pour reclasser les soutiens aux syndicats dans les dépenses discrétionnaires). Les principales dépenses d’intervention sont les exonérations de charges sociales (497,9 M€), l’indemnité compensatoire de handicaps naturels (247,9 M€), la prime nationale supplémentaire à la vache allaitante (162 M€), les aides aux filières de production des DOM (85,7 M€) et la prime herbagère agro-environnementale (61 M€).
 
@@ -443,7 +429,6 @@ Les dépenses exécutées en 2013 (1,667 Md€) ont été supérieures à celles
 Il est regrettable, compte tenu de leur poids dans le budget de la mission, que l’efficacité des dépenses d’intervention de la mission ne soit pas davantage évaluée par le MAAF. La mise en place d’une fiche-action sur l’évaluation des mesures de politiques publiques, si elle constitue un pas dans la bonne direction, doit être suivie d’une évaluation systématique de tous les dispositifs.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 21 -->
 
 La réforme de la politique agricole commune va entrainer dès 2014 une modification importante du périmètre des dépenses d’intervention de la mission. Ainsi le financement de la PNSVA (162 M€) est entièrement transféré à l’Union européenne Les taux de cofinancement européen d’autres dispositifs sont accrus, entrainant des économies pour la mission.
 
@@ -466,7 +451,6 @@ L’exécution 2013 des dépenses d’investissement est marquée  par d’impor
 L’année 2013 a été marquée par l’abandon du projet de regroupement de l’ensemble des services de l’administration centrale (sauf ceux logés rue de Varenne) du ministère sur un seul site (projet Picpus) dont le montant était estimé à 153 M€. Cet abandon était motivé par la renonciation à la recette de 50 M€ émanant de l’ONF prévue dans le plan de financement initial de l’opération et par des doutes sur le niveau des produits de cession prévus dans ce même plan. Ce projet avait déjà donné lieu à 12 M€ d’études et de travaux et occasionné une dépense de 15,1 M€ pour reloger à Champs sur Marne l’Institut technologique FCBA qui occupait des locaux sur le site de Picpus.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le principal investissement du ministère porte sur la mise en place du programme Agorha (programme de refonte et de modernisation de son système d’information des ressources humaines). Lancé en 2007 comme un projet de migration du SIRH existant devenu obsolète, enrichi en 2009 d’un nouveau volet correspondant à des extensions fonctionnelles du SIRH et, le MAAF ayant été retenu comme ministère pilote pour le projet de raccordement à l’opérateur national de paye (ONP), d’un volet ONP, ce projet a pris du retard, du fait des difficultés du projet de raccordement à l’ONP, dont l’abandon a finalement été décidé en mars 2014, et connaît de substantiels dépassements des coûts initialement prévus.
 
@@ -494,7 +478,6 @@ L’évolution des subventions pour charges de service public (SCSP) entre 2011 
 [^4]: 4 En déduisant des 180,1 M€ versées à l’ONF les 6,7 M€ du rétablissement de crédits opéré en fin de gestion 2013
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 23 -->
 
 Les subventions pour charge de service public ont été notifiées aux opérateurs nettes de la réserve de précaution. Seule l’Anses a bénéficié d’une exonération de la mise en réserve. L’ASP a bénéficié en fin de gestion d’une levée de la réserve (2,5 M€) sur sa SCSP afin de financer des actions liées à la réforme de la PAC et au plan d’actions FEAGA.
 
@@ -513,7 +496,6 @@ Le MAAF assure un suivi assez serré des opérateurs de la mission (organisation
 Pour les opérateurs qui gèrent des crédits d’intervention (FAM, ASP et ODEADOM), des réunions de trésorerie sont organisées afin de suivre la consommation de leurs AE et CP. L’objectif est de mobiliser autant que possible leur trésorerie d’intervention au profit des impasses budgétaires du MAAF, tout en leur laissant la trésorerie nécessaire en début d’année pour pouvoir engager et payer les aides dans l’attente des premiers versements du budget général. Ainsi, après avoir contribué au financement des annulations de fin d’année, la trésorerie d’intervention de FAM au 31 décembre 2013 était de 42 M€ et celle de l’ASP, de 103 M€ au titre des dispositifs du programme 154 et du programme 149.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ce suivi a toutefois ses limites et la capacité à disposer d’échéanciers à moyen terme de prévision des dépenses en AE et en CP de FAM et de l’ASP semble perfectible.
 
@@ -530,7 +512,6 @@ La mission AAFAR occupe le cinquième rang des dépenses fiscales rattachées au
 Leur nombre est passé de 43 en 2012 à 37 en 2013, en raison du rattachement des dépenses fiscales concernant le secteur de la pêche à la mission Ecologie, développement et aménagement durables, et de la suppression de deux dispositifs. L’impact du transfert ou de la suppression de ces dispositifs est faible dans la mesure où leur montant s’élève à 15 M€ (seules trois mesures étaient chiffrées au PAP 2012) alors que les dépenses fiscales de la mission diminuent de 190 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 25 -->
 
 Les 37 dispositifs fiscaux de la mission sont répartis sur trois programmes : vingt-six dispositifs sont rattachés au programme 154 pour un montant estimé de 2,857 Md€ : il s’agit principalement de dispositifs visant à assurer la rentabilité des exploitations agricoles ou concernant la lutte contre le réchauffement climatique et l’amélioration de la sécurité énergétique ; dix dispositifs sont rattachés au programme 149 pour un montant estimé de 94 M€ : les mesures patrimoniales (exonérations partielles de droits de mutation à titre gratuit et d’impôt de solidarité sur la fortune) représentent 70 % de la dépense fiscale, et 30 % concernent des mesures d’incitation à l’investissement ; un seul dispositif est rattaché au programme 206 pour un montant inférieur à 0,5 M€.
 
@@ -547,7 +528,6 @@ L’analyse détaillée des dépenses fiscales est toujours incomplète. Le chif
 Si aucune réflexion globale n’est menée sur la pertinence des dépenses fiscales de la mission, quelque unes ont évolué ou vont évoluer de manière significative.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La dépense fiscale taux réduit de taxe intérieure de consommation sur le gazole non routier a fortement diminué entre 2011 (2,08 Md€) et 2012 (1,69 Md€) du fait de l’augmentation au 1er janvier 2012 du taux de TIC applicable au gazole non routier. La dépense fiscale exonération partielle de la TIC pour les biocarburants baisse progressivement depuis la LFI 2009. La LFI 2014 poursuit cette baisse en 2014 et 2015 et prévoit sa suppression totale en 2016. La dépense fiscale taux de TVA réduit des aliments pour le bétail et des engrais va diminuer car le taux réduit ne concernera plus que les éléments constitutifs des aliments pour le bétail.
 
@@ -566,7 +546,6 @@ L’ASP a bénéficié d’un versement en fin d’année 2013 de 2,5 M€, comp
 La nécessité de l’ouverture par le décret d’avance de 2,26 M€ d’AE sur le programme 215 pour permettre le renouvellement du bail de Vaugirard avant la fin de l’année 2013 était affaiblie par l’insuffisance des crédits ouverts. De fait, le renouvellement du bail n’a pas été signé avant la fin de l’année 2013.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 27 -->
 
 #### 3. Une absence de distinction en gestion entre crédits budgétaires et crédits sur fonds de concours
 
@@ -583,7 +562,6 @@ L’analyse des résultats 2013 de la performance de la mission AAFAR n’était
 En 2013, les conclusions formulées par la Cour les années précédentes restent valables : deux des trois indicateurs principaux de la mission sont peu représentatifs des crédits engagés.  Les indicateurs  Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.)  et Nombre de doses unités de pesticides (indicateur Ecophyto 2018) reflètent davantage les attentes supposées du citoyen, attentif à la prise en compte des questions environnementales par l’agriculture, que l’importance des crédits de la mission AAFAR consacrés à ces actions. Le premier correspond à une politique financée essentiellement par des crédits européens (les crédits nationaux ne s’élèvent qu’à 3,8 M€ en 2013). Quant à l’indicateur NODU, il souffre d’un manque d’actualité et de biais divers (ventes illicites par internet ou utilisation de mélanges) ; la contribution des crédits du MAAF à sa réalisation est marginale (moins d’1 M€ en 2013).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le troisième indicateur de mission Taux de renouvellement des chefs d’exploitation (Nombre d’installations aidées rapporté au nombre de départs) prévoit une cible 2015 de 49 % alors que la réalisation 2011 était de 57,2 %. Même si le PAP avance des explications de contexte, les cibles fixées apparaissent plus comme des prévisions de tendance que comme des objectifs volontaristes. Une autre illustration en est l’indicateur Coût de gestion des aides PAC pour lequel, alors que la réalisation 2011 est de 5,3 %, la cible 2015 a été fixée à 5,5 %.
 
@@ -596,7 +574,6 @@ Le lien entre la démarche de performance et la programmation budgétaire reste 
 S’agissant du dialogue de gestion, et à la suite du rapport d’activité de décembre 2010 du comité interministériel d’audit des programmes dans lequel le CIAP avait relevé, s’agissant du programme support 215, une insuffisance du dialogue de gestion avec les programmes de politique de la mission et une perte de sens du dialogue de gestion à l’intérieur des programmes 149 et 154 « car il ne porte pas sur les personnels affectés aux politiques », le MAAF a mis en place un plan d’activité de l’administration centrale qui constitue un support de dialogue des responsables des programmes de politique avec la responsable du programme support 215. Par ailleurs, le dispositif de performance est décliné au niveau régional et sert de support au dialogue de gestion.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 29 -->
 
 S’il ne leur a pas été possible d’isoler le coût de la tenue des indicateurs LOLF, les interlocuteurs de la mission ont estimé qu’il devait être relativement faible, la plupart de ces indicateurs étant disponibles et utilisés indépendamment de l’exercice PAP/RAP.
 
@@ -615,7 +592,6 @@ Les discussions avec la commission européenne font apparaître que le refus d�
 [^5]: 5 Dans sa décision 2009-585-DC du 6 août 2009 sur la loi de règlement 2008, le Conseil constitutionnel a jugé que « la sincérité se caractérise par l’absence d’intention de fausser les grandes lignes de l’équilibre déterminé par la loi de finances ». 6 « Les ressources du Fonds national de gestion des risques en agriculture sont : (…) 3° Une subvention inscrite au budget de l’Etat ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 3. Une exécution 2014 compromise par les impasses
 
@@ -634,7 +610,6 @@ Compte tenu de ces impasses, il est d’ores et déjà certain que les plafonds 
 La mission AAFAR affiche encore d’importants restes à payer en fin d’exercice 2013 (1,85 Md€). Ce stock important, qui concerne principalement le programme 154 (1,6 Md€) et le programme 149 (177 M€), vient de la difficulté pour l’Etat de disposer, pour les crédits d’intervention gérés par  les opérateurs et en particulier par l’ASP, de l’information sur les engagements pris en son nom vis-à-vis des bénéficiaires finaux. La fiabilisation de la comptabilité des engagements de l’Etat suppose une fiabilisation préalable de la comptabilité des engagements de l’opérateur puis un rapprochement entre les deux comptabilités pour recenser les écarts, les expliquer ou les apurer. Un travail important en ce sens a été engagé en 2013 à la suite d’un audit partenarial de l’ASP, qui a proposé à l’été 2012 un certain nombre de recommandations pour réduire les écarts entre les deux comptabilités. Ces travaux sont à l’origine de la baisse de  252 M€ (- 12 %) des restes à payer  par rapport à la fin d’exercice 2012.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 31 -->
 
 #### 5. - Une soutenabilité délicate à moyen terme
 
@@ -653,7 +628,6 @@ Le MAAF n’a que partiellement progressé dans la mise en œuvre des trois reco
 \3. Le pilotage des RH a été amélioré en 2013 par la mise en place d’outils nouveaux, ce qui a permis à la mission de contenir sa masse salariale. La recommandation a donc été satisfaite. Il est demandé au MAAF d’étendre ces outils de pilotage aux principaux opérateurs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \4. Si le MAAF a accru son effort de formation aux outils budgétaires et comptables, avec en 2013 un effort sur les nouvelles procédures budgétaires et comptables issues du décret GBCP, l’importance des erreurs d’imputation montre que l’effort doit être maintenu et intensifié.
 

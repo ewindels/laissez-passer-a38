@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -143,7 +141,6 @@ La filière de la presse a été particulièrement fragilisée par la crise sani
 Des mesures d’urgence ont été mises en place pour garantir la continuité de la distribution de la presse et soutenir les acteurs les plus impactés par la crise sanitaire (marchands de journaux, titres ultramarins, éditeurs). Inscrites en loi de finances rectificative du 30 juillet 2020, elles se sont ajoutées aux mesures transversales à l’ensemble de l’économie auxquelles les acteurs de la filière ont également eu recours. Au-delà de cette réponse apportée à une situation conjoncturelle exceptionnellement difficile, l’enjeu de fond reste de consolider l’avenir de la presse, qui est confrontée à la crise structurelle de son modèle. C’est pourquoi l’État, dans le cadre notamment du plan France Relance, a mis en place un ambitieux plan de filière pour 2021 et 2022, avec pour objectifs d’accompagner les transitions écologique et numérique du secteur, mais aussi de réaffirmer son attachement à une presse libre, indépendante et pluraliste, enjeu vital pour notre démocratie. Ainsi, un fonds pour la transition écologique a été mis en place afin de financer des projets de recherche et développement destinés à réduire l’empreinte carbone du secteur et d’investissement. Dans le même temps, un plan réseau imprimeries (plan PRIM) de la presse quotidienne régionale a été enclenché pour permettre aux structures industrielles de s’adapter à la baisse continue des flux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Médias, livre et industries culturelles Mission 9 -->
 
 En 2021 et 2022, les aides au pluralisme, qui constituent le cœur du soutien public historique au secteur, ont été renforcées, avec la mise en place d’une aide au pluralisme des services de presse en ligne d’information politique et générale et d’une aide à la presse ultra-marine. Ces deux nouvelles aides seront reconduites en 2023. L’État apporte également un appui transversal à l’ensemble du secteur par le financement de l’Agence France-Presse, laquelle a bénéficié en 2019 et 2020 d’un soutien exceptionnel pour accompagner son plan de transformation.
 
@@ -160,7 +157,6 @@ Dans le secteur de la musique enregistrée, la politique de l’État a été re
 Plus largement, les politiques en faveur des industries culturelles s’appliquent à soutenir la diversité et le renouvellement de la création dans un contexte fortement marqué par les mutations numériques et leur impact sur la création de valeur et son partage.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2023 -->
 
 Enfin, le ministère de la Culture continue de développer le soutien à l’entrepreneuriat culturel, pour favoriser non seulement la professionnalisation et la structuration des entreprises existantes mais également la formation et l’insertion professionnelle des jeunes (étudiants ou jeunes diplômés) désireux d’entreprendre dans ces secteurs. Les moyens mobilisés à cette fin, inscrits depuis 2018 sur le programme 224 puis sur le programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture », seront maintenus en 2023.
 
@@ -188,7 +184,6 @@ Les crédits du Centre national du livre (CNL) seront de nouveau abondés en 202
 En parallèle, si la lecture publique relève d’abord de la compétence et donc de la responsabilité des collectivités territoriales, l’État continue à encourager et accompagner leurs efforts en matière de développement de l’offre de lecture, de diversification des supports et de professionnalisation du réseau de lecture publique, en intégrant les objectifs prioritaires assignés en matière d’éducation artistique et culturelle. C’est pourquoi, relayant une ambition présidentielle approfondie par le rapport d’Érik Orsenna remis en février 2018, le plan Bibliothèques du gouvernement a pour objectif de soutenir l’extension de l’ouverture des bibliothèques (« ouvrir plus »), l’élargissement de leurs missions vers les champs éducatif, culturel et social (« offrir plus ») et la formation des professionnels des bibliothèques (« former mieux »).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Médias, livre et industries culturelles Mission 11 -->
 
 À cette fin, les crédits du concours particulier « bibliothèques » de la dotation générale de décentralisation (DGD), mobilisés en faveur des projets d’investissements ou d’élargissement des horaires d’ouverture des bibliothèques, sont maintenus à leur niveau atteint en 2018, soit 88,4 M€. Si ces crédits sont inscrits au budget du ministère de l’Intérieur, l’instruction des dossiers est conduite par les services déconcentrés du ministère de la Culture, en lien avec les préfectures.
 
@@ -205,7 +200,6 @@ Concernant plus largement l’ensemble des industries culturelles, celles-ci fon
 Aboutissement d’une démarche initiée par le président de la République au printemps 2019, une enveloppe de 400  M€ issue du 4e Programme d’investissements d’avenir (PIA 4) est dédiée au financement de l’innovation au sein de la filière des industries culturelles et créatives, pour développer des projets structurants dont bénéficieront l’ensemble des secteurs culturels. Cette stratégie de soutien à l’innovation s’inscrit désormais dans le volet Culture du plan France 2030, dédié à la production des contenus culturels de demain, et doté d’une enveloppe complémentaire de près de 600 M€ afin d’investir dans de nouvelles infrastructures de tournage et de production numérique, dans le développement de l’actif de formation pour les métiers de l’image et du son, ainsi que dans le développement des offres culturelles immersives (s’appuyant sur les technologies de réalité virtuelle, de réalité augmentée, de videomapping, de son binaural, du métavers, etc.) appliquées aux secteurs culturels.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -237,7 +231,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -269,7 +262,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -312,7 +304,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -348,7 +339,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -371,7 +361,6 @@ Ces efforts seront poursuivis en 2023, dans le cadre des dispositifs pérennes i
 Pour demeurer pertinent et efficient, le système des aides à la presse continue par ailleurs d’évoluer. Les dernières années ont ainsi été marquées par l’adaptation des aides existantes afin de les rendre plus efficaces et d’en faire de réels leviers d’impulsion du développement de la presse et de diversification de l’offre éditoriale  : l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (en 2015) puis l’aide à la presse hebdomadaire régionale (en 2016) ont été étendues aux titres de périodicité plus longue ; deux nouvelles aides, d’une part pour les titres ultramarins (2 M€) et d’autre part pour les services de presse en ligne (4 M€), ont été créées en 2021 ; les crédits consacrés au soutien au pluralisme ont été sanctuarisés. Le PLF 2023 s’inscrit dans cette continuité en majorant de +1,2 M€ l’aide aux quotidiens à faibles ressources publicitaires afin de tenir compte de l’éligibilité d’un titre récent à ce dispositif. Au total, entre 2017 (16 M€) et 2023 (23,2 M€), les aides au pluralisme auront augmenté de +45 %.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Presse et médias Programme n° 180 19 -->
 
 Parallèlement, le fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), créé en 2016, a atteint sa pleine maturité et intervient à travers trois dispositifs complémentaires : l’accompagnement des titres nouveaux par des bourses d’émergence, le soutien des programmes d’incubation tous médias confondus, ainsi que le lancement de programmes de recherche et développement dans le secteur. Il s’agit d’un changement notable de perspective puisque, désormais, l’action des pouvoirs publics ne vise plus seulement à préserver les conditions existantes du pluralisme, mais également à le renforcer en favorisant le développement de nouveaux titres.
 
@@ -396,7 +385,6 @@ Par ailleurs, l’État continue d’apporter son concours à la distribution au
 Le Gouvernement a également mis en œuvre depuis 2017 un plan global et ambitieux de soutien aux marchands de presse, incluant l’accès des diffuseurs aux crédits de l’Institut de financement du cinéma et des industries culturelles (IFCIC), la généralisation de l’exonération de contribution économique territoriale pour les marchands de presse indépendants et spécialistes et le renforcement de l’aide à la modernisation des diffuseurs, dont la dotation a été portée à 6 M€ en 2017 (montant maintenu depuis).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 Présentation stratégique PLF 2023 -->
 
 Figurent également au sein du programme 180 les crédits consacrés par l’État à l’Agence France-Presse (AFP). Figurant parmi les trois grandes agences de presse mondiales, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. Après un soutien exceptionnellement renforcé en 2019 et 2020 pour accompagner son plan de transformation, l’État poursuit son effort au profit de l’agence, laquelle a par ailleurs conclu fin 2021 un ambitieux accord avec un des géants du numérique portant sur la rémunération des droits voisins. Les crédits à destination de l’AFP inscrits au PLF 2023 sont ainsi conformes à la trajectoire définie dans le contrat d’objectifs et de moyens (COM) 2019-2023. Le projet d’un nouveau COM 2024-2028 devra être élaboré courant 2023.
 
@@ -411,7 +399,6 @@ Les crédits du programme 180 « Presse et médias » apportent également un 
 Par ailleurs, l’État a lancé en 2021 un appel à projets destiné aux autrices et auteurs de podcasts et de créations radiophoniques. Ce dispositif vise à accompagner les auteurs dans l’écriture ou la réécriture d’œuvres sonores originales, qu’il s’agisse de fictions, de documentaires ou de formats hybrides innovants. Face au succès rencontré par la première édition (113 projets d’écriture accompagnés), l’expérimentation a été reconduite en 2022. La création d’un Observatoire du podcast en 2022, sous l’égide du ministère de la Culture et de l’Arcom, devrait aussi permettre de disposer de données d’études sur l’économie du secteur. Des moyens supplémentaires (1,2 M€) sont inscrits en PLF 2023 pour poursuivre ce soutien au podcast.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Presse et médias Programme n° 180 21 -->
 
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT), pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1, sont maintenus en 2023.
 
@@ -442,7 +429,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -482,7 +468,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Sources des données : AFP
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Presse et médias Programme n° 180 23 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -521,7 +506,6 @@ Concernant l’indicateur 1.2, l’évolution des charges d’exploitation entre
 Les charges de personnel seraient en légère progression (+1,7 % selon le budget et +1,8 % selon l’estimé).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les frais de mission connaissent la plus forte progression (+35 %), du fait de la comparaison avec une année 2020 particulièrement basse en raison de nombreuses restrictions sur les déplacements, et du report en 2021 des événements sportifs tels que l’Euro ou les JO qui pèse sur ce poste.
 
@@ -561,7 +545,6 @@ Source des données  : Alliance pour les chiffres de la presse et des médias (
 Le premier indicateur (2.1.1) mesure l’évolution de la diffusion de la presse IPG. Les résultats de cet indicateur ont été fortement impactés par la pandémie et par les périodes de confinement en 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Presse et médias Programme n° 180 25 -->
 
 En 2021, l’évolution de la diffusion de la presse IPG est stable par rapport à 2020. Cela est dû à une légère baisse de la presse IPG payante (-0,3 %) maintenue par l’augmentation de la diffusion numérique, ainsi qu’au timide rebond de la diffusion de la presse gratuite d’information (+5 %) en 2021, qui reste toutefois loin du niveau observé en 2019 (– 52,4 %).
 
@@ -600,7 +583,6 @@ Les cibles reposent sur une entrée en vigueur de la réforme de la distribution
 Source des données : DGMIC, La Poste
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -633,7 +615,6 @@ Les résultats 2020 et 2021 confirment que la hausse de l’effet de levier obse
 Le plan de filière et le plan de relance doivent permettre de stimuler l’incitation à l’investissement pour les années suivantes. Une augmentation plus importante de l’effet de levier, par rapport à 2019, n’est cependant pas prévue en raison de la hausse des taux d’aide sur l’ensemble des projets jusqu’à la fin de l’année 2022, dans le cadre d’un soutien exceptionnel. En effet, l’augmentation des taux d’aide induit mécaniquement une diminution de l’effet de levier. Les cibles présentées pour l’effet de levier de 2022 et 2023, établies à 3,6, se rapprochent ainsi de la moyenne observée entre 2015 et 2018 (3,5).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Presse et médias Programme n° 180 27 -->
 
 #### INDICATEUR
 
@@ -672,7 +653,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du
 - de recentrer la subvention sélective à l’action radiophonique sur les radios qui remplissent le mieux leur mission de communication sociale de proximité, en subordonnant sa délivrance à la réalisation d’actions culturelles et éducatives et d’actions en faveur de l’intégration, de la lutte contre les discriminations, de l’environnement et du développement local (les autres critères devenant complémentaires).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’objectif « Soutenir les efforts des radios associatives dans leurs missions sociales de proximité » associé à l’action 6 « Soutien à l’expression radiophonique locale » du programme 180 traduit la volonté d’encourager les radios associatives à amplifier leurs efforts qualitatifs dans des domaines particulièrement essentiels au maintien de la cohésion nationale.
 
@@ -709,7 +689,6 @@ La part des subventions sélectives au sein du FSER correspond au montant total 
 Source des données  : DGMIC
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Presse et médias Programme n° 180 29 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -718,7 +697,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 La cible de 20 % des crédits consacrés à la subvention sélective est maintenue en 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -763,7 +741,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t226 pages=31 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -806,7 +783,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -838,7 +814,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 33 -->
 
 <!-- tableau id=p033-t169 pages=33 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -873,7 +848,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -893,7 +867,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -924,7 +897,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 S’agissant des aides à la presse, l’écart entre la consommation d’AE et celle de CP est principalement lié aux modalités de gestion du fonds stratégique pour le développement de la presse (FSDP), créé en 2012, constitué des anciens fonds d’aide à la modernisation de la presse (FDM) et d’aide au développement des services de presse en ligne (SPEL) et dont les trois sections initiales ont été fusionnées en 2014, ainsi qu’aux modalités de gestion du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), créé en 2016.
 
@@ -951,7 +923,6 @@ Le solde des AE 2023 non couverts par des paiements au 31 décembre 2023, esti
 La différence importante observée entre les « Engagements sur années antérieures non couverts par des paiements au 31/12/2021 » du RAP 2021 (50 393 960 €) et l’« Évaluation des engagements non couverts par des paiements au 31/12/2022 » du PAP 2023 (41 890 371 €) s’explique par le travail important de « nettoyage », ayant conduit à des retraits d’engagement et à une clôture effective des engagements juridiques antérieurs qui ne donneront plus lieu à des paiements. Par ailleurs, un taux de chute (CP non consommés sur AE engagées) sur le montant des engagements effectués peut être constaté pour les subventions attribuées au titre du FSDP, certains projets n’étant pas menés à leur terme par les bénéficiaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 37 -->
 
 ### Justification par action
 
@@ -998,7 +969,6 @@ La compensation des MIG relève de la catégorie 62 (transferts aux entreprises)
 Cette action regroupe les crédits du programme consacrés aux aides directes à la presse écrite. Elle vise à favoriser l’information du citoyen et à conforter les conditions du pluralisme du débat démocratique, auquel la presse écrite apporte une contribution essentielle. Par ailleurs, l’action soutient la modernisation du secteur et la distribution de la presse. Compte tenu des évolutions de périmètre intervenues ces dernières années, les aides à la presse sont désormais quasi intégralement ciblées sur la presse d’information politique et générale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 Les « aides à la diffusion » regroupent : d’une part, la nouvelle aide à l’exemplaire à double barème (porté et posté), dont la mise en œuvre était initialement prévue à compter du 1er janvier 2022, mais qui demeure, à ce jour, dans l’attente de l’autorisation de la Commission européenne ; d’autre part, la compensation à la Sécurité sociale de l’exonération de charges patronales pour les vendeurs-colporteurs et porteurs de presse.
 
@@ -1028,7 +998,6 @@ Cette nouvelle aide à l’exemplaire, bénéficiant aux éditeurs de la presse 
 Dans les deux cas, tous les exemplaires distribués bénéficient d’une aide unitaire exprimée en euros («  aide en stock ») sur la base d’un barème affiché jusqu’à 2026, gage d’un dispositif simple, lisible et prévisible pour les éditeurs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 39 -->
 
 Le dispositif vise à encourager le transfert d’exemplaires actuellement postés vers le portage, notamment les titres hebdomadaires IPG et les titres quotidiens qui en sont actuellement dissuadés, que ce soit par l’absence de proposition commerciale par les réseaux de portage en place ou par un différentiel trop important entre prix du postage et prix du portage.
 
@@ -1059,7 +1028,6 @@ Elle est composée de tous les exemplaires des publications IPG et QFRP/QFRPA[2]
 Les montants unitaires constituant le barème de l’aide ont été déterminés en référence aux niveaux d’aide actuels et de telle sorte qu’ils constituent une incitation significative à recourir au portage. Ce barème comprend toutefois un montant spécifique incitatif pour les publications IPG hebdomadaires, qui doivent être plus particulièrement encouragées à recourir au portage.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 L’aide à l’exemplaire porté sera gérée dans des conditions similaires aux aides actuelles. Étant assise sur les volumes portés pendant une année N, elle est liquidée et versée aux éditeurs au cours de l’année N+1. En outre, si le montant théorique d’aide au portage est supérieur aux crédits disponibles, un écrêtement sera appliqué sur les exemplaires portés au-delà d’un seuil défini annuellement afin que celui-ci ne limite pas l’incitation faite à la presse hebdomadaire régionale d’orienter sa distribution vers le portage.
 
@@ -1088,7 +1056,6 @@ Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie pu
 L’exonération de cotisations patronales représente pour 2023 un taux de 20,90 % de l’assiette de cotisations.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 41 -->
 
 ##### SOUS-ACTION 02 : AIDES AU PLURALISME (23,2 M€)
 
@@ -1124,7 +1091,6 @@ L’aide attribuée au titre de la 3e section bénéficie à des quotidiens qui
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 2-1-b) Les publications nationales d’information politique et générale à faibles ressources publicitaires (PFRP) (4 M€)
 
@@ -1163,7 +1129,6 @@ En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développemen
 L’aide attribuée au titre de la 1ʳᵉ section bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 43 -->
 
 L’aide attribuée au titre de la 2e section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1ʳᵉ section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal.
 
@@ -1209,7 +1174,6 @@ Pour les deux premières sections, le nombre de bénéficiaires a augmenté et p
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 - Sous-action n° 2-4 : Aide au pluralisme des titres ultramarins (2 M€)
 
@@ -1242,7 +1206,6 @@ L’aide aux services de presse en ligne est un dispositif créé en LFI 2021 et
 L’aide aux services de presse en ligne s’adresse exclusivement aux services de presse tout en ligne, c’est-à-dire diffusés sur internet et qui ne présentent pas de lien éditorial avec une publication imprimée. Sont concernés les services de presse tout en ligne reconnus d’information politique et générale au sens strict de l’article 2 du décret de 2009, quel que soit leur modèle économique (gratuits, payants ou mixtes). L’aide est fondée sur le montant des dépenses éditoriales. Afin d’encourager les titres qui suscitent un engagement financier de leurs lecteurs, une bonification est accordée selon le nombre d’abonnés aux médias dont le prix de vente est compris dans une fourchette entre 30 % et 60 % de la moyenne des prix de vente des abonnements annuels de l’ensemble des SPEL.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 45 -->
 
 Enfin, les entreprises de presse tout en ligne dont la création remonte à moins de trois années bénéficient d’un complément financier.
 
@@ -1271,7 +1234,6 @@ La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse, dont la situation reste préoccupante, dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Les conditions d’accès à l’aide ont été assouplies en 2015. La dotation prévue pour ce dispositif inscrite au PLF 2023 s’élève à 6 M€, en reconduction par rapport à l’année précédente (environ 1 800 subventions sont accordées avec une aide moyenne de 2 700 € par projet).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 Le doublement de l’aide aux diffuseurs prévu dans le cadre du plan de relance (avec 6 M€ inscrits au programme 363 « Compétitivité » en complément des 6 M€ inscrits au programme 180) a permis de rehausser en 2021 et 2022 les taux et plafonds de l’aide à la modernisation. En outre, les dépenses éligibles à l’aide ont été élargies afin d’accroître les efforts de modernisation engagés par le réseau de marchands de presse.
 
@@ -1298,7 +1260,6 @@ Le fonds se compose de trois dispositifs d’intervention :
 - l’attribution de bourses pour les entreprises de presse émergente d’un montant pouvant atteindre 50 000 € dans le but de soutenir le lancement d’entreprises de presse, notamment en direction de jeunes entreprises de presse qui ne disposent pas encore d’un agrément accordé par la Commission paritaire des publications et agences de presse (CPPAP), afin de bénéficier d’un accompagnement financier et d’un suivi administratif leur offrant les moyens de faire face à leurs premières dépenses et de développer leur concept éditorial et leur plan d’affaires. Ce dispositif est également ouvert aux médias émergents disposant d’un numéro de CPPAP ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 47 -->
 
 - le lancement d’appels à projets pour des programmes d’incubation , dédiés aux médias émergents, visant à renforcer le dynamisme et l’attractivité de l’entrepreneuriat de presse. Ces programmes d’incubation sont très attentifs aux moyens d’hébergement, mais aussi de conseil et de formation aux entrepreneurs dans les médias, entendus au sens le plus large (titres de presse papier, sites de presse en ligne, mais aussi radios, télévisions, webradios, webtélés…) ;
 
@@ -1326,7 +1287,6 @@ Compte tenu du succès rencontré par l’appel à projets « médias de proxim
 En 2022, 220 demandes ont été instruites et 147 ont obtenu une subvention, soit un taux de sélection près de 66  % (soit une proportion légèrement supérieure à 2021, avec 247 dossiers reçus et 152 subventions accordées). La dotation du fonds pour 2023 reste stable par rapport à 2021 et 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p048-t156 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1360,7 +1320,6 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 - la subvention d’installation est accordée aux services de radio nouvellement autorisés par l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), en vue de contribuer aux financements nécessaires au démarrage de l’activité radiophonique. Son montant ne peut excéder 16 000 € et elle ne peut être accordée qu’une seule fois ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 49 -->
 
 - la subvention d’équipement est destinée à financer les projets d’investissement en matériel radiophonique d’un service de radio, à hauteur de 50 % au maximum de leur montant et dans la limite de 18 000 € par période de cinq ans. Elle peut faire l’objet d’une demande initiale et d’une demande complémentaire, chacune donnant lieu à deux versements. Le premier correspondant à 60 % de l’aide accordée sur la base des devis transmis par la radio et le second, correspondant au solde, au vu des factures attestant de la réalisation du projet d’équipement ;
 
@@ -1392,7 +1351,6 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 Enfin, la réforme du décret régissant le FSER, effective depuis le début de l’année 2015, ouvre la possibilité d’organiser, aux frais de l’administration, des contrôles sur pièces ou sur place destinés à vérifier le respect par les radios demandeuses des dispositions régissant le FSER. Les frais afférents à ces contrôles sont également pris en charge sur les crédits de fonctionnement du FSER.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses d’intervention (35,9 M€ en AE et en CP)
 
@@ -1428,7 +1386,6 @@ Par ailleurs, les moyens nouveaux mobilisés pour le soutien au secteur de la cr
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Presse et médias Programme n° 180 51 -->
 
 Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 86,3 % par les partenaires marocains (à 43,15 % par la Banque marocaine du commerce extérieur et à 43,15 % par la société financière de gestion et de placement) et à 13,7 % par la France, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). Cette radio bilingue diffuse au Maghreb des programmes d’information et de divertissement francophones et arabophones.
 
@@ -1453,7 +1410,6 @@ Le niveau de dotation prévu en 2023, en reconduction par rapport à 2022, perme
 ##### MINISTRE CONCERNÉE : RIMA ABDUL-MALAK, MINISTRE DE LA CULTURE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1474,7 +1430,6 @@ Si la lecture publique est une compétence décentralisée, l’État accentue s
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations nationales sur les objectifs prioritaires que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions en direction de certains publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent. La constitution en 2022 d’une Alliance pour la lecture, regroupant toutes les associations œuvrant dans le champ du développement de la lecture, constitue par ailleurs une chance pour améliorer le dialogue entre les pouvoirs publics et les acteurs associatifs et construire une vision partagée pour développer la lecture.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Livre et industries culturelles Programme n° 334 55 -->
 
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF, dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Il s’emploie aussi à préparer, au travers de l’adaptation du dépôt légal, la conservation de la production numérique, tout à la fois reflet de l’activité des industries culturelles et partie essentielle de notre patrimoine de demain.
 
@@ -1505,7 +1460,6 @@ Dans ce contexte, l’année 2023 sera principalement marquée dans le domaine d
 - la pleine effectivité de la loi n° 2021-1901 visant à conforter l’économie du livre et à favoriser l’équité et la confiance entre ses acteurs, à travers l’entrée en vigueur de ses textes d’application, dont un certain nombre de dispositions auront un caractère structurant pour le secteur (modernisation de la loi de 1981 relative au prix du livre, relations entre auteurs et éditeurs, modernisation du dépôt légal...)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 Présentation stratégique PLF 2023 -->
 
 Dans le secteur de la musique enregistrée, le Centre national de la musique (CNM) a atteint en 2021 son périmètre opérationnel complet, après l’intégration le 1er novembre 2020 des associations d’intérêt général de la filière destinées à le rejoindre (Bureau export de la musique, Fonds pour la Création Musicale, Club Action des Labels et des Disquaires Indépendants Français, Centre d’information et de ressources pour les musiques actuelles), et le transfert de dispositifs auparavant gérés par le ministère de la Culture (crédits d’impôt en faveur des industries phonographiques et du spectacle vivant depuis le 1er octobre 2020, aide à l’innovation et à la transition numérique de la musique enregistrée en 2021). En 2022, la montée en puissance de ses capacités d’intervention (+20  M€ sur trois ans) a été parachevée, et l’établissement s’est vu confier la gestion d’un nouveau crédit d’impôt en faveur de l’édition musicale.
 
@@ -1532,7 +1486,6 @@ Ces actions en direction des industries culturelles seront par ailleurs complét
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 57 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1569,7 +1522,6 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1596,7 +1548,6 @@ Le ministère de la culture a livré, le 1er avril 2022, les résultats d’une 
 Comme le montre le graphique suivant, tiré de cette étude, la perte importante de fréquentation en 2020 est loin d’avoir été compensée par la reprise partielle observée en 2021 : la fréquentation fin 2021 est en recul de 42 %, pour les bibliothèques municipales, et de 59 % pour la BnF par rapport à celle observée en 2019.[2]
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 59 -->
 
 - Concernant la BnF, sous l’effet de la crise sanitaire de 2020 et 2021, dont certaines restrictions se sont prolongées jusqu’en avril 2022, les pratiques de visite, d’étude et de recherche se sont incontestablement modifiées. Fin 2021, la fréquentation était inférieure de 60 % à son niveau d’avant crise. Compte tenu des évolutions d’usage et d’un recrutement de nouveaux abonnés moindre au cours des années de crise, le retour aux niveaux antérieurs de fréquentation sera progressif et implique un plan d’actions de développement des publics, à la fois le cœur de cible (étudiants et chercheurs) et les publics plus diversifiés (jeunes publics, scolaires, actifs et professionnels non académiques…).
 
@@ -1607,7 +1558,6 @@ En 2022, a eu lieu la réouverture complète du site Richelieu de la BnF, avec u
 - Concernant les bibliothèques municipales, avec les limites qu’induisent des remontées hétérogènes des données des bibliothèques et la difficulté à anticiper le retour du public, il est néanmoins fait l’hypothèse que les efforts de communication des bibliothèques, avec par exemple la création d’une enseigne nationale à l’initiative d’une association professionnelle, pourront permettre de remonter à 9 millions d’usagers la cible 2022 et à 10 millions celle de 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLF 2023 -->
 
 [1] « Les effets de la crise sanitaire sur l’activité des bibliothèques françaises en 2020 et 2021  », synthèse disponible sur le site www.culture.gouv.fr
 
@@ -1642,7 +1592,6 @@ Le nombre de documents accessibles dans Gallica s’élève fin 2021 à 8,2 mill
 [1] Le moissonnage est un mécanisme qui permet de récolter des métadonnées sur un catalogue distant (ou sur une base de donnée distante) et de les stocker sur un espace local (serveur) pour un accès plus rapide.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 61 -->
 
 #### OBJECTIF 2 – Soutenir la création et la diffusion du livre
 
@@ -1680,7 +1629,6 @@ Sources des données :
 - Le nombre de nouveautés dans les secteurs dits de « vente lente » devrait retrouver en 2023 son niveau d’avant crise, après des hausses en 2021 et 2022 pouvant être pour partie imputées à des reports de projets éditoriaux empêchés par la crise en 2020. La hausse très significative des coûts de fabrication des livres (matières premières, énergie) observée à partir du printemps 2022 pourrait à terme avoir un effet sensible sur cet indicateur sans qu’il soit possible aujourd’hui d’en anticiper l’effectivité et la portée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1711,7 +1659,6 @@ En 2023, la part de marché des librairies indépendantes devrait être analogue
 En effet, la tendance lourde du marché demeure la croissance de la vente en ligne réalisée par de grandes plates-formes, accélérée par la crise sanitaire. Face à cette tendance, le programme de modernisation des librairies initié par l’État à partir de 2020, devrait renforcer l’attractivité des magasins et de leurs sites de vente en ligne, de même que la poursuite du programme « Jeunes en librairie » visant notamment à mieux faire connaître les métiers de la librairie et à renforcer la visibilité des librairies auprès des jeunes, qui achètent plus souvent en ligne ; ce raisonnement peut être étendu dans une certaine mesure au Pass Culture, généralisé depuis 2021 et dont les données d’usage apparaissent favorables au livre. La mise en œuvre attendue du renforcement de la régulation des frais de livraison pour la vente en ligne pourrait enfin encourager les clients à se tourner vers les achats en magasin auprès des librairies.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Livre et industries culturelles Programme n° 334 63 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1744,7 +1691,6 @@ En effet, la tendance lourde du marché demeure la croissance de la vente en lig
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p064-t226 pages=64 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1797,10 +1743,8 @@ En effet, la tendance lourde du marché demeure la croissance de la vente en lig
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Livre et industries culturelles Programme n° 334 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1832,10 +1776,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Livre et industries culturelles Programme n° 334 67 -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1880,7 +1822,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 82 769 € en AE=CP sont transférés vers le programme 224 « Soutien aux politiques du ministère de la Culture » au titre de la prise en charge de deux emplois du CNL sur le titre 2 de ce programme. Ce mouvement se traduit en parallèle par le transfert de 2 ETPT vers le programme 224.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 69 -->
 
 ### Dépenses pluriannuelles
 
@@ -1920,7 +1861,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2022, so
 Ce montant sera couvert en crédits de paiements, à hauteur de 5,8 M€ en 2023, de 11 M€ en 2024, de 15,6 M€ en 2025 et au-delà de 2025 à hauteur de 22,9 M€. Les crédits de paiements 2023 demandés sur AE nouvelles s’établissent ainsi à 328 M€ sur un montant total de CP de 333,8 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1962,7 +1902,6 @@ Par ailleurs, la BnF a conclu depuis janvier 2013, via sa filiale BnF-Partenaria
 En ce qui concerne les collections d’État conservées dans les bibliothèques territoriales (plus de 30 millions de documents), l’action du ministère de la Culture se concentre sur le soutien à l’enrichissement et à la valorisation des collections, le développement des plans d’urgence pour les collections patrimoniales et l’achèvement d’ici 2025 du signalement des manuscrits et des livres anciens. Cet effort mobilise environ 5 M€ par an (crédits de coopération BnF compris), ainsi que le réseau d’une centaine de conservateurs d’État des bibliothèques affectés à titre gratuit dans les 54 bibliothèques municipales ou intercommunales classées.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 71 -->
 
 En matière de lecture publique, le ministère de la Culture soutient l’action des collectivités territoriales, à travers le réseau des bibliothèques municipales (environ 7 000 établissements, 16 000 en incluant les points lecture dans les zones rurales) et départementales (97 établissements), mais également l’action de structures associatives œuvrant dans le domaine de la lecture. L’intervention de la Bibliothèque publique d’information (Bpi), établissement public national, complète le dispositif de soutien à la lecture publique.
 
@@ -1983,7 +1922,6 @@ Parmi les dispositifs ainsi mis en œuvre, il convient de citer celui des «  c
 L’action spécifique en faveur de l’économie du livre vise, quant à elle, à promouvoir et à préserver la diversité de la création éditoriale. Elle s’attache, pour cela, à la défense des grands équilibres économiques du secteur et à l’amélioration de la situation de l’édition et de la distribution indépendantes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 À cette fin, l’État intervient en premier lieu en définissant un cadre normatif adapté au secteur du livre. Le corpus normatif national ainsi défini s’inscrit dans une hiérarchie de normes européennes et internationales (Union européenne, Organisation mondiale de la propriété intellectuelle, etc.). Il convient de noter ainsi les textes principaux suivants : lois sur le prix du livre (imprimé ou numérique), règles de la propriété littéraire et artistique (contrat d’édition, droit de reprographie, droit de prêt en bibliothèques), transposition de directives européennes relatives au droit d’auteur (exceptions en faveur des personnes atteintes d’un handicap, au profit de l’enseignement et de la recherche et au bénéfice des bibliothèques et des services d’archives), etc.
 
@@ -2008,7 +1946,6 @@ Jusqu’en 2018, le CNL assurait ces missions en s’appuyant sur les ressources
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 73 -->
 
 <!-- tableau id=p073-t118 pages=73 -->
 | CP | Fonctionnement courant (catégorie 31) | Subvention pour charges de service public et dotations en fonds propres (catégorie 32 et 72 | Investissement (titre 5) | Intervention (titre 6) | TOTAL |
@@ -2050,7 +1987,6 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 Les crédits de fonctionnement et d’investissement de la BnF sont intégrés à la sous-action 1 « Bibliothèque nationale de France ». En 2023, les crédits de fonctionnement après transferts et les crédits pour charges d’investissements sont augmentés respectivement à hauteur de 6,1 M€ et 2,7 M€, notamment au titre du soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie.
 
@@ -2089,7 +2025,6 @@ Ces crédits permettent de soutenir deux types d’actions.
 Il s’agit en premier lieu de crédits destinés aux bibliothèques territoriales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d’acquisition des bibliothèques (FRAB). La dotation 2023 s’élèvera à 0,1 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 75 -->
 
 À cette action s’ajoutent les appels à projets coordonnés au plan central et pour lesquels les crédits correspondants seront délégués aux services déconcentrés en cours d’année : c’est le cas en particulier de l’appel à projets organisé dans le cadre du Plan d’action pour le patrimoine écrit (PAPE), financé à hauteur de 0,4  M€ en 2023. Par ailleurs, des crédits d’intervention sont destinés à différentes structures intervenant en faveur du patrimoine écrit, la Fédération des maisons d’écrivains et des patrimoines littéraires.
 
@@ -2118,7 +2053,6 @@ Un accès rapide des personnes handicapées au livre constitue un enjeu majeur p
 Les crédits d’intervention délégués aux directions régionales des affaires culturelles (DRAC) au titre de la sous-action 3 ont vocation à être mobilisés, pour l’essentiel, pour le soutien au développement et à la diffusion de l’offre et des pratiques de lecture par les bibliothèques, à travers des actions au bénéfice des médiathèques, la formation continue et l’insertion professionnelle, et les structures régionales pour le livre. Ces crédits bénéficieront d’un abondement de 300 k€ en 2023 pour permettre aux services déconcentrés un rééquilibrage de leurs dotations et de leurs interventions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 De formes juridiques diverses (principalement des associations et des établissements publics de coopération culturelle), les structures régionales pour le livre sont co-financées par les Régions et l’État. Elles ont pour principale mission la création d’un espace d’échanges et de coopération entre les professionnels de toute la chaîne du livre. Elles constituent par ailleurs, un centre de ressources pour ces professionnels, dans une période où les évolutions technologiques d’une part, législatives et réglementaires d’autre part, sont nombreuses et rapides. Elles jouent un rôle important de coordination régionale pour le signalement, la conservation et la valorisation du patrimoine écrit. En outre, elles informent le public sur les métiers du livre dans leurs différentes composantes. 3,3 M€ leur seront consacrés en 2023.
 
@@ -2145,7 +2079,6 @@ Ces crédits ont vocation à être mobilisés pour soutenir le secteur de l’é
 - le Syndicat de la librairie française, qui regroupe aujourd’hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure l’amélioration de la connaissance par les acteurs du secteur des principes inscrits dans la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 77 -->
 
 - le Bureau international de l’édition française (BIEF) qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres, par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles. Jusqu’en 2018, il était soutenu par le CNL.
 
@@ -2183,7 +2116,6 @@ Ces crédits seront abondés en 2023 de 0,75 M€ pour la vie littéraire afin 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 #### ACTION (9,0 %)
 
@@ -2209,7 +2141,6 @@ Enfin, le soutien à la diversité et au renouvellement des acteurs de ce secteu
 Les interventions en faveur du cinéma, intégralement prises en charge par le Centre national du cinéma et de l’image animée (CNC), ne font pas l’objet de crédits budgétaires inscrits au programme 334. Néanmoins, en 2023, 0,1 M€ seront ouverts sur l’action 2 « industries culturelle » du programme 334 afin de financer la protection sociale complémentaire à destination de l’établissement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 79 -->
 
 ##### Dépenses d’interventions (1,9 M€)
 
@@ -2236,7 +2167,6 @@ En 2023, ces actions seront complétées par la poursuite de la mesure de soutie
 Enfin, la contribution française au financement de l’observatoire européen de l’audiovisuel sera financée à hauteur de 0,33 M€ sur le programme 334, en augmentation de +0,05 M€ afin de participer à la compensation de la fin de la contribution russe liée à l’exclusion du pays de l’observatoire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses de fonctionnement (27,8 M€)
 
@@ -2278,7 +2208,6 @@ Le Centre national du cinéma et de l’image animée (CNC) perçoit une dotatio
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Livre et industries culturelles Programme n° 334 81 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2311,7 +2240,6 @@ Le Centre national du cinéma et de l’image animée (CNC) perçoit une dotatio
 Le montant 2023 des subventions pour charge de service public comprend 531 k€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique, déjà répartis entre les opérateurs au prorata des effectifs éligibles au dispositif. e montant 2023 des subventions pour charge de service public comprend 531 k€ en AE et CP de crédits budgétés au titre de la réforme de la protection sociale complémentaire au sein de la fonction publique, déjà répartis entre les opérateurs au prorata des effectifs éligibles au dispositif.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 Justification au premier euro PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2348,7 +2276,6 @@ Le montant 2023 des subventions pour charge de service public comprend 531 k€
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 83 -->
 
 ## Opérateurs
 
@@ -2389,7 +2316,6 @@ La BnF finalisera la programmation du nouveau centre de conservation et du conse
 Elle préparera la mise en œuvre du dépôt légal numérique en concertation avec les déposants et en partenariat avec les autres dépositaires (INA, CNC), tout en respectant les jalons du programme MISAOA (mutualisation et innovation pour la sauvegarde et l’accès aux œuvres audiovisuelles) soutenu par le fonds de transformation de l’action publique (mise en production de la chaîne du dépôt légal de la vidéo dématérialisée et utilisation du portail DELIA - dépôt légal de l’image animée).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2441,7 +2367,6 @@ Enfin, pour la construction d’un nouveau site de conservation pour pallier la 
 Le plafond d’emplois attribué en 2023 est reconduit, à hauteur de 2212 ETPT.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 85 -->
 
 #### OPÉRATEUR BPI - Bibliothèque publique d'information
 
@@ -2476,7 +2401,6 @@ L’élaboration d’un nouveau COP devrait débuter en septembre 2022 en vue d�
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 En 2023, la Bpi bénéficiera d’un abondement de sa subvention de fonctionnement (+0,2 M€) au titre de du soutien apporté par l’État dans le contexte de hausse des prix et en particulier des tensions sur ceux de l’énergie
 
@@ -2517,7 +2441,6 @@ La Cinémathèque française est une Association loi 1901 créée en 1936 par He
 Il est à noter que la collection patrimoniale de la Cinémathèque française compte plus de 50  000 films de toutes époques, pays, formats, 60 000 affiches, plus de 500 000 photographies de films, portraits d’acteurs, de réalisateurs, photos de tournages, 13 000 dessins, maquettes de décors, de costumes, story-boards, dessins de presse, 30 000 dossiers d’archives constitués par les professionnels de tous les métiers du cinéma, plus de 6 000 appareils, anciens et modernes, plus de 5 000 costumes, accessoires et objets divers, 25 000 plaques de verre pour lanternes magiques.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 87 -->
 
 La diffusion au public de ce patrimoine est réalisée au travers plusieurs activités, des projections dans les salles de la Cinémathèque française, le musée Méliès qui présente de façon permanente des objets liés à l’histoire du cinéma, des expositions temporaires thématiques, des activités culturelles et pédagogiques, et une bibliothèque ouverte à tous qui est le principal centre de ressources documentaires sur le cinéma en France. Ce patrimoine est également diffusé hors des murs de la Cinémathèque française au travers de prêts pour des projections ou festivals, de ses expositions itinérantes ainsi que de la nouvelle plateforme HENRI proposant une collection de film en ligne.
 
@@ -2550,7 +2473,6 @@ Les actions culturelles et éducatives prennent plusieurs formats :
 - Les Studios de la Cinémathèque proposent une offre complète d’ateliers, de stages et formations pour tous les publics, autour de « Faire du cinéma » (tournage en studios, de films d’animation, etc.)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 La reconstruction du film Napoléon d’Abel Gance, touchera à sa fin avec la dernière étape de mise en musique avec l’orchestre de Radio France. Plusieurs restaurations de fonds d’archives sont prévues ainsi que huit projets de restauration de films, dont Boy meets Girl de Leos Carax avec La Cinémathèque suisse et les Archives audiovisuelles de Monaco, Aloïse de Liliane de Kermadec avec TF1 Vidéos, Rien que les heures et En Rade d’Alberto Cavalcanti avec Les Films du jeudi, etc.
 
@@ -2585,7 +2507,6 @@ La Cinémathèque française ne perçoit pas de subvention pour charges de servi
 (1) LFI et LFR le cas échéant
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 89 -->
 
 #### OPÉRATEUR CNC - Centre national du cinéma et de l'image animée
 
@@ -2612,7 +2533,6 @@ Le contexte reste difficile pour le secteur du cinéma et de l’audiovisuel qui
 Le secteur du cinéma demeure donc fragilisé, et plus spécifiquement les distributeurs de films et les établissements cinématographiques, dont le chiffre d’affaires est le plus directement affecté par la chute de la fréquentation. Or, leur capacité d’investissement est pourtant primordiale pour contribuer au dynamisme de l’ensemble de la filière, mais aussi pour assurer la diversité des œuvres et leur exposition sur l’ensemble du territoire. C’est pourquoi il reste indispensable de continuer à apporter un soutien exceptionnel aux professionnels les plus touchés afin de les aider à surmonter cette période.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 Au-delà de l’accompagnement de la filière dans la sortie de la crise, le CNC doit désormais se tourner résolument vers « le monde d’après » et apporter des réponses à trois défis majeurs qui se présentent à lui :
 
@@ -2632,7 +2552,6 @@ Au-delà de l’accompagnement de la filière dans la sortie de la crise, le CNC
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 91 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2678,7 +2597,6 @@ Ses quatre axes stratégiques sont les suivants :
 Ces axes sont déclinés par objectifs, indicateurs et leviers d’action.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -2707,7 +2625,6 @@ Le CNL continuera de mettre en œuvre les dispositifs d’aides relevant de sa c
 Pour 2023, l’enveloppe s’établit à 28,45 M€ en AE et en CP, soit une évolution de +1,05 M€ en AE et en CP pour contribuer notamment au financement d’actions en faveur de la lecture et de l’accessibilité.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 93 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2751,7 +2668,6 @@ Le Centre national de la musique (CNM) est un établissement public à caractèr
 - assurer un service de formation professionnelle à destination des entrepreneurs ou des porteurs de projets du secteur ainsi qu’une fonction d’ingénierie en formation professionnelle s’appuyant sur une activité de prospective, d’innovation et de développement des compétences ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 Opérateurs PLF 2023 -->
 
 - assurer une veille des technologies et des usages et soutenir l’innovation en accompagnant le secteur dans ses transformations ;
 
@@ -2778,7 +2694,6 @@ Enfin, l’article 3 du décret précité prévoit qu’un contrat pluriannuel d
 Le CNM entend marquer en 2023 le retour au temps ordinaire faisant suite à trois années de mobilisation complète autour de la réponse à la crise sanitaire et à sa propre construction. Pour ce faire, il élabore, en concertation avec ses salariés, les grandes orientations stratégiques qui présideront à son action sur la période 2023-2025, autour d’objectifs identifiés (en matière d’observation et de ressources, de reconfiguration des soutiens économiques et d’accompagnement des acteurs, et de parachèvement de sa construction). Plusieurs chantiers seront ouverts en 2023, notamment en concertation avec la filière, en vue de redéfinir les modalités et la stratégie du soutien aux acteurs dans un contexte pérenne et hors-crise, sur le fondement des premiers travaux réalisés en 2020. Le CNM continuera par ailleurs de déployer et de renforcer ses actions transversales au service d’objectifs d’intérêt général (égalité entre les femmes et les hommes, transition écologique, innovation, etc).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Livre et industries culturelles Opérateurs Programme n° 334 95 -->
 
 <!-- tableau id=p095-t150 pages=95 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT

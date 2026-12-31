@@ -28,7 +28,6 @@ errata:
 # #PLF2026 OCTOBRE 2025
 
 <!-- p. 3 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # Introduction générale : le rapport sur l’impact environnemental du budget de l’État
 
@@ -47,14 +46,12 @@ La deuxième partie du rapport dresse un panorama des ressources publiques à ca
 Elle documente ensuite les impacts de la fiscalité énergétique et ses enjeux redistributifs sur les ménages, selon leur niveau de revenu ou leur zone d’habitation, et sur les entreprises, à partir des modèles développés par le CGDD et appliqués aux données 2023. En complément de la fiscalité énergétique, elle présente certains dispositifs d’accompagnement des ménages pour la transition écologique et énergétique de la France mis en place en 2023 et 2024 (chèque énergie, indemnité carburant, MaPrimeRénov' pour la rénovation énergétique des logements, prime à la conversion et bonus écologique pour le verdissement du parc de véhicules).
 
 <!-- p. 4 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Consécutivement à la publication du présent rapport, la seconde édition de la Stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale (SPAFTE) sera également publiée, conformément à l’article 9 de la loi n°2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023-2027.
 
 Cette stratégie présentera l’ensemble des financements, à la fois publics et privés, mobilisés en faveur de la planification écologique. Elle définit ainsi le périmètre des dépenses de planification écologique, entendues comme contribuant directement à l’atteinte des objectifs des différentes stratégies nationales en lien avec la transition écologique (SNBC, PPE, SNB, etc.). Le budget vert présenté dans ce rapport conserve un périmètre différent en présentant l’impact environnemental plus ou moins direct de l’ensemble des dépenses de l’État.
 
 <!-- p. 5 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # Table des matières
 
@@ -103,7 +100,6 @@ Cette stratégie présentera l’ensemble des financements, à la fois publics e
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ÉLECTRIFICATION RURALE
 
@@ -156,7 +152,6 @@ Cette stratégie présentera l’ensemble des financements, à la fois publics e
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- sommaire -->
   - 1.2 La fiscalité hors énergie acquittée par les ménages en 2024 — p. 254
@@ -174,7 +169,6 @@ Cette stratégie présentera l’ensemble des financements, à la fois publics e
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # Partie I : La budgétisation environnementale, ou « budget vert », de l’État
 
@@ -195,7 +189,6 @@ Le budget vert constitue donc une étape importante dans l’amélioration de la
 Cette ligne directrice a notamment permis, depuis le PLF pour 2024, l’intégration de la méthode de cotation tout au long de la procédure de budgétisation. Les dépenses favorables ou défavorables à l’environnement, mixtes, neutres et non cotées et leurs évolutions sont identifiées à chaque étape des travaux budgétaires. En s’intégrant techniquement à la procédure budgétaire, le budget vert n’est pas seulement un rapport informatif et ex post réalisé une fois que les crédits budgétaires du PLF sont arbitrés.
 
 <!-- p. 9 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### La budgétisation environnementale essaime aux niveaux international et local
 
@@ -216,7 +209,6 @@ En complément de la cotation des dépenses relevant du périmètre de l’État
 8
 
 <!-- p. 10 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ce premier travail de cotation réalisé sur la base du plan stratégique national (PSN), qui définit l’octroi des aides relevant de la PAC, est présenté en partie I.D.3.
 
@@ -237,7 +229,6 @@ L’ensemble des données du budget vert et des schémas interactifs seront éga
 9
 
 <!-- p. 11 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### A. La méthodologie de budgétisation environnementale de l’État
 
@@ -262,7 +253,6 @@ La méthode de classification établie permet de rendre compte de l’aspect mul
 [^1]: 1 Une action peut, lors d’un nouveau PLF, être rattachée à un programme différent, sans que la nature de la dépense évolue. Dans le cas où cette action est incluse dans une nouvelle action dont elle devient une partie minoritaire, sa cotation sera réétudiée, afin de prendre en compte les crédits majoritaires de l’action en question.
 
 <!-- p. 12 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Lutte contre le
 
@@ -335,7 +325,6 @@ L’axe « Lutte contre les pollutions de l’eau, de l’air et des sols » a t
 11
 
 <!-- p. 13 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’axe « Préservation de la biodiversité, protection des espaces naturels, agricoles et sylvicoles » fait référence aux objectifs de préservation, de protection et de restauration de la biodiversité et des écosystèmes, ainsi que de gestion durable des espaces naturels, agricoles et forestiers. L’IPBES (la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques) identifie cinq grandes pressions sur la biodiversité : le changement d’usage des sols, la pollution, l’exploitation directe des ressources, le changement climatique et les espèces exotiques et envahissantes. Les pressions liées à la pollution et au changement climatique se retrouvent déjà dans les autres axes du budget vert. Au vu des données disponibles, l’axe Biodiversité est principalement considéré dans le budget vert sous les prismes du changement de l’usage des sols et de l’exploitation des ressources (hors champs des autres axes précités).
 
@@ -350,7 +339,6 @@ Au sein des dépenses favorables, les cotations 1, 2, 3 reflètent l’impact pl
 12
 
 <!-- p. 14 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Notes et couleurs attribuées aux dépenses en fonction de leur impact sur chaque axe environnemental
 
@@ -385,7 +373,6 @@ Dans la partie I-C, les dépenses neutres apparaissent dans les anneaux de la d�
 13
 
 <!-- p. 15 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Différenciation entre dépenses neutres et dépenses non cotées
 
@@ -416,7 +403,6 @@ Les dépenses non cotées sont identifiées en blanc hachuré dans les anneaux r
 14
 
 <!-- p. 16 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Caractéristiques de l’évaluation réalisée pour la cotation des dépenses
 
@@ -435,7 +421,6 @@ Le volet performance, qui est l’objet de la partie I-G.1 du rapport, apporte u
 15
 
 <!-- p. 17 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 2. Le périmètre de cotation
 
@@ -460,7 +445,6 @@ Le périmètre du budget vert est ainsi plus large que celui fixé par l’artic
 [^2]: 2 L’agrégat « Périmètre des dépenses de l’État » est défini par l’article 9 du projet de loi de programmation des finances publiques pour 2023 à 2027.
 
 <!-- p. 18 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Certains programmes budgétaires, principalement des comptes spéciaux qui portent des opérations financières (comme des prêts), se situent en dehors du PDE3 et ne sont donc pas cotés dans le cadre du budget vert. Ainsi, les participations financières et les garanties publiques à l’export sont, par définition, en dehors du champ d’analyse, mais font l’objet d’une partie explicative dans une optique de pédagogie et de transparence (cf. sous-parties I-E.2 et I-E.4).
 
@@ -475,7 +459,6 @@ Par ailleurs, certains dispositifs fiscaux comptés par la mission IGF/CGEDD par
 [^3]: 3 Il s’agit des comptes suivants : Contribution des cessions immobilières au désendettement de l'État (programme 721) ; Opérations commerciales des domaines ; Remboursements et dégrèvements ; Contrôle de la circulation et du stationnement routiers (partie affectée au désendettement de l’État) ; Avances aux collectivités territoriales ; Prêts et avances à divers services de l'État ou organismes gérant des services publics ; Pensions ; Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires ; Exploitations industrielles des ateliers aéronautiques de l'État ; Engagements financiers de l'État ; Couverture des risques financiers de l'État ; Gestion de la dette et de la trésorerie de l'État ; Prêts à des États étrangers ; Accords monétaires internationaux ; Cantine et travail des détenus dans le cadre pénitentiaire ; Émission des monnaies métalliques ; Lancement de certains matériels de guerre et matériels assimilés ; Opérations avec le Fonds monétaire international ; Opérations commerciales des domaines ; Participations financières de l'État ; Pertes et bénéfices de changes ; Prêts et avances à des particuliers ou à des organismes privés ; Régie industrielle des établissements pénitentiaires ; Soutien financier au commerce extérieur.
 
 <!-- p. 19 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 3. Les conventions méthodologiques retenues pour la cotation environnementale du budget de l’État
 
@@ -504,7 +487,6 @@ Lorsqu’une action est très hétérogène mais ne contient pas de sous-actions
 18
 
 <!-- p. 20 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’objectif d’un tel encadrement est de conserver en même temps la lisibilité et l’accessibilité du budget vert qu’une multiplication de faibles quotes-parts risquerait de remettre en cause.
 
@@ -525,7 +507,6 @@ Pour chaque dispositif, à raison des types d’opérations financées, un pourc
 19 développement ». Cette mission présente, entre autres, la participation de la France à des fonds internationaux pour le développement, qui financent en partie des actions en faveur du climat et de l’environnement : une quote-part favorable représentant la part des fonds allouée à des projets climatiques ou environnementaux est ainsi appliquée à la contribution française à ces fonds.
 
 <!-- p. 21 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - les quotes-parts appliquées à certaines dotations aux collectivités (la dotation de soutien à l’investissement départemental (DSID) depuis le PLF pour 2024 et le fonds d’investissement pour les territoires (FIT) à partir du PLF pour 2026) : les montants de ces dotations inscrits au PLF sont associés à un objectif minimal de projets favorables à l’environnement dans le total des projets financés (objectif présenté dans les projets annuels de performance). Ces dotations sont cotées ex-ante favorablement à hauteur de l’objectif défini. La remontée d’information des préfectures sur les projets concernés par ces dotations permet de suivre leur utilisation à la suite de leur exécution et de vérifier l’atteinte des objectifs ex-post. Ainsi, en 2024, les cibles de verdissement ont bien été respectées, permettant de valider cette méthode de cotation ex-ante.
 
@@ -544,7 +525,6 @@ Par la suite, le groupe de travail interministériel chargé de la rédaction du
 20
 
 <!-- p. 22 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Le groupe de travail a ainsi défini, par consensus, une cotation des dépenses reflétant la plus ou moins grande pression d’une dépense sur l’environnement et le climat par rapport à un scénario contrefactuel également conçu comme l’absence de dépense (notamment dans le cas de dépenses d’investissement ou de dépenses incitatives comme les dépenses fiscales) ou une moindre dépense (notamment dans le cas de dépenses relatives à une institution publique, en supposant par exemple une baisse de moyens ou d’effectifs). Par exemple, s’agissant de la cotation favorable de la subvention pour charge de service public de l’ADEME, qui permet notamment de financer le Fonds Chaleur, le scénario contrefactuel prend en compte l’absence potentielle de cette dépense et donc du dispositif, qui conduirait à l’usage de chaleur produite à partir d’énergies conventionnelles, plus émettrices de gaz à effet de serre.
 
@@ -559,7 +539,6 @@ La cotation des dépenses du budget de l’État est réalisée par rapport à u
 21
 
 <!-- p. 23 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 -S’agissant des dépenses relatives aux infrastructures de transports : le scénario retenu prend en compte à la fois le mode de transport moyen de référence, soit le transport routier, qui est aujourd’hui majoritaire dans le transport terrestre de marchandises (par camion) et de voyageurs (individuel), et son vecteur énergétique majoritaire (carburants fossiles). Le recours à un mode de transport moins émissif que le transport routier par camion, ou individuel (comme les transports collectifs) conduit donc à une cotation favorable sur les axes « Atténuation climat » et « Pollutions ».
 
@@ -574,7 +553,6 @@ La cotation des dépenses du budget de l’État est réalisée par rapport à u
 22
 
 <!-- p. 24 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 3.4. Conventions relatives aux cotations neutres et non cotées
 
@@ -601,7 +579,6 @@ Les dépenses non cotées recouvrent différents types de dépenses :
 23
 
 <!-- p. 25 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - Les dépenses numériques, faute de conclusions consensuelles sur l’impact environnemental du numérique. Ces dépenses numériques non cotées recouvrent par exemple les dépenses associées à la dématérialisation de services ou procédés (exemple : déploiement du procès-verbal électronique). La publication en 2023 de nouveaux travaux sur l’impact environnemental du numérique prévus dans le cadre de la feuille de route « numérique et environnement », pilotée par le Ministre de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature et le Secrétariat d'État chargé de la transition numérique et des communications électroniques a permis au groupe de travail interministériel chargé du budget vert d’approfondir l’analyse de ces dépenses numériques et d’en coter une partie. La majorité d’entre elles demeurent cependant non cotées (cf. partie I-E.3). La cotation des dépenses numériques est donc susceptible d’évoluer dans les années à venir en fonction des résultats des recherches en cours.
 
@@ -616,7 +593,6 @@ En complément, une cotation environnementale de la politique agricole commune (
 24
 
 <!-- p. 26 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Enfin, l’association croissante des services administratifs des ministères à l’élaboration des révisions a également contribué à améliorer la connaissance de la composition des dépenses et conduit, dans certains cas, à modifier les cotations. Ces nouvelles cotations supposent à chaque fois de disposer de ressources et de données budgétaires précises justifiant une révision. Ces travaux conduisent par ailleurs à augmenter le recours aux quotes-parts.
 
@@ -635,7 +611,6 @@ Les nouvelles cotations et les principaux changements de cotation du PLF 2026 so
 25
 
 <!-- p. 27 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p027-t115 pages=27 -->
 - **Titre** : Les changements de cotation globale pour le PLF 2026
@@ -651,7 +626,6 @@ Les nouvelles cotations et les principaux changements de cotation du PLF 2026 so
 26
 
 <!-- p. 28 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p028-t075 pages=28 -->
 |  |  |  |  |  |  |
@@ -666,7 +640,6 @@ Les nouvelles cotations et les principaux changements de cotation du PLF 2026 so
 27
 
 <!-- p. 29 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Dans cette sixième édition, comme dans les cinq premières, la méthode de cotation environnementale de l’État repose donc sur un scénario contrefactuel principal, et des scénarios annexes. Elle repose aussi en partie sur un ensemble de conventions, pour certaines, provisoires, dans l’attente d’études plus approfondies. Elle est également dépendante de la nomenclature par destination du budget de l’État sur laquelle elle s’applique, ainsi que de l’évolution des connaissances relatives à l’évaluation environnementale, qui peuvent induire des changements d’appréciation quant à l’effet environnemental d’une mesure publique.
 
@@ -685,7 +658,6 @@ Les résultats de ce sixième budget vert, à l’instar des cinq premiers, s’
 28
 
 <!-- p. 30 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Résultats de la mission d’inspection relative aux subventions dommageables à la biodiversité
 
@@ -708,14 +680,12 @@ Le groupe de travail interministériel du budget vert prévoit d’entreprendre 
 [^5]: 5 Bruno LOCQUEVILLE, Alessandra KIRSCH, CGAER (2025) Plan de réorientation et/ou de suppression progressive des subventions dommageables à la biodiversité dans le cadre de la Stratégie nationale biodiversité 2030
 
 <!-- p. 31 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En particulier, les contrefactuels ne sont pas les mêmes ; par ailleurs les cotations sur l’axe biodiversité du budget vert ne prennent pas en compte les impacts pollution ou climat, ces derniers étant déjà captés par d’autres axes. Concernant la politique agricole commune, les travaux de la mission ont cependant déjà été pris en compte (cf. partie I.D.3)
 
 30
 
 <!-- p. 32 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### B. Synthèse et chiffres clés
 
@@ -738,7 +708,6 @@ o 13,6 Md€ de dépenses fiscales (non incluses dans le PDE).
 31
 
 <!-- p. 33 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### Le ratio de verdissement du budget de l’État
 
@@ -762,7 +731,6 @@ La loi de programmation des finances publiques (LPFP) pour 2023 à 2027 instaure
 [^6]: 6 Chiffres de la loi de finances initiale pour 2022, au format du projet de loi de finances pour 2026 ; ils intègrent donc les mesures de transfert et de périmètre intervenues entre 2022 et 2026.
 
 <!-- p. 34 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Évolution des dépenses favorables, mixtes et défavorables à l’environnement :
 
@@ -777,7 +745,6 @@ En parallèle, le PLF 2026 présente une baisse des dépenses défavorables à l
 [^7]: 7 Hypothèse de prix moyen en 2026 de 8 €/MWhc pour les CEE « Classiques » et 12 €/MWhc pour les CEE « Précarité ».
 
 <!-- p. 35 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Évolution des dépenses favorables, mixtes et défavorables à l’environnement, en exécution 2024, LFI 2025 et PLF 2026 (y compris plan de Relance, en Md€)
 
@@ -788,7 +755,6 @@ Les paragraphes ci-dessous présentent l’évolution des dépenses favorables s
 34
 
 <!-- p. 36 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 1.2 Les dépenses favorables et les dépenses mixtes vis-à-vis de l’environnement
 
@@ -807,7 +773,6 @@ Les dépenses favorables de soutien à la production d’électricité renouvela
 35 l’électricité désormais stabilisé après la crise énergétique.
 
 <!-- p. 37 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En effet, le dispositif consiste à garantir un certain prix d’achat de l’électricité produite et à faire financer par l’État le surcoût par rapport aux prix de gros de l’électricité ; les dépenses de l’État dépendent donc de l’évolution des prix de marché.
 
@@ -832,7 +797,6 @@ Le soutien à l’énergie d’origine nucléaire représente 1,8 Md€ en PLF 2
 36
 
 <!-- p. 38 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 -de soutien à la politique en matière de sûreté nucléaire et radioprotection pour 0,3 Md€.
 
@@ -859,7 +823,6 @@ Le développement du transport ferroviaire est considéré comme favorable à la
 37
 
 <!-- p. 39 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 -le soutien à l’activité ferroviaire, les projets de régénération et de modernisation des lignes ferroviaires et du matériel roulant ne génèrent pas d’impact défavorable sur l’environnement et sont donc cotés favorablement : en PLF 2026 ils représentent 0,2 Md€ via les activités de l’AFITF et 3,4 Md€ par crédits budgétaires sur le programme 203, ainsi que 60 M€ de dépenses fiscales dues au tarif réduit pour les gazoles utilisés pour le transport ferroviaire ;
 
@@ -886,7 +849,6 @@ La décarbonation du transport routier passe principalement par le soutien au ve
 38
 
 <!-- p. 40 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 De plus un programme CEE encourage un soutien spécifique en faveur de l’accès aux mobilités électriques pour les ménages modestes via le dispositif de location longue durée, dit « leasing social ». Financé à hauteur de 369 M€ par CEE, il vise à soutenir financièrement au minimum 50 000 véhicules particuliers électriques à destination des ménages modestes gros rouleurs, soit une aide d’environ 7 000 € par véhicule. Pour 2026, il est prévu de maintenir le financement de l’aide à l’achat de véhicules électriques et le leasing social via des dispositifs CEE. L’État financera toujours sur crédits budgétaires la prime rétrofit pour 2 M€.
 
@@ -915,7 +877,6 @@ Les autres dépenses favorables recouvrent les dispositifs de contrôle de la ci
 39
 
 <!-- p. 41 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 (0,2 Md€) ; et diverses dépenses fiscales favorisant des modes de transport moins carbonés (0,4 Md€).
 
@@ -940,7 +901,6 @@ Le soutien à la rénovation énergétique des logements sociaux représente une
 40
 
 <!-- p. 42 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - Les études et la recherche transversale
 
@@ -971,7 +931,6 @@ Enfin, le compte d’affectation spéciale « Développement agricole et rural �
 41
 
 <!-- p. 43 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Ressources naturelles : ce secteur porte 4 Md€ de dépenses favorables en PLF 2026, soit une hausse de +0,1 Md€ par rapport à la LFI 2025.
 
@@ -1002,7 +961,6 @@ Le fonds est doté, pour 2026, de 1,1 Md€ visant à accompagner les collectivi
 42
 
 <!-- p. 44 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - Le fonds d’investissement pour les territoires
 
@@ -1029,7 +987,6 @@ Des dépenses fiscales concernant l’industrie sont cotées favorablement au ti
 43
 
 <!-- p. 45 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - La décarbonation des sites industriels
 
@@ -1064,7 +1021,6 @@ Enfin, 3 % des contributions internationales du ministère de l’Europe et des 
 44 favorablement. Les choix de programmation de l’ANR visent à promouvoir des recherches interdisciplinaires sur de grandes questions de société en explorant les interfaces entre les domaines (environnement, énergie, numérique, santé, sociétés) pour favoriser un développement plus durable.
 
 <!-- p. 46 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - Dépenses de personnel du Ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature
 
@@ -1077,7 +1033,6 @@ Enfin, d’autres dépenses sont cotées favorablement pour un montant de 1,5 Md
 45
 
 <!-- p. 47 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 1.3 Les dépenses défavorables à l’environnement
 
@@ -1092,7 +1047,6 @@ Cette baisse s’explique notamment par la réduction des crédits budgétaires 
 46
 
 <!-- p. 48 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Transports : Cette catégorie représente 3,7 Md€ de dépenses défavorables en PLF 2026, en hausse de +0,1 Md€ par rapport à la LFI 2025. Elle est composée principalement de dépenses fiscales (2,9 Md€) mais aussi de crédits budgétaires (0,6 Md€) et de taxes affectées pour un montant moindre (0,3 Md€).
 
@@ -1117,7 +1071,6 @@ Autres : le reste des dépenses défavorables inscrites en PLF 2026 représente 
 47
 
 <!-- p. 49 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 1.4 Les dépenses sans impact significatif sur l’environnement
 
@@ -1154,7 +1107,6 @@ Les dépenses fiscales neutres sont évaluées à 73,7 Md€ en PLF 2026, contre
 48
 
 <!-- p. 50 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### 2. La mise en regard des dépenses vertes et mixtes avec les recettes environnementales
 
@@ -1177,7 +1129,6 @@ Cette répartition des recettes environnementales entre plusieurs acteurs concer
 [^9]: 9 Chiffres bruts.
 
 <!-- p. 51 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les collectivités territoriales perçoivent quant à elles près de 12 Md€ (5,8 Md€ sont transférés aux départements et 6,1 Md€ versés aux régions) et 1,6 Md€ sont dédiés aux infrastructures de transport par des fractions de TICPE transférées à Île-de-France Mobilités (IDFM) et à l’Agence de financement de infrastructures de transport de France (AFITF). L’État perçoit en revanche des recettes des autres accises mais leurs montants sont bien plus faibles. Pour 2026, les recettes de l’accise sur les gaz naturels (ex-TICGN) devraient s’élever à 2,3 Md€, celles de l’accise sur l’électricité (ex-TICFE) devraient s’élever à 5,5 Md€ et celles perçues sur les charbons (ex-TICC) à 9 M€.
 
@@ -1188,7 +1139,6 @@ L’ensemble des recettes environnementales (fiscales ou d’autre nature), sont
 50
 
 <!-- p. 52 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p052-t097 pages=52 -->
 - **Titre** : Recettes environnementales destinées au budget de l’État (PLF 2026, en M€)
@@ -1243,7 +1193,6 @@ L’ensemble des recettes environnementales (fiscales ou d’autre nature), sont
 51
 
 <!-- p. 53 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### C. La cotation des dépenses publiques par mission (champ du PLF pour 2026)
 
@@ -1272,7 +1221,6 @@ Le coût des mesures pour 2024, 2025 et 2026 correspond à celui présenté dans
 52
 
 <!-- p. 54 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ACTION EXTÉRIEURE DE L’ÉTAT
 
@@ -1317,7 +1265,6 @@ Au sein de la mission « Action extérieure de l’État », dont l’impact est
 [^99]: 99 %
 
 <!-- p. 55 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p055-t095 pages=55 -->
 - **Titre** : Détail des classifications environnementales
@@ -1331,7 +1278,6 @@ Au sein de la mission « Action extérieure de l’État », dont l’impact est
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT
 
@@ -1380,7 +1326,6 @@ Une part de la mission se voit néanmoins attribuer une quote-part défavorable.
 Cette part est cotée défavorablement sur l’objectif de gestion des déchets du fait de l’utilisation massive et non optimisée de papier. La livraison à domicile des prospectus a également un impact environnemental défavorable en termes d’émission de gaz à effets de serre et de polluants atmosphériques.
 
 <!-- p. 57 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p057-t095 pages=57 -->
 - **Titre** : Détail des classifications environnementales
@@ -1395,7 +1340,6 @@ Cette part est cotée défavorablement sur l’objectif de gestion des déchets 
 Organisation des élections - part défavorable 181,6 M€ 8,2 M€ 109,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
 
 <!-- p. 58 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
@@ -1452,7 +1396,6 @@ Non cotées : –
 [^23]: 23 %
 
 <!-- p. 59 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les crédits budgétaires favorables du programme 149 dans le cadre des décisions relatives à la planification écologique octroient 178 M€ dans le PLF 2026 afin de financer des mesures telles que le soutien au renouvellement forestier, le fonds en faveur de la souveraineté alimentaire et des transitions et le Plan haies. En dehors de ces dépenses de planification, les crédits budgétaires du P149 ayant un impact favorable ou mixte sur l’environnement recouvrent principalement les mesures en faveur de la gestion durable de la forêt (0,3 Md€ en PLF 2026 comme en LFI 2025) et celles en faveur de la gestion équilibrée et durable des territoires (0,5 Md€ en PLF 2026). Cette dernière action, dont les crédits sont conservés au même niveau qu’en LFI 2025, finance les dispositifs de soutien aux acteurs de la transition agricole, notamment les mesures agro-environnementales et climatiques qui rémunèrent les surcoûts liés à la mise en œuvre de pratiques respectueuses de l’environnement et le soutien à l’agriculture biologique qui nécessite un cofinancement national. Toutefois, les indemnités compensatoires de handicaps naturels qui sont également financées par cette action (384 M€) font désormais l’objet d’une cotation globale mixte en raison de l’impact défavorable sur l’axe « Atténuation » des émissions de méthane associées à l’élevage, même extensif.
 
@@ -1465,7 +1408,6 @@ En outre, plusieurs actions du programme 206 sont considérées comme favorables
 La stratégie Ecophyto 2030, publiée en mai 2024, est également financée par le programme 206 avec 42 M€ de CP en PLF 2026. Elle soutient des actions visant une réduction des risques et des usages de produits phytopharmaceutiques en cohérence avec nos engagements européens et internationaux en matière de lutte contre le changement climatique et de préservation de la biodiversité. Elle permet aussi de donner aux agriculteurs les moyens de cette transition, par le développement de méthodes alternatives et le renforcement de leur accompagnement dans le changement de pratiques.
 
 <!-- p. 60 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p060-t095 pages=60 -->
 - **Titre** : Détail des classifications environnementales
@@ -1479,7 +1421,6 @@ La stratégie Ecophyto 2030, publiée en mai 2024, est également financée par 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p061-t071 pages=61 -->
 | Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification 27,7 M€ 24,7 M€ 24,7 M€ 4,5 M€ 4,6 M€ 4,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 15,0 M€ 10,5 M€ 10,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 4,0 M€ 5,4 M€ 5,4 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 4,2 M€ 4,2 M€ 4,2 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |
@@ -1514,7 +1455,6 @@ Taux de 10 % applicable aux livraisons de bois de chauffage
 et produits de bois assimilés
 
 <!-- p. 62 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p062-t089 pages=62 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -1537,7 +1477,6 @@ et produits de bois assimilés
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p063-t078 pages=63 -->
 | Crédit d’impôt en faveur des entreprises agricoles disposant |  |  |  |  |  |  |  |  |  |  |
@@ -1553,7 +1492,6 @@ et produits de bois assimilés
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -1612,7 +1550,6 @@ Non cotées : –
 [^66]: 66 %
 
 <!-- p. 65 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ceux-ci recouvrent tout d’abord les contributions françaises, le plus souvent sous forme de dons, aux fonds multilatéraux spécifiquement dédiés aux problématiques environnementales (Fonds vert pour le climat, Fonds pour l’environnement mondial, etc.), la part des contributions françaises aux fonds généralistes (Fonds concessionnels des banques multilatérales de développement, Fonds européen pour le développement, etc.) correspondant aux actions en faveur du climat, et enfin, en matière bilatérale, les crédits de l’AFD (bonifications de prêts, aide-projet) et du ministère de l’Europe et des affaires étrangères (Fonds équipe France) dédiés à l’environnement.
 
@@ -1628,7 +1565,6 @@ Ceux-ci recouvrent tout d’abord les contributions françaises, le plus souvent
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 - **Titre** : Programme 209 : Solidarité à l'égard des pays en développement
@@ -1642,7 +1578,6 @@ Ceux-ci recouvrent tout d’abord les contributions françaises, le plus souvent
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # COHÉSION DES TERRITOIRES
 
@@ -1699,7 +1634,6 @@ Non cotées : 0,07 Md€
 [^84]: 84 %
 
 <!-- p. 68 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Néanmoins, cette mission porte également les crédits budgétaires et taxes affectées favorables consacrés à la rénovation énergétique des logements. Le dispositif MaPrimRenov’ (MPR), opéré par l’Agence Nationale de l’Habitat (ANAH), est le principal outil de soutien à la rénovation énergétique, soutenu à hauteur de 1,3 Md€ de crédits budgétaires et 700 M€ de taxes affectées plafonnées en 2026. Ces montants sont cotés favorablement sur les axes « Atténuation climat » et « Adaptation climat » car la rénovation thermique vise à réduire les émissions de gaz à effet de serre et la consommation d’énergie des bâtiments et présente des co-bénéfices pour une meilleure adaptation au changement climatique. Par ailleurs, 51 M€ financeront la rénovation énergétique du parc social et 20 M€ seront dédiés à la réhabilitation d’environ 700 logements énergivores situés en étiquettes F et G en 2026 dans les cités minières des Hauts-de-France.
 
@@ -1710,7 +1644,6 @@ S’agissant des dépenses fiscales, 0,6 Md€ ont un impact défavorable sur l�
 Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées favorablement sur les deux axes climatiques car elles incitent à la rénovation thermique. C’est notamment le cas du taux réduit à 5,5 % pour les travaux d’amélioration de la qualité énergétique des locaux (1,05 Md€), de la déduction fiscale associée aux dépenses de réparation et d’amélioration (avec une quote-part de 23 % correspondant à la part estimée de rénovation thermique), du crédit d’impôt « éco prêt à taux zéro » (255 M€) ou encore de différents dispositifs en faveur de l’investissement locatif sous condition de rénovation des logements (Denormandie, Cosse).
 
 <!-- p. 69 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p069-t099 pages=69 -->
 - **Titre** : Détail des classifications environnementales
@@ -1731,7 +1664,6 @@ Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p070-t071 pages=70 -->
 | Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification 1 015,5 M€ 1 023,0 M€ 1 033,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |  |  |  |
@@ -1746,7 +1678,6 @@ Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p071-t071 pages=71 -->
 |  | 2 110,8 M€ 2 192,2 M€ 2 390,2 M€ |
@@ -1786,7 +1717,6 @@ Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées 
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
 
 <!-- p. 72 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p072-t079 pages=72 -->
 | Créance à l’impôt sur les sociétés en faveur des investisseurs |  |  |  |  |  |  |  |  |  |  |
@@ -1814,7 +1744,6 @@ Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
@@ -1855,7 +1784,6 @@ Au sein du CAS « Contrôle de la circulation et du stationnement routiers », l
 [^74]: 74 %
 
 <!-- p. 74 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L'ampleur de cet impact reste toutefois difficile à estimer, à la fois en l'absence d'estimation du linéaire total (kilométrage) où les dispositifs de contrôle amènent à des ralentissements des automobilistes, et en l'absence d'étude détaillée de l'impact sur les émissions de variations ponctuelles de vitesse en zone de contrôle.
 
@@ -1874,7 +1802,6 @@ Programme 751 : Structures et dispositifs de sécurité routière
 Dispositifs de contrôle 196,3 M€ 196,5 M€ 204,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
 
 <!-- p. 75 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # CONTRÔLE ET EXPLOITATION AÉRIENS
 
@@ -1938,7 +1865,6 @@ Cependant l’action « Exploitation et innovation de la Navigation aérienne »
 [^74]: 74 %
 
 <!-- p. 76 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p076-t095 pages=76 -->
 - **Titre** : Détail des classifications environnementales
@@ -1963,7 +1889,6 @@ Crédit d'impôt au titre des dépenses d’achat de carburants
 d’aviation durables
 
 <!-- p. 77 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # CULTURE
 
@@ -2021,7 +1946,6 @@ Au sein de la mission « Culture » dont l’impact sur l’environnement est qu
 [^100]: 100 %
 
 <!-- p. 78 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En effet, cette dépense fiscale (45 M€ prévus au titre de l’année 2026), appelée dispositif « Malraux » constitue entre autres un levier de lutte contre l’habitat indigne en incitant à l'amélioration, l'entretien, et la réparation d’immeubles bâtis, et notamment d’habitats anciens dégradés, contribuant ainsi à améliorer le bilan énergétique des sites et bâtiments rénovés. 23 % du montant de cette dépense est coté favorablement, correspondant à la part estimée du dispositif ayant un impact positif sur l’environnement (rénovation thermique).
 
@@ -2037,7 +1961,6 @@ En effet, cette dépense fiscale (45 M€ prévus au titre de l’année 2026), 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -2078,7 +2001,6 @@ Dotée d’un budget alimenté par le prélèvement de la taxe sur le chiffre d�
 [^100]: 100 %
 
 <!-- p. 80 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Sa mise en œuvre s’inscrit dans le cadre du Programme national de développement agricole et rural (PNDAR), qui doit permettre d’intensifier et massifier la transition agro-écologique en combinant création de valeur économique et environnementale. La totalité des crédits de cette mission, comportant également les crédits finançant les actions support des programmes 775 et 776 (déplacements, réunion, jury, stages…) ainsi que les frais engagés pour des travaux d’évaluation associés (comités scientifiques, évaluation externe), a donc été cotée favorable à l’environnement.
 
@@ -2093,7 +2015,6 @@ Sa mise en œuvre s’inscrit dans le cadre du Programme national de développem
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
@@ -2148,7 +2069,6 @@ Non cotées : –
 [^66]: 66 %
 
 <!-- p. 82 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La mission « Écologie, développement et mobilité durables » porte la majeure partie des dépenses relatives à l’environnement et au climat. Les crédits budgétaires, taxes affectées plafonnées et dépenses fiscales favorables à l’environnement sont majoritaires au sein de la mission et s’élèvent à 22,8 Md€ en PLF 2026, sur un total de 34,8 Md€ pour l’ensemble de la mission. Ces dépenses sont principalement constituées des dépenses pour le développement des mobilités durables, du soutien aux énergies bas-carbone et du financement de la protection de la biodiversité.
 
@@ -2167,7 +2087,6 @@ En matière de protection de la ressource en eau et de la biodiversité, le plaf
 [^10]: 10 Les pourcentages indiqués pour l’année 2026 sont calculés sur la base du budget initial de l’AFITF pour 2025. La méthode de cotation de l’AFITF est détaillée dans le tableau de justifications des cotations publié en open data sur le site budget.gouv.fr.
 
 <!-- p. 83 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Enfin, certaines dépenses de personnel du ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, sont considérées comme favorables à l’environnement : il s’agit notamment des dépenses portées par le programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables », pour un montant de 1,1 Md€ en PLF 2026.
 
@@ -2180,7 +2099,6 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 La mission portait également les mesures exceptionnelles de protection des consommateurs adoptées dans le contexte de la forte hausse des prix du gaz et de l’électricité, pour limiter l’augmentation des prix pour les consommateurs au moyen de « boucliers tarifaires ». Elles étaient jugées défavorables en termes d’impact environnemental, en ce qu’elles désincitaient à la limitation de la consommation d’énergie. L’ensemble des dispositifs d’aides ont pris fin au plus tard en 2024 grâce à la baisse progressive des prix de l’énergie, seuls des reliquats antérieurs à 2024 sont encore portés par le PLF 2026, à hauteur de 33 M€, impliquant une baisse significative des crédits défavorables de la mission par rapport à la LFI 2025 (-300 M€).
 
 <!-- p. 84 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p084-t097 pages=84 -->
 - **Titre** : Détail des classifications environnementales
@@ -2194,7 +2112,6 @@ La mission portait également les mesures exceptionnelles de protection des cons
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Bâtiments 97,9 M€ 97,9 M€ 97,9 M€
 
@@ -2221,7 +2138,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p086-t077 pages=86 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -2278,10 +2194,8 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- p. 88 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p088-t071 pages=88 -->
 | Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification Énergie 55,0 M€ 55,0 M€ 55,0 M€ Programme 174 : Énergie, climat et après-mines Taxe additionnelle à la taxe sur les INB dite "recherche" - affectée à l'Agence nationale pour la gestion des déchets radioactifs (ANDRA) 55,0 M€ 55,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable 3 447,8 M€ 3 165,7 M€ 3 524,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |  |
@@ -2292,7 +2206,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p089-t087 pages=89 -->
 |  |  |  |  |  |  |
@@ -2314,7 +2227,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p090-t071 pages=90 -->
 |  | 5 842,0 M€ 5 384,0 M€ 5 103,0 M€ |
@@ -2366,7 +2278,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
 
 <!-- p. 91 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p091-t078 pages=91 -->
 | Abattement de malus masse au profit des véhicules hybrides |  |  |  |  |  |  |  |  |  |
@@ -2404,7 +2315,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p092-t076 pages=92-93 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -2449,10 +2359,8 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- p. 94 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p094-t101 pages=94 -->
 - **Titre** : Programme 181 : Prévention des risques
@@ -2475,7 +2383,6 @@ Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ÉCONOMIE
 
@@ -2530,7 +2437,6 @@ La mission « Économie » se distingue par une majorité de dépenses dont l’
 [^87]: 87 %
 
 <!-- p. 96 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En 2024, le Gouvernement a lancé un appel d’offres « grands projets industriels de décarbonation » sur plusieurs années pour soutenir la décarbonation des grands projets industriels soumis au marché du carbone européen. Les projets de décarbonation visés doivent être sélectionnés fin 2025 et consistent en la mise en place d’un ou de plusieurs leviers technologiques de maturité suffisante permettant de réduire les émissions de gaz à effet de serre des sites industriels concernés, notamment l’électrification et en dernier recours le captage et stockage du carbone (CCS). Ce soutien fait l’objet d’autorisations d’engagement à hauteur de 500 M€ pour le PLF 2026.
 
@@ -2543,7 +2449,6 @@ Les autres dépenses ayant un impact sur l’environnement recouvrent des dépen
 Conformément aux annonces dans le cadre du projet de loi relatif à l’industrie verte, le crédit d’impôt investissement industries vertes dit « C3iv » contribuera au développement des secteurs stratégiques pour la transition vers une économie bas-carbone, à savoir la production de batteries, de panneaux solaires, de turbines éoliennes et de pompes à chaleur, ainsi que des équipements, sous-composants et matières premières utilisés dans le cadre de ces activités. Du fait de la montée en charge progressive des projets industriels éligibles au crédit d’impôt, l’incidence budgétaire était nulle en 2024. Néanmoins, la réalisation des premiers investissements pour les projets agréés en 2024-2025 s’est traduite dès 2025 par des dépenses fiscales favorables à la transition de l’ordre de 140 M€, avec une prévision stable pour 2026.
 
 <!-- p. 97 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p097-t095 pages=97 -->
 - **Titre** : Détail des classifications environnementales
@@ -2582,7 +2487,6 @@ Déduction exceptionnelle en faveur des simulateurs
 d'apprentissage de la conduite
 
 <!-- p. 98 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p098-t071 pages=98 -->
 | Bâtiments 7,0 M€ 9,0 M€ 3,0 M€ Programme 134 : Développement des entreprises et régulations Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage 4,0 M€ 6,0 M€ - tertiaire Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux dont la surface d’habitation représente au 3,0 M€ 3,0 M€ 3,0 M€ moins 75% ou à y construire de tels locaux dans un délai de 4 ans, ou un délai de 6 ans s’agissant des programmes immobiliers les plus importants. Une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur. Industrie 4,0 M€ 143,0 M€ 143,0 M€ |
@@ -2599,7 +2503,6 @@ d'apprentissage de la conduite
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
 
 <!-- p. 99 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ENGAGEMENTS FINANCIERS DE L’ÉTAT
 
@@ -2652,7 +2555,6 @@ L’impact sur l’environnement des dépenses rattachées à la mission « Enga
 [^97]: 97 %
 
 <!-- p. 100 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Rattachées au programme 145 « Épargne », ces primes, plafonnées et calculées en fonction des intérêts acquis pendant la phase d’épargne du produit, permettent aux ménages de se constituer un apport personnel en vue d’emprunter. Le CEL, dont le plafond (15 300 €) est inférieur à celui du PEL (61 200 €), est plutôt destiné au financement de petites opérations (travaux d’amélioration par exemple), tandis que le PEL cible des investissements immobiliers plus importants (achat de logement, rénovation de l’habitat ou réhabilitation, y compris dans le domaine de la rénovation énergétique).
 
@@ -2671,7 +2573,6 @@ Les dépenses fiscales associées aux exonérations d’intérêt sur ces trois 
 [^12]: 12 En cohérence avec l’engagement ministériel de 2017 relatif à l’équivalence entre « emplois verts » annuels et collecte annuelle nette du LDDS.
 
 <!-- p. 101 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p101-t099 pages=101 -->
 - **Titre** : Détail des classifications environnementales
@@ -2694,7 +2595,6 @@ Les dépenses fiscales associées aux exonérations d’intérêt sur ces trois 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # ENSEIGNEMENT SCOLAIRE
 
@@ -2739,7 +2639,6 @@ Non cotés : 0,83 Md€
 [^99]: 99 %
 
 <!-- p. 103 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 C’est notamment le cas des crédits couvrant les subventions de l’État allouées aux familles en vue de la prise en charge partielle des transports scolaires de 18 723 élèves en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna (3 M€). Cotée favorablement dans les éditions précédentes, cette mesure de soutien des politiques éducatives fait désormais l’objet d’une cotation différenciée à l’aide de quotes-parts suivant les différents modes de transport qu’elle finance (terrestre, aérien et maritime). Les cotations usuelles pour ces moyens de transport ont été reprises.
 
@@ -2761,7 +2660,6 @@ C’est notamment le cas des crédits couvrant les subventions de l’État allo
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ÉLECTRIFICATION
 
@@ -2804,7 +2702,6 @@ Au sein du programme 793 « Électrification rurale », 330 M€ de crédits de 
 [^91]: 91 %
 
 <!-- p. 105 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’ensemble du programme 794 « Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées » est coté favorablement car ses crédits participent à favoriser la production d’électricité via les énergies renouvelables, et à financer des projets énergétiques concourant à la transition énergétique (installations de recharge de véhicules électriques, système d’autoconsommation collective).
 
@@ -2820,7 +2717,6 @@ L’ensemble du programme 794 « Opérations de maîtrise de la demande d'élect
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
@@ -2859,7 +2755,6 @@ Une partie des dépenses de la mission « Gestion du patrimoine immobilier de l�
 [^75]: 75 %
 
 <!-- p. 107 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### L’amélioration de l’isolation des bâtiments contribue également à une meilleure adaptation des bâtiments aux épisodes de canicules ou de grands froids, dont le risque et la fréquence sont augmentés du fait du dérèglement climatique.
 
@@ -2877,7 +2772,6 @@ Les quatre autres axes sont cotés neutres. Il n’y a en effet pas d’impact d
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # INVESTIR POUR LA FRANCE DE 2030
 
@@ -2924,7 +2818,6 @@ S’agissant du PIA 3, sur le programme 421, les programmes prioritaires de rech
 [^48]: 48 %
 
 <!-- p. 109 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Sur le programme 422, les fonds du volet « Démonstrateurs » piloté par l’ADEME (action « Démonstrateurs et territoires d’innovation de grande ambition », dont le total est de 4,8 M€ de CP en PLF 2026), ont été cotés comme favorables à l’environnement sur tous les axes. Ce volet vise à financer des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique : énergies renouvelables, réseaux intelligents et stockage de l’énergie, efficacité énergétique (bâtiment, industrie, agriculture), économie circulaire, écosystèmes et biodiversité.
 
@@ -2946,7 +2839,6 @@ Les autres crédits budgétaires prévus au titre du PIA 3, du PIA 4 et de Franc
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p110-t084 pages=110 -->
 | Programme 424 : Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |
@@ -2973,7 +2865,6 @@ Les autres crédits budgétaires prévus au titre du PIA 3, du PIA 4 et de Franc
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
@@ -3035,7 +2926,6 @@ Les crédits rattachés à la mission « Médias, livre et industries culturelle
 [^91]: 91 %
 
 <!-- p. 112 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les aides à la modernisation, qui avaient jusqu’à présent une quote-part défavorable, sont désormais non cotées. La quote-part défavorable était relative aux dépenses d’aide à la distribution de la presse quotidienne nationale d’information politique et générale vendue au numéro, cotées défavorablement car finançant la livraison d’exemplaires via des modes de transport carbonés. Ces dépenses sont maintenant basculées dans les aides à la diffusion. Les aides à la modernisation concernent désormais principalement la transition au numérique, la monétisation de l’information, le big data ou l’informatisation des points de vente presse. Elles forment un soutien au développement du numérique dont l’impact environnemental n’est pas encore consensuel et sont donc non-cotées.
 
@@ -3050,7 +2940,6 @@ Par ailleurs, une concertation relative à la distribution de la presse imprimé
 Enfin, le ministère de la culture initie un travail de consultation auprès des acteurs du secteur de la presse (éditeurs, distributeurs, imprimeurs) afin de recenser leurs bonnes pratiques écologiques et identifier les freins à leur action en faveur de l’environnement, dans l’objectif de leur fournir des outils et pistes concrètes d’action pour accélérer leurs stratégies de transition.
 
 <!-- p. 113 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p113-t095 pages=113 -->
 - **Titre** : Détail des classifications environnementales
@@ -3063,7 +2952,6 @@ Enfin, le ministère de la culture initie un travail de consultation auprès des
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
 
@@ -3108,7 +2996,6 @@ Une part de la mission se voit néanmoins attribuer une cotation favorable en ce
 [^100]: 100 %
 
 <!-- p. 115 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p115-t095 pages=115 -->
 - **Titre** : Détail des classifications environnementales
@@ -3122,7 +3009,6 @@ Une part de la mission se voit néanmoins attribuer une cotation favorable en ce
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # OUTRE-MER
 
@@ -3184,7 +3070,6 @@ Les principaux dispositifs portés par la mission « Outre-mer » ayant des inci
 [^71]: 71 %
 
 <!-- p. 117 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Certains des crédits budgétaires de la mission Outre-mer ont également été cotés comme ayant une incidence négative sur l’environnement. C’est notamment le cas des dépenses de soutien aux déplacements entre la métropole et les territoires ultramarins (77 M€ en PLF pour 2026), au titre de la politique de continuité territoriale, qui favorisent les trajets longue distance en avion ou en bateau.
 
@@ -3206,7 +3091,6 @@ Dans cette sixième édition, les actions 123-06 Collectivités territoriales et
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p118-t071 pages=118 -->
 | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification Agriculture 11,0 M€ 11,0 M€ 11,0 M€ Programme 123 : Conditions de vie outre-mer Exonération partielle des terres agricoles situées dans les 11,0 M€ 11,0 M€ 11,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable départements d'outre-mer Transports 1 516,0 M€ 1 516,0 M€ 1 521,0 M€ Programme 123 : Conditions de vie outre-mer Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes ε ε - ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable effectuant une croisière Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 1 466,0 M€ 1 466,0 M€ 1 466,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Programme 138 : Emploi outre-mer Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à 50,0 M€ 50,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable La Réunion |
@@ -3218,7 +3102,6 @@ Dans cette sixième édition, les actions 123-06 Collectivités territoriales et
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p119-t089 pages=119 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -3236,7 +3119,6 @@ Dans cette sixième édition, les actions 123-06 Collectivités territoriales et
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -3299,7 +3181,6 @@ Non cotées : –
 [^79]: 79 %
 
 <!-- p. 121 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### Au sein de la mission « Recherche et enseignement supérieur », les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 5,3 Md€ en PLF 2026.
 
@@ -3341,11 +3222,9 @@ Enfin, 1,7 Md€ de crédits budgétaires et taxes affectées répartis au sein 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 
 <!-- p. 123 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p123-t076 pages=123 -->
 | Taxes affectées plafonnées Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
@@ -3355,7 +3234,6 @@ Enfin, 1,7 Md€ de crédits budgétaires et taxes affectées répartis au sein 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
@@ -3400,7 +3278,6 @@ S’agissant des projets relatifs à la transition écologique, les subventions 
 [^84]: 84 %
 
 <!-- p. 125 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En 2026, la création du fonds d’investissement pour les territoires (FIT) en lieu et place de la DSIL, de la DETR et de la DPV conduit à fixer une cible de 25 % des AE attribuées à des projets favorables à l’environnement, tenant compte des anciens objectifs de verdissement de la DETR (25 %), de la DSIL (35%) et de l’intégration au sein de ce fonds de la DPV, qui n’avait pas vocation à financer des projets favorables à l’environnement mais des actions inscrites dans les contrats de ville. La quote-part favorable appliquée ex ante sur les dotations intégrant le nouveau fonds correspond ainsi à un pourcentage de 25 % de l’enveloppe totale de ce fonds, soit 354 M€ d’AE et 377 M€ de CP en PLF 2026.
 
@@ -3421,7 +3298,6 @@ Enfin, la dotation de soutien aux communes pour les aménités rurales, qui est 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # SANTÉ
 
@@ -3480,7 +3356,6 @@ Au sein de la mission « Santé », dont l’impact est très majoritairement ne
 [^99]: 99 %
 
 <!-- p. 127 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 C’est le cas des plans et stratégies suivants : plan national santé environnement 4, 2e stratégie nationale contre les perturbateurs endocriniens, plan chlordécone IV, plan d’action interministériel amiante, plan radon, plan eau dans les DOM et la Stratégie nationale pour l'alimentation, la nutrition et le climat (SNANC). S’y ajoutent des actions de prévention et de communication auprès du public en matière d’exposition aux pollens, bruit et espèces nuisibles. Dans le même esprit, plusieurs études sont également financées afin de mieux connaître les expositions environnementales (toxicovigilance, programme national de biosurveillance via l’étude Albane, étude alimentation totale, étude Kannari sur l’exposition au chlordécone), en particulier celles aux pesticides, et ainsi améliorer la connaissance de l'impact sur la santé et l'environnement de ces derniers (favorable sur l’objectif de prévention de la pollution). L’action finance également des mesures concourant à la préservation de la qualité de l’eau, à usage domestique ou public.
 
@@ -3495,7 +3370,6 @@ C’est le cas des plans et stratégies suivants : plan national santé environn
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # SÉCURITÉS
 
@@ -3555,7 +3429,6 @@ Au sein de la mission « Sécurités », les dépenses en faveur de la préventi
 [^83]: 83 %
 
 <!-- p. 129 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les services d'incendie et de secours (SIS) réalisent par exemple les schémas départementaux d'analyse et de couvertures des risques (SDACR) et participent à l'élaboration des plans de sauvegarde (plans d'opération interne et plans particuliers d'intervention) mis en place par les exploitants de matières dangereuses, en application de la directive européenne Seveso, contribuant à la prévention des risques technologiques et à la minimisation des impacts d'accidents industriels. Cette action finance également la prévention opérationnelle et la protection des populations, en particulier en soutien aux acteurs de la prévention des feux de forêts. Les actions menées en partenariat avec l’Office national des forêts (ONF), comme les patrouilles de surveillance et les opérations de sensibilisation aux risques et bonnes pratiques, contribuent à une meilleure adaptation des comportements à l'augmentation de la survenance d’incendies.
 
@@ -3573,7 +3446,6 @@ Par ailleurs, les dépenses relatives à la préparation et aux interventions sp
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
@@ -3630,7 +3502,6 @@ Certaines dépenses fiscales ayant un objectif social soutiennent indirectement 
 [^100]: 100 %
 
 <!-- p. 131 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La cotation négative s’applique lorsque la dépense fiscale est associée à une réduction de la masse en ordre de marche sur le barème du malus, incitant ainsi à l’achat de véhicules plus lourds et générant donc plus de déchets à terme. Les cotations usuelles des autres dépenses fiscales (par exemple du P203) soutenant indirectement l’achat de véhicules majoritairement thermiques - les plus émetteurs de gaz à effet de serre et de polluants atmosphériques - pour des motifs de politique sociale ou familiale ont été reprises.
 
@@ -3648,7 +3519,6 @@ La cotation négative s’applique lorsque la dépense fiscale est associée à 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # TRANSFORMATION ET FONCTION PUBLIQUES
 
@@ -3693,7 +3563,6 @@ Les crédits rattachés à la mission « Transformation et fonction publiques »
 [^53]: 53 %
 
 <!-- p. 133 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En PLF 2026, toutes les actions de ce programme ont un impact favorable sur les axes « Atténuation climat » et « Adaptation climat » dans la mesure où elles financent des travaux lourds de rénovation, de densification et de restructuration ; ainsi que les études associées, qui permettent de préciser les besoins en matière de rénovation énergétique et d’améliorer la performance environnementale du parc immobilier de l’État et de ses opérateurs. L’amélioration de l’isolation des bâtiments contribue également à une meilleure adaptation des bâtiments aux épisodes de canicules ou de grands froids, dont le risque et la fréquence sont augmentés du fait du dérèglement climatique.
 
@@ -3706,7 +3575,6 @@ En PLF 2026, toutes les actions de ce programme ont un impact favorable sur les 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # TRAVAIL, EMPLOI ET ADMINISTRATION DES MINISTÈRES SOCIAUX
 
@@ -3759,7 +3627,6 @@ Au sein de la mission « Travail et Emploi » dont l’impact sur l’environnem
 [^99]: 99 %
 
 <!-- p. 135 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Cette dépense fiscale, à travers la prise en charge d’une partie des titres d’abonnements souscrits par les salariés, incite en effet à utiliser les transports en commun dont l’impact environnemental est plus faible que le transport individuel. En prévoyant également la prise en charge de tout ou partie des frais de carburant et des frais exposés pour l’alimentation de véhicules électriques, hybrides rechargeables ou hydrogène engagés par les salariés, cette dépense fiscale participe également à encourager l’utilisation de véhicules individuels moins polluants.
 
@@ -3775,7 +3642,6 @@ Cette dépense fiscale, à travers la prise en charge d’une partie des titres 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 2. Synthèse des missions dont l’impact environnemental est entièrement neutre ou non coté
 
@@ -3814,7 +3680,6 @@ Dépenses fiscales : 0,00 Md€
 Dépenses fiscales : 0,14 Md€
 
 <!-- p. 137 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### DIRECTION DE L'ACTION DU
 
@@ -3867,7 +3732,6 @@ Dépenses fiscales : 0,00 Md€
 Dépenses fiscales : 0,00 Md€
 
 <!-- p. 138 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ## PUBLICATIONS OFFICIELLES ET
 
@@ -3894,7 +3758,6 @@ Taxes affectées plafonnées : 0,24 Md€
 Dépenses fiscales : 4,62 Md€
 
 <!-- p. 139 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### D. Cotations complémentaires de dépenses
 
@@ -3917,7 +3780,6 @@ Les dépenses de fonctionnement recensées et analysées représentent 7,1 Md€
 Cette augmentation est majoritairement portée par le ministère des Armées, qui connaît une augmentation de ses dépenses « Autres énergies » de +10,25 M€ par rapport à 2023 (soit +114 %). Celle-ci s’explique par les engagements et paiements importants liés aux contrats de performance énergétique, dont les unités opérationnelles des bases de défense assurent le financement. Ces contrats permettent le raccordement des bases aux réseaux de chaleur urbains, avec une installation de chaufferies à biomasse, majoritairement à combustible bois-énergie (bois bûche, plaquettes forestières, granulés).
 
 <!-- p. 140 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les dépenses liées au transport routier de biens, hors colis postaux connaissent également une des plus fortes augmentations en termes de proportions (+39 %) pour atteindre 45,8 Md€. Cette dynamique traduit à la fois l’intensification des besoins logistiques de l’État et la hausse des coûts associés aux prestations de transport.
 
@@ -3936,7 +3798,6 @@ L’analyse met en exergue une progression des dépenses de fonctionnement ayant
 En 2024, 2 M€ de dépenses de fonctionnement ont été consacrés à l’achat de véhicules hybrides rechargeables, dépenses cotées mixtes dans le budget vert. Ce montant est en baisse de 5 M€ par rapport à 2023.
 
 <!-- p. 141 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Enfin, 709 M€ de dépenses de fonctionnement ont eu un impact neutre tandis que 3 780 M€ sont non cotées. Ces dernières sont principalement composées des dépenses liées au numérique dont l’impact environnemental ne fait pas encore l’objet d’un consensus scientifique (cf. partie I-E.3).
 
@@ -3955,7 +3816,6 @@ Depuis la quatrième édition, les dépenses de fonctionnement liées au numéri
 La cinquième édition a été l’occasion de créer un tableau de justification des cotations afin de compléter celui qui est publié en open data pour les cotations des crédits budgétaires et taxes affectées. Ce travail a conduit à une révision de la cotation globale des achats de véhicules hybrides rechargeables : auparavant favorable, cette dépense est désormais cotée mixte car l’achat de ces véhicules est considéré comme défavorable sur l’axe « déchets ».
 
 <!-- p. 142 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Cotations environnementales des dépenses de fonctionnement
 
@@ -3978,7 +3838,6 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 [^13]: 13 ADEME, Indiggo, I Care & Consult, Carpenè L., Foltzenlogel P., Rebillat S., Rémond G., Sipos G., 2020. Développement des filières réseaux de chaleur et de froid renouvelables en France à horizon 2050, Impacts socio-économiques et environnementaux, stratégie et plan d’actions.
 
 <!-- p. 143 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p143-t121 pages=143-144 -->
 - **Titre** : Dépenses de fonctionnement exécutées en 2023 et 2024, par catégorie de dépenses (M€)14
@@ -4027,15 +3886,12 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- p. 143 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 [^14]: 14 Les dépenses de fonctionnement listées dans la colonne « Type de dépense » font référence à des comptes PCE ou des groupes de marchandises recensés dans l’outil CHORUS. Leur dénomination a été adaptée pour la lisibilité du présent rapport. Les données relatives aux achats de véhicules ont été obtenues directement auprès de la direction des achats de l’État (DAE). Elles n’incluent pas les dépenses relatives aux achats de certains véhicules opérationnels réalisés via des marchés spécifiques entre les ministères et l’UGAP. La ligne « hybride rechargeable » se rapporte uniquement aux achats de véhicules hybrides rechargeables, ayant une cotation mixte. Les achats de véhicules hybrides simples sont eux recensés sous la catégorie « thermique », au même titre que les véhicules à motorisation essence ou diesel.
 
 <!-- p. 145 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p145-t105 pages=145 -->
 - **Titre** : Dépenses de fonctionnement exécutées en 2023 et 2024, classées par ministère (M€)15
@@ -4066,7 +3922,6 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 [^16]: 16 Nomenclature arrêtée sur le fondement du décret du 23 décembre 2024 relatif à la composition du Gouvernement.
 
 <!-- p. 146 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p146-t094 pages=146 -->
 - **Titre** : Dépenses de fonctionnement exécutées en 2024, classées par poste de dépenses et par ministère en € (1/3)
@@ -4115,7 +3970,6 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p147-t090 pages=147 -->
 - **Titre** : Dépenses de fonctionnement exécutées en 2024, classées par poste de dépenses et par ministère en € (2/3)
@@ -4164,7 +4018,6 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p148-t090 pages=148 -->
 - **Titre** : Dépenses de fonctionnement exécutées en 2024, classées par poste de dépenses et par ministère en € (3/3)
@@ -4213,7 +4066,6 @@ Les montants sont présentés ci-après dans trois tableaux : deux tableaux rés
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Informations complémentaires sur le traitement des données de la DAE
 
@@ -4230,7 +4082,6 @@ Ce pourcentage a ensuite été appliqué aux montants du compte PCE « Électric
 17 Ainsi, le ministère de l’action publique, de la fonction publique et de la simplification est rattaché au secrétariat général du ministère de l’économie, des finances et de la souveraineté industrielle et numérique. Les données d’achats de véhicules pour ce ministère ne sont donc pas remplies dans nos tableaux, mais cela ne signifie pas qu’elles sont nulles. De la même manière, le ministère des sports, de la jeunesse et de la vie associative est rattaché au secrétariat général du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche. Le ministère de l’outre-mer est lui rattaché au ministère de l’intérieur dans les données de la DAE. Enfin, le ministère de l’aménagement du territoire et de la décentralisation est rattaché au ministère de la transition écologique, de la biodiversité, de la forêt, mer et pêche.
 
 <!-- p. 150 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 À titre d’illustration, le ministère de la Justice a passé deux contrats d’énergie garantis 100 % d’origine renouvelable en 2024 : 4,9 M€ pour le lot 3, et 0,2 M € pour le lot 4 marché subséquent 2, selon la nomenclature arrêtée par l’accord-cadre de fourniture et d'acheminement d'électricité et de gaz 2024-2027. Lorsqu’on rapporte la somme de ces deux contrats au montant total des contrats d’électricité du ministère, soit 68,11 M€ ; l’on obtient un ratio des dépenses dédiées à l’électricité garantie d’origine renouvelable de 7,57 %. Celui-ci va être appliqué aux extractions CHORUS obtenues, qui donnent le montant exécuté en 2024 pour le compte PCE « Électricité » du ministère de la Justice, soit 80 M€. Ainsi, 6 M€ de la consommation d’électricité du ministère de la Justice peuvent être considérés comme garantie d’origine renouvelable.
 
@@ -4239,7 +4090,6 @@ Il existe une exception pour le ministère des Armées car celui-ci passe lui-m�
 La ligne « électricité » (hors électricité garantie d’origine renouvelable) est cotée comme neutre, car la consommation d’électricité se rapporte au mix énergétique national. Cette cotation tient à la part majoritaire du nucléaire dans la production d’électricité, qui permet de disposer d’une électricité faiblement carbonée.
 
 <!-- p. 151 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 2. Le prélèvement sur recettes en faveur de l’Union européenne
 
@@ -4266,7 +4116,6 @@ Sur la période 2014-2020, la Commission s’était fixée comme objectif de con
 [^18]: 18 European Commission Green Budgeting Reference Framework. Green budgeting in the EU - European Commission (europa.eu)
 
 <!-- p. 152 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La méthode de comptabilisation des dépenses en faveur du climat et de la biodiversité était fondée sur les « marqueurs de Rio » de l’OCDE : un coefficient de 100 %, 40 % ou 0 % était attribué aux financements selon leur contribution aux objectifs climatiques (importante, modérée ou négligeable). La Commission européenne ne prenait pas en compte l’incidence négative sur le climat que peuvent avoir certaines dépenses.
 
@@ -4289,7 +4138,6 @@ Dans sa proposition de CFP 2028-203423, la Commission propose un objectif transv
 [^23]: 23 Proposition de règlement du Parlement européen et du Conseil, établissant un cadre de suivi et de performance des dépenses, ainsi que d’autres règles horizontales applicables aux programmes et activités du budget de l’UE, article 4 (lien)
 
 <!-- p. 153 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 2) Résultats sur 2014-2020 et perspectives sur 2021-2027
 
@@ -4322,7 +4170,6 @@ Source : Commission européenne – Proposition de budget 202625
 [^25]: 25 Commission européenne (2025) « statement of estimates 2025 » (lien)
 
 <!-- p. 154 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Les principaux programmes avec des dépenses favorables au climat au sein du CFP 2021-2027 (hors FRR) (en M€)
 
@@ -4350,7 +4197,6 @@ La Commission travaille par ailleurs à une méthodologie, sur la base des dépe
 [^26]: 26 Cour des comptes européenne (2024) « Les plans relevant de la politique agricole commune : plus verts, mais en deçà des ambitions climatiques et environnementales de l’UE » (lien)
 
 <!-- p. 155 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Dépenses européennes favorables au climat sur la période 2021-2024, distinguant
 
@@ -4373,7 +4219,6 @@ Les trois principales différences méthodologiques identifiées sont :
 Contrairement au budget vert français, la méthodologie européenne présuppose en outre, en vertu du principe « do no significant harm », qu’aucune dépense du budget européen n’a d’impact négatif sur le climat.
 
 <!-- p. 156 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 2) Budget 2026 et PSR-UE
 
@@ -4384,7 +4229,6 @@ Il faut souligner qu’une dépense peut être compatibilisée deux fois selon l
 [^27]: 27 Le niveau atteint en 2022 et 2023 s’explique notamment par la facilité pour la reprise et la résilience (FRR), un instrument temporaire qui avait été mis en place pour sortir de la crise et qui était composé, en partie, de dépenses favorables à l’environnement.
 
 <!-- p. 157 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 3. Cotation du plan stratégique national de la politique agricole commune 1) Contexte et périmètre de l’évaluation
 
@@ -4413,7 +4257,6 @@ L’axe « Adaptation » évalue l’impact de la mesure sur les risques naturel
 L’axe « Eau » prend en compte l’impact de la mesure sur la consommation hydrique, notamment en cas de recours accru à l’irrigation.
 
 <!-- p. 158 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 S’agissant de l’axe « Pollutions », l’analyse porte notamment sur l’utilisation des engrais et des produits phytosanitaires.
 
@@ -4456,7 +4299,6 @@ Les travaux réalisés montrent que 31 % des dépenses du PSN ont un impact favo
 En particulier, les financements des éco-régimes (1,7 Md€) ont un impact majoritairement favorable. La voie « pratiques de gestion agroécologique des surfaces agricoles » de l’éco-régime soutient ainsi l’adoption et le maintien de pratiques ayant une incidence environnementale positive sur plusieurs axes : non-labour des prairies permanentes, diversification des cultures et enherbement de l’inter-rang des cultures pérennes. Entre la mise en place du dispositif début 2021 et l’année 2023, une hausse de la diversification des cultures a été observée28, favorable à la biodiversité. L’évaluation du caractère incitatif des pratiques requises sur les prairies permanentes et les cultures pérennes demeure plus complexe, faute de données disponibles sur leur taux d’adoption avant la mise en œuvre de l’éco-régime. Les deux niveaux les plus élevés de la voie de « certification environnementale » de l’éco-régime soutiennent les productions labellisées « Haute Valeur Environnementale » (HVE) et, à un niveau supérieur, « Agriculture biologique », sont également favorables. L’agriculture biologique démontre des bénéfices directs en matière de réduction des pollutions et de préservation de la biodiversité, ainsi que des co-bénéfices en matière de gestion de l’eau, d’atténuation et d’adaptation au changement climatique29. Le label HVE, dont les exigences environnementales ont été renforcées en 2022 suite à une évaluation pointant des évolutions nécessaires pour en garantir la plus-value environnementale par rapport aux pratiques moyennes30, contribue à de potentielles incidences positives en termes d’atténuation, de gestion de l’eau, de réduction des pollutions et de préservation de la biodiversité, même si le système à points conduit à certifier des exploitations aux performances environnementales très hétérogènes. Enfin, la voie des « éléments favorables à la biodiversité » de l’éco-régime ainsi que le bonus « haies » soutiennent l’installation et le maintien d’infrastructures agroécologiques (IAE) dans les exploitations. Ces deux dispositifs sont favorables à la biodiversité. Les haies, en particulier, préservent les habitats et les continuités écologiques, favorisent le stockage du carbone, réduisent les ilots de chaleur et la pollution de l’air.
 
 <!-- p. 159 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les mesures agro-environnementales et climatiques (MAEC) (0,2 Md€ sur les fonds européens) et les aides à la conversion et au maintien de l’agriculture biologique (0,2 Md€) ont aussi un impact favorable sur plusieurs axes. Par ailleurs, le soutien à la production de cultures de diversification sobres en intrants (légumineuses fourragères, blé dur, graminées prairiales, chanvre) via les aides couplées présente également un impact positif. Enfin, certaines interventions sectorielles incitent à des pratiques plus vertueuses pour l’environnement. C’est le cas du programme opérationnel pour les fruits et légumes (0,1 Md€), dont certaines interventions visent à une réduction de la fréquence de traitements phytosanitaires et à une meilleure gestion de la fertilisation. Les aides de l’intervention sectorielle vitiviniculture dédiées à la restructuration et reconversion des vignobles pour l’adaptation au changement climatique (0,1 Md€) et à la distillation des sous-produits pour les valoriser et éviter leur épandage (0,1 M€) en font partie également.
 
@@ -4471,7 +4313,6 @@ Les aides couplées ciblées sur les herbivores pâturant (0,6 Md€) et l’ind
 [^30]: 30 OFB, 2022, Evaluation des performances environnementales de la certification HVE
 
 <!-- p. 160 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 2 % des dépenses du PSN ont un impact défavorable sur l’environnement.
 
@@ -4488,7 +4329,6 @@ Les effets environnementaux sont notamment difficiles à évaluer pour l’aide 
 [^32]: 32 Morkunas, M and P. Labukas (2020), “The Evaluation of Negative Factors of Direct Payments under Common Ag-ricultural Policy from a Viewpoint of Sustainability of Rural Regions of the New EU Member States: Evidence from Lithuania”, Agriculture, 10, 228, https://doi.org/10.3390/agriculture10060228
 
 <!-- p. 161 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 D’autres études (Brady, 201733) suggèrent qu’en son absence les pratiques agricoles pourraient être plus intensives en intrants, avec des effets plus négatifs en matière d’atténuation et de pollution. L’étude d’I4CE (2024)34 classe ainsi l’aide de base parmi les financements « incertains mais orientables » sans trancher sur la nature précise des incidences environnementales.
 
@@ -4507,7 +4347,6 @@ Comme pour les autres dépenses, le détail de ces cotations et leurs justificat
 [^37]: 37 Piet, L., C. Dupraz and C. Beaudouin (2023), Paiement redistributif : impact du plafond de surprime sur le ciblage des exploitations bénéficiairesRedistributive payment: impact of the premium ceiling on the targeting of beneficiary farms. Économie rurale. 5-21. 10.4000/economierurale.11224.
 
 <!-- p. 162 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p162-t091 pages=162 -->
 - **Titre** : Cotation des mesures du PSN basé sur le plan financier indicatif détaillé pour 2026
@@ -4542,7 +4381,6 @@ Comme pour les autres dépenses, le détail de ces cotations et leurs justificat
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p163-t071 pages=163 -->
 | transformation – part AB |  |  |  |  |  |  |  |  |
@@ -4572,7 +4410,6 @@ Comme pour les autres dépenses, le détail de ces cotations et leurs justificat
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p164-t071 pages=164 -->
 | spécifiques |  |  |
@@ -4593,7 +4430,6 @@ Comme pour les autres dépenses, le détail de ces cotations et leurs justificat
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p165-t071 pages=165-166 -->
 | protection des sols » - Corse |  |  |  |  |  |  |  |  |
@@ -4624,10 +4460,8 @@ Comme pour les autres dépenses, le détail de ces cotations et leurs justificat
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- p. 167 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### E. Focus sur les dépenses non cotées
 
@@ -4652,7 +4486,6 @@ Cette démarche a depuis été renforcée dans le PLF 2024 et dans le PLF 2025 a
 166 permettait une cotation ex ante favorable de la DSIL, de la DSID et de la DETR en PLF 2025 à l’aide d’une quote-part de respectivement 35 %, 30 % et 25 %, le reste de chaque dotation demeurant non coté. La remontée d’information des préfectures sur les projets concernés par ces dotations permet de suivre l’utilisation de ces dotations et de vérifier l’atteinte ou non de ces objectifs. En 2024, les cibles de verdissement ont bien été respectées, avec 31 % de la dotation de la DSID, 26 % de celle de la DETR et 30 % de celle de la DSIL affectés à des projets concourant à la transition écologique, en cohérence avec les objectifs respectifs de 30%, 20% et 30% pour la même année.
 
 <!-- p. 168 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En 2026, la création du fonds d’investissement pour les territoires (FIT) en lieu et place de la DSIL, de la DETR et de la DPV conduit à fixer une cible de 25 % des AE attribuées à des projets favorables à l’environnement, tenant compte des anciens objectifs de verdissement de la DETR (25%), de la DSIL (35%) et de l’intégration au sein de ce fonds de la DPV, qui n’avait pas vocation à financer des projets favorables à l’environnement mais des actions inscrites dans les contrats de ville. La quote-part favorable appliquée ex ante sur les dotations intégrant le nouveau fonds correspond ainsi à un pourcentage équivalent de 25% de l’enveloppe totale. La DSID conserve une cotation avec une quote-part favorable de 30%.
 
@@ -4673,7 +4506,6 @@ Afin de mieux cadrer son action en matière de responsabilité sociétale, l’A
 167 d’adaptation au changement climatique et de préservation des ressources et de la Biodiversité :
 
 <!-- p. 169 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 -Dans le cadre des achats responsables, il est maintenant exigé des entreprises une présentation annuelle de leur politique d’achats en gouvernance, qui couvre les enjeux de résilience des chaines d’approvisionnement, de relocalisation industrielle, d’intégration de critères environnementaux ambitieux (en ligne avec les objectifs du Plan National des Achats Durables) dans les processus achats, d’engagement des fournisseurs et de formation des équipes achats.
 
@@ -4688,7 +4520,6 @@ Afin de mieux cadrer son action en matière de responsabilité sociétale, l’A
 168
 
 <!-- p. 170 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ces doctrines ont été développées en collaboration avec les services intra et inter ministériels tels que la DGEC, la DGT, et le CGDD pour assurer la prise en compte du plan d’action climat du Ministère de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique (MEFSIN), et de l’ensemble des documents de planification écologique (entre autres : Stratégie Nationale Bas Carbone, Plan National pour l’Adaptation au Changement Climatique, Stratégie Nationale Biodiversité 2030).
 
@@ -4709,7 +4540,6 @@ Désormais 77 % des entreprises du périmètre ont réalisé un bilan carbone co
 169
 
 <!-- p. 171 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Focus particulier sur les prises de participations soumises à l’article 66 de la LFR III pour 2020 :
 
@@ -4736,7 +4566,6 @@ Plusieurs publications réalisées par l’Agence de l'environnement et de la ma
 170
 
 <!-- p. 172 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 3.1. L’empreinte environnementale du numérique
 
@@ -4767,7 +4596,6 @@ Tout d’abord, les dépenses numériques identifiées dans le budget de l’Ét
 [^40]: 40 La feuille de route gouvernementale « numérique et environnement » publiée en 2021, loi du 15 novembre 2021 visant à réduire l’empreinte environnementale du numérique (REEN)
 
 <!-- p. 173 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p173-t122 pages=173 -->
 - **Titre** : Le tableau ci-après présente cette classification. Ces travaux ayant été menés en 2023, les montants sont présentés pour la LFI 2023.
@@ -4794,7 +4622,6 @@ rassemble les dépenses extraites des comptes PCE sur le logiciel CHORUS. La cat
 [^1]: [1] Nota bene : cette catégorie est différente des dépenses présentées en partie I-D.1 intitulée « dépenses de fonctionnement ». La partie I-D.1
 
 <!-- p. 174 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La dématérialisation des services représente la majeure partie des dépenses numériques de l’État, 1,2 Md€ en 2023 soit 38,2 % des dépenses numériques totales. Cependant, l’impact environnemental de cette transition, par rapport à l’utilisation traditionnelle de supports matériels, est incertain compte tenu de la prolifération des équipements et de la croissance des données stockées engendrées par cette dématérialisation41.
 
@@ -4825,7 +4652,6 @@ Une fois les actions classées et détaillées, le groupe de travail a procédé
 [^44]: 44 Enquête annuelle « pour un numérique soutenable », ARCEP, Édition 2022 — Collecte des données 2020
 
 <!-- p. 175 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 3.2. La cotation des dépenses numériques pour le PLF 2026
 
@@ -4867,7 +4693,6 @@ Les justifications des cotations sont présentées dans le tableau ci-après. Le
 [^6]: [6] https://assets.gov.ie/201734/ce310fd8-a2d7-4f25-83d7-2c835d23c9fa.pdf
 
 <!-- p. 177 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 3.3. Le cas particulier des dépenses de fonctionnement
 
@@ -4888,7 +4713,6 @@ La direction des Achats de l’État (DAE) a entrepris des démarches visant la 
 176
 
 <!-- p. 178 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p178-t071 pages=178 -->
 | Catégorie | Libellé du compte PCE | Montant 2023 (M€) | Montant 2024 (M€) |
@@ -4921,7 +4745,6 @@ La direction des Achats de l’État (DAE) a entrepris des démarches visant la 
 177
 
 <!-- p. 179 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Parmi ces catégories, le premier poste de dépenses est lié aux prestations de services informatiques et redevance pour logiciel pour un montant de 2,4 Md€ ; le deuxième poste concerne les réseaux pour 710 M€.
 
@@ -4960,7 +4783,6 @@ Or, prolonger la durée de vie des équipements est un des facteurs clés de dim
 [^46]: 46 Cf. la campagne de sensibilisation nationale menée par l’ADEME sur le numérique responsable ainsi que le guide de bonnes pratiques numériques écoresponsables publié par la mission interministérielle numérique écoresponsable en 2022.
 
 <!-- p. 180 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En examinant ces éléments à travers les six axes environnementaux du budget vert, on obtient la notation suivante :
 
@@ -4985,7 +4807,6 @@ Enfin, les dépenses transverses dédiées à l’entretien des logiciels ne son
 [^48]: 48 Certains utilisateurs et utilisatrices de smartphones anciens ne peuvent plus utiliser certaines applications mobiles pour accéder à la réservation de leur billet de train ou à leur compte en banque, car le système d’exploitation n’est plus mis à jour et les applications ne supportent pas les anciennes versions des systèmes d’exploitation. S’il n’existe pas de version web à ces services numériques, l’usager n’a pas d’autre choix que de changer de smartphone à cause de l’obsolescence matérielle induite par le logiciel.
 
 <!-- p. 181 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 4. Les garanties publiques à l’export
 
@@ -5006,7 +4827,6 @@ Pour 2024, l’évaluation porte non seulement sur les secteurs « éligibles »
 [^49]: 49 Plus de 95% du total. Les autres instruments de garanties publiques à l’export, comme l’assurance prospection, l’assurance-change et l’assurance des cautions et préfinancement représentent des encours plus faibles (de l’ordre de 2 Md€ au total) et sont essentiellement destinés à aider les PME et ETI, généralement moins familières des financements à l’export, à se projeter à l’international.
 
 <!-- p. 182 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’analyse de taxonomie réalisée porte sur le portefeuille civil de l’assurance-crédit de BPI AE, le secteur militaire n’étant pas éligible à la taxonomie. Par ailleurs, cette analyse se concentre sur les polices de garanties signées ayant un montant de principal à échoir positif. En ne comptabilisant que les polices d’assurance civiles signées, sont exclues les promesses d’assurance n’ayant à ce jour pas donné lieu à un contrat. La prise en compte des seules polices signées ayant un montant de principal à échoir positif permet de ne comptabiliser que le principal encore couvert par une assurance à date du 31 décembre 2024. Ce champ d’analyse permet de prendre en compte l’impact effectif du portefeuille de BPI AE.
 
@@ -5015,7 +4835,6 @@ La totalité du portefeuille analysé comprend 516 polices pour un montant total
 Au cours de l’année 2024, les polices de garanties civiles accordées par l’Etat ont porté sur 4,4 Md€. Sur ce flux, 4,3 Md€ sont éligibles à la taxonomie européenne, soit 96,7 % des polices signées en 2024 et 127 M€ sont effectivement alignés, soit 2,9 %. Ces polices ont permis la réalisation de contrats pour un montant total de 7,0 Md€, dont 6,8 Md€ sont éligibles à la taxonomie européenne, soit 97 % et 172 M€ effectivement alignés, soit 2,5 %.
 
 <!-- p. 183 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Politique climat du financement export
 
@@ -5034,7 +4853,6 @@ Par ailleurs, un mécanisme incitatif de « bonus climatique » a été mis en p
 [^51]: 51 Définit comme un alignement partiel avec la Taxonomie (adaptation et atténuation), complété par DNSH sur les autres composantes (cf. le lien pour plus d’information)
 
 <!-- p. 184 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 919 M€. Ces garanties ont permis la réalisation de 1,7 Md€ de contrats sous-jacents. En 2025, les conditions financières du bonus environnemental ont été rehaussées pour les PME et ETI (rehaussement de la quotité garantie à 98%).
 
@@ -5047,7 +4865,6 @@ Un premier exercice de transparence sur les contenus « énergies fossiles » et
 52 https://www.tresor.economie.gouv.fr/Articles/2021/04/14/la-france-lance-la-coalition-internationale-export-finance-for-future-e3f-pour-aligner-les-financements-export-avec-nos-objectifs-de-lutte-contre-le-changement-climatique
 
 <!-- p. 185 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### F. L’OAT verte
 
@@ -5066,14 +4883,12 @@ Les émissions d’obligations souveraines vertes sont adossées à un ensemble 
 L’OAT verte fournit à la finance durable un actif sans risque et liquide, permettant aux investisseurs verts une diversification accrue de leurs portefeuilles. Elle s’inscrit dans une démarche transparente et entend promouvoir les meilleures pratiques de marché. La France s’est ainsi engagée à fournir régulièrement des rapports de deux types, portant d’une part sur l’allocation des fonds levés et d’autre part sur l’évaluation de l’impact environnemental des dépenses vertes éligibles. Les rapports d’allocation se fondent sur la procédure budgétaire, en exploitant notamment les données de la loi de règlement, et en mobilisant des indicateurs de performance qui lui sont associés.
 
 <!-- p. 186 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les évaluations d’impact sont supervisées par une instance indépendante, le conseil d’évaluation des OAT vertes, qui bénéficie du soutien d’un secrétariat assuré conjointement par le commissariat général au développement durable et par la direction générale du Trésor. Les travaux menés donnent lieu à la publication régulière de rapports d’évaluation, portant sur différentes lignes budgétaires concernées, et abordant les six objectifs environnementaux poursuivis par le cadre de l’OAT verte (voir plus haut). Depuis 2018 ont ainsi été publiés huit rapports d’évaluation. Le dernier, publié en décembre 2024, porte sur l’impact environnemental du soutien public au transport combiné.
 
 ###### Allocation des OAT vertes en fonction des secteurs (cumul de 2016 à 2024)
 
 <!-- p. 187 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### G. Indicateurs de performance environnementale portant sur des dépenses vertes ou brunes
 
@@ -5115,7 +4930,6 @@ Toutefois, la quasi-totalité des indicateurs de performance présentés dans la
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’ensemble des indicateurs de performance environnementale identifiés dans les PAP 2026 sont présentés ci-après. Parmi ces indicateurs, 13 font l’objet d’une présentation plus détaillée reprenant les données de réalisation, en série longue. Des éléments explicatifs issus des rapports annuels de performances (RAP) 2024 et PAP 2026 étayent et situent les résultats. Les résultats enregistrés des années précédentes (jusqu’en 2024) et les cibles fixées par les PAP 2026 sont affichés pour chaque indicateur.
 
@@ -5126,7 +4940,6 @@ Les 13 indicateurs qui sont présentés ont été sélectionnés afin de couvrir
 [^53]: 53 https://www.budget.gouv.fr/documentation/documents-budgetaires
 
 <!-- p. 189 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Empreinte carbone
 
@@ -5178,7 +4991,6 @@ Les engagements internationaux de la France en matière de gaz à effet de serre
 L’empreinte carbone correspond à l’ensemble des émissions associées à la consommation des Français, incluant donc les émissions dues aux produits et services produits à l’étranger et importés en France, mais excluant les émissions liées aux produits et services produits en France et exportés à l’étranger. Les données reportées ci-dessus sont issues des services statistiques du CGDD (publication 11/2024). Entre 1990 et 2024, les émissions de gaz à effet de serre brutes en France (hors émissions et absorptions associées à l’usage des terres et à la foresterie) ont diminué de 32 % selon les données provisoires (Secten 2025), ce qui représente une baisse de 177 Mt CO2eq, avec une accélération du rythme de baisse sur la période 2019-2023 (baisse annuelle moyenne de 13 Mt CO2eq observée sur la période 2019-2023 contre une baisse annuelle moyenne de 3 Mt CO2eq observée sur la période 2015-2018) mais un ralentissement est observé en 2024 (‑7Mt CO2eq par rapport à 2023).
 
 <!-- p. 190 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les cibles (projections des émissions de gaz à effet de serre par habitant) reprennent les projections les plus récentes préparées dans le cadre de l’élaboration de la future Stratégie nationale bas carbone et transmises à la Commission européenne en juillet 202454. Ces trajectoires ne sont pas définitives et pourront être amenées à évoluer au moment de l’adoption de la SNBC 3.
 
@@ -5187,7 +4999,6 @@ En ce qui concerne l’empreinte carbone de la France, l’avancement des travau
 [^54]: 54 https ://commission.europa.eu/publications/france-final-updated-necp‑2021-2030-submitted‑2024_en
 
 <!-- p. 191 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 2. Participations financières de l’État (P731 - Opérations en capital intéressant les participations financières de l'État) - Entreprises réalisant un bilan GES complet (P731)
 
@@ -5243,7 +5054,6 @@ Au plan européen, la directive CSRD (Corporate Sustainability Reporting Directi
 Par sa présence dans les instances de gouvernance (lors des échanges bilatéraux avec les entreprises et les équipes RSE), ainsi que dans les groupes de travail RSE qu’elle pilote, l’APE travaille aujourd’hui avec toutes les entreprises à l’élaboration et au suivi de leur bilan carbone.
 
 <!-- p. 192 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Transports
 
@@ -5289,7 +5099,6 @@ Au niveau communautaire, le règlement 2019/631 fixe des objectifs assignés aux
 La politique française d’aides à l’acquisition de véhicules peu polluants s’intègre dans cette réglementation communautaire en orientant les choix des consommateurs vers les véhicules à faibles émissions de CO2 et en incitant les constructeurs automobiles à cibler leur production sur des véhicules plus propres et moins coûteux à l’usage. Elle s’attache également à assurer un ciblage social fort, en prévoyant des conditions d’éligibilité plus favorables et des montants d’aide renforcés pour les ménages modestes.
 
 <!-- p. 193 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’actualisation régulière de la politique française d’aide à l’acquisition de véhicules propres a contribué à une baisse moyenne des émissions de CO2 des véhicules propres de l’ordre de 4 g/km par année entre 2008 et 2019.
 
@@ -5300,7 +5109,6 @@ Entre 2022 et 2024, les émissions moyennes de CO2 des voitures particulières o
 L’instauration en 2025 du mécanisme de lissage sur trois ans de l’objectif d’émissions fixé aux constructeurs au niveau européen pourrait avoir un impact sur l’offre du marché des véhicules neufs, et modérer la réduction des émissions de CO2/km des voitures particulières neuves. Toutefois, sur le premier semestre 2025, les émissions moyennes présentent une baisse d’environ 2,4 gCO2/km par rapport à la même période en 2024. Le relèvement de 1 000 € de la prime versée via la fiche standardisée CEE pour les ménages des cinq premiers déciles de revenu, combiné au renforcement du malus CO2 et du malus poids, aux incitations fiscales au verdissement des entreprises (réforme de la règle des avantages en nature et introduction d’une taxe incitative au verdissement des grandes flottes), ainsi qu’à la diminution grandissante des écarts de coûts totaux entre les véhicules thermiques et les véhicules électriques au profit de ces derniers, devraient contribuer à la poursuite de cette tendance.
 
 <!-- p. 194 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 4. Mission Écologie, développement et mobilité durables (P203 - Infrastructures et services de transports) - Part modale des transports non routiers
 
@@ -5359,7 +5167,6 @@ Les objectifs de trafic et de part modale à l’horizon 2030 par rapport à 201
 Les cibles tiennent compte de la tendance des circulations en transports collectifs suite à la crise sanitaire. Elles ont donc été revues à la baisse par rapport au PAP 2025. Les cibles minimales pour le triennal 2026-2028 sont ainsi définies tendanciellement à partir du constaté 2023 et du prévisionnel 2024. Ces cibles restent toutefois cohérentes avec le PNIEC 2024, qui fixe une augmentation d’environ 4 points de la part modale par rapport à 2019.
 
 <!-- p. 195 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Part modale du transport ferroviaire dans le transport intérieur terrestre de marchandises
 
@@ -5374,7 +5181,6 @@ Les trafics fluviaux de marchandises sont très liés au déplacement de matéri
 Les cibles 2025 à 2027 sont maintenues, et calculées avec une hypothèse de croissance annuelle de 10 % depuis 2022, selon les objectifs sous-jacents du plan vélo et marche 2023-2027 et de la SNBC en cours de révision. La cible 2028 reste conforme à l’objectif de triplement en 2030 par rapport à 2019.
 
 <!-- p. 196 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Agriculture, alimentation et forêts
 
@@ -5428,12 +5234,10 @@ L’année 2024 montre toutefois une dynamique positive pour le secteur de l’a
 En 2026, la cible est fixée à 15,60 %, en cohérence avec la cible établie dans le cadre du PSN à 18 % pour 2027. D’importants moyens financiers déployés par les pouvoirs publics sur le bio en
 
 <!-- p. 197 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 2023 et 2024 devraient produire leurs effets au cours de la programmation 2023-2027. Le but des pouvoirs publics est de faire croître simultanément la production et la consommation biologique, grâce à la communication et à la pérennisation des exploitations agricoles engagées en agriculture biologique. Le lancement du Programme Ambition Bio 2027 le 24 avril 2024, élaboré en concertation avec l’ensemble des professionnels du secteur (de l’amont à l’aval, secteur biologique et conventionnel, acteurs de la recherche, autres ministères…), permet de poursuivre collectivement l’objectif national de 18 % des surfaces agricoles biologiques d’ici à 2027.
 
 <!-- p. 198 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 6. Mission Agriculture, alimentation, forêts et affaires rurales (P149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt) – Part des surfaces forestières gérées de façon durable
 
@@ -5478,7 +5282,6 @@ En 2025, la cible de l’indicateur est restée inchangée. En raison de la diff
 En 2026, la cible visée reste supérieure à 96 %, elle tient également compte de l’évolution des nouvelles surfaces. En général, l’imprévisibilité de l’évolution de la surface gérée au dénominateur ne permet pas d’anticiper les cibles pluriannuelles d’où la définition de la cible dans une fourchette réaliste. Cette difficulté est également liée à l’impossibilité d’adapter en continu les moyens de production aux variations interannuelles.
 
 <!-- p. 199 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Action internationale
 
@@ -5548,7 +5351,6 @@ La part des contributions internationales concourant à des objectifs environnem
 La loi Énergie-Climat de 2019 a fixé des objectifs ambitieux en matière de rénovation énergétique des logements :
 
 <!-- p. 200 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - introduction depuis le 1er janvier 2023 d’un critère de performance énergétique minimale, défini par un seuil maximal de consommation conventionnelle en énergie finale, parmi les critères du décret décence ;
 
@@ -5567,7 +5369,6 @@ La loi Climat et Résilience de 2021 a introduit les mesures complémentaires su
 Ces obligations s’appliquent aux logements des parcs privé et social. S’agissant du parc social, l’Observatoire national de la rénovation énergétique (ONRE) estime, au 1er janvier 2024, que 351 000 logements sociaux sont classés F ou G au sens du DPE et 1 107 000 classés E, F ou G, sur un parc social total de 4 721 000 logements. Les cibles de baisse du nombre de passoires thermiques dans le parc social ont été fixées de façon à ce que le parc social respecte les dispositions légales et réglementaires relatives à la décence, et ce à chacune des échéances programmées (2025 pour les logements classés G, 2028 pour les logements classés F et 2034 pour la classe E), avec un délai lié à l’application progressive aux baux en cours.
 
 <!-- p. 201 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Appréhension des risques climatiques
 
@@ -5612,7 +5413,6 @@ La surface de terrain brûlé est fonction de l’intensité de l’aléa climat
 Plus le pourcentage d’incendies ne dépassant pas 5 hectares est élevé, plus le dispositif est réputé efficace. Cet indicateur permet de mesurer l’efficacité des actions entreprises dans le cadre de la prévention opérationnelle et de l’anticipation afin d’appliquer la stratégie d’attaque des feux naissants (guet aérien armé, quadrillage préventif du terrain, etc.) (suivi au niveau de la mission).
 
 <!-- p. 202 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Sobriété
 
@@ -5653,7 +5453,6 @@ La gâche papier est générée principalement lors du démarrage puis durant le
 Afin de maintenir un taux bas de gâche issue des presses numériques, des contrôles sur les entrées et sorties de papier sont mis en place. Une pesée du papier avant et après production est effectuée afin d’affiner encore la mesure de la gâche. Les performances sont également réalisées grâce au pilotage très fin des indicateurs et aux analyses des écarts constatés qui permettent de mettre en place des actions correctives au fur et à mesure des problèmes rencontrés.
 
 <!-- p. 203 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Mix énergétique
 
@@ -5698,7 +5497,6 @@ La cible pour 2026 est calculée à partir du tendanciel de la production renouv
 [^55]: 55 https ://www.rte-france.com/analyses-tendances-et-prospectives/le-panorama-de-lelectricite-renouvelable#Lesdocuments
 
 <!-- p. 204 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Biodiversité
 
@@ -5734,7 +5532,6 @@ Les niveaux atteints actuellement (indice à 64) sont bas, très inférieurs à 
 Pour répondre aux nouvelles exigences communautaires, une amplification des mesures de restauration des habitats naturels devra être décidée dans le cadre du plan national de restauration de la France et entreprises d’ici 2030. Ces mesures couvriront un large éventail de solutions, allant de la suppression des pressions exercées sur la biodiversité jusqu’à la mise sous protection forte des espaces, en passant par des mesures de restauration active.
 
 <!-- p. 205 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### Gestion de l’eau
 
@@ -5769,7 +5566,6 @@ Le paramètre « invertébré » est un indicateur biologique qui participe à l
 L’indicateur relatif à l’ammonium, indicateur physicochimique caractéristique de la pollution de l’eau par les eaux usées urbaines, se maintient à un niveau élevé, malgré une légère variation à la baisse en 2024.
 
 <!-- p. 206 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p206-t077 pages=206 -->
 | Mission | Programme | Action de la France | Libellé Objectif | Promouvoir le multilatéralisme et | Libellé Indicateur › Promouvoir les | Libellé Sous Indicateur | Part/volume des contributions | Unité | 2023 | 2024 |  | 2025 (cible › PAP › 2025) | 2026 (cible) | 2027 (cible) | 2028 (cible) |
@@ -5793,7 +5589,6 @@ L’indicateur relatif à l’ammonium, indicateur physicochimique caractéristi
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
@@ -5950,7 +5745,6 @@ milliers 1,1 million 1040 980 880 760
 Cohésion des territoires
 
 <!-- p. 208 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Améliorer la qualité de l'habitat pour les habitants des quartiers concernés dans le cadre des programmes de rénovation urbaine
 
@@ -6127,7 +5921,6 @@ Masses d'eau en bon état
 Nb 164 165 170 171 174 177
 
 <!-- p. 209 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 SNB2030 - Réduction des pressions - Lutter contre les espèces exotiques envahissantes
 
@@ -6304,7 +6097,6 @@ Efficience du fonds chaleur renouvelable de l'ADEME
 Filière solaire thermique €/MWh 23 42,8 32 34 34 34 l'usage des énergies renouvelables
 
 <!-- p. 210 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
@@ -6469,7 +6261,6 @@ Part modale du vélo dans les trajets domicile-travail
 % 4 4,1 (estimation) ≥ 4,7 ≥ 5,1 ≥ 5,6 ≥ 6,2
 
 <!-- p. 211 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p211-t077 pages=211 -->
 | Écologie, développement |  | Affaires maritimes, |  | part des modes alternatifs à la route › Renforcer la |  | Taux de vérification |  | Taux de vérification |  |  |  |  |  |  |  |
@@ -6491,7 +6282,6 @@ Part modale du vélo dans les trajets domicile-travail
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Rémunération  de référence moyenne des nouveaux contrats de soutien pour les principales filières de production d'électricité  à partir d'énergie renouvelable : éolien terrestre, éolien en mer, photovoltaïque (€/MWh)
 
@@ -6620,7 +6410,6 @@ Service public de l'énergie
 €/kg 1,5 3 3 3 de l'hydrogène fossile (€/kg)
 
 <!-- p. 213 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 de production de l'hydrogène fossile
 
@@ -6799,7 +6588,6 @@ Relations avec les collectivités territoriales
 % 25 25 un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités
 
 <!-- p. 214 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 transition écologique
 
@@ -6968,7 +6756,6 @@ Nb 28580 31604 34500 37500 40500 43500
 Développement agricole et rural
 
 <!-- p. 215 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Assurer la performance des entreprises du périmètre APE en matière de responsabilité sociale et environnementale
 
@@ -6993,7 +6780,6 @@ Engager au moins 55 % de financements climat chaque année
 Prêts à des États étrangers
 
 <!-- p. 216 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### H. Extenstion de la démarche d’évaluation environnementale aux collectivités territoriales et aux opérateurs de l’État
 
@@ -7020,7 +6806,6 @@ Pour 2025, l’évaluation de l’impact environnemental des dépenses devra êt
 [^56]: 56 Le périmètre d’évaluation comprend les comptes suivants : 2031 « Frais d'études », 2111 « Terrains nus », 2115 « Terrains bâtis », 2128 « Autres agencements et aménagements de terrains », 21312 « Bâtiments scolaires », 21318 « Autres bâtiments publics », 21351 « Installations générales, agencements, aménagements des constructions - Bâtiments publics », 21352 « Installations générales, agencements, aménagements des constructions - Bâtiments privés », 2138 « Autres constructions », 2151 « Réseaux de voirie », 2152 « Installations de voirie », 21821 « Matériel et transport ferroviaire », 21828 « Autres matériels de transport », 2312 « Agencements et aménagements de terrains en cours », 2313 « Constructions en cours », 2315 « Installations, matériel et outillage techniques en cours », 2317 « Immobilisations reçues au titre d'une mise à disposition en cours ».
 
 <!-- p. 217 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 À compter de 2028, l’ensemble des dépenses réelles d’investissement devront être cotées sur les six axes, sous réserve de la disponibilité de la méthodologie de cotation pour chaque axe.
 
@@ -7041,7 +6826,6 @@ a) Une méthodologie fondée sur celle du budget vert de l’État
 [^58]: 58 https://www.i4ce.org/publication/evaluation-climat-des-budgets-des-collectivites-territoriales-volet-attenuation/
 
 <!-- p. 218 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ainsi, pour la construction d’un bâtiment scolaire, l’ensemble des dépenses liées (par exemple la construction du bâtiment et l’acquisition du mobilier) est évalué de manière homogène selon l’axe considéré.
 
@@ -7056,7 +6840,6 @@ Plusieurs différences méthodologiques sont à relever par rapport à la métho
 - Concernant la cotation selon la finalité des dépenses, dans l’annexe environnementale, les dépenses sont cotées selon l’ensemble des impacts induits par le projet qu’elles financent. À la différence du budget vert de l’État qui cote selon la destination de la dépense, la finalité ne sera prise en compte que lorsque cela est pertinent. À titre d’exemple, la construction d’un bâtiment destiné à accueillir du public pour le sensibiliser à la protection de la biodiversité ne sera pas cotée favorablement sur l’axe biodiversité de façon systématique. Les impacts environnementaux de la construction seront également pris en compte pour établir la cotation, avec une cotation défavorable en cas d’artificialisation des sols par exemple.
 
 <!-- p. 219 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - Enfin, s’agissant de l’exercice de cotation, l’annexe environnementale permet de garder une cotation globalement favorable, mixte ou défavorable malgré la présence d’un axe « non côté », à la différence du budget vert de l’État où une cotation globalement favorable, mixte ou défavorable ne peut pas comporter d’axe « non coté ».
 
@@ -7069,7 +6852,6 @@ La cotation environnementale des dépenses relève de la seule responsabilité d
 Par la valorisation des investissements des collectivités territoriales favorables à l’environnement, l’annexe environnementale constitue un instrument de suivi et de mesure de l’effort en matière de transition écologique au niveau local, contribuant à en assurer la planification à l’échelle du territoire. Il faut cependant distinguer cette annexe, obligatoire et appliquée aux dépenses exécutées, de la démarche volontaire de budgétisation verte qui s’applique en amont de la dépense et évalue son impact environnemental a priori. L’annexe environnementale peut à ce titre constituer une opportunité pour les collectivités d’initier un dialogue de gestion tenant compte des considérations environnementales tout au long du processus d’élaboration et d’exécution budgétaires.
 
 <!-- p. 220 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 2. Le budget vert des opérateurs
 
@@ -7092,7 +6874,6 @@ Tout d’abord, il vise à fournir un outil d’aide à la décision qui intègr
 [^59]: 59 Le ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature définit la Responsabilité Sociétale des Organisations (RSO) de la manière suivante : « La démarche consiste à prendre en compte les impacts sociaux et environnementaux de leurs activités pour adopter les meilleures pratiques possibles et contribuer ainsi à l’amélioration de la société et à la protection de l’environnement. Le RSO permet d’associer logique économique, responsabilité sociale et éco-responsabilité » (voir guide pratique sur la mise en œuvre d’une démarche de responsabilité sociétale et de reporting dans les organismes).
 
 <!-- p. 221 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La cotation environnementale des dépenses doit aussi faciliter le suivi de la mise en œuvre des politiques écologiques qui les concernent.
 
@@ -7117,7 +6898,6 @@ Pour garantir la cohérence entre la cotation des dépenses respectives des opé
 [^60]: 60 Agence nationale pour la cohésion des territoires (ANCT), Voies navigables de France (VNF), Société des grands projets (SGP), Agence nationale de l’environnement et de la maîtrise de l’énergie (ADEME), Agences de l’eau Loire-Bretagne, Rhône-Méditerranée-Corse et Seine-Normandie, Agence nationale pour l’amélioration de l’habitat (ANAH), Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), Institut géographique national (IGN), Météo France, Office national pour la biodiversité (OFB).
 
 <!-- p. 222 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### 2. Reprise des 6 axes de cotations du budget vert État, inspirés de la taxonomie verte des activités au niveau européen :
 
@@ -7140,7 +6920,6 @@ fine
 La démarche de co-construction des lignes directrices ayant été menée avec une majorité d’opérateurs de l’État entrant dans le champ de la transition écologique, il est vite apparu que la seule cotation de la finalité de leurs dépenses ne suffirait pas à traduire intégralement l’impact écologique ni de leur activité, ni de leur stratégie. Ce constat a été étendu à l’ensemble des organismes, leurs missions étant, dans leur majorité favorables ou neutres pour l’environnement.
 
 <!-- p. 223 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Afin de refléter de manière plus complète l’impact de l’activité des organismes et leur stratégie en matière de responsabilité sociétale, il a ainsi été décidé que les moyens associés aux finalités poursuivies feraient également l’objet d’une cotation. Les dépenses des opérateurs font ainsi l’objet d’une double cotation : par destination et par moyens.
 
@@ -7161,7 +6940,6 @@ A l’issue des travaux menés avec les opérateurs du ministère de la Transiti
 [^62]: 62 https://www.budget.gouv.fr/reperes/budget_vert/articles/budget-vert-operateurs-outil-aide-decision
 
 <!-- p. 224 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ces règles d’élaboration du budget vert des opérateurs ont été traduites au niveau réglementaire avec la publication de la nouvelle version du RRBO par arrêté du 17 juillet 2025.
 
@@ -7182,7 +6960,6 @@ La production du budget vert consiste ainsi à présenter le tableau des dépens
 Le tableau sera présenté à l’organe délibérant pour information deux fois par an : lors du vote du budget initial et lors du vote du compte financier. Afin de favoriser son appropriation, notamment lors des premiers exercices de mise en œuvre, la réglementation prévoit qu’il soit accompagné d’un rapport de l’ordonnateur. Il est recommandé que ce rapport présente, au moins pour les premiers exercices, en quoi consiste le budget vert avec les éléments de méthodologie fondamentaux, apporte des précisions sur la cotation effectuée et ses justifications, et propose une analyse rétrospective et prospective quant à la stratégie de verdissement des dépenses de l’opérateur.
 
 <!-- p. 225 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### D. Un format de présentation double : en fonction de la finalité et des
 
@@ -7193,7 +6970,6 @@ Pour la bonne élaboration des budgets verts des opérateurs, l’accompagnement
 [^63]: 63 https://budgetplus.finances.gouv.fr/?action=publicPage&uri=intranetOnePage/69532
 
 <!-- p. 226 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 # Partie II : La fiscalité environnementale
 
@@ -7214,7 +6990,6 @@ Les impositions de toute nature, au sens de l’article 34 de la Constitution, f
 [^65]: 65 Remplacée depuis lors par la taxe annuelle sur les émissions de CO2 et la taxe annuelle sur les émissions de polluants.
 
 <!-- p. 227 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 − Enfin, il est possible de recourir à des impôts « purement comportementaux », qui ont pour objet, indépendamment de toute considération tenant à la capacité contributive du redevable, de l’« inciter à adopter des comportements conformes à des objectifs d'intérêt général »67. L’exercice de cette faculté, tout à fait dérogatoire aux principes inscrits à l’article 13 de la DDHC, fait l’objet d’un contrôle particulièrement strict sur le plan constitutionnel, qui s’exprime par deux exigences spécifiques. La première est que le législateur explicite clairement et de manière précise les objectifs poursuivis par l’impôt, ces derniers ne ressortissant pas tant du dispositif juridique lui-même que d’éléments contextuels tels que les motivations exprimées (exposés des motifs, exposés sommaires, débats oraux) ou le processus d’adoption68. La seconde est l’exigence d’une cohérence quasi-systématique entre chacun des paramètres de l’impôt et les objectifs ainsi explicités, qui va au-delà de celle normalement exigée pour les impôts de rendement.
 
@@ -7235,7 +7010,6 @@ Ces éléments, s’ils constituent un récapitulatif utile à une prise de déc
 [^68]: 68 Voir par exemple la décision 11-644 DC du 28 décembre 2011, par laquelle le Conseil Constitutionnel a conclu à l’absence du caractère comportemental de la taxe sur les boissons sucrées du seul fait de la décision d’adopter en parallèle un autre impôt sur les boissons comprenant des édulcorants.
 
 <!-- p. 228 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### B. Les ressources publiques à caractère environnemental 1. Propos liminaire
 
@@ -7254,7 +7028,6 @@ Exemple : une taxe générale sur la consommation dont le montant est proportion
 [^69]: 69 Les régimes dérogatoires d’un impôt donné, y compris ceux qui sont qualifiés de dépenses fiscales, ne sont pas pris en compte pour le qualifier.
 
 <!-- p. 229 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 − Une taxe générale sur la consommation dont le montant est calculé en fonction des performances environnementales du produit ou du service consommé.
 
@@ -7281,7 +7054,6 @@ Exemple : les grands impôts d’État généralistes (taxe sur la valeur ajout�
 [^73]: 73 Taux réduit, ou réfaction de base imposable, pour certains produits ou activités favorables à l’environnement.
 
 <!-- p. 230 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Le rendement du prélèvement est sans incidence sur l’appréciation de l’impact environnemental.
 
@@ -7304,12 +7076,10 @@ La définition des ressources publiques environnementales relève de la même ap
 [^74]: 74 Une taxe frappant la consommation nationale d’un produit ne peut toutefois être affectée spécifiquement à la production nationale de produits similaires favorables à l’environnement au risque de constituer une taxe équivalente à un droit de douane ou une imposition discriminatoire proscrite par le droit européen.
 
 <!-- p. 231 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 − La distinction nette entre les impositions de toute nature et les autres prélèvements ; − L’expression « assiette » désigne, en droit national, le montant auquel est multiplié un tarif ou un taux et qui traduit une capacité contributive du redevable. Elle se distingue des autres paramètres intervenant dans le calcul de l’impôt ou de ceux liés à son champ. Or une imposition dont le tarif ou le taux seraient modulés en fonction de paramètres environnementaux, ou encore une imposition ne s’appliquant qu’aux redevables excédant certains seuils définis en fonction de paramètres environnementaux, ont vocation à relever des ressources publiques environnementales, même si leur assiette est dépourvue de tout lien direct ou indirect avec l’environnement. − La liste des domaines concernés (énergie, transport, ressources naturelles (y compris sols), pollutions) est explicitée à partir des catégories utilisées par la France pour répondre à ses obligations au titre du règlement susmentionné. Elle pourra être complétée si d’autres domaines à enjeux sont identifiés. − Elle inclut des taxes liées à l’extraction de ressources minérales ou fossiles, ou des taxes en rapport avec l’occupation du sol ou les changements d’usages, qu’Eurostat recommande de ne pas inclure pour les comparaisons internationales mais qui peuvent être pertinentes sur le plan national.
 
 <!-- p. 232 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p232-t097 pages=232-236 -->
 - **Titre** : 2. Liste des ressources publiques à caractère environnemental
@@ -7413,7 +7183,6 @@ La définition des ressources publiques environnementales relève de la même ap
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p236-t157 pages=236 -->
 | Exemples d’autres ressources publiques environnementales (non exhaustif) |  |  |  |
@@ -7431,7 +7200,6 @@ La définition des ressources publiques environnementales relève de la même ap
 ###### TOTAL des ressources publiques environnementales 72 350 81 511 83 225 dont total sur les énergies fossiles et CO2 37 008 37 605 36 578
 
 <!-- p. 237 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### L’accise sur l’énergie
 
@@ -7464,7 +7232,6 @@ Il résulte de ces éléments que la structure de taxation de l’énergie compr
 [^80]: 80 Au 1er janvier 2022, 44 tarifs réduits (13 pour les transports, 6 pour les activités agricoles, forestières et montagnardes, 12 pour l’industrie et 13 pour les activités relevant du dispositif des quotas d’émission de CO2), 8 tarifs particuliers et 4 dispositifs de modulations locales. Lorsqu’un même dispositif s’applique à plusieurs catégories fiscales de produit (par exemple les majorations régionales ou le tarif nul au bénéfice de l’aviation autre de loisir), il est compté pour 1.
 
 <!-- p. 238 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les niveaux de ces différents tarifs ne présentent aucun lien avec les émissions de dioxyde de carbone ou de polluants. Si, entre 2014 et 2018, sont intervenues des hausses dénommées « hausse de la composante carbone », ces dernières n’ont pas remis en cause la structure historique, ni rendu les écarts de taxation entre produits fossiles plus cohérents avec leur contenu carbone ; elles ont en revanche réduit les écarts de taxation entre les produits fossiles et l’électricité. Cet impact est pris en compte dans le cadre du dispositif fiscal incitatif décrit ci-dessous (TIRUERT).
 
@@ -7491,7 +7258,6 @@ Les différentes formes d’énergies renouvelables prises en compte pour la min
 [^84]: 84 Sont également pris en compte, à compter de 2022, l’électricité renouvelable fournie pour l’alimentation de véhicules au moyen de bornes de recharge publiques et à compter de 2023, l’hydrogène renouvelable utilisé, sous conditions, dans certains processus de production d’énergie.
 
 <!-- p. 239 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Il en résulte, pour les opérateurs, une forte incitation économique (environ équivalente à deux fois le niveau d’accise) à substituer aux énergies fossiles de l’énergie renouvelable. Son taux est revu à la hausse chaque année, avec une entrée en vigueur la seconde année qui suit, et assure une substitution croissante. La TIRUERT est une taxe de nature comportementale. Elle vise l’atteinte des objectifs d’utilisation d’énergie renouvelable dans les transports fixés par la norme européenne86. Il résulte de son caractère fortement incitatif, que son rendement, affecté au budget général de l’État, est marginal.
 
@@ -7524,7 +7290,6 @@ Les régimes dérogatoires (exonérations, abattements et tarifs réduits) de ce
 [^89]: 89 Les véhicules n’ayant pas fait l’objet d’une réception européenne sont soumis à un barème défini en fonction de la puissance administrative. Il en résulte la coexistence de 18 barèmes différents selon la date de première immatriculation du véhicule et son origine.
 
 <!-- p. 240 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 − certains véhicules notamment les tracteurs routiers (demi-tarif de taxe régionale) et les véhicules accessibles en fauteuil roulant (exonération du malus CO2 et du malus au poids) ;
 
@@ -7563,7 +7328,6 @@ Le tarif de la taxe annuelle sur les émissions de CO2 est déterminé en foncti
 [^94]: 94 Les véhicules n’ayant pas fait l’objet d’une réception européenne sont soumis à un barème défini en fonction de la puissance administrative.
 
 <!-- p. 241 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 − Certaines activités, notamment les activités d’intérêt général ou sans but lucratif, le
 
@@ -7594,7 +7358,6 @@ Il n'en reste pas moins que ces régimes fiscaux constituent un élément essent
 [^96]: 96 Directive 1999/62/CE du Parlement européen et du Conseil, du 17 juin 1999, relative à la taxation des poids lourds pour l'utilisation de certaines infrastructures, dite « Eurovignette ».
 
 <!-- p. 243 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ### C. Les impacts de la fiscalité environnementale sur les acteurs économiques
 
@@ -7623,7 +7386,6 @@ Deux catégories de taxes énergétiques sur les ménages99 peuvent être distin
 [^101]: 101 La fraction perçue sur les charbons de l’accise sur les énergies n’est pas prise en compte, car les montants en jeu sont négligeables devant ceux de la fraction perçue en métropole sur les produits énergétiques, autres que les gaz naturels et les charbons et de ceux de la fraction perçue sur les gaz naturels.
 
 <!-- p. 244 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### a) La fiscalité énergétique payée par les ménages en 2023
 
@@ -7644,7 +7406,6 @@ du
 [^104]: 104 Les mesures de soutien aux ménages face à la hausse des prix de l’énergie en 2023 sont composées de nombreux dispositifs d’aides : bouclier tarifaire sur les tarifs réglementés de vente de l’électricité et du gaz, indemnité carburant, chèques énergie exceptionnels. La baisse de la fraction perçue sur l’électricité, qui concerne quasiment exclusivement le logement, est le seul dispositif parmi ces mesures de soutien à relever du champ des taxes spécifiques à l’énergie. Les autres dispositifs sont hors de ce champ et ne sont donc pas visibles ici. Ainsi le bouclier tarifaire a également permis de faire baisser le prix HT de l’électricité, celui sur le gaz de faire baisser le prix HT du gaz, l’indemnité carburant et les chèques énergie d’aider à payer les factures d’énergie, et ces effets sont hors du champ de la fiscalité supportée par les ménages. Pour plus d’information, voir la partie suivante sur l’accompagnent des ménages, ainsi que le rapport de la Cour des Comptes de 2024 intitulé « Les mesures exceptionnelles de lutte contre la hausse des prix de l’énergie » (https://www.ccomptes.fr/fr/publications/les-mesures-exceptionnelles-de-lutte-contre-la-hausse-des-prix-de-lenergie).
 
 <!-- p. 245 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p245-t071 pages=245 -->
 |  | Logement | Transport | Total | En part de la facture énergétique | revenu total |
@@ -7671,7 +7432,6 @@ Comme pour le montant de facture énergétique, le montant de fiscalité énerg�
 Le même profil croissant avec le niveau de vie s’observe en regardant isolément les montants de fiscalité énergétique liés au logement et au transport (Graphique 1A). Les 20 % des ménages les plus modestes paient en moyenne 70 € de fiscalité sur les énergies du logement et 310 € de fiscalité sur les carburants pour le transport. Pour les 20 % des ménages les plus aisés, ces montants s’élèvent respectivement à 100 € et 635 €. L’hétérogénéité des montants de fiscalité énergétique est ainsi plus forte pour le transport que pour le logement, liée à une hétérogénéité plus forte des niveaux de consommation d’énergie pour le transport que pour le logement.
 
 <!-- p. 246 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Ces profils croissants s’observent de nouveau en considérant isolément le type d’énergie consommée (Graphique 1B). Les montants de fiscalité énergétique sur l’électricité sont moins hétérogènes que ceux sur les combustibles et carburants. Cela s’explique par le fait que l’électricité est quasiment exclusivement utilisée pour le logement105, où les niveaux de consommation d’énergie sont moins hétérogènes, alors que les combustibles et carburants sont utilisés à la fois pour le transport et pour le logement.
 
@@ -7692,7 +7452,6 @@ Plus les ménages résident loin du centre de l’aire où ils vivent107, plus l
 [^107]: 107 31 % des ménages résident au sein d’une commune-centre d’un pôle, 23 % dans une autre commune de pôle, 40 % dans une commune de la couronne et 6 % dans une commune située hors de l’aire d’attraction d’un pôle.
 
 <!-- p. 247 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 645 € dans les couronnes.
 
@@ -7711,7 +7470,6 @@ L’analyse croisée par catégorie de commune et taille de l’aire (Graphique 
 ###### Graphique 1A : par type d’usage
 
 <!-- p. 248 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Note de lecture : Les ménages du premier cinquième de niveau de vie paient en moyenne 380 € de fiscalité énergétique en 2023, dont 70 € pour le logement et 310 € pour le transport.
 
@@ -7724,7 +7482,6 @@ Note de lecture : Les ménages du premier cinquième de niveau de vie paient en 
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 249 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphiques 2 : Part de la fiscalité énergétique dans le revenu total des ménages par cinquième de niveau de vie en 2023
 
@@ -7741,7 +7498,6 @@ Note de lecture : Les ménages du premier cinquième de niveau de vie consacrent
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 250 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphiques 3 : Montant de fiscalité énergétique supportée par les ménages selon la catégorie de commune dans laquelle ils résident en 2023
 
@@ -7756,7 +7512,6 @@ Source : CGDD, modèle Prometheus, septembre 2025.
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 251 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphique 4 : Part de la fiscalité énergétique dans le revenu total des ménages selon la catégorie de commune dans laquelle ils résident en 2023
 
@@ -7771,7 +7526,6 @@ Source : CGDD, modèle Prometheus, septembre 2025.
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 252 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphiques 5 : Montant de fiscalité énergétique supportée par les ménages selon la taille de l’aire dans laquelle ils résident en 2023
 
@@ -7786,7 +7540,6 @@ Source : CGDD, modèle Prometheus, septembre 2025.
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 253 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphiques 6 : Part de la fiscalité énergétique dans le revenu total des ménages selon la taille de l’aire d’attraction de la ville dans laquelle ils résident en 2023
 
@@ -7801,7 +7554,6 @@ Source : CGDD, modèle Prometheus, septembre 2025.
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 254 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphique 7 : Montant de fiscalité énergétique selon la catégorie de commune et la taille de l’aire en 2023
 
@@ -7814,7 +7566,6 @@ En % du revenu total
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 255 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Méthodologie des estimations présentées
 
@@ -7837,7 +7588,6 @@ En 2024, les ménages résidant en France, hors collectivités d’Outre-Mer, on
 Parmi l'ensemble des redevances perçues par les Agences de l'Eau, les ménages paient les redevances "pollution domestique", "modernisation des réseaux de collecte" et "prélèvement - alimentation en eau potable" pour l’approvisionnement en eau potable et le traitement des eaux usées. En 2024, les redevances sur l'eau acquittées par les ménages de France métropolitaine représentent ainsi 68 % du total des redevances perçues par les Agences, soit
 
 <!-- p. 256 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 1,58 Md€, ce qui équivaut à un montant moyen d'environ 50 € par ménage (en hausse de 2,8 % sur un an).
 
@@ -7850,7 +7600,6 @@ Le chèque énergie, qui permet principalement d’aider les ménages modestes �
 [^108]: 108 L’aide totale pour les ménages et les personnes morales, afin de verdir le parc de voitures particulières, s’élève respectivement à 1 031 M€ pour le bonus écologique et à 132 M€ pour la prime à la conversion en 2024, voir la section correspondante pour plus de détails.
 
 <!-- p. 257 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Mesures de soutien aux ménages face à la hausse des prix de l’énergie
 
@@ -7873,7 +7622,6 @@ Afin de soutenir les ménages face à la hausse des prix de l’énergie, le Gou
 - En décembre 2022, un chèque énergie bois a été instauré, pour les 70 % des ménages les plus modestes se chauffant à cette énergie, également cumulable avec les chèques énergie classique et exceptionnel. Son montant s’élève à 50, 100 ou 200 €, selon les
 
 <!-- p. 258 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 - En décembre 2022 également, un nouveau chèque énergie exceptionnel a été mis en place pour les 40 % des ménages les plus modestes. Le montant est de 200 € pour les ménages déjà bénéficiaires du chèque énergie classique et de 100 € pour les autres. Au total, cette aide a concerné 12 millions de ménages.
 
@@ -7898,7 +7646,6 @@ Le chèque énergie exceptionnel est également versé sous conditions de ressou
 [^109]: 109 Les chèques énergie « opération bois » et « opération fioul » ne sont pas cumulables 110 La première ou seule personne du ménage constitue une unité de consommation. La deuxième personne est prise en compte pour 0,5 unité de consommation. Chaque personne supplémentaire est prise en compte pour 0,3 unité de consommation. Ces valeurs sont réduites de moitié pour les enfants mineurs en résidence alternée au domicile de chacun des parents.
 
 <!-- p. 259 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 17 400 € et concerne 12 millions de foyers. Il vaut 200 € pour les ménages les plus modestes, éligible au chèque énergie en 2022 (soit ceux dont le RFR par UC en 2020 est inférieur à 10 800 €) et 100 € pour les ménages dont le RFR par UC en 2020 est compris entre 10 800 € et 17 400 €. Comme pour le chèque énergie classique, il est envoyé automatiquement aux ménages éligibles.
 
@@ -7923,7 +7670,6 @@ Le bouclier tarifaire, qui s’est appliqué à l’ensemble des ménages (sans 
 [^112]: 112 Dans les estimations, les ménages satisfaisant le critère de revenu perçoivent une indemnité carburant pour chaque véhicule qu’ils possèdent et qui parcourt au moins 10 000 kilomètres dans l’année, dans la limite de trois véhicules par ménages. Cette limite de 10 000 kilomètres dans l’année est estimée à partir du coût budgétaire effectif de l’indemnité carburant en 2023 (433 millions d’euros) et permet de prendre en compte la condition sur l’utilisation de la voiture pour aller travailler.
 
 <!-- p. 260 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les autres mesures de soutien, ciblées sur des ménages modestes, représentent un montant perçu de 95 € en moyenne sur l’ensemble des ménages (Tableau 2). La mesure de soutien ciblé représentant le plus grand montant est le chèque énergie exceptionnel (55 € en moyenne sur l’ensemble des ménages). Le chèque énergie classique représente en moyenne 25 €. Enfin, les chèques bois et fioul ne représentent que 2 € en moyenne sur l’ensemble des ménages. Mais ces moyennes sont peu éclairantes pour des dispositifs conditionnés aux ressources.
 
@@ -7942,7 +7688,6 @@ En proportion de leur revenu, les ménages les plus modestes bénéficient davan
 ###### Tableau 2 : Effets moyens des mesures de soutien au paiement des factures d’énergie
 
 <!-- p. 261 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p261-t071 pages=261 -->
 |  |  | Montant moyen perçu | Part moyenne dans la facture d'énergie | Part moyenne dans le revenu |
@@ -7969,7 +7714,6 @@ En proportion de leur revenu, les ménages les plus modestes bénéficient davan
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphiques 9 : Gains de facture énergétique grâce aux mesures de soutien pour les ménages, par dixième de niveau de vie
 
@@ -7982,7 +7726,6 @@ Note de lecture : L’ensemble des mesures de soutien au paiement des factures d
 Note de lecture : L’ensemble des mesures de soutien au paiement des factures d’énergie ont permis de réduire la part du revenu consacrée au paiement de la facture énergétique de 7,6 % en moyenne pour les ménages du premier dixième de niveau de vie, dont 1,2 % grâce au chèque énergie classique. Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 263 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphique 10 : Bénéficiaires des mesures de soutien sur les quatre premiers dixièmes de niveau de vie avec ventilation par aide113
 
@@ -7993,7 +7736,6 @@ Source : CGDD, modèle Prometheus, septembre 2025.
 [^113]: 113 Au-delà des quatre premiers dixièmes de niveau de vie, la part des ménages éligibles à chaque aide est inférieure à 3 %, hormis pour le chèque énergie exceptionnel (12 % dans le D5 et 4 % dans le D6), pour le chèque énergie exceptionnel opération bois (13 % dans le D5, 15 % dans le D6 et 13 % dans le D7), et pour le chèque exceptionnel opération fioul (5 % dans le D5).
 
 <!-- p. 264 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Focus sur l’hétérogénéité de la facture énergétique et de sa part dans le revenu des ménages selon les dixièmes de niveau de vie en 2023
 
@@ -8090,7 +7832,6 @@ Note : Le taux d’effort énergétique désigne la part du revenu consacrée au
 Source : CGDD, modèle Prometheus, septembre 2025.
 
 <!-- p. 265 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 2.2 Le chèque énergie en 2024 et ses évolutions
 
@@ -8119,7 +7860,6 @@ Le montant du chèque énergie est compris entre 48 € et 277 € (Tableau 3). 
 [^114]: 114 À partir de la déclaration d’impôt sur les revenus de l’année N-2, même en cas de revenus faibles ou nuls. Jusqu’en 2023, il était en outre nécessaire d’habiter dans un logement assujetti à la taxe d’habitation au 1er janvier de l’année N-1, même si le bénéficiaire en est exonéré.
 
 <!-- p. 266 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Compte tenu de la suppression de la taxe d'habitation sur les résidences principales au 1er janvier 2023, dont a bénéficié l’ensemble des Français, la liste des bénéficiaires du chèque énergie ne peut plus être établie selon les anciens critères. A titre transitoire, pour 2024, les bénéficiaires du chèque énergie sont les mêmes que ceux de 2023.
 
@@ -8140,7 +7880,6 @@ Pour la campagne 2024 du chèque énergie, deux éléments participent à un tau
 [^115]: 115 La pré-affectation correspond à la possibilité pour un ménage d’affecter directement le montant de son chèque énergie à son fournisseur d’électricité, de gaz naturel ou de chaleur les années suivantes s’il est encore bénéficiaire.
 
 <!-- p. 267 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### Faits marquants de la campagne du chèque énergie 2025
 
@@ -8169,7 +7908,6 @@ o MaPrimeRénov’ Sérénité pour les propriétaires occupants aux ressources 
 - MaPrimeRénov’ Copropriétés subventionne la rénovation des parties communes en copropriété ainsi que les travaux d’intérêt collectif en parties privatives. Les travaux doivent permettre de réaliser un gain énergétique d’au moins 35 %, et l’aide s’accroît pour les copropriétés qui dépassent un taux de gain énergétique de 50 %.
 
 <!-- p. 268 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La suite de l’analyse concerne uniquement MaPrimeRenov’ par geste.
 
@@ -8186,7 +7924,6 @@ En 2024, en lien avec la réorientation des aides de  MaPrimeRenov’ vers les r
 [^116]: 116 Sur l’analyse des différentes aides à la rénovation des logements pour les ménages, voir les publications de l’Observatoire National de la Rénovation Énergétique (ONRE) : https://www.ecologie.gouv.fr/politiques-publiques/observatoire-national-renovation-energetique.
 
 <!-- p. 269 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p269-t117 pages=269 -->
 - **Titre** : Tableau 4 : Statut des dossiers MaPrimeRénov' pour des rénovations par geste selon les quatre principales étapes de traitement sur 2020-2024
@@ -8210,7 +7947,6 @@ Si la très grande majorité des dossiers ne comportent qu’un seul geste (un p
 En 2024, les aides versées au titre de MaPrimeRénov’ pour des gestes de rénovation énergétiques s’élèvent à 0,8 milliard d’euros (après 158 millions d’euros en 2020, 1,0 milliard d’euros en 2021, 1,7 milliard d’euros en 2022, et 1,8 milliard d’euros en 2023) pour un coût total des travaux éligibles de 3,0 milliards d’euros en 2024 (après 462 millions d’euros en 2020, 3,4 milliards d’euros en 2021, 5,5 milliards d’euros en 2022 et 6,1 milliards d’euros en 2023). Le montant moyen de l’aide en 2024 est de 2 600 € par geste. Cette aide moyenne est plus élevée pour les pompes à chaleur (3 700 €) et un peu moins élevée pour l’isolation des murs, toitures, planchers ou fenêtres (2 400 €) (Tableau 5).
 
 <!-- p. 270 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p270-t099 pages=270 -->
 - **Titre** : Tableau 5 : Nombre de gestes et montant d’aide selon le type de geste de MaPrimeRénov' par geste en 2024
@@ -8235,7 +7971,6 @@ Lors de son lancement en 2020, le dispositif MaPrimeRénov’ était réservé a
 Le montant moyen des travaux aidés s’élève à 12 100 € par ménage en 2024. Ce montant varie peu pour les quatre premiers quintiles (environ 12 000 €), mais il est un plus élevé pour le 5ème quintile : 13 700 €. Au-delà des différences dans la qualité des matériaux utilisés, ces écarts peuvent en partie tenir au fait que les ménages aisés n’ont eu accès (du 01/01/2021 au 01/04/2023) qu’aux aides concernant l’isolation des bâtiments qui présentent des coûts moyens plus élevés. Les subventions MPR étant dégressives en fonction des revenus, elles couvrent près 38 % des dépenses du 1er quintile, avec une aide moyenne de 4 600 € par ménage, contre 18 % seulement pour le 5ème quintile, avec 2 400 € d’aide moyenne. Sur l’ensemble des bénéficiaires, l’aide moyenne est de 3 200 € par ménage et couvre 26 % des dépenses en travaux.
 
 <!-- p. 271 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p271-t133 pages=271 -->
 - **Titre** : Tableau 6 : Bénéficiaires de MaPrimeRénov' par gestes en 2024, dépenses en travaux et subventions selon le quintile de revenu disponible par unité de consommation des ménages occupants le logement bénéficiaire de l’aide
@@ -8261,7 +7996,6 @@ Le montant moyen des travaux aidés s’élève à 12 100 € par ménage en 202
 Le bonus écologique est un dispositif incitant les ménages (et jusqu’au 12 février 2024 les entreprises) à acquérir un véhicule performant sur le plan environnemental. De même que la prime à la conversion, ce dispositif engendre principalement trois types de gains environnementaux : amélioration de la qualité de l’air (réduction des émissions de polluants locaux, dont les particules fines et les oxydes d’azote), baisse de l’empreinte carbone du secteur (réduction des émissions de CO2) et réduction du bruit.
 
 <!-- p. 272 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Initialement mis en place en 2008, le bonus écologique a depuis connu de nombreuses évolutions afin d’accélérer le verdissement du parc de véhicules. Depuis le 14 février, sont éligibles les personnes physiques faisant l’acquisition d’un véhicules neuf, zéro émission à l’échappement, d’un poids maximal de 2,4 tonnes et atteignant un score environnemental minimal (lié à la production et à l’acheminement du véhicule). A partir du 2 décembre 2024, les montants du bonus diminuent : 4 000 euros pour les cinq premiers déciles de revenu (contre 7 000 euros précédemment), 3 000 euros pour les 6e, 7e et 8e déciles de revenu (contre 4 000 euros), et 2 000 euros pour les deux derniers déciles de revenu (contre 4 000 euros). A noter que parmi les primes attribuées par l’ASP en 2024, beaucoup suivent le barème de 2024 (54,9 %), mais certaines suivent celui de 2023 (45,0 %) voire de 2022 (0,1 %). Ces deux derniers cas correspondent aux véhicules ayant été commandés en 2022 ou 2023, mais facturés en 2024 (grâce à l’existence de délais de réception des demandes par l’ASP et de périodes transitoires à l’occasion des évolutions règlementaires).
 
@@ -8292,7 +8026,6 @@ Depuis 2023, le montant du bonus dépend du niveau de revenu des ménages. En ef
 ###### Caractéristiques des bénéficiaires et montants moyens du bonus
 
 <!-- p. 273 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p273-t071 pages=273 -->
 | Catégorie | Part | Montant moyen du bonus (en euros) |
@@ -8328,7 +8061,6 @@ Les voitures particulières acquises sont neuves dans 95 % des cas en 2024 (cf. 
 La prime à la conversion est un dispositif incitant les ménages et les entreprises à remplacer leurs anciens véhicules par des véhicules récents moins polluants. A la différence du bonus écologique, la mise au rebut d’un véhicule est nécessaire pour prétendre à l’aide financière. Les deux dispositifs sont cumulables.
 
 <!-- p. 274 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Instaurée en 2015, la prime à la conversion a connu de nombreuses évolutions afin d’accroître l’efficacité environnementale et le caractère social du dispositif, dont un durcissement des conditions d’éligibilité des véhicules acquis et des majorations de barèmes pour les ménages les plus modestes et dont les besoins sont les plus importants. Ce dispositif n’est plus en vigueur depuis le 2 décembre 2024.
 
@@ -8359,7 +8091,6 @@ Plus des deux tiers des ménages bénéficiaires de la prime à la conversion ap
 ###### Caractéristiques des bénéficiaires de la prime et montants moyens de prime
 
 <!-- p. 275 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p275-t071 pages=275 -->
 | Catégorie | Part | Montant moyen de la prime (en euros) |
@@ -8383,7 +8114,6 @@ Du fait du durcissement des conditions d’éligibilité des véhicules acquis (
 ###### conversion en 2024
 
 <!-- p. 276 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p276-t071 pages=276 -->
 | Caractéristiques des véhicules acquis | Caractéristiques des véhicules acquis |
@@ -8414,7 +8144,6 @@ Près des trois quarts des voitures particulières mises au rebut grâce au disp
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Méthodologie des estimations présentées
 
@@ -8437,7 +8166,6 @@ En 2024, l’accise sur les différents produits fossiles représente 1,24 % de 
 [^117]: 117 Seule la prime à la conversion pour les cycles à pédalage assisté a été maintenue au-delà du 2 décembre 2024. Elle a pris fin le 15 février 2025, en même temps que le bonus écologique destiné aux vélos.
 
 <!-- p. 278 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 L’accise sur les produits fossiles a connu deux évolutions majeures entre 2023 et 2024 : l’accise sur le gaz naturel combustible a vu son tarif normal passer de 8,37 €/MWh à 16,37 €/MWh, tandis que celle sur le gazole non routier à usage non agricole est passée de 18,82 €/MWh à 24,81 €/MWh. Par ailleurs, concernant l’accise sur le gaz naturel, un certain nombre de tarifs réduits et d’exonérations dont bénéficiaient les installations intensives en énergie relevant d’activités soumises au SEQE de l’UE ont été supprimés. De nombreuses spécificités concernant l’accise sur les produits fossiles demeurent, de sorte que les différents secteurs ne sont pas soumis aux mêmes régimes fiscaux, induisant des différences de taxation.
 
@@ -8446,7 +8174,6 @@ L’accise sur l’électricité quant à elle reste en 2024 à des niveaux trè
 Enfin les quotas du SEQE représentent une part très variable de la valeur ajoutée des secteurs industriels. En effet certains secteurs ne sont pas concernés ou très peu impactés, que ce soit parce qu’ils ne sont pas couverts par le SEQE, comme l’agriculture et la construction, ou parce que les quotas dont ils ont besoin leur sont distribués gratuitement, comme dans le cas de la métallurgie. Les secteurs les plus impactés par le SEQE sont l’agroalimentaire et l’industrie du papier, avec des ratios supérieurs à 0,2 % de la valeur ajoutée.
 
 <!-- p. 279 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p279-t111 pages=279 -->
 - **Titre** : Tableau 14 : Part de la fiscalité énergétique et des quotas carbone dans la valeur ajoutée des secteurs primaire et secondaire en 2024
@@ -8473,7 +8200,6 @@ Enfin les quotas du SEQE représentent une part très variable de la valeur ajou
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 3.2 La fiscalité énergétique dans le secteur tertiaire en 2024
 
@@ -8484,7 +8210,6 @@ Quant à l’accise sur l’électricité, et quel que soit le secteur au sein d
 Enfin les quotas du SEQE ne concernent que le secteur des transports et de l’entreposage, à hauteur de 0,13 % de la valeur ajoutée, en raison de l’inclusion de l’aviation commerciale intra-UE dans le SEQE-UE. Au global la fiscalité énergétique dans le secteur tertiaire est ainsi portée en 2024 en majorité par l’accise sur les produits fossiles, notamment sur les carburants.
 
 <!-- p. 281 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p281-t109 pages=281 -->
 - **Titre** : Tableau 15 : Part de la fiscalité énergétique et des quotas carbone dans la valeur ajoutée du secteur tertiaire en 2024
@@ -8514,7 +8239,6 @@ Enfin les quotas du SEQE ne concernent que le secteur des transports et de l’e
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### Le modèle Elfe version 3, un outil développé par le CGDD pour représenter la tarification effective de l’énergie et du carbone ainsi que pour estimer la fiscalité énergétique
 
@@ -8529,7 +8253,6 @@ Différents instruments incitatifs permettent de réduire la consommation d’é
 [^118]: 118 Voir les rapports « Pricing Greenhouse Gas Emissions 2024 » publié en 2024 et « Taxing Energy Use 2019: Using Taxes for Climate Action » publié en 2019 par l’OCDE.
 
 <!-- p. 283 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Dans le cas français, sont pris en compte, en suivant cette logique :
 
@@ -8542,7 +8265,6 @@ La tarification effective de l’énergie et du carbone permet de lutter contre 
 [^119]: 119 Pour une estimation empirique de l’effet incitatif des quotas gratuits, voir Dechezleprêtre, A., Nachtigall, D. et Venmans F., 2023, « The joint impact of the European Union emissions trading system on carbon emissions and economic performance », Journal of Environmental Economics and Management.
 
 <!-- p. 284 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 La fiscalité énergétique de l’année 2025 demeure en partie marquée par le contexte de crise énergétique apparu fin 2021. Ce contexte a conduit à la mise en œuvre dès le 1er février 2022 d’une baisse de l’accise sur l’électricité jusqu’au niveau minimum défini par les directives européennes, soit 1 €/MWh pour les ménages et 0,5 €/MWh pour les entreprises, laquelle s’est poursuivie jusqu’au 31 janvier 2024. A partir du 1er février 2024, le tarif normal de l’accise sur l’électricité a été relevée à 21 €/MWh pour les ménages (contre 32,0625 €/MWh hors inflation si le bouclier tarifaire n’avait pas été mis en place) et à 20,5 €/MWh pour les entreprises soumises au tarif normal (contre jusqu’à 25,6875 €/MWh hors inflation si le bouclier tarifaire n’avait pas été mis en place). Au 1er février 2025, ces tarifs ont retrouvé leur niveau normal.
 
@@ -8559,7 +8281,6 @@ La notion de tarification effective de l’énergie permet d’étudier et de co
 Sur les six premiers mois de 2025, les consommations finales d’énergie sont tarifées en France en moyenne à hauteur de 26 €/MWh, soit 4 €/MWh de plus qu’en 2024. Ce total se décompose en 21 € de part hors composante carbone de l’accise sur les énergies, 4 € de composante carbone et 1 € de prix du quota SEQE. Ce niveau moyen masque une forte hétérogénéité selon les acteurs et les secteurs (cf. Tableau 16).
 
 <!-- p. 286 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p286-t108 pages=286 -->
 - **Titre** : Tableau 16 : tarification effective de l’énergie en France en 2025 par secteur et par produit énergétique
@@ -8577,7 +8298,6 @@ Sur les six premiers mois de 2025, les consommations finales d’énergie sont t
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Lien entre tarification effective de l’énergie et régimes fiscaux
 
@@ -8596,7 +8316,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 La représentation de la tarification effective de l’énergie permet de mesurer la part de la tarification liée à chacun des dispositifs : l’accise sur les combustibles et carburants et les quotas SEQE (cf. Graphique 12). Au sein de l’accise sur les énergies est distinguée la part liée aux « hausses de composante carbone », appelée plus simplement « composante carbone », qui est gelée depuis 2018 à 44,6 €/tCO₂, et la part complémentaire appelée pour simplifier « composante non carbone ». Par ailleurs, certains quotas d’émissions du SEQE-UE sont distribués gratuitement aux entreprises par l’UE, tandis que d’autres sont mis aux enchères et sont appelés pour simplifier « quotas SEQE payants ». Cependant l’ensemble de ces quotas, gratuits comme payants, exercent une tarification effective de l’énergie étant donné que les quotas distribués gratuitement peuvent être revendus dans le cas où l’entreprise aurait réduit sa consommation de produits fossiles et sont donc une incitation à la réduction de ces consommations.
 
 <!-- p. 288 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 En 2024, 8 % de la consommation finale d’énergie est soumise aux quotas SEQE, dont 1 % de quotas payants et 7 % de quotas gratuits. De même, 71 % de la consommation finale d’énergie est soumise à une tarification par l’accise sur les énergies.
 
@@ -8609,7 +8328,6 @@ Note : la tarification effective est celle en vigueur en moyenne sur les six pre
 Source : CGDD, modèle Elfe version 3, août 2025.
 
 <!-- p. 289 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de la tarification effective de l’énergie par acteur
 
@@ -8624,7 +8342,6 @@ Note : la tarification effective est celle en vigueur en moyenne sur les six pre
 Source : CGDD, modèle Elfe version 3, août 2025.
 
 <!-- p. 290 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de la tarification effective de l’énergie par produit énergétique
 
@@ -8641,7 +8358,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 [^120]: 120 Le pétrole inclut tous les carburants gazoles, essences et kérosènes, y compris le gazole non routier, le fioul domestique, le fioul lourd et le gaz de pétrole liquéfié (GPL).
 
 <!-- p. 291 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de la tarification effective de l’énergie par secteur économique
 
@@ -8662,7 +8378,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 La consommation finale totale d’énergie diminue légèrement entre les années 2017 et 2019. Puis elle diminue fortement en 2020 suite aux mesures de restrictions économiques prises pendant la crise sanitaire, avant de rebondir en 2021. Elle s’affiche à nouveau en baisse en 2022 et 2023 en raison de la hausse des prix de l’énergie et des mesures de sobriété prises face à la crise énergétique, puis se stabilise en 2024 (cf. graphique 16).
 
 <!-- p. 292 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les niveaux de tarification augmentent pour une partie d’entre eux entre 2017 et 2018 en raison de l’augmentation de la composante carbone de la tarification. En parallèle, la tarification opérée par le SEQE est également en hausse, notamment sur la période 2020-2023, en raison de la hausse du prix des quotas d’émissions échangés, passé en moyenne de 6 €/tCO₂ en 2017 à 25 €/tCO₂ en 2020 puis à 88 €/tCO₂ en 2023. Le prix moyen est cependant redescendu à 67 €/tCO₂ en 2024 avant de remonter à 72 €/tCO₂ sur les six premiers mois de 2025. Enfin, les années 2022 et 2023 constituent deux années très spécifiques compte tenu des mesures de soutien prises pour faire face à la crise énergétique, notamment les boucliers tarifaires gaz et électricité et les remises à la pompe.
 
@@ -8677,7 +8392,6 @@ Note : pour l’année 2025, la tarification effective est celle en vigueur en m
 Source : CGDD, modèle Elfe version 3, août 2025.
 
 <!-- p. 293 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### 4.2 La tarification effective du carbone
 
@@ -8690,7 +8404,6 @@ Sur les six premiers mois de 2025 les émissions de CO₂eq en France sont tarif
 [^121]: 121 La composante carbone concerne uniquement l’accise sur les énergies.
 
 <!-- p. 294 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 <!-- tableau id=p294-t108 pages=294 -->
 - **Titre** : Tableau 17 : tarification effective du carbone en France en 2025 par secteur et par produit énergétique
@@ -8755,7 +8468,6 @@ Sur les six premiers mois de 2025 les émissions de CO₂eq en France sont tarif
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Lien entre tarification effective du carbone et régimes fiscaux
 
@@ -8770,7 +8482,6 @@ Note : la tarification effective est celle en vigueur en moyenne sur les six pre
 Source : CGDD, modèle Elfe version 3, août 2025.
 
 <!-- p. 297 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de la tarification effective du carbone par instrument
 
@@ -8779,7 +8490,6 @@ La représentation de la tarification effective du carbone permet de mesurer la 
 En 2024, 18 % des émissions sont soumises aux quotas SEQE-UE et HFC, soit 71 millions de tonnes de CO₂eq. Une partie des quotas SEQE-UE (79 %) sont distribués gratuitement aux entreprises par la Commission européenne, mais représentent néanmoins une incitation économique à la réduction des émissions et sont donc dans le champ de la tarification effective du carbone. Le prix du quota SEQE-UE a augmenté ces dernières années à la suite de la baisse progressive du plafond d’émissions, atteignant 88 €/tCO₂eq en 2023, avant de diminuer à 67 €/tCO₂eq en 2024. Sur les six premiers mois de l’année 2025, le prix du quota SEQE est en légère hausse et son montant moyen est de 72 €/tCO₂eq. Le marché des quotas HFC concerne à partir de 2024 l’ensemble des émissions de HFC, et son prix moyen observé sur le premier trimestre 2025 est de 16 €/ tCO₂eq, un niveau relativement stable par rapport aux années précédentes.
 
 <!-- p. 298 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphique 18 : tarification effective du carbone en 2025 selon les instruments
 
@@ -8790,7 +8500,6 @@ Note : la tarification effective est celle en vigueur en moyenne sur les six pre
 Source : CGDD, modèle Elfe version 3, août 2025.
 
 <!-- p. 299 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ##### La tarification du carbone via la composante carbone et les quotas carbone
 
@@ -8811,7 +8520,6 @@ En France en 2024, 71 % des émissions de GES sont soumises à une tarification 
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de la tarification effective du carbone par acteur
 
@@ -8830,7 +8538,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 Le pétrole est le produit le plus émetteur en France, comptant pour 52 % des émissions de CO₂eq en 2024, avec une tarification effective moyenne de 155 €/tCO₂eq (cf. graphique 20). Le gaz est quant à lui tarifé en moyenne à 74 €/tCO₂eq (pour 18 % des émissions), le charbon à 54 €/tCO₂eq (4 % des émissions) et les déchets et la biomasse à 18 €/tCO₂eq (5 % des émissions). Les 21 % restant sont des émissions sans combustion et sont tarifées en moyenne à seulement
 
 <!-- p. 301 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 7 €/tCO₂eq : méthane issu de l’élevage de ruminants, N₂O lié à l’épandage d’engrais, décarbonatation des minéraux non métalliques.
 
@@ -8847,7 +8554,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 La tarification effective du carbone peut être décomposée par secteur économique ou poste de dépense des ménages (cf. graphique 21). Le secteur le plus tarifé en moyenne est le transport des ménages (251 €/tCO₂eq). Ce niveau élevé de tarification peut se comprendre à travers les autres externalités négatives liées à ce secteur (pollution de l’air, bruit, usure des infrastructures, accidents…), qui peuvent justifier un taux de taxation supérieur à ce qu’exigerait la seule externalité climatique. Viennent ensuite le secteur tertiaire (151 €/tCO₂eq), le secteur du transport des entreprises (81 €/tCO₂eq), suivi de l’industrie (67 €/tCO₂eq), du résidentiel (67 €/tCO₂eq), de l’énergie (47 €/tCO₂eq), et enfin de l’agriculture (6 €/tCO₂eq). Le secteur de l’agriculture possède une plus faible tarification par rapport aux autres secteurs notamment du fait qu’une majorité de ces émissions soient des émissions de méthane et de protoxyde d’azote non tarifées. De plus, les émissions de ce secteur issues de combustibles fossiles et soumis aux accises sur l’énergie bénéficient de taux réduits très faibles.
 
 <!-- p. 302 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Trois secteurs comptent pour 57 % des émissions de gaz à effet de serre (GES) en 2023. Il s’agit de l’industrie (20 %), de l’agriculture (19 %), et du transport des ménages (18 %).
 
@@ -8866,7 +8572,6 @@ La tarification effective du carbone peut être décomposée en deux avec d’un
 [^122]: 122 2 % des émissions d’origine énergétique ne sont pas du CO₂ : protoxyde d’azote généré par les pots catalytiques et moteurs des véhicules, méthane issu de la combustion du bois de chauffage, émissions fugitives des réseaux de gaz.
 
 <!-- p. 303 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 Les émissions d’origine énergétique sont bien plus tarifées que les émissions d’origines non énergétique (130 €/tCO₂eq contre 16 €/tCO₂eq). Cela peut s’expliquer par l’absence de dispositif de tarification d’aussi grande ampleur que l’accise sur les énergies pour les émissions d’origine non énergétique. Parmi les émissions non énergétiques, les émissions de CO₂ sont les plus tarifées (35 €/tCO₂eq), suivies par les émissions de gaz fluorés123 (15 €/tCO₂eq), les émissions de méthane (7 €/tCO₂eq) et celles de protoxyde d’azote (1 €/tCO₂eq).
 
@@ -8881,7 +8586,6 @@ Source : CGDD, modèle Elfe version 3, août 2025.
 [^123]: 123 Les gaz fluorés sont composés à 90 % de HFC.
 
 <!-- p. 304 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Représentation de l’évolution de la tarification effective du carbone entre 2014 et 2025
 
@@ -8892,7 +8596,6 @@ Les niveaux de tarification augmentent pour une majeure partie d’entre eux de 
 En raison de la fin progressive des mesures de soutien, de la hausse de l’accise sur le gaz naturel et sur le gazole non routier non agricole, ainsi que de la hausse des quotas SEQE-UE, la tarification effective moyenne du carbone augmente de 4 €/tCO₂eq entre 2024 et les six premiers mois de 2025.
 
 <!-- p. 305 -->
-<!-- entete-page: RAPPORT SUR L’IMPACT ENVIRONNEMENTAL DU BUDGET DE L’ÉTAT – OCTOBRE 2025 -->
 
 ###### Graphique 23 : tarification effective du carbone entre 2014 et 2025
 

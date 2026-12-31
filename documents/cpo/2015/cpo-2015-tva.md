@@ -118,7 +118,6 @@ Les études préliminaires sont des documents de travail n'engageant pas en tant
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
 - CHAPITRE III LE NÉCESSAIRE RECENTRAGE DE LA TVA SUR SA FINALITÉ BUDGÉTAIRE I. La sécurisation de la recette légalement due................................................................... — p. 226
@@ -156,7 +155,6 @@ Compte tenu de ces enjeux, le Conseil des prélèvements obligatoires (CPO) a d�
 [^1]: 1 Conseil des impôts, La taxe sur la valeur ajoutée, dix-neuvième rapport au Président de la République, juin 2001, disponible sur www.ladocumentationfrancaise.fr.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les travaux du Conseil, qui ont donné lieu à six rapports particuliers thématiques, se sont articulés autour de la problématique suivante : soixante ans après sa création et dans un contexte de crise économique et de fortes tensions budgétaires, quelle peut être la place de la TVA dans le système des prélèvements obligatoires français ?
 
@@ -167,7 +165,6 @@ Dans un premier chapitre, le rapport rappelle les mécanismes de fonctionnement 
 Le deuxième chapitre examine la pertinence de la TVA en tant qu’instrument d’incitation économique et de redistribution. Il étudie si la TVA est un bon outil de régulation du cycle économique et évalue l’efficacité économique des taux réduits sectoriels. Il apprécie quelles sont les conséquences redistributives de la TVA et dans quelle mesure la TVA doit être accompagnée de mesures destinées à corriger d'éventuels effets anti-redistributifs. Enfin, il analyse en quoi la TVA peut être utilisée comme instrument de dévaluation fiscale et quels seraient les effets liés à un basculement d’assiette sur la TVA.
 
 <!-- p. 11 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 11 -->
 
 Le troisième chapitre étudie les voies et moyens pour recentrer la TVA sur sa finalité budgétaire. En tenant compte du cadre juridique européen, il explore les pistes permettant de renforcer l’efficacité de cet impôt. Il montre en quoi des marges de progrès existent en matière de lutte contre la fraude et de prélèvement de l’impôt dû sur le commerce électronique. Il détaille enfin pourquoi la finalité budgétaire de la TVA doit être réaffirmée ainsi que les pistes envisageables si une augmentation de son rendement devait être recherchée.
 
@@ -196,7 +193,6 @@ a) Une mise en place progressive
 L’idée d’une taxe générale sur la consommation a été conçue en France après la Seconde Guerre mondiale dans le contexte de la reconstruction. La fiscalité indirecte se caractérisait alors par sa grande complexité, jugée nuisible pour le développement de l’économie. Les entreprises étaient assujetties à une multitude de taxes générales (taxe sur la production, taxe sur les transactions, taxe locale sur le chiffre d’affaires) et spécifiques, faisant dire à Charles Barangé, rapporteur général de la commission des finances de l’Assemblée nationale en 1954 : « La nécessité de faire face au développement continu des charges publiques a déplacé vers l’impôt indirect le poids de notre fiscalité : en raison du manque d’élasticité que donnait à l’impôt direct une dangereuse stagnation du revenu moyen des contribuables, c’est aux taxes sur le chiffre d’affaires que l’on a été conduit à demander l’effort de rendement nécessaire»2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Après deux tentatives avortées3, la TVA fut finalement adoptée par l’article 1er de la loi n° 54-404 du 10 avril 1954 dans le cadre d’une réforme fiscale plus générale. Le texte retient cependant une conception minimaliste de l’assiette de l’impôt qui ne s’applique qu’aux assujettis de l’ancienne taxe sur la production, excluant ainsi les grossistes, les détaillants et les coopératives agricoles. Le taux ordinaire est fixé à 16,85 % (contre 20 % dans les précédents projets) et le taux réduit à 7,5 % (contre 9 % initialement). Le taux réduit s’applique aux produits qui étaient soumis à la taxe sur la production au taux de 5,5 % au 1er janvier 1954 et est étendu à d’autres produits4. La principale innovation mise en avant à l’époque est la possibilité pour les assujettis de déduire totalement l’impôt payé non seulement sur les matières premières mais aussi sur les investissements et sur les frais de production. Cette caractéristique est alors supposée assurer la neutralité de la TVA pour les assujettis.
 
@@ -205,7 +201,6 @@ C’est la loi n°66-10 du 6 janvier 1966 qui va supprimer 13 autres taxes indir
 [^2]: 2 Charles Barangé, Rapport fait au nom de la commission des finances sur le projet de loi (n° 7164) portant réforme fiscale, séance du 17 mars 1954, annexe n° 8064. 3 Réforme Pinay de 1952 et Réforme Mayer de 1953. 4 Produits de charcuterie, plats préparés et conserves de viande contenant, par rapport au poids net total du produit fini, 20 % au moins de viande et abats de triperie, souffre et sulfate de cuivre destiné à l’usage agricole. 5 Il s’agit notamment de la taxe sur les prestations de services, la taxe locale sur le chiffre d’affaires et de taxes sectorielles (taxe unique sur les vins, taxe unique sur les cidres, poirés et hydromels, taxe unique sur les jus de raisin légèrement fermentés, taxe sur les cuirs et peaux brutes).
 
 <!-- p. 15 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 15 -->
 
 Cette nouvelle réforme est destinée à préparer les entreprises françaises à l’entrée dans le marché commun, comme le souligne Louis Vallon, rapporteur général de la commission des finances de l’Assemblée nationale : « Notre prochaine et définitive entrée dans le Marché commun nous impose de disposer désormais d’une fiscalité indirecte qui ne gêne pas le développement de la productivité et permette à nos prix d’être concurrentiels. La taxe sur la valeur ajoutée, étendue au stade du commerce de détail, concilie la neutralité des droits de consommation et le rendement élevé des taxes sur le chiffre d’affaires. Elle est, en somme, une taxe générale sur les chiffres d’affaires, perçue à un taux qui peut d’ailleurs être assez élevé, une seule fois sur chaque produit, par paiements fractionnés effectués aux stades successifs de la production et du commerce»6.
 
@@ -218,7 +213,6 @@ Maurice Lauré était cependant conscient que l’assiette de la TVA ne correspo
 [^6]: 6 Rapport de la commission des finances, de l’économie générale et du plan présenté par Louis Vallon, rapporteur général, le 16 juin 1965. 7 « D’où vient le nom de TVA ? », conférence de Maurice Lauré du 7 septembre 1995 à Toulouse, retranscrite dans Denys Brunel, La TVA, invention française, révolution mondiale : L’aventure de Maurice Lauré, Eyrolles, 2012, pp. 204-207. 8 Georges Égret, La TVA, Presses universitaires de France, 1978.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Une harmonisation progressive à l’échelle européenne
 
@@ -235,7 +229,6 @@ Pour l’ensemble de ces raisons, l’article 99 du traité CEE stipulait que «
 [^9]: 9 Il convient toutefois de rappeler que le principe d’une exonération des exportations date de 1954, soit bien avant la mise en place du marché commun.
 
 <!-- p. 17 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 17 -->
 
 En application de ces stipulations, le Conseil de la CEE a adopté deux directives 67/227/CEE10 et 67/228/CEE11 qui ont posé les bases du système commun de TVA. Le système a été perfectionné par l’adoption de la directive du 17 mai 197712 dite « sixième directive ».
 
@@ -248,7 +241,6 @@ La taxation des opérations intracommunautaires dans l’État membre de destina
 [^10]: 10 Directive 67/227/CEE du 11 avril 1967 en matière d’harmonisation des législations des États membres relatives aux taxes sur le chiffre d’affaires. 11 Directive 67/228/CEE du 11 avril 1967 en matière d’harmonisation des législations des États membres relatives aux taxes sur le chiffre d’affaires – Structure et modalités d’application du système commun de TVA. 12 Directive 77/388/CEE du 17 mai 1977, en matière d'harmonisation des législations des États membres relatives aux taxes sur le chiffre d'affaires – Système commun de taxe sur la valeur ajoutée : assiette uniforme. 13 Directive 91/680/CEE du 16 décembre 1991 complétant le système commun de la TVA et modifiant, en vue de l’abolition des frontières fiscales, la directive 77/388/CEE. 14 Voir en ce sens la directive 92/77/CEE du 19 octobre 1992, complétant le système commun de TVA et modifiant la directive 77/388/CEE (rapprochement des taux de TVA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’actuel système commun de TVA, qui a été codifié dans une nouvelle directive TVA du 28 novembre 200615, demeure régi par ces grands principes.
 
@@ -269,7 +261,6 @@ Le taux de la taxe n’est pas harmonisé à l’échelle fédérale mais est d�
 [^15]: 15 Directive 2006/112/CE du 28 novembre 2006 relative au système commune de taxe sur la valeur ajoutée.
 
 <!-- p. 19 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 19 -->
 
 ### B - Un impôt encadré au niveau européen
 
@@ -288,7 +279,6 @@ La circonstance que les opérations en cause soient réalisées par un individu 
 [^16]: 16 Repris dans les mêmes termes par l’article 256 du CGI. 17 II et IV de l’article 256 du CGI. 18 Par exemple, l’exploitation par un particulier d’une installation photovoltaïque, située à proximité de son habitation, qui produit de l’électricité injectée dans le réseau en échange d’une rémunération, est assujettie à la TVA, sans qu’ait d’incidence la circonstance que la quantité d’électricité produite soit inférieure à la quantité d’électricité consommée à titre privé par l’exploitant (CJUE, 20 juin 2013, Finanzamt Freistadt Rohrbach Urfahr, aff. C-219/12).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Toutefois, une personne effectuant des activités économiques n’est assujettie à la TVA que si elle effectue ces activités de façon indépendante, c’est-à-dire si elle les effectue sous sa propre responsabilité et jouit d’une certaine liberté dans son organisation. Les personnes liées à une société par un contrat de travail ou tout autre rapport juridique créant un lien de subordination, tels que des salariés, n’agissent pas de façon indépendante20. De même, une succursale, qui n’est pas une entité juridique distincte de la société dont elle relève et à laquelle la société rend des services, ne doit pas être considérée comme un assujetti en raison des coûts qui lui sont imputés par la société au titre des services qui lui sont ainsi rendus21. En revanche, les personnes qui ne sont pas dans un rapport de subordination avec la personne qui les rémunère sont regardées comme agissant de manière indépendante, même si elles agissent dans un cadre très contraint22.
 
@@ -299,7 +289,6 @@ Enfin, des opérations ne sont soumises à la TVA que si elles sont « effectué
 [^19]: 19 La Cour de justice a eu l’occasion de le préciser à l’occasion de litiges relatifs à l’activité de holdings. Il résulte ainsi de la jurisprudence que la simple acquisition, détention ou cession d’actions ou d’obligations, qui constituent le simple exercice du droit de propriété, ne constituent pas une activité économique au sens de la directive TVA et, dès lors, n’entrent pas dans le champ d’application de la taxe (CJCE, 20 juin 1991, Polysar, aff. C-60/90, 20 juin 1996, Wellcome Trust, aff. C-155/94 ou 6 février 1997, Harnas & Helm CV, aff. C-80/95). 20 CJCE, 18 octobre 2007, Van der Steen , aff. C-355/06. 21 CJCE, 23 mars 2006, FCE Bank plc, aff. C-210/04. 22 Tel est ainsi le cas des personnes qui exercent des prestations d’entremise (CE, 24 février 1982, Guézin, n° 21423, concl. Schricke), de celles qui exercent des professions réglementées ou, pour prendre des exemples récents, des arbitres de football (CE, 18 janvier 2008, Ministre c/ Lagrange, n° 303824, concl. Collin) ou des interprètes traducteurs qui collaborent au service public de la justice (CE, 6 mars 2015, Union des traducteurs interprètes et autres, n° 377093, concl. Daumas). 23 CJCE, 11 juillet 1991, Lennarz, aff. C-97/90 et 4 octobre 1995, Finanzamt Uelzen c/ Armbrecht, aff. C-291/92 et CE, 29 décembre 1995, Société Sudfer, n° 118754, concl. Martin, chron. Goulard, RJF 1996, p. 91.
 
 <!-- p. 21 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 21 -->
 
 La notion de lien direct, qui est essentielle pour délimiter le champ d’application de la TVA, a été dégagée par la Cour de justice de l’Union européenne, notamment dans un arrêt du 8 mars 198824 et réaffirmée dans un arrêt du 3 mars 199425, par lequel elle a jugé qu’une prestation de services n’est effectuée à titre onéreux « que s’il existe entre le prestataire et le bénéficiaire un rapport juridique au cours duquel des prestations réciproques sont échangées, la rétribution perçue par le prestataire constituant la contre-valeur effective du service fourni au bénéficiaire ». L’existence d’un lien direct suppose donc la réunion de deux conditions : d’une part, l’opération doit bénéficier à un acquéreur ou preneur ou à des acquéreurs ou preneurs individualisés ; d’autre part, une relation nécessaire doit exister entre le niveau des avantages retirés par l’acquéreur ou preneur et la contre-valeur reçue par le fournisseur ou prestataire26.
 
@@ -310,7 +299,6 @@ Sont exonérées des opérations qui, par nature, entrent dans le champ d’appl
 [^24]: 24 CJCE, 8 mars 1988, Apple and Pear Development Council, aff. C-102/86. 25 CJCE, 3 mars 1994, Tolsma, aff. C-16/93. 26 La Cour de justice a eu l’occasion de faire application de cette notion à des situations particulières, telles que le versement de dividendes (CJCE, 22 juin 1993, Sofitam, aff. C-333/91 et 14 novembre 2000, Floridienne SA et Berginvest SA, aff. C-142/99) ou le versement d’arrhes (CJCE, 18 juillet 2007, Société thermale d’Eugénie-les-Bains, aff. C-277/05 et CE, 30 novembre 2007, Société thermale d’Eugénie-les-Bains, n° 263653, concl. Olléon). 27 1 du I de l’article 271 du CGI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Les principales catégories d’opérations exonérées28
 
@@ -333,7 +321,6 @@ Sont exonérées des opérations qui, par nature, entrent dans le champ d’appl
 [^28]: 28 Articles 132 à 137 de la directive TVA et articles 261 à 261 G du CGI. 29 Par exemple, seuls les soins dispensés aux personnes physiques, c’est-à-dire les actes liés à l’établissement d’un diagnostic et à la mise en œuvre d’un traitement de troubles psychologiques, bénéficient de l’exonération. 30 Les soins délivrés par les hôpitaux publics étant situés hors du champ d’application de la TVA. 31 CE Ass., 30 octobre 1996, SA Cabinet Revert et Badelon, concl. Goulard, chron. Austry, RJF 1996, p. 799. 32 Qu’elles soient réalisées par des opérateurs publics ou des opérateurs privés : CJUE, 23 avril 2009, TNT Post UK Ltd, aff. C-357/07.
 
 <!-- p. 23 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 23 -->
 
 Ainsi, les principales opérations exonérées concernent des prestations de services et de livraisons de biens qui n’étaient historiquement pas rendues à des preneurs établis dans des États autres que celui du prestataire ou ne donnaient pas lieu à des livraisons intracommunautaires, soit parce qu’il s’agissait d’opérations localisées (cas des livraisons ou locations d’immeubles), soit pour des raisons réglementaires ou de cloisonnement des marchés (prestations médicales et hospitalières, prestations d’enseignement, prestations financières). Par suite, les risques de distorsions de concurrence entre États membres tenant à l’existence d’exonérations étaient limités. L’approfondissement du marché intérieur – notamment dans le secteur financier – conduit aujourd’hui à nuancer cette affirmation.
 
@@ -350,7 +337,6 @@ La règle selon laquelle la base d’imposition est constituée par les sommes, 
 [^33]: 33 1 de l’article 266 du CGI, transposant l’article 73 de la directive TVA (cf. infra). 34 CJCE, 24 octobre 1996, Elida Gibbs, aff. C-317/94. Dès lors qu’ils constituent une partie du prix des biens vendus, dont il obtient le paiement auprès du fabricant, le détaillant doit au contraire inclure les bons de réduction dans la base d’imposition des opérations qu’il effectue : CJCE, 3 juillet 1997, Goldsmiths Ltd, aff. C-330/95 et 16 janvier 2003, Yorkshire Co-operatives Ltd, aff. C-398/99.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Un « corridor » de taux en partie contraignant
 
@@ -367,7 +353,6 @@ Les principales catégories de biens et de services éligibles à un taux rédui
 [^35]: 35 Ce régime, prévu par l'article 297 A du CGI s’applique aux biens d’occasion, œuvres d’art, objets de collection ou d’antiquité. La base d'imposition est constituée par la différence entre le prix de vente demandé par l'assujetti-revendeur et le prix d'achat de chaque objet. C'est le système légal d'imposition dit « au coup par coup ». 36 Ou pour les biens ou services qui sont totalement ou partiellement exclus du droit à déduction. 37 Cet engagement a été rompu par la Hongrie, qui, depuis le 1er janvier 2012, applique un taux normal de 27 %.
 
 <!-- p. 25 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 25 -->
 
 Depuis la fin des années 1990, la France a été à l’origine de deux modifications de la législation européenne visant à étendre le périmètre du taux réduit de TVA à de nouveaux secteurs :
 
@@ -388,7 +373,6 @@ assujetti. Il est logique que la TVA ne puisse être déduite par l’utilisateu
 [^38]: 38 CJCE, 14 février 1985, Rompelman c/ Minister van Financiën, aff. C-268/83. 39 Transposé à l’article 271 du CGI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − l’utilisateur du bien ou le preneur du service doit lui-même être un assujetti agissant en tant que tel. À défaut, le bien livré ou le service fourni sort – au moins provisoirement – du circuit économique, et la taxe acquittée auprès du Trésor public n’est pas récupérable ; − ce bien ou ce service doit être utilisé par l’utilisateur du bien ou le
 
@@ -409,7 +393,6 @@ Les règles de territorialité de la TVA renvoient au lieu d’imposition des tr
 [^40]: 40 Transposé aux articles 205 et 206 de l’annexe II au CGI.
 
 <!-- p. 27 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 27 -->
 
 Le lieu d’imposition des transactions a donné lieu, depuis 198741, à de vifs débats entre la Commission européenne et les États membres, la première étant favorable au principe dit du « pays d’origine », les seconds étant partisans du principe dit du « pays de destination ». Un « régime transitoire », privilégiant le principe du pays de destination, avait été retenu. Dans son rapport de 2001, le Conseil des impôts s’était prononcé en faveur du maintien de ce régime dans la mesure où il permettait de maintenir une réelle autonomie des États membres dans le choix de TVA, d’assurer la sécurité de leurs recettes budgétaires et d’inciter les administrations nationales à un recouvrement efficace de l’impôt.
 
@@ -422,7 +405,6 @@ L’exonération de TVA vaut pour les exportations vers des personnes assujettie
 [^41]: 41 Dans le cadre de la préparation de l’échéance du marché unique de 1993, la Commission européenne avait présenté à cette date une proposition visant à taxer les exportations dans le pays d’origine et à créer un mécanisme de compensation entre États membres. Ces derniers ont montré leurs réticences face à ce mode de taxation des échanges. 42 Et les prestations de services qui y sont directement liées. 43 I de l’article 258, I de l’article 262 et c du V de l’article 271 du CGI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Jusqu’en 1993, les livraisons de biens entre États membres de la CEE suivaient un régime d’imposition à la TVA identique à celui des livraisons de biens à destination ou en provenance d’un pays tiers. La question du maintien de ce régime s’est posée à la suite de l’abolition des frontières fiscales au sein de la CEE, le 1er janvier 1993. L’abolition des frontières fiscales aurait dû conduire à appliquer aux opérations intracommunautaires des règles inspirées de celles applicables aux opérations internes. Compte tenu du fait que la TVA est normalement due par le fournisseur du bien, une option logique aurait consisté à imposer la livraison de biens dans l’État d’établissement du fournisseur, c’est-à-dire dans l’État de départ des biens, puis, en cas de livraison à un acquéreur assujetti, à autoriser ce dernier à déduire la TVA grevant ce bien dans l’État de destination.
 
@@ -437,7 +419,6 @@ Elle requérait donc, non seulement une harmonisation beaucoup plus poussée des
 [^44]: 44 Et qui est encore dénommé comme tel à l’article 402 de la directive TVA.
 
 <!-- p. 29 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 29 -->
 
 ##### Le régime transitoire de TVA applicable aux livraisons de biens
 
@@ -462,7 +443,6 @@ S’il s’en distingue dans ses modalités pratiques, le régime fiscal des liv
 Face à la forte opposition des États membres, la Commission européenne, suivie par le Parlement européen, a renoncé à l’application du principe du pays d’origine, considérant que « maintenir cet engagement sans avancées politiques dans ce sens nuirait à la crédibilité du processus décisionnel européen »45. Des discussions sont en cours pour assurer la pleine effectivité du principe de destination à l’échelle de l’Union.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 b) L’imposition des prestations de services : des règles récemment modifiées
 
@@ -483,7 +463,6 @@ publicité, activités de conseil, opérations bancaires, financières et d’as
 [^45]: 45 Communication de la Commission au Parlement européen, au Conseil et au Comité économique et social européen sur l’avenir de la TVA : vers un système de TVA plus simple, plus robuste et plus efficace, adapté au marché unique, 6 décembre 2011. 46 Transposé à l’article 259 du CGI. 47 CJCE, 9 mars 2006, Gillan Beach Ltd, aff. C-114/05.
 
 <!-- p. 31 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 31 -->
 
 L’abolition des frontières fiscales en 1993 n’a conduit à aucune modification des règles de territorialité des prestations de services issues de la sixième directive TVA. Toutefois, plusieurs facteurs ont conduit l’Union européenne à réexaminer les règles de territorialité.
 
@@ -500,7 +479,6 @@ Ces distorsions pouvaient résulter des écarts de taux normal entre les États 
 En deuxième lieu, des distorsions de concurrence résultant des règles de territorialité applicables sont apparues de moins en moins supportables. Tel était notamment le cas des prestations de location de moyens de transport, qui étaient imposables dans l’État du prestataire, quel que soit l’État d’utilisation des véhicules, ce qui conduisait à favoriser la localisation d’entreprises de location de véhicules, y compris de location à long terme, dans les États où le taux normal de TVA était le plus bas, notamment le Luxembourg ou, jusqu’en 2007, l’Allemagne.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 En troisième lieu, il est apparu que la règle de droit commun d’imposition dans l’État membre du prestataire reflétait de moins en moins la réalité et présentait en outre des risques en cas d’apparition de nouvelles catégories de prestations. Ce constat a conduit à une modification du lieu des prestations de services dans le sens d’une réduction des principales causes de distorsions.
 
@@ -511,7 +489,6 @@ Cette modification a connu deux étapes principales :
 [^48]: 48 Directive 2002/38/CE du 7 mai 2002 modifiant, en partie à titre temporaire, la directive 77/388/CEE en ce qui concerne le régime de TVA applicable aux services de radiodiffusion et de télévision et à certains services fournis par voie électronique. 49 Tels que listés dans une nouvelle annexe L à la sixième directive TVA, devenue l’annexe II à la directive TVA. 50 Il consiste à autoriser ces prestataires à ne s’identifier pour les besoins de la TVA que dans un seul État membre de leur choix, à déposer dans cet État membre une déclaration électronique unique, selon un rythme trimestriel, récapitulant l’ensemble des prestations rendues à des preneurs non assujettis établis dans l’Union européenne, ventilées par taux d’imposition, et à y acquitter la TVA due, à charge pour cet État membre de redistribuer les recettes de TVA aux autres États membres à proportion des sommes dues dans chaque État (Articles 358 bis à 369 de la directive TVA). 51 Cette disposition a conduit des États membres, notamment la France, qui appliquait – et applique toujours – un taux réduit aux abonnements à des services de télévision, quel que soit le canal de diffusion de ces services, à craindre pour l’application possible d’un taux réduit de TVA aux services de radiodiffusion et de télévision
 
 <!-- p. 33 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 33 -->
 
 - par la directive du 12 février 200852, dont l’adoption a nécessité plusieurs années de négociation, du fait notamment de la résistance du Luxembourg, la règle de droit commun a été revue et des distorsions de concurrence au sein de l’Union européenne ont été corrigées.
 
@@ -530,7 +507,6 @@ Un nouveau régime est également entré en vigueur pour les prestations de serv
 rendus, non par voie hertzienne ou par réseau câblé, mais par voie électronique. Le règlement n° 1777/2005/CE du 17 octobre 2005 portant mesures d’exécution de la directive 77/388/CEE relative au système commun de TVA a permis de lever ce doute : le point 1 de son article 12 dispose en effet que les services de télévision ne sont pas des services fournis par voie électronique. 52 Directive 2008/8/CE du 12 février 2008 modifiant la directive 2006/112/CE en ce qui concerne le lieu des prestations de services. 53 Soit une durée maximale de trente jours pour un véhicule et quatre-vingt-dix jours pour un navire. 54 Autre qu’un bateau de plaisance.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### C - Une harmonisation incomplète
 
@@ -547,7 +523,6 @@ Les États membres ne peuvent pas étendre le champ des dispositions couvertes p
 [^55]: 55 Communication de la Commission au Parlement européen, au Conseil et au Comité économique et social européen sur l’avenir de la TVA : vers un système de TVA plus simple, plus robuste et plus efficace, adapté au marché unique, 6 décembre 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 35 -->
 
 ##### 1 - Les marges de manœuvre sur les taux
 
@@ -564,7 +539,6 @@ Certaines des catégories de biens et de services énumérés à l’annexe III 
 [^56]: 56 Même si les différences de taux peuvent avoir des effets négatifs dans les zones frontalières. 57 Énumérées à l’annexe III à la directive. 58 Auxquelles il convient d’ajouter, en vertu des articles 102, 103 et 122 de la directive TVA, la fourniture de gaz naturel, d’électricité et de chauffage urbain, les importations d’objets d’art et les livraisons d’objets d’art effectuées par leur auteur ou par ses ayants droit (ainsi que les livraisons subséquentes à titre occasionnel) et la fourniture de plantes vivantes et de bois de chauffage, également éligibles à un taux réduit.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Au sein d’une catégorie de biens ou de services déterminée, les États membres peuvent choisir de n’appliquer un taux réduit qu’à certaines opérations, sans que le principe de neutralité de la taxe ne constitue des contraintes juridiques fortes. Cette possibilité introduit potentiellement une appréciation subjective là où la TVA est supposée être objective et frapper les productions équivalentes à un taux identique.
 
@@ -575,7 +549,6 @@ Faisant application de cette grille d’analyse, la Cour a par exemple jugé que
 [^59]: 59 Voir l’énumération figurant à l’article 278 sexies du CGI. Le taux réduit de 5,5 % a d’abord concerné l’acquisition ou la construction de logements sociaux locatifs par un bailleur social, puis il a été étendu aux travaux de réhabilitation, d’amélioration, de transformation ou d’aménagement de ces logements, aux ventes de logements destinés à être occupés par des titulaires de contrats de location-accession agréées, aux ventes et apports de logements à des structures d’hébergement temporaire ou d’urgence, aux ventes et apports de logements neufs à usage de résidence principale destinés à des personnes dont les ressources n’excèdent pas certains plafonds et situés dans des quartiers en rénovation urbaine, aux ventes et apports de locaux à des établissements hébergeant des personnes âgées ou handicapées, aux ventes de terrains à bâtir et de droit au bail à construction en vue de l’acquisition de logements neufs à titre de première résidence principale dans le cadre d’une opération d’accession à la propriété assortie d’une acquisition différée du terrain. 60 CJUE, 10 novembre 2011, The Rank Group, aff. C-259/10 et C-260/10. 61 CJCE, 3 mai 2001, Commission c/ France, aff. C-481/98. 62 CJCE, 8 mai 2003, Commission c/ France, aff. C-384/01.
 
 <!-- p. 37 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 37 -->
 
 ##### La jurisprudence du Conseil constitutionnel sur les taux réduits
 
@@ -588,7 +561,6 @@ La question se pose également de savoir s’il est possible d’appliquer à un
 [^63]: 63 CJUE, 6 mai 2010, Commission c/ France, aff. C-94/09. 64 CJUE, 27 février 2014, Pro Med Logistik GmbH, aff. C-454/12 et C-455/12. 65 CJUE, 11 septembre 2014, K Oy, aff. C-219/13. 66 Voir, pour la première adoption de cette formule, la décision n° 97-388 DC du 20 mars 1997. 67 Décision n° 2011-645 DC du 28 décembre 2011, cons. 5 à 10. 68 Décision n° 2011-121 QPC du 29 avril 2011. 69 Décision n° 2012-654 DC du 9 août 2012, cons. 52 à 54. 70 Loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement. 71 Le seuil de 60 % a été abaissé à 50 % par l’article 73 de la loi n° 2008-1443 du 30 décembre 2008 de finances rectificative pour 2008. Cette disposition est aujourd’hui codifiée au B de l’article 278-0 bis du CGI.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Enfin, les règles relatives aux taux ne sont pas respectueuses du principe selon lequel des biens ou services substituables devraient se voir appliquer des taux de TVA identiques et sont, par conséquent, source de distorsions de concurrence.
 
@@ -601,7 +573,6 @@ En dépit des dispositions de la directive, le législateur national a autorisé
 [^72]: 72 Article 25 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, modifiant le 6° de l’article 278 bis, devenu le 3° du A de l’article 278-0 bis, du CGI. 73 Article unique de la loi n° 2014-237 du 27 février 2014 harmonisant les taux de la TVA applicables à la presse imprimée et à la presse en ligne, modifiant l’article 298 septies du CGI. 74 CJUE, 5 mars 2015, Commission c/ France et Commission c/ Luxembourg, aff. C-479-13 et C-502/13.
 
 <!-- p. 39 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 39 -->
 
 ##### 2 - Les marges de manœuvre sur le champ d’application de la taxe
 
@@ -622,7 +593,6 @@ En ce qui concerne les assujettis qui effectuent à la fois des opérations ouvr
 [^75]: 75 Article 137 de la directive TVA.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − soit les obliger à recourir à la règle de l’affectation, qui consiste à déterminer, au cas par cas, la proportion du bien ou du service acheté qui est utilisé pour la réalisation d’opérations imposées à la TVA, ou à celle du prorata de déduction, qui consiste à considérer que tous les biens et les services achetés sont utilisés dans la même proportion pour la réalisation d’opérations imposées à la TVA, de manière globale ou différenciée par secteur d’activité ; − soit les autoriser à recourir à la règle de leur choix.
 
@@ -637,7 +607,6 @@ Alors même que les dispositions de la directive relatives au droit à déductio
 [^76]: 76 Article 173 et article 174, paragraphe 1, de la directive TVA. 77 CJUE, 12 septembre 2013, Le Crédit Lyonnais, aff. C-388/11 et CE, 28 mai 2014, Société Crédit Lyonnais, n° 301849, concl. Legras, chron. Bokdam-Tognetti, RJF 2014, p. 731. 78 Arrêt FCE Bank plc de la CJCE précité.
 
 <!-- p. 41 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 41 -->
 
 Si cette interprétation de la directive est notamment justifiée par le fait que les États membres disposent d’une marge de manœuvre importante dans la fixation des règles du droit à déduction, il demeure qu’elle heurte le principe de neutralité de la TVA et conduit à traiter différemment des sociétés selon que ses succursales sont établies dans le même État membre ou dans d’autres États membres.
 
@@ -652,7 +621,6 @@ Des marges de manœuvre sont laissées aux États membres pour alléger les obli
 [^79]: 79 Articles 281 et suivants de la directive TVA. 80 Toutefois, ainsi que le recommandait le Conseil des impôts dans son rapport de 2001, un redevable peut choisir d’acquitter la TVA due par les sociétés dont il détient plus de la moitié du capital ou des droits de vote, ce qui lui permet de consolider les dettes et les crédits de TVA à l’échelle du groupe (1693 ter du CGI, créé par l’article 50 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 En outre, les États membres peuvent prendre des mesures additionnelles pour éviter la fraude, à condition qu’elles n’aboutissent pas à traiter défavorablement les opérations entre États membres et ne donnent pas lieu à des formalités liées au passage d’une frontière.
 
@@ -669,7 +637,6 @@ A l’occasion de la conférence intergouvernementale portant sur un traité con
 [^81]: 81 Déconnexion entre le paiement et le dépôt de la déclaration (article 206 de la directive TVA), report du paiement de la TVA due à l’importation (article 211 de la même directive).
 
 <!-- p. 43 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 43 -->
 
 Plusieurs facteurs renforcent le caractère contraignant de cette règle de vote : le caractère stratégique, lié à la souveraineté, des questions fiscales ; l’élargissement de l’Union européenne, qui est passée de quinze à vingt-huit États membres au cours des dix dernières années ; enfin, les divergences de vues parfois importantes entre les États membres, y compris en matière de TVA.
 
@@ -684,7 +651,6 @@ La Cour estime que le bon fonctionnement de ce système implique que les disposi
 [^82]: 82 Depuis la refonte de la directive TVA, fin 2006, treize directives modifiant ce texte ont été adoptées. Elles ont dans leur majorité consisté en la reconduction de dispositifs temporaires (guichet électronique pour les prestataires établis dans des pays tiers, niveau minimal du taux normal) ou porté sur des sujets techniques (facturation, obligations déclaratives, dérogations pour certains nouveaux États membres, etc.). Font exception à ce constat, outre la directive du 12 février 2008, la directive 2009/47/CE du 5 mai 2009 autorisant notamment l’application d’un taux réduit aux services de restauration et les directives 2013/42/UE et 2013/43/UE du 22 juillet 2013 instaurant un mécanisme de réaction rapide contre la fraude à la TVA. 83 Voir notamment CJCE, 8 janvier 2002, Metropol et Stadler, aff. C-409/99, point 42, à propos d’une règle de limitation du droit à déduction.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 La jurisprudence de la Cour, abondante et particulièrement complexe, est régulièrement critiquée par les praticiens de la TVA85. En dépit de la relative stabilité du cadre juridique de la TVA, la Cour rend en effet fréquemment des arrêts en cette matière, parfois sans conclusion de l’avocat général. Selon la Commission européenne, elle aurait rendu, depuis 1977, environ 750 arrêts dans lesquels elle interprète la directive et 70 pour la seule année 2014.
 
@@ -695,7 +661,6 @@ Si la Commission estime qu’un État membre a manqué à l’obligation de tran
 [^84]: 84 CJCE, 8 novembre 2001, Commission c/ Royaume des Pays-Bas, aff. C-338/98, points 55 et 56 ou 6 octobre 2005, Commission c/ République française, aff. C-243/03, point 35. 85 Voir notamment, au sujet de l’arrêt rendu par la Cour sur le taux de TVA applicable au livre numérique (CJUE, 5 mars 2015, aff. C-479-13, Commission européenne c/ République française) : Olivier Fouquet, Jean-Claude Bouchard, revue mensuelle Lexinexis Jurisclasseur, juin 2015. 86 Règlement n° 2013-1042 du 7 octobre 2013 modifiant le règlement d’exécution (UE) n° 282/2011 en ce qui concerne le lieu de prestation des services.
 
 <!-- p. 45 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 45 -->
 
 ##### 3 - Les questions encore en suspens
 
@@ -714,7 +679,6 @@ Une première proposition de directive visait, conformément à l’article 176 
 [^87]: 87 Livre vert sur l'avenir de la TVA – vers un système de TVA plus simple, plus robuste et plus efficace.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Une deuxième proposition de directive visait à réformer le régime de TVA des opérations bancaires et financières. Alors que son ambition était limitée, puisqu’elle consistait, d’une part, à préciser les catégories de prestations taxables de plein droit et, d’autre part, à obliger les États membres à offrir aux établissements financiers la possibilité d’opter pour l’assujettissement à la TVA de leurs opérations, la proposition de directive s’est heurtée à l’opposition de nombreux États membres, peu désireux de voir se réduire les recettes liées aux rémanences de taxe. Si la proposition de directive n’a pas formellement été retirée, elle n’est plus discutée au niveau du Conseil de l’Union européenne.
 
@@ -731,7 +695,6 @@ Or ces prestations sont rendues, non pas seulement à des clients non assujettis
 [^88]: 88 Article 85 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, puis l’article 17 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010.
 
 <!-- p. 47 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 47 -->
 
 Il en va de même des opérations d’assurance et de réassurance et des opérations effectuées par les courtiers et intermédiaires en assurance, qui, en vertu de l’article 135, paragraphe 1, point a, de la directive TVA, transposé au 2° de l’article 261 C du code général des impôts, sont exonérées de TVA sans possibilité d’option, y compris lorsqu’elles sont rendues à des assurés assujettis à la TVA.
 
@@ -746,7 +709,6 @@ Si plusieurs mesures opérationnelles ont été mises en œuvre sous l’impulsi
 [^89]: 89 Communication de la Commission au Parlement, au Conseil, au Comité économique et social européen et au Comité des régions sur le programme de travail de la Commission pour 2016, COM(2015) 610 final, 27 octobre 2015.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ## II - Une ressource dynamique mais fragile
 
@@ -763,7 +725,6 @@ En 2014, la TVA nette des remboursements et dégrèvements représentait 138,35 
 La TVA est ainsi la première source de financement de l’État, représentant le double du rendement de l’impôt sur le revenu (69,2 Md€ en 2014) et près du quadruple de l’impôt sur les sociétés (35,3 Md€ en 2014).
 
 <!-- p. 49 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 49 -->
 
 ##### Graphique n° 1 : Produits des principaux impôts estimés en 2016 (en Md€)
 
@@ -776,7 +737,6 @@ Depuis 2006, la TVA est mobilisée pour assurer le financement des relations Ét
 [^90]: 90 Le budget de l’État a rarement bénéficié de l’intégralité du rendement de la TVA. En effet, depuis sa création en 1960 et jusqu’à sa suppression en 2004, le budget annexe des prestations sociales agricoles (BAPSA) a bénéficié de l’affectation d’une fraction de 0,70 % des recettes totales de TVA pour chacun des taux. La TVA affectée au BAPSA atteignait 4,4 Md€ en 2003.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### L’affectation d’une fraction de TVA à la sécurité sociale
 
@@ -797,7 +757,6 @@ La loi de finances pour 2015 a modifié à la baisse la fraction de TVA affecté
 [^91]: 91 Article L. 131-8 du code de la sécurité sociale. 92 Articles L. 241-17 et L. 241-18 du code de la sécurité sociale. 93 Article L. 241-2 du code de la sécurité sociale.
 
 <!-- p. 51 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 51 -->
 
 Ainsi, la TVA constitue désormais un véhicule budgétaire « ordinaire » des relations financières entre l’État et la sécurité sociale. Cela ne tient pas tant à l’absence de « transférabilité » des autres grands impôts d’État qu’à la facilité de l’utilisation de la TVA pour ces transferts. Le caractère peu volatile de l’assiette de la TVA (cf. infra) permet de ne pas exposer la sécurité sociale à un risque de recette. Le fort rendement de la taxe, de même que la régularité de son recouvrement tout au long de l’année, permettent d’absorber l’affectation d’un montant important à la sécurité sociale sans affecter trop fortement la part de l’impôt revenant à l’État. Le transfert de 12,69 Md€ en 2014 aurait ainsi représenté plus de 18 % du produit de l’impôt sur le revenu et 36 % de celui de l’impôt des sociétés.
 
@@ -808,7 +767,6 @@ b) Une part croissante des recettes fiscales de l’État
 Après une période de baisse progressive jusqu’en 2001 due notamment aux baisses de taux, la TVA occupe une part croissante des recettes fiscales de l’État, rendant d’autant plus nécessaire la préservation de cette ressource.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 2 : Part de la TVA dans les recettes fiscales du budget général de l’État
 
@@ -825,7 +783,6 @@ l’augmentation des transferts de fiscalité vers les collectivités territoria
 La part de la TVA dans les recettes fiscales du budget de l’État s’en trouve ainsi mécaniquement augmentée, sans avoir néanmoins d’impact sur la répartition des prélèvements obligatoires puisque les transferts de fiscalité entre administrations publiques sont neutres sur le taux de prélèvements obligatoires.
 
 <!-- p. 53 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 53 -->
 
 Depuis 2009, le poids de la TVA dans les recettes fiscales de l’État semble se stabiliser autour de 50 %. La réaction de l’impôt sur les sociétés à la crise de 2009 a contribué à fortement accroître la part de la TVA dans les recettes fiscales, malgré la très nette baisse de la recette de TVA en 2009 (-9,63 % de recette brute et -5,95 % de recette nette94).
 
@@ -840,7 +797,6 @@ Source : CPO (données : lois de règlement, Insee (inflation et PIB base 2010).
 [^94]: 94 L’importante différence de moins-value entre les recettes nettes et les recettes brutes tient à la modification des règles de remboursement des crédits de TVA en 2009 et sa mensualisation. 2010 enregistre le contrecoup de cette mesure avec une forte progression de la recette nette. 95 De manière à neutraliser la composante prix de l’évolution de la recette de TVA, la série longue des recettes budgétaires de TVA a été retraitée pour être exprimée en euros constants en valeur 2015. Elle n’est pas retraitée des mesures nouvelles, des mesures de transfert et de périmètre.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Dans la période récente, malgré la reprise de la progression de la recette de la TVA à partir de 2011 après la chute conjoncturelle de 2009, le produit de la TVA budgétaire96 n’a toujours pas retrouvé son niveau d’avant la crise de 2008-2009 en euros constants (193,75 Md€ de recette brute et 146,50 Md€ de recette nette en 2007).
 
@@ -855,7 +811,6 @@ La réalisation d’analyses ex post (appelées post-mortem) pour les principaux
 [^96]: 96 Telle qu’évaluée dans le cadre du projet de loi de finances.
 
 <!-- p. 55 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 55 -->
 
 ##### Les prévisions de TVA
 
@@ -870,7 +825,6 @@ Aux bases d’emplois taxables sont appliqués des taux d’évolution. Les prin
 La comparaison de la prévision initiale de loi de finances avec la réalisation constatée en loi de règlement permet, dans une certaine mesure, de déterminer la qualité brute de la prévision, avant prise en compte des facteurs d’évolution en cours d’année, principalement de nature conjoncturelle. La comparaison de la réalisation avec la dernière « reprévision » de l’année (généralement dans le cadre de la loi de finances rectificative de décembre de l’année N) fait également apparaître des écarts parfois significatifs, quoique très inférieurs aux écarts avec la prévision de loi de finances.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 5 : Écarts de la prévision de recette brute de TVA par rapport à la réalisation constatée en loi de règlement
 
@@ -883,7 +837,6 @@ En 1992 et 1993, l’écart de la prévision a été particulièrement net, puis
 [^97]: 97 La suppression du décalage d’un mois dans les remboursements de TVA récupérable a entrainé une moins-value d’environ 18 MdF.
 
 <!-- p. 57 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 57 -->
 
 De même, les recettes de TVA ont fortement réagi à la dégradation de la conjoncture en 2009 (croissance négative du PIB en volume de -2,9 %). La recette de TVA a en effet reculé de 11,4 Md€ par rapport à 2008 pour s’établir à 118,45 Md€. Ce recul avait été anticipé par les lois de finances rectificatives successives (-2,5 Md€ en LFR 1 ; -3,5 Md€ en LFR 2 ; -9,7 Md€ en LFR 3), qui avaient même légèrement surestimé la moins-value. Deux mesures nouvelles ont eu une incidence notable sur les recettes de TVA. D’une part, l’entrée en vigueur du taux réduit de TVA dans la restauration au 1er juillet 2009 a entraîné de moindres recettes de TVA, estimées à 1,3 Md€ en 2009 et à 3 Md€ en année pleine (cf. infra). D’autre part, les mesures fiscales du plan de relance de l’économie ont entraîné une perte de recettes de l’ordre de 6,5 Md€ de TVA98.
 
@@ -892,7 +845,6 @@ Ainsi, l’observation comparée des erreurs de prévision de la loi de finances
 [^98]: 98 La mise en œuvre de la mensualisation du remboursement des crédits de TVA dans le cadre du plan de relance a permis aux entreprises qui ne disposaient pas d’un montant suffisant de TVA sur lequel imputer leur crédit de TVA de se le voir rembourser chaque mois, et non plus trimestriellement ou une fois par an comme c’était le cas auparavant. Ce phénomène a entraîné une moins-value de 6,5 Md€ de TVA budgétaire. De plus, face à des difficultés de trésorerie accrues, les entreprises qui, bien que créditrices vis-à-vis de l’État, ne demandaient pas de remboursements de leur crédit mais l’imputaient sur la TVA collectée en cours d’année, ont eu tendance à déposer des demandes de remboursement, afin d’optimiser leur trésorerie, ce qui a contribué à doubler le coût de la mesure de relance par rapport à la prévision initiale.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 6 : Comparaison des erreurs de prévision du PIB, de la recette nette de TVA et des autres recettes fiscales entre la loi de finances initiale et la loi de règlement
 
@@ -903,7 +855,6 @@ L’analyse empirique des erreurs de prévision de recettes fiscales montre que 
 Pour autant, s’agissant de la TVA, l’évolution de la structure des emplois taxables qui sous-tendent l’essentiel de son évolution spontanée peut diverger de l’évolution du PIB, en fonction d’effets de prix, d’effets de volumes, d’effets de structure de consommation ou d’effets de comportement dans les remboursements de crédits de TVA. Ces derniers sont particulièrement méconnus par l’administration et gagneraient à être davantage analysés en utilisant notamment des comparaisons européennes.
 
 <!-- p. 59 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 59 -->
 
 Selon Lafféter et Pak99, l’élasticité observée de l’évolution spontanée de la recette de TVA au PIB paraît quasiment unitaire sur longue période : 1,10 à court terme et 1,06 à long terme100 (cf. infra). En construction budgétaire, la prévision d’évolution spontanée de TVA est réputée avoir un coefficient d’élasticité unitaire à l’évolution des emplois taxables. L’analyse des informations publiées dans les documents budgétaires montre en réalité que l’élasticité retenue est proche de l’unité sans être strictement unitaire. En 2009 et 2010, elle était respectivement de 1,8 et 1,6 pour tenir compte d’une sur-réaction des emplois taxables à la dégradation de la conjoncture, avant de revenir à l’unité en 2011, 2013 et 2014. La composante de la croissance spontanée qui s’écarte de la croissance des emplois taxables, comme en 2012, n’est pas explicitée dans les documents budgétaires. Cette élasticité est moins forte que pour d’autres impôts, l’impôt sur les sociétés en particulier.
 
@@ -918,7 +869,6 @@ La DGFiP, qui collecte 90 % de la recette, est compétente en matière de « TVA
 [^99]: 99 Quentin Lafféter et Mathilde Pak, « Élasticités des recettes fiscales au cycle économique : étude de trois impôts au cours de la période 1979-2013 », INSEE, Direction des études et synthèses économique, document de travail, 2015. 100 L’évolution de l’activité est exprimée, dans l’étude, par le PIB hors impôts nets des subventions sur les produits (soit la valeur ajoutée au sens de la comptabilité nationale) de manière à éviter un calcul endogène puisque le PIB inclut la TVA.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 En dépit de cette dualité administrative, le coût de collecte de la TVA est inférieur à celui des autres grands impôts en raison de l’externalisation partielle de ses coûts de recouvrement à ses assujettis.
 
@@ -950,7 +900,6 @@ L’efficience de la gestion est mesurée par le taux d’intervention qui rappo
 [^101]: 101 Ce coût de gestion est calculé par la DGFiP en utilisant la méthode dite « Lépine » qui, pour le calcul des rémunérations, fixe la contribution de l’administration au financement des retraites de ses agents, par convention, à sa valeur de 2001. 102 Les systèmes d’information de la DGDDI ne permettent pas d’isoler les coûts de gestion de la TVA. La douane utilise donc une méthode proche de celle de la DGFiP.
 
 <!-- p. 61 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 61 -->
 
 La généralisation des téléprocédures permet de réduire significativement les coûts de gestion de la TVA. Depuis le 1er octobre 2014103, toutes les entreprises sont en effet tenues de télédéclarer et télépayer la taxe. Ces procédures présentent au moins deux avantages. D’une part, elles permettent une meilleure sécurisation des paiements, en termes de fiabilité et de lutte contre les impayés. D’autre part, leurs coûts de traitement sont moindres pour les services.
 
@@ -963,7 +912,6 @@ Source : CPO (données DGFiP).
 [^103]: 103 Article 1649 quater B quater du CGI modifié par l’article 53 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Si le taux d’intervention est inférieur pour la TVA à celui d’autres impôts, il n’en reste pas moins que des surcoûts sont attachés à l’existence de deux réseaux de recouvrement. Comme l’a déjà souligné la Cour des comptes, cette dualité constitue une survivance historique et ne se justifie pas en termes d’efficience. Une rationalisation du recouvrement devrait être engagée qui consisterait à confier le recouvrement de la totalité de l’impôt à la DGFiP.
 
@@ -984,7 +932,6 @@ des prélèvements obligatoires
 La TVA nette des remboursements et dégrèvements atteint 6,9 % du PIB en 2014 et représente 15,3 % des prélèvements obligatoires et 21,4 % des prélèvements fiscaux. Avec une recette nette totale de
 
 <!-- p. 63 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 63 -->
 
 148,1 Md€ en 2014 en comptabilité nationale et une recette nette pour l’État de 138,35 Md€ en 2014, la TVA constitue toujours la première recette fiscale en valeur et le deuxième prélèvement obligatoire après les cotisations sociales.
 
@@ -1011,7 +958,6 @@ Malgré cela, la TVA n’a pas contribué à la croissance du taux de prélèvem
 La part de la TVA dans les prélèvements obligatoires n’a cependant cessé de décroître depuis son point haut en 1969 (26,8 %) pour atteindre 15,3 % en 2014, alors que le taux de prélèvements obligatoires en France progressait dans le même temps pour atteindre 44,9 % cette même année. Au cours de la période considérée, la contribution de la TVA au financement des administrations publiques a ainsi diminué de 10 points, traduisant la faible mobilisation de cet outil pour assurer les besoins de financement nouveaux des administrations publiques ou à des fins de consolidation budgétaire. La progression des dépenses publiques au cours de la période ayant majoritairement concerné les administrations de sécurité sociale, l’augmentation des prélèvements obligatoires a principalement porté sur les prélèvements sociaux.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 8 : Part de la TVA dans les prélèvements obligatoires (1965-2013)
 
@@ -1024,7 +970,6 @@ Contrairement à la France, la part de la TVA dans le PIB et dans les prélèvem
 Sur le seul périmètre de l’OCDE, la généralisation quasi-complète de la TVA dans les années 1990 en remplacement d’anciennes taxes sur la consommation a contribué à accroître son poids dans les économies nationales. En moyenne, la TVA représente, en 2012, 6,6 % du PIB de l’OCDE, soit très légèrement en deçà de son poids en France (6,8 %). Le poids de la TVA dans les prélèvements obligatoires au sein des pays industrialisés a dépassé en 1990 celui constaté en France (15,3 %), pour s’établir à 24 % en 2013. De manière assez stable depuis le début des années 2000, la TVA représente en effet près du quart des prélèvements obligatoires au sein de l’OCDE.
 
 <!-- p. 65 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 65 -->
 
 ##### Graphique n° 9 : Part de la TVA dans le PIB
 
@@ -1037,7 +982,6 @@ Au sein de l’OCDE comme des États européens, la part de la TVA demeure syst�
 [^104]: 104 Taxation Trends in the European Union. 105 À l’exception de la Croatie : 12,5 % en 2013.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 10 : Part de la TVA dans les prélèvements obligatoires
 
@@ -1050,7 +994,6 @@ Ce constat ne signifie pas pour autant que les « anciens », soit les États eu
 [^106]: 106 Danemark : 1967 ; France : 1968 ; Allemagne : 1968 ; Suède : 1969 ; Pays-Bas : 1969 ; Luxembourg : 1970 ; Belgique : 1971 ; Irlande : 1972 ; Royaume-Uni : 1973 ; Autriche : 1973.
 
 <!-- p. 67 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 67 -->
 
 ##### Graphique n° 11 : Évolution comparée du poids de la TVA dans les prélèvements obligatoires et du taux de prélèvements obligatoires
 
@@ -1067,7 +1010,6 @@ Entre 2000 et jusqu’à la crise de 2008-2009, les modifications de taux normal
 Cependant, une augmentation importante des taux dans la période avant-crise peut être relevée. Le Portugal a procédé de même en relevant de 4 points le taux normal entre 2002 et 2005 pour le porter à 21 %. Ces deux augmentations avaient pour but de redresser les finances de l’État alors que le Portugal était en procédure de déficit public excessif, puis de participer au financement de la sécurité sociale et des régimes de retraite107.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 La TVA a été utilisée de manière massive comme un instrument de consolidation budgétaire en situation de crise et pour faire face à la contraction des bases fiscales plus sensibles à la conjoncture. Ainsi, entre 2008 et 2015, les taux normaux de TVA ont augmenté en moyenne de 2,3 points au sein de l’Union européenne à 28. L’augmentation est moindre pour les pays de la zone Euro (+ 1,9 point) et de l’OCDE (+ 1,2 point).
 
@@ -1082,7 +1024,6 @@ Le Royaume-Uni a mobilisé la TVA à la fois comme un instrument de relance et c
 [^107]: 107 Haut conseil du financement de la protection sociale, Analyse comparée des modes de financement de la protection sociale en Europe, novembre 2014.
 
 <!-- p. 69 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 69 -->
 
 15 %) de manière à soutenir la consommation, avant de le relever à 20 % en 2011. L’Irlande a relevé son taux normal de deux points en 2012 pour le porter à 23 %. Il en est de même pour les Pays-Bas au 1er octobre 2012 où il a été  porté à 21 %.
 
@@ -1101,7 +1042,6 @@ Les comparaisons de taux entre les différents États membres peuvent être effe
 taux normal ou intermédiaire, les taux réduits) ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − le taux moyen pondéré correspond au rapport entre les recettes de
 
@@ -1124,7 +1064,6 @@ Le taux nominal normal de TVA en France (20 %) se situe, en 2015, en deçà de l
 [^108]: 108 Il peut s’agir du taux normal moyen pondéré ou du taux réduit moyen pondéré.
 
 <!-- p. 71 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 71 -->
 
 La France a ainsi le cinquième taux normal de TVA le plus faible au sein de l’Union européenne derrière le Luxembourg (17 % depuis le 1er janvier 2015109), Malte (18 %), Chypre (19 %) et l’Allemagne (19 %). Quatre autres États ont un taux normal de TVA de 20 % : l’Autriche, la Bulgarie, l’Estonie, la Slovaquie et le Royaume-Uni.
 
@@ -1168,7 +1107,6 @@ La France a ainsi le cinquième taux normal de TVA le plus faible au sein de l�
 [^109]: 109 Jusqu’en 2015, le taux normal de TVA était fixé à 15 % au Luxembourg, soit le minimum autorisé.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Alors que la France présentait historiquement un niveau élevé de taux nominaux de TVA, le différentiel de taux avec les autres pays européens s’est progressivement réduit dans les années 1990, pour converger vers le niveau français dans les années 2000. Hormis la hausse de deux points en 1995, la France a très faiblement mobilisé la TVA pour financer ses déficits publics, à l’inverse de la plupart des autres pays.
 
@@ -1183,7 +1121,6 @@ Les besoins de consolidation budgétaire en période de crise ont accéléré la
 Le XIXe rapport du Conseil des impôts sur la TVA estimait en 2001 qu’une harmonisation des taux n’était pas une priorité dans la mesure où la TVA restait largement préservée des phénomènes de concurrence fiscale et où le corridor des 10 points pour le taux normal était suffisant pour restreindre les possibilités d’arbitrage des agents économiques. Quatorze ans après ce rapport, il y a lieu de constater que la convergence des taux a pourtant progressé : la dispersion des différents taux nationaux s’est globalement resserrée dans un corridor de 7 points, entre 19 et 25 %110.
 
 <!-- p. 73 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 73 -->
 
 Ainsi, de hauts niveaux de TVA semblent caractériser les pays européens, y compris ceux non membres de l’Union européenne. Le taux normal en vigueur en Islande est désormais de 24 %, après avoir été abaissé de 1,5 point au 1er janvier 2015, tandis que celui en vigueur en Norvège (25 %) est aligné avec ses principaux voisins (Suède, Danemark). La Hongrie a un taux normal de 27 %, dépassant le taux plafond de 25 %111. Après avoir abaissé son taux normal de TVA de 5 points en 2006 (de 25 % à 20 %), la Hongrie l’a relevé de sept points en deux étapes : 5 points en 2009 et deux points en 2011.
 
@@ -1194,7 +1131,6 @@ Source : CPO (données : OCDE, Eurostat).
 110En excluant les deux extrêmes : le Luxembourg (dont le taux est faible en raison d’un fort rendement de TVA sur les consommations des non-résidents) et la Hongrie. 111 En application d’un accord politique, consacré en dernier lieu par des conclusions du Conseil Ecofin du 7 décembre 2010, valable pour la période du 1er janvier 2011 au 31 décembre 2015, les États membres se sont engagés à ne pas appliquer un taux normal supérieur de plus de dix points au taux normal minimal, soit 25 %. La Hongrie se situe donc en infraction avec cet accord.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 b) Un taux moyen pondéré parmi les plus faibles de l’Union européenne
 
@@ -1209,7 +1145,6 @@ L’écart de TVA entre le taux moyen pondéré de 15,4 % en 2014 et le taux nom
 [^112]: 112 Jean-Alain Andrivon, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 75 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 75 -->
 
 Le Danemark présente un écart nul entre le taux moyen pondéré et le taux nominal normal (25 %) en raison de l’absence d’application de taux réduits. Le Danemark applique cependant un taux zéro sur une liste limitée de produits et de services, qui n’est pas inclus dans le calcul du taux moyen pondéré global.
 
@@ -1220,7 +1155,6 @@ La France présente également un taux réduit moyen pondéré faible (5,7 % en 
 [^113]: 113 Ibid.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 17 : Taux réduit moyen pondéré dans l’UE en 2013
 
@@ -1243,7 +1177,6 @@ De même, sur période longue, le taux effectif de TVA  s’est nettement dégra
 L’écart de TVA entre le taux effectif et le taux nominal normal atteint sept points en 2014, en constante progression depuis les années 1980 puisque l’écart de TVA n’était que de 2,6 points en 1981. Il s’est en effet dégradé fortement au cours des années 1980 avec la création du taux super-réduit en 1982, l’élargissement de l’assiette du taux réduit, puis la suppression du taux majoré et la baisse des taux réduit et super-réduit.
 
 <!-- p. 77 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 77 -->
 
 L’augmentation de deux points du taux normal de TVA entre 1995 et 2000 a contribué à réduire cet écart, avant qu’il ne progresse à nouveau au cours des années 2000 et 2010 au gré des baisses sectorielles ciblées de taux de TVA (cf. infra).
 
@@ -1264,7 +1197,6 @@ L’écart discrétionnaire (Policy gap), également utilisé par la Commission,
 Ces mesures doivent être interprétées avec une grande prudence. L’absence d’étude académique ou gouvernementale analysant ces ratios au regard des données fines issues des comptes nationaux ne permet de considérer les résultats des calculs de l’OCDE ou de la Commission européenne que comme des ordres de grandeur à méthodologie identique permettant de déterminer la position de la France au regard des comparaisons internationales ou l’évolution historique des résultats en France.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Tableau n° 4 : Évaluation du rendement potentiel total de la TVA
 
@@ -1289,7 +1221,6 @@ Le calcul du VAT gap réalisé par le cabinet CASE se fonde sur des données agr
 L’évaluation du cabinet CASE, réalisée en 2014, considère que le VAT gap s’établit à 177,2 Md€ en 2012 à l’échelle de l’Union européenne et estime la perte de TVA « subie » par la France à 25,6 Md€ en 2012. Cette évaluation est supérieure de 13 Md€ à celle calculée par l’Insee
 
 <!-- p. 79 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 79 -->
 
 (12,6 Md€) dans son évaluation macroéconomique de l’économie non observée. Dans une étude plus récente et pour tenir compte des observations méthodologiques formulées par la DG Trésor114, le cabinet CASE a revu à la baisse ses estimations d’écart de TVA pour la France : 14,8 Md€ en 2012 et 14,1 Md€ en 2013.
 
@@ -1304,7 +1235,6 @@ Selon le calcul réalisé par l’OCDE115, la France affiche un indicateur de re
 [^114]: 114 Qui avait signalé des erreurs manifestes à hauteur de 9 Md€. 115 OCDE, Consumption tax trends, 2014. 116 Le coefficient de 0,69 en 1980 calculé par l’OCDE paraît très élevé (notamment parce que le secteur public et le secteur financier demeuraient hors champ et qu’il existait déjà un taux réduit) et sans doute déformé par l’application du taux majoré de TVA : le calcul de l’OCDE n’a probablement pas neutralisé l’incidence sur la recette effective du produit du taux majoré, ce qui contribue sans doute à surévaluer le coefficient de VRR jusqu’en 1992.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 18 : Évolution de l’indicateur de rendement de la France
 
@@ -1317,7 +1247,6 @@ Selon les données de l’OCDE, le Royaume-Uni a un coefficient de VRR (0,40) pl
 [^117]: 117 Le Royaume-Uni dispose d’un taux moyen pondéré de TVA légèrement plus élevé (15,35 %) que celui de la France (14,77 %) en 2013.
 
 <!-- p. 81 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 81 -->
 
 ##### Graphique n° 19 : L’indicateur de rendement dans l’OCDE (2012)
 
@@ -1334,7 +1263,6 @@ La GST se caractérise par une assiette large, peu de biens ou services étant n
 La GST présente les principales caractéristiques de la TVA avec l’application des principes de destination et de déduction. Les entreprises dont la production taxable annuelle est inférieure à 60 000 NZD (34 000 €) peuvent bénéficier d’une franchise.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Le Luxembourg a quant à lui un positionnement très atypique en termes de niveau de VRR. Ce pays affiche un VRR supérieur à l’unité, en raison du poids des services financiers dans son économie, situés hors du champ d’application ou exonérés de la TVA et n’ouvrant pas droit à déduction, ainsi que de son positionnement dans les services électroniques du fait d’un taux de TVA particulièrement faible (15 % jusqu’au 31 décembre 2014). Aussi une partie de la TVA collectée au Luxembourg ne provient-elle pas d’une consommation domestique mais résulte de transactions transfrontalières taxées à la TVA au Luxembourg. La modification du régime juridique de taxation des services électroniques au 1er janvier 2015 devrait conduire à la baisse du VRR luxembourgeois.
 
@@ -1345,7 +1273,6 @@ L’indicateur de rendement est complété par la mesure de l’écart discréti
 Selon les évaluations du cabinet CASE pour la Commission européenne, la France a un ratio de policy gap parmi les plus élevés d’Europe (49 %), derrière le Portugal, la Finlande et l’Espagne.
 
 <!-- p. 83 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 83 -->
 
 ##### Graphique n° 20 : Policy gap et VAT gap dans l’UE (moyenne 2009-2012)
 
@@ -1362,7 +1289,6 @@ Dix taux de TVA sont applicables sur le territoire français. Outre les quatre t
 [^118]: 118 Alexandre Mathis, “VAT indicators”, European Commission, Directorate-General Taxation & Customs Union, Working paper n° 2 /2004. Fabrizio Borselli, Salvatore Chiri et Ettore Romagnano, « Patterns of reduced rates in the European Union », International VAT monitor, janvier-février 2012. 119 Michael Keen, « The anatomy of VAT », IMF working paper, Fiscal Affairs Department, mai 2013. Sur la base des deux articles évoqués précédemment, l’auteur estime que la composante taux pourrait représenter entre 26 et 30 % de l’écart discrétionnaire, et que la composante exonérations pourrait représenter entre 26 et 22 % de l’écart total.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p084-t248 pages=84 -->
 - **Titre** : Tableau n° 5 : Taux de TVA applicables en France en 2015
@@ -1387,7 +1313,6 @@ Le taux normal, qui représente environ 65 % de l’assiette taxable de TVA120, 
 [^120]: 120 Jean-Alain Andrivon, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n° 148, mai 2015.
 
 <!-- p. 85 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 85 -->
 
 <!-- tableau id=p085-t206 pages=85 -->
 - **Titre** : Tableau n° 6 : Décomposition de la recette budgétaire de TVA nette par taux en métropole en 2014
@@ -1416,7 +1341,6 @@ Les taux réduits et intermédiaires de TVA font l’objet d’une présentation
 [^121]: 121 Les dépenses fiscales sont des régimes fiscaux dérogatoires qui représentent des charges pour le budget de l’État, au même titre que les dépenses budgétaires. 122 Cette distinction se base, selon la définition des dépenses fiscales inscrite dans le rapport relatif à l’évaluation des voies et moyens : « Les dépenses fiscales s’analysent
 
 <!-- p. 86 -->
-<!-- entete-page: 86 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Concernant plus spécifiquement la TVA, le critère de distinction entre les taux réduits considérés comme des dépenses fiscales et ceux qui ne le sont pas est défini de manière relativement flou. En effet, le critère posé est le suivant :
 
@@ -1433,7 +1357,6 @@ Le tome II du rapport relatif à l’évaluation des voies et moyens annexé au 
 comme “des dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allégement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français ”. Toute mesure impliquant une perte de recettes pour le budget de l’État n’est donc pas une dépense fiscale ; qualifier une mesure de “dépense fiscale” suppose de se référer à une législation de base à laquelle elle dérogerait. Mais cette norme n’est pas définie de façon intangible. » 123 Le tome II du rapport relatif aux voies et moyens peut retenir un autre taux réduit pour mesurer le coût de la mesure.
 
 <!-- p. 87 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 87 -->
 
 fiscales s’élèverait à 24,7 Md€, portant ainsi le coût pour le budget de l’État de l’ensemble des mesures dérogatoires en matière de TVA à 47,6 Md€.
 
@@ -1468,7 +1391,6 @@ Les dépenses fiscales en matière de TVA représentent 21,76 % de la totalité 
 [^124]: 124 Le tome II du rapport relatif à l’évaluation des voies et moyens ne ventile pas toutes les dépenses fiscales entre IR et IS, notamment celles relatives aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices
 
 <!-- p. 88 -->
-<!-- entete-page: 88 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 21 : Utilisation des dépenses fiscales par principaux impôts en 2015
 
@@ -1481,7 +1403,6 @@ Depuis 2006, le nombre de dépenses fiscales recensées dans le rapport sur l’
 agricoles. L’évaluation du crédit d’impôt recherche et du crédit d’impôt compétitivité emploi n’est ainsi pas ventilée entre IR et IS.
 
 <!-- p. 89 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 89 -->
 
 de la période, dont l’application du taux réduit (puis du taux intermédiaire) sur la restauration en 2009.
 
@@ -1513,7 +1434,6 @@ de la période, dont l’application du taux réduit (puis du taux intermédiair
 Sur les 41 dépenses fiscales recensées par le tome II du rapport relatif à l’évaluation des voies et moyens en matière de TVA, 19 concernent des taux réduits et représentent 70 % du montant total des dépenses fiscales concernées. Si l’on y ajoute les dépenses fiscales liées à l’application du taux particulier à 2,1 % (3,0 Md€ selon le Gouvernement et 7,3 Md€ selon le CPO en utilisant systématiquement comme référence de calcul le taux normal de 20 %), les taux réduits représentent 85 % des dépenses fiscales recensées.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 22 : Incidence des mesures de TVA en année pleine sur le budget de l’État par type de mesures (en M€ courants)
 
@@ -1532,7 +1452,6 @@ Au sens strict, la fraude fiscale correspond au délit défini à l’article 17
 [^125]: 125 La présentation des mesures dans le tome I de l’Évaluation des voies et moyens a été retraitée pour faire apparaître l’incidence en année pleine des mesures prises l’année considérée. Ont ainsi été additionnées l’incidence financière en année N et l’incidence financière résiduelle de la mesure considérée les années suivantes. Cette incidence peut donc être différente de celle publiée l’année considérée dans le tome I de l’Évaluation des voies et moyens. De plus, les différentes mesures ont été identifiées en fonction de leur nature : mesures de taux (augmentation/diminution générale des taux ou augmentation/diminution sectorielle des taux) ; mesures d’assiette (exonération/suppression d’exonération ou modification des plafonds de franchise en base) ; autres (incidence des évolutions de TIPP-TICPE) ; mesures de transfert ; mesures de périmètre.
 
 <!-- p. 91 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 91 -->
 
 − d’omission volontaire d’accomplissement d’un acte déclaratif dans les délais prescrits ; − de dissimulation volontaire d’une part des sommes sujettes à l’impôt ;
 
@@ -1555,7 +1474,6 @@ La fraude suppose un acte intentionnel de la part du contribuable, décidé à c
 Ces deux notions ne doivent pas être confondues avec l’optimisation, qui concerne les cas où le contribuable parvient volontairement à minorer le montant d’impôt ou de cotisations qu’il aurait dû payer s’il n’avait pas eu recours à l’optimisation, sans pour autant violer la loi ou se soustraire à ses obligations en matière de prélèvements obligatoires.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’optimisation consiste donc à tirer parti des possibilités offertes par la législation, en utilisant éventuellement ses failles ou son imprécision et y compris en l’interprétant dans un sens que le législateur n’avait pas nécessairement prévu, pour réduire les prélèvements dus, tout en restant dans la légalité. L’optimisation consiste donc, pour le contribuable, à faire le meilleur usage possible des règles existantes en matière de prélèvements obligatoires et à profiter de certains effets d’aubaine générés par la combinaison de plusieurs dispositions.
 
@@ -1568,7 +1486,6 @@ Source : CPO, La fraude aux prélèvements obligatoires et son contrôle, 2007.
 [^126]: 126 Il est à noter qu’en anglais l’expression tax evasion désigne une pratique illégale alors que tax avoidance correspond à une pratique légale. 127 Cf. CJUE, aff. C-138-86, arrêt du 12 juillet 1998, Direct Cosmetics.
 
 <!-- p. 93 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 93 -->
 
 b) Des fraudes multiples de plus en plus complexes
 
@@ -1597,7 +1514,6 @@ Les carrousels de TVA fournissent un exemple symptomatique d’une fraude à la 
 [^128]: 128 Sigle utilisé pour les relations business to business. 129 Sigle utilisé pour les relations business to consumer.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Les fraudes « carrousels »
 
@@ -1616,7 +1532,6 @@ Ainsi, dans sa forme la plus simple, le processus de fraude se décompose de la 
 Source : CPO.
 
 <!-- p. 95 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 95 -->
 
 L’impact budgétaire pour l’État intervient au moment de la déduction par l’acheteur final de la TVA facturée mais non reversée par la société taxi. Outre cette perte nette pour l’État, le gain réalisé par l’acheteur final lui permet de retirer un avantage concurrentiel indu.
 
@@ -1633,7 +1548,6 @@ Les contrôles fiscaux conduits sur les officines pharmaceutiques en 2011-2012 o
 [^130]: 130 Cour des comptes, La gestion et le contrôle de la TVA, février 2012.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Enfin, le développement de l’économie numérique131 a ouvert de nouvelles possibilités de fraude à la TVA. Il facilite la mise en relation de clients avec des revendeurs ou des prestataires, parfois domiciliés à l’étranger et peut générer plusieurs types de fraude comme des activités occultes d’achat-revente en ligne, notamment de particuliers qui exercent en réalité une activité non déclarée de commerçants ou la non-déclaration, par des opérateurs situés en dehors de l’Union européenne, des opérations réalisées sur le territoire de celle-ci.
 
@@ -1656,7 +1570,6 @@ Utilisée par l’Insee et la Commission européenne, cette méthode consiste à
 [^131]: 131 La mission réalisée par MM. Pierre Collin et Nicolas Colin en janvier 2013 évaluait la part du « cœur de l’économie numérique » dans l’économie à 5,2 % du PIB et 3,7 % des emplois en France, étant précisé que près de 80 % de l’économie française était concernée par l’économie numérique.
 
 <!-- p. 97 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 97 -->
 
 En 2007, le CPO soulignait déjà le caractère balbutiant et imprécis des travaux d’estimation de la fraude en France. Les données publiques les plus récentes proviennent de la Commission européenne qui estime l’écart TVA (cf. supra) dont la méthodologie est fortement critiquée par les administrations nationales. Pour autant, elles ne rendent publiques aucune estimation concurrente sur une base aussi régulière que la Commission européenne.
 
@@ -1682,7 +1595,6 @@ En tout état de cause, il est regrettable que l’administration ne publie pas,
 [^132]: 132 Nicolas Joubert, « Processus de détection et d’évaluation de la fraude sociale », Revue économique, 2009/5, volume 60 (5), 1245 Cairn, p. 1235 à 1256.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Des marges de progrès en matière de lutte contre la fraude
 
@@ -1709,7 +1621,6 @@ Les résultats obtenus en matière de TVA indiquent une sous-représentation de 
 [^133]: 133 Article 25 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. 134 Total des montants de la TVA rappelés en contrôle sur pièces et en contrôle sur place. La DGFiP y ajoute les rappels faisant suite à des rejets de remboursement de crédits TVA.
 
 <!-- p. 99 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 99 -->
 
 Ce constat est corroboré par le faible pourcentage de droits rappelés en TVA par rapport aux recettes nettes totales qui oscille entre 2,1 et 2,6 % au cours de la période 2011-2013 alors que le ratio de droits rappelés en matière d’impôt sur les sociétés est systématiquement supérieur à 6,0 % sur la même période.
 
@@ -1722,7 +1633,6 @@ Source : CPO (données : DGFiP).
 [^135]: 135 Les taux nets se situent à des niveaux supérieurs, autour de 50 %, mais diminuent également au cours de la période 2010-2013.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Malgré la mise en place d’une direction dédiée à l’assistance internationale pour le recouvrement des créances fiscales, la direction des créances spéciales du Trésor, le nombre de demandes d’assistance émises par la France en matière de TVA a diminué au cours de la période 2010-2014. Les montant recouvrés demeurent très faibles en comparaison des montants pris en charge et se situent autour de 1 %. Cette situation contraste avec l’augmentation, sur la même période, de plus de 50 % du nombre de demandes d’assistance reçues par la France.
 
@@ -1733,7 +1643,6 @@ Source : CPO (données : DGFiP).
 Enfin, les plaintes déposées par l’administration, sous le contrôle de la commission des infractions fiscales (CIF), pour fraude à la TVA connaissent une diminution. Au cours de la période 2010-2013, le nombre de plaintes pour fraude à la TVA a suivi une tendance inverse à celle constatée pour l’ensemble des plaintes pour fraude, diminuant de plus de 17 %, alors que le nombre total de plaintes augmentait de 3,8 %. Les plaintes pour fraude à la TVA constituent cependant la majorité des plaintes déposées pour fraude fiscale.
 
 <!-- p. 101 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 101 -->
 
 <!-- tableau id=p101-t206 pages=101 -->
 - **Titre** : Tableau n° 11 : Les plaintes pour fraude fiscale, escroquerie et blanchiment de fraude fiscale
@@ -1761,7 +1670,6 @@ Les opérations de contrôle exclusivement centrées sur la TVA – dites vérif
 Les vérifications préalables à un remboursement de crédit de TVA, dont la sécurisation est indispensable au regard des risques élevés de fraude et des montants en jeu pour le budget de l’État (50 Md€), diminuent de façon inquiétante. Leur nombre a diminué de 23 % au cours de la période 2010-2013, passant de 1 746 à 1 342. Les droits rappelés ont suivi la même tendance, passant de 100 M€ à 81 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les diligences effectuées par les services du contrôle fiscal ne sont pas nécessairement proportionnelles aux risques de fraude. Le nombre d’opérations est déséquilibré en fonction des différents régimes d’imposition de TVA. En effet, la part des contrôles opérés sur les entreprises relevant du régime réel normal représente environ 65 % des contrôles alors qu’elles ne représentent que 26 % du total des entreprises. En pratique, les sociétés soumises au régime simplifié s’avèrent être des vecteurs non négligeables de la fraude et il est donc dommageable pour le Trésor que le pourcentage de sociétés vérifiées dans cette catégorie soit trois fois plus faible que pour les sociétés soumises au régime normal.
 
@@ -1776,7 +1684,6 @@ La troisième partie du présent rapport expose les mesures récemment mises en 
 Si elle est simple dans son principe, la TVA est devenue plus complexe dans son application. Or l’exigence de simplicité est supérieure pour la TVA à ce qu’elle est pour les impôts directs, dès lors qu’elle frappe toutes les transactions et donne lieu, en règle générale, au dépôt de déclarations et à des versements mensuels. Au regard de cette exigence particulière, le système de TVA est devenu plus complexe depuis quinze ans malgré les mesures de simplification récemment adoptées.
 
 <!-- p. 103 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 103 -->
 
 ### A - Une complexité source d’insécurité juridique et de subjectivité
 
@@ -1795,7 +1702,6 @@ C’est notamment le cas des taux applicables dans le secteur agro-alimentaire. 
 [^136]: 136 Communication de la Commission européenne sur l’avenir de la TVA du 6 décembre 2011 : Vers un système de TVA plus simple, plus robuste et plus efficace, adapté au marché unique, COM(2011) 851.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### La difficulté de l’application des taux : deux illustrations
 
@@ -1814,7 +1720,6 @@ Du point de vue du redevable, l’application d’une multitude de taux à des o
 [^137]: 137 En matière d’appareils pour handicapés, le taux dépend de l’inscription ou non sur la liste des produits et prestations remboursables. 138 En matière de produit alimentaire, le taux dépend en droit du lieu de consommation du produit. 139 En matière de logement social ou intermédiaire, le taux dépend de l’acquéreur ou du preneur.
 
 <!-- p. 105 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 105 -->
 
 Dans un souci de simplification et d’objectivation de l’impôt, une revue générale des taux réduits pourrait être effectuée pour limiter les situations dans lesquelles un produit peut être admis à plusieurs taux différents. Ces modifications relèvent du législateur national.
 
@@ -1835,7 +1740,6 @@ Cela emporte des conséquences potentiellement importantes, notamment sur la loc
 [^140]: 140 Une succursale est un établissement faisant partie d'un groupe et disposant d'une certaine autonomie de gestion et de direction sans toutefois disposer de la personnalité juridique. Les activités menées au sein de la succursale sont établies au nom et pour le compte de la société mère à laquelle la succursale est rattachée. 141 Arrêt FCE Bank plc précité. 142 CJUE, 17 septembre 2014, Skandia America Corp., aff. C-7/13.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’arrêt Skandia America Corp a été rendu à propos d’une société dont le siège est établi dans un pays tiers, et non dans un État membre autre que l’État membre de la succursale. Il n’est pas acquis que la CJUE retiendrait une solution identique dans le cas d’opérations concernant deux États membres.
 
@@ -1858,7 +1762,6 @@ Du point de vue des entreprises, le régime de groupe présente deux avantages m
 Cette compensation est dorénavant possible en optant pour le régime dit de consolidation du paiement par les sociétés têtes de groupe introduit par la loi de finances rectificative pour 2010. Ce régime, distinct du régime de groupe à proprement parler, ne bénéficie cependant qu’aux entreprises relevant de la direction des grandes entreprises (DGE).
 
 <!-- p. 107 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 107 -->
 
 Une extension du régime de groupe mériterait d’être mise à l’étude, sachant que 16 États membres143 l’ont déjà mis en œuvre.
 
@@ -1875,7 +1778,6 @@ Ainsi, depuis 1993, la détermination du rapport d’assujettissement à la taxe
 [^143]: 143 Jean-Claude Bouchard, Consolidation de la TVA : une première étape vers le « groupe TVA », 23 février 2011, blog du pôle « prospective fiscale et stratégie d’entreprise » du cabinet Taj. 144 Une holding est une société financière qui détient des participations dans d’autres sociétés, et dont la fonction est d’en assurer l’unité de direction. 145 Intérêts des prêts aux filiales, perception de dividendes, produits des cessions de titres. 146 Redevances de concession, management fees (commissions payées à la société mère en contrepartie de services administratifs rendus et d’une implication dans la gestion et la définition de la stratégie). 147 CJCE, 22 juin 1993, SATAM, aff. C-333/91.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − au numérateur, l’ensemble des recettes qui n’ont pas été assujetties à la TVA (opérations situées hors du champ de la TVA ou situées dans le champ mais exonérées sans droit à déduction et subventions imposables) ; − au dénominateur, l’ensemble des recettes totales des opérations situées
 
@@ -1894,7 +1796,6 @@ Ce régime donne ainsi lieu à des doubles impositions. Des mesures de simplific
 [^148]: 148 BOI-TPS-TS-20-30, points 140 et s. 149 C’est notamment le cas des dirigeants des holdings.
 
 <!-- p. 109 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 109 -->
 
 c) La détermination de l’assiette taxable : la question des subventions
 
@@ -1913,7 +1814,6 @@ Toutefois, l’application de ces critères n’est pas toujours aisée, ni dép
 [^150]: 150 Transposé au a du 1 de l’article 266 du CGI. 151 CJCE, 22 novembre 2001, Office des produits wallons, aff. C-184/00 et 15 juillet 2004, Finlande c/ Commission, aff. C-495/01, point 30 et CE, 10 juin 2010, Société Carilis, n° 301586, concl. Olléon.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Il a en revanche été jugé que constituaient des subventions taxables des subventions versées par une commune à une société exploitant une patinoire au motif qu’avait été conclue entre la commune et la société une convention fixant les conditions d’exploitation de la patinoire, notamment les tarifs d’entrée et les conditions de fréquentation, et prévoyant que serait versée chaque année une subvention correspondant au déficit d’exploitation154 ou, de façon plus discutable, à l’abandon de créance consenti ex post par la société mère d’un groupe à l’une de ses filiales chargée de rendre des services aux différentes sociétés du groupe et qui, bien que rémunérée, en vertu d’une convention de groupe, par une fraction de la redevance due à raison de ces prestations, s’est avérée déficitaire au cours de plusieurs exercices successifs155.
 
@@ -1930,7 +1830,6 @@ manière indépendante, il convient de déterminer si une opération constituée
 [^152]: 152 CE, 18 septembre 1998, Ministre c/ Société d’économie mixte de construction de La Roche-sur-Yon, n° 152656, concl. Goulard. 153 CE, 31 mai 2000, Ministre c/ Association Strasbourg musique et congrès, n° 182012, concl. Courtial. 154 Décision Société Carilis précitée. 155 CE, 16 avril 2012, Société Géodis Division Messageries Services, n° 323232, concl. Boucher.
 
 <!-- p. 111 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 111 -->
 
 en compte l’ensemble des circonstances dans lesquelles elle se déroule, afin d’en déterminer les éléments caractéristiques : selon que la livraison du bien est centrale pour le client ou qu’elle n’est qu’une composante d’un faisceau d’actes dans lesquels les services prédominent et selon que les services ont nécessité un temps et des dépenses importantes, l’opération sera qualifiée soit de livraison d’un bien, soit de prestation de services157.
 
@@ -1939,7 +1838,6 @@ Tel est également le cas pour les opérations utilisant les nouvelles technolog
 156 Voir notamment CJCE, 27 octobre 2005, Levob Verzekeringen BV et OV Bank, aff. C-41/04 ou CJUE, 27 septembre 2012, Field Fisher Waterhouse LLP, aff. C-392/11, par lesquels il a été jugé, d’une part, que la fourniture d’un logiciel standard et l’adaptation subséquente de ce logiciel et, d’autre part, la location d’un immeuble et les prestations de services accessoires (fourniture d’eau, chauffage, etc.) constituaient des opérations uniques ayant le caractère de prestations de services. 157 CJCE, 2 mai 1996, Faaborg-Gelting Linien, aff. C-231/94, cons. 11 à 14, par lequel il a été jugé que des opérations de restauration à bord de ferry-boats constituent des prestations de services, et l’arrêt Levob Verzekeringen BV et OV Bank précité. 158 Article 7, paragraphe 1, du règlement d’exécution (UE) n° 282/2011 du 15 mars 2011 portant mesures d’exécution de la directive 2006/112/CE relative au système commun de TVA, qui dispose que « les ‘services fournis par voie électronique’ visés par la directive 2006/112/CE comprennent les services fournis sur l’internet ou sur un réseau électronique et dont la nature rend la prestation largement automatisée, accompagnée d’une intervention humaine minimale, et impossible à assurer en l’absence de technologie de l’information ». 159 Articles 6 bis, 6 ter et 7 du règlement (UE) n° 282/2011 précité, qui énumèrent des exemples des services de télécommunications, de radiodiffusion et de télévision ou de services fournis par voie électronique. Ainsi, si la fourniture de produits numériques et leurs modifications ou mises à jour ont le caractère de services électroniques, tel n’est pas le cas de la fourniture de biens pour lesquels la commande et le traitement de la commande se font par voie électronique.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 e) Les difficultés liées à l’application des règles de territorialité
 
@@ -1956,7 +1854,6 @@ Il a néanmoins été jugé qu’un État membre ne pouvait remettre en cause l�
 [^160]: 160 Article 283 du CGI. 161 CJUE, 6 septembre 2012, Mecsek-Gabona Kft, aff. C-273/11. 162 CJCE, 27 septembre 2007, Teleos plc e.a., aff. C-409/04. 163 CE, 27 juillet 2005, Société Fauba France, n° 273619 et 273620, concl. Olléon, CE, 1er juillet 2009, Société Alain Palanchon, n° 295689, concl. Collin et CE, 6 mars 2014, Société Pacoclean.com, n° 362827, concl. Daumas.
 
 <!-- p. 113 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 113 -->
 
 f) La complexité des règles de déduction : l’exemple des produits
 
@@ -1975,7 +1872,6 @@ Dans un premier temps, la CJUE a retenu un critère d’ordre qualitatif et jug�
 [^164]: 164 Arrêt Mecsek-Gabona Kft précité. 165 CJUE, 9 octobre 2014, Traum EOOD, aff. C-492/13. 166 CJCE, 6 mars 2008, Nordania Finans et BG Factoring, aff. C-98/07, point 24.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Dans un deuxième temps, elle s’est également référée à un critère d’ordre quantitatif et a jugé qu’une activité ne pouvait être qualifiée d’accessoire que si elle « n’implique qu’une utilisation très limitée de biens et de services pour lesquels la TVA est due »168, sans qu’il soit précisé si ce critère remplaçait ou s’ajoutait au critère précédent.
 
@@ -1988,7 +1884,6 @@ Si la qualification de prolongement de l’activité principale paraît peu dout
 [^167]: 167 CJCE, 11 juillet 1996, Régie dauphinoise, aff. C-306/94, point 22. 168 CJCE, 29 avril 2004, EDM, aff. C-77/01, point 76. 169 b du 3° du 3 du III de l’article 206 de l’annexe II au CGI. 170, Arrêt NCC Construction Danmark A/S précité, point 33 et CE, 21 octobre 2011, SNC Ariane, n° 315469, concl. Legras. 171 Arrêt Régie dauphinoise précité. 172 Arrêt Nordania Finans et BG Factoring précité. 173 Arrêt NCC Construction Danmark A/S précité. 174 Décision SNC Ariane précitée.
 
 <!-- p. 115 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 115 -->
 
 ##### 3 - Une voie pour réduire l’insécurité juridique : le développement du rescrit
 
@@ -2003,7 +1898,6 @@ Selon l’administration fiscale, les rescrits sont enregistrés en fonction des
 [^175]: 175 Elisabeth Ashworth et Jean-Claude Bouchard, La pratique du rescrit en matière de TVA, acte de colloque sur le rescrit fiscal, Revue de droit fiscal n° 27, 2 juillet 2015. 176 Marc Wolf, TVA et rescrits fiscaux : témoignage, Revue de droit fiscal n° 27, 2 juillet 2015.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Compte tenu de l’impératif de sécurité juridique tout particulier qui s’applique à la TVA, il importerait d’assurer un suivi spécifique des rescrits concernant cet impôt (taux et délai de réponse) et de généraliser leur publication au BOFiP en les anonymisant lorsqu’ils peuvent présenter un intérêt pour plusieurs opérateurs économiques.
 
@@ -2024,7 +1918,6 @@ Les obligations tiennent également aux règles de facturation qui permettent de
 Les obligations sont enfin d’ordre déclaratif, les redevables devant remettre à l’administration fiscale une déclaration appelée « CA3 ». Les modalités déclaratives sont différentes selon le régime d’imposition. Elles peuvent être mensuelles, trimestrielles ou annuelles.
 
 <!-- p. 117 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 117 -->
 
 La France a fait le choix, en conformité avec les dispositions de l’article 281 de la directive, d’adopter des régimes simplifiés d’imposition à la TVA. La mise en place de ces régimes particuliers répond au double souci d’alléger les démarches des petites et très petites entreprises et de réduire les coûts de gestion de l’administration. Il existe à ce jour quatre principaux régimes d’imposition dont trois sont dérogatoires et concernent près des trois-quarts des entreprises : le régime réel normal (1,3 million d’entreprises) ; le régime réel simplifié (RSI) (1,7 million d’entreprises) ; le régime simplifié agricole (433 000 entreprises) ; le régime de la franchise en base (1,6 million d’entreprises).
 
@@ -2039,7 +1932,6 @@ Le régime simplifié agricole (RSA) s’applique aux exploitants agricoles assu
 Dans le cadre du régime de la « franchise en base », les personnes physiques ou morales qui réalisent un chiffre d’affaires hors taxes inférieur à celui prévu pour le régime réel simplifié bénéficient d’une franchise en matière de TVA. Ils sont dispensés du paiement de la taxe et ne peuvent pratiquer aucune déduction de TVA pour les biens et les services acquis pour les besoins de leur activité. Ils peuvent toutefois opter pour le paiement de la TVA sous certaines conditions.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Des formalités déclaratives lourdes pour les entreprises
 
@@ -2050,7 +1942,6 @@ Les entreprises peuvent également être confrontées à de nombreuses difficult
 [^177]: 177 Article 289 B du CGI et article 96 N de l’annexe III à ce code. 178 CE, 27 juillet 2009, General Electric Capital Fleet Services.
 
 <!-- p. 119 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 119 -->
 
 ##### Les remboursements de crédits de TVA aux entreprises
 
@@ -2065,7 +1956,6 @@ Une tentative récente de simplification des formalités déclaratives a échou�
 [^179]: 179 Résolution européenne portant avis motivé sur la conformité au principe de subsidiarité de la proposition de directive 2006/112/CE relative au système commun de taxe sur la valeur ajoutée en ce qui concerne une déclaration de TVA normalisée (COM(2013)721).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 3 - Des règles de facturation inutilement complexes
 
@@ -2080,7 +1970,6 @@ L’administration fiscale française exige également des assujettis qu’ils m
 [^180]: 180 BOI-TVA-DECLA-30-20-30-10 § 70 et 80. 181 BOI-TVA-DECLA-30-20-30-20-20131018, publié le 18 octobre 2013.
 
 <!-- p. 121 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 121 -->
 
 ### C - Des mesures de simplification récemment mises en œuvre
 
@@ -2099,7 +1988,6 @@ Selon la direction des grandes entreprises (DGE), au 1er janvier 2014, 87 groupe
 Plusieurs procédures ont été mises en place pour offrir des facilités douanières aux entreprises. Pour en bénéficier, les opérateurs doivent être agréés par les services de la douane. Ces mesures permettent de simplifier l’accomplissement des formalités de dédouanement.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Il s’agit en particulier de la procédure de domiciliation unique (PDU), mise en place en 2010182, accordée aux sociétés qui réalisent des opérations de dédouanement en leur nom et pour leur propre compte ou en qualité de représentant en douane auprès de deux bureaux de douane au moins. Cette procédure permet la centralisation auprès d’un seul bureau de douane des formalités de dédouanement et la réalisation des opérations d’importation et d’exportation auprès ou à partir des différents sites.
 
@@ -2114,7 +2002,6 @@ Au premier trimestre 2015, 52 opérateurs titulaires d’une PDU ont sollicité 
 [^182]: 182 Sur le fondement de l'article 76 du code des douanes communautaire (règlement (CEE) n°2913/92 du Conseil du 12 octobre 1992 publié au JOCE L 302 du 19 octobre 1992) et revue dans le règlement 1192/2008 du 17 novembre 2008 (articles 253 et suivants) modifiant les dispositions d'application du code (règlement (CEE) n° 2454 du 2 juillet 1993). 183 Dont les modalités pratiques de mise en œuvre sont décrites par la circulaire NOR : FCPD1500409C du 7 janvier 2015.
 
 <!-- p. 123 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 123 -->
 
 ## IV - Un impôt visant à préserver l’efficacité productive
 
@@ -2131,7 +2018,6 @@ Les principes fondateurs de la TVA, posés par la loi du 10 décembre 1954, visa
 In fine, la TVA est due par les consommateurs, c’est-à-dire les acheteurs des biens. Pourtant, en pratique, ce ne sont pas ces contribuables qui reversent la taxe au Trésor public, mais les assujettis (les vendeurs de biens et prestataires de services), via le mécanisme des paiements fractionnés184.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les entreprises assujetties doivent ainsi collecter de la TVA sur l’ensemble de leurs ventes : à chaque fois qu’une entreprise vend un bien, elle collecte de la TVA, dont le taux peut dépendre de la nature du bien vendu. En contrepartie, ces mêmes entreprises ont le droit de déduire la TVA qu’elles ont acquittée sur leurs achats185. Une entreprise devra donc, à intervalles réguliers, reverser au Trésor public la TVA collectée sur ses ventes, nette de la TVA acquittée sur ses achats. Si le taux de TVA est identique sur ses achats et ses ventes, et que les achats ne sont que des consommations intermédiaires, le montant de TVA reversé à l’État est donc proportionnel à la valeur ajoutée de l’entreprise.
 
@@ -2144,7 +2030,6 @@ droit à déduction.
 [^184]: 184 Cette dissociation entre les redevables et les contribuables existe également pour les cotisations sociales salariales par exemple. Elles sont dues par les salariés mais étant prélevées à la source, ces derniers ne sont pas chargés de les verser à l’État ou aux administrations de sécurité sociale. 185 Si la TVA acquittée sur les achats est supérieure à la TVA collectée sur les ventes, ou encore si l’entreprise réalise une part significative de son chiffre d’affaires à l’exportation, l’entreprise peut demander le remboursement de l’excédent ou le reporter à la période suivante. Cette situation peut se produire par exemple si durant la période de référence l’entreprise a dû acheter de grande quantité de matières premières mais qu’elle n’a pas encore vendu les produits finis, ou si le taux de TVA applicable à ses ventes est inférieur au taux de TVA qu’elle acquitte sur ses achats. 186 La variation des stocks est négligée, ainsi qu’à ce stade l’existence d’impôts et de subventions sur les produits.
 
 <!-- p. 125 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 125 -->
 
 L’assiette économique réelle de la TVA se compose donc de la consommation des ménages, des dépenses publiques et d’un reliquat d’achats des entreprises. En d’autres termes, il s’agit de la valeur ajoutée, minorée des exportations et des dépenses d’investissement déductibles, mais majorée des consommations intermédiaires n’ouvrant pas droit à déduction et des importations. En définitive, en économie fermée, l’assiette de la TVA s’approche de la valeur ajoutée diminuée de l’investissement : elle taxe donc le facteur travail.
 
@@ -2157,7 +2042,6 @@ A fortiori, ce mécanisme de déductibilité éloigne encore davantage la TVA d�
 [^187]: 187 Ring R., "Consumers' share and producers' share of the General Sales Tax", National Tax Journal, 1999.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Des recettes de TVA théoriques acquittées à hauteur de 70 % par les ménages
 
@@ -2178,7 +2062,6 @@ Cette décomposition comptable fait apparaître que les entreprises peuvent, du 
 [^188]: 188 Le tableau d'entrées-sorties (TES) des comptes nationaux analyse chacun des produits selon son origine (production nationale ou importations) et sa destination (consommation finale, exportations, investissements). Pour chaque produit, le TES établit l'équilibre comptable ressources-emploi. Pour chaque branche, le TES établit la valeur ajoutée (brute).
 
 <!-- p. 127 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 127 -->
 
 Sur la base de cette méthode, le montant théorique des recettes de TVA correspond à 163 Md€ pour l’année 2014189 et diffère de la TVA réellement collectée (138 Md€)190. 70 % du total des recettes théoriques de TVA sont issues des ménages donc de la consommation191. La demande des ménages est estimée à 1 136 Md€ en 2012, soit de l’ordre de 50 % du PIB. Les autres recettes de TVA théorique proviennent pour moitié des consommations des administrations publiques (15 % des recettes totales, soit 49 % des rémanences hors ménages) et pour moitié des entreprises (cf. graphique infra). Si cette décomposition comptable confirme que la TVA est principalement assise sur la consommation, elle fait également apparaître qu’environ 10 % des recettes de TVA théorique proviennent de l’investissement des administrations publiques (11,3 Md€) et des entreprises (5,7 Md€).
 
@@ -2193,7 +2076,6 @@ L’incidence économique de la TVA, qui désigne quels agents supportent réell
 [^189]: 189 Sauf mention contraire explicite, les chiffres présentés reposent sur les résultats de l’analyse de la TVA sur le compte semi-définitif 2012 en base 2010 à législation 2014, élaborée à partir du modèle TVA de la DG Trésor. 190 L’écart entre ces deux concepts correspond à « l’écart TVA » (VAT Gap). Il se justifie notamment par le fait que les données des comptes nationaux, qui visent à modéliser le plus justement possible l’économie, intègrent des assiettes de fraude ou de travail au noir, sur lesquelles aucune TVA n’est collectée. La TVA théorique ne tient pas non plus compte des erreurs des contribuables ou de la TVA qui n’est finalement pas recouvrée, notamment lorsqu’une entreprise fait faillite. 191 En comptabilité nationale, l’investissement des ménages correspond à leurs achats de logements neufs ou aux grosses réparations qu’ils effectuent dans leurs logements. À l’inverse, les achats de voitures sont par exemple considérés comme de la consommation finale des ménages. La consommation au sens large ou la demande des ménages regroupe ces deux concepts.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les études économiques théoriques montrent que l’incidence réelle d’une taxe sur la consommation n’est pas forcément supportée à court terme par le consommateur, mais peut se partager entre les producteurs et les consommateurs, en fonction des caractéristiques du marché. Les évaluations empiriques disponibles montrent ainsi que les modifications des taux de TVA ne sont en général pas répercutées intégralement sur les consommateurs à court terme. Cet effet est par ailleurs asymétrique entre les hausses et les baisses, les hausses tendant à être répercutées plus fortement et plus rapidement sur les consommateurs . Par exemple, dans les secteurs intensifs en main-d’œuvre, la hausse du taux normal de TVA en 1995 s’est répercutée selon Carbonnier (2008)192 à 86 % dans les prix, contre 16 % seulement lors de la baisse de TVA de 2000).
 
@@ -2238,7 +2120,6 @@ Notes : VE = vecteur d'exclusion (produits exclus du droit à déduction, cf. an
 [^192]: 192 Carbonnier C., « Différence des ajustements de prix à des hausses ou baisses des taux de la TVA : un examen empirique à partir des réformes françaises de 1995 et 2000 », Économie et statistique, 2008.
 
 <!-- p. 129 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 129 -->
 
 ### B - Un impôt relativement neutre du point de vue de l’efficacité productive
 
@@ -2273,7 +2154,6 @@ Les ventes d’une entreprise correspondent aux consommations intermédiaires (C
 [^193]: 193 Diamond, P.A. et Mirrlees J.A., “Optimal Taxation and Public Production I: Production Efficiency” et “II: Tax Rules”, American Economic Review, 1971.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 De plus, en notant TVAi la TVA reversée par l’entreprise i, c’est-à-dire la différence entre la TVA qu’elle a collectée sur ses ventes et la TVA qu’elle a versée sur ses achats, et ti les différents taux de TVA, la TVA collectée par chacune des entreprises peut être déterminée :
 
@@ -2294,7 +2174,6 @@ Comme le rappelle Stiglitz (1988)194, cette modification peut être considérée
 [^194]: 194 Stiglitz J., « Economics of the public sector », 1988.
 
 <!-- p. 131 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 131 -->
 
 Cette réduction du surplus total est, en première approximation, proportionnelle au carré du taux d’imposition (ou au carré de la taxe dans le cas d’une accise) pour l’introduction d’une « petite taxe ». Par conséquent, plus le taux est faible, moins l’effet des distorsions liées à la fiscalité se matérialise (faible écart de prix et de quantités échangées).
 
@@ -2311,7 +2190,6 @@ En pratique, la TVA a cependant une incidence différente d’une taxe sur les s
 [^195]: 195 C. McLure C. « General equilibrium analysis », Journal of Public Economics 4, 1975 et P. Artus , H. Sterdyniak et P. Villa « Investissement, emploi et fiscalité », Economie et statistique, 127, 1980. 196 L’impact d’un éventuel surcroît de dépenses publiques financé par la hausse de la TVA peut, selon l’efficacité de ces dépenses, compenser cet effet négatif. 197 À court terme, les dynamiques d’ajustement des différentes variables économiques à une hausse de la TVA peuvent être différentes. Elles sont illustrées dans le développement sur les mesures de dévaluation fiscale s’appuyant sur la TVA (cf. chapitre II, partie IV).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Tout d’abord, en économie ouverte, la TVA pèse sur les importations mais non sur les exportations alors que les cotisations sociales ou la CVAE concernent de la même manière l’ensemble des biens et des services produits en France. Cela résulte du fait que la TVA répond du principe de destination, tandis que les cotisations sociales ou la CVAE taxent la production réalisée en France.
 
@@ -2326,7 +2204,6 @@ Cependant, une part importante des rémanences de TVA sur l’investissement cor
 La cotisation sur la valeur ajoutée (CVAE) taxe quant à elle la valeur ajoutée brute de la dépréciation du capital. Elle taxe donc non seulement le remplacement du capital mais également l’augmentation du stock de capital, à la différence de la TVA pour laquelle l’investissement est en général déductible. La TVA pèse donc moins sur le capital que la CVAE. Contrairement à la TVA, la CVAE incite à la substitution travail/capital, ce qui pourrait être favorable à l’emploi en situation de chômage keynésien. Toutefois, elle  pèse fortement  sur les secteurs industriels. À long terme, en situation de plein-emploi, la CVAE peut avoir un effet récessif, puisqu’elle réduit le rapport capital/travail.
 
 <!-- p. 133 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 133 -->
 
 La TVA ne distord pas l’arbitrage entre consommation et épargne car elle taxe de la même façon la consommation présente et la consommation future198. De fait, bien que les revenus ne soient pas forcément consommés au moment où ils sont perçus, la TVA taxe l’intégralité des revenus consommés. Le fait qu’une partie des revenus puisse n’être jamais consommée et transmise à la génération suivante explique une nouvelle source de divergence entre l’imposition de la consommation et celle des revenus. Ce résultat n’est cependant pas vrai en cas de variation de taux de TVA.
 
@@ -2341,7 +2218,6 @@ La neutralité de la TVA en termes d’efficacité productive, au sens où elle 
 [^198]: 198 Voir le chapitre II pour une analyse de la TVA dans une perspective de cycle de vie (partie A du III).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### C - Une neutralité imparfaite pour les producteurs
 
@@ -2358,7 +2234,6 @@ La circonstance que certaines opérations économiques soient situées hors du c
 [^199]: 199 CJCE, 10 avril 2008, Marks & Spencer plc, aff. C-309/06, point 49, 10 juillet 2008, Alicja Sosnowska, aff. C-25/07, point 14 ou 23 avril 2009, PARAT, aff. C-74/08, point 15. 200 CJUE, 3e ch., 11 sept. 2014, aff. C-219/13, K Oy. 201 CJCE, 29 octobre 2009, NCC Construction Danmark A/S, aff. C-174/08, points 42 et 43.
 
 <!-- p. 135 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 135 -->
 
 Pour mémoire, le fait qu’une opération ne soit pas imposée a pour corollaire l’exclusion du droit à déduction de la TVA ayant grevé les biens et les services utilisés pour les besoins de cette opération.
 
@@ -2371,7 +2246,6 @@ Quand est exonérée l’opération finale de fourniture du bien ou du service a
 En revanche, la non-imposition d’une opération intermédiaire, dès lors qu’elle interdit la déduction de la taxe ayant grevé les opérations d’amont, a pour effet paradoxal de renchérir, à hauteur de cette rémanence de taxe, le prix, qui est un prix hors taxe, facturé à son client assujetti par l’opérateur qui effectue l’opération non imposée. Le prix de vente au consommateur final est donc augmenté d’un montant égal à la somme de cette rémanence et de la part de la TVA sur le prix final du bien ou du service correspondant à cette rémanence. Il s'agit là de la différence entre une rémanence de TVA et une imposition théorique de la TVA à taux zéro qui conserverait le droit à déduction et respecterait ainsi le cas où les entreprises choisissent leurs entrants en tenant compte des prix hors taxes (cf. encadré « Illustration de la neutralité de la TVA pour les producteurs »).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Effet d’une exonération située en milieu de chaîne de production
 
@@ -2400,7 +2274,6 @@ L’exemple numérique présenté ci-dessous considère deux chaînes de product
 - mais le fait que ce prix TTC n’inclue pas de TVA déductible pour la dernière entreprise renchérit le prix facturé au consommateur final (324 contre 300).
 
 <!-- p. 137 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 137 -->
 
 <!-- tableau id=p137-t177 pages=137 -->
 | Entreprise 1 › CI TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | Aucune Entreprise 2 entreprise exonérée éxonérée › 0 0 0 0 100 100 100 100 20 20 120 120 | Écarts › 0 0 0 0 0 0 | Double taxation de la VA de l'entreprise 1 |
@@ -2423,7 +2296,6 @@ Alors que le niveau du taux de TVA est de peu d’importance pour les opération
 Si la non-imposition à la TVA de certaines opérations économiques produit toujours des effets distorsifs, ses effets sont, de manière générale, particulièrement critiquables :
 
 <!-- p. 138 -->
-<!-- entete-page: 138 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − lorsqu’elle concerne des opérations entre assujettis, à un stade
 
@@ -2450,7 +2322,6 @@ En 2014, la TVA théorique non récupérable par l’ensemble des entreprises203
 [^202]: 202 L’essence est intégralement exclue du droit à déduction alors que le gazole est déductible à hauteur de 20 %. 203 Le champ « entreprises » retenu ici consiste en la somme des branches marchandes pour les consommations intermédiaires et en la somme des différents secteurs institutionnels (hors APU et associations) pour la formation brute de capital fixe. Ces chiffrages des rémanences correspondent à la TVA théorique et incluent donc une partie de l’écart TVA. 204 Les tableaux « d’entrées-sorties » de l’INSEE sont utilisés pour estimer pour chaque branche le total de TVA sur les intrants à partir de la structure par produits des consommations intermédiaires. Un coefficient de non-déductibilité estimé pour chaque branche à partir de la part du chiffre d’affaires exonéré de TVA est appliqué.
 
 <!-- p. 139 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 139 -->
 
 La majorité des rémanences supportées par les entreprises concernent le secteur financier (31 %) et le secteur immobilier (26 %).
 
@@ -2481,7 +2352,6 @@ Le rapport de janvier 2013 du Conseil de prélèvements obligatoires sur Les pr�
 [^205]: 205 Toutefois, les prestations de conseil (par exemple conseil en investissement ou conseil dans le cadre d'une opération financière de type fusion), sont assujetties à la TVA. Par ailleurs, un droit d’option, créé en 1979, permet aux banques qui le souhaitent de s’assujettir à la TVA, principalement pour certaines opérations de banque de détail (cartes de paiements par exemple).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 En cas d’assujettissement total du secteur financier à la TVA, la suppression de la taxe sur les salaires et des rémanences de TVA supportées par ce même secteur représenterait environ 10,1 Md€ (3,1 Md€ de taxe sur les salaires et 7 Md€ de rémanences de TVA, cf. infra). L’effet net pour les finances publiques dépendrait des recettes de TVA supplémentaires liées à l’assujettissement à la TVA du secteur financier. Elles dépendraient notamment de l’option retenue pour assujettir le secteur financier à la TVA206.
 
@@ -2496,7 +2366,6 @@ L’hypothèse retenue est que les flux intra-financiers sont exonérés de TVA,
 [^206]: 206 Cf. Conseil des prélèvements obligatoires, Les prélèvements obligatoires et les entreprises du secteur financier, janvier 2013 p. 175 et suivantes sur les options envisageables pour identifier une assiette permettant d’assujettir les opérations bancaires à la TVA (flux de trésorerie, intérêts bruts payés par les clients…).
 
 <!-- p. 141 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 141 -->
 
 Malgré de nombreuses limites, l’estimation des rémanences de TVA portées par le secteur financier dans son ensemble (banques, assurances et auxiliaires financiers) serait de l’ordre de 7 Md€. Les services financiers au sens strict (dont les banques) représenteraient de 3,5 Md€, le secteur des assurances 2,2 Md€, le reste provenant des auxiliaires des services financiers. L’écart entre cette estimation et le montant estimé dans le rapport du CPO de 2013 sur Les prélèvements obligatoires et les entreprises du secteur financier (8,9 Md€) tient notamment à des différences dans les méthodes d’estimation. En outre, ce chiffre peut difficilement être mis en perspective avec des évaluations comparables relatives à d’autres pays, faute d’études disponibles207.
 
@@ -2509,7 +2378,6 @@ L’effet de la non-imposition à la TVA doit tenir compte de l’existence de l
 [^207]: 207 L‘étude réalisée en 2011 par le cabinet PriceWaterhouseCoopers ne portait que sur un échantillon non représentatif d’établissements bancaires et ne concernait pas l’ensemble du secteur financier (assurances notamment). 208 À l’inverse, pour les locaux à usage professionnel, un droit d’option existe. Si les loyers sont assujettis, alors la TVA sur la livraison du bâtiment devient déductible. 209 Le rendement prévu pour 2016 est de 13,5 Md€ : voir le tome I de l’évaluation des voies et moyens annexé au projet de loi de finances pour 2016.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### L’assujettissement à la taxe sur les salaires
 
@@ -2528,7 +2396,6 @@ Si elle réduit l’incitation, résultant des rémanences de TVA, à recourir �
 [^210]: 210 En l’absence de disposition en ce sens dans la loi, cette précision résulte des règles générales de territorialité de l’impôt : voir CE Plén., 30 juin 1982, SARL « Centre expérimental de recherche et d’études du bâtiment et des travaux publics, n° 22796, concl. Verny, CE, 18 novembre 1987, Office national du tourisme de Norvège, n° 59433, concl. Fouquet, ou, plus récemment, CE, 15 juillet 2004, Ministre c/ Société Alitalia, n° 249801, concl. Goulard. 211 CE, 21 décembre 2007, SASP Football Club de Metz, n° 295646, concl. Collin. 212 Décision n° 2010-28 QPC du 17 septembre 2010.
 
 <!-- p. 143 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 143 -->
 
 Les entreprises peuvent en partie répercuter dans les prix au consommateur les rémanences de TVA qui pèsent comptablement sur elles.
 
@@ -2541,7 +2408,6 @@ Si en revanche l’entreprise exonérée vend à une autre entreprise assujettie
 [^213]: 213 En effet, les rémanences de la dernière entreprise sont égales à une fraction de cette valeur ajoutée et font partie de l’assiette de la TVA payée par le consommateur final.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 3 - L’impact des rémanences de TVA supportées par les administrations publiques sur leurs choix d’organisation
 
@@ -2556,7 +2422,6 @@ En 2012, le total des consommations intermédiaires des administrations publique
 [^214]: 214 En comptabilité nationale, la consommation finale individualisable des APU se distingue de la consommation finale collective des APU qui correspond aux fonctions souveraines des administrations et pour lesquelles un bénéficiaire unique ne peut pas être identifié isolément (comme dans le cas de la défense nationale).
 
 <!-- p. 145 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 145 -->
 
 La TVA non récupérable versée par les administrations publiques s’élève ainsi en 2014 à 22,6 Md€, le taux normal de TVA contribuant pour 95 % à ces recettes.
 
@@ -2579,7 +2444,6 @@ les communes membres d’EPCI qui appliquent la mise en commun de la dotation gl
 - les dépenses de la pénultième année (N-2) pour le reste des collectivités. En 2016, la prévision de prélèvement sur les recettes de l’État du FCTVA s’élève à 5,98 Md€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les administrations publiques sont, d’une façon générale, non assujetties ou exonérées de TVA, pour plusieurs raisons distinctes :
 
@@ -2598,7 +2462,6 @@ La directive TVA laisse une marge d’appréciation aux États membres pour éva
 [^215]: 215 En pratique une condition supplémentaire s’applique : ce n’est le cas que si les activités concernées sont menées sur une échelle « non négligeable» (cf. article 13 de la directive TVA). 216 Elles sont listées à l’annexe I de la Directive TVA. 217 Cf. la discussion de la jurisprudence par De la Feria (2009), “The EU VAT treatment of public sector bodies : slowing moving in the wrong direction”, Intertax. 218 Comme établi par la doctrine de l’administration fiscale (BOI-TVA-CHAMP-10-20-10-10-20150204).
 
 <!-- p. 147 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 147 -->
 
 Si, comptablement, la TVA payée par les APU est neutre sur le déficit public, le non-assujettissement ou l’exonération des administrations publiques n’est pas neutre d’un point de vue économique du fait des distorsions de plusieurs natures qu’ils peuvent créer.
 
@@ -2615,7 +2478,6 @@ D’autre part, l’exonération des administrations publiques peut les inciter 
 [^219]: 219 BOI-TVA-CHAMP-10-20-10-10-20150204. 220 TC, 26 mai 2003, Ville de Paris c/ M. Deruelle, n°C3346.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Par exemple, une administration publique devrait acquitter la TVA sur l’ensemble du prix d’une prestation de nettoyage réalisée par le secteur privé (incluant donc la valeur ajoutée, les consommations intermédiaires et l’investissement de ce service) alors qu’elle ne la paierait que sur ses propres consommations intermédiaires et son investissement en internalisant l’activité de nettoyage : elle est donc incitée à produire en interne ce service car le prix vu par le gestionnaire ne correspond pas au coût total pour les finances publiques.
 
@@ -2630,7 +2492,6 @@ La mise en œuvre du marché commun à partir de la fin des années 1960 a rendu
 Malgré certaines avancées récentes, concernant en particulier le lieu d’imposition des prestations de services électroniques, la « directive TVA » semble aujourd’hui figée alors que certains points méritent d’être tranchés par les États membres, comme l’assujettissement de certaines activités des personnes publiques à la TVA, et que les règles sont encore insuffisamment harmonisées.
 
 <!-- p. 149 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 149 -->
 
 Cette situation de blocage favorise l’autonomie et la créativité de la jurisprudence de la CJUE. Elle contribue à entretenir une forme d’insécurité juridique pour les redevables dans un contexte où, par ailleurs, l’hétérogénéité des systèmes de TVA s’est accrue au sein de l’Union.
 
@@ -2645,7 +2506,6 @@ La fraude ne constitue que l’un des points de fuite de cet impôt dont le rend
 Ainsi, la France se trouve aujourd’hui dans une situation atypique par rapport à la moyenne des autres pays européens et industrialisés : la part de la TVA dans le PIB et dans les prélèvements obligatoires s’est dégradée au cours des dernières années et les taux en vigueur sont désormais inférieurs à la moyenne européenne, indiquant qu’il existe des marges de manœuvre.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Sur le plan économique, l’assiette de la TVA, contrairement à ce que la dénomination de cet impôt laisse penser, est plus proche de la consommation que de la valeur ajoutée. En effet, 70 % des recettes de TVA théoriques sont acquittés par les ménages. À long terme, la TVA pèse ainsi peu sur le capital productif et pas sur les exportations qui sont exonérées à la différence des importations.
 
@@ -2672,7 +2532,6 @@ politiques, notamment monétaire et budgétaire, ayant pour objectif de lisser l
 [^221]: 221 Exposé des motifs de la loi du 10 avril 1954. 222 Exposé des motifs de la loi du 6 janvier 1966. 223 Richard Musgrave, Théorie des finances publiques, 1959.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − l’allocation des ressources : dans le but d’atteindre certains objectifs
 
@@ -2693,7 +2552,6 @@ L’efficacité de la TVA en termes de régulation passive du cycle économique,
 L’effet de lissage du cycle conjoncturel exercé par la TVA en tant que stabilisateur automatique est faible en raison de l’élasticité quasi-unitaire des recettes de TVA au PIB. Dans une étude récente, Lafféter et
 
 <!-- p. 153 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 153 -->
 
 Pak (2015)224 documentent au cours de la période 1979-2013 la réaction au cycle économique des trois principaux impôts d’État en fonction de leurs spécificités : l’impôt sur le revenu (IR), la TVA et l’impôt sur les sociétés (IS). L’élasticité apparente des recettes de TVA à l’activité (mesurée comme la variation de la valeur ajoutée) paraît quasiment unitaire à court terme (1,10) comme à long terme (1,06)225. Celle des recettes de l’impôt sur le revenu (mesurée par rapport au PIB) est identique pour le court terme (1,10) et légèrement supérieure à long terme (1,23). La réaction contemporaine des recettes de TVA et d’IR à un choc d’activité, quasi-unitaire en valeur, est cependant plus forte en cas de choc sur les volumes.
 
@@ -2704,7 +2562,6 @@ Ces résultats corroborent l’analyse de Le Bayon et al. (2010)226 qui mettent 
 [^224]: 224 Quentin Laffeter et Mathilde Pak, « Élasticités des recettes fiscales au cycle économique : étude de trois impôts au cours de la période 1979-2013 », INSEE, Direction des études et synthèses économique, document de travail G2015/08, 2015. 225 L’évolution de l’activité est exprimée, dans l’étude, par le PIB hors impôts nets des subventions sur les produits (soit la valeur ajoutée au sens de la comptabilité nationale) de manière à éviter un calcul endogène puisque le PIB inclut la TVA. 226 Sabine Le Bayon, Catherine Mathieu, Paola Monperrus-Veroni, Mathieu Plane, Christine Rifflart, Danielle Schweisguth, « Europe, États-Unis, Japon : quelles politiques budgétaires de sortie de crise ? », Revue de l’OFCE, n°112, janvier 2010.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### B - Un outil de régulation active du cycle économique faiblement utilisé
 
@@ -2723,7 +2580,6 @@ Le modèle conclut que si, à court terme, les effets des différentes variantes
 [^227]: 227 Creel, Jérôme, Heyer, Eric, Plane, Mathieu, « Petit précis de politique budgétaire par tous les temps : les multiplicateurs budgétaires au cours du cycle », Revue de l’OFCE, janvier 2011, n°116. 228 En effet, le modèle fait l’hypothèse que le niveau élevé du chômage en bas de cycle modère davantage les revendications salariales.
 
 <!-- p. 155 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 155 -->
 
 À long terme, la baisse des prélèvements obligatoires étant désinflationniste ou moins inflationniste que la hausse de la dépense publique, l’effet multiplicateur est supérieur à sa valeur de court terme (et supérieur à 1) et des différences marquées apparaissent entre les différents instruments budgétaires. La variante TVA permettrait d’atteindre un effet multiplicateur relativement plus élevé que l’ensemble des autres variantes testées229. Une baisse du taux de TVA en bas de cycle serait donc un instrument de régulation du cycle économique théoriquement intéressant, dont la transmission serait rapide et les effets plus durablement positifs sur l’économie. Les auteurs ne relèvent pas le risque déflationniste lié à une utilisation expansionniste de la TVA en bas de cycle.
 
@@ -2738,7 +2594,6 @@ Les simulations sont effectuées dans le cadre d’une économie ouverte postula
 [^229]: 229 1,7 point de PIB pour la variante TVA contre 1,5 point de PIB pour la baisse des cotisations sociales employeur ou la hausse de l’emploi public, 1,3 point de PIB pour la hausse des prestations sociales ou de l’investissement public et 1,2 point de PIB pour la baisse des cotisations sociales salarié ou la baisse de CSG.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’impact relativement plus fort à moyen terme de la variante TVA s’explique ainsi notamment par le fait que, dans le cadre d’un choc isolé, cette variante dégrade moins que les autres, à l’exception des cotisations sociales employeurs230, le solde commercial. La baisse de TVA, lorsqu’elle est partagée entre hausse des marges et baisse des prix HT, permet aux entreprises d’accroître leurs exportations ce qui contribue à compenser les importations supplémentaires générées par la hausse de la consommation des ménages. Les taux de change retenus dans le modèle de l’OFCE sont exogènes et fixes en variante. S’ils étaient endogénéisés, la baisse des coûts de production, et l’amélioration du solde commercial résultant d’une baisse de la TVA ou des cotisations sociales employeurs conduiraient à une appréciation du taux de change diminuant les effets du multiplicateur à moyen et long terme.
 
@@ -2747,7 +2602,6 @@ Les simulations font également l’hypothèse que la politique monétaire ne va
 230La baisse des cotisations sociales employeurs permet aux entreprises de diminuer leur coût salarial unitaire et d’être plus compétitive à l’exportation.
 
 <!-- p. 157 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 157 -->
 
 ##### Tableau n° 13 : Impact sur le PIB de sept variantes d’intervention budgétaire en fonction de la position dans le cycle
 
@@ -2758,7 +2612,6 @@ Dans le panel de pays étudiés par Le Bayon et al. (2010) (Espagne, Allemagne, 
 [^231]: 231 La France et l’Espagne ont toutefois introduit des dispositifs de remboursement anticipé de la TVA aux entreprises (Espagne) et aux collectivités territoriales (LFI 2010, mécanisme de versement anticipé du fonds de compensation de la TVA).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 À l’inverse, la hausse des taux de TVA a été plus communément utilisée comme instrument de consolidation budgétaire (cf. infra) : l’Espagne232, le Royaume-Uni233 ont ainsi engagé des mesures de consolidation budgétaire reposant notamment sur l’ajustement à la hausse des taux de TVA. Le taux normal de TVA a ainsi augmenté de deux points en moyenne entre 2008 et 2014 pour l’ensemble des pays de l’UE234 (pour s’établir à 21,4 % en 2014).
 
@@ -2771,7 +2624,6 @@ Les taux réduits de TVA sont utilisés comme un instrument de politique économ
 [^232]: 232 Hausse du taux réduit (de 7 % à 8 %) ainsi que du taux normal (de 16 % à 18 %) intervenue à compter du 1er juillet 2010. 233 Relèvement du taux de 2,5 points à compter du 1er janvier 2010 (fin de la baisse temporaire de deux ans instaurée au 1er janvier 2008). Le taux normal sera augmenté à nouveau de 2,5 points au 1er janvier 2011. 234 Olivier Passet, « Concurrence fiscale en Europe : la relance des hostilités », Etudes Xerfi, décembre 2013.
 
 <!-- p. 159 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 159 -->
 
 ### A - Des taux réduits peu justifiés, largement utilisés et insuffisamment évalués
 
@@ -2786,7 +2638,6 @@ Cette analyse révèle que ni les arguments d’efficacité, développés par ex
 [^235]: 235 Atkinson, A. B.et Stiglitz, J. E., "The Design of Tax Structure: Direct versus Indirect Taxation", Journal of Public Economics, 1976. 236 Ramsey F. P., “A contribution to the Theory of Taxation”, The Economic Journal, 1927. Ramsey montre que, dans le modèle simple où seule la fiscalité proportionnelle était disponible, et en négligeant les modifications de la demande liées aux transferts sociaux, la fiscalité optimale devait conduire à réduire la quantité demandée de tous les biens taxés dans les mêmes proportions.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − d’une part, les taux réduits de TVA ne peuvent pas être ciblés
 
@@ -2805,7 +2656,6 @@ Pigou (1920)237 a montré également que la fiscalité pouvait se voir attribuer
 [^237]: 237 Pigou A., The Economics of Welfare. La présence d'externalité remet en cause l'hypothèse de préférences faiblement séparables, infirmant ainsi la pertinence du théorème d’Atkinson et Stiglitz. Un argument similaire est à l'œuvre avec les biens tutélaires.
 
 <!-- p. 161 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 161 -->
 
 De ce fait, les accises, qui peuvent dépendre du volume et non du seul prix, et surtout ne sont pas déductibles par les entreprises, pourraient être davantage adaptées que la TVA pour introduire un signal-prix afin de corriger les externalités.
 
@@ -2818,7 +2668,6 @@ En conclusion, la TVA remplit essentiellement un rôle de rendement budgétaire 
 [^238]: 238 Musgrave R., “A Multiple Theory of Budget Determination", Finanzarchiv, 1957.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Un déficit d’évaluation ex ante et ex post de l’efficacité économique des taux réduits sectoriels
 
@@ -2829,7 +2678,6 @@ Les taux réduits de TVA sur les biens et les services culturels illustrent des 
 [^239]: 239 Le poids de la consommation des biens culturels bénéficiant d’un taux réduit à 5,5 % (livres, cinéma, théâtre, salles de concert, etc.) est près de deux fois (respectivement 1,76 pour les spectacles et 1,80 pour le livre) plus élevé dans la consommation du dernier décile de revenu que dans l’ensemble des ménages tous déciles confondus. Le poids de la consommation de biens culturels bénéficiant d’un taux intermédiaire à 10 % (entrées des musées, jardins, parcs zoologiques et similaires) est 1,58 fois plus élevé dans la consommation des ménages du dernier décile de revenu. À l’inverse, les services de télévision et radiodiffusion (également soumis au taux intermédiaire de 10 %) sont relativement plus (1,13 pour le premier décile) consommés par les ménages modestes. Enfin, le taux super-réduit sur la presse (2,1 %) a un impact redistributif limité : il ne contribue qu’à hauteur de -0,12 % à la baisse de -6,9 points entre le taux normal de TVA (20 %) et le taux apparent (13,1 %), qui rapporte la taxe effectivement acquittée à la consommation des ménages.
 
 <!-- p. 163 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 163 -->
 
 ##### Le taux super réduit de 2,1 % applicable aux 140 premières représentations de certains spectacles
 
@@ -2844,7 +2692,6 @@ Deuxièmement, au sein des taux réduits de TVA assimilés à des dépenses fisc
 [^240]: 240 Mission d’évaluation des dépenses fiscales et des niches sociales, juin 2011. Fiche relative à la dépense fiscale n° 730301.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Chaque taux réduit ou intermédiaire de TVA, considéré ou non comme une dépense fiscale, devrait faire l’objet d’un chiffrage annuel de son coût pour les finances publiques et d’une évaluation de ses principaux effets économiques, en rapportant à tout le moins la dépense fiscale au chiffre d’affaires et au nombre d’emplois du secteur concerné.
 
@@ -2861,7 +2708,6 @@ De même, la loi de finance initiale pour 2015242 a baissé de 10 % à 5,5 % le 
 [^241]: 241 Cf. projet de loi de finances initiale pour 2014, article 7. 242 Loi n°2014-1654 du 29 décembre 2014, article 22.
 
 <!-- p. 165 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 165 -->
 
 Ces éléments concourent à ce que l’assiette imposée au taux normal ne représente que 65 % de l’assiette taxée en France pour l’année 2013, contre 75 % pour l’UE à 27 en moyenne non pondérée et 81 % pour l’Allemagne. Le champ d’application plus large des différents taux réduits en France explique ainsi près de 42 % de l’écart entre le taux moyen de TVA en France (14,8 %) par rapport à la moyenne de l’UE (17,9 %) en 2013243.
 
@@ -2884,7 +2730,6 @@ La liste des catégories de services pour lesquelles les États membres ont ét�
 [^243]: 243 Le taux moyen pondéré de TVA correspond au rapport entre les recettes de TVA et l’assiette effectivement assujettie (donc hors les assiettes exonérées). Source : Jean-Alain Andrivon, « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor-Eco, n°148, mai 2015.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 - services de soins à domicile (par exemple, aide à domicile et soins destinés aux enfants, aux personnes âgées, aux malades ou aux personnes handicapées) ;
 
@@ -2907,7 +2752,6 @@ La pertinence du vecteur des taux réduits  pour soutenir l’emploi dans ces se
 [^244]: 244 CPO, sur la base de la répercussion sur les prix calculée par Lafféter et Sillard (2014), de la revalorisation salariale retenue par le rapport Thévenoud (2012) et d’une hypothèse de création de 6 000 à 9 000 emplois supplémentaires par an (Thévenoud (2012), Marc et Rioux (2014), Quantin, Robin et Accardo (2015)). 245 Source : Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, annexe J – fiche n°309 (calculs : DG Trésor). 246 Source : Bunel, Mathieu, Emond, Céline, L’Horty, Yannick, 2012, « Évaluer les réformes des exonérations générales de cotisations sociales », Revue de l’OFCE, n°126, 2012.
 
 <!-- p. 167 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 167 -->
 
 ##### 1 - L’exemple du secteur de la restauration
 
@@ -2928,7 +2772,6 @@ Le coût brut de la dépense fiscale a été de 3,3 Md€ en 2010 et 2011 et de 
 [^247]: 247 Loi n° 2009-888 du 22 juillet 2009 de développement et de modernisation des services touristiques, modifiant le (m) de l’article 279 du CGI. 248 À l’exception du taux applicable à la restauration dans les cantines scolaires, qui reste à 5,5 % (article 279 CGI, n et m). 249 Un avenant de juillet 2011 a prorogé ces engagements jusqu’en 2015.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 b) Une répercussion à hauteur d’environ 20 % sur les prix
 
@@ -2939,7 +2782,6 @@ Cet ordre de grandeur est conforme aux résultats de plusieurs autres travaux d�
 250 Q. Laffeter et P. Sillard, « L’addition est-elle moins salée ? La réponse des prix à la baisse de TVA dans la restauration en France », mai 2014, document de travail INSEE F1404. La méthodologie adoptée dans l’étude repose sur l’observation de l’évolution des prix (à fréquence mensuelle) des quatre produits de la classe hôtels, restauration et café concernés par la baisse de taux (repas traditionnel dans un restaurant, repas en libre-service et restauration rapide, cafés et autres boissons chaudes ; boissons non alcoolisées). L’analyse a été conduite sur les relevés de prix obtenus par enquête mensuelle sur un échantillon de points de ventes (microéconomique) d’une part et d’autre part sur les relevés de prix agrégés pour construire des indices de prix synthétiques (macroéconomique). Les mêmes résultats sont obtenus sur les données microéconomiques et sur les données d’indices, ce qui leur confère une robustesse certaine. 251 44 % pour les boissons non alcoolisées, 29 % cafés et autres boissons chaudes, 20 % pour les repas. 252Soit une restitution aux consommateurs de 590 M€ par an, qui aurait dû être de 860 M€ avec un taux de répercussion de 33 %. 253 Trannoy utilise la méthodologie des doubles différences en comparant l’indice des prix à la consommation dans les cafés avec l’indice de prix dans les cantines (secteur déjà soumis à un taux réduit). Dans l’étude de Lafféter et Sillard (2014), le contrefactuel choisi consiste en les trois séries de postes de la classe hôtels, cafés, restaurants correspondant aux boissons alcoolisées non affectés par la baisse du taux
 
 <!-- p. 169 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 169 -->
 
 ##### La baisse de TVA dans la restauration en Finlande
 
@@ -2952,7 +2794,6 @@ Compte tenu de l’ampleur exceptionnelle des baisses de prix observées entre l
 de TVA. La consommation des produits alcoolisés n’étant pas parfaitement indépendante de celles des produits du groupe étudié, un second contrefactuel a été utilisé, consistant en l’observation de l’évolution des prix des produits de la même classe en Italie. 254 Des baisses de prix de l’ordre de -10 % à -20 % ont été observées entre juin et juillet 2009 pour plus de 7 % des transactions, alors que des baisses d’une telle ampleur n’avaient presque jamais été observées sur une autre année de référence (2007).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 c) Un coût par emploi créé élevé
 
@@ -2967,7 +2808,6 @@ Le croisement de plusieurs études disponibles permet d’approcher une estimati
 [^255]: 255 Rapport d’information déposé par la commission des finances et présenté par M. Thomas Thévenoud relatif aux conséquences de la baisse de taux de TVA dans le secteur de la restauration, Assemblée nationale, octobre 2012. L’accord social du 15 décembre 2009 a prévu la mise en place d’une prime TVA d’un montant de 2 % du salaire brut annuel plafonnée à 500 € pour les restaurants, 250 € pour les hôtels restaurants et 125 € pour les hôtels, versée aux salariés présents dans l’entreprise depuis plus d’un an, pour un coût annuel de 160 M€. Prime maintenue avec le passage à 7 %. L’accord social du 6 octobre 2010 a prévu la mise en place d’une mutuelle « frais de santé », pour un coût annuel de 167 M€. Enfin, l’accord social de janvier 2011, a prévu une revalorisation de la grille des salaires de 5 % pour un coût de 507 M€ et deux jours fériés supplémentaires pour 83 M€.
 
 <!-- p. 171 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 171 -->
 
 ##### Les résultats des évaluations sur les créations d’emplois liées à la baisse de la TVA dans la restauration
 
@@ -2982,7 +2822,6 @@ Les résultats de ces évaluations doivent être relativisés compte tenu des li
 [^256]: 256 Bertrand Marc, Laurence Rioux, « L’impact de la TVA dans la restauration sur l’emploi, les salaires et l’activité des entreprises du secteur », janvier 2014, document de travail du Centre de recherche en économie et statistique (CREST). 257 S. Quantin, M. Robin, J. Accardo, « Évaluation de l’impact de la baisse du taux de TVA de juillet 2009 sur le prix de production des unités légales de restauration » ; document de travail E2015/02, INSEE, mars 2015. 258 Le rapport du CPO de 2007 consacré à la fraude précise ainsi que le secteur hôtellerie cafés restauration représentait en 2005 17 % des verbalisations au titre du travail dissimulé, soit le second secteur concerné après le BTP (28,5 %).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Sur la base de la dépense fiscale associée en 2012 (3,11 Md€), à laquelle est retirée la part répercutée en baisse de prix259 (20 %, soit 622 M€) ainsi que la part ayant servi à financer des mesures de revalorisation salariale (pour 917 M€), le coût de la mesure peut être estimé entre 175 000 € et 262 000 € par emploi créé. En prenant comme hypothèse un coût de la mesure, après déduction des mesures de revalorisation salariale et de 25 % répercutée en baisse de prix, de 1 Md€, le rapport Thévenoud estime le coût à 153 000 € par emploi créé.
 
@@ -2995,7 +2834,6 @@ Compte tenu de la structure des rémunérations qui le caractérise, le secteur 
 [^259]: 259 La baisse des prix participe toutefois indirectement, via une dynamisation de la demande, à soutenir l’emploi dans le secteur. 260 Bunel, Mathieu, L’Horty, Yannick, Les effets des aides publiques aux hôtels cafés restaurants et leurs interactions : une évaluation sur micro-données d’entreprises, Centre de l’étude de l’emploi, décembre 2011 261 L’étude présente une estimation des effets sur l’emploi des dispositifs d’exonération de cotisations sociales à travers une analyse microéconomique reposant sur a) la mesure du cout du travail en fonction de la structure des barèmes et la distribution des effectifs sur douze tranches de rémunération et b) une estimation de
 
 <!-- p. 173 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 173 -->
 
 En outre, l’application d’un taux réduit de TVA au secteur de la restauration s’est substituée à un dispositif de soutien direct à l’emploi (prime forfaitaire à l’emploi dans le secteur de l’hôtellerie café restauration, en vigueur entre 2004 et 2009263) qui aurait conduit à la création de 7 000 emplois supplémentaires par an, pour un coût total de la mesure de 522 M€ par an, soit un niveau de subvention publique par emploi crée (86 000 €) près de deux fois inférieur à celui estimé à la suite de la mise en œuvre du taux réduit de TVA264.
 
@@ -3006,7 +2844,6 @@ l’élasticité de la demande de travail à son coût à partir de données d�
 - la seconde consistait en un versement forfaitaire aux employeurs par équivalent temps plein (ETP) (ce versement de 114,40 € pour les salariés payés au Smic a été porté, en 2007, à 180 € mensuels et étendu l'aide aux rémunérations allant jusqu'au Smic plus 3 %). 264 La méthode économétrique retenue consiste à comparer les données statistiques disponibles, avant et après la mise en œuvre de la mesure, entre les secteurs d’activité concernés par le dispositif HCR et des secteurs témoins, composés d’entreprises non éligibles ainsi que d’entreprises de services proches du secteur HCR (services à la personne, commerce de détail alimentaire). L’évaluation ne permet pas de tenir compte de la suppression du Smic hôtelier en 2005 ni de la part des emplois non déclarés.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### L’effet de la baisse de la TVA sur la nature des emplois créés
 
@@ -3023,7 +2860,6 @@ Moins efficace que d’autres dispositifs d’intervention au soutien direct à 
 [^265]: 265 La méthodologie employée dans l’étude revient à calculer un taux moyen de TVA supporté à partir des déclaration CA3 et CA12 des entreprises, une élasticité au chiffre d’affaires à partir des déclarations fiscales concernant l’activité des entreprises, une élasticité au salaire horaire, au salaire mensuel moyen et à l’effectif à partir des déclarations annuelles de données sociales, sur un échantillon 62 188 entreprises présentes entre 2008 et 2010. L’étude repose sur la méthode des doubles différences avec traitement continu en utilisant comme contrefactuel les différences d’ampleur d’impact de la mesure en fonction de la part du chiffre d’affaires désormais soumise au taux réduit de TVA (différences de réaction du secteur de la restauration traditionnelle, de la restauration rapide et des débits de boissons). Afin de corriger l’effet tenant à la progressivité de la part du chiffre d’affaires taxé au taux normal avec la hausse de chiffre d’affaires, l’étude est effectuée à partir d’une estimation de la part du chiffre d’affaires de 2008 qui serait taxé au nouveau barème.
 
 <!-- p. 175 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 175 -->
 
 À partir du coût de la dépense fiscale (3,11 Md€ en 2012), la part de l’ajustement consacrée à l’amélioration des marges des entreprises peut être estimée à 1,425 Md€, après déduction cumulativement de la part consacrée aux revalorisations salariales (917 M€, Thévenoud 2012), de la part répercutée dans les prix (622 M€ pour un taux de répercussion de 20 %) et de la part liée aux créations d’emplois supplémentaires (146 M€ pour 9 000 emplois supplémentaires créés et un salaire annuel moyen net de 11 546 €266).
 
@@ -3038,7 +2874,6 @@ Cette mesure s’est traduite pour l’État par une dépense fiscale de l’ord
 [^266]: 266 Bertrand Marc, Laurence Rioux, « L’impact de la TVA dans la restauration sur l’emploi, les salaires et l’activité des entreprises du secteur », janvier 2014, document de travail du CREST. 267 Les engagements portaient sur : une augmentation de salaires pour les employés, la création de 40 000 emplois dont 20 000 CDI, la baisse des prix pour le consommateur, la baisse de TVA devant être intégralement répercutée sur les produits de consommation courante (sur sept produits parmi les dix listés). Les hausses de chiffre d’affaires anticipées devaient être réparties entre consommateurs, salariés et employeurs en trois tiers.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 5,5 % a été conservé et réservé à compter de 2014 aux travaux d’amélioration de la qualité énergétique des logements (1,8 Md€ en 2015). En cumulant les deux mesures, l’effort financier consenti par l’État reste relativement constant autour de 5 Md€ par an268.
 
@@ -3057,7 +2892,6 @@ Le secteur du bâtiment était plus particulièrement visé car considéré comm
 [^268]: 268 Une présentation détaillée de la mesure est disponible dans le rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales de juin 2011 (Annexe J – fiche n°309 – DF 730213). 269 Didier Migaud, Rapport relatif à la possibilité d’appliquer à titre expérimental un taux de TVA réduit sur les services à forte intensité de main d’œuvre, Assemblée nationale, mai 1999.
 
 <!-- p. 177 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 177 -->
 
 ##### L’évaluation par la France des effets de la mesure a été critiquée
 
@@ -3074,7 +2908,6 @@ L’analyse menée dans le cadre d’un rapport particulier pour le CPO en 2010 
 [^270]: 270 Annexe J – fiche n°309 – DF 730213 du Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, p.8. Il est indiqué dans ce document que la part des rémunérations dans le chiffre d’affaires du secteur de la construction s’élève à 27 % en 2007, contre 17 % sur l’ensemble du secteur marchand non agricole. 271 Expérience de l’application d’un taux de TVA réduit sur certains services à forte intensité de main d’œuvre, Rapport de la Commission au Conseil et au Parlement européen (COM 309), 2003. 272 En 2003, 6 758 infractions pour travail dissimulé dans le secteur du bâtiment avaient été recensées, contre 2 190 en 2004, puis 6 357 en 2007 et 5 554 en 2008. (Source : CPO, Rapport particulier «Entreprises et niches fiscales et sociales : des dispositifs dérogatoires nombreux », octobre 2010).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Une étude économétrique réalisée dans le cadre du rapport du comité d’évaluation des dépenses fiscales et des niches sociales (2011)273, intégrant dans les variables une répercussion de la baisse de TVA dans les prix à hauteur de 75 % et une élasticité-prix de la demande à 0,5, conclut à la création ou à la sauvegarde de 32 000 emplois, dont 14 000 dans le bâtiment, du seul fait de la mesure, soit un quart de moins environ que les 40 000 à 46 000 emplois indiqués dans le rapport de la France à la Commission de 2002. Selon cette étude, le coût brut pour les finances publiques par emploi créé ou maintenu s’élèverait à 160 000 €, soit nettement plus que pour une baisse de cotisations sociales.
 
@@ -3089,7 +2922,6 @@ La part des ménages bénéficiant du dispositif est d’autant plus élevée qu
 [^273]: 273 Annexe J – fiche n°309 – DF 730213 du Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, pp.19-20 (chiffrage à partir du modèle Mésange). 274 Source : ibid. Calculs DG Trésor sur la base des données individuelles de l’enquête Budget de famille de 2006.
 
 <!-- p. 179 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 179 -->
 
 <!-- tableau id=p179-t218 pages=179 -->
 - **Titre** : Tableau n° 15 : Répartition du gain par ménage bénéficiant du taux de TVA réduit (5,5 %) dans les travaux d’aménagement, d’entretien et de rénovation de logements
@@ -3113,7 +2945,6 @@ La redistribution des ressources n’apparaît pas de façon explicite comme l�
 [^275]: 275 Ce constat est cohérent avec la part que représentent les dépenses de gros travaux sur la résidence principale dans la consommation des ménages dans l’enquête Budget de famille de 2011. Cette part s’établit à 0,5 % pour le premier décile contre 4,4 % pour le dernier décile. Source : CPO, à partir du module « taxes indirectes » du modèle Ines (INSEE-DREES), enquête Budget de famille 2011.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les effets distributifs de la TVA, c’est-à-dire la mesure dans laquelle l’imposition à la TVA modifie la répartition des revenus des ménages, méritent ainsi d’être analysés. La question de la « distributivité » de la TVA est équivalente à celle du poids pour les différents contribuables d’une variation de la TVA, si le reste de la législation socio-fiscale demeurait inchangé.
 
@@ -3122,7 +2953,6 @@ Les effets distributifs de la TVA, c’est-à-dire la mesure dans laquelle l’i
 Le constat sur le caractère régressif ou progressif de la TVA dépend en partie de la façon de mesurer ses effets distributifs. Apprécier l’impact distributif de la TVA nécessite de mesurer sa part dans les revenus des ménages et d’évaluer la façon dont ce poids varie selon leur niveau de vie. La redistributivité de la TVA se mesure ainsi en fonction du revenu disponible des ménages. Le poids de la TVA dans la consommation des ménages peut néanmoins apporter un éclairage complémentaire. L’impact distributif de la TVA peut également être apprécié soit « en coupe », lorsque la situation des ménages est considérée pour une année donnée, soit dans une perspective de « cycle de vie » tenant compte du comportement des ménages sur une période plus longue. Enfin, le constat distributif porté sur la TVA doit également inclure l’impact différencié d’une hausse de la TVA sur le revenu des ménages.
 
 <!-- p. 181 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 181 -->
 
 ##### Définitions et concepts
 
@@ -3137,7 +2967,6 @@ La consommation considérée ici n’intègre pas l’autoconsommation. Elle est
 276B. Garbinti et P. Lamarche (2014), « Les hauts revenus épargnent-ils davantage ? »,Economie et Statistique, n° 472-473. Les auteurs utilisent des données comprises dans l’enquête Patrimoine sur certains postes de consommation ayant un « fort pouvoir explicatif » mais ont également recours à l’enquête Budget de famille pour reconstituer la consommation totale.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 1 - Une régressivité par rapport au revenu et une légère progressivité par rapport à la consommation
 
@@ -3152,7 +2981,6 @@ Cette évaluation du CPO confirme les résultats des études sur données franç
 [^277]: 277 Voir notamment le rapport du CPO (2011), « Prélèvements obligatoires sur les ménages : progressivité et effets redistributifs » ; le rapport de l’Institut des politiques publiques, A. Bozio, R. Dauvergne, B. Fabre, J. Goupille et O. Meslin (2012), « Fiscalité et redistribution en France, 1997-2012 » ; le rapport de l’Institute for Fiscal Studies (2011), voir supra ; N. Ruiz et A. Trannoy (2008), « Le caractère régressif des taxes indirectes : les enseignements d'un modèle de microsimulation », Economie et Statistique, n° 413 ; G. Forgeot et C. Starzec (2003), « L'impact redistributif des impôts indirects en France », Economie Publique, n° 13 ; le rapport du CPB Netherlands Bureau for Economic Policy Analysis pour la Commission Européenne (en consortium) (2015), « A study on the economic effects of the current VAT rates structure » ; et le update report du rapport de l’OCDE (2014), « The distributional effects of consumption taxes in OECD countries ». Voir tableau récapitulatif concernant les résultats de ces différentes études (tableau 2) et leur méthodologie (annexe 2).
 
 <!-- p. 183 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 183 -->
 
 La régressivité de la TVA par rapport au revenu est en majeure partie expliquée par la très forte augmentation du taux d’épargne selon le décile de niveau de vie. Comme indiqué plus haut, celui-ci est négatif pour les premiers déciles et positif pour les derniers déciles de niveau de vie. Il peut être utile d’avoir une approche complémentaire consistant à rapporter le montant de TVA payée par les ménages à leur consommation plutôt qu’à leur revenu.
 
@@ -3165,7 +2993,6 @@ Lecture : le montant de TVA payé par le premier décile de niveau de vie repré
 [^278]: 278 Mis à part pour le rapport de l’OCDE qui utilise également la vague 2011.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Cette analyse ne prend cependant pas en compte les dépenses de loyer qui représentent une part importante des dépenses de consommation des ménages et la majeure partie des dépenses exonérées de TVA. En incluant les loyers effectifs des locataires dans la consommation finale des ménages, le taux de taxation apparent croît avec le revenu. Le niveau de vie des locataires étant en moyenne plus faible que celui des propriétaires279, l’exonération de TVA pour les loyers favorise le bas de la distribution.
 
@@ -3174,7 +3001,6 @@ Cependant, les propriétaires, bien qu’ils n’effectuent pas de dépenses de 
 [^279]: 279 La proportion de ménages propriétaires augmente très nettement avec le décile de niveau de vie. Ceux-ci représentent par exemple 14 % des ménages du premier décile de niveau de vie, contre 86 % des ménages du dernier décile. 280 Le loyer imputé correspond à la valeur locative de marché pour le bien considéré.
 
 <!-- p. 185 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 185 -->
 
 ##### Graphique n° 28 : Taux de taxation apparents pour la TVA, selon l’inclusion ou non des loyers effectifs des locataires et des loyers imputés des propriétaires
 
@@ -3183,7 +3009,6 @@ Lecture : le montant de TVA payé par le premier décile de niveau de vie repré
 L’évaluation du CPO est cohérente avec les résultats des études existantes relatives au taux de taxation apparent à la TVA selon le décile de niveau de vie. Les conclusions des différentes analyses sont très proches, les profils restant à chaque fois légèrement progressifs ou proportionnels et l’écart maximal entre les taux de taxation apparents des différents déciles est ainsi, quelle que soit l’étude considérée, de l’ordre de 1 point au plus.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p186-t206 pages=186 -->
 - **Titre** : Tableau n° 16 : Résultats des principales études récentes portant sur les effets distributifs de la TVA en France
@@ -3242,7 +3067,6 @@ La TVA se distingue d’impôts progressifs dont le poids croît avec le revenu,
 Par ailleurs, les effets distributifs de la TVA peuvent être resitués dans l’effet de l’ensemble de la fiscalité indirecte. Quelle que soit la mesure utilisée (le revenu ou la consommation), la fiscalité indirecte présente un profil régressif, comme l’a déjà noté le Conseil des prélèvements obligatoires dans son rapport de 2011, car les accises sur les tabacs, les alcools et les produits énergétiques notamment, représentent une part plus élevée de la consommation des ménages modestes.
 
 <!-- p. 187 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 187 -->
 
 Le rapport du CPO de 2011 fait ainsi apparaître une diminution des inégalités de niveaux de vie lors de la prise en compte des cotisations non contributives, des impôts directs et des prestations, alors que les inégalités tendent à augmenter légèrement lorsqu’il est tenu compte de la fiscalité indirecte.
 
@@ -3264,7 +3088,6 @@ Les effets distributifs de la TVA peuvent être appréhendés en tenant compte d
 [^281]: 281 La fiscalité indirecte englobe ici, en sus de la TVA, la TICPE (ex-TIPP) et les droits d’accises.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Éclairer le constat distributif porté sur la TVA : originalité et limites de la perspective du cycle de vie
 
@@ -3281,7 +3104,6 @@ Une étude sur données françaises concernant les effets distributifs de la TVA
 [^282]: 282 S. Georges-Kot, « Annual and lifetime incidence of the value-added tax in France », document de travail de l’INSEE G2015/12, 2015.
 
 <!-- p. 189 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 189 -->
 
 À méthodologie donnée, c’est-à-dire sur données simulées, la distribution des revenus est moins inégalitaire sur le cycle de vie qu’en coupe : les 20 % de ménages les plus modestes détiennent par exemple 14,3 % du revenu permanent, contre 8,9 % en coupe (dans une situation parfaitement égalitaire, ces ménages détiendraient 20 % du revenu).
 
@@ -3294,7 +3116,6 @@ Note : pour chaque quintile de revenu, le tableau présente les parts cumulés d
 [^283]: 283 L’indice de Suits résume la redistributivité d’un impôt donné. Il varie entre -1 et 1 : un indice de Suits négatif traduit un impôt régressif, un indice positif correspond à un impôt progressif. Un indice de Suits égal à 0 correspond à une situation de proportionnalité. 284 Comme point de comparaison, l’auteur mentionne les résultats de Suits (1977) qui trouve un indice de -0,15 pour la sales tax et les accises aux États-Unis en 1970, et de 0,19 pour l’impôt sur le revenu. (source : D. B. Suits (1977), Measurement of tax progressivity, The American Economic Review, n° 67(4)).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Cette moindre régressivité de la TVA sur le cycle de vie doit être interprétée en gardant à l’esprit que l’impact redistributif des autres impôts et transferts serait également atténué dans une perspective de cycle de vie.
 
@@ -3309,7 +3130,6 @@ Comme le soulignaient déjà Lamotte et Saint-Aubin (1999)285, une variation des
 [^285]: 285 H. Lamotte et B. Saint-Aubin (1999), « TVA et redistribution », contribution au rapport du Conseil d’analyse économique n° 17, « L’architecture des prélèvements en France ».
 
 <!-- p. 191 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 191 -->
 
 ##### Graphique n° 29 : Décomposition des revenus entre revenus d’activité, revenus du patrimoine, prestations sociales et revenus de remplacement, par décile de niveau de vie286
 
@@ -3348,7 +3168,6 @@ L’indexation sur les prix du SMIC et de nombreux revenus sociaux (y compris de
 [^286]: 286 Cette décomposition des revenus par décile réalisée en coupe est à considérer avec précaution : les différences marquées de composition des revenus selon le décile de niveau de vie, notamment entre le 1er et le 5ème décile, seraient très probablement nuancées dans une perspective de cycle de vie. Elle fait néanmoins ressortir une part des revenus d’activité qui croît avec le décile de niveau de vie jusqu’au 7ème décile, puis décroît en parallèle notamment de la croissance des revenus du patrimoine (revenus fonciers et financiers). La part des prestations sociales décroît avec le décile de niveau de vie. La part des revenus de remplacement (assurance chômage et retraites sont ici prises en compte) est maximale pour les 3ème et 4ème déciles.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 S’agissant des revenus salariaux, une étude entreprise par l’Insee287 explore à l’aide de modèles macro-économétriques les réactions différenciées des salaires et de l’emploi à une hausse de TVA, selon la catégorie socioprofessionnelle des salariés (cadres, professions intermédiaires, employés et ouvriers)288. À l’aide d’une estimation au cours de la période 1985-2012, les auteurs évaluent les déterminants de l’évolution des salaires (et notamment les prix à la consommation) selon la catégorie socioprofessionnelle. Ils simulent un choc de TVA d’un montant supplémentaire de 1 % du PIB à l’aide d’un scénario moyen entre les chiffrages tirés du modèle Mésange et du modèle d’équilibre général dynamique stochastique (DSGE).
 
@@ -3359,7 +3178,6 @@ Deux ans après l’augmentation de TVA, le revenu salarial réel pour l’ensem
 [^287]: 287 J.-B. Bernard et Q. Lafféter (2015), « Effet de l’activité et des prix sur le revenu salarial des différentes catégories socioprofessionnelles », document de travail INSEE-DESE G2015/14, octobre 2015. Les modèles utilisés sont d’une part le modèle Mésange (Modèle Econométrique de Simulation et d’Analyse Générale de l’Economie), caractérisé par une dynamique keynésienne à court terme et par un équilibre de long terme déterminé par des facteurs d’offre ; d’autre part le modèle DSGE mis en place par Coupet et Renne (2008). M. Coupet et J.-P. Renne (2008), « Réformes fiscales dans un modèle DSGE France en économie ouverte », Economie et Prévision n°183-184. Les revenus des indépendants ne sont pas traités dans le cadre de cette étude. 288En effet, à la suite d’une hausse de la TVA (qui par hypothèse se répercute intégralement sur les prix à la consommation), les salaires nominaux s’ajustent, augmentant les coûts pour l’entreprise et entraînant en retour une hausse des prix de production (c’est la « spirale inflationniste ») et conduisant également à des destructions d’emploi.
 
 <!-- p. 193 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 193 -->
 
 ##### Graphique n° 30 : Réponses du pouvoir d’achat du revenu salarial réel selon la catégorie socioprofessionnelle à la suite d’une hausse de la TVA d’un point de PIB (en écart relatif au compte central)
 
@@ -3386,7 +3204,6 @@ Source : Bernard et Lafféter (2015).
 Parallèlement aux revenus salariaux, une majeure partie des revenus sociaux est revalorisée annuellement sur l’indice des prix à la consommation (IPC) hors tabac (cf. tableau infra). Ces mécanismes d’indexation ont pour objectif de préserver le pouvoir d’achat de leurs bénéficiaires en termes réels. Compte tenu du fait que la part des prestations sociales dans le revenu décroît avec le décile de niveau de vie, les bénéficiaires de prestations sociales verraient leur pouvoir d’achat relativement préservé dans l’hypothèse d’une hausse de TVA.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p194-t194 pages=194 -->
 - **Titre** : Tableau n° 19 : Prestations sociales indexées mécaniquement sur les prix
@@ -3413,7 +3230,6 @@ Certains revenus sociaux ne sont toutefois pas indexés de façon mécanique sur
 [^289]: 289 L’hypothèse d’inflation retenue pour la revalorisation est dans chacun de ces cas l’hypothèse inscrite dans le rapport économique, social et financier (RESF) annexé au projet de loi de finances de l’année en cours.
 
 <!-- p. 195 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 195 -->
 
 Concernant l’ARE, il est prévu290 que le conseil d’administration de l’Unédic procède une fois par an à la revalorisation de toutes les allocations, ou parties d’allocations d’un montant fixe. Le 27 juin 2014, le conseil d’administration de l’Unedic a décidé une revalorisation de 0,7 % de l’allocation minimale et de la partie fixe de l’allocation d’aide au retour à l’emploi. Le 27 juin 2013, une revalorisation de 0,6 % avait été décidée. Concernant les régimes complémentaires AGIRC-ARRCO291, il est prévu que la valeur de service du point de retraite soit fixée par le conseil d’administration de l’AGIRC et de l’ARRCO ou, à défaut de décision de ceux-ci, par les commissions paritaires des régimes292. Le dernier accord date du 13 mars 2013. Il a notamment prévu pour 2014 et 2015 une sous-indexation de 1 point par rapport à l’évolution moyenne annuelle des prix hors tabac, avec effet de rattrapage ; une « clause de sauvegarde » empêche que ce mécanisme ne conduise à une diminution des pensions. Cette clause a joué en 2014, la revalorisation décidée pour 2014 étant in fine nulle.
 
@@ -3424,7 +3240,6 @@ La formule de calcul de l’AL dépend notamment de façon unitaire du loyer ré
 [^290]: 290 Ce mécanisme est prévu par un ensemble de six textes. La liste de ces textes est rappelée dans la décision du conseil d’administration de l’Unédic du 27 juin 2014. 291 En 2014, les régimes complémentaires AGIRC-ARRCO servent 88 % des prestations versées par l’ensemble des régimes complémentaires (notamment Ircantec, CNAVPL et RSI) et 25 % des prestations versées par l’ensemble des régimes de base et complémentaires. Source : Direction du budget. 292 Article 37 de l’annexe 1 de la convention collective nationale de retraite et de prévoyance des cadres du 14 mars 1947 et l’article 1er de l’annexe A de l’accord national interprofessionnel de retraite complémentaire du 8 décembre 1961.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Enfin, si les revenus fonciers sont protégés de l’inflation au travers de l’indexation des loyers sur l’indice de référence des loyers (IRL)293, les revenus de capitaux, seraient globalement peu protégés de l’inflation selon Lamotte et Saint-Aubin (1999), bien que les auteurs soulignent que « le degré d’indexation des revenus de capitaux est extrêmement variable ».
 
@@ -3441,7 +3256,6 @@ prix, tandis que les revenus financiers ne le seraient globalement pas. Ces reve
 [^293]: 293 Une hausse des prix à la consommation induit en effet une hausse de l’IRL, qui fixe les plafonds des augmentations annuelles des loyers que peuvent exiger les propriétaires pour les locaux à usage d’habitation ou à usage mixte. Dans le cas d’un bail commercial, les indices pouvant être utilisés sont l’indice des loyers commerciaux (ILC) et l’indice des loyers des activités tertiaires (ILAT). L’IPC contribue à chacun de ces deux indices à hauteur de 50 %.
 
 <!-- p. 197 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 197 -->
 
 Globalement, et sans qu’il soit possible ici de quantifier ces différents effets, une hausse de prix résultant d’une hausse de la TVA induirait une revalorisation plus forte des revenus pour les ménages des premiers déciles de niveaux de vie que pour les déciles du haut de la distribution s’il est fait abstraction des effets sur l’emploi. Ainsi, il semblerait que, parmi les ménages modestes, ceux qui conserveraient leur emploi puissent être relativement mieux protégés par la revalorisation des revenus en cas de hausse uniforme des taux de TVA.
 
@@ -3458,7 +3272,6 @@ Tous les taux réduits ne sont pas conçus pour répondre à un objectif de redi
 [^294]: 294 Le tome II du rapport relatif à l’Évaluation des voies et moyens annexé au projet de loi de finances recense les dépenses fiscales existantes en matière de TVA. Ne sont comptabilisés comme dépenses fiscales que les taux réduits appliqués à des fins d’incitation, et non ceux visant à la redistribution ou permettant l’accès d’un bien ou service au plus grand nombre.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Une analyse menée à partir de l’enquête « Budget de famille » de 2011 fait apparaître que l’impact redistributif des exonérations et taux réduits est faible, comme suggéré par le profil du taux de TVA rapportée à la consommation, car l’impact plutôt régressif du taux intermédiaire tend à compenser partiellement le faible effet progressif du taux réduit à 5,5 %.
 
@@ -3469,7 +3282,6 @@ Source : CPO, à partir du module « taxes indirectes » du modèle Ines (Insee-
 Le taux réduit à 5,5 % contribue à réduire le taux effectif d’imposition des ménages modestes plus qu’il ne le fait pour les ménages aisés (-3,0 points pour le 1er décile contre -2,2 points pour le dernier) : son effet est plutôt redistributif.
 
 <!-- p. 199 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 199 -->
 
 Une analyse détaillant  par poste de dépenses l’assiette des biens et des services imposée à 5,5 % confirme ce constat295. L’application du taux réduit à 5,5 % aux produits de première nécessité (produits alimentaires et boissons) a un effet redistributif296. Cet effet redistributif est cependant limité car les écarts de consommation relative entre déciles sont peu marqués297. A l’inverse, l’application du taux réduit à 5,5 % pour les places de cinéma et de spectacle ou pour les livres, bénéficie relativement plus aux derniers déciles, et plus particulièrement au 10ème décile298.
 
@@ -3480,7 +3292,6 @@ En particulier, le taux intermédiaire de 10 % appliqué aux services de restaur
 [^295]: 295 L’annexe 3 présente pour les principales opérations imposées à 5,5 % et à 10 %, leur poids dans la consommation de chaque décile de revenus. 296 À l’exception de certains postes de dépenses spécifiques (poissons et fruits de mer frais, fruits), chacune des catégories représente une consommation relativement plus importante pour les premiers déciles de niveau de vie. 297 Cela est probablement dû au fait que les ménages aisés consomment, pour un type de produit donné, des biens plus chers. 298 Ces résultats actualisent grâce aux dernières données disponibles (et détaillent, concernant les différents postes de produits alimentaires et boissons) ceux présentés dans l’Update report du rapport de l’OCDE de 2014 The Distributional Effects Of Consumption Taxes In Finland, France And Switzerland qui s’appuie sur l’enquête Budget de famille 2011. Le taux réduit sur les produits alimentaires y apparaît notamment progressif, tandis que le taux réduit sur les livres y apparaît plutôt régressif (hormis pour le premier décile).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Le taux super-réduit à 2,1 % sur la presse, ainsi que les exonérations de TVA (hors loyers) ne présentent pas d’impact distributif univoque.
 
@@ -3495,7 +3306,6 @@ Ce scénario théorique300 conduit bien à un surcroît de progressivité, les t
 [^299]: 299 Ce scénario est envisagé à rendement de la TVA inchangé, et avec un taux normal maintenu à 20 %. Les biens et services sont classés selon le rapport entre leur part dans la consommation du premier décile et leur part dans la consommation du dernier décile. Le taux zéro est systématiquement appliqué à ces biens par ordre décroissant, jusqu’à ce que la contrainte budgétaire du rendement actuel de la TVA (telle que simulée) soit atteinte. Dans ce scénario, les loyers, assurances et jeux restent exonérés de TVA. Les alcools et tabacs, bien que constituant une part relativement plus importante de la consommation des ménages modestes, restent imposés à taux normal. 19 postes imposés à taux normal en 2014 passent ainsi à un taux zéro (dont par exemple les factures d’électricité et de gaz, les vêtements pour enfants, les chaussures ou encore les achats de téléphone) tandis que 66 postes qui en 2014 sont imposés à taux réduit ou exonérés passent au taux normal (dont les biens et services culturels, la restauration et l’hôtellerie, etc.). 300 Le scénario proposé ici est à visée purement pédagogique puisque l’application d’un taux zéro en France n’est pas permise par la directive TVA, et que les biens et les services auxquels ce taux est ici appliqué ne sont pas tous visés par l’annexe III de la directive TVA.
 
 <!-- p. 201 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 201 -->
 
 La faible différenciation des structures de consommation entre les ménages explique en partie cette limite dans la portée redistributive des taux réduits et des exonérations.
 
@@ -3506,7 +3316,6 @@ En outre, l’avantage absolu procuré aux ménages aisés est plus important qu
 Lecture : par rapport à une imposition au taux normal, le taux réduit à 5,5 % procure un avantage de 1,2 Md€ au premier décile de niveau de vie, à comportements inchangés. Source : CPO, à partir du module « taxes indirectes » du modèle Ines (Insee-DREES), enquête Budget de famille 2011.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Le rapport de l’OCDE détaille par type de biens et de services l’avantage absolu moyen procuré aux ménages de chaque décile de revenu par les taux réduits et intermédiaire (cf. graphiques infra). L’avantage absolu moyen procuré par chaque taux réduit est toujours supérieur pour le 10ème décile par rapport au premier décile. Les écarts entre le 1er et le 10ème décile sont particulièrement importants pour les postes restauration et hôtellerie où ils sont de l’ordre de 1 à 10. Même dans le cas des produits alimentaires où le taux réduit est redistributif, l’avantage absolu procuré aux ménages croît avec le revenu : de 340 € par ménage en moyenne pour le 1er décile de revenu, à 719 € pour le dernier décile, soit plus du double (cf. graphique 34). Au total, sur l’ensemble des biens et des services consommés, l’avantage moyen absolu est de 720 € pour un ménage du 1er décile et de 2 015 € pour un ménage du dernier décile.
 
@@ -3539,7 +3348,6 @@ Source : OCDE, The distributional effects of consumption taxes in OECD countries
 Source : OCDE, The distributional effects of consumption taxes in OECD countries – Update report (2014).
 
 <!-- p. 205 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 205 -->
 
 Ces éléments invitent à préférer la fiscalité directe à la TVA comme instrument de redistribution. Une simulation comptable sur données françaises301 suggère que la suppression des taux réduits et des exonérations (hors exonérations de loyers, services d’assurance et  les jeux de hasard) pourrait permettre la compensation des cinq premiers déciles de niveau de vie à hauteur de deux fois environ la perte moyenne subie par chacun de ces déciles, redistribuant donc des ressources vers le bas de la distribution des niveaux de vie. Les transferts constitueraient ainsi un instrument de redistribution plus pertinent à destination des ménages modestes302.
 
@@ -3552,7 +3360,6 @@ L’utilisation de la TVA comme un instrument de politique économique peut s’
 [^301]: 301 CPO, à partir du module “taxes indirectes” du modèle Ines (INSEE-DREES), enquête Budget de famille 2011. 302 De même, le rapport Mirrlees Review a simulé, pour le Royaume-Uni, l’effet d’une réforme remplaçant les taux réduits par une augmentation de 15 % de l’ensemble des prestations sociales et crédits d’impôt sous condition de ressources. Une telle réforme dégagerait des recettes (nettes des dépenses) pour 10 Md£, tout en conduisant les trois premiers déciles de revenu à en retirer un bénéfice net (“Tax by Design” (2011), rapport final du Mirrlees Review. Chap. 9, “Broadening the VAT base”). 303 De plus, dans le cas d’une substitution partielle des cotisations sociales par de la TVA, un tel basculement d’assiette devrait être associée à une réflexion sur le financement de la protection sociale.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### A - Un instrument de dévaluation fiscale utilisé dans de nombreux pays de l’Union européenne
 
@@ -3561,7 +3368,6 @@ L’utilisation de la TVA comme un instrument de politique économique peut s’
 Les mesures de dévaluation fiscale ayant recours à la TVA ont pour objectif une amélioration de la compétitivité-prix à l’exportation des entreprises nationales en substituant une imposition de la consommation à des prélèvements pesant sur les facteurs de production. Les exportations en étant exonérées, une hausse de TVA concomitante à une baisse de la fiscalité pesant sur les facteurs de production doit permettre d’améliorer la compétitivité-prix à l’exportation. La dévaluation fiscale s’appuyant sur la TVA renvoie ainsi, le plus souvent, à une hausse de cet impôt visant à compenser, soit une baisse des cotisations sociales (dans le cas de la « TVA sociale ») soit une baisse de l’imposition des entreprises par exemple du taux d’impôt sur les sociétés. Si les entreprises répercutent cette baisse d’imposition dans les prix ou dans des investissements innovants, elles améliorent leurs exportations et résistent mieux aux importations.
 
 <!-- p. 207 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 207 -->
 
 ##### Dévaluation fiscale et « TVA sociale » : définitions des concepts et aperçu historique des débats
 
@@ -3574,7 +3380,6 @@ L’une des premières expériences de dévaluation fiscale s’appuyant sur la 
 [^304]: 304 Cf. Farhi E., Gopinath G. et Itskhoki O., “Fiscal Devaluations”, Review of Economic Studies, 2014 (first draft : 3 juin 2011). 305 Voir par exemple, Commission européenne, Study on the Impacts of Fiscal Devaluation, Taxation Papers, Working Paper n°36, 2013; Laura Puglisi, Fiscal Devaluations in the Euro Area : What has been done since the crisis ?, Taxation Papers, Working Paper n°47, Commission européenne, septembre 2014; 306 Cf. l’annexe 2 “la TVA sociale au Danemark et en Allemagne”, Eric Besson, Rapport sur la TVA sociale, Secrétariat d’état chargé de la prospective et de l’évaluation des politiques publiques, septembre 2007.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Plus récemment, l’Allemagne a mise en œuvre une dévaluation fiscale s’appuyant sur la TVA en augmentant en 2007 de 3 points son taux normal de TVA, portant celui-ci de 16 à 19 %. Un point de hausse de TVA était destiné à compenser une baisse des cotisations chômage payées à parité par les employeurs et les employés. Ainsi, alors que les charges sociales s’élevaient en 2003 à 24 % du coût total du travail, celles-ci ont été réduites à 21,6 % en 2010. Les deux autres points de hausse avaient pour but de participer à la consolidation budgétaire de l’État fédéral, la réforme ayant été élaborée à une époque où l’Allemagne faisait l’objet d’une procédure pour déficit excessif307.
 
@@ -3585,7 +3390,6 @@ En France, une telle mesure de dévaluation fiscale a été recommandée par le 
 [^307]: 307 Ibid. 308 Sénat, Rapport d’information sur l’incidence économique et fiscale des délocalisations hors du territoire national des activités industrielles et de service, par Jean Arthuis, déposé le 4 juin 1993 : « Dans le contexte créé par les mouvements de délocalisations, la TVA permet de peser en particulier sur la consommation et donc sur le coût fiscal des produits importés : une augmentation de la TVA doit cependant aller de pair avec une réduction simultanée des impôts pesant sur la production et en particulier de la taxe professionnelle. » 309 Loi n° 94-638 du 25 juillet 1994 tendant à favoriser l'emploi, l'insertion et les activités économiques dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon et à Mayotte dite « loi Perben ». 310 Assemblée nationale, Proposition de loi n° 2533 prévoyant l’instauration d’une TVA sociale, déposée le 28 septembre 2005 par Christian Vanneste. 311 Assemblée nationale, Proposition de loi n° 3584 instituant une TVA sociale, déposée le 16 janvier 2007 par Axel Poniatowski.
 
 <!-- p. 209 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 209 -->
 
 Les débats sur le financement de la protection sociale ont donné lieu à de nombreux travaux, en particulier en 1997-1998312. En mai 2006, un groupe de travail a examiné diverses pistes de réforme permettant d'élargir l'assiette du financement de la protection sociale à la valeur ajoutée313. Objet de débat durant les campagnes présidentielle et législative de 2007, la « TVA sociale » a donné lieu, au début de la XIIIème législature à la rédaction de deux rapports par des membres du Gouvernement : le rapport Lagarde314 et le rapport Besson315.
 
@@ -3594,7 +3398,6 @@ L’effet d’une dévaluation fiscale via la TVA dépend largement de l’inten
 [^312]: 312 Cf. H . Sterdyniak et P. Villa « Pour une réforme du financement de la protection sociale », Revue de l’OFCE ; E. Malinvaud (1998) : Les cotisations sociales à la charge des employeurs : analyse économique, rapport au premier ministre. 313 Cf. Rapport du groupe de travail sur l’élargissement de l’assiette des cotisations employeurs de sécurité sociale, mai 2006. Plusieurs options d’élargissement de l’assiette du financement de la protection sociale à la valeur ajoutée étaient explorées (création d'une cotisation sur la valeur ajoutée, modulation des cotisations en fonction de la valeur ajoutée, " TVA sociale "…). 314 Christine Lagarde, Etude sur la possibilité d’affecter une partie de la TVA au financement de la protection sociale en contrepartie d’une baisse des charges sociales pesant sur le travail, note d’étape, 11 septembre 2007. 315Eric Besson, Rapport sur la TVA sociale, Secrétariat d’état chargé de la prospective et de l’évaluation des politiques publiques, septembre 2007.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Dévaluation fiscale via la TVA, effets sur les prix, les salaires et l’emploi
 
@@ -3607,7 +3410,6 @@ La hausse de la TVA se traduit pour certains salariés par une hausse du salaire
 [^316]: 316 Carbonnier C., « Différence des ajustements de prix à des hausses ou baisses des taux de la TVA : un examen empirique à partir des réformes françaises de 1995 et 2000 », Économie et statistique, 2008. 317 Selon le code du travail, le SMIC est revalorisé chaque 1er janvier, en tenant compte de l’évolution de l’indice mensuel des prix à la consommation TTC hors tabac des ménages du premier quintile de la distribution des niveaux de vie, augmentée de la moitié du gain de pouvoir d’achat du salaire horaire moyen des ouvriers et des employés (avec possibilité, pour les pouvoirs publics, de décider d’une revalorisation supplémentaire) ; et lorsque cet indice des prix à la consommation atteint un niveau correspondant à une hausse d’au moins 2 % par rapport à l’indice constaté lors de l’établissement du SMIC immédiatement antérieur. 318 Il arrive cependant que la revalorisation des pensions soit décalée dans le temps, ce qui équivaut à une désindexation temporaire.
 
 <!-- p. 211 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 211 -->
 
 À long terme, un basculement du financement de la protection sociale sur la TVA aura des effets d’autant plus importants que :
 
@@ -3618,7 +3420,6 @@ non par une hausse du pouvoir d’achat des travailleurs. Pour réaliser cet obj
 [^319]: 319 Le coin socio-fiscal mesure le taux de prélèvements obligatoires pesant sur le facteur travail et correspond à la différence entre le coût total pour l'employeur et ce que reçoit l'employé après impôt. 320 Henri Sterdyniak et Pierre Villa (1984) Faut-il substituer de la TVA aux cotisations sociales employeurs ? Revue de l’OFCE et Henri Sterdyniak et Pierre Villa (1998) Pour une réforme du financement de la protection sociale, Revue de l’OFCE, 67, pp. 155-205. 321 Stéphane Gauthier, « Un exercice de TVA sociale », Economie et prévisions, 187, pp. 65-81, 2009.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’impact d’une dévaluation fiscale via la TVA dépend également de l’effet sur le commerce extérieur et de la réaction des partenaires économiques.Une hausse de la TVA complétée par une réduction de la fiscalité sur  les facteurs de production, notamment sur le travail peut renforcer, au moins temporairement, la compétitivité des entreprises vis-à-vis de leurs partenaires internationaux. Cette conclusion n’est valable qu’à court terme, c’est-à-dire avant l’ajustement des salaires nominaux à la hausse des prix.
 
@@ -3633,7 +3434,6 @@ Les estimations réalisées à partir du modèle TVA de la DG Trésor concluent 
 [^322]: 322 Fahri E., Gopinath G. et Itskhoki O., “Fiscal Devaluations”, Review of Economic Studies, 2014. 323 Cette estimation est relativement proche de la part des imports dans le PIB (27% en 2010). Elle résulte d’une analyse statique réalisée sans bouclage macroéconomique et ne tient pas compte d’éventuels effets de comportements en cas de hausse de la TVA. La méthodologie du chiffrage est décrite en annexe 1.
 
 <!-- p. 213 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 213 -->
 
 En économie ouverte, la TVA sociale pourrait avoir des effets bénéfiques sur l’emploi si elle permet de réduire les prix à la production domestiques relativement au prix à la production importée. C’est notamment le cas pour les produits où la substituabilité entre production domestique et production importée est forte324. En revanche, il existe des contextes dans lesquels une telle condition sera difficilement remplie. S’agissant par exemple des produits pétroliers dont les prix sont déterminés sur des marchés internationaux, une hausse de la TVA en France ne modifiera pas le prix d’achat de ces produits hors taxes et la hausse du prix TTC ne modifiera pas rapidement le développement d’énergies nationales.
 
@@ -3644,7 +3444,6 @@ Ainsi, Andrade et al. (2014)325 estiment qu’en moyenne au cours de la période
 [^324]: 324 Cette propriété n’est pas vérifiée à long terme. 325 Andrade P., Carré M. et Bénassy-Quéré A., « TVA et taux de marge: Une analyse empirique sur données d'entreprises », Economie et Prévisions, vol. 200-201 (2/3), pp. 1-17, 2014 326 Selon le modèle Mésange, la répercussion des hausses de coûts interne est nulle pour les produits énergétiques importés, de 50% pour les produits industriels importés, de 67% pour les produits industriels exportés. Selon le modèle de l’OFCE, la répercussion des hausses de coûts interne est nulle pour les produits énergétiques importés, de 30% pour les produits industriels importés, de 50% pour les produits exportateurs industriels exportés. 327 Les termes de l'échange sont le rapport entre l'indice du prix des exportations et celui des importations, indices exprimés selon une même année de base. Une baisse des termes de l'échange signifie que la croissance du prix des exportations est moins forte que celle du prix des importations et correspond à une amélioration de la compétitivité-prix.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’effet d’une dévaluation fiscale peut être atténué si d’autres pays y recourent en même temps. Le gain obtenu en termes de compétitivité-prix à l’exportation se fait en dégradant la compétitivité-prix des partenaires extérieurs : l’augmentation de TVA a pour effet de renchérir le coût des importations, et donc de diminuer leur volume (baisse du chiffre d’affaires) et/ou de réduire le bénéfice des producteurs étrangers si ces derniers répercutent une partie de la hausse de TVA sur leur marge (baisse de la rentabilité), ce qui génère un effet négatif sur l’activité des pays partenaires.
 
@@ -3657,7 +3456,6 @@ La dévaluation fiscale semble faire figure d’alternative à la dévaluation m
 [^328]: 328 Passet O., « Concurrence fiscale en Europe : la relance des hostilités », Xerfi Synthèse, 2013.
 
 <!-- p. 215 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 215 -->
 
 ##### Graphique n° 35 : Évolution du taux légal maximal d’IS et du taux normal de TVA de 2000 à 2017 en France et en Europe
 
@@ -3670,7 +3468,6 @@ Note : pour le taux légal maximal d’IS en France, Olivier Passet tient compte
 Depuis 2006, quinze États membres de l’UE ont mis en œuvre une politique de dévaluation fiscale en basculant une part de leur assiette fiscale des facteurs de production vers la consommation : l’Allemagne, le nord de l’Europe, la Grèce, le Royaume-Uni, et la plupart des pays d’Europe centrale et orientale (PECO). La dévaluation fiscale s’est traduite par une baisse  du niveau de prélèvements obligatoires pesant sur les entreprises ayant pu atteindre jusqu’à 4,5 point de la valeur ajoutée d’une entreprise type en Bulgarie. Cette diminution aurait atteint 2 points en Allemagne, et un peu plus d’un point au Royaume-Uni. La France est restée à l’écart de ce mouvement jusqu’à l’adoption du crédit d’impôt compétitivité emploi (CICE, cf. annexe 4).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Du fait de son caractère non coopératif, la dévaluation fiscale est porteuse d’un effet de contagion : les pays qui connaissent une baisse de leur volume d’exportation en raison de la dévaluation fiscale pratiquée par d’autres pays, sont incités à adopter cette mesure à leur tour pour rétablir leur compétitivité-prix. Ce « jeu de domino » (Passet, 2013) peut donc aboutir à une annulation de l’amélioration de la compétitivité-prix obtenu dans un premier temps (les gains obtenus durant cet intervalle demeurent néanmoins acquis). Une analyse de la Commission européenne329 semble confirmer cet effet : l’impact d’une dévaluation fiscale unilatérale (correspondant à une baisse de cotisations sociales employeur à hauteur d’un point de PIB compensée par une augmentation à due concurrence de la TVA) est d’autant plus favorable qu’aucun autre pays ne mettrait en œuvre une mesure similaire. La politique de dévaluation fiscale devrait se faire en accord entre partenaires européens.
 
@@ -3681,7 +3478,6 @@ Lecture : la courbe en violet correspond à une dévaluation menée unilatérale
 [^329]: 329 Commission européenne, Study on the Impacts of Fiscal Devaluation, Taxation Papers, Working Paper n°36, 2013.
 
 <!-- p. 217 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 217 -->
 
 Dans le contexte de dévaluation fiscale multilatérale qui caractérise l’UE au cours des dernières années, une politique de dévaluation fiscale en France aurait pu se justifier dans une logique de rattrapage et de compensation de la perte de compétitivité liée aux politiques de dévaluation fiscale opérées ces dernières années par ses partenaires européens. Le crédit d’impôt compétitivité-emploi (CICE) et les mesures décidées dans le cadre du Pacte de responsabilité et de solidarité ont réduit l’acuité du débat s’agissant de la dévaluation fiscale en France.
 
@@ -3694,7 +3490,6 @@ Les simulations macroéconomiques des effets d’une dévaluation fiscale concer
 [^330]: 330 Fève P., Matheron J. et Sahuc J.G.., « La TVA sociale : bonne ou mauvaise idée ? », Economie et Prévision, 2010, 193. 331 Heyer E., Plane M. et Timbeau X., « Impact économique de la « quasi TVA sociale » - Simulations macroéconomiques et effets sectoriels », 2012.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’étude de Gauthier (2009) repose sur une maquette analytique calibrée sur les données des comptes nationaux 2006. Elle modélise une petite économie ouverte à deux types de travailleurs (qualifiés ou non) : l’offre de travail des employés qualifiés est supposée constante et insensible aux conditions de marché, tandis que celles des employés non-qualifiés est excédentaire (il n’y a donc du chômage classique structurel que ces derniers). Dans le cas des travailleurs peu qualifiés, il est supposé que les salaires nominaux sont indexés sur les prix à la consommation afin de tenir compte du mécanisme d’indexation du SMIC, fortement corrélé à l’inflation. Enfin, le capital est supposé parfaitement mobile et le taux d’intérêt réel étranger exogène. L’étude montre qu’une politique de TVA sociale, consistant à substituer l’équivalent d’un point de PIB marchand de recettes de TVA (soit 13 Md€) à un montant équivalent de cotisations sociales employeurs aurait des effets, certes modestes, mais positifs et persistants. Ainsi, l’effet sur l’emploi serait positif (50 000 emplois à horizon de 10 ans), d’autant plus dans le cas d’une baisse de cotisations ciblée sur les bas salaires (250 000 emplois au même horizon). L’essentiel de l’effet sur l’emploi proviendrait donc du reprofilage des cotisations sociales employeurs.
 
@@ -3711,7 +3506,6 @@ o le PIB est réduit de 0,5% en cas de hausse des cotisations sociales, de 0,4% 
 réduction du PIB de 0,1% tandis qu’elle atteint 1,1% à la suite d’une hausse de la fiscalité sur le capital : la réaction de l’investissement étant nettement plus marquée (-3,8% contre -0,1% dans le second cas). Une hausse de TVA correspond dans leur modèle à une situation intermédiaire puisque la hausse de TVA renchérit le coût du travail (via l’indexation automatique des salaires) mais aussi celui du capital (du fait des rémanences de TVA portées par les entreprises, non totalement répercutées sur les consommateurs selon le modèle) : ainsi, l’effet récessif est de -0,3% ;
 
 <!-- p. 219 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 219 -->
 
 À court comme à long terme, ce modèle semble prédire des effets récessifs de la TVA, moindres cependant que ceux qui découleraient d’autres hausses d’impôts. Dans tous les cas, les effets à escompter des basculements étudiés sont très limités.
 
@@ -3720,7 +3514,6 @@ Empiriquement, il semblerait que les effets d’une dévaluation fiscale soient 
 [^332]: 332 de Mooij R. et Keen M., “Fiscal Devaluation and Fiscal consolidation : The VAT in troubled time”, IMF Working Paper WP/12/85, 2012.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Les simulations de basculement d’assiette du travail vers d’autres impositions réalisées par le Haut conseil pour le financement de la protection sociale
 
@@ -3743,7 +3536,6 @@ soit par une hausse de TVA. Les résultats des différents modèles dépendent n
 [^333]: 333 Le modèle Mésange partagé entre l’Insee et la direction générale du Trésor, le modèle e-mod de l’OFCE et le modèle Nemesis structuré par l’équipe Erasme et utilisé par la direction générale des entreprises. 334 Haut conseil du financement de la protection sociale. Point d’étape sur les évolutions du financement de la protection sociale. Éclairages IV et V, mars 2014.
 
 <!-- p. 221 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 221 -->
 
 Indépendamment de la comparaison des effets des différents scénarios selon leur mode de financement (hausse de la CSG, de la TVA ou prélèvement générique)335, ces simulations permettent d’apprécier les effets estimés d’une TVA sociale.
 
@@ -3760,7 +3552,6 @@ Par ailleurs, l’effet de ces politiques sur l’emploi est sensible au ciblage
 [^335]: 335 Les simulations du Haut conseil pour le financement de la protection sociale sont détaillées en annexe 6. 336 Gauthier S., « Un exercice de TVA sociale », Économie et prévision, 2009.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Comme pour toute mesure de dévaluation, une mesure de type « TVA sociale » ne serait pas non plus équivalente pour les différents secteurs économiques, et ce pour plusieurs raisons :
 
@@ -3777,7 +3568,6 @@ Les effets peuvent également dépendre du ou des taux de TVA qui sont augmenté
 [^337]: 337 Bock S., Lissot P. et Ozil S., « Matis : Une maquette d’évaluation des effets sur l’emploi de variations du coût du travail », Les cahiers de la DG Trésor, 2015. 338 Raval D., “Beyond Cobb-Douglas: Estimation of a CES Production Function with Factor Augmenting Technology”, Center for Economic Studies Working paper, 2011. 339 Selon Carbonnier (2012), les consommateurs pourraient être touchés par la TVA sociale dans différentes proportions, selon la part de produits importés dans leur consommation. Cette proportion varie relativement selon les niveaux de vie et le degré de substitution entre biens domestiques et biens étrangers n’est pas aisé à estimer.
 
 <!-- p. 223 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 223 -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -3794,7 +3584,6 @@ Indépendamment de l’appréciation qui peut être portée sur l’opportunité
 La TVA n’apparaît pas comme un outil de redistribution pertinent. Ses effets distributifs, c’est-à-dire la mesure dans laquelle l’assujettissement ou non à l’impôt modifie la répartition des revenus des ménages, conduisent au constat que la TVA est régressive. Ce constat doit cependant être nuancé. Le poids de la TVA dans la consommation des ménages est d’abord croissant avec le niveau de vie. Ensuite, l’effet régressif de la TVA serait atténué dans une perspective de cycle de vie, par rapport à une mesure à un moment donné. Enfin, une hausse de TVA pourrait avoir un impact différencié sur les revenus des ménages compte tenu des mécanismes d’indexation de certains revenus (SMIC, prestations sociales…).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Les exonérations et les taux réduits présentent aujourd’hui un faible impact redistributif car l’effet plutôt régressif du taux intermédiaire tend à compenser partiellement le faible effet progressif du taux réduit à 5,5 %. Pour autant, même avec un meilleur ciblage des exonérations et des taux réduits, la TVA ne constituerait pas un puissant instrument de redistribution, notamment en raison de la faible différenciation des structures de consommation. De plus, l’avantage absolu moyen procuré par chaque taux réduit est toujours supérieur pour le 10ème décile par rapport au 1er décile, même pour les biens et les services pour lesquels le taux réduit est redistributif. Sur l’ensemble des biens et des services imposés à taux réduits, l’avantage absolu total s’élève en moyenne à 720 € pour un ménage du 1er décile contre 2 015 € pour un ménage du 10ème décile. Ces éléments doivent conduire à préférer la fiscalité directe plutôt que la TVA comme instrument de redistribution.
 
@@ -3825,7 +3614,6 @@ La troisième, enfin, consiste à élargir l’assiette imposée au taux normal 
 Le CPO présente les différents scénarios possibles. Il ne lui revient pas de privilégier l’une ou l’autre des options étudiées ni de se prononcer sur l’éventuelle affectation des recettes supplémentaires qui seraient attendues.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ## I - La sécurisation de la recette légalement due
 
@@ -3852,7 +3640,6 @@ L’analyse de l’évolution du nombre d’opérations réalisées pour chacun 
 [^340]: 340 Dispositif créé par la loi de finances rectificative du 30 décembre 2005. 341 Dispositif créé par la loi de finances du 25 décembre 2007.
 
 <!-- p. 227 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 227 -->
 
 Selon la Cour des comptes343, la faible utilisation de ces dispositifs a une double origine. D’une part, les procédures sont perçues comme présentant un caractère exceptionnel, ce qui induit une retenue dans leur application. D’autre part, le cadre juridique de leur mise en œuvre paraît complexe.
 
@@ -3873,7 +3660,6 @@ Dans la période récente, l’autoliquidation a ainsi été étendue à de nomb
 [^342]: 342 Lois de finances n°2009-1674 du 30 décembre 2009 et n°2012-1510 du 29 décembre 2012. 343 Rapport de la Cour des comptes de février 2012 relatif à la gestion et au contrôle de la TVA, p. 115 et 116.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − le transfert de quotas d’émission de gaz à effet de serre344; − la fourniture de gaz, d’électricité et de services de communications
 
@@ -3892,7 +3678,6 @@ Dans ce contexte, le « mécanisme de réaction rapide » issu de la directive e
 [^344]: 344 Article 70 IV de la loi n° 2010-1658 de finances rectificative pour 2010 du 29 décembre 2010. 345 Article 16 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012. 346 Article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013. 347 Article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013. 348 Codifiée à l’article 283-2 nonies du CGI. 349 Commission des communautés européennes, communication de la Commission au Conseil conformément à l’article 27, paragraphe 3, de la directive 77/388/CE, COM(2006) 404 final, 19 juillet 2006. 350 Dans ce schéma de fraude, un assujetti transfère un crédit de TVA à un autre assujetti avant de disparaître sans payer la taxe. 351 Article 283-2 decies du CGI.
 
 <!-- p. 229 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 229 -->
 
 Comme le Conseil a déjà eu l’occasion de le souligner352, la généralisation du principe d’autoliquidation ne constitue pas une solution pérenne pour lutter contre la fraude :
 
@@ -3917,7 +3702,6 @@ Cela concerne dorénavant les acquéreurs de véhicules d’occasion « qui sava
 [^352]: 352 CPO, La fraude aux prélèvements obligatoires et son contrôle, mars 2007. 353 Selon la Commission européenne, 80 % de la TVA était payée par moins de 10 % des assujettis à l’échelle de l’UE en 2006.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Le renforcement des moyens de lutte contre la fraude sur les ventes de véhicules d’occasion
 
@@ -3934,7 +3718,6 @@ L'application du régime réel normal de TVA est donc désormais obligatoire pen
 [^354]: 354 Article 283 du CGI. 355 Articles 278-0 bis A et 279-0 bis du CGI. 356 Article 21 de la loi n° 2014-1655 de finances rectificative pour 2014. 357 Article 12 de la loi n° 2012-1510 de finances rectificative pour 2012. 358 Article 21.I C de la loi n° 2014-1655 de finances rectificative pour 2014.
 
 <!-- p. 231 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 231 -->
 
 ##### Les modifications intervenues à compter du 1er janvier 2015 sur les régimes d’imposition
 
@@ -3951,7 +3734,6 @@ Depuis 2013359, l’administration a la possibilité d’exercer un droit de com
 [^359]: 359 Article 20 de la loi n° 2013-1117 du 6 décembre 2013 en matière de lutte contre la fraude fiscale et la grande délinquance économique et financière.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Ce nouveau droit de communication facilite également le travail de détection, par l’administration fiscale, de, la fraude consistant à minorer les recettes déclarées, notamment de TVA, en effaçant une partie des recettes encaissées au moyen d'un logiciel de caisse frauduleux.
 
@@ -3968,7 +3750,6 @@ Malgré ces avancées, les services fiscaux demeurent en retrait en matière de 
 [^360]: 360 Article 38 du projet de loi de finances pour 2016. 361 Article 10 de la loi n° 2013 1117 du 6 décembre 2013.
 
 <!-- p. 233 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 233 -->
 
 La mise en place d’un dispositif similaire en France mériterait d’être étudiée par l’administration.
 
@@ -3985,7 +3766,6 @@ Sur le modèle d’administrations fiscales étrangères362, la DGFiP et la DGDD
 [^362]: 362 La Belgique a initié une démarche de datamining dès 2003. De même, l’Italie a entrepris des travaux qui visent les particuliers. Les services anglais travaillent avec la société Cap Gemini sur des ciblages orientés sur les dirigeants. En revanche, l’Allemagne n’a, à ce stade, pas développé une telle démarche.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 b) L’option d’une déclaration électronique d’achats
 
@@ -4004,7 +3784,6 @@ La direction de la législation fiscale fait également observer que la proposit
 [^363]: 363 Odile Courjon et Marc Wolf, La TVA à l’importation : vers l’ouverture d’une voie fiscale ?, Revue de droit fiscal n° 20, 16 mai 2013. 364 Amendement n° 135 présenté par M. Baert.
 
 <!-- p. 235 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 235 -->
 
 Une expérimentation du même type est pourtant actuellement en cours en Espagne. Dans le schéma retenu dans ce pays, la transmission d’informations ne s’effectue pas en temps réel mais de façon périodique, ce qui pourrait être compatible avec les contraintes comptables des entreprises.
 
@@ -4021,7 +3800,6 @@ S’agissant des administrations nationales, il paraît nécessaire de renforcer
 La montée en puissance des échanges entre la DGFiP et la DGDDI s’est traduite par une augmentation du nombre de bordereaux de transmission d’une information (BTI), depuis 2011, année au cours de laquelle le dernier protocole national entre les deux administrations a été signé. Dans son rapport de janvier 2015 sur la fraude et les trafics, la Cour des comptes indiquait que, « bien que la coopération entre les services fiscaux et douaniers se soit développée de manière anormalement tardive, elle s’est effectivement approfondie. Cette évolution positive doit être consolidée et accélérée. Si les protocoles constituent une référence utile, la démarche essentielle est de créer des habitudes de travail spontanément coopératives. Il faut progresser dans la compréhension des besoins respectifs, y compris en ce qui concerne la conception des systèmes d’information et l’accès croisé aux bases ».
 
 <!-- p. 236 -->
-<!-- entete-page: 236 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Afin de donner un cadre institutionnel à ces échanges, une « Task Force TVA » a été créée en mars 2014 sous l’égide de la DGFiP. Elle associe l’ensemble des services de l'État impliqués dans la lutte contre les fraudes à la TVA, à savoir les services de police judiciaire (BNEE, BNRDF365), la DGCCRF366, TRACFIN367, la DGDDI, le service national de la douane judiciaire (SNDJ), la gendarmerie nationale et la chancellerie. Elle offre un cadre privilégié d’échanges inter-administrations, analyse les affaires menées à terme pour en tirer les leçons et élabore une stratégie commune pour les affaires naissantes.
 
@@ -4034,7 +3812,6 @@ Les poursuites pénales pour fraude fiscale, y compris en matière de TVA, sont 
 [^365]: 365 Brigade nationale d’enquêtes économiques et Brigade nationale de répression de la délinquance fiscale. 366 Direction générale de la concurrence, de la consommation et de la répression des fraudes. 367 Service du ministère de l’économie et des finances chargé du traitement du renseignement et de l’action contre les circuits financiers clandestins. 368 Convention de 2008 entre la DVNI et la DVNS et l'ACOSS visant le champ des très grandes entreprises du secteur privé, convention de 2010 entre la DGFiP (service de la direction des résidents à l’étranger et des services généraux-DRESG) et le centre national des firmes étrangères (CNFE) et convention de 2011 DNLF/DGFIP/ACOSS visant la transmission et le partage d'informations entre les Dircofi et les Urssaf concernant les PME-GE relevant du secteur privé.
 
 <!-- p. 237 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 237 -->
 
 Dans un référé de juillet 2013, la Cour des comptes avait proposé d’ouvrir aux parquets les poursuites pour certaines fraudes fiscales internationales complexes. Le Gouvernement et le législateur ont adopté une solution alternative369, visant à préserver le monopole de l’administration fiscale en matière de dépôt de plainte pour fraude fiscale en contrepartie d’un fonctionnement plus transparent de la CIF et d’une pénalisation accrue des dossiers de fraude fiscale les plus complexes et les plus graves. Il conviendra de tirer les enseignements de cette réforme pour déterminer si elle a permis d’atteindre les objectifs recherchés ou si une réforme plus profonde de l’engagement des poursuites doit être envisagée.
 
@@ -4047,7 +3824,6 @@ La loi n° 2010-768 du 9 juillet 2010 a facilité la saisie et la confiscation e
 [^369]: 369 Loi n° 2013-1117 du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière. 370 Cass. crim., arrêt du 19 octobre 1987, n° 85-94605.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Enfin, des coopérations existent avec les services judiciaires des autres États membres avec, notamment, les relations directes entre magistrats et le mandat d’arrêt européen.
 
@@ -4064,7 +3840,6 @@ Pour autant, la DGDDI souligne qu’en 2014, la France a reçu 700 signalements 
 [^371]: 371 Il s’agit d’un régime de transit douanier en vertu duquel les marchandises sont transportées via les frontières d’un ou plusieurs États sous contrôle du bureau de douane du point d'entrée jusqu’au bureau de douane du point de destination. Les marchandises sont mises en libre pratique et font l’objet d’une livraison exonérée de la TVA vers l’État de destination, dans lequel la TVA sera acquittée. Pour que cette exonération puisse s’appliquer, il est nécessaire que la livraison intracommunautaire intervienne immédiatement après les opérations d’importation. La fraude consiste soit à commercialiser la marchandise dans l’État de première importation sans acquitter la TVA soit à ne pas régler la TVA dans le pays de destination.
 
 <!-- p. 239 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 239 -->
 
 La France participe également, toujours dans le cadre d’Eurofisc, aux « Early Warnings ». Il s’agit d’un dispositif d'alerte lancé par les États membres lorsqu’ils constatent des schémas de fraude émergents ou des secteurs particulièrement touchés sur leur territoire. Ces schémas peuvent rapidement s’étendre à d’autres pays ou se décliner dans d’autres secteurs d’activité372. Avec dix alertes lancées sur les 45 recensées depuis le démarrage d’Eurofisc, la France est le premier contributeur de ce dispositif373.
 
@@ -4079,7 +3854,6 @@ En revanche, la France a nettement progressé dans ses délais de réponse aux d
 [^372]: 372 Les secteurs de l’énergie (36 %) et de la téléphonie (20 %) arrivent en tête des alertes. Ils sont suivis par les schémas carrousellistes émergents (16 %). 373 Viennent ensuite le Royaume-Uni avec six alertes, l’Allemagne avec cinq alertes et la Finlande avec quatre alertes. 374 Moins d’une dizaine de contrôles au cours de la période 2011-2013. 375 61,20 % des demandes d’assistance administrative sont traitées dans un délai de trois mois en 2013 contre 43,34 % en 2011.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### B - Le prélèvement effectif de toute la TVA applicable aux activités de commerce en ligne
 
@@ -4098,7 +3872,6 @@ Les livraisons de biens à des personnes non assujetties – ou à des personnes
 [^376]: 376 Elle présente principalement un risque en matière d’impôt sur le revenu. Voir en ce sens : Sénat, commission des finances, L’économie collaborative, propositions pour une fiscalité simple, juste et efficace, rapport du groupe de travail sur le recouvrement de l’impôt à l’heure de l’économie numérique, septembre 2015. 377 Sénat, commission des finances, Le e-commerce : propositions pour une TVA payée à la source, rapport du groupe de travail sur le recouvrement de l’impôt à l’heure de l’économie numérique, septembre 2015. 378 Selon les chiffres de la fédération du e-commerce et de la vente à distance (FEVAD) de juillet 2015 cités par la commission des finances du Sénat.
 
 <!-- p. 241 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 241 -->
 
 Tant que le chiffre d’affaires réalisé au cours de l’année précédente ou de l’année en cours par un vendeur établi dans un État membre avec des acquéreurs non assujettis établis dans un autre État membre n’excède pas un seuil, fixé à 100 000 €, le lieu des livraisons de biens est réputé se situer dans l’État membre de départ des biens : la taxe est perçue par l’État membre de départ, au taux applicable dans cet État.
 
@@ -4115,7 +3888,6 @@ Si l’abaissement du seuil est voté par le Parlement, toutes les entreprises s
 [^379]: 379 Cette règle connaît néanmoins une exception : lorsque le bien en cause est un moyen de transport neuf, en raison du prix de ces biens et de l’impact possible des différences de taux de TVA entre les États membres, la livraison est toujours imposée dans l’État membre de destination, c’est-à-dire dans l’État d’immatriculation, le redevable de la taxe, qui est l’acquéreur du véhicule, pouvant obtenir le remboursement de la taxe supportée dans l’État membre d’acquisition. 380 Certains d’entre eux peuvent cependant faire du commerce en ligne uniquement dans leur pays d’établissement ou se situer en deçà du seuil de 100 000 € HT.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Ce seuil, dont il impossible de s’assurer du respect, pourrait être purement et simplement supprimé car il constitue un facteur de complexité peu propice au développement du marché intérieur et au civisme fiscal.
 
@@ -4128,7 +3900,6 @@ Depuis le 1er janvier 2015, les prestations de services fournies par voie élect
 381 Article 21 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. Le droit de communication non nominatif est encadré par le décret n° 2015-1091 du 28 août 2015, pris en Conseil d’État après avis de la Commission nationale informatique et libertés (CNIL). 382 Site internet permettant la mise en relation d’acheteurs et de vendeurs en vue de réaliser une transaction commerciale. 383 De même que les services de télécommunication, de radiodiffusion et de télévision. 384 Toutefois, dans le cadre du compromis politique ayant permis l’adoption de la directive du 12 février 2008, il a été décidé que l’État du prestataire avait le droit de conserver, en 2015 et 2016, 30 % des recettes de TVA dues aux États de consommation et, en 2017 et 2018, 15 % des recettes de TVA dues aux États membres de consommation : voir l’article 2, paragraphe 12, du règlement (CE) n° 143/2008 du 12 février 2008 modifiant le règlement (CE) n° 1798/2003 en ce qui concerne l’introduction de la coopération administrative et l’échange d’informations concernant les règles relatives au lieu de prestation de services, aux systèmes de guichets particuliers et à la procédure de remboursement de la TVA, désormais codifié à l’article 46, paragraphe 3, du règlement (UE) n° 904/2010 du 7 octobre 2010 concernant la coopération administrative et la lutte contre la fraude dans le domaine de la TVA.
 
 <!-- p. 243 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 243 -->
 
 (application du principe de destination). Cette modification permet de réduire les distorsions de concurrence liées aux différences de taux et de contrer les mécanismes d’optimisation fiscale développés par les opérateurs de prestations de services en ligne, en particulier, comme l’indique la commission des finances du Sénat, les « GAFA »385 mais aussi Airbnb ou Uber386.
 
@@ -4143,7 +3914,6 @@ Si cette nouvelle solution permet de mettre fin au phénomène de concurrence fi
 [^385]: 385 Acronyme désignant communément quatre entreprises américaines du marché du numérique : Google, Apple, Facebook et Amazon. 386 À cet égard, il est intéressant de relever que la décision du gouvernement luxembourgeois de relever le taux normal de TVA de 15 % à 17 % a coïncidé avec le changement du lieu d’imposition de ces prestations.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Compte tenu des difficultés qui s’attachent à contrôler l’ensemble des flux engendrés par le développement du commerce en ligne, la commission des finances du Sénat propose d’instaurer un prélèvement à la source de la TVA sur les achats de biens ou de services en ligne avec un mécanisme de paiement scindé. À l’occasion de chaque transaction, la banque du client prélèverait par défaut 20 % du montant payé387, correspondant au taux normal de TVA, et le reverserait automatiquement sur un compte du Trésor. La taxe serait alors considérée comme collectée par l’entreprise qui pourrait exercer son droit à déduction dans les conditions de droit commun.
 
@@ -4160,7 +3930,6 @@ transfrontalières réalisées par des fournisseurs établis hors de France pour
 [^387]: 387 Pour les transactions qui n’ont pas vocation à être soumises au taux normal soit du fait que l’opérateur n’est pas assujetti soit du fait de l’application de taux réduits, le groupe de travail de la commission des finances du Sénat propose de mettre en place une structure intermédiaire appelée « le Central » permettant aux vendeurs de prévenir de façon automatique la banque des transactions qui ne doivent pas faire l’objet d’un prélèvement ou qui doivent se voir appliquer un taux réduit.
 
 <!-- p. 245 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 245 -->
 
 − d’ordre pratique : les établissements financiers ne seraient pas en
 
@@ -4187,7 +3956,6 @@ Si les enjeux financiers ne semblent pas élevés pris individuellement, l’abs
 [^388]: 388 Communication de la Commission au Parlement européen, au Conseil, au Comité économique et social européen et au Comité des régions, relative à une stratégie pour un marché unique numérique en Europe, COM(2015) 192 final, 6 mai 2015.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Au-delà des mesures de contrôle, l’OCDE a lancé des travaux sur les « petits envois » dans le but d’accroître l’efficacité de la taxation de ces derniers. Un « paquet complet » a été adopté au G 20 des 15 et 16 novembre 2015 dans le cadre de l’action 1 « défis de l’économie numérique » du projet Base Erosion and Profit Shifting (BEPS). L’OCDE est chargée d’élaborer un « cadre inclusif ». Sa mise en œuvre en France devra faire l’objet d’un suivi attentif.
 
@@ -4206,7 +3974,6 @@ solution s’appuierait sur le développement d’un suivi électronique des pet
 À ce stade aucune des solutions envisagées n’est privilégiée, mais, compte tenu des enjeux liés au développement rapide du commerce électronique, il est essentiel que ces travaux aboutissent rapidement et débouchent sur des préconisations opérationnelles au niveau européen dans la mesure où elles entraînent nécessairement une évolution de la directive TVA.
 
 <!-- p. 247 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 247 -->
 
 ## II - L’élargissement de l’assiette
 
@@ -4227,7 +3994,6 @@ Or l’ensemble des exonérations devrait faire l’objet d’un chiffrage afin 
 [^389]: 389 En excluant de l’analyse les exonérations générales tirées notamment de l’exonération des exportations ou des régimes généraux des importations intracommunautaires. Les principales mesures sectorielles d’exonérations de TVA sont listées en annexe 6. 390 Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 De même, les mesures d’exonération font rarement l’objet d’une évaluation. Trois d’entre elles, qui sont recensées dans les documents annexés au projet de loi de finances et représentent un montant total de 422 M€, ont été jugées peu efficaces ou inefficaces par le comité d’évaluation :
 
@@ -4252,7 +4018,6 @@ L’évaluation exhaustive du coût des mesures d’exonérations sectorielles n
 La question de l’assujettissement à la TVA d’une partie au moins des activités effectuées par les personnes publiques doit être posée, pas tant pour des considérations budgétaires (la mesure serait neutre sur le solde public391) que pour des motifs de neutralité de l’impôt. Compte tenu de l’incidence majeure que représenterait une remise en cause des exonérations des activités réalisées par le secteur public, la Commission européenne propose une approche progressive en examinant dans un premier temps les activités qui se caractérisent par une participation importante du secteur privé.
 
 <!-- p. 249 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 249 -->
 
 ##### Les opérations effectuées par les personnes de droit public
 
@@ -4273,7 +4038,6 @@ La CJUE a retenu une conception plus exigeante des deux conditions énoncées à
 [^391]: 391 Elle ne serait cependant pas neutre sur le solde des collectivités locales.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 En vertu de l’article 260 A du code général des impôts, les collectivités territoriales, leurs groupements ou leurs établissements publics peuvent néanmoins opter pour l’assujettissement à la TVA au titre de certaines de leurs opérations, notamment la fourniture d’eau dans des communes de moins de 3 000 habitants, l’assainissement et l’enlèvement et le traitement des ordures ménagères.
 
@@ -4292,7 +4056,6 @@ des choix du consommateur est renforcée puisque le prix de consommation n’inc
 [^392]: 392 Commission européenne, « Vers un système de TVA plus simple, plus robuste et plus efficace, adapté au marché unique », 2011. 393 Rapport final pour la Commission européenne, Copenhagen Economics (2013), « VAT in the public sector and exemptions in the public interest ».
 
 <!-- p. 251 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 251 -->
 
 L’étude présente par ailleurs des simulations macroéconomiques de basculements de régimes de TVA mais les résultats chiffrés sont sujets à caution. Ils font état notamment d’un impact important sur le PIB et l’emploi en cas d’assujettissement « complet », mais ce résultat repose sur l’hypothèse que le secteur privé est par nature plus efficace que le secteur public. Pourtant, cette hypothèse n’est ni testée ni justifiée, alors que la littérature économique reste partagée sur ce point.
 
@@ -4311,7 +4074,6 @@ Les articles 293 B et suivants du code général des impôts prévoient plusieur
 [^394]: 394 Avocats au Conseil d’État et à la Cour de cassation et les auteurs et interprètes d’œuvres de l’esprit. 395 Activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 €.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 − la seconde concerne le chiffre d’affaires concernant les prestations de
 
@@ -4324,7 +4086,6 @@ Bien que ces plafonds excèdent celui prévu par la directive TVA, les autorité
 Le niveau du plafond de la franchise en base générale en France est le second plus élevé parmi les 28 États membres de l’Union européenne, derrière le Royaume-Uni (114 397 €), et plus de deux fois plus haut que la moyenne non pondérée qui s’établit à 32 000 €.
 
 <!-- p. 253 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 253 -->
 
 <!-- tableau id=p253-t203 pages=253 -->
 - **Titre** : Tableau n° 20 : Plafond de la franchise en base dans l’Union européenne en 2015
@@ -4367,7 +4128,6 @@ Le niveau du plafond de la franchise en base générale en France est le second 
 La pertinence de ce type de mesure peut faire l’objet d’un débat. Elle vise à alléger et à simplifier les règles de gestion et le poids de l’impôt pour les microentreprises et est donc de nature à favoriser leur développement. Cependant, elle empêche ces entreprises de déduire la TVA sur leurs achats, ce qui peut porter préjudice aux petites entreprises en croissance ou dont l’activité fait appel à beaucoup d’intrants. Il est à noter que les entreprises ont toujours la possibilité de revenir au régime normal.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Si l’incidence budgétaire de l’existence des franchises en base est imparfaitement connue396, elle peut être estimée à environ 550 M€, ce montant n’incluant pas le coût d’application (nettement supérieur) du régime général de franchise en base.
 
@@ -4394,7 +4154,6 @@ La diminution du plafond de la franchise en base relève de la compétence du l�
 [^396]: 396 Une partie des dispositifs est classée en dépense fiscale, notamment ceux dont les plafonds dérogent aux plafonds généraux (avocats et avocats au Conseil d’État et à la Cour de cassation, cession de droits de propriété intellectuelle à l’exception des architectes…).
 
 <!-- p. 255 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 255 -->
 
 ## III - La suppression des taux réduits inefficaces
 
@@ -4418,7 +4177,6 @@ Pour l’année 2015, la valeur du point de TVA « total » peut être estimée 
 [^397]: 397 Ce point TVA est une estimation statique qui ne tient pas compte d’éventuels effets sur la consommation ou sur les comportements de marges des entreprises liés à un changement de la TVA.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ### A - Des scénarios d’augmentation des taux
 
@@ -4453,7 +4211,6 @@ b) L’alignement du taux normal sur la moyenne européenne
 L’alignement du taux normal de TVA sur la moyenne européenne en 2015 (21,9 %), soit une augmentation de 1,9 point du taux normal, produirait une recette supplémentaire de 11,3 Md€ représentant 0,5 point de PIB. L’incidence nette sur le solde des administrations publiques serait néanmoins inférieure d’environ 15 %, puisqu’une partie de la recette supplémentaire serait en réalité payée par les administrations publiques (médicaments notamment).
 
 <!-- p. 257 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 257 -->
 
 c) L’alignement du taux moyen pondéré sur la moyenne européenne
 
@@ -4470,7 +4227,6 @@ Au sein de l’OCDE, les exemples de taux unique sont plus nombreux. Il s’agit
 [^398]: 398 Ambassade de France au Chili, service économique, « Le système fiscal chilien », avril 2014.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Toutes choses égales par ailleurs399, la suppression des taux réduits conduirait à une recette supplémentaire annuelle de 50 Md€ ce qui aboutirait à une augmentation de 33 % pour un total de 204 Md€. Cette suppression aurait pour effet d’augmenter le taux de prélèvements obligatoires de 2,4 points, le portant à 47,3 %. L’impact positif sur le solde des administrations publiques serait inférieur d’environ 7,5 Md€ (soit 43 Md€) puisqu’une partie de la TVA supplémentaire serait payée par les administrations publiques.
 
@@ -4495,7 +4251,6 @@ Du point de vue macroéconomique, cette mesure correspondrait à une hausse de 5
 [^399]: 399 Le calcul de l’incidence budgétaire de la suppression de l’ensemble des taux réduits peut être obtenu à partir, d’une part, de la répartition du rendement de la TVA par taux, reconstituée à partir des comptes nationaux (y compris les fractions affectées à la sécurité sociale) et, d’autre part, par la valeur du point de TVA reconstitué par la DG Trésor. 400 Caroline Klein, Olivier Simon, « Le modèle Mésange réestimé en base 2000 », INSEE, Direction des études et synthèses économiques, Document de travail, 2010.
 
 <!-- p. 259 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 259 -->
 
 ##### 3 - La suppression de l’ensemble des taux réduits à rendement constant
 
@@ -4512,7 +4267,6 @@ Compte tenu des enjeux qui s’attachent à chacune des mesures dérogatoires, l
 [^401]: 401 Institute for advanced studies / CPB Netherlands, « A study on the economic effects of the current VAT rates structure », Final report, TAXUD/2012/DU/323, 2013. Les évaluations macroéconomiques de cette étude sont réalisées à partir du modèle Worldscan. Dans ce modèle, la consommation est prise comme un tout. Or certaines consommations ne seraient pas touchées par un relèvement général des taux réduits.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 Une première approche consiste à comparer la France avec les autres pays s’agissant du taux appliqué à un bien considéré.
 
@@ -4552,7 +4306,6 @@ Une seconde approche consiste à évaluer chacun des taux réduits dérogatoires
 Plusieurs taux réduits ne semblent répondre à aucun de ces critères de façon satisfaisante. Le critère budgétaire doit être examiné avec une particulière attention dans la mesure où il a été démontré que la TVA ne constituait pas un outil d’incitation économique ou de redistribution efficace. Un juste équilibre doit être trouvé avec les objectifs tutélaires poursuivis par la puissance publique pour certaines catégories de biens ou de services.
 
 <!-- p. 261 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 261 -->
 
 <!-- tableau id=p261-t265 pages=261 -->
 - **Titre** : Tableau n° 25 : Les dix principales dépenses fiscales de TVA (taux réduits) en PLF pour 2016
@@ -4577,7 +4330,6 @@ Plusieurs taux réduits ne semblent répondre à aucun de ces critères de faço
 Le taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien des logements est le plus coûteux pour les finances publiques (3,28 Md€). Son efficacité économique n’est pas démontré et il présente clairement un profil anti-redistributif. Le taux applicable à ces travaux est supérieur dans quatre des huit pays étudiés.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 De même, les taux de 10 % pour les ventes à consommer sur place et pour la fourniture de logements dans les hôtels représentent un coût très élevé (3,02 Md€402) alors que l’impact de la diminution du taux est faible sur l’emploi dans le secteur et les prix de ces biens et services. Cette mesure présente de la même façon un profil clairement anti-redistributif.
 
@@ -4594,7 +4346,6 @@ Le renforcement de l’efficacité de la TVA passe tout d’abord par une sécur
 [^402]: 402 2,35 Md€ pour les ventes à consommer sur place et 0,71 Md€ pour la fourniture de logements.
 
 <!-- p. 263 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 263 -->
 
 Une réflexion plus approfondie doit également être conduite à l’échelle européenne mais aussi nationale sur les conditions dans lesquelles la TVA due doit être prélevée sur les activités de commerce en ligne qui bouleversent le cadre traditionnel de calcul et de collecte de l’impôt. Le cadre juridique applicable aux ventes à distance, aux petits envois et aux prestations de services fournies par la voie électronique est à cet égard très insuffisant. La proposition formulée par la commission des finances Sénat d’un « prélèvement à la source », même si elle présente a priori des difficultés, notamment d’ordre technique, mériterait d’être étudiée plus avant.
 
@@ -4621,7 +4372,6 @@ La TVA taxe la « matière vivante » que constituent les transactions entre les
 Or les procédures de décision de l’Union européenne ne semblent pas suffisamment réactives pour répondre à cette mutation des échanges. Le cadre juridique souffre, sur le plan institutionnel, d’un déséquilibre entre un législateur européen relativement immobile du fait de la règle de l’unanimité et une Cour de justice qui tente de poursuivre seule l’ambition d’une TVA harmonisée. Dans un contexte où l’hétérogénéité des systèmes de TVA s’est accrue entre États membres, la jurisprudence de la Cour reste insuffisante pour adapter le droit de l’Union européenne de la TVA ; du fait de sa complexité, elle peut même parfois alimenter l’insécurité juridique.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 L’exigence de sécurité juridique est pourtant d’autant plus importante pour la TVA qu’il s’agit d’un impôt dont les redevables sont également les collecteurs pour le compte de l’État : abstraction faite des rémanences de TVA, les entreprises ne doivent pas supporter la réalité de la charge fiscale. La simplicité de gestion de l’impôt pour les assujettis est donc une nécessité, tout particulièrement pour celles – exportatrices ou importatrices – qui interagissent avec les deux réseaux chargés du recouvrement de la TVA que sont l’administration fiscale et celle des douanes.
 
@@ -4634,7 +4384,6 @@ En outre, les exonérations et les taux réduits ont aujourd’hui un faible imp
 Plutôt qu’une augmentation générale des taux qui risquerait de pénaliser l’activité, à tout le moins à court terme, l’amélioration du rendement de la TVA passe par un renforcement de son efficacité. Il s’agit d’abord et avant tout de sécuriser la recette légalement due en poursuivant les efforts en matière de lutte contre la fraude et en assurant un meilleur recouvrement de l’impôt dû sur les nouvelles formes d’échanges en ligne.
 
 <!-- p. 267 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 267 -->
 
 La nécessaire amélioration du rendement de la TVA appelle également un réexamen de la pertinence des dispositifs dérogatoires à la fois en termes d’assiette et de taux réduits. Le CPO a exploré les différentes modalités de limitation du champ de certaines exonérations non justifiées et de la franchise en base. Il a également examiné les possibilités de réduction du champ auquel s’appliquent des taux réduits en analysant leur coût budgétaire, leurs effets distributifs et leur efficacité économique. Certains d’entre eux qui ne bénéficient qu’à certaines catégories d’opérateurs économiques sans avoir démontré leur efficacité et ne poursuivent aucun objectif tutélaire légitime poursuivi par les pouvoirs publics devraient être remis en cause. Il s’agit en particulier des taux réduits bénéficiant aux hôtels-cafés-restaurants et à la rénovation des logements privés.
 
@@ -4671,7 +4420,6 @@ TVA collectée à chaque taux, la TVA déductible et la TVA effectivement dédui
 Ces différentes raisons rendent nécessaire une analyse supplémentaire pour « reconstituer » la « chaîne » de TVA. Celle-ci est effectuée grâce au modèle TVA.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### 2. Détails sur le fonctionnement du modèle TVA
 
@@ -4704,7 +4452,6 @@ i) + VEi
 Quelques limites fragilisent les estimations présentées à partir de cette méthode. Le modèle TVA sur lequel reposent les résultats n’exerce aucun traitement spécifique pour tenir compte des entreprises et professions libérales exerçant sous le régime de la franchise en base. Celui-ci permet en effet aux personnes concernées (c’est-à-dire des entreprises dont le chiffre d’affaires n’excède pas un certain seuil, réévalué chaque année) de ne pas facturer de TVA à leurs clients. En contrepartie, ils ne peuvent pas déduire la TVA sur leurs charges. Cela se rapproche donc du régime de l’exonération. Pour autant, les professionnels concernés représentent souvent des petites structures, peu comparables au reste des acteurs économiques. En général, l’assujettissement à la TVA représenterait pour eux un coût administratif non négligeable, qui excèderait très probablement le bénéfice retiré de la déductibilité de la TVA sur les intrants.
 
 <!-- p. 271 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 271 -->
 
 De même, le régime du remboursement forfaitaire agricole n’est pas pris en compte. Il permet pourtant aux agriculteurs dont l’exploitation n’excède pas une taille critique de ne pas facturer de TVA. Ceux-ci sont en outre dédommagés de la TVA sur leurs intrants, via un remboursement forfaitaire dépendant du montant de leurs ventes (les taux de remboursement sont également revus annuellement).
 
@@ -4723,7 +4470,6 @@ La méthode développée par Heitz et Rini (2006)403 a été appliquée au modè
 [^403]: 403 « Une nouvelle lecture de la contribution du commerce extérieur à la croissance » (Heitz B. et Rini G., Trésor Éco n°6, décembre 2006).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 selon laquelle le contenu en imports  d’un produit donné est le même quel que soit son emploi (consommation finale par les ménages, consommations intermédiaires des entreprises, exportations). Le calcul est affiné avec l’utilisation, pour chaque produit, d’un contenu en imports spécifique à chaque emploi.
 
@@ -4738,7 +4484,6 @@ analyse statique réalisée sans bouclage macroéconomique et ne tenant pas comp
 qui implique d’utiliser des données de plusieurs « millésimes » des comptes nationaux (2010 pour le TES symétrique, 2012 pour la répartition des assiettes entre les différents taux de TVA).
 
 <!-- p. 273 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 273 -->
 
 #### Annexe n° 2 : Précisions méthodologiques sur la mesure des effets distributifs de la TVA en coupe et dans une perspective de cycle de vie
 
@@ -4751,7 +4496,6 @@ Quelle que soit la grandeur à laquelle est ramené le montant de TVA payé par 
 Le niveau de vie correspond au revenu disponible rapporté au nombre d’unité de consommations du ménage, permettant ainsi de tenir compte du fait qu’il existe des « économies d’échelle » concernant la consommation. L’échelle d’équivalence retenue pour les unités de consommation (UC) est celle proposée par l’OCDE : le premier individu adulte du ménage compte pour une UC, les autres individus de 14 ans et plus pour 0,5 UC, et les enfants de moins de 14 ans pour 0,3 UC. Il s’agit de l’échelle la plus couramment utilisée par l’Insee et Eurostat.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Le modèle « Ines » et son module de taxation indirecte
 
@@ -4768,7 +4512,6 @@ Un document de travail de la DREES, à paraître en 2015, détaillera la méthod
 Source : DREES
 
 <!-- p. 275 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 275 -->
 
 ##### Méthodologie de la mesure des effets distributifs de la TVA dans une perspective de cycle de vie
 
@@ -4785,7 +4528,6 @@ Ces trajectoires moyennes en fonction de l’âge sont elles-mêmes informatives
 [^404]: 404 S. Georges-Kot, « Annual and lifetime incidence of the value-added tax in France », Document de travail de l’Insee G2015/12, 2015. 405 La composition familiale est en effet liée à l’âge, or les variables d’intérêt – revenu, consommation, TVA payée – sont elles-mêmes liées à la composition familiale puisque celles-ci sont mesurées au niveau du ménage.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 La dynamique de la composante inobservée propre à chaque ménage – c’est-à-dire l’écart entre trajectoire individuelle et trajectoire moyenne – est alors modélisée406. Il n’est pas possible d’observer directement cette dynamique au niveau du ménage, puisque l’on ne dispose pas de données de panel et qu’on ne suit donc pas les ménages au cours du temps. Il est toutefois possible d’estimer de façon globale, c’est-à-dire sur l’ensemble des ménages, certains paramètres relatifs à la dynamique des trajectoires individuelles. Une fois ces paramètres globaux connus, il est possible de revenir au niveau individuel en simulant conjointement une trajectoire de revenu et de TVA payée pour chaque ménage407.
 
@@ -4796,7 +4538,6 @@ Les trajectoires issues de la seconde étape permettent d’évaluer la redistri
 [^406]: 406 Il est supposé que cette composante inobservée évolue selon un certain processus temporel, avec notamment l’existence d’une dépendance entre les composantes inobservées pour un même ménage à deux périodes successives. La modélisation s’effectue conjointement pour le revenu et la TVA payée par les ménages. 407 L’auteur de l’étude souligne que Bourguignon et al. (2004) ont pu, en utilisant la même méthode, comparer les résultats obtenus grâce aux trajectoires simulées à des résultats obtenus directement grâce à des données de panel, et que la dynamique réelle des revenus a bien été capturée par la méthode employée. F. Bourguignon, C. Goh et D. Kim (2004), Estimating individual vulnerability to poverty with pseudo-panel data, Policy Research Working Paper Series n° 3375, Banque mondiale.
 
 <!-- p. 277 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 277 -->
 
 #### Annexe n° 3 : Effets redistributifs des taux réduits
 
@@ -4805,12 +4546,10 @@ Les trajectoires issues de la seconde étape permettent d’évaluer la redistri
 * L’ensemble de l’assiette pour cette catégorie n’est pas concernée par le taux réduit à 5,5 %.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 * L’ensemble de l’assiette pour cette catégorie n’est pas concernée par le taux réduit à 5,5 %. Source : CPO, à partir du module « taxes indirectes » du modèle Ines (INSEE-DREES), enquête Budget de famille 2011. Note : Une case grisée indique que le décile consacre au bien ou service considéré une part de dépenses de consommation supérieure à la moyenne. Lecture : La consommation de services de restauration constitue 31,3 % de l’assiette imposée au taux intermédiaire à 10 %. Le poids de la consommation de services de restauration dans la consommation du dernier décile est 1,34 fois plus élevé que le poids de la consommation de services de restauration dans la consommation de l’ensemble des ménages tous déciles confondus.
 
 <!-- p. 279 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 279 -->
 
 #### Annexe n° 4 : Les dévaluations fiscales menées dans l’Union européenne
 
@@ -4821,7 +4560,6 @@ Source : O. Passet, « Concurrence fiscale en Europe : la relance des hostilité
 [^408]: 408 Soit une entreprise-type dont les salaires représentent 50 % de la valeur ajoutée et le résultat net avant impôt 15 % de la valeur ajoutée. Le CICE n’a pas été pris en compte en France pour la réalisation du graphique.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
 
 ##### Tableau n° 27 : Principaux ajustements fiscaux assimilables à une dévaluation fiscale réalisés dans l’UE
 
@@ -4848,7 +4586,6 @@ LA TAXE SUR LA VALEUR AJOUTÉE 283
 284 CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
 <!-- p. 285 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 285 -->
 
 <!-- tableau id=p285-t200 pages=285-287 -->
 - **Titre** : Annexe n° 6 : Liste des principales mesures sectorielles d’exonérations de TVA non classées en dépenses fiscales
@@ -4923,6 +4660,5 @@ LA TAXE SUR LA VALEUR AJOUTÉE 283
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 287 -->
 
 Source : code général des impôts ; Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (2011).

@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # PRÉSENTATION GÉNÉRALE
 
 <!-- p. 7 -->
-<!-- entete-page: 8 Opérateurs de l’État PLF 2020 -->
 
 ### NOTION D'OPÉRATEURS DE L’ÉTAT
 
@@ -130,7 +128,6 @@ Il est également possible de qualifier d’opérateur de l’État un organisme
 C’est sur la base de l’ensemble de ces critères permettant de caractériser la proximité de l’établissement par rapport au budget et aux missions de l’État qu’un organisme est qualifié d’opérateur de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 9 -->
 
 ### EFFETS DE LA QUALIFICATION EN OPÉRATEUR
 
@@ -159,12 +156,10 @@ Les APU ont pour fonction principale de produire des services non marchands et l
 Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les opérateurs de l’État ne relèvent cependant pas de la liste des ODAC, dans la mesure où il est possible de qualifier d’opérateur de l’État des entités ne répondant pas à tous les critères de qualification, notamment celui relatif au financement majoritairement assuré par l’État. A titre d’exemple, l’office national des forêts (ONF) ne relève pas de la liste des ODAC mais a néanmoins la qualité d’opérateur de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: 10 Opérateurs de l’État PLF 2020 -->
 
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique («  décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 11 -->
 
 ### PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -189,7 +184,6 @@ Le Centre national de la musique (CNM). Dans le secteur de la musique enregistr�
 L’École de l’air a été créée par le décret n° 2018-1158 du 14 décembre 2018. Il s’agit d’un établissement public à caractère scientifique, culturel et professionnel (EPSCP) chargé de la formation initiale des officiers de l’armée de l’Air. L’école est placée sous la tutelle du ministère des Armées.
 
 <!-- p. 11 -->
-<!-- entete-page: 12 Opérateurs de l’État PLF 2020 -->
 
 L’université Gustave Eiffel (UGE) devrait être créée le 1er janvier 2020 par la fusion d’un établissement public à caractère scientifique, culturel et professionnel (EPSCP), de l’université de Marne-la-Vallée (UPEM), et d’un établissement public scientifique et technologique multi-sites (EPST), l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR), et par l’intégration des établissements-composantes suivants : l’école nationale supérieure d’architecture de Paris-Es établissement public d’enseignement supérieur et de recherche relevant du ministère de la culture, l’école des ingénieurs de la ville de Paris (EIVP), régie de la Ville de Paris dotée de la personnalité morale et de l’autonomie financière, l’école supérieure d’ingénieurs en électronique et électrotechnique de Paris (ESIEE Paris), école de la Chambre de commerce et d’industrie (CCI) de région Paris Ile-de-France (CCIR) et l’école nationale des sciences géographiques (ENSG-Géomatique) de l’institut national de l’information géographique et forestière (IGN), établissement public à caractère administratif placé sous la tutelle des ministres chargés respectivement du développement durable et des forêts.
 
@@ -220,7 +214,6 @@ L’orchestre de Paris a été intégré à la Cité de la musique – Philharmo
 Il convient d’ajouter que dans les prochains mois, plusieurs opérateurs devraient être créés. Il s’agit de l’établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, de l’établissement public du Mont Saint-Michel et de plusieurs universités expérimentales. Ces opérateurs seront intégrés au PLF 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 13 -->
 
 ### DIVERSITÉ ET HÉTÉROGÉNÉITÉ DU PAYSAGE
 
@@ -247,14 +240,12 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Source PAP 2020
 
 <!-- p. 13 -->
-<!-- entete-page: 14 Opérateurs de l’État PLF 2020 -->
 
 Source PAP 2020
 
 Source PAP 2020
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 15 -->
 
 Les effectifs ne sont pas toujours corrélés au montant du budget notamment lorsqu’il comporte une part importante de dépenses de transferts.
 
@@ -269,7 +260,6 @@ Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de S
 Source : PAP 2020
 
 <!-- p. 15 -->
-<!-- entete-page: 16 Opérateurs de l’État PLF 2020 -->
 
 ### Une diversité de politiques publiques mises en œuvre
 
@@ -278,7 +268,6 @@ Le champ des opérateurs de l’État se caractérise également par une grande 
 Source PAP 2020
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 17 -->
 
 ### Certaines politiques publiques sont exclusivement mises en œuvre par des opérateurs
 
@@ -287,7 +276,6 @@ Certains programmes dépendent très largement des opérateurs pour conduire leu
 ### Pourcentage des financements aux opérateurs dans les crédsits du programme
 
 <!-- p. 17 -->
-<!-- entete-page: 18 Opérateurs de l’État PLF 2020 -->
 
 ### Des financements révélateurs de la diversité des missions des opérateurs
 
@@ -318,7 +306,6 @@ Les opérateurs d’enseignement au sens large constituent la famille la plus im
 - Les opérateurs de contrôle et de régulation d’une activité ou d’un secteur : le Conseil national des activités privées de sécurité (CNAPS) ; l’Agence nationale des fréquences (ANFr) ; l’Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSéS) ; l’Agence nationale de contrôle du logement social (ANCOLS) ; l’Établissement public de sécurité ferroviaire (EPSF) ;
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 19 -->
 
 - Les opérateurs de recherche et d’expertise : le Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA) ; l’Institut national de l'environnement industriel et des risques (INERIS) ; le Bureau de recherches géologiques et minières (BRGM) ; l’Institut de recherche pour le développement (IRD) ;
 
@@ -333,7 +320,6 @@ Les opérateurs d’enseignement au sens large constituent la famille la plus im
 - Les opérateurs de productions artistiques : théâtres, opéras, orchestres.
 
 <!-- p. 19 -->
-<!-- entete-page: 20 Opérateurs de l’État PLF 2020 -->
 
 ### DÉMARCHES DE RATIONALISATION DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -358,7 +344,6 @@ Hors opérateurs créés à la suite de fusion, 71 nouveaux opérateurs ont ét�
 De plus, 88 opérateurs ont disparu suite à des fusions. Une quarantaine de fusions impliquant 114 opérateurs a conduit à la naissance de 33 nouveaux établissements. Parmi les fusions d’opérateurs les plus importantes réalisées, on peut citer le Réseau Canopé en 2015 résultant de la fusion du Centre national de documentation pédagogique (CNDP) et des Centres régionaux de documentation pédagogique (CRDP), « Santé publique France » en 2016 qui regroupe quatre établissements : l’Établissement de préparation et de réponse aux urgences sanitaires (EPRUS), l’Institut de veille sanitaire (INVS), l’Institut national de prévention et d'éducation pour la santé (INPES) et le Groupement d'intérêt public Addictions drogues alcool info service (GIP Adalis) et les Agences régionales de santé passées de 26 à 17 en 2016 dans le cadre de la réforme territoriale. En 2020, l’office français de la biodiversité (OFB) viendra remplacer l’agence française pour la biodiversité et l’office nationale de la chasse et de la faune sauvage. Les fusions opérées depuis 2008 ont conduit également à réduire sensiblement le nombre d’établissements publics à caractère scientifique, culturel et professionnel (EPSCP), donnant lieu à la création de nouveaux établissements de taille plus importante mais en moins grand nombre : les universités d’Aix-Marseille, de Lorraine, de Bordeaux, de Grenoble, de Clermont-Ferrand et plus récemment, Sorbonne université et l’université de Lille. Des fusions ont également concerné les écoles d’ingénieurs (l’Institut Mines Télécom né de la fusion de l’Institut Mines-Télécom avec 5 écoles de mines en 2017), ainsi que des écoles d’enseignement agricole. Au final, le nombre des opérateurs de la mission recherche et enseignement supérieur a été abaissé de 320 à 270 opérateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 21 -->
 
 ### Les ré-internalisations
 
@@ -369,7 +354,6 @@ Deux opérateurs ont été ré-internalisés au sein des services de l’État, 
 Certains opérateurs ont été dissous comme le GIP pour l’Éducation numérique en Afrique et l’Agence nationale des services à la personne (ANSP) en 2014, le GIP Observatoire des sciences et des techniques en 2016 ou encore le Fonds de solidarité en 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: 22 Opérateurs de l’État PLF 2020 -->
 
 ### FINANCEMENTS DE L’ÉTAT ET EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -390,7 +374,6 @@ Ces différents dispositifs d’encadrement doivent être accompagnés de réfor
 En PLF 2020, les 483 opérateurs de l’État bénéficieront d'un total de 56 527 M€ de financements publics, dont 29 137 M€ (soit 51,54 %) sous forme de subventions pour charges de service public destinées au financement de leurs dépenses de personnel et de fonctionnement, 13 303 M€ (soit 23,5 %) sous forme de transferts destinés au financement de leurs dépenses d’interventions, 665 M€ sous forme de dotations en fonds propres destinées à financer leurs investissements (soit 1 %) et 13 419 M€ (soit 23 %) de taxes affectées.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 23 -->
 
 ### Les subventions pour charges de service public (SCSP)
 
@@ -411,7 +394,6 @@ Certaines attributions de taxes sont toutefois en baisses. Ainsi, l’office nat
 Le tableau ci-dessous ne présente qu’une vision partielle des ressources fiscales affectées. Le périmètre pris en compte ne porte que sur le champ strict des opérateurs. Ainsi les ressources fiscales versées aux chambres de commerce et d’industrie et autres entités ne sont pas présentées dans la mesure où ces organismes ne sont pas qualifiés d’opérateurs de l’État. La présentation globale des taxes affectées figure à l’annexe du PLF « Évaluations des voies et moyens » – Tome I – Les évaluations de recettes.
 
 <!-- p. 23 -->
-<!-- entete-page: 24 Opérateurs de l’État PLF 2020 -->
 
 Source : annexe au PLF 2020 "Evaluations des voies et moyens" Tome I - Les évaluations de recettes - En milliers d'Euros
 
@@ -420,7 +402,6 @@ Source : annexe au PLF 2020 "Evaluations des voies et moyens" Tome I - Les éval
 Par rapport à la LFI 2019, les dotations en fonds propres baissent de 32 M€ (-4,6%) et représentent, en PLF 2020, 1 % de l’effort financier de l’État en faveur des opérateurs. Les plus importantes baisses concernent : les universités, le Centre national d'études spatiales (CNES), l’École polytechnique et l’Établissement public d'aménagement universitaire de la région Île-de-France (EPAURIF). Ces baisses sont partiellement compensées par la hausse des dotations en fonds propres prévues pour le Centre des monuments nationaux (CMN), l’Agence de services et de paiement (ASP), l’Institution nationale des Invalides (INI) et les autres opérateurs d'enseignement supérieur et de recherche.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 25 -->
 
 ### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
@@ -435,7 +416,6 @@ En Euros
 A champ constant, les financements de l’État à ses opérateurs augmentent (+2,1 % en PLF 2020 par rapport à la LFI 2019 au format PLF 2020).
 
 <!-- p. 25 -->
-<!-- entete-page: 26 Opérateurs de l’État PLF 2020 -->
 
 ### EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -456,7 +436,6 @@ L’évolution courante des autorisations d’emplois des opérateurs entre la l
 - des mesures de transfert T2/T3 pour +1 576 ETPT dont notamment, +613 à l’Établissement public du musée et du domaine national de Versailles, +439 ETPT au Musée d'Orsay et musée de l'Orangerie, +309 ETPT aux autres opérateurs d'enseignement supérieur et de recherche et +116 ETPT au Centre des monuments nationaux.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 27 -->
 
 <!-- tableau id=p026-t134 pages=26-28 -->
 - **Titre** : Détail des emplois rémunérés par les opérateurs
@@ -523,10 +502,8 @@ L’évolution courante des autorisations d’emplois des opérateurs entre la l
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 29 -->
 
 <!-- p. 29 -->
-<!-- entete-page: 30 Opérateurs de l’État PLF 2020 -->
 
 ### CADRES DE GOUVERNANCE ET DE GESTION
 
@@ -553,7 +530,6 @@ Enfin, la circulaire du 5 juin 2019 relative à la transformation des administra
 # ANNEXES
 
 <!-- p. 31 -->
-<!-- entete-page: 32 Opérateurs de l’État PLF 2020 -->
 
 ### LISTE DES OPÉRATEURS DE L’ÉTAT
 
@@ -759,7 +735,6 @@ Pour faciliter la lecture de cette liste, les 483 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: 40 Opérateurs de l’État PLF 2020 -->
 
 ### DÉTAIL DES CATÉGORIES D'OPÉRATEURS PAR ORDRE ALPHABÉTIQUE
 
@@ -801,7 +776,6 @@ Pour faciliter la lecture de cette liste, les 483 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 41 -->
 
 <!-- tableau id=p040-t274 pages=40 -->
 - **Titre** : CATÉGORIE : Réseau des œuvres universitaires et scolaires (rattachée au programme 231 "Vie étudiante" de la mission "Recherche et enseignement supérieur")
@@ -850,7 +824,6 @@ Pour faciliter la lecture de cette liste, les 483 opérateurs figurant au PLF 20
 CONSERVATOIRE NATIONAL ARTS ET METIERS
 
 <!-- p. 41 -->
-<!-- entete-page: 42 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p041-t114 pages=41 -->
 | Opérateur de la catégorie | Statut |
@@ -906,7 +879,6 @@ CONSERVATOIRE NATIONAL ARTS ET METIERS
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 43 -->
 
 Opérateur de la catégorie Statut
 
@@ -1001,7 +973,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: 44 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p043-t756 pages=43-44 -->
 - **Titre** : CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1052,7 +1023,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 45 -->
 
 <!-- tableau id=p044-t746 pages=44-45 -->
 - **Titre** : CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture (rattachée au programme 224 "Transmission des savoirs et démocratisation de la culture" de la mission "Culture")
@@ -1082,7 +1052,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: 46 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p045-t445 pages=45 -->
 - **Titre** : CATÉGORIE : Communautés d'universités et d'établissements (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1111,7 +1080,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 47 -->
 
 <!-- tableau id=p046-t185 pages=46 -->
 - **Titre** : CATÉGORIE : Ecoles et formations d'ingénieurs (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1179,7 +1147,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: 48 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p047-t414 pages=47 -->
 - **Titre** : CATÉGORIE : Ecoles d'art en Région (rattachée au programme 224 "Transmission des savoirs et démocratisation de la culture" de la mission "Culture")
@@ -1208,7 +1175,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 49 -->
 
 <!-- tableau id=p048-t160 pages=48 -->
 - **Titre** : CATÉGORIE : Parcs nationaux (rattachée au programme 113 "Paysages, eau et biodiversité" de la mission "Écologie, développement et mobilité durables")
@@ -1229,7 +1195,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: 50 Opérateurs de l’État PLF 2020 -->
 
 ### BUDGET INITIAUX 2019 DES OPÉRATEURS DE L'ÉTAT
 
@@ -1294,7 +1259,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 51 -->
 
 ### CEREQ - CENTRE D'ETUDES ET DE RECHERCHES SUR LES QUALIFICATIONS
 
@@ -1335,7 +1299,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: 52 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1386,7 +1349,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 53 -->
 
 ### FRANCEAGRIMER
 
@@ -1427,7 +1389,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: 54 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1487,7 +1448,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 55 -->
 
 ### MUSÉE D'ORSAY ET MUSÉE DE L'ORANGERIE
 
@@ -1528,7 +1488,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: 56 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1582,7 +1541,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 57 -->
 
 ### EPV - ETABLISSEMENT PUBLIC DU MUSÉE ET DU DOMAINE NATIONAL DE VERSAILLES
 
@@ -1623,7 +1581,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: 58 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1674,7 +1631,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 59 -->
 
 ### LNE - LABORATOIRE NATIONAL DE MÉTROLOGIE ET D'ESSAIS
 
@@ -1729,7 +1685,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: 60 Opérateurs de l’État PLF 2020 -->
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
 
@@ -1770,7 +1725,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 61 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1830,7 +1784,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: 62 Opérateurs de l’État PLF 2020 -->
 
 ### CNAC-GP - CENTRE NATIONAL D'ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -1871,7 +1824,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 63 -->
 
 <!-- tableau id=p062-t150 pages=62 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1924,7 +1876,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: 64 Opérateurs de l’État PLF 2020 -->
 
 ### AFA - AGENCE FRANÇAISE DE L'ADOPTION
 
@@ -1964,7 +1915,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 65 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2014,7 +1964,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### EPPD - ETABLISSEMENT PUBLIC DU PALAIS DE LA PORTE DORÉE
 
 <!-- p. 65 -->
-<!-- entete-page: 66 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p065-t185 pages=65 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2073,7 +2022,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 67 -->
 
 <!-- tableau id=p066-t189 pages=66 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2111,7 +2059,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ANTAI - AGENCE NATIONALE DE TRAITEMENT AUTOMATISÉ DES INFRACTIONS
 
 <!-- p. 67 -->
-<!-- entete-page: 68 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p067-t185 pages=67 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2168,7 +2115,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 69 -->
 
 <!-- tableau id=p068-t189 pages=68 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2207,7 +2153,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CAMPUS FRANCE
 
 <!-- p. 69 -->
-<!-- entete-page: 70 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p069-t185 pages=69 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2263,7 +2208,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 71 -->
 
 <!-- tableau id=p070-t189 pages=70 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2300,7 +2244,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MUSÉE NATIONAL DE LA MARINE
 
 <!-- p. 71 -->
-<!-- entete-page: 72 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p071-t185 pages=71 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2357,7 +2300,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 73 -->
 
 <!-- tableau id=p072-t189 pages=72 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2393,7 +2335,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CNSMD PARIS - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE PARIS
 
 <!-- p. 73 -->
-<!-- entete-page: 74 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p073-t185 pages=73 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2453,7 +2394,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 75 -->
 
 <!-- tableau id=p074-t189 pages=74 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2489,7 +2429,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### IFPEN - IFP ENERGIES NOUVELLES
 
 <!-- p. 75 -->
-<!-- entete-page: 76 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p075-t185 pages=75 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2546,7 +2485,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 77 -->
 
 ### IFREMER - INSTITUT FRANÇAIS DE RECHERCHE POUR L'EXPLOITATION DE LA MER
 
@@ -2587,7 +2525,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: 78 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2638,7 +2575,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 79 -->
 
 ### MUCEM - MUSÉE DES CIVILISATIONS DE L'EUROPE ET DE LA MÉDITERRANÉE
 
@@ -2679,7 +2615,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: 80 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2731,7 +2666,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 81 -->
 
 ### CONSEIL NATIONAL DES COMMUNES « COMPAGNON DE LA LIBÉRATION »
 
@@ -2772,7 +2706,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: 82 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2822,7 +2755,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 83 -->
 
 ### INED - INSTITUT NATIONAL D'ÉTUDES DÉMOGRAPHIQUES
 
@@ -2880,7 +2812,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: 84 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p083-t203 pages=83 -->
 - **Titre** : DÉPENSES DE L'EPST
@@ -2919,7 +2850,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### RMN-GP - RÉUNION DES MUSÉES NATIONAUX - GRAND PALAIS
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 85 -->
 
 <!-- tableau id=p084-t185 pages=84 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -2960,7 +2890,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INFOMA - INSTITUT NATIONAL DE FORMATION DES PERSONNELS DU MINISTÈRE DE L'AGRICULTURE
 
 <!-- p. 85 -->
-<!-- entete-page: 86 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p085-t185 pages=85 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3016,7 +2945,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 87 -->
 
 <!-- tableau id=p086-t189 pages=86 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3053,7 +2981,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ONERA - OFFICE NATIONAL D'ÉTUDES ET DE RECHERCHES AÉROSPATIALES
 
 <!-- p. 87 -->
-<!-- entete-page: 88 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p087-t185 pages=87 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3109,7 +3036,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 89 -->
 
 <!-- tableau id=p088-t189 pages=88 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3144,7 +3070,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### AFITF - AGENCE DE FINANCEMENT DES INFRASTRUCTURES DE TRANSPORT DE FRANCE
 
 <!-- p. 89 -->
-<!-- entete-page: 90 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p089-t185 pages=89 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3200,7 +3125,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 91 -->
 
 <!-- tableau id=p090-t189 pages=90 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3234,7 +3158,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CMN - CENTRE DES MONUMENTS NATIONAUX
 
 <!-- p. 91 -->
-<!-- entete-page: 92 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p091-t185 pages=91 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3294,7 +3217,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 93 -->
 
 <!-- tableau id=p092-t189 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3330,7 +3252,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INCA - INSTITUT NATIONAL DU CANCER
 
 <!-- p. 93 -->
-<!-- entete-page: 94 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p093-t185 pages=93 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3385,7 +3306,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 95 -->
 
 <!-- tableau id=p094-t189 pages=94 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3427,7 +3347,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INERIS - INSTITUT NATIONAL DE L'ENVIRONNEMENT INDUSTRIEL ET DES RISQUES
 
 <!-- p. 95 -->
-<!-- entete-page: 96 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p095-t185 pages=95 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3484,7 +3403,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 97 -->
 
 <!-- tableau id=p096-t189 pages=96 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3522,7 +3440,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ANTS - AGENCE NATIONALE DES TITRES SÉCURISÉS
 
 <!-- p. 97 -->
-<!-- entete-page: 98 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p097-t185 pages=97 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3578,7 +3495,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 99 -->
 
 <!-- tableau id=p098-t189 pages=98 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3624,7 +3540,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ECOLES D'ENSEIGNEMENT SUPÉRIEUR AGRICOLE ET VÉTÉRINAIRE
 
 <!-- p. 99 -->
-<!-- entete-page: 100 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p099-t185 pages=99 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3683,7 +3598,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 101 -->
 
 <!-- tableau id=p100-t189 pages=100 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3723,7 +3637,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### BRGM - BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES
 
 <!-- p. 101 -->
-<!-- entete-page: 102 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p101-t185 pages=101 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3780,7 +3693,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CNES - CENTRE NATIONAL D'ÉTUDES SPATIALES
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 103 -->
 
 <!-- tableau id=p102-t185 pages=102 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3837,7 +3749,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: 104 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p103-t189 pages=103 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3878,7 +3789,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ONISEP - OFFICE NATIONAL D'INFORMATION SUR LES ENSEIGNEMENTS ET LES PROFESSIONS
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 105 -->
 
 <!-- tableau id=p104-t185 pages=104 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -3934,7 +3844,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: 106 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p105-t189 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3972,7 +3881,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ASSOCIATIONS DE COORDINATION TECHNIQUE AGRICOLE ET DES INDUSTRIES AGROALIMENTAIRES
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 107 -->
 
 <!-- tableau id=p106-t185 pages=106 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -4025,7 +3933,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ASP - AGENCE DE SERVICES ET DE PAIEMENT
 
 <!-- p. 107 -->
-<!-- entete-page: 108 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p107-t185 pages=107 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -4085,7 +3992,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 109 -->
 
 <!-- tableau id=p108-t189 pages=108 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4125,7 +4031,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### IGN - INSTITUT NATIONAL DE L'INFORMATION GÉOGRAPHIQUE ET FORESTIÈRE
 
 <!-- p. 109 -->
-<!-- entete-page: 110 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p109-t185 pages=109 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -4182,7 +4087,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 111 -->
 
 <!-- tableau id=p110-t178 pages=110 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4218,7 +4122,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: 112 Opérateurs de l’État PLF 2020 -->
 
 ### GEODERIS
 
@@ -4271,7 +4174,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 113 -->
 
 ### COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
 
@@ -4312,7 +4214,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: 114 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4378,7 +4279,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 115 -->
 
 ### ASC - AGENCE DU SERVICE CIVIQUE
 
@@ -4404,7 +4304,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: 116 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p115-t150 pages=115 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -4456,7 +4355,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 117 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -4501,7 +4399,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: 118 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p117-t150 pages=117 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -4557,7 +4454,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 119 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -4587,7 +4483,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: 120 Opérateurs de l’État PLF 2020 -->
 
 ### ARS - AGENCES RÉGIONALES DE SANTÉ
 
@@ -4628,7 +4523,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 121 -->
 
 <!-- tableau id=p120-t150 pages=120 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4680,7 +4574,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: 122 Opérateurs de l’État PLF 2020 -->
 
 ### BNF - BIBLIOTHÈQUE NATIONALE DE FRANCE
 
@@ -4721,7 +4614,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 123 -->
 
 <!-- tableau id=p122-t150 pages=122 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4776,7 +4668,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: 124 Opérateurs de l’État PLF 2020 -->
 
 ### AEFE - AGENCE POUR L'ENSEIGNEMENT FRANÇAIS À L'ÉTRANGER
 
@@ -4817,7 +4708,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 125 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4865,7 +4755,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: 126 Opérateurs de l’État PLF 2020 -->
 
 ### IRA - INSTITUTS RÉGIONAUX D'ADMINISTRATION
 
@@ -4906,7 +4795,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 127 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4959,7 +4847,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ETABLISSEMENT PUBLIC DU MARAIS POITEVIN
 
 <!-- p. 127 -->
-<!-- entete-page: 128 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p127-t185 pages=127 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5019,7 +4906,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 129 -->
 
 <!-- tableau id=p128-t189 pages=128 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5054,7 +4940,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
 
 <!-- p. 129 -->
-<!-- entete-page: 130 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p129-t185 pages=129 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5111,7 +4996,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 131 -->
 
 <!-- tableau id=p130-t189 pages=130 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5146,7 +5030,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### GRANDE CHANCELLERIE DE LA LÉGION D'HONNEUR
 
 <!-- p. 131 -->
-<!-- entete-page: 132 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p131-t185 pages=131 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5197,7 +5080,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 133 -->
 
 <!-- tableau id=p132-t185 pages=132 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5254,7 +5136,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: 134 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p133-t189 pages=133 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5292,7 +5173,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ENPC - ECOLE NATIONALE DES PONTS ET CHAUSSÉES
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 135 -->
 
 <!-- tableau id=p134-t185 pages=134 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5352,7 +5232,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: 136 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p135-t189 pages=135 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5388,7 +5267,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### IHEST - INSTITUT DES HAUTES ETUDES POUR LA SCIENCE ET LA TECHNOLOGIE
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 137 -->
 
 <!-- tableau id=p136-t185 pages=136 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5442,7 +5320,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: 138 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p137-t189 pages=137 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5476,7 +5353,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MUSÉE DE L'ARMÉE
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 139 -->
 
 <!-- tableau id=p138-t185 pages=138 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -5536,7 +5412,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: 140 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p139-t189 pages=139 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5588,7 +5463,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 141 -->
 
 ### RÉSEAU CANOPÉ
 
@@ -5629,7 +5503,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: 142 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p141-t150 pages=141 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5685,7 +5558,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 143 -->
 
 ### ANDRA - AGENCE NATIONALE POUR LA GESTION DES DÉCHETS RADIOACTIFS
 
@@ -5742,7 +5614,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: 144 Opérateurs de l’État PLF 2020 -->
 
 ### INRAE - INSTITUT NATIONAL POUR LA RECHERCHE EN AGRICULTURE, ALIMENTATION ET ENVIRONNEMENT
 
@@ -5783,7 +5654,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 145 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5837,7 +5707,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: 146 Opérateurs de l’État PLF 2020 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -5877,7 +5746,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 147 -->
 
 <!-- tableau id=p146-t150 pages=146 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5928,7 +5796,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: 148 Opérateurs de l’État PLF 2020 -->
 
 ### THÉÂTRE NATIONAL DE LA COLLINE
 
@@ -5968,7 +5835,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 149 -->
 
 <!-- tableau id=p148-t150 pages=148 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5995,7 +5861,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: 150 Opérateurs de l’État PLF 2020 -->
 
 ### CENTRE INFFO - CENTRE POUR LE DÉVELOPPEMENT DE L'INFORMATION SUR LA FORMATION PERMANENTE
 
@@ -6048,7 +5913,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 151 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -6089,7 +5953,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: 152 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p151-t150 pages=151 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6141,7 +6004,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 153 -->
 
 ### CENTRE NATIONAL DES ARTS DU CIRQUE
 
@@ -6183,7 +6045,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CIRAD - CENTRE DE COOPÉRATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DÉVELOPPEMENT
 
 <!-- p. 153 -->
-<!-- entete-page: 154 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p153-t185 pages=153 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -6240,7 +6101,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MUSÉE HENNER-MOREAU
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 155 -->
 
 <!-- tableau id=p154-t185 pages=154 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -6293,7 +6153,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: 156 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p155-t189 pages=155 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6335,7 +6194,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 157 -->
 
 <!-- tableau id=p156-t150 pages=156 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -6387,7 +6245,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: 158 Opérateurs de l’État PLF 2020 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6442,7 +6299,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 159 -->
 
 <!-- tableau id=p158-t150 pages=158 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6498,7 +6354,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: 160 Opérateurs de l’État PLF 2020 -->
 
 ### COMÉDIE FRANÇAISE
 
@@ -6539,7 +6394,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 161 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6591,7 +6445,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: 162 Opérateurs de l’État PLF 2020 -->
 
 ### UNIVERSCIENCE
 
@@ -6632,7 +6485,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 163 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6686,7 +6538,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: 164 Opérateurs de l’État PLF 2020 -->
 
 ### IFCE - INSTITUT FRANÇAIS DU CHEVAL ET DE L'ÉQUITATION
 
@@ -6727,7 +6578,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 165 -->
 
 <!-- tableau id=p164-t150 pages=164 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6788,7 +6638,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: 166 Opérateurs de l’État PLF 2020 -->
 
 ### IRD - INSTITUT DE RECHERCHE POUR LE DÉVELOPPEMENT
 
@@ -6814,7 +6663,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 167 -->
 
 <!-- tableau id=p166-t150 pages=166 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -6873,7 +6721,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: 168 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p167-t150 pages=167 -->
 - **Titre** : RECETTES DE L'EPST
@@ -6927,7 +6774,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 169 -->
 
 <!-- tableau id=p168-t150 pages=168 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6983,7 +6829,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: 170 Opérateurs de l’État PLF 2020 -->
 
 ### INP - INSTITUT NATIONAL DU PATRIMOINE
 
@@ -7023,7 +6868,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 171 -->
 
 <!-- tableau id=p170-t150 pages=170 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7050,7 +6894,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: 172 Opérateurs de l’État PLF 2020 -->
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D'ART DRAMATIQUE
 
@@ -7090,7 +6933,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 173 -->
 
 <!-- tableau id=p172-t150 pages=172 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7117,7 +6959,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: 174 Opérateurs de l’État PLF 2020 -->
 
 ### INAO - INSTITUT NATIONAL DE L'ORIGINE ET DE LA QUALITÉ
 
@@ -7158,7 +6999,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 175 -->
 
 <!-- tableau id=p174-t150 pages=174 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7217,7 +7057,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: 176 Opérateurs de l’État PLF 2020 -->
 
 ### ENAC - ECOLE NATIONALE DE L'AVIATION CIVILE
 
@@ -7258,7 +7097,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 177 -->
 
 <!-- tableau id=p176-t150 pages=176 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7309,7 +7147,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: 178 Opérateurs de l’État PLF 2020 -->
 
 ### ADEME - AGENCE DE L'ENVIRONNEMENT ET DE LA MAÎTRISE DE L'ÉNERGIE
 
@@ -7350,7 +7187,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 179 -->
 
 <!-- tableau id=p178-t150 pages=178 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7405,7 +7241,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: 180 Opérateurs de l’État PLF 2020 -->
 
 ### MUSÉE GUIMET
 
@@ -7446,7 +7281,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 181 -->
 
 <!-- tableau id=p180-t150 pages=180 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7475,7 +7309,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: 182 Opérateurs de l’État PLF 2020 -->
 
 ### ETABLISSEMENT PUBLIC DU CHÂTEAU DE FONTAINEBLEAU
 
@@ -7516,7 +7349,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 183 -->
 
 <!-- tableau id=p182-t150 pages=182 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7573,7 +7405,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: 184 Opérateurs de l’État PLF 2020 -->
 
 ### X - ECOLE POLYTECHNIQUE
 
@@ -7614,7 +7445,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 185 -->
 
 <!-- tableau id=p184-t150 pages=184 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7669,7 +7499,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: 186 Opérateurs de l’État PLF 2020 -->
 
 ### ECOLES D'ART EN RÉGION
 
@@ -7709,7 +7538,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 187 -->
 
 <!-- tableau id=p186-t150 pages=186 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7738,7 +7566,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ECOLE NAVALE
 
 <!-- p. 187 -->
-<!-- entete-page: 188 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p187-t185 pages=187 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -7797,7 +7624,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 189 -->
 
 <!-- tableau id=p188-t178 pages=188 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7835,7 +7661,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MUSÉE DU LOUVRE
 
 <!-- p. 189 -->
-<!-- entete-page: 190 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p189-t185 pages=189 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -7895,7 +7720,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 191 -->
 
 <!-- tableau id=p190-t189 pages=190 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7932,7 +7756,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### FRANCE COMPÉTENCES
 
 <!-- p. 191 -->
-<!-- entete-page: 192 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p191-t185 pages=191 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -7984,7 +7807,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INRIA - INSTITUT NATIONAL DE RECHERCHE EN INFORMATIQUE ET EN AUTOMATIQUE
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 193 -->
 
 <!-- tableau id=p192-t185 pages=192 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8039,7 +7861,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: 194 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p193-t189 pages=193 -->
 - **Titre** : DÉPENSES DE L'EPST
@@ -8081,7 +7902,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### OFII - OFFICE FRANÇAIS DE L'IMMIGRATION ET DE L'INTÉGRATION
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 195 -->
 
 <!-- tableau id=p194-t185 pages=194 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8138,7 +7958,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: 196 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p195-t189 pages=195 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8175,7 +7994,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ANS - AGENCE NATIONALE DU SPORT
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 197 -->
 
 <!-- tableau id=p196-t185 pages=196 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8231,7 +8049,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: 198 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p197-t189 pages=197 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8268,7 +8085,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### THÉÂTRE NATIONAL DE CHAILLOT
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 199 -->
 
 <!-- tableau id=p198-t185 pages=198 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8317,7 +8133,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: 200 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p199-t189 pages=199 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8356,7 +8171,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 201 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -8397,7 +8211,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: 202 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p201-t150 pages=201 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -8449,7 +8262,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 203 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8507,7 +8319,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: 204 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p203-t150 pages=203 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8562,7 +8373,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 205 -->
 
 ### OPÉRA NATIONAL DE PARIS
 
@@ -8603,7 +8413,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: 206 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p205-t150 pages=205 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8654,7 +8463,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 207 -->
 
 ### ANACT - AGENCE NATIONALE POUR L'AMÉLIORATION DES CONDITIONS DE TRAVAIL
 
@@ -8695,7 +8503,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: 208 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p207-t150 pages=207 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8750,7 +8557,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 209 -->
 
 ### INSTITUT POLYTECHNIQUE DE PARIS
 
@@ -8790,7 +8596,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: 210 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p209-t150 pages=209 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8822,7 +8627,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
 <!-- p. 210 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 211 -->
 
 <!-- tableau id=p210-t185 pages=210 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8879,7 +8683,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: 212 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p211-t189 pages=211 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8918,7 +8721,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INTEFP - INSTITUT NATIONAL DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE
 
 <!-- p. 212 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 213 -->
 
 <!-- tableau id=p212-t185 pages=212 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -8977,7 +8779,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: 214 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p213-t189 pages=213 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9010,7 +8811,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### EPPGHV - ETABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
 <!-- p. 214 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 215 -->
 
 <!-- tableau id=p214-t185 pages=214 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9067,7 +8867,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: 216 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p215-t189 pages=215 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9104,7 +8903,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### EPAURIF - ETABLISSEMENT PUBLIC D'AMÉNAGEMENT UNIVERSITAIRE DE LA RÉGION ILE-DE-FRANCE
 
 <!-- p. 216 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 217 -->
 
 <!-- tableau id=p216-t185 pages=216 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9160,7 +8958,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: 218 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p217-t189 pages=217 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9193,7 +8990,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### GIP - BIO - AGENCE FRANÇAISE POUR LE DÉVELOPPEMENT ET LA PROMOTION DE L'AGRICULTURE BIOLOGIQUE
 
 <!-- p. 218 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 219 -->
 
 <!-- tableau id=p218-t185 pages=218 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9253,7 +9049,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: 220 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p219-t189 pages=219 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9289,7 +9084,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### BUSINESS FRANCE
 
 <!-- p. 220 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 221 -->
 
 <!-- tableau id=p220-t185 pages=220 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9346,7 +9140,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: 222 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p221-t189 pages=221 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9383,7 +9176,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ENTPE - ECOLE NATIONALE DES TRAVAUX PUBLICS DE L'ETAT
 
 <!-- p. 222 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 223 -->
 
 <!-- tableau id=p222-t185 pages=222 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9443,7 +9235,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: 224 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p223-t189 pages=223 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9479,7 +9270,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ENA - ECOLE NATIONALE D'ADMINISTRATION
 
 <!-- p. 224 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 225 -->
 
 <!-- tableau id=p224-t185 pages=224 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9536,7 +9326,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: 226 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p225-t189 pages=225 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9575,7 +9364,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### OPPIC - OPÉRATEUR DU PATRIMOINE ET DES PROJETS IMMOBILIERS DE LA CULTURE
 
 <!-- p. 226 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 227 -->
 
 <!-- tableau id=p226-t185 pages=226 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9632,7 +9420,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: 228 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p227-t189 pages=227 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9665,7 +9452,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### GENES - GROUPEMENT DES ÉCOLES NATIONALES D'ÉCONOMIE ET STATISTIQUE
 
 <!-- p. 228 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 229 -->
 
 <!-- tableau id=p228-t185 pages=228 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9722,7 +9508,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: 230 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p229-t189 pages=229 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9761,7 +9546,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CNAPS - CONSEIL NATIONAL DES ACTIVITÉS PRIVÉES DE SÉCURITÉ
 
 <!-- p. 230 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 231 -->
 
 <!-- tableau id=p230-t185 pages=230 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9818,7 +9602,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: 232 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p231-t189 pages=231 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9854,7 +9637,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### AFR - ACADÉMIE DE FRANCE À ROME
 
 <!-- p. 232 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 233 -->
 
 <!-- tableau id=p232-t185 pages=232 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -9903,7 +9685,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: 234 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p233-t189 pages=233 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9942,7 +9723,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 235 -->
 
 <!-- tableau id=p234-t150 pages=234 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -9995,7 +9775,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: 236 Opérateurs de l’État PLF 2020 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -10051,7 +9830,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 237 -->
 
 <!-- tableau id=p236-t150 pages=236 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10102,7 +9880,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: 238 Opérateurs de l’État PLF 2020 -->
 
 ### ENSM - ECOLE NATIONALE SUPÉRIEURE MARITIME
 
@@ -10143,7 +9920,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 239 -->
 
 <!-- tableau id=p238-t150 pages=238 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10195,7 +9971,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: 240 Opérateurs de l’État PLF 2020 -->
 
 ### OPÉRA COMIQUE
 
@@ -10235,7 +10010,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 241 -->
 
 <!-- tableau id=p240-t150 pages=240 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10286,7 +10060,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: 242 Opérateurs de l’État PLF 2020 -->
 
 ### ONAC-VG - OFFICE NATIONAL DES ANCIENS COMBATTANTS ET VICTIMES DE GUERRE
 
@@ -10327,7 +10100,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 243 -->
 
 <!-- tableau id=p242-t150 pages=242 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10385,7 +10157,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: 244 Opérateurs de l’État PLF 2020 -->
 
 ### GROUPE MINES TÉLÉCOM
 
@@ -10426,7 +10197,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 245 -->
 
 <!-- tableau id=p244-t150 pages=244 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10481,7 +10251,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: 246 Opérateurs de l’État PLF 2020 -->
 
 ### CNED - CENTRE NATIONAL D'ENSEIGNEMENT À DISTANCE
 
@@ -10522,7 +10291,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 247 -->
 
 <!-- tableau id=p246-t150 pages=246 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10576,7 +10344,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: 248 Opérateurs de l’État PLF 2020 -->
 
 ### THÉÂTRE NATIONAL DE L'ODÉON
 
@@ -10616,7 +10383,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 249 -->
 
 <!-- tableau id=p248-t150 pages=248 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10645,7 +10411,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MNS - MUSÉE NATIONAL DU SPORT
 
 <!-- p. 249 -->
-<!-- entete-page: 250 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p249-t185 pages=249 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -10702,7 +10467,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 251 -->
 
 <!-- tableau id=p250-t189 pages=250 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10736,7 +10500,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CNSMD LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE LYON
 
 <!-- p. 251 -->
-<!-- entete-page: 252 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p251-t185 pages=251 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -10793,7 +10556,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 253 -->
 
 <!-- tableau id=p252-t189 pages=252 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10830,7 +10592,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INPS - INSTITUT NATIONAL DE POLICE SCIENTIFIQUE
 
 <!-- p. 253 -->
-<!-- entete-page: 254 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p253-t185 pages=253 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -10886,7 +10647,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 255 -->
 
 <!-- tableau id=p254-t189 pages=254 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10923,7 +10683,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ANCT - AGENCE NATIONALE DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 255 -->
-<!-- entete-page: 256 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p255-t185 pages=255 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -10972,7 +10731,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 257 -->
 
 <!-- tableau id=p256-t189 pages=256 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11011,7 +10769,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: 258 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p257-t150 pages=257 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -11063,7 +10820,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 259 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -11120,7 +10876,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: 260 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11173,7 +10928,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 261 -->
 
 ### ENAP - ECOLE NATIONALE DE L'ADMINISTRATION PÉNITENTIAIRE
 
@@ -11214,7 +10968,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: 262 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p261-t150 pages=261 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11266,7 +11019,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 263 -->
 
 ### ISAE - INSTITUT SUPÉRIEUR DE L'AÉRONAUTIQUE ET DE L'ESPACE
 
@@ -11307,7 +11059,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: 264 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p263-t150 pages=263 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11362,7 +11113,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 265 -->
 
 ### EPIDE - ETABLISSEMENT PUBLIC D'INSERTION DE LA DÉFENSE
 
@@ -11403,7 +11153,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: 266 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p265-t150 pages=265 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11455,7 +11204,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 267 -->
 
 ### MUSÉE DE L'AIR ET DE L'ESPACE
 
@@ -11496,7 +11244,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: 268 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p267-t150 pages=267 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11549,7 +11296,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 269 -->
 
 ### CNPF - CENTRE NATIONAL DE LA PROPRIÉTÉ FORESTIÈRE
 
@@ -11590,7 +11336,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: 270 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p269-t150 pages=269 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11641,7 +11386,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 271 -->
 
 ### CIEP - CENTRE INTERNATIONAL D'ÉTUDES PÉDAGOGIQUES
 
@@ -11682,7 +11426,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: 272 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p271-t150 pages=271 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11734,7 +11477,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 273 -->
 
 ### SHOM - SERVICE HYDROGRAPHIQUE ET OCÉANOGRAPHIQUE DE LA MARINE
 
@@ -11775,7 +11517,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: 274 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11830,7 +11571,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 275 -->
 
 ### ECOLES ET FORMATIONS D'INGÉNIEURS
 
@@ -11871,7 +11611,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: 276 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11940,7 +11679,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 277 -->
 
 ### PÔLE EMPLOI
 
@@ -11966,7 +11704,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: 278 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p277-t150 pages=277 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -12019,7 +11756,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 279 -->
 
 <!-- tableau id=p278-t150 pages=278 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -12076,7 +11812,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: 280 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p279-t176 pages=279 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -12130,7 +11865,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 281 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -12184,7 +11918,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: 282 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p281-t150 pages=281 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12216,7 +11949,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### CNAP - CENTRE NATIONAL DES ARTS PLASTIQUES
 
 <!-- p. 282 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 283 -->
 
 <!-- tableau id=p282-t185 pages=282 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -12265,7 +11997,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: 284 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p283-t189 pages=283 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12304,7 +12035,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 285 -->
 
 <!-- tableau id=p284-t150 pages=284 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -12348,7 +12078,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: 286 Opérateurs de l’État PLF 2020 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -12403,7 +12132,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 287 -->
 
 <!-- tableau id=p286-t150 pages=286 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12453,7 +12181,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: 288 Opérateurs de l’État PLF 2020 -->
 
 ### MUSÉE PICASSO
 
@@ -12494,7 +12221,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 289 -->
 
 <!-- tableau id=p288-t150 pages=288 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12522,7 +12248,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: 290 Opérateurs de l’État PLF 2020 -->
 
 ### CEREMA - CENTRE D'ÉTUDES ET D'EXPERTISE SUR LES RISQUES, L'ENVIRONNEMENT, LA MOBILITÉ ET L'AMÉNAGEMENT
 
@@ -12562,7 +12287,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 291 -->
 
 <!-- tableau id=p290-t150 pages=290 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12621,7 +12345,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: 292 Opérateurs de l’État PLF 2020 -->
 
 ### ECOLE DE L'AIR
 
@@ -12662,7 +12385,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 293 -->
 
 <!-- tableau id=p292-t150 pages=292 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12714,7 +12436,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: 294 Opérateurs de l’État PLF 2020 -->
 
 ### ANCOLS - AGENCE NATIONALE DE CONTRÔLE DU LOGEMENT SOCIAL
 
@@ -12755,7 +12476,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 295 -->
 
 <!-- tableau id=p294-t150 pages=294 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12808,7 +12528,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ANFR - AGENCE NATIONALE DES FRÉQUENCES
 
 <!-- p. 295 -->
-<!-- entete-page: 296 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p295-t185 pages=295 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -12865,7 +12584,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 297 -->
 
 <!-- tableau id=p296-t189 pages=296 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12904,7 +12622,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### OFB - OFFICE FRANÇAIS DE LA BIODIVERSITÉ
 
 <!-- p. 297 -->
-<!-- entete-page: 298 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p297-t185 pages=297 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -12953,7 +12670,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 299 -->
 
 <!-- tableau id=p298-t189 pages=298 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12992,7 +12708,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: 300 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p299-t150 pages=299 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -13044,7 +12759,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 301 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -13100,7 +12814,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: 302 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p301-t150 pages=301 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13151,7 +12864,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 303 -->
 
 ### CINÉMATHÈQUE FRANÇAISE
 
@@ -13193,7 +12905,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ECPAD - ETABLISSEMENT DE COMMUNICATION ET DE PRODUCTION AUDIOVISUELLE DE LA DÉFENSE
 
 <!-- p. 303 -->
-<!-- entete-page: 304 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p303-t185 pages=303 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13250,7 +12961,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 305 -->
 
 <!-- tableau id=p304-t189 pages=304 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13288,7 +12998,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MUSÉE DES ARTS DÉCORATIFS
 
 <!-- p. 305 -->
-<!-- entete-page: 306 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p305-t185 pages=305 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13329,7 +13038,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INSEP - INSTITUT NATIONAL DU SPORT, DE L'EXPERTISE ET DE LA PERFORMANCE
 
 <!-- p. 306 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 307 -->
 
 <!-- tableau id=p306-t185 pages=306 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13387,7 +13095,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: 308 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p307-t189 pages=307 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13431,7 +13138,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 309 -->
 
 ### ODEADOM - OFFICE DE DÉVELOPPEMENT DE L'ÉCONOMIE AGRICOLE D'OUTRE-MER
 
@@ -13472,7 +13178,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: 310 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p309-t150 pages=309 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13524,7 +13229,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 311 -->
 
 ### CNL - CENTRE NATIONAL DU LIVRE
 
@@ -13564,7 +13268,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: 312 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p311-t150 pages=311 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13613,7 +13316,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 313 -->
 
 ### SCSNE - SOCIÉTÉ DU CANAL SEINE NORD EUROPE
 
@@ -13653,7 +13355,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: 314 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13689,7 +13390,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 315 -->
 
 ### CNRS - CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
 
@@ -13746,7 +13446,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: 316 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p315-t203 pages=315 -->
 - **Titre** : DÉPENSES DE L'EPST
@@ -13786,7 +13485,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### MÉTÉO-FRANCE
 
 <!-- p. 316 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 317 -->
 
 <!-- tableau id=p316-t185 pages=316 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13843,7 +13541,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: 318 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p317-t189 pages=317 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13885,7 +13582,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ENSEMBLE INTERCONTEMPORAIN
 
 <!-- p. 318 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 319 -->
 
 <!-- tableau id=p318-t185 pages=318 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13925,7 +13621,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
 <!-- p. 319 -->
-<!-- entete-page: 320 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p319-t185 pages=319 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -13974,7 +13669,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 321 -->
 
 <!-- tableau id=p320-t189 pages=320 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14013,7 +13707,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: 322 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p321-t150 pages=321 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -14054,7 +13747,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 323 -->
 
 ### IRSN - INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
@@ -14095,7 +13787,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: 324 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p323-t150 pages=323 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14153,7 +13844,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 325 -->
 
 ### ANSÉS - AGENCE NATIONALE DE SÉCURITÉ SANITAIRE, DE L'ALIMENTATION, DE L'ENVIRONNEMENT ET DU TRAVAIL
 
@@ -14194,7 +13884,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: 326 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14245,7 +13934,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 327 -->
 
 ### ENSBA - ECOLE NATIONALE SUPÉRIEURE DES BEAUX-ARTS
 
@@ -14286,7 +13974,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: 328 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p327-t150 pages=327 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14338,7 +14025,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 329 -->
 
 ### CELRL - CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES
 
@@ -14379,7 +14065,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: 330 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p329-t150 pages=329 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14434,7 +14119,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 331 -->
 
 ### AFPA - AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES
 
@@ -14489,7 +14173,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: 332 Opérateurs de l’État PLF 2020 -->
 
 ### EPMQB - ETABLISSEMENT PUBLIC DU MUSÉE DU QUAI BRANLY
 
@@ -14530,7 +14213,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 333 -->
 
 <!-- tableau id=p332-t150 pages=332 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14583,7 +14265,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: 334 Opérateurs de l’État PLF 2020 -->
 
 ### VNF - VOIES NAVIGABLES DE FRANCE
 
@@ -14624,7 +14305,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 335 -->
 
 <!-- tableau id=p334-t150 pages=334 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14673,7 +14353,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: 336 Opérateurs de l’État PLF 2020 -->
 
 ### ANSC - AGENCE DU NUMÉRIQUE DE LA SÉCURITÉ CIVILE
 
@@ -14713,7 +14392,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 337 -->
 
 <!-- tableau id=p336-t150 pages=336 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14754,7 +14432,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: 338 Opérateurs de l’État PLF 2020 -->
 
 ### ANR - AGENCE NATIONALE DE LA RECHERCHE
 
@@ -14795,7 +14472,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 339 -->
 
 <!-- tableau id=p338-t150 pages=338 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14852,7 +14528,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: 340 Opérateurs de l’État PLF 2020 -->
 
 ### INRAP - INSTITUT NATIONAL DE RECHERCHES ARCHÉOLOGIQUES PRÉVENTIVES
 
@@ -14893,7 +14568,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 341 -->
 
 <!-- tableau id=p340-t150 pages=340 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14944,7 +14618,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: 342 Opérateurs de l’État PLF 2020 -->
 
 ### RÉSEAU DES ŒUVRES UNIVERSITAIRES ET SCOLAIRES
 
@@ -14985,7 +14658,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 343 -->
 
 <!-- tableau id=p342-t150 pages=342 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15041,7 +14713,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: 344 Opérateurs de l’État PLF 2020 -->
 
 ### ACADÉMIE DES TECHNOLOGIES
 
@@ -15082,7 +14753,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 345 -->
 
 <!-- tableau id=p344-t150 pages=344 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15128,7 +14798,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: 346 Opérateurs de l’État PLF 2020 -->
 
 ### ETABLISSEMENT PUBLIC CITÉ DE LA CÉRAMIQUE - SÈVRES ET LIMOGES
 
@@ -15169,7 +14838,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 347 -->
 
 <!-- tableau id=p346-t150 pages=346 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15223,7 +14891,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: 348 Opérateurs de l’État PLF 2020 -->
 
 ### PARCS NATIONAUX
 
@@ -15264,7 +14931,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 349 -->
 
 <!-- tableau id=p348-t150 pages=348 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15322,7 +14988,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: 350 Opérateurs de l’État PLF 2020 -->
 
 ### CITEPA - CENTRE INTERPROFESSIONNEL TECHNIQUE D'ÉTUDES DE LA POLLUTION ATMOSPHÉRIQUE
 
@@ -15361,7 +15026,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 351 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15418,7 +15082,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: 352 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p351-t150 pages=351 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15445,7 +15108,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 353 -->
 
 ### INHES-J - INSTITUT NATIONAL DES HAUTES ÉTUDES DE LA SÉCURITÉ ET DE LA JUSTICE
 
@@ -15486,7 +15148,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: 354 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p353-t150 pages=353 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15539,7 +15200,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 355 -->
 
 ### UNIVERSITÉS ET ASSIMILÉS
 
@@ -15580,7 +15240,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: 356 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p355-t150 pages=355 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15649,7 +15308,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 357 -->
 
 ### APIJ - AGENCE PUBLIQUE POUR L'IMMOBILIER DE LA JUSTICE
 
@@ -15675,7 +15333,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: 358 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p357-t150 pages=357 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -15727,7 +15384,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 359 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15782,7 +15438,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: 360 Opérateurs de l’État PLF 2020 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15835,7 +15490,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 361 -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15896,7 +15550,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: 362 Opérateurs de l’État PLF 2020 -->
 
 ### CNC - CENTRE NATIONAL DU CINÉMA ET DE L'IMAGE ANIMÉE
 
@@ -15937,7 +15590,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 363 -->
 
 <!-- tableau id=p362-t150 pages=362 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15993,7 +15645,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: 364 Opérateurs de l’État PLF 2020 -->
 
 ### IPEV - INSTITUT POLAIRE FRANÇAIS PAUL-EMILE VICTOR
 
@@ -16034,7 +15685,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 365 -->
 
 <!-- tableau id=p364-t150 pages=364 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16086,7 +15736,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: 366 Opérateurs de l’État PLF 2020 -->
 
 ### ANGDM - AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -16127,7 +15776,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 367 -->
 
 <!-- tableau id=p366-t150 pages=366 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16182,7 +15830,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: 368 Opérateurs de l’État PLF 2020 -->
 
 ### ENSTA PARISTECH - ECOLE NATIONALE SUPÉRIEURE DE TECHNIQUES AVANCÉES PARISTECH
 
@@ -16223,7 +15870,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 369 -->
 
 <!-- tableau id=p368-t150 pages=368 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16275,7 +15921,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: 370 Opérateurs de l’État PLF 2020 -->
 
 ### ENSCI - ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
@@ -16315,7 +15960,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 371 -->
 
 <!-- tableau id=p370-t150 pages=370 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16344,7 +15988,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ATOUT-FRANCE
 
 <!-- p. 371 -->
-<!-- entete-page: 372 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p371-t185 pages=371 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16396,7 +16039,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ECOLE DU LOUVRE
 
 <!-- p. 372 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 373 -->
 
 <!-- tableau id=p372-t185 pages=372 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16445,7 +16087,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: 374 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p373-t189 pages=373 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16484,7 +16125,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 375 -->
 
 <!-- tableau id=p374-t150 pages=374 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -16527,7 +16167,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### ECOLES D'ARCHITECTURE - ECOLES NATIONALES SUPÉRIEURES D'ARCHITECTURE
 
 <!-- p. 375 -->
-<!-- entete-page: 376 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p375-t185 pages=375 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16587,7 +16226,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 377 -->
 
 <!-- tableau id=p376-t189 pages=376 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16620,7 +16258,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### INI - INSTITUTION NATIONALE DES INVALIDES
 
 <!-- p. 377 -->
-<!-- entete-page: 378 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p377-t185 pages=377 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16677,7 +16314,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 379 -->
 
 <!-- tableau id=p378-t189 pages=378 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16714,7 +16350,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### SOLIDEO - SOCIÉTÉ DE LIVRAISON DES ÉQUIPEMENTS OLYMPIQUES ET PARALYMPIQUES
 
 <!-- p. 379 -->
-<!-- entete-page: 380 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p379-t185 pages=379 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16768,7 +16403,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 ### GÉNOPOLE
 
 <!-- p. 380 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 381 -->
 
 <!-- tableau id=p380-t185 pages=380 -->
 - **Titre** : COMPTE DE RÉSULTAT
@@ -16828,7 +16462,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: 382 Opérateurs de l’État PLF 2020 -->
 
 ### ETABLISSEMENT PUBLIC DE LA CITÉ DE LA MUSIQUE - PHILHARMONIE DE PARIS
 
@@ -16869,7 +16502,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 383 -->
 
 <!-- tableau id=p382-t150 pages=382 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16926,7 +16558,6 @@ AGENCE DE L'EAU ADOUR GARONNE EPA
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: 384 Opérateurs de l’État PLF 2020 -->
 
 ### DÉTAIL DES FINANCEMENTS DE L'ÉTAT AUX OPÉRATEURS (LFI 2019 ET PLF 2020)
 
@@ -16971,7 +16602,6 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 385 -->
 
 <!-- tableau id=p384-t114 pages=384-399 -->
 | Mission / Programme / Nature de la dépense | LFI 2019 en milliers d’euros › Autorisations d’engagement | LFI 2019 en milliers d’euros › Crédits de paiement | PLF 2020 en milliers d’euros › Autorisations d’engagement | PLF 2020 en milliers d’euros › Crédits de paiement |
@@ -17378,10 +17008,8 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: 400 Opérateurs de l’État PLF 2020 -->
 
 <!-- p. 400 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 401 -->
 
 LFI 2019 en milliers d’euros PLF 2020 en milliers d’euros
 
@@ -17434,7 +17062,6 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: 402 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p401-t114 pages=401 -->
 | Mission / Programme / Nature de la dépense | LFI 2019 en milliers d’euros › Autorisations d’engagement | LFI 2019 en milliers d’euros › Crédits de paiement | PLF 2020 en milliers d’euros › Autorisations d’engagement | PLF 2020 en milliers d’euros › Crédits de paiement |
@@ -17462,7 +17089,6 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 403 -->
 
 ### DÉTAIL DES DETTES ET ENGAGEMENTS HORS BILAN DES OPÉRATEURS DE L’ÉTAT
 
@@ -17530,7 +17156,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: 406 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p405-t657 pages=405-406 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -17543,7 +17168,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 407 -->
 
 ### MISSION : AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
@@ -17562,7 +17186,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: 408 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
@@ -17592,7 +17215,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 409 -->
 
 ### MISSION : COHÉSION DES TERRITOIRES
 
@@ -17612,7 +17234,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: 410 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : COHÉSION DES TERRITOIRES
 
@@ -17650,7 +17271,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 411 -->
 
 <!-- tableau id=p410-t348 pages=410 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -17665,7 +17285,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: 412 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : CULTURE
 
@@ -17688,7 +17307,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 413 -->
 
 ### MISSION : CULTURE
 
@@ -17719,7 +17337,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: 414 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : CULTURE
 
@@ -17748,7 +17365,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 415 -->
 
 <!-- tableau id=p414-t154 pages=414 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -17781,7 +17397,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: 416 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : DIRECTION DE L'ACTION DU GOUVERNEMENT
 
@@ -17801,7 +17416,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 417 -->
 
 ### MISSION : ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
@@ -17830,7 +17444,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: 418 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
@@ -17864,7 +17477,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 419 -->
 
 ### MISSION : ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
@@ -17883,7 +17495,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: 420 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
@@ -17923,10 +17534,8 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 421 -->
 
 <!-- p. 421 -->
-<!-- entete-page: 422 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : ÉCONOMIE
 
@@ -17961,7 +17570,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 423 -->
 
 ### MISSION : JUSTICE
 
@@ -17984,7 +17592,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: 424 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
@@ -18018,7 +17625,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 425 -->
 
 ### MISSION : OUTRE-MER
 
@@ -18039,7 +17645,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: 426 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18077,7 +17682,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 427 -->
 
 <!-- tableau id=p426-t315 pages=426 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -18107,7 +17711,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: 428 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p427-t356 pages=427-428 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -18127,7 +17730,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 429 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18156,7 +17758,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: 430 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18178,7 +17779,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 431 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18217,7 +17817,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: 432 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18239,7 +17838,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 433 -->
 
 <!-- tableau id=p432-t154 pages=432 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -18268,7 +17866,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: 434 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18300,7 +17897,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 435 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18336,7 +17932,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: 436 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p435-t154 pages=435 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -18365,7 +17960,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 437 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18403,7 +17997,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: 438 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p437-t389 pages=437 -->
 - **Titre** : Engagements hors bilan de l'opérateur
@@ -18416,7 +18009,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 439 -->
 
 ### MISSION : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -18459,7 +18051,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: 440 Opérateurs de l’État PLF 2020 -->
 
 ### MISSION : SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
@@ -18478,7 +18069,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 441 -->
 
 ### DÉTAIL DES FINANCEMENTS DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT EXÉCUTÉS (2016 - 2018)
 
@@ -18557,7 +18147,6 @@ Agriculture, alimentation, forêt et affaires rurales
 [^42]: 42 348 000 33 344 000
 
 <!-- p. 441 -->
-<!-- entete-page: 442 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -18653,7 +18242,6 @@ Agriculture, alimentation, forêt et affaires rurales
 [^488]: 488 000
 
 <!-- p. 442 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 443 -->
 
 Mission Numéro
 
@@ -18761,7 +18349,6 @@ Culture
 [^121]: 121 000
 
 <!-- p. 443 -->
-<!-- entete-page: 444 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -18896,7 +18483,6 @@ Culture
 [^2]: 2 000
 
 <!-- p. 444 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 445 -->
 
 Mission Numéro
 
@@ -19016,7 +18602,6 @@ Culture
 [^21]: 21 000
 
 <!-- p. 445 -->
-<!-- entete-page: 446 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -19146,7 +18731,6 @@ Culture
 [^10]: 10 000
 
 <!-- p. 446 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 447 -->
 
 Mission Numéro
 
@@ -19284,7 +18868,6 @@ Défense
 [^25]: 25 000
 
 <!-- p. 447 -->
-<!-- entete-page: 448 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -19413,7 +18996,6 @@ Direction de l'action du Gouvernement
 [^13]: 13 147 000 10 518 000
 
 <!-- p. 448 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 449 -->
 
 Mission Numéro
 
@@ -19521,7 +19103,6 @@ Direction de l'action du Gouvernement
 [^2]: 2 184 000
 
 <!-- p. 449 -->
-<!-- entete-page: 450 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -19616,7 +19197,6 @@ EXEC
 [^1]: 1 286 000
 
 <!-- p. 450 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 451 -->
 
 Mission Numéro
 
@@ -19722,7 +19302,6 @@ EXEC
 [^4]: 4 962 000
 
 <!-- p. 451 -->
-<!-- entete-page: 452 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -19822,7 +19401,6 @@ Enseignement scolaire
 [^2]: 2 872 000
 
 <!-- p. 452 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 453 -->
 
 Mission Numéro
 
@@ -19941,7 +19519,6 @@ Politique des territoires
 [^1]: 1 346 000
 
 <!-- p. 453 -->
-<!-- entete-page: 454 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -20040,7 +19617,6 @@ Recherche et enseignement supérieur
 [^696]: 696 000
 
 <!-- p. 454 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 455 -->
 
 Mission Numéro
 
@@ -20152,7 +19728,6 @@ Recherche et enseignement supérieur
 [^4]: 4 702 000
 
 <!-- p. 455 -->
-<!-- entete-page: 456 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -20239,7 +19814,6 @@ Recherche et enseignement supérieur
 [^468]: 468 000
 
 <!-- p. 456 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 457 -->
 
 Mission Numéro
 
@@ -20327,7 +19901,6 @@ Recherche et enseignement supérieur
 [^1]: 1 991 000
 
 <!-- p. 457 -->
-<!-- entete-page: 458 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -20422,7 +19995,6 @@ Recherche et enseignement supérieur
 [^75]: 75 000
 
 <!-- p. 458 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 459 -->
 
 Mission Numéro
 
@@ -20517,7 +20089,6 @@ Solidarité, insertion et égalité des chances
 [^415]: 415 000
 
 <!-- p. 459 -->
-<!-- entete-page: 460 Opérateurs de l’État PLF 2020 -->
 
 Mission Numéro
 
@@ -20622,7 +20193,6 @@ Travail et emploi
 [^4]: 4 572 272 000
 
 <!-- p. 460 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 461 -->
 
 Mission Numéro
 
@@ -20708,7 +20278,6 @@ Pôle emploi 308 882 000 301 495 00 0
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: 462 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -20791,7 +20360,6 @@ Agriculture, alimentation, forêt et affaires rurales
 [^67]: 67 111 000
 
 <!-- p. 462 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 463 -->
 
 Mission Progra
 
@@ -20889,7 +20457,6 @@ Agriculture, alimentation, forêt et affaires rurales
 [^4]: 4 000
 
 <!-- p. 463 -->
-<!-- entete-page: 464 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -20987,7 +20554,6 @@ Anciens combattants, mémoire et liens avec la nation
 [^91]: 91 706 000
 
 <!-- p. 464 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 465 -->
 
 Mission Progra
 
@@ -21094,7 +20660,6 @@ Culture
 [^86]: 86 000
 
 <!-- p. 465 -->
-<!-- entete-page: 466 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -21206,7 +20771,6 @@ Culture 47 000
 [^20]: 20 000
 
 <!-- p. 466 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 467 -->
 
 Mission Progra
 
@@ -21319,7 +20883,6 @@ Culture
 [^260]: 260 000
 
 <!-- p. 467 -->
-<!-- entete-page: 468 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -21433,7 +20996,6 @@ Culture
 [^13]: 13 000
 
 <!-- p. 468 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 469 -->
 
 Mission Progra
 
@@ -21526,7 +21088,6 @@ Défense
 [^27]: 27 000
 
 <!-- p. 469 -->
-<!-- entete-page: 470 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -21647,7 +21208,6 @@ Développement agricole et rural
 [^316]: 316 000
 
 <!-- p. 470 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 471 -->
 
 Mission Progra
 
@@ -21765,7 +21325,6 @@ Direction de l'action du Gouvernement
 [^40]: 40 000
 
 <!-- p. 471 -->
-<!-- entete-page: 472 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -21881,7 +21440,6 @@ Direction de l'action du Gouvernement
 [^1]: 1 154 000
 
 <!-- p. 472 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 473 -->
 
 Mission Progra
 
@@ -21977,7 +21535,6 @@ EXEC
 [^15]: 15 000
 
 <!-- p. 473 -->
-<!-- entete-page: 474 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -22069,7 +21626,6 @@ EXEC
 [^159]: 159 000
 
 <!-- p. 474 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 475 -->
 
 Mission Progra
 
@@ -22161,7 +21717,6 @@ Enseignement scolaire
 [^9]: 9 000 000
 
 <!-- p. 475 -->
-<!-- entete-page: 476 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -22257,7 +21812,6 @@ Investissements d'avenir
 [^177]: 177 381 000
 
 <!-- p. 476 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 477 -->
 
 Mission Progra
 
@@ -22360,7 +21914,6 @@ Politique des territoires
 [^1]: 1 668 000
 
 <!-- p. 477 -->
-<!-- entete-page: 478 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -22451,7 +22004,6 @@ Recherche et enseignement supérieur
 Recherche et enseignement supérieur
 
 <!-- p. 478 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 479 -->
 
 Mission Progra
 
@@ -22542,7 +22094,6 @@ Recherche et enseignement supérieur
 [^534]: 534 960 000
 
 <!-- p. 479 -->
-<!-- entete-page: 480 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -22627,7 +22178,6 @@ Recherche et enseignement supérieur
 Recherche et enseignement supérieur
 
 <!-- p. 480 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 481 -->
 
 Mission Progra
 
@@ -22713,7 +22263,6 @@ Recherche et enseignement supérieur
 [^20]: 20 000
 
 <!-- p. 481 -->
-<!-- entete-page: 482 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -22802,7 +22351,6 @@ Recherche et enseignement supérieur
 [^75]: 75 882 000
 
 <!-- p. 482 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 483 -->
 
 Mission Progra
 
@@ -22895,7 +22443,6 @@ Solidarité, insertion et égalité des chances
 [^1]: 1 314 197 0 00
 
 <!-- p. 483 -->
-<!-- entete-page: 484 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23014,7 +22561,6 @@ Travail et emploi
 [^540]: 540 433 000
 
 <!-- p. 484 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 485 -->
 
 <!-- tableau id=p484-t114 pages=484 -->
 | Mission | Progra mme | Programme | Opérateur | AE SCSP EXEC 2017 | CP SCSP EXEC 2017 | AE Dotations en fonds propres EXEC 2017 | CP Dotations en fonds propres EXEC 2017 | AE transferts EXEC 2017 | CP transferts EXEC 2017 |
@@ -23043,7 +22589,6 @@ Travail et emploi
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: 486 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23118,7 +22663,6 @@ Agriculture, alimentation, forêt et affaires rurales
 Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 486 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 487 -->
 
 Mission Progra
 
@@ -23194,7 +22738,6 @@ Agriculture, alimentation, forêt et affaires rurales
 Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 487 -->
-<!-- entete-page: 488 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23272,7 +22815,6 @@ Agriculture, alimentation, forêt et affaires rurales
 [^416]: 416 000
 
 <!-- p. 488 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 489 -->
 
 Mission Progra
 
@@ -23362,7 +22904,6 @@ Anciens combattants, mémoire et liens avec la nation
 [^93]: 93 743 000
 
 <!-- p. 489 -->
-<!-- entete-page: 490 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23463,7 +23004,6 @@ Cohésion des territoires
 [^13]: 13 000
 
 <!-- p. 490 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 491 -->
 
 Mission Progra
 
@@ -23558,7 +23098,6 @@ Culture
 [^4]: 4 000
 
 <!-- p. 491 -->
-<!-- entete-page: 492 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23669,7 +23208,6 @@ Culture
 [^5]: 5 000
 
 <!-- p. 492 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 493 -->
 
 Mission Progra
 
@@ -23769,7 +23307,6 @@ Culture
 [^29]: 29 632 000
 
 <!-- p. 493 -->
-<!-- entete-page: 494 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -23883,7 +23420,6 @@ Culture
 [^6]: 6 000
 
 <!-- p. 494 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 495 -->
 
 Mission Progra
 
@@ -23984,7 +23520,6 @@ Culture
 [^12]: 12 000
 
 <!-- p. 495 -->
-<!-- entete-page: 496 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -24078,7 +23613,6 @@ Culture
 [^15]: 15 000
 
 <!-- p. 496 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 497 -->
 
 Mission Progra
 
@@ -24184,7 +23718,6 @@ Défense
 Défense
 
 <!-- p. 497 -->
-<!-- entete-page: 498 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -24286,7 +23819,6 @@ Direction de l'action du Gouvernement
 [^1]: 1 983 000
 
 <!-- p. 498 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 499 -->
 
 Mission Progra
 
@@ -24395,7 +23927,6 @@ EXEC
 [^63]: 63 000
 
 <!-- p. 499 -->
-<!-- entete-page: 500 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -24500,7 +24031,6 @@ EXEC
 [^322]: 322 396 00 0
 
 <!-- p. 500 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 501 -->
 
 Mission Progra
 
@@ -24593,7 +24123,6 @@ EXEC
 [^2]: 2 558 000
 
 <!-- p. 501 -->
-<!-- entete-page: 502 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -24679,7 +24208,6 @@ Enseignement scolaire
 Enseignement scolaire
 
 <!-- p. 502 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 503 -->
 
 Mission Progra
 
@@ -24770,7 +24298,6 @@ Gestion du patrimoine immobilier de l'État
 [^431]: 431 859 00 0
 
 <!-- p. 503 -->
-<!-- entete-page: 504 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -24875,7 +24402,6 @@ Investissements d'avenir
 [^20]: 20 000 000
 
 <!-- p. 504 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 505 -->
 
 Mission Progra
 
@@ -24975,7 +24501,6 @@ Recherche et enseignement supérieur
 [^4]: 4 485 000
 
 <!-- p. 505 -->
-<!-- entete-page: 506 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -25084,7 +24609,6 @@ Recherche et enseignement supérieur
 0
 
 <!-- p. 506 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 507 -->
 
 Mission Progra
 
@@ -25184,7 +24708,6 @@ Recherche et enseignement supérieur
 [^47]: 47 147 000
 
 <!-- p. 507 -->
-<!-- entete-page: 508 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -25262,7 +24785,6 @@ Recherche et enseignement supérieur
 Recherche et enseignement supérieur
 
 <!-- p. 508 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 509 -->
 
 Mission Progra
 
@@ -25350,7 +24872,6 @@ Recherche et enseignement supérieur
 [^79]: 79 000
 
 <!-- p. 509 -->
-<!-- entete-page: 510 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -25439,7 +24960,6 @@ Recherche et enseignement supérieur
 [^80]: 80 689 000
 
 <!-- p. 510 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 511 -->
 
 Mission Progra
 
@@ -25522,7 +25042,6 @@ Solidarité, insertion et égalité des chances
 [^250]: 250 000
 
 <!-- p. 511 -->
-<!-- entete-page: 512 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -25612,7 +25131,6 @@ Sport, jeunesse et vie associative
 [^30]: 30 000
 
 <!-- p. 512 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 513 -->
 
 Mission Progra
 
@@ -25715,7 +25233,6 @@ Travail et emploi
 [^1]: 1 225 000
 
 <!-- p. 513 -->
-<!-- entete-page: 514 Opérateurs de l’État PLF 2020 -->
 
 Mission Progra
 
@@ -25791,7 +25308,6 @@ Travail et emploi
 Travail et emploi
 
 <!-- p. 514 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 515 -->
 
 ### DÉTAIL DES TAXES AFFECTÉES REÇUES PAR LES OPÉRATEURS (2014 - 2018)
 
@@ -25900,7 +25416,6 @@ Fonds de solidarité 128
 FranceAgriMer 18
 
 <!-- p. 515 -->
-<!-- entete-page: 516 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p515-t132 pages=515 -->
 - **Titre** : Opérateurs 2014 2015 2016 2017 2018
@@ -25953,7 +25468,6 @@ VNF - Voies navigables de France 113
 TOTAL 7 513
 
 <!-- p. 516 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 517 -->
 
 ### DÉTAIL DES RECETTES PROPRES (2016 - 2018)
 
@@ -25981,7 +25495,6 @@ Les ressources propres sont calculées à partir des comptes financiers des opé
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: 518 Opérateurs de l’État PLF 2020 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26113,7 +25626,6 @@ Culture
 [^9]: 9 765
 
 <!-- p. 518 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 519 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26230,7 +25742,6 @@ Culture
 [^10]: 10 645
 
 <!-- p. 519 -->
-<!-- entete-page: 520 Opérateurs de l’État PLF 2020 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26345,7 +25856,6 @@ Direction de l'action du Gouvernement
 [^9]: 9 669
 
 <!-- p. 520 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 521 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26465,7 +25975,6 @@ Direction de l'action du Gouvernement
 [^1]: 1 931
 
 <!-- p. 521 -->
-<!-- entete-page: 522 Opérateurs de l’État PLF 2020 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26575,7 +26084,6 @@ Enseignement scolaire
 [^60]: 60 330
 
 <!-- p. 522 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 523 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26705,7 +26213,6 @@ Recherche et enseignement supérieur
 [^27]: 27 772
 
 <!-- p. 523 -->
-<!-- entete-page: 524 Opérateurs de l’État PLF 2020 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26810,7 +26317,6 @@ Recherche et enseignement supérieur
 [^47]: 47 681
 
 <!-- p. 524 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 525 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -26915,7 +26421,6 @@ Santé
 [^4]: 4 161
 
 <!-- p. 525 -->
-<!-- entete-page: 526 Opérateurs de l’État PLF 2020 -->
 
 Mission Programme Opérateur Ressources propres en
 
@@ -27018,7 +26523,6 @@ Travail et emploi
 [^11]: 11 358 680
 
 <!-- p. 526 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 527 -->
 
 ### DÉTAIL DE LA MASSE SALARIALES DES OPÉRATEURS (2016 - 2018)
 
@@ -27108,7 +26612,6 @@ Culture
 [^3]: 3 646
 
 <!-- p. 527 -->
-<!-- entete-page: 528 Opérateurs de l’État PLF 2020 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27212,7 +26715,6 @@ nd
 [^3]: 3 837
 
 <!-- p. 528 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 529 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27326,7 +26828,6 @@ Direction de l'action du Gouvernement
 [^92]: 92 732
 
 <!-- p. 529 -->
-<!-- entete-page: 530 Opérateurs de l’État PLF 2020 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27419,7 +26920,6 @@ en K€
 [^94]: 94 555
 
 <!-- p. 530 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 531 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27510,7 +27010,6 @@ Immigration, asile et intégration
 [^43]: 43 668
 
 <!-- p. 531 -->
-<!-- entete-page: 532 Opérateurs de l’État PLF 2020 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27608,7 +27107,6 @@ Recherche et enseignement supérieur
 [^75]: 75 383
 
 <!-- p. 532 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 533 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27702,7 +27200,6 @@ Régimes sociaux et de retraites
 [^10]: 10 451 845
 
 <!-- p. 533 -->
-<!-- entete-page: 534 Opérateurs de l’État PLF 2020 -->
 
 Mission Opérateur N° Prog Exécution 2016
 
@@ -27786,7 +27283,6 @@ Travail et emploi
 [^5]: 5 028
 
 <!-- p. 534 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 535 -->
 
 <!-- tableau id=p534-t114 pages=534 -->
 | Mission | Opérateur | N° Prog | Exécution 2016 en K€ | Exécution 2017 en K€ | Exécution 2018 en K€ |
@@ -27804,7 +27300,6 @@ Travail et emploi
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: 536 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p535-t126 pages=535 -->
 - **Titre** : DÉTAIL DES EMPLOIS DES OPÉRATEURS (2016 - 2018)
@@ -27884,7 +27379,6 @@ Solidarités et santé
 135
 
 <!-- p. 536 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 537 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28005,7 +27499,6 @@ Justice
 Education 30
 
 <!-- p. 537 -->
-<!-- entete-page: 538 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28124,7 +27617,6 @@ Transition écologique et solidaire
 [^2]: 2 184
 
 <!-- p. 538 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 539 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28245,7 +27737,6 @@ Intérieur
 -
 
 <!-- p. 539 -->
-<!-- entete-page: 540 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28368,7 +27859,6 @@ Culture 58
 [^1]: 1 417
 
 <!-- p. 540 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 541 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28489,7 +27979,6 @@ Culture
 -
 
 <!-- p. 541 -->
-<!-- entete-page: 542 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28602,7 +28091,6 @@ Culture
 -
 
 <!-- p. 542 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 543 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28709,7 +28197,6 @@ Economie et finances
 28
 
 <!-- p. 543 -->
-<!-- entete-page: 544 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28819,7 +28306,6 @@ Services du Premier ministre
 Enseignement Recherche -
 
 <!-- p. 544 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 545 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -28933,7 +28419,6 @@ Culture
 [^1]: 1 566
 
 <!-- p. 545 -->
-<!-- entete-page: 546 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -29050,7 +28535,6 @@ Outre-mer
 Economie et 392
 
 <!-- p. 546 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 547 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -29190,7 +28674,6 @@ Armées
 14
 
 <!-- p. 547 -->
-<!-- entete-page: 548 Opérateurs de l’État PLF 2020 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -29319,7 +28802,6 @@ Armées
 [^2]: 2 137
 
 <!-- p. 548 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 549 -->
 
 Ministère Mission Prog Opérateurs Exécution 2016
 
@@ -29416,7 +28898,6 @@ TOTAL 55 616
 ### SITUATION FINANCIÈRE DES OPÉRATEURS DE L'ÉTAT
 
 <!-- p. 549 -->
-<!-- entete-page: 550 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p549-t197 pages=549 -->
 - **Titre** : CEA - COMMISSARIAT À L'ÉNERGIE ATOMIQUE ET AUX ÉNERGIES ALTERNATIVES
@@ -29469,7 +28950,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 551 -->
 
 <!-- tableau id=p550-t170 pages=550 -->
 - **Titre** : LNE - LABORATOIRE NATIONAL DE MÉTROLOGIE ET D'ESSAIS
@@ -29522,7 +29002,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: 552 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p551-t160 pages=551 -->
 - **Titre** : ANTAI - AGENCE NATIONALE DE TRAITEMENT AUTOMATISÉ DES INFRACTIONS
@@ -29575,7 +29054,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 553 -->
 
 <!-- tableau id=p552-t160 pages=552 -->
 - **Titre** : IFREMER - INSTITUT FRANÇAIS DE RECHERCHE POUR L'EXPLOITATION DE LA MER
@@ -29629,7 +29107,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: 554 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p553-t172 pages=553 -->
 - **Titre** : INFOMA - INSTITUT NATIONAL DE FORMATION DES PERSONNELS DU MINISTÈRE DE L'AGRICULTURE
@@ -29682,7 +29159,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 555 -->
 
 <!-- tableau id=p554-t170 pages=554 -->
 - **Titre** : INERIS - INSTITUT NATIONAL DE L'ENVIRONNEMENT INDUSTRIEL ET DES RISQUES
@@ -29735,7 +29211,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: 556 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p555-t172 pages=555 -->
 - **Titre** : ONISEP - OFFICE NATIONAL D'INFORMATION SUR LES ENSEIGNEMENTS ET LES PROFESSIONS
@@ -29788,7 +29263,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 557 -->
 
 <!-- tableau id=p556-t160 pages=556 -->
 - **Titre** : COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
@@ -29843,7 +29317,6 @@ TOTAL 55 616
 ### AEFE - AGENCE POUR L'ENSEIGNEMENT FRANÇAIS À L'ÉTRANGER
 
 <!-- p. 557 -->
-<!-- entete-page: 558 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p557-t148 pages=557 -->
 - **Unité** : (en milliers d'euros)
@@ -29897,7 +29370,6 @@ TOTAL 55 616
 ### CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
 <!-- p. 558 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 559 -->
 
 <!-- tableau id=p558-t148 pages=558 -->
 - **Unité** : (en milliers d'euros)
@@ -29951,7 +29423,6 @@ TOTAL 55 616
 ### ANDRA - AGENCE NATIONALE POUR LA GESTION DES DÉCHETS RADIOACTIFS
 
 <!-- p. 559 -->
-<!-- entete-page: 560 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p559-t148 pages=559 -->
 - **Unité** : (en milliers d'euros)
@@ -30003,7 +29474,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 561 -->
 
 <!-- tableau id=p560-t172 pages=560 -->
 - **Titre** : CIRAD - CENTRE DE COOPÉRATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DÉVELOPPEMENT
@@ -30058,7 +29528,6 @@ TOTAL 55 616
 ### IFCE - INSTITUT FRANÇAIS DU CHEVAL ET DE L'ÉQUITATION
 
 <!-- p. 561 -->
-<!-- entete-page: 562 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p561-t148 pages=561 -->
 - **Unité** : (en milliers d'euros)
@@ -30112,7 +29581,6 @@ TOTAL 55 616
 ### ADEME - AGENCE DE L'ENVIRONNEMENT ET DE LA MAÎTRISE DE L'ÉNERGIE
 
 <!-- p. 562 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 563 -->
 
 <!-- tableau id=p562-t148 pages=562 -->
 - **Unité** : (en milliers d'euros)
@@ -30166,7 +29634,6 @@ TOTAL 55 616
 ### MUSÉE DU LOUVRE
 
 <!-- p. 563 -->
-<!-- entete-page: 564 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p563-t148 pages=563 -->
 - **Unité** : (en milliers d'euros)
@@ -30220,7 +29687,6 @@ TOTAL 55 616
 ### ONF - OFFICE NATIONAL DES FORÊTS
 
 <!-- p. 564 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 565 -->
 
 <!-- tableau id=p564-t148 pages=564 -->
 - **Unité** : (en milliers d'euros)
@@ -30275,7 +29741,6 @@ TOTAL 55 616
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
 <!-- p. 565 -->
-<!-- entete-page: 566 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p565-t148 pages=565 -->
 - **Unité** : (en milliers d'euros)
@@ -30327,7 +29792,6 @@ TOTAL 55 616
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 567 -->
 
 <!-- tableau id=p566-t160 pages=566 -->
 - **Titre** : BUSINESS FRANCE
@@ -30382,7 +29846,6 @@ TOTAL 55 616
 ### CNAPS - CONSEIL NATIONAL DES ACTIVITÉS PRIVÉES DE SÉCURITÉ
 
 <!-- p. 567 -->
-<!-- entete-page: 568 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p567-t148 pages=567 -->
 - **Unité** : (en milliers d'euros)
@@ -30436,7 +29899,6 @@ TOTAL 55 616
 ### ONAC-VG - OFFICE NATIONAL DES ANCIENS COMBATTANTS ET VICTIMES DE GUERRE
 
 <!-- p. 568 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 569 -->
 
 <!-- tableau id=p568-t148 pages=568 -->
 - **Unité** : (en milliers d'euros)
@@ -30490,7 +29952,6 @@ TOTAL 55 616
 ### INPS - INSTITUT NATIONAL DE POLICE SCIENTIFIQUE
 
 <!-- p. 569 -->
-<!-- entete-page: 570 Opérateurs de l’État PLF 2020 (en milliers d'euros) -->
 
 <!-- tableau id=p569-t149 pages=569 -->
 - **Unité** : en milliers d'euros
@@ -30544,7 +30005,6 @@ TOTAL 55 616
 ### EPIDE - ETABLISSEMENT PUBLIC D'INSERTION DE LA DÉFENSE
 
 <!-- p. 570 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 571 -->
 
 <!-- tableau id=p570-t148 pages=570 -->
 - **Unité** : (en milliers d'euros)
@@ -30598,7 +30058,6 @@ TOTAL 55 616
 ### ECOLES ET FORMATIONS D'INGÉNIEURS
 
 <!-- p. 571 -->
-<!-- entete-page: 572 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p571-t148 pages=571 -->
 - **Unité** : (en milliers d'euros)
@@ -30652,7 +30111,6 @@ TOTAL 55 616
 ### INPI - INSTITUT NATIONAL DE LA PROPRIÉTÉ INDUSTRIELLE
 
 <!-- p. 572 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 573 -->
 
 <!-- tableau id=p572-t148 pages=572 -->
 - **Unité** : (en milliers d'euros)
@@ -30706,7 +30164,6 @@ TOTAL 55 616
 ### ANFR - AGENCE NATIONALE DES FRÉQUENCES
 
 <!-- p. 573 -->
-<!-- entete-page: 574 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p573-t148 pages=573 -->
 - **Unité** : (en milliers d'euros)
@@ -30760,7 +30217,6 @@ TOTAL 55 616
 ### INSEP - INSTITUT NATIONAL DU SPORT, DE L'EXPERTISE ET DE LA PERFORMANCE
 
 <!-- p. 574 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 575 -->
 
 <!-- tableau id=p574-t148 pages=574 -->
 - **Unité** : (en milliers d'euros)
@@ -30814,7 +30270,6 @@ TOTAL 55 616
 ### IRSN - INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
 <!-- p. 575 -->
-<!-- entete-page: 576 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p575-t148 pages=575 -->
 - **Unité** : (en milliers d'euros)
@@ -30868,7 +30323,6 @@ TOTAL 55 616
 ### EPMQB - ETABLISSEMENT PUBLIC DU MUSÉE DU QUAI BRANLY
 
 <!-- p. 576 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 577 -->
 
 <!-- tableau id=p576-t148 pages=576 -->
 - **Unité** : (en milliers d'euros)
@@ -30922,7 +30376,6 @@ TOTAL 55 616
 ### RÉSEAU DES ŒUVRES UNIVERSITAIRES ET SCOLAIRES
 
 <!-- p. 577 -->
-<!-- entete-page: 578 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p577-t148 pages=577 -->
 - **Unité** : (en milliers d'euros)
@@ -30976,7 +30429,6 @@ TOTAL 55 616
 ### INHES-J - INSTITUT NATIONAL DES HAUTES ÉTUDES DE LA SÉCURITÉ ET DE LA JUSTICE
 
 <!-- p. 578 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 579 -->
 
 <!-- tableau id=p578-t148 pages=578 -->
 - **Unité** : (en milliers d'euros)
@@ -31030,7 +30482,6 @@ TOTAL 55 616
 ### CNC - CENTRE NATIONAL DU CINÉMA ET DE L'IMAGE ANIMÉE
 
 <!-- p. 579 -->
-<!-- entete-page: 580 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p579-t148 pages=579 -->
 - **Unité** : (en milliers d'euros)
@@ -31084,7 +30535,6 @@ TOTAL 55 616
 ### ECOLES D'ARCHITECTURE - ECOLES NATIONALES SUPÉRIEURES D'ARCHITECTURE
 
 <!-- p. 580 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 581 -->
 
 <!-- tableau id=p580-t148 pages=580 -->
 - **Unité** : (en milliers d'euros)
@@ -31138,7 +30588,6 @@ TOTAL 55 616
 ### DÉTAIL DES DONNÉES IMMOBILIÈRES RELATIVES AUX OPÉRATEURS PAR MINISTÈRE
 
 <!-- p. 581 -->
-<!-- entete-page: 582 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p581-t173 pages=581 -->
 - **Titre** : EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
@@ -31219,12 +30668,10 @@ Le ratio moyen d’occupation calculé sur ce périmètre (soit 1 418 635 m² SU
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 583 -->
 
 ### DÉTAIL GOUVERNANCE
 
 <!-- p. 583 -->
-<!-- entete-page: 584 Opérateurs de l’État PLF 2020 -->
 
 Date de signature de
 
@@ -31264,7 +30711,6 @@ Mission «  Administration générale et territoriale de l'État »
 Programme 149  : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
 
 <!-- p. 584 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 585 -->
 
 <!-- tableau id=p584-t114 pages=584 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31295,7 +30741,6 @@ Programme 149  : Compétitivité et durabilité de l'agriculture, de l'agroalim
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: 586 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p585-t114 pages=585 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31333,7 +30778,6 @@ Mission «  Contrôle de la circulation et du stationnement routiers »
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 587 -->
 
 <!-- tableau id=p586-t114 pages=586 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31365,7 +30809,6 @@ Mission «  Contrôle de la circulation et du stationnement routiers »
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: 588 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p587-t114 pages=587 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31402,7 +30845,6 @@ CNSMD Paris - Conservatoire national
 supérieur de musique et de danse de Paris Absence de COP 10/03/2017
 
 <!-- p. 588 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 589 -->
 
 <!-- tableau id=p588-t114 pages=588 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31442,7 +30884,6 @@ ONERA - Office national d'études et de
 recherches aérospatiales 2017-2021
 
 <!-- p. 589 -->
-<!-- entete-page: 590 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p589-t118 pages=589-590 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31472,7 +30913,6 @@ recherches aérospatiales 2017-2021
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 591 -->
 
 Programme 174  : Énergie, climat et après-mines
 
@@ -31499,7 +30939,6 @@ IGN - Institut national de l'information
 géographique et forestière 2013-2016 16/03/2014
 
 <!-- p. 591 -->
-<!-- entete-page: 592 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p591-t118 pages=591-592 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31524,7 +30963,6 @@ géographique et forestière 2013-2016 16/03/2014
 <!-- /tableau -->
 
 <!-- p. 592 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 593 -->
 
 Mission «  Économie »
 
@@ -31556,7 +30994,6 @@ Mission «  Gestion des finances publiques et des ressources humaines »
 Programme 148  : Fonction publique
 
 <!-- p. 593 -->
-<!-- entete-page: 594 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p593-t114 pages=593 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31608,7 +31045,6 @@ Mission «  Médias, livre et industries culturelles »
 Programme 334  : Livre et industries culturelles
 
 <!-- p. 594 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 595 -->
 
 <!-- tableau id=p594-t114 pages=594 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31642,7 +31078,6 @@ Autres opérateurs d'enseignement supérieur et de recherche
 Communautés d'universités et d'établissements
 
 <!-- p. 595 -->
-<!-- entete-page: 596 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p595-t114 pages=595 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31690,7 +31125,6 @@ ANR - Agence nationale de la recherche le premier contrat d'objectifs et de perf
 23/02/2018
 
 <!-- p. 596 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 597 -->
 
 <!-- tableau id=p596-t114 pages=596-597 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31713,7 +31147,6 @@ ANR - Agence nationale de la recherche le premier contrat d'objectifs et de perf
 <!-- /tableau -->
 
 <!-- p. 597 -->
-<!-- entete-page: 598 Opérateurs de l’État PLF 2020 -->
 
 Programme 231  : Vie étudiante
 
@@ -31738,7 +31171,6 @@ Programme 204  : Prévention, sécurité sanitaire et offre de soins
 INCa - Institut National du Cancer 2015-2018 Le contrat d’objectifs et de performance (COP) 2015-2018 de l’INCa prorogé pour un an sera renouvelé en tenant compte des résultats de l’évaluation du troisième Plan cancer et des orientations de la stratégie décennale prévue par la loi n°2019-180 du 8 mars 2019 relative à la prise en charge des cancers pédiatriques. Les objectifs
 
 <!-- p. 598 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 599 -->
 
 <!-- tableau id=p598-t114 pages=598 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31778,7 +31210,6 @@ Mission «  Sport, jeunesse et vie associative »
 Programme 163  : Jeunesse et vie associative
 
 <!-- p. 599 -->
-<!-- entete-page: 600 Opérateurs de l’État PLF 2020 -->
 
 <!-- tableau id=p599-t118 pages=599 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31810,7 +31241,6 @@ Programme 163  : Jeunesse et vie associative
 <!-- /tableau -->
 
 <!-- p. 600 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 601 -->
 
 <!-- tableau id=p600-t114 pages=600 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -31832,7 +31262,6 @@ INTEFP - Institut national du travail, de
 l'emploi et de la formation professionnelle 2016-2018 06/08/2013
 
 <!-- p. 601 -->
-<!-- entete-page: 602 Opérateurs de l’État PLF 2020 -->
 
 ### SYNTHÈSE DES 10 PLUS IMPORTANTES RÉMUNÉRATIONS BRUTES TOTALES DES ORGANISMES
 
@@ -32421,4 +31850,3 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 636 -->
-<!-- entete-page: PLF 2020 Opérateurs de l’État 637 -->

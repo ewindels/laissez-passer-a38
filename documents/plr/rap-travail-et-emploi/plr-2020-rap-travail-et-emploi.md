@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -186,7 +185,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## TRAVAIL ET EMPLOI
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -213,7 +211,6 @@ Face à la crise sanitaire liée à la Covid-19 et à ses conséquences économi
 Le programme 103 porte également le soutien de l’État au titre de l’activité partielle qui permet aux entreprises, confrontées à une conjoncture économique difficile ou à des circonstances exceptionnelles (sinistres, intempéries, etc.) de réduire ou suspendre temporairement leur activité, tout en maintenant dans l’emploi tout ou partie de leurs salariés le temps de retrouver une situation plus favorable. Le FNE-formation permet en outre aux salariés en activité partielle d’accéder plus facilement à la formation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 Le dispositif d’activité partielle a été profondément transformé en 2020 pour soutenir l’emploi pendant la crise épidémique, puis pour s’inscrire dans le cadre du plan de relance. La création du programme « Prise en charge du dispositif exceptionnel d'activité partielle (P356) » créé par la loi n°2020-289 du 23 mars 2020 de finances rectificative pour 2020 (LFR I) a permis de financer ce dispositif exceptionnel d’activité partielle à compter de mars 2020.
 
@@ -240,7 +237,6 @@ Le ministère du travail, de l’emploi et de l’insertion a été très fortem
 Les services et agents du ministère ont été en 2020 en première ligne pour soutenir et accompagner les entreprises dans tous les territoires. Ainsi, pour faire face au surcroît exceptionnel d’activité qu’ont connu les services, lié en particulier à l’instruction des dossiers d’activité partielle dès le premier confinement, puis au développement du plan de soutien aux entreprises lorsqu’il s’est avéré que la crise s’installait dans la durée, plus de plus de 300 agents occasionnels ont été progressivement recrutés et affectés dans les DIRECCTE, à compter du mois d’avril 2020.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Enfin, en soutien aux actions menées en 2020 par le ministère, on peut signaler que les crédits hors titre 2 du programme 155 ont permis de financer plusieurs actions de communication notamment sur les mesures du plan de relance, notamment la campagne d'information sur la plate-forme www.1jeune1solution.gouv.fr, dédiée à l’accompagnement, à la formation et à l’entrée des jeunes dans la vie professionnelle.
 
@@ -265,7 +261,6 @@ Pour le programme 103, les engagements de développement de l’emploi et des co
 Soutenues par le Plan d’investissement dans les compétences (PIC) et le compte personnel de formation (CPF), plus d’1,1 million d’entrées en formation de personnes en recherche d’emploi et de salariés en insertion ont été réalisées 2020, en hausse par rapport à l’année 2019 malgré la crise sanitaire qui a entraîné la fermeture des organismes de formation pendant près de 3 mois.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 11 -->
 
 Toutefois la crise sanitaire et ses impacts économiques ont nécessité la mise en place de mesures fortes afin de soutenir la formation, et en particulier les formations en alternance. Pendant le premier confinement cela s’est traduit par la sécurisation des acteurs de l’apprentissage et la limitation des ruptures de contrats. Au sortir du confinement du printemps 2020, des dispositions complémentaires ont été prises telles que la mise en place du contrôle continu pour le passage des examens, l’adaptation des durées de formation et la couverture AT/MP pour les apprentis toujours placés en activité partielle par leur employeur devant se rendre au centre de formation pour apprentis (CFA) pour suivre les cours. Une aide exceptionnelle pour le recrutement d’alternants a été créée à compter du 1 er juillet 2020, à hauteur de 5 000 € pour un mineur et 8 000 € pour un majeur. Ainsi malgré la crise sanitaire, et grâce à l’exceptionnelle mobilisation des entreprises et des CFA, 495 000 contrats d’apprentissage ont été signés dans le privé en 2020, marquant ainsi un record historique pour l’apprentissage.
 
@@ -284,7 +279,6 @@ Il a alloué à l’Agence nationale pour l’amélioration des conditions de tr
 Le code du travail numérique a été lancé le 1er janvier 2020 : il a été consulté plus de 3 millions de fois, avec des pics dépassant plus de 20 000 visites par jour durant le confinement, notamment pour le dossier spécial Covid-19 mis en ligne.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Sur le champ du dialogue social et de la négociation collective, les mesures d’adaptation législatives et règlementaires ont été adoptées pour permettre aux entreprises de faire face au contexte de crise sanitaire tout en encourageant le recours au dialogue social.
 
@@ -315,7 +309,6 @@ Le Premier Ministre a ainsi présenté le 23 juillet 2020 le premier volet du pl
 Le plan #1jeune1solution vise à faciliter l’entrée des jeunes dans la vie professionnelle, en construisant notamment pour les plus éloignés de l’emploi des parcours d’insertion sur mesure, pour les orienter et les former vers les secteurs et métiers d’avenir. La plateforme numérique #1jeune1solution a été ouverte le 19 novembre 2020 de sorte à présenter de manière territorialisée tant aux jeunes qu’aux entreprises les offres d’emploi et des solutions d’accompagnement disponibles.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 13 -->
 
 Dans le cadre de ce plan a été décidée dès 2020, pour les dépenses relevant du programme 102,  l’augmentation du nombre de parcours emplois compétences pour les jeunes avec un taux de prise en charge de 80 % et la création de contrats d’insertion pour les jeunes. Une aide exceptionnelle pour le recrutement en contrats de professionnalisation à compter de juillet 2020 a également été financée sur ce programme (cf. infra).
 
@@ -344,7 +337,6 @@ Le montant de ces deux aides s’élève à 5 000€ pour un mineur et 8 000�
 Des réflexions sur la mise en place d’éléments de comptabilité analytique ont été initiées, en lien avec les services du ministère de l’action et des comptes publics. Il s’agit, en se basant notamment sur des données issues de la comptabilité générale, de procéder au calcul de différents coûts en vue d’éclairer les décisions d’organisation et de gestion.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 <!-- tableau id=p014-t150 pages=14 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -383,7 +375,6 @@ Sur le périmètre de la mission « Travail et emploi », le PIC est porté pa
 - Sur le programme 102, l’enveloppe des crédits du PIC ouverte en LFI 2020 est de 589,5 M€ en AE et CP, auquel s’ajoute le fonds de concours européen au titre du fonds social européen (FSE) à hauteur de 42,8 M€ en AE et CP. Sur ce programme, le PIC finance depuis 2018 les dépenses liées à la Garantie jeunes, dans ses volets accompagnement et allocation. Depuis 2019, le PIC finance également les dépenses au titre de l’allocation PACEA. Il finance enfin l’allocation du programme d’intégration par l’acquisition de la langue (PIAL), l’appel à projets « repérage » (pour le repérage des jeunes décrocheurs) et les investissements nécessaires à l’extension du réseau de l’EPIDe et du réseau E2C. L’exécution 2020 s’est élevée à 631,31 M€ en AE et 635,57 M€ en CP (dont 556,34 M€ en AE et 555,42 M€ en CP pour la garantie jeunes ; 67,14 M€ en AE et CP pour les allocations PACEA et PIAL ; 5,11 M€ en AE et 8,86 M€ en CP pour l’appel à projets repérages ; 0 M€ en AE et 1,68 M€ en CP pour l’EPIDE et 3,03 M€ en AE et 2,48 M€ en CP pour l’E2C).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 15 -->
 
 - Sur le programme 103, l’enveloppe des crédits du PIC ouverte en LFI 2020 est de 744,9 M€ en AE et 375,7 M€ en CP. Un fonds de concours d’un montant de 1 581 M€ en provenance de France compétences a complété cette dotation budgétaire en 2020. Sur ce programme sont financés les PACTEs régionaux, les dispositifs nationaux d’accompagnement et de formation professionnelle notamment gérés par Pôle emploi (préparations opérationnelles à l’emploi) ou par l’Afpa (prépa-compétences et HOPE pour les réfugiés par exemple), ainsi que des expérimentations dans le champ de la formation professionnelle. L’exécution sur ce programme s’est élevée à 2 105,7 M€ en AE et de 1 386,1 M€ en CP, soit un écart avec la LFI de 220 M€ en AE et de 571 M€ en CP. Cet écart en CP s’explique par le fonctionnement en AE = CP du fonds de concours France Compétences qui ne correspond pas au rythme de décaissement des conventions financières conclus au titre des PACTE pluriannuels de formation, ceux-ci faisant généralement l’objet de versements de CP répartis sur plusieurs années. L’exécution en CP a également été marquée par une moindre consommation sur les conventions financières des PACTEs 2019.
 
@@ -408,7 +399,6 @@ Des précisions complémentaires sur l’exécution des crédits du PIC sont fou
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -444,7 +434,6 @@ Les ordonnances Travail de 2017 sont venues renforcer la place de la négociatio
 Comme le montre l’enquête dialogue social réalisée en 2020, la progression du nombre d’accords conclus et de négociations engagées au sein des entreprises, notamment celles qui comptent moins de 50 salariés, s’est stabilisée en 2019. On constate une légère baisse de la majorité des indicateurs, qui reste toutefois contenue. Elle traduit la volonté des partenaires sociaux de maintenir un dialogue social dynamique, notamment dans les plus petites entreprises, où l’indicateur sur la négociation est en légère hausse. Le niveau de négociation en entreprise reste donc relativement stable, concourant à maintenir un dialogue social actif au sein des entreprises, y compris les plus petites d’entre elles.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -489,7 +478,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -553,10 +541,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -616,7 +602,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 21 -->
 
 <!-- p. 23 -->
 
@@ -627,7 +612,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## ACCÈS ET RETOUR À L'EMPLOI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -656,7 +640,6 @@ L’année 2020 était la première année de suivi des indicateurs stratégique
 2020 a permis de franchir une étape importante dans le cadre du rapprochement entre Pôle emploi et le réseau des Cap emploi, afin de proposer aux demandeurs d’emplois en situation de handicap un lieu d’accueil unique et une offre de services intégrée. La convention quintipartite entre l’État, Pôle emploi, l’Agefiph, le Fiphfp et Chéops a été signée le 4 septembre 2020 et a permis de préciser les ambitions et les étapes du rapprochement des deux opérateurs du SPE. La phase pilote s’est déroulée entre janvier et décembre 2020 sur 19 sites avant une phase d’extension puis de généralisation prévue en 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 25 -->
 
 Enfin, les collaborations entre les acteurs du SPE se sont renforcées autour de la mise en place du plan du Gouvernement #1jeune1solution, avec notamment la fixation d’objectifs territoriaux communs entre Pôle emploi, les Missions locales et les Cap emploi.
 
@@ -687,7 +670,6 @@ Dans le contexte de la crise sanitaire, des mesures spécifiques ont été mises
 Ces efforts se sont traduits par un taux de sortie en emploi en augmentation (57 % en 2020, contre 49 % en 2018).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### Insertion par l’activité économique
 
@@ -710,7 +692,6 @@ On dénombre également 61 nouveaux établissements entrés en expérimentation 
 Les EA ont en outre démontré leur capacité à relever des défis industriels et à explorer de nouveaux gisements d’emploi. Elles ont été soutenues en ce sens par une mobilisation exceptionnelle financière et humaine des services de l’État pour solvabiliser des projets de transformation à hauteur de plus de 70 millions d’euros, via le Fonds d’accompagnement à la transformation des entreprises adaptées (FATEA), auxquels se sont ajoutés près de 35 millions d’euros au titre de la compensation des effets de la crise.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 27 -->
 
 ### Accompagnement vers l’emploi et dans l’emploi des personnes en situation de handicap
 
@@ -735,7 +716,6 @@ L’appel à projets « Repérer et mobiliser les publics invisibles et en prio
 L’obligation de formation des jeunes est entrée en vigueur le 1er septembre 2020 en application de la loi du 26 juillet 2019 pour une École de la confiance. L’année 2020 a permis d’achever la production règlementaire permettant le déploiement opérationnel de cette obligation de formation. Ainsi, à l'issue de l'instruction obligatoire, cette obligation est remplie lorsque le jeune de 16 à 18 ans poursuit sa scolarité dans un établissement d'enseignement public ou privé, lorsqu'il est apprenti ou stagiaire de la formation professionnelle, lorsqu'il occupe un emploi ou effectue un service civique ou lorsqu'il bénéficie d'un dispositif d'accompagnement ou d'insertion sociale et professionnelle. Les missions locales ont reçu un financement complémentaire à hauteur de 8 millions d’euros en 2020 afin d’engager des actions pour le repérage et le contact des jeunes soumis à l’obligation de formation, assurer leur suivi et le contrôle du respect de l’obligation de formation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 BILAN STRATÉGIQUE PLR 2020 -->
 
 Enfin, pour répondre aux enjeux liés à l’insertion professionnelle des jeunes dans ce contexte de crise économique et sociale, le Gouvernement a engagé un plan sans précédent afin de financer des mesures à la fois structurelles et conjoncturelles et ainsi lutter contre cette crise multiforme en apportant des solutions à tous les jeunes.
 
@@ -767,7 +747,6 @@ Le plan #1jeune1solution vise à faciliter l’entrée des jeunes dans la vie pr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -826,7 +805,6 @@ DPAE ne se concrétisent pas par une embauche effective : le taux de transformat
 La cible 2020 de cet indicateur de la convention tripartite 2019-2022 a été définie lors du comité de suivi de la convention tripartite de novembre 2019 avec une progression de 1 % sur un an (action réelle de Pôle emploi), soit 4 290 000 retours à l’emploi. Cette cible de + 1 % a été indiquée en annexe de la convention tripartite.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Taux de retour à l'emploi de tous les publics
 
@@ -873,7 +851,6 @@ Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissan
 L’emploi durable correspond aux reprises d’emploi en CDI, en contrat temporaire (CDD, emplois saisonniers, vacations, intérim et contrats aidés) de 6 mois ou plus et aux créations d’entreprise.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -918,7 +895,6 @@ Les données sont exprimées en cumul annuel sur la période allant du 1er juill
 Les sorties en emploi sont comptabilisées à partir des déclarations préalables à l'embauche (DPAE), dont on estime qu’environ 90 % donnent lieu a une embauche effective.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ce taux se définit comme le ratio :
 
@@ -984,7 +960,6 @@ Champ du 2e sous-indicateur entreprises ≪ ≫ : Ensemble des entreprises ayant
 Limites et biais connus : Comme pour toute enquête de satisfaction, les données sont redressées. Seuls les demandeurs d’emploi ayant une adresse mail connue de Pôle emploi et valide sont interrogés, ce qui peut être une source de biais. Pour l’enquête a destination des employeurs, le volume de répondants peut s’avérer assez faible au niveau local et des lors peu représentatif.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1013,7 +988,6 @@ Concernant les entreprises, leur satisfaction a fortement progressé en 1 an (de
 Malgré le contexte particulier de l’année 2020, Pôle emploi enregistre un haut niveau de satisfaction à la fois auprès des demandeurs d’emploi et des entreprises. Pour ces deux indicateurs, les résultats sont au-dessus de l’ambition fixée par l’État et l’Unédic au sein du comité de suivi de la convention tripartite. C’est le fruit d’une mobilisation constante y compris pendant les périodes de confinement durant lesquelles les conseillers Pôle sont restés joignables notamment par téléphone et par mél lorsque les agences étaient fermées. Cette accessibilité maintenue est un élément important de la satisfaction des usagers dans un contexte qui pouvait générer de nombreuses questions de leur part. Depuis leur réouverture en mai 2020, les agences Pôle emploi sont restées constamment ouvertes au public et les évènements sur place ou à distance contribuent au déploiement du plan de relance dans les territoires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -1052,7 +1026,6 @@ Nombre total de sortants de contrats aidés interrogés au cours de l’année.
 Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 ### INDICATEUR 3.2 – Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
@@ -1104,7 +1077,6 @@ Précision sur les choix méthodologiques de décompte des salariés sortants :
 - De même, les salariés ayant travaillé moins de 150 heures lors de leur parcours d’insertion en AI ou ETTI ne sont pas comptabilisés
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 3.3 – Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
@@ -1165,7 +1137,6 @@ Source de données :
 Données extraites du système d'information des Milssions locales,I-Milo, traitées par la structure en charge de la maîtrise d’ouvrage du SI des Missions locales
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 37 -->
 
 Méthode de calcul:
 
@@ -1220,7 +1191,6 @@ Ces bons résultats s’expliquent notamment :
 - les actions d’accompagnement et de formation proposées dans le cadre des parcours emplois compétences ont été maintenues dans le respect des nouvelles règles sanitaires ou par une adaptation des formations permettant un suivi à distance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - L’extension de la prescription de la prestation « mes compétences pour l’emploi », renommée « Compétences PEC » qui a été étendue à tous les prescripteurs de PEC (Pôle Emploi, Missions Locales, Cap’Emploi, Conseils départementaux), afin de la mobiliser plus largement et de renforcer la qualité des parcours. Cette prestation, initialement réservée aux salariés en PEC a été ouverte aux CIE et est systématiquement proposée à la signature du contrat. La mobilisation du système de validation des acquis de l’expérience (VAE) permettant d’obtenir tout ou partie d’une certification professionnelle en confirmant les compétences acquises en situation de travail avant et pendant le PEC a pour objectif de favoriser l’insertion dans l’emploi durable.
 
@@ -1247,7 +1217,6 @@ L’année 2020 a été marquée par la signature d’une convention cadre entre
 La donnée relative au taux de retour à l'emploi durable des personnes en situation de handicap inscrites à pôle emploi ne sera disponible qu'en avril prochain.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 39 -->
 
 ### Indicateur 3.4 : Taux de sorties positives vers l'emploi et l'autonomie des jeunes ayant bénéficié de la Garantie jeunes
 
@@ -1262,7 +1231,6 @@ L’année 2020 devait marquer le déploiement effectif de la réforme des entre
 Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à compter de fin mars 2021 en raison des délais de saisie des déclarations mensuelles ainsi que de la déclaration des situations de sortie des TH de la part des entreprises adaptées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1325,7 +1293,6 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 41 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1348,7 +1315,6 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p042-t136 pages=42 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1391,7 +1357,6 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1435,7 +1400,6 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1465,7 +1429,6 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 45 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1494,7 +1457,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1538,7 +1500,6 @@ L’écart en autorisations d’engagement s’explique principalement par le tr
 Par ailleurs, 328 M€ en autorisations d’engagement et 175 M€ en crédits de paiement ont été ouverts en loi de finances rectificative n°4 pour financer les dépenses supplémentaires au titre de la Stratégie Pauvreté sur le Programme 102 en 2021. Ces crédits ont été intégralement reportés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 En neutralisant ces éléments, l’exécution s’élève à 99,5 % des crédits disponibles en AE et en CP. Les crédits ouverts en LFI 2020 non utilisés ont pu être réalloués vers des dispositifs de crise ou du Plan de relance (exemple des crédits Contrats aidés redéployés vers les PEC et CIE Jeunes ou encore des aides au poste IAE/EA réalloués vers les aides d’urgence en faveur des structures) ou vers des actions supports du Programme pour faciliter le déploiement de ces aides (subvention ASP). De nombreux dispositifs ont été maintenus malgré le contexte sanitaire: Garantie Jeunes, E2C, EPIDE.
 
@@ -1581,7 +1542,6 @@ La loi de finances rectificative n°3 a ouvert 744 M€ en autorisations d’en
 En loi de finances rectificative n°4 , ce sont 13,96 M€ en autorisations d’engagement et 17,18 M€ en crédits de paiement qui ont été annulés. Cette annulation de crédit intègre une ouverture à hauteur de 330  M€ en autorisations d’engagement et de 176,5 M€ en crédits de paiement pour le financement du 2e volet de la Stratégie nationale de prévention et de lutte contre la pauvreté dont le déploiement est prévu en 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1601,7 +1561,6 @@ Un rattachement à hauteur de 67,75 M€ an autorisations d’engagement et en 
 Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur les dépenses de fonctionnement a été appliquée sur le Programme 102. En moyenne, la réserve s’est ainsi élevée à 2,8 %.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1638,7 +1597,6 @@ Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le chiffre indiqué dans le présent tableau ne constitue pas une estimation des engagements de l'État au titre des actions du Programme 102. En effet, un travail de retraits d'engagement juridique budgétaire doit être effectué en 2021, sur le modèle de celui qui a été réalisé en 2020, afin de fiabiliser la comptabilité budgétaire du Programme. Une première estimation 2020 des REJB à effectuer s'élevait à 1,1 Mds€.
 
@@ -1647,7 +1605,6 @@ Il convient par ailleurs de noter que la totalité des engagements n'a pas été
 Un rattrapage de consommation des autorisations d'engagement sera effectué sur le Programme 364 en 2021 au titre de ce dispositif.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1693,7 +1650,6 @@ Les dépenses de fonctionnement réalisées dans le cadre de l’action 1 du Pro
 Les crédits inscrits en LFI 2020 pour les dépenses d’intervention étaient de 2 307,93 M€ en autorisations d’engagement et en crédits de paiement. L’exécution s’établit à 2 159,94 M€ en autorisations d’engagement et 2160,22 M€ en crédits de paiement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits couvrent la participation de l’État :
 
@@ -1750,7 +1706,6 @@ Ces crédits couvrent la participation de l’État :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 Les données d’exécution sur la durée (2) ainsi que le coût unitaire moyen (3) sont fournis par Pôle emploi. Les effectifs moyens – nombre d’allocataires mandatés (1) ont été recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
@@ -1783,7 +1738,6 @@ La dépense 2020 s’est établie à 0,00 M€ en autorisations d’engagement 
 Ce dispositif constitue un transfert aux ménages.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Sous-action
 
@@ -1827,7 +1781,6 @@ Cette dépense constitue un transfert aux autres collectivités
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 <!-- tableau id=p055-t145 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1874,7 +1827,6 @@ En effet, l’ASP a été fortement mobilisée, d’une part, au titre de la mis
 Le solde budgétaire positif issu de la forte augmentation de la SCSP de l’ASP sera notamment mobilisé en 2021 pour faire face à la poursuite du déploiement du Plan de relance et notamment à l’accroissement des volumes de contrats aidés, du nombre de salariés dans les structures de l’IAE et de bénéficiaires de la Garantie Jeunes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Sous-action
 
@@ -1903,7 +1855,6 @@ La gestion des contrats aidés est régionale. Une enveloppe de crédits corresp
 Cependant, la crise sanitaire a entraîné des modifications concernant les prescriptions de contrats aidés  : des mesures ont été prises pour renforcer, dans le cadre du Plan de relance, l’emploi des jeunes, en créant des taux de prise en charge spécifiques du SMIC brut pour les PEC jeunes (65 % de taux de prise en charge de l’État concernant le SMIC brut en métropole et Outre-mer) et en permettant à nouveau la prescription de CUI-CIE jeunes en métropole et en Outre-mer (47 % de taux de prise en charge de l’État concernant le SMIC brut). Ces modifications ont été faites dans le cadre d’une circulaire de mise en œuvre du plan #1jeune1solution sur les contrats aidés en date du 28 septembre 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 Le financement des contrats aidés
 
@@ -1942,7 +1893,6 @@ Plus précisément, le montant total de la dotation prévue en LFI 2020 est rép
 - la dotation LFI 2020 pour les CUI-CIE s’élève à 0 M€ en autorisations d’engagement et 2,38 M€ en crédits de paiement ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - la dotation LFI 2020 pour les emplois d’avenirs s’élève à 0 M€ en autorisations d’engagement et 41,84 M€ en crédits de paiement.
 
@@ -1989,7 +1939,6 @@ L’exécution budgétaire attachée au flux de prescription des nouveaux Parcou
 - la création d’une enveloppe CIE jeunes à 47 % de taux de prise en charge du SMIC brut sur tout le territoire national. 2 207 CIE jeunes ont ainsi été prescrits dans ce cadre ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 - la création d’une enveloppe PEC jeunes à 65 % de taux de prise en charge du SMIC brut sur tout le territoire national. Ce sont ainsi 18 400 PEC jeunes qui ont été prescrits ;
 
@@ -2028,7 +1977,6 @@ L’exécution s’élève à 7,58 M€ en autorisations d’engagement et en c
 Des éléments complémentaires figurent dans la partie « opérateurs » du rapport annuel de performances du programme 154 « économie et développement durable de l’agriculture, de la pêche et des territoires » de la mission « agriculture, pêche, alimentation, forêt et affaires rurales ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Sous-action
 
@@ -2075,7 +2023,6 @@ La dotation initiale inscrite en LFI pour 2020 était de 1 008,13 M€ en auto
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 ### 1.1-Aide au poste dans les structures de l’insertion par l’activité économique
 
@@ -2112,7 +2059,6 @@ L’écart avec les crédits prévus par la LFI 2020 s’explique principalement
 La sous-exécution observée sur les lignes budgétaires finançant les différentes SIAE, en lien avec la réalisation d’un nombre plus faible d’ETP que celui budgété en LFI 2020 (les structures ayant eu recours à l’activité partielle) a permis de financer cette aide exceptionnelle versée à travers le FDI. De plus, la mobilisation de crédits disponibles sur les contrats aidés a également permis d’abonder le FDI. Au total, ce sont ainsi 222 M€ en AE/CP qui ont été redéployés vers cette aide d’urgence.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cette aide au total avait un double objectif :
 
@@ -2165,7 +2111,6 @@ En nomenclature, cette dépense représente un transfert aux entreprises.
 Ce fonds est destiné à soutenir et à développer les structures de l’insertion par l’activité économique (SIAE). À ce titre, il peut être mobilisé pour six types d’actions : aides au démarrage, au développement, à la consolidation, au conseil, à la professionnalisation et aux besoins de l’État en matière d’évaluation et d’expérimentation.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 Une dotation de 23,29 M€ en autorisations d’engagement et en crédits de paiement était allouée à ce dispositif en LFI pour 2020. Au final ce sont 25,2 M€ qui ont été versés au titre du FDI « classique ».
 
@@ -2194,7 +2139,6 @@ Les embauches réalisées par des ateliers et chantiers d’insertion organisés
 Ces embauches ouvrent droit également à une exonération de la taxe sur les salaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits prévus en LFI pour 2020 s’élevaient à 11,28 M€ en autorisations d’engagement comme en crédits de paiement.
 
@@ -2233,7 +2177,6 @@ La dotation initiale inscrite en LFI pour 2020 était de 407,47 M€ en autoris
 L’exécution s’établit à 441,33 M€ en autorisations d’engagement et 441,19 M€ en crédits de paiement soit un écart de – 16,14 M€ en autorisations d’engagement et – 16,28 M€ en crédits de paiement par rapport aux crédits disponibles intégrant la contribution de l’Agefiph. Cependant, seuls 25 M€ en autorisations d’engagement et crédits de paiement ont été versés par l’Agefiph sur le fonds de concours, un autre versement de 25 M€ ayant été effectué par erreur directement à l’agence de service des paiements (ASP). En prenant en compte cet élément qui réduit artificiellement la consommation des crédits, l’écart est donc de + 8,86 M€ en autorisations d’engagement et + 8,72 M€ en crédits de paiement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 ### L’aide au poste dans les entreprises adaptées (EA)
 
@@ -2278,7 +2221,6 @@ Les aides aux postes sont versées aux entreprises selon les modalités suivante
 L’exécution des dépenses s’élève à 437,56 M€ en autorisations d’engagement et en crédits de paiement, soit une sous-exécution de 15,3 M€ par rapport aux montants prévus en LFI 2020 (402,86 M€ en autorisations d’engagement et en crédits de paiement auxquels s’ajoutent les 50 M€ versés par l’Agefiph).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cependant, seuls 25 M€ ont été versés par l’Agefiph sur le fonds de concours, le solde de la contribution (25 M€) ayant été versé par erreur directement à l’ASP par l’Agefiph. Dès lors, en corrigeant la consommation de ce non-versement, l’écart est de +9,7 M€ en autorisations d’engagement et en crédits de paiement. Cet écart aux crédits disponibles, détaillé ci-après s’explique par une sous-exécution en nombre d’ETP liée au décalage du lancement des expérimentations, une économie sur le versement des aides au poste moindre qu’attendu, liée à la mobilisation de l’activité partielle par les structures. A l’inverse, les paiements au titre des aides de crise (via le FATEA) ont été plus importants qu’anticipés.
 
@@ -2310,7 +2252,6 @@ A l’issue de la phase de dépôt des candidatures, 1 370 projets ont été dé
 L’axe 2 a été déployé plus tardivement, à ce jour, 1 600 conventions ont fait l’objet d’une demande de versement. Parmi ces conventions, 109 d’entre elles concernent les projets de consortiums nationaux.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 Ces crédits ont permis de financer, en moyenne sur l’année 2020, 21 715 ETP en aide au poste classique, 23 ETP en mise à disposition et 652 ETP en CDD Tremplin, soit au total 22 402 ETP.
 
@@ -2345,7 +2286,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 Le réseau des missions locales (440 structures) et permanences d’accueil, d’information et d’orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du nouveau parcours contractualisé vers l’autonomie et l’emploi.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La dotation prévue en LFI 2020 s’élevait à 211,94 M€ en autorisations d’engagement et crédits de paiement pour les crédits de fonctionnement des missions locales. Cette dotation comprenait les dépenses liées aux financements des associations régionales des missions locales (ARML), ainsi que les crédits relatifs au financement de la mise en œuvre de l’obligation de formation prévue par la loi n° 2019-791 du 26 juillet 2019 pour une École de la confiance, à hauteur de 20 M€.
 
@@ -2386,7 +2326,6 @@ En 2019, les régions, le FSE, l’État (y compris l’ANCT), les collectivité
 La dotation inscrite en LFI pour 2020 était de 24 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses s’élèvent à 20,70 M€ en autorisations d’engagement et à 20,61 M€ en crédits de paiement.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 14 185 jeunes ont été accueillis dans les E2C en 2020, un effectif en diminution de 9  % par rapport à 2019 du fait de la crise sanitaire.
 
@@ -2423,7 +2362,6 @@ En 2020, l’exécution a été de 4,74 M€ en autorisations d’engagement et
 La loi n°2016-231 du 29 février 2016 a instauré une expérimentation territoriale visant à résorber le chômage de longue durée. Cette expérimentation, réalisée pour une durée de cinq ans sur dix territoires, a pour objet de favoriser la création d’emplois sous forme de contrats à durée indéterminée, en faveur des chômeurs de longue durée, dans les entreprises de l’économie sociale et solidaire. En redéployant les dépenses sociales existantes (« activation » des dépenses « passives »), elle a pour objectif de ne pas générer de dépenses publiques supplémentaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Elle vise les personnes privées d’emploi depuis plus d’un an malgré l’accomplissement d’actes positifs de recherche d’emploi et domiciliées depuis au moins six mois sur l’un des dix territoires expérimentateurs.
 
@@ -2454,7 +2392,6 @@ Les structures agréées au titre de l’aide sociale, également dénommées st
 - Les cotisations de sécurité sociale salariales et patronales (à l’exception des cotisations AT-MP) s’appliquent sur une assiette forfaitaire égale à 0,4 Smic mensuel (soit 608,09 € en 2019) si la rétribution ou la rémunération versée est inférieure ou égale à ce seuil. Si la rémunération excède ce seuil, les cotisations sont appliquées sur l’assiette réelle.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 71 -->
 
 Les crédits inscrits en LFI pour 2020 au titre de la compensation de cette exonération s’élevaient à 10,43 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2499,7 +2436,6 @@ Le plan d'investissement dans les compétences (PIC) vise notamment à permettre
 Cette allocation est prévue à l’article L. 5131-5 du code du travail. Elle est versée, selon certains critères et sur décision des conseillers de missions locales, aux jeunes s’engageant dans un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Une dotation de 65 M€ en autorisations de programme et en crédits de paiement était inscrite en LFI pour 2020 au titre du financement de cette allocation, soit le montant prévu dans la Stratégie nationale de prévention et de lutte contre la pauvreté.
 
@@ -2538,7 +2474,6 @@ S’agissant des cofinancements européens, 42,75 M€ en autorisations d’eng
 ### L’exécution des crédits d’allocation se situe à 406,20 M€ en AE/CP contre 364,47 M€ AE/CP inscrits dans la LFI 2020 soit un écart de 41,73 M€ en AE/CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 73 -->
 
 Cette différence s’explique par la prise en compte des crédits européens attendus à hauteur de 42,75 M€ pour le financement de la garantie jeune en 2021. L’exécution est donc en ligne avec les crédits disponibles en 2020 sur l’allocation Garantie jeunes.
 
@@ -2574,7 +2509,6 @@ Comme prévu, les subventions afférentes aux entrées du 1er janvier 2018 au 31
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le Plan d’investissement dans les compétences (PIC), application du Grand plan d’investissement sur le périmètre de la mission « Travail et emploi », comprend depuis 2018 les dépenses liées à la Garantie jeunes, dans ses volets accompagnement et allocation, dont la réalisation a été de 556,34 M€ en autorisations d’engagement et à 555,43 M€ en crédits de paiement. Depuis 2019 s’y ajoutent les dépenses au titre de l’allocation PACEA, pour un montant de 67,14 M€ en AE et CP, l’appel à projets repérage (5,11 M€ en AE, 8,86 M€ en CP), le financement de l’Epide (0 M€ en AE et 1,68 M€ en CP) et les E2C (3,03 M€ en AE et 2,48 M€ en CP).
 
@@ -2608,7 +2542,6 @@ En 2020, les données récoltées indiquent un très fort dynamisme des entrées
 La loi de finances rectificative n°3 a ouvert, en cours d’année 2020, 744 M€ en autorisations d’engagement et 160 M€ en crédits de paiement afin de financer cette aide exceptionnelle.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 75 -->
 
 L’exécution 2020 s’élève à 140 M€ en autorisation d’engagement et en crédit de paiement. L’écart par rapport aux crédits ouverts s’explique :
 
@@ -2629,7 +2562,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2672,7 +2604,6 @@ En dehors des montants de subventions pour charges de service publics dont les m
 Pour les autres transferts de moindre montant, ils résultent principalement de financements affectés dans le cadre de la mise en œuvre du PIC, dont les opérateurs ont bénéficié.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 77 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2721,7 +2652,6 @@ Pour les autres transferts de moindre montant, ils résultent principalement de 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2748,7 +2678,6 @@ Le dispositif atteint par ailleurs bien son cœur de cible. En 2020, 86 % des j
 28 % des jeunes sont issus des quartiers prioritaires de la politique de la Ville (contre 29  % en 2019) et 27 % des volontaires sont des femmes (contre 26 % en 2019).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2790,7 +2719,6 @@ La consommation des crédits sur ce programme s’est élevée à 54,84 M€ en
 L’écart entre la LFI et l’exécution correspond au montant disponible des crédits après mise en réserve.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -2840,7 +2768,6 @@ Le compte financier 2020 présente un résultat bénéficiaire de 5,65 M€. Ce
 L’établissement renforce sa capacité d’autofinancement (9,878 M€). La variation du fonds de roulement fait progresser le fonds de roulement de 2,85 M€ pour atteindre 34,517 M€ au 31 décembre 2020.  Les restes à payer de l’EPIDE sont marqués essentiellement par les loyers immobiliers et atteignent un montant au 31/12/2020 de 116,2 M€, soit une variation de -13,6 M€ sur le CF 2019.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2903,7 +2830,6 @@ L’établissement renforce sa capacité d’autofinancement (9,878 M€). La v
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p082-t142 pages=82 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2966,7 +2892,6 @@ Le solde budgétaire au 31 décembre 2020 est positif à 8,752 M€, en amélio
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 83 -->
 
 Les dépenses de personnel, calculées sur la base d’un plafond d’emplois de 1 090 ETPT (plafond d’emplois fixé en loi de finances 2020), affichent un montant global de 50,071 M€, en légère augmentation par rapport au CF 2019 (+1,3 %), soit une consommation des crédits à hauteur de 99 % (-748 k€ par comparaison au BR N°2 2020).
 
@@ -3005,7 +2930,6 @@ Au-delà du maintien de la continuité de service dans le contexte de crise sani
 - le décalage de quelques mois du déploiement du Conseiller Référent Indemnisation qui aura lieu de septembre 2021 (au lieu d’avril) à juin 2022 ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 - le pack de démarrage, qui vise à proposer un diagnostic approfondi à chaque demandeur d’emploi à l’issue de son inscription (initialement prévu en 2020 de manière progressive) voit son calendrier recalé à partir de la fin de la crise sanitaire étant donné le caractère présentiel et collectif de ce dispositif.
 
@@ -3038,7 +2962,6 @@ Dans le cadre du PIC, Pôle emploi a bénéficié de moyens supplémentaires de 
 Au total, le financement des formations supplémentaires dans le cadre du PIC par Pôle emploi se traduit par une comptabilisation de 731,4 M€ au titre de 2020.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 85 -->
 
 <!-- tableau id=p085-t150 pages=85 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3087,7 +3010,6 @@ En LFI 2020, la subvention pour charges de service public de Pôle emploi s’é
 Les transferts depuis le programme 102, qui s’élèvent à 2 155,48 M€ en autorisations d’engagement et 2 155,73 M€ en crédits de paiement, correspondent essentiellement aux allocations pour les demandeurs d’emplois, et notamment l’Allocation de solidarité spécifique (ASS), versées par Pôle emploi qui gère ces prestations pour compte de tiers. De même, en 2020, dans le cadre de la crise, a été versée une aide d’urgence aux bénéficiaires de l’ASS (comme pour les bénéficiaires du RSA), à hauteur de 150€ en mai et en novembre 2020. Elle a été financée par le programme 304 de la mission « solidarité, insertion et égalité des chances »), en plus de la prime de Noël.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 Ces prestations apparaissent donc comme des transferts à Pôle emploi mais n’apparaissent pas directement dans son budget de fonctionnement et d’intervention retranscrit dans la partie opérateur. En effet, selon les termes de l’article L. 5312-7 du code du Travail, le budget de Pôle emploi est divisé en quatre sections non fongibles. Les deux premières concernent les dépenses au titre de l’assurance-chômage et des allocations de solidarité et les deux suivantes concernent les dépenses d’intervention et de fonctionnement de l’opérateur.
 
@@ -3124,7 +3046,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 87 -->
 
 <!-- tableau id=p087-t142 pages=87 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3170,7 +3091,6 @@ Ces deux effets à la baisse ont cependant été compensées par une hausse des 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3200,7 +3120,6 @@ En 2020, le nombre d’emplois sous plafond rémunérés par l’opérateur s’
 ## ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3233,7 +3152,6 @@ Lorsque les instruments de maintien en emploi ne suffisent plus, l’obligation 
 Le programme 103 permet la poursuite des démarches d’accompagnement des branches professionnelles et des entreprises afin de répondre aux enjeux sur les besoins en compétences, à court et à moyen termes compte tenu de l’impact des transitions numérique et écologique dans le cadre du Plan d’investissement dans les compétences (PIC) : les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés en 2020. Le programme conforte également les TPE/PME dans leur processus de recrutement via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. Ces démarches sont souvent innovantes, partenariales et constituent un ciment territorial pour des projets qui ne se réaliseraient pas sans l’appui ou l’incitation de l’État.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de BILAN STRATÉGIQUE Programme n° 103 l'emploi 91 -->
 
 Depuis 2018, le nombre d’EDEC conclus au niveau national est en augmentation, avec une couverture des branches plus étendue (Conseil national de l’industrie, développement de volet emploi de nombreux plans interministériels, projets en lien avec le Plan France Relance ou encore thématiques transversales autour de la transition numérique, intelligence artificielles, etc.). A ce jour, on comptabilise plus de 40 EDEC menés au niveau national, dont plus de 30 financés par le PIC, et de nombreux EDEC territoriaux. Dans le contexte de la crise actuelle, un travail de priorisation des actions contenues dans les EDEC a été réalisé afin de mettre l’accent sur les travaux permettant de répondre aux enjeux RH nés de la crise. Par ailleurs, en juin 2020 a été lancé un accompagnement des branches professionnelles en termes de diagnostic RH pour évaluer à court terme l’impact de la crise sur les emplois et compétences. L’objectif de ces diagnostics est de permettre aux branches d’établir rapidement un État des lieux de la situation de leurs entreprises en termes d’emploi et de formation, afin que des actions répondant aux enjeux identifiés puissent être mises en œuvre à brève échéance.
 
@@ -3262,7 +3180,6 @@ Pour atteindre ces objectifs, trois leviers d’action sont mis en œuvre :
 - la déclinaison principale du plan repose sur l’échelon régional. Une contractualisation pluriannuelle 2019-2022 s’est traduite par la signature de Pactes régionaux d’investissement dans les compétences ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 BILAN STRATÉGIQUE PLR 2020 -->
 
 - en complément, des programmes nationaux permettent de disposer d’outils communs à l’ensemble des acteurs pour mutualiser les approches, faciliter les échanges de données, accélérer la diffusion, renforcer les dispositifs d’accompagnement vers l’emploi, soutenir de façon additionnelle les transitions numériques et écologiques, outiller les branches professionnelles pour répondre aux métiers en tension ;
 
@@ -3287,7 +3204,6 @@ Pendant le premier de confinement, le ministère du Travail, de l’Emploi et de
 Au sortir du confinement du printemps 2020, des dispositions complémentaires ont été prises telles que la mise en place du contrôle continu pour le passage des examens, l’adaptation des durées de formation et la couverture AT/MP pour les apprentis toujours placés en activité partielle par leur employeur devant se rendre au CFA pour suivre les cours.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de BILAN STRATÉGIQUE Programme n° 103 l'emploi 93 -->
 
 Le développement de l’apprentissage constitue une priorité du Gouvernement pour répondre aux besoins en compétences des entreprises et, pour favoriser l’acquisition des compétences et l’insertion durable dans l’emploi. Ainsi, dans le cadre du plan de relance de l’apprentissage, le Gouvernement a souhaité inciter les entreprises à continuer à recruter des apprentis pour la rentrée. Ce plan s’articule autour de 3 mesures phares :
 
@@ -3316,7 +3232,6 @@ Après un démarrage positif en 2020, suivi d’une phase de ralentissement pend
 La loi du 5 septembre 2018 a transformé la gouvernance nationale de la formation professionnelle par la création de France compétences. L’opérateur a repris, depuis le 1er janvier 2019, l’essentiel des missions jusqu’alors exercées par le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 BILAN STRATÉGIQUE PLR 2020 -->
 
 Les missions de France compétences sont listées à l’article L. 6123-5 du code du travail :
 
@@ -3359,7 +3274,6 @@ Le programme 103 permet le financement des missions de service public de l’age
 - l’ingénierie de certification professionnelle pour le compte du ministère chargé de l’emploi avec la création de trois titres professionnels et onze révisions. L’agence a également intensifié ses efforts sur les jurys (sourcing et professionnalisation des acteurs, 7 000 instructions techniques réalisées pour le compte des DIRECCTE) et sur la validation des acquis de l’expérience (VAE : accompagnement lors des sessions de 1600 candidats VAE et 3 000 réunions d’information collective réalisées). L’Afpa a poursuivi ses travaux sur la certification linguistique en français à visée professionnelle et a lancé une expérimentation avec 18 athlètes sur la reconnaissance des compétences de sportif de haut niveau dans le cadre de la préparation des jeux olympiques Paris 2024, aboutissant à la construction d’un référentiel de compétences. Enfin, pour soutenir l’effort de formation malgré la crise sanitaire, l’Afpa a mis à disposition sa plateforme d’e-learning pour 220 centres de formation des apprentis (CFA) ainsi qu’une dizaine de MOOC en accès libre ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de BILAN STRATÉGIQUE Programme n° 103 l'emploi 95 -->
 
 - l’ingénierie de formation aux compétences et aux métiers émergents. Au titre du programme d’incubateurs sur les métiers émergents, l’AFPA a déployé en 2020 des sessions expérimentales notamment dans les secteurs industriels (technicien supérieur de maintenance d’éolienne) et tertiaire (ambassadeur du patrimoine) ;
 
@@ -3402,7 +3316,6 @@ INDICATEUR 5.2 Part des personnes en recherche d'emploi peu ou faiblement qualif
 ### INDICATEUR 5.3 Taux de formation certifiantes
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3445,7 +3358,6 @@ Les priorités pour 2020 ont été fixées par une instruction du 7 février 202
 L’objectif cible initial pour 2020 était de 2 % et il semblait atteignable mais il a été revu au regard de la crise sanitaire qui a touché la France. Il a été révisé et fixé à 1,25 %. En effet, les établissements de type R, dont font partie les organismes de formation, ont été interdits d’accueil du public de mars à juin 2020 ; l’activité des organismes a été de fait particulièrement ralentie. La crise sanitaire a par ailleurs conduit les services à suspendre l’engagement des contrôles et les procédures en cours conformément aux textes en vigueur. Enfin, les DIRECCTE et les DIECCTE ont fait, pour partie, appel aux services de contrôle de la formation professionnelle pour faire face au pic d’activité en matière d’activité partielle ou de financement par le FNE formation.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 97 -->
 
 Cet objectif révisé prend en compte le recentrage des activités de contrôle sur les dispensateurs de formation. En pratique, les contrôles des dispensateurs de formation sont longs et complexes compte tenu des vérifications effectuées et des procédures qui impliquent :
 
@@ -3490,7 +3402,6 @@ Numérateur: nombre d'entreprises ayant répondu que l'action proposée a contri
 Dénominateur: nombre total d'entreprises ayant répondu.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
@@ -3533,7 +3444,6 @@ Dans le cadre de la crise de la Covid-19, le dispositif d’activité partielle 
 De fait, les TPE/PME restent la cible prioritaire du dispositif.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 99 -->
 
 ### OBJECTIF
 
@@ -3598,7 +3508,6 @@ Sources des données: les données proviennent de l'extranet CSP, système d'in
 Cet outil permet notamment de suivre le nombre de bénéficiaires (flux et stocks) et leurs caractéristiques socio-démographiques, ainsi que les indicateurs en matière d'accompagnement (période de travail, de formation, de retour à l'emploi).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul : l'indicateur est calculé à partir des cohortes d'entrées en contrat de sécurisation professionnelle (CSP). Il s'attache à mesurer le taux de sortie en emploi durable à l'issue du CSP. La notion "d'emploi durable" recouvre les situations suivantes: Contrat à Durée indéterminée (CDI), Contrat à Durée Déterminée (CDD) ou Contrat de Travail Temporaire (CTT) de plus de 6 mois, création d'entreprise.
 
@@ -3625,7 +3534,6 @@ La décision d'assujettissement est la décision administrative qui fonde juridi
 L'indicateur est désormais suivi au niveau de Pôle emploi, qui n'a pas été en mesure d'en  communiquer le résultat dans les délai de production du RAP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 101 -->
 
 ### OBJECTIF
 
@@ -3685,7 +3593,6 @@ Les sortants d’apprentissage sont les personnes qui ont déclaré lors de l’
 L’indicateur relatif à l’année n est relatif à la situation en février n des apprentis sortis au cours de l’année n-1. On notera que cette définition est différente de celle des contrats de professionnalisation).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 4.3 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
@@ -3734,7 +3641,6 @@ Plus en détail, la dynamique soutenue en matière d’apprentissage pour l’an
 - l’allongement de 3 à 6 mois de la durée pendant laquelle un centre de formation pour apprentis (CFA) peut accueillir un jeune en formation préalablement à la conclusion d’un contrat d’apprentissage, et bénéficier d’une prise en charge financière garantie de cette période. Ce dispositif s’est accompagné, sur impulsion du ministère du travail, d’une large mobilisation de l’écosystème autour de l’objectif commun visant à permettre à ces jeunes de conclure un contrat d’apprentissage.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 103 -->
 
 Le ministère du travail a également déployé un plan d’accompagnement des CFA au plus fort de la crise, notamment afin de leur permettre une continuité d’activité en accord avec les mesures sanitaires et ainsi maintenir un niveau de conclusion de contrat d’apprentissage satisfaisant. A ce titre, des mesures ont été prises afin d’équiper les CFA en matériel informatique pouvant être mis à disposition des apprentis durant les périodes de formation à distance.
 
@@ -3763,7 +3669,6 @@ Néanmoins, ce résultat reste satisfaisant compte tenu du contexte, et le maint
 Les résultats de l'année 2020 confirment le caractère attractif de cette voie de formation pour les employeurs. Si les chiffres s’établissent en deçà des prévisions, sans toutefois en être considérablement éloignés, ils doivent être lus à l’aune du ralentissement économique important lié à la crise, et à la contraction significative du marché du travail, qui a réduit les opportunités d’embauche des apprentis à l’issue de leur contrat.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ces taux reflètent les objectifs poursuivis à travers cette voie de formation, à savoir l’adéquation rapide entre le besoin en compétence de l’entreprise et le futur salarié. En effet, le contrat de professionnalisation a une visée professionnalisante très marquée, qui s’adresse à un public plus âgé que le public apprenti, qui se traduit par un taux d’insertion dans l’emploi plus important pour les plus de 26 ans.
 
@@ -3807,7 +3712,6 @@ Numérateur : Nombre de formations au bénéfice de personnes en recherche d’e
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi inscrites à Pole Emploi
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 105 -->
 
 ### INDICATEUR 5.2 – Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
@@ -3857,7 +3761,6 @@ Dénominateur : Nombre de personnes en recherche d’emploi de 45 ans ou plus 
 Note : Depuis 2018, la base BREST comporte des données identifiantes permettant d’établir des statistiques sur les personnes formées, et plus seulement sur les formations.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 5.3 – Taux de formation certifiantes
 
@@ -3917,7 +3820,6 @@ Malgré ce contexte, un plan de continuité pédagogique a pu être déployé, a
 A titre d’exemple, deux tiers des stagiaires ont pu continuer à suivre leur formation pendant le premier confinement, la plupart du temps via des enseignements à distance.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 107 -->
 
 ### Indicateur 5.2 : Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
@@ -3930,7 +3832,6 @@ Si la crise sanitaire a été le meilleur accélérateur de la transformation nu
 Lors du premier confinement, le taux de maintien (partiel ou total) varie sensiblement selon le type de formations. Ainsi, les formations courtes de 2 mois et moins ont été suspendues dans 44 % des cas, contre seulement 30 % des formations de 6 mois et plus (qui sont pour la grande majorité des formations certifiantes). C’est pourquoi le taux de formations certifiantes a pu être maintenu au même niveau que celui observé en 2018 et se révèle meilleur que l’estimation réalisée en juin 2020.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4009,7 +3910,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 109 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4043,7 +3943,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p110-t376 pages=110 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -4069,7 +3968,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 111 -->
 
 <!-- tableau id=p111-t152 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4122,7 +4020,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p112-t296 pages=112 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -4162,7 +4059,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -4201,7 +4097,6 @@ Lors du premier confinement, le taux de maintien (partiel ou total) varie sensib
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4240,10 +4135,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4290,7 +4183,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4331,7 +4223,6 @@ En loi de finances rectificative n°4 , ce sont 1 021,73 M€ en autorisations
 Un rattachement à hauteur de 1 581,1 M€ an autorisations d’engagement et en crédits de paiement a été effectué au titre du fonds de concours Frances compétences sur le programme 103, dont l’objet est le financement des actions de formation déployées dans le cadre du Plan d’investissement dans les compétences.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4345,7 +4236,6 @@ Un rattachement à hauteur de 1 581,1 M€ an autorisations d’engagement et 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4374,7 +4264,6 @@ En 2019, le SI CPF s’est adapté aux évolutions majeures portées par la loi 
 La loi du 5 septembre 2018 a par ailleurs réformé la gestion du CPF confiée à la Caisse des dépôts et consignations et prévoit que la CDC en assure seule les différentes dimensions, de l’inscription des titulaires de droits à formation au paiement des organismes de formation.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 Cette nouvelle version du service dématérialisé CPF (refonte du site internet et développement d’une application mobile) a permis, dès décembre 2019, aux titulaires de comptes de s’inscrire directement aux formations et de payer les organismes de formation avec les droits dont ils disposent, sans mobiliser d’intermédiaire.
 
@@ -4423,7 +4312,6 @@ Un montant total de 6 M€ est versé par l’État pour la période 2015-2016.
 - En 2016 et 2017, l’État a également porté le financement du projet lié à la mise en place du compte personnel d’activité (CPA). Afin de prendre en compte les coûts de la phase projet et de la phase de fonctionnement, la convention du 5 janvier 2017, conclue entre l’État et la Caisse des dépôts et consignations, fixe cette subvention à 19,5 M€.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution 2017 s’établit à 13,5 M€ dont 10,5 M€ au titre de de la convention de 2017 et 3 M€ de restes à payer au titre de la convention 2014 ci-dessus mentionnée.
 
@@ -4474,10 +4362,8 @@ Enfin, en 2020, aucun crédit n'avait été budgété, mais un reliquat de 1,55�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p124-t157 pages=124 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4518,7 +4404,6 @@ Un rattrapage de consommation des autorisations d'engagement sera effectué sur 
 A noter qu’un travail de retraits d’engagements d’années antérieures a été réalisé en 2020 à haut de 2,46  Md€ en AE. Ce qui explique notamment le montant négatif apparaissant en R4.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4564,7 +4449,6 @@ A noter qu’un travail de retraits d’engagements d’années antérieures a �
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Sous-action
 
@@ -4607,7 +4491,6 @@ L’appui aux filières, aux branches et aux entreprises (AFBE) permet d’accom
 - la dotation globale de restructuration et le FNE-formation.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 - Appui aux mutations des filières via les EDEC
 
@@ -4632,7 +4515,6 @@ Les actions éligibles sont celles prévues aux 1°, 2° et 3° de l’article L
 En novembre 2020, une nouvelle instruction a modifié l’instruction précédente et prévoit dorénavant que l’ensemble des entreprises et des publics à l’exception des alternants sont éligibles. Par ailleurs, le taux d’intensité de l’aide est fixé à 80 % pour les entreprises en en activité partielle de longue durée, sur la base d’une moyenne de 6 000 euros par salarié formé par an (soit 4 800€ pour la part État). Le taux est de 70 % pour les entreprises placées en activité partielle.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ainsi, dans le cadre du Plan de relance, le budget du FNE Formation a été porté à 412 M€ en autorisations d’engagement et en crédits de paiement, permettant le financement de formations débutant au plus tard le 31/12/2020.
 
@@ -4665,7 +4547,6 @@ La consommation des actions hors Plan de relance couvertes par les crédits ouve
 La consommation des crédits ouverts en Loi de finances rectificative n°4 au titre des actions du Plan de relance (PCRH renforcée et FNE Formation) ayant abondé la ligne AFBE s’élève à 409,8 M€ en autorisations d’engagement et à 236,0 M€ en crédits de paiement. La surconsommation constatée en autorisations d’engagement s’explique par le choix du ministère du travail, de l’emploi et de l’insertion de conventionner au niveau national avec un OPCO afin d’engager en 2020 les dépenses à venir en 2021 et 2022.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
 ### 3- L’appui aux mutations des filières
 
@@ -4706,7 +4587,6 @@ Il persiste toutefois une dépense sur l'exercice 2019, au titre d'engagements j
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 7- L’aide au conseil, à la gestion prévisionnelle des emplois et des compétences (GPEC) et les engagements de développement de l’emploi et des compétences (EDEC) dans le cadre des CPER
 
@@ -4739,7 +4619,6 @@ Dans le cadre du plan de relance, l’aide est majorée pour les jeunes dans le 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 131 -->
 
 ### Sous-action
 
@@ -4794,7 +4673,6 @@ L’écart par rapport à la LFI s’explique par la diminution du stock de bén
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1.3. Le contrat de génération
 
@@ -4825,7 +4703,6 @@ La consommation 2020 s’élève à 3,24 M€ en autorisations d’engagement e
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
 ### 2- Actions en faveur du reclassement des salariés
 
@@ -4866,7 +4743,6 @@ La dépense au titre de l’exercice 2020 s’élève à 3,26 M€ en autorisat
 Cette dépense constitue, en nomenclature, un transfert aux ménages et aux autres collectivités.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 2.3. Les cellules d’appui à la sécurisation professionnelle (CASP)
 
@@ -4911,7 +4787,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 135 -->
 
 Les crédits prévus en LFI pour 2020, pour compenser à la Sécurité sociale le coût de l’exonération, s’élevaient à 2,01 M€ en autorisations d’engagements et en crédits de paiement.
 
@@ -4949,7 +4824,6 @@ En sus de cette annulation réglementaire de crédits, la dépense au titre de l
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p136-t145 pages=136 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4990,7 +4864,6 @@ Les dispositions de la loi du 5 mars 2014 relative à la formation professionnel
 Les crédits inscrits en LFI 2020 s’élevaient à 1 M€ en autorisations d’engagement et en crédits de paiement pour prendre en charge l’instruction des dossiers et l’évaluation des candidats sur les titres professionnels dans les centres agréés (hors centres de l’AFPA, pour lesquels ces dépenses sont couvertes par la subvention à l’agence), ainsi que pour contribuer au financement des projets collectifs mis en œuvre sur le territoire afin de faciliter l’accès à la VAE. L’État peut également conduire des actions de sensibilisation et de promotion.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 137 -->
 
 La dépense constatée en 2020 s’établit à 0,41 M€ en autorisations d’engagement et 0,34 M€ en crédits de paiement.
 
@@ -5033,7 +4906,6 @@ L’année 2020 a été marquée par une forte baisse de l’activité de l’op
 De plus le Plan de Sauvegarde de l’Emploi (PSE) initié en 2019 a abouti en 2020 à la validation de 1 064 départs volontaires et 125 départs contraints. Le plan de transformation mis en œuvre depuis 2018 et dans lequel s’inscrit le PSE, vise plus globalement à assurer la soutenabilité financière de l’établissement ainsi qu’à moderniser et à refonder son projet social.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Une subvention de 110 M€ en autorisations d’engagement et en crédits de paiement était prévue en LFI 2020 pour financer ces missions. L’État a effectivement versé 108,5 M€ en autorisations d’engagement et en crédits de paiement, retenant la réserve de précaution adossée à la subvention.
 
@@ -5072,7 +4944,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 Cette dépense constitue en nomenclature un transfert aux ménages, aux collectivités et autres collectivités.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 139 -->
 
 ### 2. L’aide unique pour les employeurs d’apprentis
 
@@ -5107,7 +4978,6 @@ La dépense s’est élevée à 6,34 M€ en crédits de paiement, le solde des
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 4. Les subventions aux organismes territoriaux dans le cadre des CPER
 
@@ -5154,7 +5024,6 @@ La Fédération nationale des Écoles de production (FNEP) assure l’animation 
 La loi de finances initiale pour 2020 a ouvert 4,75 M€ en autorisations d’engagement et en crédits de paiement au titre de ce dispositif. 30 Écoles ont bénéficié de cette subvention en 2020. La FNEP ne touche, quant à elle,   pas de part sur montant.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 141 -->
 
 L’exécution s’élève à 4,75 M€ en autorisations d’engagement et 3,80 M€ en crédits de paiement. Le solde des crédits de paiement devrait être versé en 2021, conformément à la convention signée avec la FNEP.
 
@@ -5185,7 +5054,6 @@ Les programmes d’investissements d’avenir (PIA) ont contribué, par le biais
 Les crédits disponibles en 2020 s’établissaient à 1,55 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, une Convention entre l’État et France compétences relative au versement du fonds de concours au programme 103 pour le compte personnel de formation (CPF) a été signée, France Compétences étant désormais en charge du financement du dispositif. Ces crédits seront utilisés pour le financement les développements des systèmes d’information liés au compte personnel de formation.
 
@@ -5232,7 +5100,6 @@ L’exécution 2020 s’élève donc à 1,55 M€ en autorisations d’engageme
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 143 -->
 
 ### Sous-action
 
@@ -5271,7 +5138,6 @@ Les crédits prévus en LFI pour 2020, pour compenser à la sécurité sociale l
 L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 4. Les exonérations en faveur des services d’aide à domicile employée par un particulier « fragile » (emploi direct ou mandataire) ou employée par une association ou une entreprise auprès d’un particulier « fragile » (prestataire)
 
@@ -5318,7 +5184,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 145 -->
 
 ### Sous-action
 
@@ -5363,7 +5228,6 @@ S’agissant du volet microcrédit personnel, le nombre de prêts garantis en 20
 Ces données sont données à titre provisoire dans l’attente de la clôture des comptes du FCS au titre de l’année 2020.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits ouverts en LFI 2020 s’élevaient à 18 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -5396,7 +5260,6 @@ Ainsi, à compter du 1er janvier 2020 :
 - pour les bénéficiaires entrés dans le dispositif avant le 1er janvier 2020, de diminuer le montant des exonérations en corrigeant le taux d’exonération des micro-entrepreneurs qui n’avait pas été adapté à l’évolution générale des taux de la CSG-CRDS. Le taux est ainsi passé de 75 à 50 % pour la 1ère année, de 50 à 25 % pour la 2nde année et de 25 à 10 % pour la 3ème année.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 147 -->
 
 Les crédits prévus en LFI pour 2020, pour compenser à la sécurité sociale le coût de l’exonération, s’élevaient à 793,7 M€ en autorisations d’engagements et en crédits de paiement. La dépense au titre de l’exercice 2020 s’élève à 810,89 M€ en autorisations d’engagements et en crédits de paiement.
 
@@ -5439,7 +5302,6 @@ Les actions suivantes ont ainsi été financées :
 - 1.7 M€ d’autorisations d’engagement et 1.5 M€ en crédits de paiement de crédits du PIC pour financer des études de faisabilité, des aides au démarrage, des actions d’information et de sensibilisation ainsi que de soutien aux comités régionaux GEIQ. Ces dépenses ont permis de créer 11 GEIQ en 2020;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 0,2 M€ en autorisations d’engagement et 0,1 M€ en crédits de paiement pour assurer un financement complémentaire par le PIC de la tête de réseau GEIQ, et ainsi consolider leur action en faveur d’une stratégie de croissance de ce secteur.
 
@@ -5486,7 +5348,6 @@ La dépense totale au titre de l’exercice 2020 s’élève à 1,66 M€ en au
 La sous-consommation des crédits PIJ s’explique par une mise à disposition tardive des crédits aux Dieccte qui n’ont pas eu le temps d’initier la totalité des actions.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 149 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et autres collectivités.
 
@@ -5529,7 +5390,6 @@ Une aide à l’embauche des jeunes de moins de 26 ans a été instaurée par le
 Cette aide consiste en une prime d’un montant maximal de 4 000 € (pour un contrat à temps plein d’une durée minimale d’un an) accordée aux employeurs pour l’embauche d’un jeune de moins de 26 ans entre le 1 er août 2020 et le 31 mai 2021. Cette aide s’applique aux CDI et CDD d’une durée minimale de 3 mois, d’un montant allant jusqu’à 2 SMIC pour les contrats conclus avant le 31 mars 2021 et 1,6 SMIC pour les contrats conclus entre le 1 er avril et le 31 mai 2021. Le montant de l’aide est proratisé en fonction de la quotité de travail et de la durée du contrat. Initialement prévue pour les contrats conclus entre le 1er août 2020 et le 1er janvier 2021, l’aide a été étendue aux contrats signés jusqu’au 1er mars 2021 par le décret n° 2021-94 du 30 janvier 2021 relatif à l'aide à l'embauche des jeunes de moins de 26 ans et aux emplois francs puis a été prolongée jusqu’au 31 mai 2021 en réduisant toutefois le périmètre d’éligibilité, dans une logique d’extinction progressive de l’aide.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour 2020, les crédits au titre de cette aide exceptionnelle ont été ouverts par la loi du 30 juillet 2020 de finances rectificative n°3 pour 2020, sur la mission « Travail et emploi », à hauteur de 1,0 Md€ en autorisations d’engagement et 0,1 Md€ en crédits de paiements, pour un coût total estimé sur la durée de l’aide à 1,1  Md€ permettant le financement de 550 000 entrées en 2020 et 110 000 entrées en 2021. Ces crédits ont été complétés par la loi de finances rectificative n°4 pour porter les crédits de paiements à 174,01 M€.
 
@@ -5560,7 +5420,6 @@ Les crédits consommés s’élèvent à 4 M€ en autorisations d’engagement
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 151 -->
 
 ### ACTION
 
@@ -5602,7 +5461,6 @@ Le PIC poursuit deux objectifs majeurs :
 Le PIC traduit la volonté d’assurer la gestion prévisionnelle des emplois et des compétences, sectorielle et territoriale de la France et de favoriser la transformation du système de formation, en complément de la réforme structurelle portée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Il doit notamment permettre une meilleure articulation de l’offre de formation aux besoins des entreprises, territoire par territoire, et développer une logique de parcours certifiants au bénéfice prioritairement des personnes les moins qualifiées.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 REJB : Retrait d’Engagement Juridique et Budgétaire
 
@@ -5623,7 +5481,6 @@ Après prise en compte des mouvements de crédits relatifs aux décrets de virem
 - un décret de transfert de 15 M€ en AE=CP du P103 vers le P112 dans le cadre du développement du Pass Numérique par l’ANCT
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 153 -->
 
 L’exécution 2020 s’élève à 2 753,40 M€ en AE et 2 036,36 M€ en CP. Le bilan par programme est précisé ci-dessous.
 
@@ -5646,7 +5503,6 @@ b. Ceux orientés directement au niveau national (mais qui ont naturellement voc
 i. Les formations mises en œuvre par Pôle Emploi, en partenariat avec les OPCO, dans le cadre des Préparations opérationnelles à l’emploi (150 M€ en AE et 129,36 M€ en CP) avec un accent mis sur les métiers du numérique et les emplois verts et verdissants. Ces formations permettent aux demandeurs d’emploi d’acquérir les compétences requises pour occuper des emplois répondant à des besoins identifiés par un accord de branche (POE Collective) ou bien directement pour occuper un poste dans le cadre d’une embauche à venir (POE individuelle). En 2020, on dénombre près de 31 000 bénéficiaires de POEC.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ii. Les actions d’accompagnement notamment à travers le dispositif « Valoriser Son Image Professionnelle » porté par Pôle Emploi (87 M€ d’AE et 70,37 M€ de CP), qui a pour objectif de permettre à un bénéficiaire de travailler la dimension du savoir-être professionnel dans sa démarche d’accès à l’emploi et d’évoluer in fine avec aisance en milieu professionnel. Plus de 43 000 personnes ont ainsi été accompagnées via le VSI en 2020.
 
@@ -5671,7 +5527,6 @@ c. OuiForm, un outil dématérialisé d’orientation vers la formation dévelop
 L'ensemble des entrées en formation/accompagnement à travers ces différents dispositifs en 2020 est réparti de la manière suivante : (ces données demeurent provisoires et estimatives)
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 155 -->
 
 Sur le programme 155, l’exécution est de 14,7 M€ en AE et de 13,5 M€ en CP. Ce financement a permis de déployer plusieurs opérations de communication (Dicom) ou encore de lancer les premières études d’impact du PIC (Dares). Le détail de l’exécution 2020 est précisé dans la partie « Justification au premier euro » du programme 155.
 
@@ -5685,7 +5540,6 @@ Sur le programme 155, l’exécution est de 14,7 M€ en AE et de 13,5 M€ en
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -5721,7 +5575,6 @@ Le coût total des aides à l’apprentissage (AUEA et AECA en 2020) s’élève
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.  Elle a été imputée sur la sous-action 02.04 portant l’aide unique aux employeurs d’apprentis.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 157 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5768,7 +5621,6 @@ En dehors des subventions pour charges de services publics versés à Pôle empl
 - pour Pôle emploi: de son rôle de gestionnaire d'une partie importante du PIC, notamment des PACTEs régionaux, dont une partie des financements est déléguée directement ou indirectement via les conseils régionaux à Pôle emploi ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - pour France compétences, du reliquat de crédit PIA pour le financement du compte personnel de formation (CPF)
 
@@ -5829,7 +5681,6 @@ qui contribuent à la politique publique portée par le programme 103 en matièr
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 159 -->
 
 ## OPÉRATEURS
 
@@ -5868,7 +5719,6 @@ Dans l’objectif d'accompagner l'opérateur dans son projet de restructuratio
 Au total, la consommation 2020 s’établit à 323 M€ en autorisations d’engagement et 321,5 M€ en crédits de paiement.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p160-t176 pages=160 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5911,7 +5761,6 @@ Les financements du P103 à destination de l’’AFPA se composent comme suit 
 - 58,9 M€ en autorisations d’engagement et 32,7 M€ en crédits de paiement au titre du dispositif Prépa Compétence
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 161 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5959,7 +5808,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le périmètre pris en compte est celui de l’EPIC du fait de la mesure de périmètre intervenue en 2019. Le compte financier 2020 de l’opérateur n’a pas encore fait l’objet d’une délibération en conseil d’administration.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p162-t142 pages=162 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5999,7 +5847,6 @@ Le périmètre pris en compte est celui de l’EPIC du fait de la mesure de pér
 Dans le cadre de la 4e loi  de finances rectificative pour 2020, le plafond d’emplois de l’Afpa a été rehaussé de 125 ETPT en raison de la non fermeture annoncée de cinq centres de l’agence.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 163 -->
 
 ### CENTRE INFFO - CENTRE POUR LE DÉVELOPPEMENT DE L'INFORMATION SUR LA FORMATION PERMANENTE
 
@@ -6027,7 +5874,6 @@ Un contrat d'objectifs et de moyens (COM) avait été signé en 2016 pour la pé
 La subvention de l’État pour charges de service public a permis à Centre Inffo, conformément aux objectifs du COM, de participer activement à l’information, au soutien et à la professionnalisation des acteurs et des bénéficiaires de la formation continue. Elle s’élève à 4,04 M€ en 2020 pour un montant inscrit en LFI 2020 de 4,1 M€. Elle correspond au montant de la subvention nette de la réserve.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6075,7 +5921,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Globalement, le résultat comptable de Centre INFFO est excédentaire en 2020, avec un bénéfice de 114 791 €. En dehors des subventions publiques, Centre INFFO perçoit des recettes de services et de prestations en matière d’information sur la formation professionnelle (actions de formation, de conseil, d’édition etc.).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 165 -->
 
 <!-- tableau id=p165-t142 pages=165 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6125,7 +5970,6 @@ France compétences a été créée par la loi n°2018-771 du 5 septembre 2018 p
 - établir et actualiser le répertoire national des certifications professionnelles (RNCP) et le répertoire spécifique (RS), dans le cadre de l’obligation de certification des organismes de formation souhaitant bénéficier de fonds publics à partir du 1er janvier 2021.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2020 -->
 
 Après une année 2019 marquée par la création de l’institution et par la mise en œuvre de ses premières missions (répartition financière, premier exercice de détermination des niveaux de prise en charge des contrats d’apprentissage, mise en place de la nouvelle procédure d’enregistrement des certifications professionnelles, etc.), l’année 2020 a été celle, d’une part, de la consolidation de l’institution, et d’autre part, de la montée en charge de ses missions.
 
@@ -6165,7 +6009,6 @@ France compétences a ainsi contribué à la poursuite de la mise en œuvre de l
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 167 -->
 
 Le montant de 1,5 M€ correspond au transfert à France compétences des crédits dédiés au financement des développements des systèmes d’information liés au compte personnel de formation (CPF), dont l’opérateur est en charge.
 
@@ -6212,7 +6055,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le budget initial pour 2020 de France compétences a été approuvé par délibération du conseil d’administration du 27 novembre 2019.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2020 -->
 
 Les règles s’appliquant à l’opérateur étant celles du droit privé, l’adoption des comptes de France compétences relatifs à l’exercice 2020 par le Conseil d’administration est prévue en juillet 2021.
 
@@ -6267,7 +6109,6 @@ A ces dépenses d’intervention s’ajoute un budget de fonctionnement et d’i
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 169 -->
 
 <!-- tableau id=p169-t136 pages=169 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6297,7 +6138,6 @@ Pour la réalisation de ses missions, l’exécution du plafond d’emploi de l�
 ## AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6326,7 +6166,6 @@ Le ministère du travail s’est également fortement mobilisé, en coordination
 Outre ces activités étroitement liées à la crise sanitaire, la Direction générale du travail (DGT) a vu le terme du troisième plan santé au travail (PST 3) en 2020. Il a mis la prévention au centre de la santé au travail et favorisé le décloisonnement des acteurs. Le bilan élaboré avec l’ensemble des partenaires, qui identifie les avancées du PST 3 et les axes de progrès pour le PST 4, sera publié avant la fin du premier semestre 2021. Les travaux d’élaboration du PST 4 (2021-2025) ont été lancés en parallèle et aboutiront au second semestre 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail BILAN STRATÉGIQUE Programme n° 111 173 -->
 
 Par ailleurs, la DGT a suivi la négociation des partenaires sociaux sur la réforme de la santé au travail qui a donné lieu à un accord interprofessionnel conclu en décembre 2020. La transposition de cet accord sera opérée en 2021 à travers une proposition de loi, adoptée en première lecture par l’Assemblée nationale le 17 février 2021.
 
@@ -6355,7 +6194,6 @@ Des mesures d’adaptation législatives et règlementaires ont été adoptées 
 Un dispositif exceptionnel de raccourcissement de certains délais de conclusion et d’extension des accords collectifs relatifs aux conséquences de la crise sanitaire a également été mis en place par l’ordonnance n° 2020-427 du 15 avril 2020 et le décret n° 2020-441 du 17 avril 2020.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 BILAN STRATÉGIQUE PLR 2020 -->
 
 L’année 2020 a aussi été consacrée à la poursuite de la mise en œuvre de la réforme du dialogue social, impulsée par les ordonnances de septembre 2017 pour le renforcement du dialogue social, avec la fin de la période transitoire concernant la mise en place du comité social et économique (CSE) : au 31 décembre 2020, près de 89 000 CSE ont été mis en place, contre 65 590 au 31 décembre de l’année précédente.
 
@@ -6382,7 +6220,6 @@ L’action 4 concerne l'action de l'inspection du travail, dont les crédits de 
 Le respect des priorités nationales définies dans le plan national d’action, aux ambitions révisées compte-tenu du contexte, a été assuré par l’action des services dont le niveau de contrôle est demeuré soutenu.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail BILAN STRATÉGIQUE Programme n° 111 175 -->
 
 Des instructions ont été régulièrement adressées aux services déconcentrés déterminant de nouveaux axes d’interventions en adéquation avec la situation sanitaire et les nouvelles stratégies de fraudes.
 
@@ -6399,7 +6236,6 @@ L’objectif prioritaire de contrôles de la prestation de services internationa
 Au-delà des fraudes complexes au détachement, les priorités ont aussi visé le recours aux faux statuts (faux travailleurs indépendants, abus de stagiaires et faux bénévoles), ainsi que la lutte contre les conditions indignes de travail et d’hébergement. Dans ce cadre, la consolidation du déploiement en 2019 de la carte d’identification professionnelle dans le BTP a facilité le contrôle dans ce secteur professionnel en permettant la vérification sur les chantiers de la régularité de la situation du salarié. En 2020, 422 amendes administratives ont ainsi été notifiées pour non-respect de ces dispositions.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6426,7 +6262,6 @@ Au-delà des fraudes complexes au détachement, les priorités ont aussi visé l
 ### INDICATEUR 4.2 Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 177 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6470,7 +6305,6 @@ Avec le renforcement des contrôles induits par les orientations gouvernementale
 Compte-tenu de la situation sanitaire intervenue durant le 1er trimestre 2020 et de ses incidences dans le tissu économique, ces priorités déclinées dans le plan national d’action ont été complétées de deux plans d’action, le premier portant sur la prévention du risque biologique Covid-19 en entreprise, le second concernant la fraude à l’activité partielle.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le reste de l’activité de contrôle prend en compte toute l’activité quotidienne des agents de contrôle dans le cadre des missions fondamentales de l’inspection du travail : répondre aux demandes émanant localement des salariés ou de leurs représentants ; intervenir en cas d’accidents du travail ou de conflits collectifs ou plus globalement sur tous les sujets sur lesquels la vie économique de l’entreprise va rendre nécessaire l’intervention des services de l’inspection du travail sans que cela soit prévisible.
 
@@ -6513,7 +6347,6 @@ Les données sont extraites de l’outil de gestion analytique du temps Saraweb 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 179 -->
 
 Commentaires techniques
 
@@ -6544,7 +6377,6 @@ L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcemen
 Cet indicateur a été modifié en 2019 afin de mieux apprécier les interventions et les contrôles à la fois au siège des entreprises du secteur et sur les chantiers où elles interviennent. Il apparaît en effet nécessaire de veiller à la fois à la présence sur chantiers mais également dans les entreprises de désamiantage, afin de s’assurer de la bonne prise en compte par les acteurs économiques et sociaux du secteur de tous les axes d’amélioration de la prévention des risques.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La baisse de la part des interventions « amiante » parmi l’ensemble des interventions de l’inspection du travail et la non atteinte de la cible sont directement liées au contexte de la crise sanitaire. Elle traduit la suspension des chantiers amiante durant le confinement du premier semestre puis le poids des interventions sur le risque Covid et la lutte contre la fraude à l’activité partielle durant la majeure partie de l’année 2020.
 
@@ -6592,7 +6424,6 @@ Mode de calcul : L’indicateur porte sur l’ensemble des accords examinés par
 Cet indicateur est calculé sur la période comprise entre la demande d’extension, matérialisée par l’envoi d’un récépissé, et la date de signature de l’arrêté d’extension. Les accords donnant lieu à un refus d’extension sont exclus du périmètre de calcul.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 181 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6613,7 +6444,6 @@ La réduction du stock d’accords à étendre et des délais d’instruction, o
 Au second semestre, les actions de déstockage engagées ont pu reprendre et ont été renforcées, permettant ainsi d’augmenter la part des accords étendus en moins de 6 mois par rapport à l’année 2019.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -6660,7 +6490,6 @@ Source des données  : DGT (base WIKI’T)
 Mode de calcul : sous-indicateur 1 : Nombre d’interventions en matière de prestations de service internationales/nombre total d’interventions sous-indicateur 2 : Nombre d’interventions en matière de PSI ayant donné lieu à sanctions administratives et/ou à procès-verbaux en matière de prestations de service internationales/nombre d’interventions sur les PSI
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 183 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6697,7 +6526,6 @@ Par ailleurs, la baisse de la verbalisation du travail illégal (toutes administ
 En matière de lutte contre les fraudes au détachement, il importe de pouvoir apprécier l’action des services quant à l’effectivité du droit sur le volet du détachement au-delà des infractions relatives au travail détaché (non-respect des obligations déclaratives, non-respect des durées du travail, des minima de rémunération…). Ces manquements sont relevés par la voie de la sanction administrative. L’arsenal juridique mis en œuvre dans le cadre de la loi du 10 juillet 2014 visant à lutter contre la concurrence déloyale a été en effet renforcé par la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, et par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. Les nouveaux outils introduits par ces deux derniers textes (suspensions de la prestation de service international, fermetures administratives, responsabilité solidaire) sont également mobilisés pour lutter contre les fraudes graves aux règles de détachement.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ainsi, l'indicateur a été modifié en appréciant la part des interventions des services de l’inspection du travail en matière de lutte contre la fraude au détachement. Pour cela, l’indicateur est décliné en deux sous-indicateurs :
 
@@ -6712,7 +6540,6 @@ La maquette de performance du programme 111 a été profondément modifiée pou
 Cette maquette de performance est reconduite en intégralité en 2020, afin de la stabiliser, et d’en mesurer l’efficience sur la durée.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 185 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6759,7 +6586,6 @@ Cette maquette de performance est reconduite en intégralité en 2020, afin de l
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6792,7 +6618,6 @@ Cette maquette de performance est reconduite en intégralité en 2020, afin de l
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 187 -->
 
 <!-- tableau id=p187-t226 pages=187 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6835,7 +6660,6 @@ Cette maquette de performance est reconduite en intégralité en 2020, afin de l
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p188-t164 pages=188 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6846,7 +6670,6 @@ Cette maquette de performance est reconduite en intégralité en 2020, afin de l
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 189 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6879,10 +6702,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 191 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6925,7 +6746,6 @@ La consommation renseignée pour les autorisations d'engagement (AE) à hauteur 
 Les crédits prévus pour le programme 111 dans le projet de loi de finances pour 2020 ont fait l’objet de l’amendement n°II-2 du 15 novembre 2019 minorant les crédits de 250 000 € en AE et CP pour le vote de la loi de finances initiale 2020.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6945,7 +6765,6 @@ L'arrêté du 10 février 2020 portant report de crédits 2019 sur 2020 a ouvert
 Les crédits de mise en réserve initiale de 2 415 491 € en AE et 3 600 882 € en CP ont été annulés par la loi de finances rectificative n°2020-1473 du 30 novembre 2020.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 193 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6998,7 +6817,6 @@ Initié pour la première fois à compter de 2015, le projet « Représentativit
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Dans leurs différents cycles, ces projets mobilisent une maîtrise d’œuvre et une assistance à maîtrise d’ouvrage pour permettre les refontes et les adaptations nécessaires à leurs évolutions.
 
@@ -7041,7 +6859,6 @@ Ces économies permettent de financer les surcoûts générés en 2021 par le d�
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 195 -->
 
 <!-- tableau id=p195-t167 pages=195 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7076,7 +6893,6 @@ Ces projets génèrent des gains métiers importants. Ils permettent d’optimis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des restes à payer du programme 111 à fin 2019 s’élève à 21, 70 M€. Il porte essentiellement sur :
 
@@ -7095,7 +6911,6 @@ Le reste à payer du défenseur syndical correspond au solde de la convention co
 Le restes à payer avec des paiements prévus en 2021 s'élèvent à 9,94 M€.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 197 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7142,7 +6957,6 @@ Enfin, une correction en 2020 de l’imputation du solde de la convention 2019 a
 S’agissant des autres dépenses de fonctionnement, elles concernent également le domaine de la recherche et de l’exploitation des études, en administration centrale pour 0,42 M€ en AE et 0,26 M€ en CP et dans les services territoriaux pour 0,17 M€ en AE et0,16 M€ CP.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -7185,7 +6999,6 @@ DÉPENSES DE FONCTIONNEMENT
 En application du décret n°2018- 813 du 26.09.2018, modifiant la répartition des compétences en matière de désignation des conseillers prud’hommes, il revient désormais à la Direction des Services Judiciaires de procéder aux désignations complémentaires, au contrôle de la recevabilité des candidatures et du respect des conditions attachées à ces candidatures. Cette modification réglementaire a permis d’économiser en 2020 les moyens en assistance à maîtrise d’ouvrage, maîtrise d’œuvre et utilisation du centre de traitement des candidatures prévus pour la campagne de désignation complémentaire annuelle.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 199 -->
 
 Par ailleurs, en application des règles communes, les subventions versées à des organismes dès lors que ceux-ci figurent dans la liste des opérateurs de l’État, quels que soient leur statut et leur tutelle, sont imputées comme subventions pour charges de service public, dans la mesure où l’opérateur ne redistribue pas la subvention à un bénéficiaire final.
 
@@ -7215,7 +7028,6 @@ Enfin, la faible consommation du dispositif de prise en charge des frais du déf
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p200-t145 pages=200 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7263,7 +7075,6 @@ Ils correspondent à des dépenses :
 - à la contribution annuelle du programme 111 au financement du dispositif d’intervention dans les entreprises Areso (appui aux relations sociales) piloté par l’ANACT (0,2 M€ en AE et CP).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 201 -->
 
 Enfin, les dépenses de fonctionnement dans le cadre du soutien aux acteurs du dialogue social au niveau territorial se sont élevées à 0,11 M€ en AE et 0,08 M€ en CP.
 
@@ -7299,7 +7110,6 @@ Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territor
 L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est cette action qui sous-tend l'action de l'inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" de la mission "travail et emploi".
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7346,7 +7156,6 @@ Ont également été imputées comme subventions pour charges de service public,
 - l’opérateur ne redistribue pas la subvention à un bénéficiaire final.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 203 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7384,7 +7193,6 @@ Ont également été imputées comme subventions pour charges de service public,
 L’Anact a enregistré, en ETP, 8,9 entrées et 10,3 sorties impactant le plafond d’emplois.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -7425,7 +7233,6 @@ De plus, compte tenu de la crise sanitaire , le kit méthodologique de l’actio
 L’agence a finalisé avec deux régions « préfiguratrices » (PACA et Occitanie) les travaux de création d’une plateforme de mise en relation entre entreprises et consultants dans le champ de la qualité de vie au travail. Cette plateforme, nommée « ReflexQVT », va permettre d’informer le public sur l’offre disponible de conseil se conformant aux principes et méthodes d’intervention relatifs à une démarche QVT tels que prônés par le réseau Anact-Aract et les partenaires sociaux.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 205 -->
 
 - Action 3.13 : une méthodologie de regroupement des données permettant d’établir et d’animer un diagnostic territorial opérationnel
 
@@ -7470,7 +7277,6 @@ En 2020, l’Anact a mené à bien les négociations engagées avec le bailleur,
 - une valorisation revue à la baisse avec la transformation de l’indice ICC par l’indice ILAT (plus favorable).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p206-t150 pages=206 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7496,7 +7302,6 @@ La subvention pour charge de service public (SCSP, catégorie 32) de l'ANACT a �
 Par ailleurs, le montant affiché des subventions pour charges de service public figurant au tableau de financement de l’État (10,060 M€) diffère de celui de la subvention pour charges de service public du compte de résultat de l’opérateur (9,860 M€). Le montant du conventionnement spécifique de 0,2 M€ réalisé avec l’ANACT pour le financement du dispositif d’appui aux relations sociales (AreSo) a été comptabilisé dans la subvention pour charges de service public versée à l’opérateur, mais a été intégré dans les autres produits du compte de résultat.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 207 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -7546,7 +7351,6 @@ Pour les mêmes motifs que dans le tableau de financement de l’État, le monta
 La baisse des revenus d'activité liée à la crise sanitaire a été plus que compensée par la baisse des charges de l'opérateur, en fonctionnement et en intervention, générant un compte de résultat 2020 bénéficiaire, et une augmentation du fond de roulement.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p208-t177 pages=208 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7609,7 +7413,6 @@ La baisse des revenus d'activité liée à la crise sanitaire a été plus que c
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 209 -->
 
 <!-- tableau id=p209-t142 pages=209 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7678,7 +7481,6 @@ La consommation des emplois sous plafond s’élève à 68 ETPT en 2020, contre 
 ## CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7709,7 +7511,6 @@ Des surcoûts en termes de crédits de personnel ont donc été observés en 20
 Au total, la consommation des crédits de titre 2 en 2020 a atteint 602,9 M€, dont 429,9 M€ au titre des crédits hors CAS Pensions. Le taux de consommation des crédits disponibles s’est élevé à 99,6 %.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail BILAN STRATÉGIQUE Programme n° 155 213 -->
 
 Par ailleurs et pour les mêmes raisons, le plafond d’emplois a été rehaussé de 84 ETPT par la loi de finances rectificative du 30 novembre 2020 (porté à 8 692 ETPT) pour permettre de couvrir le dépassement du plafond initial fixé par la LFI 2020 en raison de la mobilisation dans les DIRECCTE de 300 emplois de contractuels, représentant sur l’année 162 ETPT.
 
@@ -7732,7 +7533,6 @@ La consommation 2020 des crédits PIC s’est élevée à 15,2 M€ en AE et 12
 En fin de gestion, le programme 155 hors titre 2 a fait l’objet d’une annulation de crédits à hauteur de 2,5  M€ en AE et de 5,2 M€ en CP, comprenant l’intégralité de la réserve de précaution compte-tenu d’une prévision de sous-consommation.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 BILAN STRATÉGIQUE PLR 2020 -->
 
 Au total, la consommation finale du P 155 s’est élevée en hors titre 2 à 80,54  M€ en AE et 74,02 M€ en CP, soit un taux de consommation des crédits ouverts au 21 décembre de 93 % en AE et 91 % en CP après retraitement des crédits obtenus par fonds de concours reportables de droit et de ceux destinés au PIC.
 
@@ -7763,7 +7563,6 @@ Au total, la consommation finale du P 155 s’est élevée en hors titre 2 à 80
 [^1]: [1] hors subvention pour charges de service public versée à l’INTEFP et hors crédits du Plan d’investissement dans les compétences (PIC).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 215 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7809,7 +7608,6 @@ Commentaires techniques
 Source des données : Direction des ressources humaines (DRH) / Département de la qualité de vie au travail, santé sécurité au travail et médecine de prévention / Mission accidents, maladies et instances médicales
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -7842,7 +7640,6 @@ Le taux d’emploi (uniquement les effectifs hors effort financier) provisoire e
 La part des agents de catégorie A parmi les agents en situation de handicap augmente de manière constante depuis 2017 (18,7 % en 2017, 21 % en 2018, et 25 % en 2019), tandis que 53 % des agents des ministères sociaux sont des agents de catégorie A.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 217 -->
 
 Dans la continuité du quatrième plan d’actions en faveur des personnes handicapées, le plan 2019-2021 affiche la volonté des ministères sociaux de faciliter l’accès et le maintien dans l’emploi des personnes en situation de handicap. Ainsi, 6 % des postes de catégorie A ouverts chaque année par concours sont accessibles aux personnes en situation de handicap par voie contractuelle. Le recrutement des apprentis a fait également l’objet de mesures spécifiques en faveur des personnes handicapées.
 
@@ -7882,7 +7679,6 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 Conformément à la méthodologie interministérielle, le dénominateur est établi à partir de l’inventaire des comptes nominatifs de messagerie
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Efficience de la gestion immobilière
 
@@ -7930,7 +7726,6 @@ Source des données : Direction des achats, des finances et des services (DFAS),
 Mode de calcul : La méthode interministérielle de calcul des économies achats est définie dans la note de la direction des achats de l’État (DAE) du 19 juillet 2016. Le périmètre de cet indicateur comprend les marchés des programmes de la mission « solidarité, insertion et égalité des chances » et de la mission « travail et emploi » et ce pour les services d’administration centrale et les services déconcentrés (les directions régionales de la jeunesse, des sports et de la cohésion sociale – DRJSCS – et les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi – DIRECCTE). Il agrège ainsi les données des deux programmes support des ministères sociaux (programmes 124 et 155) dont les achats sont très largement mutualisés. Ces modalités ont été ajustées en 2019, la conférence des achats de l’État du 19 novembre 2018 a validé de nouvelles modalités d’imputation des résultats d’efficience économique des achats publics. Le principe mis en œuvre depuis consiste, selon une logique de valorisation de la performance de l’acheteur à imputer l’économie constatée au service porteur de la démarche achat concernée et non plus au profit du service effectuant la dépense. Ainsi, une économie achat réalisée sur un marché interministériel de la Direction des achats de l’État (DAE) sera enregistrée sur le compte de la DAE et non plus sur les comptes des ministères utilisant le dit marché.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 219 -->
 
 ### INDICATEUR 2.4 – Respect des coûts et délais des grands projets
 
@@ -7974,7 +7769,6 @@ Une étude lancée en 2020 a permis de proposer une trajectoire de transformatio
 Le ratio entretien courant/SUB s’établit pour 2020 à 21,4€/ m² soit, comme en 2019, en deçà du prévisionnel (la cible 2020 avait été fixée à 23€/m²). Ce ratio ne prend pas en compte l’impact particulier de la gestion de la crise sanitaire qui a obligé les services du ministère pendant les différentes phases de la crise (1 er confinement puis à partir de l’automne) à redéployer des surfaces au bénéfice des cellules de crise en renfort des services.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Un réajustement des dépenses prévisionnelles d’entretien courant a été réalisé au cours de ces dernières années.
 
@@ -8003,7 +7797,6 @@ En matière immobilière, le programme 155 ne porte plus de crédits. Le champ d
 S’agissant des systèmes d’information et de communication (SIC), le périmètre est défini par la liste actualisée annuellement par la direction interministérielle du numérique (DINUM) des 50 projets informatiques sensibles pour le gouvernement. En 2020, aucun projet n’est retenu dans cette liste.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 221 -->
 
 ### OBJECTIF
 
@@ -8050,7 +7843,6 @@ La programmation des publications récurrentes de la DARES est publiée sur son 
 En 2020, la part des publications programmées et diffusées au plus tard le mois suivant la date indiquée ne peut pas être actualisée. En effet, compte tenu du contexte très particulier de cette année, les publications ont été réorientées sur les besoins de connaissances sur la situation du marché du travail durant la crise sanitaire. Ceci a nécessité une adaptation constante à l’évolution de la situation sanitaire et économique, rendant l’établissement d’un calendrier de publications difficilement possible.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Par ailleurs, la DARES souhaite développer une politique de mise à disposition d’informations statistiques et d’études afin de répondre à une demande croissante de connaissances et d’évaluations de la part des décideurs publics et acteurs du monde économique et social. Cette demande est portée par les évolutions du cadre législatif et réglementaire, par les mutations du marché du travail et par l’attention permanente portée à l’efficacité de la dépense publique. Plus largement, une telle politique de mise à disposition de données statistiques et d’études vise à éclairer le débat public sur les questions du travail, de l’emploi et de la formation professionnelle.
 
@@ -8067,7 +7859,6 @@ En 2020, en raison de la crise sanitaire, l’intérêt porté par les médias a
 A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, statistiques, recherche et évaluation » est constitué de trois sous-indicateurs : le nombre de citations dans un panel de publications, le nombre de visites sur le site (web) de la DARES et les occasions de voir.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 223 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -8110,7 +7901,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p224-t136 pages=224 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -8149,7 +7939,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 225 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8220,7 +8009,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p226-t451 pages=226 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8251,7 +8039,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 227 -->
 
 <!-- tableau id=p227-t172 pages=227 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8295,7 +8082,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p228-t136 pages=228 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -8344,7 +8130,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 229 -->
 
 <!-- tableau id=p229-t136 pages=229 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8364,7 +8149,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8409,7 +8193,6 @@ A compter du PAP 2021, l’indicateur « Notoriété des travaux d'études, stat
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 231 -->
 
 <!-- tableau id=p231-t136 pages=231 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -8450,7 +8233,6 @@ Deux mouvements sortants ont modifié les crédits disponibles en titr 2 :
 - Un transfert relatif aux emplois NON DATE de l'OSE Guyane : sur la base des transferts d'ores et déjà négociés en PLF 2021, la demande de transferts a été fondée sur une reprise effective des agents à compter du 1er août 2020, tenant compte des dates progressives de reprise en paie (majoritairement intervenues en juillet). Ainsi, les emplois et la masse salariale ont été proratisés à hauteur de 5/12ème du transfert 2021, soit 273 697 € (décret n° 2020-1448 du 24 novembre 2020).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Hors titre 2
 
@@ -8498,7 +8280,6 @@ Ont été rattachés par voie de fonds de concours et attributions de produits d
 Le détail par fonds de concours est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 233 -->
 
 ### 4) Loi de finances rectificative pour un montant total de +1 002 712 € en AE et -1 742 037 € en CP
 
@@ -8538,7 +8319,6 @@ En 2020, deux attributions de produits ont abondé le programme 155 :
 2-2-00772 - Produits des cessions de biens immobiliers: ces attributions de produits sont principalement constituées des ventes de véhicules par les DIECCTE (directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p234-t147 pages=234 -->
 - **Titre** : La répartition des ouvertures de crédits en 2020 sur ces attributions de produit est la suivante :
@@ -8587,7 +8367,6 @@ Pour les crédits hors titre 2, la mise en réserve initiale s’est élevée à
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 235 -->
 
 <!-- tableau id=p235-t128 pages=235 -->
 - **Unité** : (en ETPT)
@@ -8635,7 +8414,6 @@ La correction technique de 136,03 ETPT correspond à l'écart entre l'incidence 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 REPARTITION DES EFFECTIFS
 
@@ -8687,7 +8465,6 @@ La comparaison de la réalisation 2020 avec la prévision LFI-LFR doit être app
 C’est pourquoi il apparaît plus pertinent de comparer la situation d’une année à l’autre, c’est-à-dire «  de RAP à RAP. Le tableau ci-dessous montre que la part respective par service reste stable.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 237 -->
 
 <!-- tableau id=p237-t126 pages=237 -->
 | Service | Réalisation 2019 ETPT | % | Réalisation 2020 ETPT | % |
@@ -8733,7 +8510,6 @@ La répartition par action de cette consommation 2020 est indicative. Elle est �
 Pour mémoire, les 84 ETPT prévus dans le cadre de la 4e LFR 2020 pour la mise en œuvre des mesures d’accompagnement de la crise sanitaire concernent l’action 15 « personnels mettant en œuvre les politiques d’accompagnement économique et développement de l’emploi », portant à 1 275 ETPT la prévision estimée sur cette action.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -8799,7 +8575,6 @@ Les prestations sociales et allocations diverses versées en 2020 s'élèvent à
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 239 -->
 
 ### Socle Exécution 2019 retraitée
 
@@ -8839,7 +8614,6 @@ Les +1,6 M€ inscrits sur la ligne « Autres » de ce poste correspondent à l
 Le coût global correspond au coût moyen par agent, hors catégorie 23, constaté en 2019.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p240-t136 pages=240 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -8887,7 +8661,6 @@ Les mesures catégorielles exécutées en 2020 comprennent :
 Les dépenses d’action sociale s’élèvent à 6,7 M€ en AE et 6,2 M€ en CP en 2020. Elles ont permis de financer toutes les prestations collectives visant à améliorer les conditions de vie des agents et de leur famille. L’écart (- 0,7  M€ en CP) entre les crédits ouverts en LFI et la consommation des crédits d’action sociale s’explique par l’impact de la crise, qui s'est traduit par une baisse de 15 % de la consommation des crédits par rapport à la dépense constatée en 2019.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 241 -->
 
 Elles se décomposent ainsi, en CP, autour de cinq postes :
 
@@ -8902,7 +8675,6 @@ Elles se décomposent ainsi, en CP, autour de cinq postes :
 - 1 227 510€ pour le poste Autres qui correspond majoritairement à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8939,7 +8711,6 @@ Elles se décomposent ainsi, en CP, autour de cinq postes :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 243 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8983,7 +8754,6 @@ En 2020, les dépenses de fonctionnement sur l’action 07 s’élèvent à 9,9�
 L’écart constaté (+2,4 M€ en AE et +0,5 M€ en CP) entre les prévisions de rattachements de fonds de concours inscrites en PAP et l’exécution 2020, est couvert, en ressources, par un report de crédits de fonds de concours 2019 sur 2020 (+1,4 M€ en AE et +6,4 M€ en CP) et, en dépenses, par la poursuite du développement du système d’information de gestion « Ma-Démarche-FSE » afin de répondre aux recommandations des instances de contrôles des fonds structurels et aux exigences règlementaires européennes.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses de fonctionnement exécutées sur cette action en administrations centrale et déconcentrée sont dédiées :
 
@@ -9035,7 +8805,6 @@ Les dépenses de fonctionnement de l’administration centrale sont en effet por
 - à l’accompagnement (prestations intellectuelles) des services du ministère dans la mise en œuvre du plan d’investissement dans les compétences (PIC).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 245 -->
 
 Outre ces crédits, en exécution, l’action n°08 intègre en 2020 les autres dépenses HT2 effectuées en soutien à la mise en œuvre du PIC (en matière de communication, d’évaluation et statistiques et de systèmes d’information), soit 14,7 M€ en AE et 12,7 M€ en CP, non prévus en LFI sur l’action n°08. Cela éclaire l’écart significatif constaté (+13,7 M€ en AE et + 11,2 M€ en CP) entre la dotation inscrite en LFI 2020 et l’exécution constatée sur cette action (Cf. infra volet grand plan investissement).
 
@@ -9077,7 +8846,6 @@ En 2020, les frais de justice et de réparations civiles s’élèvent à 1,5 M
 - 1 118 437 € pour les dépenses de licenciement (pour faute ou économique) de salariés protégés et dans le cadre de Plans de sauvegarde de l’emploi (PSE).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Expertise France
 
@@ -9117,7 +8885,6 @@ Les développements ci-après présentent les dépenses exécutées en 2020 sur 
 Au total, l’exécution 2020 sur les crédits PIC est supérieure de +4 M€ en AE et de +2 M€ en CP aux crédits prévus en LFI. Cet écart est couvert, en ressources, par un report sur 2020 de crédits issus du fonds de concours «  Contribution des partenaires sociaux aux plan d’investissement dans les compétences » (0,4 M€ en AE et 4,3 M€ en CP) et un décret de virement depuis le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » (+5,5 M€ en AE et 2,5 M€ en CP). Ce virement a principalement permis de couvrir les besoins de financement en AE constatées en fin de gestion 2020 sur toutes les activités de soutien du PIC (essentiellement 1,3 M€ sur les systèmes d’information, 1,3 M€ sur la communication et 0,6 M€ sur les études et statistiques).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 247 -->
 
 Enfin il est à noter que les crédits PIC ont été exonérés de réserve de précaution en 2020.
 
@@ -9152,7 +8919,6 @@ Les crédits provisionnés dans le descriptif littéral du PAP 2020 sur l’acti
 En 2020, les besoins en financement des systèmes d’information (SI) de la DGEFP dans le cadre de la mise en œuvre du PIC ont été couverts par des redéploiements au sein du programme 155, par un décret de virement intervenu en novembre 2020 depuis le programme 103 et à partir des crédits du fonds de concours PIC.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses réalisées au titre des SI du PIC en 2020 s’élèvent à 5,5 M€ en AE et 4,6 M€ en CP. Elles ont été consacrées à la modernisation et à la refonte de SI de l’écosystème de la formation professionnelle, permettant notamment de mettre en œuvre la réforme de la formation professionnelle, de fluidifier l’accès à la formation et d’outiller les différentes initiatives du plan d’investissement dans les compétences, notamment :
 
@@ -9194,7 +8960,6 @@ Ces actions ont principalement pris la forme de campagnes nationales d’informa
 Diverses actions de communication institutionnelle ont également été financées pour faire connaître le PIC : évènements, participation à des salons et production de supports de communication, envois de courriers d’information aux publics prioritaires.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 249 -->
 
 <!-- tableau id=p249-t154 pages=249 -->
 - **Titre** : 4. Dépenses d’évaluation et statistiques
@@ -9243,7 +9008,6 @@ Les actions d’évaluation du PIC s’effectuent par le biais d’enquêtes et 
 L’action n°09 porte les dépenses liées aux systèmes d’information du ministère chargé du travail sur le champ des projets applicatifs liés aux politiques publiques et à l’informatique statistique.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p250-t145 pages=250 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9290,7 +9054,6 @@ La marge financière ainsi dégagée a permis de couvrir les dépenses liées à
 - Prise en compte du volet « activité partielle » par une FAQ sur le code du travail numérique ;
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 251 -->
 
 - Formation professionnelle : traitements de données suite à la déprogrammation de sessions et examens dans le cadre de la formation professionnelle.
 
@@ -9328,7 +9091,6 @@ Aucune dépense d’intervention n’est constatée en 2020 sur l’action n° 9
 Aucun crédit n’a été exécuté sur cette action au titre du PIC, dans la mesure où les crédits ont été inscrits en LFI sur l’action N°9, mais exécutés sur l’action n°8 (cf. supra).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -9375,7 +9137,6 @@ L’écart constaté (- 3,8 M€ en AE et -4,8 M€ en CP) entre la prévision
 Ainsi, l’écart entre la dotation hors PIC (3,4 M€ en AE et 3,5 M€ en CP) et l’exécution de crédits de communication hors PIC n’est en 2020, que de +0,2 M€ en AE et -0,8 M€ en CP.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 253 -->
 
 <!-- tableau id=p253-t145 pages=253 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9416,7 +9177,6 @@ Elles ont financé des opérations menées d’une part, par la Délégation à 
 Les dépenses effectuées par les services déconcentrés en 2020 se sont élevées à 0,4 M€ en AE et en CP et concernent des actions locales de communication liées au secteur travail.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -9464,7 +9224,6 @@ Ainsi, hors PIC, l’écart entre la dotation (8,2 M€ en AE et 7,8 M€ en C
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 255 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -9501,7 +9260,6 @@ Les dépenses effectuées en 2020 ont permis à la DARES de poursuivre des enqu�
 La DARES a également poursuivi l’évaluation de l’expérimentation « Territoire Zéro Chômeurs de Longue durée ». Elle a participé à l’enquête sur les modes de garde et à l’enquête « Autonomies » menées par la DREES, ainsi qu’à l’enquête « Sortants » réalisée par Pôle emploi.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Elle a parallèlement contribué au programme de travail du Groupement d’intérêt scientifique « Centre de Recherche sur l'Expérience, l'Âge et les Populations au Travail » (GIS-CREAPT), rattaché au Conservatoire national des arts et métiers (CNAM) et participé au financement des enquêtes sur le Coût de la main-d'œuvre et la structure des salaires (ECMOSS) de l’Institut national de la statistique et des études économiques (INSEE).
 
@@ -9532,7 +9290,6 @@ En 2020, les dépenses d’intervention de la DARES se sont élevées à 343 64
 Dans ce cadre, la DARES a notamment participé au financement de la Chaire de sécurisation des parcours professionnels à la Fondation du risque et à la création de la Chaire de recherche Travail à l’École économique de Paris. Elle a également versé à l’OCDE la contribution obligatoire de la France à l’enquête PIAAC.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 257 -->
 
 <!-- tableau id=p257-t145 pages=257 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -9585,7 +9342,6 @@ L’action n° 13 regroupe les dépenses de personnel hors masse salariale suiva
 Une dépense de titre 2 est inscrite sur l'exercice 2020 en raison d'une erreur d’imputation.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -9628,7 +9384,6 @@ Les dépenses relatives à l’accompagnement à la gestion des ressources humai
 Un dispositif d’appui aux réorganisations et aux évolutions managériales en administration centrale et en services déconcentrés a été mis en place et piloté par un pôle d’accompagnement du management et des organisations au sein des ministères sociaux. Il propose des accompagnements collectifs (CODIR, nouvelles structures…) ou des accompagnements individuels (bilan compétence, formations managériales, coaching…). En 2020, l’action prioritaire a porté essentiellement sur l’accompagnement des nouvelles structures issues de la réforme OTE. Il a pu être initié un premier accompagnement collectif auprès de 15 DRJSCS / DIRECCTE qui va être poursuivi et complété en 2021 en fonction des diagnostics réalisés. Un important dispositif d’accompagnement RH avait été programmé mais il n’a pu commencer qu’à partir du second semestre 2020, ayant pour conséquence une faible consommation de CP au regard des AE engagées. En effet, la réforme de l’OTE initialement prévue au 1er janvier 2021 a été reportée au 1er avril 2021 concernant la création des Directions régionales de l’économie, de l’emploi, du travail et des solidarités..
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 259 -->
 
 ### La SCSP versée à l’INTEFP : 13,6 M€ en AE et en CP
 
@@ -9668,7 +9423,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -9709,7 +9463,6 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 La dotation en crédits dédiée au PIC est inscrite en LFI sur l’action n°15 mais exécutée sur l’action « Fonctionnement des services » (cf. action n°8).
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 261 -->
 
 ### ACTION
 
@@ -9754,7 +9507,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 Les effectifs de l’action 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement des travaux de recherche et d’études. Leur nombre s’élève à 264 ETPT annuels, soit 3,1 % des emplois consommés en 2020.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p262-t168 pages=262 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9796,7 +9548,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 263 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -9835,7 +9586,6 @@ Par ailleurs, l’action n°13 – Politique des Ressources humaines porte chaqu
 L’ensemble de ces dépenses est comptabilisé comme « Subventions pour charges de service public » (catégorie budgétaire 32) dans la mesure où il s’agit de crédits destinés à des entités dites « contrôlées » par l’État.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9873,7 +9623,6 @@ L’ensemble de ces dépenses est comptabilisé comme « Subventions pour charge
 Le schéma d’emplois de l’INTEFP a été fixé pour 2020 à -2 emplois (en ETP) et le plafond d’emplois porté à 88 emplois (en ETPT). Cet effort est resté identique à celui demandé pour 2018 et 2019. Il a fait suite à une période de maintien à 93 ETPT du plafond d’emplois entre 2014 et 2017.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 265 -->
 
 ## OPÉRATEURS
 
@@ -9910,7 +9659,6 @@ L’INTEFP a donc dû s’adapter aux conséquences de la crise sanitaire et en 
 D’ailleurs, c’est en capitalisant sur l’expérience acquise durant le premier confinement du printemps 2020, que la rédaction du projet d’établissement de l’INTEFP pour les années 2021 à 2024 est intervenue et a été finalisée en fin d’année. Ce projet se fonde sur quatre axes « accélérer le virage numérique », en développant son offre de formation à distance pour les personnels du ministère ; « renouveler la fonction École » ; « consolider la fonction Institut » et « optimiser les fonctions d’appui en garantissant des ressources soutenables ».
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2020 -->
 
 Par ailleurs, face au besoin urgent d’outiller les entreprises sur l’évaluation des risques d’exposition de leurs salariés à la Covid-19 et les moyens de s’en prémunir pour pouvoir poursuivre l’activité, l’INTEFP a été désigné mi-mars 2020 pour piloter la taskforce du ministère du Travail relative à la Santé et Sécurité au travail.
 
@@ -9941,7 +9689,6 @@ Cette mission a représenté une ingénierie complexe et le pilotage d’un proc
 Une recette de 570 000 € en provenance du programme 155 a été allouée en sus de la subvention pour charges de service public prévue en LFI 2020. Il s’agit d’une recette fléchée allouée à l’opérateur qui mutualise l’organisation et l’exécution des plans régionaux de formation métier (PRFM) des DIRECCTE. Elle doit permettre à l’opérateur de financer les coûts de ces formations en 2020 et 2021.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 267 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -9989,7 +9736,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’écart notoire des dépenses entre le BI 2020 et le compte financier s’explique par la diminution de l’activité de formation en général, notamment en présentiel, en raison de la crise sanitaire.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p268-t144 pages=268 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10044,7 +9790,6 @@ L’écart notoire des dépenses entre le BI 2020 et le compte financier s’exp
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 269 -->
 
 <!-- tableau id=p269-t142 pages=269 -->
 - **Titre** : ÉQUILIBRE FINANCIER

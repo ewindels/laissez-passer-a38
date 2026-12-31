@@ -104,7 +104,6 @@ L'article L0111-4 du code de la sécurité sociale modifié par LOI organique n�
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: Sommaire -->
 
 ##### 2.6. Faciliter la reconnaissance des maladies professionnelles dans le cadre des procédures en
 
@@ -142,12 +141,10 @@ Source : CNAM Réformes récentes pour prévenir et améliorer la prise en charg
 La réforme de la tarification des accidents du travail, montée en charge entre 2010 et 2014, a donné une plus large place à l’individualisation des cotisations, tout en opérant une simplification du dispositif. Ainsi, les établissements dont l’effectif est compris entre 20 et 149 salariés, dans lesquels la sinistralité est en moyenne plus élevée, ont vu s’accroître le poids de leur sinistralité propre dans le calcul de leurs cotisations – la tarification étant par ailleurs entièrement individualisée dès 150 salariés (contre 200 précédemment). La prise en compte de l’historique individuel de la sinistralité de chaque entreprise et des investissements qu’elle réalise dans l’amélioration de la sécurité des travailleurs constitue un encouragement à la réduction des risques professionnels, tout en apportant à la branche les ressources nécessaires à son équilibre financier. Dans le cadre de la convention d’objectifs et de gestion (COG) conclue avec l’État pour la période 2018-2022, la branche AT-MP s’est engagée à renforcer son action en matière de prévention primaire (en amont de la survenance de l’accident ou de la maladie). Des programmes nationaux ciblés sur trois risques jugés prioritaires : troubles musculo-squelettiques, risques chimiques et chutes ont été mis en œuvre et le budget des incitations financières individuelles à la prévention pour les entreprises de moins de 200 salariés a augmenté (subventions prévention TPE pour les entreprises de moins de 50 salariés et contrats de prévention pour les entreprises de moins de 200 salariés). Les aides financières ont été portées de 50 M€ par an sur la période de la précédente COG à 85 M€ par an à compter de 2018 puis à 100 M€ par an à compter de 2020. Dans le cadre de la crise sanitaire, la branche AT-MP a créé une nouvelle subvention prévention TPE, qu’elle a déployée entre mai et décembre 2020, destinée à accompagner les très petites entreprises dans la mise en place de dispositifs barrière collectifs visant à limiter les contaminations. Une enveloppe de 50 M€, au sein du budget global des incitations financières à la prévention, a été dédiée à cette subvention. Par ailleurs, pour prendre en compte l’impact du contexte sanitaire sur les entreprises, les conditions d’application des ristournes AT-MP, qui visent à diminuer les taux de cotisation en fonction des actions de prévention engagées, ont été aménagées pour permettre aux entreprises qui n’auraient pas versé leurs cotisations sociales du fait de reports accordés pendant la période d’urgence sanitaire d’en bénéficier. De plus, la durée de validité des conventions nationales d’objectifs a été prolongée, afin d’éviter toute rupture dans la conception de contrats de prévention. La loi n° 2021-1018 du 2 août 2021 pour renforcer la prévention en santé au travail, transposant l’accord national interprofessionnel du 9 décembre 2020, renforce l’approche préventive de la santé au travail et développe les missions de prévention de la désinsertion professionnelle (PDP) de l’Assurance maladie (branches maladie et AT-MP) et des services de prévention et de santé au travail (SPST), qui visent à repérer le plus en amont possible le risque de désinsertion professionnelle et à mettre en place un accompagnement adapté afin de limiter les conséquences de l’usure professionnelle. La loi du 2 août 2021 renforce ainsi la PDP en créant des dispositifs tels que la visite de mi-carrière et le rendez-vous de liaison et en sécurisant et améliorant des dispositifs déjà existants tels que l’essai encadré ou la convention de rééducation professionnelle en entreprise (CRPE). La loi n° 2019-1446 de financement de la sécurité sociale pour 2020 a par ailleurs simplifié les modalités de reconnaissance des pathologies liées à une exposition professionnelle aux pesticides, via la création du Fonds d’indemnisation des victimes de pesticides. Ce dernier permet à la fois d’élargir le périmètre des personnes couvertes, notamment aux enfants exposés durant la période prénatale du fait de l’activité professionnelle de leurs parents, de centraliser et d’homogénéiser l’instruction des demandes et, pour les non-salariés agricoles, d’améliorer le niveau de réparation. Ce dispositif, désormais pleinement opérationnel, fait l’objet d’un taux de recours important : le nombre de demandes de reconnaissance de maladies professionnelles liées aux pesticides, estimé autour de 70 par an avant la création du fonds, a atteint 380 entre le 1er janvier 2020 et le 22 juin 2021. Afin de faciliter la reconnaissance de la Covid-19 comme maladie professionnelle, le décret du 14 septembre 2020 a créé un tableau (permettant aux personnes en remplissant les conditions de bénéficier d’une présomption d’imputabilité de leur pathologie au travail) dédié aux affections respiratoires graves liées à la Covid-19. Il aménage également la voie complémentaire de reconnaissance pour les personnes ne remplissant pas
 
 <!-- p. 10 -->
-<!-- entete-page: SYNTHESE -->
 
 les conditions du tableau, afin d’homogénéiser et de rendre plus rapide le traitement de leurs demandes auprès d’un comité de reconnaissance des maladies professionnelles unique, spécifique à la Covid-19. Le décret du 16 mars 2022 relatif à la composition et au fonctionnement des comités régionaux de reconnaissance des maladies professionnelles doit permettre de fluidifier le fonctionnement des CRRMP, en élargissant la composition de ces instances aux médecins du travail et en limitant les situations dans lesquelles ce comité ne peut se réunir, du fait de l’indisponibilité du médecin inspecteur du travail. La loi de financement de la sécurité sociale pour 2023 a revu le montant des transferts en faveur de la branche maladie à la hausse après l’augmentation prévue par la LFSS 2022. Ainsi, le montant du transfert est passé de 1,0 Md€ en 2021 à 1,1 Md€ en 2022, puis s’établit à 1,2 Md€ en 2023. Cette hausse suit la nouvelle estimation de la commission chargée d’évaluer le coût réel de la sous-déclaration, dont les travaux ont retenu un intervalle compris entre 1,2 Md€ et 2,1 Md€. La loi de financement rectificative de la sécurité sociale pour 2023 (LFRSS 2023) a mis en place plusieurs mesures visant à prévenir et à réparer l’usure professionnelle. Plusieurs d’entre elles ont porté sur le compte professionnel de prévention (C2P) financé par la branche AT-MP, améliorant les droits acquis au titre du dispositif. Ainsi, les salariés poly-exposés pourront désormais acquérir plus de points sur leur C2P, le nombre de points acquis augmentant proportionnellement au nombre de facteurs auxquels le salarié est simultanément exposé (auparavant 8 points maximum par année d’exposition lorsque le salarié était exposé simultanément à au moins 2 facteurs de risques). Le total de points cumulables sur toute une carrière a également été déplafonné (100 points auparavant) pour pouvoir renforcer l’utilisation du dispositif tout au long de la carrière. Les seuils associés aux facteurs de risques travail de nuit et équipes successives alternantes ouvrant droit au C2P baisseront de 120 nuits à 100 nuits et de 50 à 30 nuits respectivement. En outre, l’utilisation du C2P pour la formation ou le temps partiel sera favorisée par une augmentation de la valeur du point pour ces deux utilisations : un point donnera droit à un financement de 500€ de formation au lieu de 375€ et 10 points permettront d’accéder à l’équivalent d’un mi-temps pendant 4 mois. Enfin, un nouvel usage, le congé de reconversion professionnelle, est créé et permettra aux bénéficiaires du C2P de financer des projets de reconversion. Les bénéficiaires d'une rente AT-MP pour un taux d'incapacité permanente au moins égal à 20 % pourront partir à la retraite à partir de 60 ans à taux plein. Pour les victimes d'un AT-MP justifiant d’un taux d'incapacité permanente compris entre 10 et 19 %, le départ pourra être anticipé, sous certaines conditions, de deux années avant l’âge d’ouverture des droits et l'accès au dispositif sera assoupli pour les IP consécutives à un accident du travail, la condition de l’identité des lésions avec celles indemnisées au titre de la maladie professionnelle étant supprimée pour les taux d’IP compris entre 10 % et 19 %. Enfin, la réforme a créé, auprès de la commission des accidents du travail et des maladies professionnelles, un fonds d’investissement dans la prévention de l’usure professionnelle (FIPU) financé par la branche AT-MP. Le FIPU vise à participer au financement des actions de prévention, de sensibilisation, de formation, de reconversion au bénéfice des salariés particulièrement exposés aux facteurs de pénibilité ergonomiques (ports de charges lourdes, postures pénibles, vibrations mécaniques). Il est doté d’un milliard d’euros d’ici 2027. La suite de cette synthèse revient sur les résultats obtenus au regard des trois grands objectifs retenus dans ce rapport en matière de prévention et de réparation des accidents du travail et des maladies professionnelles, et de viabilité de la branche. Objectif n°1 : Réduire, grâce à la prévention, la fréquence et la gravité des accidents du travail, des accidents de trajet et des maladies professionnelles
 
 <!-- p. 11 -->
-<!-- entete-page: SYNTHESE -->
 
 La réduction de la fréquence et de la gravité des accidents du travail et des maladies professionnelles constitue un objectif prioritaire de la branche AT-MP. La fréquence des accidents du travail ayant entraîné un arrêt diminue progressivement sur longue période, pour atteindre 30,1 pour 1 000 salariés en 2021 (contre 42,8 en 2001, cf. graphique 2 et indicateur n°2-2-1). La crise sanitaire s’est traduite par une forte diminution de l’activité et, en conséquence, du nombre de sinistres. Tendance qui semble toutefois perdurer malgré la reprise de l’activité à partir de 2021. La fréquence des accidents de trajet avec arrêt diminue en 2021 : 4,4 pour 1 000 salariés. Parallèlement, la fréquence des maladies professionnelles avec arrêt est en légère diminution depuis 2013 (2,4 pour 1 000 salariés en 2021), mais reste à un niveau près de deux fois supérieur à celui de 2001, du fait d’une augmentation tendancielle du nombre de reconnaissances entre 2004 et 2011 (en lien avec la modification de certains tableaux de maladies professionnelles), puis d’une baisse sur la période plus récente. La baisse est toutefois contrastée entre les pathologies, les reconnaissances de troubles musculo-squelettiques par exemple ayant augmenté entre 2017 et 2021 (indicateur n°2-2-1).
 
@@ -164,7 +161,6 @@ Cette progression reflète en partie une meilleure reconnaissance par les médec
 Source : Cnam - statistiques nationales AT-MP, SNTRP Ces résultats en termes de fréquence et de gravité des AT-MP justifient la poursuite et le renforcement des politiques publiques destinées à réduire les risques pour la santé en milieu professionnel. Lorsqu'un salarié est exposé à des facteurs de risques professionnels au-delà de certains seuils, fixés par voie réglementaire, l'employeur doit déclarer, via la déclaration sociale nominative, l’exposition de son salarié. Le salarié bénéficie alors d'un compte professionnel de prévention (C2P) sur lequel il peut accumuler des points, qui lui permettent de suivre une formation pour accéder à des postes moins ou pas exposés à des facteurs de risques, voire désormais d’un parcours de reconversion avec la réforme de 2023, de bénéficier d'un temps partiel sans perte de salaire ou de partir plus tôt à la retraite en validant des trimestres de majoration de durée d'assurance vieillesse. Le compte professionnel de prévention, qui remplace le compte personnel de prévention de la pénibilité (C3P) institué par la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites et mis en place en 2015, a été recentré en 2017 sur les six facteurs de risque les plus facilement évaluables par les employeurs (travail de nuit, travail en équipes successives alternantes, bruit, températures extrêmes, milieu hyperbare et travail répétitif). La gestion du dispositif est désormais assurée par la Cnam et le financement est pris en charge par la branche AT-MP. Ce dispositif rénové est entré pleinement en vigueur le 1er janvier 2018 ; à fin 2021, au total, depuis 2015, un peu plus de 1,9 million de salariés ont été déclarés exposés au moins une fois à un facteur de risque professionnel et ont pu ainsi bénéficier d’un C2P (indicateur n°1-11). Les contrats de prévention, visant les entreprises de moins de 200 salariés couvertes par une convention nationale d’objectifs (CNO), transposent et mettent en œuvre au niveau local les objectifs généraux fixés à la branche professionnelle dans la CNO et permettent ainsi de définir précisément les objectifs sur lesquels l'entreprise s'engage et les aides, en particulier financières, que la CARSAT peut lui apporter pour améliorer les conditions de santé et de sécurité au travail. Les subventions prévention TPE (SPTPE, anciennement appelées aides financières simplifiées, AFS), destinées aux entreprises de moins de
 
 <!-- p. 12 -->
-<!-- entete-page: SYNTHESE -->
 
 50 salariés, subventionnent sous condition l’acquisition de certains équipements ou la réalisation de formations.  8 037 subventions Prévention TPE ont été accordées en 2021 pour un montant octroyé de 69,9 M€ (contre 57,3 M€ en  2020, indicateur n°2-1-2). La tarification constitue un levier fort d’incitation à la prévention. Aussi, la part variable de la cotisation AT-MP a augmenté régulièrement depuis 2010 passant de 55 % à 74 % en 2020 (indicateur n°2-1-4). Outre les dépenses relatives aux accidents du travail et aux maladies professionnelles qui peuvent être rattachées à une entreprise, la branche AT-MP supporte un ensemble de dépenses qui sont mutualisées entre les entreprises, notamment quand elles ne sont pas liées à la sinistralité des entreprises ou des branches d’activité: les accidents de trajet, les frais de gestion, les compensations inter-régimes, la contribution au titre de la sous-déclaration des accidents et des maladies professionnelles et les dépenses inscrites au compte spécial ainsi que les dotations aux fonds finançant les coûts liés à l’exposition à l’amiante. Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation
 
@@ -177,7 +173,6 @@ Source : Cnam. Enfin, l’équité de la reconnaissance des accidents du travail
 Entre 2013 et 2019, la branche AT-MP a été en excédent. Il a atteint 1,0 Md€ en 2019, dans un contexte global d’amélioration du solde de la sécurité sociale. En 2020, la branche a été légèrement déficitaire (-0,1 Md€) en raison de la crise sanitaire. En 2021, le solde de la branche est redevenu excédentaire de 1,3 Md€ et a continué son amélioration en 2022 pour atteindre 1,7 Md€. La hausse de la masse salariale de 8,7 % a soutenu la croissance des recettes (+6,7 %) alors que les dépenses ont augmenté de 4,2 %, principalement à la faveur des revalorisations successives des prestations de 1,8 % en avril 2022 et de 4,0 % en juillet 2022. Les dépenses de la branche ont également été marquées par la hausse de 0,1 Md€ du montant du transfert au profit de la branche maladie correspondant à la sous déclaration des accidents de travail. Ce montant fixé à 1,0 Md€ en 2021 a atteint 1,1 Md€ en 2022. Le montant s’établira à 1,2 Md€ en 2023, suivant ainsi en cela les recommandations du rapport triennal de la commission instituée par l’article L. 176-2 du code de la sécurité sociale qui estime le coût de la sous-déclaration.
 
 <!-- p. 13 -->
-<!-- entete-page: SYNTHESE -->
 
 ##### Graphique 5 ● Solde financier de la branche
 
@@ -192,7 +187,8 @@ La politique de prévention et de réparation des accidents du travail et maladi
 # 1. DONNEES DE CADRAGE
 
 <!-- p. 18 -->
-<!-- entete-page: 1 • Données de cadrage Popul ati ons prises en charge -->
+
+## Populations prises en charge
 
 ### 1.1. Populations couvertes, montant des cotisations et prestations
 
@@ -231,14 +227,12 @@ Quel que soit le régime, les cotisations sont exclusivement à la charge de l�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Construction de l’indicateur : Les montants présentés sont des charges de prestations nettes telles que retranscrites dans les rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés (y compris dotations aux provisions et reprises sur provisions) et en millions d’euros courants. Ces montants reflètent les dépenses de l’ensemble des prestations légales versées au titre des accidents du travail ou des maladies professionnelles, c’est-à-dire les dépenses d’indemnités journalières (IJ), les dépenses de soins (en ville ou en établissement) et les rentes ou capitaux versés pour l’indemnisation des accidents du travail et maladies professionnelles. Les prestations extra-légales, autres prestations de prévention ou servies aux allocataires du FCAATA (qui concernent uniquement le régime général), ne sont pas comptabilisées ici. Les charges liées au FIVA (Fonds d’indemnisation des victimes de l’amiante) et au FCAATA (Fonds de cessation anticipée d’activité des travailleurs de l’amiante) sont traitées dans le cadre de l’indicateur n°1-6-3. Précisions sur certains sigles : MSA : Mutualité sociale agricole ; CANSSM : Caisse autonome nationale de Sécurité sociale dans les mines ; IEG : Caisse des industries électriques et gazières ; ENIM : Établissement national des invalides de la marine ; RATOCEM : Régime des ouvriers civils des établissements militaires.
 
 Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 20 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.2. Niveau de prise en charge des AT-MP
 
@@ -259,7 +253,6 @@ Il existe schématiquement deux types de prestations :
 - Les prestations en espèces, revenus de remplacement en situation d’incapacité temporaire (indemnités journalières versées en cas d’arrêt de travail) ou en situation d’incapacité permanente (rentes). Ces prestations représentent 89 % des prestations servies en 2021. Les trois quarts des sinistres occasionnent des prestations en nature ou en espèces (Chiffres clés statistiques de la DRP).
 
 <!-- p. 21 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Répartition des prestations en nature AT-MP pour les salariés du régime général, en 2020
 
@@ -328,7 +321,6 @@ Avec 4,3 Md€ en 2021, les prestations liées à l’incapacité permanente (IP
 -des rentes servies à des victimes (69 % des montants en 2021), - des rentes servies à des ayants droit (29 % des montants en 2021), c’est-à-dire du conjoint ou des enfants, - et des indemnités en capital. Parmi les nouveaux bénéficiaires d’une incapacité permanente, 60 % donnent lieu au versement d’indemnités en capital. Cela ne représente néanmoins que 2 % des montants en 2021. A l’inverse, des taux d’IP supérieurs ou égaux à 40 % concernent moins de 5 % des nouveaux bénéficiaires, mais plus de la moitié des coûts. Les assurés souffrant d’une incapacité permanente au titre d’une maladie professionnelle ou d’un accident du travail peuvent demander la retraite pour incapacité permanente à compter de 60 ans, au taux plein, quelle que soit leur durée d'assurance. Sont concernés les assurés qui ont cotisé auprès du régime général des salariés, du régime des salariés agricoles et/ou du régime des non-salariés agricoles. Ce dispositif concerne près de 4 000 assurés par an.
 
 <!-- p. 22 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### Les rentes de victimes dynamiques à la mutualité sociale agricole
 
@@ -341,7 +333,6 @@ Organisme responsable de la production de l’indicateur : DSS
 Les fonctionnaires bénéficient, du fait de leur statut, d’un régime spécial de prise en charge défini par l’article 21 bis de la loi du 13 juillet 1983. Un fonctionnaire en accident de service, ne perçoit pas d’indemnités journalières (IJ), mais il continuera à recevoir l'intégralité de sa rémunération : son traitement indiciaire, son supplément familial de traitement, et ses primes et indemnités, ses droits à avancement d’échelon et de grade. De plus, pendant cette période, il conserve ou acquiert ses droits sociaux : par exemple, les périodes sont prises en compte pour la constitution et la liquidation des droits à retraite. Ainsi, si un agent est victime d'un accident du travail ou de trajet ou d'une maladie professionnelle et par conséquent dans l’incapacité d'exercer ses fonctions, il a droit à un congé pour invalidité temporaire imputable au service (Citis). Créé par ordonnance en 2017 et rendu applicable par décret en 2020, ce dispositif accélère les délais d’instruction.
 
 <!-- p. 23 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.2.2. Prise en charge AT-MP comparativement à une prise en charge en maladie ordinaire
 
@@ -360,7 +351,6 @@ une indemnisation rapide aux victimes d’une catastrophe majeure et s’ajoute 
 [^1]: 1 Certaines catégories de victimes bénéficient d’une réparation intégrale des préjudices subis, par exemple les assurés exposés à l’amiante. Ce dispositif trouve son origine dans la volonté des pouvoirs publics d’assurer
 
 <!-- p. 24 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Répartition des indemnités journalières par types
 
@@ -371,7 +361,8 @@ Organisme responsable de la production de l’indicateur : DSS légal), sans con
 En cas de décès de la victime, l’assurance maladie ne prévoit pas le versement de rentes aux ayants-droits, alors que c’est le cas en AT-MP. Les rentes versées aux ayants droits représentent 29 % de l’ensemble des prestations selon le rapport de gestion de la CNAM-TS (cf. indicateur 1.2.1). Ces rentes sont versées dans la limite de 85 % du salaire annuel. Les ayants droits correspondent d’abord au conjoint, concubin, partenaire de PACS. Ils n’ont besoin d’aucune condition de ressources et pourront percevoir une rente à vie. Parmi les rentes payées aux ayants-droits en 2021, 88 % sont versées au conjoint de l’assuré AT-MP décédé. La rente est équivalente à 40 % du salaire de l’assuré décédé jusque 55 ans, puis de 60 % du salaire annuel de référence à compter de cet âge (Rapport de gestion de la CNAM-TS). Des rentes peuvent être versées aux enfants ou ascendants de l’assuré décédé. Ainsi, 10 % des ayants-droits bénéficiaires d’une rente sont des enfants de victimes d’AT-MP. La rente est fixée à 25 % pour chaque enfant. A partir de 3 enfants la rente est fixée à 20 %. En cas d’enfant âgé de moins de 20 ans, la rente est de 30 % ; elle est, après 20 ans, récupérée par le conjoint survivant. Les ascendants peuvent recevoir une rente, de 10 % chacun, dans la limite de 30 % du salaire annuel. Néanmoins, et étant donné l’âge moyen des victimes prises en charge au titre des AT-MP, cette situation est très marginale : les ascendants représentent 1 % des bénéficiaires de rentes d’ayants-droits.
 
 <!-- p. 25 -->
-<!-- entete-page: Dépenses et fi nancement 1 • Données de cadrage -->
+
+## Dépenses et financement
 
 ### 1.3. Prestations d’accidents du travail et de maladies professionnelles
 
@@ -386,7 +377,6 @@ Malgré une baisse régulière des prestations versées par les fonds amiante en
 En termes de structure, la ventilation par postes des dépenses versées en 2021 laisse toujours apparaître une prépondérance des prestations pour incapacité permanente qui, avec 5,4 Md€, représentent 48 % du total (cf. Graphique 3). Plus de 98 % de ces indemnisations pour incapacité permanente, soit 5,3 Md€, sont versées sous forme de rente, le reste étant servi sous forme de capital, versement qui tend à disparaitre, la LFSS pour 2020 l’ayant supprimé. Pour le seul régime général, les rentes s’élèvent à 4,2 Md€. Parmi ces rentes, 71 % du montant total est versé aux victimes directes et 29 % à des ayants droit, alors que ces dernières ne représentaient qu’une faible proportion du nombre total de rentes actives fin 2021 (6,3 %). Les indemnisations en rente sont versées lorsque l’incapacité partielle permanente (IPP) est supérieure ou égale à 10 % ; en deçà, le versement s’effectue sous forme d’un capital, dont le montant est croissant avec le taux d’IPP. Bien que les accidents qui entraînent une incapacité permanente d’au moins 10 % soient proportionnellement plus rares (cf. Indicateur n°2-3-1), leur forte prédominance en termes financiers s’explique par le fait que les montants individuels versés sont supérieurs et que les rentes sont viagères, tandis que les capitaux sont versés en une seule fois pour solde de tout compte. Les prestations pour incapacité temporaire (prestations de soins et indemnités journalières) représentent 47 % des indemnités légales AT-MP versées par les régimes de base, soit 5,3 Md€ en 2021. Plus des trois quarts de ces prestations (4,1 Md€ en 2021) concernent les indemnités journalières lorsque les arrêts de travail sont imputables à des AT-MP. Le reste représente les dépenses de soins consécutives à un accident du travail ou à une maladie professionnelle.
 
 <!-- p. 26 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Répartition des prestations légales d'AT-MP par régime en 2021
 
@@ -401,12 +391,10 @@ Champ : prestations servies par de l'ensemble des régimes de base de sécurité
 Note : La répartition des rentes entre ayants droit et victimes a été effectuée à partir de données statistiques (Datamart AT-MP). Source : Commission des comptes de la Sécurité sociale, septembre 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Source des données : Les montants présentés sont repris des rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés et en millions d’euros courants. Construction de l’indicateur : Pour les années 2003 à 2021, il s’agit des charges de prestations nettes telles que retranscrites dans les rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés (y compris dotations aux provisions et reprises sur provisions) et en millions d’euros courants. Ces montants reflètent les dépenses de l’ensemble des prestations légales versées au titre des accidents du travail ou des maladies professionnelles, c’est-à-dire les dépenses d’indemnités journalières (IJ), les dépenses de soins (en ville ou en établissement) et les rentes ou capitaux versés pour l’indemnisation des accidents du travail et maladies professionnelles. Les prestations extra-légales, autres prestations de prévention ou servies aux allocataires du FCAATA (qui concernent uniquement le régime général), ne sont pas comptabilisées ici. Les charges liées au FIVA (Fonds d’indemnisation des victimes de l’amiante) et au FCAATA (Fonds de cessation anticipée d’activité des travailleurs de l’amiante) sont traitées dans le cadre de l’indicateur n°1-10-3. Ces comptes ne permettent pas d’isoler les dépenses inhérentes à chacun des risques « accident du travail », « accident de trajet » et « maladie professionnelle » qui sont donc présentés de manière agrégée. Précisions sur certains sigles : FCAT : Fonds commun des accidents du travail ; MSA : Mutualité sociale agricole ; FCATA : Fonds commun des accidents du travail agricole ; ATIACL : Allocation temporaire d’invalidité des agents des collectivités locales ; CANSSM : Caisse autonome nationale de Sécurité sociale dans les mines ; IEG : Caisse des industries électriques et gazières ; ENIM : Établissement national des invalides de la marine ; FIVA : Fonds d'Indemnisation des Victimes de l'Amiante ; FCAATA : Fonds de cessation anticipée d’activité des travailleurs de l’amiante. Enfin, les « Autres régimes spéciaux » comprennent, pour le risque accident du travail considéré ici, le régime des ouvriers des établissements militaires (RATOCEM) et ceux des collectivités locales de Paris. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 28 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.4. Mode de tarification des entreprises et taux moyen notifié
 
@@ -423,14 +411,12 @@ En 2021, le taux net moyen notifié est en légère hausse : il s’établit à 
 Source : CNAM – statistiques nationales AT-MP / données 2021 Note de lecture : en 2021, 52 % des salariés du régime général travaillent dans des entreprises à tarification collective, contre 49 % en 2012.
 
 <!-- p. 29 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 2 ● Taux net moyen notifié selon la branche d’activité (CTN) et le mode de tarification en 2021
 
 Source : CNAM – statistiques nationales AT-MP / données 2021
 
 <!-- p. 30 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Source des données : Les données présentées portent sur le champ de la CNAM : statistiques nationales AT-MP dites ‘technologiques’ de 2022. Construction de l’indicateur : La notion d’accident avec arrêt est identique à celle retenue dans le cadre de l’indicateur de cadrage n°1-2. En ce qui concerne le dénombrement des salariés, la règle de calcul a changé en 2017 : depuis cette date, les données prennent en compte tous les salariés et pas seulement ceux d’entre eux qui étaient contractuellement présents dans l’entreprise le dernier jour du trimestre (ou le dernier jour du mois pour l’intérim) comme le voulait la règle de gestion historique de la branche AT-MP. Précisions juridiques : La tarification collective s’applique aux entreprises de moins de 20 salariés et, à titre dérogatoire pour certaines activités, à certaines entreprises quelle que soit leur taille (décret du 6 décembre 1995). La tarification mixte s’applique aux entreprises de 20 à 149 salariés. La tarification individuelle s’applique aux entreprises de 150 salariés ou plus. Les modes de tarification se distinguent par le calcul du taux net appliqué aux établissements, et plus particulièrement par la part de leur taux propre qui leur est imputée. Ainsi, le taux net, ou taux réel, est calculé :
 
@@ -453,7 +439,6 @@ Pour les entreprises du BTP, la définition de l’établissement est différent
 - le siège social et les bureaux. Pour les entreprises du BTP à tarification mixte ou réelle, la valeur du risque tient compte du produit du coût moyen de ces accidents par leur nombre au lieu des capitaux représentatifs des rentes et des accidents mortels. En Alsace-Moselle, une tarification spécifique s’applique, en fonction de l'effectif du ou des établissements appartenant à la même entreprise. D’autres règles spécifiques s’appliquent à des catégories particulières d’entreprises ou d’établissements. On citera notamment les établissements de travail temporaire, les sièges sociaux et bureaux, les établissements nouvellement créés, les établissements ou collectivités gérant la totalité du risque (en auto-assurance), les exploitations minières ou assimilées, les élèves et étudiants de l’enseignement technique, les centres de formation professionnelle ou encore les personnes ayant souscrit une assurance volontaire. Le taux net moyen notifié diffère du taux net moyen national qui s’établit à 2,05 % en 2021. Ce dernier est en effet théorique et est le résultat du ratio évalué ex ante entre la valeur du risque globale nette des recours contre tiers et de la masse salariale globale sur 3 ans (N-2, N-3 et N-4) alors que le taux notifié d’une part intègre les écrêtements à la hausse ou à la baisse, les majorations et les ristournes et n’intègre pas dans la valeur du risque les dépenses soustraites du compte Employeur pour contentieux ni celles relatives à des accidents imputables à des entreprises radiées et d’autre part le taux net moyen notifié est calculé ex post et est pondéré par la masse salariale de l’exercice N. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 31 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.5. Conditions de travail et exposition aux risques professionnels
 
@@ -470,7 +455,6 @@ Les expositions des salariés aux risques chimiques et biologiques sont très co
 [^1]: 1 Par convention, les ouvriers agricoles sont classés dans cette catégorie.
 
 <!-- p. 32 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Exposition aux risques physiques, chimiques et biologiques par catégorie socioprofessionnelle
 
@@ -483,7 +467,6 @@ Professions intermédiaires et ouvriers, surtout qualifiés, déclarent plus sou
 * Par convention, les ouvriers agricoles sont classés dans cette catégorie. (1) Parmi lesquelles : le déplacement automatique d’un produit ou d’une pièce et/ou la cadence automatique d’une machine, d’autres contraintes techniques, la dépendance immédiate vis-à-vis du travail d’un ou plusieurs collègues, des normes de production ou des délais à respecter en une journée au plus, une demande extérieure obligeant à une réponse immédiate, les contrôles ou surveillances permanents exercés par la hiérarchie, un contrôle ou un suivi informatisé. (2) Le job strain correspond à une forte demande psychologique (score supérieur à la médiane) et à une faible latitude décisionnelle (score inférieur à la médiane). Le pourcentage de salariés en situation de job strain est calculé à partir des médianes de 2003. (3) ) Afin de comparer le manque de reconnaissance entre 2010 et en 2017, cet indicateur a été calculé à partir des médianes de la partie "récompense" du questionnaire Siegrist de 2010.Note de lecture : En 2017, 57 % des employées administratifs reconnaissent souffrir d'un manque de reconnaissance dans leur travail, versus 49 % pour l’ensemble des travailleurs. Source : Dares – Enquête SUMER 2017 Champ : ensemble des salariés du secteur privé et de la mutualité sociale agricole ; France métropolitaine.
 
 <!-- p. 33 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### La fonction publique hospitalière est la plus exposée à la plupart des risques professionnels
 
@@ -496,7 +479,6 @@ Les agents de la fonction publique hospitalière (FPH) sont les plus exposés au
 * entraînant des risques d'exposition à des agents biologiques émanant d’autres personnes. ** hors personnels non enseignants de l'Education nationale et enseignants des établissements privés Note de lecture : En 2017, 73 % des fonctionnaires de la fonction publique hospitalière ont été exposés à un ou plusieurs agents biologiques, versus 25 % pour l’ensemble des types d’employeurs. Source : Dares – Enquête SUMER 2017 Champ : ensemble des salariés (y compris les 3 versants de la fonction publique) ; France entière (hors Mayotte).
 
 <!-- p. 34 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 4 ● Exposition aux contraintes organisationnelle et risques psychosociaux par versant de la fonction publique
 
@@ -505,7 +487,6 @@ Les agents de la fonction publique hospitalière (FPH) sont les plus exposés au
 - Précisions méthodologiques Sources des données : Les statistiques présentées ici portent sur le champ de la Dares : ensemble des salariés (y compris les 3 versants de la fonction publique en France entière (données 2017), issues de l’enquête SUMER (Surveillance médicale des expositions des salariés aux risques professionnels). Pour la première partie du texte qui concerne les évolutions, l’analyse se fait à champ constant donc sur l’ensemble des salariés du secteur privé et de la mutualité sociale agricole, en France métropolitaine. L’enquête Surveillance médicale des expositions des salariés aux risques professionnels (Sumer) connaît en 2017 sa quatrième édition, après celles de 1994, 2003 et 2010. Elle dresse une cartographie des expositions des salariés aux principaux risques professionnels en France, permettant de définir des actions de prévention prioritaires pour les acteurs impliqués dans le domaine du travail et de la santé au travail. Elle a été lancée et gérée conjointement par la Direction générale du travail (et, en son sein, l’inspection médicale du travail) et la Direction de l’animation de la recherche, des études et des statistiques (Dares), en partenariat avec la Direction générale de l’administration et de la fonction publique (DGAFP). Cette enquête présente le double intérêt de reposer sur l’expertise professionnelle du médecin du travail, qui peut administrer un questionnaire parfois très technique, et sur le grand nombre de salariés enquêtés, ce qui permet de quantifier des expositions à des risques relativement rares. Le médecin enquêteur s’appuie sur les déclarations du salarié lors de la visite médicale et sur sa propre expertise fondée sur la connaissance du terrain et des procédés de travail spécifiques au poste, à l’entreprise ou au métier du salarié. Pour répondre au questionnaire, le médecin peut, s’il l’estime nécessaire, se rendre dans l’entreprise pour réaliser une étude complémentaire du poste de travail. Le salarié remplit également, seul dans la salle d’attente, un auto-questionnaire qui porte sur son vécu du travail. L’enquête s’est déroulée sur le terrain d’avril 2016 à septembre 2017 ; 1 243 médecins du travail se sont portés volontaires et ont tiré au sort 33 600 salariés, selon une méthode aléatoire. 26 500 questionnaires sont exploitables, 98 % d’entre eux s’accompagnent d’un auto-questionnaire. Ces salariés répondants sont représentatifs de près de 25 millions de salariés en France. Ces indicateurs sont présentés en détail sur le site de la Dares. Organismes responsables de la production des indicateurs : Dares et DSS
 
 <!-- p. 35 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.6. Sous-déclaration des maladies professionnelles et accidents du travail
 
@@ -526,7 +507,6 @@ Le phénomène de sous-déclaration des AT-MP est plurifactoriel :
 - Enfin, les entreprises peuvent décourager la déclaration des sinistres par les salariés en raison de l’image négative que cela implique pour elles, et de l’augmentation du taux de cotisations patronales qui dépend de leur sinistralité (cf. indicateur 2.1.4). L’ampleur de ces comportements est toutefois difficilement quantifiable.
 
 <!-- p. 36 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Cas déclarés et cas sous-déclarés estimés en 2019, exemple des TMS
 
@@ -585,7 +565,6 @@ Initié en 1997, le transfert visant à compenser la sous-déclaration avait ét
 Source : DSS - comptes de la sécurité sociale Lecture : en 2002, le montant versé au titre de la sous-déclaration par la branche AT-MP à la branche maladie était de 300 M€, soit 4 % des charges nettes de la branche.
 
 <!-- p. 37 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### Principales recommandations de la commission
 
@@ -620,7 +599,8 @@ La commission formule en outre des préconisations visant à améliorer la recon
 Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 38 -->
-<!-- entete-page: 1 • Données de cadrage Reconnaissance et i ndemnisation -->
+
+## Reconnaissance et indemnisation
 
 ### 1.7. Evolution et répartition du nombre d’AT-MP
 
@@ -659,7 +639,6 @@ En effet, après un accident du travail, un accident de trajet ou une maladie pr
 Du fait de l’arrêt de l’activité, les sinistres avaient fortement diminué en 2020 avec la crise sanitaire liée à la CoViD 19, quel que soit le type de sinistre, comparativement à 2019 : accidents de travail (-19 %), accidents de trajet (-20 %) et maladies professionnelles (-22 %) (cf. tableau 1). En 2021, ces dénombrements repartent à la hausse, mais restent en deçà des niveaux de 2019, essentiellement à cause des mesures de chômage partiel qui ont affecté certains secteurs au premier semestre. Ainsi, les données des années 2020 et 2019 restent difficiles à interpréter sur un plan structurel. Il n’en est pas moins vrai que sur une plus longue période, le nombre d’AT-MP a tendanciellement diminué entre 2010 et 2020 (-3 % en moyenne annuelle sur la période). Cette réduction globale du nombre d’AT-MP masque toutefois des évolutions différentes pour les trois catégories de sinistres :
 
 <!-- p. 39 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - le nombre d’accidents du travail a diminué de 7 % entre 2010 et 2019 : c’est une résultante de l’évolution de l’effectif ‘salariés’ et de la sinistralité proprement dite, mais les explications sont à trouver aux niveaux sectoriels (cf. infra) ;
 
@@ -684,7 +663,6 @@ Des TMS prépondérants parmi les maladies professionnelles malgré la poursuite
 Le Tableau 6 confirme la part prépondérante des troubles musculo-squelettiques (TMS) dans les maladies professionnelles prises en charge. Assez logiquement, les TMS connaissent en 2020 et 2021 des évolutions semblables à celles constatées sur les accidents du travail. Les cancers qui se répartissent sur une vingtaine de tableaux de maladies professionnelles apparaissent en seconde position si on agrège les cancers liés à l’amiante (environ 1 350 cas en 2019) et les cancers hors amiante (293 cas en 2019). Les données épidémiologiques suggèrent que le nombre annuel de cancers potentiellement professionnels pourrait être d’environ 10 000, ce qui justifie les efforts ininterrompus de la branche AT-MP vers les assurés et les professionnels de santé — relevés à plusieurs reprises par la commission « L422 » pour faire connaître le dispositif et les possibilités de prise en charge. Les cancers étant les résultats d’expositions anciennes — jusqu’à 30 ans dans de nombreux tableaux de maladies professionnelles —  on suspecte que la diminution de leur nombre constatée en 2020 et 2021 est due aux restrictions d’accès à l’offre de soins pendant les périodes « CoViD
 
 <!-- p. 40 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 19 », ne serait-ce que pour faire établir les certificats qui participent de la reconnaissance. Seules, les maladies dites « hors tableaux » continuent sur leur lancée et ne semblent pas être affectées par les années 2020 et 2021. Il s’agit, pour environ ¾ d’entre-elles, de pathologies psychiques (dépressions, troubles anxieux, stress post-traumatiques) : environ 750 cas en 2019, 850 cas en 2020 et 1 300 cas en 2021. Aux délais réglementaires de reconnaissance du système dit « complémentaire » — jusqu’à huit mois — qui fait que les nombres de reconnaissance affichés une année recouvrent une part importante de cas survenus l’année précédente vient s’ajouter le fait que la période CoViD 19 elle-même a pu être pourvoyeuse de pathologies psychiques. Pour mémoire, la branche AT-MP prend aussi en charge annuellement environ 20 000 affections psychiques sous couvert d’accidents du travail quand elles font suite à un événement particulier survenu dans le travail (agression, altercation, témoin d’un accident…).
 
@@ -717,7 +695,6 @@ Source : CNAM En revanche, ce n’est pas le cas des accidents du travail dont l
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p041-t065 pages=41 -->
 - **Titre** : Tableau 2 ● Sinistres avec arrêt de travail ou incapacité permanente dans l’ensemble des sinistres reconnus
@@ -772,7 +749,6 @@ Champ : Régime général Source : CNAM
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 2 ● Fréquences des accidents du travail avec arrêt ou IP par secteur d’activité NAF
 
@@ -798,7 +774,6 @@ Champ : Régime général Source : CNAM
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Tableau 6 ● Nombre de maladies professionnelles avec arrêt de travail ou IP et évolutions annuelles reconnues par la branche AT-MP classées par grandes familles de pathologies
 
@@ -809,7 +784,6 @@ Champ : Régime général Source : CNAM
 Champ : Régime général Source : CNAM
 
 <!-- p. 44 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 - Précisions méthodologiques Sources des données : Source : CNAM - statistiques nationales ATMP, système national de tarification des risques professionnels (SNTRP) pour certaines données et applications de la réparation (ORPHEE, ATEMPO, EURYDICE) pour d’autres données. Précisions sur le dispositif : Au régime général, lorsque le taux de l’incapacité permanente (IP) consécutive à l’accident ou à la maladie professionnelle est inférieur à 10 %, l’indemnité est versée à la victime en une seule fois sous forme d’un capital forfaitaire, indépendant du salaire antérieurement perçu. Au 1er avril 2021, le montant de capital versé en une fois au titre d’un accident de travail varie en moyenne de 420,63 € (pour un taux de l’IP de 1 %) à 4 205,37 € (pour un taux de l’IP de 9 %). Lorsque le taux de l’IP est supérieur ou égal à 10 %, l’indemnisation est versée sous forme d’une rente. Cette rente est :
 
@@ -820,7 +794,6 @@ Champ : Régime général Source : CNAM
 Organisme(s) responsable(s) de la production de l’indicateur : CNAM
 
 <!-- p. 45 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.8. Nombre d’AT-MP en comparaisons internationales
 
@@ -839,7 +812,6 @@ Parmi les quatre pays observés, trois connaissent une diminution continue de la
 1Chiffres-clés 2022 de l’Insee, Taux de chômage selon le sexe et l’âge dans l’Union Européenne
 
 <!-- p. 46 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 2 ● Fréquence des accidents de travail qu’ils aient ou non entraîné un arrêt de travail
 
@@ -854,14 +826,12 @@ Concernant les accidents de trajet, le constat est à l’opposé (cf. Graphique
 *Pour l’année 2020, le chômage partiel n’est pas déduit des données afin de pouvoir comparer les données des différents pays. Source : Eurogip, à partir des données d’assurance des risques professionnels de chaque pays. Champ : Salariés du secteur privé.
 
 <!-- p. 47 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Précisions méthodologiques
 
 Source des données : France : Cnam (statistiques nationales technologiques AT-MP) ; Allemagne : Geschäfts-und Rechnungsergebnisse der gewerblichen Berufsgenossenschaften und Unfallversicherungsträger der öffentlichen Hand ; Espagne : Ministerio de Empleo y Seguridad social ; Belgique : Agence fédérale des risques professionnels. Définitions : Dans les quatre pays considérés, un accident du travail est défini comme un évènement de courte durée survenant au cours d’une activité professionnelle et causant un préjudice physique ou psychologique. L’expression "au cours d’une activité professionnelle" signifie durant l’exercice d’une activité professionnelle ou pendant la période passée sur le lieu de travail. Cette définition inclut les accidents survenus au cours d’une mission, mais exclut les accidents de trajet, accidents spécifiques intervenus pendant le trajet entre le domicile et le lieu de travail, ou entre le lieu de travail et un lieu habituel de pause déjeuner. Les données d’accidents du travail et d’accidents de trajet correspondent à l’exploitation des données d’assurance des risques professionnels publiés par chaque pays, en les rapprochant de la définition de l’accident du travail du régime général français, sur une période allant de 2012 à 2020. Note de lecture sur les graphiques : La série « Allemagne » connaît un léger changement méthodologique pour le comptage des AT à déclaration non obligatoire. Avant 2019, étaient comptabilisés les cas d’assurance, depuis 2019 les sinistres. Ce changement affecte peu la tendance. Construction de l’indicateur : France : L’effectif salarié en équivalents temps plein (ETP) correspond à la moyenne du nombre de salariés du secteur privé présents à la date du dernier jour de chaque trimestre de l’année considérée. L’obligation de déclaration par l’employeur vaut pour tous les accidents qu’ils donnent lieu ou non à un arrêt de travail. Deux lectures sont alors présentées : l’une avec les accidents qui ont donné lieu à une prestation en espèces (assimilés aux accidents ayant entraîné au moins un jour d’arrêt) et l’autre avec ceux ayant entraîné au moins quatre jours d’arrêt. En effet, la France comptabilise également ces derniers, selon la méthodologie SEAT (Statistiques Européennes d’Accidents du Travail). Les données portent sur le secteur privé, soit les 9 Comités Techniques Nationaux (CTN) hors bureaux et catégories spéciales. Les données françaises sont issues du rapport de gestion de l’Assurance maladie Risques Professionnels. Allemagne : La population assurée est exprimée en ETP. Les ETP regroupent l’ensemble des assurés du secteur privé, c’est-à-dire les salariés, les indépendants assurés à titre volontaire et une catégorie d’autres travailleurs (incluant également les bénévoles, les personnes en réhabilitation et les aides-soignants). En Allemagne, la déclaration d’accident à l’assureur n’est pas obligatoire pour les accidents qui entraînent moins de quatre jours d’arrêt. A partir de 2020, les données sur les déclarations d’AT non obligatoires ne sont plus publiées. Belgique : La population assurée est la population du secteur privé, exprimée en ETP. Les accidents du travail (et de trajet) listés sont ceux du secteur privé ayant entraîné au moins 1 jour d'arrêt. En cas d’accident du travail (et de trajet) avec absence ou non, l’employeur doit en faire la déclaration à son assureur dans les huit jours à compter du lendemain de l’accident. Espagne : Les accidents du travail et de trajet entraînant au moins 1 jour d’arrêt doivent être déclarés à l’assurance dans un délai maximum de 5 jours après l’événement. Le nombre de personnes assurées du secteur privé correspond à la moyenne annuelle du nombre mensuel d'assurés déclarés à la Sécurité sociale. Il ne s’agit pas d’équivalents temps plein. Les données prennent également en compte les travailleurs indépendants, contrairement à la France et à la Belgique. Organisme responsable de la production de l’indicateur : Eurogip
 
 <!-- p. 48 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.9. Maladies professionnelles par pathologie
 
@@ -880,7 +850,6 @@ De la même façon, les montants versés imputables à chaque pathologie reflèt
 Source : CNAM – statistiques nationales AT-MP / données 2021 ● Précisions méthodologiques Source des données : Les données présentées ici portent sur le champ de la CNAM : statistiques nationales AT-MP dites ‘technologiques’ 2021. Construction de l’indicateur : Sont prises en compte les maladies professionnelles ayant entraîné l’imputation au compte Employeur (ou au compte spécial pour certaines maladies professionnelles) du régime général d’un premier règlement d’indemnité journalière, d’indemnité en capital, de rente ou de capital décès l’année considérée. Comme l’imputation ne porte que sur les flux de reconnaissance ou d’indemnisation de l’année 2021, la part des différentes pathologies ne reflète pas nécessairement celle mesurée sur l’ensemble des personnes indemnisées par la CNAM au titre d’une maladie professionnelle. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 49 -->
-<!-- entete-page: Disposi tifs spécifiques 1 • Données de cadrage -->
 
 ### 1.10. Indemnisations des victimes de l’amiante
 
@@ -899,7 +868,6 @@ Entre 2015 et 2020, le nombre de nouvelles victimes indemnisées a connu une bai
 Compte tenu des délais de traitement que nécessite la formulation d’une offre définitive et du fait qu’une victime peut recevoir plusieurs offres, il est difficile de rapprocher directement le nombre de demandes et le nombre de victimes indemnisées (cf. précisions méthodologiques). Ces dernières années, la dynamique du nombre de victimes indemnisées attestait entre autre de l’amélioration des délais de traitement des dossiers en instance du Fiva. Les délais de traitement semblent s’être stabilisés dernièrement. Au mois de décembre 2021 le fonds estimait à 1 100 le nombre de dossiers recevables en stock (i.e. n’ayant fait l’objet d’aucune offre) en diminution de 6 % comparativement à décembre 2020. Quant au coût moyen de l’indemnisation cumulé à fin 2021, il s’établit à environ 64 000 € par dossier de victimes directes. Le niveau de ce coût est croissant avec le taux d’incapacité permanente (IP) de la victime. A titre indicatif, il est d’environ 20 000 € dans le cas de pathologies bénignes (épaississements pleuraux et plaques pleurales), de 42 000 € pour une asbestose (pathologie pulmonaire), de 142 000 € pour un mésothéliome (tumeur), ou encore de 151 000 € pour les cancers pulmonaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Flux annuel des demandes d’indemnisations et du nombre d’offres aux victimes du Fiva
 
@@ -908,7 +876,6 @@ Source : Fiva (2021) – Note : chiffres arrondis à la centaine.
 - Précisions méthodologiques Précisions juridiques : Le fonds d’indemnisation des victimes de l’amiante (Fiva) instauré par la loi de financement de la sécurité sociale pour 2001 et le décret d’application du 23 octobre 2001, prend en charge l’indemnisation en réparation intégrale des personnes atteintes d’une pathologie liée à l’amiante, qu’elle soit ou non contractée dans un cadre professionnel. Le fonds indemnise les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la Sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le Fiva après examen par la commission d'examen des circonstances de l'exposition à l'amiante. Les premières victimes ont été indemnisées en 2003. Construction de l’indicateur : Les nombres d’offres et de demandes de victimes présentés ici n’incluent pas les demandes qui peuvent être émises par les ayants droit. Une victime peut recevoir plusieurs offres, ce qui complexifie une stricte comparaison avec le nombre de demandes de victimes qui correspond ici aux nouveaux dossiers (demandes initiales des victimes directes). Pour aller plus loin : Pour plus de détails, notamment sur le barème indicatif d’indemnisation du Fiva, sur la gestion des dossiers par le Fonds et les caractéristiques des victimes qu’il indemnise, se rapporter au rapport d’activité du Fiva. Organisme responsable de la production de l’indicateur : DSS – données Fiva
 
 <!-- p. 51 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.10.2. Effectif et montant d’indemnisation des travailleurs de l’amiante par le Fonds de cessation anticipée d’activité des travailleurs de l’amiante (Fcaata)
 
@@ -937,7 +904,6 @@ un contexte de diminution des nouveaux allocataires depuis 2003, les entrées au
 Le montant mensuel de l’Acaata servie est proportionnel aux derniers salaires perçus par le bénéficiaire (cf. précisions méthodologiques). Son montant moyen atteint 2 122 € mensuels en 2021 (cf. Graphique 3). Contrairement au nombre de bénéficiaires du Fcaata, le montant mensuel moyen de l’Acaata brute croît continuellement sur la période. Cette augmentation est due aux revalorisations annuelles des allocations déjà liquidées et aux montants plus élevés attribués aux nouveaux allocataires. Ce montant mensuel devrait continuer à augmenter, pour atteindre 2 235 € en 2022, en euros courants. En effet, l’allocation bénéficie de la revalorisation anticipée de 4,0 % consécutive à la loi sur le pouvoir d’achat au 1er juillet 2022.
 
 <!-- p. 52 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Flux annuels de nouveaux allocataires du Fcaata par mode d’entrée
 
@@ -952,14 +918,12 @@ Source : Cnam jusqu’en 2021 (chiffres arrondis) et projections CCSS de septemb
 Source : Cnam jusqu’en 2021 et projections CCSS de septembre pour 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Précisions méthodologiques
 
 Construction de l’indicateur : Le nombre de personnes présentes en préretraite Fcaata est comptabilisé par différence entre les flux mensuels de nouveaux allocataires et les flux mensuels de sortie du dispositif - pour motif de décès ou de départ en retraite. Ces données sont fournies par l’application AGATA de la Cnam. La prévision des effectifs pour l’année 2022 présentée est cohérente avec celle de la Commission des comptes de la sécurité sociale (CCSS) de septembre 2022. Il s’agit d’un scénario de projection qui prolonge la tendance d’évolution, observée depuis la mise en place du fonds, du nombre de nouvelles demandes. Le nombre de personnes indemnisées par le FIVA et celui d’allocataires du Fcaata ne sont pas cumulables, certaines victimes pouvant bénéficier des deux. L’allocation des travailleurs de l’amiante est calculée en fonction de la moyenne actualisée des salaires mensuels bruts des 12 derniers mois d’activité salariée (pour lesquels ne sont pas prises en compte les périodes d’activité donnant lieu à rémunération réduite). Elle est égale à 65 % du salaire de référence dans la limite du plafond de la sécurité sociale (soit 3 428 € mensuels en 2021), et à 50 % de ce salaire pour la fraction comprise entre une et deux fois ce plafond. Toutefois, le montant de l’allocation ne peut être inférieur à 120 % du montant minimal de l’allocation spéciale du Fonds national de l’emploi (AS-FNE), soit 1 174,57 € bruts mensuels pour 2021, sans toutefois être supérieur à 85 % du salaire de référence de la personne. Une fois liquidée, l’Acaata est revalorisée chaque année comme les pensions. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 54 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 #### 1.10.3. Contributions de la branche AT-MP à l’indemnisation des victimes de l’amiante
 
@@ -980,7 +944,6 @@ Depuis 2009, le nombre de maladies nouvellement reconnues au titre des tableaux 
 - des modifications de la législation : plus forte fréquence des reconnaissances en faute inexcusable de l’employeur du fait de la jurisprudence de la Cour de cassation depuis février 2002, allègement des procédures de reconnaissance du caractère professionnel des mésothéliomes, fixation des délais de la prise de décision de la caisse… (cf. étude de la Cnam de février 2005 sur les affections professionnelles dues à l’amiante). Finalement, rapportées au seul champ des charges de prestations de l’ensemble des tableaux de maladies professionnelles (c’est-à-dire hors charges techniques), les affections provoquées par les poussières d’amiante (tableaux 30 et 30 bis) ont représenté 38 % de l’ensemble des charges de maladies professionnelles imputées aux entreprises en 2020, chiffre relativement stable depuis 2010.
 
 <!-- p. 55 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ##### Graphique 1 ● Part des contributions de la branche AT-MP consacrée à l’indemnisation des victimes de l’amiante dans l’ensemble des dépenses de la branche
 
@@ -999,7 +962,6 @@ Sources des données : Les données présentées, qui concernent uniquement le r
 - le tableau 30 bis concerne « les cancers broncho-pulmonaires provoqués par l’inhalation de poussières d’amiante ». Organismes responsables de la production de l’indicateur : CNAM/DSS
 
 <!-- p. 56 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 ### 1.11. Bénéficiaires de comptes professionnels de prévention
 
@@ -1016,7 +978,6 @@ Lors de sa mise en place, le dispositif était financé par deux cotisations emp
 Le nombre de salariés pour lesquels au moins une exposition a été déclarée depuis le 1er janvier 2015 est passé d’environ 0,6 million fin 2015 à près de 1,9 million fin 2021. Si la déclaration d’une exposition donne systématiquement lieu à l’ouverture du compte professionnel de prévention, elle n’entraîne pas nécessairement l’octroi de points. 85 % des comptes professionnels de prévention ouverts sont crédités d’un point au moins. Depuis 2015, le travail de nuit et le travail en équipes successives alternantes sont les deux facteurs qui ont engendré le plus d’ouvertures de comptes. En 2021, environ 637 000 salariés ont été déclarés exposés à un facteur de pénibilité, dont 9 % le sont à au moins deux facteurs de pénibilité différents parmi les
 
 <!-- p. 57 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 6 risques d’expositions en vigueur. 44 % des salariés déclarés exposés en 2021 l’ont été au titre du travail de nuit et 37 % au titre du travail en équipes successives alternantes. Le travail répétitif a concerné 13 % des exposés en 2021, l’exposition au bruit 10 % et l’exposition aux températures extrêmes 7 %1. Les hommes représentent trois quarts des salariés déclarés exposés à la pénibilité. En 2019, la moitié d’entre eux travaillait dans le secteur de l'industrie manufacturière. Les secteurs des "activités de services administratifs et de soutien" et des "transports et entreposage" représentent chacun 15 % des hommes exposés. Le secteur de l'industrie manufacturière recense également le plus d'exposées à la pénibilité parmi les
 
@@ -1041,7 +1002,6 @@ Source : CNAV, SIPP mai 2022. Note : chiffres en cumul en fin d’année
 [^1]: 1 La somme de ces pourcentages peut dépasser 100 %, car un salarié peut être déclaré exposé au titre de plusieurs facteurs.
 
 <!-- p. 58 -->
-<!-- entete-page: 1 • Données de cadrage -->
 
 <!-- tableau id=p058-t054 pages=58 -->
 | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques |
@@ -1068,7 +1028,8 @@ Organisme responsable de la production de l’indicateur : DSS
 # 2. OBJECTIFS / RESULTATS
 
 <!-- p. 61 -->
-<!-- entete-page: Obj ectif n°1 : Réduire la fréquence et la gravité des ATM P grâce à l a préventi on Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
+
+## Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention
 
 ### 2.1. Promouvoir la santé au travail et la prévention
 
@@ -1081,7 +1042,6 @@ Finalité La loi du 11 octobre 1946 a posé le principe de l’existence de « s
 Lecture : en 2005, 70 % des salariés répondaient avoir eu une visite médicale en santé-travail depuis moins d’un an. Champ : salariés du secteur privé, France métropolitaine. Source : enquêtes Conditions de travail 2005, 2013 et 2019, Dares Les réformes successives ont mis l’accent sur l’action en milieu de travail des SPST en tant qu’outil de prévention des risques. Celle-ci renvoie à des interventions relevant de la prévention primaire ou secondaire telles que notamment l’aide à l’évaluation des risques, la réalisation d’actions de prévention et de sensibilisation, le conseil et l’accompagnement des entreprises, la réalisation des fiches d’entreprises.
 
 <!-- p. 62 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Le nombre d’actions en milieu de travail réalisées par les SPSTI continue de progresser avec près de 45 % des entreprises en ayant bénéficié en 2020 contre 24 % en 2019 et 26 % en 2018.
 
@@ -1096,7 +1056,6 @@ Source : DGT Les fiches d’entreprise réalisées par les SPSTI ont pour but de
 Le nombre de professionnels progresse depuis 2010 : il est passé de 59 à 69 professionnels pour 100 000 salariés en 2019.
 
 <!-- p. 63 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 ##### Graphique 4 ● Professionnels médicaux et non-médicaux pour 100 000 salariés
 
@@ -1107,14 +1066,12 @@ Source : Chiffres clés Présanse et INSEE (nombre de salariés) Champ : France 
 Note : Densité départementale pour 100 000 habitants : Moyenne : 5,70, Minimale : 0,4 (Mayotte), Maximale : 20,5 (Ville de Paris) Source : Approche territoriale de la démographie médicale 2019, CNOM.
 
 <!-- p. 64 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Pour aller plus loin
 
 Les conditions de travail en 2019 - Édition 2020 DGT Quelle est l’évolution de la fréquence du suivi des salariés par les services de santé au travail ? Dec 2021 DARES ANALYSES N°72 Tableau de bord des politiques de l'emploi - PoEm La prévention de la désinsertion professionnelle des salariés malades ou handicapés, IGAS 2017 Mission IGAS de 2020 sur les services de santé au travail interentreprises Rapport « Santé au travail : vers un système simplifié pour une prévention renforcée » Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 65 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 #### 2.1.2. Améliorer le ciblage des aides financières relatives à la prévention
 
@@ -1125,7 +1082,6 @@ A travers des outils « négatifs » comme la majoration de cotisation ou « pos
 (1) Hors SP TPE Covid Champ : Régime général, France entière Source : CNAM
 
 <!-- p. 66 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Tableau 1 ● Nombre et montants des aides financières(1) ciblées
 
@@ -1144,7 +1100,6 @@ Parallèlement à ce dispositif ciblé sur les petites et très petites entrepri
 [^1]: 1 Art. 74 de la loi n°2009-1646 du 24 décembre 2009, codifié au 2nd alinéa de l’article L. 422-5 du CSS.
 
 <!-- p. 67 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 #### 2.1.3. Mettre en œuvre les priorités des programmes nationaux de la branche AT-MP
 
@@ -1166,7 +1121,6 @@ Le programme « TMS Pros » est donc reconduit dans le cadre de la COG AT-MP pou
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Supprimer ou réduire les expositions aux agents chimiques dangereux et en particulier aux substances cancérogènes, mutagènes ou reprotoxiques (CMR) : « Risques Chimiques Pros » L’enjeu de la branche AT-MP est de poursuivre l’appropriation de l’évaluation du risque chimique par les entreprises et de les aider à maîtriser les situations les plus exposantes auxquelles sont confrontés leurs salariés.
 
@@ -1197,7 +1151,6 @@ Pour déployer le programme de façon efficace, 2 phases successives sont prévu
 ##### Déroulement du programme
 
 <!-- p. 69 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 Résultats Les programmes nationaux ont été grandement impactés par la crise sanitaire notamment le 1er confinement qui a conduit à la suspension des visites en entreprises. De plus, l’amorce de la reprise s’est faite à des rythmes différents selon les secteurs d’activité. De ce fait, en 2020, les cibles ont parfois été réajustées et les indicateurs révisés en conséquence. En 2021, les visites et l’accompagnement en entreprise ont repris mais à un rythme moins soutenu que celui envisagé en début de COG AT-MP. Cela explique les retards pris vis-à-vis des indicateurs initiaux.
 
@@ -1210,7 +1163,6 @@ Source : CNAM – Direction des Risques Professionnels Note : en 2020, en raison
 Source : CNAM – Direction des Risques Professionnels Note : l’objectif initial de 30 % a été réduit à 20 % en 2020 En 2020, l’objectif du programme « Risques Chimiques Pros » a été revu et abaissé à 20 % (contre 30 % initialement prévu) en 2020. Comme pour le programme « TMS Pros », cela concerne l’atteinte et la validation de l’étape du plan d’actions.
 
 <!-- p. 70 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 En 2021, cet objectif a également été revu par rapport à l’ambition de 2018 et porté à 40 %. A la fin 2021, 42,3 % des entreprises (soit 2 139 établissements) ont réalisé 100 % de l’étape 2 du parcours. Graphique 3 ● Programme Chutes Pros BTP : nombre de mesures de prévention recommandées par l’Assurance Maladie – Risques professionnels et mises en place par les maitres d’œuvre (privées et publiques) ciblées
 
@@ -1219,7 +1171,6 @@ Source : CNAM – Direction des Risques Professionnels En 2020, pour le programm
 En 2021, le libellé de l’indicateur tel que défini en 2018 fait l’objet d’une modification : n’est plus comptabilisé le nombre de marchés (et donc l’analyse de la documentation des marchés) contenant des mesures de prévention mais le taux de mesures recommandées effectivement mises en place par les MOA. - En 2019 3 805 mesures « TOP » ont été validées pour 1 366 opérations évaluées soit un ratio de 2,78 g (soit +3,2 % par rapport à 2018) - En 2020, 5063 mesures « TOP » ont été validées pour 1 022 opérations évaluées soit un ratio de 4,95 (soit +37 % par rapport à 2018) - En 2021, 3 217 mesures « TOP » ont été validées pour 735 opérations accompagnées soit un ratio de 4,37 (soit +33 % par rapport à 2018) Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 71 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 #### 2.1.4. Accroitre la part variable de la cotisation AT-MP directement liée à la sinistralité des entreprises
 
@@ -1248,7 +1199,6 @@ Lecture : 73,6 % du taux de cotisation 2022 est affecté par la variation de la 
 (1) hors départements du Haut-Rhin, du Bas-Rhin et de la Moselle Source : CNAM - Statistiques nationales AT-MP
 
 <!-- p. 72 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Tableau 2 ● Coûts moyens applicables en 2022 aux entreprises en tarification mixte et individuelle
 
@@ -1271,7 +1221,6 @@ Source des données : CNAM - statistiques nationales ATMP. L’indicateur est ca
 - M1 x (1+M2) + M3 + M4 est une part plus « fixe » qui évolue en fonction d’autres considérations règlementairement déterminées. Ainsi, la part « variable » de la cotisation se calcule par la formule : TB x (1+M2) / Taux net Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 73 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 ### 2.2. Diminuer la fréquence des accidents du travail, maladies professionnelles et accidents de trajet
 
@@ -1280,7 +1229,6 @@ Source des données : CNAM - statistiques nationales ATMP. L’indicateur est ca
 Finalité Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles et une priorité de la Branche. Cet indicateur renseigne sur l’évolution de la sinistralité dans le domaine des accidents du travail et des maladies professionnelles. Résultats Depuis 2001, l’indice de fréquence des accidents du travail avec arrêt est tendanciellement en baisse. En 2021, il s’établit à 30,1 accidents de travail pour 1 000 salariés. L’indice de fréquence des accidents de trajet avec arrêt n’a pas connu cette même tendance régulière. Compris entre 4,6 et 5,1 sur la période 2010-2019 ce dernier fluctue entre ces bornes. En 2021, il s’élève à 4,4 accidents de trajet pour 1 000 salariés (cf. graphique 1). Sur le champ plus précis des accidents du travail ayant entraîné une incapacité permanente, c'est-à-dire ceux pour lesquels la gravité du sinistre est relativement importante, la baisse de l’indice de fréquence est légèrement plus prononcée que celle de l’indice de fréquence des accidents du travail avec arrêt (­2 % en moyenne annuellement sur les dix dernières années 2011-2021). L’indice de fréquence des accidents de trajet ayant entraîné une incapacité permanente a aussi baissé de façon plus significative sur la période que l’indice de fréquence sur l’ensemble des accidents de trajet En 2021, l’indice de fréquence des accidents du travail ayant entraîné une incapacité permanente est de 1,8, celui des accidents de trajet de 0,3. Sur le champ des maladies professionnelles, les indices de fréquence de celles ayant donné lieu à un arrêt de travail, ou à la reconnaissance d’une incapacité permanente (IP), ont tous deux été en nette progression depuis 2001 (respectivement de 1,4 et 0,6 en 2001, ils ont presque doublés depuis), même si ces dernières années, une stabilisation, voire une diminution a été amorcée. Ceci étant dit, le niveau de fréquence des MP reste faible avec moins de 2 à 3 maladies professionnelles avec arrêt pour 1 000 salariés et moins de 1 à 2 ayant entraîné une IP pour 1 000 salariés. Cette évolution est le corollaire de l’évolution en volume du nombre de maladies professionnelles nouvellement reconnues sur cette période. En 2021, l’indice de fréquence des maladies professionnelles ayant donné lieu à un arrêt de travail est de 2,4, celui de celles ayant donné lieu à la reconnaissance d’une incapacité permanente de 1,3 (ces indices étaient respectivement de 2,5 et 1,3 en 2019, dernière année avant la crise sanitaire CoViD). La fréquence des accidents et maladies professionnelles mortels est très faible quels que soient les sinistres, elle est comprise entre 1 et 4 décès pour 100 000 salariés. En 2021, comme en 2020, les effectifs utilisés pour calculer la fréquence intègrent les périodes de chômage partiel connues par les salariés suite à la crise sanitaire due au CoViD. Ces derniers ayant été bien moins nombreux en 2021, les indices de fréquence redeviennent utilisables, reflétant à nouveau, pour partie, l’exposition au risque, contrairement aux données 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Graphique 1 ● Fréquence des sinistres ATMP avec arrêt
 
@@ -1295,7 +1243,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP En 2021, même si l’inter
 A noter qu’avec la crise sanitaire, entre 2019 et 2020, le nombre d’IP avait baissé de 20 % environ pour chacune de ces 3 catégories de risque. Les décès ont aussi diminué entre 2019 et 2021 pour les accidents du travail et pour les accidents de trajet (respectivement de 12 % et de 15 %), mais ont augmenté de 13 % pour les maladies professionnelles (cf. graphique 5).
 
 <!-- p. 75 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 ##### Graphique 3 ● Accidents de travail et de trajet et maladies professionnelles avec arrêt
 
@@ -1310,7 +1257,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP
 Source : CNAM - statistiques nationales AT-MP, SNTRP
 
 <!-- p. 76 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1325,7 +1271,6 @@ Source des données : CNAM - statistiques nationales AT-MP, système national de
 - En 2020, les entreprises ont rémunéré les salariés en chômage partiel CoViD. Ainsi, les effectifs salariés, qui sont des équivalents temps plein, prennent aussi en compte les périodes de chômage partiel. En 2021, le phénomène est moins prégnant, les indices de fréquence ainsi que les indices propres aux sinistres ayant entraîné une incapacité permanente (IP) ou un décès sont donc à nouveau calculés, puisque permettant de traduire l’exposition au risque, ce qui n’était pas le cas pour les indices portant sur l’année 2020. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 77 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 #### 2.2.2. Fréquence des accidents du travail dans les secteurs à plus fort risque
 
@@ -1336,7 +1281,6 @@ L’indice de fréquence des accidents du travail se calcule en rapportant le no
 Source : Cnam DRP
 
 <!-- p. 78 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Dans les années 50, l’indice de fréquence moyen, tous secteurs, se situe dans l’intervalle 110-120 alors que la France compte environ 9 millions de salariés. 70 ans plus tard, on approche les 20 millions de salariés alors que l’indice de fréquence est aux alentours de 30-35. Une étude de la CNAM (‘Points de repère’ n°32 – décembre 2010) a montré que cette baisse structurelle de la sinistralité sur le temps long est due, pour le dire simplement, pour une moitié, à la tertiarisation de l’économie et, pour une autre moitié, essentiellement aux progrès intrinsèques constatés dans les secteurs de la mécanique-métallurgie et du BTP, progrès auxquels la Directive Machines et la réglementation BTP, conjuguées avec l’évolution des technologies, ne sont sans doute pas étrangères. Cependant, l’indice de fréquence global aux alentours de 30-35 masque de grandes disparités sectorielles. En 2019, la dizaine de secteurs (cf. tableau 1) employant un peu moins de 600 000 salariés ont connu un indice de fréquence supérieur à 100, parmi lesquels les secteurs de l’aide et du soin à la personne font déjà l’objet de politiques appuyées de prévention.
 
@@ -1370,7 +1314,6 @@ Dans les années 50, l’indice de fréquence moyen, tous secteurs, se situe dan
 Indice de fréquence pour 1 000 salariés Note : pour 2020 et 2021, indices de fréquence apparents incluant les effectifs au chômage partiel Source : Cnam DRP
 
 <!-- p. 79 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 ##### Graphique 2 ● Indices de fréquence sur 10 ans des accidents du travail pour les secteurs « NAF38 » dont l’indice de fréquence est supérieur à la moyenne nationale tous secteurs confondus
 
@@ -1381,7 +1324,6 @@ Source : Cnam DRP
 Source : Cnam DRP
 
 <!-- p. 80 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1398,7 +1340,6 @@ Précisions particulières : Les indicateurs portent sur les 9 comités techniqu
 - En 2021, les salariés de certains secteurs sont restés au chômage partiel une partie de l’année, les effectifs de l’année 2021 ainsi que les indicateurs qui en découlent sont donc à prendre avec précaution. Organismes responsables de la production de l’indicateur : CNAM et DSS
 
 <!-- p. 81 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 ### 2.3. Diminuer la gravité des AT-MP
 
@@ -1449,7 +1390,6 @@ accidents du travail
 Source : CNAM - statistiques nationales AT-MP, SNTRP
 
 <!-- p. 82 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Graphique 2 ● Distribution des taux d’IP des nouvelles victimes d’incapacité permanente ayant perçu une indemnité en capital ou une rente en 2021 selon le taux d’IP et la nature de risque - Tous taux d’IP
 
@@ -1464,7 +1404,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP
 Source des données : CNAM - statistiques nationales AT-MP, système national de tarification des risques professionnels (SNTRP) Précisions particulières : Tous secteurs d’activité confondus Données 2021 et antérieures Construction de l’indicateur : Le taux moyen d’incapacité permanente se calcule en rapportant la somme des taux d’IP de l’année, au nombre de nouvelles IP et de décès de l’année. Lorsque les séquelles d’un sinistre AT-MP sont consolidées, la victime se voit attribuer un taux d’incapacité permanente compris entre 1 % et 100 %. Si la victime décède avant la consolidation (décès immédiat au moment de l’accident par exemple), il n’y a pas de taux d’IP attribué mais les ayants droit de la victime peuvent toucher une rente. Pour le calcul du présent indicateur, comme c’est le cas pour d’autres indicateurs concernant la sinistralité AT-MP, le principe est de considérer les décès comme des incapacités permanentes dont le taux d’IP est de 99 %. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 83 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 #### 2.3.2. Journées de travail perdues en raison d’un accident du travail
 
@@ -1491,7 +1430,6 @@ Finalité La période 2018-2022 a porté les sujets d’accès à l’informatio
 [^1]: 1 La cindynique est la discipline de l'étude des dangers et regroupe tous les aspects des sciences qui étudient les risques naturels (incendies de forêt, inondations, avalanches, tremblements de terre …), technologiques (nouveaux matériaux ou produits chimiques …) ou industriels (installations polluantes ou dangereuses)
 
 <!-- p. 84 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Graphique 1 ● Gravité des accidents du travail
 
@@ -1506,7 +1444,6 @@ Source : CNAM DRP - système national de tarification des risques professionnels
 Source : CNAM DRP - système national de tarification des risques professionnels (SNTRP) Champ : 9 CTN + SE FSNA/bureaux+ZC
 
 <!-- p. 85 -->
-<!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
 
 Pour autant, la question de la possibilité d’une prévention des seuls accidents graves reste ouverte. Dans l’exemple théorique d’une charge mobile en hauteur qui se décroche, tombe sans conséquence à quelques mètres d’un salarié, lui écrase le pied (parce qu’il était seulement à proximité) ou occasionne son décès, c’est le décrochage de la charge qu’il faut prévenir. Tel est le parti pris du premier principe de prévention édicté par L4121-2 du Code du Travail par lequel « l'employeur met en œuvre les mesures prévues à l'article L. 4121-1 sur le fondement des principes généraux de prévention suivants : 1° Eviter les risques […] ». C’est la raison pour laquelle les taux et indice de gravité qui embarquent une part de fréquence sont des indicateurs à part entière adaptés à la philosophie de prévention. Suite à un arrêt de travail en raison de la maladie ou d’un AT/MP, certains salariés peuvent rencontrer des difficultés à reprendre leur emploi du fait de leur état de santé. L’Assurance Maladie propose un accompagnement au titre de la prévention de la désinsertion professionnelle à des assurés :
 
@@ -1521,7 +1458,6 @@ Pour autant, la question de la possibilité d’une prévention des seuls accide
 - mettre en œuvre les dispositifs qui permettront une reprise d’activité : adaptation ou aménagement du poste de travail, reclassement professionnel, mise en place d’un temps partiel thérapeutique, formation, bilan de compétence, etc.
 
 <!-- p. 86 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1544,7 +1480,8 @@ Source des données : CNAM - statistiques nationales ATMP, système national de 
 - En 2021, le phénomène est moins prégnant, les indices de fréquence ainsi que les indices propres aux sinistres ayant entraîné une incapacité permanente (IP) ou un décès sont donc à nouveau calculés, puisque permettant de traduire l’exposition au risque, ce qui n’était pas le cas pour les indices portant sur l’année 2020. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 87 -->
-<!-- entete-page: Obj ectif n°2 : Faciliter l a déclar ation, amélior er la reconnaissance des ATMP et l’équité de l a réparati on Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
+
+## Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation
 
 ### 2.4. Simplifier la déclaration des ATMP
 
@@ -1559,7 +1496,6 @@ L’article 100 de la LFSS pour 2021 a en premier lieu simplifié le processus d
 L’article 100 de la LFSS pour 2021 a en second lieu simplifié les modalités de délivrance et de tenue du registre des accidents du travail bénins. Avant cette mesure, l’employeur pouvait être autorisé par la CARSAT à tenir, en lieu et place des déclarations d’accidents du travail de droit commun, un registre dédié aux accidents du travail bénins s’il respectait un certain nombre de conditions fixées par décret (présence permanente d’un médecin ou autre professionnel de santé, d’un poste de secours etc.). Ce registre était transmis à chaque fin d’année à la CARSAT qui en assurait l’archivage et la mise à jour. La LFSS pour 2021 a simplifié la déclaration des accidents du travail bénins par l’employeur en supprimant le mécanisme d’autorisation préalable par les CARSAT et l’archivage du registre par ces dernières. Désormais, si l’employeur remplit les conditions règlementaires prévues, il peut tenir un registre des AT bénins sans demander l’autorisation préalable à la CARSAT. Il conserve par ailleurs le registre et ne le transmet pas, à chaque fin d’année civile à la caisse, celle-ci pouvant le consulter lors de ses échanges avec l’entreprise pour l’accompagner dans ses démarches de prévention.
 
 <!-- p. 88 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 Résultats En 2020, 77,4 % des déclarations d’AT et d’accidents de trajet ont été transmises via le portail Net-Entreprises. Les statistiques comparées des délais de reconnaissance montrent un allongement des délais moyens sur l’ensemble du champ entre 2019 et 2020 imputable à la crise sanitaire et à l’adaptation de la réglementation pendant cette période d’exception.
 
@@ -1572,14 +1508,12 @@ Source : Datamart AT/MP (données Orphée) Champ : Données nationales Depuis fi
 Source : Datamart AT/MP (données Orphée) Champ : Données nationales
 
 <!-- p. 89 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
 Source des données : CNAM - statistiques nationales ATMP, système national de tarification des risques professionnels (SNTRP) Construction de l’indicateur : Pour les accidents, le processus de reconnaissance prévoyait jusqu’à fin novembre 2019 un délai d’un mois extensible à trois mois pour répondre aux besoins de l’instruction. Depuis décembre 2019, au terme d’un délai de dix jours laissé à l’employeur pour exprimer des réserves motivées, le délai d’instruction reste d’un mois pour les AT ou les accidents de trajet pour les cas « simples » ou de quatre vingts jours pour les cas complexes. Pour les MP, il était de trois mois, extensible à six. Depuis décembre 2019, il est de quatre mois pour les quelque 80 % de MP reconnues dans le cadre d’un tableau (alinéa 5 de l’article L 461-1 du Code de la Sécurité sociale – CSS), et de huit mois en tout pour les autres dossiers reconnus par le système dit « complémentaire » (alinéas 7 et 8 du même article). Ces délais courent à compter de la soumission d’un dossier réglementairement complet. En toute hypothèse, si aucune décision explicite n’est intervenue au terme de ces délais, le sinistre est considéré comme reconnu (reconnaissance implicite). Enfin, des dossiers peuvent être refusés en première décision, puis acceptés ; ils sont dits « repris en charge » ou « reconnus » a posteriori. Les statistiques comparées des délais de reconnaissance montrent un allongement des délais moyens sur l’ensemble du champ entre 2019 et 2020 imputable à la crise sanitaire et à l’adaptation de la réglementation pendant cette période d’exception. Organisme(s) responsable(s) de la production de l’indicateur : CNAM - DSS
 
 <!-- p. 90 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.5. Faciliter l’accès à l’information et améliorer la relation de service
 
@@ -1604,7 +1538,6 @@ Concernant le volet informationnel, la branche AT-MP a déployé sa stratégie d
 - Enfin, sur Twitter, la branche AT-MP a renforcé sa prise de parole sur le compte commun Twitter qu’elle partage avec la branche Maladie.
 
 <!-- p. 91 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 -En ce qui concerne le déploiement vers l’international, Eurogip propose de l’information sur les risques professionnels via son site Internet, une newsletter mensuelle Eurogip infos, les réseaux sociaux Linkedin et Twitter ainsi que sur sa chaîne YouTube où sont disponibles les replay de la conférence qu’il organise : ‘Les Débats d’Eurogip’. La mise en place de nouveaux téléservices s’est accentuée sur la période et a permis de répondre aux attentes des publics de la branche AT-MP. - L’objectif de 100 % de dématérialisation de la notification du taux AT-MP au 1er janvier 2022 a rendu de facto obligatoire l’inscription au compte AT-MP pour remplir l’obligation réglementaire. Au premier trimestre 2022, plus de 60 % entreprises ont ouvert un compte AT-MP (contre 30,5 % fin 2017) et sont abonnées au service de dématérialisation, créé en octobre 2018. - Afin de répondre aux attentes des entreprises et d’être plus attractif, le compte AT-MP a été enrichi depuis 2020 de plusieurs nouveaux téléservices : bilan de sinistralité, attestation risques pros, demande en ligne de subventions et accès spécifique aux tiers déclarants. - Accessible également depuis le site ‘net-entreprises.fr’, le service de déclaration d’accident du travail en ligne a connu également une progression : 77 % des déclarations d’accident du travail se font de façon dématérialisée (1 million d’e-DAT) contre 74 % en 2018. - Généralisé en 2019 sur ses deux volets (questionnaire et consultation du dossier en phase contradictoire), le questionnaire risques professionnels en ligne a vocation à remplacer les questionnaires papiers envoyés par les caisses primaires d’Assurance Maladie lorsqu’une investigation est en cours en cas d’accident du travail ou de maladie professionnelle. Son taux d’utilisation, fin 2021, était de 82 % pour les salariés et de 91 % pour les entreprises. - Pour faciliter les demandes de prise en charge du CoViD en tant que maladie professionnelle, l’Assurance Maladie – Risques professionnels a également créé le téléservice ‘declare-maladiepro.ameli.fr’. - Des espaces personnels dédiés à Risques Chimiques Pros et TMS Pros sont proposés aux entreprises depuis 2020 pour l’accompagnement à ces programmes nationaux de prévention. Les plans promotionnels accompagnant ces programmes ont spécifiquement été présentés à la Commission des AT-MP en février 2021.
 
@@ -1621,7 +1554,6 @@ La branche AT-MP a conduit de nombreuses campagnes de sensibilisation sur les ri
 Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 92 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.6. Faciliter la reconnaissance des maladies professionnelles dans le cadre des procédures en CRRMP
 
@@ -1634,7 +1566,6 @@ Finalité La reconnaissance des maladies professionnelles indemnisables passe g�
 Source : CNAM - bilan des comités régionaux de reconnaissance des maladies professionnelles (ou CRRMP) Champ : tous régimes, données entre 2007 et 2021
 
 <!-- p. 93 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1653,7 +1584,6 @@ Source des données : Les données mobilisées proviennent du bilan des comités
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 #### 2.6.2. Reconnaissances de maladies professionnelles suite aux avis donnés par les CRRMP pour les pathologies hors tableaux (alinéa 7)
 
@@ -1674,7 +1604,6 @@ CRRMP au titre de la procédure dite « alinéa 7 », le taux d’avis favorable
 Source : CNAM - bilan des comités régionaux de reconnaissance des maladies professionnelles (ou CRRMP) Champ : tous régimes - données entre 2009 et 2021
 
 <!-- p. 95 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1691,7 +1620,6 @@ Source des données : Les données proviennent du bilan des comités régionaux 
 ##### Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 96 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.7. Veiller à l’uniformité des critères de reconnaissance des AT-MP sur le territoire
 
@@ -1708,7 +1636,6 @@ Sur-reconnaissance : part des dossiers RECONNUS eu DESSUS du taux moyen de recon
 Sur-reconnaissance : part des dossiers RECONNUS eu DESSUS du taux moyen de reconnaissance national Sous-reconnaissance : part des dossiers NON RECONNUS eu DESSOUS du taux moyen de reconnaissance national Note de lecture : en 2021, 0,2 % des dossiers étaient « atypiques », c’est-à-dire, que toute chose étant égale par ailleurs, ils avaient 99 % de chance d’être traités différemment par une autre caisse que celle qui en a eu la charge. Source : CNAM - Direction des Risques Professionnels
 
 <!-- p. 97 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 Champ : caisses primaires de l'Assurance Maladie (CPAM) et caisses générales de Sécurité Sociale (CGSS) - données entre 2013 et 2021 Cet indicateur correspond à la part de dossiers dont le taux de reconnaissance s’éloigne d’une dispersion statistique attendue, ce qui ne signifie pas nécessairement que ces dossiers ont fait l’objet d’une mauvaise décision. Ainsi, une caisse est dans une situation de possible sous-reconnaissance (sur-reconnaissance) si son taux de reconnaissance rapporté au nombre de décisions prises est plus faible (important) que la borne inférieure (supérieure) de l’intervalle de confiance. Les sous- ou sur-reconnaissances éventuelles ne portent que sur l’écart constaté entre la caisse et ladite borne. Les indicateurs de sous-reconnaissance et de sur-reconnaissance indiquent in fine les proportions que ces caisses dites « atypiques » représentent dans l’ensemble des caisses, en nombre de dossiers concernés rapporté au nombre total de dossiers traités par l’ensemble des caisses.
 
@@ -1717,7 +1644,6 @@ Champ : caisses primaires de l'Assurance Maladie (CPAM) et caisses générales d
 Source des données : Données statistiques de la Direction des Risques Professionnels de la CNAM pour les caisses primaires de l’Assurance Maladie (CPAM) et les caisses générales de Sécurité Sociale (CGSS), dénommées ‘caisses’ dans cette fiche. Intervalle de confiance : un intervalle de confiance est construit à partir de la distribution observée du nombre de décisions favorables rapportée au nombre de décisions prises par l’ensemble des caisses considérées. Précisions particulières : Les données présentées ici portent sur l’ensemble des caisses de l’Assurance Maladie sous leur nouvelle forme, c’est-à-dire après fusions des organismes intervenues légalement au 1er janvier 2010 (102 CPAM et 4 CGSS). Afin de rendre comparables les résultats des années 2010 à 2012 aux résultats des années antérieures, ces derniers ont dû être recalculés en considérant comme issues d’une seule et même caisse les déclarations traitées par deux caisses aujourd’hui fusionnées. D’autre part, le décret n° 2009-938 du 29 juillet 2009 (paru au J.O. du 31 juillet 2009 et mis en application au 1er janvier 2010), relatif à la procédure d’instruction des déclarations d’accidents du travail et maladies professionnelles, a modifié le point de départ du délai d’instruction : celui-ci court désormais à compter de la date à laquelle la caisse a reçu la déclaration d’accident du travail (DAT) et le certificat médical initial (CMI), et non plus dès réception de la seule DAT. La conséquence est la suivante : à partir de 2010, au lieu de rejeter systématiquement une demande pour défaut de CMI, les caisses la classent maintenant en attente de cette pièce, réduisant fortement le nombre de rejets en première décision. C’est la raison pour laquelle l’indicateur suivi par la CNAM et présenté ici concerne les reconnaissances selon la « dernière décision » connue. Construction de l’indicateur : Cet indicateur a été construit afin de mesurer la qualité de traitement des dossiers par les CPAM et les CGSS dans le cadre de l’objectif d’harmonisation des pratiques. En comparaison à ce qui a été présenté antérieurement à 2017, les indicateurs de reconnaissance ont été repensés et améliorés. En effet, les versions précédentes incluaient les dossiers incomplets dans la non-reconnaissance, mais surtout se limitaient à l’examen des taux de reconnaissance « bruts » sans tenir compte des variabilités statistiques inhérentes aux « petits » flux, ni traduire l’hétérogénéité en nombre de dossiers, c’est-à-dire telle qu’elle peut être perçue par les assurés. L’indicateur est basé sur la mesure de l’écart du taux de reconnaissance par rapport à une norme définie par la relation linéaire entre le nombre de décisions favorables et le nombre de décisions prises calculée chaque année sur la totalité des caisses considérées. On considère qu’il y a sur-reconnaissance (respectivement sous-reconnaissance) si le taux de reconnaissance de la caisse est supérieur (inférieur) à celui qui résulterait de l’application de cette relation linéaire au nombre de décisions qu’elle a prises, auquel on ajoute un aléa qui représente la variabilité intrinsèque qui affecte le flux des dossiers et que l’on mesure au moyen de la borne supérieure (inférieure) de l’intervalle de confiance entourant le taux résultant de la relation linéaire. Cet indicateur de nature statistique rend compte d’une variabilité qui peut s’expliquer par des hétérogénéités de pratiques mais également par bien d’autres facteurs et ne fournit donc, en première approche, qu’un majorant. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 98 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 #### 2.7.2. Hétérogénéité de traitement des dossiers de reconnaissance des maladies professionnelles
 
@@ -1728,7 +1654,6 @@ Finalité Cet indicateur mesure les écarts de reconnaissance des maladies profe
 Sur-reconnaissance : part des dossiers RECONNUS eu DESSUS du taux moyen de reconnaissance national Sous-reconnaissance : part des dossiers NON RECONNUS eu DESSOUS du taux moyen de reconnaissance national Note : un intervalle de confiance est construit à partir de la distribution observée du nombre de décisions favorables rapportée au nombre de décisions prises par l’ensemble des caisses. Une caisse ne se situant pas dans cet intervalle au seuil de confiance de 99 % est considérée comme « atypique ». Une caisse est dans une situation de sous-reconnaissance (sur-reconnaissance) si son taux de reconnaissance rapporté au nombre de décisions prises est plus faible (important) que la borne inférieure (supérieure) de l’intervalle de confiance. Les indicateurs de sous-reconnaissance et de sur-reconnaissance représentent les proportions que ces caisses dites « atypiques » représentent dans l’ensemble des caisses considérées. Source : CNAM - Direction des Risques Professionnels Champ : caisses primaires de l'Assurance Maladie (CPAM) et caisses générales de Sécurité Sociale (CGSS) - données entre 2013 et 2021
 
 <!-- p. 99 -->
-<!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
 
 ##### Précisions méthodologiques
 
@@ -1739,7 +1664,8 @@ Source des données : Données sont produites par la Direction des Risques Profe
 - les maladies professionnelles du tableau 57 du membre supérieur représentent près de 80 % des maladies reconnues chaque année et permettent donc d’établir un constat robuste sur le plan statistique. Construction de l’indicateur : Cet indicateur a été construit afin de mesurer la qualité de traitement des dossiers par les CPAM et les CGSS dans le cadre de l’objectif d’harmonisation des pratiques. En comparaison à ce qui a été présenté antérieurement à 2017, les indicateurs de reconnaissance ont été repensés et améliorés. En effet, les versions précédentes incluaient les dossiers incomplets dans la non-reconnaissance, mais surtout se limitaient à l’examen des taux de reconnaissance « bruts » sans tenir compte des variabilités statistiques inhérentes aux « petits » flux, ni traduire l’hétérogénéité en nombre de dossiers, c’est-à-dire telle qu’elle peut être perçue par les assurés. L’indicateur est basé sur la mesure de l’écart du taux de reconnaissance par rapport à une norme définie par la relation linéaire entre le nombre de décisions favorables et le nombre de décisions prises calculée chaque année sur la totalité des caisses considérées. On considère qu’il y a sur-reconnaissance (respectivement sous-reconnaissance) si le taux de reconnaissance de la caisse est supérieur (inférieur) à celui qui résulterait de l’application de cette relation linéaire au nombre de décisions qu’elle a prises, auquel on ajoute un aléa qui représente la variabilité intrinsèque qui affecte le flux des dossiers et que l’on mesure au moyen de la borne supérieure (inférieure) de l’intervalle de confiance entourant le taux résultant de la relation linéaire. Cet indicateur de nature statistique rend compte d’une variabilité qui peut s’expliquer par des hétérogénéités de pratiques mais également par bien d’autres facteurs et ne fournit donc, en première approche, qu’un majorant. Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 100 -->
-<!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°3 : Gar antir la viabilité financièr e de la br anche AT-MP -->
+
+## Objectif n°3 : Garantir la viabilité financière de la branche AT-MP
 
 ### 2.8. Viser l’équilibre financier de la branche AT-MP
 
@@ -1774,14 +1700,12 @@ Finalité L’indicateur de taux d’adéquation des dépenses et des recettes r
 (p) : prévision Source : LFRSS pour 2023. Comme les autres branches, la branche AT-MP a été affectée à partir de 2009 par l’incidence de la crise économique et financière sur ses recettes. Grâce notamment à des hausses de taux de cotisations (+0,1 point en 2011 puis +0,05 point en 2013), la branche AT-MP s’est retrouvée en situation d’excédent en 2013, pour la première fois depuis 2008. L’excédent s’est maintenu de 2013 à 2017. L’accumulation d’excédents depuis 2013 a permis l’apurement du déficit cumulé de la branche fin 2016. En 2017, le dynamisme de la masse salariale (+3,5 %) a soutenu les recettes de la branche, malgré la baisse du taux moyen de cotisation (-0,06 point). En 2018, la réforme de la pénibilité a conduit à intégrer aux charges et produits de la branche AT-MP les dépenses de l’ancien fonds pénibilité. La montée en charge de cette réforme a peu impacté les charges de la branche, la prise en charge des aménagements de temps de travail et des formations des travailleurs exposés à des facteurs de pénibilité ayant été faible. Les produits ont diminué du fait de la baisse de taux de cotisation prévue par la LFSS pour 2018 (-0,1 point). Ainsi, l’excédent de la branche s’est réduit en 2018, atteignant 0,7 Md€. En 2019, les charges ont progressé beaucoup moins vite que les recettes (+1,5 % contre +3,8 %), accentuant l’excédent de la branche. Les dépenses ont été notamment contenues par la revalorisation des prestations limitée à 0,3 % par la LFSS pour 2019, et les cotisations sociales ont été très dynamiques. Les charges liées au non recouvrement ont nettement diminué, augmentant d’autant les produits nets de la branche. En 2020, la baisse d’activité, en particulier lors du premier confinement, et le recours massif au télétravail ont eu pour effet de réduire le nombre d’accidents d’origine professionnelle, se traduisant par un net ralentissement des dépenses. Les produits ont également chuté de 8,1 %. La diminution des recettes liées aux cotisations sociales, assises sur les salaires du secteur privé et constituant la quasi-totalité des produits, explique l’essentiel de la dynamique des recettes. La branche enregistre ainsi un déficit de 0,1 Md€ en 2020. Par contrecoup, en 2021, les recettes et les dépenses sont reparties à la hausse, les premières plus rapidement que les secondes (+12,1 % contre +1,6 %). Le nombre d’accidents du travail et de trajet a augmenté avec la reprise de l’activité et l’arrêt des confinements, tandis que les recettes sont reparties à la hausse, avec l’arrêt de l’activité partielle, l’arrêt des baisses de cotisations accordées aux entreprises pour faire face à la crise du Covid-19, et la croissance de la masse salariale (+8,9 %). La branche retrouve ainsi une situation d’excédent (+1,3 Md€). En 2022, le solde de la branche a poursuivi son amélioration en s’établissant à +1,7 Md€. Les produits ont été une nouvelle fois dynamiques (+6,7 %) et les dépenses, moins rapides, ont progressé de 4,2 %. Les prestations relevant du champ de l’ONDAM ont été en hausse de 6,4 %, portées par le dynamisme des indemnités journalières, qui réagissent à l’évolution des salaires, soutenus dans le contexte de hausse de l’inflation. Les cotisations ont progressé de 6,9 %, tirées à la fois par la croissance de la masse salariale du secteur privé (+8,7 %) dans ce contexte d’inflation, et la quasi extinction des exonérations mises en place pour soutenir les entreprises confrontées à la crise sanitaire. Les cotisations ont dépassé ainsi leur niveau d’avant-crise, ce qui, combiné avec l’évolution des charges, a poussé le taux d’adéquation à un niveau jamais connu depuis 2014. Le LFSS pour 2023 a inscrit une nouvelle hausse de 0,1 Md€ du transfert à la branche maladie au titre de la sous-déclaration des accidents du travail, sur la base de l’avis de la Commission chargée de l’évaluation de la sous-déclaration des AT-MP, qui, dans le cadre de son rapport de 2021, s’est fondée sur les dernières données épidémiologiques. L’excédent de la branche poursuivrait ainsi son amélioration en s’établissant à 2,2 Md€ en 2023 dans les prévisions révisées en LFRSS 2023. A partir de 2024, la branche verrait le niveau de ses cotisations baisser au bénéfice de la branche vieillesse, et un pas supplémentaire serait inscrit en 2026. De plus, elle prendrait en charge de nouvelles dépenses liées à la meilleure prise en compte de la pénibilité et de l’usure professionnelle dans le cadre de la réforme des retraites. Au total, son excédent atteindrait toutefois encore 1,4 Md€ en 2026.
 
 <!-- p. 101 -->
-<!-- entete-page: Objectif n°3 : Garantir la viabilité financière de la branche AT-MP 2 • Objectifs / Résultats -->
 
 Construction de l’indicateur L’indicateur est fondé sur les comptes de la branche accidents du travail - maladies professionnelles tous régimes pour les exercices clos jusqu’en 2022 et prévisionnels de 2023 à 2026. Il rapproche, année après année, le total des charges supportées par la branche AT-MP du total de ses produits et apprécie l’écart éventuel entre ces deux grandeurs. L’équilibre de base de la branche est apprécié à l’aide du scénario macroéconomique sous-jacent à la loi de finances et la loi de financement initiale et rectificative de la sécurité sociale pour 2023. Par construction, ce scénario inclut les mesures nouvelles. Il n’y a pas eu d’actualisation de la trajectoire pluriannuelle depuis la LFRSS pour 2023 promulguée en avril 2023. Précisions méthodologiques Le champ de cet indicateur est celui de la branche AT-MP tous régimes. Les dépenses sont exprimées en milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes et produits nets sont diminués des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et admissions en non-valeur (ANV) sur actifs circulants (annulations de créances n’ayant plus de chances raisonnables d’être recouvrées).
 
 ##### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 102 -->
-<!-- entete-page: 2 • Objectifs / Résultats -->
 
 ### 2.9. Augmenter les montants récupérés dans le cadre des procédures de recours contre tiers
 

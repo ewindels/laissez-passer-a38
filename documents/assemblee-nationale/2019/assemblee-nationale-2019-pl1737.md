@@ -44,7 +44,6 @@ Enregistré à la Présidence de l’Assemblée nationale le 6 mars 2019.
 ## PAR M. Bruno LE MAIRE, ministre de l’économie et des finances
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 EXPOSÉ DES MOTIFS
 
@@ -57,7 +56,6 @@ Les services taxés se caractérisent par une capacité contributive particuliè
 Afin de tenir compte de ces particularités une règle de rattachement spécifique au territoire national est prévue : les revenus mondiaux générés par chaque service seront taxés à proportion de la part des internautes français au sein de l’ensemble des utilisateurs de ce service. Seules les entreprises des grands groupes ayant une forte empreinte numérique au niveau mondial (montant annuel mondial des produits tirés des services taxés supérieur à 750 millions d’euros) et au niveau national (montant annuel des produits rattachés à la France tirés des services taxés supérieur à 25 millions d’euros) sont concernées car, du fait de la structure concurrentielle des marchés en cause, elles ne sont pas dans une situation comparable à celle des entreprises plus petites.
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 Un taux de 3 % uniforme sera appliqué à toutes les entreprises redevables.
 
@@ -68,7 +66,6 @@ L’article 2 a pour objet de prévoir, pour les exercices ouverts du 1er janvie
 La mise en œuvre de cette mesure dérogatoire à la trajectoire de l’IS adoptée à l’article 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 répond à un impératif de rendement budgétaire. En effet, cette disposition contribuera à financer les mesures en faveur du pouvoir d’achat des ménages modestes adoptées par la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 PROJET DE LOI
 
@@ -91,7 +88,6 @@ Par le Premier ministre : Le ministre de l’économie et des finances,
 Signé : Bruno LE MAIRE
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 ## Article 1er
 
@@ -130,7 +126,6 @@ I. – Le code général des impôts est ainsi modifié :
 « 2° Les services commercialisés auprès des annonceurs, ou de leurs mandataires, visant à placer sur une interface numérique des messages publicitaires ciblés en fonction de données relatives à l’utilisateur qui la consulte et collectées ou générées à l’occasion de la consultation de telles interfaces. Ces services peuvent notamment comprendre les services d’achat, de stockage et de diffusion de messages publicitaires, de contrôle publicitaire et de mesures de performance ainsi que les services de gestion et de transmission de données relatives aux utilisateurs.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 # 10
 
@@ -177,7 +172,6 @@ I. – Le code général des impôts est ainsi modifié :
 « 2° Lorsque l’interface numérique ne permet pas la réalisation de livraisons de biens ou de prestations de services, un de ses utilisateurs dispose au cours de cette année d’un compte ayant été ouvert depuis la France et lui permettant d’accéder à tout ou partie des services disponibles sur cette interface.
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 # 21
 
@@ -216,7 +210,6 @@ I. – Le code général des impôts est ainsi modifié :
 « Art. 299 ter. – Le fait générateur de la taxe prévue à l’article 299 est constitué par l’achèvement de l’année civile au cours de laquelle l’entreprise définie au III de l’article 299 a encaissé des sommes en contrepartie de la fourniture en France de services taxables.
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 # 30
 
@@ -255,7 +248,6 @@ I. – Le code général des impôts est ainsi modifié :
 « 3° Dans tous les autres cas, sur l’annexe à la déclaration prévue au 1 de l’article 287, déposée auprès du service de recouvrement dont relève le siège ou le principal établissement du redevable, au plus tard le 25 avril de l’année qui suit celle au cours de laquelle la taxe est devenue exigible.
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 # 39
 
@@ -278,7 +270,6 @@ I. – Le code général des impôts est ainsi modifié :
 2° À la section II du chapitre Ier du livre II, il est rétabli un II quater ainsi rédigé :
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 # 44 45
 
@@ -321,7 +312,6 @@ entreprises du secteur numérique
 « Art. 1693 quater A. – En cas de cessation d’activité du redevable, le montant de la taxe prévue à l’article 299 qui est dû au titre de l’année de cessation est établi immédiatement. Elle est déclarée, acquittée et, le cas échéant, régularisée selon les modalités prévues pour la taxe sur la valeur ajoutée dont il est redevable ou, à défaut, dans les soixante jours suivant la cessation.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 # 54
 
@@ -360,7 +350,6 @@ entreprises du secteur numérique
 « VI. – Chaque redevable membre du groupe est tenu solidairement avec le redevable recourant à l’option prévue au I au paiement de la taxe et, le cas échéant, des intérêts de retard et pénalités correspondants que le redevable recourant à l’option prévue au I est chargé d’acquitter, à hauteur des droits, intérêts et pénalités dont il serait redevable si l’option mentionnée au I n’avait pas été exercée. » ;
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 # 63
 
@@ -407,7 +396,6 @@ numérique
 « Art. L. 70 A. – Lorsque le redevable s’est abstenu de répondre à la demande de justifications ou de compléments prévue à l’article L. 16 C dans le délai fixé par l’administration fiscale, n’a pas complété sa réponse ou l’a complétée de manière insuffisante dans les trente jours de la réception de la mise en demeure prévue au dernier alinéa du même article, l’administration fiscale peut établir d’office la taxe prévue à l’article 299 du code général des impôts. »
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 # 74
 

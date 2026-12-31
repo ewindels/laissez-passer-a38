@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -110,12 +109,10 @@ et par M. Gabriel ATTAL Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## Un budget 2021 en amélioration, traduisant l’efficacité des mesures de protection des Français et de relance, qui ont permis de préserver l’économie et l’emploi
 
@@ -130,7 +127,6 @@ Depuis 2018, le Gouvernement a posé des jalons essentiels pour donner un nouvel
 En premier lieu, le calendrier annuel du débat sur les résultats de l’exercice a été profondément remanié depuis 2018. Ainsi, le projet de loi de règlement pour 2020 a pu être déposé au 14 avril 2021, concomitamment avec le programme de stabilité. Si le calendrier a été aménagé cette année compte tenu des échéances électorales, cette évolution a vocation à être pérennisée, notamment dans le cadre de l’entrée en vigueur, au 1er janvier 2023, de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques réformant la LOLF, qui prévoit un dépôt du projet de loi « relative aux résultats de la gestion et portant approbation des comptes de l'année » avant le 1er mai de l’année suivante. Ainsi, grâce à la mise en œuvre de réformes structurantes des processus de production et de certification des comptes ainsi que de l’information financière sur l’exécution budgétaire et les comptes de l’État, le PLR, les rapports annuels de performances et les documents de comptabilité générale sont également publiés à cette date, de manière anticipée. Cette évolution permet au Parlement et aux citoyens de bénéficier d’un temps de débat plus approfondi et plus long, exclusivement dédié aux résultats de l’exécution budgétaire et de la gestion, et d’un temps de débat sur la situation des finances publiques distinct du temps consacré à l’adoption de la loi de finances initiale.
 
 <!-- p. 8 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### En second lieu, un important effort d’enrichissement de l’information financière a été réalisé :
 
@@ -151,7 +147,6 @@ Autre pilier essentiel de l’intervention de l’État en réponse à l’urgen
 Un effort résolu en faveur de la relance a été accompli afin de transformer l’économie française, ce qui a contribué à une sortie de crise et un rebond très marqué de la croissance à fin 2021 Face à la crise sanitaire, et dans la continuité des mesures d’urgence et de soutien aux entreprises et salariés que le Gouvernement a prises dès le début de la crise, le plan France Relance, doté d’une enveloppe de 100 Md€ a été mis en œuvre depuis l’été 2020. Il répond aux trois défis structurels de l’économie française : l’accélération de la transition écologique, l’amélioration de la compétitivité des entreprises et le renforcement de la cohésion sociale (compétences) et territoriale (développement de tous les territoires).
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La mise en œuvre du plan France Relance a été très rapide : d’ores et déjà, il soutient l’activité et l’emploi, et il contribue aux transformations de notre économie pour la rendre plus verte, plus compétitive, plus solidaire.
 
@@ -170,7 +165,6 @@ Le Gouvernement a répondu aux tensions inflationnistes apparues à la fin de l�
 La dette des administrations publiques au sens de Maastricht s’est établie à 112,5 % du PIB fin 2021 en France, en diminution par rapport à 2020 où elle s’établissait à 114,6 %, principalement en raison du rebond du PIB.
 
 <!-- p. 10 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### Chiffres clés
 
@@ -191,7 +185,6 @@ La dette des administrations publiques au sens de Maastricht s’est établie à
 ###### Le déficit public rapporté au PIB publié le 31 mai 2022 par l’Insee
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 1. Grâce à la vigueur de la reprise, qui a permis à la croissance de s’établir à + 6,8 %, le Gouvernement a amorcé la réduction du déficit public (de - 6,4 % en 2021 contre - 8,9 % en 2020) et de la dette publique
 
@@ -214,7 +207,6 @@ La croissance a été soutenue par la très forte reprise de l’investissement,
 Les échanges extérieurs sont repartis en nette hausse, sous l’effet de la réouverture de la plupart des économies et la reprise du tourisme au niveau international. Les exportations, même si elles n’ont pas rattrapé leur niveau d’avant crise en 2021, ont progressé plus rapidement que les importations, se traduisant par une contribution positive du commerce extérieur à la croissance économique, de + 0,1 point.
 
 <!-- p. 12 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le marché du travail a été particulièrement dynamique. Plus de 850 000 emplois salariés ont été créés en 2021, après la perte de 217 000 postes en 2020. Le taux d’emploi des 15-64 ans a augmenté pour atteindre un plus haut historique au quatrième trimestre, à 67,8 %. Le taux de chômage a baissé, atteignant 7,4 % au quatrième trimestre, son plus bas niveau depuis 2008.
 
@@ -253,7 +245,6 @@ La révision du déficit par rapport à la prévision sous-jacente à la seconde
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La dette des administrations publiques au sens de Maastricht s’est établie à 112,5 % du PIB fin 2021, en diminution par rapport à 2020 où elle s’établissait à 114,6 %. Elle est donc moins élevée que dans la prévision du PLFR 2, où elle s’établissait à 115,3 %. Cet écart s’explique par le déficit moindre qu’anticipé à l’automne et par la croissance plus dynamique qu’attendu en 2021.
 
@@ -266,7 +257,6 @@ Le redressement des soldes publics a été plus important qu’attendu dans les 
 Les ratios de dette publique diminuent dans les États membres en 2021, principalement grâce à la forte croissance du PIB nominal. Au niveau de la zone euro dans son ensemble, la dette publique diminue de 1,6 point pour s’établir à 95,6 % du PIB en 2021 (après 97,2 % en 2020 et 83,8 % en 2019).
 
 <!-- p. 14 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 2. Une amélioration des déficits constatée dans les trois référentiels de comptabilité : budgétaire, générale et nationale
 
@@ -298,7 +288,6 @@ Le déficit budgétaire constaté est aussi meilleur que prévu par la seconde l
 Comparé à l’exécution 2020, le solde budgétaire ressort en amélioration de + 7,3 Md€. En dépenses, la reconduite des dispositifs d’urgence en 2021 a donné lieu à 34,4 Md€ de décaissements sur la seule mission « Plan d’urgence face à la crise sanitaire », à un niveau proche de 2020, dont 26,8 Md€ pour le fonds de solidarité et les dispositifs assimilés. Le plein déploiement du plan de relance sur l’année 2021 a en revanche engendré des décaissements bien supérieurs à 2020, à hauteur de près de 19 Md€ sur la mission « Plan de relance ». Par ailleurs, les dépenses sous norme pilotables se sont établies à 293,3 Md€, en augmentation de + 7,1 Md€ par rapport à la norme exécutée en 2020 : cette hausse est notamment due aux différents dispositifs de soutien exceptionnel mis en place par le Gouvernement (indemnité inflation, compensation des pertes de recettes à France compétences, crise agricole), qui ont été imputés sur les budgets des ministères.
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Au regard de ces hausses de dépenses, la dynamique des recettes par rapport à 2020 a été plus forte, à + 46,3 Md€, dont +39,8 Md€ sur les seules recettes fiscales nettes, en lien avec le rebond de l’activité économique par rapport à 2020. Cette hausse est principalement portée par l’impôt sur les sociétés (+ 10 Md€) et par l’impôt sur le revenu (+ 4,6 Md€). La hausse de la taxe intérieure de consommation sur les produits énergétiques est également importante (+ 11,5 Md€), mais avec un effet de périmètre tenant à la rebudgétisation du compte d’affectation spéciale « Transition énergétique » (6,8 Md€). Les recettes non fiscales augmentent également de façon significative (+ 6,5 Md€), en raison des versements européens au titre de la Facilité pour la reprise et la résilience et des primes encaissées par l’État dans le cadre du dispositif des prêts garantis par l’État. Le solde des comptes spéciaux connait quant à lui une nette amélioration par rapport à l’exécution 2020 (+ 6,2 Md€), qui s’explique essentiellement par l’amélioration du compte d’avances aux collectivités territoriales.
 
@@ -327,7 +316,6 @@ Au regard de ces hausses de dépenses, la dynamique des recettes par rapport à 
 -178,1
 
 <!-- p. 16 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2.2. Après une dégradation sans précédent en 2020 pour répondre à la crise liée à la pandémie de Covid-19, le résultat patrimonial de l’État s’améliore en 2021
 
@@ -373,7 +361,6 @@ Charges de fonctionnement nettes
 2021 2020 retraité
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### 2.2.1.1. Une diminution des charges d’intervention qui traduit la sortie progressive des dispositifs d’urgence mis en place en réponse à la crise
 
@@ -396,7 +383,6 @@ Les charges de fonctionnement nettes de l’État s’élèvent à 205,0 Md€ e
 Les produits régaliens nets s’élèvent à 290,4 Md€ en 2021, en baisse de 0,3 Md€ par rapport à 2020. Le produit net de TVA baisse de 19,3 Md€ en raison principalement de la fraction de TVA attribuée aux collectivités territoriales dans le cadre de la réforme de la taxe d’habitation. Cette diminution est atténuée par la progression du produit de la taxe d’habitation sur les résidences principales (+ 5,5 Md€) en raison de son affectation temporaire aux comptes de l’État. La forte hausse de la contribution française au budget de l’Union européenne, de 2,7 Md€ en 2021, ressort en premier lieu de l’augmentation substantielle des moyens programmés pour le cadre financier pluriannuel pour 2021-2027 ainsi que du rehaussement de la contribution française à la suite de la sortie du Royaume-Uni de l’Union européenne.
 
 <!-- p. 18 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.2. Un bilan marqué par une forte dégradation du passif atténuée par des actifs qui maintiennent leur croissance
 
@@ -459,7 +445,6 @@ Le passif de l’État augmente de 175,5 Md€ principalement en raison de la pr
 De ces évolutions de l’actif et du passif résulte une dégradation de la situation nette de l’État de 119,8 Md€, qui s’établit à - 1 657,6 Md€ en 2021. Cette dégradation s’atténue par rapport à 2020 (- 165,0 Md€).
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 2.2.2.1. Une augmentation des immobilisations corporelles résultant principalement de la réévaluation positive des actifs routiers et de la progression des immobilisations en cours
 
@@ -496,7 +481,6 @@ Ces effets sont en partie compensés par une forte diminution des charges à pay
 La baisse des provisions pour risques et charges (- 1,5 Md€) s’explique notamment par une baisse des provisions pour engagements (- 2,2 Md€) due à la comptabilisation d’une reprise au titre des prêts garantis par l’État (PGE), les mesures de protection des entreprises ayant permis d’en limiter la sinistralité.
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.3. Un passage du solde budgétaire au résultat patrimonial fortement marqué par le contexte macroéconomique et la traduction des mesures d’urgence et de soutien à la croissance
 
@@ -515,7 +499,6 @@ Pour l’exercice 2021, le passage du solde budgétaire au résultat patrimonial
 - des décalages entre produits et recettes (- 3,9 Md€), traduisant principalement le risque lié à la consolidation des impôts versés par acomptes (- 9,1 Md€), en particulier au titre de l’impôt sur les sociétés ainsi que de la quote-part non apurée des sommes perçues au titre de la FRR (- 4,0 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.4. Évolution de la situation nette et poids de la dette
 
@@ -571,7 +554,6 @@ Le compte général de l’État recense les engagements hors bilan donnés par 
 - des obligations de l’État à l’égard de tiers dans le cadre de la mise en œuvre de politiques publiques : l’engagement hors bilan évalue ainsi la charge potentielle, dont le montant est encore susceptible de varier, projetée sur un horizon pluriannuel long, en fonction d’hypothèses sur l’avenir (démographie des bénéficiaires du dispositif, taux d’actualisation des flux futurs, réformes des dispositifs, etc.). Ils retracent également l’impact potentiel de long terme de dispositifs d’intervention mis en place en réponse à la crise ou dans le cadre du plan de relance.
 
 <!-- p. 22 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le recensement des engagements hors bilan dans le compte général de l’État permet ainsi d’identifier des dépenses futures potentielles sur un horizon pluriannuel de moyen-long terme.
 
@@ -686,7 +668,6 @@ L’État est également amené à recevoir des engagements représentatifs d’
 Solde d'exécution des lois de finances Résultat patrimonial de l’État Déficit de l'État en comptabilité nationale
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2.3. Un déficit en comptabilité nationale caractérisé par une amélioration plus forte, principalement du fait de la comptabilisation en droits constatés
 
@@ -699,7 +680,6 @@ Cette différence de 27,0 Md€ s’explique de la manière suivante :
 - les « corrections en droits constatés » améliorent très fortement le déficit de comptabilité nationale en comparaison du solde, pour 18,1 Md€. Cet écart important provient en premier lieu des recettes enregistrées au titre du financement européen du plan France Relance, évalué à 14,4 Md€ en comptabilité nationale, contre 5,1 Md€ en comptabilité budgétaire, soit un écart de 9,3 Md€. Les recettes de comptabilité nationale sont en effet comptabilisées au même moment que les dépenses faisant l’objet d’un financement. Ainsi les dépenses du plan de relance financées par l’Union européenne ne jouent pas sur le déficit de l’État en comptabilité nationale, alors que la comptabilité budgétaire enregistre en recettes les versements effectifs de l’Union européenne. L’enregistrement des dépenses de crédit d’impôt pour la compétitivité et l’emploi (CICE) au moment de la reconnaissance de la créance par l’administration, et non au moment de son utilisation par les entreprises, améliore par ailleurs le déficit de 6,3 Md€ en 2021 : les créances constatées sont en effet résiduelles du fait de l’extinction du dispositif alors que les dépenses fiscales au titre de créances passées restent élevées. La comptabilisation des dépenses d’investissement en matériel militaire à la livraison conduit également à s’écarter de la comptabilité budgétaire qui retrace les décaissements. En 2021, les livraisons de matériels militaires sont inférieures de 2,2 Md€ aux dépenses. À l’inverse, l’enregistrement des recettes d’impôts sur rôles à l’émission et l’estimation des impôts susceptibles de ne pas être collectés conduisent à une forte diminution des recettes en comptabilité nationale, de 2,3 Md€, du fait des mesures de reports sur les impôts fonciers décidés en fin d’année 2020, qui ont conduit à des recouvrements élevés par symétrie début 2021, annulés en comptabilité nationale (car le taux de recouvrement y est lissé sur plusieurs années). Par ailleurs, l’application du principe de droits constatés conduit à comptabiliser les dépenses de subventions et autres transferts accordés par l’État à la date de leur fait générateur et non à leur date de décaissement qui peut intervenir sur une autre année. Les subventions de service public de l’énergie sont ainsi diminuées de 3,1 Md€ à ce titre. Ces corrections de droits constatés sont d’ampleur importante pour les mesures accordées dans le contexte de la pandémie. En 2021, les aides versées par le fonds de solidarité sont ainsi réduites de 3,3 Md€ en comparaison avec leur coût budgétaire, les dépenses de compensation des exonérations de cotisations et aides au paiement de 1,1 Md€. À l’inverse, les dépenses d’allocation d’activité partielle sont rehaussées de 0,9 Md€. Les mesures de soutien au pouvoir d’achat décidées en fin d’année donnent également lieu à une correction de droit constaté : les dépenses budgétaires d’indemnité inflation sont augmentées de 0,4 Md€, pour un coût total de 3,8 Md€ en 2021 ; les subventions accordées via le bouclier tarifaire sur les prix du gaz sont estimées à 0,4 Md€, bien qu’elles ne donnent pas lieu à un décaissement budgétaire en 2021 ;
 
 <!-- p. 24 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - les autres opérations non budgétaires améliorent le déficit de 5,3 Md€. L’enregistrement des intérêts en droits constatés améliore le déficit de 7,1 Md€, principalement au titre des primes et décotes, qui sont enregistrées en comptabilité nationale respectivement en diminution et en augmentation des intérêts versés, et lissées sur la durée de vie des titres émis, alors qu’elles ne font pas partie du calcul du solde d’exécution budgétaire. À l’inverse, la conversion du prêt de 3,0 Md€ accordé en 2020 à Air France en instrument de capital est comptabilisée en dépenses de l’année 2021 en comptabilité nationale ;
 
@@ -741,7 +721,6 @@ CICE
 Le déficit de l’État 2019 en comptabilité nationale présenté ci-dessus prend en compte l’effet exceptionnel de la bascule CICE, qui dégrade le solde à hauteur de 21,2 Md€ en 2019, soit 0,9 % PIB.
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### Chiffres clés (en Md€)
 
@@ -756,7 +735,6 @@ Résultat patrimonial - 143,7
 Solde en comptabilité nationale
 
 <!-- p. 26 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 3. Un fort dynamisme des recettes, principalement tiré par le rebond marqué de l’activité économique
 
@@ -780,7 +758,6 @@ Les recettes fiscales nettes ressortent à 295,7 Md€ en 2021, en hausse de + 3
 Les recettes d’impôt sur les sociétés (IS) net sont supérieures de + 15,3 Md€ aux prévisions de la LFI. Cet écart à la prévision est dû au rendement très élevé de l’acompte de décembre qui s’explique par une situation des entreprises plus favorable que prévu, avec des bénéfices fiscaux meilleurs qu’escomptés dans un contexte de plus forte croissance.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les recettes de la taxe sur la valeur ajoutée nette sont supérieures de 10,0 Md€ aux prévisions de la LFI 2021, du fait de la reprise de l’activité économique et de la vigueur de la consommation. L’État a par ailleurs transféré 53,8 Md€ à la sécurité sociale et 37,4 Md€ aux collectivités locales notamment dans le cadre de la réforme de la taxe d’habitation et des impôts de production. Ces montants transférés sont en hausse significative : en 2020, l’État avait transféré 45,4 Md€ de TVA à la sécurité sociale et 4,0 Md€ aux collectivités.
 
@@ -797,7 +774,6 @@ Les autres recettes fiscales sont supérieures de + 5,8 Md€ aux prévisions de
 Par rapport à l’exécution 2020, les recettes fiscales nettes ressortent en amélioration de 39,8 Md€. Cette hausse s’explique principalement par l’évolution spontanée des recettes (+ 46,5 Md€) imputable en large partie aux effets du rebond de l’économie en 2021, principalement portée par la TVA (16,4 Md€) et l’impôt sur les sociétés (13,6 Md€). Les mesures nouvelles et transferts entrainent un effet négatif sur les recettes fiscales nettes en 2021 pour un total de - 6,8 Md€, l’effet baissier notamment des mesures massives de transfert entre l’État et les collectivités locales, à la suite de la réforme de la fiscalité locale, ou des mesures nouvelles affectant principalement le rendement de l’impôt sur les sociétés, n’étant que partiellement compensé, notamment par la rebudgétisation de la TICPE précédemment affectée au compte d'affectation spéciale « Transition énergétique ».
 
 <!-- p. 28 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p028-t146 pages=28 -->
 - **Titre** : 3.2. Des recettes non fiscales en forte hausse par rapport à 2020, du fait des versements de l’Union européenne au titre du plan de relance
@@ -844,7 +820,6 @@ Dividendes et recettes assimilées
 2014 2015 2016 2017 2018 2019 2020 2021
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p029-t124 pages=29 -->
 - **Titre** : 3.3. Le solde des comptes spéciaux porté à 0,8 Md€, proche du niveau d’équilibre
@@ -891,7 +866,6 @@ Cette amélioration par rapport à la prévision initiale s’explique par les m
 Toutefois, ces excédents sont partiellement compensés par la consommation des avances consenties à Ile-de-France Mobilités (- 0,8 Md€) ainsi que la consommation quasi intégrale des reports 2020 d’avances aux autorités organisatrices de mobilité (- 0,7 Md€) qui dégradent le solde du CCF « Avances à divers services de l’État » (- 1,4 Md€).
 
 <!-- p. 30 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 4. Une gestion 2021 à nouveau fortement affectée par la réponse à la crise sanitaire et marquée par l’effort de relance
 
@@ -926,7 +900,6 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 L’objectif de dépenses totales de l’État (ODETE), défini au même article, y agrège les autres dépenses, comme par exemple les dépenses d’investissements d’avenir, la charge de la dette, les prélèvements sur recettes à destination de l’Union européenne et des collectivités territoriales qui, de par leur nature, sont moins pilotables par l’action de l’État.
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.1. Une année 2021 caractérisée par le maintien d’une gestion saine en dépit de besoins d’adaptation au contexte économique et sanitaire
 
@@ -957,7 +930,6 @@ En conduisant à des ouvertures nettes de crédits significatives par deux LFR, 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Sur le périmètre de la norme de dépenses :
 
@@ -980,7 +952,6 @@ Sur le périmètre de l’objectif de dépenses totales de l’État (ODETE), l�
 En 2021, le taux de consommation des  crédits associés aux dispositifs du plan France Relance directement exécutés sur la mission « Plan de relance » s’établit à 82 % de la ressource disponible en autorisations d’engagements. Ce taux de consommation élevé a permis d’assurer un déploiement du plan France Relance conciliant les impératifs de rapidité de mise en œuvre et d’efficacité de l’action publique, conformément à l’objectif fixé par le Premier ministre, sur le périmètre des 100 Md€ du plan France Relance, d’engager au moins 70 % des crédits à fin 2021. Certains engagements réalisés en 2021 donneront lieu à des décaissements postérieurs à cet exercice, par exemple en ce qui concerne les dispositifs d’investissement à caractère intrinsèquement pluriannuel : investissements relatifs aux mobilités du quotidien, en matière de rénovation énergétique des bâtiments de l’État, de ses opérateurs et des universités ainsi que des bâtiments des collectivités territoriales, investissements relatifs à la décarbonation de l’industrie, à la rénovation d’infrastructures de transports ou encore à la réhabilitation des friches.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 L’exécution de la charge de la dette ressort enfin en hausse par rapport au niveau prévu en LFI 2021 (+ 1,7 Md€) ; l‘exécution se trouve à un niveau proche des crédits ouverts, la plus large partie de cet impact ayant été constatée dès la LFR 1.
 
@@ -1003,7 +974,6 @@ In fine, en LFR 2, des annulations ont été faites sur ce programme à hauteur 
 En 2021, un effort sans précédent a été mobilisé sur le fonds de solidarité pour répondre aux besoins des entreprises touchées par la crise sanitaire et mettre en œuvre des aides plus ciblées offrant une compensation (plafond de 10 M€) pour les plus grandes entreprises, celles dont les coûts fixes sont particulièrement importants ou encore celles soumises à une forte saisonnalité. 26,8 Md€ ont été exécutés sur le programme, laissant un reliquat de - 2,5 Md€ dont 1 Md€ a fait l’objet de reports anticipés sur 2022 afin de pouvoir réaliser les premiers paiements sur le premier trimestre. L’exécution 2021 a permis de financer : le volet 1 du fonds de solidarité pour 23,9 Md€, les restes-à-payer du volet 2 et 2bis pour 33 M€, les aides « coûts fixes » pour 1,7 Md€, les remontées mécaniques pour 0,6 Md€, les aides stocks pour 0,2 Md€, les aides régies pour 0,2 Md€ et l’aide à la reprise d’entreprises pour 7 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### 4.3.1.3. Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire
 
@@ -1034,7 +1004,6 @@ Le programme 366 « Matériels sanitaires pour faire face à la crise de la Covi
 Le plan France Relance a consacré 6,7 Md€ à la rénovation énergétique du parc immobilier public et privé. En 2021, 765 000 ménages ont formulé une demande au titre de MaPrimeRénov’ pour assurer la rénovation de leur logement. Près de 40 000 logements ont bénéficié à fin 2021 de la rénovation énergétique et de la réhabilitation lourde des logements sociaux. Plus de 16 000 marchés de travaux ont été notifiés au titre de la rénovation énergétique de l’immobilier de l’État et de ses universités (2,7 Md€ intégralement engagés), avec en moyenne 30 % d’économie d’énergie pour les bâtiments concernés.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le plan a également permis un renforcement considérable du soutien à la demande de véhicules propres : entre l’été 2020 et fin 2021, 610 000 ménages ont opté pour des véhicules électriques ou hybrides rechargeables (lesquels ont représenté 18,3 % des ventes de véhicules neufs en 2021, contre 2,7 % en 2019).
 
@@ -1063,7 +1032,6 @@ Enfin, le plan apporte un soutien majeur à l’ensemble du secteur culturel, à
 Quatre millions de jeunes ont directement bénéficié du plan « 1 jeune, 1 solution » pour se former ou être accompagnés vers l’emploi, notamment grâce à l’aide exceptionnelle aux employeurs d’apprentis qui a permis un flux d’entrées en apprentissage d’un niveau inédit, à hauteur de plus de 732 000 jeunes à fin 2021, pour un total de 1 100 000 contrats d’apprentissage entre 2020 et 2021 et 1 260 000 contrats à ce jour. De nombreux autres dispositifs ont connu un succès conséquent, à l’image de l’aide à l’embauche des jeunes (plus de 490 000 demandes d’aides accordées entre 2020 et juillet 2021), des dispositifs du plan d’investissement dans les compétences (520 000 jeunes entrés dans les « parcours qualifiants) ou encore des parcours contractualisés d’accompagnement vers l’emploi et l’autonomie (plus de 440 000 entrées dans ces dispositifs en 2021).
 
 <!-- p. 36 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le plan France Relance consacre plus de 10 Md€ aux collectivités locales, qui bénéficient notamment aux quartiers prioritaires de la politique de la ville, aux territoires ultra-marins et aux territoires ruraux. Environ 4,5 Md€ sont destinés à accompagner les projets spécifiques des collectivités locales, par exemple en matière de réhabilitation des friches, d’amélioration de l’alimentation des cantines scolaires, ou encore grâce au plan Avenir montagnes.
 
@@ -1078,7 +1046,6 @@ Enfin, le plan France Relance consacre 6 Md€ au Ségur de la santé, ce qui a 
 La mise en œuvre du plan France Relance s’est conformée aux engagements pris par la France dans le cadre de son plan national de relance et de résilience (PNRR), présenté en avril 2021 et adopté par l’Union européenne en juillet 2021, dans le cadre du plan de relance européen NextGenerationEU. Conformément aux modalités d’allocation et de décaissement de la facilité pour la relance et la résilience (FRR), principal instrument du plan NextGenerationEU, la France devrait ainsi percevoir, selon les estimations à date, près de 40 Md€ au titre de la bonne réalisation de son plan. Au-delà du préfinancement de 5,1 Md€ (13 % de l’enveloppe totale) perçu en août 2021, la France a ainsi pu bénéficier d’un premier versement de 7,4 Md€ en mars 2022 à la suite de la validation de sa première demande de paiement déposée fin 2021, l’ensemble des objectifs fixés au titre de cette première tranche ayant été atteints dans les délais impartis.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.4. Des reports qui démontrent une approche prudente et la volonté d’assurer la continuité des dispositifs de soutien
 
@@ -1117,7 +1084,6 @@ Reports de CP 2013 - 2022 Budget général, Crédits de paiement hors titre 2
 Fonds de concours Plan d’urgence face à la crise sanitaire Plan de relance Reports généraux
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.5. Des mouvements législatifs et réglementaires afin de répondre au besoin d’adaptation aux évolutions de la crise sanitaire
 
@@ -1173,7 +1139,6 @@ Les principales ouvertures de crédits supplémentaires ont concerné les missio
 - « Solidarité, insertion et égalité des chances » (3,5 Md€ en AE et en CP) pour financer l’indemnité inflation ;
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - « Travail et emploi » (3,6 Md€ en AE et 2,5 Md€ en CP) pour financer la forte dynamique de l’apprentissage (France compétences) ainsi que les annonces dans le cadre du plan compétences ;
 
@@ -1206,7 +1171,6 @@ Par ailleurs, une opération de répartition de crédits a été effectuée (arr
 Enfin, 6 décrets de virement (0,2 Md€ en AE et 0,1 Md€ en CP) et 6 décrets de transfert (5,1 Md€ en AE et 2,8 Md€ en CP) ont modifié la répartition des crédits entre les programmes appartenant respectivement aux mêmes ministères et à des ministères différents.
 
 <!-- p. 40 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### 4.5.2.2. Les modifications affectant le volume de crédits
 
@@ -1225,7 +1189,6 @@ Les reports de crédits Les reports de crédits vers 2022 se sont établis à 22
 Le projet de loi de règlement comporte des ouvertures de crédits brutes (0,6 Md€ en AE et en CP) portées par les missions « Engagements financiers de l’État » au titre de la charge de la dette et « Remboursement et dégrèvements » au titre des crédits d’impôts locaux. Les annulations de crédits, nettes des remboursements et dégrèvements, se portent à 5,7 Md€ en AE et 1,7 Md€ en CP sur le budget général. Par ailleurs, 8,6 Md€ en AE et en CP sont annulés sur les comptes spéciaux.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilés entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
@@ -1263,7 +1226,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p042-t162 pages=42 -->
 | Fonds de concours et attributions de produits | M odifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits › Ouvertures | Projet de loi de règlement › Ajustements de crédits › Annulations |
@@ -1289,7 +1251,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.6. Une évolution des restes à payer, des charges à payer et des dettes fournisseurs impactée par la mise en œuvre volontariste du plan de relance
 
@@ -1328,7 +1289,6 @@ Les dettes fournisseurs, notion de comptabilité générale, recouvrent les dép
 Près de la moitié des restes à payer (83 Md€) relèvent de la mission Défense (programmes 144 « Environnement et prospective de la politique de défense », 146 « Équipement des forces », 178 « Préparation et emploi des forces » et 212 « Soutien de la politique de la défense ») et s’expliquent par la très forte dynamique d’investissement sur cette mission, renforcée dans le cadre de la loi de programmation militaire 2019-2025.
 
 <!-- p. 44 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les principales hausses se concentrent sur les missions suivantes :
 
@@ -1363,7 +1323,6 @@ L’ouverture de l’ensemble des autorisations d’engagement (AE) du PIA 3 en 
 Pour rappel, la mission « Investissements d’avenir » a été créée par la loi de finances 2017 afin de porter le troisième programme d’investissements d’avenir (PIA 3) qui comprend trois programmes budgétaires (421, 422 et 423) dont le responsable est le Secrétaire général pour l’investissement (SGPI).
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La gestion 2021 fait ressortir les principaux faits suivants. Concernant le PIA 3, les autorisations d’engagement correspondant à l’intégralité de ce plan ont été ouvertes et engagées en 2017, soit 10 Md€. Les crédits de paiement versés aux opérateurs chargés de la mise en œuvre du PIA3 (CDC, ADEME, Bpifrance, ANR) sont autorisés annuellement au sein des trois programmes de la mission et, lorsqu’ils sont versés, viennent diminuer les restes à payer de chaque programme.
 
@@ -1394,7 +1353,6 @@ Plus précisément, l'évolution se concentre sur des actions de rénovation the
 Concernant les deux nouvelles actions relance, 433 M€ d'AE et 23 M€ de CP ont été consommés en 2021, soit 410 M€ de restes à payer générés.
 
 <!-- p. 46 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Sur les actions hors relance, les restes à payer augmentent de 47 M€ sur les lignes portant des crédits du fonds national d'aide à la pierre (FNAP) et diminuent de 3 M€ sur les autres lignes. Concernant les crédits FNAP, des engagements ont été passés en toute fin d'année pour des montants importants (autour de 80 M€) et les paiements ont été globalement très en retrait par rapport à la programmation.
 
@@ -1417,7 +1375,6 @@ Sur le programme 134, l’évolution à la baisse des restes à payer s’expliq
 L’évolution à la baisse des restes à payer du programme 343 s’explique par l’absence d’engagement en 2021, alors que 435 M€ de paiement sont intervenus marquant ainsi la poursuite du déploiement des infrastructures de très haut débit portées par le programme.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 4.6.2. L’évolution cumulée des charges à payer et des dettes fournisseurs est en baisse de 1,2 Md€ par rapport à 2020, notamment en raison de la mission plan d'urgence face à la crise sanitaire
 
@@ -1476,7 +1433,6 @@ Les programmes 362 « Ecologie », 363 « Compétitivité » et 364 « Cohésion
 Les charges à payer liées aux programmes créés pour la mise en œuvre du plan de relance concernent principalement le programme 362 « Ecologie » avec un montant de 935,73 M€. L’année 2021 a été marquée par un fort taux d’engagement, dont certains ont fait l’objet de facturations tardives.
 
 <!-- p. 48 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Travail et emploi » (+ 868 M€)
 
@@ -1511,7 +1467,6 @@ Sur la mission « Recherche et enseignement supérieur », la variation à la ha
 - Sur le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires », la charge à payer à l'encontre de l'Agence nationale de la recherche augmente de 145 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### A l’inverse, les principales baisses relèvent des missions :
 
@@ -1546,7 +1501,6 @@ La baisse des charges à payer concerne l’AAH (-71 M€). Les versements 2021 
 La hausse des charges à payer se concentre sur le programme 304, notamment sur le RSA jeunes actifs et RSA socle recentralisé (+ 37 M€) avec la prise en compte des prestations en droits constatés de décembre 2021 concernant le RSA socle recentralisé en 2022 pour la Seine-Saint-Denis.
 
 <!-- p. 50 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.7. Les plafonds de masse salariale et d’emplois ont été respectés
 
@@ -1591,7 +1545,6 @@ La baisse des dépenses de personnel au ministère de l’enseignement supérieu
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p051-t071 pages=51 -->
 | (en M€) | Exécution RAP 2020 (en M€) | Exécution RAP 2021 (en M€) | Progression |
@@ -1620,7 +1573,6 @@ Les dépassements de la consommation par rapport à la LFI 2021 restent très ma
 Dans une année marquée par une très forte incertitude, la budgétisation sincère de la masse salariale en loi de finances initiale a donc permis d’absorber les aléas, tant haussiers que baissiers, dans leur quasi intégralité.
 
 <!-- p. 52 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p052-t071 pages=52 -->
 | Ministère (en M€) | LFI 2021 HCAS | Exécution HCAS nette FDC et ADP | Écart | LFI 2021 | Exécution nette FDC et ADP | Écart |
@@ -1645,7 +1597,6 @@ Dans une année marquée par une très forte incertitude, la budgétisation sinc
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p053-t099 pages=53 -->
 - **Titre** : 4.7.3. Une évolution des emplois qui traduit globalement le renforcement des missions régaliennes
@@ -1680,7 +1631,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2021 s
 La consommation d’emplois constatée au cours de l’année 2021 s’établit à 1 924 915 ETPT y compris les budgets annexes. Elle est inférieure de 21 099 ETPT au maximum autorisé par la loi de finances initiale et la loi de finances rectificative et s’accroît de 2 497 ETPT par rapport à la consommation constatée en 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p054-t071 pages=54 -->
 | Ministère | Effet des mesures de périmètre, des transferts et des corrections techniques (ETPT) (vii) | Impact des schémas d'emplois en 2021 (ETPT) (ix)=[(iv)-(iii)]-[(i)-(viii)]-(vii) | EAP du schéma d'emplois 2020 sur 2021 (ETPT) | Impact du schéma d'emplois 2021 en 2021 (ETPT) | Schéma d'emplois réalisé en 2020 (ETP) | Schéma d'emplois prévu en LFI 2021 (ETP) | Schéma d'emplois réalisé en 2021 (ETP) |
@@ -1723,7 +1673,6 @@ L’écart entre la consommation des emplois et le plafond d’emplois autorisé
 En 2021, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois - s’établit à 1,1 % pour l’ensemble des ministères (budget général), en ligne avec la cible de maintien de cette vacance à un niveau frictionnel (1 %). Les dépassements apparents sont liés aux transferts en gestion.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p055-t092 pages=55 -->
 | Ministère | Plafond d'autorisation d'emplois 2021 (LFI+LFR) (ETPT) (ii) | Consommatio n des emplois 2021 (ETPT) (iv) | Vacance sous plafond (ETPT) | Vacance sous plafond (en %) |
@@ -1757,7 +1706,6 @@ Hors financement de l’indemnité inflation et du plan d’urgence, la dette de
 Entre 2017 et 2021, la dette de l’État à l’égard de la sécurité sociale aura donc, hors effets liés aux dispositifs d’urgence, été résorbée de l’ordre de 0,1 Md€.
 
 <!-- p. 56 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p056-t092 pages=56 -->
 - **Titre** : Synthèse des évolutions de la dette entre l’État et la sécurité sociale en 2021
@@ -1786,7 +1734,6 @@ Les transferts financiers de l’État aux collectivités territoriales sont en 
 La suppression définitive de la taxe d’habitation en loi de finances initiale (LFI) pour 2020 a eu un effet substantiel sur le niveau des transferts financiers de l’État aux collectivités territoriales en 2021. La suppression de cet impôt, qui représente une moindre recette de 23 Md€ pour les collectivités du bloc communal, leur est intégralement compensée depuis l’année 2021. Ainsi, la part départementale de la taxe foncière sur les propriétés bâties (TFPB, 15 Md€) revient dorénavant aux communes. Ce transfert, complété par un abondement de l’État (mécanisme du coefficient correcteur), permet de compenser pour les communes la suppression de la taxe d’habitation sur les résidences principales. Les départements, les groupements de communes et la Ville de Paris bénéficient quant à eux d’une affectation de TVA.
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Sous l’effet de cette réforme, l’extinction des exonérations de fiscalité et dégrèvements législatifs liés à la taxe d’habitation pris en charge par l’État ont entrainé une baisse de - 1,9 Md€ du prélèvement sur recettes (PSR) au titre de la compensation d’exonérations de fiscalité locale et de - 15 Md€ des contreparties de dégrèvements. De la même manière, les frais de gestion reversés aux collectivités ont diminué de - 0,9 Md€. Parallèlement, les crédits de la mission « Relations avec les collectivités territoriales » ont été majorés de + 293 M€ en vue de compenser la suppression des frais de gestion de la TH auparavant reversés aux régions. Enfin, les départements bénéficient d’une fraction de TVA de 250 M€ à compter de 2021, qui suivra la dynamique de cette imposition nationale.
 
@@ -1811,7 +1758,6 @@ L’État a enfin soutenu les collectivités locales face aux dépenses exceptio
 Enfin, les transferts financiers aux collectivités locales ont été poussés à la hausse par un soutien exceptionnel de l’État au profit des collectivités territoriales des Alpes-Maritimes sinistrées par la tempête Alex d’octobre 2020. Au-delà de la mobilisation usuelle de la dotation de soutien face aux événements climatiques (DSEC), un fonds de reconstruction exceptionnel, qui sera doté de 150 M€, a été instauré en loi de finances rectificatives et pourvu de 35 M€ en AE dès 2021. Les crédits de paiement afférents seront consommés à compter de 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Mission « Relation avec les collectivités locales » : une nouvelle hausse des crédits budgétaires de + 571 M€ Les dépenses de la mission « Relations avec les collectivités territoriales » s’établissent à 4,2 Md€ en CP en 2021, en progression de + 571 M€ par rapport à 2020. Cette progression résulte de plusieurs facteurs. La mission a d’abord porté en 2021 l’instauration de deux compensations de réformes fiscales : d’une part, une dotation de compensation aux régions des frais de gestion de la taxe d’habitation, pour un montant de 293 M€, et d’autre part, une dotation de compensation de la réduction des taxes additionnelles aux impôts de production pesant sur les établissements industriels, pour 19,2 M€.
 
@@ -1826,7 +1772,6 @@ Les mesures de compensation des pertes de recettes qui avaient été prorogées 
 Enfin, le PSR dédié aux exonérations de compensation de fiscalité locale a connu une forte baisse, de l’ordre de 1,9 Md€, conséquence de la suppression définitive de la taxe d’habitation.
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p059-t094 pages=59 -->
 - **Titre** : Concours financiers de l’État aux collectivités locales (AE, en M€)
@@ -1869,7 +1814,6 @@ Enfin, le PSR dédié aux exonérations de compensation de fiscalité locale a c
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p060-t071 pages=60 -->
 |  | Exécution 2020 | Exécution 2021 | Ecart 2020-2021 |
@@ -1948,7 +1892,6 @@ La baisse constatée en cours d’exercice résulte principalement d’effets fa
 [^15]: 15 000
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - les effets asymétriques en Europe de la reprise économique qui se traduisent par une baisse relative de la part française dans le RNB européen ainsi que dans la ressource TVA et, partant, à une réduction de nos clefs de contribution nationales ;
 
@@ -1973,14 +1916,12 @@ Typologie des indicateurs de performance pour l’exercice 2021
 L’année 2021 a été marquée par une amélioration de la performance de l’action publique par rapport à 2020. En effet, le nombre de sous-indicateurs présentant des résultats en amélioration augmente fortement (16 %, + 10 points). Les sous-indicateurs orientés positivement sont majoritaires puisqu’ils représentent 61 % de l’ensemble (+ 2 points), soit un total près de deux fois supérieur à la part des sous-indicateurs n’ayant pas connu d’amélioration (27 %, - 1 point). Après une légère détérioration observée en 2020 dans le contexte de la crise sanitaire, la tendance d’amélioration continue de la performance de la dépense publique observée entre les exercices 2017 et 2019 a donc repris.
 
 <!-- p. 62 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Évolution des degrés de réalisation des indicateurs de performance depuis 2007
 
 Le taux de données non renseignées pour les rapports annuels de performances (RAP) 2021 atteint 12 %, en net repli par rapport aux RAP 2020 (- 4 points), à un niveau non atteint depuis les RAP 2014. L’attention renforcée de la part de l’ensemble des ministères a donc permis d’accroître la valeur informative du dispositif de performance. Les services responsables du suivi de la performance ont notamment fait preuve d’une capacité d’adaptation face aux perturbations liées à la crise sanitaire dans la collecte et la communication des données. Ces progrès doivent se poursuivre afin de renforcer encore la transparence sur les effets de la dépense publique auprès du citoyen et de ses représentants.
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p063-t100 pages=63 -->
 - **Titre** : Pour l’exécution 2021, la performance de chacune des missions du budget de l’État est présentée ci-après :
@@ -2016,7 +1957,6 @@ Le taux de données non renseignées pour les rapports annuels de performances (
 Degré de réalisation 2021 des indicateurs de performance par mission
 
 <!-- p. 64 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.12. Présentation de l’exécution 2021 du budget de l’État cotée avec la méthodologie du « Budget vert » (champ de l’objectif total de dépenses de l’État - ODETE)
 
@@ -2055,7 +1995,6 @@ Les crédits budgétaires favorables à l’environnement recouvrent principalem
 En second lieu, les dépenses dites « mixtes », qui sont favorables à l’environnement sur au moins un axe mais qui ont des effets négatifs sur un ou plusieurs autres axes. Elles ont été exécutées à hauteur de 4,0 Md€ en 2021, proche du niveau de la LFI 2021. Cette catégorie recouvre à titre principal les dépenses relatives aux infrastructures de transport portées par le budget général ou par les opérateurs.
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Enfin, 3,0 Md€ de dépenses ont un impact défavorable sur au moins un axe environnemental sans avoir un impact favorable par ailleurs. Ce montant est stable par rapport au montant de crédits défavorables ouverts en LFI 2021. Il s’agit notamment des dépenses de soutien à la production d’énergie dans les zones non interconnectées au réseau métropolitain (1,5 Md€) ou encore les dépenses d’investissement en faveur de l’aérien financées à travers le budget annexe « contrôle et exploitation aériens » (0,3 Md€).
 
@@ -2094,24 +2033,20 @@ Enfin, 3,0 Md€ de dépenses ont un impact défavorable sur au moins un axe env
 Précisions méthodologiques : Les chiffres détaillés ci-dessus sont à caractère indicatif. Ils ont fait l’objet d’un retraitement des fonds de concours : les montants des fonds de concours retraités correspondent, sauf exception, aux montants rattachés au cours de l’année 2021
 
 <!-- p. 66 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
 La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 concernant la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I A. – comprend l’article liminaire mentionné à l’article 8 de la loi organique 2012-1403 du 17 décembre 2012 précitée. I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er. II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2. III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3. IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non reportés sur l’exercice suivant : article 6 (soldes non reportés); 5° Apure les profits et pertes survenus sur chaque compte spécial : sans objet cette année; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics. Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et le montant des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 – Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ; 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique 2012-1403 du 17 décembre 2012 précitée ; 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 68 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 70 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 #### PROJET DE LOI
 
@@ -2124,7 +2059,6 @@ La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation
 Le Premier ministre, Sur le rapport du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, Sur le rapport du ministre délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé des comptes publics, Vu l’article 39 de la Constitution ; Vu la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances ; Vu la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques ; Décrète : Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2021, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l'économie, des finances et de la souveraineté industrielle et numérique et le ministre délégué chargé des comptes publics qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 72 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques de l’année 2021
 
@@ -2148,7 +2082,6 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 Exposé des motifs : Le présent article met en œuvre la disposition prévue dans l’article 8 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, en comparant les soldes publics effectif, conjoncturel et structurel réalisés en 2021, fondés sur les conventions de la comptabilité nationale, à ceux prévus par la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, d’une part, et à ceux prévus par la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 (ci-après « LPFP 2018-2022 ») d’autre part. Le solde structurel réalisé pour 2021 est calculé sur la base des hypothèses de croissance potentielle retenues dans la LPFP 2018-2022, à savoir 1,30 % pour l’année 2021. En 2021, le déficit public s’est établi à 6,4 % du PIB, après 8,9 % du PIB en 2020. Cette amélioration s’explique principalement par le rebond de l’activité économique (+ 6,8 % en volume). Néanmoins, le solde public reste dégradé en raison d’un niveau encore élevé des mesures de soutien d’urgence, rendu nécessaire par la situation sanitaire encore difficile, et des mesures du plan France Relance. Les dernières estimations de l’Insee de l’activité et de solde public conduisent à estimer un solde structurel de - 2,5 points en 2019 puis - 1,1 point en 2020. En 2021, le solde structurel se dégrade de 3,2 points de PIB. Cette dégradation est notamment due au fait que les dispositifs de soutien d’urgence pèsent fortement sur le solde public et sa composante structurelle en 2021, alors qu’ils étaient traités en mesures exceptionnelles et temporaires en 2020. Le solde structurel serait ainsi de - 4,4 points de PIB en 2021, soit un écart de - 3,1 points par rapport à la LPFP, notamment sous l’effet des mesures de soutien d’urgence et des mesures du plan France Relance. En cumul sur 2020-2021, l’écart du solde structurel à la programmation atteint - 2,7 points de PIB. Conformément à l’article 3 du Traité sur la stabilité, la coordination et la gouvernance des finances publiques, les circonstances exceptionnelles ont été activées dans les conditions prévues à l’article 23 de la loi organique de 2012, comme relevé dans l’avis 2020-1 du 17 mars 2020 du Haut Conseil des finances publiques (HCFP) sur le premier projet de loi de finances rectificative pour 2020. Les données du présent article s’agissant du PIB s’appuient sur les comptes nationaux annuels publiés par l’Insee le 31 mai 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 1er Résultats du budget de l’année 2021
 
@@ -2195,7 +2128,6 @@ I – Le résultat budgétaire de l’État en 2021, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice 2021 s’établit à - 170,7 Md€, soit une amélioration de 34,4 Md€, par rapport au déficit prévu par la seconde loi de finances rectificative pour 2021 (- 205,1 Md€). Cette évolution résulte principalement d’un rebond très marqué de l’économie française au second semestre 2021. Cette reprise, plus forte et plus rapide qu'escomptée, traduit l'efficacité des mesures de soutien d'urgence et de relance mises en œuvre depuis 2020, qui ont permis de préserver l'économie et l'emploi et renforcer le potentiel de croissance.
 
@@ -2212,7 +2144,6 @@ Exposé des motifs : Le solde budgétaire de l’exercice 2021 s’établit à -
 Les recettes nettes s’inscrivent en 2021 en hausse de 25,3 Md€ par rapport à la prévision de la seconde loi de finances rectificative pour 2021 (LFR 2). Ainsi, une plus-value de 3,6 Md€ de TVA, portée par la vigueur de la consommation, et de 9,9 Md€ d’IS, principalement sous l’effet de la reprise de l’activité économique, avec en particulier des recouvrements au titre de l’échéance d’acompte d’IS de décembre très élevés, sont enregistrées. Par ailleurs, le rendement de l’IR (+ 1,6 Md€) et les droits de mutation à titre de gratuit (+ 1,1 Md€) exécutés fin 2021 sont supérieurs aux prévisions de la LFR 2. Les dépenses nettes baissent de 3,1 Md€ par rapport à la prévision de la LFR 2. Cette baisse résulte principalement du moindre recours aux dispositifs de soutien et d’urgence compte tenu d’un niveau d’activité meilleur que prévu, entraînant notamment une baisse des dépenses au titre de la mission « Plan d’urgence face à la crise sanitaire » de 2,3 Md€ par rapport à la prévision de la LFR 2. Les dépenses ordinaires du budget de l’État sont également inférieures de 2,9 Md€ aux prévisions, notamment s’agissant des appels en garantie au titre des prêts garantis par l’État (PGE), les mesures de protection des entreprises ayant permis d’en limiter la sinistralité. Le solde des comptes spéciaux connaît une amélioration de 5,9 Md€ par rapport à la prévision de la LFR 2 pour 2021. Cette amélioration est principalement portée par les comptes de concours financiers, en raison notamment de l’amélioration du solde du compte « Prêts et avances à des particuliers ou à des organismes privés » de 1,3 Md€. Le contexte de résilience des entreprises a, en effet, conduit à un moindre recours au dispositif de prêts au titre du Fonds de développement économique et social (+ 1,0 Md€) ainsi qu’aux avances aux entreprises. Par ailleurs, le report d’une opération programmée de refinancement de la dette du Soudan a également contribué à l’amélioration de 0,7 Md€ du solde du compte « Prêts à des États étrangers ».
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 2 Tableau de financement de l’année 2021
 
@@ -2259,7 +2190,6 @@ Les autres ressources de financement se sont élevées au total à 25,2 Md€, e
 Les primes, nettes des décotes, enregistrées à l'émission des titres à moyen-long terme se sont établies à 16,5 Md€. En effet, afin de répondre à la demande de marché et de minimiser ainsi le coût de financement, l’État réémet régulièrement des titres à partir de souches obligataires créées antérieurement, dont les caractéristiques ne changent pas. En particulier, les taux de coupons des titres sont fixés avant leur émission, tandis que les taux d’intérêt fluctuent en permanence sur les marchés. Les primes et décotes à l’émission des titres compensent la différence, sur la durée de vie des titres, entre le montant des coupons qui seront versés et le taux de marché à l’émission. Si le coupon servi par un titre est supérieur au taux de marché à l’émission de ce titre, les souscripteurs paient à l’émission un prix d’achat supérieur à la somme qui sera remboursée à échéance (la valeur faciale du titre ou « pair ») : une « prime à l’émission » est alors enregistrée en trésorerie. Dans le cas contraire, une « décote à l’émission » apparaît (l’État reçoit moins que la valeur faciale du titre). En 2021, les taux d’intérêt de moyen et long termes ont varié au gré des incertitudes liées à la crise sanitaire et des anticipations d’inflation mais sont restés proches de leurs plus bas historiques. Sur l’ensemble des émissions de moyen et long termes, le taux moyen à l’émission s’est établi à - 0,05 %, après - 0,13 % en 2020. En conséquence, les taux de coupon des titres émis étaient la plupart du temps plus élevés que les taux de marché à l’émission, occasionnant la réception en trésorerie d’un volume important de primes à l’émission, à hauteur de 16,5 Md€, après 30,1 Md€ en 2020. Les primes et décotes impactent la trésorerie de l’État mais sont en revanche neutres sur le budget de l’État.
 
 <!-- p. 76 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Par ailleurs, les fonds déposés au Trésor par les correspondants ont augmenté de 18,7 Md€ par rapport à fin 2020, contre une hausse de 7,0 Md€ anticipée en LFI. Ces dépôts incluent notamment l’essentiel des trésoreries des collectivités locales et des établissements publics, centralisées au Trésor. Les entités déposantes étant nombreuses et autonomes, il n’est généralement pas possible d’anticiper avec précision l’année précédente les variations de cette ressource en trésorerie. La progression constatée en 2021 résulte notamment de la hausse des dépôts de plusieurs établissements publics.
 
@@ -2270,7 +2200,6 @@ La variation nette de la dette négociable de l’État d’une durée supérieu
 [^1]: 1 Une variation négative (respectivement positive) correspond à une augmentation (respectivement une diminution) du solde du compte du Trésor.
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 3 Résultat de l’exercice 2021 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -2323,7 +2252,6 @@ I. – Le compte de résultat de l’exercice 2021 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p078-t118 pages=78 -->
 - **Titre** : Tableau des produits régaliens nets :
@@ -2366,7 +2294,6 @@ II. – Le résultat comptable de l’exercice 2021 est affecté au bilan à la 
 3
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -2429,7 +2356,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2021 est appr
 5
 
 <!-- p. 80 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le résultat patrimonial de l’exercice 2021 s’établit à - 142,1 Md€, soit une amélioration de 23,6 Md€ par rapport à l’exercice 2020 (- 165,7 Md€). Après la dégradation sans précédent constatée en 2020, cette amélioration, plus marquée en comptabilité générale qu’en comptabilité budgétaire, éclaire les impacts de court et de long termes de la crise liée à l’épidémie de Covid-19 et des moyens mis en œuvre en réponse à celle-ci. L’amélioration du résultat patrimonial s’explique par la diminution des charges nettes de 23,9 Md€, modérée par une légère baisse des produits régaliens nets de 0,3 Md€.
 
@@ -2438,7 +2364,6 @@ Exposé des motifs : Le résultat patrimonial de l’exercice 2021 s’établit 
 - S’agissant des produits régaliens nets, leur relative stabilité (- 0,3 Md€) en 2021 en comptabilité générale se distingue de l’évolution enregistrée par la comptabilité budgétaire du fait de la prise en compte des produits en droits constatés. Cette évolution met également en évidence les reversements de produits aux autres entités publiques. Ainsi, le produit net de TVA s’inscrit en baisse de 19,3 Md€, en raison principalement de la fraction de TVA attribuée aux collectivités territoriales dans le cadre de la réforme de la taxe d’habitation. Dans ce même contexte, le produit de la taxe d’habitation sur les résidences principales s’accroît (+ 5,5 Md€) en raison de son affectation temporaire aux comptes de l’État. Au bilan, les comptes de l’État pour 2021 montrent un maintien de la croissance des actifs nets de l’État (+ 55,7 Md€). Celle-ci résulte notamment d’une progression de la valeur nette des immobilisations corporelles de 25,1 Md€, principalement en raison de l’augmentation de 13,4 Md€ de la valeur brute des actifs concédés, dont 8,9 Md€ de réévaluations des actifs autoroutiers. Par ailleurs, la valeur nette des immobilisations financières s’accroît de 12,2 Md€. Cette dernière évolution résulte, d’une part, du renforcement des fonds propres de plusieurs entités impactées par la crise dans lesquelles l’État détient des participations (Agence française de développement, Air France-KLM, etc.) et, d’autre part, de la hausse de 3,1 Md€ de la valorisation des participations de l’État dans les entités contrôlées, du fait du dynamisme de leurs résultats. L’augmentation du passif de l’État (+ 175,5 Md€) se poursuit mais à un rythme plus faible qu’en 2020. Compte tenu d’un besoin de financement qui se réduit en 2021 par rapport à 2020 en raison de la sortie progressive de la crise, les dettes financières sous la forme de titres négociables augmentent de 143,8 Md€ en 2021. Les dettes non financières enregistrent quant à elles une augmentation de 15,8 Md€ qui s’explique principalement par la progression des acomptes reçus sur impôts et taxes (+ 9,0 Md€), essentiellement au titre de l’IS, sous l’effet de la reprise de l’activité économique. Par rapport à la comptabilité générale, ce montant ne sera constaté en produits qu’une fois définitivement acquis en 2022 Les provisions diminuent de 1,5 Md€ par rapport à 2020, traduisant notamment la baisse des dépenses projetées au titre des mesures d’urgence. Le passif de l’État augmentant plus vite que l’actif, il résulte de ces évolutions une aggravation de la situation nette de l’État, qui s’établit à - 1 657,6 Md€, inférieure de 119,8 Md€ au niveau constaté fin 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2634,10 +2559,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 86 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2021 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -2685,7 +2608,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- p. 87 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p087-t089 pages=87-90 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2839,10 +2761,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 91 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Les dépenses brutes du budget général ont atteint en exécution 557,1 Md€ et sont en hausse de 16,4 Md€ par rapport à 2020. Pour répondre aux conséquences de la troisième vague de la Covid-19 et du maintien de mesures administratives de restriction d’activité tout au long du premier semestre 2021, poursuivre le déploiement du plan France Relance et mettre en place "l'indemnité inflation" de 100 € pour soutenir les publics les plus fragiles face à la hausse conjoncturelle des prix, les deux lois de finances rectificatives ont augmenté de 39,2 Md€ les crédits ouverts initialement pour atteindre une prévision totale, hors remboursements et dégrèvements d’impôts, de 429,8 Md€. L’analyse de l’exécution 2021 montre que les principales missions portant les dépenses sont les suivantes (contributions aux pensions comprises) :
 
@@ -2869,7 +2789,6 @@ Exposé des motifs : Les dépenses brutes du budget général ont atteint en ex�
 -le déploiement rapide et volontariste du Plan de relance, afin de stimuler la croissance et l’emploi en sortie de crise et de renforcer le potentiel de croissance de l’économie française tout en accomplissant des objectifs de transformation structurelle : transition écologique, compétitivité et cohésion. Ces moyens importants au titre du plan de relance sont en particulier portés par la mission « Plan de relance » (18,8 Md€ en 2021, dont 3,8 Md€ au titre du volet « Ecologie », 2,9 Md€ au titre du volet « Compétitivité » et 12,1 Md€ au titre du volet « Cohésion ») mais aussi par des crédits ouverts au sein d’autres missions ; - la poursuite, notamment au premier semestre 2021, avant leur mise en extinction progressive, rendue possible par les bons résultats de l’économie, des moyens d’urgence déployés par le Gouvernement en réponse à la crise sanitaire, notamment au titre de la mission « Plan d’urgence face à la crise sanitaire » qui porte 34,4 Md€ en 2021, en particulier au titre des crédits du fonds de solidarité pour les entreprises (26,8 Md€) et de la compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise (4,0 Md€).
 
 <!-- p. 92 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2912,12 +2831,10 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2021 sont
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde du budget annexe « Contrôle et exploitation aériens » (BACEA) ressort à - 73,1 M€ en 2021 soit une amélioration de + 82,9 M€ par rapport à la prévision de la seconde loi de finances rectificative (LFR 2) pour 2021. Cette évolution est principalement liée à des recettes constatées en 2021 supérieures de 92,2 M€ à la prévision de recette ajustée en LFR 2. Depuis 2020, la crise liée à la pandémie de Covid-19 affecte fortement l’équilibre du BACEA. En effet, l’arrêt brutal du trafic aérien, entraînant une forte baisse des recettes (- 81,7 M€ par rapport aux prévisions de la loi de finances initiale pour 2021), a été en partie contrebalancée par des mesures de soutien aux compagnies aériennes leur permettant de reporter le paiement de certaines des taxes et redevances aériennes ainsi qu’un recours à l’emprunt. En 2021, le budget a visé à faire face aux effets de la crise sur les recettes et les dépenses du BACEA, à accompagner le secteur du transport aérien dans sa résilience face à la crise et à promouvoir les évolutions, notamment environnementales, attendues de ce dernier. Le solde du budget annexe « Publications officielles et information administrative » (BAPOIA) ressort à + 65,6 M€ en 2021, soit une amélioration de + 34,6 M€ par rapport à la prévision rectifiée inscrite en LFR 2 pour 2021, qui s’explique principalement par de moindres dépenses notamment sur les dépenses de fonctionnement (- 7,1 M€) et d’investissement (- 3,7 M€). Les recettes sont en plus-value de + 24,1 M€, essentiellement liée aux ventes de produits. Au total, les budgets annexes dégradent le solde budgétaire de l’État à hauteur de - 7,5 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -3001,10 +2918,8 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 96 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -3084,10 +2999,8 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 98 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p098-t089 pages=98 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -3112,7 +3025,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2022 sont arrêtés, à la date du 31 décembre 2021, aux sommes ci-après :
 
@@ -3161,7 +3073,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2022 à l’excepti
 7
 
 <!-- p. 100 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p100-t157 pages=100 -->
 - **Titre** : Exposé des motifs : Le solde des comptes spéciaux (hors FMI) s’est amélioré de 5,9 Md€ par rapport à la prévision établie en seconde loi de finances rectificative pour 2021 pour s’établir à 0,8 Md€.
@@ -3186,7 +3097,6 @@ Par ailleurs, le compte d’opérations monétaires « Opérations avec le FMI �
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 La loi de règlement procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -3201,7 +3111,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 102 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 7 Abandon de créances détenues sur la République fédérale de Somalie au titre de l’aide publique au développement
 
@@ -3210,7 +3119,6 @@ Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’
 Il est constaté un abandon des créances restructurées non consenties aux conditions de l’aide publique au développement détenues sur la République fédérale de Somalie au titre de l’accord bilatéral signé le 26 novembre 2020 entre la République française et la République fédérale de Somalie, et imputées sur le compte de concours financiers « Prêts à des États étrangers », pour un montant de 23 780 890,94 €. Exposé des motifs : Le présent article vise à poursuivre la mise en œuvre de l’accord bilatéral signé le 26 novembre 2020 entre la République française et la République fédérale de Somalie, en autorisant le ministre chargé de l'Économie, des Finances et de la Relance à abandonner une partie des créances détenues par l’État sur la Somalie pour un montant de 23 780 890,94 €. La République fédérale de Somalie a atteint le point de décision de l’Initiative renforcée en faveur des pays pauvres très endettés (Initiative PPTE renforcée) en mars 2020. Les représentants des pays créanciers du Club de Paris ont alors convenu avec le gouvernement de la République fédérale de Somalie d’un accord de restructuration de sa dette publique extérieure le 31 mars 2020. La mise en œuvre de cet accord avec la République française a eu lieu via la signature d’un accord bilatéral le 26 novembre 2020, impliquant notamment un rééchelonnement des flux de dettes consenties aux conditions de l’aide publique au développement sur 40 ans, dont 16 ans de grâce à taux favorable (traitement selon les termes de Cologne). Le remboursement des dettes de court terme et post date butoir est différé à partir de 2024 et étalé sur 5 ans. Les arriérés au 31 octobre 2019 au titre de la dette commerciale bénéficient d’une annulation à 67 % (traitement selon les termes de Naples) et le solde est rééchelonné sur 23 ans (dont 6 de grâce) selon la méthodologie traditionnelle de mise en œuvre de l’initiative PPTE renforcée. Ces créances détenues par l’État sur la Somalie ont été imputées sur le compte de concours financiers « Prêts à des États étrangers » qui sera apuré après le vote de la loi de règlement du budget et d’approbation des comptes pour l’année 2021.
 
 <!-- p. 103 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Fait à Paris, le Mme Elisabeth BORNE Par la Première ministre : Le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 

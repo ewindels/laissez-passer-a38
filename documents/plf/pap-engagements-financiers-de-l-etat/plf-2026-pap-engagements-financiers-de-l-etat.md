@@ -163,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Engagements financiers de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -203,7 +202,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -257,7 +255,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -323,10 +320,8 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -362,7 +357,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 117 : Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -383,7 +377,6 @@ Les indicateurs adoptés pour cette action portent sur le solde du compte de l�
 La gestion de la dette et la gestion de la trésorerie exigent un effort permanent de contrôle des risques techniques et financiers. Le suivi et la maîtrise des risques constituent une fonction transversale commune aux deux actions. La maîtrise des risques requiert de mettre en place et de maintenir des procédures de contrôle interne ainsi que des systèmes comptables et d’information adéquats. Les indicateurs adoptés pour cette fonction sont le nombre de dérogations aux procédures (« incidents »), classées en fonction du degré de risque qu’elles font peser sur le solde du compte du Trésor à la Banque de France, ainsi que l’appréciation chiffrée portée par l’audit externe sur l’architecture technique, comptable et organisationnelle de l’AFT. Le responsable du programme est le directeur général du Trésor. L’AFT, service à compétence nationale rattaché au directeur général du Trésor, est chargée de la mise en œuvre du programme, à l’exception de certaines opérations relatives à la dette non négociable et à la rémunération de la plupart des dépôts des correspondants, qui relèvent de la direction générale des finances publiques (DGFiP). La Banque de France participe à la mise en œuvre du programme en tant que teneur du compte unique du Trésor ainsi qu’en tant que prestataire de services spécifiques, notamment dans le cadre des adjudications de titres d’État.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 La Caisse de la dette publique (CDP), établissement public administratif créé par l’article 32 de la loi de finances rectificative pour 1986, modifié par l’article 125 de la loi de finances pour 2003, est susceptible d’intervenir sur le marché secondaire pour en assurer la liquidité et pour amortir des titres de dette publique, concourant à la qualité de la signature de l’État.
 
@@ -414,7 +407,6 @@ Les dépenses de fonctionnement de l’AFT ne sont pas retranscrites dans ce pro
 ##### INDICATEUR 4.2 : Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -464,7 +456,6 @@ L’AFT a toujours couvert ses adjudications. Les cibles sont donc fixées à z�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 Précisions méthodologiques
 
@@ -505,7 +496,6 @@ Source des données : Agence France Trésor
 Depuis le 1er mai 2023, l’ensemble de l’encours à la Banque de France est rémunéré à un taux établi à €STR diminué de 20 points de base. Si la rémunération proposée sur le marché est supérieure à €STR diminué de 20 points de base, l’AFT peut réduire son encours à la Banque de France jusqu’à 120 M€, correspondant à une encaisse minimale de sécurité. La cible de solde est alors de 120 à 160 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce contexte, l’objectif de 85 % retenu l’an dernier pour 2025 est reconduit sans changement.
 
@@ -538,7 +528,6 @@ Afin de conduire sa mission de gestion de la trésorerie de l’État, l’AFT r
 Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de la mise en place du système d’annonces au Trésor (SAT) en 1999, qui a permis de réduire fortement l’encaisse de fin de journée sur le compte unique à la Banque de France et de mettre en œuvre une véritable gestion active de la trésorerie de l’État ; (ii) de l’ajout, en 2011, à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui assure que les virements supérieurs à un million d’euros qui n’ont pas été annoncés la veille ne puissent être exécutés sans l’approbation préalable de l’AFT.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 La qualité des annonces est mesurée en rapportant, pour les collectivités locales et les établissements publics et pour les seules opérations supérieures à un million d’euros, le volume des annonces de la veille au volume des opérations effectivement passées.
 
@@ -569,7 +558,6 @@ L’objectif de taux d’annonce retenu est à 98 %, seuil apportant un niveau d
 Le contrôle des risques est un élément essentiel de sécurisation des opérations financières de l’État, que ces risques aient des conséquences financières ou pas. Il participe à l’atteinte de l’objectif d’assurer un solde créditeur à la Banque de France en fin de journée comptable. Il est établi en tenant compte de la gamme des opérations réalisées par l’AFT et de la diversité de ses contreparties. Il s’agit de pouvoir déceler au plus vite les dysfonctionnements ou les incidents qui pourraient se faire jour dans la bonne exécution des opérations de dette et de trésorerie, d’y parer et d’en mesurer l’impact. Cet objectif, transversal, concerne aussi bien les opérations de gestion de la dette que de la trésorerie. Deux indicateurs sont ainsi définis (qualité du système de contrôle ; suivi des incidents d’exécution), eux-mêmes décomposés en sous-indicateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -629,7 +617,6 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 Source des données : Audit externe ; Agence France Trésor
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR
 
@@ -662,7 +649,6 @@ Les incidents qui ont impacté positivement le solde du compte du Trésor en fin
 Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des opérations, aucun n’a généré de risque pour la continuité financière de l’État.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -710,7 +696,6 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t209 pages=23 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -730,7 +715,6 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -774,7 +758,6 @@ Pour 2026. Le besoin de financement est principalement constitué d’un défici
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### CONTEXTE FINANCIER
 
@@ -793,7 +776,6 @@ Taux d’intérêt à long terme en %
 Taux à l’émission des OAT à 10 ans (moyenne annuel en réalisé, taux en fin d’année en prévision)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Source : Trésor américain ; Banque de France ; AFT Source : AFT
 
@@ -806,7 +788,6 @@ Taux à l’émission des BTF à 3 mois (moyenne annuel en réalisé, taux en fi
 Source : BCE ; AFT Source : AFT
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Inflation. L’estimation pour 2026 de la provision pour charge d’indexation du capital des titres indexés s’appuie sur les prévisions d’inflation (prix à la consommation hors tabac) retenues pour la construction du projet de loi de finances 2026 (+1,3 % en moyenne annuelle pour la France et +1,8 % pour la zone euro). En pratique les références d’inflation utilisées pour le calcul de cette provision reposent essentiellement sur l’évolution des prix entre mai 2025 et mai 2026, référence d’inflation à la date anniversaire de détachement de coupons. Ces références d’inflation sont anticipées à +1,5 % pour la France et +2,0 % pour la zone euro. Sur la base d’un encours de 300 Md€ (fin août 2025), indexation incluse, la variation de la charge annuelle d’indexation est actuellement de l’ordre de +/-0,3 Md€ pour une variation de +/-0,1 % de l’inflation en France et en zone euro.
 
@@ -817,7 +798,6 @@ Références pour la charge d’indexation - Zone euro indice base 100 en 2015
 Source : Insee ; AFT Source : Insee ; AFT
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -853,7 +833,6 @@ Totaux 58 615 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -877,7 +856,6 @@ La politique d’émission primaire de titres de dette par l’AFT vise à assur
 En outre, l’État ré-abonde, en fonction de la demande des investisseurs, des souches créées antérieurement. Ces émissions d’anciennes souches (dites « off-the-run ») ont lieu dans le cadre du calendrier annoncé d’adjudications. Cette pratique a un intérêt double. D’une part, répartir l’offre de titres sur une gamme plus large permet d’en faciliter l’absorption par le marché tout en limitant l’impact de l’adjudication d’un titre donné sur sa valeur de marché. D’autre part, les investisseurs achètent d’autant plus cher les titres qu’ils ont un intérêt fort pour eux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 La principale technique d’émission de l’État est l’adjudication. Elle est utilisée tant pour les titres de moyen et long terme que pour les titres de court terme.
 
@@ -908,7 +886,6 @@ La gestion de la dette incluait également le suivi d’un portefeuille de swaps
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 De 2024 à 2025 (révisé), la charge budgétaire augmenterait de 1,4 Md€, décomposé en :
 
@@ -950,7 +927,6 @@ Charge budgétaire de la dette négociable évolution d’une année à l’autr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SIMULATION D’UN CHOC DE TAUX ET SENSIBILITE A L’INFLATION
 
@@ -961,7 +937,6 @@ Cette évaluation est établie en comptabilité maastrichtienne, équivalente à
 En raison du refinancement progressif de la dette, l’impact sur le taux d’intérêt moyen de l’ensemble de la dette serait graduel. Le graphique suivant présente le taux d’intérêt implicite (*) de la dette négociable d’État, réalisé jusqu’en 2024, puis estimé jusqu’en 2030 selon deux hypothèses : en pointillés bleus, avec le scénario de taux décrit dans ce PAP, et en pointillés orange en ajoutant à cette remontée graduelle un choc de +100 points de base début 2026. Le taux implicite pour 2025, qui n’est pas impacté par le choc dans cette simulation, reste une estimation à ce stade. (*) Charge de la dette en comptabilité maastrichtienne divisée par l’encours de dette en début d’année
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 S’agissant de l’inflation, une variation des indices de prix à la consommation de +/-0,1 % induit une variation de la charge d’environ +/-0,3 Md€. En tenant compte d’un choc d’inflation de 0,5 % simultané au choc de taux de 1 %, l’impact total, ajoutant le surcroît de charge d’indexation au surcroît de charge d’intérêt, est présenté ci-contre.
 
@@ -986,7 +961,6 @@ L’État bénéficie du principe de centralisation des trésoreries publiques. 
 Afin d’optimiser l’intérêt financier de l’État, l’AFT mène une gestion active de la trésorerie. Elle place les excédents journaliers par voie de mise en concurrence auprès de contreparties bancaires, sous forme de prêts sans collatéral (à très court terme) ou de prises en pension de titres d’État. Ces excédents peuvent également être utilisés pour des prêts de court terme à des entités de la sphère publique ou à certains Trésors de la zone euro, avec lesquels l’AFT a conclu des accords d’échange de trésorerie.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 L’optimisation de l’intérêt financier de l’État repose sur une gestion prévisionnelle de son profil de trésorerie. Ce profil est marqué par le caractère asynchrone des calendriers de recouvrement de recettes et d’exécution des dépenses. Les dépenses courantes de l’État et de ses correspondants ainsi que les flux liés aux émissions de titres de dette sont, en effet, relativement réguliers au cours de l’année. En revanche certaines recettes fiscales, de même que les flux de dépenses liés à la dette (paiement des intérêts et remboursement des titres arrivés à échéance), sont concentrés sur quelques grandes échéances. Pour disposer des liquidités nécessaires pour faire face aux échéances de paiement, l’AFT émet des titres de court terme (BTF).
 
@@ -1012,7 +986,6 @@ Par ailleurs, la charge des dépôts des correspondants (hors fonds non consomma
 # PROGRAMME 114 : Appels en garantie de l'État (crédits évaluatifs)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1039,7 +1012,6 @@ Le programme 114 poursuit en 2026 le financement des appels en garantie :
 - les garanties liées au développement international de l’économie française L’objectif principal de ces garanties publiques est d’apporter un appui financier aux entreprises françaises exportatrices. L’intervention de l’État au moyen de garanties dans la structuration financière des contrats à l’étranger et dans les démarches de prospection des entreprises se révèle souvent nécessaire en raison de la durée de ces contrats, de leur montant et du risque de contrepartie, que le marché privé ne peut ou ne veut pas prendre en charge seul. Ces garanties sont retracées sur le compte de commerce 915 « Soutien financier au commerce extérieur », créé par la loi de finances pour 2017 et qui reproduit la présentation de l’action 04 du programme 114. Des abondements depuis le programme 114 viennent compenser les sections déficitaires sur l’année précédente du compte de commerce, en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. Par ailleurs, les missions de Bpifrance Assurance Export incluent depuis 2023 deux procédures supplémentaires de garantie : la procédure de stabilisation de taux d’intérêt ainsi que les garanties pour la construction navale. Ces deux dispositifs, que l’on retrouve également sur le compte de commerce 915, devront donc être financés à partir du programme 114 en cas de déficit. La rémunération de Bpifrance Assurance Export au titre de sa mission est quant à elle portée par l’action 07 du programme 134 « Développement des entreprises et régulations » de la mission « Économie ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 - les garanties liées au soutien au domaine social et au logement
 
@@ -1078,7 +1050,6 @@ Le programme 114 met en œuvre la garantie de l’accession sociale à la propri
 ##### INDICATEUR 5.2 : Délais d’indemnisation des banques
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1114,7 +1085,6 @@ Depuis plusieurs années, l’objectif d’un indice moyen pondéré de risque-p
 En effet, un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit inférieur à 2 signifierait que l’État se substitue au marché privé pour des catégories de risques que celui-ci pourrait prendre en charge, ce qui contreviendrait au principe de subsidiarité.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 À l’inverse, un indice trop élevé serait le signe d’une prise de risque dont les conséquences financières pourraient être difficilement maîtrisables à moyen terme.
 
@@ -1149,7 +1119,6 @@ Source des données : Bpifrance Assurance Export.
 Le gestionnaire de la procédure acquiert sur le marché, dans le cadre de la gestion de la garantie de change, des couvertures qui limitent les effets des variations indésirables du cours des devises. La PNR représente la valeur de marché du portefeuille de garanties de change : elle mesure l’écart entre les couvertures mises en place et les obligations de paiements contractées vis-à-vis des exportateurs. L’objectif de moyen terme est de conserver chaque année une valeur positive à cet indicateur. La PNR du portefeuille de garantie de change a fortement baissé entre 2020 et 2022, dans un contexte de dépréciation de l’euro, notamment par rapport au dollar. Néanmoins, l’année 2023 a amorcé un début de rétablissement qui s’est confirmé en 2024 (11,8), l’objectif de moyen terme étant de demeurer à un niveau équivalent à la moyenne des années 2015-2019, soit 9 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 La position nette réévaluée est de 1,5 M€ au 30 juin 2025.
 
@@ -1182,7 +1151,6 @@ L’assurance prospection offre aux exportateurs un relais de trésorerie et une
 L’indicateur choisi est le taux de retour global. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires au cours de la période pendant laquelle l’entreprise bénéficie des versements. Il est calculé une fois le dossier couvert terminé (période d’indemnisation puis d’amortissement). L’objectif de moyen terme est de rehausser cet indicateur aux alentours de 55 % contre 50 % précédemment.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 #### INDICATEUR
 
@@ -1217,7 +1185,6 @@ Le « pourcentage des moins bons risques parmi les entreprises bénéficiaires d
 Le « pourcentage des bons risques » n’est exprimé qu’en montants d’engagements, l’enjeu de la concentration des encours étant moins déterminant dès lors que cet indicateur ne décrit pas une vulnérabilité. Afin de faciliter la lecture de l’indicateur, les sous-indicateurs ne distinguent pas la garantie des cautions de celle des préfinancements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1256,7 +1223,6 @@ Il n’est pas proposé d’évolution des cibles 2026 à 2028.
 En 2024, on observe une légère diminution du pourcentage des moins bon risques en nombre d’entreprises et en montants, même si dans l’ensemble, la répartition du portefeuille du risque exportateur reste relativement stable par rapport à 2023. A la fin 2024, en montant, le pourcentage des bons risques est de 9,23 % (cautions) alors que celui des moins bons risques est de 15,11 % en cautions et 18,53 % en préfinancements. En nombre d’entreprises, le pourcentage des bons risques est de 0,23 % (cautions) alors que celui des moins bons risques est de 17,77 % en cautions et 35,48 % en préfinancements.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 #### OBJECTIF 5 – Qualité de gestion des prêts garantis par l'État (PGE) par Bpifrance
 
@@ -1309,7 +1275,6 @@ Date de fin : Date du virement de l’indemnisation vers la banque.
 Base déclarative : Demande d’indemnisation faite sur Bel Partenaire ou envoyée par fichier (l’ensemble des demandes de mise en jeu sont déclarés via Bel Partenaire depuis le 1er Trimestre 2021).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1320,7 +1285,6 @@ La dégradation du délai d’indemnisation sur l’année 2024 s’explique à 
 Toutefois il est à noter que les fortes volumétries de demande d’indemnisations constatées sur l’année 2024 et la lente résorption du flux des demandes sur la première moitié de l’année 2025 ont pour conséquence de générer une tension importante sur les délais de traitement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1377,7 +1341,6 @@ Toutefois il est à noter que les fortes volumétries de demande d’indemnisati
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t209 pages=46 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1408,7 +1371,6 @@ Toutefois il est à noter que les fortes volumétries de demande d’indemnisati
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ## Justification au premier euro
 
@@ -1436,7 +1398,6 @@ Toutefois il est à noter que les fortes volumétries de demande d’indemnisati
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1472,7 +1433,6 @@ Totaux 790 362 961 0 0 0
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ### Justification par action
 
@@ -1515,7 +1475,6 @@ La dépense budgétaire au titre de cette action concerne uniquement les prêts 
 - sinistre dit provisoire : la perte indemnisable correspond au manque à gagner, en termes d’intérêts, et le cas échéant de capital en cas d’abandon de créance ou d’effacement partiel ou total de la créance, qu’induit la mesure mise en place (réaménagement du prêt par exemple). L’augmentation des montants de prêts garantis a entraîné une hausse du montant des sinistres pris en charge.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 La baisse des montants indemnisés constatée depuis quelques années s’est poursuivie en 2024 : le montant total net des sinistres indemnisés en 2024 s’est élevé à 15,3 M€ (16,9 M€ en 2023).
 
@@ -1546,7 +1505,6 @@ Cette action porte en 2026 les crédits liés aux dispositifs suivants :
 L’État s’est engagé par la loi du 23 mars 2020 de finances rectificative pour 2020, dans le respect du cadre temporaire européen, à garantir jusqu’à 90 % des prêts de trésorerie octroyés par les établissements de crédits, sociétés de financement et intermédiaires en financements participatifs. Compte tenu de la nouveauté du produit, de l’incertitude élevée sur les perspectives économiques et de la sensibilité des estimations au comportement de remboursement des entreprises, les projections budgétaires demeurent très incertaines. Il est prévu 471 M€ en AE et en CP en 2026 pour couvrir les appels en garantie. A fin mai 2025, l’encours des PGE octroyés est de 145,2 Md€. La répartition par taille d’entreprises était la suivante :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t113 pages=51 -->
 | Taille | Nombre de bénéficiaires › Nombre | Nombre de bénéficiaires › Part dans le total | Montants accordés › Encours | Montants accordés › Part dans le total |
@@ -1599,7 +1557,6 @@ Ce dispositif de garantie a été créé par l’article 209 de la loi de financ
 Les garanties à l’industrie relatives aux passifs environnementaux (SNPE) : Dans le cadre d’une garantie de passif, l’État s’est engagé, par l’article 98 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, sous certaines conditions, à prendre en charge dans la limite de 216 M€ une partie du coût de la dépollution des terrains des filiales de la Société nationale des poudres et explosifs (SNPE) cédées à Safran et transférées depuis juin 2016 dans la joint-venture Ariane Group (anciennement appelée Airbus Safran Launchers). L’encours garanti s’élève fin 2024 à 198,42 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 La garantie accordée à SNPE par l’État dans le cadre de la cession de SNPE Matériaux Énergétiques à Safran continue à engendrer en 2026 des dépenses, dont la tendance est désormais à la stabilisation compte tenu de l’avancement des travaux de dépollution et de démantèlement. Il est prévu une dotation de 1,2 M€ en AE et CP en 2026 pour pouvoir faire face aux éventuels appels au titre des garanties de passif SNPE.
 
@@ -1632,7 +1589,6 @@ Les procédures de soutien public couvrent les besoins rencontrés par les expor
 - les procédures prévues aux articles L. 432-1 à L. 432-6 du code des assurances (assurance-crédit, garantie des projets stratégiques et assurance investissement, assurance prospection, garantie de change, garantie du risque économique, garantie du risque exportateur, assurance-crédit de court terme Cap Francexport, Garantie construction navale – ex CFDI). Elles sont gérées par Bpifrance Assurance Export, filiale du groupe Bpifrance SA, qui intervient au nom, pour le compte et sous le contrôle de l’État ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 - la procédure de stabilisation de taux d’intérêt de crédits à l’exportation, prévue à l’article 41 de la loi n° 97 - 1239 du 29 décembre 1997 de finances rectificative pour 1997. Elle est aussi gérée au nom, sous le contrôle et pour le compte de l’État depuis le 1er janvier 2023 par Bpifrance Assurance Export succédant à Natixis en vertu de l’article 151 de la loi n° 2022-1726 de finances pour 2023. L’action « Développement international de l’économie française » se décompose en sous-actions qui correspondent chacune à un instrument (ou type d’instrument) mis à la disposition des exportateurs par l’État. Ces garanties publiques sont pour eux des instruments essentiels qui couvrent des risques que le marché privé ne peut pas prendre en charge.
 
@@ -1659,7 +1615,6 @@ Le déficit de la procédure d’assurance prospection est intégralement financ
 Les crédits budgétaires estimés au titre de l’exercice 2025 à verser en 2026 s’élèvent à 61,6 M€, en forte baisse par rapport à l’année précédente (76,9 M€). Cette réduction du déficit de l’assurance prospection vise à assurer une meilleure sélection des dossiers par Bpifrance Assurance Export.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1690,7 +1645,6 @@ Cette sous-action regroupe les produits « garantie des cautions » et « garant
 Le solde prévisionnel de la procédure est déficitaire au titre de l’exercice 2025 et s’élève à 6 M€. Un appel en garantie en 2026 sera donc nécessaire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 #### SOUS-ACTION
 
@@ -1711,7 +1665,6 @@ La procédure de garantie de taux d’intérêt, jusque-là réalisée par Natix
 Aucune dépense depuis le programme 114 n’est donc anticipée à ce stade pour cette procédure.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (20,5 %)
 
@@ -1740,7 +1693,6 @@ Au 31 décembre 2024, s’agissant de l’encours théorique concerné par les g
 En 2011, l’État a apporté sa garantie à une avance remboursable de la Caisse des dépôts et consignations (CDC) d’un montant de 417 M€ pour financer un programme industriel. En raison de commandes insuffisantes ne permettant pas à l’industriel de rembourser l’intégralité de la facilité accordée par la CDC, la garantie de l’État a été appelée en 2025 au titre de l’année 2024 pour un montant de 36,1 M€ et devrait être appelée de nouveau en 2026 au titre de l’année 2025 pour un montant de 50,3 M€ (échéance payable au 1er mars 2026).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ##### Appels en garantie de l’État accordés au titre des opérations de financement qu’elle met en œuvre en soutien à
 
@@ -1756,7 +1708,6 @@ En 2011, l’État a apporté sa garantie à une avance remboursable de la Caiss
 # PROGRAMME 145 : Épargne
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1779,7 +1730,6 @@ Cette stratégie a pour objectifs principaux :
 - D’abord, en donnant aux organismes de logement social accès à des dispositifs de financement de long terme attractifs grâce à l’épargne réglementée centralisée au Fonds d’épargne de la CDC ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - Ensuite, en rémunérant les produits d’épargne réglementée à des taux satisfaisants pour les épargnants (supérieurs aux taux de marché pour des produits équivalents), tout en conservant un caractère avantageux pour les emprunteurs du Fonds d’épargne de la CDC pour le financement de missions d’intérêt général ;
 
@@ -1802,7 +1752,6 @@ Cette stratégie a pour objectifs principaux :
 ##### INDICATEUR 2.1 : Rapport des placements finançant les entreprises européennes sur le total des placements des entreprises d’assurance vie et mixte
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1837,7 +1786,6 @@ Le financement du logement social et de la politique de la ville est la mission 
 [^1]: [1] D’autres prêts en faveur du logement social, pour un volume sensiblement plus faible (environ 10 Md€), sont adossés à des ressources de la BEI, de la CEB (Banque de développement du Conseil de l’Europe) ou encore de la Section générale de la Caisse des Dépôts et Consignations.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 (+37 % par rapport à 2023) et la réhabilitation de 108 900 autres logements dans le parc existant (+3 % par rapport à 2023)[1]. La ressource issue de l’épargne centralisée a permis de financer 99,1 % du montant des prêts (toutes offres confondues) accordés en 2024 par le Fonds d’épargne, 0,57 % l’étant grâce aux ressources mises à disposition par la Section générale de la Caisse des dépôts et 0,31 % grâce aux ressources européennes issues de la Banque européenne d’investissement et de la Banque du Conseil de l’Europe. Ce fort recentrage vers la ressource réglementée est la résultante de taux élevés de marché, de perspectives de baisse des taux décourageant le recours à des prêts à taux fixe et du gel du taux du livret A. Ces trois éléments ont offert aux prêts sur Fonds d’épargne un regain d’attractivité en regard des offres de marché.
 
@@ -1872,7 +1820,6 @@ L’augmentation de la collecte d’épargne réglementée exerce une pression �
 [^1]: [1] Source : Rapport Annuel 2024 du Fonds d’épargne, Caisse des dépôts.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 En 2023 (au titre de 2022), il avait été décidé de ne prélever que la moitié de l’excédent en fonds propres disponible, soit 600 M€, afin de conserver un coussin de fonds propres à même de couvrir les risques liés à la remontée brutale des taux d’intérêt sur l’année 2023. Pour 2024 (au titre de 2023), le prélèvement de l’État était légèrement inférieur, à hauteur de 508 M€. Pour 2025 (au titre de 2024), un prélèvement de 396 M€ a été réalisé (soit un ratio prélèvement / encours de l’épargne réglementée de 0,056 %), correspondant à la totalité de l’excédent de fonds propres constaté fin 2024. Ce recul du ratio par rapport à 2024 (0,074 %) est principalement expliqué par la poursuite de la dynamique de collecte sur les livrets (qui joue à la hausse sur le dénominateur) et une hausse des besoins en fonds propres prudentiels (qui joue à la baisse sur le numérateur) liée notamment à la dégradation de l’environnement macroéconomique et à la remontée des taux d’intérêt.
 
@@ -1905,7 +1852,6 @@ La dépense budgétaire liée au paiement des primes d’épargne logement dépe
 Dans l’environnement actuel de taux de marché et des perspectives d’évolution de ces taux combinées à l’arrivée progressive du terme des PEL ouverts après le 28 février 2011 (ces PEL ont une durée de vie maximale de 15 ans), les observations et projections en matière de mobilisation de ces produits d’épargne peuvent laisser présager, raisonnablement, un maintien de la dynamique constatée en 2024 et 2025 avec un taux de transformation restant assez élevé en 2026. En effet, les premiers mois 2025 enregistrent un niveau non négligeable de paiement de primes liées à la souscription d’un prêt. Cette tendance pourrait s’interpréter comme un retour vers une utilisation de ce produit d’épargne conformément à sa vocation historique et engendrer un niveau de paiement de primes qui continuerait d’être conséquent.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### OBJECTIF 2 – Encourager le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
@@ -1938,7 +1884,6 @@ La valeur de réalisation pour l’année N est connue dans le courant du 1er se
 La cible pour 2024 avait été fixée à 20 %, mais la réalisation s’en est finalement éloignée. Il s’agit d’un indicateur macro-économique dont l’interprétation est délicate car il peut varier sous l’influence de nombreux facteurs. La forte fluctuation des marchés en 2024 pourrait expliquer l’augmentation du dénominateur, sans que le financement des entreprises européennes par les assureurs s’en soit trouvé dégradé. En l’absence d’éléments d’analyse plus fins, la cible est maintenue au même niveau (20 %) pour 2026 et les années suivantes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1990,7 +1935,6 @@ La cible pour 2024 avait été fixée à 20 %, mais la réalisation s’en est f
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t209 pages=67 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2067,10 +2011,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 Parmi les principales dépenses fiscales contribuant à la politique publique financée par le programme, il convient notamment de citer :
 
@@ -2083,7 +2025,6 @@ Parmi les principales dépenses fiscales contribuant à la politique publique fi
 - n° 140101 - Exonération des intérêts et primes versés dans le cadre de l’épargne logement : l’exonération porte à la fois sur les intérêts des PEL de moins de 12 ans ouverts avant le 1er janvier 2018, sur les primes des PEL ouverts avant cette date et sur les CEL ouverts avant cette date. Les PEL et CEL ouverts à compter du 1er janvier 2018 sont désormais fiscalisés dès la première année.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2112,7 +2053,6 @@ L’État encourage enfin les placements dans d’autres produits d’épargne, 
 - Données relatives à l’épargne des ménages
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t140 pages=73 -->
 - **Titre** : Encours des produits d’épargne réglementée à fin décembre 2024 :
@@ -2158,7 +2098,6 @@ Sources des données :
 Banque de France
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2200,7 +2139,6 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 - S’agissant de l’action 2, les dépenses sont effectuées en compensation exacte des frais engagés par la SGFGAS (pour la gestion et le contrôle des prêts conventionnés).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Justification par action
 
@@ -2230,7 +2168,6 @@ L’efficacité du dispositif d’épargne-logement vis-à-vis du financement du
 La gestion extinctive des primes d’épargne-logement prendra encore plusieurs années, dans la mesure où l’encours des PEL et des CEL éligible à la prime d’État s’élève à environ 232 Md€ fin décembre 2024 et où le montant de la provision inscrite dans le compte général de l’État au titre du stock des primes PEL ante 2002 ressort, à fin 2024, à 1,04 Md€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2261,7 +2198,6 @@ Les dépenses d’intervention de l’action 1 concernent le versement de la pri
 [^1]: [1] Pour les PEL ouverts avant cette date, la prime d’État est versée automatiquement à la clôture du PEL, sans condition de souscription à un prêt d’épargne-logement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 La dépense budgétaire correspond ainsi au paiement des primes liées aux CEL et aux PEL. Le dispositif est à « guichet ouvert » dans la mesure où ni le nombre de PEL et de CEL ni le montant global des primes à payer ne sont contingentés.
 
@@ -2288,7 +2224,6 @@ En conclusion, s’agissant des dépenses d’intervention, le montant prévisio
 - 2,5 M€ en AE et CP pour les CEL, sur la base de l’exécution budgétaire du 1er semestre 2025. Elle correspond à une estimation d’environ 8 500 primes CEL d’un montant moyen de 300 €.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,3 %)
 
@@ -2318,7 +2253,6 @@ Les frais de gestion de la SGFGAS pour le contrôle des prêts conventionnés po
 # PROGRAMME 355 : Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2331,7 +2265,6 @@ Responsable du programme n° 355 : Charge de la dette de SNCF Réseau reprise pa
 La réforme du système ferroviaire décidée en 2018 s’était accompagnée de la décision de l’État de reprendre 35 milliards d’euros de dette de SNCF Réseau (sur un total de 48,2 milliards d’euros à fin 2018 en valeur de remboursement), dont 25 milliards d’euros en 2020 et 10 milliards d’euros en 2022. Cette décision a été mise en œuvre pour la première phase de 25 milliards d’euros en loi de finances initiale pour 2020 et pour la deuxième phase de 10 milliards d’euros en loi de finances initiale pour 2022. Cet engagement sans précédent de l’État répond à celui de la SNCF de mener une profonde transformation qui devra, grâce aux marges de manœuvre financières dégagées par cette reprise de dette et aux efforts internes de productivité, permettre de retrouver l’équilibre dans les années à venir. Elle inclut également le renforcement de la règle d’or, qui permettra de s’assurer qu’à l’avenir la trajectoire d’endettement de la SNCF au titre du développement du réseau reste maîtrisée. Les crédits du programme correspondent aux charges d’intérêt résultant de la reprise de dette. Le programme permet ainsi de suivre la charge induite par cette dette sur le budget de l’État. Pour mémoire, les remboursements d’échéances en principal constituent des opérations de trésorerie et ne donnent pas lieu à consommation de crédits budgétaires ; les montants correspondants sont néanmoins présentés dans le présent document afin de disposer d’une vision complète du besoin de financement induit pour l’État par la reprise de cette dette. Le responsable du programme est le directeur général du Trésor, à laquelle est rattachée l’Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L’AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt, qui ne sont pas sous le contrôle de l’administration. Depuis 2024, ce programme est rattaché à la mission « Engagements financiers de l’État ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2375,7 +2308,6 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t152 pages=82 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2391,7 +2323,6 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ## Justification au premier euro
 
@@ -2413,7 +2344,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 À fin de simplification, les emprunts en devises de SNCF Réseau et leurs couvertures contre le risque de change, au moyen de contrats à terme d’échange de devises contre euros, sont synthétisés en engagements en euros. Les flux de paiement sur ces derniers sont identiques aux flux de paiement nets résultant de la somme des emprunts en devises et de leur couverture.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2449,7 +2379,6 @@ Totaux 661 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ### Justification par action
 
@@ -2483,7 +2412,6 @@ Après amortissement de 11,9 Md€ de principal entre 2020 et 2025, la structure
 Source : AFT - dette de SNCF Réseau reprise par l’État - situation début 2026
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Pour les emprunts à taux variables et pour ceux indexés sur l’inflation, la prévision de dépense pour 2026 est fondée sur les mêmes hypothèses de taux d’intérêt et d’inflation que pour la dette émise par l’État. Ces hypothèses sont présentées dans le Projet annuel de performance du programme 117 « Charge de le dette et trésorerie de l’État », de la mission « Engagements financiers de l’État ». Il s’agit d’une estimation car la dépense finale dépend du niveau des taux d’intérêt variables qui sera constaté en 2026, pour la fraction des emprunts qui en relève. Sur la base de ces paramètres, la prévision de dépense pour 2026 par catégorie d’emprunts est la suivante :
 
@@ -2503,7 +2431,6 @@ Le coût total pour l’État lié à la reprise de la dette SNCF s’élèvera 
 # PROGRAMME 336 : Dotation du Mécanisme européen de stabilité
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2534,7 +2461,6 @@ Les interventions du MES sont subordonnées à une stricte conditionnalité, ada
 Le MES repose sur un capital souscrit par les États membres de l’Union européenne dont la monnaie est l’euro, selon une clé de contribution fixée à l’annexe I du traité instituant le MES. La part de la France au capital appelé du MES est, jusqu’au 31 décembre 2025, légèrement supérieure à 20 %. Celle-ci aurait dû diminuer marginalement lors du paiement complémentaire de la souscription au capital du MES par la Lettonie (1er janvier 2026) puis la Lituanie (1er janvier 2027) qui bénéficient, comme prévu par le Traité instituant le MES, d’une période temporaire de correction pour douze ans à compter de leur adhésion au MES. Cependant, une réforme en cours en 2025 de la clé de capital du MES vient réviser entièrement celle-ci, afin de l’aligner sur la clé de capital de la Banque centrale européenne la plus récente (publiée en 2024, quand la clé de capital du MES repose en l’état sur celle de 2009) : dans ce contexte, la part française est appelée à augmenter marginalement (cf. infra – « Versement par la France de sa souscription au capital appelé du MES »). Par le même temps, l’entrée de la Bulgarie dans la zone euro et au sein du MES (toutes deux prévues au 1er janvier 2026) viendra diminuer la part française au sein de la clé de capital. Le capital autorisé du MES s’élève actuellement à 708,5 Md€, et se compose de parts libérées (80,9 Md€) et de parts appelables (627,5 Md€). La souscription de la France au capital autorisé est de 142,3 Md€, dont 16,3 Md€ de parts libérées. Le MES dispose d’une capacité d’engagement de 500 Md€, dont environ 422 Md€ disponibles début 2025.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Les instruments d’assistance du MES disponibles sont :
 
@@ -2565,7 +2491,6 @@ Le traité ainsi révisé est soumis aux procédures nationales de ratification,
 En décembre 2022, le Conseil des Gouverneurs du MES (réunissant les ministres des Finances de la zone euro) avait pris l’engagement politique de réviser la clé de capital du MES au plus tard le 1er janvier 2026. Des travaux ont été initiés entre les États membres de la zone euro en 2025, en vue d’une entrée en vigueur de la nouvelle clé de capital au 1er janvier 2026. L’accroissement de la part française au capital du MES dans le cadre de cette révision, à compter du 1er janvier 2026, doit s’accompagner d’un nouveau versement de la France en 2026 au capital appelé de 37,5 M€. AUTRES VERSEMENTS PAR LA FRANCE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 En 2017, la dérogation permettant au MES de ne pas payer les intérêts négatifs sur les facilités de dépôt placées auprès de l’Eurosystème a été levée. Le MES a donc commencé à verser des intérêts sur ses dépôts placés auprès de l’Eurosystème.
 
@@ -2582,7 +2507,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€ et devrait être de 72,9 Md€ au 31 décembre 2025.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2625,7 +2549,6 @@ L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€ et devr
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t152 pages=92 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2641,7 +2564,6 @@ L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€ et devr
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ## Justification au premier euro
 
@@ -2657,7 +2579,6 @@ L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€ et devr
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2693,7 +2614,6 @@ Totaux 37 460 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ### Justification par action
 
@@ -2727,7 +2647,6 @@ L’accroissement de la part française au capital du MES dans le cadre de cette
 # PROGRAMME 338 : Augmentation de capital de la Banque européenne d'investissement
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2744,12 +2663,10 @@ Le 1er mars 2020, l’entrée en vigueur de la montée au capital asymétrique d
 La création, à la demande du Conseil européen, d’un Fonds pan-européen de garantie (doté de 25 Md€ et permettant à la Banque de déployer 200 Md€ de produits financiers) n’a pas non plus d’incidence directe sur le bilan de la BEI ni sur un éventuel besoin de recapitalisation. En effet, ce Fonds fait l’objet d’un véhicule juridique ad hoc et d’un bilan distinct, géré par la BEI (qui en est le mandataire), dont les premières pertes reposent sur des garanties apportées par les États contributeurs (elles-mêmes calculées sur la base de leur pourcentage de détention du capital de la BEI soit 4,7 Md€ pour la France correspondant à 18,78 % de 25 Md€).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appelé les instances de gouvernance de la banque à examiner l’adéquation du capital de la BEI avec les besoins de l’Union européenne en les invitant à « revoir le capital de la banque pour mettre en œuvre le Cadre financier pluriannuel et Next Generation EU ainsi que pour contribuer aux objectifs de l’UE en matière de climat et de numérisation ». Des négociations ont été amorcées au Conseil d’administration de la BEI mais sont restées à ce stade préliminaires et aucun calendrier visant à fixer une échéance pour leur conclusion n’a été précisé.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2788,7 +2705,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t152 pages=101 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2800,7 +2716,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2816,7 +2731,6 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 ### Dépenses pluriannuelles
 
@@ -2852,7 +2766,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2871,7 +2784,6 @@ A ce stade, le programme 338 n’a pas lieu d’être doté en 2026. L’assise 
 # PROGRAMME 344 : Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2896,7 +2808,6 @@ Parallèlement, un service à compétence nationale dénommé « Service de pilo
 ##### Le fonds de soutien aux emprunts à risque arrivant désormais dans une phase extinctive (clôture effective le 31 décembre 2028) et présentant une gestion stable et maîtrisée, des mesures de simplification ont été actées par
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 l’article 178 de la loi de finances initiale pour 2024 : assouplissement des modalités de gouvernance du fonds, rapport final portant sur les années 2023 à 2028 et extension du délai de prorogation du dispositif d’aide dérogatoire jusqu’à sa clôture définitive.
 
@@ -2915,7 +2826,6 @@ l’article 178 de la loi de finances initiale pour 2024 : assouplissement des m
 ##### INDICATEUR 1.1 : Part (en nombre) des rejets de virement
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2954,7 +2864,6 @@ La notion de rejet de virement fait référence à deux situations :
 C’est ainsi qu’en cas de rejets de virement, et donc de non-respect au final des échéances de paiement fixées dans les conventions signées entre les bénéficiaires et les représentants de l’État, chacun des acteurs, dont l’ASP, pourrait objecter une responsabilité limitée à son niveau d’intervention dans la chaîne de paiement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 Cependant, l’organisation finale telle qu’actée permet d’éviter un éparpillement de cette responsabilité. En effet, parallèlement à l’envoi du fichier de virement à la direction régionale des finances publiques (DRFiP) 75, l’ASP est également chargée d’adresser elle-même à chacun des comptables publics un message d’annonce concernant un virement imminent sur leur compte précisant le motif, à savoir une aide au titre du fonds de soutien au profit d’un bénéficiaire précisément identifié.
 
@@ -2967,7 +2876,6 @@ Le motif est essentiel pour le comptable public, car il lui permet d’imputer l
 Quelles que soient les prévisions concernant le nombre de virements à compter de 2026, l’objectif assigné à l’ASP est l’absence totale de rejets de virements, signe d’efficacité de la gestion du processus de mise en paiement par l’ASP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3015,7 +2923,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t152 pages=111 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -3037,7 +2944,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3061,7 +2967,6 @@ Seules 43 collectivités, pour un total de 71 prêts, bénéficient du fonds de 
 En matière de crédits de paiement : Le montant de crédits de paiement de 178 679 630 € inscrit au projet de loi de finances pour 2026 sera financé à hauteur de près de 100 M€ par la taxe additionnelle à la taxe systémique créée pour le financement du fonds de soutien par l’article 26 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. À ce montant de 178,68 M€ s’ajoutera la contribution annuelle de 11,5 M€ (sous forme de fonds de concours) que la Société de financement local (SFIL) et sa filiale, la Caisse française de financement local (CAFFIL) d’une part, et DEXIA d’autre part, non assujetties à la taxe systémique, se sont engagées à verser chaque année au bénéfice du fonds, à hauteur respectivement de 10 M€ et 1,5 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 ### Dépenses pluriannuelles
 
@@ -3105,7 +3010,6 @@ L’évaluation des engagements à honorer d’ici la fin de vie du fonds de sou
 - desquelles sont déduits 11,5 M€ correspondant aux AE non fléchées « fonds de concours » qui devront être techniquement désengagées en 2025 pour permettre l’engagement de 11,5 M€ d’AE fléchées « fonds de concours » (ces mouvements restent neutres sur le montant total des engagements dont bénéficie le programme). Sont également déduits 1,5 M€ (1) correspondant aux FdC reportés de 2024 à 2025 ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 - le reste à charge est diminué des crédits de paiement au titre de la gestion 2025 pour un montant de 180 268 345 €, soit les crédits votés en loi de finances initiale pour 2025 (181,037 M€), desquels sont déduits l’annulation de crédits à hauteur de 9 417 330 € (amendement AN – Commission Mixte Paritaire, CMP-33) et l’annulation de la réserve de précaution pour 4 350 924 € (décret n° 2025-374 du 25 avril 2025). Les crédits fonds de concours ont également été ajoutés à hauteur de 13 M€(1) ;
 
@@ -3116,7 +3020,6 @@ Les crédits de paiement demandés en 2026 correspondent à 178 679 630 € ouve
 (1) La contribution « fonds de concours » de la banque DEXIA au titre de l’année 2025 a été versée par anticipation en fin de gestion 2024, ce qui a entraîné un report de 1 500 000 € en AE et en CP à l’ouverture de la gestion 2025.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ### Justification par action
 
@@ -3149,7 +3052,6 @@ Cinq textes, de niveau législatif ou réglementaire organisent aujourd’hui le
 Ces textes, complétés par la doctrine d’emploi du fonds de soutien du 2 avril 2015 (publiée sur le site www.collectivites-locales.gouv.fr), permettent au fonds de soutien d’asseoir son intervention auprès des bénéficiaires potentiels à travers un dispositif d’aide consolidé et à même de soutenir les entités publiques locales les plus impactées par une progression importante des taux, comme cela a été le cas dès janvier 2015 suite à la décision de la Banque nationale suisse de laisser s’apprécier la devise helvétique entraînant ainsi une hausse conséquente des échéances de prêts et des indemnités de remboursement anticipé des acteurs publics locaux détenteurs de prêts indexés sur la parité EUR/CHF.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 L’aide au titre du fonds de soutien peut être apportée selon trois modalités distinctes :
 
@@ -3166,7 +3068,6 @@ Au-delà des crédits consacrés au versement des aides, la direction générale
 Éléments de dépense par nature : La gestion du fonds de soutien ayant été transférée à la direction générale des finances publiques (DGFiP) au cours de l’été 2017 dans le cadre d’une délégation de gestion, les dépenses de personnel, tout comme les dépenses courantes de fonctionnement liées à la gestion du dispositif, sont désormais supportées par le seul programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 Seules les dépenses de fonctionnement spécifiquement liées à l’instruction des demandes de subvention, notamment les études ou audits (entre autres, ceux confiés à la Banque de France), sont financées par le fonds, ainsi que les dépenses de fonctionnement liées à la gestion par l’ASP des versements d’aide auprès des entités bénéficiaires dans une limite annuelle fixée par arrêté du ministre des finances et des comptes publics.
 

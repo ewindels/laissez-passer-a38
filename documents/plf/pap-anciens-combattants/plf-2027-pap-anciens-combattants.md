@@ -110,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Monde combattant, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -147,7 +146,6 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 - orphelins dont les parents ont été victimes d’actes de barbarie.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -156,12 +154,10 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 ##### OBJECTIF 2 : Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles (P169)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -223,10 +219,8 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -272,7 +266,6 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -301,7 +294,6 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -316,7 +308,6 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 # PROGRAMME 169 : Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -345,7 +336,6 @@ La direction du service national et de la jeunesse poursuit également ses actio
 La loi du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 instaure la « journée de mobilisation », assurant la continuité de la journée défense et citoyenneté (JDC). En créant un lien direct entre les armées et les jeunes Françaises et Français, elle accroit leur connaissance des forces armées et contribue à la résilience de la Nation. Elle permet également à l’administration de mieux connaître, dans la durée, la situation, les compétences, les aptitudes et les motivations des jeunes, en vue d’un éventuel engagement au sein des forces armées. Les indicateurs de performance associés à cette ambition ont été rehaussés en conséquence.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Acteur reconnu de l’insertion socio-professionnelle durable des jeunes français les plus éloignés de l’emploi, le service militaire volontaire (SMV) continue à développer, au sein des bassins d’emploi locaux, ses liens avec les acteurs et les financeurs de la formation professionnelle. Fidèle à sa spécificité militaire d’accompagnement du jeune volontaire, de son recrutement jusqu’à son insertion, le SMV permet aux volontaires-stagiaires de suivre des formations professionnelles, en adéquation avec les besoins des entreprises, favorisant ainsi leur employabilité et leur insertion professionnelle. Il offre également une première expérience professionnelle aux volontaires-experts, dont certains la poursuivront par un engagement ambitieux dans les forces armées au service de la performance.
 
@@ -386,7 +376,6 @@ Enfin, les crédits dédiés à la politique de mémoire maintiennent l’effort
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -436,7 +425,6 @@ Mode de calcul : en fin de JDC, il est demandé aux jeunes de réagir à la ques
 La JDC a fait l’objet, depuis fin 2025, d’un remaniement profond, visant notamment, à développer la volonté de défense et à contribuer au renforcement de la cohésion nationale. L’évolution de la JDC en Journée de mobilisation souligne l’importance conférée à l’appropriation par la jeunesse des enjeux de défense. Par voie de conséquence, elle se doit de constituer un moment fédérateur pour les jeunes françaises et français qui la réalisent et qui seront désormais, à cette occasion, invités à répondre à un questionnaire permettant de mieux connaître, notamment, leurs compétences, centres d’intérêt, appétences et intérêts éventuels pour les armées. Dans ce contexte d’évolutions fortes, les objectifs 2026 sont pérennisés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Les leviers d’action mis en œuvre concernent essentiellement l’indicateur d’intérêt des jeunes pour la JDC. À cet effet, une mesure détaillée de la satisfaction des jeunes est en place depuis le mois de janvier 2026. Celle-ci va permettre d’analyser plus finement l’impact de chaque temps fort (cérémonie des couleurs, tir sportif, atelier de réalité virtuelle, repas en ration, etc.) et facilite l’identification des mesures d’amélioration du programme proposé.
 
@@ -477,7 +465,6 @@ Limites et biais connus : le numérateur peut être affecté par des dépenses e
 La cible 2027 et 2028 est équivalente à celle de 2026, pour prendre en compte l’évolution du format de la JDC (future JDM), qui nécessite un volume d’encadrement accru, donc une masse salariale plus importante (essentiellement par réallocation des moyens existants), ainsi que l’acquisition de matériels et équipements, à entretenir voire à renouveler périodiquement. Elle prend également en compte l’évolution à la hausse du coût de l’alimentation des jeunes du fait de la mise en place des repas en rations, ainsi que l’augmentation des frais de déplacement du fait de la réalisation de la JDC sur des sites militaires souvent plus dispersés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -516,7 +503,6 @@ L’objectif mesure le délai d’instruction des dossiers de pension militaire 
 Pour y parvenir, le service des pensions et des risques professionnels (SPRP) s’inscrit dans une démarche de contrôle interne intégrée pour l’ensemble de ses processus.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -555,7 +541,6 @@ L’année 2025 a été marquée par un délai supérieur à l’objectif final,
 Le Service militaire volontaire (SMV) est un dispositif créé en 2015 afin de favoriser l’insertion socio-professionnelle d’une partie de la jeunesse la plus éloignée de l’emploi et de la citoyenneté au sein d’un cadre militaire. Service à compétence nationale depuis 2017 et directement rattaché au directeur du service national et de la jeunesse, il a été pérennisé au 1er janvier 2019 dans la loi de programmation militaire 2019-2025. Le SMV a permis, depuis sa création, à plus de 12 500 bénéficiaires, volontaires stagiaires (VS) et volontaires experts (VE), de retrouver une place dans le monde professionnel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Les cinq centres/régiments et les deux antennes du SMV interagissent étroitement au niveau local, en lien avec les partenaires de la formation professionnelle, afin de recruter et former les jeunes volontaires, en adéquation avec les bassins d’emploi.
 
@@ -594,7 +579,6 @@ La cible du taux d’insertion professionnelle des volontaires stagiaires du SMV
 Cette approche équilibrée est reconduite malgré les incertitudes économiques, définies par l’OFCE (observatoire français des conjonctures économiques) notamment, qui pèsent actuellement sur le marché de l’emploi, soit un net ralentissement en 2025 avec une remontée du chômage à 7,9 % et pour 2026, un taux de chômage qui poursuit sa progression (Source : OFCE).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -635,7 +619,6 @@ La cible définie est liée à celle du taux d’insertion, dans la mesure où l
 La CNMSS est en charge de gérer, au nom et pour le compte du ministère des armées et des anciens combattants, deux missions qui lui ont été déléguées, consistant à régler aux professionnels ou établissements de santé, et/ou aux assurés militaires/pensionnés, les frais de santé et soins inhérents aux soins exécutés en milieu civil par les militaires d’active (ou anciens militaires), victimes d’accidents ou d’affections présumées imputables aux services dus aux titulaires de pensions militaires d’invalidité concédées au titre du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 L’objectif de performance de la CNMSS est de maîtriser les coûts de l’ensemble des actes de gestion nécessaires au traitement complet des dossiers de soins relevant de ces deux missions, de leur réception à leur archivage, en passant par leur liquidation et leur règlement. Il s’agit pour elle d’améliorer la performance organisationnelle et procédurale de ses services dédiés au remboursement de ces prestations de soins et de gagner en efficience de gestion.
 
@@ -676,7 +659,6 @@ L’atteinte de la cible fixée dépend de deux paramètres indissociables, à s
 Pour gagner en efficience, la CNMSS continuera d’adapter ses outils et ses procédures, en relation avec ses partenaires, notamment en matière de déclaration des accidents en service. Un nouveau dispositif de déclaration simplifiée d’un évènement ou fait de service sera mis en œuvre à partir de 2027, qui devrait permettre de fluidifier le traitement des dossiers de soins.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 #### OBJECTIF 5 – Fournir les prestations de l'ONaCVG avec la meilleure efficacité possible
 
@@ -714,7 +696,6 @@ Pour le sous-indicateur 5.1.2, il s’agit d’une modification du libellé et d
 *année normale : année non marquée par une mesure réglementaire de grande ampleur (ex : 120 jours en OPEX (2015) ou Algérie 62/ 64 (2019)) par un engagement majeur des forces armées françaises. Enfin, le nombre d’ETP attachés aux diverses missions « cartes et titres » est passé, au 01/01/2026 de 7,8 à 6,8.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -771,7 +752,6 @@ Mode de calcul :
 - Numérateur : coût global (coût de fonctionnement, de rémunérations et charges sociales des personnels du centre des pensionnaires de l’INI) atténué du montant des redevances des pensionnaires ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 - Dénominateur : nombre de journées réalisées au centre des pensionnaires au cours de l’exercice.
 
@@ -788,7 +768,6 @@ Ainsi, à titre expérimental et pour une durée de 10 ans, par dérogation aux 
 En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d’infrastructures à la fin du second semestre 2026 pour une livraison définitive du bâtiment prévue courant 2031. Pour autant, l’INI pourra maintenir sa capacité à 64 lits. C’est la raison pour laquelle il est proposé de maintenir une cible relative au coût de la journée d’un pensionnaire identique à celle de 2026, c’est-à-dire 530 €, pour les années à venir.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -842,7 +821,6 @@ En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t136 pages=31 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -892,7 +870,6 @@ En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -947,10 +924,8 @@ En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -983,7 +958,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1017,7 +991,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t367 pages=37 -->
 - **Titre** : SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
@@ -1057,7 +1030,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t169 pages=38 -->
 - **Titre** : TABLEAU DES FdC-AdP (EN €)
@@ -1084,7 +1056,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1114,7 +1085,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1153,7 +1123,6 @@ Les principaux intervenants dans la gestion des droits liés aux pensions milita
 Les articles L. 212-1 et R. 211-2 du Code des pensions militaires d’invalidité et des victimes de la guerre (CPMIVG) disposent que l’État doit gratuitement aux titulaires d’une pension d’invalidité les prestations médicales, paramédicales, chirurgicales, pharmaceutiques et de cures thermales nécessitées par les infirmités qui donnent lieu à pension ou appareillage. Le suivi sanitaire des anciens militaires est également pris en charge par l’État. Les articles L. 213-1 et R. 211-2 du CPMIVG disposent que les invalides pensionnés au titre du Code ont droit aux appareils nécessités par les infirmités qui ont motivé la pension. Les appareils et accessoires sont fournis, réparés et remplacés aux frais de l’État tant que l’infirmité en cause nécessite l’appareillage.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces prestations. Elle permet également de financer les frais de gestion de la Caisse nationale militaire de sécurité sociale (CNMSS), les expertises médicales prescrites aux demandeurs de pensions militaires d’invalidité et les dépenses afférentes aux affections présumées imputables au service (APIAS). Elle assure ainsi le financement du droit à réparation intégrale, au titre du plan blessé.
 
@@ -1202,7 +1171,6 @@ Les invalides, titulaires d’une pension militaire d’invalidité (PMI) au tit
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ###### 2) Appareillage des mutilés
 
@@ -1241,7 +1209,6 @@ La dotation 2027 de 9,0 M€ AE/CP est en hausse de 0,5 M€ par rapport à la L
 ###### 6) Réparation intégrale
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 La dotation de 2 M€ AE/CP au PLF 2027 est identique à la LFI 2026.
 
@@ -1286,7 +1253,6 @@ La dotation 2027 de 1,6 M€ AE/CP est en baisse par rapport à la LFI 2026 (2,8
 La sous-action 23 a vocation à financer la section « Invalides de guerre » du régime général de l’assurance maladie ouvert en faveur des pensionnés qui ne détiennent pas déjà la qualité d’assuré social, pour couvrir les affections dont ils sont atteints et qui ne relèvent pas d’une prise en charge par les soins médicaux gratuits ou au titre de l’appareillage.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1339,7 +1305,6 @@ La dotation au PLF 2027 s’établit à 588,5 M€ AE/CP, soit une diminution de
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Les effectifs prévisionnels à fin 2026 et fin 2027 sont établis par rapport à l’évolution constatée les années précédentes (de 2021 à 2025), soit une diminution de -5,5 % par an.
 
@@ -1382,7 +1347,6 @@ Pour 2027, la subvention pour charges de service public (SCSP) de l’INI est ma
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t149 pages=46 -->
 - **Titre** : SYNTHÈSE ACTION 02
@@ -1423,7 +1387,6 @@ Total 17,10 715,59 677,00 724,21 677,00 - - 8,49 1 409,69
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 #### ACTION (46,0 %)
 
@@ -1467,7 +1430,6 @@ Aucune mesure nouvelle n’est prévue cette année.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 La dotation 2027 (193,6 M€ AE/CP) est en baisse par rapport à la LFI 2026 (204,1 M€ AE/CP, soit -10,5 M€). La prévision du PLF 2027 s’appuie sur l’évolution à la baisse des effectifs bénéficiaires des majorations légales et spécifiques et le taux de revalorisation des majorations légales de +1 % (arrêté du 19 décembre 2025). Ce taux s’applique aux majorations légales versées par les mutuelles en 2025 qui sont remboursées par l’État en 2026. Évolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
 
@@ -1511,7 +1473,6 @@ Le soutien au fonctionnement des associations d’anciens combattants et victime
 La dotation pour 2027 s’élève à 0,37 M€ en AE/CP, montant identique à la LFI 2026.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 En application de l’alinéa 16 de l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 modifié par l’article 264 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, le récapitulatif des crédits attribués au cours de l’année précédente aux associations régies par la loi du 1er juillet 1901 relative au contrat d’association est annexé au projet de loi de finances. Ce jaune budgétaire est intitulé « Effort financier de l’État en faveur des associations ».
 
@@ -1551,7 +1512,6 @@ Les crédits de la sous-action 33 font l’objet d’une programmation budgétai
 Cette sous-action retrace le montant de la subvention d’action sociale versée par le ministère des Armées et des Anciens combattants à l’ONaCVG pour remplir sa mission de solidarité. L’action sociale mise en œuvre par l’Office s’adresse aux ressortissants qui rencontrent des difficultés financières et/ou psycho sociales, temporaires ou de longue durée. L’Office accompagne 20 000 ressortissants chaque année.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1598,7 +1558,6 @@ Elle s’explique d’autre part par le transfert, depuis la SCSP de l’ONaCVG 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Total 58 951 209 58 951 209
 
@@ -1647,7 +1606,6 @@ La diminution des crédits entre le PLF 2027 et la LFI 2026 (-40 M€) s’expli
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du CAS Pensions.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 (2) Source : ministère de l’économie, des finances et de l’industrie/service des retraites de l’État. Effectifs des bénéficiaires de l’ARC 2022-2025 mis à jour par le SRE.
 
@@ -1689,7 +1647,6 @@ Au 1er juillet 2026, le dispositif compte 697 membres, dont 50 % en cours de ré
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t232 pages=53 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -1729,7 +1686,6 @@ Les crédits retracés dans l’action 7 financent les aides versées au bénéf
 L’Office national des combattants et victimes de guerre (ONaCVG) prend en charge l’instruction et le paiement de ces prestations, qui sont financées par quatre subventions versées par le programme 169 pour chaque dispositif.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1757,7 +1713,6 @@ Les aides et mesures en faveur des rapatriés : Les crédits consacrés aux aide
 Le droit à réparation (DAR) : Les crédits consacrés au droit à réparation s’établissent à 32,8 M€ en 2027, contre 55,8 M€ en LFI 2026, soit une diminution de 23 M€. Cette évolution traduit l’entrée du dispositif dans sa phase d’extinction. La dotation 2027 doit permettre de poursuivre l’instruction et le paiement des demandes déposées avant la date de prescription prévue au 30 juin 2027 et de solder progressivement les dossiers restant à traiter.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1782,7 +1737,6 @@ Le droit à réparation (DAR) : Les crédits consacrés au droit à réparation 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (2,7 %)
 
@@ -1820,7 +1774,6 @@ L’action 8 « liens armées-jeunesse » est composée de deux opérations stra
 Depuis la suspension du service national en 1997, la journée de défense et de citoyenneté incarne le lien entre les armées et la jeunesse. Les jeunes sont convoqués en moyenne à l’âge de 17 ans et demi et jusqu’à 25 ans, sous statut d’appelé. Dispositif obligatoire et universel, unique en Europe, cette journée concerne la quasi-totalité d’une classe d’âge.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Elle a fait l’objet d’une réforme complète de son contenu, finalisée en 2025 et ensuite généralisée sur l’ensemble du territoire national au 1er janvier 2026. En créant un lien direct entre les armées et les jeunes Françaises et Français, elle accroit leur connaissance des forces armées et leur résilience.
 
@@ -1843,7 +1796,6 @@ Les crédits de l’OB « Organisation, conduite et prestations JDM » s’élè
 Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élèvent à 0,4 M€ en AE et CP. Ce montant est en légère baisse par rapport à 2026 (-0,08 M€ en AE et CP). Ces crédits ont vocation à financer le soutien à la politique en faveur de la jeunesse et des dispositifs afférents ainsi que les actions mises en œuvre par le secrétariat général de la commission armées-jeunesse (CAJ). Enfin, ces crédits permettent le recrutement de volontaires du service civique et de stagiaires, conformément à la politique du ministère en faveur des jeunes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t207 pages=58 -->
 - **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
@@ -1880,7 +1832,6 @@ Les crédits de l’OB « Rayonnement et recrutement » s’élèvent à 1,3 M�
 Depuis 2021, le fonds de concours dédié aux subventions de la formation professionnelle accueille les contributions des régions Grand Est et Nouvelle-Aquitaine. Les perspectives de financement de la formation professionnelle par les régions sont moindres pour 2027, avec une ressource estimée sur FDC de 0,6 M€ (contre 2 M€ en 2025) suite à l’arrêt de la subvention de la région Grand Est.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t153 pages=59 -->
 - **Titre** : En 2027, le SMV devrait bénéficier d’un versement estimé à 23,6 M€ en fin d’année, sur le fonds de concours FSE, au titre du bilan intermédiaire des cinq conventions 25-27.
@@ -1918,7 +1869,6 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t218 pages=60 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN €)
@@ -1959,7 +1909,6 @@ La politique de mémoire des conflits du XXe siècle contribue à renforcer le l
 - de la restauration et de la mise en valeur du patrimoine mémoriel sur les sépultures de guerre et les hauts lieux de la mémoire nationale (HLMN) et en développant le tourisme de mémoire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 La politique de mémoire est conçue et conduite, pour le ministère des Armées et des Anciens combattants, par la direction de la mémoire, de la culture et des archives (DMCA), direction en cours de transformation dans le cadre des assises du monde combattant, tenues entre juin et octobre 2026. Des opérateurs participent à sa mise en œuvre, notamment en assurant l’entretien et la valorisation des sépultures de guerre et des HLMN : l’Office national des combattants et victimes de guerre (ONaCVG), en France métropolitaine ainsi qu’en Algérie et au Maroc ; les commandements militaires en Outre-mer et les missions de défense des ambassades à l’étranger.
 
@@ -1994,7 +1943,6 @@ Dans le prolongement des orientations issues des assises du monde combattant, le
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Actions de mémoire
 
@@ -2031,7 +1979,6 @@ Sur ce budget, 0,3 M€ sont consacrés aux actions de tourisme de mémoire. Le 
 Cette OB accueille les crédits destinés aux sépultures de guerre et aux hauts lieux de la mémoire nationale (HLMN) ainsi que les crédits consacrés au développement des partenariats avec les territoires dans le cadre du tourisme de mémoire. Son montant s’élève à 7,8 M€ en AE et en CP en 2027, contre 13,7 M€ en LFI 2026.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 Au sein de cette dotation, les crédits alloués à l’ONaCVG pour l’entretien des sépultures s’établissent à 7 M€, contre 12,7 M€ en LFI 2026 :
 
@@ -2071,7 +2018,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération. L
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t136 pages=64 -->
 - **Titre** : SYNTHÈSE ACTION 09
@@ -2113,7 +2059,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération. L
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2153,7 +2098,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération. L
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t151 pages=66 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2175,7 +2119,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération. L
 Le PLF 2027 prévoit une baisse des emplois des opérateurs du programme par rapport à la LFI 2026 (-32 ETPT, dont -29 ETPT pour l’ONaCVG et -3 ETPT pour l’INI).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ## Opérateurs
 
@@ -2204,7 +2147,6 @@ Les orientations stratégiques de l’INI sont fixées par son contrat d’objec
 L’année 2027 constituera la première annuité du nouveau COP 2027-2031, avec des objectifs à définir dès 2027. Le principal enjeu identifié pour l’INI en 2027 concernera le maintien du niveau d’activité pendant la phase de travaux, avec de nombreux déménagement à prévoir pour les services présents au sein des trois centres de l’INI et surtout, la prise en compte des aménagements nécessaires pour garantir la qualité des activités médicales, paramédicales et de soins dispensés par l’INI.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce contexte, un plan d’action a été défini pour garantir un niveau d’activité optimal et permettre de maintenir un solde budgétaire à l’équilibre.
 
@@ -2229,7 +2171,6 @@ Dans ce contexte, un plan d’action a été défini pour garantir un niveau d�
 La subvention pour charges de service public programmée en 2026 avait fait l’objet d’un ajustement de -242 307 € qui s’inscrivait dans la participation des opérateurs à l’effort de maîtrise des dépenses publiques. L’INI a organisé une stratégie d’économies interne qui lui permet de garantir un solde budgétaire réel à l’équilibre en 2026. Pour 2027, le niveau de subvention est remis au niveau de la LFI 2025. Le versement d’une subvention pour charges d’investissement n’est pas prévu en 2027. Cette dernière vise à financer les investissements associés au schéma directeur des infrastructures mis en œuvre par l’INI qui doit conduire à mettre à niveau l’ensemble de ses infrastructures situées à l’hôtel national des invalides. Au regard du calendrier des travaux planifiés jusqu’en 2031 et du solde de trésorerie fléchée (32,3 M€ programmés fin 2026), le versement d’une subvention d’investissement n’est pas nécessaire en 2027. Par ailleurs, l’INI organise une recherche de mécénat pour assurer le financement de besoins courants en 2027.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2265,7 +2206,6 @@ Le contrat d’objectifs et de performance (COP) 2020-2025 est arrivé à éché
 Les missions de l’ONaCVG continuent de s’exercer dans un contexte particulièrement évolutif du monde combattant et de ses ressortissants.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Ces évolutions conduisent l’Office à adapter progressivement son offre de services et ses modalités d’accompagnement. Le PAP 2026 identifiait déjà cette transformation démographique et sociologique comme l’un des principaux enjeux de l’établissement.
 
@@ -2300,7 +2240,6 @@ L’évolution de l’organisation territoriale de l’Office constitue égaleme
 Le financement apporté à l’ONaCVG par le programme 169 au PLF 2027 s’établit à 175,4 M€ en AE/CP, contre 213 M€ AE/CP en LFI 2026.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 La subvention pour charges de service public s’établit à 59 M€, en diminution de 0,7 M€. Aucune subvention pour charges d’investissement n’est programmée en 2027, contre 1,45 M€ en LFI 2026.
 
@@ -2338,7 +2277,6 @@ L’Ordre de la Libération exerce les missions suivantes  :
 - assurer le service de la médaille de la Résistance française et faire rayonner la mémoire de ses titulaires ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 - conserver et diffuser au plus grand nombre, en particulier à la jeunesse, la mémoire de ses membres et des médaillés de la Résistance française ;
 
@@ -2381,7 +2319,6 @@ Participation de l’opérateur au plan de relance Sans objet.
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 La subvention pour charges de service public de l’Ordre de la Libération s’élève à 1 739 366 au PLF 2027. La subvention pour charges de service public programmée en 2026 avait fait l’objet d’un ajustement de -12 334 € qui s’inscrivait dans la participation des opérateurs à l’effort de maîtrise des dépenses publiques. Le montant au PLF 2027 revient au montant de la LFI 2025.
 
@@ -2407,7 +2344,6 @@ La subvention pour charges de service public de l’Ordre de la Libération s’
 # PROGRAMME 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2432,7 +2368,6 @@ Le programme « Indemnisations des victimes des persécutions antisémites et de
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2472,7 +2407,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 - délai moyen exprimé en mois entre la date de réception de la recommandation visée (DSAF) et la date de notification à l’ONaC-VG des décisions d’indemnisation
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 - délai moyen exprimé en mois entre la date de réception des décisions d’indemnisation par l’ONaC-VG et la date de versement des indemnités.
 
@@ -2496,7 +2430,6 @@ Les délais constatés sont toutefois difficilement compressibles, compte tenu d
 Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les résidents français comme pour les non-résidents en 2027, 2028 et 2029, afin de s’inscrire dans une perspective de stabilité.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2539,7 +2472,6 @@ Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les r
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t236 pages=80 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -2565,7 +2497,6 @@ Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les r
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t152 pages=81 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -2593,7 +2524,6 @@ Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les r
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2632,7 +2562,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ## Justification au premier euro
 
@@ -2674,7 +2603,6 @@ L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 200
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Les emplois figurant sur le programme 158 sont ceux de la commission pour la restitution des biens et l’indemnisation des victimes de spoliations antisémites (CIVS), instituée par le décret n° 2024-11 du 5 janvier 2024. La gestion des agents de la CIVS et la définition de la politique salariale sont intégralement assurées par la direction des services administratifs et financiers du Premier ministre. Le plafond d’emplois du programme pour 2027 est de 16 ETPT, identique à celui de 2026.
 
@@ -2708,7 +2636,6 @@ Aucune création d’emplois n’est prévue en 2027.
 Les deux postes à l’étranger correspondent à l’antenne de la CIVS à Berlin.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t151 pages=85 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2766,7 +2693,6 @@ Nombre d’apprenti : 1.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t119 pages=86 -->
 - **Unité** : (en millions d'euros)
@@ -2815,14 +2741,12 @@ Le montant inscrit dans la ligne « Autres » de la rubrique « Autres variation
 Le PLF 2027 prévoit une modification de l’arrêté du 22 mars 2006 afin de revaloriser les indemnités de 25 collaborateurs de la CIVS qui n’avaient pas évolué depuis la rédaction de l’arrêté précité. Cette revalorisation devrait concerner les 14 membres du collège délibérant (y compris le président et le vice-président), le rapporteur général, le commissaire du Gouvernement placé auprès de la CIVS, ainsi que les 9 magistrats rapporteurs, dont le nombre a été adapté à l’activité de la CIVS (une trentaine de magistrats rapporteurs dans les années 2000, 18 en 2009 et 9 depuis 2023).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale du programme 158 (hors titre 2) est prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2860,7 +2784,6 @@ Totaux 72 450 237 3 180 0 0
 Conformément à la convention cadre conclue entre l’ONaC-VG et la DSAF le 9 mars 2026, un avenant de fin de gestion sera pris au mois de novembre 2026 sur la base des crédirentiers vivants présenté dans la situation mensuelle de l’ONaC-VG d’octobre 2026.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ### Justification par action
 
@@ -2897,7 +2820,6 @@ Cette action recouvre les dispositifs mis en place par les décrets de janvier 2
 Cette sous-action comprend les crédits dédiés à la restitution des biens et l’indemnisation des victimes de spoliations antisémites et pris en application des articles L. 115-3, L. 115-4 et L. 451-10-1 du code du patrimoine.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2928,7 +2850,6 @@ Le montant des crédits prévus au titre de l’indemnisation des spoliations s�
 Cette sous-action comprend les crédits dédiés au décret n° 2000-657 du 13 juillet 2000 instituant une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Pour ces orphelins, l’aide financière prend la forme, au choix du bénéficiaire, d’une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle dont le montant est revalorisé chaque année depuis le 1er janvier 2009 en application du décret n° 2009-1003 du 24 août 2009. Le montant de la rente mensuelle pour l’année 2027 s’élèvera ainsi à 731,14 €, pour un coût d’arrérage annuel s’élevant à 8 773,68 € par crédirentier.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2962,7 +2883,6 @@ Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 20
 Le bénéfice de cette indemnisation est également ouvert aux personnes mineures de moins de vingt-et-un ans au moment des faits dont le père ou la mère, de nationalité française, a été exécuté durant l’Occupation dans les circonstances définies aux articles L. 274 et L. 290 du code des pensions militaires d’invalidité et des victimes de la guerre.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 En revanche, ce dispositif d’indemnisation n’est pas ouvert aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits.
 

@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - LISTE DES ABRÉVIATIONS — p. 45
@@ -99,7 +98,6 @@ Le présent rapport d’observations définitives est issu d’un contrôle cond
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le contrôle a été effectué par la cinquième chambre de la Cour. Il a été notifié le 6 juin 2025
 
@@ -130,7 +128,6 @@ Préparé dès 2023 par l’Agence nationale de l’habitat (ANAH) et rendu obli
 Pour atteindre les objectifs de massification visant à soutenir activement la rénovation énergétique, et permettre le passage d’une logique d’une rénovation « par geste » à une approche de rénovation globale, les processus d’instruction ont été simplifiés afin d’accélérer la délivrance de l’agrément, alors même que les services de répression des fraudes alertaient sur le risque d’agrément d’acteurs indélicats.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le parcours accompagné du dispositif MPR a connu un véritable engouement depuis 2024, et l’assistance à la maîtrise d’ouvrage que constitue Mon Accompagnateur Rénov’ est devenue la clé de voûte du soutien public à la rénovation énergétique des particuliers. Ce dispositif est financé à hauteur de 226 M€ sur trois ans (2024-2026) par le programme relatif aux certificats d’économies d’énergie (CEE), afin de permettre 160 600 accompagnements. Or, dès le 30 juin 2025, 152 000 dossiers avaient déjà été déposés dans le cadre du parcours accompagné, dont 80 000 étaient engagés pour un montant de 120 M€. Le nombre de dossiers déposés à mi-parcours devrait donc consommer a priori la totalité de l’enveloppe de crédits prévue jusqu’en 2026. Face à cet emballement et dans une démarche de régulation budgétaire, le gouvernement a décidé en juin 2025 de suspendre le dépôt de dossiers de demande de subvention puis de le rouvrir le 30 septembre dernier, selon des modalités plus contraignantes et des plafonds de travaux subventionnables abaissés.
 
@@ -163,7 +160,6 @@ Le dispositif Mon Accompagnateur Rénov’ (MAR) correspond à la prise en charg
 [^2]: 2 Art. L.232-3 et R.232-1 à R.232-9. 3 Art. 164 de la loi n°2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, traduisant la proposition SL1.3 « déployer un réseau harmonisé de guichets uniques » de la convention citoyenne pour le climat. 4 Directeur général du groupe Caisse des dépôts. 5 Sichel O., Pour une réhabilitation énergétique massive, simple et inclusive des logements privés, 2021, p. 12 et s. 6 L’ANAH est un établissement public administratif créé en 1971 placé sous la tutelle conjointe des ministres chargés de la transition écologique, aménagement du territoire, transports, ville et logement, et de l’économie et des finances et de la souveraineté industrielle, énergétique et numérique. 7 MaPrimeRénov’ parcours accompagné est un dispositif d’aide financière qui subventionne les propriétaires qui réalisent des travaux de rénovation d’ampleur pour améliorer la performance énergétique des logements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les deux dispositifs, Mon Accompagnateur Rénov’ et MaPrimeRénov’ sont donc distincts, notamment au regard des moyens financiers déployés. Financé par l’État à hauteur de 76,7 M€ (AE) et 22,4 M€ (CP) pour l’exercice budgétaire 2024, Mon Accompagnateur Rénov’ est éligible au dispositif des certificats d’économies d’énergie (CEE)8 pour un financement de 226 M€ sur trois ans (2024-2026). Ces financements sont indépendants de ceux du dispositif MaPrimeRénov’ (3,6 Md€ d’engagements dans le budget initial 2025 de l’ANAH) soutenu par l’État via notamment des crédits budgétaires regroupés depuis le 1er janvier 2025 sur le programme budgétaire 135 – Urbanisme, territoires et amélioration de l’habitat de la mission Cohésion des territoires.
 
@@ -226,7 +222,6 @@ Seul MaPrimeRénov’ parcours accompagné, destiné aux rénovations d’ampleu
 [^12]: 12 Prévue au II de l’art. 15 de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020. Décret n°2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique. 13 Conformément aux recommandations exprimées par la Cour des comptes : L’efficience des dépenses fiscales relatives au développement durable, communication à la commission des finances du Sénat, septembre 2016. 14 Cour des comptes, L’adaptation des logements au changement climatique, rapport public annuel 2024. 15 Depuis octobre 2020, quels que soient leurs revenus. 16 Depuis juillet 2021, sous réserve qu’ils mettent en location leur logement pour une durée minimum. 17 Amélioration du système de chauffage, isolation de la toiture et des combles, des murs, changement des fenêtres notamment. 18 Au sens de l’art. L.173-1-1 du code de la construction et de l’habitation (CCH).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Rénov’ (voir annexe 1). Ce dispositif n’est donc pas un mécanisme de subventionnement des travaux, mais un module technique d’assistance obligatoire pour les demandeurs effectuant une rénovation énergétique d’ampleur de leur logement, et qui conditionne le versement de l’aide MaPrimeRénov’ parcours accompagné.
 
@@ -243,7 +238,6 @@ Pour réaliser les travaux financés dans le cadre de MaPrimeRénov’ y compris
 [^19]: 19 Ministères chargés de la cohésion des territoires et des relations avec les collectivités territoriales, de la transition écologique et de l’économie, des finances et de la relance. 20 Lancés en 2025, les pactes territoriaux France Rénov’ remplacent progressivement les opérations programmées d’amélioration de l’habitat (OPAH) et les programmes d’intérêt général (PIG). Au 4 juin 2025, 215 pactes ont été signés. 21 Certains EFCR sont agréés MAR et peuvent donc accompagner eux-mêmes les ménages dans leur parcours de rénovation. 22 Deux départements ont rendu obligatoire le passage par un ECFR par voie d’arrêté préfectoral. L’ANAH observe ces initiatives avec attention car, en l’état actuel de la règlementation, elles pourraient être exposées à un risque contentieux, en raison d’un potentiel effet d’éviction de certains ménages à l’accès aux aides. 23 Le label RGE est une reconnaissance accordée par le ministère de la transition écologique et de la cohésion des territoires et l’ADEME à des professionnels du secteur du bâtiment et des énergies renouvelables qui se sont engagés dans une démarche de qualité.
 
 <!-- p. 17 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 17 -->
 
 Par ailleurs, le ménage peut recourir à un mandataire afin de lui déléguer tout ou partie des actions (démarches administratives, perception de fonds) qu’il doit effectuer, même si ce recours n’est pas obligatoire pour pouvoir bénéficier des subventions. Un accompagnateur rénov’ peut être désigné mandataire administratif et/ou mandataire financier. Si l’accompagnateur rénov’ est mandataire financier sans être mandataire administratif, il perçoit les fonds de l’ANAH à la place de l’usager mais n’a pas accès à son dossier ni à ses informations en ligne.
 
@@ -262,7 +256,6 @@ Ce dispositif vise à :
 [^24]: 24 Cour des comptes, La mise en œuvre du diagnostic de performance énergétique, rapport public thématique, juin 2025. 25 En application de l’art. 2, 2°, de l’Arrêté du 21 décembre 2022 modifié relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La mission d’accompagnement du service public de la performance énergétique de l’habitat est définie par le décret du 22 juillet 202226. Il prévoit que l’accompagnement comprendra la réalisation d’un audit énergétique, un appui à la définition du projet de travaux, mais aussi des prestations renforcées destinées aux situations les plus précaires27. La prestation d’accompagnement est encadrée par un contrat conclu entre le ménage et l’accompagnateur agréé retenu, dont les modalités de résiliation sont prévues par le décret du 21 novembre 2025 renforçant la lutte contre la fraude aux dispositifs d’aides gérés par l’ANAH28.
 
@@ -279,7 +272,6 @@ La création du réseau d’acteurs de l’accompagnement dénommés Mon Accompa
 [^26]: 26 Décret n°2022-1035 du 22 juillet 2022 pris pour application de l’article 164 de la loi n°2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 27 Un accompagnement renforcé est mobilisable en cas de situation manifeste d’habitat indigne, d’indécence, de péril, de non adaptation à une perte d’autonomie identifiée ou en cas de grande difficulté économique du ménage, peu importe sa catégorie sociale (très modeste, modeste, intermédiaire et supérieure). 28 Décret n°2025-1107 du 21 novembre 2025 pris pour l’application des dispositions résultant de l’article 23 de la loi n°2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques. 29 À l’exception de « MaPrimeRénov’ par gestes » introduite en 2024. 30 Agréés par le préfet au titre de l’art. L.365-3 du CCH. 31 La plupart des ECFR n’ont pas souhaité se positionner sur l’accompagnement des ménages pour se concentrer sur leur mission d’information, de conseil et d’orientation des particuliers. Leurs choix relèvent de positionnements stratégiques locaux et d’arbitrages sur l’allocation de ressources, en lien avec les collectivités impliquées dans leur gouvernance.
 
 <!-- p. 19 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 19 -->
 
 Les structures qui assuraient des missions d’accompagnement avant 2024 qui n’ont pas sollicité cet agrément n’ont plus le droit d’accompagner les ménages sur le dispositif MaPrimeRénov’ parcours accompagné. Selon l’ANAH, cette situation marginale concerne certaines structures spécialisées qui n’ont pas souhaité s’orienter vers le domaine de la rénovation énergétique, mais aussi certaines collectivités locales qui proposaient un accompagnement en régie ayant fait le choix de ne pas poursuivre cette activité puisqu’elle s’est ouverte à de nouveaux acteurs.
 
@@ -292,7 +284,6 @@ Depuis la mise en place au 1er janvier 2024 au sein du dispositif MaPrimeRénov�
 [^32]: 32 Définies à l’art. L.381-2 du CCH et en application du 8 de l’art. L.511-6 du code monétaire et financier. 33 Identifiée par son numéro de SIREN. 34 Décret n°2022-1035 du 22 juillet 2022 modifié pris pour application de l’article 164 de la loi n°2011-1104 du 22 août 2021. 35 Arrêté du 21 décembre 2022 modifié relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat. 36 Décret n°2023-980 du 23 octobre 2023 portant simplification de la mission d’accompagnement du service public de la performance énergétique de l’habitat et de sa mise en œuvre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les accompagnements ne remplissant pas les conditions de l’accompagnement obligatoire37, par exemple l’accompagnement par un acteur non agréé, ne permettent pas d’obtenir la prime de transition énergétique MaPrimeRénov’. Entre le 1er janvier 2024 et le 30 juin 2025, sur 147 383 accompagnements ayant conduit à un dépôt de demande de subvention38, 78 676 ont été subventionnés (soit 53 %), dans le cadre du dispositif « MPR parcours accompagné », appuyé sur le dispositif Mon Accompagnateur Rénov’. L’écart entre le nombre de subventions demandées et le nombre de subvention octroyées s’explique principalement par les dossiers en stock (+40 %), qui sont en cours d’instruction ou en attente d’instruction, incluant ceux qui sont suspectés de fraude faisant l’objet de contrôles avancés, les dossiers annulés à la demande de l’usager et les dossiers rejetés (incomplétude du dossier, perte d’agrément de l’accompagnateur rénov’, absence d’intérêt du projet sur le plan économique, social environnemental ou technique).
 
@@ -305,7 +296,6 @@ Pour accroître le nombre de structures agréées, le ministère de la transitio
 [^37]: 37 Au sens de l’article R.232-8 du code de l’énergie. 38 Sans compter 6 % de dossiers sous format papier. 39 Décret n°2024-995 du 6 novembre 2024 portant simplification des modalités d’agrément dans le cadre de la mission d’accompagnement mentionnée à l’article L.232-3 du code de l’énergie. 40 Art. R.232-5, VI modifié du code de l’énergie. 41 Arrêté du 25 avril 2025 modifiant l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat. 42 Potentiellement plus de 20 pièces prévues par l’arrêté du 21 décembre 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 21 -->
 
 Les modifications règlementaires successives, chaque année, montrent que les modalités d’agrément des acteurs de Mon Accompagnateur Rénov’, ne sont pas encore stabilisées43, d’autant qu’il doit s’articuler avec les évolutions récurrentes de l’outil de financement MaPrimeRénov’ parcours accompagné, auquel il est adossé.
 
@@ -320,7 +310,6 @@ L’agrément Mon Accompagnateur Rénov’ a été conçu avec une portée natio
 [^43]: 43 L’arrêté du 3 février 2026 modifie l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat, à la suite de la parution du décret précité du 21 novembre 2025. 44 Calculés en équivalent temps plein (ETP) sur la base d’une information déclarée lors de la demande d’agrément puis dans chaque rapport annuel d’activité.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : répartition géographique des accompagnateurs rénov’ référencés sur le territoire national
 
@@ -333,7 +322,6 @@ Source : ANAH
 La gouvernance du dispositif Mon Accompagnateur Rénov’ est liée à son mode de financement par les certificats d’économie d’énergie (CEE) qui contraint les fournisseurs d’énergie à financer des actions d’efficacité énergétique en échange de certificats attestant des économies réalisées. Le dispositif Mon Accompagnateur Rénov’ relève ainsi d’un programme
 
 <!-- p. 23 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 23 -->
 
 CEE45 spécifique qui a donné lieu à une convention d’accompagnement46 entre l’État, l’ADEME et l’ANAH, d’un côté, en tant que porteurs du dispositif, et les fournisseurs d’énergie contributeurs financiers du programme CEE47.
 
@@ -350,7 +338,6 @@ Les procédures d’agrément des accompagnateurs rénov’ et d’instruction d
 [^45]: 45 CEE PRO-INFO-55 Mon Accompagnateur Rénov’ – MAR. 46 Convention d’accompagnement du programme PRO-INFO-55 signée le 7 décembre 2023. 47 Électricité de France (EDF), SIPLEC, Thevenin et Ducrot distribution (AVIA), TotalEnergies électricité et gaz de France, Carfuel, Esso S.A.F., SCA pétrole et dérivés, TotalEnergies marketing France, ENGIE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : parcours pour les demandes d’agrément
 
@@ -367,7 +354,6 @@ Si l’accompagnement par l’ANAH des services instructeurs est robuste, il s�
 [^48]: 48 Présentation des modalités de mise en œuvre opérationnelle de l’agrément – ANAH, février 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 25 -->
 
 Accompagnement par l’ANAH des services instructeurs
 
@@ -390,7 +376,6 @@ Ainsi, le déploiement du dispositif se révèle complexe à mettre en œuvre et
 [^49]: 49 Doctrine d’instruction des demandes d’agrément Mon Accompagnateur Rénov’ – ANAH, juillet 2025. 50 Représentants de l’État (DGEC, DHUP), représentants des collectivités (Intercommunalités de France, Régions de France, France urbaine, associations nationales de maires et de départements), et têtes de réseaux de l’accompagnement et du conseil aux ménages (ANIL, ACAD, Amorce, CLER, CNOA, FLAME, FNCAUE, Hatéo, Communauté des MAR, Rénomar, Soliha, Urbam conseil).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### V - Un contrôle des accompagnateurs à consolider
 
@@ -407,7 +392,6 @@ La doctrine actualisée sur la procédure d’agrément précédemment décrite 
 [^51]: 51 Décret n°2025-1107 du 21 novembre 2025 pris pour l’application des dispositions résultant de l’article 23 de la loi n°2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques. 52 L’arrêté du 3 février 2026, modifiant l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat, remet en cause la portée nationale de l’agrément. 53 Art. R.232-3 à R.232-4 du code de l’énergie. 54 Annexe V de l’arrêté du 21 décembre 2022 modifié.
 
 <!-- p. 27 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : Tableau n° 1 : procédures d’agréments
@@ -441,7 +425,6 @@ Le risque potentiel ayant été principalement considéré sur ces nouveaux acte
 [^55]: 55 Les CRHH, instance partenariale disposant d’une bonne connaissance des acteurs locaux de la rénovation énergétique, ont utilement éclairé les services instructeurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Concernant la saisine des directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) ou des enquêteurs en directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETSPP), son caractère facultatif, dans le contexte du plan de charge important des services concernés et des délais impartis, aboutit à ce qu’elle demeure plutôt exceptionnelle. En ne prenant en compte que les 1 700 demandes d’agrément déposées par de nouveaux acteurs, seules 33 d’entre elles ont fait l’objet, selon la DGCCRF, d’un avis rendu par les services de la concurrence, de la consommation et de la répression des fraudes (DCCRF), soit moins de 2 %. Trois de ces avis négatifs n’ont pas été suivis par les services instructeurs de l’ANAH. Au-delà, si la saisine des agents de la répression des fraudes permet de détecter les liens d’intérêts entre entreprises et accompagnateurs, elle ne permet pas de déceler les éventuelles rétrocommissions, telles celles versées à l’accompagnateur par l’entreprise qui s’est vue confier les travaux (voir chap. II, III, B). Pour autant, cette saisine devrait être systématisée dans les procédures d’agréments afin de sécuriser le dispositif. L’ANAH, la DGCCRF, la DHUP et la DGEC souscrivent à la nécessité de renforcer la mobilisation des services de la répression des fraudes selon des modalités en cours de réflexion, tout en évoquant leur nécessaire adéquation aux moyens humains disponibles dans les services déconcentrés.
 
@@ -450,7 +433,6 @@ Il ressort de ces éléments qu’au moment du déploiement du dispositif Mon Ac
 [^56]: 56 Arrêté du 20 août 2025 portant suspension des dépôts de demande d’actualisation de périmètre prévue par l'article 5 de l'arrêté du 21 décembre 2022 relatif à la mission d'accompagnement du service public de la performance énergétique de l’habitat. La suspension a été prorogée par un arrêté moratoire du 19 décembre 2025, jusqu’au 28 février 2026. 57 Arrêté du 3 février 2026 modifiant l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat. 58 Décret n°2025-1107 du 21 novembre 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 29 -->
 
 #### B - Le renforcement des contrôles de l’agrément et de son accompagnement à l’occasion de l’instruction des demandes d’aides
 
@@ -465,7 +447,6 @@ Des contrôles de second niveau sont, par ailleurs, réalisés par l’ANAH à p
 [^59]: 59 Instruction du 26 juin 2025 relative à la lutte contre les fraudes et manquements à l’attention des préfets et présidents de collectivités délégataires. 60 Circulaire de programmation des contrôles pour 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les DD(ETS)PP peuvent également être consultées postérieurement à la délivrance de l’agrément si les services instructeurs disposent d’éléments susceptibles de conduire leurs agents à des investigations sur les opérateurs signalés.
 
@@ -482,7 +463,6 @@ Afin de lutter contre ces risques, une cellule anti-fraude aux aides publiques, 
 [^61]: 61 Assemblée Nationale : Julie Laernoes et Marjolaine Meynier-Millefert, La rénovation énergétique, rapport d’information, mission d’information commune sur la rénovation énergétique des bâtiments, Assemblée Nationale, n°1700 (XVIème législature), 4 octobre 2023. 62 Ibid., p. 82. 63 « SignalConso » est le nom du service en ligne développé par la DGCCRF pour recueillir les signalements de consommateurs à propos de litiges relatifs au droit de la consommation. 64 Tracfin, L’activité de Tracfin, Bilan 2024, Tome 2, ministère de l’économie, des finances et de la souveraineté industrielle et numérique, septembre 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 31 -->
 
 #### B - Mon Accompagnateur Rénov’ : des risques spécifiques identifiés dès la création du dispositif
 
@@ -497,7 +477,6 @@ Enfin, l’agrément, conçu avec une portée nationale mais un référencement 
 [^65]: 65 Police, gendarmerie, DGCCRF, DGFiP, Tracfin, DG Travail, le parquet de la juridiction nationale de lutte contre la criminalité organisée (JUNALCO) et le parquet européen. 66 Décret n° 2024-995 du 6 novembre 2024 portant simplification des modalités d'agrément dans le cadre de la mission d'accompagnement mentionnée à l'article L. 232-3 du code de l'énergie. 67 DGCCRF, Alerte sur les risques associés aux modalités d’agrément des MAR dans le cadre de la réalisation de travaux de rénovation énergétique des logements, Note pour le ministre, juin 2024. 68 Ce contrôle s’exerce durant la procédure d’agrément selon la « Doctrine d’instruction des demandes d’agrément » réalisé par l’ANAH et mis à jour en juillet 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -532,7 +511,6 @@ Le dispositif Mon Accompagnateur Rénov’ est en partie financé par le program
 [^70]: 70 Annexe 1 de la convention de mise en œuvre du programme PRO-INFO-55. 71 Prévues à l’annexe II de l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : Tableau n° 3 : barème d’intervention
@@ -605,7 +583,6 @@ Les conditions de la réouverture du dispositif MaPrimeRénov’ parcours accomp
 [^72]: 72 Source DHUP. 73 Décret n°2025-956 du 8 septembre 2025 modifiant le décret n°2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - La connaissance incomplète des coûts liés au dispositif Mon Accompagnateur Rénov’
 
@@ -646,7 +623,6 @@ Ces ajustements budgétaires sur le dispositif MaPrimeRénov’ posent la questi
 Le nombre limité de signalements concernant le dispositif Mon Accompagnateur Rénov’ débouche, après analyse de la DGCCRF, sur des procédures de contrôle elles-aussi limitées, et aboutit le cas échéant à peu de sanctions prononcées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### A - Des signalements limités dans le cadre d’un dispositif Mon Accompagnateur Rénov’ encore récent
 
@@ -697,7 +673,6 @@ Les principales fraudes détectées sont conformes aux risques initialement iden
 [^77]: 77 Voir annexe n°4 pour une cartographie comparée des taux de signalements et du nombre de rénovations énergétiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - défaut d’indépendance des accompagnateurs rénov’: les accompagnateurs ont des liens (d’affaires ou familiaux) avec des entreprises qui réalisent des travaux éventuellement de mauvaise qualité, possiblement surfacturés ou ne fournissent pas un conseil éclairé et impartial en ne conduisant pas de comparaisons de devis ;
 
@@ -750,7 +725,6 @@ Les services (DGCCRF et ANAH) se heurtent à la difficulté à rassembler des é
 [^79]: 79 Les motifs pouvant fonder le retrait d’agrément sont : la perte de la qualité d’auditeur RGE, le changement notable non déclarés à l’ANAH (perte de qualité RGE, changement du personnel de direction, changement du personnel réalisant l’accompagnement, changement du périmètre d’intervention géographique), le mauvais accompagnement (par exemple ne se déplace pas sur site pour la réalisation de l’état des lieux, non réalisation ou réalisation inadéquate de prestations obligatoires telles que l’audit énergétique ou le plan de financement), le manquement au respect de la neutralité, le contrat non conforme aux prestations obligatoires, le non-respect des dispositions relatives à la protection des consommateurs et des obligations prévues par la réglementation relative à la distribution des aides publiques.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La faiblesse des sanctions pourrait s’expliquer par les difficultés techniques à rassembler des preuves mais aussi par le fait que 2024 constituait l’année de lancement du programme Mon Accompagnateur Rénov’ et que la DGCCRF à ce stade ne dispose pas de pouvoirs de sanctions administratives. Si cette dernière peut mobiliser le levier des poursuites pénales, ces procédures sont nettement plus longues.
 
@@ -813,7 +787,6 @@ Cette dernière mesure est de nature à faciliter tant les instructions d’agr�
 [^81]: 81 Sur une échelle des risques de 0 à 16, ce risque est à 12. 82 Arrêté du 3 février 2026 modifiant l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat. 83 Décret n°2025-1107 du 21 novembre 2025 renforçant la lutte contre la fraude aux dispositifs d’aides gérés par l’ANAH. 84 L’arrêté du 3 février 2026 modifiant l’arrêté du 21 décembre 2022 relatif à la mission d’accompagnement du service public de la performance énergétique de l’habitat précise les périmètres d’intervention : infra-départemental, départemental, régional ou national.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -832,7 +805,6 @@ ADEME............ Agence de l’environnement et de la maîtrise de l’énergie
 Annexe n° 1 : intervention de l'accompagnateur Rénov dans le parcours du ménage au titre de MPR parcours accompagné ................................................................. 48 Annexe n° 2 : présentation de l’écosystème des accompagnateurs rénov' .................................. 49 Annexe n° 3 : architectures des aides de l’ANAH et accompagnement associé ......................... 50
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : intervention de l'accompagnateur Rénov dans le parcours du ménage au titre de MPR parcours accompagné
 
@@ -849,7 +821,6 @@ ANNEXES
 Source : ANAH, Mallette pédagogique Mon Accompagnateur Rénov’, juillet 2025
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : architectures des aides de l’ANAH et accompagnement associé
 

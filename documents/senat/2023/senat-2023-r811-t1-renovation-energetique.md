@@ -60,7 +60,6 @@ Tome I - Rapport
 (1) Cette commission est composée de : Mme Dominique Estrosi Sassone, président ; M. Guillaume Gontard, rapporteur ; Mmes Sabine Drexler, Christine Lavarde, MM. Joël Bigot, Jean-Jacques Michau, Mmes Amel Gacquerre, Daphné Ract-Madoux, M. Michel Dagbert, Mme Marie-Noëlle Lienemann, MM. Jean-Pierre Corbisez, Pierre Médevielle, vice-présidents ; MM. Laurent Burgoa, François Calvet, Guillaume Chevrollier, Mme Marta de Cidrac, MM. Philippe Folliot, Franck Montaugé, Laurent Somon.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -93,7 +92,6 @@ Tome I - Rapport
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - 2. Une accélération indispensable — p. 35
@@ -136,7 +134,6 @@ Tome I - Rapport
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - C. UNE STRUCTURATION À CONFIRMER, DES OUTILS À DÉPLOYER ET AMPLIFIER — p. 87
@@ -177,7 +174,6 @@ Tome I - Rapport
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
     - a) Le reste à charge des ménages est un obstacle majeur aux politiques de rénovation énergétique — p. 131
@@ -221,7 +217,6 @@ Tome I - Rapport
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # LISTE DES PROPOSITIONS
 
@@ -252,7 +247,6 @@ Proposition n° 4
 Garantir la stabilité du dispositif d’aides et la prévisibilité de leur financement en cohérence avec la planification de la stratégie nationale bas carbone (SNBC) grâce à un volet financier crédible dans la loi de programmation sur l’énergie et le climat (LPEC) et une clarification du suivi budgétaire.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Proposition n° 5
 
@@ -289,7 +283,6 @@ Favoriser les dynamiques locales fondées sur « l’aller vers », la massifica
 Favoriser le droit à l’expérimentation en matière de rénovation, comme la possibilité de créer des régies d’avances pour les travaux de rénovation.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Assurer le financement de cette mission confiée par l’État aux collectivités soit à travers un programme de certificats d’économie d’énergie (CEE) suffisamment dimensionné, soit par une augmentation des dotations de fonctionnement.
 
@@ -334,7 +327,6 @@ Sensibiliser les magistrats aux pratiques problématiques du secteur de la réno
 Sensibiliser les consommateurs aux risques de fraudes et d’escroqueries, en faisant mieux connaître la plateforme de signalements « SignalConso.fr » de la DGCCRF.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Obliger les sites internet et les publicités proposant des travaux de rénovation à inviter les particuliers à se rapprocher d’une agence France Renov’ et, surtout, à inclure un lien de redirection vers la plateforme France Renov’.
 
@@ -373,7 +365,6 @@ Inclure les frais hypothécaires ainsi que le préfinancement des aides à la r�
 Supprimer la condition d’être au premier rang d’un crédit hypothécaire, ou deuxième rang par rapport à la même banque, pour bénéficier du prêt avance rénovation.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Proposition n° 14
 
@@ -416,7 +407,6 @@ Financer la rénovation du parc social.
 Redonner 1,5 milliard de fonds propres aux bailleurs en allégeant la RLS ou par un retour de l’État au financement du FNAP dès 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Garantir une trajectoire de financement cohérente avec les objectifs 2030 et 2050 dans le cadre d’une loi de programmation.
 
@@ -457,7 +447,6 @@ Assurer une prise en compte du stockage carbone des matériaux bio et géosourc�
 Favoriser la filière des matériaux biosourcés par une augmentation de la part de matériaux biosourcés dans la commande publique et dans les montants des subventions.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Proposition n° 21
 
@@ -482,7 +471,6 @@ Publier le décret recensant les contraintes architecturales donnant lieu à une
 Intégrer l’art de la réhabilitation dans les programmes d’écoles d’architecture et former les artisans aux enjeux de la rénovation du patrimoine bâti.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # L’ESSENTIEL
 
@@ -503,7 +491,6 @@ Le premier enjeu est écologique : limiter le réchauffement climatique et parve
 Pour atteindre la neutralité carbone en 2050, la SNBC a fixé un objectif de 370 000 logements à rénover au niveau BBC chaque année d’ici 2030 et 700 000 au-delà. La France en est loin : le nombre de ces rénovations n’est pas connu avec précision mais il est compris entre 50 000 et 100 000. Or, la future directive européenne sur l’efficacité énergétique des bâtiments va conduire à renforcer l’objectif de 30 % selon le SGPE.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 B. LUTTER CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE
 
@@ -528,7 +515,6 @@ D. UNE FILIÈRE INDUSTRIELLE À DÉVELOPPER
 Le quatrième enjeu est économique et industriel. Il est essentiel pour notre pays que les dépenses considérables de rénovation en matériaux ou en équipements ne se traduisent pas par des importations mais contribuent à créer une véritable filière industrielle. La demande de pompes à chaleur s’est fortement accélérée avec les aides publiques. Mais quelle est la proportion fabriquée en France ? Il y a par exemple un quasi-monopole chinois sur les compresseurs.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 de passoires
 
@@ -559,7 +545,6 @@ Au cours de la plupart des auditions, l’absence de constance est revenue comme
 Cette instabilité nourrit la complexité. Sans qu’il faille généraliser, la demande d’une aide MaPrimeRénov’ a pu virer au cauchemar en raison d’un système entièrement dématérialisé, sans droit à l’erreur, aux allures kafkaïennes. À l’issue, des demandes restent insatisfaites et d’autres aboutissent à des montants moindres qu’espérés.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 La confiance est également érodée par les fraudes. La DGCCRF a indiqué que plus de 10 000 plaintes avaient été déposées sur sa plateforme SignalConso dans ce secteur qui la mobilise dans une proportion beaucoup plus importante que d’autres. Ce domaine est propice aux escroqueries et démarchages abusifs, y compris téléphonique, de prétendus conseillers France Rénov’ ou de fausses entreprises RGE.
 
@@ -576,7 +561,6 @@ C. LES LIMITES D’UNE POLITIQUE EN COURS DE DÉPLOIEMENT
 La loi Climat et résilience, votée à l’été 2021, constitue le cadre de la politique de rénovation. Elle a mis en place des outils et un calendrier de déploiement et d’obligations qui s’étale jusqu’en 2034. Cela assure une certaine visibilité et prévisibilité qui est nécessaire. Toutefois, certains outils sont à leurs prémices et certaines obligations ne sont pas encore entrées en vigueur. Toutefois, les investigations de la commission d’enquête font ressortir six difficultés principales.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 # « Le bâtiment est malade mais le thermomètre qu’est le DPE donne une température différente selon le médecin »
 
@@ -589,7 +573,6 @@ Quant à l’Accompagnateur Rénov’ qui devrait garantir la bonne orientation 
 Quatrième écueil identifié, les copropriétés. La temporalité des prises de décision et la nécessité de rendre les copropriétaires solidaires n’ont pas été prises en compte. Dans un même immeuble, chaque appartement peut avoir un DPE différent et si celui qui a une mauvaise étiquette voudra faire des travaux avant 2025 ou 2028, ceux qui peuvent attendre bloqueront toute décision. Il est en outre difficile de préparer un dossier de copropriété sur plusieurs années alors que les aides changent tous les ans voire plus.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Maison à colombages menacée par une isolation par l’extérieur (Oise – Maisons Paysannes)
 
@@ -606,7 +589,6 @@ A. UNE STRATÉGIE STABILISÉE, AMBITIEUSE ET SOLIDAIRE
 Les grands objectifs de la politique de rénovation ont déjà été fixés. Il n’y a pas lieu de chercher à les modifier, voire à les accélérer, ce qui ne serait guère réaliste. Il faut plutôt chercher à savoir comment les atteindre. La France a besoin d’une stratégie claire qui n’ait pas pour seul objectif de décarboner, mais aussi de rénover réellement, afin d’éliminer les passoires et la précarité énergétique. La sobriété et l’isolation sont au moins aussi importantes car l’électrification totale du parc n’est sans doute pas supportable par le réseau et les capacités actuelles ou futures de production. Il nous faut donc garder un mix énergétique équilibré et résilient, ouvert à plusieurs énergies et plusieurs technologies. La géothermie, les réseaux de chaleur et la biomasse doivent se développer. De même, alors que 40 % des Français et 60 % des logements sociaux sont chauffés au gaz, il est déraisonnable d’envisager une interdiction à court terme (Proposition n° 1).
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Le deuxième point important est de favoriser systématiquement les rénovations efficaces, dans un parcours accompagné et cohérent, pour conduire à une rénovation globale. Tout doit concourir à rendre ces démarches plus avantageuses que le geste isolé et sans lendemain (n° 2).
 
@@ -623,7 +605,6 @@ Il faut faire du DPE un outil incontestable (n° 6). Cela passe par la formation
 # « Ce sont des réseaux locaux d’information et d’accompagnement qui apporteront confiance et garantie d’efficacité aux ménages »
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Les collectivités locales doivent revenir au cœur du dispositif (n° 7 et 8), notamment pour réussir l’accompagnement des ménages. Il est important de s’appuyer sur les dynamiques et expérimentations locales et tous les dispositifs déjà en place qui fonctionnent. Mon Accompagnateur Rénov’ ne doit pas renouveler l’erreur des dispositifs CEE ou de MaPrimeRénov’ entièrement dématérialisés et gérés depuis Paris. Les collectivités locales doivent être le point d’entrée de l’information et de l’accompagnement, et le lieu où pourront se formaliser un parcours et s’agréger les demandes d’aides.
 
@@ -636,7 +617,6 @@ C. GARANTIR LE FINANCEMENT
 Tout d’abord, en cohérence avec la volonté de favoriser les rénovations les plus efficaces, il est proposé de porter les crédits de MaPrimeRénov’ à 4,5 milliards d’euros dès 2024 (+ 1,6 milliard), de tripler les aides à la rénovation globale pour les ménages les plus modestes en portant le plafond d’aide à 45 000 euros. Pour ces ménages, l’audit énergétique et l’accompagnement doivent pouvoir être gratuits (n° 11).
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Source : Cour des comptes et les documents budgétaires
 
@@ -649,7 +629,6 @@ Concernant les copropriétés (n° 16), il convient, d’une part, de rendre les
 Les bailleurs sociaux sont prêts techniquement et ont la volonté de passer rapidement à l’action. La rénovation du parc implique cependant un investissement de l’ordre de 9 milliards d’euros par an que les bailleurs ne peuvent porter sans aide de l’État dans le contexte actuel marqué par la réduction de loyer de solidarité décidée en 2017 et la hausse des taux du livret A. Il est certes possible d’agir sur l’endettement mais, fondamentalement, les bailleurs ont besoin de fonds propres. C’est pourquoi il est proposé que l’État débloque, dès 2024, un soutien de 1,5 milliard d’euros puis inscrive un engagement cohérent avec les objectifs de rénovation dans la programmation budgétaire qui a été demandée et le Pacte de confiance qui doit être signé avec le mouvement HLM (n° 17).
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 D. STRUCTURER L’OFFRE NATIONALE DE RÉNOVATION
 
@@ -666,7 +645,6 @@ Il est ensuite proposé de développer la filière de la géothermie et les rés
 Enfin, une filière de la rénovation du bâti ancien reste à créer pour le protéger de la banalisation et de la destruction (n° 23). Il faut encourager la prise de conscience, le recensement de ce petit patrimoine et adapter les gestes de rénovation pour préserver son esthétique et ses qualités. Cela passera aussi par un développement de la formation, des outils de financement spécifiques élargis, à travers notamment la Fondation du patrimoine, et un cadre réglementaire enfin clarifié, le décret de la loi Climat et résilience en la matière étant toujours attendu.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 # RÉNOVATION ÉNERGÉTIQUE DES LOGEMENTS :
 
@@ -693,7 +671,6 @@ En outre, la formule de calcul a récemment évolué avec le « nouveau DPE », 
 [^1]: 1 Compte rendu de l’audition de l’ONRE.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Alors que deux notes (consommation énergétique du logement, émission de gaz à effet de serre) étaient attribuées à un logement dans l’ancien DPE, depuis juillet 2021 une seule note est donnée. Celle-ci correspond à la plus mauvaise note dans les deux catégories. D’après l’ONRE, cette nouvelle présentation a pour principal effet de désavantager les logements chauffés au fioul : dans 55 % des cas, leur note déterminée par le volet « émission de gaz à effet de serre » du DPE, tandis que pour les logements utilisant une autre source d’énergie, la consommation d’énergie et le niveau d’émission de gaz à effet de serre obtiennent majoritairement une note identique.
 
@@ -711,7 +688,6 @@ Les logements chauffés au fioul sont pour une forte part considérés comme des
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Toutefois, les logements chauffés au fioul représentent environ 10 % des résidences principales, avec un taux de logements supérieur pour les résidences individuelles (16,2 %) par rapport aux appartements (4,1 %)1. Ainsi, même s’il convient de garder cette distorsion en tête, la proportion des logements au fioul n’est pas suffisante pour empêcher la comparaison des statistiques les plus récentes avec celles produites les années précédentes.
 
@@ -730,7 +706,6 @@ L’ONRE indique que « sur les 30 millions de résidences principales au 1er ja
 [^3]: 3 Observatoire national de la rénovation énergétique, Le parc de logement par classe de performance énergétique au 1er janvier 2022, juillet 2022, page 8.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 ## Répartition des résidences principales en France par étiquette DPE en 2022
 
@@ -747,7 +722,6 @@ Le parc locatif présente des caractéristiques spécifiques. Il est constitué 
 [^1]: 1 Observatoire national de la rénovation énergétique, Le parc de logement par classe de performance énergétique au 1er janvier 2022, juillet 2022, page 10. En incluant les résidences secondaires, la France comprend en tout 7,2 millions de passoires énergétiques. 2 Compte rendu des auditions du 27 février 2023. 3 Cette interprétation est celle retenue par l’ONRE : « Le fioul, dont les performances en termes d’émissions de GES sont mauvaises, n’est présent comme énergie de chauffage pratiquement que dans les maisons individuelles. »
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 L’état du parc locatif social est meilleur que celui du parc locatif privé. Seuls 9 % des logements sont classés F ou G et 21 % sont classés E. En revanche, 4 % seulement sont classés A ou B et deux tiers sont classés D (33 %) et C (34 %).
 
@@ -766,7 +740,6 @@ Les différents départements de la France métropolitaine1 présentent des diff
 [^1]: 1 L’étude de l’ONRE n’inclut pas les outre-mer.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 D’une manière générale, un département qui se situe plus au nord ne contient pas nécessairement une proportion plus élevée de logements considérés comme des « passoires thermiques ». En réalité, les plus fortes proportions de logements classés F ou G se retrouvent dans les départements ruraux, les départements montagneux ainsi qu’en Île-de-France. En effet, le DPE actuel défavorise fortement les logements au-dessus de 800 mètres d’altitude avec un effet de seuil important.
 
@@ -781,7 +754,6 @@ Ces données montrent l’intérêt de mener des politiques de rénovation éner
 [^1]: 1 Observatoire national de la rénovation énergétique, Le parc de logement par classe de performance énergétique au 1er janvier 2022, juillet 2022, page 18.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Outre-mer, l’absence de DPE
 
@@ -800,7 +772,6 @@ Les logements construits entre 2013 et 2021 sont à 38 % des logements très per
 À l’inverse, 33,5 % des logements construits avant 1974 sont des passoires thermiques, et seulement 0,7 % sont très performants. D’une façon générale, la performance énergétique d’un logement décroît de manière linéaire à mesure que sa date de construction est éloignée dans le temps.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 <!-- tableau id=p032-t134 pages=32 -->
 - **Titre** : Répartition des classes d’énergie DPE des résidences principales en fonction de leur année de construction
@@ -823,7 +794,6 @@ Les logements construits entre 2013 et 2021 sont à 38 % des logements très per
 Source : Commission d’enquête, d’après les données de l’ONRE
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Dès lors, en pure théorie, une conclusion qui pourrait s’imposer est que privilégier la démolition et la reconstruction de logements serait le moyen le plus simple et le plus rapide d’atteindre un parc de logements « basse consommation ». À long terme, la part de la construction neuve est importante même si, à court terme, elle ne représente en France qu’environ 1 % du parc. L’exemple suédois le montre puisque dans ce pays l’équivalent de la réglementation thermique RT2012 s’est appliqué dès les années 1970 permettant aujourd’hui de disposer d’un parc très bien isolé et largement décarboné. Cela montre l’efficacité de la réglementation et des exigences thermiques (RT2005 et RT2012) dans le neuf. Un bâtiment bien conçu de type passif ne nécessitera pas d’interventions ultérieures. Il est donc important de soutenir et d’accompagner la mise en œuvre de la réglementation environnementale RE2020.
 
@@ -846,7 +816,6 @@ L’objectif de la SNBC révisée en 2020 est ainsi d’assurer une réduction b
 [^2]: 2 Ademe, Financer la rénovation énergétique performante des logements, 2022. 3 Réunion de travail sur la rénovation énergétique du 12 juin 2023, Secrétariat général à la planification écologique.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## fixé par la loi du 8 novembre 2019 relative à l’énergie et au climat, qui transcrit l’Accord de Paris sur le climat, adopté le 12 décembre 2015.
 
@@ -871,7 +840,6 @@ Les objectifs nationaux, aussi bien généraux que sectoriels, devront être pro
 [^1]: 1 Règlement (UE) 2021/1119 du Parlement européen et du Conseil du 30 juin 2021 établissant le cadre requis pour parvenir à la neutralité climatique et modifiant les règlements (CE) no 401/2009 et (UE) 2018/1999 (« loi européenne sur le climat »).
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Au niveau du secteur du bâtiment, le secrétariat général à la planification écologique (SGPE) a ainsi annoncé le 12 juin 20232 les orientations du nouveau budget carbone qui serait retenu dans la prochaine révision de la SNBC, prévue en 2024. La cible d’émission propre au secteur du bâtiment évoluera : en 2030, le secteur du bâtiment devra réduire ses émissions à 30 millions de tonnes eqCO2, contre 45 millions de tonnes dans la SNBC actuelle. La mise à jour des orientations environnementales de la France impose donc un rehaussement ambitieux des objectifs spécifiques au secteur du bâtiment.
 
@@ -892,7 +860,6 @@ Force est de constater que le secteur du bâtiment n’atteint pas ces objectifs
 [^1]: 1 Rapport 2022 du Haut Conseil pour le climat, Dépasser les constats, mettre en œuvre les solutions. 2 Réunion de travail sur la rénovation énergétique du 12 juin 2023, Secrétariat général à la planification écologique.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Cette diminution reste trop faible : alors que, au sens de la SNBC, le secteur émet 75 millions de tonnes éqCO2 par an1, ces émissions ont diminué de 1,9 million de tonnes éqCO2 par an pendant la période 2015 à 2018, soit près de deux fois moins que la diminution nécessaire : pour atteindre l’objectif de baisse d’émission qui serait fixé à l’horizon 2030 dans la nouvelle SNBC, les émissions devraient être réduites de 3,6 millions de tonnes eqCO2 par an2.
 
@@ -907,7 +874,6 @@ Le premier facteur d’explication de cet écart entre objectifs et évolution d
 [^1]: 1 Cette mesure ne comprend que les émissions de gaz à effet de serre directes du bâtiment (calcul dit « Scope 1 »). 2 Réunion de travail sur la rénovation énergétique du 12 juin 2023, Secrétariat général à la planification écologique.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## énergétiques performantes ont été effectuées en 2021 et 2022, selon France Stratégie.
 
@@ -928,7 +894,6 @@ Environ 5,6 millions de ménages sont aujourd’hui en situation de précarité 
 [^1]: 1 https://onpe.org/chiffres_cles/les_chiffres_cles_de_la_precarite_energetique_edition_mars_2023. 2 Tout foyer consacrant plus de 10 % de son revenu aux dépenses énergétiques, et appartenant aux trois premiers déciles de revenus (soit les 30 % de Français les plus pauvres), est considéré en situation de précarité énergétique selon ce critère.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 (BRDE)1, fonction du revenu rapporté à la superficie du logement et à la dimension du ménage, avec 4,3 millions de cas (2,3 millions si les dépenses énergétiques sont élevées à la fois au regard de la taille du logement et de la composition familiale) et, enfin, le ressenti de l’inconfort, un troisième indicateur, subjectif, portant sur la sensation de froid exprimée par les ménages, qui concerne 1,6 million d’entre eux.
 
@@ -941,7 +906,6 @@ Ces trois grands indicateurs peuvent se recouper, comme l’illustre le graphiqu
 [^1]: 1 Les ménages sont considérés en situation de précarité énergétique à cette double condition : leurs revenus sont faibles (inférieurs au seuil de pauvreté) et leurs dépenses énergétiques, rapportées à la taille du logement (m²) ou à la composition familiale (UC), sont élevées (supérieures à la médiane nationale).
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Cet état des lieux doit être complété de l’état des logements au regard de leurs performances énergétiques : en effet, il convient de relever qu’environ 5 millions de logements sont considérés comme des « passoires thermiques », classées F ou G par leur DPE, dont la moitié est occupée par des ménages très modestes.
 
@@ -956,7 +920,6 @@ Comme le rappelle la fondation Abbé Pierre, ces enjeux présentent un caractèr
 [^1]: 1 Pierre Madec, OFCE-ONPES, Quelle mesure du coût économique et social du mal logement ?, 2015. 2 Cf. https://www.fondation-abbe-pierre.fr/actualites/28e-rapport-sur-letat-du-mal-logement-en-fran ce-2023. Le rapport complet est disponible au lien suivant : https://www.fondation-abbe-pierre.fr/sites/default/files/2023-04/REML2023_WEB_DEF.pdf
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Afin d’atténuer les effets de la hausse des prix de l’énergie et en renfort du chèque énergie lui-même objet d’un effort spécifique en 20221, un bouclier tarifaire a été mis en place. S’il a pu contenir au prix d’un coût élevé de 63,6 milliards d’euros entre 2021 et 20232, une partie des variations des factures d’énergie3, le fait qu’il profite davantage aux ménages dotés de revenus et de patrimoines importants, plus gros consommateurs d’énergie, n’en fait pas une option satisfaisante pour réduire les inégalités aux sources de la précarité énergétique. La piste d’une politique tarifaire progressive ou la prise en compte des consommations minimales contraintes sont des options moins simples mais dont les gains auraient davantage profité aux plus modestes. Pour ces derniers, le chèque énergie demeure le dispositif principal mais bien que 5,8 millions de ménages l’aient utilisé en 2022, une solution plus globale et surtout plus durable telle que celle de la rénovation est nécessaire pour relever le défi de la précarité énergétique, d’autant plus que ses modalités d’utilisation posent des difficultés pour ceux qui ont un chauffage collectif.
 
@@ -969,7 +932,6 @@ Les ménages en situation de précarité énergétique sont le plus souvent loca
 [^1]: 1 Des chèques énergie exceptionnels d’un montant global de 1,8 milliard d’euros ont ainsi été prévus en 2022 pour les 12 millions de ménages les plus modestes. 2 Selon le chiffrage effectué par la commission des finances du Sénat, sur les années 2021 à 2023, l’ensemble des surcoûts et des pertes se déclinent ainsi : bouclier électricité – 24,7 Mds€, bouclier gaz – 10 Mds€, chèques énergies exceptionnels – 2,9 Mds€, perte de recettes pour l’État – 18 Mds€, perte de recettes pour EDF – 8 Mds€. 3 La hausse du prix du gaz a été stabilisée et l’augmentation du prix de l’électricité a été contenue à 4 % en 2022. Un renchérissement de 15 % au début de l’année 2023 a été décidé pour chacune de ces deux énergies. 4 Enquête sur les travaux de rénovation énergétique des maisons individuelles dite TREMI, datant de 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Il faut en effet rappeler le facteur d’inertie que sont ces restes à charge : malgré la diversité des dispositifs mis en œuvre, après mobilisation de toutes les aides (y compris les certificats d’économie d’énergie (CEE) et aides locales), c’est en moyenne 33 % du montant des travaux qu’il reste à payer aux ménages très modestes et 52 % aux ménages modestes, d’après les calculs de France Stratégie pour l’année 2021. Ces ordres de grandeur se dégradent même en 2022 comme en témoigne le deuxième rapport du Comité d’évaluation du plan France Relance : le reste à charge s’est accru au cours du premier semestre 2022 à 35 % pour les ménages très modestes et 55 % pour les ménages modestes, en raison de la baisse des CEE. L’objectif de 10 % de reste à charge n’est pas atteint et les ménages modestes sont donc peu incités à entreprendre des travaux ambitieux.
 
@@ -982,7 +944,6 @@ Le rôle que peut jouer la rénovation en matière de santé publique ne doit pa
 [^1]: 1 Cf. https://soliha.fr/actualites/le-mouvement-soliha-travaille-de-front-pour-lutter-contre-la-precarit e-energetique-et-prepare-activement-la-massification-de-la-renovation-energetique-performante/. 2 Cf. https://procivis.fr/convention-de-partenariat-etat-procivis-2023-2030/.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Une grande enquête se poursuit et permettra d’aboutir à des résultats plus solides d’ici la fin de l’année 2024. L’étude Rénov’Santé, actuellement en cours, est en effet menée notamment par Soliha et le Centre scientifique et technique du bâtiment (CSTB) en vue d’identifier les dépenses de santé avant et après travaux, afin de déterminer les gains potentiels, qui apparaissent comme un argument en faveur d’un renforcement des aides à la rénovation, dont les montants actuels ne sont pas suffisants.
 
@@ -999,7 +960,6 @@ Deux tiers de l’accroissement des surfaces artificialisées seraient liées à
 Le ZAN aura des conséquences multiples sur le secteur de la construction. Le rapport d’information de Jean-Baptiste Blanc,
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Anne-Catherine Loisier et Christian Redon-Sarrazy, Objectif de zéro artificialisation nette à l’épreuve des territoires, fait au nom de la commission des affaires économiques du Sénat, fait l’estimation suivante : « À raison d’une artificialisation totale moyenne de 28 400 hectares par an environ, le groupe de travail estime qu’un objectif uniforme de réduction de 50 % de l’artificialisation nouvelle, tel que proposé par le projet de loi Climat et résilience, représenterait chaque année un manque à construire de 100 000 logements (dont 88 % de logements individuels), soit plus du tiers des logements construits chaque année (et la moitié des logements individuels)1. »
 
@@ -1022,7 +982,6 @@ Premièrement, les scénarios de « démolition-construction » sont davantage �
 [^2]: 2 Objectif de zéro artificialisation nette à l’épreuve des territoires, Rapport d’information n° 584 (2020-2021) de Jean-Baptiste Blanc, Anne-Catherine Loisier et Christian Redon-Sarrazy, fait au nom de la commission des affaires économiques du Sénat, 12 mai 2021, page 72.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Une étude du Cerema de janvier 2023, qui s’appuie notamment sur une étude de 2018 publiée dans le Journal of Environnemental Management, tend à confirmer qu’un scénario de démolition/construction est nettement plus émetteur de gaz à effet de serre qu’un scénario de réhabilitation du logement : « Dans la cadre d’une [analyse du cycle de vie] ACV du berceau (module A) à la tombe (module C), réalisée sur un bâtiment de bureaux pour un scénario de réhabilitation et un scénario de démolition-reconstruction, [Marique et al., 2018] mettent en avant quels impacts énergétique et carbone de la phase de construction et de démolition sont prépondérants. Leur étude aboutit à la conclusion qu’une réhabilitation énergétique ambitieuse conduit à des impacts environnementaux bien moindres que ceux associés à une reconstruction d’où l’importance d’une analyse en cycle de vie2. » L’étude précise néanmoins que les données sont encore peu nombreuses à ce sujet.
 
@@ -1039,7 +998,6 @@ Ensuite, privilégier la rénovation à la démolition-construction est indispen
 [^2]: 2 Cerema, Prise en compte du carbone dans les projets de rénovation, Rapport d’étude, janvier 2023, page 64. L’étude de 2018 cite par ailleurs une étude de 2008, « Does demolition or refurbishment of old and inefficient homes help to increase our environmental, social and economic viability ? » (A. Power), selon laquelle, au Royaume-Uni, la démolition-reconstruction est en moyenne plus coûteuse que la rénovation des bâtiments. 3 Compte rendu des auditions de la commission d’enquête du 30 mai 2023. 4 Compte rendu des auditions de la commission d’enquête du 30 mai 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Enfin, il ne faut pas oublier le fait que le logement présente également une dimension affective. L’attachement des habitants à leur logement peut les conduire légitimement à préférer la rénovation plutôt que la démolition et la reconstruction. C’est un aspect essentiel des opérations de réhabilitation et de revitalisation menées dans le cadre d’Action cœur de ville ou de l’évolution de la philosophie de l’Agence nationale pour la rénovation urbaine, l’Anru. Après avoir privilégié la démolition, elle s’oriente vers plus de réhabilitation profonde notamment lorsqu’il s’agit de patrimoine architectural remarquable du XXe siècle comme les tours nuages à Nanterre conçue par l’architecte Émile Aillaud.
 
@@ -1062,7 +1020,6 @@ La part de la rénovation dans le volume global d’activité de la filière du 
 [^3]: 3 Capeb, Hausse des prix et difficultés d’approvisionnement chez les artisans du bâtiment, octobre 2022. 4 FFB.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Ces petites entreprises artisanales de moins de 10 salariés sont la composante majoritaire du secteur du bâtiment français, représentant 95 % des entreprises du secteur et réalisant 37 % du chiffre d’affaires global. Selon la Capeb, la rénovation est leur activité principale : pour 99 % des entreprises du secteur qui sont des PME de moins de 20 salariés, les activités d’amélioration et de rénovation des logements (qui comprennent la rénovation énergétique mais ne s’y limitent pas) représentent 56 % de leur activité globale2.
 
@@ -1085,7 +1042,6 @@ En particulier, le secteur du chauffage et du refroidissement fait preuve d’un
 [^7]: 7 SDES, Chiffre clés des énergies renouvelables, édition 2021, juillet 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Les ventes de PAC géothermiques et de chauffe-eau solaires bénéficient également de cette accélération avec une augmentation des ventes de respectivement 7 % et 17 % en 2022 selon Uniclima, syndicat des industries thermique, aéraulique et frigorifique.
 
@@ -1102,7 +1058,6 @@ Une filière française se structure néanmoins, notamment dans la production d�
 [^3]: 3 Ibid.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 La filière française de matériaux de construction devient plus performante également : l’association française des industries de matériaux et de composants pour la construction (AIMCC) regroupe 7 000 entreprises, dont plus de 60 % sont des PME, produisant sur le territoire français1. L’entreprise Saint-Gobain, dont le directeur général a été auditionné par la commission d’enquête dispose de 88 usines françaises fabriquant des matériaux de construction à destination du marché français, dont 50 % des ventes sont effectuées pour des opérations de rénovation. Lors de son audition, Benoît Bazin a réitéré l’engagement de Saint-Gobain envers « la souveraineté industrielle et [le] poids économique » de la France.
 
@@ -1111,7 +1066,6 @@ Les industries productrices de matériaux isolants, entendues par la commission 
 [^1]: 1 AIMCC, Chiffres clés.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 La filière isolation n’a par ailleurs pas été sujette à des difficultés d’approvisionnement liées à la conjoncture économique. Les représentants de la filière ont déclaré lors de l’audition que les matières premières - sable et basalte - nécessaires à la fabrication des laines minérales étaient abondantes et ces matériaux étaient principalement manufacturés à partir de matières recyclées issues de la récupération de verre et de chutes et de déchets de construction : à 80 % pour la laine de verre et 40 % pour la laine de roche. Toutefois, le programme des Nations unies pour l’environnement alerte1 sur les tensions existantes en matière d’extraction et de gestion du sable, deuxième ressource la plus exploitée au monde après l’eau et essentielle dans la lutte contre le réchauffement climatique et le soutien de la biodiversité.
 
@@ -1124,7 +1078,6 @@ Des enjeux de formation aux nouvelles pratiques de rénovation énergétique s�
 [^1]: 1 Programme des Nations unies pour l’environnement, Sand and sustainability : 10 strategic recommendations to avert a crisis, 26 avril 2022. 2 Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte. 3 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 4 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## La formation continue
 
@@ -1145,7 +1098,6 @@ Si le programme Feebat complète son offre de formation continue avec une offre 
 Certaines formations initiales sectorielles indispensables à la conduite d’une rénovation performante sont cependant bien développées, notamment dans le secteur du chauffage et du refroidissement : l’Afpac recense près de 15 formations diplômantes conduisant aux métiers de techniciens dans les systèmes énergétiques (hors diplômes d’ingénieur), dispensées dans plus de 350 établissements scolaires et centres de formation d’apprentis (CFA) en France.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ## La formation au bâti ancien
 
@@ -1162,7 +1114,6 @@ Les opportunités de formation initiale pour les ouvriers et entrepreneurs du b�
 S’agissant des architectes, l’école d’architecture de Chaillot, centre de formation de la cité de l’architecture et du patrimoine qui assure la formation des futurs architectes et urbanistes de l’État - dont font partie les architectes des bâtiments de France - aux enjeux de la rénovation patrimoniale a étoffé son offre avec des formations continues à destination des professionnels, des maîtres d’œuvre, mais également des élus. De même, l’école nationale supérieure d’architecture de Grenoble dispose depuis 2011 d’un programme de recherche « architecture, environnement et cultures constructives ». Le projet aborde la conservation et la gestion du patrimoine architectural comme un levier de développement local et comme vivier de ressources pouvant être mobilisées afin de construire l’avenir de manière sobre et économe.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 ## L’offre de formation RGE
 
@@ -1187,7 +1138,6 @@ La qualification « reconnu garant de l’État » (RGE) est délivrée par les 
 [^1]: 1 Sources : entreprendre-servicepublic.fr, Qualifelec, Qualibat, Qualit’EnR, Certibat, Qualitel, Ademe
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Ces formations donnent lieu à une qualification RGE pour une durée de quatre ans, sous conditions d’un contrôle conforme dans les deux ans suivant la formation. Cependant, les organismes certificateurs observent une baisse du nombre d’entreprises labellisées RGE, et ce malgré la hausse du nombre de rénovations : elles n’étaient plus que 63 000 au 31 décembre 2022 contre 65 031 un an auparavant selon l’Ademe, sur 565 630 PME travaillant dans le bâtiment1. Cette baisse des qualifications des petites entreprises s’explique par les variations des aides, l’arrêt de certaines subventions rendant inutiles certaines qualifications sectorielles.
 
@@ -1206,7 +1156,6 @@ Le manque de continuité et de stabilité de la politique publique de rénovatio
 [^1]: 1 Source : Capeb, Chiffres clés, 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## d’adjonction ou de soustraction d’un certain nombre d’éléments, qui rendent l’exercice difficile. »
 
@@ -1223,7 +1172,6 @@ M. Pelletier souligne cependant qu’en dépit de nombreuses zones d’ombre, ce
 [^1]: 1 Anah, 2023.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Le programme des certificats d’économie d’énergie (CEE) a su conserver sa forme, avec une marque déposée identifiable. Son contenu a cependant évolué, avec une modification du spectre des opérations subventionnées au gré des différentes périodes qui peut être source d’instabilité pour les professionnels. La Filmm a fait savoir à la commission que la fin du « Coup de pouce isolation CEE » en 2021 et la chute des cours des CEE en 2022 a fragilisé la filière isolation, et ce malgré la hausse du volume de CEE de 25 % constatée au deuxième trimestre 2022. De plus, le fonctionnement opaque des CEE est peu compréhensible pour le citoyen, celui-ci disposant d’un vocabulaire propre (obligé, délégataire, éligible) et étant distribué par de nombreux acteurs tels que des fournisseurs d’énergie, des enseignes de la grande distribution et des acteurs spécialisés.
 
@@ -1232,7 +1180,6 @@ En outre, des dispositifs plus volatiles tels que « Isolation des combles à 1�
 Ce manque de continuité se retrouve également dans le service public de la rénovation, qui a changé cinq fois d’intitulé et deux fois de mode de financement depuis 2001. Aux Points infos énergie ont succédé les Espaces infos énergie, intégrés en 2013 au sein des Points rénovation info service (PRIS). Ces derniers ont été transformés en points conseils du réseau Faciliter, accompagner, informer à la rénovation énergétique (Faire) en 2018. Au premier janvier 2022, ces derniers ont été remplacés par les espaces de conseil France Rénov’. La Fédération des agences locales énergie climat (Alec-Flame) s’est irritée lors de son audition par la commission d’enquête du manque de lisibilité du dispositif de service public de la rénovation et de cette succession de « marques ». Sa présidente, Maryse Combres, affirme que « ce manque de lisibilité touche également le financement, y compris celui des missions. Aux financements assurés par l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe) et les régions a succédé le programme Sare (Service d’accompagnement pour la rénovation énergétique), entre l’État et la région ou les départements, quand celle-ci n’a pas souhaité assumer cette compétence ». Le renouvellement annuel du dispositif Sare est une grande source d’inquiétude pour les collectivités, manquant de visibilité sur la pérennité de ce programme : la prolongation du Sare jusqu’en avril 2024 n’a été annoncée par le Gouvernement que le 25 mai dernier.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Cette succession de changements provoque la méfiance des citoyens dans les accompagnements proposés, pourtant centraux dans l’orientation des usagers vers des opérations de rénovation adaptées à leurs besoins et à ceux de leurs logements. Alors que la constance et la continuité sont clés dans la conduite de cette politique publique de rénovation énergétique au risque de déconcerter les usagers comme les professionnels, les changements de trajectoires et les opérations « marketing » ont peiné à faire du service public de rénovation énergétique français un dispositif clairement identifié.
 
@@ -1249,7 +1196,6 @@ En Belgique, la gestion de politique de rénovation énergétique est une compé
 [^1]: 1 Sénat, Étude de législation comparée n°320 sur la rénovation énergétique des logements, 12 avril 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 S’agissant de la Suisse, il faut souligner la pérennité du Programme Bâtiments, principal outil d’aide à la rénovation énergétique des logements en place depuis 2010, dont la Confédération et les cantons sont collectivement responsables. La Confédération est en charge du cadre de ce programme et en assure une partie du financement, tandis que les cantons sont chargés de sa mise en application. Ainsi, ce sont les cantons qui définissent chacun les opérations qu’ils subventionnent, sur la base du modèle d’encouragement harmonisé des cantons (ModEnHa) fixant des conditions minimales. Aux aides du Programme Bâtiments s’ajoutent des aides proposées par les cantons et des mesures fiscales cantonales. Certaines banques proposent également des crédits hypothécaires, indépendamment d’un dispositif confédéral.
 
@@ -1264,7 +1210,6 @@ a) MaPrimeRénov’
 La prime de transition énergétique, plus communément appelée « MaPrimeRénov’ », a été créée par la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, et avait vocation à remplacer le crédit d’impôt pour la transition énergétique (CITE). En effet, MaPrimeRénov’ rend possible le versement de l’aide de façon contemporaine à la réalisation des travaux, contrairement au CITE, qui était versé l’année suivant leur paiement. L’une des raisons du remplacement du crédit d’impôt était la limitation de la pression sur la trésorerie des ménages. Les anciens ministres auditionnés ont toutefois reconnu, pour le regretter, que l’objectif avait été essentiellement budgétaire et visait à réduire la dépense. Le niveau initial de subvention n’a pu être retrouvé qu’avec le Plan de relance.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Ce dispositif est parfois appelé « MaPrimeRénov’ nationale » par l’Anah, pour le distinguer de MaPrimeRénov’ Sérénité qui est réservée aux ménages des catégories modestes et très modestes, et MaPrimeRénov’ Copropriétés, qui vise les logements collectifs. Cette dénomination sera réemployée dans la suite du rapport, dans les cas où elle sera nécessaire pour éviter la confusion avec les autres primes.
 
@@ -1286,7 +1231,6 @@ Tous les ménages propriétaires ont accès à MaPrimeRénov’, quel que soit l
 et de la cohésion des territoires
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Les plafonds diffèrent également selon les types de travaux réalisés : pour les ménages les plus modestes, l’installation d’un poêle à granulés peut être financée au maximum à 3 000 euros, tandis que pour les mêmes ménages, l’installation d’une pompe à chaleur géothermique peut être financée à hauteur de 10 000 euros. Le tableau suivant donne les aides auxquelles ont droit différentes catégories pour la réalisation d’un geste de rénovation courant.
 
@@ -1306,7 +1250,6 @@ Il faut relever que les ménages aux revenus les plus élevés n’ont droit à 
 Depuis le 1er juillet 2021, MaPrimeRénov’ est également ouvert aux propriétaires bailleurs. Cette disposition, qui originellement ne devait durer que le temps plan de relance, a été pérennisée en 2023. Les bailleurs bénéficiaires de la prime doivent cependant s’engager à louer leur bien à titre de résidence principale pendant 5 ans à compter de la date de paiement du solde.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 b) MaPrimeRénov’ Sérénité
 
@@ -1331,7 +1274,6 @@ d) Les forfaits associés à MaPrimeRénov’
 Le forfait « rénovation globale » est réservé aux ménages qui ont des ressources supérieures aux plafonds de MaPrimeRénov’ Sérénité. Pour en bénéficier, les ménages doivent réaliser un audit énergétique, effectué par un auditeur labellisé RGE, et engager des travaux qui doivent permettre un gain énergétique d’au moins 55 % par rapport à la consommation initiale. Son montant est de 10 000 euros pour les ménages aux revenus intermédiaires, et de 5 000 euros pour les ménages aisés. Ce forfait a été revalorisé en 2023 : l’année précédente, il était de 7 500 euros pour les ménages aux revenus intermédiaires et de 3 500 pour les ménages aisés.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Le forfait « bonus sortie de passoire énergétique » est attribué lorsque la consommation conventionnelle initiale du logement était supérieure ou égale 331 kWh/m²/an d’énergie primaire avant la réalisation des travaux, et lorsqu’elle est inférieure à ce seuil après la rénovation. Son montant est de 1 500 euros pour les ménages aux ressources modestes ou très modestes, de 1 000 euros pour les ménages aux ressources intermédiaires, et de 500 euros pour les ménages aisés.
 
@@ -1350,7 +1292,6 @@ Le montant des CEE dépend de nombreux paramètres, tels que l’emplacement gé
 [^1]: 1 https://www.ecologie.gouv.fr/sites/default/files/Catalogue %20des %20fiches %20d %27op %C3 % A9rations %20standardis %C3 %A9es %20CEE.pdf.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Le rôle de l’Anah dans la valorisation des certificats d’économie d’énergie
 
@@ -1379,7 +1320,6 @@ Le programme ECO est géré par les fournisseurs d’énergie et financé par un
 ### L’autorité des marchés du gaz et de l’électricité (Office of Gas and
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Electricity Markets - Ofgem) est responsable du suivi du programme ECO pour le compte du ministère de la sécurité énergétique. Elle a pour missions d’allouer à chaque fournisseur sa part des objectifs, de surveiller leurs progrès, de vérifier s’ils remplissent leurs obligations, d’assurer la conformité et de prévenir et détecter les fraudes.
 
@@ -1406,7 +1346,6 @@ La perte de confiance dans les dispositifs d’aides à la rénovation est caus�
 D’une part, l’érosion de la confiance des usagers s’explique par la complexité du système de demande d’aide, les nombreux dysfonctionnements de la plateforme MaPrimeRénov’ et l’absence d’accompagnement humain occasionnée par la dématérialisation totale du système de demande d’aide.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Cet effritement est complété par les nombreuses fraudes, escroqueries et malfaçons, qui, même si elles restent faibles, alimentent la défiance des consommateurs.
 
@@ -1421,7 +1360,6 @@ La longueur excessive de certains délais de validation des dossiers et de verse
 Cette rigidité est accentuée par la centralisation excessive du système, qui n’est pas compensée par la présence de conseillers locaux au contact des usagers. Ainsi, les agents des antennes locales de l’Anah, les conseillers France Rénov’ et les agences locales énergie climat (Alec) n’ont pas le droit d’accéder aux dossiers individuels des usagers. Sans accès et possibilité d’édition des dossiers, les agents qui recueillent les plaintes ne peuvent apporter de solution à des dysfonctionnements pourtant aisément résolubles, notamment pour des erreurs de saisie d’informations personnelles ou de téléversement de documents justificatifs.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 La numérisation excessive du service est également mise en cause par la Défenseure des droits, MaPrimeRénov’ ne proposant pas de dépôt de dossier de demande physique. La volonté de massifier le recours à MaPrimeRénov’ est la raison de ce choix du « tout numérique », un pari toutefois gagnant au regard des plus de 1,8 million de demandes déposées (MaPrimeRénov’, MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés confondues) depuis 2020. Cette exclusivité donnée au numérique a cependant pour effet de délaisser toute une partie de la population peu familière des outils numériques, estimée à 31,5 % de la population totale, notamment les plus âgés de nos concitoyens. Sans droit à une alternative – le dépôt d’un dossier sous format papier auprès d’un guichet Anah local, d’un guichet France Rénov’ ou d’une Alec -, le dispositif exclut une partie de la population souvent précarisée.
 
@@ -1434,7 +1372,6 @@ L’Anah a mené une enquête de satisfaction auprès des bénéficiaires, dont 
 La directrice de l’Anah ne minimise pas pour autant ce nombre de dossiers qui demeurent « 500 dossiers de trop ». Elle indique que l’Anah a « donc mis en place une équipe dédiée, qui, dès qu’il y a signalement, prend en charge le ménage et le replace dans un parcours normalisé, ce qui peut être compliqué ».
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 b) Une confiance érodée par les malfaçons, les fraudes et les escroqueries
 
@@ -1447,7 +1384,6 @@ D’après les informations transmises par la DGCCRF et sur la base de ses grand
 La DGCCRF fait état d’un niveau de verbalisation administrative et pénale dans le secteur de la rénovation énergétique très supérieur à la moyenne des autres secteurs, avec 131 avertissements, 111 injonctions administratives, 34 procès-verbaux administratifs et 89 procès-verbaux au pénal recensés pour 2021, ces chiffres n’incluant pas les dossiers contentieux traités par d’autres services, tels que la police ou la gendarmerie, notamment en cas de requalification délictuelle des faits par le procureur à l’instar de cas d’escroquerie, d’abus de biens sociaux, etc.. L’indu généré par la fraude s’élève à 92 millions pour cette année. Pour le sous-directeur santé, logement et industrie de la DGCCRF auditionné par la commission d’enquête, cette prévalence de la fraude s’explique par le fait que « le marché de la rénovation énergétique, encore en phase transitoire, n’a pas encore atteint un degré de maturité suffisant. Il en résulte une inadéquation entre, d’une part, une demande de travaux fortement stimulée par les autorités publiques grâce à des aides et, d’autre part, une offre de services fiable qui demeure aujourd’hui limitée ».
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 De manière plus générale, la commission relève que les anomalies constatées par la DGCCRF sont de nature variée, et vont de manquements involontaires causés par une méconnaissance des exigences du code de la consommation jusqu’à des cas d’escroquerie en bande organisée, en passant par un respect’ insuffisant du droit de rétractation’. De nombreuses pratiques irrégulières correspondent au non-respect des droits des consommateurs en matière de vente hors établissement commercial, à des manquements relatifs à l’information précontractuelle sur les prix et les conditions particulières de vente, à la violation des règles applicables au crédit affecté et à l’usage de pratiques commerciales trompeuses, voire agressives. Les pratiques frauduleuses sont diverses comme en témoigne une enquête réalisée par le journal spécialisé Le Moniteur1 qui révèle des faits accablants : partage de « bonnes pratiques » entre escrocs, création de faux comptes MaPrimeRénov’ visant à récupérer les subventions à l’insu des usagers par l’usurpation des identifiants France Connect, etc. L’escroquerie n’est pas en reste : installations de dispositifs importés non conformes, abandons de travaux, usagers engagés par un devis alors qu’ils pensaient signer un bon de passage, souscription cachée à des crédits, affichages frauduleux de label RGE par des entreprises non qualifiées sont autant de pratiques constatées par les enquêteurs. La DGCCRF précise que certains professionnels abusent le consommateur de la prise de contact à la conclusion du contrat, et vont parfois jusqu’à imposer la réalisation de travaux en raison de prétendus programmes publics, audits énergétiques gratuits, homologations, commissions « officielles », qui sont en réalité inexistantes. Certaines entreprises peuvent même, dans certains cas, recourir à des menaces pour s’assurer de l’obtention du chantier.
 
@@ -1456,7 +1392,6 @@ Les tableaux suivants récapitulent la répartition des suites répressives par 
 [^1]: 1 Pierre Pichère (2023), « Les escrocs de la réno », Le Moniteur.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ## Anomalies ayant conduit à des sanctions après contrôle
 
@@ -1471,7 +1406,6 @@ Il est souligné que certaines entreprises, malgré de précédentes sanctions a
 Les anomalies relevées par la DGCCRF sont loin de représenter des exceptions, surtout qu’elles peuvent être rapprochées d’autres enquêtes portant sur le secteur de la rénovation : l’entreprise Spekty, tiers de confiance accrédité par le Cofrac pour la réalisation d’inspections dans le cadre du dispositif CEE fait ainsi état pour sa part d’un taux de non-conformité d’environ 25 % des entreprises contrôlées sur site, quel que soit le niveau de travaux. Le Moniteur relève que les bureaux de contrôle ne font pas non plus preuve d’exemplarité en la matière : 27 % de ces structures présentent un lien avec des entreprises du secteur ou des CEE, faisant courir le risque de verrouiller toute une chaîne de valeur, à travers un fonctionnement en vase clos en impliquant un énergéticien, un délégataire de ces CEE, des entreprises de travaux, un bureau de contrôle et un évaluateur thermique.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 L’interdiction du démarchage téléphonique par la loi du 24 juillet 2020 visant à encadrer le démarchage téléphonique et à lutter contre les appels frauduleux n’a pas fait disparaître cette pratique frauduleuse, comme le regrette UFC-Que Choisir, certains usurpant une qualité de fonctionnaire ou de conseiller France Rénov’ pour le faire. L’association de consommateurs souligne également que d’autres types de démarchage ont vu le jour à la suite de cette interdiction comme le démarchage par SMS et le démarchage physique au porte-à-porte – les deux tiers des 10 000 plaintes reçues en 2021 par UFC-Que Choisir sont d’ailleurs liées au démarchage physique.
 
@@ -1482,7 +1416,6 @@ Le manque d’information des consommateurs au sujet de leurs droits contribue �
 Cette perte de confiance est aggravée par l’absence de garantie d’atteinte de performance et d’économie d’énergie, véritable angle mort des politiques publiques de rénovation. Selon UFC-Que Choisir, cela provoque une rupture de confiance des citoyens envers les professionnels de la rénovation - et ce même lorsqu’ils sont en règle -, s’estimant trompés par ces opérations coûteuses de travaux ne tenant pas leurs promesses en termes de réduction des factures et de retour sur investissement. En effet, les gains énergétiques réels des rénovations énergétiques ne sont pas calculés : seuls les gains conventionnels peuvent l’être, par le biais des DPE ou des travaux déclarés dans le cadre des CEE ou de MaPrimeRénov’. L’ONRE, dans ses études actuelles, estime à 3,6 MWh les gains conventionnels réalisés en moyenne par logement rénové en 2020. Lors de l’audition, les membres de l’Observatoire ont précisé mener des travaux sur un million de ménages afin de calculer les gains énergétiques réels. L’objectif est, selon la sous-directrice des statistiques et de l’énergie Bérangère Mesqui, « en comparant les données des ménages qui ont rénové et de ceux qui ne l’ont pas fait, [d’]observer, à un niveau macroéconomique, l’impact de la rénovation sur la consommation réelle. »
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## 4. Un modèle économique en mal de définition
 
@@ -1509,7 +1442,6 @@ Dans les conditions actuelles, pour la rénovation globale d’un logement indiv
 [^1]: 1 Guillaume Dolques, Maxime Ledez, Hadrien Hainaut, Quelles aides publiques pour la rénovation énergétique des logements ? PanelRénov’ : un outil pour analyser la viabilité économique des projets de rénovation, février 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Les conclusions du rapport présenté par Olivier Sichel1 sont semblables : actuellement le reste à charge est trop élevé pour les ménages, qui ne peuvent pour les plus modestes financer de telles sommes sur leurs fonds propres. Le reste à charge est estimé à 37 % pour les ménages très modestes et à 50 % pour les ménages modestes dans le cadre d’une rénovation globale BBC : les subventions (MaPrimeRénov’ et CEE) couvrent donc respectivement 63 % et 50 % des coûts engagés par les ménages, un montant trop faible pour inciter les ménages à choisir ce type de rénovation.
 
@@ -1520,7 +1452,6 @@ Les solutions complémentaires de prêt à la rénovation ne sont pas nécessair
 [^1]: 1 Olivier Sichel, Rapport pour une rénovation énergétique massive, simple et inclusive des logements privés, mars 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 <!-- tableau id=p072-t134 pages=72 -->
 - **Titre** : Reste à charge pour la rénovation BBC d’une maison individuelle, estimée à 42 000 € de travaux
@@ -1548,7 +1479,6 @@ La valeur actuelle nette est un indicateur plus complet que le retour sur invest
 [^1]: 1 Un ménage reste en moyenne environ huit ans dans un même logement.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Selon l’I4CE, dans les conditions actuelles la rénovation est peu profitable, en raison d’un retour sur investissement supérieur à dix ans et d’une valeur actuelle nette toujours négative quinze ans après les travaux.
 
@@ -1567,7 +1497,6 @@ Ces chiffres, rapportés au nombre total de logements en France (37,2 millions d
 [^1]: 1 Après que son champ a été réduit en 2020, le CITE a été supprimé pour l’ensemble des dépenses effectuées depuis le 1er janvier 2021. 2 Qui est devenue « MaPrimeRénov’ Sérénité » depuis 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 ## 1. L’augmentation du nombre de demandes a été accompagnée d’une augmentation des crédits consacrés à MaPrimeRénov’
 
@@ -1580,7 +1509,6 @@ Par ailleurs, contrairement au CITE, le dispositif touche principalement les mé
 [^1]: 1 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 189. 2 Compte rendu des auditions de la commission d’enquête du 27 mars 2023.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 <!-- tableau id=p075-t134 pages=75 -->
 - **Titre** : Nombre de demandes, de dossiers engagés et de dossiers soldés pour les trois volets du programme « MaPrimeRénov’ » entre 2020 et 2022
@@ -1613,7 +1541,6 @@ Au regard du nombre de demandes, il est indéniable que MaPrimeRénov’ est un 
 Dans le même temps, MaPrimeRénov’ Sérénité connaît une diminution à la fois des demandes et des engagements (- 17,7 % de dossiers engagés entre 2021 et 2022), qui peut légitimement soulever des inquiétudes, au regard de la place que prend le dispositif dans la politique de rénovation globale.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 b) Le ralentissement de la hausse des crédits consacrés à MaPrimeRénov’
 
@@ -1643,7 +1570,6 @@ Le programme 174 désigne le programme « Énergie, climat et après-mines » de
 L’augmentation des crédits destinés à MaPrimeRénov’ pourrait être nuancée en prenant en compte les coûts du CITE, que la prime a vocation à remplacer, mais qui, de manière résiduelle, représente toujours un coût pour les finances publiques.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Il faut toutefois remarquer que le CITE était moins ciblé que MaPrimeRénov’. Pour cette raison, le deuxième rapport du comité d’évaluation de France Relance indique qu’en 2021 « MaPrimeRénov’ a […] permis en moyenne 40 % d’économies supplémentaires par logement par rapport au CITE » (tout en soulignant qu’il s’agit de gains théoriques), et Thierry Repentin que « la moyenne d’économies finales par logement et par an est passée de 3,9 mégawattheures (MWh) avec le CITE à 5,6 MWh avec MaPrimeRénov’, soit un gain de 44 %1. » Ensuite, l’augmentation des dépenses n’en reste pas moins réelle, surtout entre 2021 et 2022, comme le montre le tableau suivant.
 
@@ -1667,7 +1593,6 @@ MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés ont connu une mo
 [^1]: 1 Compte rendu de l’audition de l’Anah.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 <!-- tableau id=p078-t149 pages=78 -->
 - **Titre** : Crédits consacrés à MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés
@@ -1699,7 +1624,6 @@ Si l’on considère l’ensemble du programme MaPrimeRénov’1, l’Anah chiff
 [^1]: 1 Qui inclut MaPrimeRénov’ « nationale », MaPrimeRénov’ Sérénité, et MaPrimeRénov’ Copropriétés.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Ce nombre est en augmentation sur ces dernières années. En effet, 65 939 rénovations globales ont été réalisées en 2022, contre 57 117 en 2021 et 51 967 en 2020. Ces chiffres sont cependant loin des objectifs de rénovation globale de 500 000 logements chaque année prévus par la loi de transition énergétique pour une croissance verte de 2015, dans l’objectif que l’ensemble du parc immobilier français soit conforme aux normes « bâtiment basse consommation » (BBC) à l’horizon 2050. Ils ne correspondent pas non plus aux objectifs de la SNBC 2020, dont l’objectif est la rénovation complète de 370 000 logements par an jusqu’en 2030, puis de 700 000 logements par an entre 2030 et 2050.
 
@@ -1716,7 +1640,6 @@ La faible proportion des rénovations globales s’explique par la propension de
 [^1]: 1 Pour rappel, ce forfait ne concerne que MaPrimeRénov’ « nationale ». Les personnes qui bénéficient de MaPrimeRénov’ Sérénité ne peuvent pas y prétendre.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Les chiffres plus récents du bilan de l’Agence nationale de l’habitat indiquent qu’au cours de l’année 2022, MaPrimeRénov’ a financé à 20 % des travaux d’isolation, et à 66,5 % des chauffages, avec une majorité d’installations de pompes à chaleur air/eau et de poêles à granulés. Par ailleurs, la Cour a répété cette observation dans son référé sur la rénovation énergétique des bâtiments d’octobre 2022 : « on observe que les consommateurs sollicitent essentiellement des aides en faveur de gestes isolés de rénovation, en l’absence d’un plan d’ensemble visant l’atteinte d’une haute performance énergétique. »
 
@@ -1733,7 +1656,6 @@ Cependant, considérer les trois aides comme un tout soulève plusieurs difficul
 [^1]: 1 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 194. 2 Réponses de l’Anah au questionnaire du rapporteur de la commission d’enquête.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Enfin, les réalisations de MaPrimeRénov’ « nationale » en termes de rénovation globale n’en restent pas moins inférieures aux prévisions. L’Anah reconnaît ce fait, en indiquant que « désormais, l’enjeu est de permettre un saut qualitatif des rénovations réalisées, en promouvant la rénovation globale des logements. Au 1er trimestre 2023, les forfaits pour la rénovation globale ont été augmentés afin de concourir à cet objectif1. »
 
@@ -1761,7 +1683,6 @@ En termes de gains énergétiques, les chiffres présentés par l’Anah montren
 [^1]: 1 Réponses de l’Anah au questionnaire du rapporteur de la commission d’enquête. 2 Référé S2022-1527 de la Cour des comptes sur la rénovation énergétique des bâtiments, 28 juillet 2022, page 5.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Les chiffrages proposés par l’Anah sont supérieurs au chiffrage réalisé par plusieurs autres sources. Le rapport Cœuré estime que le gain théorique des dossiers validés en 2021 serait de 3,7 TWh sur un an : « Les dossiers validés en 2021 dans le cadre de MaPrimeRénov’ permettraient au total d’obtenir un gain énergétique théorique égal à 3,7 TWh/an (soit 0,8 % de la consommation énergétique des résidences principales en France en 2020) ». L’ONRE en revanche considère que seuls 2,0 TWh auraient été économisés sur l’année 2021.
 
@@ -1789,7 +1710,6 @@ L’Anah communique sur les dossiers engagés tandis que l’ONRE communique sur
 Source : Réponses de l’Agence nationale de l’habitat au questionnaire du rapporteur
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 La moyenne d’économies d’énergie réalisées par logement rénové est plus importante pour MaPrimeRénov’ Sérénité que pour MaPrimeRénov’ « nationale », ce qui est logique dans la mesure où le premier dispositif est centré sur les rénovations globales.
 
@@ -1813,7 +1733,6 @@ Toutefois, lorsque l’on compare les gains énergétiques des deux dispositifs 
 La consommation énergétique du secteur résidentiel dans un scénario « Rénovation ABC » proposé par le ministère de la transition écologique, c’est-à-dire un scénario avec 64 % des logements relevant des classes A ou B, et 33 % des logements relevant de la classe C, reviendrait à 182 TWh/an. Sachant que la consommation en 2021 du parc résidentiel était d’environ 492,4 TWh/an, l’effort de réduction des consommations représenterait un effort de réduction de 310,4 TWh, soit une économie de l’ordre de 10,7 TWh par an.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Si l’on additionne les gains d’énergie présentés par l’Anah sur l’ensemble du programme MaPrimeRénov’, on obtient 5,2 TWh en 2021 et 5,1 TWh en 2022, ce qui représenterait la moitié de la cible. De plus, il faut rappeler que ces chiffrages présentent des gains théoriques, calculés à partir du type et du nombre de gestes réalisés. En particulier, ils ne prennent pas en compte :
 
@@ -1838,7 +1757,6 @@ Il ne faut toutefois pas oublier que le chiffre de 1,85 MtCO2 évitées est, tou
 [^1]: 1 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 206. 2 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 214.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Pour autant, il apparaît que MaPrimeRénov’, en se focalisant sur des monogestes du type changement de chauffage, est un dispositif plus efficace en termes de réduction des gaz à effet de serre que pour l’atteinte de l’objectif du parc logement niveau basse consommation à l’horizon 2050.
 
@@ -1862,7 +1780,6 @@ On constate une forte augmentation des CEE distribués en 2019 et en 2020, qui, 
 [^1]: 1 « Les rénovations énergétiques aidées du secteur résidentiel entre 2016 et 2020 » - résultats provisoires, Observatoire national de la rénovation énergétique, page 4. 2 « Les rénovations énergétiques aidées du secteur résidentiel entre 2016 et 2020 » - résultats provisoires, Observatoire national de la rénovation énergétique, page 6.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Il faut toutefois à nouveau rappeler que les gains d’énergie formulés sont théoriques, et que toutes les réserves formulées pour les chiffres présentés par MaPrimeRénov’ sont également applicables aux CEE. L’ONRE écrit ainsi : « Cette estimation théorique, fondée sur une modélisation technique des logements, peut toutefois différer des économies d’énergie réelles associées aux rénovations, tant pour des raisons liées à la qualité effective des travaux qu’à d’éventuels changements de comportement concernant la température ambiante après rénovation. Le ménage choisit alors de "reconvertir" une partie des gains énergétiques en gains de confort : c’est ce que l’on appelle "l’effet rebond". Plus largement, la consommation conventionnelle peut s’éloigner de la consommation réelle, celle-ci dépendant des usages du ménage occupant. »1 Ces mesures sont ainsi dites « conventionnelles2 ».
 
@@ -1885,7 +1802,6 @@ Par ailleurs, l’effet rebond n’est pas intégré à ce décompte, que l’en
 [^3]: 3 Ademe, Évaluation du dispositif des certificats d’économies, 2020, page 15. Note : MWhc se lit « Mégawatt-heure cumac », cumac signifiant « cumulé et actualisé ». Cette unité de mesure est utilisée dans le cadre des certificats d’économie d’énergie pour aider à la détermination de la valeur financière des économies d’énergie réalisées.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 ## Décomposition de la mesure de l’efficacité des certificats d’économie d’énergie
 
@@ -1902,7 +1818,6 @@ Afin de répondre au constat d’une politique qui n’atteint pas ses objectifs
 [^1]: 1 Ademe, Évaluation du dispositif des certificats d’économies, 2020, page 16.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## 1. Près de deux ans après la promulgation de la loi Climat et résilience, le déploiement des nouveaux outils reste partiel
 
@@ -1917,7 +1832,6 @@ Le risque de cette interdiction est ainsi de créer un effet d’éviction sur l
 Pour d’autres instruments de la loi, il est bien évidemment trop tôt pour en mesurer l’impact.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 <!-- tableau id=p089-t149 pages=89 -->
 - **Titre** : Échéancier d’entrée en vigueur des principales mesures relatives à la rénovation énergétique de la loi du 22 août 2021 dite « Climat et résilience »
@@ -1940,7 +1854,6 @@ Pour d’autres instruments de la loi, il est bien évidemment trop tôt pour en
 [^1]: 1 Cette obligation est applicable aux syndicats de copropriétaires comprenant plus de 200 lots à usage de logements, de bureaux ou de commerces. 2 Entrée en vigueur différée à 2025 pour les copropriétés de moins de 200 lots et à 2026 pour les copropriétés de moins de 50 lots.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 ## 2. Un DPE opposable avant d’être vraiment fiabilisé
 
@@ -1961,7 +1874,6 @@ Aujourd’hui, le DPE, dont la fiabilité a été renforcée fait encore l’obj
 De plus, un problème d’homogénéité des DPE est constaté. De nombreux ménages constatent des écarts de DPE entre diagnostiqueurs pour un même logement en raison souvent de l’insuffisance des informations transmises ou pouvant l’être par les propriétaires en l’absence de carnet d’information du logement qui n’est entré en vigueur que depuis le 1er janvier 2023 (article 167 de la loi Climat et résilience).
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Cet écart entre les évaluations est susceptible d’entraîner en retour un manque de confiance des ménages, et contribue également à réduire l’acceptabilité sociale des politiques qui s’appuient sur cet outil.
 
@@ -1984,7 +1896,6 @@ Ce dispositif fait l’objet de deux critiques, qui remettent en cause l’effic
 Ce manque d’attractivité s’explique par plusieurs facteurs : le processus de qualification, qui consiste à avoir un seul référent RGE, tend à ne pas prendre en compte la taille de l’entreprise, ce qui décourage les plus petites entreprises. Ainsi, la baisse observée des entreprises RGE s’observe particulièrement dans les entreprises de moins de cinq salariés, tandis que dans les entreprises de plus de 20 salariés, le nombre d’entreprises certifié est stable.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Surtout, l’orientation sociale prise durant ces dernières années par la politique d’aide à la rénovation énergétique décourage les entreprises : si la clientèle visée par l’entreprise n’est pas éligible aux aides à la rénovation énergétique, l’entreprise n’est que faiblement incitée à effectuer des démarches pour être qualifiée RGE.
 
@@ -1999,7 +1910,6 @@ Le label RGE n’a donc pas encore pleinement trouvé sa place : le point d’é
 [^1]: 1 Article 1, Arrêté du 3 juin 2020 modifiant l’arrêté du 1er décembre 2015 relatif aux critères de qualifications requis pour le bénéfice du crédit d’impôt pour la transition énergétique et des avances remboursables sans intérêt destinées au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ## 4. Mon Accompagnateur Rénov’ : un nouvel outil aux contours incertains
 
@@ -2022,7 +1932,6 @@ L’enjeu principal de cet outil en cours de déploiement est son intégration d
 [^4]: 4 Olivier Sichel, Rapport pour une réhabilitation énergétique massive, simple et inclusive des logements privés, 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Cette question de l’articulation concerne aussi l’offre d’accompagnement existante : la question du doublon avec le réseau existant d’agences locales énergie-climat (Alec) dans les intercommunalités se pose. Ce nouveau dispositif pourrait ainsi mettre en concurrence un service public local avec une offre privée.
 
@@ -2045,7 +1954,6 @@ Le recours à cette aide est à la fois particulièrement faible et en progressi
 [^1]: 1 Réunion de travail sur la rénovation énergétique du 12 juin 2023, Secrétariat général à la planification écologique.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Le rehaussement, au 1er janvier 2023, du plafond de travaux apparaît de nature à améliorer l’attractivité du dispositif : au 1er janvier 2023, le plafond de travaux est passé de 15 000 à 25 000 euros, tandis que la prime aux ménages modestes est passée de 750 à 1 500 et, pour les très modestes, de 1 500 à 3 000 euros.
 
@@ -2066,7 +1974,6 @@ Quatrièmement, les divergences entre copropriétaires sont un frein à la réno
 Une dichotomie existe également entre le diagnostic de performance énergétique opposable, qui est individuel, et la décision de rénovation énergétique qui, en copropriété, est par essence collective. L’opposition aux travaux de rénovation de copropriétaires dont le logement présente une meilleure performance énergétique peut ainsi également empêcher le lancement de travaux de rénovation.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Cinquièmement, même si une décision d’engager des travaux de rénovation énergétique est prise, une minorité agissante de copropriétaires réticents peut freiner l’application de la décision de l’assemblée générale, même si ces copropriétaires n’ont pas participé à l’assemblée générale. Les gestionnaires d’immobilier évoquent ainsi la pratique courante, par des copropriétaires refusant les travaux, de recours juridiques qui suspendent le paiement des subventions et retardent le déroulement des travaux.
 
@@ -2083,7 +1990,6 @@ L’articulation entre protection du patrimoine et rénovation énergétique est
 L’absence de formation appropriée des acteurs empêche également de prendre en compte le patrimoine dans la rénovation. Dans le cadre de la mention RGE, aucun guide de bonnes pratiques relatives aux patrimoines architecturaux adossé au RGE n’est ainsi prévu. La diffusion de bonnes pratiques auprès des artisans, mission dévolue notamment au centre de ressources pour la réhabilitation responsable du bâti ancien (Creba) est un enjeu central pour assurer la conciliation entre rénovation et protection du patrimoine.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Le problème de la conciliation entre bâti ancien et rénovation se pose de manière croissante : l’interdiction de louer des passoires thermiques pourrait pousser des propriétaires bailleurs à rénover rapidement des logements anciens durant les prochaines années, sans pour autant que le respect des règles de l’art soit assuré.
 
@@ -2110,7 +2016,6 @@ Des réponses ont cependant été apportées à ce défaut de pilotage.
 ## Tout d’abord, au niveau de l’accompagnement des particuliers et des collectivités, la dichotomie entre l’Anah et l’Ademe, deux agences
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 présentes localement et impliquées dans la rénovation énergétique, était source de complexité.
 
@@ -2129,7 +2034,6 @@ Le rôle du SGPE est cependant limité en matière de rénovation énergétique 
 La création de la coordination interministérielle répond à un problème de pilotage identifié, mais elle apparaît donc insuffisamment dotée pour assurer pleinement son rôle tandis qu’au sein du SGPE, les moyens consacrés à la rénovation énergétique sont limités.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## III. POUR ACCÉLÉRER : STABILISER L’ENCADREMENT, INTENSIFIER LES RÉNOVATIONS
 
@@ -2154,7 +2058,6 @@ Compte tenu de cette hausse globale de la demande, une politique qui se contente
 [^1]: 1 RTE, Futurs énergétiques 2050, février 2022. 2 Déclaration de Thomas Veyrenc, directeur exécutif de la stratégie et de la prospective de RTE, lors de la présentation de l’étude sur les enjeux de l’électrification à l’horizon 2035, 7 juin 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Le même constat peut être dressé pour les sources nouvelles d’énergie alternatives à l’électricité. Ainsi, le chauffage par le biogaz, qui repose sur la biomasse, est aussi limité par un contexte global d’augmentation de la demande : selon le SGPE1, la demande de biomasse pour 2030 devrait augmenter de plus de 30 millions de tonnes de matière sèche par an d’ici 2030, en raison du développement concomitant du recours aux bioénergies dans les transports, l’industrie, le bâtiment et l’électricité.
 
@@ -2173,7 +2076,6 @@ Cette interdiction n’apparaît de plus pas justifiée alors que des solutions 
 [^1]: 1 Réunion de travail sur la rénovation énergétique du 12 juin 2023, Secrétariat général à la planification écologique.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 La décarbonation ne répond pas à l’ensemble des enjeux de la rénovation énergétique des bâtiments. Le changement de mode de chauffage sans isolation permet de diminuer les émissions de gaz à effet de serre, mais n’apporte pas de réponses aux objectifs de cette politique publique en termes de confort, de santé et plus largement de précarité énergétique.
 
@@ -2194,7 +2096,6 @@ b) Se limiter au financement des rénovations globales n’apparaît ni souhaita
 La rénovation globale, qui permet d’augmenter sensiblement et rapidement la performance énergétique des logements, consiste à traiter dans une même opération les quatre postes de travaux qui transforment
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 ## l’enveloppe du bâtiment1, à équiper le logement de systèmes de ventilation et de chauffage performants et à assurer la cohérence de l’interface entre ces postes.
 
@@ -2217,7 +2118,6 @@ Il convient donc d’aménager la priorité donnée à la rénovation globale, e
 [^3]: 3 Équilibre des énergies, Comment décarboner la France ?, 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 c) Une stratégie mixte doit permettre d’engager les ménages dans un parcours de rénovations
 
@@ -2238,7 +2138,6 @@ De plus, la rénovation par geste permet de répondre aux besoins ponctuels des 
 Il convient cependant de garantir que l’aide financière incite à des rénovations simultanées ou successives dans un parcours accompagné, en offrant dans ce cas un soutien financier supérieur à celui apporté dans le cas de rénovations par gestes séparés, et d’assurer dans l’accompagnement des ménages l’information sur ce différentiel d’efficacité entre rénovations monogeste et de plusieurs gestes.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Par ailleurs, le secteur du bâtiment voit se développer des gisements d’innovation, notamment liés à la digitalisation croissante de nos usages. Ce courant d’innovation utilisant les technologies digitales dans les secteurs de l’immobilier et de la construction est appelé la « PropTech » et vise à garantir des chantiers plus durables, des espaces mieux valorisés et des surfaces mieux occupées.
 
@@ -2251,7 +2150,6 @@ Ce pilotage des consommations doit faire partie d’une logique intégrée au pa
 Plusieurs personnalités auditionnées par la commission d’enquête ont corroboré ces chiffrages en montrant combien il avait été possible d’économiser de l’énergie dans le cadre de la crise de l’hiver dernier grâce à la redécouverte d’écogestes que bien souvent la domotique peut automatiser et optimiser.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ## Promouvoir des rénovations énergétiques efficaces, Proposition n° 2 :
 
@@ -2274,7 +2172,6 @@ Le conditionnement de l’aide n’est donc pas lié aux revenus du demandeur ma
 Il convient de confirmer l’orientation de la politique de rénovation énergétique française. D’une part, le changement climatique étant un facteur de fracture sociale, une politique écologique acceptable par les citoyens est consubstantielle d’une politique sociale. D’autre part, alors que la précarité énergétique concerne les plus bas revenus, un accompagnement renforcé pour les ménages les plus modestes apparaît indispensable.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Par ailleurs, il serait souhaitable de mieux soutenir les rénovations énergétiques menées par les propriétaires bailleurs qui s’engagent à louer durablement un bien rénové à un prix inférieur à celui du marché dans le cadre du dispositif Loc’Avantages en portant à 35 % dans une limite de 30 000 euros par logement l’aide pour travaux de rénovation énergétique lorsque le logement atteint l’étiquette D. Un bonus pourrait être attribué si une étiquette supérieure est atteinte.
 
@@ -2297,7 +2194,6 @@ En fonction du type de travaux, différents montants d’aides sont proposés :
 [^1]: 1 Le bail à réhabilitation est un contrat par lequel le preneur s'engage à réaliser, dans un délai déterminé, des travaux d'amélioration sur l'immeuble du bailleur et à le conserver en bon état d'entretien et de réparation de toute nature, en vue de louer cet immeuble à usage d'habitation pendant la durée du bail.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 - pour des travaux d’amélioration de la performance énergétique : 25 % du montant total des travaux HT. L’aide pour un logement qui sera mis en location est au maximum de 187,5 € par m² dans la limite de 15 000 € par logement. Le logement devra atteindre, au minimum, une étiquette D après travaux. Ceux-ci doivent permettre un gain d’au minimum 35 % à partir du diagnostic de départ.
 
@@ -2320,7 +2216,6 @@ Cette nouvelle stratégie mixte proposée devrait également être plus stable d
 Une stabilité permet d’une part d’assurer une demande adéquate. Pour s’engager dans des travaux de rénovation énergétique qui représentent un investissement financier conséquent, les ménages doivent avoir une visibilité sur l’évolution des obligations et des aides associées. L’instabilité normative de la dernière décennie dans ce domaine s’est avérée ainsi particulièrement préjudiciable, générant un attentisme de la part du public : les ménages vont attendre l’adoption d’aides plus avantageuses pour engager des travaux, ou vont refuser de s’engager dans un parcours de rénovation par crainte d’un changement du dispositif avant la fin des travaux. Ce constat est particulièrement affirmé concernant les copropriétés, dont l’horizon temporel est différent.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 D’autre part, la stabilité des politiques est également indispensable pour assurer une offre adéquate. Afin d’assurer la structuration d’une filière, la formation des artisans et l’attractivité des métiers de la rénovation, la pérennité du soutien public à la rénovation sur un temps long est nécessaire.
 
@@ -2335,7 +2230,6 @@ Les travaux de rénovation énergétique des logements individuels ne sont pas, 
 [^1]: 1 Comme la loi de programmation militaire ou la loi de programmation de la justice par exemple. 2 Compte rendu des auditions de la commission d’enquête du 13 février 2023. 3 Compte rendu des auditions de la commission d’enquête du 6 juin 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Dans sa note « Quelle rentabilité économique pour les rénovations énergétiques des logements ? », France Stratégie estime ainsi que « le nombre de logements du parc privé dont la rénovation serait rentabilisée sous un horizon de trente ans est compris entre 9 et 17 millions (soit entre 40 % et 77 % du parc)2 », en soulignant que ces estimations dépendent de nombreuses hypothèses. Les rénovations qui permettent une rentabilité en dessous de dix ans sont en effet très minoritaires. Cette faible rentabilité à court terme explique par ailleurs pourquoi il est nécessaire que la politique de rénovation énergétique soit en partie subventionnée par la puissance publique.
 
@@ -2348,7 +2242,6 @@ Cette programmation de la rénovation énergétique ne se limiterait ainsi pas �
 [^2]: 2 Vincent Aussilloux, François Chabrol, Louis Gaëtan Giraudet, Lucas Vivier, Quelle rentabilité économique pour les rénovations énergétiques des logements ?, décembre 2021, page 8. 3 Compte rendu des auditions de la commission d’enquête du 8 mars 2023. 4 L’article 86 de la loi de finances pour 2022 a ainsi prorogé l’éco-PTZ jusqu’au 31 décembre 2023. Avec les conclusions du Conseil national de la refondation du 5 juin 2023, qui prévoient une extension de l’éco-PTZ jusqu’en 2027, il est vraisemblable que la loi de finances pour 2024 le prorogera encore une fois. La date limite du dispositif est ainsi continuellement repoussée depuis 2009.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 La création d’un nouveau vecteur législatif pose cependant la question de l’articulation de la rénovation énergétique dans la stratégie plus globale de transition énergétique française. Pour assurer une plus grande cohérence, il apparaît souhaitable d’intégrer la programmation des crédits au projet de loi de programmation sur l’énergie et le climat (LPEC), en cours d’élaboration.
 
@@ -2373,7 +2266,6 @@ La mission de coordination interministérielle du plan de rénovation énergéti
 Mais le positionnement de cette mission de coordination sous double tutelle de la DGALN et de la DGEC ne lui permet pas de jouer un rôle d’arbitrage interministériel au-delà de ses deux tutelles, qui serait pourtant nécessaire pour faire de la mission de coordination le pilote de la rénovation énergétique et le gardien des objectifs de la SNBC.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Il convient, d’une part, d’augmenter les moyens attribués à cette coordination, pour lui permettre d’assumer réellement son rôle de pilotage intégré de la politique de rénovation énergétique. Les moyens actuels (sept équivalents temps plein) apparaissent ainsi insuffisants pour assurer directement un tel pilotage.
 
@@ -2396,7 +2288,6 @@ b) Le ministère de la culture doit être associé aux outils de la politique pu
 Enfin, cette coordination interministérielle doit également associer le ministère de la culture. Il est indispensable de prendre en considération la situation particulière du bâti ancien et patrimonial dans les outils de la politique de rénovation.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Associer le ministre de la culture et la direction générale des patrimoines et de l’architecture à la réflexion sur les outils de la politique de rénovation énergétique semble de nature à permettre une meilleure prise en compte de ces considérations.
 
@@ -2421,7 +2312,6 @@ C’est pourquoi plusieurs évolutions des dispositifs en vigueur sont nécessai
 Le DPE représente un outil utile, mais sa fiabilité reste pour le moins perfectible, ce qui nuit à sa crédibilité. Comme il a été vu et bien qu’il ne soit pas l’équivalent d’un audit énergétique, il joue depuis sa création en 2005 et surtout de sa réforme en 2021 à la suite de la loi du 22 août 2021 dite « Climat et résilience1 », un rôle croissant au point d’apparaître comme un instrument essentiel de la politique de rénovation énergétique.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 a) Construire une filière professionnelle à la hauteur de l’enjeu
 
@@ -2432,7 +2322,6 @@ La part d’aléatoire du DPE ne résulte donc pas seulement du fait que ce diag
 [^1]: 1 Cf. l’arrêté du 31 mars 2021 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments à usage d’habitation en France métropolitaine : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000 043 353 335. 2 Obligatoire lors des ventes et des locations et effectué à l’initiative du propriétaire ou du bailleur du logement à ses frais et intégré au dossier de diagnostic technique (DDT), le DPE est devenu pleinement opposable le 1er juillet 2021, conformément à la loi du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique, dite loi ELAN. Délivré jusqu’à cette date à titre simplement informatif, le DPE a désormais une portée juridique : d’une part, toute personne concernée (locataire, acquéreur, vendeur, bailleur) peut se retourner contre le diagnostiqueur immobilier en cas de faute, erreur ou manquement lors de l’établissement du diagnostic, d’autre part, si l’étiquette du DPE dans l’annonce du bien comporte de fausses informations, l’acquéreur ou le locataire peut engager un recours auprès du tribunal pour demander des dommages et intérêts voire l’annulation de la vente. En outre, le vendeur non professionnel peut se voir infliger une amende d’un montant maximal de 3 000 euros et le vendeur professionnel une amende d’un montant maximal de 3 000 euros s’il est une personne physique et 15 000 euros s’il est une personne morale.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Toutes les fédérations de diagnostiqueurs auditionnées par la commission ont d’ailleurs reconnu l’immense besoin de formation de leurs collègues, dont les compétences doivent être renforcées. Le nombre de 3 millions de diagnostics réalisés chaque année est appelé à croître et la filière doit être organisée, professionnalisée et faire l’objet d’une offre de formation initiale et continue dimensionnée pour les objectifs poursuivis, y compris sous la forme de diplômes reconnus. Les 34 centres de formation agréés et les certifications existantes, avec leurs 13 organismes, ne sont pas à la hauteur des ambitions de la politique publique de rénovation, surtout qu’à 80 % les diagnostiqueurs sont des actifs qui se reconvertissent en milieu de carrière. Le métier doit devenir attractif et l’offre de formation viser davantage les générations montantes. Il convient donc de professionnaliser la filière des diagnostiqueurs, et ce dès le stade de la formation initiale, y compris avec des diplômes. Cela implique également d’agir sur le plan de leur formation continue, ainsi que sur les conditions d’exercice de leur profession. La cohabitation de quatre fédérations professionnelles concurrentes montre la jeunesse de cette dernière et appelle à une structuration plus exigeante de la filière.
 
@@ -2445,7 +2334,6 @@ Par ailleurs, certains types de logements sont structurellement très mal notés
 S’agissant du bâti ancien, c’est-à-dire construit avant 1948, a minima les diagnostiqueurs, auditeurs et thermiciens doivent être systématiquement sensibilisés et formés aux enjeux du bâti ancien et du patrimoine, qui devraient représenter dans l’avenir environ le tiers du contenu de leur formation initiale et continue. De plus, il faut reconnaître que la question de l’application du DPE lui-même se pose pour ces logements : la piste d’un moratoire global a ainsi été proposée le 1er juin 2023 par les sept grandes associations du patrimoine1, ce qui conduirait à soustraire à l’obligation de diagnostic un tiers des logements existants et serait donc lourd de conséquences. Une autre piste moins audacieuse, et donc plus acceptable que ce moratoire global, consisterait à prévoir la possibilité pour les logements anciens de ne plus recevoir de notes F ou G et d’être notés dans un éventail d’étiquettes compris entre A et E. Il faut d’ailleurs noter que la future directive européenne sur l’accroissement des ambitions de la performance des rénovations (tous les logements au pire en E d’ici 2030 et en D d’ici 2033) devrait laisser aux États membres des possibilités de dérogation pour le bâti ancien, qu’il soit classé ou pas. Bien que ces deux pistes apparaissent radicales, une solution juste qui vise à protéger notre patrimoine est cependant nécessaire, c’est pourquoi des critères spécifiques doivent conduire le DPE à reconnaître les particularités des enjeux patrimoniaux de ces bâtiments. Leur simple existence atteste de leurs qualités de durabilité et il n’est pas pertinent de leur appliquer le qualificatif peu valorisant de « passoires thermiques ».
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Concrètement, l’établissement de DPE spécifiques pour ces bâtiments anciens est impératif mais la définition des conditions précises de ce cadre juridique prendra du temps car les modalités sont plus nombreuses et complexes dans l’ancien. Les qualités intrinsèques de ces logements imposeraient, par exemple, de tenir compte dans les DPE des espaces tampon, des moindres ponts thermiques, du meilleur confort d’été, des isolants naturels comme le torchis des murs ou les toitures de chaume, etc., et les propositions de rénovation qui figurent à la fin du DPE devraient prendre en considération la sensibilité du bâti ancien à l’hygrométrie et prévenir les pathologies résultant de travaux de rénovation catastrophiques tels que des isolations inadaptées au bâti ancien. Dans l’attente de la définition d’un véritable DPE spécifique dédié au bâti ancien, valorisant les qualités intrinsèques de ces logements et proposant des rénovations adaptées, il devrait être possible de se référer aux consommations réelles d’énergie, et donc de recourir, le cas échéant, à un mode de calcul plus proche de celui du DPE précédent, qui était — pour mémoire — davantage basé sur les factures effectives d’énergie.
 
@@ -2454,7 +2342,6 @@ Pour ce qui concerne les logements de petite surface, alors que 13 % des logemen
 [^1]: 1 Cf. http://www.patrimoine-environnement.fr/wp-content/uploads/2023/06/Synth %C3 %A8se-fina le-G7-1er-Juin-2023-VF.pdf.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 c) Intégrer le confort d’été dans la note attribuée par le DPE
 
@@ -2467,7 +2354,6 @@ D’après l’Insee2, parce que « les territoires les plus exposés aux chaleu
 [^2]: 2 Cf. la publication Insee Première, n° 1918, août 2022. 3 Pour le seul été 2022, on dénombre 10 000 personnes mortes de plus par rapport à la moyenne des années précédentes.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 d) Faire du DPE le point de départ du parcours de rénovation
 
@@ -2488,7 +2374,6 @@ Confier aux chambres de commerce et d’industrie la mission de délivrer les ca
 [^1]: 1 En raison de sa consommation d’énergie et son impact carbone, la climatisation pourrait n’être encouragée — par les DPE et les dispositifs d’aide — que dans le cas de bâtiments accueillant des personnes fragiles (hôpitaux, Ehpad) et non pour les logements individuels.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 ## diagnostiqueurs afin de contrôler leur certification et leurs assurances.
 
@@ -2513,7 +2398,6 @@ Les exemples étrangers peuvent à cet égard nous inspirer1. L’Allemagne a ai
 [^1]: 1 Cf. l’étude de la division de la législation comparée annexée au présent rapport.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 La politique publique de rénovation énergétique doit redonner aux collectivités territoriales une place centrale, dans le respect du principe de subsidiarité. Par exemple, les collectivités territoriales et les conseillers de terrain doivent être impliqués dans MaPrimeRénov’.
 
@@ -2528,7 +2412,6 @@ Au cours de ses deux déplacements, la commission d’enquête a pu constater l�
 [^1]: 1 Cf. le rapport (n° 129, 2022-2023) de nos collègues Pierre Henriet, député, et Gérard Longuet, sénateur, Pour une rénovation énergétique des bâtiments pilotée, encouragée et accélérée : https://www.senat.fr/rap/r22-129/r22-129_mono.html.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 À Nice, la métropole joue un rôle tout aussi déterminant en mettant en place une équipe dédiée à « l’aller vers ». Après identification des immeubles passoires thermiques grâce à une cartographie poussée des déperditions d’énergies mais aussi des potentiels solaires, les conseillers prennent l’attache des gestionnaires et des syndicats pour les accompagner dans leurs démarches et s’assurer d’une rénovation performante. Dans plusieurs cas, ils sont également à même de proposer le raccordement des immeubles aux réseaux de chaleur existants permettant de très substantielles économies.
 
@@ -2547,7 +2430,6 @@ Favoriser la création d’une logique de guichet unique local agrégeant l’ac
 [^1]: 1 Cf. leur site français : https://www.energiesprong.fr/
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 ## Favoriser les dynamiques locales fondées sur « l’aller vers », la massification et le choix des travaux, des matériaux et des procédés techniques les plus adaptés.
 
@@ -2568,7 +2450,6 @@ Il peut être gratuit — lorsque la collectivité locale décide de mettre en p
 [^1]: 1 L’accompagnement n’est que recommandé et reste facultatif, il est toutefois obligatoire dans deux cas qui expliquent ce calendrier : 1- depuis le 1er janvier 2023 pour les ménages modestes et certains propriétaires bailleurs conventionnés réalisant des travaux de plus de 5 000 euros bénéficiant d’aides de l’Anah et conditionnées à une amélioration d’au moins 35 % de la performance énergétique globale du logement, comme c’est le cas de MaPrimeRénov’ Sérénité ; 2- à partir du 1er septembre 2023 pour les bouquets de travaux d’au moins deux gestes et faisant l’objet d’une demande d’aide au titre de MaPrimeRénov’ supérieure à 10 000 euros.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 La couverture territoriale de l’offre de ce service public doit veiller à être la plus fine possible, y compris pour les territoires ruraux. Dans les zones peu denses dans lesquelles les collectivités ne prennent pas en charge le coût de MAR, il serait pertinent de majorer les cofinancements de l’Anah et d’utiliser les CEE.
 
@@ -2583,7 +2464,6 @@ L’accompagnement proposé ne doit pas être qu’administratif, il doit concer
 [^1]: 1 Mis en place en 2020, le programme d’information « Service d’accompagnement pour la rénovation énergétique » dit programme Sare est coporté par les régions et l’Ademe, avec un coût supporté à 50 % par les CEE. Les collectivités territoriales volontaires peuvent, dans chaque région, signer des conventions avec les préfets de région en vue du déploiement de ce service d’accompagnement des particuliers.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Le nombre d’Accompagnateurs Rénov’ est actuellement de 2 000 et il est envisagé de le porter à 5 000 en 2025 et plus de 7 000 en 2030, ce qui est un minimum et il faudrait — en cas de succès du dispositif — adapter pragmatiquement son dimensionnement, les capacités du dispositif MAR devant s’ajuster à ses ambitions.
 
@@ -2608,7 +2488,6 @@ Enfin, ces accompagnateurs MAR devront systématiquement, en l’absence de proj
 [^1]: 1 Cf. https://www.gouvernement.fr/upload/media/content/0001/06/1dd52b2f5ff8e475763a295fa7cbab 5b0a3b0a8c.pdf.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 ## 4. Replacer les entreprises artisanales au cœur des travaux de rénovation
 
@@ -2619,7 +2498,6 @@ L’expérience des certificats de conformité du Comité national pour la sécu
 [^1]: 1 Ce problème de qualité s’explique notamment par le système de contrôles des entreprises RGE : l’organisme de qualification contrôle des chantiers désignés par l’entreprise. L’entreprise peut ainsi sélectionner les chantiers de meilleure qualité, qui ne sont pas forcément représentatifs de la qualité de l’ensemble des travaux de rénovation énergétique menés. 2 Contrôler 5 chantiers d’une grosse entreprise qui en réalise des centaines n’est pas équivalent au fait de contrôler 5 chantiers d’une petite entreprise qui en réalise 7. 3 Le nombre d’artisans labellisés stagne, comme il a été vu, à 15 % de son niveau potentiel (70 000 entreprises), soit un nombre sensiblement inférieur à l’objectif fixé par le Gouvernement de 250 000 entreprises labellisées RGE. Il convient de relever que les petites entreprises sont de moins en moins souvent labellisées. 4 Ce Comité est une association tripartite regroupant usagers, distributeurs d’énergie et installateurs électriciens, dont la mission est de prévenir d’éventuels incidents électriques et d’assurer la sécurité des personnes et la conservation des biens.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Outre le label RGE, le développement des rénovations globales par les artisans bloque sur un problème juridique. Les groupements d’entreprises sont obligatoirement solidaires. Si on peut en comprendre la logique, dans les faits, rendre le plombier responsable du couvreur ou le menuisier des panneaux solaires n’a guère de sens pour des entreprises artisanales de taille et de capacité financière limitées. Cette évolution législative avait été votée très largement à l’Assemblée nationale et au Sénat lors de l’examen de la loi Climat et résilience mais a été censurée comme cavalier législatif par le Conseil constitutionnel.
 
@@ -2644,7 +2522,6 @@ Pour sortir du climat de défiance, l’intensification de la lutte contre les f
 En amont des sanctions, restaurer la confiance passe par le fait de, renforcer les contrôles et d’assurer leur cohérence. Ainsi, les contrôles relatifs aux différents dispositifs (MaPrimeRénov’, RGE, certificats d’économie d’énergie) doivent être rapprochés les uns des autres, voire totalement mis en commun, avec des partages d’information systématiques, en bénéficiant de circuits locaux de confiance. Cela permettra de réaliser des économies d’échelle et, surtout, cela donnera de la cohérence grâce à une plus grande coordination des actions des services impliqués dans la lutte contre les fraudes : les différents services de l’État concernés, l’Anah, les organismes de qualification RGE… Ce chantier débute, il doit s’intensifier et être renforcé. Une plus grande coopération entre les services de l’État, avec des échanges d’information par exemple, en vue de faciliter le travail de la DGCCRF, des douanes, de la police et de la justice peut y aider. Dès la conception de la politique publique, le fait de formuler des systèmes d’aides publiques qui ne soient pas générateurs de pratiques opportunistes peut également prévenir les fraudes et assainir le marché.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Cependant la lutte contre les fraudes passera également par des sanctions renforcées. Selon le type de fraudes, les dispositions qu’il conviendrait de modifier dans un sens plus dissuasif seraient différentes et porteraient moins sur les saisies pénales à titre conservatoire — qui permettent en amont des procédures avec par exemple des confiscations ou l’immobilisation des avoirs et des biens, de prévenir la disparition des sociétés avant jugement — que sur les poursuites pénales ou administratives, avec des sanctions significatives pouvant aller jusqu’à des peines d’emprisonnement avec ou sans sursis, complétées par des sanctions pécuniaires. L’effectivité des sanctions prononcées doit permettre à ces décisions d’avoir des effets réels.
 
@@ -2657,7 +2534,6 @@ Quatre pratiques sont ainsi aujourd’hui sanctionnées par le code pénal. Pour
 Il faut rappeler que ces peines sont même portées à dix ans d’emprisonnement et à un million d’euros d’amende lorsque l’escroquerie est commise en bande organisée.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 D’autres sanctions pouvant frapper les fraudeurs dans le secteur de la rénovation figurent dans le code pénal :
 
@@ -2676,7 +2552,6 @@ L’article L 132-11 du code de la consommation dispose que les pratiques commer
 L’article L 132-14 du code de la consommation sanctionne l’abus de faiblesse et rappelle à cette fin que le fait d’abuser de la faiblesse ou de l’ignorance d’une personne au sens des articles L 121-8 à L 121-10 est puni d’un emprisonnement de trois ans et d’une amende de 375 000 euros. Le montant de l’amende peut être porté, de manière proportionnée aux avantages tirés du délit, à 10 % du chiffre d’affaires moyen annuel, calculé sur les trois derniers chiffres d’affaires annuels connus à la date des faits.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Le non-respect de l’interdiction de paiement ou de contrepartie dans un délai de 7 jours à compter de la conclusion du contrat prévue par l’article L 221-10 du code de la consommation (ce qui revient au fait d’exiger ou d’obtenir du client un paiement ou une contrepartie avant l’expiration du délai de sept jours à compter de la conclusion du contrat de vente hors établissement) est puni aux termes de l’article L 242-7 d’une peine d’emprisonnement de deux ans et d’une amende de 150 000 euros.
 
@@ -2691,7 +2566,6 @@ Certains manquements sont moins graves et ne prévoient généralement pas de pe
 [^1]: 1 Deux exemples récents peuvent être donnés : par une décision du 15 mars 2021, le directeur départemental de la protection des populations (DDPP) du Gard a infligé une amende administrative de 366 930 euros, dont 330 750 euros pour non-respect de l’interdiction sectorielle de démarchage téléphonique (1 225 manquements), à la SAS Groupe Beaumet énergies ; et la SAS Protherm énergie s’est vue infliger le 24 mai 2022 par la DDPP de Seine-et-Marne une amende de 75 000 euros pour non-respect de l’interdiction sectorielle de démarchage téléphonique, recueil de données téléphoniques sans informer le consommateur de son droit d’inscription à la liste d’opposition au démarchage téléphonique et non communication des coordonnées du médiateur de la consommation.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 - les applications insuffisantes du droit de rétractation du consommateur (14 jours), prévu par les articles L 222-7 à L 227-15 du code de la consommation. Aux termes de l’article L 242-13, tout manquement aux dispositions des articles L 221-18, L 221-21 et L 221-23 à L 221-27 encadrant les conditions d’exercice du droit de rétractation reconnu au consommateur, ainsi que ses effets, est passible d’une amende administrative dont le montant ne peut excéder 15 000 euros pour une personne physique et 75 000 euros pour une personne morale. L’article L 242-30 précise que le fait pour tout professionnel, directement ou indirectement, de faire supporter au consommateur qui exerce son droit de rétractation des coûts, y compris ceux afférents à d’éventuels services fournis avant l’exercice du droit de rétractation est puni d’une amende de 300 000 euros.
 
@@ -2704,7 +2578,6 @@ Par ailleurs, en vue de contribuer à ce que le label RGE trouve son point d’�
 [^1]: 1 Par une décision du 1er juillet 2021, le DDPP de Gironde a par exemple infligé une amende administrative de 24 804 euros prononcée à l’encontre de la société ENR Grenelle Habitat pour manquement à l’article L.221-11 du code de la consommation (remise non conforme des informations précontractuelle relatives au droit de rétractation).
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 De manière plus générale, les moyens de la direction générale de la consommation, de la concurrence et de la répression des fraudes (DGCCRF) devraient être accrus, ce qui préviendra également le risque de fraudes. Comme l’a rappelé la commission des Finances du Sénat dans un rapport récent2, la DGCCRF apparait aujourd’hui affaiblie, au moment même où l’on a le plus besoin d’elle. Cette administration au cœur de la lutte contre les fraudes souffre, tout d’abord, de la réduction significative de ses moyens humains depuis 2007 : en effet depuis quinze ans, ses effectifs ont été réduits d’un quart, alors que ses missions se complexifient. Environ un millier d’agents supplémentaires seraient requis pour simplement compenser les emplois supprimés (2 910 ETPT en 2023, à mettre en regard des 911 ETPT supprimés au cours des quinze dernières années).
 
@@ -2713,7 +2586,6 @@ S’agissant plus spécifiquement des magistrats, la mobilisation des moyens du 
 [^1]: 1 8 % des 26 millions d’euros de budget annuel de Qualibat prend ainsi la forme de provisions pour risques contentieux en raison de la multiplication des contestations de ses décisions de retrait du label. 2 Cf. https://www.senat.fr/rap/r21-903/r21-903.html.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 ## sanctions. C’est plus généralement tout l’écosystème de la rénovation qui doit favoriser les acteurs vertueux et décourager les escrocs. ’’
 
@@ -2742,7 +2614,6 @@ a) Le reste à charge des ménages est un obstacle majeur aux politiques de rén
 L’effort public de financement de la rénovation énergétique des bâtiments doit continuer à être soutenu, même dans un contexte budgétaire contraint. Le rapport rédigé par Jean Pisani-Ferry et Selma Mahfouz,
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Les incidences économiques de l’action pour le climat, publié en mai 2023, rappelle encore le prix de l’inaction climatique : « Les dommages vont être de plus en plus élevés au fur et à mesure que la température moyenne nationale s’accroîtra. En outre, ils seront potentiellement amplifiés par les accumulations de stress et par les réponses mal adaptées1 ».
 
@@ -2773,7 +2644,6 @@ De plus, ce reste à charge est d’autant plus pesant que les travaux sont ambi
 [^1]: 1 Jean Pisani-Ferry et Selma Mahfouz, Les incidences économiques de l’action pour le climat, Inspection générale des finances, France Stratégie, mai 2023, page 22. 2 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 199.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Les conclusions du Conseil national de la refondation Logement du 5 juin 2023 prévoient une « évolution de MaPrimeRénov’ en deux piliers distincts » : « La poursuite de l’accompagnement des aides par geste (pilier « efficacité ») en se concentrant particulièrement sur le changement des systèmes de chauffage pour aller vers des systèmes décarbonés. Un parcours unique, ouvert à tous, simple, lisible, plus incitatif pour des projets plus ambitieux (pilier « performance »), autrement dit une « voie réservée » pour les rénovations globales permettant d’atteindre les étiquettes A/B/C du DPE1. »
 
@@ -2788,7 +2658,6 @@ Si cette annonce est bienvenue, elle ne dissipe pas toutes les incertitudes sur 
 [^1]: 1 Conclusion du Conseil national de la refondation Logement, 5 juin 2023, page 13.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Ainsi, il apparaît plus pertinent pour la commission d’enquête de fixer des objectifs en termes d’ouverture de crédits pour MaPrimeRénov’. Au regard de l’importance de la politique de rénovation énergétique, un objectif fort serait d’amener à 4,5 milliards d’euros le total des crédits ouverts pour MaPrimeRénov’ dès 2024. L’augmentation des crédits serait ainsi de près de 2 milliards d’euros par rapport au niveau constaté en 2022 (1,6 milliard d’euros si l’on inclut MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés).
 
@@ -2803,7 +2672,6 @@ et les documents budgétaires
 Une telle augmentation des crédits resterait absorbable par l’Agence nationale de l’habitat. Elle devrait s’inscrire dans une programmation de la rénovation énergétique des logements. De plus, ces sommes restent en deçà
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 ## des investissements de pays comparables à la France dans la rénovation énergétique des bâtiments.
 
@@ -2828,7 +2696,6 @@ c) MaPrimeRénov’ doit favoriser les rénovations plus efficaces
 L’augmentation des crédits de MaPrimeRénov’ ne doit cependant pas être un objectif en soi. Ces crédits supplémentaires doivent permettre de favoriser les rénovations globales, qui représentent le point faible de
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 MaPrimeRénov’, du moins pour le dispositif hors MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés.
 
@@ -2853,7 +2720,6 @@ Il est probable que le projet de réforme de MaPrimeRénov’ en deux piliers, u
 En outre, l’annonce de la refonte de MaPrimeRénov’ ne permet pas, à ce stade, de véritablement sécuriser le parcours de rénovation énergétique des ménages. Des frais importants, comme l’audit énergétique (dont le prix moyen est compris entre 800 et 1 500 euros), ainsi que l’accompagnement à la rénovation énergétique ne sont pas aujourd’hui pris en charge par MaPrimeRénov’. Or, l’impossibilité pour les ménages de se faire accompagner, ou de réaliser un audit, peut contrevenir au projet de rénovation énergétique, même si les travaux eux-mêmes sont financés. Il est donc cohérent d’élargir le champ de MaPrimeRénov’ à l’audit énergétique et au financement de Mon Accompagnateur Rénov’ pour les ménages modestes et très modestes.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Enfin, des dimensions importantes de la rénovation énergétique ne sont aujourd’hui pas prises en compte. Les travaux de confort d’été sont d’une importance égale, en termes de bien-être et réduction de l’émission de gaz à effet de serre et de la consommation d’énergie, aux travaux visant à optimiser le chauffage, mais ils constituent l’angle mort des politiques actuelles d’aide à la rénovation énergétique. De même l’auto-rénovation énergétique n’est pas prise en charge par MaPrimeRénov’, alors qu’elle peut aider à massifier la rénovation énergétique1. Il est donc proposé dans un premier temps d’élargir MaPrimeRénov’ à des travaux de confort d’été ainsi qu’à des travaux d’auto-rénovation énergétique accompagnée.
 
@@ -2876,7 +2742,6 @@ Les financements publics directs ne peuvent cependant pas représenter une solut
 [^1]: 1 Voir par exemple le billet d’Ademe Expertise, « Accompagner l’auto-rénovation » du 28 février 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Enfin, les financements publics présentent une autre limite, qui est que sauf pour les plus modestes, ils ne devraient pas conduire à laisser un reste à charge nul. En effet, une subvention qui couvre l’ensemble des charges des ménages peut être génératrice de fraudes, comme cela a été vu par le passé. De plus, le reste à charge nul pourrait être mal perçu par les ménages les plus modestes pour des raisons de dignité, comme Gilles Berhault, délégué général de l’association « Stop à l’exclusion énergétique », auditionné le 11 avril 2023 par la commission d’enquête, en a témoigné.
 
@@ -2891,7 +2756,6 @@ Ce dispositif apparaît plus simple, souple et efficace, davantage en mesure de 
 Source : Maximes Combes, compte rendu des auditions de la commission d’enquête du 20 mars 2023 a) L’éco-PTZ : amplifier la dynamique
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 L’éco-prêt à taux zéro s’est fortement développé sur ces dernières années, mais la proportion de rénovations performantes financées restent faible, et il n’atteint pas les ménages modestes.
 
@@ -2915,7 +2779,6 @@ Les prêts sont contrôlés par la société de gestion des financements et de l
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 L’article 184 de la loi n° 2018-1317 de finances pour 2019 a autorisé l’éco-PTZ à financer des travaux monogeste, ce qui a eu une forte influence sur le déploiement du prêt. Les représentants du Crédit Mutuel ont ainsi estimé, lors de leur audition, que cette réforme a conduit à une multiplication par quatre du nombre de prêts accordés. Au niveau national, alors que le nombre d’éco-prêt était tombé à 18 755 en 2018, il est remonté à 35 574 en 2019. La massification de MaPrimeRénov’ a également renforcé la dynamique de l’éco-PTZ, dont le nombre d’émissions est passé à 61 024 en 2021 et 82 000 en 2022.
 
@@ -2940,7 +2803,6 @@ Source : Commission d’enquête, d’après les données de la Société de ges
 et de la garantie de l’accession sociale à la propriété
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Les statistiques montrent que l’éco-PTZ s’est bien concentré sur les travaux monogeste : le Crédit Mutuel a indiqué que, pour l’année 2022, les deux tiers des prêts sont destinés à des monogestes, et 20 % pour des bouquets de travaux. L’éco-PTZ « performance globale », qui est plafonné à 50 000 euros, ne représente que 2,45 % des travaux. Le montant moyen de l’ensemble des éco-PTZ la même année est de 13 400 euros, avec une moyenne d’environ 10 000 euros lorsqu’un seul geste de rénovation est réalisé, et de 38 000 euros pour une rénovation performante. Pour 2021, la SGFGAS indique que 69,2 % des éco-prêts concernent des monogestes, et 10 % financent des bouquets de travaux de trois actions ou davantage1.
 
@@ -2959,7 +2821,6 @@ Malgré des résultats encourageants en termes de déploiement, l’éco-PTZ pr�
 [^4]: 4 Albéric de Montgolfier, Rapport sur le projet de loi de finances pour 2019, Tome III : les moyens des politiques publiques et les dispositions spéciales, page 384.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 - à l’heure actuelle, les éco-PTZ ne peuvent être débloqués qu’à hauteur de 30 % maximum avant la production d’une facture. Cette limite, qui représente une avance de trésorerie importante pour les ménages, n’est pas justifiée au regard des exigences relatives à la constitution du dossier pour l’éco-PTZ.
 
@@ -2974,7 +2835,6 @@ Enfin, les dispositifs de couplage entre les aides directes de l’État et les 
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 23 mai 2023.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 ## Amplifier la dynamique du PTZ. Proposition n° 12 :
 
@@ -3003,7 +2863,6 @@ faveur du logement, annexé au projet de loi de finances pour l’année 2023
 Il faut ajouter que d’une manière générale, l’éco-PTZ n’atteint pas les ménages modestes. Dans son « bilan statistique des éco-prêts émis en 2021 », daté d’avril 2022, la Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) indique en effet que les ménages modestes appartenant aux 1er, 2e et 3e déciles de revenus ne représentent, dans leur ensemble que 3 % des bénéficiaires des éco-PTZ émis en 2021. Inversement, les ménages dont le revenu de référence est au moins supérieur ou égal au 7e décile représentent 78,7 % des éco-prêts émis en 2021.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Bien que moins cher qu’un prêt aux taux classique, l’éco-PTZ suppose une capacité de remboursement, la durée de l’emprunt étant limitée à 15 ans (20 ans pour les travaux de rénovation performante), dont ne disposent pas les ménages plus modestes. De plus, ces ménages sont plus dépendants de l’obtention d’aides à la rénovation énergétique, comme MaPrimeRénov’, pour initier leurs travaux.
 
@@ -3031,7 +2890,6 @@ Le prêt avance rénovation est un prêt hypothécaire : il est garanti par une 
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 23 mai 2023.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 Il bénéficie de plus d’une garantie de l’État, par le fonds de garantie pour la rénovation énergétique (FGRE), d’un montant de 75 % du crédit. Cette garantie de l’État doit notamment permettre de compenser l’incertitude que représente pour les banques l’octroi d’un prêt sans échéance de remboursement. Le PAR est présenté par plusieurs banques en deux formules :
 
@@ -3050,7 +2908,6 @@ Toutefois, le PAR rencontre des obstacles majeurs dans son déploiement. Premiè
 [^1]: 1 Olivier Klein, à l’Assemblée nationale le 9 janvier 2023 : « En 2022, les premiers chiffres indiquent que trente-six PAR ont été émis, pour un montant moyen de 20 860 euros par ménage – c’est encore trop faible. Nous n’en sommes qu’au démarrage de ce dispositif, qui doit être mieux présenté et connu. » 2 Contribution de la Fédération bancaire française à la Commission d’enquête.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 De plus, lors de son audition, Olivier Sichel a relevé une difficulté supplémentaire, qui est que la perspective même de mener une rénovation globale, et les contraintes qu’elle implique, peut décourager ce type de ménages : « J’ai interrogé les réseaux bancaires, qui m’ont signalé un blocage que je n’avais pas vu : il est conçu pour des ménages âgés, qui n’ont plus accès au crédit, mais pour une rénovation globale, qui implique de déménager pendant la période de travaux. Or, même si la solution de financement existe, il peut être angoissant de déménager pendant les travaux. Bien souvent, les ménages, passé un certain âge, se résignent à ne pas faire la rénovation. Nous devrions donc prévoir aussi un accompagnement à l’hébergement temporaire durant la durée des travaux1. »
 
@@ -3063,7 +2920,6 @@ Il faut bien souligner que le prêt avance rénovation n’est pas un prêt sans
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 27 mars 2023.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 ## Prêt à la rénovation énergétique en Allemagne dans le cadre du sous-programme BEG-WG (bâtiments résidentiels)
 
@@ -3090,7 +2946,6 @@ Pour comprendre quelle est la part de chacun de ses obstacles dans l’échec du
 On constate dès lors que la condition d’être au premier rang d’un crédit hypothécaire (ou deuxième par rapport à la même banque) est particulièrement limitative pour ce type de prêt, puisqu’elle exclut de facto un grand nombre de ménages en train de rembourser un prêt immobilier. Ce facteur ne sera plus aussi restrictif lorsque davantage de banques décideront d’accorder le PAR, mais en l’état actuel, cette condition empêche de manière importante le déploiement du dispositif.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 Supprimer les plafonds de ressources du PAR est une option envisageable pour donner une nouvelle dynamique au prêt. Des ménages aux catégories de revenus intermédiaires ou supérieures peuvent en effet, selon les situations, préférer un prêt sans remboursement (ou avec uniquement remboursement des intérêts) plutôt qu’un prêt comme l’éco-PTZ. Il s’agit de la proposition retenue lors des annonces du 5 juin 2023 du Conseil national de la refondation Logement : « Pour faciliter le financement du reste à charge, nous simplifierons et élargirons l’accès au prêt avance rénovation. Il sera ouvert à tous, sans condition de ressources1 ». Toutefois, ce relèvement de plafond n’est pas prioritaire, car il ne permet pas de résoudre le problème principal du PAR, qui est qu’il ne touche pas les ménages modestes, bien que ce fût sa vocation initiale, et son originalité vis-à-vis de l’éco-PTZ.
 
@@ -3105,7 +2960,6 @@ L’avis de MM. Jean-Baptiste Blanc, Daniel Gremillet, Mmes Dominique Estrosi-Sa
 [^2]: 2 Olivier Sichel, Rapport pour une réhabilitation énergétique massive, simple et inclusive des logements privés, mars 2021, page 36.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 ## Débloquer le prêt avance rénovation au profit Proposition n° 13 :
 
@@ -3128,7 +2982,6 @@ Le secrétaire général à la planification écologique, Antoine Pellion, a sou
 Toutefois, le secrétaire général à la planification écologique a ajouté que l’intérêt des banques pour la rénovation énergétique « se heurte pour l’instant à une difficulté : au titre de la réglementation bancaire, il faut documenter extrêmement finement ce qui a été réalisé pour réduire les émissions. Or, les banques, au titre des crédits immobiliers ou finançant des travaux, ne parviennent pas à collecter des informations et des évaluations suffisamment précises des réductions d’émissions liées aux prêts qu’elles ont consentis pour pouvoir les classer dans la part verte prévue par la réglementation1. »
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Ces limites proviennent en partie de la difficulté à estimer les gains réels des rénovations menées. Les chiffrages de réduction de la consommation d’énergie et des émissions de gaz à effet de serre, qui sont employés par l’Anah et par l’ONRE sont aujourd’hui essentiellement basés sur des gains théoriques, en fonction de la nature des travaux réalisés. Cependant, cette caractéristique des chiffrages ne suffit pas à elle seule à expliquer les raisons pour lesquelles le secteur bancaire ne s’est encore pas pleinement saisi de ce type de prêts.
 
@@ -3149,7 +3002,6 @@ Depuis juillet 2022, une formule couplant l’éco-PTZ avec MaPrimeRénov’, ap
 [^1]: 1 Compte rendu de l’audition de la commission d’enquête du jeudi 4 mai.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Cette formule est encore en cours de déploiement1, et il est ainsi trop tôt pour en faire un véritable bilan, mais elle a été décrite à plusieurs reprises comme particulièrement riche de promesses. Il est estimé qu’à la fin février 2023, 105 offres d’éco-PTZ Prime Rénov’ ont été émises, pour un montant de 1,05 million d’euros, ce qui est un démarrage plus rapide que le prêt avance rénovation. L’Allemagne par exemple s’est fortement appuyée sur des dispositifs de couplage entre subvention et prêt à taux réduit pour développer sa politique de rénovation énergétique.
 
@@ -3170,7 +3022,6 @@ Source : Division de la législation comparée du Sénat
 [^1]: 1 Les banques partenaires sont le Crédit Mutuel, le CIC, le Crédit Agricole et la Banque postale.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Elle ne permet pas en tant que telle de se prémunir contre les difficultés rencontrées dans l’obtention de MaPrimeRénov’, mais elle permet de considérablement simplifier la démarche de l’éco-PTZ, pour le rendre quasiment automatique après un accord de l’Anah, sous réserve d’une capacité de remboursement suffisante. Rapprocher ainsi la subvention et le financement permet au ménage d’avoir une meilleure visibilité sur ses ressources.
 
@@ -3185,7 +3036,6 @@ Les CEE peuvent réduire de manière significative le reste à charge des ménag
 Cependant, les CEE sont loin d’être demandés par l’ensemble des ménages qui bénéficient de MaPrimeRénov’, alors que le champ des travaux financés par les CEE est plus large que MaPrimeRénov’, et que, d’une manière générale, toutes les opérations finançables via MaPrimeRénov’ le sont aussi par les CEE. Ainsi, 530 521 dossiers « MaPrimeRénov’ » ont été soldés en 2022, tandis que 41 094 logements ont bénéficié des CEE.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 <!-- tableau id=p153-t134 pages=153 -->
 - **Titre** : Nombre de dossiers « MaPrimeRénov’ » soldés et nombre de bénéficiaires des certificats d’économie d’énergie
@@ -3205,7 +3055,6 @@ Les enjeux du rapprochement entre MaPrimeRénov’ et les CEE se situent moins a
 [^1]: 1 Intervention à l’Assemblée nationale du 9 janvier 2023.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 <!-- tableau id=p154-t134 pages=154 -->
 - **Titre** : Comparaison de certaines des conditions techniques pour bénéficier d’une subvention à l’installation d’une chaudière fonctionnant au bois
@@ -3225,7 +3074,6 @@ S’il est bien évidemment nécessaire que les installations répondent à des 
 De plus, il existe un flottement entre MaPrimeRénov’ et les CEE concernant les termes employés pour désigner les rénovations performantes. Le rapport de l’Ademe sur le financement de la politique de rénovation énergétique relève ainsi que : « Plusieurs mécanismes financiers, créés avant la validation de la définition réglementaire de la rénovation performante et de la rénovation globale, utilisent ces termes (MPR rénovation globale, coup de pouce CEE rénovation performante) alors qu’ils ne financent pas, en réalité, des rénovations performantes au sens réglementaire du terme (rénovation permettant d’atteindre la classe énergétique A ou B, avec une dérogation à C pour les passoires énergétiques)1. » Il convient en effet de distinguer les rénovations qui visent à l’atteinte d’un haut niveau de performance, absolue, et celles qui visent à un gain d’énergie par rapport à une situation donnée.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 L’harmonisation des critères techniques, des « bonus » et programmes doit permettre à terme de proposer des formules de couplage entre les CEE et MaPrimeRénov’. Ce couplage peut prendre pour modèle celui qui est mis en œuvre pour MaPrimeRénov’ et l’éco-PTZ : il ne s’agit pas de tout ramener en une aide unique (ce qui serait impossible dans le cas des CEE et de MaPrimeRénov’), mais que le ménage puisse avoir l’assurance que le déblocage d’une aide permette également celle de l’autre. Dit autrement, un ménage qui sait qu’il est éligible à MaPrimeRénov’ devra pouvoir savoir rapidement qu’il l’est aussi pour les CEE pour des opérations comparables, ce qui permettra d’engager les travaux avec une meilleure visibilité sur les aides apportées.
 
@@ -3244,7 +3092,6 @@ Le couplage entre les offres pourrait ainsi être l’un des rôles de l’Accom
 [^1]: 1 Agence de la transition écologique (Ademe), Institut négaWatt, Île-de-France Énergies, Greenflex, Rapport final, Financer la rénovation énergétique performante des logements, octobre 2022, page 39.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 c) Évaluer la coordination du taux de TVA à 5,5 % pour les travaux d’amélioration énergétique avec les aides existantes
 
@@ -3265,7 +3112,6 @@ Il pourrait à terme être envisagé de rapprocher son champ de celui des travau
 [^4]: 4 Capucine Grégoire, Paul-Armand Veillon, La taxe sur la valeur ajoutée (TVA) face aux défis socioéconomiques, décembre 2022, page 43. Il s’agit de la proposition n° 4 du rapport.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 ## Mener une évaluation de l’efficacité du taux Proposition n° 15 :
 
@@ -3284,7 +3130,6 @@ Cependant, depuis deux ans, seul le DPE réalisé au niveau de chaque logement (
 [^1]: 1 L’article R 134-4-3 du code de la construction et de l’habitation, abrogé par le décret n° 2021-872 du 30 juin 2021, précisait les modalités de réalisation de ce DPE collectif, cf. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000 023 355 472.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Et surtout, le recours à ces DPE collectifs devrait permettre de rendre les copropriétaires solidaires et donc plus cohérents avec les décisions des copropriétés l’application de l’interdiction de louer des passoires thermiques dans les logements collectifs, limitant l’impact de la loi Climat et résilience sur ce strict aspect.
 
@@ -3299,7 +3144,6 @@ Il existe à l’heure actuelle deux formes de « prêt collectif » pour la ré
 L’article L. 26-4 de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis, issu de l’ordonnance n° 2019-1101 du 30 octobre 2019, dispose ainsi que : « l’assemblée générale ne peut, sauf à l’unanimité des voix des copropriétaires, décider la souscription d’un emprunt au nom du syndicat des copropriétaires pour le financement soit de travaux régulièrement votés concernant les parties communes ou de travaux d’intérêt collectif sur parties privatives régulièrement votés, soit des actes d’acquisition conformes à l’objet du syndicat et régulièrement votés » tout en précisant que : « Par dérogation au premier alinéa, l’assemblée générale peut également, à la même majorité que celle nécessaire au vote des travaux concernant les parties communes ou de travaux d’intérêt collectif sur parties privatives, voter la souscription d’un emprunt au nom du syndicat des copropriétaires lorsque cet emprunt a pour unique objectif le préfinancement de subventions publiques accordées au syndicat pour la réalisation des travaux votés. »
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 La deuxième forme de prêt collectif est à adhésion individuelle. Il ne nécessite pas un vote à l’unanimité, mais un vote à majorité du même type que celui pour engager les travaux. Cependant le montage financier est plus complexe, car il implique d’organiser un prélèvement individuel des copropriétaires adhérents. Cette complexité explique que les représentants de la Banque postale aient affirmé lors de leur audition que « ce n’est pas la piste que nous privilégions1. »
 
@@ -3314,7 +3158,6 @@ Concernant la seconde procédure, celle de l’adhésion individuelle, qui ne re
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 23 mai 2023. 2 Compte rendu des auditions de la commission d’enquête du 6 juin 2023. 3 Compte rendu des auditions de la commission d’enquête du 6 juin 2023. 4 Compte rendu des auditions de la commission d’enquête du 6 juin 2023.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 c) L’éco-PTZ Copropriété doit sortir de la confidentialité
 
@@ -3335,7 +3178,6 @@ d) Une application inadaptée du taux d’usure
 De plus, cet éco-PTZ est généralement accompagné d’un prêt complémentaire, qui est accordé au niveau de la copropriété. Or, le taux d’usure applicable à ce prêt complémentaire est inadapté. Selon Sophie
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Olivier, directrice des marchés et des études à la Confédération nationale du Crédit Mutuel : « Dans la très grande majorité des cas, il faudra un prêt complémentaire supérieur à 75 000 euros et qui sera donc soumis au taux de l’usure des prêts immobiliers. Ce taux est aujourd’hui de 3,79 % pour les prêts de vingt ans, ce qui ne nous permet pas de maintenir nos offres compte tenu de la montée des taux1. »
 
@@ -3354,7 +3196,6 @@ Ces sociétés de tiers financement ont également l’avantage d’être un int
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 23 mai 2023. 2 Compte rendu des auditions de la commission d’enquête du 6 juin 2023. 3 L’idée « d’opérateurs ensembliers » est notamment développée dans le rapport de France Stratégie Comment accélérer la rénovation énergétique des logements ?, de Vincent Aussilloux et Adam Baïz, daté d’octobre 2020. Les sociétés de tiers financement ont plus généralement été créées par la loi Alur du 24 mars 2014 et la loi relative à la transition énergétique pour la croissance verte du 17 août 2015. Si les sociétés de tiers financement sont proches des opérateurs ensembliers, une différence est que les sociétés de tiers financement ne portent pas nécessairement l’investissement.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Stratégie, lorsqu’il évoquait les « opérateurs ensembliers » : « une entreprise qui assurerait à la fois la conception des travaux, la maîtrise d’œuvre, en pilotant les sous-traitants, et le financement du projet1 ».
 
@@ -3377,7 +3218,6 @@ Rendre le DPE collectif opposable pour l’application de l’interdiction de lo
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du lundi 6 mars 2023.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 ## 5. Le parc social a besoin de fonds pour accélérer
 
@@ -3398,7 +3238,6 @@ Or, outre la RLS, l’État s’est désengagé du Fonds national des aides à l
 [^1]: 1 Réponses au questionnaire du rapporteur de la commission d’enquête. 2 Réponses au questionnaire du rapporteur de la commission d’enquête.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 16 juin 2023 avec l’État. Selon les règles de contribution au FNAP, ce sont les bailleurs qui devraient apporter la différence.
 
@@ -3421,7 +3260,6 @@ Le parc social en outre-mer, et d’un point de vue énergétique, les construct
 Des travaux de concertation ont été lancés avec les acteurs de la filière. L’application de la future réglementation thermique, acoustique et aération (RTAADOM) se concentrera dans un premier temps sur l’habitation. Pour le moment, l’objectif est de définir uniquement des obligations de résultat sur la partie thermique, et cela via un indice de confort thermique de référence sur la base de simulations. C’est cet outil thermique qui est développé en ce moment par le Centre scientifique et technique du bâtiment (CSTB), qui a été inspiré par des outils existants. Il est en cours de test.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 Pour rappel, la version actuelle du RTAADOM repose sur des critères de moyens. La loi du 10 août 2018 pour un État au service d’une société de confiance ambitionne de modifier le code de la construction et de l’habitation (CCH) en intégrant la notion d’obligation de résultat via la mise en place d’indicateurs de performance adaptés.
 
@@ -3438,7 +3276,6 @@ Source : Compte rendu des auditions de la commission d’enquête du 8 mars 2023
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 8 mars 2023. 2 Compte rendu des auditions de la commission d’enquête du 27 mars 2023.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 Mettre en place un programme de « seconde vie » des logements requiert toutefois des investissements plus importants qu’une rénovation énergétique « simple ». Pour cette raison, l’USH a recommandé en audition d’adapter les financements à cette pratique : la durée des prêts doit être allongée, alors que la durée moyenne des prêts consacrés à la rénovation énergétique (25 ans) est insuffisante pour financer les travaux de « seconde vie », et de nouveaux taux préférentiels pourraient être mis en place pour ce type de travaux.
 
@@ -3463,7 +3300,6 @@ La nouvelle convention a vocation à s’appliquer de sa signature jusqu’au 31
 - taux du livre A diminué de 45 points de base pour une durée supérieure à 15 ans et inférieure à 20 ans ;
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 - taux du livre A diminué de 25 points de base pour une durée supérieure à 20 ans et inférieure à 30 ans.
 
@@ -3478,7 +3314,6 @@ Il faut remarquer que ces recommandations risquent de se heurter aux plafonds de
 [^1]: 1 Agence de la transition écologique (Ademe), Institut négaWatt, Île-de-France Énergies, Greenflex, Financer la rénovation énergétique performante des logements, Rapport final, octobre 2022, page 59. 2 Compte rendu des auditions de la commission d’enquête du 8 mars 2023. 3 Agence de la transition écologique (Ademe), Institut négaWatt, Île-de-France Énergies, Greenflex, Financer la rénovation énergétique performante des logements, Rapport final, octobre 2022, page 63.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 ## recommandation du rapport de l’Ademe, qui consiste à faire évoluer ces plafonds en fonction des objectifs réglementaires de rénovation1.
 
@@ -3509,7 +3344,6 @@ La formation initiale et continue des professionnels de la rénovation est cruci
 [^1]: 1 Agence de la transition écologique (Ademe), Institut NégaWatt, Île-de-France Énergies, Greenflex, Financer la rénovation énergétique performante des logements, Rapport final, octobre 2022, page 63 : « Faire évoluer les plafonds de limitation des taux d’endettement globaux des bailleurs sociaux en regard des objectifs réglementaires de rénovation ».
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Le secrétaire général à la planification écologique Antoine Pellion, entendu par la commission d’enquête, a annoncé lors de son audition qu’il estimait nécessaire de former 200 000 professionnels pour les métiers de la rénovation afin de faire face à la hausse de la demande : il s’agira pour le secteur du bâtiment de former des jeunes aux métiers de la rénovation mais également de réorienter des artisans, techniciens ou ouvriers aujourd’hui en poste dans le secteur de la construction vers des activités plus adaptées à la rénovation énergétique des logements.
 
@@ -3524,14 +3358,12 @@ Deuxième point d’attention soulevé par la présidente de l’UFE, la numéri
 Certains secteurs se sont déjà saisis de ces enjeux de formation et prévoient de former de futurs professionnels aux activités de construction et de rénovation. L’Afpac entend ainsi créer 20 000 emplois dans les 10 ans à venir, dont 2 000 dans les métiers de l’industrie, 3 000 dans les métiers de la distribution, 5 000 dans les métiers de l’installation et 10 000 dans les métiers de la maintenance des systèmes. Pour les représentants de la filière, l’écosystème de formation pour les chauffagistes est aujourd’hui apte à accueillir ces futurs professionnels, tant du point de vue de la formation initiale que de la formation continue, notamment les formations apportant la qualification RGE. La filière de l’isolation est également confiante, le directeur du Mur Manteau ayant annoncé aux membres de la commission d’enquête que la formation est aujourd’hui assurée par les industriels eux-mêmes, qui disposent de centres de formation certifiés et interviennent dans les centres de formation pour les apprentis. Selon le SGPE, le nombre de salariés du bâtiment qualifiés RGE doit être multiplié par 4 à horizon 2030 afin de faire face à la demande, pour atteindre le nombre de 250 000 artisans, ouvriers et techniciens qualifiés, à raison d’un tiers par la formation initiale, et de deux tiers par la formation continue.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 D’autre part, il est crucial de développer une formation initiale des futurs professionnels du bâtiment, qui prenne en compte les aspects de la rénovation énergétique des bâtiments dès le début de la formation, sans la réserver à une formation professionnelle ultérieure. Une réforme de la formation initiale ne pourra omettre d’intégrer la prise en compte du confort d’été dans la construction et la rénovation énergétique des bâtiments. Les futurs artisans, architectes, auditeurs ou accompagnateurs seront confrontés à cet enjeu du refroidissement durable, efficace et décarboné des bâtiments, face à une augmentation des températures qui affectera en premier lieu les plus précaires. De plus, si étoffer la filière est crucial, une valorisation des postes techniques d’ouvriers et de techniciens du bâtiment est nécessaire, afin d’espérer un regain d’attractivité des jeunes vers les métiers de la construction. Les fédérations du bâtiment s’engagent dans cette valorisation des métiers du BTP, notamment la Capeb qui a lancé en 2022 une campagne de communication « #PassionConstruction » à destination des jeunes, afin de faire connaître les 30 métiers du bâtiment et leurs perspectives d’avenir, notamment dans la rénovation énergétique et le déploiement d’énergies renouvelables. En mars 2022, la FFB a également lancé une campagne « Le bâtiment recrute », largement relayée sur les réseaux sociaux afin de toucher un public jeune, de faire connaître et de valoriser les métiers de la construction. Les syndicats de la filière isolation sont également engagés dans l’attractivité des métiers de la construction. En effet, le secteur a perdu 80 000 emplois entre 2009 et 2019 selon le SGPE. Le directeur du Mur Manteau reconnaît que « dans le secteur du bâtiment, le nombre d’ouvriers qui partent à la retraite est plus élevé que le nombre de jeunes qui cherchent à y rentrer », mais insiste sur les efforts réalisés par la filière en termes de formation.
 
 La formation initiale tant que continue doit également développer des filières pour les nouveaux métiers de la rénovation que sont les accompagnateurs et les pilotes ou manageurs des consommations des bâtiments. Cette formation est essentielle afin de professionnaliser ces filières et ne pas laisser prospérer des comportements opportunistes. La confiance dans les dispositifs d’accompagnement et de conseil à la rénovation ne peut être gagnée que par une formation des agents à ces métiers nécessitant objectivité et indépendance.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 ## Former 200 000 professionnels aux enjeux de la Proposition n° 18 :
 
@@ -3550,7 +3382,6 @@ Si la recherche est cruciale afin de développer des solutions innovantes, son f
 Il conviendrait donc, afin de compenser l’inflation et financer les nouvelles missions, d’augmenter la subvention publique du CSTB de 2 millions d’euros par an jusqu’en 2027, soit un accroissement de 45 % sur quatre ans.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 b) Relocaliser les filières de production d’équipements et de matériaux
 
@@ -3567,7 +3398,6 @@ Olivier Klein, lors de son audition par la commission d’enquête a annoncé qu
 [^1]: 1 Haut Conseil pour le climat, Maîtriser l’empreinte carbone de la France, octobre 2020.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 c) Conforter la filière française de matériaux isolants
 
@@ -3578,7 +3408,6 @@ Le représentant du groupement Mur Manteau, Philippe Boussemart, a indiqué que 
 [^1]: 1 Loi n°2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 La responsabilité élargie des producteurs dans le secteur du bâtiment et de la construction
 
@@ -3611,7 +3440,6 @@ Finalement, les organismes sont contraints de réaliser une étude, remise au pl
 [^1]: 1 Arrêté du 10 juin 2022 portant cahier des charges des éco-organismes, des systèmes individuels et des organismes coordonnateurs de la filière à responsabilité élargie du producteur des produits et matériaux de construction du secteur du bâtiment.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 Ces propos sont corroborés par Benoît Bazin, directeur général de Saint-Gobain. Lors de son audition, M. Bazin a souligné le travail de Saint-Gobain sur la recyclabilité des matériaux : 70 % de matériaux recyclés entrent dans la fabrication de la laine de verre produite par l’entreprise, manufacturée sur le territoire français. L’industriel a également accueilli favorablement la REP, et met à disposition 170 points de collecte dans les Point.P avec six ou sept big bags afin de permettre aux artisans de collecter le PVC, l’aluminium ou encore le plâtre. L’entreprise française développe également des technologies bas carbone, comme le verre bas carbone, dont la composition contient une part élevée de verre recyclé, ou encore les plaques de plâtre zéro carbone, produites pour l’instant dans ses usines norvégiennes. Il est à noter que la fabrication de ces matériaux à ce stade des recherches est particulièrement énergivore avec un impact carbone assez élevé.
 
@@ -3628,7 +3456,6 @@ Les industriels insistent sur les garanties qu’apportent leurs matériaux en t
 ## - Fixer des objectifs d’intégration de composants recyclés dans les produits et matériaux de construction dans les cahiers des charges de la REP bâtiment.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 - Généraliser l'obligation de déclaration environnementale à l'ensemble des produits de construction et équipements du bâtiment. Rendre obligatoire l'affichage de la composition et de la provenance du produit de construction.
 
@@ -3659,7 +3486,6 @@ Issus de la sylviculture, de l’agriculture ou du recyclage, douze produits iso
 -le bois (hors bois d’œuvre), utilisé comme panneau isolant et béton bois en valorisant les fibres et les copeaux ;
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 -la paille de riz, une ressource actuellement non valorisée ;
 
@@ -3682,7 +3508,6 @@ Issu de l’agriculture, le chanvre est cultivé sans pesticide ni irrigation et
 Les bénéfices du chanvre comme matériau d’isolation sont multiples : le chanvre a un effet coupe-feu — les murs en béton de chanvre sont par ailleurs classés dans la catégorie française M0 des matériaux incombustibles, au même titre que la pierre, la brique, le ciment, le béton ou encore le verre – et sa résistance thermique est déjà conforme aux exigences de la RE2020. Le chanvre garantit le confort thermique et acoustique des bâtiments : son temps de déphasage de 10 heures, bien supérieur aux isolants classiques retarde le refroidissement et le réchauffement du logement et sa faible diffusivité amortit la diffusion de la chaleur en été et du froid en hiver. La régulation hygrothermique du chanvre, très perméable à la vapeur d’eau, permet de stabiliser le taux d’humidité à l’intérieur des logements. De plus, l’adsorption de ce type de matériau dégage des calories l’hiver et la désorption apporte de la fraîcheur l’été.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 Le chanvre est une alternative économique aux isolants traditionnels : son coût de construction est équivalent aux matériaux classiques et sa performance thermique permet de réaliser de grandes économies d’énergie.
 
@@ -3699,7 +3524,6 @@ La filière se heurte cependant à des difficultés techniques et assurantielles
 La terre est un matériau géosourcé qui affiche un faible bilan carbone, dispose de qualités hygrométriques et d’une inertie qui permettent une bonne régulation de l’humidité et de la chaleur.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 Le projet Cycle Terre développé en Île-de-France valorise les déchets issus de déblais et d’excavation non pollués : il a pour objectif de valoriser 8 000 tonnes de terre pendant sa phase démonstrateur, sachant que les déblais en Île-de-France vont représenter entre 20 et 35 millions de tonnes entre 2020 et 2026, notamment en raison des travaux du Grand Paris. Le projet a pour ambition de lancer une chaîne de production de matériaux de construction à partir de sols excavés, notamment des briques, des panneaux d’argile et du mortier. Les références techniques nécessaires à la certification des matériaux sont toutefois encore à construire afin de faire bénéficier ces produits de la garantie décennale.
 
@@ -3718,7 +3542,6 @@ D’autre part, les matériaux pour l’isolation tels que la paille de coco, la
 Frédéric Chanfin, directeur du Centre d’innovation et de recherche du bâti tropical (Cirbat) : « J’aimerais rappeler l’historique de cette question pour La Réunion, les travaux ayant été engagés à partir de 2017, au travers d’une étude appelée ISOBIODOM. L’étude remise en 2019 a démontré des caractéristiques très intéressantes de ressources locales – cryptomeria, vétiver, bois de goyavier et bagasse – au niveau des performances thermiques. Ceci a été le point de départ d’une dynamique autour de la question des matériaux biosourcés à La Réunion. Elle a intéressé un certain nombre d’entreprises. Globalement cela permet, comme je l’ai dit, d’orienter la stratégie du développement autour de cette question.
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 L’étude a également mis en avant un certain nombre de difficultés que nous avons rencontrées. Bénéficiant du programme d’amélioration de la construction transition énergétique (Pacte), elle avait mobilisé le CSTB et l’institut technologique FCBA. Suite à cette étude, nous travaillons en ce moment à structurer davantage la filiale des matériaux biosourcés. On a pu mettre en évidence des points positifs, mais également des points négatifs, notamment sur la question de la durabilité des matériaux vis-à-vis des termites, insectes que l’on retrouve sous les climats tropicaux. À La Réunion, nous avons un climat très ensoleillé sur le littoral mais, dès qu’on monte en altitude, nous souffrons d’une augmentation de l’humidité, de risques de condensation et de développement des moisissures. Or les matériaux biosourcés sont affectés par ces contraintes.
 
@@ -3737,7 +3560,6 @@ Source : Compte rendu de l’audition du 22 mai 2023
 -le label « Produit Biosourcé », créé à la demande des industriels afin de garantir une meilleure transparence sur le contenu des produits biosourcés. Ce label vient compléter la norme européenne NF-EN 16575 définissant un produit biosourcé sans imposer de seuil minimum de matière biosourcée incorporée dans les produits.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 Différentes évaluations, certifications et normes encadrent la production des matériaux biosourcés afin de garantir la performance thermique et la conformité aux exigences de sécurité (notamment incendie) auxquels doivent se soumettre les producteurs de matières isolantes. Il s’agit principalement :
 
@@ -3756,7 +3578,6 @@ Ces normes et certifications sont prises en compte par la Commission prévention
 La commission publie deux fois par an la liste des communiqués de mise en observation, la liste des règles professionnelles acceptées et la liste des recommandations professionnelles acceptées. La C2P publie également la « liste verte » recensant les produits et procédés bénéficiant d’un Avis technique ou d’un Document technique d’application en cours de validité.
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 Source : Agence qualité construction
 
@@ -3769,7 +3590,6 @@ Le réemploi des matériaux, notamment des menuiseries se heurte aux mêmes écu
 Enfin, si la RE2020 est une incitation à l’utilisation de matériaux biosourcés, il n’existe pas de dispositif national d’incitation au recours aux matériaux biosourcés dans les chantiers de rénovation – seules des aides locales existent. Afin d’engager les ménages à intégrer des matériaux biosourcés dans leurs projet de rénovation, et compte tenu du coût légèrement supérieur de ces matériaux par rapport aux isolants manufacturés (voir supra), il serait envisageable de rehausser le plafond de l’éco-PTZ de 30 % dès lors qu’une part significative du coût final des travaux d’isolation – 75 % – est due à l’achat de matériaux biosourcés ainsi que de bonifier les montants de MaPrimeRénov’ dans ce cas.
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 ## Soutenir le développement de la filière des Proposition n° 20 :
 
@@ -3792,7 +3612,6 @@ Selon le réseau de transport de l’électricité (RTE) et l’Ademe1, l’éle
 [^1]: 1 RTE, Ademe, Réduction des émissions de CO2, impact sur le système électrique : quelle contribution du chauffage dans les bâtiments à l’horizon 2035 ?, 2020.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Deux solutions de chauffage faiblement carbonées encore trop peu développées ont été présentées à la commission d’enquête comme alternatives aux équipements de chauffage et de refroidissement électriques : les réseaux de chaleur et la géothermie.
 
@@ -3809,7 +3628,6 @@ La géoénergie fait également face à un frein d’ordre réglementaire. La g�
 D’autres solutions de chauffage peu carboné émergent, notamment alimentées par l’énergie solaire thermique. Ainsi, des chaudières combinées bois et solaire thermique se développent : le chauffage du logement est assuré par une chaudière à bois et par un chauffe-eau solaire, ces deux équipements sont reliés par un ballon-tampon permettant de réguler la part des deux installations dans le chauffage du bâtiment en fonction d’indicateurs extérieurs (température, conditions météorologiques notamment).
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 ## Développer la filière géothermique française Proposition n° 21 :
 
@@ -3826,7 +3644,6 @@ Ces réseaux de chaleur sont fournis en énergie renouvelable à hauteur de 62,5
 Ces deux modes de chauffage sont éligibles aux aides du fonds Chaleur de l’Ademe, créé en 2009 dans l’objectif de massifier les installations de production de chaleur renouvelable et de récupération. Durant la période 2009-2020, le fonds Chaleur a été doté de 2,6 milliards d’euros pour soutenir plus de 6 000 réalisations représentant 9,4 milliards d’euros de travaux et une production totale de chaleur en énergie renouvelable et de récupération de 35,5 TWh/an. En 2022 et en 2023, le fonds Chaleur a été annuellement doté de 520 millions d’euros. Le fonds Chaleur distribue une aide aux études et à la réalisation de projets de chauffage et de refroidissement décarbonés dans les secteurs de la géothermie, de la biomasse, de la méthanisation, du chauffage solaire, de la récupération de la chaleur fatale et des réseaux de chaleurs et de refroidissement.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 Pierre de Montlivaut, président de la Fedene, a regretté devant la commission d’enquête que les fonds actuellement engagés pour 2023 au titre du fonds Chaleur soient insuffisants au regard des projets éligibles : sur les 500 millions d’euros engagés, l’Ademe a identifié des projets à hauteur de 750 millions d’euros, dont une partie sera nécessairement reportée par manque de crédits. Le plan Marshall de la chaleur, produit par la filière de la chaleur renouvelable a présenté un échéancier de la montée en puissance du fonds Chaleur, avec une attribution de 750 millions d’euros en 2023, 910 millions en 2024 pour atteindre progressivement 2,99 milliards d’euros en 2030.
 
@@ -3843,7 +3660,6 @@ Le bâti français est soumis à différents niveaux de protection. La plus haut
 [^1]: 1 Le bâti ancien correspond ici aux logements construits avant 1948 qui est l’année de césure traditionnellement admise.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Les plans locaux d’urbanisme (PLU) disposent de différents outils dédiés à la protection du patrimoine. Les PLU peuvent ainsi délimiter des Sites patrimoniaux remarquables (SPR), qui donnent lieu à un plan de gestion (Plan de sauvegarde et de mise en valeur (PSMV) et/ou Plan de valorisation de l’architecture et du patrimoine (PVAP)). Le classement en SPR implique que toute demande d’autorisation de travaux sur les immeubles situés dans son périmètre requiert un avis conforme d’un architecte des Bâtiments de France. Raphaël Gastebois, vice-président de l’association Vielles maisons françaises, auditionné par la commission d’enquête lors d’une table ronde sur le patrimoine a indiqué que « les plans de sauvegarde et de mise en valeur (PSMV) ont constitué une vraie action forte pour mettre en place, de manière fine et globale, bâtiment par bâtiment, un diagnostic précis et des réponses adaptées aux besoins de logement et d’urbanisme ».
 
@@ -3860,7 +3676,6 @@ Par ailleurs, les critères de rénovation énergétique performante et de perfo
 ## Ainsi, une exemption au critère de la rénovation énergétique performante inscrit à l’article 155 de la loi Climat et résilience a été
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 précisée par le décret du 8 avril 2022 venant modifier le code de la construction et de l’habitation.
 
@@ -3887,7 +3702,6 @@ d) les constructions, en vertu des dispositions du règlement du plan d’occupa
 Une exception au critère de performance minimale des logements est également inscrite à l’article 160 de la loi Climat et résilience pour les logements « soumis à des contraintes architecturales ou patrimoniales qui font obstacle à l’atteinte de ce niveau de performance minimal malgré la réalisation de travaux compatibles avec ces contraintes ». Ces contraintes architecturales seront précisées par un décret en Conseil d’État non publié à ce jour. L’absence de définition des contraintes justifiant une exemption à ce critère de performance minimale laisse les collectivités territoriales et les propriétaires de bâtiments anciens dans l’incertitude, le non-respect du critère minimal de performance ayant pour effet de catégoriser le logement comme non décent.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 Cette inquiétude des élus et des propriétaires quant à la liste des exemptions est légitime : les opérations de rénovation énergétique les plus performantes et les plus recommandées lors de rénovations globales telles que l’isolation par l’extérieur ne sont pas adaptées à ces constructions faites de matériaux « vivants ».
 
@@ -3900,7 +3714,6 @@ Françoise Gatel, sénatrice d’Ille-et-Vilaine, présidente de la délégation
 Le « G7 patrimoine », groupement de sept associations du patrimoine, recommande à cet effet la constitution de règles professionnelles applicables pour le bâti ancien à caractère patrimonial afin de structurer la filière et de partager de bonnes pratiques avec les professionnels de la rénovation intervenant sur le bâti ancien.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 Il s’agit également de garantir le financement de la rénovation afin de favoriser des rénovations patrimoniales adaptées aux caractéristiques des bâtiments. Aujourd’hui la Fondation du patrimoine dispose d’un label incitant à la rénovation patrimoniale en permettant aux propriétaires privés de bâtiments présentant des qualités architecturales distinctives de défiscaliser entre 50 % et 100 % du montant des travaux et de percevoir une aide financière de 2 % à 20 % du montant des travaux. Les conditions de recevabilité de ce label sont néanmoins strictes : le bâtiment doit être visible de la voie publique ou rendu accessible au public, être situé dans une commune de moins de 20 000 habitants, en site « patrimoine remarquable » ou en site classé au titre du code de l’environnement. Seuls les travaux extérieurs visibles sont financés par la Fondation. Une modification des conditions d’octroi de ce fonds permettrait d’élargir le nombre de bâtiments historiques éligibles, sachant que la majorité des projets soutenus par la Fondation du patrimoine (84 %) concerne un patrimoine non protégé au titre des monuments historiques.
 
@@ -3919,12 +3732,10 @@ Enfin, il est crucial de garantir une formation initiale et continue des acteurs
 ## - Élargir aux communes de moins de 50 000 habitants et aux travaux de rénovation non visibles le champ d’application du label de la Fondation du patrimoine.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 ## - Intégrer l’art de la réhabilitation dans les programmes d’écoles d’architecture et former les artisans aux enjeux de la rénovation du patrimoine bâti.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -3943,7 +3754,6 @@ C’est la raison pour laquelle des exemplaires nominatifs vous ont été remis 
 Si, à l’issue de l’examen, vos groupes politiques ou vous-même souhaitiez faire figurer formellement une contribution ou une position divergente, je vous remercie de la transmettre au secrétariat de la commission d’enquête d’ici à demain, 17 heures.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Comme nous l’indiquons depuis le début de nos travaux, l’ensemble des comptes rendus des auditions et l’étude de législation comparée seront publiés dans le tome II du rapport. Enfin, sauf objection, le compte rendu de notre réunion de ce jour sera publié à fin du rapport, comme de coutume.
 
@@ -3958,7 +3768,6 @@ M. Guillaume Gontard, rapporteur. – Madame la présidente, mes chers collègue
 Le rapport que je vous présente aujourd’hui s’articule en trois parties : un rappel des enjeux de la rénovation énergétique afin de comprendre pourquoi nous sommes appelés à effectuer ces travaux importants ; le diagnostic que nos investigations permettent de porter sur l’état de cette politique publique ; et enfin, les propositions que nous pouvons formuler pour que notre pays relève le défi de la rénovation, atteigne l’objectif de neutralité carbone qu’il s’est fixé à l’horizon 2050 et réussisse concrètement à accélérer le rythme des rénovations.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Commençons par les enjeux. La France compte un peu plus de 37 millions de logements, dont plus de 80 % sont des résidences principales. Selon l’Observatoire national de la rénovation énergétique (ONRE), 5,2 millions – soit 17 % – de résidences principales sont classées F et G, les pires étiquettes énergétiques. Les logements classés E représentent 22 % du parc, et les logements classés D un tiers. Seulement 5 % d’entre eux sont classés A et B. Au total, les deux tiers du parc sont donc concernés par la rénovation énergétique, si l’on considère que l’objectif fixé par la stratégie nationale bas-carbone (SNBC) est d’atteindre d’ici à 2050 un parc neutre en carbone, c’est-à-dire composé principalement de logements classés A, B et, dans une moindre mesure, C.
 
@@ -3971,7 +3780,6 @@ Pour atteindre la neutralité carbone en 2050, la SNBC a fixé l’objectif de r
 Le second grand enjeu est social et sanitaire. On estime qu’environ 5,6 millions de ménages souffrent de précarité énergétique, c’est-à-dire peinent à régler leurs factures ou sont contraints de réduire leur consommation. On sait par ailleurs que cette situation a un impact direct sur la santé : selon une étude de l’Observatoire français des conjonctures économiques (OFCE), les risques de maladie seraient accrus de 50 %. Cette réalité a bien entendu été aggravée par la hausse des prix de l’énergie. On ne peut qu’être interpellé par le coût des boucliers mis en place, qui selon un récent contrôle budgétaire effectué par notre collègue Christine Lavarde s’élèvent à plus de 63 milliards d’euros pour un impact à court terme, alors que les budgets consacrés à la rénovation énergétique sont beaucoup moins importants.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 Le troisième enjeu est urbain, patrimonial et paysager. Deux tiers des surfaces artificialisées seraient liés à de nouveaux logements, et 80 % des logements qui seront occupés en 2050 seraient déjà construits. La réduction de l’artificialisation, la densification et la revitalisation des centres anciens sont clairement des objectifs de la rénovation. Il y a aussi une dimension patrimoniale et paysagère : la rénovation ne doit pas conduire à une banalisation ou même à une destruction du caractère propre de nos régions ; au contraire, il est espéré qu’elle contribue à leur valorisation et à leur durabilité.
 
@@ -3986,7 +3794,6 @@ Cela a été souligné par la plupart des personnes que nous avons auditionnées
 Cette instabilité qui nourrit la complexité voudrait contrer la fraude, mais n’y parvient pas complètement. Sans généraliser, la demande d’une aide MaPrimeRénov’ a viré au cauchemar pour nombre de ménages en raison d’un système entièrement dématérialisé où le droit à l’erreur n’existe pas, et qui peut devenir kafkaïen. À l’issue des démarches, des demandes restent insatisfaites et d’autres aboutissent à des montants moindres qu’espérés.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 La confiance est également érodée par les fraudes. La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) a indiqué que plus de 10 000 plaintes avaient été déposées sur sa plateforme SignalConso dans ce secteur, qui la mobilise dans une proportion beaucoup plus importante que d’autres. Nous savons également que ce domaine est propice aux escroqueries et aux démarchages abusifs, parfois téléphoniques, de prétendus conseillers France Rénov’ ou de fausses entreprises bénéficiant du label reconnu garant de l’environnement (RGE).
 
@@ -4001,7 +3808,6 @@ Il faut ajouter qu’à ce stade, les mesures d’économie d’énergie et d’
 Le troisième grand constat est le manque de fiabilité des principaux outils en cours de déploiement de la rénovation énergétique.
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 La loi Climat et résilience votée à l’été 2021 constitue le cadre de la politique de rénovation. Elle a mis en place des outils et surtout un calendrier de déploiement et d’obligations qui s’étale jusqu’en 2034. Cela assure une certaine visibilité et prévisibilité, ce qui est une bonne chose. Pour porter un jugement équilibré, il faut aussi considérer que certains outils en sont à leurs prémices, ou que certaines obligations ne sont pas encore entrées en vigueur.
 
@@ -4014,7 +3820,6 @@ Le label Reconnu garant de l’environnement doit désigner les entreprises comp
 L’Accompagnateur Rénov’, quant à lui, devrait garantir la bonne orientation des ménages et permettre d’éviter les escrocs, mais il est toujours en cours de déploiement. Si la commission d’enquête ne peut donc pas en dresser un bilan, ses travaux ont démontré que sa création provoquait une réelle inquiétude de la part des collectivités comme des plateformes locales d’information déjà installées et efficaces, qui ne comprennent pas bien comment ce nouvel acteur prendra place dans l’existant ou comment il sera financé. Il suscite aussi la méfiance des meilleurs connaisseurs des pratiques frauduleuses, qui craignent qu’en l’absence de contrôles suffisants une véritable entente de malfaiteurs ne s’installe sous la forme de circuits en vase clos allant de l’accompagnateur à l’entreprise contrôlant les travaux, comme c’est déjà en partie le cas.
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 Quatrième écueil identifié : les copropriétés. La temporalité des prises de décision et la nécessité de rendre les copropriétaires solidaires n’ont pas été réellement prises en compte. Dans un même immeuble, chaque appartement peut avoir un DPE différent et si celui qui a une mauvaise étiquette souhaite faire des travaux avant 2025 ou 2028, ceux qui peuvent attendre bloqueront toute décision. Il est en outre quasiment impossible de préparer un dossier de copropriété sur plusieurs années quand les aides changent tous les ans, voire plus souvent.
 
@@ -4027,7 +3832,6 @@ Pour répondre à ces enjeux en tenant compte du constat que je viens de vous pr
 Le premier axe est celui d’une stratégie stabilisée, ambitieuse et solidaire. Les grands objectifs de la politique de rénovation ont déjà été fixés, à commencer par celui de la neutralité carbone en 2050. Il n’y a pas lieu de chercher à les modifier, voire à les accélérer, ce qui ne serait guère réaliste. Il faut plutôt chercher à savoir comment les atteindre. On a besoin d’une stratégie claire qui n’ait pas pour seul objectif de décarboner mais aussi de rénover réellement, de faire disparaître les passoires et la précarité énergétique. La sobriété et l’isolation sont au moins aussi importantes, car l’électrification totale du parc n’est sans doute pas supportable par le réseau et par les capacités actuelles ou futures de production. Il nous faut donc garder un mix énergétique équilibré et résilient, ouvert à plusieurs énergies et plusieurs technologies. La géothermie, les réseaux de chaleur et la biomasse doivent se développer. De même, alors que 40 % des Français et 60 % des logements sociaux sont chauffés au gaz, il est déraisonnable d’envisager une interdiction à court terme.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 Le deuxième point important est de favoriser systématiquement les rénovations efficaces, dans un parcours accompagné et cohérent, pour conduire à une rénovation globale. Tout doit concourir à rendre ces démarches plus avantageuses que le geste isolé et sans lendemain.
 
@@ -4044,7 +3848,6 @@ Il faut faire du DPE un outil incontestable. Cela passe par la formation et la p
 Nous avons aussi la conviction qu’il faut replacer les collectivités locales au cœur du dispositif, notamment pour réussir l’accompagnement des ménages. Il est vraiment important de s’appuyer sur les dynamiques et expérimentations locales et sur tous les dispositifs déjà en place qui fonctionnent. Le dispositif Mon Accompagnateur Rénov’ ne doit pas renouveler l’erreur des dispositifs CEE ou de MaPrimeRénov’, entièrement dématérialisés et gérés depuis Paris. Les collectivités locales doivent être le point d’entrée de l’information et de l’accompagnement, et il doit être le lieu où pourra se formaliser un parcours et où s’agrégeront les demandes d’aides. Il convient également que ce service soit financé sans grever le budget de fonctionnement des collectivités, grâce à un programme de CEE adapté ou à une dotation de l’État. Ce sont des réseaux locaux d’information et d’accompagnement qui apporteront aux ménages confiance et garantie d’efficacité.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 Dans mon esprit, ils s’articuleront avec les entreprises du territoire, qui doivent retrouver toute leur place dans la rénovation. Aujourd’hui, la rénovation se fait largement sans les entreprises artisanales. Il faut y remédier. Non seulement le label RGE doit pouvoir être attribué sur chantier, mais comme cela se fait déjà pour le gaz ou l’électricité, elles doivent tout simplement pouvoir faire valider leur chantier sur la base d’un contrôle a posteriori et les rendre éligibles aux aides.
 
@@ -4057,7 +3860,6 @@ Tout d’abord, en cohérence avec la volonté de favoriser les rénovations les
 Il est ensuite proposé de déployer beaucoup plus largement l’éco-prêt à taux zéro et le prêt avance rénovation en levant les blocages. Avec la hausse des taux, l’éco-PTZ a retrouvé tout son intérêt. Il reste néanmoins trop complexe et ses plafonds méritent d’être significativement rehaussés pour accompagner les rénovations les plus efficaces. Un plafond de 70 000 euros serait adapté. Quant au prêt avance rénovation, il est pour le moment un échec : seulement une centaine de ces prêts ont été attribués. Cela s’explique par des conditions trop restrictives qui ne sont pas justifiées, notamment de rang d’hypothèque, et le fait qu’il ne soit pas à taux zéro pour les plus modestes.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 Enfin, en matière d’aides, il faut assurer le couplage des différentes aides entre elles et entre aides et prêts. Les conditions d’obtention de MaPrimeRénov’ et des CEE doivent être harmonisées et surtout rendues transparentes pour les demandeurs. De même, le couplage de l’éco-PTZ avec MaPrimeRénov’ doit être conforté avec des montants améliorés.
 
@@ -4072,7 +3874,6 @@ Il y a tout d’abord un énorme enjeu de formation, puisqu’on estime à 200 0
 Il convient ensuite de soutenir les filières industrielles et les filières de matériaux françaises. C’est vrai des équipements et matériaux traditionnels, dont il faut favoriser la relocalisation ou le développement en France contre des importations, notamment en s’appuyant sur un « CarbonScore », mais aussi des obligations de déclaration environnementale. À titre d’exemple, il faut soutenir l’objectif du SGPE de porter de 350 000 à 1,3 million la production nationale de pompes à chaleur d’ici à 2030, avec une valeur ajoutée à 90 % française, et la création ou la consolidation de 60 000 emplois dans le secteur.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 L’effort doit aussi porter sur la filière des matériaux biosourcés, qui présentent de très nombreuses qualités, du stockage du carbone au confort d’été. Il convient pour l’essentiel de bonifier les aides, de les insérer aux commandes publiques et de les accompagner pour faciliter leur certification.
 
@@ -4089,7 +3890,6 @@ C’est l’objectif que nous avons, je crois, tous poursuivi en nous investissa
 Mme Sabine Drexler. – Ce rapport est très attendu. Effectivement, il ne se passe pas une semaine sans que nous soyons interpellés sur les questions qu’il soulève. Les auditions que vous avez menées étaient passionnantes. Je me suis intéressée, particulièrement, à celles qui évoquaient le patrimoine bâti non protégé et à la manière dont il est traité par les politiques de rénovation énergétique. Sur ce sujet, avec Laurent Lafon, président de la commission de la culture, nous avons alerté il y a plusieurs semaines les ministères de la culture et de la transition écologique. En effet, j’ai constaté qu’il y avait, en Alsace, toujours plus de gestes de rénovation énergétique mettant en péril l’existence même du patrimoine ancien non protégé. Le ministre de la transition écologique et de la cohésion des territoires, Christophe Béchu, a alors demandé à la commission de la culture du Sénat de lui fournir un rapport sur ces problématiques. Les préconisations qui y figurent convergent avec les propositions que vous venez de nous présenter.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 Le bâti d’avant 1948 représente un tiers du parc immobilier français. Sa rénovation présente donc un enjeu important, mais cela ne doit pas se faire à n’importe quel prix. Il faut se rappeler qu’il est moins énergivore qu’il n’y paraît et que l’empreinte environnementale de sa construction est, depuis longtemps, amortie. Sa réhabilitation, si elle est réalisée de manière vertueuse, ne nécessite qu’une quantité de matériaux faible et au bilan carbone réduit, puisqu’il s’agit de matériaux naturels, durables, pouvant être extraits localement ou récupérés. Ces arguments nourrissent l’idée qu’il faut rechercher des solutions pour adapter le bâti ancien, plutôt que de le détruire, au profit de constructions neuves. Malheureusement, la législation n’est pas adaptée ; elle risque donc de porter une atteinte irréversible au patrimoine de notre pays. En effet, comme le souligne votre rapport, pour répondre de manière rapide et massive aux enjeux climatiques, nous avons mis en place des dispositifs uniformes qui ne correspondent ni aux besoins ni au comportement du bâti ancien. Au bout du compte, les modalités de calcul du DPE ne traduisent pas les performances réelles de ce bâti. Ainsi, 60 % du bâti datant d’avant 1948 a été classé comme passoire thermique dans le cadre des diagnostics réalisés au premier trimestre 2023. Les prescriptions de travaux ne sont pas adaptées à ce type de bâti ; elles vont affecter sa valeur patrimoniale et engendrer des pathologies qui rendront sa dégradation irréversible et son occupation impossible.
 
@@ -4102,7 +3902,6 @@ Beaucoup redoutent la banalisation des caractéristiques architecturales de nos 
 Ces arguments doivent être pris en compte pour permettre une transition énergétique plus respectueuse du bâti ancien. Nos attentes sont d’autant plus légitimes que les directives européennes sur la performance énergétique des bâtiments rendront possibles les exceptions aux règles de rénovation et de performance pour les bâtiments ayant un intérêt architectural ou historique.
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 J’espère que le ministère se saisira de vos propositions.
 
@@ -4117,7 +3916,6 @@ Deuxièmement, les copropriétés restent un enjeu très important. Dans la prop
 Enfin, un habitat me semble oublié, c’est celui d’insertion ou d’urgence, c’est-à-dire celui qui est géré par les associations. Le statut de leur habitat est varié : ils en sont parfois propriétaires ; dans d’autres cas, ce sont des HLM. Les associations ne sont certes pas touchées par l’interdiction locative, mais elles ne bénéficient d’aucune aide à la rénovation. Je pense qu’un travail spécifique est nécessaire, d’autant plus que ces logements - des passoires thermiques, le plus souvent – appartiennent dans de nombreux cas à des propriétaires privés qui, au bout du compte, récupéreront des logements interdits à la location. Dans ce contexte, il me semble pertinent de mettre en avant le bail à réhabilitation. La Fédération des associations et des acteurs pour la promotion et l’insertion par le logement (Fapil) me disait récemment avoir remis au goût du jour une pratique des années 1990 : le propriétaire d’une passoire thermique, de bonne volonté, autorise des travaux de rénovation dans le cadre d’un bail de réhabilitation, perçoit ou non un loyer pendant cette phase de transition et récupère son bien quelques années plus tard. C’est une autre forme de tiers financement. C’est certainement un outil à promouvoir dans le rapport, à l’attention des associations.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 Mme Dominique Estrosi Sassone, présidente. – Effectivement, ce qui a été dit sur l’hébergement d’urgence est important. Nous sommes démunis face à cette question.
 
@@ -4138,7 +3936,6 @@ Il y a un véritable enjeu de pédagogie à renforcer auprès de nos concitoyens
 En matière d’innovation, il faut souligner l’approche locale, vous l’avez d’ailleurs évoquée. Nous découvrons dans nos territoires, en effet, une richesse sur laquelle nous ne capitalisons pas assez, qui est même limitée en raison d’un manque à la fois de financements et de volonté.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 Je termine avec un élément qui n’est pas dans votre rapport mais qui mériterait d’être mentionné, par exemple dans sa conclusion : il concerne la rénovation des bâtiments publics. Il est impossible de ne pas l’évoquer parce que c’est bel et bien le chantier du siècle, un enjeu à 500 milliards d’euros. Il y a là la matière pour une future commission d’enquête…
 
@@ -4157,7 +3954,6 @@ M. Guillaume Gontard, rapporteur. – Madame Drexler, il y a bien un enjeu très
 Le DPE devient par ailleurs un outil central à l’échelon européen, qu’il convient de faire progresser. Il s’agit en effet d’un indicateur utile pour les citoyens, qui voient par ce biais qu’ils peuvent faire évoluer le bâtiment qu’ils occupent. Il faut également s’en servir encore davantage comme d’un vecteur d’informations, notamment sur les modes de rénovation à employer pour le bâti ancien.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 J’en viens aux propos de Marie-Noëlle Lienemann. De grands dispositifs standards s’appliquent effectivement partout, alors que le rapport a montré qu’il existait une multitude de réalités – bâti traditionnel, copropriétés, logement social, etc. – auxquelles il faut s’adapter, en faisant presque du sur-mesure. Or ce ciblage manque à présent dans les politiques publiques. Le pilotage local me paraît à cet égard essentiel, car il permet de s’adapter aux spécificités des territoires.
 
@@ -4176,7 +3972,6 @@ Il faudra peut-être aussi réfléchir à la rénovation des bâtiments publics.
 Pour répondre à Amel Gacquerre, un travail pédagogique est effectivement à mener auprès des citoyens. Concernant les matériaux biosourcés, il faut s’appuyer sur les innovations locales et les filières qui peuvent se construire dans les territoires. Cela renvoie à la question dont nous avons débattu sur l’interdiction des chaudières au gaz. À force de se focaliser sur les pompes à chaleur et l’électricité, on oublie tout ce qui peut se faire par ailleurs dans les territoires. Or il est important de s’appuyer sur les actions et les filières locales, d’autant qu’il s’agit de véritables opportunités économiques qui se construisent souvent en lien avec l’agriculture.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 Il me paraît intéressant aussi d’intégrer au rapport la spécificité des propriétaires bailleurs évoquée par Christine Lavarde, et la nécessité de mieux les accompagner.
 
@@ -4201,7 +3996,6 @@ Mme Dominique Estrosi Sassone, présidente. – Je passe à présent la parole �
 Mme Christine Lavarde. – Cette proposition consiste à compléter ce qui est décrit à la page 94 du rapport afin d’inciter davantage les propriétaires-bailleurs, notamment tous ceux qui ont des loyers plafonnés, à effectuer des travaux de rénovation énergétique. Cela se ferait par le biais du dispositif Loc’Avantages, qui inclut une dimension sociale.
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 En l’état actuel des choses, l’horizon d’investissement de ces travaux est beaucoup trop long. Les propriétaires-bailleurs ne peuvent tirer aucun avantage des travaux entrepris, qui ne présentent donc aucun intérêt.
 
@@ -4228,7 +4022,6 @@ Parler de rénovation thermique et énergétique des bâtiments ouvre en outre s
 Je suis satisfait de ce travail, qui me semble riche de propositions précises. Il n’y a plus qu’à espérer qu’elles soient largement reprises. Nous allons nous y atteler, notamment par le biais du PLF à venir. Je réitère mes remerciements à l’ensemble des personnes qui ont contribué au rapport.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 M. Franck Montaugé. – Serait-il possible de produire un document synthétique, de type PowerPoint, pour communiquer sur le rapport ?
 
@@ -4251,7 +4044,6 @@ Mme Christine Lavarde. – Le projet de loi de finances ne sera connu que le 20 
 ## Mme Dominique Estrosi Sassone, présidente. – Merci à tous.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 # CONTRIBUTION DU GROUPE ÉCOLOGISTE, SOLIDARITÉ ET TERRITOIRES
 
@@ -4264,7 +4056,6 @@ Le groupe écologiste approuve les préconisations du rapport pour renforcer les
 Le groupe écologiste pense en outre que les dispositifs de subvention devront tendre à terme vers un reste à charge 0 pour les petits propriétaires, accroissant de fait les besoins de subventions publiques. Malgré des propositions ambitieuses pour renforcer les subventions à destination des ménages, le rapport de la commission d’enquête n’est pas allé jusque-là. Le groupe juge également que les dispositifs d’aides publiques directes sont bien plus efficaces et doivent être privilégiés par rapport au Certificat d’économie d’énergie.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 Le groupe salue les dispositifs en faveur de l’investissement des ménages, notamment le relèvement des plafonds de l’éco-prêt à taux zéro et toutes les mesures permettant de renforcer le prêt avance rénovation. Il considère également qu’une réflexion devra être engagée prochainement sur l’opportunité de permettre aux ménages de dépasser leur taux d’endettement pour financer des travaux de rénovation énergétique, générateurs à terme d’économies d’énergie et donc d’économie financière.
 
@@ -4277,12 +4068,10 @@ Le groupe écologiste regrette enfin qu’il n’ait pas été possible de trouv
 Plus largement, s’il est nécessaire d’opérer au préalable la montée en puissance des dispositifs existants et d’observer leurs progrès et leurs gains d’efficacité, le groupe écologiste juge qu’à moyen terme, on ne pourra vraisemblablement pas faire l’économie d’une réflexion autour d’une obligation généralisée de rénovation énergétique telle que l’ont proposée Maxime Combes, Daniel Ibanez et Françoise Verchère, auditionnés par la commission. En effet, pour tenir le rythme de réduction des émissions de gaz à effet de serre prévue par la stratégie nationale bas-carbone, un changement d’échelle risque de s’avérer indispensable.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 Enfin, si cette réflexion est balbutiante, le groupe écologiste considère qu’une transition écologique juste consistera, s’agissant du secteur du bâtiment, non pas seulement en une rénovation de l’intégralité du parc, mais aussi dans une régulation de la consommation énergétique, non pas de chaque logement, mais de chaque individu en fonction de sa surface habitée. Cet impératif, conjugué avec les impératifs du zéro artificialisation nette (ZAN), bouleversera l’habitat dans les prochaines décennies. Ainsi, c’est vers la réduction des surfaces habitées que nous devrons collectivement tendre. Modularité, division des logements, évolution de la propriété vers des parts sociales de biens en coopérative plutôt qu’en pleine propriété, tant de champs d’investigation sur l’habitat de demain, qui feront l’objet, à n’en point douter, d’un futur rapport du Sénat.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -4319,7 +4108,6 @@ PERSONNES ENTENDUES PAR LA COMMISSION D’ENQUÊTE
 - M. Julien DENORMANDIE, ancien ministre chargé de la ville et du logement.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 - Haut Conseil pour le climat : Mme Corinne LE QUÉRÉ, présidente.
 
@@ -4362,7 +4150,6 @@ PERSONNES ENTENDUES PAR LA COMMISSION D’ENQUÊTE
 - Direction de l’habitat, de l’urbanisme et des paysages (DHUP) : M. François ADAM, directeur.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 - Institut de l’économie pour le climat (I4CE) : MM. Guillaume DOLQUES, chargé de recherche – adaptation et collectivités, et Maxime LEDEZ, chargé de recherche – investissement et financement public.
 
@@ -4411,7 +4198,6 @@ GUÉRIN-DELAUNAY, responsable du pôle réhabilitation de la fédération Soliha
 Consommation, logement, cadre de vie (CLCV).
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 ### Jeudi 13 avril 2023
 
@@ -4460,7 +4246,6 @@ DU FRETAY, secrétaire général, de la Confédération de l’artisanat et des 
 - M. Christophe CARESCHE, président du Conseil supérieur de la construction et de l’efficacité énergétique (CSCEE).
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 ### Mercredi 10 mai 2023
 
@@ -4503,7 +4288,6 @@ FERRY, directrice Territoires et ville, du Centre d’études et d’expertise s
 LUTARD, chargé de mission Transition écologique et maquette numérique, du Conseil national de l’ordre des architectes (CNOA) ;
 
 <!-- p. 222 -->
-<!-- entete-page: - 222 - -->
 
 - Mmes Valérie CHAROLLAIS, directrice, et Éléonore CHAMBRAS LAFUENTE, chargée de mission, de la Fédération nationale des conseils d’architecture, d’urbanisme et de l’environnement (FNCAUE).
 
@@ -4550,7 +4334,6 @@ Celsius Energy, représentant le collectif France Géoénergie ;
 française de l’électricité (UFE).
 
 <!-- p. 223 -->
-<!-- entete-page: - 223 - -->
 
 ### Mardi 16 mai 2023
 
@@ -4595,7 +4378,6 @@ RYON, directeur des affaires publiques, d’Effy ;
 - Engie : M. Frank LACROIX, directeur général adjoint, et Mme Florence FOUQUET, directrice du marché des particuliers.
 
 <!-- p. 224 -->
-<!-- entete-page: - 224 - -->
 
 - TotalEnergies MM. Guillaume LAROQUE, président marketing France, et François IOOS, directeur certificats d’économies d’énergies.
 
@@ -4642,7 +4424,6 @@ Architectes du patrimoine ;
 - M. Julien LACAZE, président de Sites et monuments.
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 ### Mardi 6 juin 2023
 
@@ -4675,7 +4456,6 @@ Architectes du patrimoine ;
 - M. Olivier KLEIN, ministre délégué auprès du ministre de la transition écologique et de la cohésion des territoires chargé de la ville et du logement.
 
 <!-- p. 226 -->
-<!-- entete-page: - 226 - -->
 
 PERSONNES ENTENDUES PAR LA PRÉSIDENTE ET LE RAPPORTEUR1
 
@@ -4698,7 +4478,6 @@ PERSONNES ENTENDUES PAR LA PRÉSIDENTE ET LE RAPPORTEUR1
 [^1]: 1 Le rapporteur a ouvert ces auditions aux membres de la commission d’enquête. Elles n’ont pas fait l’objet de comptes rendus publiés et les personnes entendues n’ont pas été appelées à prêter serment.
 
 <!-- p. 227 -->
-<!-- entete-page: - 227 - -->
 
 # LISTE DES DÉPLACEMENTS
 
@@ -4745,7 +4524,6 @@ o M. Nicolas Beron-Perez, vice-président de Grenoble
 Alpes Métropole, en charge de l’habitat, du logement et de l’hébergement, adjoint au maire de Grenoble o M. Frédéric Gehin, vice-président de la communauté
 
 <!-- p. 228 -->
-<!-- entete-page: - 228 - -->
 
 de communes des Balcons du Dauphiné en charge de la transition écologique et maire de Corbelin
 
@@ -4786,7 +4564,6 @@ Alpes-Maritimes – sous-préfet de Nice
 - M. Anthony Borré, 1er adjoint au maire de Nice
 
 <!-- p. 229 -->
-<!-- entete-page: - 229 - -->
 
 - MM. Florian Aymonin-Roux, directeur général adjoint Transition écologique, Félix Gravel, directeur de l’environnement, Luc Bezzina, architecte, guichet métropolitain de la rénovation énergétique, Mme Mélanie Dutrieux, guichet métropolitain de la rénovation énergétique, MM. Luc Anthoons, architecte, guichet métropolitain de la rénovation énergétique, et Lionel Astrella, ingénieur, guichet métropolitain de la rénovation énergétique
 
@@ -4825,7 +4602,6 @@ Alpes-Maritimes – sous-préfet de Nice
 - M. Thibault Chevrier, conseiller France Renov’
 
 <!-- p. 230 -->
-<!-- entete-page: - 230 - -->
 
 - M. Patrick Nonde, coordinateur technique et partenariats régionaux Rénover +
 
@@ -4846,7 +4622,6 @@ DÉPLACEMENT À BRUXELLES
 - Entretien avec M. Domenico Campogrande, directeur général de la Fiec (Fédération des industries européennes de la construction), ainsi que M. Bertrand Hannedouche, chef du service Transition écologique à la direction des affaires techniques, et Mme Myriam Diallo, responsable des questions internationales, à la Fédération française du Bâtiment.
 
 <!-- p. 231 -->
-<!-- entete-page: - 231 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
@@ -4887,7 +4662,6 @@ TBC conseil et innovation
 Valimmo Reim
 
 <!-- p. 233 -->
-<!-- entete-page: - 233 - -->
 
 # TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 
@@ -4909,15 +4683,12 @@ Valimmo Reim
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: - 236 - -->
 
 <!-- p. 237 -->
-<!-- entete-page: - 237 - -->
 
 encourue pour escroquerie lorsqu’il y a usurpation d’identité d’une personne chargée d’une mission de service public et préjudice au détriment de l’argent public, et généraliser la fixation des amendes à un niveau proportionné aux avantages tirés du délit, soit 10 % du chiffre d’affaires annuel. Accroître les moyens humains de la DGCCRF, mille postes ayant été supprimés depuis 2007. Obliger les sites internet et les publicités proposant des travaux de rénovation à inviter les particuliers à se rapprocher d’une agence France Renov’ et, surtout, à inclure un lien de redirection vers la plateforme France Renov’. Sécuriser le retrait du label RGE par une décision de la DGCCRF ou de l’Anah assorti d’un délai de carence d’au moins un an.
 
 <!-- p. 238 -->
-<!-- entete-page: - 238 - -->
 
 <!-- tableau id=p238-t100 pages=238-245 -->
 | Garantir le financement de la rénovation | Garantir le financement de la rénovation | Garantir le financement de la rénovation | Garantir le financement de la rénovation | Garantir le financement de la rénovation |
@@ -4939,10 +4710,8 @@ encourue pour escroquerie lorsqu’il y a usurpation d’identité d’une perso
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: - 245 - -->
 
 <!-- p. 246 -->
-<!-- entete-page: - 246 - -->
 
 - adapter l’isolation par l’extérieur pour les bâtiments recensés afin de la rendre compatible avec la préservation des caractéristiques physiques, esthétiques et architecturales du bâti.
 

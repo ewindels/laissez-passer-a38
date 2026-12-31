@@ -45,7 +45,6 @@ Rapporteur général
 (1) Cette commission est composée de : M. Jean Arthuis, président ; M. Yann Gaillard, Mme Nicole Bricq, MM. Jean-Jacques Jégou, Thierry Foucaud, Aymeri de Montesquiou, Joël Bourdin, François Marc, Serge Dassault, vice-présidents ; MM. Philippe Adnot, Jean-Claude Frécon, Mme Fabienne Keller, MM. Michel Sergent, François Trucy, secrétaires ; M. Philippe Marini, rapporteur général ; M. Jean-Paul Alduy, Mme Michèle André, MM. Bernard Angels, Bertrand Auban, Denis Badré, Mme Marie-France Beaufils, MM. Claude Belot, Pierre Bernard-Reymond, Auguste Cazalet, Yvon Collin, Philippe Dallier, Jean-Pierre Demerliat, Mme Marie-Hélène Des Esgaulx, MM. Éric Doligé, Philippe Dominati, Hubert Falco, André Ferrand, François Fortassin, Jean-Pierre Fourcade, Adrien Gouteyron, Charles Guené, Claude Haut, Edmond Hervé, Pierre Jarlier, Yves Krattinger, Roland du Luart, Jean-Pierre Masseret, Marc Massion, Gérard Miquel, Albéric de Montgolfier, François Rebsamen, Jean-Marc Todeschini, Bernard Vera.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -80,7 +79,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - II. L’ALLÉGEMENT EST-IL ÉVALUÉ PAR RAPPORT AU DROIT COMMUN OU PAR RAPPORT À L’ALLÉGEMENT QUE LE CONTRIBUABLE UTILISERAIT S’IL N’EXISTAIT PAS ? — p. 31
@@ -116,7 +114,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - III. UNE DÉFINITION ET UN CHIFFRAGE DES DÉPENSES FISCALES ET DES « NICHES SOCIALES » PERFECTIBLES — p. 43
@@ -157,7 +154,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
     - b) Des causes d’écart de moindre importance — p. 73
@@ -197,7 +193,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 <!-- sommaire -->
   - B. DANS LE CAS DES NICHES SOCIALES — p. 92
@@ -231,7 +226,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 <!-- sommaire -->
 - III. LE SYSTÈME DE RÉFÉRENCE DE L’AUSTRALIE — p. 167
@@ -241,7 +235,6 @@ Rapporteur général
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Mesdames, Messieurs,
 
@@ -260,7 +253,6 @@ Il est d’autant plus nécessaire de parvenir à un consensus sur la liste et l
 [^1]: 1 Selon le fascicule des « Voies et moyens » annexé au projet de loi de finances pour 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Le présent rapport d’information est également la conséquence des débats tenus en séance publique lors de l’examen du projet de loi de finances pour 2011.
 
@@ -277,7 +269,6 @@ Le présent rapport d’information fait suite à la table ronde organisée sur 
 [^1]: 1 « (…) II. ― Le coût des dépenses fiscales est stabilisé en valeur à périmètre constant. III. ― Le coût des réductions, exonérations ou abattements d'assiette s'appliquant aux cotisations et contributions de sécurité sociale affectées aux régimes obligatoires de base de sécurité sociale ou aux organismes concourant à leur financement est stabilisé en valeur à périmètre constant. » 2 Amendement n° II-487, présenté par Mme Bricq, M. Marc, Mme M. André, MM. Angels, Auban, Demerliat, Frécon, Haut, Hervé, Krattinger, Masseret, Massion, Miquel, Rebsamen, Sergent, Todeschini et les membres du groupe Socialiste, apparentés et rattachés. 3 Cf. annexe 1 du présent rapport d’information.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Participaient à cette table ronde MM. Jonathan Bosredon, sous-directeur du financement de la sécurité sociale, Henri Guillaume, inspecteur général des finances, Philippe Josse, directeur du budget, Mme Marie-Christine Lepetit, directeur de la législation fiscale, et M. Jens Lundsgaard, chef adjoint de la division des statistiques et des politiques fiscales à l’organisation de coopération et de développement économique (OCDE).
 
@@ -294,12 +285,10 @@ En sens inverse, dans le cas de l’impôt sur le revenu, les expériences réce
 A cela s’ajoute le cas de certains allégements, n’apparaissant pas dans le fascicule des « Voies et moyens », et pourtant considérés comme participant de l’objectif global de réduction des dépenses fiscales. Ainsi, la révision des modalités de déclaration des revenus en cas de mariage, pacte civil de solidarité ou divorce, est explicitement considérée par le Gouvernement, en particulier dans le tableau figurant en page 29 du programme de stabilité 2011-2014, comme la suppression d’une dépense fiscale.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Le véritable enjeu de la définition et du chiffrage des dépenses fiscales et des niches sociales est celui de l’information du Parlement. Il importe donc que les documents budgétaires soient aussi exhaustifs que possible, que la signification des chiffrages soit explicitée (en particulier par l’indication du système utilisé comme référence), et que le classement des allégements entre les dépenses fiscales et les niches sociales d’une part, et les autres allégements d’autre part, se fasse en fonction de critères clairement définis.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # PREMIÈRE PARTIE QU’EST-CE QU’UNE DÉPENSE FISCALE ?
 
@@ -318,7 +307,6 @@ La commission des finances a examiné la méthodologie de chiffrage des dépense
 - une « approche par le haut », consistant à partir d’un système fiscal de référence « large » explicitement défini, tout allégement par rapport à ce 1 Le Congressional Budget and Impoundment Control Act. 2 Cet article prévoyait que « chaque année dans le fascicule « Voies et Moyens » annexé au projet de loi de finances, le Gouvernement retracera l’évolution des dépenses fiscales en faisant apparaître, de manière distincte, les évaluations initiales, les évaluations actualisées, ainsi que les résultats constatés. Les dépenses fiscales seront ventilées de manière détaillée, par nature de mesures, par catégories de bénéficiaires et par objectifs ».
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 système étant considéré comme une dépense fiscale (cas des Etats-Unis, du Canada et de l’Australie) ;
 
@@ -343,7 +331,6 @@ a) L’IR et l’IS : une taxation du revenu global (selon le barème pour l’I
 La norme à retenir dans le cas de l’impôt sur le revenu  et de l’impôt sur les sociétés a fait l’objet d’une abondante littérature académique. Il est généralement préconisé de s’approcher, autant que possible, de la taxation du revenu global dit de Schanz-Haig-Simons (ou Haig-Simons), défini comme la somme de la consommation et de la variation de la richesse nette. Autrement dit, ce revenu comprend l’ensemble des revenus nets (donc après déduction des dépenses faites pour les obtenir), quelle que soit leur origine. Ainsi, si le taux d’imposition peut être progressif sans que cela corresponde à une dépense fiscale, dans le cas de l’impôt sur le revenu la taxation plus légère des revenus du capital correspond, selon cette approche, à des dépenses fiscales.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Le Canada1 et l’Australie2 se réfèrent explicitement au revenu de Schanz-Haig-Simons. Si le Treasury3 des Etats-Unis ne mentionne pas ces noms, il donne des revenus pris en considération une définition équivalente4.
 
@@ -358,7 +345,6 @@ Dans le cas de l’IR, le fait de retenir un système de référence « large »
 [^1]: 1 Ministère des finances du Canada, « Dépenses fiscales : Notes afférentes aux estimations et projections 2010 », 2009. 2 Gouvernement australien, « Tax Expenditures Statement 2010 », janvier 2011. 3 Pour ne pas spécifier à chaque fois s’il est question de la direction du Trésor des Etats-Unis (Department of the Treasury) ou de la direction générale du Trésor française, on désignera dans le présent rapport d’information la première du terme de Treasury. 4 « Les estimations de dépenses fiscales présentées dans ce chapitre sont construites à partir d’une taxe sur le revenu exhaustive, qui définit le revenu comme la somme de la consommation et de la variation de la richesse nette dans une période de temps donnée » (Office of Management and Budget, « Tax Expenditures », in Analytical Perspectives, Budget of the United States Government, Fiscal Year 2011, 1er février 2010). 5 Crédit d’impôt sur le revenu d’activité (comme l’indique le Conseil des prélèvements obligatoires dans son rapport sur les « niches fiscales et sociales » en faveur des entreprises (2010)).
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Dans le cas de l’IS, qui n’a pas de vocation redistributive analogue à celle de l’IR, cette approche implique de prendre pour référence le taux d’imposition de droit commun. Le Treasury des Etats-Unis estime cependant, dans l’un de ses deux systèmes de référence (cf. ci-après), que les taux d’imposition inférieurs au taux de droit commun (comme pour les 10 premiers millions de dollars de revenu), les dispositifs d’amortissement accéléré et le report d’imposition du revenu reçu par les « entreprises étrangères contrôlées » ne correspondent pas à des dépenses fiscales.
 
@@ -381,7 +367,6 @@ Le principal écart correspond non à celui entre les deux listes du Treasury (q
 [^1]: 1 Il s’agit d’une imposition supplémentaire du revenu à laquelle sont soumis certains contribuables, dans une logique analogue à celle du « plafonnement des niches » en France. 2 Cf. page 20 du présent rapport d’information.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Par exemple, alors que le Treasury considère que l’option de comptabilité de caisse (cash accounting option) de certaines entreprises fait partie des éléments ordinaires de calcul de l’impôt, la commission conjointe sur la fiscalité estime qu’il s’agit d’une dépense fiscale.
 
@@ -402,7 +387,6 @@ Le système de référence de l’ Australie est très détaillé. Il comporte a
 Comme pour les autres pays retenant l’« approche par le haut », la définition des dépenses fiscales retenue par l’Australie est plus large que celle de la France. En effet, ce ne sont pas seulement les mesures avantageant certains contribuables qui sont considérées comme des dépenses fiscales (tel 1 Cf. page 20 du présent rapport d’information. 2 Cf. ci-après.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 n’est d’ailleurs pas le cas de certaines d’entre elles), mais tout écart par rapport au système de référence retenu.
 
@@ -423,7 +407,6 @@ Le régime de référence du Canada est lui aussi relativement détaillé. Il es
 Les dépenses fiscales sont définies de la manière suivante : « La principale fonction du régime fiscal est de générer les revenus nécessaires pour couvrir les dépenses de l’État. Il est de plus possible de recourir directement au régime fiscal pour atteindre des objectifs de la politique publique en appliquant des mesures spéciales, comme de faibles taux d’impôt, des exemptions, des déductions, des reports et des crédits. Ces mesures sont souvent appelées « dépenses fiscales » parce qu’elles permettent d’atteindre des objectifs stratégiques au prix de la réduction des revenus fiscaux.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 « Pour cerner et estimer ces dépenses fiscales, il faut établir un régime fiscal « de référence », dans lequel les taux d’imposition pertinents sont appliqués à une assiette fiscale générale, par exemple le revenu des particuliers, les bénéfices des sociétés ou les dépenses de consommation. Les dépenses fiscales sont ensuite assimilées à des écarts par rapport à ce régime de référence. »
 
@@ -446,7 +429,6 @@ Comme on l’a indiqué ci-avant, le Treasury précise que ses estimations des d
 [^1]: 1 Le Congressional Budget and Impoundment Control Act. 2 « Revenue losses attributable to provisions of the Federal tax laws which allow a special exclusion, exemption, or deduction from gross income or which provide a special credit, a preferential rate of tax, or a deferral of liability. »
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 En particulier, la taxation spécifique des gains en capital est considérée comme une dépense fiscale en faveur des individus, de 44 milliards de dollars en 2011.
 
@@ -455,7 +437,6 @@ Il distingue deux catégories de dépenses fiscales : celles qui sont des dépen
 En pratique toutefois, l’écart est modeste : sur le champ d’évaluation des dépenses fiscales, limité aux seuls IR et IS, il est de seulement huit dépenses fiscales, soit de l’ordre de seulement 4,5 % du coût total des dépenses fiscales et 4,6 % de leur nombre. Il correspond pour les trois quarts à une niche d’IS, relative au report des revenus en provenance des entreprises étrangères contrôlées.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Les huit dépenses fiscales d’IR et d’IS évaluées selon la « méthode de l’impôt normal »
 
@@ -493,7 +474,6 @@ Cependant, tout écart par rapport au système de référence « large » indiqu
 En particulier, certains Etats ne définissent pas explicitement de tel système, mais partent d’une définition – souvent assez restrictive – des dépenses fiscales. C’est ce que la commission des finances appelle « l’approche par le bas ».
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## 1. Une définition très restrictive des dépenses fiscales : des « quasi-subventions » à visée incitative (Allemagne)
 
@@ -518,7 +498,6 @@ Les allégements qui bénéficient juridiquement aux ménages sont toutefois con
 [^1]: 1 Cette approche conduit en principe à considérer que ne constituent pas des dépenses fiscales les allégements dont l’impact dépend du revenu du contribuable, ce qui exclut les réductions d’assiette d’IR. En revanche, les réductions et crédits d’impôt, qui s’imputent in fine sur le montant de l’impôt et ne dépendent pas du revenu du contribuable – pourvu, dans le premier cas, que celui-ci soit assujetti à l’IR – peuvent être considérés comme des dépenses fiscales. Dans le cas des impôts non progressifs (c’est-à-dire, en particulier, l’IS et la TVA), la quasi-totalité des allégements fiscaux constituent, selon cette définition restrictive, des dépenses fiscales.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 La principale différence par rapport à la France est que les allégements à vocation redistributive ne sont pas considérés comme des dépenses fiscales.
 
@@ -541,7 +520,6 @@ La définition des dépenses fiscales en Allemagne
 Source : ministère fédéral des finances, « Zweiundzwanzigster Subventionsbericht », janvier 2010 (traduction par la commission des finances)
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 ## 2. Une définition « moyenne » de la dépense fiscale (France)
 
@@ -570,7 +548,6 @@ Il paraît donc plus approprié de se concentrer sur la notion d’allégements,
 Rien n’empêche, si on le souhaite, de répartir ces allégements entre les dépenses fiscales et les autres allégements, comme le font la Belgique et le Royaume-Uni. Compte tenu du caractère nécessairement conventionnel et flou de la notion de dépenses fiscales, ces Etats distinguent en outre une catégorie intermédiaire.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## 1. La Belgique et le Royaume-Uni
 
@@ -599,7 +576,6 @@ l’exemple de la Belgique
 Source : Budget des voies et moyens, « Inventaire 2009 des exonérations, abattements et réductions qui influencent les recettes de l’Etat pour l’année budgétaire 2010 », 13 décembre 2010
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Dans le cas du Royaume-Uni, le système de référence n’est pas précisément défini, mais les allégements pris en compte montrent qu’il est lui aussi « large » (cf. page 29 du présent rapport d’information).
 
@@ -634,7 +610,6 @@ Le Royaume-Uni retient une définition « moyenne » des dépenses fiscales, plu
 Ainsi, le Gouvernement britannique indique : « L’effet de certains allégements [reliefs] est d’aider ou d’encourager certaines catégories d’individus, d’activités ou de produits. Ces allégements sont souvent une alternative à la dépense publique, et ont des effets analogues. Ils sont appelés « dépenses fiscales » [tax expenditures] »1.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 c) Les trois catégories d’allégements de la Belgique et du Royaume-
 
@@ -659,7 +634,6 @@ Compte tenu du caractère restrictif de la notion de dépenses fiscales utilisé
 [^1]: 1 HM Treasury, HM Revenue ans Customs, « Tax ready reckoner and tax reliefs », décembre 2009 (traduction de la commission des finances). 2 Budget des voies et moyens, « Inventaire 2009 des exonérations, abattements et réductions qui influencent les recettes de l’Etat pour l’année budgétaire 2010 », 13 décembre 2010.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 <!-- tableau id=p028-t135 pages=28 -->
 - **Titre** : Les allégements fiscaux de la Belgique (2008)
@@ -688,7 +662,6 @@ Le pays dont l’architecture globale du dispositif de chiffrage des allégement
 En effet, celui-ci y est à la fois exhaustif (il comprend l’ensemble des impôts et les contributions sociales) et méthodologiquement aussi neutre que possible, puisqu’il distingue trois « cercles » d’allégements de prélèvements obligatoires : les « dépenses de prélèvements obligatoires » [Tax Expenditures], les « allégements structurels » [Structural Reliefs] et les « allégements avec des éléments de dépenses de prélèvements obligatoires et d'allégements structurels ».
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 <!-- tableau id=p029-t135 pages=29 -->
 - **Titre** : Les allégements de prélèvements obligatoires au Royaume-Uni (année fiscale 2010-2011)
@@ -716,7 +689,6 @@ Le « premier cercle » d’allégements, de l’ordre de 75 milliards d’euros
 Le « deuxième cercle », de l’ordre de 55 milliards d’euros, correspond à des allégements dont le statut est jugé plus ambigu. Les principaux d’entre eux sont les réductions d’IR et d’IS en faveur de l’investissement (14 milliards d’euros), les abattements de droits de succession (10 milliards d’euros) et l’exonération de TVA des services financiers et des assurances (9 milliards d’euros).
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 La distinction entre le premier et le deuxième « cercles » est toutefois largement arbitraire : pourquoi considérer, par exemple, qu’outre ces deux allégements, certains allégements sociaux (réductions liées à l’âge ou au handicap…) ou en faveur des couples mariés, ne font pas partie du « noyau dur » des dépenses fiscales ?
 
@@ -735,7 +707,6 @@ Cette approche en cercles concentriques présente l’intérêt de l’exhaustiv
 Certes, il est toujours possible de débattre du bien-fondé de l’inscription d’un allégement dans une catégorie plutôt que dans une autre.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Cependant, l’enjeu est moindre que dans le cas des dispositifs ne présentant que des dépenses fiscales restrictivement définies, où une disposition qui n’est pas considérée comme une dépense fiscale ou une « niche sociale » court le risque d’être exclue des documents budgétaires, et donc de ne faire l’objet d’aucun chiffrage.
 
@@ -764,7 +735,6 @@ LE CONTRIBUABLE UTILISERAIT SI CELUI QUE L’ON CHIFFRE N’EXISTAIT PAS
 Pour calculer le coût d’un allégement, il faut décider si l’on retient comme référence le droit commun, ou l’allégement que le contribuable utiliserait vraisemblablement si l’allégement considéré n’existait pas. 1 Ces points seront présentés plus en détails dans les développements ci-après.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 La première approche, généralement retenue – notamment par le Treasury des Etats-Unis et par le Gouvernement français –, présente l’intérêt de permettre, en faisant la somme du coût des différentes dépenses fiscales, de se faire une idée approximative de leur coût global, hors prise en compte de leurs interactions (et de leur impact économique). Cette approche majore cependant le coût d’une niche considérée en elle-même.
 
@@ -787,7 +757,6 @@ A titre d’exemple, le tableau ci-après propose une comparaison indicative des
 On observe que le Treasury retient, sauf exception, des estimations plus élevées que celles du Congrès. L’écart est de l’ordre de 30 %, comme le montre le tableau ci-après.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Comparaison des évaluations du coût des principales dépenses fiscales aux Etats-Unis
 
@@ -827,7 +796,6 @@ par le Treasury et le Congrès (2011)
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 # DEUXIÈME PARTIE UN ETAT DES LIEUX DU CHIFFRAGE DES ALLÉGEMENTS EN FRANCE
 
@@ -854,7 +822,6 @@ C’est dans ce contexte d’interrogation au sujet de la notion de dépense fis
 [^1]: 1 Conseil des impôts, « La fiscalité dérogatoire – pour un réexamen des dépenses fiscales », 21ème rapport au Président de la République, 2003. 2 Alain Vasselle, « Protection sociale : trouver la ressource juste, promouvoir les bons usages », rapport d’information n°66 (2007-2008) fait au nom de la mission d’évaluation et de contrôle de la sécurité sociale (Mecss) de la commission des affaires sociales en vue de la tenue du débat sur les prélèvements obligatoires et leurs évolutions, octobre 2007. 3 Conseil des prélèvements obligatoires, « Entreprises et « niches fiscales » et sociales, des dispositifs dérogatoires nombreux », octobre 2010. 4 « Les niches fiscales », rapport d’information n° 946 (XIIIe législature), mission d’information de la commission des finances de l’Assemblée nationale, juin 2008.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Ce rapport concerne essentiellement la nécessité d’encadrer les dépenses fiscales. Il comprend cependant des développements sur leur chiffrage.
 
@@ -883,7 +850,6 @@ Comme on l’a indiqué ci-avant, le chiffrage de la non-imposition à l'impôt 
 [^1]: 1 « Comme il y avait été invité par la commission des finances de l’Assemblée nationale, le Gouvernement a été amené à préciser la définition de la notion de dépense fiscale dans le cadre du présent projet de loi de finances, ce qui a conduit au reclassement ou au déclassement d’un certain nombre de dépenses fiscales » (projet de loi de finances pour 2009). « Comme il y avait été invité par la commission des finances de l’Assemblée nationale, le Gouvernement a été amené à préciser la notion de dépense fiscale à l’occasion du dernier PLF en redéfinissant les critères permettant d’intégrer une disposition fiscale dans le champ des dépenses fiscales. Ainsi, le caractère général d’une mesure fiscale a été réévalué et le critère d’ancienneté n’entre plus depuis l’an passé dans la définition de la norme fiscale car il conduisait à exclure du recensement opéré par le fascicule Voies et Moyens des dispositifs qui conservent toutefois le caractère de dépense fiscale » (projet de loi de finances pour 2010).
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## 1. Un déclassement arbitraire et contesté, du fait de l’absence de définition claire de la notion de dépense fiscale
 
@@ -910,7 +876,6 @@ On rappelle que dans le nouveau dispositif (défini par l’article 216 du code 
 La seconde de ces dispositions constitue la « niche Copé », « modalité de calcul de l’impôt » clairement identifiée comme telle (car « déclassée » en 2009), et dont le coût est chiffré dans le fascicule des « Voies et moyens ».
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 (2) Jusqu’au projet de loi de finances pour 2011, un chiffrage par nature dépourvu de signification
 
@@ -948,7 +913,6 @@ Source : commission des finances, d’après les fascicules des « Voies et moye
 On aurait pu croire a priori que, par exemple, le chiffre de 12,5 milliards d’euros en 2008 (selon le fascicule annexé au projet de loi de finances pour 2010) correspondait au coût de la disposition par rapport à une situation où le taux réduit de 15 % se serait appliqué. En effet, ce taux réduit de 15 % ne figurait pas parmi les « modalités de calcul de l’impôt » chiffrées par le Gouvernement, ce qui suggérait a priori qu’il faisait partie du système de référence (jamais défini) utilisé par le Gouvernement.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Cependant, le Gouvernement a alors indiqué, hors du fascicule des « Voies et moyens », que les montants figurant dans les projets de lois de finances étaient calculés par rapport au taux normal de 33 1/3 %, et surestimaient donc fortement le coût effectif de la mesure. Ainsi, en réponse à une question écrite1 de notre collègue Jacques Mahéas, la ministre de l’économie, de l’industrie et de l’emploi indiquait, en juin 2010 : « Les 12 Md€ correspondent, non pas à une dépense réelle, mais à un manque à gagner théorique au vu des cessions que les entreprises ont réalisées grâce à l'instauration du taux de 0 % et qui ne seraient pas intervenues si le taux applicable était demeuré de 15 %. Or, le chiffrage de la perte de recettes pour l'État est établi par comparaison entre les recettes effectivement perçues à taux réduit et les recettes qui auraient été perçues si les mêmes plus-values avaient été taxées au taux normal de 33 1/3 %. Le coût affiché dans les documents budgétaires constitue une évaluation conventionnelle de la perte de recettes à double titre : d'une part, le volume des plus-values de cessions de titres de participation aurait été évidemment bien moindre en présence d'une taxation à un taux non nul ; d'autre part, le taux théorique de 33 1/3 % n'a pas été appliqué aux plus-values depuis au moins 1965, année de la grande réforme de la fiscalité des plus-values : le taux d'imposition s'élevait ainsi à 19 % en 2004 »2.
 
@@ -963,7 +927,6 @@ Ensuite, cet exemple révèle qu’il n’est pas possible de se contenter d’u
 [^1]: 1 Question écrite n° 12608. 2 JO Sénat du 10 juin 2010.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 b) L’absence de prise en compte des changements de comportement des acteurs
 
@@ -994,7 +957,6 @@ L’évaluation du coût des dépenses fiscales couvre donc en France un champ p
 Par ailleurs, l’Allemagne ne prend en compte que les dépenses fiscales en faveur des entreprises ou de certains organismes « sociaux ».
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ## 2. Depuis 2007, une évaluation des principales « niches sociales »
 
@@ -1019,7 +981,6 @@ L’article LO 111-4 du code de la sécurité sociale n’inclut pas dans le cha
 [^1]: 1 Cet article prévoit que « sont jointes au projet de loi de financement de la sécurité sociale de l'année des annexes (…) énumérant l'ensemble des mesures de réduction ou d'exonération de cotisations ou de contributions de sécurité sociale affectées aux régimes obligatoires de base ou aux organismes concourant à leur financement et de réduction de l'assiette ou d'abattement sur l'assiette de ces cotisations et contributions, présentant les mesures nouvelles introduites au cours de l'année précédente et de l'année en cours ainsi que celles envisagées pour l'année à venir et évaluant l'impact financier de l'ensemble de ces mesures, en précisant les modalités et le montant de la compensation financière à laquelle elles donnent lieu, les moyens permettant d'assurer la neutralité de cette compensation pour la trésorerie desdits régimes et organismes ainsi que l'état des créances. Ces mesures sont ventilées par nature, par branche et par régime ou organisme ».
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Cette situation est toutefois en cours d’amélioration. Si en octobre 2010 le Conseil des prélèvements obligatoires déplorait en particulier « l’angle mort » des impôts et les taxes affectés à la sécurité sociale en compensation des allègements généraux (cf. encadré ci-après), des éléments de chiffrage figurent dans l’annexe 5 du projet de loi de financement de la sécurité sociale pour 2011.
 
@@ -1046,7 +1007,6 @@ Le principal problème aujourd’hui est que le Gouvernement continue d’exclur
 Ainsi, l’annexe 5 au projet de loi de financement de la sécurité sociale pour 2011 comprend, page 233, un tableau intitulé « Assiettes exemptées de prélèvement social et coût associé en 2011 ». Cependant ce tableau ne prend pas en compte la totalité des exemptions d’assiette (34 milliards d’euros selon la Cour des comptes), mais seulement celles concernant les revenus du travail (9 milliards d’euros). Le Gouvernement conserve ce champ restreint dans le tableau synthétique transmis à la commission des finances, comme le montre le tableau figurant en page 69 du présent rapport d’information.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Paradoxalement, les allégements exclus du tableau font l’objet dans l’annexe 5 de certains éléments de chiffrage.
 
@@ -1073,7 +1033,6 @@ La première définition des dépenses fiscales figure donc dans le fascicule «
 [^1]: 1 Les Etats-Unis sont l’un des rares Etats à définir les dépenses fiscales dans la loi. Cependant, cette définition est peu précise, comme on l’a vu ci-avant.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Cette définition a évolué, avec un passage de quatre critères en 1981 à seulement deux critères en 1998 et un critère en 2009 (celui de généralité). L’interprétation des critères a également connu des évolutions importantes, avec l’exclusion de la liste du quotient familial (1998) et, à compter de 2006, de dispositions, concernant essentiellement les entreprises, d’un montant total de plus de 75 milliards d’euros (soit un montant supérieur à celui des dépenses fiscales).
 
@@ -1090,7 +1049,6 @@ Cette notion correspond à une conception de la fiscalité de référence beauco
 [^1]: 1 Cet article prévoyait que « chaque année dans le fascicule « Voies et Moyens » annexé au projet de loi de finances, le Gouvernement retracera l’évolution des dépenses fiscales en faisant apparaître, de manière distincte, les évaluations initiales, les évaluations actualisées, ainsi que les résultats constatés. Les dépenses fiscales seront ventilées de manière détaillée, par nature de mesures, par catégories de bénéficiaires et par objectifs ».
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Surtout, cette référence à une « norme » définie comme correspondant aux « principes généraux du droit fiscal français » ne doit pas dissimuler le fait qu’en réalité, ce sont les dépenses fiscales qui servent à définir la norme, et non l’inverse. Contrairement à ce qui est le cas dans les Etats utilisant l’approche « par le haut » (Etats-Unis, Canada, Australie) ou à la Belgique (qui utilise l’approche « mixte »), la norme n’existe pas ex ante, préalablement à la détermination de la liste des dépenses fiscales.
 
@@ -1111,7 +1069,6 @@ Ces critères étaient parfois incompatibles. Ainsi, le critère du caractère i
 Les critères d’ancienneté et de conformité à la doctrine étaient quant à eux très flous. Selon le critère d’ancienneté, « certaines mesures, même si elles ont pu paraître dérogatoires au moment où elles ont été prises, finissent par s’incorporer à l’ordre juridique et par devenir une « norme » au bout d’un certain nombre de décennies » : comment interpréter ce « certain nombre de décennies » ? Et qui définissait la « doctrine », si ce n’était le Gouvernement lui-même ?
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Les quatre critères retenus par le Gouvernement en 1981
 
@@ -1144,7 +1101,6 @@ Le nombre de critères a été ensuite progressivement réduit :
 ## - depuis 2009, à la suite du rapport d’information précité de l’Assemblée nationale, seul demeure celui de généralité.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 L’évolution des critères utilisés pour définir la dépense fiscale, selon le Conseil des
 
@@ -1179,7 +1135,6 @@ Source : Conseil des prélèvements obligatoires, « Entreprises et « niches fi
 Cette évolution des critères a cependant joué un rôle que l’on pourrait presque qualifier d’anecdotique. En effet, ce qui a été essentiel, c’est l’évolution de leur interprétation.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 a) Le « déclassement » en 1996 de l’exonération du revenu en nature dont le propriétaire se réserve la jouissance
 
@@ -1204,7 +1159,6 @@ En 1981, le quotient familial dans son ensemble (quotient conjugal, quotient fam
 [^1]: 1 Réponse à une question écrite de notre collègue Philippe Dallier, publiée dans le JO Sénat du 19 mars 2009.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Le quotient familial n’est pourtant plus considéré comme une dépense fiscale depuis 1998. Ainsi, comme le souligne la Cour des comptes, dans son rapport sur la sécurité sociale de septembre 2001, le quotient familial «  disparaît à partir du projet de loi de finances pour 1998 et ne réapparaîtra pas bien que le débat auquel a donné lieu la mise sous condition de ressources des allocations familiales du 1er juillet 1998 au 1er janvier 1999 et le « remplacement » de cette mesure par un abaissement du plafond du quotient familial, semble dénoter que le quotient familial est un des avantages consentis aux familles ».
 
@@ -1221,7 +1175,6 @@ Le coût total du quotient familial est de l’ordre de 50 milliards d’euros.
 [^1]: 1 Le Gouvernement indique, dans une réponse au questionnaire adressé par la commission des finances : « L’appréciation des capacités contributives dans l’actuel impôt sur le revenu repose sur l’unité de consommation ; l’impôt taxe de manière égale le revenu d’ensemble de chacune d’entre elles. Le quotient familial traduit ce principe en divisant le revenu global par un nombre déterminé en fonction de la taille de la famille. Ce nombre est une représentation simplifiée des unités de consommation, auxquelles ont recours les statisticiens, mais il s’agit bien d’une règle générale. C’est la raison pour laquelle la dépense fiscale n°115230 relative au quotient familial a été déclassée. »
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 <!-- tableau id=p050-t135 pages=50 -->
 - **Titre** : Le coût du quotient familial
@@ -1243,7 +1196,6 @@ c) Plus de 75 milliards d’euros de dépenses fiscales ont été arbitrairement
 Les lois de finances pour 2006, 2009 et 2010 ont déclassé 84 mesures, qui font désormais partie des « mesures considérées comme des modalités de calcul de l’impôt », pour un coût cumulé de 76 milliards d’euros sur la base des montants de l’année 2009, comme le montre le tableau ci-après.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Les anciennes dépenses fiscales « déclassées » en mesures considérées comme des
 
@@ -1288,7 +1240,6 @@ Les 76 milliards d’euros de mesures déclassées doivent être comparés aux 7
 La quasi-totalité des déclassements, effectués en 2006, n’ont pas correspondu à une modification des critères « officiels » de classification. Par ailleurs, la suppression du critère d’ancienneté à compter de 2009 aurait normalement dû s’accompagner d’un accroissement, et non d’une diminution, de la liste des mesures considérées comme des dépenses fiscales. C’est donc l’interprétation des critères qui a évolué.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 (1) Des déclassements concernant essentiellement quatre allégements en faveur des entreprises, le principal étant la non-imposition des produits de participations
 
@@ -1315,7 +1266,6 @@ Le Conseil des prélèvements obligatoires souligne en outre « la distinction o
 [^1]: 1 Qui prenait pour référence un taux de 33 1/3 % au lieu de 19 %.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 (3) Des déclassements contestés par la Cour des comptes
 
@@ -1342,7 +1292,6 @@ La contestation par la Cour des comptes de certains des principaux reclassements
 Source : Cour des comptes, Rapport public annuel 2011, février 2011
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 (4) Le « déclassement » en 2006 de la demi-part supplémentaire à compter du troisième enfant est-il justifié ?
 
@@ -1357,7 +1306,6 @@ Pourtant, considérer que tout enfant à compter du troisième correspond à une
 [^1]: 1 Il résulte en outre des trois dernières colonnes du tableau que le quotient familial « enfants » constitue en tant que tel (y compris à compter du premier enfant) une dépense fiscale dans le cas des familles monoparentales. En effet, le premier enfant donne alors droit à une part supplémentaire, alors qu’il ne coûte que 0,3 ou 0,5 unité de consommation. Le quotient familial subventionne en outre la vie en couple, un conjoint correspondant à une part supplémentaire, alors que les économies d’échelle résultant de la vie à deux font qu’il ne correspond qu’à 0,5 ou 0,3 unité de consommation.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 <!-- tableau id=p055-t117 pages=55 -->
 - **Titre** : Parts fiscales et unités de consommation
@@ -1395,7 +1343,6 @@ Ces déclassements montrent que le critère de généralité est d’interpréta
 Dans le tome II du fascicule annexé au projet de loi de finances pour 2008, le Gouvernement définissait ce critère par l’observation qu’« une disposition applicable à la grande majorité des contribuables peut être considérée comme la norme (par exemple, l’abattement de 20 % sur les traitements et salaires). A l’inverse, l’avantage accordé à une catégorie particulière de contribuables ou d’opérations constitue une dépense fiscale ».
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 L’application du critère de généralité est donc délicate. En particulier, une disposition non sectorielle n’intéressant de fait qu’un faible nombre de contribuables doit-elle être considérée comme une dépense fiscale ? Qu’en est-il, par exemple, d’une disposition qui ne concerne que les groupes ? Cette définition ne le précise pas. En particulier, elle n’obligeait pas à effectuer en 2006 les deux principaux déclassements, relatifs au régime des sociétés mères et filiales et au régime d’intégration fiscale de droit commun des résultats des groupes1.
 
@@ -1412,7 +1359,6 @@ Source : réponse du Gouvernement au questionnaire adressé par la commission de
 [^1]: 1 Selon le rapport précité du Conseil des prélèvements obligatoires, dans ce dernier cas « ce déclassement a été opéré en raison de la portée large de la mesure : en 2008, 80 000 sociétés membres d’environ 20 000 groupes en ont bénéficié », de sorte que « ce régime semble être progressivement devenu le régime de droit commun des groupes ». 2 Selon le fascicule annexé au projet de loi de finances pour 2011, « le caractère général d’une mesure fiscale a été réévalué et le critère d’ancienneté n’entre plus depuis 2009 dans la définition de la norme fiscale car il conduisait à exclure du recensement opéré par le fascicule Voies et Moyens des dispositifs qui conservent toutefois le caractère de dépense fiscale ».
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Ces évolutions suggèrent que, comme l’a souligné Mme Marie-Christine Lepetit, directrice de la législation fiscale, lors de l’audition du 27 avril 20111, « cette définition est peut-être insuffisamment précise ».
 
@@ -1435,7 +1381,6 @@ Selon les estimations du Gouvernement, les sommes en jeu sont de l’ordre de 1,
 [^1]: 1 Table ronde sur les niches fiscales, dont le compte-rendu est reproduit en annexe au présent rapport d’information.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 <!-- tableau id=p058-t135 pages=58 -->
 - **Titre** : Montants cumulés des différents revenus du patrimoine (revenus 2009)
@@ -1468,7 +1413,6 @@ Selon le Gouvernement, sur la base de l’année 2009, un point d’augmentation
 Compte tenu du niveau des trois taux (2,1 %, 5,5 % et 19,6 %), on calcule que ramener tous ces taux à 19,6 % rapporterait 39,4 milliards d’euros, à comportements inchangés, comme le montre le tableau ci-après.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Simulation de l’impact de la suppression des taux de TVA à taux réduits
 
@@ -1534,7 +1478,6 @@ Pourtant, si l’on fait la somme des coûts des dépenses fiscales correspondan
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 L’écart entre ces deux montants – 39,4 milliards d’euros si l’on ramenait tous les taux à 19,6 % et 12,7 milliards d’euros si l’on fait la somme des chiffrages des mesures de taux réduits correspondant à des dépenses fiscales selon le fascicule des « Voies et moyens » – conduit au résultat absurde que les deux tiers du coût des deux taux réduits (26,7 milliards d’euros) ne figurent pas dans le chiffrage des dépenses fiscales du Gouvernement.
 
@@ -1547,7 +1490,6 @@ Cet écart de 26,7 milliards d’euros s’explique tout d’abord, pour 5,7 mil
 ## Cette approche conduit à minorer environ d’un facteur 5 le coût des dépenses fiscales concernées, qui serait de l’ordre non de 1,4 milliard
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 d’euros, mais de plus de 7 milliards d’euros, comme le montre le tableau ci-après.
 
@@ -1577,7 +1519,6 @@ En effet, il considère qu’« en principe, sont traitées comme des règles g�
 Ne sont ainsi pas considérées comme des dépenses fiscales les taux réduits concernant l’alimentation et les médicaments, mais aussi les livres, les services de transport public, les abonnements aux services de télévision, les gains de course attribués aux entraîneurs, les œuvres d’art.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Comme Mme Marie-Christine Lepetit, directrice de la législation fiscale, l’a souligné lors de la table ronde organisée par la commission des finances le 27 avril 2011, « le « fil rouge » n’est pas toujours très clair ».
 
@@ -1602,7 +1543,6 @@ Le tableau ci-dessous recense les taux réduits de TVA qui ne sont actuellement 
 [^1]: 1 Réponse au questionnaire adressé par la commission des finances, reproduit en annexe au présent rapport d’information.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Les taux réduits de TVA qui ne sont actuellement pas considérés comme des dépenses
 
@@ -1639,7 +1579,6 @@ Les taux réduits de TVA qui ne sont actuellement pas considérés comme des dé
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 (3) Une situation critiquée par le Conseil des prélèvements obligatoires
 
@@ -1668,7 +1607,6 @@ Il convient de relever à cet égard que d’autres pays européens, notamment l
 Source : Conseil des prélèvements obligatoires, « Entreprises et « niches fiscales » et sociales, des dispositifs dérogatoires nombreux », octobre 2010 c) Selon une approche « maximaliste », de 15 à 75 milliards d’euros d’allégements, correspondant à des mesures d’assiette, ne sont pas pris en compte par le fascicule des « Voies et moyens »
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Par ailleurs, si l’on adopte une approche « maximaliste » de la TVA, les allégements d’assiette ne sont que partiellement pris en compte par le fascicule des « Voies et moyens », comme cela ressort de la comparaison des « coefficients d’efficacité » de la TVA des principaux Etats de l’OCDE. En fait, de 15 à 75 milliards d’euros d’allégements – qui il est vrai consistent vraisemblablement très largement en des modalités de calcul de l’impôt – n’apparaissent pas dans les documents budgétaires.
 
@@ -1679,7 +1617,6 @@ Si l’on s’appuie, à titre d’approximation, sur le coefficient d’efficac
 Le « coefficient d’efficacité » de la TVA, parfois appelé en anglais « C-efficiency ratio », est le rapport entre le produit effectif de TVA et celui qui serait perçu si l’ensemble de la consommation au sens de la comptabilité nationale était imposée au taux normal. Un coefficient d’efficacité de 100 % correspond donc à une taxation de l’ensemble de la consommation au taux normal.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Le coefficient d’efficacité de la TVA des principaux Etats de l’OCDE (moyenne 2002-2004)
 
@@ -1698,7 +1635,6 @@ Selon ce calcul, ce sont donc plus de 75 milliards d’euros d’allégements d�
 Cependant, certaines réductions d’assiette prises en compte dans ce montant auraient vraisemblablement vocation à être incluses dans la norme, voire dans le système de référence.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Par ailleurs, le coefficient d’efficacité est probablement sous-évalué, l’assiette retenue par la comptabilité nationale étant par nature plus large que celle susceptible d’être taxée1.
 
@@ -1721,7 +1657,6 @@ L’écart du coefficient d’efficacité de la TVA de la France, même corrigé
 [^1]: 1 En particulier, comme le souligne le Gouvernement en réponse au questionnaire adressé par la commission des finances, « la consommation des ménages retenue est celle de la comptabilité nationale qui inclut les loyers (réels ou fictifs, soit plus de 200 Mds€) non soumis à la TVA ou encore la consommation en SIFIM (services d’intermédiation financière indirectement mesurés, 50 Mds€) ».
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 B. LES « NICHES SOCIALES »
 
@@ -1740,7 +1675,6 @@ Pour les exonérations de cotisations et pour les exemptions d'assiette relative
 Pour les exemptions d’assiette relatives aux autres revenus et  pour les impôts et taxes transférés, on reprend le chiffrage de la Cour des comptes. En effet, ces assiettes n’ont pas vocation à être taxées au taux de 68,39 %, qui par nature ne concerne que les revenus du travail (il serait en particulier absurde de retenir un système de référence supposant l’imposition de tous les revenus autres que ceux du travail aux cotisations sociales). Dans le cas des exemptions d’assiette, la différence avec les chiffres de la Cour des comptes figurant dans la deuxième colonne du tableau vient du fait qu’on retient pour le calcul les chiffrages faits par la Cour des comptes par rapport à son système de référence de 2007, plus « maximaliste » en termes de produit que celui actuellement retenu (« aligné » sur celui du PLFSS). En particulier, ce système de référence suppose que les prestations sociales sont soumises au droit commun en matière de contributions sociales.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 <!-- tableau id=p069-t072 pages=69 -->
 - **Titre** : Différentes estimations des niches sociales (2009)
@@ -1798,7 +1732,6 @@ Pour les exemptions d’assiette relatives aux autres revenus et  pour les impô
 Sources : sources indiquées, calculs de la commission des finances
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 On rappelle qu’il faut distinguer deux catégories de « niches sociales » :
 
@@ -1839,7 +1772,6 @@ Tout d’abord, comme cela apparaît clairement à la lecture du tableau de la p
 En effet, alors que le Gouvernement ne prend en compte que les allégements relatifs aux revenus du travail, la Cour des comptes considère que la moindre imposition ou l’exonération de CSG ou de CRDS d’autres revenus (prestations sociales, revenus du patrimoine) et l’absence de cotisations des employeurs publics augmentent les niches de 12,4 milliards d’euros.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 La norme de référence est nécessairement en partie conventionnelle. Cependant, il ne semble pas y avoir de raison de retenir une assiette aussi restreinte que le fait le Gouvernement.
 
@@ -1864,7 +1796,6 @@ Cependant, le plafond est élevé (en 2009, il correspondait à un salaire de 2 
 [^1]: 1 L’autre cause d’écart est que la Cour des comptes applique la CSG et la CRDS à 100 % du salaire, et non 97 %. 2 Source : Cour des comptes, rapport sur la sécurité sociale de septembre 2010.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Le véritable argument du Gouvernement est en réalité le second, selon quoi il faudrait retenir un taux volontairement faible, afin de prendre en compte le fait que les entreprises modifieraient leur comportement salarial en cas de suppression des niches. Cependant, cet argument est également contestable en l’espèce. En effet, s’il pourrait effectivement être utile de compléter les estimations à comportements inchangés par des chiffrages prenant en compte les modifications de comportements, ceux-ci, compte tenu de leur caractère plus subjectif, ne peuvent constituer le chiffrage « de base ». Par ailleurs, dans le cas des niches fiscales de l’Etat, les chiffrages sont effectués, comme dans les autres pays, à comportements inchangés. Il ne saurait être question d’évaluer d’un côté les dépenses fiscales à comportements inchangés, et de l’autre les niches sociales en prenant en compte les changements supposés de comportement, faute de quoi toute comparaison serait impossible.
 
@@ -1889,7 +1820,6 @@ Dans un souci d’exhaustivité, le taux global de 45,88 % retenu par la Cour de
 En effet, le taux global de 45,88 % retenu par la Cour des comptes est la somme du taux de 37,88 % des cotisations sous plafond pour la seule sécurité sociale, et du taux de 8 % de la CSG et de la CRDS (la Cour des comptes ne prenant en effet pas en compte le fait que ces deux taxes ne s’appliquent qu’à 97 % de l’assiette).
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Il convient cependant de rajouter 22,75 points d’imposition supplémentaires, correspondant aux autres administrations de sécurité sociale. Le taux d’imposition est de plus de 10 % pour les régimes complémentaires de retraite et 6,4 % pour l’assurance chômage. Il faut y adjoindre d’autres « petites » contributions (AGFF1, « 1 % logement », taxe d’apprentissage, formation professionnelle), qui permettent d’atteindre le taux de 22,75 %.
 
@@ -1914,7 +1844,6 @@ L’enjeu est toutefois modeste, et ne modifie pas les ordres de grandeur.
 [^1]: 1 Association pour la gestion des fonds de financement de l'Agirc et l'Arrco. 2 Retraites supplémentaires, stock-options… 3 Source : réponse au questionnaire adressé par la commission des finances.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 (2) La Cour des comptes prend en compte les niches sur les impôts et taxes affectés
 
@@ -1945,7 +1874,6 @@ L’article LO 111-4 du code de la sécurité sociale
 Cette définition pose plusieurs problèmes.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 b) Un champ limité par la loi organique aux régimes obligatoires de base et aux seules cotisations et contributions
 
@@ -1974,7 +1902,6 @@ projet de loi de financement de la sécurité sociale pour 2011
 « Même si les dépenses fiscales et les exonérations et exemptions sociales ne sont pas des concepts transposables sur tous leurs aspects, le tome II de l’Évaluation des voies et moyen figurant en annexe aux lois de finances fournit une définition générale qu’il est possible de reprendre pour l’essentiel. Les dépenses fiscales sont en effet les « dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allègement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal ».
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 « Le champ de cette annexe peut ainsi être défini comme concernant l’ensemble des mesures portant sur les prélèvements affectés aux organismes de base de la sécurité sociale qui entraînent une perte de recettes pour ces organismes ou pour l’État si celui-ci les compense et un allègement pour ceux qui acquittent ces prélèvements, par rapport à ce qui serait résulté de l’application des règles générales applicables en matière de prélèvement social.
 
@@ -2001,7 +1928,6 @@ Comme on l’a indiqué, selon une lecture stricte de l’article LO 111-4 du co
 Selon une interprétation littérale, il suffirait donc d’inclure les allégements généraux de cotisations sociales dans le barème pour que ceux-ci cessent d’être considérés comme des niches sociales.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Le Gouvernement indique à ce sujet que « l’impact de la barémisation des allégements généraux de cotisations sur la présentation de l’annexe 5 devra faire l’objet d’une approche partagée entre le Gouvernement et le Parlement. Pour le Gouvernement, le vote d’un nouveau barème établirait une nouvelle norme et c’est bien par rapport à cette norme qu’il faudrait estimer les mesures d’exonérations ou de réduction de cotisations »1.
 
@@ -2010,7 +1936,6 @@ La question est délicate. D’un côté, il pourrait sembler absurde qu’un si
 [^1]: 1 Réponse au questionnaire adressé par la commission des finances.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 # TROISIÈME PARTIE PROPOSITIONS
 
@@ -2035,7 +1960,6 @@ L’engagement du Gouvernement d’expliciter la norme de référence
 Source : réponse du Gouvernement au questionnaire adressé par la commission des finances
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Cette précision est une nécessité absolue. En effet, sans indication de la norme par rapport à laquelle le coût des allégements est évalué, les chiffrages n’ont pas de signification.
 
@@ -2060,7 +1984,6 @@ On a vu que le fascicule des « Voies et moyens » ne chiffre, parmi les dépens
 [^1]: 1 Quotient conjugal et quotient familial au titre des enfants à charge hors majoration à compter du troisième enfant.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 B. DANS LE CAS DES NICHES SOCIALES
 
@@ -2085,7 +2008,6 @@ Il convient tout d’abord de mettre un terme à la différence d’approche ent
 On a vu que si le Gouvernement considère que les niches sociales se limitent, par nature, à des prélèvements reposant sur le travail, la Cour des comptes estime qu’elles concernent également les prélèvements assis sur d’autres revenus (prestations sociales, revenus de capitaux, revenus fonciers), et même les cotisations des employeurs publics.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 La solution de la Cour des comptes semble la plus satisfaisante. En particulier, on voit mal pourquoi il faudrait considérer que la CSG et la CRDS auraient vocation à ne s’appliquer qu’aux revenus du travail.
 
@@ -2108,7 +2030,6 @@ Les sommes en jeu sont cependant modestes (de l’ordre du milliard d’euros se
 [^1]: 1 On peut en effet considérer que c’est en dessous de ce niveau de salaire que les allégements de cotisations patronales relèvent de la politique de l’emploi.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 II. PRÉVOIR UNE RÉPARTITION « AUTOMATIQUE » ET EXHAUSTIVE DES ALLÉGEMENTS EN TROIS CATÉGORIES
 
@@ -2129,7 +2050,6 @@ On pourrait donc envisager un système se conformant à l’arbre de décision c
 [^1]: 1 On rappelle qu’aujourd’hui seules sont indiquées, outre les dépenses fiscales, les modalités de calcul de l’impôt correspondant à d’anciennes dépenses fiscales « déclassées » à compter de 2006.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 ## La définition et la classification des allégements fiscaux : « arbre de décision » proposé par la commission des finances
 
@@ -2156,7 +2076,6 @@ Cependant, il faut encore préciser ce qu’on entend par « la totalité des re
 Une première solution serait de définir le système de référence d’une manière « maximaliste », assez désincarnée, plus économique que juridique.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 (a) L’assiette
 
@@ -2183,7 +2102,6 @@ C’est pour cela que votre rapporteur général propose de définir le système
 La référence à une assiette « aussi large que possible » laisse une certaine faculté d’appréciation. En particulier, cette assiette ne correspond pas nécessairement au grand agrégat de la comptabilité nationale (consommation, revenu des ménages…) le plus proche de l’assiette effective. En sens inverse, 1 On peut en effet considérer que c’est en dessous de ce niveau de salaire que les allégements de cotisations patronales relèvent de la politique de l’emploi.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 elle implique de ne pas introduire dans la norme une partie du « mitage » effectif de l’assiette. Par exemple, dans le cas des exemptions d’assiette de sécurité sociale, elle implique de considérer que l’ensemble des revenus ont vocation à être assujettis de la même manière aux contributions sociales (conformément au système de la référence retenu par la Cour des comptes en 2007, mais pas à celui retenu par l’annexe 5 au projet de loi de financement de la sécurité sociale pour 2011).
 
@@ -2204,7 +2122,6 @@ Seules les dispositions ayant incontestablement un caractère purement « techni
 [^1]: 1 Quotient conjugal et quotient familial au titre des enfants à charge hors majoration à compter du troisième enfant.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 ## 2. La nouvelle définition des dépenses fiscales
 
@@ -2223,7 +2140,6 @@ La notion proposée ici est cependant plus large que dans ces deux pays, qui ne 
 Le troisième critère de la définition proposée correspond aux dépenses fiscales sectorielles. Il ne se réfère pas à des « catégories de contribuables » spécifiques, mais à des « domaines d’activité ou produits spécifiques ». En effet, l’application actuelle du principe de généralité montre qu’il est paradoxalement difficile de déterminer de manière incontestable si un allégement bénéficie ou non à une catégorie spécifique de contribuables. Par exemple, où classer un allégement ne bénéficiant qu’aux grandes entreprises ? On a vu que c’est en grande partie l’évolution de la réponse à cette question qui a conduit le Gouvernement à « déclasser » 76 milliards d’euros d’allégements à partir de 2006. La définition proposée devrait permettre d’éviter cet inconvénient.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 b) Une définition proche de l’interprétation actuelle du principe de
 
@@ -2244,7 +2160,6 @@ Le tableau ci-après donne quelques exemples significatifs.
 [^1]: 1 Disposition appelée par la presse « niche Copé ».
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 La classification des allégements fiscaux résultant des définitions proposées par votre
 
@@ -2275,7 +2190,6 @@ La classification des allégements fiscaux résultant des définitions proposée
 1) le reclassement en dépenses fiscales de l’ensemble des taux réduits de TVA, qui même dans le système actuel devraient, on l’a vu, être considérés comme des dépenses fiscales ;
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 2) le reclassement en modalité de calcul de l’impôt de l’abattement de 10 % sur le montant des pensions et des retraites (IR), actuellement considéré comme une dépense fiscale, mais qui ne poursuit aucun but incitatif ou de redistribution en faveur des ménages à faibles revenus et n’a aucun caractère sectoriel ;
 
@@ -2302,7 +2216,6 @@ Le tableau ci-après présente, à titre indicatif, quelques éléments de chiff
 [^1]: 1 Cette disposition n’est pas chiffrée. Pourtant, il ne va pas de soi qu’elle corresponde réellement à des dépenses consenties pour obtenir le revenu. Elle ne doit donc pas être intégrée au système de référence. 2 On rappelle que l’avoir fiscal, que ce dispositif a remplacé en 2005, était considéré comme une dépense fiscale. 3 Il ressort des études de l’Insee comme de l’« échelle d’Oxford » que tout enfant, quel que soit son rang, a un coût de l’ordre de respectivement 0,3 et 0,5 unité de consommation (cf. page 54 du présent rapport d’information). Cette disposition ne peut donc être intégrée au système de référence. On pourrait a priori considérer qu’elle poursuit un objectif d’incitation, et constitue donc une dépense fiscale. Cependant, depuis son « déclassement » en 2006 comme « modalité de calcul de l’impôt », plus aucun objectif ne lui est assigné dans le fascicule des « Voies et moyens ». Cette ambiguïté conduit à la classer dans la catégorie intermédiaire.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Les trois catégories d’allégements fiscaux proposées par votre rapporteur général :
 
@@ -2340,7 +2253,6 @@ Les trois catégories d’allégements fiscaux proposées par votre rapporteur g
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 B. DANS LE CAS DES NICHES SOCIALES
 
@@ -2375,7 +2287,6 @@ Ces « dépenses de prélèvements obligatoires » se répartiraient entre :
 Certes, les prélèvements obligatoires ne comprennent pas de rares impôts, comme la contribution à l’audiovisuel public et divers droits de timbre (sur les permis de conduire, les passeports, les cartes grises…). Les sommes en jeu sont cependant suffisamment mineures pour que la notion d’ « allégements de prélèvements obligatoires » ne pose pas de difficulté en pratique.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ## 2. Un système distinguant trois catégories, sur le modèle de celui présenté pour les allégements fiscaux
 
@@ -2398,7 +2309,6 @@ Comme les allégements fiscaux, les allégements de prélèvements sociaux doive
 On a vu que tel était d’ores et déjà le cas, l’annexe 5 des projets de loi de financement de la sécurité sociale indiquant, contrairement aux fascicules des « Voies et moyens », le système de référence.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 a) Un système de référence suffisamment large
 
@@ -2421,7 +2331,6 @@ Les chiffres de la colonne « commission des finances » sont ceux du tableau fi
 On rappelle que contrairement aux allégements fiscaux, répartis entre dépenses fiscales et modalités de calcul de l’impôt, ni le Gouvernement ni la Cour des comptes ne ventilent les allégements de prélèvements sociaux entre 1 Réponse du Gouvernement au questionnaire adressé par la commission des finances, reproduit en annexe au présent rapport d’information.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 différentes catégories. Le regroupement des différentes lignes du tableau ci-après est donc entièrement le fait de la commission des finances.
 
@@ -2465,7 +2374,6 @@ Ce tableau résulte mécaniquement de l’application aux différentes catégori
 Les exonérations de cotisations sociales et la plupart des exemptions d’assiette ont un objet incitatif (inciter les entreprises à embaucher ou à mettre en place certains dispositifs). Par ailleurs, certaines exemptions d’assiette (allocations de chômage, allocations logement, RMI/RSA) poursuivent un objectif de redistribution en faveur des ménages à faibles revenus. Les dispositifs en faveur de populations spécifiques (apprentis, journalistes…) qui ne satisferaient pas l’un de ces deux critères satisfont en tout état de cause celui de lien avec une activité ou des produits spécifiques. Ainsi, sur les 90 milliards d’euros d’allégements de prélèvements sociaux, environ 60 concernent les dépenses de prélèvements sociaux (équivalent « social » des dépenses fiscales).
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Les modalités de calcul des prélèvements sociaux, qui correspondent à peu près aux 30 milliards d’euros restants, concernent par définition les allégements qui ne poursuivent ni un objectif incitatif, ni de redistribution en faveur des ménages à faible revenu, et n’ont pas de caractère « sectoriel ». On y trouve diverses exemptions d’assiette (moindres cotisations des employeurs publics, exemption de certaines prestations sociales), ainsi que le plafonnement de certaines cotisations sociales, qui ferait son apparition dans les documents budgétaires.
 
@@ -2486,7 +2394,6 @@ Il pourrait être utile d’indiquer le coût de certains allégements non seule
 Cette approche – qui, on l’a vu, ne semble guère utilisée que par le Congrès des Etats-Unis – ne peut constituer le chiffrage « de base » des allégements (puisqu’elle conduirait à gravement fausser le coût total de l’ensemble des niches), mais elle permettrait de se faire une meilleure idée de l’opportunité de supprimer tel ou tel allégement particulier.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Par exemple, on a vu que le Gouvernement chiffre actuellement le coût des dispositions de taux super-réduit de TVA non par rapport au taux normal, mais par rapport au taux réduit.
 
@@ -2513,7 +2420,6 @@ NÉGATIVES ?
 Certains pays, comme les Etats-Unis, reconnaissent l’existence de (rares) dépenses fiscales négatives.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Ainsi, le Trésor des Etats-Unis en distingue sept, pour un montant total de l’ordre de 20 milliards de dollars, soit 2 % des dépenses fiscales totales (de l’ordre de 1 000 milliards de dollars).
 
@@ -2547,7 +2453,6 @@ PARLEMENT : LE CONTRE-EXEMPLE DES ETATS-UNIS
 Une solution envisageable a priori serait de prévoir que le Parlement, la Cour des comptes ou le Conseil des prélèvements obligatoires effectue une estimation des allégements de prélèvements obligatoires concurrente de celle du Gouvernement. L’exemple des Etats-Unis suggère cependant qu’une telle solution n’apporterait rien, serait inutilement coûteuse, et aurait pour principale conséquence de rendre le débat encore plus confus.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## 1. L’évaluation des allégements de prélèvements obligatoires aux Etats-Unis
 
@@ -2562,7 +2467,6 @@ Le Treasury et la commission conjointe sur la fiscalité ont un égal accès aux
 [^1]: 1 Le document publié par le Bureau de la gestion et du budget (Office of Management and Budget) intitulé « Perspectives analytiques – budget du Gouvernement des Etats-Unis » (Analytical Perspectives – Budget of the U.S. Government) comprend un chapitre d’une quarantaine de pages relatif aux niches fiscales, dont le coût individuel est évalué dans une série de tableaux.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 La commission conjointe sur la fiscalité du Congrès des Etats-Unis
 
@@ -2589,7 +2493,6 @@ Comme on l’a indiqué ci-avant, les deux estimations ne sont pas comparables :
 - la nomenclature n’est pas la même, ce qui interdit de fait toute véritable comparaison.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Le citoyen américain se retrouve donc en présence de deux estimations concurrentes des allégements fiscaux, entre lesquelles les comparaisons sont difficiles, voire impossibles.
 
@@ -2612,7 +2515,6 @@ Il serait évidemment préférable d’inscrire dans la loi les grandes lignes d
 Votre rapporteur général considère que l’ensemble de ses propositions ci-dessus constitue une « règle de gestion des finances publiques », c’est-à-dire un dispositif méthodologique à appliquer dans la transparence et dans la durée. Le bon support législatif pour le consigner pourrait être la loi organique à mettre au point à l’issue de la révision constitutionnelle en cours ; à défaut, une loi-cadre de programmation des finances publiques. On y trouverait ainsi les définitions et les principes sur la base desquels les chiffrages seraient opérés.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Il serait également possible de préciser dans une loi de finances le contenu des documents budgétaires1.
 
@@ -2635,7 +2537,6 @@ C. dans le cas de la taxe sur la valeur ajoutée, à l’imposition de la totali
 [^1]: 1 En effet, l’article 34 de la LOLF dispose que « dans la seconde partie, la loi de finances de l'année (…) peut (…) comporter toutes dispositions relatives à l'information et au contrôle du Parlement sur la gestion des finances publiques (…) ». Le contenu du fascicule des « Voies et moyens » a ainsi pu être par le passé précisé par la loi de finances. Ainsi, l’article 81 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 prévoit que « le fascicule « Voies et moyens » annexé au projet de loi de finances pour 2005 comporte les résultats d'une enquête destinée à évaluer le montant et préciser le nombre de bénéficiaires des dépenses fiscales figurant en annexe du projet de loi de finances pour 2004 avec la mention « » ou « non connu » ». Alors qu’il censurait le reste de l’article, le Conseil constitutionnel a jugé cette disposition conforme à la Constitution.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 D. dans le cas des cotisations sociales, à l’imposition de la totalité des revenus du travail selon le droit commun ;
 
@@ -2662,12 +2563,10 @@ B. – Les allégements de prélèvements sociaux comprennent :
 IV. – Les estimations sont réalisées à comportements inchangés et par rapport au système de référence. Elles peuvent être complétées par des estimations prenant en compte les modifications des comportements des acteurs, ou exprimées par rapport à une référence spécifique explicitement indiquée.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 # TRAVAUX DE LA COMMISSION
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 # COMPTE-RENDU DE LA TABLE RONDE SUR LA DÉFINITION ET LE CHIFFRAGE DES DÉPENSES FISCALES ET DES NICHES SOCIALES (27 AVRIL 2011)
 
@@ -2684,7 +2583,6 @@ Le système actuel de définition et de chiffrage des dépenses fiscales et des 
 En effet, aujourd’hui, le concept de dépenses fiscales n’est réellement défini nulle part. Le fascicule des « Voies et moyens » indique qu’il s’agit de mesures contraires au principe de « généralité », mais il ne précise pas quel sens il donne à ce principe.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 La manifestation la plus emblématique des limites du système actuel, c’est que, depuis 2006, environ 75 milliards d’euros de dépenses fiscales ont été « déclassées » en « modalités de calcul de l’impôt », sans que la définition de la notion de dépense fiscale ait officiellement été modifiée.
 
@@ -2707,7 +2605,6 @@ Nous vous avons fait parvenir la semaine dernière une liste de points susceptib
 M. Jens Lundsgaard, chef adjoint de la division des statistiques et des politiques fiscales à l’OCDE. – Pour commencer, je voudrais souligner que la France a réalisé d’importants progrès, depuis quelques années, en ce qui concerne l’information sur ses dépenses fiscales. En particulier, cette information est plus détaillée. Cette amélioration de la qualité de l’information relative aux dépenses fiscales se constate également dans d’autres pays. Ce type d’exercice s’avère particulièrement utile dans le contexte actuel d’assainissement des finances publiques.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Comment procéder ? Il apparaît difficile d’identifier un modèle que l’on pourrait appliquer à chaque pays. Cela relève davantage d’une démarche pragmatique. La France peut élaborer et raffiner ses concepts à partir de l’expérience des autres pays. De ce point de vue, trois États semblent particulièrement intéressants : l’Australie, l’Italie et le Royaume-Uni. Ces pays sont en effet parmi les plus avancés dans l’estimation de leurs dépenses fiscales. En Italie comme au Royaume-Uni, le Gouvernement évalue les dépenses fiscales à 10 points de PIB. Cependant, lorsque l’on élargit la perspective, les résultats sont différents. Ainsi, au Royaume-Uni les dépenses fiscales au titre de l’impôt sur le revenu sont évaluées à 5 points de PIB. Cependant, plus de la moitié de ce chiffre, soit 3 points de PIB, correspond à l’absence de taxation de la première tranche de revenu. De même, certains revenus de retraite et certaines prestations de sécurité sociale ne sont pas imposables. Il s’agit à certains égards de dépenses fiscales.
 
@@ -2726,7 +2623,6 @@ M. Joël Bourdin. – Je voudrais avoir une précision. Lorsque vous mentionnez 
 M. Jens Lundsgaard. – Si l’on retire l’effet de progressivité et le fait que les recettes de sécurité sociale ne sont pas imposables, on aboutit au Royaume-Uni à des dépenses fiscales non de 5 points de PIB, mais plutôt de l’ordre de 1 point de PIB.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 M. Jean Arthuis, président. – Cette estimation prend-elle en compte l’ensemble des impôts et exonérations sociales, soit tous les prélèvements obligatoires ?
 
@@ -2745,7 +2641,6 @@ Les dépenses fiscales peuvent être définies comme des normes dérogatoires pa
 A l’inverse, ont été intégrées dans la liste des dépenses fiscales les dépenses fiscales des collectivités locales compensées par l’État.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Néanmoins, nous avons continué à produire des données sur les anciennes dépenses fiscales, afin de disposer d’une vision de long terme de leur évolution. Nous avons également profité de ce travail de redéfinition pour enrichir les documents budgétaires d’informations qui n’y figuraient pas auparavant, par exemple le nombre de bénéficiaires de tel ou tel dispositif, l’isolement des dépenses fiscales à fort enjeu…
 
@@ -2762,7 +2657,6 @@ La notion et la quantification des dépenses fiscales dépendent en réalité de
 Le Gouvernement souhaite compléter cette définition. Ce travail contribuera nécessairement à révéler le perfectionnement indispensable de nos documents.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Il existe des impôts pour lesquels cet exercice de reclassement est resté imparfait, car l’exercice de détermination de la norme de référence n’a pas été mené à son terme. Il s’agit notamment des impôts pour lesquels il y avait, au moment où l’on a réfléchi à ces questions, dans le débat public, des enjeux de discussion importants, qui auraient pu gêner des opérations de reclassement et de déclassement. Nous n’avons pas voulu perturber le débat politique à l’époque par des mécanismes d’amélioration de la documentation. Je vais donner deux illustrations de ces difficultés rencontrées. En ce qui concerne les droits de mutation à titre gratuit, certains mécanismes de familialisation ne sont pas traités comme des dépenses fiscales, alors qu’à l’inverse, certains mécanismes relatifs aux donations le sont. Cela s’explique en partie pour cette raison contingente.
 
@@ -2779,7 +2673,6 @@ Même si elle n’est pas l’acteur principal de ce travail de définition et d
 Ensuite, je voudrais souligner les progrès accomplis en matière de chiffrage et d’évaluation des dépenses fiscales et des niches sociales depuis quelques années. Le phénomène est indéniablement beaucoup plus maîtrisé aujourd’hui, à travers la création de normes de dépenses fiscales et le monopole de fait des lois de finances pour les dispositions fiscales. Des progrès de méthode ont également été réalisés. Je pense que nous franchirons une nouvelle étape avec l’exercice d’évaluation piloté par l’inspection générale des finances et Henri Guillaume, qui permettra d’éclairer des points restés obscurs.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Troisièmement, je souhaiterais faire un point de méthodologie sur la norme de référence et les méthodes de chiffrage. Concernant la première, il faut être conscient qu’il y a toujours des éléments de convention, qui doivent être explicites. Marie-Christine Lepetit et moi-même avons décidé, en préparant cette audition, de proposer au ministre de préciser, dans le fascicule des « Voies et moyens », à quelle norme déroge chaque dépense fiscale. Il faut mettre les choses sur la table. Cet exercice de transparence, qui découle de la préparation de cette audition, constituerait un vrai progrès.
 
@@ -2796,7 +2689,6 @@ Je dirai enfin un mot sur la notion de « niche sociale », qui n’est pas sati
 Nous pourrions aussi parler de « dépenses de cotisations et de contributions sociales ».
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 M. Philippe Marini, rapporteur général. – Pourquoi ne pas parler de « dépenses de prélèvements obligatoires » ?
 
@@ -2817,7 +2709,6 @@ Il faut veiller à ce que le recensement des niches sociales s’articule correc
 L’annexe 5 regroupe cent vingt dispositifs et soixante-cinq dispositifs d’assiette forfaitaire et de taux réduits, soit 40 milliards d'euros au total, dont 31 milliards d'euros au titre des exonérations de cotisations et 9 milliards d'euros pour les exemptions d’assiette. Les exonérations concernent principalement la politique de l’emploi, avec les exonérations Fillon, pour 21 milliards d'euros, et les exonérations sur les heures supplémentaires, pour 3 milliards d'euros. Les exemptions d’assiette sont des mécanismes puissants et se répercutent immédiatement sur les ressources des régimes complémentaires et de l’assurance chômage. Compte tenu du champ couvert par la loi organique relative aux lois de financement de la sécurité sociale, ces répercussions ne sont pas retracées dans l’annexe 5. Lors de l’élaboration de nos réponses au questionnaire que vous nous avez adressé, nous avons constaté qu’il n’existait pas de dispositifs spécifiques aux régimes complémentaires ou à l’assurance chômage. Il serait envisageable de faire mention, dans l’annexe 5, de l’effet des exemptions d’assiette sur ces régimes.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 M. Jean Arthuis, président. – Merci pour cet éclairage. Venons-en à présent à l’évaluation en cours des dépenses fiscales, dont M. Henri Guillaume va nous livrer les premiers éléments de diagnostic.
 
@@ -2830,7 +2721,6 @@ Notre base de travail est constituée par les dépenses fiscales et les niches s
 Le comité d’évaluation est composé de deux types de membres. Ceux des directions directement en charge de l’identification et de l’évaluation des dépenses fiscales et niches sociales, soit les directions de Bercy, la direction de la sécurité sociale, l’IGF et le contrôle général économique et financier, ainsi que ceux des directions qui ont participé à l’élaboration et à l’exploitation de données chiffrées destinées à alimenter les études effectuées, principalement la direction générale des finances publiques et l’INSEE. Des acteurs privés ou publics ont également été associés aux travaux d’évaluation : des organismes publics comme le Centre de recherche en économie et statistique (CREST), les ministères de la recherche, du développement durable, de l’outre-mer et de l’agriculture, des experts privés – pour un coût non négligeable – et enfin des universitaires et des chercheurs.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 La méthode d’évaluation retenue repose sur le raisonnement en quatre points identifié en 2009. Le premier point concerne l’identité de la dépense, sa description juridique et technique, son historique, ainsi que le recensement des autres dispositifs et/ou dépenses budgétaires concourant au même objectif. Puis nous procédons au chiffrage de la mesure et à l’identification des bénéficiaires, en précisant la norme fiscale de référence par rapport à laquelle est effectué le chiffrage, l’évaluation du coût de la mesure et l’analyse des modalités de chiffrage. Pour l’évaluation en tant que telle, le comité a élaboré une grille d’évaluation destinée à orienter le service évaluateur et à faciliter la standardisation de la restitution des différentes évaluations. Ces éléments sont principalement destinés à permettre une réponse simple et objective à ces deux questions : quels sont les effets directs constatés sur les bénéficiaires du dispositif étudié et quels sont ses effets économiques, sociaux et environnementaux ?
 
@@ -2845,7 +2735,6 @@ M. Philippe Marini, rapporteur général. – Dans ce cas, il faut les supprimer
 M. Henri Guillaume. – Je laisse ceci à votre appréciation. Nous manquons parfois de données mobilisables. Dans le cas du logement, et hormis pour le « Borloo ancien », le nombre de logements ayant bénéficié des dispositifs successifs de faveur ne peut être qu’estimé, faute de données disponibles… Dans d’autres cas, c’est la profondeur historique qui est insuffisante, comme pour le crédit d’impôt recherche. En somme, l’exercice est très difficile mais constitue une expérience utile pour le pilotage futur de l’obligation d’évaluation des mesures nouvelles.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 M. Philippe Marini, rapporteur général. – La question dont nous traitons est centrale ! Que l’on en soit à se poser ces questions de méthode en dit long sur les progrès à accomplir en termes de gestion de notre système de prélèvements obligatoires. Nous sommes collectivement responsables d’un tel maquis…
 
@@ -2862,7 +2751,6 @@ M. Philippe Josse. – Dans ce cas, cela revient à mettre en œuvre un système
 M. Philippe Marini, rapporteur général. – … ce qui donne une grande liberté à l’exécutif, car on ne pourra que constater a posteriori le respect de la norme et qu’il ne sera plus temps d’en tirer les conséquences ! C’est une norme en trompe-l’œil !
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 M. Philippe Josse. – Compte tenu des mesures ambitieuses prises en loi de finances pour 2011, l’objectif n’est pas hors d’atteinte. Mais il est vrai que la dynamique naturelle de la dépense fiscale est celle de l’impôt, donc le zéro valeur est difficile à tenir.
 
@@ -2879,7 +2767,6 @@ M. François Marc. – Je m’interroge sur l’exhaustivité du recensement des
 M. Jean-Pierre Fourcade. – L’inspection générale des finances évalue le coût, mais aussi l’efficacité des mesures. Sur ce second point, comment expliquer que, dans votre comité, ne siègent pas les représentants des bénéficiaires ou des initiateurs, y compris au sein des administrations, des dispositifs dérogatoires ? Des dérives apparaissent en matière de logement, il faut entendre les personnes qui ont proposé ces mesures ! Par ailleurs, je suis très demandeur des résultats de vos travaux sur l’outre-mer. Il y a un gisement d’économies considérable, mais il ne faut pas perdre de vue que les mesures existantes sont un soutien indispensable à l’activité. De même, qu’en est-il des mesures en faveur des services à la personne et de leurs effets sur l’emploi ? Enfin, il est discutable de considérer qu’un taux réduit de TVA constitue systématiquement une niche fiscale.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Mme Nicole Bricq. – Tout nomenclature a sa part d’arbitraire. Mais nous allons bénéficier des travaux de l’IGF, de l’enrichissement de l’annexe « Voies et moyens » et des travaux du rapporteur général, qui apporteront des clarifications bienvenues. Les parlementaires ont parfois l’impression que la dépense fiscale est une commodité pour échapper à la contrainte maastrichtienne et que la frontière est très poreuse entre dépense fiscale et modalité de calcul de l’impôt. Je renvoie aux débats sur la « demi-part veuves » ou sur les niches en matière d’épargne réglementée. S’agit-il de mesures structurelles ou de mesures ciblées ?
 
@@ -2896,7 +2783,6 @@ M. Éric Doligé. – Je souhaiterais obtenir une précision de M. Josse, qui no
 Mme Marie-Christine Lepetit. – Pour répondre à vos questions, je vais me concentrer sur la question du concept et, notamment, sur l’exemple de la TVA. Il manque dans le tome II des « Voies et moyens » une définition de la norme de référence utilisée dans le cas de la TVA. Dès lors, il existe un manque de clarté et de transparence, et il serait utile que soit posé ce qui devrait être considéré, en France, comme la norme en matière de TVA. Mais cela relève à mon sens des parlementaires.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Cette norme de TVA peut varier selon les pays. Par exemple, le Danemark pratique un taux unique. En France, on pourrait estimer que nous avons une norme de TVA à deux taux, pour l’essentiel un taux normal, et par exception un taux réduit,  sur les produits et services de première nécessité. Mais, lorsque l’on dit ça, on fait déjà un choix et cela implique de définir ce que l’on entend par biens de première nécessité. Doit-on par exemple y inclure les services culturels ?
 
@@ -2913,7 +2799,6 @@ M. François Marc. – Je souhaiterais préciser ma question en prenant un exemp
 M. Henri Guillaume. – Nous avons considéré le chiffrage de cette dépense pour 2011.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 M. Philippe Marini, rapporteur général. – Cette mesure ne peut pas être considérée comme une dépense fiscale, dans la mesure où il s’agit d’une règle obligatoire en vertu d’une convention internationale.
 
@@ -2936,7 +2821,6 @@ M. Philippe Josse. – Je voudrais apporter deux précisions. Le taux de recouvr
 Mme Bricq disait que les dépenses fiscales constituaient un moyen d’échapper à « l’œil » maastrichtien. Non, c’est un moyen, mais c’est tout aussi grave, de contourner la norme de dépense.  En revanche,  en termes de déficit public, qui est le critère maastrichtien, créer de la dépense fiscale crée du déficit.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Mme Nicole Bricq. – Je vous interromps sur ce point. C’est un débat qui n’en finit pas. Le ministre a annoncé une réduction des niches fiscales de 3 milliards d’euros. A partir de là, cela entraîne forcément une hausse des prélèvements obligatoires.
 
@@ -2955,7 +2839,6 @@ M. Jens Lundsgaard. – Il s’agit d’un fort bon débat, qui renforce le mouv
 M. Joël Bourdin, vice-président. – Il me reste à remercier nos intervenants pour les éclairages qu’ils nous ont apportés sur cette question complexe.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 # ADOPTION DU RAPPORT (25 MAI 2011)
 
@@ -2974,7 +2857,6 @@ Tout d’abord, j’ai procédé à quelques comparaisons internationales. Il en
 - les seuls allégements à visée incitative (comme en Belgique ou en Allemagne) ;
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 - les allégements à visée incitative, mais aussi ceux à visée redistributrice (comme au Royaume-Uni et, en pratique, en France) ;
 
@@ -2991,7 +2873,6 @@ En deuxième lieu, les dépenses fiscales font l’objet d’une définition vag
 En troisième lieu, certains déclassements de niches fiscales peuvent être contestés. Par exemple, à propos du quotient familial, la demi-part supplémentaire à compter du troisième enfant était considérée comme une dépense fiscale jusqu’à son déclassement en modalité de calcul de l’impôt en 2006. Mais, si les critiques sont intéressantes, elles ne sont guère plus objectives que la classification elle-même si l’on ne construit pas un cadre général suffisamment objectif…
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 En quatrième lieu, les documents actuels sous-estiment de manière importante les niches en matière de TVA. Comme je l’ai indiqué, le coût des taux super-réduits est calculé par référence au taux réduit, et non au taux normal. J’ajoute que tous les taux réduits ne sont pas considérés comme des niches, en particulier le taux réduit sur les produits alimentaires. On arrive, au total, à une sous-estimation de 26,7 milliards d’euros.
 
@@ -3006,7 +2887,6 @@ A partir de ces constats, comment repartir sur des bases, sinon consensuelles, d
 Tout d’abord, à court terme, il convient de préciser la norme de référence. A cet égard, le Gouvernement m’a répondu qu’il est « tout à fait envisageable qu’à l’occasion du prochain PLF, [il] présente pour chaque impôt une définition de la norme de référence, la liste des dépenses fiscales estimées au regard de cette norme commune et, le cas échéant, celles dont le chiffrage y déroge pour des raisons particulières ».
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Ensuite, j’insiste sur la nécessité de considérer l’ensemble des taux réduits de TVA comme des dépenses fiscales.
 
@@ -3023,7 +2903,6 @@ Cette méthode de recensement exhaustif des allègements d’impôt par rapport 
 Au passage, pour enlever toute connotation péjorative de nature à nuire à la sérénité des débats tout en gardant l’image paradoxale des niches ou dépenses sur recettes, je vous propose d’adapter la terminologie que nous employons pour parler désormais de « dépenses de prélèvements obligatoires », qui se diviseraient en deux catégories : les « dépenses fiscales » et les « dépenses de prélèvements sociaux ».
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 La méthode serait la même pour traiter des allégements sociaux. On aboutirait ainsi à la création :
 
@@ -3044,7 +2923,6 @@ M. Jean Arthuis, président. – Voilà qui devrait nous aider à avancer dans l
 Nous avons besoin d’une convergence de nos méthodes au vu de l’urgence du rééquilibrage de nos finances publiques. Les méthodes et les procédures répondent à une exigence d’amélioration de la gouvernance publique. Cette tâche incombe aussi au Parlement.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Nous aurions pu également parler des coûts cachés de certaines dépenses de prélèvements obligatoires, comme par exemple celles induites par des négociations européennes…
 
@@ -3063,7 +2941,6 @@ A ce propos, vous avez parlé de consensus et justement souligné que le consens
 Votre proposez un dispositif en vue d’un meilleur rendement des prélèvements obligatoires. Je suis d’accord dans la mesure où il faut protéger nos recettes, ce qui devient un impératif. En revanche, je suis un peu plus sceptique sur votre proposition de raisonner « à droit constant ». Nous savons que le débat fiscal sera un des débats cardinaux des futures élections. Il me semble donc difficile de raisonner à partir du système tel qu’il est alors même que nous voulons le changer.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 Mme Marie-Hélène Des Esgaulx. – Quand je vois le remarquable et très éclairant travail du rapporteur général, je me demande pourquoi il n’a pas été fait plus tôt.
 
@@ -3086,7 +2963,6 @@ M. Pierre Bernard-Reymond. – En même temps, nous découvrons un gisement de p
 M. Yann Gaillard. – Ce type de proposition doit-il émaner du Gouvernement ou du Parlement ? Doit-on, suivant l’exemple américain, avoir une concurrence entre les deux pouvoirs ? En tout état de cause, je pense que ce serait plutôt le rôle du Gouvernement de faire une étude de ce genre et de la proposer au Parlement.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 M. Pierre Bernard-Reymond. – Je ne suis pas tout à fait d’accord. Si nous en avons les moyens humains et financiers, il serait hautement utile que le Parlement prenne l’ascendant ou, à tout le moins, qu’il se dote des capacités d’un dialogue solide avec le Gouvernement et avec l’administration du ministère des finances.
 
@@ -3107,7 +2983,6 @@ Nous sommes en réalité au cœur des responsabilités du pouvoir législatif, e
 Le travail de l’Inspection générale des finances sera très fouillé mais sans se permettre, car ce n’est pas dans son périmètre, de redessiner l’édifice. Il va nourrir de manière très précise chaque case d’un système de coordonnées de plus en plus complexe mais sans en repenser les bases. Ce travail de réflexion est au cœur des responsabilités du Parlement, qui est apte à le faire.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Il serait utile que nous imaginions un texte pour une proposition de loi et que nous le fassions circuler. Nous pourrons voir s’il est possible de cheminer à partir de ce projet. Le texte – que j’ai qualifié par avance de martyr – qui se trouve dans mon rapport écrit pourrait être ainsi diffusé aux membres de la commission.
 
@@ -3130,7 +3005,6 @@ Jean-Pierre Fourcade a cité quelques exemples dont il me semble qu’ils pourra
 L’enjeu économique est effectivement considérable. Rien que le fait de constater que les niches fiscales et sociales représentent quinze points de prélèvements obligatoires contribue à accréditer l’idée que le système fiscal doit être considéré comme un tout. Nous avons un problème de stratégie et pas seulement de modifications à la marge de tel ou tel élément. C’est aussi un sujet de compétitivité et d’attractivité pour un pays. Bien sûr, personne ne veut soumettre les contribuables à la soupe amère de ces quinze points supplémentaires du jour au lendemain. C’est une impossibilité économique, physique, sociale, politique et de toute nature !
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 M. Jean Arthuis, président. – L’économie parallèle y gagnerait…
 
@@ -3147,7 +3021,6 @@ M. Philippe Marini, rapporteur général. – Il faut prendre date et lancer rap
 A l’issue de ce débat, la commission a donné acte de sa communication à M. Philippe Marini, rapporteur général, et en a autorisé la publication sous la forme d’un rapport d’information.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 # ANNEXE 1 - SÉANCE DU SÉNAT DU 5 DÉCEMBRE 2010 (COMPTE RENDU INTÉGRAL DES DÉBATS)
 
@@ -3172,7 +3045,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 « Certaines dépenses fiscales sont déclassées de manière parfaitement arbitraire. Et cette nuit même, le rapporteur général, sur l’initiative de son collègue M. Dassault, entendait proposer – car j’ai pu constater qu’il avait retiré l’amendement – d’appliquer le coup de rabot de 10 % à la prime pour l’emploi. J’en conclus qu’il considère la prime pour l’emploi comme une niche fiscale ! Il n’y a donc vraiment aucune rationalité en la matière.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 ## « M. Roland Courteau. – Tout à fait !
 
@@ -3201,7 +3073,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 « M. Philippe Marini, rapporteur général de la commission des finances. – Or, mes chers collègues, je vous entends parfois vous plaindre des pouvoirs excessifs qui seraient exercés par des autorités de régulation ou par des agences pour le compte des pouvoirs publics constitutionnels. Et ces remarques n’émanent pas seulement de nos collègues siégeant sur les travées situées à gauche de l’hémicycle…
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 « M. René Garrec. – Exactement ! Nous aussi, nous protestons !
 
@@ -3224,7 +3095,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 « Mme Nicole Bricq. – Monsieur le rapporteur général, je vous remercie d’avoir reconnu le bien-fondé de cet amendement de principe. Vous proposez une autre méthode en affirmant que c’est au Parlement d’établir la liste des niches fiscales et sociales et non au Conseil des prélèvements obligatoires. Vous me demandez donc, en quelque sorte, de faire confiance à la majorité sénatoriale.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 « M. Roland Courteau. – Eh oui, cela revient à ça !
 
@@ -3259,7 +3129,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 « En conséquence, pour une raison de principe, je ne retire pas mon amendement. Néanmoins, j’ai bien entendu votre proposition : si vous mettez en place un groupe de travail de ce type, bien entendu, nous y participerons, mais il faudrait qu’il se réunisse assez rapidement. En effet, vous ne pouvez pas nous renvoyer éternellement au printemps 2011.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 « Cela doit faire partie du travail du Parlement, j’en conviens, mais, au moins, avec le Conseil des prélèvements obligatoire, nous avons une base de discussion sur laquelle nous pouvons déjà nous prononcer.
 
@@ -3294,7 +3163,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 « Mme Nicole Bricq. – Monsieur le président, je vous remercie de m’accorder une nouvelle fois la parole alors que je m’étais déjà exprimée. Il se trouve en effet que le président Arthuis a pris un engagement solennel, ce qu’il n’avait pas fait jusqu’à présent. Je pense devoir en tenir compte.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 ## « M. Philippe Marini, rapporteur général de la commission des finances. – Ah !
 
@@ -3321,7 +3189,6 @@ A l’issue de ce débat, la commission a donné acte de sa communication à M. 
 Source : JO Sénat, séance du 5 décembre 2010
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 # ANNEXE 2 - EXTRAIT DU FASCICULE DES « VOIES ET MOYENS » ANNEXÉ AU PROJET DE LOI DE FINANCES POUR 1981
 
@@ -3344,7 +3211,6 @@ Source : JO Sénat, séance du 5 décembre 2010
 « Des responsables américains ont estimé récemment qu’il était souhaitable de compenser cette dissymétrie en établissant dans un document annexe au projet de loi de finances la liste et le coût en pertes de recettes entraîné par les allègements fiscaux décidés dans le passé.  Pour les distinguer des autres interventions de l’Etat, ils ont inventé le terme de « Tax Expenditures » dont la traduction littérale en français est « dépenses fiscales ». Le Conseil des impôts a consacré cette appellation en soulignant que commode en raison de sa brièveté ce qualificatif apparaît à la fois comme le symétrique de l’expression dépenses budgétaires et le négatif de l’expression « recettes fiscales ». Cette formule, enfin, a été officialisée par le
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances pour 1980.
 
@@ -3367,7 +3233,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « En cas de difficulté ou d’hésitation, on peut d’ailleurs recourir à des critères théoriques qui ne sont jamais suffisants mais qui facilitent l’appréciation à porter sur la nature de la mesure. Ces critères, qui peuvent être ou non combinés entre eux, sont les suivants :
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 « - ancienneté de la mesure : certaines mesures, même si elles ont pu paraître dérogatoires au moment où elles ont été prises, finissent par s’incorporer à l’ordre juridique et par devenir une « norme » au bout d’un certain nombre de décennies,
 
@@ -3392,7 +3257,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « Après un examen attentif, on a estimé que les conventions utilisées pour établir le présent document conduisaient à écarter les deux premières dispositions mentionnées ci-dessus de la liste des dépenses fiscales et à y inclure au contraire les deux dernières.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 « En ce qui concerne la déduction de 10 % pour frais professionnels des salariés, il est apparu que son caractère forfaitaire n’était pas un élément suffisant pour la retenir dans la liste. En effet, outre qu’il est difficile de dire à priori si et dans quelle mesure elle est supérieure à la réalité des frais engagés, en raison notamment de son plafonnement, on a tenu compte de l’ancienneté de cette mesure, du fait qu’elle concernait un très grand nombre de contribuables et qu’enfin elle n’avait aucun rôle incitateur et aucun objectif d’aide à une catégorie sociale particulière.
 
@@ -3407,7 +3271,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 [^1]: 1 Le chiffre de 13 milliards correspond au gain que procurerait la suppression de la déduction forfaitaire de 10 % si elle n’était remplacée par aucune déduction pour frais réels ce qui serait évidemment contraire à la norme fiscale. Par conséquent, ce chiffre est très supérieur à l’évaluation qu’on serait amené à donner de cette mesure si on la considérait comme une dépense fiscale. 2 Avis du conseil économique et social sur « les conditions d’imposition des revenus du travail et des revenus du capital » J.O. du 1er mars 1974. 3 Documentation française 1979.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 « Il est cependant indiqué que la déduction forfaitaire de 20 % génère une moins-value de recettes de l’ordre de 35 000 millions de francs en 1980.
 
@@ -3432,7 +3295,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « En France, des recensements partiels ont été entrepris depuis quelques années :
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 « - le Conseil des impôts tout d’abord dès son premier rapport public en 1972 a publié des évaluations relatives aux déductions supplémentaires pour frais professionnel dont bénéficient certaines catégories de salariés et aux avantages accordées à une partie de l’épargne financière. Il a poursuivi dans cette voie dans ses rapports successifs et notamment dans celui de juillet 1977 relatif aux bénéfices industriels et commerciaux. Enfin, il a consacré une partie importante de son quatrième rapport publié en 1979 à une réflexion sur le « concept de dépenses fiscales » et à une analyse exhaustive des mesures dérogatoires existantes en matière d’impôt sur le revenu,
 
@@ -3451,7 +3313,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « En dehors de ces difficultés d’ordre technique, l’évaluation des dépenses fiscales se heurte à un obstacle plus fondamental : comment mesurer l’influence économique globale d’un allègement fiscal ?
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 « En effet, une dérogation à la norme fiscale a en général pour objet d’inciter les contribuables à entreprendre tel ou tel type d’action. Elle devrait donc modifier leur comportement ce qui peut se traduire par des pertes ou des gains sur d’autres impôts. Par exemple, les déductions pour économies d’énergie représentent un coût en raison de la moins-value qu’elles entraînent sur le produit de l’impôt sur le revenu. Mais, si la mesure est efficace, elle devrait entraîner aussi une diminution de la consommation de gaz, d’électricité ou de fioul, ce qui réduirait à due concurrence les recettes en matière de TVA et de taxe intérieure sur les produits pétroliers. A l’inverse, dans d’autres cas, la mesure dérogatoire peut procurer, par les modifications de comportement qu’elle induit, des suppléments de recettes dans d’autres domaines. Il est évidemment impossible de prendre en compte ces effets secondaires induits par la dépense fiscale et les coûts qui figurent dans le présent document ne représentent que la conséquence immédiate et directe de la mesure sur l’impôt concerné.
 
@@ -3468,7 +3329,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « Dans la colonne intitulée « nature de la mesure » on a indiqué le coût originel lorsqu’il avait été chiffré à l’époque du texte institutif, si celui-ci n’est pas antérieur à 1970 et s’il n’a pas été modifié par la suite.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 « B. OBJECTIFS ET BÉNÉFICIAIRES
 
@@ -3489,7 +3349,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « Plus généralement, affecter le bénéfice d’une dépense fiscale à une catégorie particulière suppose que l’on ait préalablement résolu la question de savoir qui supporte finalement la charge de l’impôt. On s’aperçoit souvent que l’impôt influe sur le jeu du marché et sur les mécanismes de formation des prix et des salaires, qu’il modifie le comportement des agents économiques ; de sorte que celui qui paye l’impôt le « répercute » sur d’autres agents dans une proportion qu’il est bien difficile de mesurer. La dépense fiscale n’est qu’un cas particulier de ce phénomène.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 « Au-delà des personnes qu’elle avantage au premier degré, elle se diffuse incontestablement dans les circuits économiques.
 
@@ -3510,7 +3369,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « Ainsi, dans ces deux exemples, on voit qu’il s’agit de coûts alternatifs et non cumulatifs.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 « Dans d’autres domaines, il apparaît que la suppression d’une dépense fiscale réduit le coût d’une autre : l’abrogation simultanée de toutes les dispositions favorables aux entreprises réduirait leurs bénéfices et donc leurs distributions de dividendes ; elle entraînerait par conséquent une diminution du coût des mesures dont bénéficient les actionnaires.
 
@@ -3525,7 +3383,6 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 « L’objet du présent document est de permettre au Parlement et à l’ensemble des citoyens de connaître la liste des dépenses fiscales et le coût des plus importantes d’entre elles. Ce sont donc des préoccupations de clarté et d’objectivité qui l’inspirent et non un jugement de valeur, car il n’a d’autre but que de compléter l’information et de faciliter la réflexion. »
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 # ANNEXE 3 - LES ANCIENNES DÉPENSES FISCALES « DÉCLASSÉES » EN MODALITÉS DE CALCUL DE L’IMPÔT DEPUIS 2006
 
@@ -3640,10 +3497,8 @@ Parlement puisqu’il l’a utilisée dans l’article 32 de la loi de finances 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 # ANNEXE 4 - EXEMPLES ÉTRANGERS
 
@@ -3664,7 +3519,6 @@ Source : Office of Management and Budget, « Tax Expenditures », in Analytical 
 « La référence de l’impôt normal est définie à partir d’une adaptation d’un impôt sur le revenu exhaustif, qui définit le revenu comme la somme de la consommation et de la variation de la richesse nette dans une période de temps donnée. La référence de l’impôt normal autorise les exonérations personnelles, une déduction standard, et la déduction des dépenses réalisées pour obtenir le revenu. Elle n’est pas limitée à une structure particulière des taux, ou à une définition spécifique de l’unité redevable.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 « La loi fiscale de référence est aussi définie à partir d’un impôt sur le revenu exhaustif, mais est plus proche de la loi existante. (…) Les dépenses fiscales selon la méthode de la loi de référence sont généralement des dépenses fiscales selon celle de l’impôt normal, mais l’inverse n’est pas toujours vrai.
 
@@ -3685,7 +3539,6 @@ Source : Office of Management and Budget, « Tax Expenditures », in Analytical 
 « - les taux d’imposition. Les barèmes séparés s’appliquant aux différents contribuables sont inclus dans la loi de référence. Ainsi, les taux d’imposition des entreprises inférieurs au taux maximal statutaire ne correspondent pas à une dépense fiscale. La référence de l’impôt normal est analogue, avec pour exception que, par convention, il retient le taux d’imposition courant maximal comme référence pour l’imposition du revenu des entreprises. Le taux inférieur s’appliquant aux premiers 10 millions de dollars de revenu des entreprises est donc considéré comme une dépense fiscale selon l’impôt normal. Par convention, l’imposition alternative minimale [Alternative Minimum Tax1] est considérée comme faisant partie de la structure fiscale de référence tant selon la méthode de l’impôt de référence que selon celle de l’impôt normal ;
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 « - le revenu soumis à l’impôt. Le revenu soumis à l’impôt est défini comme le revenu brut moins les coûts ayant permis d’obtenir ce revenu. Selon les règles de l’impôt de référence, le revenu brut ne comprend pas les cadeaux, définis comme des entrées d’argent ou de biens qui ne se situent pas dans le cadre d’un échange, et ne comprend pas non plus la plupart des transferts financiers en provenance du Gouvernement. La référence de l’impôt normal exclut également les cadeaux entre individus du revenu brut. Selon l’impôt normal en revanche, tous les paiements du Gouvernement à des personnes privées sont comptabilisés dans le revenu brut, et les exonérations de tels transferts sont considérées comme des dépenses fiscales. Les coûts d’obtention du revenu sont généralement déductibles dans la détermination du revenu taxable, tant selon le système de l’impôt de référence que selon celui de l’impôt normal ;
 
@@ -3694,7 +3547,6 @@ Source : Office of Management and Budget, « Tax Expenditures », in Analytical 
 « - la prise en compte du revenu étranger. Tant la méthode de l’impôt normal que celle de l’impôt de référence permettent un crédit d’impôt pour les impôts étrangers payés (à due concurrence du montant des impôts sur le revenu qui auraient autrement été dus), ce qui empêche la double imposition du revenu gagné à l’étranger. Selon la méthode de l’impôt normal, cependant, les entreprises étrangères contrôlées ne sont pas considérées comme des entités distinctes des actionnaires américains qui les contrôlent. Ainsi, le report d’imposition du revenu reçu par ces entreprises est considéré comme une dépense fiscale selon cette méthode. En revanche, à l’exception des activités relatives aux paradis fiscaux, la loi de référence se conforme à la loi effective dans le traitement de ces entreprises comme des entités imposables distinctes, dont le revenu n’est pas soumis à l’imposition américaine tant qu’il n’a pas été distribué aux contribuables américains. Selon cette méthode, le report d’imposition sur le revenu de ces entreprises n’est pas une dépense fiscale, parce que les contribuables américains ne sont généralement pas imposés sur le revenu potentiel, et non réalisé. » 1 Il s’agit d’une imposition supplémentaire du revenu à laquelle sont soumis certains contribuables, dans une logique analogue à celle du « plafonnement des niches » en France (note de la commission des finances).
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 ## II. LE SYSTÈME DE RÉFÉRENCE DU CANADA
 
@@ -3713,7 +3565,6 @@ Cette démarche permet de tenir compte d’une gamme complète de mesures.
 « Chacune des dépenses fiscales est décrite de façon simplifiée, et des renseignements sur les sources des données et la méthode utilisée pour élaborer les estimations sont présentés aux chapitres 2 (impôt sur le revenu des particuliers), 3 (impôt des sociétés) et 4 (taxe sur les produits et services [TPS])1.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 « Un certain nombre des dispositions se rapportant à l’imposition du revenu tiré d’une entreprise, de biens ou de gains en capital sont communes aux régimes d’imposition du revenu des particuliers et des sociétés. En pareil cas, la disposition fait généralement l’objet d’une description dans le chapitre ayant trait au régime – des particuliers ou des sociétés – dans lequel la dépense fiscale revêt le plus d’importance, puis un renvoi est fourni dans l’autre chapitre.
 
@@ -3730,7 +3581,6 @@ Cette démarche permet de tenir compte d’une gamme complète de mesures.
 [^1]: 1 Les dépenses fiscales afférentes aux autres taxes à la consommation (p. ex., les taxes d’accise) ne sont pas incluses, en raison des problèmes conceptuels inhérents à la définition d’un régime de référence approprié dans le cas d’une taxe s’appliquant à un produit de base donné.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 « Pour définir l’assiette de référence de l’impôt sur le revenu des particuliers, on modifie la définition de l’assiette selon Haig-Simons de manière à exclure les transferts hors marché de fonds et de biens entre les contribuables, de même que les valeurs imputées des loyers et des services ménagers. Suivant une telle définition, les mesures qui procurent un traitement fiscal préférentiel à l’épargne, comme les régimes enregistrés d’épargne-retraite et les comptes d’épargne libres d’impôt, sont considérées comme des dépenses fiscales. Les transferts hors marché de montants présumément libérés d’impôt entre contribuables, comme les dons, les legs et les pensions alimentaires pour conjoint et pour enfant, ne sont ni imposables pour le destinataire ni déductibles pour le donateur en vertu du régime de référence.
 
@@ -3751,7 +3601,6 @@ Cette démarche permet de tenir compte d’une gamme complète de mesures.
 « Au Canada, l’impôt sur le revenu des particuliers s’applique au revenu personnel. Par conséquent, le particulier constitue l’unité d’imposition de référence pour la détermination des dépenses fiscales dans le présent rapport. En raison de ce choix, diverses dispositions ayant trait aux personnes à charge, comme le montant pour époux ou conjoint de fait, sont considérées comme des dépenses fiscales.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 « Dans le cas de l’impôt sur le revenu des sociétés, l’entité juridique est généralement adoptée à titre d’unité d’imposition du régime de référence.
 
@@ -3772,7 +3621,6 @@ Cette démarche permet de tenir compte d’une gamme complète de mesures.
 « De même, le mécanisme de majoration des dividendes et du crédit d’impôt pour dividendes a pour effet d’éliminer ou d’atténuer la double imposition. Sans ce crédit, les revenus gagnés par l’entremise d’une société seraient imposés deux fois, d’abord au niveau de la société lorsqu’ils sont gagnés, puis au niveau de l’actionnaire lorsque le revenu après impôt est réparti sous forme de dividendes.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 « Enfin, les mesures qui prennent en compte l’impôt payé dans des pays étrangers font partie du régime de référence.
 
@@ -3805,7 +3653,6 @@ Impôt sur le revenu des particuliers
 - Le régime comporte des mesures structurelles qui réduisent ou éliminent la double imposition et accroissent l’équité de l’application des impôts sur une année civile.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Impôt des sociétés
 
@@ -3836,7 +3683,6 @@ Impôt des sociétés
 « Par conséquent, elle s’applique aux importations comme aux biens et services produits au pays. Les exportations ne sont pas assujetties à la taxe. 1 Le gouvernement fédéral et de nombreuses provinces participantes ont remplacé la TPS et la taxe de vente provinciale par la taxe de vente harmonisée (TVH). Dans ces provinces, le taux de la TVH qui est appliqué correspond au taux de la TPS plus une composante provinciale qui varie selon la province. La TPS continue d’être appliquée dans les provinces non participantes. Les renvois à la TPS dans le présent document comprennent la composante fédérale de la TVH dans les provinces participantes.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 «  (3) Taux unique
 
@@ -3861,7 +3707,6 @@ Impôt des sociétés
 « • La première survient lorsque les services publics fournis par ces secteurs sont entièrement financés par des taxes et impôts ou des transferts gouvernementaux. Dans ce cas, le régime de référence assimile ces secteurs à des consommateurs finaux, c’est-à-dire qu’ils paient la taxe sur leurs achats et ne peuvent réclamer de crédits de taxe sur les intrants. Par exemple, un 1 La TPS a été instaurée en 1991, au taux de 7 %, taux qui a par la suite été ramené à 6 % le 1er juillet 2006, puis à 5 % le 1er janvier 2008.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 hôpital public est considéré comme le consommateur final des fournitures, médicales et autres, qu’il acquiert pour dispenser des services de santé couverts par un régime provincial d’assurance-maladie.
 
@@ -3882,7 +3727,6 @@ Voici les principales caractéristiques de ce régime :
 - la prise en compte de l’immunité constitutionnelle des gouvernements du Canada et des provinces à l’égard de l’imposition. »
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 ## III. LE SYSTÈME DE RÉFÉRENCE DE L’AUSTRALIE
 
@@ -3903,7 +3747,6 @@ Source : Gouvernement australien, « Tax Expenditures Statement 2010 », janvier
 « Pour fournir une structure claire à la présentation des dépenses fiscales, la référence est divisée en trois éléments essentiels reflétant les dispositifs fiscaux australiens.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 « - La référence de l’imposition du revenu décrit les dispositifs fiscaux standards s’appliquant au revenu des personnes et des entreprises, aux prestations de retraite, aux avantages sociaux et aux gains en capital.
 
@@ -3938,7 +3781,6 @@ Source : Gouvernement australien, « Tax Expenditures Statement 2010 », janvier
 « - les salaires et traitements ;
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 « - les allocations ;
 
@@ -3971,7 +3813,6 @@ Source : Gouvernement australien, « Tax Expenditures Statement 2010 », janvier
 - Certains gains, comme ceux obtenus par la compensation d’un dommage ou de tout tort ou blessure subi par un contribuable (quand ils ne sont pas seulement responsables de la perte d’un revenu), ou les gains de jeux (quand les contribuables ne sont pas considérés comme exerçant une activité professionnelle de joueur), ne sont pas inclus dans le revenu.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 « - Les revenus d’investissement résultant des obligations à revenu variable [income bonds], des assurances funéraires [funeral policy] et les bourses d’étude de sociétés de bienfaisance qui ont été instaurés avant le 1er janvier 2003 ne sont pas inclus dans le revenu.
 
@@ -4002,7 +3843,6 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 « Le système d’imposition des personnes physiques comprend le seuil de non imposition, le barème d’imposition progressif, la réduction pour les faibles revenus et le supplément d’imposition relatif à l’assurance maladie [Medicare levy]. Le barème progressif de l’impôt sur le revenu est un élément intégral et bien établi du système fiscal.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 « Le barème de l’impôt sur le revenu des résidents étrangers est aussi inclus dans la référence. Les résidents étrangers ne peuvent pas bénéficier d’un seuil de non imposition sur les revenus d’origine australienne comme ils bénéficient typiquement d’un tel seuil dans leur droit national. Ils ne sont pas non plus éligibles à la réduction pour faibles revenus ou redevables du supplément d’imposition relatif à l’assurance maladie. Ce traitement est aussi inclus dans la référence.
 
@@ -4027,7 +3867,6 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 « Le revenu affecté aux fonds de retraite (contributions) et les revenus des fonds de retraite sont classés en tant que revenu selon la définition de  Schanz-Haig-Simons. Alors qu’un tel revenu pourrait être pris en compte selon les référence de l’imposition des personnes physiques et des gains en capital, le traitement fiscal unique (et dérogatoire) des pensions de retraite rend nécessaire des explications supplémentaires sur la manière dont la référence de l’imposition générale du revenu est appliquée aux pensions de retraite.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 « En Australie les pensions de retraite peuvent être imposées à trois niveaux :
 
@@ -4048,7 +3887,6 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 « Le taux d’imposition qui s’applique selon la référence des avantages sociaux est le taux d’imposition marginal du revenu personnel du salarié. Dans tous les cas, l’imposition des avantages sociaux est calculée sur la valeur taxable augmentée (c’est-à-dire, la valeur équivalente avant impôt) de l’avantage social. Dans certains cas, des méthodes de réduction de la valorisation sont disponibles pour calculer la valeur imposable d’un avantage social. De telles méthodes sont retracées comme des dépenses fiscales.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 « L’employeur fournissant l’avantage social (plutôt que le salarié recevant l’avantage) est l’unité d’imposition selon la référence. Cela est cohérent avec l’incidence légale de l’imposition des avantages sociaux, qui est payable par les employeurs. La période d’imposition de référence est l’année fiscale des avantages sociaux (du 1er avril au 31 mars).
 
@@ -4073,7 +3911,6 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 « - La référence pour la taxe sur les produits de base et les autres taxes indirectes concerne la consommation de carburant (ou d’énergie), le tabac, les catégories de boissons alcooliques et de véhicules à moteur, les droits de douane sur l’importation de biens en Australie et d’autres taxes indirectes.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 « - La référence pour l’imposition des ressources naturelles concerne l’extraction et la production des ressources naturelles australiennes.
 
@@ -4106,7 +3943,6 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 « - Les biens et services fournis à soi-même ne sont pas soumis à la TVA. Ce traitement est inclus dans la référence et n’est pas considéré comme une dépense fiscale.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 « - Les crédits d’impôt sur les consommations intermédiaires [input tax credits (ITCs)] bénéficient à des entités enregistrées en considération de la TVA qu’elles paient sur les consommations intermédiaires. Le bénéfice des crédits d’impôt sur les consommations intermédiaires aux entreprises est un élément de conception fondamental de la TVA et n’est pas considéré comme une dépense fiscale.
 
@@ -4129,14 +3965,12 @@ Les résidents australiens sont imposés sur leur revenu mondial pour la référ
 «  (…)
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 « A.4.1 La référence pour les droits à polluer et le dispositif de réduction des émissions de carbone
 
 «  (…)»
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 ## IV. LA BELGIQUE
 
@@ -4159,7 +3993,6 @@ Extrait de : Chambre des représentants de Belgique, budget des voies et moyens,
 [^1]: 1 Voir Rapport annuel 1985 du Conseil supérieur des Finances, Moniteur belge du 18 avril 1986, p. 5.320.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 « 4. L’impôt des sociétés consiste en la taxation des bénéfices, quelle que soit leur affectation, mais après élimination de la double imposition des bénéfices réservés et distribués et après déduction des pertes antérieures. Les mesures d’application des conventions internationales préventives de la double imposition et les mesures de droit interne poursuivant le même objectif sont considérées comme faisant partie du système général. La déduction pour capital à risque est considérée comme un élément du système général : son instauration constitue un changement de système d’application générale et non une dérogation limitative au système préexistant.
 
@@ -4174,7 +4007,6 @@ Extrait de : Chambre des représentants de Belgique, budget des voies et moyens,
 « 9. La TVA organise la taxation sur le principe de la valeur ajoutée incorporée par chaque intermédiaire, des livraisons de biens et des prestations de service faites sur le territoire du pays. Les règles européennes autorisent un ou plusieurs taux réduits. L’application de ceux-ci est considérée comme une dépense fiscale. La plupart d’entre eux en ont les caractéristiques de base : ils ont un caractère incitatif et/ou constituent des dérogations « en faveur de certains contribuables ou de certaines activités économiques, sociales et culturelles » et des subventions directes leurs sont substituables.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 « 10. Outre le fait qu’elle déroge au système général de l’impôt, une dépense fiscale se caractérise également par le fait qu’elle vise une modification du comportement du contribuable et que cet objectif pourrait également être atteint par une subvention budgétaire directe.
 
@@ -4205,7 +4037,6 @@ Extrait de : Chambre des représentants de Belgique, budget des voies et moyens,
 [^1]: 1 Situation au 30 juin 2009 pour l’exercice d'imposition 2008 ; situation au 30 juin 2010 pour l’exercice d'imposition 2009. 2 Idem.
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 « 13. L’inventaire fournit également des précisions quant à la finalité des dispositions qui ont le caractère de dépenses fiscales. La classification par objectif correspond à celle qui est utilisée pour les dépenses budgétaires.
 
@@ -4256,7 +4087,6 @@ Extrait de : Chambre des représentants de Belgique, budget des voies et moyens,
 « 14. La quantification est réalisée selon la méthode dite des « pertes en recettes ». Cette méthode de calcul évalue de quel montant les recettes d’un impôt sont réduites à la marge du fait de l’existence d’une disposition fiscale particulière.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 « Il s’agit d’un calcul ex-post et statique. Il n’est donc pas tenu compte des effets de comportements induits par l’existence de la disposition et de leurs éventuelles retombées positives ou négatives. La quantification étant faite disposition par disposition, certains effets induits « mécaniques » sont pris en compte.
 
@@ -4281,14 +4111,12 @@ Extrait de : Chambre des représentants de Belgique, budget des voies et moyens,
 (…) »
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 B. LES « TROIS CERCLES » : LA PREMIÈRE PAGE RELATIVE AUX ALLÉGEMENTS D’IMPÔT SUR LE REVENU
 
 (voir page suivante)
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 ## V. LES « TROIS CERCLES » DU DISPOSITIF BRITANNIQUE
 
@@ -4445,7 +4273,6 @@ B. LES « TROIS CERCLES » : LA PREMIÈRE PAGE RELATIVE AUX ALLÉGEMENTS D’IMP
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 Table updated December 2010
 
@@ -4466,7 +4293,6 @@ Table updated December 2010
 [^7]: 7 These figures represent only the negative tax element of the tax credit payments. Negative tax is that part of the tax credit that is less than or equal to the tax liability of the family. The
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 equivalent figures for the public expenditure element of tax credit payments are £22,000 million in 2009- 10 and £23,325 million in 2010-11.
 
@@ -4501,7 +4327,6 @@ equivalent figures for the public expenditure element of tax credit payments are
 [^22]: 22 These estimates assume that assets transferred between spouses or civil partners on death would be exempt from capital gains tax.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 23 The figures are net of any consequential effect on corporation tax and represent the effect on calendar year accruals in 2009 and 2010. The cost of all types of expenditure relief (i.e. capital expenditure, including uplift, operating expenditure and exploration and appraisal expenditure) is £1,650 million in 2009-10 and £1,850 million in 2010–11. These figures reflect the fact that, in the case of petroleum revenue tax, no distinction is made between revenue and capital.
 
@@ -4518,12 +4343,10 @@ equivalent figures for the public expenditure element of tax credit payments are
 HM Revenues and Customs, « Estimated costs of the principal tax expenditure and structural reliefs », décembre 2010
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 # ANNEXE 5 - RÉPONSES DU GOUVERNEMENT AU QUESTIONNAIRE ADRESSÉ PAR LA COMMISSION DES FINANCES
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 ## I. LES DÉPENSES FISCALES
 
@@ -4550,7 +4373,6 @@ Les dépenses fiscales et les modalités de calcul de l’impôt sont, par const
 NB : au sens du présent questionnaire, le « système de référence » ne correspond pas à la « norme » évoquée par le fascicule des « Voies et moyens » et servant à déterminer la liste des dépenses fiscales, mais la référence par rapport à quoi le coût des dépenses fiscales, mais aussi des modalités de calcul de l’impôt (par définition incluses dans la « norme ») est évalué.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Question n° 2 : Pourquoi la France ne publie-t-elle pas son système de référence ?
 
@@ -4581,7 +4403,6 @@ En cela, la conception de la norme en matière d’impôt sur le revenu correspo
 Question n° 4. Quel est le coût (en 2009, 2010 et 2011) de la taxation libératoire de certains revenus du patrimoine (revenus et plus-values mobiliers et plus-values immobilières), par rapport à une situation ou ces revenus seraient soumis au barème ?
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Réponse :
 
@@ -4605,7 +4426,6 @@ Les données fournies permettent d’évaluer l’impact d’une taxation au bar
 Le tableau suivant permet d’identifier l’impact budgétaire d’une mise au barème des revenus et d’identifier les gagnants et perdants d’une telle modification.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 <!-- tableau id=p196-t118 pages=196 -->
 - **Titre** : Nombre de contribuables concernés par la mesure, nombre de contribuables perdants et nombre de contribuables gagnants à la mesure
@@ -4642,7 +4462,6 @@ Les  mécanismes de déduction des pertes antérieures qui peuvent être réalis
 Enfin, ces mesures participent de l’attractivité de notre territoire puisque 15 Etats de l’Union européenne disposent d’un mécanisme de report en avant, parmi lesquels 5 Etats – dont nos principaux partenaires (Royaume-Uni, Allemagne, Irlande, Pays-Bas et France) – conjuguent comme en France ce régime avec celui du carry-back.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 Pour toutes ces raisons, la déduction des pertes antérieures n’est pas une dépense fiscale, mais fait partie intégrante des règles de calcul de l’IS.
 
@@ -4697,10 +4516,8 @@ La question pourrait par exemple être soulevée pour certains produits, comme l
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 b) Selon les estimations de la direction générale du Trésor, sur la base de l’année 2008 un point d’augmentation de la TVA rapporte 0,5 milliard d’euros pour le taux super-réduit, 2,6 milliards d’euros pour le taux réduit et 6,5 milliards d’euros pour le taux normal. Compte tenu du niveau des trois taux (2,1 %, 5,5 % et 19,6 %), cela suggère que ramener tous ces taux à 19,6 % rapporterait 45 milliards d’euros (à comportements inchangés)
 
@@ -4737,7 +4554,6 @@ Cette différence s’explique principalement par deux raisons:
 c)  Dans le cas de la France, le coefficient d’efficacité de la TVA est de l’ordre de 50 % (contre 70 % au Luxembourg et 60 % en Irlande), ce qui signifie qu’en taxant la totalité de la consommation au taux normal le produit de TVA – 130,6 milliards d’euros en 2011 selon le Gouvernement – serait deux fois plus élevé. Or, les taux réduits ne paraissent coûter que 45 milliards d’euros environ, ce qui implique que les allégements relatifs à l’assiette coûtent de l’ordre de 85 milliards d’euros. Pourtant, ces allégements d’assiette sont négligeables selon le 1 (19,6-2,1)*0,5+(19,6-5,5)*2,6. 2 chiffrage réalisé à partir du compte semi définitif  de l’INSEE, pour 2007 en nouvelle base (base 2005)
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 fascicule des « Voies et moyens », qui évalue la totalité des dépenses fiscales de TVA à 16,7 milliards d’euros en 2011, dont 14,6 milliards d’euros pour la somme des dépenses fiscales correspondant à des taux réduits.
 
@@ -4776,7 +4592,6 @@ Réponse :
 Le tableau ci-dessous liste l’ensemble des taux super réduits et les taux réduits, considérés comme des dépenses fiscales.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 <!-- tableau id=p201-t076 pages=201 -->
 | Numéro | Libellé de la mesure | Références juridiques | Taux de référence |
@@ -4802,7 +4617,6 @@ Le tableau ci-dessous liste l’ensemble des taux super réduits et les taux ré
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 <!-- tableau id=p202-t057 pages=202 -->
 |  | Taux de 2,10 % applicable aux médicaments remboursables ou | 281 octies |  |
@@ -4834,7 +4648,6 @@ Le tableau ci-dessous liste l’ensemble des taux super réduits et les taux ré
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 f) L’assiette prise pour référence n’est manifestement pas la consommation des ménages au sens de la comptabilité nationale. De quoi s’agit-il ?
 
@@ -4869,7 +4682,6 @@ La norme fiscale de référence est la taxation à 100% des mutations exonérée
 La norme fiscale de référence est la taxation au taux des produits de substitution des produits exonérés ou soumis à un taux réduit, sauf pour trois dépenses fiscales qui sont pour deux d’entre elles (800111 et 80203) chiffrées par erreur par rapport à un taux réduit lui même considéré comme une dépense fiscale, et pour la troisième (800207) chiffrée par rapport à un minimum communautaire qui n’est pas appliqué en France dans la mesure où le gouvernement français a préféré mettre en place une exonération comme l’y autorise l’article 15.1.i de la directive énergie 2003/96. Cette situation devra faire l’objet d’une rectification à l’occasion du prochain PLF.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 ### Autres questions :
 
@@ -4900,7 +4712,6 @@ Elle a ensuite été reclassée à l’occasion du PLF2009 en modalité particul
 [^1]: 1 « Par contre, l’avoir fiscal a été considéré comme une « dépense fiscale » pour deux raisons : - d’une part, il y a incertitude sur la norme actuelle du système fiscal français : est-on resté au principe de la double imposition économique des revenus des sociétés : une fois au niveau de la personne morale, une fois au niveau du propriétaire, personne physique, comme avant 1965, ou se dirige-t-on vers un système qui ne retiendra comme contribuable que les personnes physiques ? - d’autre part, l’objet de cette mesure est manifestement « d’inciter » les contribuables à utiliser leur épargne au financement des entreprises en accroissant le rendement net de leur placement sur le marché financier. »
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 Question n°10. Faut-il considérer les dispositifs d’exit tax (régime SIIC ou réserve de capitalisation des compagnies d’assurances par exemple) comme des dépenses fiscales ?
 
@@ -4939,7 +4750,6 @@ Réponse :
 Cette exonération ne peut être considérée comme une dépense fiscale, si l’on se réfère à la définition fournie en réponse à la question n°1 ; elle ne correspond en particulier pas à la distinction opérée par le Conseil des impôts. Elle revêt un caractère général, permanent et n’a aucune visée incitative.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 -quel est son coût actuel ou, à défaut, son dernier coût connu ? Le chiffrage prend-il en compte le « loyer virtuel » des propriétaires occupants ?
 
@@ -4982,7 +4792,6 @@ Le quotient conjugal permet de prendre en compte l’ensemble des revenus des pe
 [^1]: 1 La déduction des charges réelles, telles que les intérêts d’emprunt ou les travaux, pourraient toutefoisconduire à un taux de charge plus élevé.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 -s’il s’agit d’une seule personne, contribuable célibataire, divorcé ou veuf, le quotient est égal à 1 ;
 
@@ -5021,7 +4830,6 @@ Le coût budgétaire global du quotient conjugal et familial est estimé en rete
 [^1]: 1 - les limites de RFR ont été maintenues à leur niveau actuel pour les contribuables concernés par le quotient conjugal ; - les gains budgétaires sont indiqués en émission. 2 Sont pris en compte les enfants à charge de droit (mineurs ou invalides quelque soit leur âge, en résidence exclusive ou alternée) ou rattachés (célibataires majeurs ouvrant droit à une majoration du nombre de parts), ainsi que les personnes à charge autres que les enfants (personnes vivant sous le toit du contribuable et titulaires d’une carte d’invalidité d’au moins 80 %). 3 Ou quart de part supplémentaire en cas de résidence alternée de l’enfant à charge.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 Outre le quotient conjugal et les demi-parts supplémentaires pour charges de famille retenues dans l’évaluation précédente, sont prises en compte les majorations suivantes:
 
@@ -5060,7 +4868,6 @@ En annexe est fournie la liste des dépenses fiscales déclassées depuis le PLF
 -mesure fiscale correspondant à une application du droit conventionnel.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 Question n°16. Présenter, sous forme de tableau chiffré, les « reclassements » effectués à compter de 2006. Les justifier.
 
@@ -5118,7 +4925,6 @@ Réponse :
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 C. LA MESURE N° 3201031
 
@@ -5127,7 +4933,6 @@ Question n°17. Selon le fascicule des « Voies et moyens » annexé au projet d
 [^1]: 1 Taxation au taux réduit des plus-values à long terme provenant de cession de titres de participation et de certaines parts de FCPR et de SCR, ainsi que, sous certaines conditions, de leurs distributions.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 Réponse :
 
@@ -5152,7 +4957,6 @@ Réponse :
 Les données disponibles ne permettent pas d’estimer un tel impact.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 D. LE COÛT GLOBAL DES DÉPENSES FISCALES
 
@@ -5181,7 +4985,6 @@ Cette hypothèse reposant sur un calcul intégrant les sommes mentionnées au To
 Par conséquent, dans l’hypothèse où l’ensemble des dépenses fiscales serait supprimé, il en résulterait une modification importante du comportement de l’ensemble des acteurs économiques concernés. Cet effet a été mentionné à la réponse à la question n°6 pour ce qui concerne la TVA dont l’alignement sur le taux de 19,6% aurait un effet probablement négatif sur la consommation des ménages. La suppression des autres allégements se traduirait d’une part par une hausse conséquente de la pression fiscale, tant sur les entreprises que sur les ménages, dont il conviendrait de mesurer l’effet macroéconomique. D’autre part, le caractère incitatif de nombreuses dépenses fiscales conduit les contribuables à effectuer un investissement particulier - par exemple dans des dispositifs d’épargne, dans l’immobilier locatif - ; leur suppression pourrait engendrer un renoncement à de tels investissements et ce faisant remettre en cause l’activité et les revenus qu’ils engendrent.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 Pour l’ensemble de ces raisons, il n’est pas possible d’estimer de façon fiable le gain qui résulterait de la suppression de l’ensemble des dépenses fiscales.
 
@@ -5200,7 +5003,6 @@ L’impact de la barémisation des allégements généraux de cotisations sur la
 En tout état de cause, il paraît opportun que l’année de la réforme, les moindres cotisations découlant du nouveau barème soient retracées selon une approche « pro forma » dans le cadre de l’annexe 5 comme c’est le cas dans le tome 2 du « Voies et moyens » annexé au PLF pour les niches déclassées et considérées comme des modalités calcul de l’impôt constituant la norme fiscale.
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 Question n° 23. Quelles sont les principales recettes sociales dont les « niches » ne figurent ni dans le fascicule des « Voies et moyens », ni dans l’annexe 5 des projets de loi de financement de la sécurité sociale ? Présenter des éléments de chiffrage, en particulier pour les recettes des régimes complémentaires de retraite, de l’assurance chômage, le versement transport, la taxe d’apprentissage, la contribution de solidarité pour l’autonomie, la contribution à la formation professionnelle, la taxe sur les salaires, les impôts et taxes affectés à la sécurité sociale au titre de la compensation des allègements généraux de cotisations sur les bas salaires.
 
@@ -5219,7 +5021,6 @@ Les différences méthodologiques de chiffrage en matière de « niches sociales
 [^1]: 1 Ces exceptions sont identifiées et chiffrées pour information dans l’annexe 5 bien que ne relevant pas stricto sensu de son champ (qui ne couvre que les régimes de base) : il s’agit de l’exonération des contrats d’apprentissage, qui concerne, en plus des cotisations de sécurité sociale, les cotisations de retraite complémentaire et d’assurance chômage, de l’exonération pour les travailleurs occasionnels dans les exploitations agricoles qui concerne, en plus des cotisations de sécurité sociale, certaines cotisations conventionnelles et du régime micro social (autoentrepreneur) qui recouvre également la retraite complémentaire des travailleurs indépendants. 2 Ce taux ne s’applique que sur la partie des salaires inférieure à 4 fois le plafond de la sécurité sociale. Pour effectuer l’estimation de la perte de recettes, on néglige cet effet. 3 Ces régimes sont financées par environ 50 Md€ de cotisations recouvrées chaque année pour une assiette proche de 500 Md€.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 Par ailleurs, il convient de rappeler que si les exonérations font l’objet, dans une large mesure, voire intégralement pour celles qui sont compensées par le budget de l’Etat, d’un suivi par les organismes de sécurité sociale qui permet d’en mesurer précisément l’impact financier, s’agissant des dispositifs impactant l’assiette (exemptions et autres dispositifs d’assiettes forfaitaires ou ad hoc), les travaux d’analyse sont plus récents et plus délicats, les données nécessaires n’étant pas dans la plupart des cas disponibles au travers des informations fournies par les employeurs dans le cadre de leurs obligations déclaratives.
 
@@ -5242,14 +5043,12 @@ o Des écarts sur les pertes brutes d’assiettes :
  Une partie de ces écarts tient au fait que les assiettes retenues par le Gouvernement sont des assiettes connues pour l’année 2009 tandis que la Cour 1 Sur 100% de l’assiette des comptes se base sur des données de l’année 2009 encore provisoires (PLFSS 2010). Ceci explique les écarts d’assiettes pour l’intéressement et la prévoyance notamment.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
  Pour la participation et l’intéressement, le Gouvernement prend comme assiette les sommes comptabilisées en 2008 qui sont en fait versées en 2009. La Cour semble retenir les montants comptabilisés en 2009 (données provisoires, cf. supra).
 
  Concernant les indemnités de licenciement, le Gouvernement retient comme assiette les indemnités de licenciement au-delà des indemnités conventionnelles (la part des indemnités inférieure au montant conventionnel pourrait être considérée comme correspondant à la réparation d’un préjudice autre que la perte de revenu) tandis que la Cour des comptes tient compte des indemnités au 1er euro.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 <!-- tableau id=p219-t083 pages=219 -->
 | année 2009 - milliards d'euros |  | Cour des comptes (RALFSS 2010)* › Pertes brutes d'assiettes (1) | Cour des comptes (RALFSS 2010)* › Pertes brutes de recettes (2) | Cour des comptes (RALFSS 2010)* › dont cotisations** (3) | Cour des comptes (RALFSS 2010)* › dont contributions*** (4) | DSS (Annexe 5 PLFSS 2011)**** › Pertes brutes d'assiettes (5) | DSS (Annexe 5 PLFSS 2011)**** › Pertes brutes de recettes ***** (6) | DSS (Annexe 5 PLFSS 2011)**** › Pertes nettes de recettes ****** (7) › 7,76% et taux des | Ecarts (CC - DSS) › Ecart de pertes brutes de recettes › total (8)=(2)-(6) | Ecarts (CC - DSS) › Ecart de pertes brutes de recettes › part de l'écart lié aux hypothèses de taux | Ecarts (CC - DSS) › Ecart de pertes brutes de recettes › part de l'écart lié aux assiettes | Ecarts (CC - DSS) › Ecart de pertes brutes d'assiettes (9)=(1)-(5) |
@@ -5280,7 +5079,6 @@ o Des écarts sur les pertes brutes d’assiettes :
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 Question n° 25. Indiquer le coût du plafonnement des salaires pris en compte pour les cotisations de l’assurance vieillesse, des régimes de retraite complémentaire et de l’assurance-chômage, par rapport à une situation où il n’existerait pas (pour les années 2009 à 2011).
 

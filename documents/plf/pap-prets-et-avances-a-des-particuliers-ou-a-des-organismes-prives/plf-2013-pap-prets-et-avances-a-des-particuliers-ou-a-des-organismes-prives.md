@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -121,7 +119,6 @@ La seconde section correspond :
 - aux « Prêts à la filière automobile » (ligne de recette n° 07 et programme n° 863 qui retracent le versement et le remboursement des prêts aux constructeurs automobiles ainsi que des prêts pour le soutien à l’innovation du secteur automobile).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -145,7 +142,6 @@ La seconde section correspond :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts et avances à des particuliers ou à des organismes privés 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -173,7 +169,6 @@ Le remboursement des prêts non contentieux est estimé en fonction des disposit
 Au titre de l’action 2 du programme 863, un crédit de 150 M€ a été ouvert dans le cadre de deuxième loi de finances rectificative pour 2009, et un crédit de 100 M€ a été ouvert en loi de finances initiale pour 2010 ; ces crédits correspondent aux prêts « véhicules décarbonés » qui sont des prêts accordés pour 10 ans. Aucun remboursement en capital n’est prévu à ce titre en 2013.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -196,7 +191,6 @@ Au titre de l’action 2 du programme 863, un crédit de 150 M€ a été ouvert
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -216,7 +210,6 @@ Au titre de l’action 2 du programme 863, un crédit de 150 M€ a été ouvert
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l’État
 
@@ -234,7 +227,6 @@ Au titre de l’action 2 du programme 863, un crédit de 150 M€ a été ouvert
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances pour le logement des agents de l’État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -253,7 +245,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances pour le logement des agents de l’État 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -280,7 +271,6 @@ Le délai de traitement des dossiers correspond au nombre moyen de jours entre l
 Source des données : DGFiP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -307,7 +297,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 17 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -332,7 +321,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -345,7 +333,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -360,7 +347,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p020-t170 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -388,7 +374,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -424,7 +409,6 @@ Les différents départements ministériels adressent les demandes de chaque fon
 Les crédits pour 2013 permettent de couvrir a minima 28 dossiers d’avances dans l’hypothèse où l’avance serait versée à son seuil maximal (29 dossiers ont été traités en 2011). La réduction des crédits demandés pour ce dispositif se justifie par une baisse des demandes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### ACTION n° 04 Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
@@ -458,7 +442,6 @@ Les dossiers sont traités par la mission économique concernée ; le comptable 
 Les crédits pour 2013 permettent de couvrir 12 dossiers d’avances dans l’hypothèse d’un montant moyen de 25 000 €. Toutefois les montants versés aux bénéficiaires varient fortement en fonction de la situation du marché immobilier local (en 2012, la fourchette des avances versées est comprise entre 9 500 et 46 200 €) et du rythme d’affectation des agents de l’État à l’étranger. En 2011, 16 dossiers ont été traités. Dans le contexte actuel, le nombre de dossiers gérés par ce dispositif tend à se réduire bien que la programmation des crédits liée à la situation géopolitique mondiale reste difficile.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -476,7 +459,6 @@ Les crédits pour 2013 permettent de couvrir 12 dossiers d’avances dans l’hy
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -501,7 +483,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -534,7 +515,6 @@ Commentaires : Il était envisagé un effet de levier de 10 sur les capitaux pri
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
@@ -557,7 +537,6 @@ Commentaires : En 2012, la dégradation de l’indicateur de pérennité des ent
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -582,7 +561,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -605,7 +583,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -618,7 +595,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -640,7 +616,6 @@ Les prêts sont accordés par le Comité interministériel de restructuration in
 Le pilotage de ce programme est effectué par la Direction générale du Trésor, qui assure le secrétariat général du CIRI. Lorsqu’un CODEFI accorde un prêt à une entreprise, il adresse au secrétariat général du CIRI un dossier de mise en place du prêt et le SG du CIRI indique en réponse si l’enveloppe disponible permet le financement du prêt.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -719,7 +694,6 @@ Ce paiement peut être conditionné à la réalisation d’événements en fonct
 Au 31 décembre 2012, le montant des engagements sur années antérieures n’ayant pas fait l’objet de paiements est estimé à 3,3 M€. Par rapport à la fin 2011, 4 M€ engagés feront l’objet de retraits d’engagement car ils ne sont plus désormais susceptibles d’être versés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -757,7 +731,6 @@ Dans une situation où la confiance des tiers a été altérée, les prêts FDES
 Afin de gérer au mieux la sortie de la crise économique, l’État souhaite maintenir son outil d’accompagnement de la restructuration financière et commerciale d’entreprises en difficultés. Une dotation budgétaire de 10 M€ est prévue pour 2013.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -775,7 +748,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite ma
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -798,7 +770,6 @@ Il n’est pas prévu de nouveaux engagements budgétaires en 2013 mais le compt
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -821,7 +792,6 @@ Le montant des prêts octroyés est rapporté au montant des financements privé
 Source des données : DGCIS.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -846,7 +816,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 37 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -869,7 +838,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -881,7 +849,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -901,7 +868,6 @@ Les prêts octroyés ont une durée de 7 à 10 ans au maximum (durée maximale d
 Aucun engagement ni paiement n’est prévu en 2013. Le programme est maintenu pour porter les remboursements des prêts octroyés à leur échéance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p040-t170 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -972,7 +938,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 41 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -132,7 +129,6 @@ Ce compte retrace :
 - des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 Participation de la France au désendettement de la Grèce BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,7 +141,6 @@ Le P795 retrace les versements de la France au compte intermédiaire du MES en v
 Le programme 796 est le support à l’éventuelle rétrocession, à la Banque de France, des revenus tirés de la détention de titres grecs, dans l’hypothèse où la Grèce ne remplirait les conditions posées par les programmes d’aide financière. Aucun mouvement, ni en AE ni en CP, n’a été observé sur ce programme jusqu’à présent.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -172,7 +167,6 @@ A la suite de la réactivation du dispositif de rétrocession des profits SMP et
 En conséquence, en 2019, les dépenses correspondant à cette nouvelle chronique sont supérieures à celles prévues par la chronique initiale et aux recettes encaissées en 2019 (116,9 M€), expliquant la dégradation du solde budgétaire annuel du CAS qui a atteint -94,99 M€ en 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -186,7 +180,6 @@ En conséquence, en 2019, les dépenses correspondant à cette nouvelle chroniqu
 Les revenus perçus sur les titres grecs détenus dans le cadre du programme SMP, qui doivent être versés depuis le compte d’affectation spéciale vers le MES, ont été revus légèrement à la baisse par rapport à la convention signée avec la Banque de France en juin 2013 dans la lettre d’instruction au MES signée par le ministre de l’économie et des finances en février 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -218,7 +211,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -236,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -256,7 +247,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -271,7 +261,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -300,7 +289,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 Le transfert sur le compte du MES des revenus perçus au titre de l’année 2017 a eu lieu en juillet 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -338,7 +326,6 @@ Le transfert sur le compte du MES des revenus perçus au titre de l’année 201
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -379,7 +366,6 @@ Le transfert sur le compte du MES des revenus perçus au titre de l’année 201
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -410,7 +396,6 @@ Le transfert sur le compte du MES des revenus perçus au titre de l’année 201
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -451,7 +436,6 @@ Le programme 795 a bénéficié de reports de crédits par arrêté du 7 mars 20
 La loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 a annulé 306,49 M€ d'AE et 300,79 M€ de CP sur le programme 795. Par arrêté du 7 mars 2019, 419,7 M€ en AE et 406,3 M€ en CP ont été reportés sur le programme 795.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 <!-- tableau id=p021-t157 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -485,14 +469,12 @@ La loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 a a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre, la Banque de France a versé à l’État, conformément à la convention du 3 mai 2012, l’intégralité du montant décidé par l’Eurogroupe, soit 754,3 M€, dont une première tranche de 198,7 M€ en 2012 et le solde en 2013 (555,6 M€ dont 149 M€ reversés à la Grèce en 2013 et 406,6 à verser entre 2014 et 2020). L’intégralité des 555,6 M€ avait été engagée en 2013.
 
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, les versements de la Banque de France seront effectués annuellement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -528,7 +510,6 @@ L’accord de l’Eurogroupe du 22 juin 2018 a réactivé le dispositif. Il conf
 Le montant restituable sous condition à la Grèce au titre de l’année 2017 (30 M€) a été versé sur le compte dédié auprès du MES en juillet 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -560,7 +541,6 @@ L’accord de l’Eurogroupe du 22 juin 2018 a réactivé le dispositif. Il conf
 Les revenus perçus sur les titres grecs détenus au titre de l’année 2017 (181,9 M€) en application du programme SMP, et restituables sous condition à la Grèce, ont été versés sur le compte dédié auprès du MES en juillet 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -575,7 +555,6 @@ Les revenus perçus sur les titres grecs détenus au titre de l’année 2017 (1
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -594,7 +573,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 Le CAS est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2022. Si un reversement à la Banque de France devait être décidé dans le cadre d’une révision des conventions liant l’État et la Banque de France, le présent programme serait doté des crédits nécessaires à ce reversement.  Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un avenant datant de mai 2019, réactualisant ainsi la chronique des recettes du CAS sans toutefois décider un reversement à la Banque de France.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 27 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -629,7 +607,6 @@ Le CAS est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2022. Si un rev
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -668,7 +645,6 @@ Le CAS est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2022. Si un rev
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -702,7 +678,6 @@ Le CAS est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2022. Si un rev
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p030-t157 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -736,7 +711,6 @@ Le CAS est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2022. Si un rev
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

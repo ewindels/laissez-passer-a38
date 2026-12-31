@@ -174,7 +174,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -191,7 +190,6 @@ L’année 2023 est aussi le début de la campagne de vaccination des canards po
 D’autres sujets ont été également poursuivis, comme le déploiement de la mesure abattoirs du Plan de souveraineté de l’élevage pour faire face aux difficultés importantes du secteur (plan d’action global pour consolider le maillage en abattoirs de boucherie au bénéfice des filières de l’élevage et des territoires) ainsi que du plan Nitrites pour réduire leur utilisation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Parallèlement, le ministère de l’Agriculture et de la souveraineté alimentaire s’inscrit dans le cadre des orientations de transformation publique en ayant trois grandes priorités : une gestion proactive des ressources humaines ; une gestion plus efficiente des projets numériques ; une optimisation des coûts et de la qualité des services opérationnels. Par ailleurs, dans un objectif de renforcer l’attractivité du ministère, l’année 2023 a été notamment celle de travaux pour une nouvelle page d’emploi du site internet du ministère afin de promouvoir ses métiers et de rendre plus visibles ses offres d’emploi. Son ouverture a été effective le 1er mars 2024.
 
@@ -234,7 +232,6 @@ Parallèlement, le ministère de l’Agriculture et de la souveraineté alimenta
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -283,7 +280,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -343,10 +339,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -416,14 +410,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
 
 # PROGRAMME 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -450,7 +442,6 @@ L’année 2023 a été marquée par la nouvelle PAC 2023-2027 et la réforme de
 Le paiement des projets retenus dans le cadre du plan de relance se sont poursuivis en 2023, les engagements ayant été finalisés fin 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ##### SYNTHÈSE DE LA PERFORMANCE
 
@@ -465,7 +456,6 @@ L’objectif « Combiner la performance économique et environnementale des expl
 En résumé, la hausse de l’indicateur ne s’explique pas tant par une hausse des prélèvements (somme toute mesurée) des bois mais surtout par la baisse de la production biologique. Concernant le volume de bois scié : Pour les sciages, les résultats 2023 ne sont pas disponibles. Toutefois, les données récentes publiées fin 2023 indiquent un volume de bois scié d’environ 8,6 Mm³ en 2022. Cette valeur est de 6 % inférieure à la cible PAP 2022 (9,0 Mm³) et est en baisse par rapport à 2021 (8,9 Mm³ en 2021). Cette baisse s’explique en partie par la hausse exceptionnelle de production de sciages de +13,4 % en 2021 due au rebond post crise sanitaire, mais également par le retard pris dans la mise en œuvre des appels à projets portés par France 2030, notamment par l’appel à projets (AAP) Systèmes Constructifs Bois. En effet La production supplémentaire prévisible générée par cet AAP a été évaluée à terme autour de 1,2 Mm³ / an, soit 14 % du volume scié. Cependant les projets financés prennent du temps à se concrétiser, cette augmentation de production de sciage ne sera donc réellement perceptible que dans les années à venir.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -492,7 +482,6 @@ En résumé, la hausse de l’indicateur ne s’explique pas tant par une hausse
 ##### INDICATEUR 3.1 : Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -549,7 +538,6 @@ Les subventions d’exploitation sont en millions d’euros. Les montants sont e
 Service de la statistique et de la prospective (SSP), ministère de l’agriculture et de l’alimentation, Offices agricoles
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -564,7 +552,6 @@ Les subventions d’exploitation augmentent en 2023 (8,4 Mds contre 8,2 Mds en 2
 Dans ce contexte de léger recul de la production et d’accroissement des charges, la valeur ajoutée baisse ainsi que l’EBE. La part des subventions d’exploitation dans l’excédent brut d’exploitation de la branche agricole augmente de 2 points pour atteindre 22,93 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR mission
 
@@ -599,7 +586,6 @@ La filière de l’agriculture biologique n’a pas échappé aux récents boule
 Les dynamiques de l’amont à l’aval de la filière biologique française sont soutenues par le Programme Ambition Bio 2022. Ce programme bénéficie de trois outils financiers majeurs, tous renforcés ces dernières années : les aides de la politique agricole commune (accès au niveau supérieur de l’éco-régime et aide à la conversion à l’agriculture biologique), le Fonds « Avenir Bio » géré par l’Agence Bio, et le crédit d’impôt bio. Le programme Ambition Bio 2027 sera publié en 2024 et permettra de fixer une feuille de route commune à la consolidation et au développement de l’agriculture biologique en agissant sur les différents leviers.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, pour aider le secteur biologique à faire face à la crise rencontrée, l’État a également mis en place un plan de soutien conjoncturel en faveur de l’agriculture biologique de plus de 100 millions d’euros (M€). Ce plan comprend des mesures d’urgence visant à aider les exploitations agricoles en difficulté et des mesures d’accompagnement structurel notamment dédiées à la communication et à la promotion des produits biologiques. L’État apportera à nouveau un soutien conjoncturel pour l’année 2024.
 
@@ -634,7 +620,6 @@ L’objectif principal visé par l’État est que la France ne perde pas de par
 L’indicateur « Évolution des parts de marché françaises à l’international pour les produits agricoles, agroalimentaires, bois et dérivés, biodiesel et machinisme agricole et agroalimentaire » évalue les politiques publiques agricoles à l’international. En 2022, les données provisoires collectées en fin décembre 2022 permettent de constater une progression des parts de marché de la France pour 2022 de 4,21 % pour les produits agricoles et alimentaires, les bois et dérivés, le biodiesel et le machinisme agricole et agroalimentaire soit +2,01 % contre 0,7 % en 2021.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 Les exportations françaises des produits agricoles bruts atteignent 22,3 Md€ en 2022 et progressent ainsi de près de 5,9 Md€ par rapport à 2021 (soit une hausse de 36 %). Ce résultat s’explique notamment par un niveau record de ventes de céréales (principalement du blé tendre) de +4,2 milliards sur un an, liées d’une part à la demande de céréales sur le marché mondial exacerbée par la guerre en Ukraine et, d’autre part, à une hausse multifactorielle des prix de vente (pénurie et inflation). Dans une moindre mesure, on constate également une progression des exportations de légumes frais (+0,5 milliard d’euros) dans le sillage des ventes de pommes de terre et de tomates du fait du retour de la demande industrielle d’avant Covid. Les exportations françaises de produits agroalimentaires transformés atteignent 61,1 Md€ en 2022 et progressent ainsi de 7,6 Md€ par rapport à 2021 (soit une hausse de 14 %).
 
@@ -651,7 +636,6 @@ Avec les pays tiers, les exportations diminuent 2,9 Md€ sur un an (-7,7 %) pri
 Les mesures mises en œuvre dès le début de la crise sanitaire de 2020 ont été poursuivies en 2021. Le ministère de l’agriculture et de la souveraineté alimentaire a décliné un volet agroalimentaire au sein du plan de relance export pour répondre aux spécificités de ce secteur. Ce plan a pour objectif d’apporter une réponse conjoncturelle de soutien à la sortie de crise de la Covid-19 ainsi qu’un ensemble de solutions structurelles aux préoccupations du secteur qui ont émergé ou ont été accentuées suite à la crise. Ces mesures ont été complétées par la mise en place d’un plan de résilience en soutien des agriculteurs touchés par la guerre en Ukraine. La mise en œuvre de ces mesures a permis de consolider les capacités de l’offre française tout au long de l’année 2022 et de stabiliser les positions françaises à l’exportation. La part de marché de la France dans le commerce international est une référence permanente dans les débats relatifs au dynamisme du secteur agricole et alimentaire français à l’export.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -685,7 +669,6 @@ En 2023, le « volume de bois récolté rapporté à la production naturelle » 
 En résumé, la hausse de l’indicateur ne s’explique pas seulement par une hausse des prélèvements des bois mais surtout par la baisse de la production biologique. Les résultats 2023 concernant les prélèvements de bois rapportés à la production naturelle nette (constatés pour la période 2013-2021) restent en cohérence avec les cibles fixées dans le PAP 2023. La production du bois est soutenue par l’État dans le cadre du Programme National de la Forêt et du Bois (PNFB) 2016-2026 qui fixe un objectif en matière d’augmentation de la mobilisation du bois, mais également par le volet renouvellement forestier du plan de relance, dont les aides sont mobilisées sur des travaux réalisés entre 2021 et 2024. Le plan vise en particulier à adapter la forêt française au changement climatique pour qu’elle puisse continuer à fournir du bois de qualité à la filière en vue de développer l’emploi et les territoires, pérenniser les services qu’elle rend et amplifier sa contribution à l’atténuation du changement climatique, tout en s’inscrivant dans le cadre d’une gestion durable et multifonctionnelle de la forêt. Cette mesure sera poursuivie dans le cadre de la planification écologique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 Concernant le volume de bois sciés, les données du service statistique ministériel (SSP) sont publiées en novembre de l’année N+1, le volume de sciage 2023 ne sera donc connu qu’en novembre 2024. À ce stade, l’analyse porte sur les résultats 2022.
 
@@ -720,7 +703,6 @@ Sources des données : ASP
 L’objectif des pouvoirs publics est de maintenir un grand nombre d’exploitations agricoles en zones défavorisées et de contenir ainsi leur érosion. De nombreuses revalorisations de l’indemnité compensatoire du handicap naturel (ICHN) ont été initiées par la PAC au cours de la programmation 2014-2020, notamment l’intégration des éleveurs laitiers dans l’assiette de l’ICHN en 2016 et la nouvelle cartographie des zones défavorisées en 2019, qui ont eu pour effet une augmentation du nombre de bénéficiaires de l’ICHN. En 2023, les conditions d’éligibilité pour l’hexagone ainsi que le taux de cofinancement national pour cette aide évoluent.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 Le nombre de bénéficiaires de l’ICHN au titre de la campagne 2023 n’est pas encore complètement stabilisé au moment de la rédaction du RAP.
 
@@ -756,7 +738,6 @@ Commentaires techniques
 Construction de l’indicateur : cet indicateur se compose de 3 sous-indicateurs relatifs à la gestion durable des forêts, un sous-indicateur concerne les forêts des collectivités relevant du régime forestier et les deux autres sous-indicateurs concernent la forêt privée. Il permet de suivre l’aménagement des surfaces des forêts de collectivités et celui des forêts privées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 Sous-indicateurs 2.2.1 : part des surfaces des forêts de collectivités aménagées relevant du régime forestier
 
@@ -801,7 +782,6 @@ Commentaires techniques
 Construction de l’indicateur : L’indicateur permet de suivre l’évolution de la part que représentent les volumes de bois issus des forêts domaniales vendus par l’ONF sous forme de contrats d’approvisionnement par rapport à l’ensemble des volumes de bois des forêts domaniales vendus par l’ONF (donc y compris la part des bois vendus sur pied).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -844,7 +824,6 @@ Numérateur : nombre de dossiers du 1er pilier surface et ICHN payés avant le 3
 Dénominateur : total des dossiers des campagnes concernées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -857,7 +836,6 @@ Dans le cadre de ce calendrier de paiement normal, une fraction limitée des dos
 Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité réglementaire afin de permettre aux services instructeurs d’améliorer encore leur efficacité dans le traitement des dossiers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -916,7 +894,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -967,7 +944,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t394 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -997,7 +973,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t157 pages=33 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1039,7 +1014,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1081,7 +1055,6 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1133,7 +1106,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t381 pages=38 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1151,7 +1123,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1169,7 +1140,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1216,7 +1186,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Lors de l’examen parlementaire, deux amendements ont augmenté de 15 M€ le PLF 2023. D’une part, le fonds avenir bio a bénéficié de 5 M€ d’euros supplémentaires pour atteindre 13 M€ en LFI 2023 et, d’autre part, l’ONF a reçu 10 M€ supplémentaires pour sa mission d’intérêt général de défense des forêts contre les incendies.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1230,7 +1199,6 @@ Lors de l’examen parlementaire, deux amendements ont augmenté de 15 M€ le P
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t171 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1264,7 +1232,6 @@ Lors de l’examen parlementaire, deux amendements ont augmenté de 15 M€ le P
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 Les crédits de paiements (CP) consommés en 2023 ont été destinés, pour un peu moins de 900 000 €, à la couverture d’autorisation d’engagement (AE) antérieures à 2023.
 
@@ -1283,7 +1250,6 @@ Parmi les engagements de 2023 payés lors de cette année, les montant les plus 
 Plusieurs dispositifs mis en œuvre par le Ministère de l’Agriculture et de la Souveraineté alimentaire sont pluriannuels et génèrent des besoins en CP sur une période allant de 2 à 5 ans. Le solde des engagements non-couverts par des paiements au 31 décembre 2023 s’élève au total à un peu moins de 1 Mds € (971 719 009 €). Il convient de noter que ce solde des engagements non couverts par des paiements au 31 décembre 2023, est inférieur à celui de 2022 (1 054 524 683 €).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1326,7 +1292,6 @@ Ces crédits financent l’organisation de manifestations à caractère internat
 Il s’agit d’une erreur d’imputation.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### Interventions en faveur des filières ultramarines : AE = 11 721,01 € CP= 11 459,55 €
 
@@ -1361,7 +1326,6 @@ Ce fonds a pour objectif de déclencher et soutenir des projets de développemen
 Ces crédits servent à financer l’ensemble des dispositifs visant à l’amélioration de l’organisation économique des filières, mais également les dispositifs d’aide à l’amélioration de la connaissance des marchés et ceux de soutiens aux filières en difficulté.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Interventions en faveur des filières ultramarines : AE= 56 425 817,64 € CP= 57 404 708,87 €
 
@@ -1403,7 +1367,6 @@ Ces crédits financent quatre types de mesures : promotion, stratégie d’influ
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 Les montants programmés en LFI 2023, 264 310 502 € en AE et 262 409 628 € en CP, font état d’une sur-exécution de 632 486 887 € en AE et de 646 110 709 € en CP.
 
@@ -1446,7 +1409,6 @@ Cette sous-action permet la prise en charge d’une fraction des intérêts des 
 Un retrait d’engagement juridique a été effectué sur cette ligne pour un montant de 11 902 248 €. La consommation réelle est donc de 13 051,57 € en AE et CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Crises économiques et sanitaires : AE= 883 202 418,26 € CP= 883 567 096,39 €
 
@@ -1486,7 +1448,6 @@ Aide en faveur du redressement des exploitations en difficulté (AGRIDIFF) : AE=
 Les montants programmés en LFI 2023, 113 364 993 € en AE et 172 736 993 € en CP, font état d’une surconsommation de 41 584 175 € en AE et 118 236 573 € en CP. La surconsommation des AE provient de l’augmentation des autorisations d’engagement issues de la Dotation pour les jeunes agriculteurs ainsi de la mise en œuvre du plan de relance, pour s’établir à 154 949 168 € en AE et 290 973 566 € en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1528,7 +1489,6 @@ Ces crédits financent une partie de la mise en œuvre de la politique d’insta
 Cette sous-action finance une part de la mutualisation des coûts d’investissement et de fonctionnement des équipements entre plusieurs exploitations afin de faciliter l’acquisition de matériel plus performant. Ces crédits sont délégués à l’Agence des services et de paiement (ASP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Dotation aux jeunes agriculteurs : AE= 1 679 064,26 € CP= 18 858 029 €
 
@@ -1568,7 +1528,6 @@ Le détail de cette sous-action a été mentionné dans la partie « Transfert a
 Les montants programmés en LFI 2024, 608 271 550 € en AE et 534 898 150 € en CP, font état d’une sous-consommation de 16 493 435 € en AE et 65 961 107 € en CP, pour s’établir à 591 778 115 € en AE et 468 937 043 € en CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t157 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1616,7 +1575,6 @@ Cette ligne finance des mesures d’information, de communication, de sensibilis
 Ces crédits correspondent aux dépenses d’urgence relatives à la protection contre la prédation du loup. Ces mesures sont mises en œuvre en services déconcentrés. La majorité des crédits de cette sous-action relève de la catégorie « transfert aux entreprises ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Expertise technique eau, sols, biodiversité et climat : AE= 46 329,56 € CP= 58 646,17 €
 
@@ -1653,7 +1611,6 @@ Cette ligne finance le dispositif de compensation des pertes de revenus pour les
 Cette sous-action finance un dispositif d’accompagnement des exploitants agricoles qui s’engagent dans le développement de pratiques combinant performance économique et performance environnementale ou dans le maintien de telles pratiques lorsqu’elles sont menacées de disparition. En 2023, les MAEC et les aides à l’agriculture biologique ont bénéficié d’une dotation de 181 M€ en AE et 105,7 M€ en CP, soit une augmentation de 36 M€ en AE et 15,4 M€ en CP. Cette hausse se justifie par l’objectif d’atteindre 18 % de surface bio en 2027, conformément aux orientations de la nouvelle programmation de la PAC. L’exercice 2023 constitue la première année de la nouvelle programmation PAC 2023-2027. Un haut niveau de contractualisation en MAEC est attendu. Concernant le secteur de l’agriculture biologique, le niveau est stable voire en légère baisse, en lien avec les difficultés économiques rencontrées par le secteur.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 ##### Animation MAEC-BIO : AE= 7 773 712,90 € CP= 6 367 599,56 €
 
@@ -1684,7 +1641,6 @@ Cette ligne finance des mesures d’information, de communication, de sensibilis
 L’utilisation de ces crédits correspond à des dépenses d’urgence relatives à la lutte contre la prédation du loup. Ces mesures sont gérées par les services déconcentrés. L’objectif visé est d’apporter une aide aux éleveurs pour faire face, sans délai, aux situations de crise liées à des attaques d’ours et de loup, en priorité dans les territoires non-couverts par le dispositif « Prédation ». Ce dernier permet aux éleveurs de compenser les coûts de protection de leur troupeau vis-à-vis des espèces protégées de grands prédateurs (loup et ours).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### TRANSFERT AUX AUTRES COLLECTIVITÉS : AE= 16 209 866 € CP= 16 791 777 €
 
@@ -1717,7 +1673,6 @@ Ces crédits financent le fonctionnement des syndicats agricoles conformément a
 ##### Mouvement de Défense des Exploitants Familiaux - MODEF : 250 762 €
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t167 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 25 – Protection sociale
@@ -1754,7 +1709,6 @@ Le dispositif d’exonération de charges patronales pour l’embauche de travai
 L’exonération est limitée à une durée maximum de 119 jours ouvrés consécutifs ou non par année civile pour un même salarié, que ce soit en qualité d’employeur ou en qualité d’adhérent à un groupement d’employeurs. La suppression de ce dispositif fut envisagée pour 2019, compte tenu du renforcement des allègements généraux de cotisations sur les bas salaires cette année-là (en substitution au crédit d’impôt pour la compétitivité et l’emploi – CICE). Néanmoins, un dispositif transitoire a finalement été maintenu jusqu’en 2020 inclus, prolongé une première fois jusqu’en 2022, puis une nouvelle fois jusqu’à fin 2025.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, le Premier ministre a annoncé en février 2024 une série de mesures destinées à répondre aux demandes exprimées par les agriculteurs. Ces mesures intègrent un volet « Compétitivité » qui prévoit la pérennisation du dispositif TO-DE pour les travailleurs saisonniers au-delà de la borne actuelle du 31 décembre 2025 et le relèvement du plateau d’exonération total de 1,2 à 1,25 SMIC.
 
@@ -1784,7 +1738,6 @@ Le dispositif d’exonération de cotisations patronales légales de sécurité 
 Par rapport aux montants programmés en LFI 2023, 288 621 081 € en AE et 296 419 778 € en CP, on constate une sous-exécution de 14 496 216 € en AE et de 18 748 398 € en CP. L’exécution s’établit donc à 274 124 865 € en AE et 277 671 380 € en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1829,7 +1782,6 @@ Les dépenses exécutées sur cette sous-action sont décrites dans la catégori
 Fonds stratégique de la forêt et du bois AE = 1 732 382 € CP = 1 686 011 € Ces dépenses sont détaillées dans la catégorie « transferts aux entreprises ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC AE = 185 914 903 € CP = 185 928 056 €
 
@@ -1864,7 +1816,6 @@ Défense des forêts contre les incendies (DFCI) AE = 290 818 € CP = 391 100 �
 Restauration des terrains de montagne (RTM) AE= 4 389 563 € CP = 3 988 670 € Ces crédits permettent le financement de travaux de restauration des terrains en montagne (RTM) par l’État sur les terrains domaniaux : création et entretien d’un parc de plus de 20 000 ouvrages de génie civil (pare-avalanches, filets pare-blocs, barrages pour prévention des coulées boueuses dans le lit des torrents, etc.) ou de génie biologique répartis sur 392 000 hectares de terrains domaniaux, dont la finalité est d’assurer la sécurité des personnes et des biens face aux risques naturels en montagne (glissements de terrains, crues torrentielles, avalanches, érosion des sols, chutes de blocs rocheux, etc.). Ces crédits sont versés aux bénéficiaires du dispositif : État, Collectivités, ONF.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ##### IMMOBILISATIONS INCORPORELLES DE L’ÉTAT : AE = 354 244 € CP = 116 670 €
 
@@ -1901,7 +1852,6 @@ Défense des forêts contre les incendies (DFCI) AE = 3 545 743 € CP = 2 746 1
 Les crédits inscrits en LFI 2023 (13 193 500 € en AE et 14 432 000 € en CP) ont été sur-exécutés à hauteur de 4 447 372 € en AE et sous-exécutés à hauteur de 757 667 € en CP. Ces crédits ont bénéficié du report de crédits non consommés en 2022 sur le FSFB pour financer les dispositifs nécessaires à la remise en état des pistes DFCI des forêts incendiées en 2022 en Nouvelle-Aquitaine et à l’effort nécessaire à la structuration de la DFCI dans cette même région.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Restauration des terrains de montagne (RTM) AE = -95 863 € CP = -95 863 €
 
@@ -1938,7 +1888,6 @@ Défense des forêts contre les incendies (DFCI) AE = 3 446 959 € CP = 6 061 8
 L’exécution de ces crédits est détaillée dans la catégorie « immobilisations corporelles de l’État »
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### Fonds stratégique de la forêt et du bois (FSFB) AE = -531 190 € CP= 189 942 €
 
@@ -1981,7 +1930,6 @@ Un retrait d’engagement juridique sur année antérieure a été opéré sur c
 L’exécution de ces crédits est détaillée dans la catégorie « transfert aux entreprises ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t167 pages=62 -->
 - **Titre** : ACTION 27 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions
@@ -2024,7 +1972,6 @@ Une partie de ces refus d’apurements communautaires a été financée par les 
 Ces crédits financent la convention entre le MASA, l’ASP et l’IGN au titre de l’actualisation du registre parcellaire graphique pour la PAC.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2106,12 +2053,10 @@ Ces crédits financent la convention entre le MASA, l’ASP et l’IGN au titre 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. En 2023, le programme 149 a versé 451,1 M € de subventions pour charges de service public (SCSP) aux opérateurs de la mission AAFAR pour financer leur fonctionnement courant. L’écart entre les SCSP versées et l’exécution résulte principalement de la mise en réserve. 36,6 M€ de subventions pour charges d’investissement ont également été versés à l’ASP, à FranceAgriMer et à l’ONF pour le financement de leurs investissements. L’écart par rapport à la LFI résulte de la mise en réserve.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ##### Les crédits de transferts versés par le programme se décomposent de la manière suivante :
 
@@ -2142,7 +2087,6 @@ Les transferts au CNPF sur le programme 149, d’un montant de 1, 65 M € en AE
 - (2) déploiement de l’application BioClimSol et (3) travaux sur l’équilibre forêt-grande faune.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 - ODEADOM
 
@@ -2171,7 +2115,6 @@ Les transferts depuis le programme 149 correspondent à des travaux sur le regis
 - INRAE Les transferts depuis le programme 149 correspondent notamment à des actions d’expertise technique sur l’eau, d’actions d’appui technique dans le secteur des ressources génétiques forestières, télédétection des dépérissements et de la mortalité en forêt et de soutien au pôle RENFOR « renouvellement des peuplements forestiers ».
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2228,7 +2171,6 @@ Les transferts depuis le programme 149 correspondent à des travaux sur le regis
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois réalisé est ainsi de -128 ETP contre -55 ETP prévu en LFI. Cette sous-exécution s’explique principalement par les sous-exécutions de l’ASP, du CNPF et de l’ONF.
 
@@ -2249,7 +2191,6 @@ Le schéma d’emplois réalisé est ainsi de -128 ETP contre -55 ETP prévu en 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 ## Opérateurs
 
@@ -2344,7 +2285,6 @@ L’année 2023 a été marquée par la mise en œuvre du Système de suivi des 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -2369,7 +2309,6 @@ S’agissant du programme 775, les crédits ont été engagés pour la mise en �
 - des appels à projets portés par les DRAAF et les DAAF relatifs à l’animation des groupements d’intérêt économique et environnemental (GIEE) pour un montant de 5,36 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, les montants des crédits de la relance transférés et payés par l’ASP s’élèvent à 81,6 M€ de CP, dont :
 
@@ -2430,7 +2369,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t141 pages=73 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2477,7 +2415,6 @@ En 2023, l’ASP dégage une trésorerie (hors compte de tiers) de 59,77 M€ en
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t130 pages=74 -->
 - **Unité** : (en milliers d'euros)
@@ -2532,7 +2469,6 @@ En 2023, l’ASP dégage une trésorerie (hors compte de tiers) de 59,77 M€ en
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t151 pages=75 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2587,7 +2523,6 @@ En 2023, l’ASP dégage une trésorerie (hors compte de tiers) de 59,77 M€ en
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. L’ASP sous exécute son plafond d’emplois fixé à 1727 ETPT en LFI. La sous exécution de -22,5 ETPT s’explique par des difficultés de recrutement et des tensions sur le marché du travail observées sur des compétences rares avec un niveau attractif de rémunération.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 Les emplois hors plafond ont été sous-exécutés de -51 ETPT par rapport au effectifs prévus au BR1 (603). D’une part, l’Agence a rencontré des difficultés de recrutement sur certains bassins d’emploi pour réaliser les contrôles dans le cadre du nouveau système 3STR ; d’autre part, les dispositifs chèque énergie et Ségur de la santé ont été difficilement calibrés.
 
@@ -2633,7 +2568,6 @@ Dans la continuité de ses missions et activités, le CNPF a réalisé quelques 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Les crédits versés par le programme 149 en 2023 s’élèvent à 17,5 M€ en AE et 16,6 M€ en CP. Ils se décomposent de la manière suivante :
 
@@ -2648,7 +2582,6 @@ Les crédits en provenance du programme 206 (0,4 M€) financent les actions du 
 Enfin, diverses conventions sont l’objet d’un financement du programme 113 (0,235 M€ en CP). Ce sont notamment les actions favorisant la prise en compte de la biodiversité dans la gestion forestière et de l’équilibre forêt-gibier (convention annuelle et versement de divers soldes).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2694,7 +2627,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : TRÉSORERIE
@@ -2754,7 +2686,6 @@ Le CNPF dégage fin 2023 une trésorerie de 8,7 M€ (soit de l’ordre de 3 moi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t151 pages=80 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2814,7 +2745,6 @@ Le CNPF dégage fin 2023 une trésorerie de 8,7 M€ (soit de l’ordre de 3 moi
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Le prélèvement de la trésorerie de 0,6 M€ résulte d’un solde budgétaire déficitaire de 1,3 M€ et pour l’autre moitié du solde des opérations pour compte de tiers.
 
@@ -2844,7 +2774,6 @@ L’opérateur a exécuté un budget ambitieux de 433 M€ en 2023. Les dépense
 Comme en 2022, FranceAgriMer a dû assurer la mise en œuvre opérationnelle des mesures d’urgence décidées par les pouvoirs publics, tout en maintenant la continuité de ses activités courantes dans un contexte de crises multiples.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t165 pages=82 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2893,7 +2822,6 @@ Comme en 2022, FranceAgriMer a dû assurer la mise en œuvre opérationnelle des
 FAM a bénéficié d’1 Md d’€ en AE et en CP de la part du programme 149. La majeure partie de ces crédits concerne des transferts pour un montant de 908 M€ en AE et 944 M€ de CP. Ces transferts sont surtout mobilisés pour verser des aides de crise et des aides du plan de relance.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 En 2023, dans le cadre du plan de relance, FAM a engagé 18,5 M€ et payés 99,2 M€. Les dispositifs du plan de relance agricole gérés par FAM représentent 0,7 M€ d’AE et 75,7 M€ de CP et ceux du plan de relance pour la pêche 17,8 M€ d’AE et 23,5 M€ de CP. Depuis le lancement du plan de relance, FAM a reçu 586,1 M€ de transferts de crédits.
 
@@ -2924,7 +2852,6 @@ Les écarts à la LFI pour les crédits de transferts versés aux opérateurs de
 - La collecte excédentaire de la taxe Agence de Développement Agricole et Rural (DAR) a permis de porter la dotation pour ces appels à 25 371 387 € en AE, ce qui a permis de subventionner 46 projets déposés aux appels à projet 2023, ainsi que 12 projets sur listes complémentaires des appels à projet 2022. En effet, du fait de leur attribution tardive, ces crédits n’ont pu être engagés fin 2022 et ont fait l’objet d’un report sur
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 \2023. Ces crédits ont ensuite été transférés à FAM, opérateur pour la DGER des appels à projets du P776. Un montant en CP de 21 565 679 € a été versé.
 
@@ -2963,7 +2890,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t141 pages=85 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3010,7 +2936,6 @@ L’établissement génère une trésorerie de 886,8 M€ très supérieure aux 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t130 pages=86 -->
 - **Unité** : (en milliers d'euros)
@@ -3093,7 +3018,6 @@ L’établissement génère une trésorerie de 886,8 M€ très supérieure aux 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t437 pages=87 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3133,7 +3057,6 @@ L’établissement génère une trésorerie de 886,8 M€ très supérieure aux 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Au 31/12/2023, FAM présente un solde budgétaire déficitaire de -18,64 M€, en forte baisse par rapport aux prévisions de -110,97 M€.
 
@@ -3171,7 +3094,6 @@ L’année 2023 a été marquée par l’aboutissement de l’élargissement de 
 A l’appui de ce bilan, 2023 a permis en parallèle la rédaction du nouveau COP de l’Agence qui entrera en vigueur en 2024 et se poursuivra jusqu’en 2028.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Par ailleurs l’Agence Bio a bénéficié de financements du ministère chargé de l’agriculture lui permettant de :
 
@@ -3209,7 +3131,6 @@ Enfin, l’Agence a lancé la première année du programme européen Cuisinonsp
 - Programme 149 (agriculture) : S’agissant de la subvention pour charges de service public, l’écart entre le montant inscrit en loi de finances initiale pour 2023 et l’exécuté résulte strictement de la mise en réserve. Le transfert depuis le P149 d’un montant de 16 M€ en AE et en CP alimente le fonds Avenir Bio qui a vocation à financer la structuration des filières issues de l’agriculture biologique. Il permet d’accompagner financièrement des acteurs économiques via des projets pluriannuels impliquant des partenaires à divers stades des filières de production et de transformation.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3266,7 +3187,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La trésorerie de l’Agence Bio augmente de 10,57 M€ entre 2022 et 2023 sous l’effet de la hausse des crédits perçus au titre de la communication et du Fonds Avenir Bio.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t144 pages=91 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3331,7 +3251,6 @@ La trésorerie de l’Agence Bio augmente de 10,57 M€ entre 2022 et 2023 sous 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3391,7 +3310,6 @@ Pour l’essentiel, ce solde s’explique par des décalages entre les recettes 
 Hors intervention, le solde est excédentaire de +2,78 M€.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3423,7 +3341,6 @@ Sur le plan opérationnel, l’IFCE a renforcé ses activités de production et 
 L’année 2023 a également vu l’IFCE préparer activement les grands rendez-vous à venir, à commencer par les Jeux Olympiques de Paris en 2024 où il sera impliqué à diverses étapes (organisation, prestation de services, expertise). Les équipes se sont également attelées aux préparatifs des célébrations du bicentenaire du Cadre Noir en 2025. En parallèle, d’importants investissements financiers et informatiques ont été réalisés pour doter l’IFCE d’une base de données SIRE (identification des équidés) robuste et exhaustive.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t165 pages=94 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3462,7 +3379,6 @@ Les transferts du MASA financent, chaque année, par l’intermédiaire de l’I
 - des actions d’assistance technique auprès des éleveurs à travers des projets de promotion et de transfert d’information au bénéfice des éleveurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3508,7 +3424,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : TRÉSORERIE
@@ -3562,7 +3477,6 @@ Le niveau final de trésorerie de 31,7 M€, équivaut à 6,7 mois de dépenses 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t151 pages=97 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3622,7 +3536,6 @@ Le niveau final de trésorerie de 31,7 M€, équivaut à 6,7 mois de dépenses 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t224 pages=98 -->
 - **Unité** : (en milliers d'euros)
@@ -3676,7 +3589,6 @@ Le niveau final de trésorerie de 31,7 M€, équivaut à 6,7 mois de dépenses 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. L’IFCE enregistre 585 ETPT sous plafond en 2023 soit -18 ETPT par rapport au plafond d’emplois voté en LFI compte tenu de difficultés de recrutement sur certains emplois, notamment les métiers techniques de l’informatique et du numérique. Ces effectifs sont complétés par 11 ETPT hors plafond, soit un total de 596 ETPT. Par ailleurs, le nombre d’apprentis s’élève à 7 ETPT, traduisant l’effort de recrutement de l’IFCE.
 
@@ -3707,7 +3619,6 @@ Cette année a été principalement marquée par :
 - la poursuite des nouvelles missions relatives à la certification environnementale.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t165 pages=100 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3751,7 +3662,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t141 pages=101 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3798,7 +3708,6 @@ L’INAO dégage fin 2023 une trésorerie de 7,86 M€ (soit plus de 3,5 mois de
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t130 pages=102 -->
 - **Unité** : (en milliers d'euros)
@@ -3861,7 +3770,6 @@ L’INAO dégage fin 2023 une trésorerie de 7,86 M€ (soit plus de 3,5 mois de
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t151 pages=103 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3911,7 +3819,6 @@ Les recettes propres (2,3 %) se composent de :
 Les dépenses ont été exécutées de manière conforme au budget initial. Au titre des investissements, les dépenses ont été exécutées à hauteur de 80 % principalement en informatique.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3951,7 +3858,6 @@ Lieu d’échanges et de réflexion sur les filières agricoles et agroalimentai
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 En 2023, la subvention pour charges de service public versée par le ministère de l’agriculture et de la souveraineté alimentaire s’élève à 5,27 M€, en légère baisse par rapport au CF 2022 (du fait de l’évolution du taux pondéré de mise en réserve). La différence avec le montant de la LFI provient de la mise en réserve.
 
@@ -3992,7 +3898,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t141 pages=106 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4039,7 +3944,6 @@ En 2023, l’ODEADOM dégage une trésorerie de 21,78 M€.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t130 pages=107 -->
 - **Unité** : (en milliers d'euros)
@@ -4105,7 +4009,6 @@ En 2023, l’ODEADOM dégage une trésorerie de 21,78 M€.
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t127 pages=108 -->
 - **Unité** : (en milliers d'euros)
@@ -4151,7 +4054,6 @@ L’année 2023 correspond à la troisième année d’application du contrat É
 - la mise en œuvre, comme en 2021 et 2022, des régénérations forestières financées par « France relance » et « France 2030 », aussi bien en forêt domaniale qu’en forêt des collectivités territoriales.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 Par ailleurs, l’établissement a poursuivi la modernisation de ses systèmes d’information au travers de la mise en œuvre de deux projets structurants cofinancés en 2023 à hauteur de 0,812 M€ par le Fonds pour la transformation de l’action publique (FTAP).
 
@@ -4215,7 +4117,6 @@ Par ailleurs, l’établissement a poursuivi la modernisation de ses systèmes d
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -4238,7 +4139,6 @@ Sur le programme 113, l’ONF a reçu 17,4 M€ en CP pour financer notamment :
 - et un financement dans le cadre de l’aide forfaitaire pour des volontaires en service civique « Jeunes et Nature » ou encore dans le cadre de résorption d’une décharge littorale en Martinique. Ces deux derniers dispositifs n’étaient pas prévus en LFI.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 Sur le programme 174, 0,2 M€ ont été versés au titre de la contribution du ministère en charge de l’écologie au réseau RENECOFOR.
 
@@ -4275,7 +4175,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t141 pages=112 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4328,7 +4227,6 @@ Les dépenses de personnel s’inscrivent en hausse de 3,3 M€ par rapport à l
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. L’atterrissage 2023 en effectifs sous plafond est de 7 592 ETPT, soit une sous-consommation de 6 ETPT par rapport au plafond du BI 2023. Cette sous-exécution s’explique en partie par les tensions récurrentes depuis quelques années sur l’emploi pour certains métiers de la filière forêt-bois et dans certains bassins d’emplois.
 
@@ -4339,7 +4237,6 @@ Parallèlement, les emplois aidés et autres hors plafond s’élèvent en 2023 
 # PROGRAMME 206 : Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4358,7 +4255,6 @@ Le MASA est ainsi pleinement engagé pour relever les importants défis du secte
 Dans ce contexte, les services déconcentrés en DRAAF et en DDI ont poursuivi la réalisation d’exercices de gestion de crises sanitaires intégrés au plan ORSEC, qui visent à s’assurer de la réactivité des différents acteurs en cas d’apparition d’un danger sanitaire majeur sur le territoire national.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 L’année 2023 a été marquée par le début de la vaccination des canards pour lutter contre l’influenza aviaire hautement pathogène (IAHP). Elle représente environ 64 millions de canards à vacciner dans 2 700 élevages et a débuté en octobre 2023. Inédite dans son principe et par son ampleur, cette campagne de vaccination vise à mieux protéger la santé des animaux et celle des hommes, face à des épizooties de plus en plus fréquentes. La France est ainsi le premier pays de l’Union européenne à vacciner contre l’influenza aviaire et le premier pays au monde à vacciner selon un protocole garantissant une traçabilité rigoureuse et un suivi rapproché des animaux vaccinés. Parallèlement, la création de la police sanitaire unique de l’alimentation (PSU), décidée par le Gouvernement en 2022 pour répondre aux attentes de la population, est devenue pleinement effective au 1er janvier 2024. Cette réforme a pour but de regrouper sous un pilotage unique, la compétence en matière de sécurité sanitaire de toute l’alimentation, en transférant les compétences du ministère en charge de l’économie vers le ministère en charge de l’agriculture. Cette PSU vise à rendre l’organisation de la police sanitaire de l’alimentation plus lisible et efficiente mais aussi à renforcer la pression de contrôles, notamment en remise directe, pour mieux protéger nos concitoyens. Les nombreux défis relevés en 2023 permettent au MASA d’être désormais seule compétent sur le champ de la sécurité alimentaire. Dans le champ de la gouvernance du sanitaire, 2023 aura également vu des avancées significatives dans la mise en œuvre de la feuille de route pour le maintien du maillage vétérinaire dans les territoires ruraux. Les travaux se sont également poursuivis sur la définition des Programmes sanitaires d’intérêt collectif (PSIC), le dispositif de suivi sanitaire permanent et l’encadrement des médicaments vétérinaires. Le développement de l’outil Calypso permet désormais à la France de disposer d’un dispositif national de collecte des données relatives aux antimicrobiens conforme aux exigences du règlement (UE) 2019/6 qui permet également à tous les ayants droit du médicament vétérinaire de répondre à leurs obligations de déclaration fixées par la Loi d’Avenir Agricole pour l’Agriculture, l’Alimentation et la Forêt de 2014.
 
@@ -4373,7 +4269,6 @@ Concernant le Brexit, l’entrée en vigueur en plusieurs phases a nécessité l
 Enfin l’année 2023 est l’année préparatoire aux Jeux Olympiques et Paralympiques pour lesquels les enjeux d’alimentation de qualité, de sécurité sanitaire des aliments, de santé animale et de bien-être des animaux étaient prégnants. Le ministère s’était engagé sur ces thématiques tout au long de l’année 2023.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4396,7 +4291,6 @@ Enfin l’année 2023 est l’année préparatoire aux Jeux Olympiques et Paraly
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4429,7 +4323,6 @@ Source des données : Le Nombre de Doses Unités de pesticides (NODU) est calcul
 Mode de calcul de l’indicateur : Le NODU rapporte la quantité vendue de chaque substance active à une « dose unité » (DU) qui est propre à celle-ci. La « dose unité » est calculée à partir de l’ensemble des doses homologuées définies pour chaque couple produit/usage contenant la substance active en question et des surfaces agricoles utiles des cultures pour les usages en question. La dose unité retenue pour le calcul du NODU sur toutes les années, y compris les années antérieures, est celle de la dernière année d’existence de la substance, ce qui peut conduire à des évolutions dans la valeur du NODU pour des années antérieures : la valeur intrinsèque de chaque NODU ne revêt pas une grande signification en soi, c’est bien son évolution qui compte. Le NODU permet d’apprécier l’intensité du recours aux produits phytopharmaceutiques en s’affranchissant des éventuelles substitutions de substances actives par de nouvelles substances efficaces à des doses plus faibles. L’indicateur est décliné selon les différents usages de produits phytopharmaceutiques, ce qui permet d’affiner le suivi du plan Écophyto et des évolutions de pratiques agricoles. Les données de ventes des produits phytopharmaceutiques au sein de la BNV-d peuvent être amendées par les distributeurs durant les 3 ans qui suivent leur collecte initiale. Les résultats peuvent ainsi être consolidés a posteriori. Le périmètre des produits intégrés au calcul du NODU usage agricole ne concernait que les produits à usage strictement agricole. Or, cela conduisait à exclure des produits à usage possible mixte (agriculture et hors agriculture) mais dont finalement la principale utilisation était tout de même l’agriculture. Le volume de vente de ces produits à usage mixte étant plutôt en augmentation, il a été décidé de les inclure dans le NODU usage agricole. Les NODU étant recalculés chaque année afin d’intégrer les éventuelles évolutions des valeurs des doses unités pour mesurer une évolution objective, la modification de cette règle s’est appliquée de façon rétroactive au calcul des NODU des années antérieures.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 Nombre d’autorisations de mise sur le marché pour l’ensemble des usages des produits contenant du glyphosate
 
@@ -4464,7 +4357,6 @@ Malgré des avancées certaines permises grâce aux plans Écophyto successifs, 
 Aucune évolution n’est observée depuis 2022, en l’absence d’évolution relatives aux demandes d’autorisations de mises sur le marché pour des produits à base de glyphosate en 2023. En novembre 2023, la Commission européenne a approuvé le renouvellement de l’autorisation du glyphosate jusqu’en 2033. Pour 2024, les évolutions relatives aux demandes d’autorisation de mise sur le marché pour les produits à base de glyphosate ne peuvent être anticipées. En effet, les évolutions prévues pour les années 2024 et 2025 dépendent de la volonté des firmes phytopharmaceutiques de déposer des dossiers auprès de l’Anses suite au renouvellement de l’approbation.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 ##### Indicateur 1.1.3 Niveau de traitement des animaux à la colistine (plan Écoantibio)
 
@@ -4501,7 +4393,6 @@ Mode de calcul de l’indicateur :
 Indicateur 1.2 Promotion de l’ancrage territorial de l’alimentation Les mesures d’accompagnement du déploiement des projets alimentaires territoriaux (PAT), mises en place dans le cadre du plan de relance et de l’appel à projet du PNA ont permis d’atteindre l’objectif d’au moins un PAT par département. Ainsi, au 1er janvier 2024, 435 PAT étaient labellisés par le ministère de l’agriculture et de la souveraineté alimentaire, dont 50 de niveau 2 (c’est à dire en phase opérationnelle). Tous les départements comptent désormais au moins 1 PAT (cible de l’indicateur). En revanche, l’ensemble du territoire national n’est pas encore couvert : le rapport du sénateur Marchand estimait à 2/3 de la population habitant dans un territoire couvert par un PAT.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
@@ -4551,7 +4442,6 @@ L’indicateur porte sur le suivi de la capacité de l’Anses à traiter dans l
 Le résultat de l’indicateur a atteint 86 % en 2023, soit en deçà de la cible fixée à 93 %. Cette dégradation concerne le domaine des médicaments vétérinaires, pour lequel l’assiette de calcul est différente de l’assiette prise en compte les années précédentes. Ainsi, jusqu’en 2022, les demandes d’examens de variations avec évaluation dans le cadre des procédures européennes n’étaient pas comptabilisées dans l’indicateur. Elles le sont depuis 2023. En effet, ces variations représentent une part non négligeable de l’activité pour laquelle un risque de dépassement de délai existe. Par ailleurs, le nombre de procédures à gérer à effectif constant en 2023 s’est accru au sein du département en charge de la délivrance des autorisations administratives. Le passage à la gratuité des taxes sur les variations sans évaluation a induit une forte augmentation de ces procédures qui n’entrent pas dans le calcul de l’indicateur (car sans délais réglementaires) mais qui génèrent un surcroît d’activité impactant fortement la charge de travail des équipes. La situation est en cours de stabilisation, ce qui devrait avoir un impact positif sur l’indicateur de 2024. Concernant les dossiers de produits phytopharmaceutiques et matières fertilisantes et supports de culture, le taux de dossiers traités dans les délais en 2023 est supérieur à celui obtenu en 2022 (74 % contre 71 % en 2022). Ainsi, il convient de souligner qu’en 2023 l’Anses a beaucoup amélioré le délai de traitement des dossiers administratifs, délai qui avait fait l’objet d’un recul en 2022 pour des raisons conjoncturelles. Ainsi, la médiane de délai de traitement est passée de 47 jours en 2022 à 30 jours en 2023, pour un délai réglementaire fixé à 61 jours. De même, l’Anses a progressé dans le traitement des dossiers phytopharmaceutiques pour lesquels le délai réglementaire est de 6 mois, la médiane de délai de traitement a gagné plus de 100 jours par rapport à 2022. Quelques difficultés sont apparues en 2023 dans le traitement des dossiers pour lesquels les délais réglementaires sont très courts comme les dossiers de permis de commerce parallèle. La réorganisation de la partie ’validation’ administrative (recevabilité et instruction des décisions) qui a eu lieu cette année explique des retards se limitant au global à une quinzaine de jours sur le traitement des dossiers, mais impactant fortement l’indicateur en raison des délais extrêmement courts pour ce type de dossier (53 jours ouvrés). La situation en fin d’exercice est redevenue normale. De même, concernant les dossiers de reconnaissance mutuelle relevant de l’article 40 (120 jours de délai réglementaire), le délai de traitement a augmenté pour des raisons liées aux difficultés d’instruction des dossiers dont les évaluations sont souvent insuffisamment documentées. Indicateur 2.1.2 Taux de saisines urgentes de l’Anses traitées dans les délais contractuels
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 En 2023, sur les 6 demandes urgentes traitées par l’Agence, 5 émanent du ministère de l’Agriculture, une étant une saisine interministérielle. La part des saisines urgentes parmi les saisines provenant du ministère de l’Agriculture passe de 52 % en 2022 à 13 % en 2023. Cette baisse s’explique d’une part par la baisse en valeur absolue du nombre de demandes urgentes (15 en 2022), pour des raisons conjoncturelles liées à la variabilité des urgences sanitaires selon les années ; d’autre part par un nombre supérieur de saisines réglementaires non urgentes suite à la prise en charge par la DGAL de missions relevant auparavant de la DGCCRF. 3 demandes urgentes ont été traitées dans un délai de 13 à 18 jours et 2 demandes ont été traitées en 5 semaines. 4 des demandes en urgence concernaient la santé animale - principalement concernant le coléoptère Aethina Thumida à la Réunion - et 1 l’alimentation et la nutrition. Une saisine concernant un appui scientifique et technique relative aux éléments nécessaires à l’enquête épidémiologique amont de l’épizootie de maladie hémorragique épizootique (MHE) a été traitée dans un délai de 30 jours au lieu des 12 demandés dans la saisine initiale, ce qui explique, sur un faible nombre de saisines en urgence, la baisse de l’indicateur cette année. Un délai de 15 jours supplémentaires avait été convenu avec les services de la DGAL afin d’intégrer dans la contribution de l’Anses des éléments de retour d’expérience international utile pour la DGAL. Le décalage final est donc limité et de 3 jours compte tenu de l’extension du champ de la demande. Le traitement des saisines dans les délais demeure une priorité pour l’Anses.
 
@@ -4580,7 +4470,6 @@ Mode de calcul de l’indicateur :
 - Dénominateur : nombre d’inspections validées au cours de l'exercice dont la note globale est "non-conformité moyenne" ou "non-conformité majeure".
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4619,7 +4508,6 @@ Mode de calcul de l’indicateur :
 Indicateur 3.1 Taux de réalisation des exercices interministériels de préparation à la gestion de crises sanitaires La politique d’exercice fait partie du dispositif d’amélioration continue et s’intègre dans la planification et la préparation des services à la gestion de crises sanitaires en santé animale. Elle est déclinée par cycle de trois ans en coordination avec la politique d’exercices territoriaux du ministère de l’Intérieur ; le cycle en cours termine sa deuxième année de réalisation et s’achèvera au 31 décembre 2024. Chaque département doit réaliser au moins un exercice relatif à une maladie à plan d’urgence dans la cadre du dispositif Orsec.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 À la fin de la deuxième année du cycle, 55 % des départements ont réalisé au moins un exercice interministériel relatif à une maladie à plan d’urgence en santé animale dans le cadre du dispositif Orsec « épizootie », soit un taux conforme à la cible donnée pour 2023.
 
@@ -4671,7 +4559,6 @@ Mode de calcul de l’indicateur :
 Le délai moyen de traitement des rapports d’inspection des services de la DGAL connaît une diminution depuis l’année 2019, période précédant la crise sanitaire. En effet, le délai est passé de 19 jours en 2019 à 17 jours en 2023. La baisse du délai de traitement constatée les années précédentes se confirme avec un résultat plus favorable que la prévision. Le domaine SPA (Santé et protection animales) a connu une évolution à la baisse en passant de 18,9 en 2022 à 17,9 en 2023. Le domaine SSA (Sécurité sanitaire des aliments), fortement touché en 2022 par la crise de l’influenza aviaire hautement pathogène, affiche une légère baisse du délai de traitement avec 13,9 jours, soit 0,1 jours en moins. Enfin, le domaine PV (Protection des végétaux) confirme la nette amélioration observée l’année dernière, passant de 24,6 à 21,3 jours. Ainsi, le délai de traitement a baissé de plus de 6,6 jours depuis 2019.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Indicateur 3.2.2 Taux de prélèvements dont l’analyse est exploitable
 
@@ -4682,7 +4569,6 @@ Les importants changements du cadre réglementaire européen concernant le domai
 Du côté des services déconcentrés, l’année 2023 a été marquée par la mise en place de la police sanitaire unique. De plus les services déconcentrés n’ont pas pu accéder à une application fonctionnelle pendant la campagne 2023, rendant difficile l’amélioration continue de la qualité des données tout au long de la campagne qui avait pu être réalisée jusqu’alors. Cette situation a eu pour conséquence la baisse de qualité des données générées par les préleveurs. Pour la campagne 2024, il est prévu de baisser la cible à atteindre à 70 % au regard de la mise en place de la délégation de certains prélèvements du dispositif ainsi que l’intégration du Service commun des laboratoires (SCL). Une fois que le nouveau dispositif sera complètement en place, la cible pourra à nouveau être augmentée.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 ## Présentation des crédits
 
@@ -4741,7 +4627,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4792,7 +4677,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t394 pages=129 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4825,7 +4709,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t157 pages=130 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4871,7 +4754,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4920,7 +4802,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4940,7 +4821,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 ## Justification au premier euro
 
@@ -4985,7 +4865,6 @@ Du côté des services déconcentrés, l’année 2023 a été marquée par la m
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5028,7 +4907,6 @@ Les crédits de fonds de concours, essentiellement en provenance de l’Union eu
 - Les crédits de fonds de concours « Participation de l’union européenne pour la surveillance et la lutte contre les organismes nuisibles aux végétaux » ont été affectés au dispositif « Lutte contre les organismes nuisibles Anoplophora glabripennis, Xylella fastidiosa, ToBRFV et Pomacea » de la sous-action « gestion des risques pour la santé des végétaux » au titre des années 2020 à 2022 à hauteur de 3,63 M€ ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 - Les crédits de fonds de concours « Participation de l’union européenne pour la surveillance et la lutte contre les maladies animales et protection des animaux » (remboursements au titre des programmes vétérinaires de la DG Santé) ont été affectés au dispositif « Influenza aviaire hautement pathogène », de la sous-action « gestion des maladies animales hors ESST » à hauteur de 0,16 M€ au titre de 2021.
 
@@ -5054,7 +4932,6 @@ Les crédits de titre 2 gelés dans le cadre de la réserve de précaution ont �
 Une fongibilité asymétrique à hauteur de 15 178 € concernant l’allocation de recherche d’emploi (ARE) avait été réalisée.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5099,7 +4976,6 @@ Le programme 206 a réalisé un schéma d’emplois de +126 ETP en dépassement 
 Les sorties réalisées s’établissent à 753, pour 479 prévues. Le nombre de départs en retraite a été plus important que prévu (128 départs effectifs contre 112 prévus). Le nombre d’entrées s’est élevé à 879 pour 569 prévues en LFI.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5149,7 +5025,6 @@ Les dépenses du titre 2 au titre des apprentis sont calculées sur l’année 2
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t151 pages=138 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5209,7 +5084,6 @@ Les allocations de retour à l’emploi (ARE) ont concerné 251 agents pour un m
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 En 2023, le montant total des dépenses de personnel (hors CAS Pensions) est de 252, 65 en augmentation de 6 % par rapport à l’exécution 2022 retraitée.
 
@@ -5244,7 +5118,6 @@ Les mesures catégorielles représentent pour le programme 206 une dépense de 2
 En outre, un montant de 2,43 M€ correspond à la revalorisation de la rémunération des agents contractuels aux fins d’alignement avec la rémunération des agents titulaires.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5285,12 +5158,10 @@ EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificat
 Après la mise en production en 2017 du service de délivrance des agréments SPS (sanitaires et phytosanitaires) et, début 2019, du portail d’accès de la plateforme Expadon 2 et du service d’Information & Communication, le programme Expadon 2 a concentré l’essentiel de ses travaux à partir de 2019 sur le cœur de sa cible : le service de délivrance des certificats SPS. Le ministère de l’Agriculture et de la Souveraineté Alimentaire et FranceAgriMer (FAM) se sont engagés dans la facilitation et la simplification des démarches sanitaires des exportateurs de produits agricoles et agroalimentaires par la dématérialisation des procédures avec le développement de la plateforme numérique Expadon 2. Cela se concrétise par la dématérialisation, depuis 2017, des procédures d’agrément export requis pour l’ensemble des marchés (dont Chine, États-Unis, Russie, Chili, Japon, etc.) et, depuis 2020, par celle des demandes de certificats sanitaires accompagnant chaque marchandise exportée pour un premier périmètre de produits (lait et produits laitiers). En 2021, le déploiement de la téléprocédure Certificats s’est poursuivi dans une proportion plus faible que celle annoncée lors des prévisions 2020. Une mission d’accompagnement de la DINUM a été conduite entre avril et juillet 2021. À la suite de ces constats, la trajectoire Expadon2 a été revue. Le portail d’information et de communication (INFOCOM) a été finalisé avec la mise en place des lettres d’abonnement et la reprise du volet informatif d’Expadon. Pour l’application Certificat, tous les modèles de la filière « Lait et Produits laitiers » ont été déployés avec un usage obligatoire de Expadon2 depuis juin 2022. Les modèles de la filière « Viandes et Produits carnés » ont été déployés progressivement. Les derniers modèles de cette filière seront mis en service sur Expadon2 au printemps 2024. Les autres modèles encore disponibles sur Expadon seront repris par filière d’ici la fin de l’année 2024 pour permettre un décommissionnement de Expadon à la fin de l’année 2024.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 Le mode projet Expadon2 s’est terminé en septembre 2023 pour laisser la place à une nouvelle organisation avec une maîtrise d’ouvrage à la DGAL, d’une maîtrise d’ouvrage déléguée chez FranceAgrimer et une maîtrise d’œuvre assurée par la DSI de FranceAgrimer.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t171 pages=142 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5324,7 +5195,6 @@ Le mode projet Expadon2 s’est terminé en septembre 2023 pour laisser la place
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 Les restes à payer correspondent notamment à des dépenses relevant des crédits spécifiques pour la gestion de foyers de maladies animales et végétales, dont certains n’ont pu être délégués fin 2023 ou bien payés par les services déconcentrés aux tiers concernés ; à des dépenses de laboratoires et de vétérinaires ; à des conventions pluriannuelles (dont les paiements sont étalés sur plusieurs années) ; à des prestations engagées en toute fin de gestion et qui feront l’objet d’un paiement sur les exercices suivants ; et à des intérêts moratoires. Au 31/12/2023, les restes à payer étaient de 101,01 M€ sur le programme 206 répartis entre l’administration centrale (30,44 M€) et les services déconcentrés (71,17 M€). Par rapport au 31/12/2022, il est constaté une augmentation très significative des restes à payer à hauteur de +35 %. Cette évolution s’explique principalement par les restes à payer générées par les conventions de délégations signées pour la police sanitaire unique estimés à 27,19 M€. L’évolution s’explique également par les dépenses engendrées par les crises IAHP et la mise en place de la vaccination. En administration centrale, les dépenses engagées le sont à titre estimatif concernant le marché dépeuplement de volailles générant de facto des restes à payer.
 
@@ -5337,7 +5207,6 @@ Sur le rythme de paiement des restes à payer au 31/12/2023 à savoir 101,01 M�
 -0,18 % des restes à payer seraient consommés en 2024 soit 0,181 M€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5357,7 +5226,6 @@ Les dépenses de fonctionnement correspondent essentiellement à des dépenses e
 Les dépenses d’intervention sont exécutées principalement par les services déconcentrés en région au titre de la gestion des risques pour la santé des végétaux (activité 10.01) et de la promotion de modes de production respectueux de la santé et de l’environnement (activité 15.01), ainsi que par des délégations aux organismes à vocation sanitaire (OVS) pour la surveillance des organismes nuisibles réglementés ou émergents (activité 10.02). En administration centrale, la consommation relève principalement de l’activité 18.01 caractérisée par l’engagement de conventions de subvention en faveur d’organismes publics parmi lesquels l’Office National des Forêts (ONF). La légère sur-exécution observée par rapport aux crédits alloués en LFI s’explique en raison de crédits supplémentaires alloués à l’ONF dans le cadre de la surveillance des forêts. Par rapport à la LFI 2023, l’exécution des dépenses d’intervention est en retrait en AE et en CP de plus de 3 M€ en raison du rattachement en gestion 2023 de crédits de fonds de concours (voir supra).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 <!-- tableau id=p145-t157 pages=145 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5392,7 +5260,6 @@ Par ailleurs, des dépenses de fonctionnement sont aussi nécessaires pour les i
 Enfin, l’activité 10.01 porte également les dépenses liées aux contentieux Sharka relatif aux demandes d’indemnités pour le préjudice subi du fait de l’illégalité d’arrêtés préfectoraux pris par le préfet de la Drôme entre 2003 et 2012, prescrivant l’arrachage systématique de fruitiers sur toute parcelle présentant un taux de contamination par le virus de la Sharka. Pour l’année 2023, le coût des contentieux Sharka s’est élevé à 1,9 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 10.02 - Gestion des risques pour la santé des végétaux, délégations aux organismes à vocation sanitaire (OVS)
 
@@ -5423,7 +5290,6 @@ Les dépenses concernent essentiellement l’administration centrale (0,56 M€ 
 Les dépenses de fonctionnement portent principalement sur les missions réalisées par les services régionaux de l’alimentation (SRAL) au titre de la surveillance sanitaire des forêts. Elles regroupent par exemple l’achat de pièges et de phéromones destinés à la surveillance et à la lutte contre les scolytes (insectes xylophages de l’ordre des coléoptères). Ces derniers sont responsables de dégâts importants, notamment dans les forêts de l’Est, principalement sur les forêts déjà affectées par la sécheresse.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -5456,7 +5322,6 @@ En administration centrale, la dépense est principalement portée par subventio
 - La recherche d’organismes génétiquement modifiés dans le cadre du plan de contrôle des semences à l’importation (90 k€ AE et 50 k€ CP).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 15.01 - Promotion des modes de production respectueux de la santé et de l’environnement
 
@@ -5493,7 +5358,6 @@ Par ailleurs, des conventions de subventions relatives à la « Santé des forê
 - L’ANSES et l’INRAE respectivement pour la validation d’une méthode de détection de champignons pathogènes exotiques véhiculés par les insectes : SORE in SPORE (47 k€ AE et 35 k€ CP) et pour la détection et le suivi des mortalités associées aux armillaires en forêt de résineux (39 k€ AE et 26 k€ CP).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t167 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Santé et protection des animaux
@@ -5517,7 +5381,6 @@ Afin de mieux contrôler les éventuelles futures épizooties d’IAHP, le minis
 Pour ce qui concerne les dépenses d’investissement, la consommation des crédits est en deçà de la LFI notamment sur l’activité 22.01 en raison d’un retard pris dans la réalisation des projets informatiques du système d’information de l’alimentation (SIAL), suite à l’audit DINUM réalisé au premier trimestre 2023 qui vise le déploiement d’une nouvelle feuille de route pour le SIAL.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t157 pages=150 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5553,7 +5416,6 @@ Les crédits généraux – programmés – servent à couvrir à la fois des d�
 Sur l’activité 20.01, les dépenses de fonctionnement sont pour l’essentiel exécutées au niveau des services déconcentrés (59,35 M€ en AE et 60,48 M€ en CP).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 Elles sont liées aux maladies animales ayant eu un impact sur la gestion du programme 206 en 2023, notamment la crise d’IAHP.
 
@@ -5578,7 +5440,6 @@ Hormis, les crises IAHP, la gestion des maladies suivantes a eu un impact sur le
 - Concernant le petit coléoptère des ruches (Aethina tumida) qui provoque un affaiblissement ou la mort de colonies, a été détecté pour la première fois en France sur la commune de Saint-Pierre située à La Réunion le 5 juillet 2022. En 2023, après une longue période sans détection, huit foyers ont été détectés tous situés dans le sud de l’île, sept sur la commune de Saint-Philippe et un foyer détecté sur la commune de Saint-Joseph. Tous les foyers détectés ont été éradiqués. L’infestation de colonies sauvages est préoccupante et tend à montrer la persistance du parasite avec le maintien de sources de contamination non identifiées à ce jour. En 2023, 0,18 M€ ont été délégués à La Réunion pour couvrir les dépenses de lutte et de surveillance contre ce ravageur.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 D’autres maladies animales ont également eu un impact sur la gestion 2023 sur tout le territoire : brucelloses, fièvre catarrhale ovine, maladies des abeilles ou encore la maladie d’Aujeszky.
 
@@ -5605,7 +5466,6 @@ Les dépenses de fonctionnement du périmètre relevant de l’administration ce
 Les mesures visent à préparer les services de l’État à une intervention rapide pour circonscrire les foyers de maladies animales émergentes ou ré-émergentes, en cas d’apparition sur le territoire national. Elles concernent notamment la mise en œuvre de plans d’intervention sanitaire préétablis qui ont vocation à s’inscrire dans le dispositif « ORSEC »
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 (Organisation de la Réponse de Sécurité Civile). Dans le cadre de ces plans d’urgence, des matériels d’euthanasie spécifiques (à destination des porcs et des volailles) sont régulièrement entretenus et mobilisables à tout moment.
 
@@ -5636,7 +5496,6 @@ La surconsommation constatée par rapport à la LFI est due à l’augmentation 
 Pour assurer la sécurité des aliments, la réglementation de l’UE prescrit que les États membres mettent en place des plans de contrôle (PC) pour la recherche et le dosage de résidus de substances interdites (activateurs de croissance, certains antibiotiques) ou de résidus de médicaments vétérinaires chez l’animal et dans les denrées d’origine animale (viandes, lait, œufs). Des plans de surveillance (PS) des substances indésirables (résidus de médicaments, résidus chimiques) sont également réalisés dans les aliments pour animaux. L’essentiel des dépenses supportées par les services déconcentrés dans le cadre de ces PSPC correspond aux frais de prélèvement, de transport et d’analyse des échantillons prélevés.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -5669,7 +5528,6 @@ Sur cette activité, elles relèvent, pour une majeure partie, des services déc
 En administration centrale, ces transferts correspondent aux dépenses suivantes : -2 M€ en AE et 1,54 M€ en CP à l’Office Français de la Biodiversité (OFB) et à la Fédération Nationale des Chasseurs (FNC) au titre de la surveillance épidémiologique des maladies d’intérêt vétérinaire et médical et des effets non intentionnels des produits phytosanitaires dans les populations d’animaux sauvages ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 -0,86 M€ en AE et 0,34 M€ en CP au Conseil National de l’Ordre des Vétérinaires (CNOV) pour une convention relative au développement et à la mise en production du processus métier du système d’information Calypso relatif à la gestion de la vaccination IAHP ;
 
@@ -5694,7 +5552,6 @@ L’exécution des dépenses est exclusivement réalisée par les services déco
 Ces dépenses effectuées exclusivement par les services déconcentrés correspondent essentiellement au paiement des indemnisations d’éleveurs propriétaires dont les animaux ont été abattus sur ordre de l’administration, suite à déclaration d’infection de leurs cheptels (cas de tremblante ovine et caprine).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 22.01 - Identification et traçabilité des animaux vivants
 
@@ -5727,7 +5584,6 @@ Cette sous-action est principalement exécutée sur le périmètre de l’admini
 - Une convention passée VetAgro Sup relative à la chaire bien-être animal (0,13 M€ en AE et 0,1 M€ en CP) ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 - Une convention engagée avec l’Institut Technique de l’Aviculture (ITAVI) afin d’accompagner l’évolution des systèmes d’élevage de lapins vers une meilleure prise en compte du bien-être animal (93 k€ AE et 56 k€ CP) ;
 
@@ -5768,7 +5624,6 @@ Il s’agit exclusivement de dépenses d’administration centrale relatives au 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5795,7 +5650,6 @@ Les dépenses de fonctionnement sur l’activité 33.01 sont supérieures de 20 
 Dépenses de fonctionnement : 8,72 M€ en AE et 3,78 M€ en CP Les dépenses de fonctionnement sur cette sous-action sont supérieures aux prévisions. Cette sur-exécution par les services déconcentrés s’explique par la mise en place de la police sanitaire unique. A l’instar de l’activité 31.01, l’activité 35.01 est également concernée par la mise en place des conventions de délégations des contrôles relatifs aux plans de surveillance et plans de contrôle. De manière plus générale, les dépenses de cette activité s’exécutent dans le cadre de la surveillance de la contamination des denrées et de la gestion des alertes ; elles correspondent principalement à des frais d’analyses des prélèvements réalisées dans le cadre des plans de surveillance et des plans de contrôles (PSPC) des denrées alimentaires d’origine animale. Les plans de surveillance ont pour objectif principal l’évaluation globale de l’exposition du consommateur à des risques chimiques (contaminants chimiques environnementaux, tels les dioxines, furanes, PCB -polychlorobiphényles-, éléments-traces métalliques, etc.) ou biologiques (bactéries telles que Listeria). Les plans de contrôle, quant à eux, portent sur des denrées ciblées représentant un risque accru de contamination et permettant ainsi d’évaluer l’efficacité des mesures de gestion mises en œuvre, et de protéger le consommateur. 37.01 - Appui à la gestion des risques sanitaires liés aux aliments
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 ###### Dépenses de fonctionnement courant : 7,45 M€ en AE et 2,39 M€ en CP
 
@@ -5814,7 +5668,6 @@ Dépenses de fonctionnement : 2,19 M€ en AE et 2,32 M€ en CP La commercialis
 Cette activité n’emportait aucune dépense d’intervention lors de la prévision pour le PLF 2023. Aussi, cette sur-exécution par les services déconcentrés s’explique par la mise en place de la police sanitaire unique, avec l’engagement et le paiement d’une avance des conventions avec les délégataires. Les crédits n’ayant pas été doté en LFI mais attribués en loi de finances de fin de gestion 2023, l’écart s’explique donc par un périmètre modifié entre la prévision indiquée en PLF et la consommation réalisée. Certaines conventions ont ainsi été imputées en titre 6 portant les transferts aux entreprises, objet quasi-exclusif des présentes dépenses.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 33.01 - Lutte contre les zoonoses dans la chaîne alimentaire
 
@@ -5841,7 +5694,6 @@ Transferts aux autres collectivités : 0,54 M€ en AE et 0,19 M€ en CP En adm
 Cette activité n’emportait aucune dépense d’intervention pour les services déconcentrés lors de la prévision pour le PLF 2023. Aussi, cette sur-exécution par les services déconcentrés s’explique par la mise en place de la police sanitaire unique : l’écart s’explique donc par un périmètre modifié entre la prévision indiquée en PLF et la consommation réalisée. Certaines conventions ont ainsi été imputées en titre 6 portant les transferts aux entreprises, objet quasi-exclusif des présentes dépenses.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 ###### Transferts aux autres collectivités : 0,44 M€ en AE et 0,54 M€ en CP
 
@@ -5887,7 +5739,6 @@ La consommation totale sur cette action s’élève à 85,72 M€ en AE et 84,75
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5916,7 +5767,6 @@ La brigade nationale d’enquêtes vétérinaires et phytosanitaires (BNEVP) est
 L’ensemble des dépenses prévues n’ont pas été exécutées. Cela s’explique par une enveloppe en LFI surdimensionnée par rapport au besoin exprimé.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 ##### 47.01 - Inspection vétérinaire et phytosanitaire aux frontières
 
@@ -5949,7 +5799,6 @@ La différence en AE s’explique par des retraits d’engagement juridique non-
 Les dépenses d’investissement ont été réalisées par les services déconcentrés (Guyane et Wallis et Futuna). La dépense concerne l’achat de deux véhicules nécessaires aux missions d’inspections. La différence entre les AE et les
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 CP s’expliquent par un reste à payer pour le véhicule acheté par Wallis et Futuna (l’engagement ayant été réalisé en 2022).
 
@@ -5987,7 +5836,6 @@ Les dépenses de l’action 5 sont à hauteur de 3,8 M€ AE=CP et concerne excl
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6023,7 +5871,6 @@ Au regard des arrêtés de versement pris en faveur de FAM, la consommation est 
 Les effectifs du programme sont regroupés dans l’action 06 « Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation ». Les agents concernés sont affectés dans les services chargés de la mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation au sein des directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF) et dans les directions départementales en charge de la protection des populations (DDCSPP et DDPP).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses de l’action 6 en HT2 portent uniquement sur du fonctionnement.
 
@@ -6054,7 +5901,6 @@ En 2023, ces dépenses sont supérieures de 28 % en AE et de 22 % en CP par rapp
 - la Peste Porcine Africaine (0,13 M€) : des campagnes digitales, presse et radio afin de rappeler les enjeux de biosécurité et les gestes barrières pour créer des habitudes pérennes ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 - l’Influenza Aviaire Hautement Pathogène, la vaccination et biosécurité (0,1 M€) : campagnes presse, communication auprès des pays tiers afin de sensibiliser sur le lancement d’une campagne de vaccination inédite en France ;
 
@@ -6093,7 +5939,6 @@ Pour l’essentiel, ces dépenses sont exécutées au niveau de l’administrati
 Dépenses de fonctionnement : 0,52 M€ en AE et en CP Les dépenses exécutées en services déconcentrés (0,23 M€ en AE et 0,022 M€ en CP) recouvrent principalement des prestations de services liées à des actions de diffusion, de formation et de communication conduites par les DRAAF pour assurer le soutien des dispositifs du programme national pour l’alimentation (PNA).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 En administration centrale (0,29 M€ en AE et en CP), les dépenses se sont concentrées en 2023 sur la construction du service numérique « ma-cantine.beta.gouv.fr », pour accélérer le développement de ce projet clé dans le cadre de la réforme prioritaire relative à la restauration collective.
 
@@ -6114,7 +5959,6 @@ En administration centrale, plusieurs projets ont été financés, dont :
 - l’étude ALBANE, anciennement dénommée INCA 4, pour l’ANSES (400 k€ en AE et CP) - le soutien aux professionnels pour l’évaluation du respect des engagements sur le sel dans le pain avec la Fédération des Entreprises de Boulangerie (40 k€ en AE et 20 k€ en CP).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6178,7 +6022,6 @@ En administration centrale, plusieurs projets ont été financés, dont :
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Le programme 206 apporte son concours financier à différents opérateurs de l’État. En 2023, ce concours s’est élevé à 89,78 M€ en AE et 89,9 M€ en CP répartis entre des subventions pour charges de service public (71,56 M€ en AE et 72 M€ en CP) des dotations en fonds propres (2,1 M€ en AE et en CP) et des transferts en titre 6. L’ANSES est l’opérateur qui reçoit la plus importante contribution du programme 206 (80 % du montant total).
 
@@ -6193,7 +6036,6 @@ La DGAL a octroyé 0,44 M€ en AE au CNPF pour sa participation au dispositif d
 - Deux transferts pour couvrir la part nationale des aides du Plan Stratégique National apicole (PSNA) dans le domaine sanitaire (0,76 M€ en AE et en CP) et pour financer le service public de l’équarrissage (4 M€ en AE et en CP) ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 - Une subvention pour charges de service public de 88 k€ AE et CP dans le cadre de la certification d’animaux vivants destinés à l’export (CERTIVETO). L’année 2023 a en effet marqué la première année au cours de laquelle le dispositif de rémunération des vétérinaires s’est effectué selon cette modalité de versement.
 
@@ -6226,7 +6068,6 @@ L’IFREMER a un statut de laboratoire national de référence et d’opérateur
 - 0,05 M€ en AE et 0,04 M€ en CP afin d’approfondir les connaissances sur les bioagresseurs forestiers ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 - 0,05 M€ en AE et en CP pour un travail en coopération avec l’ONF et la DGAL sur la surveillance des organismes réglementés et émergents (SORE) dans le cadre d’une action transversale commune aux filières forêts, jardins espaces verts et infrastructures (JEVI) ainsi que l’arboriculture fruitière.
 
@@ -6274,7 +6115,6 @@ Les Écoles d’enseignement supérieur agricole et vétérinaire (ENSV, ENVT et
 Les 11 recrutements prévus ont bien été réalisés. La variation des ETP est supérieure au schéma d’emploi, en lien avec la sous-exécution observée en 2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 <!-- tableau id=p173-t157 pages=173 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -6286,7 +6126,6 @@ Les 11 recrutements prévus ont bien été réalisés. La variation des ETP est 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -6349,7 +6188,6 @@ L’année 2023 est la première année de mise en œuvre du contrat d’objecti
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -6362,7 +6200,6 @@ Elle a par ailleurs réaffirmé ce positionnement et cette ambition dans son nou
 - Programme 181 (écologie) Les subventions versées à l’ANSES ont été supérieures aux prévisions de la LFI afin de contribuer au financement du PNR EST et des missions de gestion des déclarations des substances à l’état nanoparticulaire assurées par l’opérateur.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 -Programme 190 (écologie) : la subvention apportée par le programme 190 contribue aux engagements de l’État liés au plan national santé-environnement. Elle soutient des actions incitatives de recherche. Le plan national santé-environnement cherche à conduire la communauté scientifique à produire des données utiles aux différentes phases de l’analyse du risque sanitaire via un vaste champ d’appels à projets, s’étendant aux risques liés aux agents chimiques et biologiques.
 
@@ -6381,7 +6218,6 @@ Le montant du versement 2023 au titre de la SCSP est de 22 429 190 €. Toutefoi
 - Programme 206 (agriculture) Le montant de subvention pour charges de service public (SCSP) est de 69 019 269 € en AE et en CP, la différence affichée sur l’exécuté en AE et en CP résulte d’une erreur d’imputation (solde de la convention 2017-389 à hauteur de 89,986,39 € imputé en catégorie 32). La différence entre le montant de SCSP indiqué en loi de finances initiale et le montant de SCSP versé en 2023 résulte strictement de la mise en réserve. La SCSP a notamment compensé le coût des mesures salariales décidées par l’État et financé les nouvelles missions mises en œuvre par l’Agence (biotechnologies, analyse socio-économique). Concernant les crédits de transfert, il faut retirer 35 140 € et 27 127 € en AE car 2 conventions étaient partagées entre l’ANSES et l’INRAE et enfin, le montant en CP s’élève à 816 000 €. À noter que des transferts ont également été effectués dont 0,40 M€ en AE et en CP dans le cadre de l’étude ALBANE, anciennement nommée INCA 4 ; 0,21 M€ en CP au titre de la participation du ministère de l’Agriculture et de la Souveraineté alimentaire à l’étude de l’alimentation totale (EAT 3).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6427,7 +6263,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p178-t151 pages=178 -->
 - **Titre** : TRÉSORERIE
@@ -6481,7 +6316,6 @@ L’évolution de la trésorerie résulte d’un prélèvement de 5,3 M€ au ti
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t151 pages=179 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6539,7 +6373,6 @@ L’évolution de la trésorerie résulte d’un prélèvement de 5,3 M€ au ti
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 Cela résulte d’un effet ciseaux entre les recettes en légère hausse de +966,4 k€ et les dépenses nettes en baisse de -6,8 M€.
 
@@ -6578,7 +6411,6 @@ Au niveau des recettes :
 # PROGRAMME 215 : Conduite et pilotage des politiques de l'agriculture
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6607,7 +6439,6 @@ En matière de dialogue social, l’enjeu de 2023 a été d’installer les nouv
 De façon transverse, l’extension du système d’information de gestion des ressources humaines (SIRH) RenoiRh à de nouveaux domaines (primes, etc.) se poursuit avec l’enjeu, au-delà de l’ouverture du portail agent, de déployer une offre de service qui facilite la relation entre les usagers et les gestionnaires. Par ailleurs, dans un objectif de renforcement de l’attractivité, le ministère a lancé en 2023 les travaux pour une nouvelle page emploi du site internet du ministère pour promouvoir les métiers du ministère et rendre visibles les offres d’emploi. Son ouverture a été effective le 1er mars 2024.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 ##### 2) Une évolution dans la gestion des projets numériques Le MASA souhaite faire du numérique un levier de transformation, avec les priorités suivantes :
 
@@ -6636,7 +6467,6 @@ Le ministère a poursuivi ses efforts et ses investissements, conformément aux 
 Le MASA s’est engagé dans la rationalisation et la densification des implantations d’administration centrale. Le travail engagé pour les quatre sites parisiens du MASA permettra au ministère de regrouper ses effectifs dans des bâtiments domaniaux. A ce titre, les travaux de rénovation du site de Varenne se termineront en 2024 ; la rénovation de trois bâtiments a respectivement été réceptionnée en 2020, 2022 et 2023. Concernant les études préalables aux travaux sur le site de Maine, elles ont été lancées début 2022. La phase de sélection des candidats dans le cadre du concours de maîtrise d’œuvre et le marché de maîtrise d’œuvre été notifié au lauréat en décembre 2023. Le bâtiment livré respectera la norme de surface brute dans un but de diminution des consommations énergétiques. L’objectif est une finalisation en 2026. Les schémas pluriannuels de stratégie immobilière 2014-2018 puis celui de 2024-2028, en cours de finalisation, proposent des pistes d’amélioration de la performance énergétique et environnementale. Ils s’inscrivent dans la suite du plan d’action ministériel en matière de sobriété énergétique déployé à l’automne 2022. Le datacenter de Toulouse sera notamment équipé d’un système de récupération de la chaleur dégagée par les équipements informatiques afin de chauffer le bâtiment administratif attenant.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 ##### b) Renforcer le pilotage et la mutualisation des achats en cohérence avec les objectifs d’économies assignés au ministère, par la direction des achats de l’État
 
@@ -6661,7 +6491,6 @@ Le déploiement d’APPACH (APPlication ACHat) dans le cadre du système d’inf
 ##### INDICATEUR 2.3 : Efficience de la fonction informatique
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6699,7 +6528,6 @@ Téléprocédure Logics : Logics permet la demande en ligne d’autorisation d�
 - Arpent (inscription aux examens dans l’enseignement agricole) ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 - Télédéclaration des ruchers ;
 
@@ -6734,7 +6562,6 @@ Ce sous-indicateur mesure la proportion d’entreprises répondant aux enquêtes
 L’indicateur vise à mesurer les avancées de la dématérialisation des enquêtes statistiques relevant du périmètre ministériel. La mesure ne porte que sur les enquêtes régulières et exclut donc les enquêtes apériodiques. Concernant la dématérialisation des enquêtes auprès des exploitants agricoles, elle a été mise en œuvre à grande échelle pour la première fois avec la collecte du recensement agricole qui s’est déroulée par internet entre octobre 2020 et mai 2021. Cette dématérialisation a été proposée à 392 000 exploitations agricoles. Le taux de réponse par internet a été de 78 %, ce qui est extrêmement élevé et encourageant. Cependant, il a été obtenu grâce à un outillage ergonomique et à la mise en place d’un dispositif d’assistance et de relance performant mis en œuvre par des prestataires spécialistes de la conduite de ce type d’opération. S’agissant d’une enquête non périodique, ayant lieu tous les 10 ans, ses résultats n’entrent pas dans le calcul de l’indicateur. Pour autant, les enseignements tirés de cette opération permettent d’éclairer la réflexion menée au sein du ministère sur les conditions de réussite d’une dématérialisation sur les enquêtes périodiques (enquêtes « cheptel » auprès des éleveurs et « terres labourables » auprès des cultivateurs) auprès des agriculteurs. Une expérimentation de la collecte par internet de l’enquête sur les cheptels a été conduite en mai et novembre 2021 auprès de 2 500 éleveurs au total dans 3 régions. L’analyse approfondie du retour d’expérience de cette opération menée dans des délais courts, en terme de taux de réponse, d’outil et d’organisation a conduit au choix de reconduire depuis 2022 les modalités classiques de la collecte auprès des agriculteurs (collecte par téléphone), le ministère de disposant ni de l’outillage ni des moyens nécessaires à la mise en œuvre d’une collecte multi-mode (internet et complément par téléphone ou face à face). Ceci a pour impact de diminuer le taux entre 2021 et 2022, et a conduit à actualiser les cibles sur la période 2023-2026. Des projets sont en cours avec l’Insee notamment pour disposer de ces outils à échéance 2025-2026. A noter concernant les enquêtes apériodiques, qu’il a été décidé à ce stade de conduire l’enquête européenne 2023 sur la structure des exploitations agricoles (70 000 unités enquêtées) en mode CAPI c’est à dire avec des enquêteurs équipés d’ordinateurs portables. La question de la dématérialisation de l’enquête 2026 sur les structures agricoles pourra se reposer si les outils adéquats sont disponibles.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 Concernant le secteur forestier, une enquête dématérialisée a été conduite en 2020 auprès des groupements forestiers visant à améliorer l’univers de l’enquête sur les exploitations forestières qui sur ce périmètre semblait incomplet. L’enquête annuelle régulière sur les exploitations forestières et scieries est dématérialisée depuis 2017. Un questionnaire internet est proposé à plus de 80 % des unités enquêtées. Mais les taux de réponse doivent encore être améliorés. Les efforts se sont poursuivis en 2022 et 2023 sur la simplification du questionnaire pour essayer d’accroître le taux de réponse des enquêtés par internet et réduire l’assistance nécessaire à la réponse. L’univers de cette enquête a été ajusté en 2022 au vu des réponses à l’enquête en 2021 des groupements forestiers identifiés en 2020 comme répondants potentiels.
 
@@ -6777,7 +6604,6 @@ Taux d’écart calendaire : moyenne pondérée des écarts entre durées réact
 Ne sont considérés que les projets en dépassement.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 Les durées et budgets prévus initialement sont estimés par rapport à la date de notification du marché de maîtrise d’œuvre. Les durées et budgets réactualisés sont estimés à date de production des documents budgétaires jusqu’à la fin du projet.
 
@@ -6798,7 +6624,6 @@ Le taux d’écart calendaire s’explique par une mise à jour du planning des 
 Le taux d’écart budgétaire est principalement lié au projet Varenne. Il s’explique par la mise en œuvre de dispositifs visant à limiter les nuisances sonores ainsi que la décision de profiter des échafaudages en place dans le cadre des travaux pour ravaler la façade du bâtiment E ainsi que par l’intégration de la réfection des cours et de certaines façades, fortement dégradées, dans le périmètre des travaux du bâtiment C. Sa légère augmentation en 2023 résulte de l’intégration du remplacement des huisseries des bâtiments A et B de Varenne, dans le programme de restauration des façades, afin de profiter des échafaudages qui doivent être mis en place.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 #### INDICATEUR
 
@@ -6858,7 +6683,6 @@ Parmi ces procédures, deux gains notoires sont constatés :
 - un gain de 312 898 € réalisé sur le marché interministériel de transport de colis en température dirigée.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 L’année 2023 a donc permis de dégager des gains d’achat sur un total de 15 procédures de marchés, soit 23 % des procédures notifiées. Le gain moyen base « 12 mois » par procédure de marché s’élève à 31 640 € TTC.
 
@@ -6908,12 +6732,10 @@ Les durées et budgets réactualisés sont estimés à partir de la date de prod
 Les projets OSHIMAE (création d’une plate-forme d’hébergement interministérielle proposant des offres de services d’hébergement de baies et d’infrastructures à la demande (Cloud)) et Renoir RH étant sortis du panorama des grands projets SI de l’État, seul subsiste EXpadon.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et FranceAgriMer se sont engagés dans la facilitation et la simplification des démarches sanitaires des exportateurs de produits agricoles et agroalimentaires par la dématérialisation des procédures avec le développement de la plateforme numérique Expadon 2. Cela se concrétise par la dématérialisation, depuis 2017, des procédures d’agrément export requis pour l’ensemble des marchés (dont Chine, USA, Russie, Chili, Japon, etc.) et, depuis 2020, par celle des demandes de certificats sanitaires qui doivent accompagner chaque marchandise exportée (pour un premier périmètre de produits : lait et produits laitiers). Le projet Expadon est sorti des grands projets de l’État au 2e semestre 2023. En conséquence, l’indicateur n’est pas reconduit en 2024.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -6960,7 +6782,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6999,7 +6820,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p194-t223 pages=194 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7041,7 +6861,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7089,7 +6908,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p196-t164 pages=196 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -7140,7 +6958,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t164 pages=197 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7151,7 +6968,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7190,7 +7006,6 @@ Le ministère de l’agriculture et de la souveraineté alimentaire (MASA) et Fr
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7237,7 +7052,6 @@ Les mouvements réglementaires intervenus en gestion sont les suivants :
 - 188 570 € (HCAS) et +3 ETPT en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », au titre du financement du système d’information de la police de l’eau ;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 - -104 443 € (-76 771 € HCAS et -27 672 € CAS) et -1 ETPT, à destination du programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement » et destiné au financement d’effectifs représentant le Président de la République auprès des acteurs et des réseaux de la gastronomie et de l’alimentation ;
 
@@ -7280,7 +7094,6 @@ Les attributions de produits rattachées en 2023 et mises à disposition pour un
 - des recettes provenant de la rémunération des services rendus au titre de diverses prestations fournies par les services du ministère : 1 084 655 € ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 - le produit de la cession d’enquêtes, études, travaux divers et publications effectués par le service de la statistique et de la prospective : 86 001 € ;
 
@@ -7324,7 +7137,6 @@ La réserve de précaution HT2 de 7,8 % en AE et de 6,9 % en CP s’élevait en 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t127 pages=202 -->
 - **Unité** : (en ETPT)
@@ -7370,7 +7182,6 @@ Le programme 215 a réalisé un schéma d’emplois de 79 ETP en dépassement de
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t141 pages=203 -->
 - **Unité** : (en ETP)
@@ -7412,7 +7223,6 @@ L’administration centrale comprend également les statisticiens de l’INSEE a
 Les dépenses du titre 2 au titre des apprentis sont calculées sur l’année 2023.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t151 pages=204 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7470,7 +7280,6 @@ Les allocations de retour à l’emploi ont concerné 692 agents pour un montant
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 En 2023, le montant total des dépenses de personnel (hors CAS Pensions) est de 385,83 M€. La ligne « Autres rebasages » de la rubrique « Rebasage de dépenses au profil atypique - hors Garantie Individuelle du Pouvoir d’Achat (GIPA) » correspond notamment à une minoration des dépenses par des rétablissements de crédits et à une sous-consommation en emplois. Le glissement vieillesse-technicité (GVT) « solde » sur les dépenses de masse salariale (hors CAS pensions) est constaté à 2 778 751,70 M€ (arrondi à 2,78 M€ dans le tableau ci-dessus).
 
@@ -7516,7 +7325,6 @@ En outre, un montant de 1,48 M€ correspond à la revalorisation de la rémuné
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 Les chiffres présentés concernent les agents relevant des programmes 215, 142 et 143. L’action sociale ministérielle vise à :
 
@@ -7529,7 +7337,6 @@ Les chiffres présentés concernent les agents relevant des programmes 215, 142 
 - répondre aux situations sociales d’urgence ou les plus difficiles.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 <!-- tableau id=p207-t171 pages=207 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7563,7 +7370,6 @@ Les chiffres présentés concernent les agents relevant des programmes 215, 142 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant estimé des engagements non couverts au 31 décembre 2023 est de 37,14 M€, en baisse par rapport à la fin de l’année 2022 où ce montant s’élevait à 41,07 M€.
 
@@ -7582,7 +7388,6 @@ Les principaux postes concernés sont :
 - les actions sanitaires et sociales, tant en administration centrale qu’en services déconcentrés (0,72 M€).
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 ### Justification par action
 
@@ -7627,7 +7432,6 @@ Tous titres confondus, les dépenses s’élèvent à 7 057 412 € en AE et 7 7
 - 6 959 120 € en AE et 7 044 806 € en CP en fonctionnement ;
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 - 98 292 € en AE et 708 384 € en CP en intervention (600 000 € en CP de transferts aux ménages, 48 834 € en AE et en CP de transferts aux collectivités territoriales et 49 458 € en AE et 59 550 € en CP de transferts aux autres collectivités).
 
@@ -7670,7 +7474,6 @@ Sur cette sous-action, les dépenses de fonctionnement s’élèvent à 3 599 51
 L’écart à la prévision de la LFI s’explique par un mouvement de crédits relatif au fonctionnement de la salle informatique de Toulouse, et, concernant les fluides, par des coûts supérieurs à ceux budgétés compte tenu de la très forte volatilité des prix constatée en 2023. Les dépenses immobilières ont été également impactées par la révision à la hausse des loyers privés. S’agissant des loyers, le bail de Vaugirard a été engagé initialement pour une durée de neuf ans. Le ministère a résilié partiellement ce bail à compter du 31 décembre 2022 et a procédé aux engagements pour trois années supplémentaires en 2022. Les charges et le loyer de la surface encore occupée par le MASA en 2023 s’élèvent à 493 492 € en AE et 4 086 749 € en CP.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 <!-- tableau id=p211-t140 pages=211 -->
 - **Titre** : Les dépenses se déclinent de la façon suivante :
@@ -7708,7 +7511,6 @@ Les dépenses d’intervention s’élèvent à 1 748 971 € en AE et 2 348 504
 En complément, des subventions ont été versées à l’Académie d’agriculture de France et à l’Académie vétérinaire de France (155 000 € sur la ligne « autres moyens ») et aux syndicats (347 362 € sur la ligne « autres moyens »). Le paiement des mutuelles a également été effectué (600 000 € en CP sur la ligne « actions sanitaires et sociales »).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p212-t167 pages=212 -->
 - **Titre** : ACTION 02 – Évaluation de l'impact des politiques publiques et information économique
@@ -7752,7 +7554,6 @@ DÉPENSES DE FONCTIONNEMENT STATISTIQUES ET RICA
 Cette sous-action permet d’assurer le financement des enquêtes et opérations statistiques qui obéissent à des obligations réglementaires européennes.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 Tous titres confondus, les dépenses s’élèvent à 5 275 919 € en AE et 4 696 333 € en CP répartis comme suit :
 
@@ -7775,7 +7576,6 @@ En 2023, les dépenses de fonctionnement s’élèvent à -113 766 € en AE et 
 En CP, les dépenses correspondent notamment à la réalisation d’une vidéo de présentation des résultats du recensement agricole portant sur les signes officiels de la qualité et de l’origine, qui complète les publications effectuées sur le site Agreste.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 ÉTUDES
 
@@ -7807,7 +7607,6 @@ Ces dépenses (729 227 € en AE et 577 740 € en CP) concernent les subvention
 L’action 3 « Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt, des directions de l’alimentation de l’agriculture et de la forêt et directions départementales des territoires (et de la mer) » regroupe les postes de dépenses relatifs aux actions sanitaires et sociales, à la formation continue pour l’ingénierie des formations métiers du ministère chargé de l’agriculture et de l’alimentation, aux loyers et charges immobilières des Direction de l’Alimentation, de l’Agriculture et de la Forêt (DAAF) et aux autres moyens de fonctionnement des services déconcentrés. Ces autres moyens de fonctionnement comprennent les frais de déplacement sur convocation de l’administration centrale et les frais de changement de résidence (pour l’enseignement agricole en métropole et pour tous les agents en Outre-mer) ainsi que les dépenses spécifiques des agents inter-régionaux ou exerçant des missions centrales.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 Le montant indiqué en consommation ne prend pas en compte les retraits sur engagements antérieurs qui représentent 188 062 € pour l’action 3.
 
@@ -7847,7 +7646,6 @@ FORMATION CONTINUE
 Cette action couvre les dépenses destinées à financer les besoins de formation continue « métier » des agents en poste dans chaque région qu’ils soient positionnés en DRAAF, en direction départementale interministérielle (DDI) ou dans les établissements d’enseignement agricole public.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 Tous titres confondus, les dépenses s’élèvent à 2 142 155 € en AE et 2 107 915 € en CP répartis comme suit :
 
@@ -7894,7 +7692,6 @@ Ces dépenses, soit 115 179 € en AE et 117 603 € en CP, concernent :
 - les autres moyens pour 50 400 € en AE=CP.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t167 pages=217 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Moyens communs
@@ -7941,7 +7738,6 @@ Une part importante des crédits est consacrée à la communication événementi
 - 24 700 € en AE et en CP en intervention (transferts aux autre collectivités).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses sont supérieures aux crédits inscrits en LFI de 393 606 € en AE et 54 250 € en CP, du fait de dépenses supplémentaires supportées dans le cadre du Salon international de l’agriculture 2023 (frais afférents au marché évènementiel interministériel dédié), de la refonte du site intranet (recours à une assistance à maîtrise d’ouvrage pour la mise en conformité du Design system de l’État et des mesures d’accessibilité) et du projet de mise en place du site « recrutement » du MASA. Sur cette activité, des attributions de produits ont été rattachées pour un montant de 6 000 € en AE et CP.
 
@@ -7974,7 +7770,6 @@ Tous titres confondus, les dépenses s’élèvent à 763 496 € en AE et à 76
 Les dépenses ont notamment concerné le remboursement des agents mis à disposition du MASA par la Mutualité Sociale agricole (MSA) pour un montant de 254 131 € en AE et en CP, ainsi que sur la subvention programmée pour le Gouvernement de Polynésie (500 000 € en AE et en CP) au titre de la convention relative à la rémunération des fonctionnaires du cadre de l’État pour l’administration de la Polynésie française (CEAPF). Elles sont inférieures aux crédits inscrits en LFI de -11 504 € en AE et de -14 174 € en CP.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 POLITIQUE IMMOBILIÈRE – RENOVATION
 
@@ -8001,7 +7796,6 @@ Le MASA a finalisé en 2016 son schéma directeur électrique sur les sites d’
 Le MASA poursuit sa politique de soutien à l’immobilier de ses services de l’alimentation, de l’agriculture et de la forêt d’outre-mer dont les conditions d’hébergement sont souvent dégradées (bâtiments vétustes, services répartis sur plusieurs sites, etc.). Par ailleurs, le MASA prévoit chaque année des crédits permettant de faire face aux besoins urgents que rencontrent régulièrement les DAAF.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart à la prévision s’explique principalement par :
 
@@ -8042,7 +7836,6 @@ Cette sous-réalisation s’explique notamment par :
 - l’arrivée tardive d’attributions de produits, en ressources, pour un montant de 587 544 €. Pour mémoire, 979 858 € en AE et CP d’attributions de produits ont été rattachées au titre de la politique informatique en 2023.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 Sur cette sous-action, le montant des autorisations d’engagement affectées non engagées (AENE) est de 7 638 722 € au 31 décembre 2023.
 
@@ -8067,7 +7860,6 @@ Divers projets ont été mis en œuvre en 2023, parmi lesquels le projet de reno
 Services applicatifs La quasi-totalité des dépenses informatiques de l’activité « Applicatifs » sur le programme 215 porte, d’une part, sur le développement et le maintien en conditions opérationnelles des applications métiers et supports existantes des directions et services du MASA, et, d’autre part, sur le financement de nouveaux projets applicatifs afin de répondre aux nouveaux besoins et usages. Les prestations correspondantes sont pour l’essentiel externalisées dans le cadre de marchés de développement et d’assistance à maîtrise d’œuvre (AMOE), le service du numérique du MASA assurant pour sa part, s’agissant de cette activité, les missions de cadrage et de pilotage des projets.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses correspondent à des besoins de trois grandes natures : le maintien en conditions opérationnelles visant notamment la prise en compte des évolutions fonctionnelles et réglementaires (MCO), le maintien en conditions de sécurité des applications existantes (MCS), et les projets liés à la mise en œuvre à la transformation numérique du MASA. De manière générale, les dépenses de l’activité « applicatifs » s’inscrivent pour l’essentiel au sein de programmes pluriannuels de fonctionnement ou d’investissements, dont certains associent des partenaires extérieurs (autres ministères, opérateurs, DINUM, etc.), notamment ceux cités dans la feuille de route ministérielle « numérique et données publiques ».
 
@@ -8094,7 +7886,6 @@ L’activité « services mutualisés » inclut d’une part les composants appl
 - le maintien en conditions opérationnelles visant notamment la prise en compte d’évolutions et améliorations fonctionnelles et réglementaires (MCO) et la transformation numérique du MASA conformément aux orientations retenues dans la feuille de route « Numérique et données publiques ».
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 En 2023, les principales actions ont porté sur les projets suivants :
 
@@ -8115,7 +7906,6 @@ Les dépenses d’investissement ont été précisées dans la rubrique relative
 Les dépenses d’intervention ont été détaillées dans la rubrique relative au fonctionnement. Elles concernent principalement le Gouvernement de Polynésie pour 500 000 € en AE=CP (cf. « Autres financements de personnels ») et FranceAgriMer pour 120 026 € en AE=CP (cf. « Politique informatique »). Par ailleurs, 24 700 € ont été versés à des associations dans le cadre des actions de communication.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8156,7 +7946,6 @@ Par ailleurs, 1 281 715 € de crédits de paiements ont été versés à diffé
 - Concernant les différents établissements d’enseignement et de recherche, les paiements, soit 1 161 689 €, concernent l’organisation de formations ou la participation aux frais de fonctionnement immobilier (essentiellement fluides).
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8194,7 +7983,6 @@ Par ailleurs, 1 281 715 € de crédits de paiements ont été versés à diffé
 Le schéma d’emplois exécuté est de 0 ETP, conformément à la prévision.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -8233,7 +8021,6 @@ L’INFOMA a connu en 2023, un important surcroît d’activités avec l’accom
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 Par ailleurs, dans le cadre de la mise en place par le MASA d’une police sanitaire unique en matière de sécurité des aliments, mission auparavant partagée entre la DGAL et la DGCCRF, une subvention de 0,20 M€ avait été budgétée en en loi de finances pour 2023. Celle-ci ayant été versée en avance de phase (fin 2022), les crédits alloués à l’INFOMA en 2023 ont été minorés à due concurrence.
 
@@ -8268,7 +8055,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t141 pages=228 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8315,7 +8101,6 @@ L’INFOMA génère une trésorerie de 2,63 M€, nettement supérieure aux pré
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 <!-- tableau id=p229-t130 pages=229 -->
 - **Unité** : (en milliers d'euros)
@@ -8379,7 +8164,6 @@ L’INFOMA génère une trésorerie de 2,63 M€, nettement supérieure aux pré
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p230-t127 pages=230 -->
 - **Unité** : (en milliers d'euros)
@@ -8419,7 +8203,6 @@ Pour mémoire, le plafond relatif au personnel permanent rémunéré par le prog
 # PROGRAMME 381 : Allègements du coût du travail en agriculture (TODE-AG)
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8442,7 +8225,6 @@ Dans ce contexte, le dispositif d’exonération applicable pour l’emploi de t
 ##### INDICATEUR 1.1 : Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8473,7 +8255,6 @@ Dans le secteur agricole, et notamment dans les secteurs des fruits et légumes 
 La part du travail salarié progresse en agriculture et compte tenu de la nature et de la temporalité des travaux agricoles, le travail saisonnier constitue une part importante (près de 70 % des contrats pour un peu plus de 30 % des heures travaillées) du salariat agricole avec des durées de contrat assez courtes (20 jours en moyenne). La France, par la conjonction d’un haut niveau de salaire minimum et d’un haut niveau de charges patronales, se caractérise par un coût du travail en agriculture plus élevé que ses principaux concurrents. Dans ce contexte, l’allégement du coût du travail de la main d’œuvre saisonnière est nécessaire pour permettre aux employeurs de recruter les personnels utiles à la réalisation des travaux agricoles intensifs dans un laps de temps réduit comme la vendange ou la récolte des fruits et légumes. Cet enjeu est évalué par l’indicateur « Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole ». A noter toutefois que l’évolution de cet indicateur ne peut être exclusivement liée au seul dispositif d’exonération de cotisations et contributions sociales, la survenue d’aléas climatiques, sanitaires ou économiques pouvant avoir des répercussions fortes sur une filière et ayant des conséquences directes sur l’emploi saisonnier.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -8508,7 +8289,6 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8549,7 +8329,6 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8571,7 +8350,6 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 ## Justification au premier euro
 
@@ -8617,7 +8395,6 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 La mise en réserve initiale du programme 381 s’établissait à 21 350 000 € en AE et en CP. Un surgel de 4 270 000 € en AE et en CP a été appliqué sur ce programme. Ces crédits mis en réserve ont été dégelés dans le cadre de la mise en œuvre du schéma de fin de gestion.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t171 pages=238 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8651,7 +8428,6 @@ La mise en réserve initiale du programme 381 s’établissait à 21 350 000 €
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 ### Justification par action
 
@@ -8685,7 +8461,6 @@ Ce dispositif prévoit que les employeurs relevant du régime agricole et employ
 La suppression de ce dispositif a été envisagée pour 2019, compte tenu du renforcement des allègements généraux de cotisations sur les bas salaires cette année-là (en substitution au crédit d’impôt pour la compétitivité et l’emploi – CICE). Néanmoins, un dispositif transitoire a finalement été maintenu jusqu’en 2020 inclus, prolongé une première fois jusqu’en 2022, puis une nouvelle fois jusqu’à fin 2025.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 En février 2024, le Premier ministre a annoncé une série de mesures destinées à répondre aux demandes exprimées par les agriculteurs. Ces mesures intègrent un volet « Compétitivité » qui prévoit la pérennisation du dispositif TO-DE pour les travailleurs saisonniers au-delà du 31 décembre 2025 ainsi que le relèvement du plateau d’exonération total de 1,2 à 1,25 SMIC.
 
@@ -8700,7 +8475,6 @@ Le coût total du dispositif TO-DE pour 2023 s’est élevé à 567,6 M€ dont 
 # PROGRAMME 382 : Soutien aux associations de protection animale et aux refuges
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8719,7 +8493,6 @@ L’objectif est d’améliorer le soutien aux associations de protection animal
 - Établir des conventions financières avec les associations nationales partenaires, en commençant par les associations permettant le retrait des animaux de rente. Le programme 382 a été axé pour sa première année sur les aides aux associations détenant des animaux de rente, car dans le cadre du plan de relance, la priorité a été donnée aux animaux de compagnie qui ont bénéficié d’une aide de 35 millions d’euros.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8730,7 +8503,6 @@ Deux associations nationales hébergeant uniquement des animaux de rente sont pa
 Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les crédits correspondants sont intégrés au programme 206, de même que le reste des crédits non consommés en 2023 (dans la limite de 2 % pour les crédits de paiement, ainsi que le prévoit la règle transversale relative aux reports).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -8763,7 +8535,6 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8806,7 +8577,6 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -8850,7 +8620,6 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t171 pages=247 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8884,7 +8653,6 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8917,7 +8685,6 @@ La création de ce nouveau programme et le déploiement des actions de façon pr
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 ##### Sous-action 038201001001
 

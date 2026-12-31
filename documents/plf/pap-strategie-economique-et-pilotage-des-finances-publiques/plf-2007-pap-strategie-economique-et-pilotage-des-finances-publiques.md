@@ -76,12 +76,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 STRATÉGIE ÉCONOMIQUE ET PILOTAGE DES FINANCES PUBLIQUES RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 STRATÉGIE ÉCONOMIQUE ET PILOTAGE DES FINANCES PUBLIQUES RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 STRATÉGIE ÉCONOMIQUE ET PILOTAGE DES FINANCES PUBLIQUES RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -117,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 STRATÉGIE ÉCONOMIQUE ET PILOTAGE DES FINANCES PUBLIQUES RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -146,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État Programme n° 221 13 -->
 
 ## PROGRAMME 221
 
@@ -165,7 +160,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Stratégie économique et financière et réforme de l’État Programme n° 221 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -180,7 +174,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 \1. assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales ; 2. contribuer à l'accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d'application de la législation fiscale ; 3. assurer la transposition des directives européennes dans les délais ; 4. fournir aux administrations un appui efficace dans la mise en œuvre de la modernisation de l’État ; 5. accroître le recours à l’administration électronique dans les relations entre l’administration et les usagers ; 6. améliorer la qualité de service aux administrations dans le domaine des systèmes d’information financière de l’État ; 7. améliorer la qualité du volet performance du budget de l’État.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État PROJET ANNUEL DE PERFORMANCES Programme n° 221 15 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -217,7 +210,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 - INDICATEUR 7.1 : Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l’Etat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -250,7 +242,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État CRÉDITS DU PROGRAMME Programme n° 221 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -281,7 +272,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -303,7 +293,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État CRÉDITS DU PROGRAMME Programme n° 221 19 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -329,7 +318,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Stratégie économique et financière et réforme de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -359,7 +347,6 @@ Action n°04 (18,69%)
 Action n°05 (15,59%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie économique et financière et réforme de l’État 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -380,7 +367,6 @@ Piloté par le directeur du service à compétence nationale (SCN SIFE, Agence p
 Le programme est structuré en 5 actions : 1) définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen, qui correspond aux moyens mis à la disposition de la direction générale du Trésor et de la politique économique (DGTPE). Cette action est structurée en trois finalités : études, prévisions et analyses préparant la décision publique ; politique financière et négociation économique et financière (compétences d’analyse financière et de négociation économique et financière pour la préservation des intérêts économiques français et l’insertion optimale de l’économie française dans une économie mondiale globalisée) ; construction économique de l’Europe et gouvernance économique, par la production de comparaisons et d’analyses internationales et par la préparation et la mise en œuvre de la politique commerciale internationale de la France ; 2) politique des finances publiques et analyse de la performance des politiques publiques, qui reposent sur les moyens alloués à la direction du budget. Cette action correspond à la préparation et au suivi de l’exécution du budget de l’État et à la mise à disposition du Gouvernement de toutes analyses utiles sur les mesures susceptibles d’induire des conséquences budgétaires ou en termes de performance des politiques publiques ; 3) élaboration de la législation fiscale, relevant essentiellement de la direction de la législation fiscale au titre de ses missions d’expertise juridique et budgétaire et d’élaboration de normes fiscales ; 4) modernisation de l’État, qui correspond aux moyens alloués à la direction générale de la modernisation de l’État (DGME). Cette action identifie les travaux interministériels liés à l’amélioration de la qualité du service rendu aux usagers et à la recherche d’une utilisation plus performante de l’argent public, qui comportent des actions de modernisation de la gestion publique, de simplification des procédures administratives, d’amélioration de la qualité de service, de développement de l’administration électronique, ainsi que la conduite du programme d’audits de modernisation ; 5) systèmes d’information financière de l’État, qui correspond aux moyens alloués à l’AIFE pour financer les systèmes d’information budgétaire, financière et comptable de l’État. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Stratégie économique et financière et réforme de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
@@ -393,7 +379,6 @@ ACTION n° 04 : Modernisation de l’Etat
 ACTION n° 05 : Systèmes d’information financière de l’Etat
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie économique et financière et réforme de l’État 23 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -420,7 +405,6 @@ Cette action, mise en œuvre par la Direction Générale du Trésor et de la Pol
 Cette finalité concentre les activités nécessitant une expertise financière pour conseiller le ministre chargé des finances et mettre en œuvre les décisions du Gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux. L’objectif qui dicte l’action de la DGTPE est de stimuler la croissance de l’économie française, de défendre ses intérêts dans une économie globalisée, avec le souci de protéger les épargnants, les emprunteurs, les investisseurs et les assurés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Stratégie économique et financière et réforme de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Dans ce cadre, la DGTPE contribue ainsi plus particulièrement :
 
@@ -449,7 +433,6 @@ Cette finalité est mise en œuvre sous deux formes :
 - La préparation et mise en œuvre de la politique commerciale extérieure de la France : la politique commerciale, qui régit nos échanges de biens et de services, joue un rôle de plus en plus déterminant pour le développement des économies, comme pour notre société. Pour la France, cette politique est définie en concertation avec ses partenaires européens au niveau communautaire depuis le traité de Rome. Elle se traduit par des accords tant multilatéraux, à l’Organisation Mondiale du Commerce (OMC) notamment, que bilatéraux, entre l’Union européenne et des pays ou groupes de pays tiers, accords qu’il convient d’élaborer, de négocier puis de faire respecter. Sous l’autorité du Gouvernement, la DGTPE prépare et met en œuvre la politique commerciale extérieure de la France. Elle représente la France au Comité 133 qui assiste la Commission dans l’élaboration de la politique commerciale de l’Union européenne. La DGTPE s’appuie sur le réseau international du MINEFI, dans lequel elle a notamment organisé un réseau mondial de 18 correspondants multilatéraux et 4 correspondants en propriété intellectuelle. Un réseau « lutte contre la contrefaçon » a également été mis en place en 2004. Cette composante contribue à l’ouverture des marchés extérieurs de biens et de services, dans un sens favorable aux intérêts offensifs de la France. L’accent est mis essentiellement sur l’avancée des négociations multilatérales en matière d’agriculture, d’industrie et de services et sur l’établissement d’accords préférentiels entre l’Union et les pays tiers. La politique commerciale n’a pas pour seul objectif l’ouverture des marchés. Il est tout aussi important qu’elle s’accompagne de la définition de règles, nécessaires au développement harmonieux des échanges internationaux.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie économique et financière et réforme de l’État 25 -->
 
 L’existence d’une institution multilatérale, l’OMC, garante de règles communes à l’ensemble de ses membres et approuvées à l’unanimité, est le meilleur garant d’un commerce équitable. Mais il faut que ce cadre progresse et que les règles communes soient respectées : c’est le rôle des instruments de politique commerciale (antidumping, anti-subvention, sauvegarde) et des procédures engagées devant l’organe de règlement des différends de l’OMC. La DGTPE participe également, à l’OCDE, à l’élaboration d’un cadre international offrant des conditions de concurrence loyale en matière de crédits à l’exportation. Enfin, comme les Gouvernements et la société civile militent en faveur d’une plus grande cohérence entre la politique commerciale et les autres politiques publiques (développement durable, santé, éducation, diversité culturelle, etc), la DGTPE s’attache tant au niveau international (au Conseil de l’Union européenne, à l’OCDE et aux côtés des institutions de Bretton Woods et des Nations Unies) qu’au plan national dans les diverses instances de coordination existantes, à ce que les politiques françaises en matière de développement et de commerce soient cohérentes. Cette action retrace les moyens en personnel et de fonctionnement nécessaires à l’ensemble de ces activités. Les politiques d’interventions et celles faisant l’objet de dispositions spécifiques de la LOLF (crédits évaluatifs et comptes spéciaux) sont retracées par ailleurs au sein d’autres programmes. La part la plus significative des crédits de fonctionnement de l’action est consacrée au remboursement des missions d’intérêt général exécutées par la Banque de France pour le compte de l’État. ACTION n° 02 Politique des finances publiques et analyse de la performance des politiques publiques
 
@@ -458,7 +441,6 @@ L’existence d’une institution multilatérale, l’OMC, garante de règles co
 La politique des finances publiques vise à assurer le financement soutenable des politiques publiques dans le cadre de la politique économique du gouvernement et veille à l’amélioration de l’efficacité des dépenses publiques. Cette action est mise en œuvre par la direction du budget. La direction du budget propose au ministre une stratégie relative à la politique budgétaire et à l’évolution des finances publiques pour l’ensemble des administrations publiques. Elle prépare le budget de l’État dans les projets de lois de finances et met en œuvre les lois de finances. Elle contribue également à la préparation du projet de loi de financement de la sécurité sociale en liaison avec la direction de la sécurité sociale (DSS). La formulation de la stratégie des finances publiques trouve son expression lors du débat d’orientation budgétaire, lors des débats sur le projet de loi de finances et sur le projet de loi de financement de la sécurité sociale et dans le programme de stabilité, préparé en liaison avec la direction générale du Trésor et de la politique économique (DGTPE) et déposé chaque année auprès de la Commission européenne par le Gouvernement. La déclinaison opérationnelle de la stratégie financière des administrations publiques intervient dans le projet de loi de finances et le projet de loi de financement de la sécurité sociale de l’année. La procédure de préparation du budget de l’État est organisée par la direction du budget de façon à respecter les délais constitutionnels. Pour nourrir les objectifs stratégiques, il est nécessaire de pouvoir effectuer des choix sectoriels, et donc des redéploiements au profit des priorités gouvernementales, à partir des dotations budgétaires existantes. Les marges de manœuvre doivent alors être dégagées par un examen critique des dépenses de l’État, en recherchant le meilleur rapport efficacité/coût des actions engagées au regard des objectifs poursuivis. La direction du budget est amenée à proposer au Gouvernement des pistes d’amélioration, en amont des décisions. En outre, pour faciliter la définition et la mise en œuvre de la stratégie financière des administrations publiques, la direction du budget est ainsi amenée à proposer des améliorations de la gouvernance globale des finances publiques en s’inspirant notamment d’exemples étrangers. Le passage d’une culture de moyens à une culture de résultat qu’appelle la mise en œuvre de la LOLF passe par l’instauration, au cœur de la procédure budgétaire, d’un dialogue avec les ministères sur la performance des politiques publiques, centré sur les objectifs de ces politiques, les résultats obtenus et le rapport coût/efficacité des actions menées. Dans ce cadre, la direction du budget pilote la discussion des projets annuels de performances et des rapports annuels de performances (discussion avec les ministères sur les stratégies, les objectifs et les indicateurs retenus, sur les valeurs cibles proposées, analyse des résultats obtenus, amélioration de la qualité méthodologique des indicateurs). En améliorant la lisibilité et le contenu des documents budgétaires, la direction du budget donne également au Parlement et aux citoyens les moyens de mieux contrôler la dépense publique et son efficacité et de mieux suivre la performance des administrations. Au-delà, la direction du budget développe et pilote des outils novateurs (comme le Forum de la performance, ou le jeu « Cyber-Budget », sur Internet) pour améliorer la maîtrise des grands enjeux des finances publiques par les Français et améliorer la prise de conscience sur la situation des comptes publics et des grands défis à relever en matière budgétaire. Lorsque le vote du budget est intervenu, la direction du budget est chargée d’informer le Gouvernement sur les conditions d’exécution du budget voté et également de lui proposer les mesures permettant d’assurer un pilotage conforme aux objectifs stratégiques adoptés en loi de finances ; dans cette mission, elle s’appuie sur le réseau du contrôle financier, dont les missions ont été recentrées vers le contrôle des risques et l’analyse du caractère soutenable de la dépense. Pouvoir en permanence rendre compte au Gouvernement de la situation budgétaire et proposer les mesures aptes à maîtriser la trajectoire des finances publiques nécessite une implication forte dans tous les champs d’activité du Gouvernement. Celle-ci se manifeste en particulier par la participation à des travaux interministériels, éventuellement de nature législative ou réglementaire, ainsi que par l’exercice de la tutelle sur certains établissements et entreprises publics. La direction du budget a engagé un vaste chantier de transformation, qui va la conduire à adapter son organisation aux mutations de ses missions, développant notamment une culture de réseau pour faire évoluer ses modes de relation avec son environnement, améliorant la consolidation toutes administrations publiques et la prise en compte des dépenses fiscales, et renforçant sa vision pluriannuelle. ACTION n° 03 Elaboration de la législation fiscale
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Stratégie économique et financière et réforme de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 3,5 %
 
@@ -467,7 +449,6 @@ La finalité de cette action est d’aider le Gouvernement à définir sa politi
 - des parlementaires. A ce titre, elle élabore des projets de réponses aux questions écrites et orales des députés et sénateurs, prépare des rapports d’information présentés par le Gouvernement aux assemblées sur l’application de certains textes et sur le bilan de l’application de mesures fiscales et estime l’évolution des dépenses fiscales qui sont recensées dans une annexe à la loi de finances ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie économique et financière et réforme de l’État 27 -->
 
 - des contribuables. Cette mission d’information peut prendre plusieurs formes telles que, par exemple, la participation aux actions de communication, la présence dans des colloques, la publication des instructions ou l’interprétation de textes ;
 
@@ -478,7 +459,6 @@ La finalité de cette action est d’aider le Gouvernement à définir sa politi
 La modernisation de l’État vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. Il s’agit d’élever durablement le niveau de performance de l’État en développant une dynamique de progrès continu qui se traduit par des améliorations concrètes dans la mise en œuvre des politiques publiques. Elle s’appuie sur l’ensemble des leviers de modernisation et notamment sur la dynamique créée par la loi organique relative aux lois de finances du 1er  août 2001 (LOLF), applicable dans son intégralité depuis le 1er janvier 2006, sur les opportunités offertes par les nouvelles technologies et le développement de l’administration électronique, ainsi que sur la nécessité de toujours mieux répondre aux attentes des usagers en termes de qualité et de simplicité. Cette action est pilotée par la direction générale de la modernisation de l’État (DGME), qui a été créée par le décret n° 2005-1792 du 30 décembre 2005 sur la base du regroupement de quatre structures préexistantes à l’initiative du ministre délégué au budget et à la réforme de l’État. Cette direction a pour mission de coordonner, d’aider et d’inciter, au niveau interministériel, les administrations en vue de moderniser les modes de fonctionnement et de gestion de l’État pour améliorer le service rendu aux usagers, contribuer à une utilisation plus performante des deniers publics et mobiliser les agents publics pour l’atteinte des objectifs des politiques de l’État. Elle travaille avec l’ensemble des administrations, services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales, pour construire les référentiels et le cadre de la modernisation, accompagner les expérimentations, veiller à leur généralisation et mutualiser les bonnes pratiques. Il s’agit de donner du rythme et de veiller à la cohérence générale des actions de modernisation, en travaillant avec et pour les administrations. Parmi les travaux prioritaires le programme d’audits de modernisation décidé par le Gouvernement permet d’impulser cette dynamique et d’identifier des gains de qualité de service et des gains de productivité. Dans le cadre de programmes de modernisation cohérents, la transformation des administrations doit être recherchée par une refonte des processus, des systèmes d’information, des organisations et des métiers. Les travaux interministériels de modernisation de l’État couvrent trois thématiques principales : 1) La modernisation de la gestion publique permet de promouvoir une culture de performance. Avec la loi organique relative aux lois de finances du 1er août 2001 (LOLF), le cadre d’une nouvelle gestion publique est en place, qui met les gestionnaires en situation de responsabilité. La nouvelle approche managériale instituée par la LOLF doit être appropriée par l’ensemble des gestionnaires publics pour réaliser toutes les potentialités du nouveau cadre de gestion à travers un meilleur pilotage des politiques publiques. Les évolutions de l’organisation des administrations centrales et déconcentrées doivent être conçues en cohérence avec les principes de la nouvelle gestion publique. La modernisation de la gestion passe également par le développement du contrôle de gestion et des outils de gestion, ainsi que par l’optimisation des fonctions de soutien (achats, immobilier, gestion administrative des personnels et de la paye). 2) Le développement de la qualité de service et la simplification des procédures permettent d’améliorer la relation à l’usager. Cela passe par la simplification du droit, la réduction de la charge administrative pesant sur les entreprises et les particuliers, la rationalisation de la création et du fonctionnement des commissions administratives, ainsi que le développement de référentiels de qualité de service.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Stratégie économique et financière et réforme de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 3) La généralisation de l’administration électronique permet d’offrir de nouveaux services, de réaliser des gains de productivité, d’améliorer le travail des agents et de nouer des relations entre les acteurs du service public (État, collectivités territoriales, sphère sociale). Le schéma directeur Adèle 2010 permet de structurer et mutualiser les initiatives de développement de l’administration électronique, en s’appuyant sur des référentiels garantissant la sécurité et l’interopérabilité des systèmes d’information. De nouveaux services en ligne sont proposés aux usagers (formulaires, changement d’adresse, actes de naissance et demandes de subvention en ligne). Des projets pilotes permettent d’explorer de nouvelles opportunités pour l’administration, comme par exemple les relais de services publics, le portail personnalisé mon.service-public.fr ou le géoportail (informations géographiques en ligne). ACTION n° 05 Systèmes d’information financière de l’Etat
 
@@ -511,7 +491,6 @@ Le progiciel ACCORD LOLF est une composante majeure du « Palier 2006 ». L’AI
 L’objectif de mettre en place un système intégré couvrant l’ensemble des acteurs de la gestion publique demeure prioritaire, même si son calendrier est aujourd’hui dissocié de celui de la LOLF. Ce système-cible, appelé Chorus, sera conçu comme un puissant levier de modernisation et d’amélioration de la productivité au service de la LOLF, une étude portant sur la réingénierie des processus financiers ayant été lancée à cette fin à l’automne 2004 avec la direction de la réforme budgétaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie économique et financière et réforme de l’État 29 -->
 
 Le périmètre fonctionnel du système Chorus comprend :
 
@@ -534,7 +513,6 @@ Le périmètre fonctionnel du système Chorus comprend :
 Pour la définition et la mise en place des nouveaux systèmes d’information, l’AIFE participe et anime le pilotage interministériel de la réforme. L’AIFE conduit ses travaux sous l’autorité du comité d’orientation stratégique placé auprès du Ministre de l’économie, des finances et de l’industrie. Cette instance de gouvernance des systèmes d’information budgétaire, financière et comptable de l’État associe les directeurs des affaires financières de cinq ministères, les directeurs du budget, de la comptabilité publique, de la modernisation de l’État et des affaires juridiques ainsi que des représentants des services déconcentrés. L‘ensemble des directeurs des affaires financières participe au comité directeur, présidé par le directeur de l’AIFE et en charge de définir et d’assurer le suivi du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -571,7 +549,6 @@ Précisions méthodologiques : Source des données : Pour 2005 (respectivement 2
 Précisions méthodologiques : Sources des données : Il s’agit des recettes fiscales nettes (des remboursements et dégrèvements) affectées au budget. Source des données : Pour 2006, la prévision est celle inscrite dans la loi de finances initiales pour 2006 (I de l’article 66). A l’heure d’impression des projets annuels de performances, la prévision 2007 du Gouvernement en matière de recettes fiscales n’a pas encore été arrêtée. Pour 2005, la réalisation est celle de l’exécution budgétaire présentée le 24 janvier 2006 aux commissions des finances de l’Assemblée nationale et du Sénat.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 31 -->
 
 ## OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale (du point de vue du citoyen)
 
@@ -590,7 +567,6 @@ Précisions méthodologiques : Le premier sous-indicateur retient la date de pub
 Les normes européennes contribuent à renforcer l’harmonisation des conditions économiques et sociales dans lesquelles évoluent les citoyens et des entreprises de l’Union européenne. La participation de la France à ce processus à la fois en amont et en aval permet d’asseoir sa position dans la négociation européenne. Le degré de transposition de la norme européenne dans le droit français est en particulier un facteur de crédibilité du pays. L’objectif porte en conséquence sur l’amélioration de la qualité de cette production en accroissant le nombre de textes qui sont élaborés en conformité avec le calendrier initialement prévu par chaque directive.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Le premier indicateur mesure la réduction du flux de directives non transposées dans les délais et le second indicateur la diminution du stock de directives non transposées dans les délais. La lecture des résultats des années antérieures montre que l’effort de transposition porte dans un premier temps sur la résorption du stock de directives à transposer. L’objectif est de parvenir en 2008 à un apurement complet du stock et la transposition des directives l’année même où les délais de transposition arrivent à échéance. Il convient néanmoins de relever que le calendrier des transpositions par voie législative peut échapper aux services qui ne maîtrisent pas l’inscription à l’ordre du jour parlementaire.
 
@@ -621,7 +597,6 @@ Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’i
 Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le stock est constitué par l’ensemble des directives dont la date de transposition est dépassée, c’est-à-dire le stock des directives de l’année n-1 auquel s’ajoute le flux de l’année.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 33 -->
 
 ## OBJECTIF n° 4 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat (du point de vue de l’usager)
 
@@ -640,7 +615,6 @@ Précisions méthodologiques : Source des données : enquête réalisée par la 
 Pour accélérer la mise en œuvre de l’administration de service centrée sur les besoins des usagers, le Gouvernement a décidé, dans le cadre du programme Adèle, d’intensifier la création de nouveaux services dématérialisés, et d’enrichir ou de faire évoluer les services existants, afin qu’ils répondent de mieux en mieux aux attentes de leurs publics. A cette fin, une évaluation de l'offre, à travers le degré de réalisation des mesures (projets) du programme Adèle, sera présentée chaque année, afin d’en rendre compte au Gouvernement, au Parlement et aux citoyens. Des services nouveaux ou enrichis, dont la description figure dans le programme Adèle, auront été ouverts durant la période 2004-2007. Dès leur ouverture au public, ces services sont présentés et référencés sur le portail www.service-public.fr. Une cellule « usagers » sera constituée, dont l’objectif sera double : recueillir le souhait des usagers lors de l’élaboration des projets et s’assurer de l’adéquation des applications développées avec leurs attentes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Stratégie économique et financière et réforme de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 L’indicateur « État d’avancement du programme Adèle » rend compte de l’efficacité des actions d’animation, de coordination et d’impulsion pour la mise en œuvre du programme « Adèle » par les différentes administrations.
 
@@ -673,7 +647,6 @@ Pour le passage à la gestion de la loi de finances en mode LOLF à compter du 1
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 35 -->
 
 L’indicateur étant basé sur une enquête de satisfaction mise en œuvre depuis 2006, les données antérieures à cette date ne peuvent être complétées. Leviers d’action envisagés pour atteindre l’objectif : principe d’une enquête semestrielle auprès d’un « panel » d’utilisateurs représentatifs des différents niveaux (maîtrise d’ouvrage, directions  financières des ministères, utilisateurs de base). A l’heure d’impression des projets annuels de performances, la première enquête vient de se terminer et les dépouillements sont en cours. L’enquête permettra de déterminer les niveaux de services atteints par l’AIFE en regard des attentes des différents « clients ». Un plan projet permettra de suivre l’évolution des demandes et les correctifs à appliquer pour permettre d’améliorer le niveau de performance. OBJECTIF n° 7 :  Améliorer la qualité du volet performance du budget de l’Etat (du point de vue de l’usager)
 
@@ -694,7 +667,6 @@ Avec la LOLF, le budget de l’État s’enrichit d’un volet performance dans 
 Précisions méthodologiques Ces cinq sous-indicateurs sont calculés en proportion de l’ensemble des indicateurs figurant dans les projets annuels de performance des programmes du budget général. La valeur de l’année N correspond au travail coordonné par la direction du budget durant l’année N pour les projets annuels de performance pour N+1 et pour les rapports annuels de performance pour N-1. Les indicateurs du budget général sont répartis en trois catégories : les indicateurs d’efficacité (du point de vue du citoyen), les indicateurs de qualité (du point de vue de l’usager) et les indicateurs d’efficience (du point de vue du contribuable). Le Parlement ayant souhaité un rééquilibrage entre ces trois catégories d’indicateurs, en renforçant la part réservée à la qualité de service et à l’efficience de la gestion, la répartition entre les trois catégories est tout d’abord indiquée (à partir de 2005, le total des trois premiers sous-indicateurs est donc de 100%). Par ailleurs est indiquée, pour l’ensemble des indicateurs du budget général, la part de ceux ayant une cible à trois ans et plus (soit 2009 et plus, pour le PLF 2007). Enfin est précisée, pour l’ensemble des indicateurs du budget général, la proportion de ceux considérés comme documentés, c’est-à-dire contenant une prévision pour N+1, une année-cible et une valeur pour cette année-cible. L’année-cible est ici 2007, dans l’attente de la construction de l’indicateur synthétique évoqué plus haut.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -733,7 +705,6 @@ Précisions méthodologiques Ces cinq sous-indicateurs sont calculés en proport
 La répartition des emplois pour 2006 mentionnée dans le premier tableau relatif aux dépenses de personnel ci-dessus est celle qui figurait dans le projet annuel de performances pour 2006.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 37 -->
 
 Toutefois, s’agissant de la première année d’application de la loi organique relative aux lois de finances (LOLF), il était inévitable que la répartition indiquée fasse l’objet d’ajustements (notamment en ce qui concerne la répartition entre les catégories A et A+). Par ailleurs, l’effet de diverses décisions prises en fin de gestion 2005 et en gestion 2006, dans l’esprit même de la LOLF, a conduit à actualiser la répartition des emplois pour 2006 de la façon suivante :
 
@@ -774,7 +745,6 @@ Toutes catégories confondues, 76 départs définitifs sont prévus, dont 7 au t
 Toutes catégories confondues, 123 entrées sont prévues, dont 116 au titre des recrutements externes de titulaires ou de contractuels. Les autres entrées concernent pour 7 ETP les retours (de congés de longue durée, par exemple) et les entrées en provenance d’autres catégories d’emplois. Les transferts d’emplois intéressant ce programme sont principalement internes au MINEFI (services statistiques ministériels et contrôle général économique et financier pour l’essentiel). Le seul transfert externe bénéficie aux services du Premier ministre (délégation interministérielle à la coupe du monde de rugby). Les dates moyennes d’entrée sont estimées au 1er avril pour les agents de catégorie A+, au 1er avril pour les agents de catégorie A, au 1er juillet pour les agents de catégorie B et au 1er juillet pour les agents de catégorie C.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales :
 
@@ -810,7 +780,6 @@ Publique provisionnées à hauteur de 0,07 million d’euros ;
 - la prise en considération de la performance par un intéressement lié aux résultats.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -834,7 +803,6 @@ Les prestations sociales et allocations diverses prises en charge par l’Etat d
 - les congés de longue durée (revenu de substitution des agents en position de CLD), - les revenus de remplacement du congé de fin d’activité, - le capital décès, - les accidents de service / accidents du travail et maladies professionnelles, les allocations pour perte d’emplois et les allocations d’invalidité temporaire, - les remboursements de frais de transport.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## L’ACTION SOCIALE INTERMINISTÉRIELLE
 
@@ -853,7 +821,6 @@ L’action sociale du MINÉFI est mise en œuvre dans le cadre d’une politique
 - les subventions interministérielles pour séjours d’enfants : 0,5 million d’euros de dépenses en 2005 pour 10 134 bénéficiaires et 103 769 jours subventionnés (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale du MINÉFI) ; il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 41 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -889,7 +856,6 @@ Cette action supporte 694 ETPT de la direction générale du Trésor et de la po
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les moyens de fonctionnement courant de la direction générale du Trésor et de la politique économique, y compris les dépenses immobilières et logistiques, sont imputés sur le programme « Conduite et pilotage des politiques économique, financière et industrielle » (action n° 05, Prestations d’appui et de support). Les crédits portés par cette action correspondent aux dépenses suivantes : Rémunération des prestations réalisées par la Banque de France et l’Institut d’émission des départements d’Outre-mer pour le compte de l’État (146,20 millions d’euros en AE et en CP) : Aux termes de l'article L.141-6 du code monétaire et financier, l'État doit rembourser à la Banque de France les coûts qu'elle engage dans l'exercice des missions d'intérêt général qui lui sont confiées. Ces missions, qui font chacune l'objet d'une convention entre l'État et la Banque de France, sont au nombre de huit :
 
@@ -918,7 +884,6 @@ Les moyens de fonctionnement courant de la direction générale du Trésor et de
 - l'IEDOM est chargé de mettre en circulation et de retirer les pièces dans les DOM, à Mayotte et à Saint-Pierre-et-Miquelon. L’État devrait par ailleurs être amené à compenser les charges de l’Institut d’émission d’Outre-mer (IEOM) liées à l’extension dans les collectivités d'outre-mer (ex-TOM : Wallis-et-Futuna et la Nouvelle-Calédonie) du dispositif de lutte contre le surendettement dont l’IEOM devrait assurer le secrétariat en application de la décision de mai 2006 de son conseil de surveillance. Audits, études économiques et financières (5,45 millions d’euros en AE et 5,29 millions d’euros en CP) : 4,30 millions d’euros en AE et en CP sont destinés à financer les études et contrats de prestations de service passés par l'Agence des participations de l'État (APE). Ces études et contrats portent principalement sur le montage d'une opération de cession d’une participation mais aussi sur des travaux d'évaluation d'un actif ou les perspectives stratégiques d’une entreprise ; les contractants sont des banques d'affaires, des cabinets d'avocats et des cabinets d'audit et de conseil. Ces crédits permettent également de rémunérer le prestataire qui assiste l'APE dans l'établissement des comptes combinés des principales entreprises contrôlées par l'État. Le solde de cette enveloppe (1,15 million d’euros en AE et 0,99 million d’euros en CP) est essentiellement consacré au financement d’audits à la demande du Comité interministériel de restructuration industrielle (CIRI) ou des Comités départementaux d’examen des problèmes de financement des entreprises (CODEFI). Dans le cadre de leur mission de prévention et de traitement des difficultés des entreprises, le CIRI et les CODEFI ont en effet la faculté de demander la réalisation d’audits destinés à mieux cerner la nature des difficultés rencontrées par les entreprises examinées et ses perspectives de redressement. Ils permettent ainsi de préciser la nature et les modalités d'intervention des acteurs publics.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 43 -->
 
 Moyens de fonctionnement de l’Agence France Trésor (Service à compétence nationale Agence de la dette, 1,67 million d’euros en AE et en CP) : Ces crédits correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor.
 
@@ -966,7 +931,6 @@ Cette action supporte 316 ETPT affectés à la direction du Budget. JUSTIFICATIO
 Les crédits de fonctionnement courant de cette action sont imputés sur le programme « Conduite et pilotage des politiques économique, financière et industrielle » (action n° 05, Prestations d’appui et support).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Sur le présent programme est inscrite une dotation de modernisation des outils de gestion budgétaire et comptable, d’un montant de 1,51 million d’euros en AE et 1,69 million d’euros en CP destinée à couvrir :
 
@@ -1004,7 +968,6 @@ Cette action supporte 189 ETPT affectés à la direction de la législation fisc
 Les dépenses concourant à cette action sont inscrites au sein de l’action soutien du programme « Gestion fiscale et financière de l’Etat et du secteur public local ». Elles feront l’objet d’une ventilation analytique dans le cadre de la comptabilité d’analyse des coûts. Les autres moyens de fonctionnement de la direction, notamment immobiliers et logistiques, sont supportés par le programme « Conduite et pilotage des politiques économique, financière et industrielle » (action n°05, Prestations d’appui et de support).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 45 -->
 
 <!-- tableau id=p045-t151 pages=45 -->
 - **Titre** : ACTION n° 04 : Modernisation de l’Etat
@@ -1056,7 +1019,6 @@ La dotation de fonctionnement d’un montant 54,54 millions d’euros en AE et d
 - Études relatives à des thématiques de modernisation : Dans le cadre d’un marché à bons de commandes, des études de modernisation peuvent être réalisées sur des sujets de prospective, d’analyse de l’existant, d’expertise ou d’étalonnage concurrentiel des organisations en fonction des problématiques interministérielles de modernisation de l’État traitées par l’ensemble des services de la DGME. Parmi ces études sont traités, en 2006, des sujets tels que les feuilles de route de modernisation des ministères, l’impact des nouveaux moyens de paiement, l’évolution de la Charte Marianne vers un référentiel de labellisation des services, les besoins de formation des ministères.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Communication : Les marchés de la communication sur la modernisation de l’État, y compris l’administration électronique, ont pour objet la promotion et l’accompagnement de la politique de changement de culture en concevant, réalisant et diffusant les outils média et hors média adaptés et en organisant les évènements nécessaires en termes de communication à destination des différents publics.
 
@@ -1085,7 +1047,6 @@ Ce domaine de la modernisation de la gestion publique a pour objectif d’éleve
 - Réingénierie des processus budgétaires et comptables :
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 47 -->
 
 Les travaux de réingénierie des processus budgétaires et comptables, lancés en 2005, se poursuivent en 2007. Ils visent à améliorer la qualité et l’efficience de ces processus en tirant les conséquences des innovations apportées par la LOLF, et en s’inscrivant dans la perspective du déploiement du nouveau système d’information financier de l’État Chorus. Les nouveaux processus budgétaires et comptables sont définis sur une base interministérielle, avant d’être déclinés et adaptés à chaque ministère.
 
@@ -1114,7 +1075,6 @@ Les travaux de réingénierie des processus budgétaires et comptables, lancés 
 - Conférence européenne de la qualité en 2008 : Il s’agit d’un événement exceptionnel qui s’inscrit dans le cadre de la présidence française de l’Union européenne au second semestre 2008. Un tel événement se préparant au moins deux ans à l’avance, il génère des dépenses obligatoires en 2007.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### 4. Administration électronique
 
@@ -1139,7 +1099,6 @@ La généralisation de l’administration électronique permet d’offrir de nou
 - Référentiels, mutualisation et pilotage de l’administration électronique : 3,20 millions d’euros en AE et 2,10 millions d’euros en CP sont consacrés à ces projets, qui recouvrent la mise au point de référentiels en matière d’interopérabilité et de sécurité des systèmes d’information (0,50 million d’euros en AE et en CP), la mise en place d’un réseau de ressources pour tous les acteurs de l’administration électronique, privés et publics (1,00 million d’euros en AE et 0,40 million d’euros en CP), l’évolution du site Admisource (1,30 million d’euros en AE et 0,90 million d’euros en CP), la poursuite du schéma directeur de l’administration électronique et la mutualisation des applications ministérielles et l’accompagnement du programme ADELE (0,40 million d’euros en AE et 0,30 million d’euros en CP).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 49 -->
 
 <!-- tableau id=p049-t177 pages=49 -->
 - **Titre** : ACTION n° 05 : Systèmes d’information financière de l’Etat
@@ -1175,7 +1134,6 @@ Cette action supporte 200 ETPT affectés au Service à compétence nationale « 
 En 2005 et en 2006, les moyens budgétaires de fonctionnement alloués directement (hors dépenses support) au service à compétence national (SCN) « Accord » puis au SCN « SIFE » (Système d’Information Financière de l’État) se sont élevés respectivement à 0,90 million d’euros et 1,70 million d’euros. Pour 2006, la montée en charge des équipes s’est traduite par une augmentation des dépenses corrélative à celle des effectifs et de l’activité : 1,70 million d’euros en AE et en CP ont été inscrits à ce titre dans la perspective d’un regroupement sur un site unique, situé en banlieue Est de Paris. L’augmentation du budget 2006 intégrait les frais de déménagement afférents à ce regroupement des 3 sites d’origine. Ce regroupement géographique s’expliquait par la nécessité, d’une part, de diminuer les charges locatives et, d’autre part, de pouvoir accueillir l’accroissement des effectifs induit par la mise en œuvre du palier 2006, puis par le projet CHORUS (environ 340 personnes en août 2005 et 100 à 150 personnes supplémentaires en 2006 – prestataires compris). Pour 2007, 1,50 million d’euros ont été inscrits pour assurer le fonctionnement courant du service, hors loyers. Les dépenses correspondant aux prestations support dont bénéficie l’AIFE sont imputées sur le programme « Conduite et pilotage des politiques économique, financière et industrielle » (action n° 05, Prestations d’appui et support).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p050-t141 pages=50 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1210,7 +1168,6 @@ Le décret n°2005-122 du 11 février 2005 portant création du service à comp�
 - La mise en œuvre du progiciel SAP, objet du marché notifié en mars 2006, nécessitera 7,58 millions d’euros en CP pour couvrir les dépenses d’acquisition et de maintenance des licences ainsi que les prestations de conception du futur produit ; -12,00 millions d’euros en AE et 6,00 millions d’euros en CP sont demandés en 2007 pour couvrir la mise en œuvre de l’infrastructure réseau et sécurité du projet CHORUS ; -47,00 millions d’euros en CP permettront de couvrir en 2007 le marché de développement et d’intégration du cœur et des pilotes CHORUS, qui est en cours de préparation ; -10,00 millions d’euros en AE et 8,29 millions d’euros en CP sont destinés au lancement d’un marché d’assistance à maîtrise d’ouvrage dans le cadre du projet CHORUS en complément de celui passé en 2006 pour accompagner le Palier 2006 et ACCORD LOLF ; -10,00 millions d’euros en AE et 1,00 million d’euros en CP serviront à couvrir la gestion des habilitations et des signatures électroniques.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 51 -->
 
 ## GRANDS PROJETS
 
@@ -1225,7 +1182,6 @@ La mise en œuvre des adaptations d’ACCORD 1 et 1 bis pour répondre aux besoi
 Le projet CHORUS, destiné à remplacer l’ensemble des applications figurant dans le périmètre du Palier 2006 à partir de 2008, offre, au-delà du cœur comptable, des options de gestion étendues (comptabilité des immobilisations, stocks, etc) Ce projet est conduit dans un esprit de redéfinition et de modernisation des processus de gestion. Le périmètre fonctionnel comprendra la gestion budgétaire et les trois volets de comptabilité prévus par la LOLF, au bénéfice de l’ensemble des services de l’État (administration centrale et déconcentrée). Il offrira des services nouveaux, propres à renforcer l’efficience des services. La réalisation du projet sur la base d’un progiciel de gestion intégré a amené l’AIFE à privilégier une solution en deux temps : choix d’un éditeur de progiciel et préconception au cours du second semestre 2005, par une procédure de dialogue compétitif, puis choix d’un intégrateur au cours du second semestre 2006. La procédure de dialogue compétitif destinée à choisir l’éditeur de progiciel a démarré en septembre 2005 et s’est soldée par la notification d’un marché à la société SAP en mars 2006 pour un montant de 32,00 millions d’euros. La mise en œuvre dès le début 2006 d’un marché d’intégration et de développement du cœur du système CHORUS et des pilotes d’industrialisation se poursuit avec une cible de notification fin du 4ème trimestre 2006 ou tout début 2007. La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un pilote en 2007 et 2008 et un déploiement en 2009.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p052-t147 pages=52 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -1238,7 +1194,6 @@ Le projet CHORUS, destiné à remplacer l’ensemble des applications figurant d
 Les crédits demandés sur le programme Stratégie économique et financière et réforme de l’Etat au titre du PLF 2007 font apparaître un montant des crédits de paiement (CP) de 44,71 millions d’euros supérieur aux autorisations d’engagement (AE). Cette différence s’explique essentiellement par la couverture en 2007 des marchés engagés en gestion 2006 par l’Agence pour l’informatique financière de l’Etat (AIFE) dans le cadre de la mise en place du projet Chorus, ainsi que de la couverture des marchés liés aux applications existantes, parmi lesquels la solution Palier 2006. Elle se traduit par une diminution des AE demandées en 2007 de 85 % par rapport à la LFI 2006, en hors titre 2 sur cette action du programme. Le montant des CP demandés en 2007 par l’AIFE est supérieur de 49,23 millions d’euros aux AE en dépenses d’investissement. Concernant les dépenses de fonctionnement, le montant des AE demandées sur le programme est supérieur de 4,52 millions d’euros aux CP. Cette différence est essentiellement due au fait que les projets de la DGME font l’objet de marchés pluriannuels. Ceux-ci supposent l’engagement en 2007 de tranches conditionnelles ou la poursuite de tranches à bons de commande des projets déjà initiés. Les autres dépenses de fonctionnement constituent essentiellement des dépenses annuelles dont la budgétisation est prévue pour un montant en AE équivalent à celui des CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État OPÉRATEURS Programme n° 221 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
 - **Titre** : OPÉRATEURS
@@ -1269,7 +1224,6 @@ L’AMF est une autorité publique indépendante qui a succédé en 2005 à la C
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Stratégie économique et financière et réforme de l’État Programme n° 221 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1324,7 +1278,6 @@ Systèmes d’information financière de l’État
 ## AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 55 -->
 
 <!-- tableau id=p055-t168 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1362,7 +1315,6 @@ Les effectifs de la DGTPE participent à la mise en œuvre de sept programmes du
 - conseiller le ministre de l’économie, des finances et de l’industrie ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Stratégie économique et financière et réforme de l’État Programme n° 221 ANALYSE DES COÛTS PLF 2007 -->
 
 - mettre en œuvre les décisions du gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux (gestion des participations financières, de la dette et de la trésorerie de l’État), ainsi que les moyens budgétaires qui y sont associés. L’action est par ailleurs le support des crédits rémunérant les prestations d’intérêt général fournies par la Banque de France. Cette action regroupe également les activités et les moyens de la DGTPE consacrés, d’une part, à la production d’informations et d’analyses destinées à fournir une expertise sur les sujets internationaux et la comparaison internationale, tant au profit des directions du MINEFI, que des autres départements ministériels ou de l’ensemble du secteur économique national et, d’autre part, à la préparation et la mise en œuvre de la politique commerciale extérieure de la France. Elle supporte enfin des moyens de fonctionnement de l’Agence France Trésor (AFT), qui correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor. Ce montant est réparti au prorata de la masse salariale. La répartition de la masse salariale et des crédits de fonctionnement sur les programmes bénéficiant de la contribution de la DGTPE est effectuée au prorata des effectifs ETP inscrits sur les programmes concernés, soit :
 
@@ -1387,7 +1339,6 @@ Les effectifs de la DGTPE inscrits sur le programme « développement des entrep
 Les crédits des actions « état-major, médiation et politiques transversales », « promotion de l’action du ministère » et « prestations d’appui et de support » du programme « conduite et pilotage des politiques économique, financière et industrielle » sont ventilés dans les différents programmes de politique. Toutefois, notamment en application de recommandations du CIAP, ne sont pas réparties les fonctions d’état major (cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense), les fonctions de pilotage, le personnel mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du Minéfi. De même les crédits des actions « expertise, audit, évaluation et contrôle » et « contribution au respect du droit et à la sécurité juridique » ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants peu significatifs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 57 -->
 
 La part de ces crédits concourant à la mise en œuvre du programme « stratégie économique et financière et réforme de l’État » a été calculée en fonction de clés de répartition multiples présentées dans le projet annuel de performance du programme « conduite et pilotage des politiques économique, financière et industrielle ». Ce montant a été réparti au prorata des effectifs de chaque direction concourant à chacune des actions du programme, soit :
 
@@ -1404,7 +1355,6 @@ La part de ces crédits concourant à la mise en œuvre du programme « stratég
 A ce stade et malgré le peu de recul que permet le caractère récent de l’exercice, l’analyse des coûts du programme a permis de mettre en évidence la diversité des politiques auquel il apporte son soutien. Cela tient au souhait des responsables de programme concernés de ne pas multiplier au sein de chaque programme des moyens de gestion lourds au regard de la faiblesse des effectifs concernés mais de rationaliser leur gestion en les concentrant sur le programme « stratégie économique et financière et réforme de l’Etat ». Tirant les enseignements de l’exercice précédent, le périmètre des déversements a été revu à l’occasion des travaux d’élaboration du PLF 2007 afin de les étendre à l’ensemble des programmes auxquels contribue le programme, notamment au profit des programmes de la mission « engagements financiers de l’Etat ». Par ailleurs, le responsable du programme s’est attaché à améliorer les modalités d’appréciation des crédits à déverser et à recevoir en les calculant sur la base de clés reposant en partie sur des effectifs prévisionnels et non pas seulement constatés, avec tous les inconvénients liés à l’inertie de cette méthode. Cet effort d’identification des coûts réellement supportés par les programmes à la mise en œuvre desquels le programme « stratégie économique et financière et réforme de l’Etat » contribue, a vocation à être amplifié dans l’avenir. Sur cette base, il ressort de l’exercice mené dans le cadre du PLF 2007 que les déversements externes reçus représentent 11,31 % des crédits du programme après ventilation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 Statistiques et études économiques Programme n° 220 59 -->
 
 ## PROGRAMME 220
 
@@ -1422,7 +1372,6 @@ A ce stade et malgré le peu de recul que permet le caractère récent de l’ex
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1439,7 +1388,6 @@ Le programme « statistiques et études économiques » est un programme essenti
 En termes de gains de productivité, la réflexion prospective de l’Insee porte sur la rénovation des applications statistiques et la poursuite de la rationalisation de l’organisation interne de l’Institut. Cette réflexion reste ouverte dans la mesure où l’INSEE doit anticiper sur l’allégement de charge attendu avec la mise en place de nouveaux outils et le recours à des solutions de mutualisation au-delà du périmètre du programme. Certains projets, ne relevant pas du métier de la statistique, ne verront leurs effets se déployer qu’à moyen terme selon le bon déroulement d’un calendrier dont l’Institut n’a pas la maîtrise. Tel est le cas des projets interministériels du nouveau système d’information des ressources humaines (SIRHIUS pour le MINEFI) et du futur système de gestion budgétaire, financière et comptable de l'État (CHORUS). Le chantier consacré à la réforme des services d’administration des ressources en direction régionale prend en compte l’évolution de la fonction de gestion et la recherche de rationalisation. Les solutions mises en œuvre bénéficieront à terme du développement des nouveaux outils. Elles conjuguent la mutualisation des moyens entre établissements régionaux et une réorganisation visant au développement des fonctions de gestion des ressources humaines. En matière de diffusion et d’action régionale, les orientations Moyen Terme préconisent la diffusion la plus large des informations par Internet, d’une part, et l’amélioration du service rendu aux acteurs régionaux, d’autre part. La mutualisation des moyens évoquée précédemment sous-tend la réorganisation des services de diffusion en direction régionale. Sont distinguées les fonctions de « back  office» constituées par des pôles d’études méthodologiques d’action régionale, les fonctions de « front office » portant l’offre de l’INSEE vers les utilisateurs potentiels et la réponse à la demande assurée par le service INSEE-Contact. Cette structuration des services favorise la réorientation de la clientèle vers la consultation sur Internet, en particulier sur le site insee.fr. L’ouverture courant 2006 du site « web statistiques locales», dédié à la diffusion de données localisées, doit permettre de répondre à un grand nombre des demandes des principaux acteurs du débat public en région. Les deux chantiers intitulés « RESANE » et « BRPP2 » correspondent à des opérations de réingénierie dans le domaine de la production statistique et ont également pour objectif des gains de productivité significatifs. Ils déboucheront sur des systèmes d’information rénovés et plus performants dans les domaines de la statistique d’entreprises et de la gestion des répertoires des personnes physiques. La refonte des statistiques structurelles des entreprises (programme RESANE) prévoit de tirer parti des progrès réalisés par la statistique administrative en allégeant d’autant le système d’information actuel devenu coûteux. Le projet repose sur une réingénierie importante des processus avec l’abandon des Enquêtes Annuelles d’Entreprises (EAE) dans leur forme actuelle et la fusion de processus visant à réduire le nombre de services enquêteurs de sorte que seuls l’INSEE et le SESSI resteront impliqués. Il permettra de répondre aux évolutions de la demande en termes de délais et de résultats en particulier par une meilleure connaissance des « groupes » d’entreprises. Le programme
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 61 -->
 
 RESANE répond, d’une part, au besoin d‘information au niveau européen et  constitue, d’autre part, l’une des priorités du programme moyen terme du Conseil national de l’information statistique (CNIS). La rénovation du système d’information des répertoires des personnes physiques (programme BRPP2) concerne l’amélioration de la qualité de l’information et la réduction des délais de mise à jour du répertoire national d’identification des personnes physiques (RNIPP) et du fichier général des électeurs. Elle vise à rendre leur gestion plus efficace et moins coûteuse, tout en améliorant les services rendus aux administrations clientes. Elle repose sur le renouvellement de l’architecture informatique devenue trop ancienne, le développement de la dématérialisation des échanges avec nos partenaires et le développement de l’automatisation des traitements. Enfin, la consolidation de la nouvelle procédure budgétaire mise en place avec la LOLF avec la budgétisation par objectif et le contrôle de gestion ainsi qu’un nouveau schéma directeur des systèmes d’information viendront en appui de ces travaux de modernisation, tout au long de la période. Orientations stratégiques : Les six objectifs retenus traduisent les orientations stratégiques majeures du programme. La construction de l’Union européenne est un cadre stratégique essentiel d’orientation des activités du programme. Les deux premiers objectifs, objectifs de qualité de service, s’inscrivent directement dans cette perspective. L’INSEE contribue activement à la construction du système statistique public européen :
 
@@ -1456,7 +1404,6 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 - maintenir le niveau de qualité des enquêtes auprès des ménages pour un coût maîtrisé (objectif n°6). Ainsi les objectifs retenus au Projet Annuel de Performances, sans couvrir l’intégralité du programme, participent-ils donc bien à la mise en œuvre des priorités fixées pour les prochaines années, par le Plan d’action Moyen Terme 2006-2010
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1487,7 +1434,6 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 - INDICATEUR 6.1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 63 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1520,7 +1466,6 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1551,7 +1496,6 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 65 -->
 
 <!-- tableau id=p065-t237 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1576,7 +1520,6 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1606,7 +1549,6 @@ Action n°04 (5,06%)
 Action n°05 (29,33%)
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 67 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1633,7 +1575,6 @@ Le programme aboutit à de nombreux services rendus, depuis la tenue de réperto
 Ce programme est composé de cinq actions. L’action Infrastructure statistique regroupe les activités à caractère régalien ou normatif : comptabilité nationale et indice des prix à la consommation, registres des personnes physiques et des entreprises (SIRENE), fichier électoral, recensement annuel de population, action internationale, mise à disposition de l’information auprès de tous les publics. L’action Information sur les entreprises et synthèses économiques comprend les statistiques structurelles et conjoncturelles des entreprises, l’observation et le diagnostic sur l’industrie française, les études et synthèses économiques nationales et locales, souvent en partenariat. L’action Information démographique et sociale comprend les informations de cadrage nécessaires à l’élaboration ou à la mise en œuvre de grandes politiques sociales nationales et locales, souvent en partenariat. L’action Formation regroupe les écoles supérieures de statisticiens-économistes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Enfin, l’action Soutien regroupe les fonctions de direction, de gestion des moyens, de communication et de formation continue lorsqu’elles bénéficient indistinctement à l’ensemble des actions. RÉCAPITULATION DES ACTIONS
 
@@ -1648,7 +1589,6 @@ ACTION n° 04 : Formation
 ACTION n° 05 : Soutien
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 69 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1663,7 +1603,6 @@ L’action regroupe les activités à caractère régalien et normatif. Leur nat
 La seconde partie de l’action porte sur le recensement de la population dont l'objectif administratif premier est la production de résultats fiables et récents relatifs à la population légale de chaque commune. Depuis 2004, cette opération est annualisée avec une enquête exhaustive tous les cinq ans par rotation dans les communes de moins de 10.000 habitants et un sondage annuel dans les communes de 10.000 habitants ou plus. Elle mobilise pendant trois mois, pour la phase de collecte, l’intervention d’agents recenseurs recrutés par les collectivités locales qui reçoivent à cet effet une dotation particulière.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 02 Information sur les entreprises et synthèses économiques
 
@@ -1688,7 +1627,6 @@ Ce premier domaine regroupe les activités d’enquêtes statistiques et les ét
 Face aux importantes mutations que connaît l’industrie française depuis trois décennies, il a paru important de développer, pour ce second domaine, conduit par le SESSI, deux axes d’analyse : l’observation et le diagnostic. Le premier axe vise à établir un ensemble de constats (conjoncturels ou structurels, sectoriels ou thématiques) sur l’industrie française. Il conduit à la réalisation de travaux statistiques dont les résultats sont largement diffusés. Le second axe le complète par des études visant à mettre en évidence les mécanismes à l’œuvre sur un vaste ensemble de thématiques : aspects économiques généraux, spécificités sectorielles, mondialisation, recherche et développement, innovation, etc.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 220 Statistiques et études économiques 71 -->
 
 ## ACTION n° 03 Information démographique et sociale
 
@@ -1723,7 +1661,6 @@ Dans le cadre d’une décentralisation accrue des responsabilités publiques en
 Cette action correspond au Groupe des écoles nationales d’économie et statistique (GENES). La formation de statisticiens-économistes pour l’administration et les secteurs public et privé est une mission de l’INSEE : elle contribue à la diffusion et au développement des connaissances dans les domaines de la statistique, de l’économie, de la finance, de la sociologie quantitative et du traitement de l’information. Le GENES regroupe deux grandes écoles, l’Ecole nationale de la statistique et de l’administration économique (ENSAE) et l’Ecole nationale de la statistique et de l’analyse de l’information (ENSAI), qui accueillent chacune plus de 300 étudiants. Ces écoles s’appuient sur un ensemble d’enseignants-chercheurs (CREST, centre de recherche en économie et statistique) et participent aux actions de formation continue pour les administrations et les entreprises (CEPE, centre d’étude des programmes économiques).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Statistiques et études économiques Programme n° 220 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 05 Soutien
 
@@ -1732,7 +1669,6 @@ Cette action correspond au Groupe des écoles nationales d’économie et statis
 Cette action regroupe l’ensemble des activités contribuant aux autres actions du programme sans qu’il soit possible de les affecter plus particulièrement à l’une ou l’autre d’entre elles. Elle comprend d’une part, les fonctions de direction exercées à la Direction générale et dans les établissements régionaux, d’autre part, les fonctions de gestion des ressources humaines et des moyens à la Direction générale et en Direction régionale. Une part importante des moyens engagés pour le support informatique, tout particulièrement les infrastructures, relève de l’action soutien. Enfin, la communication générale de l’Institut et l’activité de formation dispensée aux agents dans le cadre de la formation continue, lorsqu’elle n’est pas dédiée à la réalisation d’une opération particulière, incluant à ce titre l’ensemble des activités du Centre de formation INSEE de Libourne (CEFIL), sont partie prenante de l’action de soutien.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 73 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1753,7 +1689,6 @@ Précisions méthodologiques : L’écart est apprécié en moyenne annuelle des
 Cet objectif vise la qualité et la rapidité de la production des indicateurs économiques. En matière d’indicateurs conjoncturels, la fraîcheur de l’information est un critère important de qualité. Une norme internationalement reconnue fixe les délais dans lesquels chacun des six indices retenus doit être envoyé à Eurostat. On observe chaque mois la date de cet envoi, qui peut être légèrement antérieure à la mise à disposition du public des indices, l’envoi à Eurostat étant fait sous embargo pour le calcul des indices agrégés européens.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p074-t155 pages=74 -->
 - **Titre** : INDICATEUR 2.1 : Ecart (retards cumulés en jours) entre les dates de diffusion des indices sectoriels mensuels et les dates prévues dans les engagements européens.
@@ -1778,7 +1713,6 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 75 -->
 
 ## OBJECTIF n° 4 : Améliorer la rapidité d’immatriculation des entreprises au répertoire SIRENE (du point de vue de l’usager)
 
@@ -1797,7 +1731,6 @@ Précisions méthodologiques : Les stocks de liasses non traitées par les équi
 L'allégement de la charge de réponse des entreprises est une préoccupation depuis longtemps affirmée par l'INSEE et par le SESSI. Cette préoccupation est largement reprise au plan européen. Pour autant, cet allégement ne doit se faire au détriment ni de la mise à disposition des décideurs des informations qui leur sont nécessaires, ni de la qualité de celles-ci ; l'allègement est donc prioritairement recherché dans une utilisation des technologies plus économes en ressources : méthodologie statistique, technologie de l'information, etc. Depuis plusieurs années, sont ainsi mis à la disposition des entreprises des sites Internet pour répondre aux enquêtes statistiques. L'effort pour alléger la charge de réponse des entreprises est suivi à l'aide d'un indicateur mesurant la propension des entreprises à utiliser les sites Internet pour leurs réponses. Plus le site facilite réellement la réponse de l'entreprise, plus il pourra être utilisé.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p076-t155 pages=76 -->
 - **Titre** : INDICATEUR 5.1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes.
@@ -1822,7 +1755,6 @@ La fiabilité des résultats obtenus à partir des enquêtes par sondage réalis
 Précisions méthodologiques : Cet indicateur est calculé pour la première fois en 2005 sur l’enquête emploi et son enquête complémentaire. L’année 2005 est l’année de référence. Les années suivantes, l’indicateur sera calculé en € constants, sur un périmètre constant. Source des données : INSEE-fichiers de gestion
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 77 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1861,7 +1793,6 @@ Précisions méthodologiques : Cet indicateur est calculé pour la première foi
 La répartition des emplois pour 2006 mentionnée dans le premier tableau relatif aux dépenses de personnel ci-dessus est celle qui figurait dans le Projet annuel de performances pour 2006.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Toutefois, s’agissant de la première année d’application de la loi organique relative aux lois de finances (LOLF), il était inévitable que la répartition indiquée fasse l’objet d’ajustements (notamment en ce qui concerne la répartition entre les catégories A et A+). Par ailleurs, l’effet de diverses décisions prises en fin de gestion 2005 et  en gestion 2006, dans l’esprit même de la LOLF, a conduit à actualiser la répartition des emplois pour 2006 de la façon suivante :
 
@@ -1890,7 +1821,6 @@ C’est à partir de la répartition ci-dessus, plus fidèle à la réalité, qu
 Toutes catégories confondues, 198 départs définitifs sont prévus, dont 175 au titre des départs en retraite et 23 au titre des autres départs définitifs (décès, démissions, fins de contrats…). Parmi les 226 autres départs, 151 départs concernent des sorties vers d’autres catégories d’emplois et 75 départs temporaires (détachements, disponibilités…). 122 emplois sont transférés aux Services statistiques ministériels et à différentes directions du MINEFI qui emploient des statisticiens. Ils se répartissent de la façon suivante : 4 ETPT Education nationale (programme 214) 1 ETPT Justice (programme 213) 1 ETPT Jeunesse et sports (programme 210) 10 ETPT Equipement (programme 217) 2 ETPT Tourisme (programme 223) 3 ETPT Environnement (programme 211) 3 ETPT Agriculture (programme 215) 1 ETPT Intérieur  (programme 122) 1 ETPT Intérieur (programme 112) 7 ETPT Emploi (programme 155)
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 79 -->
 
 12 ETPT Santé (programme 124) 1 ETPT Premier ministre (programme 129) 1 ETPT Premier ministre (programme 165) 46 ETPT MINEFI DGTPE (programme 221) 5 ETPT MINEFI DGEMP (programme 134) 5 ETPT MINEFI DCASPL (programme 134) 1 ETPT MINEFI Douane (programme 199) 1 ETPT MINEFI DGCCRF (programme 199) 5 ETPT MINEFI DGI (programme 156) 3 ETPT MINEFI DGCP (programme 156) 9 ETPT MINEFI BUDGET (programme 221) Les personnels transférés continuent à être gérés par l’INSEE dans le cadre de délégations de gestion. Par ailleurs, 9 emplois mis à disposition d’organismes tiers sont supprimés dans le cadre de la mise en place de détachements. Les dates moyennes de sortie sont estimées à août pour les agents de catégorie A+ et les agents de catégorie A, à mai pour les agents de catégorie B et C.
 
@@ -1919,7 +1849,6 @@ Toutes catégories confondues, 293 entrées sont prévues, dont 142 au titre des
 Un GVT négatif de 0,73 million d’euros représente l’économie naturelle due à l’écart de rémunération entre les sortants et les entrants (hors effet correspondant au non remplacement de certains départs). Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée à hauteur de 2 millions d’euros.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -1957,7 +1886,6 @@ Le programme est constitué des effectifs de l’institut national de la statist
 Le programme 220 présente aussi des dépenses de personnel indépendantes de son plafond d’emplois. Pour 2007, la rémunération des enquêteurs prévue s’élève à 17,64 millions d’euros et les indemnités d’enseignement et de jury à 2,94 millions d’euros.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 81 -->
 
 Les prestations sociales et allocations diverses prises en charge par l’État dont le financement est prévu par le programme sont estimées à 3 millions d’euros. Elles concernent notamment les congés de longue durée (revenu de substitution des agents en position de CLD), les accidents de service / accidents du travail et maladies professionnelles, les revenus de remplacement du congé de fin d’activité, les allocations pour perte d’emplois, les allocations d’invalidité temporaire, et le capital décès. Les prestations sociales les plus importantes par leur enveloppe sont les revenus de remplacement pour les congés de longue durée et les congés de fin d’activité : 1,5 million d’euros. En juillet 2006, 17 agents (1 A, 6B, 10 C) sont en CFA et 60 agents (1 A+, 7 A, 18 B et 34 C) sont en CLD. On observe une augmentation continue de ces situations depuis plusieurs années. Une enveloppe de 0,7 million d’euros est prévue au titre des capital-décès, accidents de services et accidents du travail. La prise en charge des trajets domicile-travail atteint également 0,7 million d’euros.
 
@@ -1978,7 +1906,6 @@ L’action sociale du MINÉFI est mise en œuvre dans le cadre d’une politique
 - les subventions interministérielles pour séjours d’enfants : 0,5 million d’euros de dépenses en 2005 pour 10 134 bénéficiaires et 103 769 jours subventionnés (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale du MINÉFI) ; il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère. Remarque : les dépenses hors titre 2 du programme sont couvertes, pour partie et en fonction des besoins de financement constatés en gestion, par le produit de la rémunération des services rendus par l’INSEE. Celui-ci est rattaché par voie d’attribution de produits, en application de la procédure définie dans l’article 17-III de la loi organique n° 2001-692 relative aux lois de finances. Ces prestations fournies par l’INSEE sont des prestations d’ordre général (vente de publication, organisation de conférences ou de séminaires, conventions d’études, recensements complémentaires, etc.) prévues par le décret n° 95-171 du 17 février 1995. L’INSEE perçoit également par voie de fonds de concours des contributions de l’Union européenne à certaines de ses enquêtes et études. Ces fonds peuvent aussi être rattachés sur les différentes actions du programme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2018,7 +1945,6 @@ Pour mémoire, les crédits de titre 2 rattachés à cette action représentent 
 Un aspect essentiel de l’action Infrastructure statistique concerne les recensements de population réalisés par l’INSEE. En 2007, l’INSEE réalisera le recensement annuel de population auprès de 8 097 communes de métropole et des DOM, soit une commune de moins de 10 000 habitants sur cinq, et toutes les communes de 10 000 habitants et plus. La population visée est de l’ordre de 8 420 000 personnes et correspond à 4 117 000 logements. Parallèlement, de 6 800 à 7 000 communautés seront recensées. 540 superviseurs, agents de l’INSEE principalement, seront mobilisés au moins deux mois au cours du premier trimestre 2007 et accompagneront les enquêtes de recensement réalisées sous la responsabilité des communes concernées. Seront réalisés également, avec le concours de l’Insee, les recensements de population de Mayotte et de Polynésie Française. En fonctionnement le coût annuel pour le programme de ces trois recensements de population atteint 7,720 millions d’euros en AE et en CP, en 2007, dont 0,920 million d’euros pour Mayotte et 2,250 millions d’euros pour la Polynésie française.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 83 -->
 
 Ce montant ne comprend pas les 2,08 millions d’euros de dépenses de personnel permettant de rémunérer des enquêteurs (y compris les enquêteurs géographie) et 47 superviseurs externes recrutés spécifiquement. Les crédits prévus à cet effet sont classés en titre 2. Le montant des autres crédits prévus au titre du fonctionnement pour le recensement de population s’élève à 4,550 millions d’euros en AE comme en CP. Il comprend des achats de fichiers administratifs, de prestations diverses de conseil, d’impression et de routage, de formation, de communication externe et interne. Il inclut également les dépenses en direction régionale liées aux déplacements des superviseurs ainsi que celles d’affranchissement de courriers aux communes, de téléphone et de transport de documents entre l’Insee et les communes et vice-versa. Le montant des crédits prévus au titre de l’informatique du recensement de population s’élève à 1,181 million d’euros en AE et à 1,527 million d’euros en CP (y compris le renouvellement partiel d’équipement micro informatique des superviseurs). La dépense informatique principale est celle relative à la lecture optique des documents de recensement. Ces dépenses comprennent également diverses prestations de maintenance des applications ou de réalisation de nouveaux modules notamment en ce qui concerne la codification et le contrôle de la qualité des résultats ainsi que la saisie des adresses du Répertoire des immeubles localisés (RIL).
 
@@ -2045,7 +1971,6 @@ L’action Infrastructure statistique regroupe d’autres activités à caractè
 Une dotation forfaitaire de recensement est versée chaque année aux communes concernées. Elle dépend du nombre d’habitants et de logements à recenser par commune. Pour 2007, le montant de la dotation est de 1,67 € par habitant de métropole (1,99 € dans les DOM) et de 1,01 € par logement en métropole (1,20 € dans les DOM) avec un minimum de 123 € par commune. La dotation globale à verser aux communes au titre du recensement annuel s’élève à 18 055 000 € en AE et CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p084-t151 pages=84 -->
 - **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
@@ -2085,7 +2010,6 @@ L’action Information sur les entreprises et synthèses économiques comprend l
 Afin d’alléger la charge de réponse aux enquêtes statistiques des entreprises, de nombreuses données comptables sont achetées à d’autres acteurs publics. Par exemple, les abonnements aux banques de données et autres fichiers relatifs aux entreprises font l’objet d’une demande inscrite au budget à hauteur de 0,30 million d’euros en CP. Les demandes relèvent aussi des frais de routage liés aux enquêtes annuelles d’entreprises dans le commerce et les services, la croissance de l’échantillon en 2007 est d’environ 30 % par rapport à 2006 (0,17 million d’euros). 2,00 millions d’euros de crédits de sous-traitance informatique sont prévus en 2007 (en AE et en CP) pour le projet RESANE visant à mettre en œuvre à partir de 2009 une réorganisation de fond de la statistique structurelle relative aux entreprises. Cette opération nécessite également un abonnement exceptionnel au Bulletin officiel des annonces civiles et commerciales (BODACC). Les crédits liés aux dépenses informatiques s’élèvent à 3,871 millions d’euros en AE et à 4,243 millions d’euros en CP ; le SESSI contribue, par ailleurs, à hauteur de 0,180 million d’euros en AE et CP aux crédits informatiques relatifs à cette action. La dotation de fonctionnement, dépenses informatiques comprises, de cette action s’élève au global à 8,680 millions d’euros en AE pour 8,584 millions d’euros en CP, compte tenu du grand nombre de marchés à caractère pluriannuel qui sont réalisés dans ce cadre, dont 0,812 million d’euros en AE et CP pour le fonctionnement du SESSI (hors informatique). ACTION n° 03 : Information démographique et sociale
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 85 -->
 
 <!-- tableau id=p085-t215 pages=85 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -2123,7 +2047,6 @@ L’action Information démographique et sociale comprend les informations de ca
 Différents organismes publics, français ou étrangers, s’associent en partenariat avec l’Insee pour réaliser des enquêtes. Ces dernières peuvent être de natures très diverses, mais la part essentielle est constituée par les enquêtes auprès des ménages.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p086-t116 pages=86 -->
 | Dépenses de fonctionnement (dont informatique) liées aux principales enquêtes auprès des ménages (hors titre 2), en millions d’euros | Rémunérations des enquêteurs afférentes aux enquêtes auprès des ménages (Titre 2), en millions d’euros |
@@ -2161,7 +2084,6 @@ Les enquêtes auprès de ménages sont le plus souvent réalisées en partenaria
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 87 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2194,7 +2116,6 @@ Les dépenses informatiques du Groupe des Écoles nationales de l’économie et
 677 034 € en AE et CP sont demandés pour couvrir, d’une part, les bourses de recherche attribuées aux chercheurs du Centre de Recherche en Économie Statistique et, d’autre part, les bourses d’entretien accordées aux élèves non-fonctionnaires des écoles du groupe.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p088-t151 pages=88 -->
 - **Titre** : ACTION n° 05 : Soutien
@@ -2234,7 +2155,6 @@ L’action Soutien regroupe les fonctions de direction, de gestion des moyens, d
 Les dépenses de fonctionnement imputées à cette action relèvent des travaux immobiliers courants (gros entretien, maintenance), des matériels, mobiliers et fournitures courantes (fluides, etc), de la logistique (marchés de nettoyage), des frais de déplacements, des dépenses de formation non imputables à une action « métier » et des locations immobilières. Elles se montent à un total de 8,956 millions d’euros en AE et 7,910 millions d’euros en CP. Les prévisions des dépenses de fonctionnement général restent stables en AE et en CP. Le seul poste qui connaît une évolution significative est celui de la téléphonie, la plupart des marchés ayant fait l’objet d’un renouvellement en 2006. 3 427 493 € en AE et en CP ont été inscrits pour 2007 au titre des loyers budgétaires des immeubles occupés par les services d’administration centrale de ce programme. Les services bénéficiant de l'utilisation des immeubles d’administration centrale concernés par ce nouveau mécanisme devront acquitter un loyer budgétaire en contrepartie. Ce loyer vise à refléter pour l'État le coût de l'immobilisation financière correspondant à la mise à disposition de ces immeubles pour les services concernés, hors dépenses d’entretien. Il s'obtient en appliquant le coût moyen de l'endettement à long terme de l'État (5,4 % en PLF 2007) à la valeur de ces immeubles telle qu'inscrite dans le bilan d'ouverture des immobilisations de l'État. En sensibilisant les occupants du parc domanial de l'État au coût de leur occupation, la mise en place des loyers budgétaires vise à créer, sur la durée, les conditions financières d'une gestion plus rationnelle de l'ensemble du patrimoine immobilier de l'État dans le cadre, posé par la LOLF, d'autonomie et de responsabilité accrue des gestionnaires.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 89 -->
 
 ## DÉPENSES D’INFORMATIQUE
 
@@ -2275,7 +2195,6 @@ Les AE engagées avant 2007 correspondent aux opérations ayant déjà fait l’
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 65 000 € en AE et CP permettent notamment de financer les subventions à des associations nationales et internationales de statisticiens et d’économistes. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
@@ -2296,7 +2215,6 @@ Pour l’année 2007, si l’on excepte les investissements décrits dans le cad
 - les nouveaux marchés pluriannuels fermes ont, en général, l’année de notification, un montant d’AE très supérieur aux CP, et l’inverse l’année suivante, ensuite les AE égalent les CP la troisième année et au delà. Après l’année 2006 où de nombreux marchés liés au recensement de la population et à l’informatique auront été renouvelés, hormis un marché pluriannuel passé via l’agence centrale d’achats (ACA) relatif au progiciel SAS, il n’est prévu pour l’année 2007 que peu de nouveaux marchés.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 91 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2347,7 +2265,6 @@ Soutien
 Soutien
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p092-t171 pages=92 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2399,7 +2316,6 @@ L’action « Soutien » regroupe l’ensemble des activités contribuant aux au
 Les crédits des actions « état-major, médiation et politiques transversales », « promotion de l’action du ministère » et « prestations d’appui et de support » du programme « conduite et pilotage des politiques économique, financière et industrielle » sont ventilés dans les différents programmes de politique. Toutefois, notamment en application de recommandations du CIAP, ne sont pas réparties les fonctions d’état major (cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense), les fonctions de pilotage, le personnel mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du Minéfi. De même les crédits des actions « expertise, audit, évaluation et contrôle » et « contribution au respect du droit et à la sécurité juridique » ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants peu significatifs. La ventilation de ces crédits est réalisée selon les clés appliquées pour l’action « Soutien » du programme, telles qu’expliquée supra.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 93 -->
 
 ## COMMENTAIRE DES RESULTATS
 

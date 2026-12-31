@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique du tourisme DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -133,7 +131,6 @@ Le plan « Destination France » est en cours de déploiement et plusieurs act
 - enfin pour favoriser l’attractivité de la destination France, le droit est constamment adapté et des pistes de modernisation de la réglementation en vigueur sont à l’étude.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Politique du tourisme DPT 9 -->
 
 ##### DES MOYENS BUDGÉTAIRES DIVERSIFIÉS RÉPARTIS SUR PLUSIEURS PROGRAMMES BUDGÉTAIRES
 
@@ -164,7 +161,6 @@ Tendance de fond répondant à une évolution structurelle de la demande des tou
 En 2021, suite aux travaux menés et conforté par le succès des destinations rurales et de montagne lors de l’été 2020, le gouvernement a, dans le cadre de France Relance, intégré au Fonds tourisme durable un volet dédié au soutien d’offres de slow tourisme (volet 3). L’objectif était d’accompagner les porteurs de projets dans la conception de leur offre de services de slow tourisme, afin de faire émerger de nouveaux projets touristiques éco conçus dans les territoires ruraux Ce soutien est passé par un appel à projets national initialement doté de 2 M€. Dans ce cadre 521 dossiers ont été déposés et 73 projets en France et en Outre-mer ont été sélectionnés en 2021. Le total de l’enveloppe « slow tourisme » a été porté à 4,7 M€ au regard de l’augmentation de la part du volet « slow tourisme » dans les enveloppes préférentielles et du fait de la fongibilité de l’enveloppe globale. Avec la reconduction du fonds avec le plan « Destination France », un nouvel appel à projet sera lancé en 2023 pour un montant équivalent au précédent appel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique du tourisme DPT Présentation stratégique de la politique transversale PLF 2023 -->
 
 - Tourisme de savoir-faire
 
@@ -185,7 +181,6 @@ Considérant que DATAtourisme avait parachevé sa phase expérimentale et que la
 Enfin, l’animation et la structuration de l’innovation en France via France Tourisme Lab se poursuit. France Tourisme Lab est un réseau national de 9 structures d’incubation et d’accélération réparties sur le territoire et spécialisées sur différentes thématiques de la filière (mobilité, tourisme urbain, slow tourisme, montagne, œnotourisme…) auquel elle apporte une expertise en ingénierie, conseil et mises en relation. En mars 2022, le premier séminaire post Covid réunissant l’ensemble des Labs du réseau s’est tenu. Cette journée de réflexions, de partages et de conférences fut placée sous le signe de la construction d’une Travel tech, notamment avec les partenaires insitutionnels  : Atout
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Politique du tourisme DPT 11 -->
 
 France, Business France et BPI. Ce type d’événements sera renouvelé en région au sein des Labs sur la base de deux rendez-vous annuel.
 
@@ -224,7 +219,6 @@ OBJECTIF DPT-2406 : Préserver le patrimoine culturel
 OBJECTIF DPT-2408 : Protéger les ressources naturelles
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique du tourisme DPT Évaluation des crédits consacrés à la politique transversale PLF 2023 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -388,10 +382,8 @@ OBJECTIF DPT-2408 : Protéger les ressources naturelles
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique du tourisme DPT Évaluation des crédits consacrés à la politique transversale PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Évaluation des crédits consacrés à la politique transversale Politique du tourisme DPT 17 -->
 
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -415,21 +407,18 @@ OBJECTIF DPT-2408 : Protéger les ressources naturelles
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique du tourisme DPT Évaluation des crédits consacrés à la politique transversale PLF 2023 -->
 
 <!-- p. 19 -->
 
 # AXE 1 : Améliorer l'offre touristique et favoriser l'accès d'un public élargi aux vacances
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique du tourisme DPT Améliorer l'offre touristique et favoriser l'accès d'un public élargi aux vacances PLF 2023 -->
 
 ## Présentation
 
 OBJECTIF DPT-2403 : Améliorer la qualité de services
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Améliorer l'offre touristique et favoriser l'accès d'un public élargi aux vacances Politique du tourisme DPT 21 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -479,7 +468,6 @@ La reprise du trafic aérien étant amorcée, il est proposé de reconduire la c
 Cet indicateur s’applique aux retards « en-route » et « en approche ». Cette cible à 1 minute par vol en moyenne sur l’année comprend tous les retards imputables à la navigation aérienne, y compris les grèves et les évènements météo. Cette cible emblématique permet de jauger très rapidement la performance de la navigation aérienne. Il est proposé de maintenir cette cible à 1 minute jusqu’en 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique du tourisme DPT Améliorer l'offre touristique et favoriser l'accès d'un public élargi aux vacances PLF 2023 -->
 
 Afin d’améliorer la fluidité de l’espace aérien et donc la ponctualité des vols, la DSNA développe notamment des outils collaboratifs connectés au gestionnaire de réseau européen (Network manager). Ils permettent d’anticiper les charges de trafic et de soutenir l’efficacité des vols en temps réel et ce en liaison avec les compagnies aériennes et les grands aéroports. Cette synergie doit être renforcée par 4-FLIGHT, mais dont le déploiement en cours au CRNA Est et en fin d’année au CRNA d’Aix-en-P. génèrera toutefois à titre transitoire des retards sectoriels de vols.
 
@@ -517,7 +505,6 @@ Pour la cible 1.3.b le taux 2018 est de 10/628 , 10 transmissions au parquet pou
 # AXE 2 : Renforcer la valorisation touristique du patrimoine de la France et de sa culture
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 ## Présentation
 
@@ -526,7 +513,6 @@ OBJECTIF DPT-2405 : Contribuer à la promotion et au rayonnement de la France
 OBJECTIF DPT-2406 : Préserver le patrimoine culturel
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 25 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -573,7 +559,6 @@ La France, qui a cependant globalement mieux résisté que ses voisins en s'appu
 Les projections pour 2021 conduisent à évaluer à 50 millions le nombre de visiteurs internationaux accueillis en France sur l'année (estimation Atout France). Après une saison d'hiver 2020-2021 marquée dans les stations de ski par la fermeture des remontées mécaniques et une diminution sensible du nombre de visiteurs, l'année 2021 a permis d'amorcer le rebond de l'activité touristique. Une active campagne de promotion et l'édiction de normes de sécurité sanitaire strictes ont conduit à une relance des réservations et à l'augmentation du nombre de séjours (à l'exception de Paris et de la région Île-de-France qui pâtissent fortement de la disparition des touristes internationaux). Si la clientèle la plus lointaine reste largement absente (le retour de la clientèle asiatique, à un niveau comparable à celui de 2019, ne devrait pas intervenir avant 2022), la clientèle européenne de proximité (Allemands, Néerlandais, Belges notamment) a continué à séjourner en France (à l'exception des Britanniques). Ainsi, les clientèles européennes qui représentaient 75 % des flux internationaux avant la crise covid devraient constituer 85 % des visiteurs en 2021. Il ne s'agit toutefois là encore que d'estimations réalisées en début de saison estivale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 Face à l’ampleur de la crise, le gouvernement s’est mobilisé fortement auprès des acteurs du tourisme. Les pouvoirs publics ont tenu dès le départ à s’engager dans l’accompagnement du secteur dans la durée, de manière concrète et immédiate, avec la mise en place du plan tourisme porté à hauteur de 18 Md€, mais également le prêt garanti par l’Etat (PGE) et PGE saison, la prise en charge de l’activité partielle et l’annulation des loyers et redevances d’occupation du domaine public pour les TPE et PME pendant la durée de fermeture administrative. Deux comités interministériels du tourisme tenus en 2020 ont conduit à la mise en place, à l'extension et à la prolongation de ces dispositifs. Au 31 juillet 2021, ce sont plus de 35 Md€ qui ont été engagés au titre des mesures d’urgence. Dans le cadre du plan France Relance présenté par le Premier Ministre en septembre 2020, un fonds dédié au tourisme durable a par ailleurs été doté de 50 M€, afin d’accompagner la transition durable des activités touristiques. Ces mesures de soutien ont permis de sauvegarder le secteur et d'encourager la restructuration et l'amélioration qualitative de l'offre touristique, participant au renforcement de l'attractivité de la destination France. Elles ont été conjuguées avec une active campagne de promotion à l'international. L'opérateur Atout France a ainsi été fortement mobilisé par de nouvelles actions de communication, notamment dans le cadre d'une campagne européenne de promotion de la Destination France, ciblant 10 pays européens prioritaires, lancée en mai 2021.
 
@@ -602,7 +587,6 @@ Il est à noter qu'Atout France travaille à la consolidation des données commu
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 27 -->
 
 Précisions méthodologiques
 
@@ -649,7 +633,6 @@ En matière d’arts visuels, l’indicateur est porté à plus de 70 % par les
 L’accueil du public scolaire constitue une part importante de l’effort des établissements de spectacle vivant et des arts visuels pour renouveler le public et sensibiliser les jeunes spectateurs et visiteurs. Le développement des politiques d’éducation artistique conduites en lien avec le ministère de l’Éducation nationale, de la Jeunesse et des Sports doit permettre d’élever progressivement le nombre de bénéficiaires. La part du public en sorties scolaires ne mesure cependant qu’une partie du travail conduit par les établissements en direction du public scolaire, qui inclut également l’accueil du jeune public hors temps scolaire et les opérations d’éducation artistique conduites en collaboration avec les établissements d’enseignement scolaire. Pour les établissements du spectacle vivant, la cible 2022 relative à la part du public scolaire dans la fréquentation totale est revue à la baisse et passe de 18,5  % à 15 %. Il en est de même pour la cible 2023 (qui passe de 19,5 % à 16 %). Pour la part du public jeune (hors scolaire) dans la fréquentation, la cible 2022 actualisée diminue par rapport à la prévision en 2021 du PAP 2022 (de 14  % à 12 %). Dans le secteur des arts visuels, la prévision 2022 relative à la part du public scolaire dans la fréquentation totale est revue à la baisse pour tenir compte de la réalisation 2021, inférieure de 3 points à celle de 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 #### INDICATEUR P131-2021-2021
 
@@ -695,7 +678,6 @@ Cet indicateur devrait connaître une légère hausse pour les années 2022 et 2
 Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deux de leurs missions principales, à savoir : donner à voir l’art contemporain et en faire la pédagogie sur l’ensemble du territoire national et à l’étranger. Cet équilibre respecte à la fois le souci de circulation des œuvres et le nécessaire maintien d’un travail local, notamment au regard des collectivités territoriales lorsqu’elles cofinancent ces établissements. La réalisation 2021 ayant connu une importante baisse (de 81 % à 68 %), la prévision actualisée 2022 est revue à la baisse pour atteindre 70 % au lieu des 80 % prévus en PAP 2022. Il en est de même pour la prévision 2023 fixant un taux supérieur à 75 %. Le développement de galeries d’expositions au sein des nouveaux locaux des FRAC de seconde génération pourrait à l’avenir augmenter la proportion des manifestations hors les murs, grâce à une meilleure visibilité et valorisation de leur action ainsi qu’à un renforcement de leurs équipes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 29 -->
 
 #### INDICATEUR P175-136-2690
 
@@ -749,7 +731,6 @@ L’objectif est d’aboutir à ce que plus de 95 % des surfaces de présentati
 Parallèlement à l’accessibilité physique des collections, le ministère veille à la capacité des Archives nationales à développer la mise en ligne des documents d’archives numérisés, tant pour les services d’archives nationales que pour les services d’archives départementales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 #### INDICATEUR P175-136-2685
 
@@ -808,7 +789,6 @@ Source des données  :
 Les données ont été actualisées en fonction des prévisions faites par les établissements pour les années 2021 et suivantes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 31 -->
 
 Mode de calcul :
 
@@ -853,7 +833,6 @@ Mode de calcul : La fréquentation physique de l’établissement s’entend co
 La crise sanitaire a eu en 2020 et 2021 un impact marqué sur la fréquentation de l’établissement. Cependant, les bons résultats constatés depuis la réouverture au public à l’été 2021, notamment s’agissant des publics individuels, permettent d’espérer un retour progressif à la normale en 2022 et 2023. Pour 2024, la cible intègre l’effet conjoncturel de la fermeture partielle pour travaux des espaces de la Cité des enfants, élément d’offre particulièrement moteur en termes de fréquentation. En 2025, la réouverture au public du Palais de la découverte rénové à mi-année devrait permettre de reconstituer des niveaux de fréquentation correspondant aux équilibres d’avant crise.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 #### INDICATEUR P361-699-2554
 
@@ -908,7 +887,6 @@ Sources des données : MEAE/DGM/services de coopération et d’action culturel
 Ce sous-indicateur permet de mettre en parallèle le nombre de cours dispensés à celui des inscriptions. Le périmètre est constitué des établissements à autonomie financière pluridisciplinaires et des alliances françaises conventionnées, c’est-à-dire disposant de personnel mis à disposition par le MEAE ou d’une subvention. Les informations proviennent des remontées des postes du réseau de coopération et d’action culturelle suite à la collecte des fiches ReCAP (Revue Complète des Actions des Postes : ex-fiche contrôle de gestion FCG).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 33 -->
 
 Périmètre  : Établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d’un service de coopération et d’action culturelle (hors poste de présence diplomatique).
 
@@ -945,7 +923,6 @@ Le prévisionnel actualisé 2021 se chiffre à 808 000 élèves, – 5 % en des
 Le prévisionnel 2022 s’élève à 850 000 élèves (soit une réévaluation de +5% de la prévision 2021 initiale).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique du tourisme DPT Renforcer la valorisation touristique du patrimoine de la France et de sa culture PLF 2023 -->
 
 ##### Sous-indicateur 2 : « Nombre d'heures/élèves de cours de langue des établissements du réseau culturel et de coopération et du réseau des Alliances françaises »
 
@@ -974,7 +951,6 @@ Plusieurs pays font/feront l’objet d’un accompagnement, à leur demande, ou 
 Les enjeux liés aux certifications et diplômes de langue française sont importants à plus d’un titre pour le réseau de coopération et d’action culturelle. Ces produits de haut de gamme, reconnus au niveau international, contribuent de manière très significative à la performance des centres de langue des Alliances françaises comme des Instituts français, participent ainsi à l’amélioration de leurs résultats en terme d’autofinancement et en renforcent l’attractivité.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Renforcer la valorisation touristique du patrimoine de la France et de sa culture Politique du tourisme DPT 35 -->
 
 Ils constituent des instruments de valorisation de l’expertise française en matière d’enseignement du français et s’intègrent à la stratégie de coopération éducative et linguistique des postes en accompagnant par exemple l’essor du label LabelFrancÉducation, et de l’enseignement bilingue plus globalement. Ils jouent un rôle majeur dans le cadre de la mobilité étudiante et participent à la professionnalisation des enseignants.
 
@@ -1015,14 +991,12 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 # AXE 3 : Développer un tourisme durable respectueux de l'environnement
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique du tourisme DPT Développer un tourisme durable respectueux de l'environnement PLF 2023 -->
 
 ## Présentation
 
 OBJECTIF DPT-2408 : Protéger les ressources naturelles
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Développer un tourisme durable respectueux de l'environnement Politique du tourisme DPT 39 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1063,7 +1037,6 @@ La fluctuation entre le réalisé de 2019 (5,1) et celui de 2020 (14) invite à 
 # Présentation des crédits par programme
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P102 – Accès et retour à l'emploi
 
@@ -1096,7 +1069,6 @@ En 2021, dans le cadre respectivement, du Plan #1jeune1solution, destiné à lut
 Parmi les contrats aidés prescrits en 2021, ce sont 5 % des PEC (secteur non marchand) et 26 % des CIE jeunes (contrats du secteur marchand) qui l’ont été dans le secteur du tourisme et dont le financement d’une partie de ces contrats s’inscrit dans le plan de relance.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 43 -->
 
 #### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -1134,7 +1106,6 @@ L’activité partielle de longue durée est aussi mobilisée par le secteur mai
 La formation professionnelle par la voie de l’alternance est un outil reconnu d’insertion rapide et durable dans l’emploi, particulièrement chez les plus jeunes de nos concitoyens choisissant l’apprentissage ou les personnes plus éloignées de l’emploi optant pour le contrat de professionnalisation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Depuis 2019, le nombre de contrats en alternance conclus dans notre pays augmente fortement, atteignant en 2021 des niveaux record à hauteur de 850 000 contrats. Cette performance est le signe de l’efficacité de la réforme opérée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, qui a renforcé l’attractivité de l’alternance en simplifiant les démarches administratives associées, tant pour l’ouverture d’un centre de formation, la création d’une nouvelle certification, que pour la conclusion d’un contrat. La loi a également permis de sécuriser le financement de la formation, par un système novateur de prise en charge par les opérateurs de compétences, selon des coûts fixés par les branches professionnelles pour chaque certification, permettant ainsi de faire de l’alternance, et en particulier de l’apprentissage, un véritable outil stratégique de formation pour leurs besoins.
 
@@ -1171,7 +1142,6 @@ Dans ce cadre, le programme 112 s’inscrit dans la politique interministériell
 [^1]: [1] Liste des codes NAF associés au secteur du tourisme : 49.10Z, 49.39B, 49.39C, 50.10Z, 50.20Z, 50.30Z, 51.10Z, 55.10Z, 55.20Z, 55.30Z, 56.10A, 56.10B, 56.10C, 56.21Z, 56.29A, 56.30Z, 59.11A, 59.11B, 59.11C, 59.14Z, 66.12Z, 74.20Z, 77.21Z, 78.10Z, 79.11Z, 79.12Z, 79.90Z, 79.90Z, 82.30Z, 85.51Z, 85.52Z, 90.01Z, 90.02Z, 90.03A, 90.04Z, 91.02Z, 91.03Z, 91.04Z, 93.11Z, 93.12Z, 93.13Z, 93.19Z, 93.21Z, 93.29Z, 96.04Z
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 45 -->
 
 Par ailleurs le financement du contrat triennal de Strasbourg, du bassin minier du Nord Pas-de-Calais et du contrat de développement territorial pour Calais et le Calaisis participent au développement de l’activité touristique dans ces territoires.
 
@@ -1198,7 +1168,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 Par ailleurs, l’agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle du ministre de la Transition écologique et de la cohésion des territoires participe également au suivi et à la mise en place de ces politiques. En effet, l’ANCT, à travers sa direction générale déléguée « Appui opérationnel et stratégique » et son programme « Ruralité Montagne » est chargée, notamment, de favoriser le développement des territoires ruraux ainsi que d’analyser les problématiques et les actions relatives à ces territoires. A ce titre, elle assure le suivi et la réflexion de chantiers thématiques, tels que le tourisme, la culture et le patrimoine ou le développement rural et elle peut s’appuyer sur les commissariats de massifs pour mettre en œuvre ces politiques au plus près des territoires. Cette direction générale déléguée pilote notamment la mise en œuvre du plan « Avenir Montagnes ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -1232,7 +1201,6 @@ L’action 1 du programme 119 concourt au soutien des investissements et projets
 Cette action est complétée par l’action 9, sur laquelle est imputée la dotation de soutien à l’investissement local exceptionnelle (DSIL exceptionnelle), créée par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 (3), et alors abondée de 950 M€ en AE, qui est attribuée selon les mêmes modalités que la DSIL et pourra donc également contribuer à des projets liés au développement touristique. 215 M€ en CP sont inscrits en PLF pour 2023.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 47 -->
 
 Enfin, la dotation de soutien à l’investissement des départements (DSID) portée sur l’action 3, qui remplace depuis 2019 la dotation globale d’équipement des départements, est attribuée aux conseils départementaux par les préfets de régions et est susceptible d’abonder des projets à caractère touristique. Les projets à caractère touristique ne sont pas non plus précisément identifiés dans les remontées d’information relatives à cette dotation.
 
@@ -1261,7 +1229,6 @@ Pour l’action 2, les crédits mentionnés sont consacrés à la compensation d
 Les crédits mentionnés pour l’action 4 correspondent aux crédits de DGD dévolus depuis 2014 à 7 départements au titre des transferts des monuments historiques pour un montant de 702 333 €, notamment pour le transfert de 17 agents à deux départements.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Les crédits de l’action 5 correspondent aux crédits de dotation générale de décentralisation (DGD) alloués depuis 2014 à trois régions au titre des transferts des monuments historiques pour un montant de 652  649 €. Ils concernent notamment la compensation du transfert de 15 agents à deux régions.
 
@@ -1298,7 +1265,6 @@ Le programme 123 « conditions de vie outre-mer » de la mission « outre-mer
 Les outre-mer français constituent un ensemble hétérogène sur le plan géographique, historique et culturel, mais aussi institutionnel. Cette diversité se retrouve dans la place occupée par le tourisme dans l’économie de ces territoires  : certaines destinations ultramarines ont d’ores et déjà réussi à se forger une notoriété touristique, fondée notamment sur les activités balnéaires et l’écotourisme. C’est le cas dans les Antilles (Guadeloupe, Martinique, Saint-Martin, Saint-
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 49 -->
 
 Barthélemy), à La Réunion et en Polynésie française. Le positionnement touristique de la Guyane et de la Nouvelle-Calédonie se définit progressivement, tandis que le tourisme demeure encore une activité à la contribution économique modeste à Mayotte, Wallis-et-Futuna et Saint-Pierre-et-Miquelon.
 
@@ -1337,7 +1303,6 @@ Ce financement visait le déploiement des actions de ce pôle et le suivi de la 
 En 2021, la crise sanitaire a fait peser de nombreuses contraintes sur l’accès et l’activité touristique, en particulier dans les territoires d’outre-mer. Ce contexte particulier n’a pas permis de mener à bien l’ensemble des actions programmées dans la convention de partenariat 2021 visant à la structuration et au déploiement des actions du pôle outre-mer. Un avenant à la convention a donc été signé le 24 décembre 2021 (jusqu’en mars 2022) pour affecter le reliquat de 94 000 € au déploiement de modules de formation innovants à l’attention des indépendants, des TPE et des micro-entreprises autour de deux enjeux prioritaires : le tourisme durable et le marketing digital.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Le pôle outre-mer s’est également engagé dans la conduite d’actions en 2021 permettant d’ancrer les destinations ultramarines dans une démarche de développement durable et responsable.
 
@@ -1358,7 +1323,6 @@ Dans le cadre de la convention de partenariat, Atout France aura donc la respons
 - l’observation, la veille et la prospective, afin de disposer des données nécessaires au meilleur pilotage de la relance et des stratégies des destinations. Il s’agira de produire une analyse trimestrielle des fréquentations des sept territoires ultramarins (Guadeloupe, Martinique, Guyane, Saint-Martin, La Réunion, Polynésie française et Nouvelle-Calédonie) et de diffuser les chiffres annuels de toutes les destinations ultramarines. Ce travail mobilise une grande partie du budget (100 000 euros), notamment en vue de l’achat de données auprès de prestataires privés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 51 -->
 
 - la professionnalisation des acteurs autour des enjeux de la transition vers un tourisme plus durable. Pour ce faire, Atout France produira les cadres de référence autour de cet enjeu stratégique (spécificités du tourisme de chaque destination, enjeux de digitalisation et appétence pour le tourisme responsable…) et les modules « tourisme durable » à destination des hébergeurs et des responsables d’activités de plein air. Atout France apportera son appui en mobilisant ses réseaux, les publics indépendants, les micro-entreprises, les salariés afin de déployer ces formations à tous les échelons de l’activité touristique. 56 000 euros sont alloués pour cette action dans la convention 2022 en plus des 94 000 € issus de l’avenant à la convention de 2021.
 
@@ -1392,7 +1356,6 @@ Le ministère des outre-mer s’appuie sur l’opérateur Atout France chargé d
 [^2]: [2] Ce montant est renseigné à titre indicatif, du fait de la révision par avenant de la nature et des montants des projets du CDEV de la Nouvelle-Calédonie, courant 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1417,7 +1380,6 @@ Certains coûts financiers ou organisationnels sont aussi évoqués (ex : dispo
 En 2022, la situation sanitaire reste fragile mais permet d’ouvrir les lieux de spectacle et de tenir les festivals dans des conditions parfois modifiées. C’est désormais la crise économique mondiale qui fragilise le secteur culturel avec, d’une part, une inflation du coût des charges (fluides, augmentation salariale) qui impacte l’équilibre économique des structures et limite le pouvoir d’achat de la population, fragilisant le retour du public dans les salles et, d’autre part, des structures qui peinent à recruter des personnels qualifiés. La crise pandémique a, en effet, modifié les attentes vis-à-vis du travail et du temps investi, souvent important dans le secteur culturel (notamment pour les personnels techniques).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 53 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1448,7 +1410,6 @@ Elle permet notamment de compenser la hausse de contribution sociale généralis
 Le soutien apporté par l’État à la sauvegarde et au développement des métiers d’art concourt au développement touristique, notamment des publics européens, nord-américain ou asiatique, très intéressés par les traditions créatives qui se sont maintenues et développées en France.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### PRÉSENTATION DES CRÉDITS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1491,7 +1452,6 @@ Les services et opérateurs suivants participent à la mise en œuvre du program
 Le programme 134 « Développement des entreprises et régulations » a pour finalité d’assurer la mise en place d’un environnement favorable à la compétitivité des entreprises et à l’emploi et de garantir la protection et la sécurité des citoyens et des consommateurs. Il contribue également à favoriser le développement des entreprises dans le domaine touristique.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 55 -->
 
 Au sein du programme, la Direction générale des entreprises (DGE) en charge du pilotage et de l’élaboration, avec la coopération d’autres ministères, du présent Document de politique transversale (DPT) relatif au tourisme, déploie des crédits pour accompagner des actions d’innovation et de structuration de l’offre touristique. Elle met également en œuvre le Plan destination France.
 
@@ -1516,7 +1476,6 @@ En 2021, les crédits budgétaires alloués par redéploiement interne au progra
 - Structuration de l’offre touristique : un des objectifs poursuivis en matière de structuration de la filière touristique est de développer un tourisme plus durable. Dans ce cadre, des actions sont entreprises pour encourager l’émergence de nouvelles filières touristiques sur les territoires peu denses, accélérer les investissements pour développer les mobilités décarbonées, ou encore diffuser l’expertise en matière de gestion des flux touristiques. La répartition équilibrée des flux touristiques sur le territoire est au cœur de la politique de relance et de transition durable du tourisme conduite par l’État, notamment au travers des plans de relance sectoriels Avenir Montagnes et Destination France. La Direction Générale des Entreprises a également passé, fin 2021, un partenariat avec Réseau des Grands Sites de France pour la réalisation d’un guide sur les bonnes pratiques en matière de gestion des flux. Ce partenarait est accompagné d’une subvention de 30 000 €. L’objectif de cette initiative est de diffuser l’expertise du réseau vers de nouveaux gestionnaires de sites, toutes typologies confondues (sites naturels, musées, quartiers de villes etc.).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 - API meublé : la DGE pilote depuis 2019 une expérimentation dite « API Meublés », validée par le cabinet du Premier ministre, en partenariat avec la Direction de l’habitat, de l’urbanisme et des paysages (DHUP) du Ministère de la transition écologique. Cette expérimentation vise à la fois à développer et tester une plateforme pour faciliter les échanges de données entre intermédiaires de location et communes et à faciliter leur exploitation (digitalisation et automatisation des échanges, mutualisation de l’effort de correction et de réconcialisation des données pour les communes). En effet, la loi ELAN autorise les communes ayant mis en œuvre la procédure dite « d’enregistrement des meublés de tourisme » à demander aux intermédiaires de location certaines informations leur permettant de faire respecter la réglementation relative à l’interdiction de louer, sur leurs territoires, une résidence principale plus de 120 jours par an, sauf exceptions. L’expérimentation conduite a pris la forme d’un essai d’un prototype de solution développée par la DGE auprès de 5 communes (Bordeaux, Lyon, La Rochelle, Nice et Strasbourg) et de 5 intermédiaires de location ou « intermédiaires de meublés » [IdM] (Airbnb, Booking, Clévacances, Expedia et Leboncoin). Elle prendra fin en septembre 2022 et donnera lieu à un travail de recommandations et de restitution des principaux enseignements afin de faire proposition et de scenarios d’industriallisation pour répondre aux besoins des principales parties prenantes de façon pérenne.
 
@@ -1541,7 +1500,6 @@ Le plan « Destination France » est actuellement en cours de déploiement aut
 A compter du PLF 2023, le programme 134 « développement des entreprises et régulations » portera donc les crédits destinés au tourisme. En effet, la compétence relative au tourisme est attribuée à la ministre déléguée auprès du Ministre de l’économie, des finances et de la souveraineté industrielle et numérique (MEFSIN), chargée des petites et moyennes entreprises, du commerce, de l’artisanat et du tourisme (décret n° 2022-1063 du 29 juillet 2022).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 57 -->
 
 Dans ce cadre, un transfert en base, des crédits de l’action n° 7 du programme 185 « Diplomatie culturelle et d’influence » a été effectué vers le programme 134 à hauteur de 35,5 M€ et concerne :
 
@@ -1588,7 +1546,6 @@ Enfin, au-delà de toutes les régions métropolitaines engagées chaque année 
 Les actions en faveur du tourisme sont financées essentiellement sur des crédits d’intervention (titre 6).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### Action n° 24 - Régulation concurrentielle des marchés, protection économique et sécurité du consommateur
 
@@ -1635,7 +1592,6 @@ La loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009 
 Elle contribue également à la promotion du tourisme à travers le prisme des passeports mobilité formation professionnelle (PMFP) spécialisés dans les secteurs du tourisme, de l’hôtellerie et de la restauration.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 59 -->
 
 Ces passeports sont délivrés par l’agence de l’outre-mer pour la mobilité (LADOM) aux jeunes domiens, néo-calédoniens, wallisiens et futuniens, saint-pierrais et miquelonnais qui bénéficient d’une indemnité mensuelle de mobilité, d’une allocation d’installation et du paiement de leurs frais pédagogiques aux centres de formation pour leurs études en métropole, en Europe ou à l’international.
 
@@ -1656,7 +1612,6 @@ Le service militaire adapté (SMA) est un dispositif militaire d’insertion soc
 Dans le secteur du tourisme, de l’hôtellerie et de la restauration, le SMA compte 18 formations au sein desquelles 496 places ont été offertes en 2020 dans sept territoires ultramarins (Martinique, Guadeloupe, Guyane, Mayotte, La Réunion, La Nouvelle-Calédonie et la Polynésie française).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 #### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
@@ -1692,7 +1647,6 @@ L’action 24 « Gestion équilibrée et durable des territoires » finance no
 Les ICHN visent au maintien des exploitations agricoles durables dans les zones défavorisées, simples ou de montagne. Ces indemnités permettent d’indemniser les agriculteurs des zones défavorisées pour tout ou partie des coûts supplémentaires et des pertes de revenu résultant des contraintes inhérentes à ces zones pour la production agricole.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 61 -->
 
 Les MAEC sont destinées à accompagner les exploitations agricoles dans l’objectif d’une agriculture plus respectueuse de l’environnement au travers de dispositifs contractuels proposés aux exploitants. Elles permettent également à l’État de respecter les engagements pris auprès des instances communautaires sur la qualité de l’eau et la biodiversité. Ces mesures sont souscrites de manière pluriannuelle via un engagement agro-environnemental. En contrepartie du respect d’un cahier des charges de la mesure souscrite, le bénéficiaire perçoit une aide annuelle pendant la durée de son engagement.
 
@@ -1721,7 +1675,6 @@ La politique de DFCI est aussi menée au travers de subventions accordées :
 - à la délégation à la protection de la forêt méditerranéenne par délégation au préfet de la zone de défense Sud dans le cadre de sa mission d’harmonisation et de coordination des politiques de prévention et de lutte contre l’incendie dans les quinze départements méditerranéens, afin de financer des actions qui ont un caractère d’intérêt commun à la zone de défense Sud. En pratique, ces crédits subventionnent des porteurs de projets pour des actions de prévention (70 % des crédits), dont prioritairement la mise en œuvre des moyens de surveillance terrestre des massifs pendant la saison estivale à risque, le contrôle des obligations légales de débroussaillement (ces deux actions sont menées par l’ONF, en renforcement de la MIG), la prévision et la connaissance de l’aléa (acquisition de données météo, gestion et animation de la base de données
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Prométhée recensant les feux de forêt dans la zone), la mutualisation de données cartographiques au niveau zonal, l’information du public et la formation des forestiers ou des pompiers à des techniques de prévention des feux et des actions de recherche et d’expérimentation.
 
@@ -1768,7 +1721,6 @@ Une partie de ces actions est également mise en œuvre par l’ONF, notamment d
 Le MASA a également pour partenaires les collectivités territoriales, de nombreuses associations, ainsi que les syndicats et organisations professionnelles agricoles.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 63 -->
 
 #### PROGRAMME P159 – Expertise, information géographique et météorologie
 
@@ -1805,7 +1757,6 @@ Dans le cadre de la mise en œuvre du plan de reconquête et de transformation d
 En 2021, l’action 10 « Gouvernance, évaluation, études et prospective en matière de développement durable » du programme 159, porte les crédits contribuant à la politique du tourisme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 - Présentation des crédits par action des programmes concourant à la politique transversale en cohérence avec le tableau de crédits ci-dessus :
 
@@ -1848,7 +1799,6 @@ Aucune mesure post-covid n’a été prévue pour l’année 2022.
 Le programme 162 « Interventions territoriales de l’État » (PITE) est un programme relevant du Premier ministre dont la gestion est déléguée au secrétariat général du ministère de l’intérieur.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 65 -->
 
 Le PITE est composé d’actions régionales ou interrégionales, de nature interministérielle et territorialisée. Au sein de la mission « Cohésion des territoires », certaines actions portées par le PITE participent à l’attractivité des territoires, à l’amélioration des conditions d’accueil des touristes ou à la préservation de zones touristiques
 
@@ -1889,7 +1839,6 @@ Le plan compte ainsi 26 mesures, et se structure autour de 5 axes :
 - Axe 5 : la coopération internationale
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### PRÉSENTATION DES CRÉDITS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1918,7 +1867,6 @@ Le pilotage local des actions est de la responsabilité du préfet de région et
 Concernant l’action 04 (PTIC Corse) et l’action 09 (Guyane), l’AFITF intervient en tant que contributeur au PITE via un fonds de concours destiné au financement des mesures dans le domaine du transport.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 67 -->
 
 #### PROGRAMME P175 – Patrimoines
 
@@ -1959,7 +1907,6 @@ Le programme 175 participe à la politique transversale du tourisme, tant par la
 En novembre 2017, le ministère de la Culture avait présenté la stratégie pluriannuelle en faveur du patrimoine, déclinée en 15 mesures, rassemblées en 4 objectifs structurants : entretenir et restaurer, valoriser, transmettre et faire avancer l’Europe.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Plusieurs mesures permettant la mise en place de nouveaux mécanismes de financement sont mises en place :
 
@@ -1980,7 +1927,6 @@ A noter également le lancement en 2018 par le Centre des monuments nationaux du
 Parallèlement, certains dispositifs spécifiques sont mis en place pour améliorer la connaissance de l’impact touristique des patrimoines et favoriser la valorisation du patrimoine sur l’ensemble du territoire français :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 69 -->
 
 - Convention cadre Culture – Tourisme
 
@@ -2013,7 +1959,6 @@ Dispositif de valorisation du patrimoine et de l’action culturelle, le label e
 Ces maisons ouvrent leurs portes aux visiteurs plus de quarante jours par an, présentent un programme culturel adapté à tous les publics, et sont accessibles notamment aux personnes en situation de handicap. Le label participe ainsi au projet d’éducation artistique et de démocratisation culturelle par un patrimoine de proximité au cœur des territoires. Il s’inscrit aussi dans les réseaux gérés par le ministère de la Culture  : musées de France, Villes et Pays d’art et d’histoire, Jardins remarquables, Patrimoine Européen, Architecture contemporaine remarquable.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### 2. Label « Architecture contemporaine remarquable » (ex- « Patrimoine du XXe siècle »)
 
@@ -2040,7 +1985,6 @@ Le périmètre retenu pour rendre compte de la contribution du programme est :
 - pour l’action n° 3, la totalité de l’action a été retenue. Elle comprend les crédits de fonctionnement et d’investissement des musées nationaux, les crédits de fonctionnement et d’investissement des établissements publics dans le secteur des musées, les crédits de fonctionnement et d’investissement pour les musées de France.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 71 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2082,7 +2026,6 @@ Ces actions sont déclinées géographiquement en fonction de priorités précis
 Le programme 185 vise aussi à soutenir et accompagner le développement de nos relations avec les pays émergents (Chine, Inde, Russie, Brésil, Afrique du sud), les pays méditerranéens et les «  nouveaux émergents » (Indonésie, Vietnam, Colombie, Mexique, Turquie), sans oublier les grands pays développés (Amérique du Nord, Japon et Corée notamment).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2125,7 +2068,6 @@ Cette action est consacrée à l’AEFE, opérateur en charge de l’enseignemen
 Durant l’année scolaire 2021-2022, 68,3 % des élèves scolarisés dans le réseau de l’AEFE étaient étrangers, soit environ 257 524 élèves sur les 376 895 élèves du réseau. La part de la subvention versée à l’AEFE en LFI 2022 et dédiée aux élèves étrangers était de 284,7 M€. Au PLF 2023, ce chiffre est estimé à 297 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 73 -->
 
 - Action 7 : « Diplomatie économique et développement du tourisme »
 
@@ -2156,7 +2098,6 @@ Le MEAE continuera, au titre de sa politique d’attractivité, à promouvoir la
 Ces campagnes, leurs résultats, et la bonne utilisation des fonds alloués seront ainsi suivis par le MEAE dans leurs dimensions métier et budgétaire par la DGM.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### PRÉSENTATION DES CRÉDITS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2197,7 +2138,6 @@ Au titre de l’année 2021, Atout France a continué de poursuivre ses opérati
 D’autres actions ont également été déployées par le groupement d’intérêt économique (GIE) ciblant les secteurs les plus sévèrement touchés par la crise tels que l’évènementiel (« #MonEvènementEnFrance » en collaboration avec France Congrès Évènement), la montagne (Salon Destination Montagnes – Grand Ski) ou encore l’innovation (2 e édition du « Challenge Tourisme Innov’ » en partenariat avec le Welcome City Lab).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 75 -->
 
 L’opérateur a poursuivi son travail sur les contrats de développement et d’internationalisation (ou contrats de destination) et a également renforcé la connaissance et l’observation du secteur touristique et développé son étude prospective, notamment par le développement d’une plateforme d’observation partagée regroupant un large panel d’acteurs du tourisme (France Tourisme Observation).
 
@@ -2224,7 +2164,6 @@ Le Directeur général de la mondialisation, de la culture, de l’enseignement 
 La politique de diplomatie culturelle et d’influence s’appuie sur un réseau culturel et de coopération récemment modernisé pour une meilleure lisibilité, visibilité et efficacité.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Placé sous l’autorité de l’ambassadeur du poste concerné, le réseau culturel se compose de :
 
@@ -2253,7 +2192,6 @@ Atout France développe ses missions à l’international grâce à un réseau d
 Atout France met également à disposition de ses 1 300 partenaires des outils de compréhension de la demande touristique et leur propose des actions marketing et de promotion autour des marques mondiales de destinations afin de renforcer leur développement à l’international. Enfin, l’agence est en charge de missions (classements, immatriculations, labels) visant à garantir la qualité des prestations offertes aux visiteurs.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 77 -->
 
 #### PROGRAMME P203 – Infrastructures et services de transports
 
@@ -2294,7 +2232,6 @@ Action 42 : « Voies navigables »
 Une partie de la subvention pour charge de service public (SCSP) versée à l’établissement Voies navigables de France (VNF), opérateur chargé de l’exploitation, de l’entretien, de la modernisation et du développement du réseau fluvial dont une partie est dédiée au tourisme, contribue directement à l’essor du tourisme fluvial. Il s’avère toutefois difficile d’isoler cette part « tourisme » des dépenses globales de VNF. Depuis le DPT tourisme 2018, le programme 203 s’appuie sur une méthodologie basée sur les dépenses de personnel (financées par la SCSP) liées aux effectifs dédiés à la maintenance, à l’exploitation et à la gestion hydraulique du réseau VNF de petit gabarit, à vocation majoritairement touristique. Cette méthode revient à appliquer un taux de 40 % à la SCSP versée à VNF pour déterminer le montant de la contribution du P203 au tourisme fluvial.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Les axes de développement principaux conduits par VNF et participant au développement du tourisme sont les suivants :
 
@@ -2337,7 +2274,6 @@ Pour l’action n° 42, le taux de 40 %, correspondant à la part des effectif
 À ce stade, la prévision de 101,5 M€ de participation du P203 au tourisme fluvial ne tient pas compte de la réserve de précaution appliquée en gestion sur la SCSP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 79 -->
 
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -2383,7 +2319,6 @@ Le programme 205 « Affaires maritimes, pêche et aquaculture » participe à 
 L’action n° 1 « Sécurité et sûreté maritimes » du programme comprend à la fois les dispositifs de prévention des accidents maritimes et les dispositifs de coordination des opérations de sauvetage des personnes et des biens en cas d’accident maritime, missions assurées par les centres régionaux opérationnels de surveillance et de sauvetage (CROSS). À travers son action visant à renforcer la sécurité maritime et la protection de l’environnement, le programme contribue à l’attractivité du territoire français, et plus particulièrement à celui de son littoral très étendu.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 L’action n° 3 « Flotte de commerce » porte notamment des crédits d’exonérations de charges bénéficiant aux armateurs de la flotte de commerce, dont des entreprises de transport maritime acteurs majeurs du tourisme  : ferrys (en Manche et en Corse notamment) et navires de croisière. Ces dépenses conséquentes viennent au soutien des entreprises françaises et communautaires exposées à la concurrence internationale, et permettent de consolider la compétitivité de celles-ci. Les exonérations de charges consenties jouent un rôle de stabilisateur dans la période de crise sanitaire actuelle, qui impacte fortement les flux touristiques et les activités de transport de passagers.
 
@@ -2408,7 +2343,6 @@ De par la nature même de leurs missions, l’ensemble des services qui dépende
 - les centres régionaux opérationnels de surveillance et de sauvetage (CROSS) assurent la fluidité du trafic maritime, notamment lié au tourisme, la surveillance des pollutions, susceptibles d’affecter la mer et le littoral en tant que lieux touristiques, et le sauvetage en mer (7,7 M€ en AE et 8,3 M€ en CP) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 81 -->
 
 - les centres de sécurité des navires (CSN) s’assurent du respect des normes par les navires battant pavillon français et du respect des conventions internationales par les navires battant pavillon étranger (1 M€ en AE et 1,1 M€ en CP) ;
 
@@ -2449,7 +2383,6 @@ En particulier, les services Mer et Littoral des DDTM assurent, en tant que repr
 Le pôle national d’expertise POLMAR/Terre, nouvellement créé à Brest, fournit une expertise technique et opérationnelle aux différents acteurs en charge de cette lutte.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### Les crédits relatifs à la planification de l’espace maritime et à la plaisance, de l’action n° 6 : 38,5 M€ en AE et 28,1 M€ en CP
 
@@ -2483,7 +2416,6 @@ La mortalité lors des grandes migrations, départs et retours coïncidant avec 
 Juillet et août rassemblent un quart de la mortalité des enfants de 0-13 ans sur les cinq dernières années (93 enfants tués sur 377, dont 23 piétons et 62 passagers de véhicules de tourisme). En 2021, un cinquième de la mortalité annuelle globale (589 personnes tuées sur 2 944) est advenu à cette période. Ce chiffre est toutefois en baisse de -30 % par rapport à 2010 (836 tués sur les deux mois d’été). Cette tendance est indépendante du contexte sanitaire car elle était déjà constatée entre 2010 et 2019 (-26 %).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 83 -->
 
 En moyenne, 8 personnes ont été tuées chaque jour en 2021 contre 8,9 en 2019 (année de référence avant Covid). Ce bilan varie selon le jour de la semaine avec une moyenne plus basse du lundi au jeudi (7,2 personnes tuées) que du vendredi au dimanche (9,2 personnes tuées), quand les déplacements sont plus centrés vers les loisirs.
 
@@ -2504,7 +2436,6 @@ Plusieurs partenariats ont été à nouveau conclus en 2022 avec les radios dont
 La délégation à la sécurité routière (DSR) est également présente lors des grands rassemblements que suscite le Tour de France cycliste. Depuis 2015, une convention a été conclue entre la DSR et Amaury Sport Organisation (ASO) pour que le Tour de France accueille l’opération « la route se partage ». Cette opération qui invite à un respect mutuel entre tous les usagers de la route bénéficie ainsi d’une vitrine importante. En 2022, cette opération a été renouvelée dans le cadre du partenariat conclu jusqu’en 2024 avec Amaury Sport Association et avec la Fédération française de Cyclisme. La DSR s’est mobilisée aux côtés d’ASO dans la promotion de la sécurité des cyclistes sur les routes à l’occasion de la première édition du Tour de France féminin. Ce partenariat donne une visibilité importante aux messages de prévention tout au long du mois de juillet.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2529,7 +2460,6 @@ La mise en œuvre des politiques relatives à ce programme s’organise de la ma
 Le programme s’appuie également sur des partenariats nationaux et locaux, en particulier avec les collectivités territoriales et les milieux professionnels (entreprises, CNAMTS, assurances) et associatifs.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 85 -->
 
 #### PROGRAMME P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
@@ -2564,7 +2494,6 @@ Le programme 217 poursuit, grâce à la mobilisation des crédits de l’action 
 En particulier, il participe à la promotion du développement durable par le biais de contributions internationales et de subventions à des organisations ou associations mettant en œuvre des actions dédiées au tourisme durable et respectueux de l’environnement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Ainsi, le programme 217 (direction de l’action européenne et internationale - DAEI) soutient le programme des Nations unies « Tourisme durable », l’un des 6 programmes onusiens du cadre décennal de programmation concernant les modes de consommation et de production durables (10YFP, selon l’acronyme anglais). Il s’agit de l’appui au fonctionnement du bureau de coordination du programme. Il contribue aussi aux projets portés par le programme tels que l’initiative mondiale sur les plastiques dans le secteur du tourisme, la Déclaration de Glasgow pour la lutte contre les émissions de gaz à effet de serre dans le secteur touristique ou la feuille de route pour lutter contre le gaspillage alimentaire dans le secteur touristique. La France est co-présidente de ce programme aux côtés de l’Espagne et de l’Organisation Mondiale du Tourisme (OMT).
 
@@ -2593,7 +2522,6 @@ Ces dépenses ont été imputées sur l’L’action n° 7 « Pilotage, suppor
 En 2022, le programme 217 n’a pas modifié l’enveloppe budgétaire en matière d’investissement sur son champ d’intervention en matière de tourisme pour lutter contre l’épidémie de la Covid-19.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 87 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2630,7 +2558,6 @@ Ces manifestations constituent des moments de promotion de la pratique sportive 
 Le ministère des Sports et des Jeux Olympiques et Paralympiques renforce sa stratégie de développement maîtrisé des sports de nature en l’ouvrant plus largement aux pratiques Outdoor en partenariat avec les acteurs des territoires. Le Plan Montagne et des initiatives en faveur d’un tourisme sportif ouvert sur la pratique, comme sur la découverte du patrimoine sportif local, accroissent l’attractivité des territoires. Le ministère contribue également aux travaux du
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Comité interministériel de la mer (CIMer) et au développement de l’attractivité des territoires littoraux via les sports nautiques et les sports de nature. Ces actions concourent au respect de l’environnement et de la biodiversité, et favorisent la préservation des paysages.
 
@@ -2649,7 +2576,6 @@ S’agissant de l’action n° 1, la direction des sports contribue aux politiq
 - l’accompagnement du développement des sports de nature dans les politiques de massif : forte implication des DRAJES Auvergne-Rhône-Alpes, Occitanie, Nouvelle-Aquitaine et Bourgogne-Franche-Comté dans la mise en place des pôles de pleine nature et la structuration de la grande itinérance en Massif central, accompagnement de la mise en œuvre du contrat de destination touristique du massif des Vosges par la DRAJES Grand-Est, structuration des sports de nature dans le massif du Jura avec l’accompagnement de la DRAJES Bourgogne-Franche-Comté dans le cadre des actions de promotion des Montagnes du Jura ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 89 -->
 
 - la participation au développement de la pratique du vélo avec le coordonnateur interministériel pour le développement de l’usage du vélo, le comité national du tourisme à vélo, les fédérations sportives concernées et les associations en charge du développement du vélo (Départements et Régions Cyclables, France VéloTourisme) ;
 
@@ -2686,7 +2612,6 @@ C’est dans cette perspective que des travaux ont été engagés au premier sem
 - au premier semestre 2023, d’une étude d’impact de la Coupe du monde de rugby 2023.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Ces travaux portent particulièrement sur le renforcement de la robustesse et de l’opérationnalité des méthodologies d’analyse des impacts social et environnemental de ces événements, afin de mieux mettre en lumière les bonnes pratiques et les écueils à éviter et de consolider l’appui à la décision publique de ces travaux d’analyse.
 
@@ -2709,7 +2634,6 @@ Les partenaires suivants contribuent à la mise en œuvre du programme dans le d
 - la direction des sports développe des campagnes de prévention qui sont relayées au niveau local par les services déconcentrés, ainsi que par le réseau des partenaires de ces campagnes qui s’étoffe d’année en année : ministère de l’Intérieur, Santé Publique France, fédérations sportives concernées, maires des stations de montagne et nombreux acteurs publics ou privés (Météo France, Domaines skiables de France, Offices de tourisme, Décathlon…).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 91 -->
 
 #### PROGRAMME P350 – Jeux olympiques et paralympiques 2024
 
@@ -2740,7 +2664,6 @@ Le projet phare vise la mise en place d’une billetterie interconnectée sport-
 Un appel à concession a été lancé en février 2022, pour confier à un opérateur économique la réalisation et l’exploitation d’une plateforme nationale de vente et de promotion de produits touristiques culturels et de transports, destinée dans un premier temps aux touristes spectateurs sportifs.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 La billetterie interconnectée sera lancée à l’occasion de la Coupe du Monde de rugby 2023, puis utilisée lors des JOP 2024 et d’autres grands événements sportifs organisés en France. A terme, elle constituera un héritage technique dont les acteurs du tourisme et de la culture pourront se saisir.
 
@@ -2771,7 +2694,6 @@ La SOLIDEO est la seule structure concernée par l’action 1.
 Son conseil d’administration comporte 50 % de représentants de l’État (11 ministères concernés et le délégué interministériel aux Jeux Olympiques et Paralympiques).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 93 -->
 
 Les autres personnalités participant à ce conseil d’administration sont les responsables exécutifs des 12 autres financeurs publics précités, le président du COJO, du Comité national olympique et sportif français (CNOSF), du Comité paralympique et sportif français (CPSF), deux représentants du personnel et deux personnalités qualifiées désignées par le Premier ministre choisies, l’une parmi les représentants des organisations représentatives des salariés et l’autre parmi les représentants des organisations représentatives des employeurs.
 
@@ -2808,7 +2730,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 [^1]: [1] Cartographie des emplois directement mobilisés par l’organisation des Jeux Olympiques et Paralympiques de 2024 (analyse réalisée par le Comité d’organisation des Jeux Olympiques et Paralympiques de 2024, en lien avec le Centre de Droit et d’Économie du Sport de Limoges et le groupe Amnyos, mars 2019)
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 - promouvoir, auprès du public le plus large, la recherche culturelle ainsi que la culture scientifique et technique, en s’appuyant notamment sur l’Établissement public du palais de la Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière.Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un déploiement plus efficace et plus visible des politiques culturelles.
 
@@ -2835,7 +2756,6 @@ Pour la durée de l’année 2022, le ministère de la Culture et Atout France o
 Par ailleurs, le ministère de la Culture a créé en octobre 2020 le label «  Capitale française de la culture », qui distingue tous les deux ans l’innovation artistique et l’attractivité culturelle d’une ville ou d’une communauté de communes. Ce label vise également à favoriser le développement économique et touristique d’un territoire à partir d’un projet structurant, centré sur l’art et la culture. Il a été attribué pour la première fois à la ville de Villeurbanne pour l’année 2022. L’appel à candidature pour la désignation de la deuxième Capitale française de la culture, labellisée pour toute la durée de l’année 2024, a été lancé le 3 février 2022, et a recueilli 6 candidatures. Le lauréat sera désigné courant décembre 2022.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 95 -->
 
 Enfin, le ministère de la culture est partie prenante du plan « Destination France » présenté le 20 novembre 2021 par le Premier ministre. « Valoriser et développer les atouts touristiques français », dont la culture est une composante majeure, constitue en effet un axe stratégique de ce plan. Des crédits nouveaux au titre du plan « Destination France » permettront sur 3 ans (2022-24) la mise en œuvre des 2 mesures suivantes pilotées par le ministère de la Culture :
 
@@ -2870,7 +2790,6 @@ L’action n° 4 « Recherche culturelle et culture scientifique et technique�
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 Les choix de programmation de l’établissement sont élaborés en concertation avec des équipes d’experts et éclairés par un conseil scientifique de haut niveau. La diversité des sujets abordés et des approches proposées permettra de toucher un public varié et renouvelé, dont la satisfaction et les attentes seront suivies et étudiées par un observatoire des publics.
 
@@ -2915,7 +2834,6 @@ Le programme 612 « Navigation aérienne » regroupe les activités de contrô
 - 3 services régionaux ultramarins aux Antilles-Guyane, en Océan indien et à Saint-Pierre-et-Miquelon regroupant 6 aéroports. Elle assure la tutelle fonctionnelle sur les services territoriaux de la navigation aérienne en Nouvelle-Calédonie, en Polynésie française et à Wallis et Futuna.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 97 -->
 
 La DSNA emploie près de 7 400 personnes sur l’ensemble de ses plateformes d’activité (dont près de 3 400 contrôleurs aériens en exercice et 1 300 personnels de maintenance). Le service de navigation aérienne donne lieu au paiement de redevances par les usagers de l’espace aérien, à l’exception de certaines catégories de vols qui en sont exonérées. Le nombre de vols contrôlés a chuté spectaculairement en 2020 du fait de la crise de la Covid -19, passant de 3,2 millions de vols en 2019 à 1,3 million en 2020 soit une chute de 60  %, même si un ralentissement était enregistré dès la fin 2019. 2021 a connu une reprise du trafic mais n’a représenté que 53 % du trafic 2019. Les prévisions pour l’année 2022 s’établissent à 84 % du trafic 2019, 94 % pour l’année 2023.
 
@@ -2944,7 +2862,6 @@ Environ 1/8 du coût global des services de navigation aérienne peut être esti
 Ainsi, le budget consacré indirectement par la DSNA au tourisme peut être estimé en moyenne à 580 M€ x 45 % x 65 % = soit 170 M€ de CP par an. Pour l’année 2022 et pour le PLF 2023, ces montants sont estimés respectivement à 172 M€ et 175 M€ de CP. Ces crédits visent à maintenir le ciel ouvert et à accompagner le retour de l’activité touristique dans des conditions optimales.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique du tourisme DPT Présentation des crédits par programme PLF 2023 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -2989,7 +2906,6 @@ La mortalité lors des grandes migrations, départs et retours coïncidant avec 
 Juillet et août rassemblent un quart de la mortalité des enfants de 0-13 ans sur les cinq dernières années (93 enfants tués sur 377, dont 23 piétons et 62 passagers de véhicules de tourisme). En 2021, un cinquième de la mortalité annuelle globale (589 personnes tuées sur 2 944) est advenu à cette période. Ce chiffre est toutefois en baisse de 30 % par rapport à 2010 (836 tués sur les deux mois d’été).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Présentation des crédits par programme Politique du tourisme DPT 99 -->
 
 Lors du réveillon du Nouvel An 2020, 8 personnes sont décédées sur les routes le week-end prolongé du 31 décembre 2020 au 2 janvier 2021. Sur les dernières années, la moyenne du nombre de tués pour ces deux jours (17 en 2018 et 16 en 2019) est proche d’une période quelconque de deux jours (14 tués environ) ; une sous-mortalité a donc été constatée cette année en raison de restrictions de circulation liées à la crise sanitaire.
 

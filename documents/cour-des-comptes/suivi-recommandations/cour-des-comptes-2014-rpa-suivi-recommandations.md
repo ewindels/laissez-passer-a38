@@ -76,7 +76,6 @@ Rendre mieux compte des résultats et de l’efficacité de ses interventions es
 effectué en 2013 : l’indicateur synthétique des suites y est commenté ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 s’y ajoute un bilan plus approfondi du suivi, assorti de quelques éclairages particuliers.
 
@@ -155,7 +154,6 @@ Qu’il s’agisse du contrôle des comptes et de la gestion d’un organisme pu
 [^1]: 1 La formulation d’observations définitives n’est pas exclusive d’autres débouchés, par exemple les jugements rendus sur les comptes des comptables publics, les opinions formulées au titre de la certification des comptes ou les saisines d’autorités administratives ou juridictionnelles. 2 Par exception, la Cour peut être amenée à contrôler l’emploi de certains fonds privés, notamment les dons collectés par appels à la générosité publique ou ouvrant droit à un avantage fiscal.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Ces observations, qui sont la matière des rapports3 de la Cour, expriment l’opinion finale qu’elle s’est collégialement forgée au terme d’une procédure d’enquête systématiquement contradictoire. D’abord formulée à titre provisoire, l’observation ne devient « définitive » qu’après avoir été contredite, au moins par écrit et souvent aussi par des auditions, avec les responsables publics concernés et, le cas échéant, d’autres personnes physiques ou morales mises en cause ou simplement consultées.
 
@@ -196,7 +194,6 @@ De longue date, la loi (aujourd’hui l’article L. 143-6 du code des juridicti
 Plus récemment, cette obligation législative a été élargie et précisée (article L. 143-1 du même code) : quel que soit le type de rapport (de « communication » selon la terminologie du code) destiné « aux ministres, organismes et entreprises ainsi qu'aux autorités administratives compétentes », la Cour doit y assortir ses observations de « recommandations d'amélioration ou de réforme ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La Cour a donc organisé et systématisé en conséquence sa pratique des recommandations : désormais présentes dans la plupart des rapports, elles y sont formulées et présentées de façon normée, à l’appui des observations les plus importantes susceptibles de justifier une préconisation d’amélioration ou de réforme. Dans ce cadre, les recommandations sont également répertoriées dans une base de données.
 
@@ -237,7 +234,6 @@ Si la Cour a pour mission générale de s’assurer du bon emploi des deniers pu
 Cette exigence d’objectivité est un des principes fondateurs de l’organisation et de l’action de toute institution supérieure de contrôle, auxquels la Cour adhère en tant que membre de l’Organisation internationale des institutions supérieures de contrôle des finances publiques (INTOSAI). Dans le cadre institutionnel français, tout comme pour l’exigence d’impartialité, son respect est garanti, de façon générale, par l’indépendance de la Cour en tant que juridiction, par son fonctionnement collégial et par le caractère contradictoire de ses procédures.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’y ajoute une garantie spécifique et non moins essentielle : l’obligation de toujours fonder les opinions émises sur des critères d’appréciation précis, définis en dehors de la Cour et clairement affichés.
 
@@ -286,7 +282,6 @@ Cette reconstitution des objectifs recherchés est indispensable à la préserva
 En application du code des juridictions financières, les méthodes de contrôle, de certification ou d’évaluation appliquées par la Cour relèvent elles-mêmes de normes professionnelles correspondant, pour la plupart, aux standards internationaux de contrôle et d’audit.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## IV - La publication
 
@@ -337,7 +332,6 @@ Si la publication a pour finalité première de fournir au citoyen des informati
 L’examen par la Cour des suites données à ses interventions a longtemps reposé sur l’organisation suivante :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 − au début de chaque contrôle, une analyse approfondie des suites
 
@@ -392,7 +386,6 @@ Deux innovations doivent être soulignées. En premier lieu, les secrétaires g�
 [^4]: 4 Par exception, dans le cas du ministère de la défense, le chef du service du contrôle général des armées est le correspondant de la Cour pour les recommandations.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## VI - Les effets
 
@@ -449,7 +442,6 @@ L’indicateur est défini comme la part, dans les recommandations les plus sign
 [^5]: 5 Sont incluses les recommandations contenues dans le rapport public annuel 2013 présenté début février 2013, mais portant sur les travaux réalisés en 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### Évolution de l’indicateur de suivi des recommandations
 
@@ -494,7 +486,6 @@ Le rapport public thématique sur l’éducation nationale face à l’objectif 
 La création du conseil national de l’évaluation du système scolaire (CNESS), prévu par l’article 33 de la loi du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République, a, par exemple, contribué à répondre à l’une des recommandations de la Cour invitant à évaluer régulièrement toutes les politiques et actions éducatives mises en œuvre (programmes personnalisés de réussite éducative, stages de remise à niveau, aide personnalisée, carte scolaire, notamment) afin de déterminer quels dispositifs doivent être maintenus, modifiés ou supprimés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 b) Les recommandations relatives au système français d’indemnisation du chômage partiel formulées dans le rapport public annuel 2011
 
@@ -535,7 +526,6 @@ face à un chômage élevé, mieux cibler les politiques »
 Quatre des recommandations formulées dans le rapport public thématique de janvier 2013, sur « Le marché du travail : face à un chômage élevé, mieux cibler les politiques » ont déjà été mises en œuvre. En particulier, le principe de la majoration des contributions des employeurs à l’assurance chômage pour les contrats de moins de trois mois, prévu par l’accord national interprofessionnel du 11 janvier 2013, a été repris dans la loi du 14 juin 2013 relative à la sécurisation de l’emploi. En revanche, d’autres recommandations n’ont pas encore eu de suite.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 c) Le rapport public thématique de 2013 sur l’aide française à Haïti
 
@@ -578,7 +568,6 @@ Au stade de sa formulation, dès lors qu’une recommandation vise à réduire l
 Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de chiffrer les effets plus ou moins directs de ses interventions antérieures. Dans certains cas, la Cour peut ainsi apprécier les économies potentielles ou effectivement réalisées résultant de la mise en œuvre d’une recommandation qu’elle a formulée. Ces estimations se révèlent difficiles à réaliser et doivent donc être appréciées avec prudence, dans la mesure où un chiffrage fiable suppose souvent un recul de plusieurs années.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Voici trois exemples d’économies potentielles ou effectivement réalisées.
 
@@ -631,7 +620,6 @@ adressés en 2012
 105 recommandations formulées dans les référés adressés par la Cour en 2012 sont prises en compte dans le suivi des recommandations pour 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Après un an, 69 d’entre elles, soit près de 66 %, ont été totalement ou partiellement mises en œuvre.
 
@@ -662,7 +650,6 @@ Les suites du rapport consacré au Centre national du cinéma et de l’image an
 En revanche, d’autres recommandations ne sont que faiblement suivies.  À titre d’exemple, les travaux effectués par la Cour, à la demande de l’Assemblée nationale, sur les politiques de lutte contre le tabagisme fin 2012, ont été largement repris dans le rapport d’information qu’elle a publié en février 2013. Toutefois, le degré de mise en œuvre des recommandations formulées sur ce sujet reste faible : seules 26 % d’entre elles ont fait l’objet d’avancées significatives.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le rapport de la Cour mettait en lumière la nécessité de passer de politiques juxtaposées à une politique renouvelée et coordonnée de lutte contre le tabagisme. La mission interministérielle de lutte contre les drogues et la toxicomanie (MIDLT) a été chargée de cette tâche, alors que la Cour a relevé à plusieurs reprises les faiblesses de son positionnement et de son action interministérielle.
 
@@ -695,7 +682,6 @@ Comme dans son rapport public annuel de 2010, la Cour n’aborde ici que la gest
 [^6]: 6 En 2002, l’observatoire national interministériel de sécurité routière comptait les décès six jours après l’accident ; depuis 2005, il dénombre les « tués à 30 jours ». 7 Selon le document de politique transversale « Sécurité routière » annexé au projet de loi de finances pour 2014. 8 D’autres infractions comme celles relatives aux transports en commun (SNCF, RATP), à la tranquillité publique, à l’environnement sont également sanctionnées par des amendes. Au stade des amendes forfaitaires majorées, ces autres infractions correspondent à environ 12 % du total.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Depuis 2010, le système de gestion a été fortement amélioré grâce à l’automatisation progressive des procès-verbaux, mais les modalités d’intervention des différents acteurs appellent encore des critiques.
 
@@ -740,7 +726,6 @@ En raison des carences des systèmes d’information, il est impossible de déte
 Le nombre des amendes forfaitaires dressées n’est connu, plus d’un an après l’infraction, que de manière approximative par les recensements faits par les préfectures auprès des services verbalisateurs puis centralisés par la direction générale des collectivités locales. Faute d’informations précises, fiables et actuelles, aucun pilotage du système n’est possible.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 2 - La quasi-généralisation du procès-verbal électronique pour les policiers et les gendarmes
 
@@ -771,7 +756,6 @@ Parallèlement s’est développé depuis 2003 le « contrôle automatisé » de
 Le nombre total d’amendes infligées en 2007 était de 33 millions, dont 26 millions par « timbre amende » et 7 millions à la suite 11 Ce centre, alternativement dirigé par un policier et un gendarme, emploie en tout quinze policiers et quinze gendarmes qui ont formellement dressé plus de 12 millions de contraventions en 2012.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 d’infractions constatées par des radars. En 2011, dernière année pour laquelle le nombre total d’amendes, recensé par la direction générale des collectivités locales, est disponible, celles infligées par « timbre amende » étaient au nombre de 23 millions et celles issues du système automatisé (radars et procès-verbaux électroniques) proche de 14 millions, soit environ 37 millions au total.
 
@@ -816,7 +800,6 @@ N D : non disponible Source : Agence nationale de traitement automatisé des inf
 [^14]: 14 Notamment de ceux qui mesurent la vitesse : fixes, embarqués, discriminants, mobiles, mobiles de nouvelle génération, tronçons, chantiers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### B - Une forte augmentation des recettes
 
@@ -864,7 +847,6 @@ Les économies en personnel sont un peu mieux connues. Si les gains de temps n�
 [^16]: 16 Les bureaux des contraventions effectuent le suivi administratif des amendes dressées par les agents verbalisateurs. 17 Ce montant, estimé par la direction générale des finances publiques, ne tient compte ni des frais d’huissiers de justice engagés, ni des commissions versées aux buralistes dans le cadre de leur activité de vente de timbres amendes et donc d’encaissement pour le compte du Trésor public.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’estimation des gains en emplois pour l’État de l’introduction du
 
@@ -905,7 +887,6 @@ Les radars ne fonctionnent pas à 100 % de leurs capacités. Leur taux de dispon
 [^18]: 18 Le taux de disponibilité des radars est le rapport moyen annuel entre le nombre d’équipements en état de fonctionnement et le nombre d’équipements en service. Il est fonction des pannes, détériorations, actes de vandalisme, etc.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Cette situation appelle des mesures de redressement sans tarder.
 
@@ -952,7 +933,6 @@ Globalement, la proportion des « messages d’infraction » suivis de l’émis
 [^20]: 20 Pour les procès-verbaux électroniques établis par les agents de surveillance de Paris qui sont des fonctionnaires de la ville de Paris.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’accroissement de la part du procès-verbal électronique (PVe) dans la chaîne dématérialisée est un facteur important de cette amélioration globale qui est donc appelée à se poursuivre.
 
@@ -991,7 +971,6 @@ S’agissant du changement d’adresse des titulaires de carte grise, une campag
 [^23]: 23 Le changement d’adresse sur une carte grise est gratuit et réalisable via internet. 24 L’absence de changement d’adresse sur la carte grise est passible d’une amende de quatrième classe.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## IV - Des intervenants multiples mal coordonnés
 
@@ -1035,7 +1014,6 @@ LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GE
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### B - Une coordination insuffisante des acteurs
 
@@ -1074,7 +1052,6 @@ Ce défaut de gouvernance, déjà observé par la Cour en 2010, empêche de bien
 Compte tenu de la mission qui lui est impartie par le décret du 15 mai 1975 relatif au comité interministériel de la sécurité routière, le délégué interministériel à la sécurité et à la circulation routières, auquel la tutelle de l’ANTAI est confiée depuis le 1er septembre 2013, paraît le mieux placé pour répondre à ces défis.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ## V - Des officiers du ministère public peu contrôlés
 
@@ -1113,7 +1090,6 @@ La situation s’est améliorée sans être totalement satisfaisante. Les donné
 [^28]: 28 La mission de l’officier du ministère public du centre national de traitement de Rennes est de vérifier les conditions formelles de recevabilité des contestations : il peut classer sans suite pour opportunité ou transmettre à l’officier du ministère public du lieu du domicile du contrevenant à fins de poursuites. 29 Effectuée à Lille en mai 2013 et causée par des interrogations sur les activités de bureau des contraventions qu’exerçait le secrétariat de cet officier du ministère public. 30 Faisant office, à Paris, de bureau des contraventions.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Toutefois, et c’est paradoxal, le détail des annulations par catégories de véhicules qui avait été communiqué à la Cour pour les années 2006 et 2007 n’a pu être fourni pour les années récentes, ces statistiques n’étant plus tenues. Par ailleurs, l’officier du ministère public a décidé, pour une liste tenue à jour de véhicules administratifs considérés comme étant toujours en mission, d’abandonner systématiquement les poursuites en cas d’infractions aux règles de stationnement.
 
@@ -1150,7 +1126,6 @@ Actuellement, une partie du produit des amendes est répartie entre les départe
 La loi prévoit que le Gouvernement remettra, dans un délai d’un an, un rapport analysant les moyens de promouvoir le recours à des procédés électroniques. La dépénalisation pourrait en effet accroître les dépenses publiques si le système automatisé actuel de verbalisation, constatation et contestation, dont l’efficience a progressé, n’était pas conservé.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -1189,7 +1164,6 @@ La Cour formule les nouvelles recommandations suivantes :
 #### Directeur de l’Agence nationale de traitement automatisé des infractions
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 RÉPONSE DE LA GARDE DES SCEAUX, MINISTRE DE LA
 
@@ -1246,7 +1220,6 @@ En effet, il convient de distinguer :
 Il en ressort ainsi un moindre taux de classement pour les amendes résultant des contrôles automatisés. Il convient toutefois de remarquer que le centre national de Rennes a également transféré, en 2012, 127 000 contraventions vers les OMP locaux, dont environ 30 000 devraient avoir été classées et environ 10 000 avoir fait l'objet d'une relaxe. En prenant en compte ces transferts, le taux de classement-relaxe des contraventions traitées par l'OMP de Rennes passerait, toujours après retraitement, de 6 à 8 %. Il se rapprocherait donc du taux général.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Enfin, les taux de classement ne tiennent pas compte de la nature des contraventions concernées. Il est donc possible que les différentes voies de traitement présentées ne concernent pas des contraventions comparables, des points de vue de la caractérisation de l'infraction ou de la reconnaissance de leur culpabilité par leur auteur, ce qui pourrait avoir un impact sur le taux de classement.
 
@@ -1269,7 +1242,6 @@ Nous souhaitons néanmoins appeler votre attention sur le montant prévisionnel 
 Néanmoins, compte tenu d'une part de la chute du taux de disponibilité des radars après le changement du prestataire chargé de leur maintenance et, d'autre part, des actes de vandalisme survenus sur une centaine d'appareils en fin d'année 2013, il apparaît que cette évaluation constitue aujourd’hui un majorant.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### MINISTRE DE L’INTÉRIEUR
 
@@ -1320,7 +1292,6 @@ Par un référé d’août 2012, la Cour avait appelé l’attention des ministr
 À la suite de ce référé, des mesures énergiques de redressement ont été prises pour éviter la rupture dans le versement des pensions qui s’annonçait à terme d’à peine quelques années. Toutefois, l’incertitude qui pèse sur la réalité et le niveau des différences de retraites entre les deux catégories d’enseignants et qui le fragilise reste à lever.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ## I - La situation financière devenue très
 
@@ -1359,7 +1330,6 @@ Le montant annuel moyen du supplément de pension servi sur la période 2005-201
 Prises non sans paradoxe dans le contexte d’une révision majeure en 2003-2004 des principaux paramètres des régimes de retraite de base du fait de la dégradation rapide de leurs perspectives démographiques et financières, ces mesures ne se sont pas inscrites dans une exigence de soutenabilité financière du régime additionnel. Elles ont provoqué son déséquilibre structurel du fait de l’importance des engagements non financés.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Dans ces conditions un premier déficit est apparu dès 2012, obligeant à mobiliser les réserves du régime à un rythme conduisant à leur épuisement dès 2019.
 
@@ -1414,7 +1384,6 @@ Après prise en compte du régime additionnel dans sa configuration d’avant la
 Pour l’autre moitié des cas, correspondant à des enseignants aux indices inférieurs à 658 dans l’enseignement primaire et à 690 dans l’enseignement secondaire, la pension totale du maître de l’enseignement privé excédait au contraire celle de son homologue du secteur public, avec un écart variant de + 2 % à + 13 %. La contribution du régime additionnel pouvait ainsi aboutir à une surcompensation. Or une majorité des enseignants partis en retraite relève de ces tranches de rémunération : tel a été le cas de 63 % des enseignants du second degré entre 2008 et 2012 et de 84 % des enseignants du premier degré entre 2010 et 2012.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La réforme intervenue en 2013 a nécessairement atténué l’effet compensatoire, voire surcompensatoire, du régime additionnel, mais sans qu’il ait été cherché à ce stade à en apprécier l’effet à cet égard.
 
@@ -1447,7 +1416,6 @@ La Cour formule ainsi les recommandations suivantes :
 #### Ministre des affaires sociales et de la santé
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### RÉPONSE DU MINISTRE DE L’ÉDUCATION NATIONALE
 
@@ -1488,7 +1456,6 @@ Dans le 2nd paragraphe de la sous-partie I.A.2 « Des droits gratuits », la Cou
 Je prends note de cette contradiction soulignée par la Cour. Toutefois, il m'apparaît nécessaire de préciser que la logique des deux régimes n’est pas identique : le régime additionnel de la fonction publique est un régime de retraite à cotisation définie, calculé en points et fonctionnant en réalité par capitalisation, tandis que le régime additionnel de retraite des maîtres du privé est un régime par répartition à prestations définies. L'attribution de droits gratuits n’est, par construction, pas possible dans un régime par capitalisation dont le niveau des droits est corrélé au rendement des actifs du régime.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -1521,7 +1488,6 @@ Dans l'attente de cette étude, nous ne pouvons que rappeler les difficultés qu
 Si les règles actuelles présentent de nombreuses différences, leur caractère plus ou moins favorable dépend des situations individuelles. A titre d'exemple, l'utilisation du salaire retenu à la liquidation présente de grandes différences : il est retenu le dernier traitement indiciaire brut détenu pendant 6 mois sans plafond dans la fonction publique, alors que le régime général retient la rémunération brute des 25 meilleures années limitée au plafond de la sécurité sociale (3 031 € en 2013), la retraite complémentaire complétant cette retraite de base selon des modalités spécifiques aux régimes par points. Cette différence contribue à expliquer largement le phénomène relevé par la Cour sur les cas types : plus l'indice de liquidation des enseignants est élevé, plus la pension calculée selon les règles des régimes de la fonction publique est favorable. En revanche, pour un enseignant avec un indice faible, les règles retraite du privé peuvent être plus avantageuses, le RAR venant alors surcompenser sa retraite par rapport à son homologue du public. D'autres différences entre les règles (notamment sur les avantages familiaux) conduisent à des situations très hétérogènes en fonction des situations individuelles.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Ainsi, même s'il était possible d'établir de façon objective un différentiel moyen de pension entre enseignants du publie et du privé, l'utilisation de ce différentiel pour majorer de manière uniforme les pensions, comme c'est aujourd’hui le cas, ne peut que conduire à accroître des écarts déjà existants entre situations individuelles.
 
@@ -1576,7 +1542,6 @@ La nouvelle enquête réalisée par la Cour pour les exercices 2004 à 2011 mont
 [^34]: 34 Les Terres australes et antarctiques françaises (TAAF) sont une des collectivités qui composent l’outre-mer (article 72-3). Par commodité, dans la suite du texte, les TAAF sont dénommées « le territoire ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Les Terres australes et antarctiques françaises (TAAF)
 
@@ -1613,7 +1578,6 @@ L’occupation de ces territoires, avec la logistique nécessaire, est indissoci
 [^37]: 37 Les îles Éparses sont également classées en réserve naturelle, mais par un simple arrêté préfectoral dans l’attente d’une protection au niveau national. Un parc naturel marin a été créé en 2012 autour des îles glorieuses, et une réserve naturelle nationale est en projet pour l’île Europa et ses eaux territoriales.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Carte des Terres australes et antarctiques françaises
 
@@ -1642,7 +1606,6 @@ Le rapport public annuel de 2006 de la Cour regrettait  que le statut du territo
 La loi du 21 février 2007 et son décret d’application du 11 septembre 2008 ont partiellement répondu à cette critique. Le texte législatif confirme (article 14) que les TAAF, y compris les îles Éparses, « forment un territoire d'outre-mer doté de la personnalité morale et possédant l'autonomie administrative et financière ». Il prévoit de nombreuses et d’importantes dérogations à la spécialité législative : dans 39 Le principe de spécialité législative signifie que seules les dispositions législatives et réglementaires comportant la mention expresse d’une application à ce territoire lui sont applicables directement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 plusieurs domaines, les dispositions législatives et réglementaires françaises sont applicables de plein droit, ce qui permet de faire bénéficier  le territoire d’un cadre juridique plus stable.
 
@@ -1675,7 +1638,6 @@ Au total, la situation financière de la collectivité s’est consolidée. L’
 [^42]: 42 Ils représentaient respectivement 0,84 M€ et 0,45 M€ en 2011. 43 Au-delà du seul budget des TAAF, la Cour a procédé, pour les îles Éparses, à une mesure du coût global de la présence française en intégrant les dépenses du ministère de la défense et de la recherche. Celui-ci se monte à environ 9 M€ par an.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ## III - Une logistique à mieux gérer
 
@@ -1714,7 +1676,6 @@ Une réflexion plus large serait nécessaire, impliquant les autorités de tutel
 [^45]: 45 L’IPEV est compétent à la fois pour l’Antarctique et l’Arctique.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -1743,7 +1704,6 @@ Tout en prenant acte des progrès accomplis, la Cour formule les recommandations
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -1764,7 +1724,6 @@ LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A PO
 Ce rapport n’appelle pas d’observation particulière de ma part.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### RÉPONSE DU MINISTRE DES OUTRE-MER
 
@@ -1789,7 +1748,6 @@ Si des progrès sont encore possibles pour clarifier les relations entre les TAA
 Tels sont les éléments que je souhaite apporter à la Cour.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉFET, ADMINISTRATEUR SUPÉRIEUR DES
 
@@ -1838,7 +1796,6 @@ maîtrisée (+ 6 % par an), tout en étant insuffisamment mesurés ; le mode de 
 [^46]: 46 Cour des comptes, Rapport public thématique : Les collectivités locales et la gestion des déchets ménagers. La Documentation française, septembre 2011, 303 p., disponible sur www.ccomptes.fr
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La Cour et les chambres régionales des comptes avaient émis 30 recommandations portant sur l’organisation territoriale, la connaissance des coûts et la mesure de la performance ainsi que sur les modes de financement.
 
@@ -1883,7 +1840,6 @@ Cette directive a été transposée en droit national par l’ordonnance du 17 d
 [^47]: 47 Dans l’ensemble du texte, il sera fait état des « déchets ménagers », qu’il faut entendre par « déchets ménagers et assimilés » (DMA).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Le plan d’action national déchets 2009-2012, issu des Grenelle de l’environnement I et II de 2009 et 2010, a fixé plusieurs objectifs :
 
@@ -1944,7 +1900,6 @@ La législation offre aux communes et à leurs groupements le choix entre trois 
 [^49]: 49 Source Eurostat 2013. La notion de « déchets municipaux » ne recouvre pas exactement celle de déches ménagers et assimilés (DMA) ou celle d’ordures ménagères résiduelles (OMR) ; il s’agit de l’ensemble des déchets dont l’élimination relève de la compétence de la collectivité : les ordures ménagères, les encombrants des ménages, les déchets dangereux des ménages, les déchets du nettoiement, les déchets de l’assainissement collectif, les déchets verts des ménages et des collectivités locales.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 En 2012, plus de 97 % des communes françaises (regroupant près de 97 % de la population) ont prélevé, directement ou par l’intermédiaire d’une structure intercommunale, une taxe ou une redevance d’enlèvement des ordures ménagères. Le financement par la taxe est prédominant : il couvre plus des deux-tiers des communes et près de 90 % de la population.
 
@@ -1975,7 +1930,6 @@ Les coûts techniques en euros par habitant ont même baissé de 5 % sur la mêm
 [^51]: 51 Ce référentiel repose sur un outil de présentation d’analyse des coûts (matrice des coûts) associé à une méthode de comptabilité analytique (méthode « Compta-Coût »). 52 Le coût technique est égal à l’ensemble des charges (structure, collecte, transports) auxquelles on soustrait les produits industriels (ventes de matériaux et d’énergie, prestations à des tiers).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 La hausse de 7 % à  10 % de la TVA sur la collecte et le traitement à compter du 1er janvier 2014 pourrait se traduire pour les collectivités assujetties par une augmentation mécanique des coûts.53
 
@@ -2012,7 +1966,6 @@ Le nouvel article R. 541-20-5° du code de l’environnement répond à la premi
 En revanche, le transfert de la compétence « traitement » à une seule collectivité ne peut être envisagé que de manière volontaire. Dans un département sur deux, la compétence « traitement » est exercée à l’échelon départemental. Des expériences de mutualisation conventionnelle se développent également au plan interdépartemental. C’est le cas en Rhône-Alpes, avec notamment l’expérience du Sillon Alpin, qui régit la coopération entre établissements publics de coopération intercommunale (EPCI) compétents en matière de gestion et de traitement des déchets de plusieurs départements (Haute-Savoie, Savoie, Isère, Drôme et Ardèche). Il regroupe 2,5 millions d’habitants, soit près de 40 % de la population de la région. Cette coopération interdépartementale a été prise en compte par les conseils généraux concernés et inscrite dans leurs plans départementaux respectifs.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Quant au recensement des bonnes pratiques, sans être obligatoire, il se développe sous l’impulsion de l’ADEME ou d’associations d’élus.
 
@@ -2053,7 +2006,6 @@ La loi dite Grenelle I du 3 août 2009 prévoit que « la redevance d’enlèvem
 [^55]: 55 Les exutoires désignent les installations de traitement ou de stockage des déchets, comme les usines d’incinération, les unités de compostage, les centres d’enfouissement technique, etc.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 La tarification incitative est une contribution au financement du service dont le montant exigé des usagers varie selon l’utilisation réelle du service. Elle peut désormais s’appliquer aussi bien à la redevance qu’à la taxe d’enlèvement des ordures ménagères.
 
@@ -2086,7 +2038,6 @@ particuliers) ».
 Cette possibilité existe déjà, à condition que les recettes de la redevance couvrent globalement le coût du service. Selon l’ADEME, cette orientation est d’une manière générale mise en œuvre, l’effet incitatif étant en pratique recherché essentiellement sur les ordures ménagères résiduelles et non sur les collectes séparées ou les apports en déchèteries. Il faut signaler toutefois que le succès des déchèteries peut conduire les collectivités gestionnaires à nuancer le principe de gratuité, notamment pour dissuader les professionnels d’y recourir, de préférence aux filières et déchèteries qui leur sont réservées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ## II - Des insuffisances persistantes
 
@@ -2139,7 +2090,6 @@ En application du décret du 11 mai 2000, le maire ou le président de l’étab
 La Cour proposait de compléter ce décret en y incluant de nouveaux indicateurs techniques et financiers, notamment pour rendre compte de l’atteinte des objectifs départementaux, nationaux et communautaires. Il s’agissait également de normaliser et généraliser les outils de mesure et d’analyse à la disposition des collectivités et de leurs groupements.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 L’article R. 541-14-II et III du code de l’environnement prévoit désormais que le suivi des objectifs départementaux de prévention et de gestion des déchets relève de l’autorité planificatrice et doit être décliné dans les plans par des indicateurs spécifiques. Quant aux données sur les nuisances et les risques professionnels, elles sont normalement prises en compte dans les rapports prévus aux articles R. 125-1 et suivants du code.
 
@@ -2182,7 +2132,6 @@ On peut objecter que les objectifs quantitatifs des projets de prévention en co
 [^57]: 57 Installations de traitement des ordures ménagères. 58 Association nationale des collectivités, des associations et des entreprises pour la gestion des déchets, de l’énergie et des réseaux de chaleur.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 que l’évaluation précise de la portée potentielle des actions de maîtrise des flux de déchets (prévention et valorisation) reste nécessaire pour affiner ce genre de projections. De même, au-delà de la notion d’autonomie, il convient de considérer la situation de chaque territoire départemental dans son environnement pour appréhender les risques réels de pénuries. À cet égard, l’équilibre actuel repose sur une vingtaine de zones de coopération et de mutualisation d’installations entre plusieurs départements. D’après l’ADEME, au regard des perspectives d’évolution du niveau d’autonomie de ces zones d’équilibre, 16 % des départements apparaissent exposés à une possible carence de solution pour compenser leur probable déficit de capacité à l’horizon 2020.
 
@@ -2217,7 +2166,6 @@ Des aménagements juridiques pourraient être envisagés pour faire converger le
 Par ailleurs, la Cour suggérait en 2011 d’identifier les collectivités qui, depuis 1993, n’avaient pas mis en place la redevance spéciale. Cette dernière est payée par les entreprises et établissements publics qui recourent au service public de gestion des déchets. Dans le cadre de la refonte globale des mécanismes de financement, cette redevance pourrait, en effet, constituer, pour les professionnels, la part variable d’un futur outil de financement incitatif. La feuille de route pour la transition écologique de 2013 prévoit justement  que l’assujettissement des entreprises à la taxe d’enlèvement des ordures ménagères (TEOM) pourrait être supprimé au profit d’une seule redevance spéciale.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 La Cour ne peut que rappeler la nécessité d’une mise en cohérence des régimes de la taxe et de la redevance, de la mise en place de mécanismes incitatifs tant pour la taxe que pour la redevance, et de la généralisation de la redevance spéciale. __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2268,7 +2216,6 @@ Pour l’État, l’ADEME et les collectivités :
 \8. poursuivre l’extension de la démarche de suivi des coûts mise en œuvre par l’ADEME.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ## Annexe
 
@@ -2358,7 +2305,6 @@ Source : Cour de comptes
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -2395,7 +2341,6 @@ Toute disposition conférant un caractère prescriptif à  un plan d'une collect
 De même, l'idée, développée dans le rapport, selon laquelle la « description de l'organisation de la gestion [des] déchets [non dangereux]», rendue obligatoire par l’article R. 541-14 du code de l’environnement pourrait conduire à « évaluer la pertinence de l'organisation territoriale existante et à établir des propositions qui, une fois reprises dans les plans seront opposables aux décisions des acteurs publics concernés » me semble constituer une atteinte grave aux principes constitutionnels susmentionnés.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Recommandation n° 3 : « définir rapidement par décret les modalités de la prise en charge des déchets assimilés par le service public et généraliser l'assujettissement des entreprises à la redevance spéciale »
 
@@ -2434,7 +2379,6 @@ Recommandation  n° 7 : « encourager les collectivités à mettre en place une 
 L'ADEME, de par son action d'accompagnement et d'aide financière aux collectivités volontaires a rempli à mon sens ce rôle d'encouragement que vous appelez de vas vœux.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Il convient .désormais d'analyser le retour d'expérience des collectivités territoriales qui se sont inscrites dans cette démarche avant d'envisager toute généralisation.
 
@@ -2457,7 +2401,6 @@ Sur les recommandations 1et 2 :
 1/ « Déterminer l'échelon pertinent pour la planification (région ou département) et le traitement (département ou syndicat mixte) et rendre les plans prescriptifs après approbation par les parties prenantes »
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Le code de l'environnement organise aujourd'hui les répartitions entre échelons pour la planification et le traitement.
 
@@ -2506,7 +2449,6 @@ Sur la recommandation 5
 Les conclusions de la Conférence environnementale reprennent cette préconisation de la Cour. Le gouvernement prévoit de proposer en 2014, en concertation avec les parties prenantes, un décret précisant la nécessité d'une comptabilité analytique et le contenu du rapport du maire en termes d'indicateurs de suivi des coûts.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Sur les recommandations 6 et 7
 
@@ -2539,7 +2481,6 @@ Le fonctionnement de l'observatoire a déjà été étudié dans le cadre d'un g
 Ces conclusions vont donc dans le sens de la recommandation de la Cour.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE LA RÉFORME DE L’ÉTAT, DE
 
@@ -2584,7 +2525,6 @@ Dès lors qu'elles choisissent d'instituer la redevance d'enlèvement des ordure
 Si elles optent pour un financement par la taxe d'enlèvement des ordures ménagères, les collectivités ont la faculté, s'agissant d'un service à caractère administratif, d'en individualiser la gestion par la création d'une régie (article L. 1412-2 du CGCT) dotée de la seule autonomie financière (article R. 2221-69 du CGCT) et faisant l'objet d'un budget distinct du budget principal.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 En outre, la nomenclature comptable des communes prévoit des imputations comptables spécifiques pour les redevances d'enlèvement des ordures et des déchets comme pour la taxe d'enlèvement des ordures ménagères et un code fonctionnel particulier pour la collecte et le traitement des ordures ménagères.
 
@@ -2613,7 +2553,6 @@ Il convient .désormais d'analyser le retour d'expérience des collectivités te
 Tels sont les éléments que je tenais à porter à votre connaissance.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -2652,7 +2591,6 @@ L’AdCF considère que ce rehaussement qui s’appliquera à compter du 1er jan
 [^61]: 61 Et notamment matrice « Compta-Coût » mis en œuvre par l’Ademe qui regroupe 180 collectivités représentant 12 millions d’habitants.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Concernant la TGAP, l’AdCF a regretté que les nouveaux tarifs de TGAP s’appliquent dès la première tonne incinérée et non à partir d’un seuil minimum à définir (le tonnage moyen par exemple). Cette décision contribue à renchérir sensiblement le coût de gestion du service alors qu’il n’y a pas d’alternative actuellement à l’incinération pour un volume incompressible de déchets. L’AdCF note également qu’en contrepartie des hausses de TGAP, le gouvernement s’était engagé à renforcer les obligations des éco-organismes dans le financement des filières de recyclage et à restituer intégralement le produit de la nouvelle TGAP aux collectivités pour financer leurs plans de prévention et de gestion des déchets. A ce jour, l’objectif de montée en puissance des éco-organismes dans le financement du service n’est pas atteint et l’affectation initiale à l’Ademe du produit de la nouvelle taxe est exposée à des régulations budgétaires ou à d’autres affectations.
 
@@ -2685,7 +2623,6 @@ En effet, les expériences en cours, en France comme à l’étranger, montrent 
 En matière de financement, la Cour souligne la nécessité de poursuivre la mise en place de la redevance spéciale pour financer le service offert aux activités commerciales et artisanales. L’AdCF approuve ce constat et, à ce titre, plaide pour que les collectivités utilisent la redevance spéciale comme un outil de meilleure régulation des déchets pris en charge ou non par le service public. L’Ademe estime que les déchets assimilés aux déchets ménagers provenant des activités économiques représentent en moyenne 20 % des flux collectés par le service public. L’AdCF considère que la réalisation d’un état des lieux précis de la fraction et de la nature des déchets assimilés aux déchets ménagers constituerait un premier progrès. Dans de nombreux cas, et même en présence d’une redevance spéciale (dont la mise en place est à la charge de la collectivité), la collecte et le traitement de ces déchets sont financés par les usagers ménages.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 L’AdCF suggère également que soit organisé avec le Ministère des finances et la DGCL un groupe de travail relatif aux implications (assise sur le foncier bâti) de la révision des valeurs locatives sur la TEOM, tant pour les locaux commerciaux (mise en place des nouvelles assiettes en 2015) que pour les locaux d’habitation.
 
@@ -2716,7 +2653,6 @@ L’Observatoire de l’intercommunalité de l’AdCF a enregistré en 2012 et e
 Enfin, en matière de planification des installations de traitement des déchets, la Cour note un certain nombre d’améliorations concernant notamment un renforcement du caractère prescriptif des schémas départementaux et des outils de suivi au niveau national. Ainsi, parmi ses recommandations de 2011, la Cour préconisait de renforcer le suivi et l’évaluation des Plans départementaux d’élimination des déchets en rendant notamment obligatoire un observatoire national chargé de la mise en œuvre de ce suivi. L’AdCF considère la mise en place de cet observatoire comme une mesure intéressante susceptible d’améliorer la maîtrise des coûts et la comparaison des politiques locales.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’AGENCE DE L’ENVIRONNEMENT ET DE LA MAÎTRISE DE L’ÉNERGIE
 
@@ -2747,7 +2683,6 @@ LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX E
 Vous trouverez en annexe deux remarques sur des données citées dans le rapport qui justifieraient selon nous d'être modifiées avant publication, ces remarques factuelles de l'agence n'ayant pas lieu d'être publiées au final.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’ASSOCIATION AMORCE
 
@@ -2794,7 +2729,6 @@ Pour autant, alors que son équilibre économique est fragilisé par la conjonct
 La création du parc industriel de la plaine de l'Ain est issue de deux projets portés par l’État à la fin des années 1960 : la création d’une ville nouvelle sur l'axe Lyon-Genève et la relocalisation de l'industrie chimique lyonnaise par la création d’une deuxième raffinerie. Une zone de 20 500 hectares sur 20 communes avait été délimitée par l’État en 1969 en vue d’accueillir à la fois la ville nouvelle et cette nouvelle plateforme industrielle dédiée à la chimie.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Dans le contexte du choc pétrolier de 1973 et en raison de la forte opposition des élus locaux d’alors, soucieux de conserver la maîtrise du territoire concerné et de son évolution, les deux projets ont été abandonnés. Dans le même temps, une autre ville nouvelle a été créée sur l’axe Lyon-Grenoble, L’Isle d’Abeau, par décret du 10 janvier 1972.
 
@@ -2819,7 +2753,6 @@ Le développement du parc s’est organisé depuis près de quarante ans autour 
 [^63]: 63 Répartition des voix et contribution financière : département de l’Ain : 48 %, département du Rhône : 20 %, département de l’Isère : 12 %, communauté de communes de la plaine de l’Ain : 1 %, communauté urbaine de Lyon : 4 %, syndicat d’agglomération de la ville nouvelle de L’Isle d’Abeau : 1 %, chambre de commerce et d’industrie de Lyon : 4 %, chambre de commerce et d’industrie du Nord-Isère (Vienne) : 1 %, chambre de commerce et d’industrie de l’Ain : 2 %, chambre régionale de commerce et d’industrie de Rhône-Alpes : 2 %, région Rhône-Alpes : 4 %, (syndicat intercommunal des collectivités de l’Isère intéressées par la zone industrielle de la plaine de l’Ain, inactif depuis les années 1980 : 1 %).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ## II - Une refondation statutaire finalement réalisée
 
@@ -2862,7 +2795,6 @@ Par un arrêté conjoint du 29 avril 2013, le préfet de l’Ain et le préfet d
 Le syndicat mixte est devenu le « syndicat mixte du parc industriel de la plaine de l’Ain » (SMPIPA). Son objet a été élargi à « toute activité liée à l’aménagement (…), la maintenance, la gestion, la promotion, la commercialisation et l’animation du parc industriel », et son siège est dorénavant fixé dans ses propres locaux, à Saint-Vulbas, sur le territoire du parc industriel. Sa gestion financière et comptable est désormais suivie par le comptable public de la commune de Meximieux et non plus par la trésorerie de la ville de Lyon. La création d’un budget annexe consacré à l’aménagement a permis de mieux connaître son coût réel et d’identifier les dépenses de fonctionnement du syndicat mixte ayant vocation à être couvertes par les contributions des membres bénéficiant de la fiscalité des entreprises.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 La réforme des statuts s’est également traduite par la simplification de la structure du syndicat mixte du parc industriel de la plaine de l’Ain. La communauté de communes de la plaine de l’Ain, sur le territoire de laquelle se situe le parc industriel, y tient dorénavant une place essentielle : le syndicat est maintenant constitué du département de l’Ain, qui détient 50 % des voix du fait de l’intérêt départemental de ce parc d’activité, de la communauté de communes de la plaine de l’Ain (42 % des voix), de la région Rhône-Alpes et de la communauté urbaine de Lyon (4 % des voix chacune, du fait de leurs compétences dans le domaine du développement économique). Les quatre membres doivent contribuer dans cette proportion aux dépenses du syndicat.
 
@@ -2899,7 +2831,6 @@ Ces dernières années, cette stratégie a présenté des limites. Les recettes 
 Si les principaux financeurs du syndicat mixte, le département de l’Ain et la communauté de communes de la plaine de l’Ain disposent de ressources permettant d’aider le parc industriel à traverser une conjoncture difficile, la pérennité de la structure apparait encore fragile.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2939,7 +2870,6 @@ La Cour et la chambre régionale des comptes recommandent au syndicat mixte de :
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES
 
@@ -2962,7 +2892,6 @@ ET DU LOGEMENT
 J’ai pris connaissance avec la plus grande attention de ce dossier qui n’appelle pas d’observation de ma part.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ##### RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -2999,7 +2928,6 @@ Les statuts entérinés par l’arrêté interpréfectoral du 29 avril 2013 sont
 Le rapport souligne la simplification de la structure et du fonctionnement du syndicat apportées par cette modification statutaire, ce que je ne peux que confirmer.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉFET DE L’AIN
 
@@ -3024,7 +2952,6 @@ LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PRO
 Le contrôle de légalité et le contrôle budgétaire des actes du syndicat mixte de la plaine de l'Ain relèvent désormais de ma responsabilité. Compte tenu des enjeux, je demanderai à mes services, dans le cadre de la définition de la stratégie annuelle départementale d'intégrer ce syndicat parmi les priorités de contrôle en 2014.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DU CONSEIL RÉGIONAL DE
 
@@ -3057,7 +2984,6 @@ Concernant la question des personnels, vous soulevez qu’ils ne relèvent toujo
 Enfin, sur la question de la stratégie de développement du syndicat mixte, le Département et la Communauté de communes de la Plaine de l’Ain vont s’engager conjointement dans une étude destinée à redéfinir la stratégie commerciale et de développement du syndicat mixte, à réfléchir à son intégration à la stratégie économique du territoire de la Plaine de l’Ain et de l’ensemble de ses zones, et plus largement sur son positionnement à l’échelle des politiques économiques départementales voire régionales.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Cette étude devrait permettre au syndicat mixte d’adopter une stratégie d’aménagement et de développement en adéquation avec le contexte économique et les perspectives de vente de terrains.
 
@@ -3072,7 +2998,6 @@ LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PRO
 Ce rapport a retenu toute mon attention et j’ai l’honneur de vous préciser qu’il n’appelle de ma part aucune réponse particulière.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE LA COMMUNAUTÉ DE
 
@@ -3093,7 +3018,6 @@ LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PRO
 En conclusion, la Communauté de communes de la Plaine de l'Ain, maintenant membre essentiel avec le Conseil général de l'Ain du SMPIPA, a parfaitement intégré les recommandations de la Chambre régionale des comptes et poursuit la démarche de revitalisation du parc industriel en assurant la maîtrise d'ouvrage d'une réflexion stratégique d'aménagement, en veillant à la correction des dysfonctionnements de gestion dont le statut du personnel et en intégrant dans ses dépenses sa part des coûts résiduels de fonctionnement.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DU SYNDICAT MIXTE DU PARC
 
@@ -3150,7 +3074,6 @@ Il convient non pas de figer une stratégie mais de la maintenir.
 Une évolution stratégique, certes, mais limitée :
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 A en croire votre document, face à une conjoncture défavorable, le syndicat mixte n'aurait réorienté son activité que seulement en 2008 par la création d'une pépinière d'entreprises et la construction de bâtiments locatifs.
 
@@ -3189,7 +3112,6 @@ La problématique était de mettre en place, au travers de nouveaux statuts, un 
 A la grande satisfaction de tous les acteurs l'ayant en charge, le SMPIPA a obtenu fin 2013 des décisions de grands groupes industriels européens qui doivent conduire à la vente de 14 hectares en 2014 et reste dans l'espoir de 3 autres implantations Industrielles significatives dans les prochaines semaines pour 12 hectares supplémentaires.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ##### RÉPONSE DU MAIRE DE LA COMMUNE DE LAGNIEU
 
@@ -3230,7 +3152,6 @@ La Cour recommandait le renforcement du pilotage public et la modernisation du c
 Le contexte actuel de l’adoption internationale est marqué par des évolutions rapides et une baisse importante des propositions d’adoptions. Celle-ci s’explique par une meilleure application du principe de subsidiarité et l’émergence d’une classe moyenne dans les pays d’origine. Ainsi, en 2012, 1 569 adoptions internationales ont été réalisées en France, soit deux fois moins qu'en 2009. 53 % des enfants adoptés à l'international par la France étaient des enfants à besoins spécifiques65 alors qu'ils n'étaient que 39 % en 2009.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 C’est dans cet environnement nouveau que la Cour a dressé le bilan des suites données à ses recommandations. Elle constate que leur mise en œuvre est inégale : le pilotage a été amélioré mais le contrôle du fonctionnement des organismes autorisés reste insuffisant (I) et l’agence peine à s’affirmer dans le contexte national et international (II).
 
@@ -3279,7 +3200,6 @@ Supprimée en 2009, elle est aujourd’hui remplacée par une mission66 de l'ado
 [^66]: 66 Le service de l’adoption internationale a été transformé en mission de l’adoption internationale par un arrêté du ministre des affaires étrangères du 28 décembre 2012. 67Article L. 148-2 du code de l’action sociale et des familles.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Comme la Cour l’avait recommandé, cette autorité centrale exerce des fonctions de pilotage stratégique et de régulation de l’adoption internationale, ainsi que de veille et d’expertise juridique, en lien avec les services consulaires.
 
@@ -3320,7 +3240,6 @@ Les contrôles des organismes ont été renforcés à la suite des observations 
 [^68]: 68 Cour des comptes, Rapport public thématique : L’aide française à Haïti après le séisme du 12 janvier 2010, Chapitre III, p. 69-75. La Documentation française, janvier 2013, 240 p., disponible sur www.ccomptes.fr
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 En outre, les règles concernant l'habilitation des organismes n'ont pas changé depuis 2009. La durée d'habilitation, notamment, reste indéterminée, alors qu’il était envisagé de la limiter à cinq ans dans le but de mieux contrôler les organismes.
 
@@ -3363,7 +3282,6 @@ Néanmoins, l’agence demeure, huit ans après sa création, une solution de tr
 69Articles L. 225-15 et L. 225-16 du code de l'action sociale et des familles. 70 Convention constitutive du groupement d’intérêt public dénommé Agence française de l’adoption approuvée par l’assemblée générale du 3 novembre 2011, article 36.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ### A - Une réorientation des actions vers
 
@@ -3404,7 +3322,6 @@ En cours de procédure, l'agence apporte ainsi des éléments d'information et d
 Depuis 2010, en raison des exigences croissantes de certains pays d’origine ainsi que de l’augmentation des adoptions d’enfants à besoins spécifiques, l'agence prépare aussi les adoptants à l'arrivée de l’enfant (15 sessions en 2012).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ### B - Des résultats à améliorer
 
@@ -3447,7 +3364,6 @@ L'agence ne connait pas avec précision le coût global complet de sa prestation
 [^71]: 71 D’après la mission juridique du Conseil d’État, dans son avis du 7 mars 2011, « le respect du principe d’égalité ne semble pas exclure […] un classement des dossiers, dès lors que la typologie serait établie selon des critères objectifs préétablis, critères en lien direct avec les pratiques des autorités locales ».
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Son appui aux familles est financé par l’État et les départements. Il est assimilable à la « participation aux frais de fonctionnement » pour les organismes autorisés pour l’adoption. En 2012, il avoisine globalement 15 000 € par adoption réalisée, tous pays confondus. Ainsi, le coût d’une adoption via l’agence en 2012 en Colombie, hors frais de séjour sur place, est estimé à 18 350 €, dont 15 000 € de frais de fonctionnement. Par comparaison, le coût constaté72 pour un organisme oscille, selon le ministère des affaires étrangères, entre 3 145 € et 9 112 € ; il inclut des frais de fonctionnement compris entre 1 000 € et 2 450 €.
 
@@ -3501,7 +3417,6 @@ En ce qui concerne, les tutelles de l’agence :
 #### Présidente du conseil d’administration de l’Agence française de l’adoption
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ##### RÉPONSE DU MINISTRE DES AFFAIRES ÉTRANGÈRES
 
@@ -3544,7 +3459,6 @@ Enfin, concernant l'observation de la Cour sur la pluralité des habilitations d
 [^73]: 73 Compte tenu de l’expérience récente d’implantations d’opérateurs dans certains pays, la durée de 5 ans paraît plus pertinente que la durée de 3 ans évoquée antérieurement dans les études de la MAI. En effet, une fois l’habilitation obtenue du MAE, l’obtention de l’accréditation du pays d’accueil peut intervenir un an ou deux après. Comme une année est nécessaire au minimum pour qu’un dossier d’adoption aboutisse, le délai de 3 ans paraît court pour juger le travail de l’OAA et décider si son habilitation doit être reconduite ou non. Une voie médiane pourrait être une habilitation de 5 ans pour une première implantation dans un pays et 3 ans pour le renouvellement d’une habilitation.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 - des OAA ont été habilités dans certains pays avant la création de l'Agence française pour l'adoption (AFA) ;
 
@@ -3585,7 +3499,6 @@ En ce qui concerne les actions humanitaires réalisées par les organismes dans 
 Des améliorations ont déjà été initiées, tant du côté des économies à réaliser, que de la résorption des listes d'attentes. Sur ce dernier point, un groupe de travail a été mis en place en novembre 2013, avec l'AFA et les représentants des ministères des Affaires étrangères et des Affaires sociales et de la santé, pour affiner les critères par pays permettant de refuser les dossiers qui n'ont manifestement aucune chance d'aboutir (selon le seul critère de sélection permis par la jurisprudence du Conseil d'État). De même a été ajoutée à la convention constitutive du groupement d'intérêt public (GIP) AFA, la mention selon laquelle l’accompagnement des candidats par l'Agence se fera désormais « dans la limite de la capacité de traitement du pays d’origine ».
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Les tutelles veilleront également à une amélioration de l'accompagnement local des familles.
 
@@ -3624,7 +3537,6 @@ Recommandation n° 3 : Poursuivre l’amélioration de l’efficience de l’age
 S’agissant de l’amélioration de l’information et de l’accompagnement des candidats à l’adoption et des adoptants, le ministère de la justice y est particulièrement favorable pour tous les opérateurs. Les juridictions et les services de l’aide sociale à l’enfance sont de plus en plus confrontés à des situations d’échec de l’adoption.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 En effet, les profils des enfants à adopter ont changé : ils sont souvent plus âgés qu’auparavant ou requièrent des besoins spéciaux eu égard à leur état de santé. Ceci rend plus difficiles les projets d’adoption, mais aussi le rôle des adoptants. Dans le cadre d’une réflexion sur une réforme du droit de l’adoption, pourrait être envisagé un certain nombre de modifications relatives à l’agrément, en centrant celui-ci sur l’intérêt de l’enfant et en renforçant la préparation des candidats à l’adoption.
 
@@ -3649,7 +3561,6 @@ Je souscris plus particulièrement à la recommandation de la Cour relative à u
 A l'instar des économies demandées à l'ensemble des opérateurs de l’État, des efforts importants peuvent encore légitimement être attendus de la part de l’établissement au cours des prochains exercices.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ##### RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -3674,7 +3585,6 @@ L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POUR
 C’est pourquoi il a été demandé à la direction générale de la cohésion sociale de poursuivre, avec le ministère des affaires étrangères qui définit la stratégie de la France à l’étranger, la réflexion engagée depuis plusieurs mois sur les moyens d’améliorer l’efficience de l’Agence (modalités de gestion des listes de candidats en fonction des capacités des pays d’origine et de leurs critères d’acceptation des dossiers…) et l’économie générale du dispositif de l’adoption internationale.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ##### RÉPONSE DE LA DIRECTRICE GÉNÉRALE DE L’AGENCE
 
@@ -3705,7 +3615,6 @@ De plus, la Directrice générale de l’Agence estime que la valorisation de l�
 Pour le calcul du coût global d’une adoption réalisée par son intermédiaire, et selon la formule de calcul retenue par la Cour, la Directrice générale de l’Agence estime que le ratio devrait être égal au montant de la subvention annuelle d’Etat divisé par le nombre d’adoptions que l’Agence réalise annuellement. Ainsi, s’agissant de l’exercice 2012, pour une subvention se montant à 2 478 371 € et un nombre d’adoptions réalisé de 304, le coût moyen d’une adoption accompagnée par l’AFA s’élèverait, en réalité, à 8 152 €.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -3738,7 +3647,6 @@ Elle recommandait, notamment, de préciser la notion d’« information préoccu
 [^75]: 75 Cour des comptes, Rapport public thématique : la politique de l’enfance. La Documentation française, octobre 2009, 180 p., disponible sur www.ccomptes.fr
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 La Cour a dressé, en 2013, le bilan de ses recommandations sur le GIPED. Celui-ci a été doté en 2012 d’un budget de 4,78 M€ et comptait 78 salariés permanents (56,5 équivalents temps plein). Il a reçu, la même année, 1 071 427 appels sur les lignes du 119, le numéro d’accueil téléphonique.
 
@@ -3777,7 +3685,6 @@ du pré-accueil ont permis de professionnaliser celui-ci et de mieux sélectionn
 logiciel. La formation  initiale et continue des utilisateurs a été perfectionnée.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ### B - Un traitement des appels encore très insuffisant
 
@@ -3827,7 +3734,6 @@ Au total, s’agissant d’un numéro d’urgence, la faiblesse du taux des appe
 Le taux de décrochage dépend, en premier lieu, de la présence effective, sur le plateau, des écoutants professionnels.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 Certes, le flux des appels variant selon les périodes de la journée, de la semaine et de l’année, le dimensionnement de l’équipe des écoutants doit lui-même être adapté. Cependant, la question du contrôle des heures effectuées est posée.
 
@@ -3876,7 +3782,6 @@ Après l’annulation par le Conseil d’État d’un premier décret pris en 20
 [^77]: 77 Art. D. 226-3-2 du code de l’action sociale et des familles. 78 Décret n° 2011-222 du 28 février 2011 organisant la transmission d’informations sous forme anonyme aux observatoires départementaux de la protection de l’enfance et à l’Observatoire national de l’enfance en danger.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Pour pallier cet inconvénient, et pour sécuriser le cadre juridique, un nouveau décret a été publié le 7 novembre 2013. Il fournit une définition de « l’information préoccupante », en application de l’article L. 221-3 du code de l’action sociale et des familles.79
 
@@ -3913,7 +3818,6 @@ Malgré l’appui de l’ONED, en particulier depuis la publication du décret p
 Enfin, les délais d’analyse des données continuent d’être trop longs, pouvant aller jusqu’à trois années, du fait des contraintes des producteurs de données (direction de la recherche, des études, de l’évaluation et des statistiques (DREES), INSEE, départements).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Ainsi, le constat du rapport public de 2009 selon lequel « les données statistiques sur la protection de l’enfance sont loin de répondre à leurs besoins » demeure d’actualité.
 
@@ -3958,7 +3862,6 @@ Par ailleurs, la Cour avait, en 2009, appelé à l’adossement à la direction 
 La DREES ne fournit désormais que les données brutes relatives aux mesures de protection de l’enfance mises en œuvre. Elle s’est désengagée des études dans ce champ. Le partage des rôles ainsi constaté résulte, toutefois, moins d’une réflexion commune sur l’implication de chacun et sur une éventuelle subsidiarité des moyens que d’une réorientation spontanée de la DREES, après la création de l’ONED, sur les autres champs de la cohésion sociale.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Ainsi, la coopération entre l’ONED et la DREES pourrait être renforcée dans le cadre de la convention d’objectifs et de moyens conclue entre le GIPED et l’État.
 
@@ -4017,7 +3920,6 @@ LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSU
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 RÉPONSE DE LA GARDE DES SCEAUX, MINISTRE DE LA
 
@@ -4058,7 +3960,6 @@ En conséquence, je rejoins les préconisations de la Cour concernant le renforc
 [^82]: 82 Étude statistique relative aux appels du SNATED en 2012, SNATED, La documentation française, juillet 2013, p. 65.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Dans cet objectif, le système d'observation mis en place par le décret du 28 février 201183 vise à permettre une comparabilité des données recueillies dans chaque département et une connaissance stable des publics accueillis, des mesures mises en œuvre et des parcours des enfants dans le champ de la protection de l'enfance. Afin d'accélérer et faciliter la remontée de ces données, a été mise en œuvre en 2013 une démarche, citée par la Cour, de réflexion et d'expertise en vue d'un consensus sur le périmètre de l'observation de la population prise en charge. La mise en œuvre de manière partenariale des préconisations émises par un comité d'experts en juillet 2013, qui est en cours, vise à renforcer l'accompagnement des départements et à simplifier le processus de remontée des données.
 
@@ -4081,7 +3982,6 @@ BUDGET
 Ce rapport n’appelle aucune remarque particulière de notre part.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DE LA MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ ET DE LA MINISTRE DÉLÉGUÉE
 
@@ -4128,7 +4028,6 @@ Enfin, la Cour salue les efforts déployés par le GIPED dans l'articulation de 
 [^84]: 84 Décret n° 2013-994 du 7 novembre 2013 organisant la transmission d’informations entre départements en application de l’article L. 221-3 du code de l’action sociale et des familles.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Nous partageons l'avis de la Cour sur la nécessité de poursuivre les efforts déjà entrepris pour développer les synergies entre les deux entités du GIPED mais également avec les autres acteurs de la protection de l’enfance dont la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES). Il est en effet indispensable de mieux coordonner les différents producteurs d'études et de recherches sur le champ de la protection de l'enfance (ONED, DREES, Observatoire national de l'action sociale, Protection judiciaire de la jeunesse, ANESM etc...). Nous souhaitons que cette question - et au-delà, celle de la mise en place d'un véritable processus structuré d’évaluation - soit examinée à l'occasion de l'évaluation de la politique de protection de l'enfance dans le cadre de la modernisation de l'action publique (MAP) qui a été lancée en novembre 2013.
 
@@ -4149,7 +4048,6 @@ Selon la Cour, « Dans son rapport public, la Cour relevait, après avoir examin
 On notera, s’agissant des conclusions et des recommandations figurant au rapport public thématique d’octobre 2009 de la Cour, que celle-ci soulignait, outre l’importance d’une meilleure articulation entre l’Etat et les départements dans l’élaboration et la conduite d’une politique de protection de l’enfance, de voir également l’ONED « changer de dimension » pour jouer pleinement son rôle dès lors que « l’État et les départements s’en persuadent ». A cet effet, la Cour soulignait que « les observatoires départementaux soient effectivement coordonnés par l’ONED » et recommandait de « donner à l’ONED un rôle et une organisation à la hauteur des enjeux ».
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Selon la Cour, « La Cour a dressé, en 2013, le bilan de ses recommandations sur le GIPED. Celui-ci était doté en 2012 d'un budget de 4,78 M€ et comptait 78 salariés permanents (56,5 équivalents temps plein). Il a reçu, la même année, 1 071 427 appels sur les lignes du 119, le numéro d'accueil téléphonique. Malgré les avancées constatées, il en ressort que les missions du GIPED doivent être mieux remplies et leurs résultats améliorés ».
 
@@ -4186,7 +4084,6 @@ Le GIPED souhaite porter à la connaissance de la Cour les dernières données i
 L'exemple italien est aussi intéressant à examiner : ce service semi public en fonction depuis 26 ans et particulièrement reconnu au niveau européen pour son expertise, décroche quant à lui moins d'un appel sur dix.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 Force est donc de constater, que pour cette même mission de protection de l'enfance développée par 173 membres représentant 148 pays, le service français s'inscrit dans une performance très honorable en décrochant plus d'un appel sur deux.
 
@@ -4237,7 +4134,6 @@ Par ailleurs, le SNATED développe la promotion de l’affichage dans les instit
 Ces conventions auront pour objectif d’organiser la diffusion des affiches, de répartir le coût financier de ces actions entre les parties, et d’introduire l’obligation légale précitée comme point de contrôle en cas d’inspection des services habilités à cet effet.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Enfin, le SNATED a réactualisé ses visuels (affiches, flyers, site web).
 
@@ -4282,7 +4178,6 @@ Si le GIPED rejoint la position de la Cour sur la nécessité d'une meilleure tr
 - par ailleurs, en parallèle, un outil de gestion des plannings des écoutants, en cours de développement technique depuis 2013, a été élaboré dès son origine, avec le développeur, pour intégrer un système de contrôle horaire, permettant l’articulation automatisée avec le service comptable, aux fins de liquidation de la paye.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 En conséquence, le GIPED prend acte des observations de la Cour, mais confirme s’être d’ores et déjà résolument engagé dans la mise en place de procédures et d’outils de fiabilisation du fonctionnement du plateau d’écoute du SNATED. Ainsi, la mise en place des règles de planification consolidées, le suivi des flux d’appels, l’anticipation d’impact de campagne de communication du SNATED, voir d’événements médiatiques (reportages, débats, drames familiaux, etc.) conduisent à l’adaptabilité du dispositif en matière de couverture plateau et ce, dans la limite des contraintes budgétaires du GIPED, afin de faire face à toute augmentation conjoncturelle prévisible d’activité sur le plateau, comme au pré-accueil.
 
@@ -4319,7 +4214,6 @@ Selon la Cour, « L'ONED assure, depuis sa création, une mission de recueil et 
 Le GIPED rappelle à la Cour que s’agissant des mesures de protection administratives, c'est-à-dire des prestations d’aide sociale délivrées par le Président du Conseil général à la demande ou avec l’accord des parents, celles-ci sont définies :
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 - à l’article L. 222-3 du CASF s’agissant des mesures d’aide à domicile qui comportent ensemble ou séparément : l’action de type TISF / l’accompagnement en économie sociale et familiale / l’intervention d’un service d’action éducative (AED) / le versement d’aide financière ;
 
@@ -4386,7 +4280,6 @@ L’exhaustivité recherchée dans la construction du référentiel, la prise en
 La programmation d’un recueil en 4 étapes, tel qu’il a été proposé, nous parait répondre à la nécessité de pouvoir prendre, dès maintenant, appui sur des données quantitatives et qualitatives satisfaisantes.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE LA CONVENTION NATIONALE
 
@@ -4411,7 +4304,6 @@ LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSU
 Pour la CNAPE, l'action menée par le GIPED doit être confortée et son travail reconnu. La professionnalisation du personnel du SNATED et son organisation en ont fait une référence au niveau européen et international (bon nombre de pays viennent visiter le SNATED pour s'en inspirer). Bien sûr, des pistes d'amélioration sont à envisager, mais il y a lieu de reconnaître les progrès déjà réalisés. Les travaux de l'ONED sont reconnus de grande qualité et alimentent les réflexions des politiques publiques mais également de l'ensemble des acteurs de la protection de l'enfance. Il serait réducteur de considérer l’ONED comme étant seulement pourvoyeur de données. Même si les données font encore défaut aujourd’hui, le chantier est en cours et son aboutissement qui certes, nécessite du temps, sera d’une grande utilité pour la protection de l’enfance.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’UNION NATIONALE
 
@@ -4454,7 +4346,6 @@ Sur cette base, et en lien peut-être avec l’ANESM, l’ONED pourrait contribu
 L’UNAF approuve pour conclure la recommandation 5 relative à l’approfondissement des travaux d’évaluation sur les parcours des enfants protégés, y compris après la sortie des dispositifs de protection, tout en soulignant que l’ONED a engagé ce travail depuis plusieurs années et sur plusieurs fronts.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 Dès 2007, l’observatoire organisait ainsi un colloque en collaboration avec ses partenaires québécois sur le passage à l’âge adulte des jeunes placés, et sur leur devenir. Cette question a été inscrite dans le programme de travail de l’observatoire en 2008-2009 et a donné lieu à l’installation d’un groupe de travail et à la rédaction d’un rapport. Sur cette même thématique, l’ONED a installé un cycle de rencontres, intitulé initialement « Les ateliers de l’ONED ». Ce cycle regroupait des chercheurs travaillant sur cette question et des commanditaires publics et privés de ces recherches, dans le but de mutualiser les expériences et savoir-faire.
 
@@ -4483,7 +4374,6 @@ De plus, il est important de mentionner le renforcement systématique des équip
 S’il est vrai que tout est perfectible, je tiens cependant à souligner qu’en tant que Président d’une Fédération d’associations, nous avons suivi l’évolution du SNATED et relevé une réelle amélioration du service apporté aux appelants et une volonté déterminée de ses responsables d’assurer pleinement la mission qui leur incombe malgré les difficultés rencontrées du fait de la disparité des départements, du travail nécessaire pour convaincre les acteurs du bien-fondé du nouveau système et instaurer une confiance réciproque mais aussi du fait du retard dans l’application de la loi et de ses décrets que la Voix De l’Enfant a notifié, elle-même, à plusieurs reprises.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Enfin, la Voix De l’Enfant qui appelait de ses vœux depuis 1995, la création d’un observatoire, s’est félicitée de celle de l’ONED qui depuis deux ans prend toute sa dimension et répond aux attentes des professionnels de la protection de l’enfance qui sont conscients du temps nécessaire pour que s’instaure un système de recueil de données, de remontée de ces dernières ainsi que de leur analyse et évaluation.
 
@@ -4518,7 +4408,6 @@ Dans son rapport public annuel de 2010, la Cour avait examiné les actions de lu
 [^85]: 85 Le contrôle de la recherche effective d’emploi fera l’objet d’autres travaux de la Cour en 2014.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 La nouvelle enquête conduite par la Cour en 2013 a permis de relever les progrès accomplis, mais également de mettre en lumière la nécessité d’améliorer la performance de la politique de prévention et de lutte contre la fraude menée par Pôle emploi.
 
@@ -4569,7 +4458,6 @@ Par ailleurs, l’amélioration des outils techniques et juridiques a joué un r
 Les possibilités de croisement de fichiers − par exemple, avec les organismes de sécurité sociale ou bien, avec les entreprises de travail temporaire − se sont développées. Toutefois, elles ne sont pas encore systématiquement utilisées. À titre d’exemple, la consultation du répertoire national commun de la protection sociale (RNCPS) n’est actuellement ouverte qu’aux auditeurs internes de Pôle emploi spécialisés dans la lutte contre la fraude, et non à l’ensemble des conseillers chargés de la liquidation des droits.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 En ce qui concerne le premier motif de fraude, c’est-à-dire la non-déclaration de périodes d’activité, Pôle emploi a obtenu l’autorisation réglementaire de pouvoir identifier nominativement, grâce au numéro d’inscription (NIR) au répertoire national d’identification des personnes physiques, les personnes faisant l’objet d’une déclaration préalable à l’embauche (DPAE). Pôle emploi a également accès au système national de gestion des carrières de la Caisse nationale de l’assurance-vieillesse des travailleurs salariés (CNAVTS) qui lui permet de vérifier les périodes d’activité salariée déclarées par les employeurs et de contrôler la réalité des bulletins de paie produits.
 
@@ -4608,7 +4496,6 @@ Créés en 2010, après une expérimentation engagée en 2008, les comités dép
 [^86]: 86 URSSAF : unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales Caf : caisses d’allocations familiales CPAM : caisses primaires d’assurance maladie du régime général CARSAT : caisses d’assurance retraite et de la santé au travail du régime général RSI : régime social des indépendants MSA : mutualité sociale agricole
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 La levée du secret professionnel entre les membres des CODAF
 
@@ -4651,7 +4538,6 @@ Par ailleurs, cet opérateur a engagé en 2013 une démarche visant à développ
 [^87]: 87 Cette estimation repose sur l’extrapolation de l’impact financier des cas de fraude détectés dans le cadre du contrôle de 10 500 dossiers d’allocataires choisis de manière aléatoire.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ### B - Améliorer le contrôle de l’activité et des revenus
 
@@ -4688,7 +4574,6 @@ La Cour constate également que le nombre de sanctions prononcées par les préf
 [^88]: 88 Les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) instruisent les dossiers frauduleux transmis par Pôle emploi en vue de la décision éventuelle du préfet de réduire ou de supprimer le revenu de remplacement versé au demandeur d’emploi concerné, voire de prononcer une pénalité administrative.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 La Cour estime, comme elle l’avait déjà indiqué en 2010, que le dispositif gagnerait en efficacité si les sanctions administratives étaient désormais prononcées directement par Pôle emploi. Toutes les conséquences n’ont pas encore été tirées de la fusion de l’Agence nationale pour l’emploi (ANPE) et du réseau des Assédic, notamment en ce domaine. À titre de comparaison, les directeurs des organismes de sécurité sociale sont habilités depuis 2007 à prononcer les sanctions administratives à l’encontre des auteurs de fraudes avérées. __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -4728,7 +4613,6 @@ La Cour ajoute les recommandations suivantes à l’attention de Pôle emploi :
 <!-- /sommaire -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET
 
@@ -4765,7 +4649,6 @@ Je suis favorable à l’instauration d’un tel droit de communication au profi
 Mes services engageront prochainement des travaux avec Pôle emploi et la Commission nationale de l’informatique et des libertés (CNIL) sur la mise en place de ce droit de communication au profit des agents de Pôle emploi, agrées et assermentés. Ces travaux auront pour but d’améliorer les conditions de lutte contre la fraude dans le respect des garanties relatives à la vie privée.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 2/ La Cour préconise de confier à Pôle emploi les prérogatives actuellement exercées par les préfets en matière de sanctions en cas de fraude aux allocations de chômage en modifiant les articles L. 5426-2 et suivants du code du travail.
 
@@ -4798,7 +4681,6 @@ Toutefois, Pôle emploi ne disposant pas encore d'un droit de communication aupr
 Sur le plan opérationnel, ce droit de communication sera exercé par les auditeurs fraude de Pôle emploi agréés et assermentés. Il permettra à Pôle emploi d’améliorer la détection des situations de fraude, de favoriser la récupération des sommes et d’optimiser les moyens mis en œuvre dans la recherche des éléments de preuve.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 Il permettra en outre de renforcer la coordination entre les différents acteurs de la lutte contre la fraude en améliorant la qualité des signalements transmis par Pôle emploi auprès de ses partenaires institutionnels (DGFIP, organismes de sécurité sociale etc.), en augmentant également la quantité d’informations transmises.
 
@@ -4827,7 +4709,6 @@ PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLO
 Nous tenons à porter à la connaissance de la Cour le fait que, si le RNCPS est utilisé aujourd’hui uniquement en accès, les promoteurs de ce répertoire ont prévu deux autres uti²lisations : d’une part la possibilité d’effectuer des requêtes (cette fonctionnalité sera opérationnelle début 2014) et, dans une étape ultérieure, de consulter en temps réel ce répertoire lors de l’inscription d’un bénéficiaire. Ces deux évolutions sont conditionnées par les décisions de la maîtrise d’ouvrage de la Caisse nationale d’assurance vieillesse qui les instruit.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 ##### RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’UNÉDIC
 
@@ -4886,7 +4767,6 @@ L’importance, le mode de développement et la gravité des maladies profession
 L’insuffisance prolongée de prise en compte de la dangerosité de l’amiante par les entreprises et les pouvoirs publics et le caractère tardif de l’interdiction de son emploi en France, dix ans après les pays 89 Source : rapport d’activité du Fonds d’indemnisation des victimes de l’amiante 2012. Ce chiffre sous-évalue le nombre total des victimes. En effet, 10 % des victimes de l’amiante s’adressent aux juridictions du contentieux de la sécurité sociale plutôt qu’au FIVA. Par ailleurs, le ministère de la défense pour les ouvriers civils de l’État et la RATP procèdent directement à la réparation intégrale des dommages pour les victimes relevant de leur compétence.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 nordiques et après les Pays-Bas, l’Italie et l’Allemagne, expliquent ainsi l’ampleur du nombre de victimes avérées et plus largement des personnes exposées à l’amiante au cours de leur vie professionnelle et susceptibles de ce fait de développer progressivement une pathologie liée à ce matériau. L’action des associations de victimes a conduit, au tournant des années 2000, l’État dont la responsabilité était engagée du fait de ses carences face à des risques pourtant reconnus de longue date à mettre en place un dispositif d’indemnisation spécifique, sous la double forme d’un accès des victimes à une préretraite et d’une indemnisation intégrale de leurs préjudices.
 
@@ -4933,7 +4813,6 @@ Le pronostic très sombre des pathologies malignes dont l’amiante est responsa
 Cette situation a conduit à ouvrir, à partir de l’âge de 50 ans, aux seuls salariés relevant du régime général de sécurité sociale ou de celui des salariés agricoles atteints d’une maladie professionnelle liée à l’amiante ou à ceux ayant travaillé dans certains établissements, la possibilité de percevoir une allocation de cessation anticipée d’activité91. Cette dernière leur est assurée par le fonds de cessation anticipée d’activité des travailleurs de l’amiante (FCAATA), institué par la loi de financement de la sécurité sociale pour 1999, qui constitue la première réponse apportée aux travailleurs de l’amiante. Ce fonds sans personnalité morale, géré par la Caisse des dépôts et consignations, verse l’allocation par l’intermédiaire des caisses d’assurance retraite et de la santé au travail (CARSAT), qui instruisent les dossiers de demande. Il règle également les cotisations dues par les bénéficiaires à la caisse nationale d’assurance vieillesse et aux régimes de retraite complémentaire.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ##### 1 - Une voie d’accès collective toujours très largement prédominante
 
@@ -4962,7 +4841,6 @@ Aucune étude épidémiologique n’a cependant été réalisée pour connaître
 [^93]: 93 Article 41 de la loi du 23 décembre 1998 portant financement de la sécurité sociale pour 1999. 94 Article 36 de la loi du 29 décembre 1999 portant financement de la sécurité sociale pour 2000. 95 Article 36 de la loi du 29 décembre 1999 portant financement de la sécurité sociale pour 2000.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 Comme l’avait déjà relevé la Cour, le dispositif continue à apparaître ainsi paradoxalement à la fois restrictif et très large. Il ne couvre que les seuls salariés relevant du régime général auxquels s’ajoutent depuis 2003 les salariés agricoles. Le système de listes d’établissements se traduit par une possibilité étendue d’accès à ceux ayant travaillé sur des sites dépendant pour l’essentiel de grandes entreprises, sans nécessairement avoir été exposés directement à l’amiante.  Dans le même temps, les salariés d’entreprises sous-traitantes qui ont travaillé sur ces mêmes sites ne sont pas éligibles96.  Il peut en aller de même, sauf maladie déclarée, de ceux travaillant spécifiquement au contact de l’amiante dans certaines activités comme les chaufferies au sein d’établissements a priori éloignés de ce type de risques.
 
@@ -4999,7 +4877,6 @@ Au total, le fonds prenait en charge au 31 décembre 2012, 25 874 personnes apr�
 En matière d’indemnisation des victimes atteintes de pathologies liées à l’amiante, le système repose sur deux dispositifs distincts, qui peuvent se cumuler : l’indemnisation par la branche accidents du travail-maladies professionnelles (AT-MP) et l’indemnisation par un fonds spécifique, le fonds d’indemnisation des victimes de l’amiante (FIVA), établissement public chargé d’assurer à la victime une réparation intégrale des préjudices subis, que la maladie soit d’origine professionnelle ou non.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 ##### 1 - La branche accidents du travail-maladies professionnelles (AT-MP) du régime général : une indemnisation forfaitaire et au
 
@@ -5042,7 +4919,6 @@ Contrairement au fonds de cessation anticipée d’activité des travailleurs de
 [^98]: 98 En cas de faute inexcusable de l’employeur reconnue, la liste limitative des préjudices indemnisables définie par le code de la sécurité sociale ne s’applique plus. 99 En règle générale, l’indemnisation proposée par le FIVA est nette des prestations accordées par les organismes de protection sociale.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 Les préjudices indemnisés ont été définis par le conseil d’administration du FIVA, compétent à ce sujet en vertu de la loi qui l’institue, sur la base d’un compromis entre les décisions des tribunaux au moment de sa création et du barème utilisé par le fonds d’indemnisation des transfusés et hémophiles, de manière alors à éviter le risque de contentieux reconventionnels. Cette liste est différente de celle retenue par le code de la sécurité sociale pour la réparation des maladies professionnelles de droit commun. Elle se différencie aussi en partie de la nomenclature qui sert de référence depuis 2005 à l’ensemble des juridictions civiles (nomenclature  dite « Dintilhac ») dans le cadre de l’indemnisation des dommages corporels, y compris en cas de contentieux portant sur les propositions d’indemnisation faites par le FIVA.
 
@@ -5079,7 +4955,6 @@ La dotation annuelle du FCAATA a été multipliée par 4,45 entre 2001 (200 M€
 [^101]: 101 Hors participation de l’État.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Les dépenses de  prestations servies par la branche accidents du travail-maladies professionnelles (AT-MP), qui ne concernent que les victimes relevant du régime général, atteignent 1 Md€, soit un montant proche de la contribution de la branche au financement des deux fonds spécialisés (1,2 Md€). Elles représentent selon les années entre 40 et 45 % de l’ensemble des dépenses relatives aux maladies professionnelles (hors dotations aux fonds) et  ont augmenté de près de moitié entre 2004 et 2012.
 
@@ -5108,7 +4983,6 @@ Cette inflexion devrait faciliter une réflexion d’ensemble pour remédier à 
 [^102]: 102 En 2013, le FIVA a perçu 31 M€ de recettes, dont une partie résultait des actions judiciaires engagées contre les entreprises et une autre partie de démarches amiables menées auprès d’employeurs publics. Le ministère de la défense a par ailleurs apuré cette même année une dette de 16 M€ détenue par le FIVA. 103 La majoration de cotisation « M3 » qui couvre notamment les contributions aux fonds amiante a vu son taux passer de 0,35 % en 2000 à 0,66 % en 2012.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ## II - Des faiblesses accentuées
 
@@ -5145,7 +5019,6 @@ Le critère légal d’une inscription sur la liste d’établissements est le c
 À la suite de différentes décisions du Conseil d’État précisant que pour  l’apprécier l’administration devait tenir compte de la fréquence de l’exposition à l’amiante et de la proportion des  salariés affectés à des activités exposant au risque, l’administration a notamment considéré que l’activité exposant à l’amiante devait avoir été pratiquée régulièrement par plus de 25 % des salariés de l’établissement pour être qualifiée de « significative ». Cependant, de récentes décisions des juridictions administratives ont été très au-delà. En octobre 2012, la cour administrative d’appel de Nancy a ainsi annulé le refus d’inscription d’un établissement dont seulement de 9 à 12 % des salariés avaient été exposés à l’amiante. Puis celle de Douai a annulé en février 2013 le rejet d’inscription d’une entreprise dont seulement 4 % des salariés étaient concernés par une exposition à l’amiante.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 Ces décisions devraient se traduire par de nouvelles demandes d’inscriptions sur la liste 1, au bénéfice essentiellement de salariés qui n’ont pas été affectés à des activités les exposant à l’amiante. La procédure de la liste 1 s’éloigne ainsi de plus en plus fortement de son inspiration originelle : permettre un accès rapide à une cessation anticipée d’activité à une population de salariés employés dans des établissements les exposant dans leur très grande majorité directement du fait de leurs activités ou du fait de leur environnement de travail à des risques effectifs.
 
@@ -5170,7 +5043,6 @@ Ces multiples inégalités d’accès ont conduit le Parlement à demander aux p
 Il est vrai que, sauf à la réserver aux seules personnes reconnues atteintes d’une maladie provoquée par l’amiante, l’ouverture d’une voie individuelle pose de nombreuses difficultés. Elle supposerait comme le soulignait le rapport Le Garrec la fermeture de la liste 1. Elle imposerait que la charge de la preuve incombe au demandeur sous forme d’un historique de carrière alors que les fiches de paie, les déclarations annuelles de données sociales ou le fichier central des retraites mentionnent rarement avant 1990 le métier exercé. Elle exigerait ainsi le 105 À l’exception de certaines catégories d’ouvriers d’État des ministères de la défense et de l’écologie, qui bénéficient d’un régime de cessation anticipée d’activité inspiré de celui du FCAATA.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 recours à d’autres types de preuves dont la solidité pourrait être questionnée, avec le risque d’une montée des contentieux. Ces difficultés ont au demeurant conduit l’Italie qui avait mis en place en 1995 une procédure individuelle d’accès sur la base d’un certificat d’exposition au dispositif de préretraite qu’elle avait créé dès 1992 à en restreindre très fortement l’accès et à la supprimer en 2003 pour les personnes non malades.
 
@@ -5203,7 +5075,6 @@ Source : Fonds d’indemnisation des victimes de l’amiante (FIVA)
 Depuis 2011, les maladies graves sont traitées dans un délai plus long que les autres. Pour les maladies réputées « bénignes », la proportion d’offres présentées en moins de six mois est passée de 29 % en 2009 à 68 % à fin septembre 2013, alors que, pour les pathologies les plus lourdes, cette proportion est passée de 66 % à 59 % sur la même période malgré le  redressement amorcé en fin d’année 2013. Au 30 septembre 2013, le stock de dossiers anciens a pu de ce fait commencer à diminuer, mais s’élevait encore à 5 000. La situation des ayants-droit et des actions successorales est encore plus fortement dégradée, le délai moyen ayant doublé entre 2006 et 2012 pour s’établir à un an en septembre 2013.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 Pour ce qui est des délais de règlement, ils sont restés continument supérieurs à deux mois de 2006 à 2012, puis se sont améliorés pour se conformer en septembre 2013 à l’obligation fixée par la loi.
 
@@ -5239,7 +5110,6 @@ Un préjudice « patrimonial » est un préjudice personnel pécuniaire qui corr
 Lors de la première élaboration de son barème, le fonds d’indemnisation des victimes de l’amiante (FIVA) avait analysé les décisions de justice en dommages corporels pour établir des moyennes ou des fourchettes de montant par préjudice, en prenant en compte d’une part les décisions des juridictions civiles et d’autre part celles des juridictions administratives. Les cours d’appel, pour leur part, considèrent que ces montants sont aujourd’hui dépassés et accordent donc des montants supérieurs (26 d’entre elles sur 35 ont adopté un référentiel commun). La diversité des barèmes nuit à la transparence de l’indemnisation et nourrit un contentieux abondant qui est une des causes majeures de la congestion du FIVA.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 L’élaboration parfois évoquée d’un référentiel réglementaire serait de
 
@@ -5278,7 +5148,6 @@ La crise sanitaire provoquée par l’emploi massif de l’amiante et son interd
 La phase actuelle de relative stabilisation offre l’opportunité d’une réflexion  pour remédier aux faiblesses des mécanismes complexes mis en place dans l’urgence il y a quinze ans et que la Cour avait soulignés dès 2005, qu’il s’agisse du manque de ciblage du dispositif de cessation d’activité, créant des ruptures d’égalité entre les victimes, ou de la congestion permanente du fonds d’indemnisation qui porte notamment préjudice aux personnes les plus atteintes.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 Cette réflexion devrait en ce sens rechercher une adaptation du dispositif de cessation anticipée d’activité à la réalité des expositions dans les entreprises tout en l’étendant aux malades de l’amiante qui aujourd’hui ne peuvent y prétendre. Elle devrait aussi viser une simplification des modalités de l’indemnisation des victimes de sorte que les délais fixés par la loi soient respectés et que les contentieux de toute nature soient réduits.
 
@@ -5314,7 +5183,6 @@ La Cour formule ainsi les recommandations suivantes :
 #### Garde des sceaux, ministre de la justice
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, DU MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ, DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE
 
@@ -5353,7 +5221,6 @@ En outre, cette proposition, qui conduirait à accorder systématiquement un sur
 [^107]: 107 Deux mois et une semaine, contre un mois en 2010.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Enfin il faut souligner qu'une fois la victime indemnisée, le FIVA est subrogé dans ses droits pour agir contre le responsable du dommage. Si la faute inexcusable de celui-ci lui paraît avérée, il engage ainsi l'action récursoire, à la place de la victime qui n'est donc pas « contrainte de recourir à la voie judiciaire », dès lors que celle-ci est susceptible d'emporter une indemnisation supérieure ou la récupération des sommes qu'il a versées. Le Gouvernement s'est d'ailleurs attaché, lors de la précédente loi de financement de la sécurité sociale, à donner aux caisses primaires et au FIVA les moyens juridiques d'éviter que cette récupération n'échoue pour un motif de procédure lié à la reconnaissance du caractère professionnel de la maladie.
 
@@ -5380,7 +5247,6 @@ Remarques d'ordre général.
 Le drame de l'amiante, par l'importance du nombre de personnes touchées, constitue un accident sanitaire majeur de notre histoire. Les mesures prises par l'État pour en compenser les conséquences potentielles et avérées sur les personnes concernées n'ont, à notre connaissance, aucun équivalent. Il peut être regretté que leur mise en œuvre ne se soit pas inscrite dans une réflexion d'ensemble sur la réparation des risques professionnels, que les entreprises responsables n'aient pas davantage été mises à contribution, mais l'essentiel était d'assurer aux victimes et à leurs ayants droit une réparation optimale. Cet objectif nous paraît avoir été largement atteint et la grande complexité institutionnelle dont le rapport fait état doit être relativisée :
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 - l'existence du Fonds de cessation anticipée d'activité des travailleurs de l'amiante (FCAATA) est totalement transparente pour les salariés, qui s'adressent seulement à leur caisse de retraite pour percevoir l'ACAATA;
 
@@ -5405,7 +5271,6 @@ En 2013 l’activité du FIVA a été en progression avec une amélioration cont
 La situation des actions successorales, tant pour les offres que pour leur paiement, s’est aussi améliorée, mais dans une moindre mesure compte-tenu du nombre parfois important d’héritiers, parties prenantes à ces dossiers.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 5 - Enfin, l’activité contentieuse liée à la contestation des offres du FIVA est en diminution constante depuis quatre ans atteignant, à la fin 2013, moins de 880 recours, soit le chiffre le plus faible depuis 2006. Le respect par le FIVA des délais légaux et réglementaires réduit de facto les contentieux pour rejet implicite (plus du tiers du contentieux selon la Cour des comptes). Les dispositions prises par le législateur en matière de prescription et la délibération du conseil d’administration du 29 octobre 2012 concernant le contentieux dit « de la Cour d’appel de Douai » évoqué par la Cour des comptes, ont également participé à cette baisse du nombre de recours contre les décisions du Fonds. Les suites de cette dernière mesure et son règlement, qui revêtent un caractère exceptionnel, sont décrits de façon exhaustive dans le rapport d’activité 2012 du FIVA. Le traitement des 664 dossiers concernés impacte fortement l’activité des services du FIVA en ce qu’il nécessite un suivi individualisé dans le respect des règles de la comptabilité publique.
 
@@ -5430,7 +5295,6 @@ de l’assurance maladie : barèmes médicaux différents, réparation intégral
 [^108]: 108 Centre national de référence pour le diagnostic anatomo-pathologique des mesothéliomes et des tumeurs pleurales.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 ##### RÉPONSE DE LA PRÉSIDENTE DU CONSEIL DE SURVEILLANCE DU FONDS DE CESSATION ANTICIPÉE D’ACTIVITÉ DES TRAVAILLEURS DE L’AMIANTE (FCAATA)
 
@@ -5481,7 +5345,6 @@ Placée sous l’autorité du Premier ministre et rattachée au secrétaire gén
 La fusion a visé trois objectifs : réaliser des économies d’effectifs dans la logique de la politique de révision générale des politiques publiques (RGPP) et obtenir des réductions de coûts, par la mise en place de synergies ; développer une logique de « groupe multimédia », capable de s’adapter à de nouvelles offres ; faciliter l’émergence d’une stratégie de l’État dans le domaine de l’édition et de l’information légale.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Aujourd’hui, la Cour établit un premier bilan de cette fusion et souligne les difficultés à surmonter pour que la DILA assure sa viabilité.
 
@@ -5524,7 +5387,6 @@ Deux ans après sa publication, cette circulaire n’a pas encore fait l’objet
 La stratégie de la DILA vise simplement à développer, à moyen terme, une offre de services numériques capable de contribuer à la diffusion de la norme juridique, à l’information administrative et au débat public au moindre coût, en proposant de nouveaux outils et des solutions innovantes, tout en préservant ses recettes propres.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 ## II - Un « modèle économique » fragile
 
@@ -5569,7 +5431,6 @@ S’agissant de l’année 2013, les prévisions de recettes inscrites en loi de
 [^112]: 112 Publicité en ligne, impression pour les tiers, e-learning, hébergement d’applications d’autres administrations dans le cloud de la DILA. 113 Le « pic » de 2011 s’explique par une nouvelle offre tarifaire de redevance du BOAMP consistant à permettre un achat anticipé et groupé d’unités de production d’annonces.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 L’évolution des résultats nets de la DILA commence d’ailleurs à traduire cette nouvelle tendance : en 2010 : 45,6 M€ ; en 2011 : 46,7 M€ ; en 2012 : 17,2 M€ ; en 2013 : 26 M€ selon les estimations de la DILA114.
 
@@ -5612,7 +5473,6 @@ En ce qui concerne les agents de la seule DILA, hors les salariés de la SACI-JO
 [^115]: 115 De 2010 à 2012, les effectifs moyens de la DILA sont passés de 807 à 730 équivalents temps plein (ETP), soit une diminution de 77 ETP, et une baisse d’un peu plus de 9 %. Parallèlement, le plafond d’emplois (nombre maximum d’emplois permanents autorisés au budget annexe) est passé de 898 équivalents temps plein travaillés (ETPT) en 2010 à 835 ETPT en 2013.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 Le coût des revenus de remplacement117 des 130 salariés précités est estimé à 35,4 M€ sur la période 2007-2020.
 
@@ -5653,7 +5513,6 @@ L’acquisition de la nouvelle rotative, en remplacement de l’ancien équipeme
 [^118]: 118 Titre 3 du budget de l’État. 119 Le coût des plans de départs anticipés des salariés de la SACI-JO, à la charge de la DILA, est évalué à 22,7 M€ pour 2013 à 2017. 120 Titre 2 du budget de l’État – dépenses de personnel.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 Selon la DILA, la décision a été prise en tablant sur l’hypothèse d’un retour sur investissement atteint en 2017.
 
@@ -5824,7 +5683,6 @@ La Cour relevait également le coût de ces facilités pour la SNCF, tenant nota
 Afin d’examiner les suites données par la SNCF, la Cour a mené en 2013 un contrôle du régime des facilités de circulation des personnels de la SNCF. Elle a, par ailleurs, examiné à cette occasion le régime des facilités de circulation accordées par l’entreprise à des tiers sans lien avec la SNCF.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 ## I - Les facilités de circulation des personnels de la
 
@@ -5859,7 +5717,6 @@ La SNCF invoque, pour légitimer les facilités de circulation, le décret-loi d
 [^123]: 123 Par exemple, les réductions pour transport de bois et de charbon, les « carnets d’approvisionnement » délivrés lorsque la commune de l’agent n’a pas de marché, d’épicerie, de supérette ou de supermarché, ou encore les facilités de circulation attribuées à l’enfant de plus de 21 ans, à charge, demeurant chez un retraité SNCF veuf ou divorcé et « tenant son ménage ». Bien que souvent d’application marginale, ces facilités n’ont pas fait, jusqu’à présent, l’objet d’un « toilettage ». 124 Par exemple, selon la distinction honorifique qui leur a été accordée, agents sous statut ou agents contractuels n’ont pas les mêmes droits de conservation de l’intégralité de leurs facilités de circulation lors du départ en retraite. Il en est de même, entre actifs et retraités pour le délai à l’issue duquel l’enfant du concubin bénéficie de facilités de circulation. 125 Article 16 paragraphe a) du décret-loi du 12 novembre 1938.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Ces révisions successives ont très rapidement dépassé la définition de 1938 et ont substantiellement élargi le champ des bénéficiaires.
 
@@ -5918,7 +5775,6 @@ Si le nombre de bénéficiaires a diminué de 10 % depuis la précédente interv
 [^126]: 126 Les variations importantes de chiffres s’agissant notamment des ayants droit des actifs ou des retraités ont été confirmées par la SNCF.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Encore ces chiffres de la SNCF doivent-ils être complétés. Ne recensant parmi les ayants droit que ceux qui reçoivent automatiquement leur dotation en titres de circulation, à savoir les partenaires de couple et les enfants de moins de 21 ans, ils ne prennent pas en compte ceux qui doivent en faire la demande (ce droit est alors qualifié de « quérable »), soit plus de 340 000 personnes : ascendants (248 000 personnes), enfants majeurs de plus de 21 ans à charge (12 028 personnes), enfants de quatre à moins de douze ans (78 504 personnes), médecins et leurs ayants droit (8 818 personnes).
 
@@ -5951,7 +5807,6 @@ Toutefois, cette convention déroge à la réglementation puisque la SNCF prend 
 Il conviendrait qu’une nouvelle convention prenne en compte ces avantages de façon plus réaliste. Cela nécessite que la SNCF mette en œuvre l’adaptation de ses systèmes d’information à laquelle elle s’était engagée dans la convention de 2010.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Enfin, une régularisation s’impose également du point de vue fiscal : les facilités de circulation constituant un avantage en nature, leur valeur devrait être déclarée à l’administration des impôts tant par l’employeur que par le salarié.
 
@@ -5992,7 +5847,6 @@ Un certain nombre de ces facilités sont fondées sur des conventions qui, moyen
 On relèvera néanmoins le cas du ministère de l’écologie, du développement durable et de l’énergie qui est lié avec la SNCF par trois conventions, dont l’une, spécifique à la direction générale des infrastructures, des transports et de la mer (DGITM), prévoit la fourniture de cartes personnelles de libre circulation à un certain nombre d’agents « au titre des missions de surveillance et de contrôle des chemins de fer qu’ils exercent ». Or si certaines de ces facilités paraissent effectivement justifiées par l’exercice de missions concourant directement au service ferroviaire, telles celles attribuées aux agents de la permanence « accidents » de la sous-direction de la sécurité et de la régulation ferroviaire, d’autres correspondent au maintien de droits acquis dont la justification actuelle apparaît inexistante.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 Ainsi, pour des raisons qui ne sont pas apparues clairement à la Cour, 509 contrôleurs des transports terrestres disposaient début 2013 d’une carte de circulation régionale, théoriquement destinée à un usage professionnel mais pouvant en pratique être utilisée à titre privé. Or le concours apporté par ces fonctionnaires, qui dépendent de la sous-direction des transports routiers, à l’exécution du service des chemins de fer apparaît des plus limités.
 
@@ -6023,7 +5877,6 @@ L’exigence de transparence requiert que les conditions d’octroi de facilité
 [^129]: 129 Selon les termes d’un arrêté du 25 février 1939 du ministre des travaux publics, précisant les modalités d’application du décret-loi de 1938 précité.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 

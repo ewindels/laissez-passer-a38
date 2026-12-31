@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -157,7 +155,6 @@ Le domaine régalien est marqué par le lancement des travaux de conception des 
 Par ailleurs, le site rénové « legifrance.gouv.fr » a fait l’objet d’évolutions visant à répondre aux demandes exprimées par les usagers et à accroître sa résilience. En 2021, la fréquentation du site atteint 126 millions de visites (objectif  : 127 millions), en dépit du non-décompte d’une partie des visites pendant quelques mois (impact estimé à 10 millions de visites) et plus de 29 000 textes ont été diffusés. À noter qu’une expérimentation, fondée sur l’intelligence artificielle a également été initiée pour développer une solution automatisée d’aide à la consolidation des textes juridiques diffusés sur Légifrance.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 9 -->
 
 Dans le domaine de l’information administrative, le fait majeur porte sur la mise en œuvre du site « entreprendre.service-public.fr ». La DILA a en effet été retenue en raison de son expérience et son savoir-faire en matière de gestion de sites Internet et de parcours usagers, pour la création du site unique d’orientation et d’information des entreprises. Ce nouveau site, ouvert au public début 2022, est intégré à l’écosystème de «  service-public.fr ». Le site le plus consulté de la sphère publique, « service-public.fr » (SP), avec plus 500 millions de visites en 2021, fait également l’objet d’évolutions continues afin d’en améliorer la qualité et l’accessibilité. Enfin, la DILA poursuit ses efforts en matière de simplification de l’accès aux services publics au bénéfice des usagers. Elle maintient et développe dans ce cadre les partenariats avec d’autres administrations afin de proposer de nouvelles démarches et prolonge ainsi ses travaux d’amélioration des démarches existantes. Elle a notamment refondu la démarche d’inscription en ligne sur les listes électorales pour améliorer le parcours usager et permettre d’absorber les pics de visite attendus pour les élections présidentielles.
 
@@ -187,7 +184,6 @@ En attendant les résultats du projet « Chorus CAN » piloté par l’AIFE visa
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Commentaires techniques
 
@@ -225,7 +221,6 @@ Le seuil des 500 millions de visites directes a ainsi été franchi pour la tout
 L’utilisation des services est aussi en forte hausse en comparaison avec l’année 2020. Désormais, le site recense 9 millions de comptes personnels ouverts (dont 2 millions de créations sur la seule année 2021). Pour la première fois également, le seuil des 5 millions de démarches en ligne opérées par la DILA et réalisées directement depuis le service-public.fr a été franchi. 6,7 millions de dossiers usagers ont ainsi transité depuis le site, soit une augmentation de 38 % en comparaison à 2020 (chiffre auquel il convient de rajouter 2,9 millions de visites d'usagers destinées à interroger leur situation électorale), liée notamment à la nouvelle démarche de demande d’acte d’état-civil pour les Français de l’étranger. Il s’agit là également du plus haut nombre de dossiers transmis jamais atteint depuis que la DILA opère ces services en ligne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 11 -->
 
 Comme les années précédentes, le site a fait l’objet d’évolutions continues afin de développer et améliorer les services visant à simplifier le parcours des usagers dans le cadre de co-construction avec eux (personnalisation des parcours, simplification de l’information, développement de contenus visuels et audiovisuels, etc). La priorité a été de garantir des contenus à jour dans un contexte normatif très mouvant.
 
@@ -248,7 +243,6 @@ Ce taux a été mesuré via le baromètre mis en ligne pendant la période allan
 3 499 réponses d’usagers ont été collectées contre 3 166 en 2020 et 3 005 en 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Les indicateurs suivants traduisent également l’intérêt des usagers pour le site :
 
@@ -289,7 +283,6 @@ Le site a également fait l’objet d’évolutions en continu tout au long de l
 - l’accès simplifié au contenu des articles abrogés (à leur dernière date de vigueur) ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 13 -->
 
 - l’ajout du bloc « ChronoLégi » dans les pages articles unitaires pour permettre de changer la version consultée de l’article ;
 
@@ -314,7 +307,6 @@ La mise à disposition d’API de consultation des données (plus de 32 millions
 Après une augmentation de 21 % en 2020 par rapport à 2019, le sommaire du Journal officiel continue d’enregistrer de nouveaux abonnés. 11 761 nouveaux abonnements ont ainsi été créés en 2021 conduisant à un total de 120 268 abonnés à fin 2021, soit une hausse de 10,8 % par rapport à 2020. Cette progression démontre la satisfaction des abonnés pour les nouvelles fonctionnalités du site. La prévision actualisée 2021 fixée à 110  000 abonnés est dépassée. Des opérations de purge des comptes non validés et des demandes de non-réabonnement continuent d’être régulièrement menées afin de ne conserver que des utilisateurs actifs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission Présentation budgétaire PLR 2021 -->
 
 <!-- tableau id=p014-t182 pages=14 -->
 - **Titre** : Présentation budgétaire
@@ -327,7 +319,6 @@ Après une augmentation de 21 % en 2020 par rapport à 2019, le sommaire du Jou
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Publications officielles et information administrative Constatation des recettes Mission 15 -->
 
 <!-- tableau id=p015-t177 pages=15 -->
 - **Titre** : Constatation des recettes
@@ -377,7 +368,6 @@ Après une augmentation de 21 % en 2020 par rapport à 2019, le sommaire du Jou
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission Constatation des recettes PLR 2021 -->
 
 Le montant des recettes budgétaires s’établit à 204,1 M€ pour une prévision en LFI de 159 M€. Il est en nette hausse par rapport à 2020 (173,2 M€), année marquée par le ralentissement économique dû à la crise sanitaire. Il est aussi supérieur de 6 M€ au résultat de l’année 2019 qui se chiffrait à 198,1 M€ qui intégrait encore les recettes issues des associations (4,3 M€), gratuites depuis 2020. Cette exécution exceptionnelle s’est avérée difficile à prévoir compte tenu du contexte incertain. La prévision a toutefois été révisée à 180 M€ en cours d’année.
 
@@ -414,7 +404,6 @@ Les recettes afférentes aux prestations diverses et travaux d’édition qui in
 Enfin les encaissements des autres produits, estimés en LFI à 0,5 M€, ont généré pour 1,4 M€ de remboursements divers.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Publications officielles et information administrative Récapitulation des crédits et des emplois Mission 17 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -447,7 +436,6 @@ Enfin les encaissements des autres produits, estimés en LFI à 0,5 M€, ont g
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES EMPLOIS
 
@@ -468,7 +456,6 @@ Enfin les encaissements des autres produits, estimés en LFI à 0,5 M€, ont g
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -511,7 +498,6 @@ Le site « legifrance.gouv.fr », rénové en 2020, assure l’accès de tous 
 Des évolutions continues du site « service-public.fr » ont été réalisées dans le but d’améliorer sans cesse la qualité du service et l’accès à l’information administrative. L’utilité du site, désormais 100  % conforme aux critères du référentiel général d’amélioration et d’accessibilité (RGAA), est avérée comme l’atteste la fréquentation en hausse par rapport à une année 2020 – le site fêtait ses 20 ans d’existence – pourtant record (427 millions de visites directes). Le site dépasse pour la première fois le seuil de 500 millions de visites, ce qui témoigne à la fois de l’intérêt des usagers et de la qualité du service offert. Un nouveau service vient enrichir l’écosystème service-public. La DILA a en effet été choisie pour développer le site de référence d’information et d’orientation des entrepreneurs et créateurs d’entreprises. « Entreprendre.service-public.fr » initié à l’été 2021 a ainsi été mis en service en début d’année 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Édition et diffusion Programme n° 623 21 -->
 
 Les travaux d’amélioration des démarches en ligne existantes et le développement de nouvelles démarches sont poursuivis afin de simplifier la vie des usagers du service public. La démarche d’inscription sur les listes électorales a ainsi été complètement refondue, notamment dans l’optique des élections présidentielles.
 
@@ -534,7 +520,6 @@ S’agissant des autres services, une refonte des sites économiques et financie
 ##### INDICATEUR 1.3 : Développer l'édition numérique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -585,7 +570,6 @@ Mode de calcul  : le nombre de rectificatifs publiés au Journal officiel imput
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être «  mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte. STILA est la plateforme de production du système de l’information légale et administrative. Cet outil vise à améliorer l’accès au droit, notamment par la production sécurisée et la diffusion du JO Lois et décrets sur le site legifrance.gouv.fr dans les délais impartis.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 23 -->
 
 #### INDICATEUR
 
@@ -634,7 +618,6 @@ Les services proposés par le site continuent d’attirer un public grandissant 
 Par ailleurs, le nombre d’alertes de marchés publics par push est de 143 283, en augmentation de 7,3 % par rapport à 2020 (133 498). La prévision 2021 fixée à 115 000 abonnements aux alertes des marchés publics est dépassée. Cette donnée correspond au nombre d’alertes paramétrées et susceptibles de générer l’envoi d’une alerte si un avis publié au BOAMP correspond aux critères sélectionnés par l’utilisateur dans son compte. Ce service continue de voir son utilisation progresser chaque année. Cette hausse est en lien avec l’augmentation du nombre de comptes ouverts sur le site.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLR 2021 -->
 
 [i] Le système de design de l'État regroupe un ensemble de composants réutilisables, répondant à des standards et à une gouvernance, pouvant être assemblés pour créer des sites Internet accessibles et ergonomiques.
 
@@ -663,7 +646,6 @@ Le site rénové vie-publique.fr en ligne depuis octobre 2019 a pour objectif d�
 La prévision actualisée fixée à 22 millions de visites a pu être largement dépassée, en valorisant une actualité sur les politiques publiques très riche notamment au sujet de la crise sanitaire (l’article sur la loi de la mise en place du passe sanitaire a généré + de 500 000 visites et la fiche du site sur l’état d’urgence sanitaire près de 200 000 visites) et des élections départementales et régionales avec des pics de consultation pour les journées du 20 et 27 juin (respectivement +192 000 et +162 000 visites) qui ont porté le site. Par ailleurs, les actualités en lien avec l’élection présidentielle ont commencé à figurer sur le site dès septembre 2021 et ont également engendré de nombreuses visites (près de 200 000 visites pour l’article sur les règles des 500 signatures).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 25 -->
 
 Le nombre de visites de la rubrique « Actualités » a progressé de 30 %, les fiches thématiques de 16 %, les publications de 11 % et les ressources (rapports et discours publics ; consultations) de 60 % ; le nombre de visites sur la page d’accueil augmente de 40 % par rapport à 2020.
 
@@ -672,7 +654,6 @@ Courant 2021, dans le cadre de l’amélioration continue du site, une montée d
 Par ailleurs, de nouvelles séries de contenu numérique de type podcast nommé « l’actualité de la vie publique » ont été créées en 2021 notamment sur les élections régionales, départementales et territoriales. Ce format permet une approche « magazine » de l’information en la mettant en « récit » (storytelling) et décrypte un événement ou un fait au cœur du débat public français, européen ou international. Ce type de contenus a également contribué à élargir l’audience en touchant un public plus jeune. Ces podcasts sont en effet diffusés sur certaines plateformes de streaming comme Spotify, ou encore sur les réseaux sociaux en complément du site vie-publique lui -même.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -711,7 +692,6 @@ Par ailleurs, de nouvelles séries de contenu numérique de type podcast nommé 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Édition et diffusion Programme n° 623 27 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -733,7 +713,6 @@ Par ailleurs, de nouvelles séries de contenu numérique de type podcast nommé 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p028-t174 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -767,7 +746,6 @@ Par ailleurs, de nouvelles séries de contenu numérique de type podcast nommé 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 29 -->
 
 ## Justification au premier euro
 
@@ -804,7 +782,6 @@ Cette activité budgétaire concerne l’ensemble des dépenses de collecte, de 
 Liés à la DILA par une convention d’utilisation du format d’échange au standard XML pour l’envoi des annonces de marchés publics, les concentrateurs d’annonces légales sont rétribués proportionnellement au chiffre d’affaires créé par ces annonces. Programmée au PAP 2021 à hauteur de 2 400 000 € en AE et CP, le montant des crédits consommés au titre de cette rétribution s’élève à 22 296 € en AE et 1 362 903 € en CP. L’écart entre les AE et les CP s’explique par l’engagement pluriannuel des EJ rattachés à la convention. La consommation d'AE constatée en 2021 concerne les compléments de crédits nécessaires sur certains engagements juridiques (EJ) pour assurer le paiement des factures.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2021 -->
 
 Par ailleurs, l’écart entre la prévision initiale indiquée en PAP pour 2021 et l’exécution 2021 s’explique par l’impact du reversement du quatrième trimestre 2020 – réalisé en 2021 - dont le chiffre d’affaires, fortement réduit du fait des effets de la crise sanitaire, a engendré une moindre rétribution.
 
@@ -825,7 +802,6 @@ La consommation 2021 des crédits rattachés à l’activité « applications m
 Cette activité, dont le montant est programmé en PAP pour 2021 sur l’action 2 avec l’ensemble des dépenses informatiques supportées par les départements de la sous-direction des systèmes d’information (SDSI), a été exécutée en partie sur l'action 01. Les dépenses concernent les prestations de tierce maintenance applicative (TMA) et le maintien en condition opérationnelle (MCO) de l’application informatiques BOAMPWEB.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 31 -->
 
 <!-- tableau id=p031-t178 pages=31 -->
 - **Titre** : ACTION 02 – Information administrative, édition publique et promotion
@@ -860,7 +836,6 @@ Ces dépenses se répartissent en deux briques budgétaires  :
 - les coûts hors production, dont les dépenses regroupent les paiements liés aux activités de support de production de la DILA, ont été exécutés en 2021 à hauteur de 13 945 462 € en AE et 12 472 042 € en CP pour une estimation initiale figurant dans le PAP pour 2021 de 15 050 000 € en AE et 12 220 000 € en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2021 -->
 
 ##### 1) Les coûts de production
 
@@ -895,7 +870,6 @@ L’écart entre la prévision inscrite au PAP et les crédits consommés s’ex
 - la sous-traitance d’impression-finition a, quant à elle, consommé 77 651 € en AE et de 68 568 € en CP pour une prévision initiale dans le PAP pour 2021 de 200 000 € en AE et CP. Même si l’activité du département de l’imprimerie a connu un rebond en 2021, après les interruptions dues à la crise sanitaire de la Covid-19 en 2020, les coûts liés à la sous-traitance d’impression sont en baisse de 4 % par rapport à 2020 et de 49 % par rapport à 2019 grâce à des efforts pour limiter au maximum la sous-traitance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 33 -->
 
 ###### 1.3) Renseignement administratif et multi-canal
 
@@ -926,7 +900,6 @@ En 2021, les dépenses rattachées à la gestion des stocks, transport et gestio
 L’enveloppe budgétaire dédiée au financement des études générales et audits, porte sur la réalisation des études, audits conseils, et expertises liées aux activités métiers de la DILA, principalement, les études informatiques (audit SI, AMO, etc.). La consommation 2021 s’éleve à 741 743 € en AE et 730 259 € en CP pour une dotation de 500 000 € en AE et en CP au PAP pour 2021.  Les dépenses, en AE et CP, se sont avérées supérieures à la prévision en raison notamment du recours à des  prestations d’accompagnement pour la transformation des métiers des agents du pôle intégration du département de l’infrastructure et des services pour 405 477 € en AE et 313 024 € en CP (approche DEVOPS) en lien avec l'évolution vers l'hébergement cloud.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2021 -->
 
 En outre, 24 445 € ont été payés en 2021 au titre des activités transverses diverses pour une prévision initiale de 20 000 € en AE et CP.
 
@@ -965,7 +938,6 @@ Programmées au PAP pour 2021 à hauteur de 10 150 000 € en AE et 7 890 0
 - les crédits relatifs à l’hébergement nu programmés au PAP pour 2021 à hauteur de 1 000 000 € en AE et 340 000 € en CP et exécutés pour 945 526 € en AE et 369 937 € en CP. Cette activité concerne l’hébergement des datacenters de la DILA, par la Direction Générale de la Gendarmerie Nationale (DGGN) sur les sites de Nogent-Sur-Marne (site de production) et de Rosny-Sous-Bois (site de secours). Le montant engagé s’explique par le renouvellement du marché qui se poursuivra en 2022 et la reconduction tacite, pour une durée de 2 ans de la convention signée avec la DGGN ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 35 -->
 
 - les crédits concernant le transport de données estimés au PAP pour 2021 à hauteur de 850 000 € en AE et 650 000 € en CP et consommés pour 1 193 033 € en AE et 309 802 € en CP ;
 
@@ -1004,7 +976,6 @@ Elles portent sur :
 - l’assistance à la mise en œuvre du référentiel général d’amélioration de l’accessibilité (RGAA) pour 74 886 € en AE et 56 962 € en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2021 -->
 
 ##### OPÉRATIONS EN CAPITAL
 
@@ -1043,7 +1014,6 @@ L’exécution 2021 dans le domaine de la production régalienne se chiffre à 3
 - les travaux d'amélioration des bases de données juridiques (BDJ) ont été poursuivis pour 325 493 € en AE et 277 545 € en CP, pour une prévision initiale de 800 000 € en AE et 950 000 € en CP. L’écart s’explique principalement par le proof of concept (POC) BDJ programmé à hauteur de 300 000 € au PLF pour 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 37 -->
 
 Compte tenu des incertitudes sur les bénéfices attendus du projet (expérimentation fondée sur l’intelligence artificielle), les critères d’immobilisation n’étaient pas respectés et le projet a été imputé en fonctionnement ;
 
@@ -1072,7 +1042,6 @@ Dans le domaine de l’information administrative, la DILA a poursuivi ses inves
 - les évolutions du site rénové vie-publique.fr sur un mode itératif à la suite de l’ouverture du site pour 343 570 € en AE et 286 694 € en CP (500 000 € en AE et 300 000 € en CP au PAP pour 2021).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2021 -->
 
 ###### 1.3) Évolution des outils de gestion
 
@@ -1099,7 +1068,6 @@ Programmées au PAP à hauteur de 790 000 € en AE et en CP, les dépenses d�
 Les investissements liés à l’amélioration des outils de production concernent notamment, outre la rénovation de l’encarteuse pour 96 442 € en AE et 26 591 € en CP, le renouvellement du dispositif de coupe de la presse numérique de marque CANON qui a engendré une consommation de 220 779 € en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Édition et diffusion Programme n° 623 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : Le tableau ci-dessous retrace l’ensemble des projets d’investissement réalisés par la DILA en 2021  sur le programme 623 :
@@ -1157,7 +1125,6 @@ Les investissements liés à l’amélioration des outils de production concerne
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1186,7 +1153,6 @@ Depuis 2021, le programme 624 intègre des crédits d’investissements (titre 5
 Au total, le montant des dépenses hors titre 2 et hors SACIJO s’est élevé à 7,8 M€ pour une ressource initiale de 8,7 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Pilotage et ressources humaines Bilan stratégique Programme n° 624 43 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1203,7 +1169,6 @@ Au total, le montant des dépenses hors titre 2 et hors SACIJO s’est élevé �
 ##### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1252,7 +1217,6 @@ Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les
 Commentaires : Le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés, soit la moyenne du nombre de fiches de paie établies, y compris les personnels temporaires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 45 -->
 
 #### INDICATEUR
 
@@ -1297,7 +1261,6 @@ En parallèle, la DILA a finalisé la migration des postes informatiques vers Wi
 A noter qu’en février 2021, une politique d’attribution du matériel informatique est entrée en application. Cette politique, annexée au schéma directeur des systèmes d’information de la DILA, détermine la configuration et les caractéristiques des postes informatiques des utilisateurs pour chacun des profils types définis. Ainsi, elle prévoit d’affecter à chaque agent le matériel adapté à ses besoins pour exercer son activité sur site ou à distance, en intégrant la nécessaire continuité d’activité de la DILA en cas de situations particulières (pandémie ; grèves de transport ; etc.) tout en visant l’efficience en matière budgétaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### 1.2 Ratio d'efficience de la gestion des ressources humaines
 
@@ -1324,7 +1287,6 @@ Par ailleurs, des travaux immobiliers de mise en accessibilité pour les personn
 Ces actions ont été menées dans le cadre de la démarche de labellisation égalité-diversité, label délivré par l’AFNOR Certification début janvier 2021 pour l’ensemble des services du Premier ministre dont la DILA, après l’attribution en septembre 2020 du label "Égalité professionnelle entre les femmes et les hommes" attribué en septembre 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 47 -->
 
 #### OBJECTIF 2 – Rationaliser l'occupation du parc immobilier
 
@@ -1359,7 +1321,6 @@ Dans le but de poursuivre sa rationalisation immobilière afin de réaliser des 
 A cet effet, une étude d’implantation des services a été lancée début 2021 afin d’optimiser et d’adapter l’utilisation des surfaces des locaux du site principal (« Desaix »). Un schéma directeur immobilier a été réalisé pour planifier les opérations sur les prochaines années et sera validé début 2022. Son élaboration est inscrite dans le nouveau plan stratégique de la DILA à horizon 2024. Il définit les besoins en locaux avec pour enjeux de réduire les surfaces occupées sur le site « Ségur », de mettre fin à l’utilisation des structures temporaires, tout en cherchant une installation plus cohérente et fonctionnelle des équipes de travail. Ce schéma directeur immobilier prend en compte également les nouveaux modes de travail (télétravail ; mode agile ; espaces collaboratifs).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1404,7 +1365,6 @@ A cet effet, une étude d’implantation des services a été lancée début 202
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Pilotage et ressources humaines Programme n° 624 49 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1435,7 +1395,6 @@ A cet effet, une étude d’implantation des services a été lancée début 202
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1485,7 +1444,6 @@ A cet effet, une étude d’implantation des services a été lancée début 202
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 51 -->
 
 Les flux enregistrés en ETP (104,6 sorties et 93,2 entrées) retracent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des mouvements.
 
@@ -1527,7 +1485,6 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2021 (564 ETPT) est de 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1580,7 +1537,6 @@ La rémunération d’activité se chiffre à 38,9 M€ (dont 30,3 M€ de dé
 Le taux de la contribution employeur au CAS pensions pour 2021 est resté inchangé à 74,28  %. Le montant des versements, prévu à hauteur de 3,8 M€ au PAP 2021, est resté stable à 3,7 M€ par rapport à 2020.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 53 -->
 
 Les prestations sociales et allocations diverses recouvrent notamment :
 
@@ -1632,7 +1588,6 @@ Les autres variations évoluent à la hausse en raison notamment de l’augmenta
 Le GVT solde est quasiment nul (-0,01 M€). Il est composé d'un GVT positif de 0,15 M€, soit 0,26 % des crédits hors CAS "Pensions" compensé par un GVT négatif de 0,15 M€, soit 0,26 % des crédits hors CAS "Pensions".
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1681,7 +1636,6 @@ La DILA subventionne la commission de gestion des œuvres sociales (CGOS) dont l
 Une subvention est accordée à l’association sportive de la DILA (ASDILA) afin d’assurer le fonctionnement des différentes sections sportives (gymnastique, yoga, football, tennis de table, courses, randonnée…). Le paiement de la subvention 2020 est constaté à hauteur de 11 000 €, l’engagement avait été saisi en 2020. Compte tenu de la crise sanitaire, les besoins des différents sections sportives ont été moins élevés que prévus et la subvention n’a pas été renouvelée au titre de l’année 2021.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 55 -->
 
 Enfin, un engagement au profit de l’association « culture et loisirs » des services du Premier ministre (CLPM) est constaté pour 2 250 €, le paiement n'a pas été réalisé.
 
@@ -1698,7 +1652,6 @@ La DILA contribue au fonds pour l’insertion des personnes handicapées dans la
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA ont coûté à 3 540 € en AE et en CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1732,7 +1685,6 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 57 -->
 
 ### Justification par action
 
@@ -1769,7 +1721,6 @@ Les opérations courantes se chiffrent à 5 884 117 € en AE et 6 359 635�
 \1. Les dépenses de pilotage et de gestion logistique s'élèvent à 2 906 697 € en AE et 3 272 078 € en CP contre 4 360 000 € en AE et 3 760 000 € prévus en LFI 202.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 Elles portent principalement sur :
 
@@ -1804,7 +1755,6 @@ Elles sont constituées notamment :
 - des dépenses de consommation d’énergies et fluides pour 893 270 € en AE et 854 658 € en CP. Elles avaient été estimées à 700 000 € en AE et 1 000 000 € en CP en LFI 2021. Le renouvellement de la prestation de fourniture d’électricité du site de Desaix a été prévue au PAP 2022 pour 2 ans. En raison du changement de prestataire, un engagement d’un an a été réalisé sur les crédits 2021 justifiant l’écart avec la prévision au PAP 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 59 -->
 
 \6. Les autres activités de pilotage présentent une exécution de 91 432 € en AE et 142 508 € en CP.
 
@@ -1836,7 +1786,6 @@ Ces crédits sont destinés à la réalisation de travaux structurants pour 1 2
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t161 pages=60 -->
 - **Titre** : ACTION 03 – Dépenses de personnel
@@ -1879,7 +1828,6 @@ Ces crédits sont destinés à la réalisation de travaux structurants pour 1 2
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Pilotage et ressources humaines Programme n° 624 61 -->
 
 L’action 4 du programme 624 rassemble les crédits relatifs aux dépenses de sous-traitance réalisée par la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), prestataire historique de la DILA pour le secteur de l’imprimerie. La DILA assure le paiement des paies et charges des salariés de la SACIJO, son fonctionnement courant, le financement des plans de départs anticipés et les subventions versées au titre des caisses de pensions.
 
@@ -1898,7 +1846,6 @@ Le plan de départs anticipés et sauvegarde d’emplois « RECAPS » (régime
 Le financement des dispositifs de retraite de la SACIJO (caisses de pension et caisses de prévoyance et de décès) a représenté une dépense de 9 822 009 € en 2021 pour une prévision initiale à 10 030 000 €. Il correspond à la bonification et à la subvention d'équilibre au titre des salariés de la SACIJO. S'y ajoutent le même financement au titre des agents de droit privé de la DILA en titre 2 (13 M€) ainsi que les cotisations retraite des salariés en activité (en T2 pour la DILA et en T3 pour la SACIJO pour 1 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

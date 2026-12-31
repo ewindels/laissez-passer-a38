@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Publications officielles et information administrative Mission 7 -->
 
 ### MISSION
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -118,7 +115,6 @@ Editions des Journaux officiels ;
 - 2,5 millions d’annonces ont été publiées, avec des volumes en hausse sur tous les sujets, à l’exception des créations d’associations qui régressent fortement. Le nouveau « département de l’accès au droit » mis en place cette année a publié 119 lois (contre 80 un an plus tôt), 28 ordonnances, près de 3 000 décrets et diffusé en tout 67 000 pages, chiffres proches des records historiques. La gâche papier à été réduite à moins de 9% par le département des impressions ce qui constitue une performance jamais atteinte avant 2010. La DILA a poursuivi en 2010 ses réductions d’effectifs : à peine plus d’un départ sur quatre a été remplacé. L’année s’est terminée avec 40 ETPT de moins et une masse salariale maîtrisée à 71 M€, après prise en compte des rattrapages salariaux des agents de l’ex-direction de la documentation française. Pour la troisième année consécutive, le budget annexe a ainsi dépassé son objectif de chiffre d’affaires et réduit ses dépenses d’exploitation. Par ailleurs, un certain nombre de projets se sont réalisés ou poursuivis en 2010. Ainsi, la DILA a créé l’application de Légifrance sur téléphone mobile. Le centre d’appels de Metz a été créé, Service-Public.fr a fêté ses dix ans et le 3000e numéro de la revue Problèmes économiques a vu le jour. Mais la DILA a aussi redynamisé sa politique éditoriale, en publiant des ouvrages d’actualité sur les retraites, l’euro, la crise financière, adossés désormais à une politique événementielle, les « mercredis de la DF » qui s’installent dans le paysage et participent à l’animation de notre librairie du quai Voltaire. Des personnalités aussi diverses que MM. Boutros Ghali, Michel Rocard, ou Michel Camdessus y ont participé. La DILA a aussi redéfini sa politique d’édition des codes et réussi à augmenter les ventes de 30% pour cette famille de produits. La DILA a également relancé son offre de formation en ligne et fini l’année 2010 avec + 40 % de CA. Elle a aussi été chargée du pilotage opérationnel du futur portail départemental de l’État. Dans le même temps, la DILA a procédé au déménagement de ses services d’Aubervilliers vers le site de la rue de Ségur à Paris (7e arrondissement). La réfection de la salle informatique du site de Desaix et la réalisation des travaux préalables à l’installation d’une nouvelle rotative se sont poursuivis. En outre, le remplacement de 90 fenêtres et la connexion au réseau d’eau glacé du quartier permettent de diviser par 2 l’impact carbone du site tout en réduisant les coûts. La fusion des ateliers brochage et routage a été mise en œuvre et la réunion des bureaux de fabrication réalisée à l’occasion de la création de la DILA, avec à la clef des économies d’emplois, et donc de deniers publics. La démarche de certification PEFC a été menée à bien.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 Par ailleurs, en ce qui concerne la réalisation de la Nouvelle Plateforme de Production Éditoriale (NPPE), de nouvelles recherches vers des solutions alternatives ont été entreprises, la solution adoptée initialement ayant été abandonnée, provocant ainsi du retard quant à sa livraison. Le projet de plateforme des annonces civiles et commerciales avec Info greffe et les journaux d’annonces légales a également subi des retards mais n’est pas abandonné. L’année 2011 verra plusieurs événements se dérouler. En effet, la livraison et la mise en route de la nouvelle rotative sera effectuée. En outre, une nouvelle tarification du BOAMP, entièrement repensée pour tenir compte des besoins de nos clients, sera mise en œuvre et de nouvelles offres numériques payantes seront développées. Une nouvelle politique de valorisation de nos données immatérielles, dans le fils des propositions de l’APIE, et, concrètement, dans le domaine des licences de rediffusion de nos bases juridiques, sera élaborée. La version 4 du site de la Documentation française sera mise en place. La remise à plat et la refondation de l’offre éditoriale des périodiques de la Documentation française, sur la base des études de lectorat disponibles, seront également d’actualité en 2011. Enfin, la DILA accompagnera comme opérateur le projet Etalab. L’objectif est de créer à long terme les conditions de l’efficacité de l’action de l’État dans le domaine de l’information légale et administrative, en gagnant une légitimité  de nature à placer la DILA au cœur des politiques interministérielles et de contribuer au progrès de l’État de droit et à la continuité du service public.
 
@@ -139,7 +135,6 @@ Enfin, les instances du dialogue social ont été adaptées au nouveau cadre jur
 Les préconisations du rapport Riester sur la rationalisation des sites internet de l’État seront mises en œuvre. Enfin, la mise en chantier de la phase 2 de la restructuration de la DILA, qui doit être réalisée en 2012, sera débutée en 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D’ÉQUILIBRE PLR 2010 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -178,7 +173,6 @@ Les préconisations du rapport Riester sur la rationalisation des sites internet
 (*) dont 520 942 € de charges de personnel comptabilisés en fonctionnement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Publications officielles et information administrative RECETTES CONSTATÉES Mission 11 -->
 
 ## RECETTES CONSTATÉES
 
@@ -242,7 +236,6 @@ Les préconisations du rapport Riester sur la rationalisation des sites internet
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2010 -->
 
 <!-- tableau id=p012-t130 pages=12 -->
 - **Titre** : Recettes des annonces
@@ -292,7 +285,6 @@ Recettes budgétaires :
 Le réajustement prend en compte l’amorce de la relance et la régularisation de la publicité des comptes annuels. Tendanciel 2012-2013 Le réajustement de 2011 n’est pas reporté sur 2012-2013, étant donné les incertitudes du projet en cours. Le tendanciel 2012-2013 reste donc à hauteur de 73,5 M€ en 2012 et 73 M€ en 2013.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 Publications officielles et information administrative RECETTES CONSTATÉES Mission 13 -->
 
 ### BALO (Bulletin des annonces légales obligatoires)
 
@@ -321,7 +313,6 @@ Exécution 2009 : 88,7 M€ LFI 2010 : 84 M€ (réajusté à 87 M€) Exécutio
 Il est prévu de mettre en place un nouveau système de tarification prévoyant la vente de forfaits et la vente d’annonces à l’unité au 1er juillet 2011. Le forfait prévoit l’achat d’unités de publication avec 7 tarifs possibles et l’application d’un système de remise allant de 6 à 13%. En raison de la nouveauté du système de tarification mis en place et des incertitudes quant à la politique d’achat des annonceurs, les prévisions budgétaires restent inchangées pour 2011-2013. Tendanciel 2011-2013 Sans changement avec 80M€ par an.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2010 -->
 
 ### Associations
 
@@ -354,7 +345,6 @@ La DILA conserve une politique volontariste de relance commerciale pour valorise
 Exécution 2009 : 6,3 M€ LFI 2010 : 9,7 M€ (réajusté à 7,3 M€) Exécution 2010 : 3,7 M€ Le produit des prestations et travaux d’édition en 2010 a été exécuté à hauteur de 38% de la prévision initiale et en baisse de -41% par rapport à la réalisation 2009.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Publications officielles et information administrative RECETTES CONSTATÉES Mission 15 -->
 
 #### Prévision d’exécution 2011 :
 
@@ -385,7 +375,6 @@ En matière éditoriale, de nouvelles collections (essais, collection Junior…)
 Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste portant sur les restes à recouvrer. Une action de recouvrement a été menée fin 2010 pour les exercices 2005-2007, action qui se poursuivra les années suivantes. Une section « Recouvrement » a été mise en place auprès de l’agence comptable ; l’objectif étant une mise en place de campagnes de recouvrement de l’année en cours.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -413,7 +402,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -438,7 +426,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -468,7 +455,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -510,7 +496,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 # PROGRAMME 623
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Edition et diffusion Programme n° 623 21 -->
 
 ### PROGRAMME 623
 
@@ -527,7 +512,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Edition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -540,7 +524,6 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 Le programme 623 « Edition et diffusion » a poursuivi en 2010 la mise en œuvre des orientations stratégiques de production déjà largement prises en compte ces dernières années à la Direction des Journaux officiels et à la Direction de la Documentation française au travers des deux anciens programmes dont elles étaient responsables. Regroupant les services chargés des publications légales, de l’édition et de l’information administratives, s’appuyant notamment sur le développement des sites Service-Public et Légifrance, tout en maintenant la qualité du renseignement téléphonique capable de faciliter la démarche des usagers au quotidien, ce programme a pour vocation de moderniser la diffusion légale et de rendre plus efficaces la contribution à l’information administrative, ainsi que l’accès au débat public. Au-delà de ces adaptations, ce programme a poursuivi en 2010 son objectif d’optimisation de la production et de la diffusion des données nécessaires à l’information de l’État, des acteurs économiques, administratifs et des usagers des services publics. En outre, à l’intérieur de ce programme se sont développées de nouvelles offres de produits, fondées sur les atouts du passé en matière de fiabilité et d’expertise technique concernant la publication en ligne, permettant ainsi à la DILA de devenir le véritable organisme de référence pour l’information publique. C’est ainsi que les travaux de refonte tarifaire du Bulletin officiel des annonces des marchés publics ont été conduits en 2010 (avec effet en 2011). Le nouveau marché du traitement des appels de premier niveau (3939), notifié en novembre 2010, apporte de nouvelles fonctionnalités qui permettront d’enrichir les rapports automatiques et le pilotage de l’activité. Une expérimentation de diffusion de contenus numériques éditoriaux sur plateforme hors site de ladocumentationfrancaise.fr (Relay.fr notamment) a été menée en 2010 dont l’objectif a été de mieux faire connaître la marque DF et d’étudier les usages du public. La présence sur les réseaux sociaux est désormais assurée pour Vie-publique et la documentationfrancaise.fr avec l’ouverture d’un compte sur le site Twitter. Dans la même logique que Service-public.fr, le comarquage pour certaines rubriques de Vie-publique.fr a été mis en œuvre en 2010 afin de permettre aux autres acteurs publics, principalement des collectivités territoriales, de récupérer automatiquement sur leurs sites internet des contenus sélectionnés venant de vie-publique et dont les contenus automatiquement mis à jour. Les indicateurs de ce programme permettent dès 2010 de mesurer la qualité et l’attractivité de la réponse apportée en matière d’information publique par la DILA, dans une optique de rationalisation des coûts. C’est ainsi qu’en 2010, la DILA poursuit le développement du projet SOLON 2 avec les assemblées parlementaires pour la diffusion légale et renouvelle son partenariat avec la DGME en ce qui concerne l’information administrative. La diffusion des deux sites internet les plus fréquentés de la sphère publique, Légifrance et Service-public, s’est de nouveau améliorée en 2010 avec 135 millions de visites. Les téléchargements de rapports officiels ont progressé de 11,5 % en 2010 à près de 1,143 million. C’est le rapport Lachmann (« Bien-être et efficacité au travail ») qui a été le plus téléchargé en 2010 (9650 fois). Les téléchargements de codes et conventions collectives ont progressé de 27,2 % en 2010 à plus de 1,317 million. Les coûts complets du service de renseignement administratif par téléphone via le numéro d’appel téléphonique 39-39 « Allo Service-Public » ont sensiblement diminué en 2010, à environ 5,4 M€, contre 7,5 M€ en 2009. La fermeture des 9 centres interministériels (CIRA) et l’installation d’un centre d’appels unique à Metz s’accompagne d’une diminution sensible des dépenses. Le coût unitaire s’établit ainsi à 4,79 € pour 1,128 million d’appels traités en 2010, soit un coût unitaire en baisse de 3 % par rapport à 2009.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 623 Edition et diffusion 23 -->
 
 Dans un environnement morose tant pour la diffusion de la presse que pour les ventes de livres de sciences humaines, le ratio d’attractivité commerciale des publications de la DILA connait une amélioration de 5,4 % en 2010. L’annuaire Médiasig conserve la première place du palmarès et l’on retrouve 6 numéros de la Documentation photographique aux 10 premières places, tandis que la nouvelle édition du Code électoral s’est très bien diffusée avec la tenue des élections régionales en 2010. Sur le plan des effectifs, avec 20 ETPT supprimés entre 2009 et 2010, la DILA tient ses engagements en matière de réduction des effectifs et les poursuivra en 2011. Enfin, le budget alloué initialement au programme 623 en 2010 (hors reports et virement de crédits), tous titres confondus, était de 101 M€ d’AE et de 99,6 M€ de CP contre respectivement 100,7 M€ et 100,95 M€ en 2009 (LFI 2009 reconstituée au format 2010). Cette stabilité apparente entre 2009 et 2010 masque pourtant une baisse significative des crédits demandés au titre des opérations courantes (titres 2 et 3) de plus de 9 M€ d’AE et 7,4 M€ de CP et une hausse sensible des crédits d’investissement (+9,5 M€ d’AE et +6 M€ de CP) liée pour l’essentiel au projet d’acquisition d’une nouvelle rotative en 2010. L’exécution budgétaire 2010 est satisfaisante puisque 92 % des AE et 87 % des CP ouverts en LFI à la section des opérations courantes ont été consommés. La consommation des crédits de personnel (31,8 M€) n’a pu être rendue possible sur le programme 623 qu’avec l’aide d’un virement de crédits en AE et CP de 0,6 M€ en provenance du programme 624, le montant prévu initialement en LFI 2010 n’étant que de 31,4 M€. En effet, certains réajustements entre les deux programmes de la mission ont été effectués entre la validation du PLF 2010 et le début de l’exécution, avec pour conséquence un alourdissement des dépenses de personnel sur le programme 623 initialement prévues sur le programme 624. Les crédits de fonctionnement ont été consommés à hauteur de 88 % d’AE et de 79 % de CP des montants inscrits en LFI 2010. Les opérations en capital, ouvertes à hauteur de 12,2 M€ en AE et 10,7 M€ en CP et majorés des reports (11,6 M€ d’AE affectées non engagées et 0,5 M€ de CP), ont été consommées respectivement à hauteur de 16,9 M€ d’AE et 10,8 M€ de CP avec, entre autres, l’engagement de dépense correspondant à l’acquisition de la nouvelle rotative (9,5 M€) et son paiement partiel en 2010 (5 M€). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -565,7 +548,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 ### INDICATEUR 2.5 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -605,7 +587,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 623 Edition et diffusion 25 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -630,7 +611,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -655,7 +635,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 623 Edition et diffusion 27 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -686,7 +665,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -715,7 +693,6 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 623 Edition et diffusion 29 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -736,7 +713,6 @@ Action n°01 (31,02%)
 Action n°02 (68,98%)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Edition et diffusion Programme n° 623 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -747,7 +723,6 @@ ACTION n° 01 : Diffusion légale
 ACTION n° 02 : Edition et information administratives
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -804,7 +779,6 @@ Le taux de satisfaction des usagers a été mesuré cette année avec une nouvel
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -817,7 +791,6 @@ Mode de calcul : Le nombre de téléchargements est mesuré tous les mois pour l
 S’agissant du site « BOAMP », une baisse de 35,7% du nombre de visiteurs uniques est enregistrée d’une année sur l’autre, la moyenne des visiteurs uniques mensuels passant de 200 496 à 129 000. Ce résultat ne peut être comparé avec la prévision initiale pour 2010 (280 000 visiteurs) formulée de façon trop optimiste, mais plutôt avec la prévision 2010 révisée (135 000) qui est presque atteinte (à plus de 95%). Le nombre de visiteurs uniques mensuels varie sensiblement d’un mois sur l’autre, avec un pic de visiteurs à plus de 144 000 en mars 2010 et un creux à 104 000 visiteurs en août. Dans le même temps, le nombre d’annonces de marchés publiées (toutes catégories) a progressé de 2,9 % (à plus de 253 000 annonces) et le chiffre d’affaires correspondant de 7 % (96,6 M€), en raison de l’augmentation de la taille des annonces et de l’évolution du tarif des redevances. Le rabaissement du seuil de publicité des marchés à 4 000 €, à compter du mois de mai 2010, a contribué aussi à ces bons résultats. La DILA reste l’un des principaux acteurs sur ce segment d’activité en France, qui représente en 2010 environ 47% de ses recettes budgétaires totales. S’agissant du site « Circulaires », on enregistre une baisse du nombre moyen de visiteurs uniques par mois à 28 550 par rapport à 2009, avec des variations d’un mois sur l’autre comprises entre 23 900 en août et 33 000 en septembre. Après un effet de curiosité lors de l’ouverture du site en mai 2009, l’audience du site s’est stabilisée. A la suite du rapport Riester et des préconisations de réduction du nombre de sites internet publics, il est prévu de rattacher le site « Circulaires » au site Légifrance. Avec 94% d’usagers satisfaits, le site « Service-Public », portail de l’Administration française, reste parmi les sites publics les plus appréciés par les visiteurs. Ce site a enregistré en 2010 une nouvelle forte progression de 20% des accès, à près de 70 millions de visites, grâce à une bonne notoriété et à une nouvelle version technique inspirée par les observations des usagers et mettant en œuvre un moteur de recherche amélioré et aux fonctionnalités plus nombreuses. Pour le 10ème anniversaire du site, lancé par le Secrétaire général du gouvernement en l’an 2000, le nombre de « visites satisfaites » s’est élevé à 65,7 millions de visites, soit une progression de 18% par rapport à 2009. Enfin, les téléchargements de rapports officiels – à partir des sites « La documentation française » et « Vie publique » permettent l’enregistrement par l’usager du texte intégral des rapports, dont seule une faible partie sont maintenant imprimés. Tandis qu’une diminution avait été enregistrée en 2009, une progression de plus de 11% a été enregistrée en 2010 à plus d’un million cent quarante mille téléchargements. C’est le rapport Lachmann « Bien être et efficacité au travail » qui a été le plus téléchargé en 2010 (9650 fois). Plus de 7200 rapports sont accessibles sur la bibliothèque des rapports publics (BRP), fondée en 1999, et 645 nouveaux rapports ont été mis en ligne en 2010. Les téléchargements d’extraits de codes officiels et de conventions collectives sont opérés à partir des sites « Légifrance » et « Journal officiel ». Ils ont progressé de plus de 27% en 2010 à plus d’un million trois cent dix sept mille téléchargements. La consultation de ces rubriques bénéficie de mises à jour quotidiennes, alors que quelques semaines sont nécessaires pour les nouvelles éditions sous forme imprimée. La gratuité de l’accès permet d’offrir ces services à un public très large.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 33 -->
 
 ### OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
@@ -872,7 +845,6 @@ Source des données : Les données sont issues d’une application informatique 
 Mode de calcul : Le pourcentage d’annonces publiées en 5 jours et moins est calculé automatiquement par comparaison entre la date de réception des annonces dans l’application BOAMP WEB et leur date de publication au bulletin officiel des annonces de marchés publics.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 2.4 : Coût moyen de traitement de la page pondérée
 
@@ -913,7 +885,6 @@ Mode de calcul : Le chiffre d’affaires moyen par titre est calculé à partir 
 Indicateur 2.1 Le coût unitaire de la visite sur le site « Légifrance » s’établit à 4,7 centimes d’euro, pour une prévision de 7,4 centimes, soit un coût de 3,1 M€ (composé principalement de coûts d’hébergement), contre 2,9 M€ en 2009, pour près de 65,6 millions de visites. Le coût unitaire enregistre une légère baisse qui s’explique par la progression du nombre de visites à un niveau record, ce qui est satisfaisant. Le coût unitaire de la visite sur le site « Journal officiel » s’établit à 1,7 centime d’euro, pour une prévision de 2 centimes, soit un coût de 113 K€ environ, pour 6,5 millions de visites. Le nombre de visites a diminué - au profit des 3 autres sites spécialisés sur les annonces (BOAMP, BODACC, Infos financières) – mais les charges imputées au site ont diminué aussi, conduisant  à ce résultat favorable. Le coût unitaire de la visite sur le site « Service-Public » s’établit à 5,4 centimes, pour une prévision de 5,8 centimes, soit un coût de 3,8 M€ environ, pour près de 69,9 millions de visites. Il s’agit déjà depuis plusieurs années pour « Service-Public » d’une formulation en coûts complets, un peu augmentés cette année de coûts indirects plus élevés, supportés au sein de la nouvelle direction, et de coûts de personnel et de soutien accrus. Pour les 3 sites, les résultats répondent à l’objectif d’optimisation de la production et de la diffusion des données. De nouvelles clés de répartition des coûts seront mises en œuvre en 2011 pour tenir compte des coûts complets et de la progression des usages numériques et, notamment, de la croissance des consultations internet de « Légifrance ». Ce site n’est plus un sous-produit du Journal officiel, mais un produit à part entière (plus de 65 millions de visites par an, plus de 3,5 millions de visiteurs uniques chaque mois, 68 000 abonnés au sommaire électronique quotidien du JO) et les charges des départements chargés de le produire peuvent lui être imputées, puisque la chaîne de traitement est la même - en amont de l’impression elle-même – pour l’édition numérique et pour l’édition papier. A titre comparatif, le coût unitaire de la visite sur le site s’élève à 0,35 € avec cette nouvelle méthode (et 23 M€ environ de coûts complets). Indicateur 2.2 Lors de la fermeture des centres interministériels d’information administrative (CIRA), un centre d’appel unique a été constitué à l’automne 2009 dans de nouveaux locaux libérés par le ministère de la Défense à Metz. Tandis que les coûts de personnel du 39 39 diminuaient de 75% (hors personnels détachés d’autres ministères), le périmètre des coûts annuels a augmenté par rapport à ceux de l’action 2 du programme 622, notamment les coûts de soutien et de gestion, par rapport à 2009. Dans le même temps, le nombre d’appels a diminué à 1 128 000 appels, contre 1,5 millions d’appels en 2009 (impact du concours apporté à la mise en œuvre du RSA). Il en résulte un coût unitaire un peu plus élevé à 4,79 € que la prévision révisée à 4,70, mais moins élevé que le coût unitaire 2009 (4,95 €). Les coûts de fonctionnement du centre de Metz intègrent une part significative de dotation aux amortissements pour les travaux d’agencement immobilier réalisés et l’acquisition du matériel informatique. Lors de l’ouverture du centre d’appel de Metz, l’accent a été mis sur la qualité de service, qui avait diminué avec la fermeture des centres régionaux, et compte tenu d’un renouvellement quasi complet des télé-conseillers du niveau 2. L’amélioration a été progressive pendant l’année 2010 : amélioration du taux d’appels traités et des délais d’attente, baisse des rappels imposés aux usagers en cas d’affluence, formations spécifiques pour les agents, etc. Enfin, un nouveau marché de prestations a été notifié en 2010 pour la plateforme externalisée du niveau 1, dont les conditions financières sont améliorées sur plusieurs critères fonctionnels et dont on attend une économie en 2011. Indicateur 2.3 Par rapport au délai réglementaire de 6 jours pour ce type de publication (avis initiaux d’appels à la concurrence), l’indicateur 2.3 « Pourcentage d’annonces traitées en moins de cinq jours » reste pertinent pour mesurer la réactivité et la qualité de service des départements concernés de la DILA dans le domaine de l’intégration et de l’édition des données. Avec un ratio de 90% d’annonces publiées en 5 jours et moins, l’objectif 2010 a été dépassé d’un point et le résultat sensiblement amélioré par rapport à 2009.  Ce bon résultat a en outre été obtenu avec une progression de 3,5% du nombre d’annonces collectées. Les résultats de ce ratio ne sont pas identiques en cours d’année, mais au contraire sensibles chaque mois aux variations des effectifs présents, au calendrier plus ou moins favorable (compte tenu des jours fériés, où le bulletin ne paraît pas) et au moindre incident technique interne ou externe de collecte. C’est donc un enjeu fort pour les équipes de faire paraître ces annonces dans les délais et de contribuer au bon déroulement des mises en concurrence pour les administrations et les entreprises. Indicateur 2.4 Le coût moyen de la page pondérée s’est établi à 82 € en 2010, soit un coût total de 44,8 M€ divisé par plus de 546 000 pages traitées et imprimées. Ce coût moyen est un peu supérieur à celui de 2009 (77,5 €), mais il est inférieur à l’objectif de 88 € pour 2010, malgré une diminution du nombre de 4,6% du nombre de pages pondérées. Ce bon résultat a été rendu possible par la quasi stabilité des charges comptabilisées, dans un contexte de rationalisation constante. Cet indicateur est remplacé à compter de 2011 par un indicateur du coût moyen de la page PDF, qui prendra en compte l’évolution des techniques et des tâches des ateliers. Indicateur 2.5 Dans un environnement morose, tant pour la diffusion de la presse que pour les ventes de livres de sciences humaines, le ratio d’attractivité commerciale des publications de la DILA connaît une amélioration de 5,4% en 2010. Les 100 publications les plus vendues ont réalisé un chiffre d’affaires total de près de 2,5 M€ en 2010, soit un chiffre d’affaires moyen de 24 816 €, contre 23 540 € en 2009. L’annuaire MédiaSig de la communication conserve la première place du palmarès et l’on retrouve 6 numéros de la revue La Documentation photographique aux 10 premières places, tandis que la nouvelle édition du Code électoral s’est très bien vendue avant les élections régionales. Les collections Notices, FAC et Cahiers français, notamment, figurent en bonne place.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p036-t127 pages=36 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -960,7 +931,6 @@ La réalisation des dépenses de personnel 2010 est nette des cotisations au CAS
 Les mouvements des entrées et des sorties sur le programme 623 enregistrent les étudiants recrutés pendant la période estivale (49 ETP entrés et sortis) et les agents de catégorie C en CDD (49 ETP entrés et 48 sortis).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1005,7 +975,6 @@ Les effectifs réalisés en 2010 sur le programme 623 sont de 439 ETPT pour un p
 L’exécution 2009 du titre 2 hors CAS Pension est issue du retraitement du RAP 2009 au format du programme 623 (29 412 816 €). Les dépenses non reconductibles représentent les primes de restructuration versées au personnel des CIRA dont la fermeture est intervenue au 31 décembre 2009 (298 900 €) et constitue, comme indiqué en LFI 2010, une mesure non reconductible.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’impact du schéma d’emploi se décompose comme suit :
 
@@ -1048,7 +1017,6 @@ L’impact du schéma d’emploi se décompose comme suit :
 L’indemnité de modernisation des métiers correspond à la mise en œuvre de la convergence des rémunérations des personnels issus de la DDF vers celles des agents de droit privé de l’ex DJO conformément aux instructions du SGG. Elle est attribuée progressivement en 2010, 2011 et 2012. La transposition des accords PQN correspond au volet RH du plan de modernisation de la presse. Avec un effet, au 1er janvier 2010, cette mesure peut concerner des reclassements avec effet 2009.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1081,7 +1049,6 @@ Le taux de la contribution employeur au régime des pensions civiles et militair
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t184 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1125,7 +1092,6 @@ Restes à payer en fonctionnement : 16 638 328€ Restes à payer en investissem
 ------------------Total :                                               28 931 861€
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1167,7 +1133,6 @@ Les crédits consommés en achats et service extérieurs s’élèvent en 2010 �
 - Les frais de collaborations diverses pour 5 741 € en AE et en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p042-t147 pages=42 -->
 - **Titre** : ACTION n° 02 : Edition et information administratives
@@ -1231,7 +1196,6 @@ CP ;
 - Locations d‘abris modulables de type « ALGECO » : 127 735 € en AE et 103 567 € en CP ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 43 -->
 
 - Locations de matériels et d’outillages et de matériels de bureau : 151 204 € en AE et 294 046 € en CP ;
 
@@ -1292,7 +1256,6 @@ D’un montant de 484 220 € en AE et de 455 534 € en CP, les autres charges 
 Les charges exceptionnelles sont constituées des intérêts moratoires pour 7 751 € en AE et en CP ainsi que de la participation à un fonds de concours dans le cadre du raccordement des locaux situés rue Desaix au réseau d’eau glacée de la Ville de Paris (139 756 € en CP).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1376,7 +1339,6 @@ Total 10 834 893,44
 # PROGRAMME 624
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications Programme n° 624 47 -->
 
 ### PROGRAMME 624
 
@@ -1393,7 +1355,6 @@ Total 10 834 893,44
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1406,7 +1367,6 @@ Total 10 834 893,44
 Le programme 624 « Pilotage et activités de développement des publications » est le second programme de la mission « Publications officielles et information administrative ». Il regroupe les activités de soutien (services généraux, ressources humaines, finances) ainsi que le fonctionnement et les investissements informatiques. Ses moyens sont destinés à accompagner le développement du numérique, assurer le fonctionnement structurel de la DILA, piloter les flux d’effectifs et la masse salariale et organiser l’élaboration et l’exécution budgétaire de la direction. En outre, les activités de promotion et de développement commercial des produits et services de la DILA sont également supportées par le programme 624. Ce programme est donc novateur dans sa conception. Aussi, pour la première année de création de la nouvelle direction unique, seul l'ancien objectif de l'ex-DJO et ex-DDF concernant les activités de soutien a été repris (assurer le soutien au moindre coût) avec ses deux indicateurs correspondants (efficience de la gestion bureautique et efficience de la gestion des ressources humaines). Le ratio d’efficience bureautique s’établit à 487 € par poste de travail en 2010, quasiment au même niveau que la prévision de 490 €. Ce coût est inférieur à celui constaté en 2009. Les dépenses ont été bien maîtrisées en cours d’année et réparties sur un parc informatique accru après le rééquipement du centre d’appel de Metz. Le ratio d’efficience de la gestion RH s’établit à 2,92 % en 2010, contre 3,26 % en 2009. Fondé sur un effectif gérant de 29,35 ETPT et un effectif géré de 1006 agents (fiches de paie par mois), le ratio est encore supérieur à la moyenne interministérielle (aux alentours de 2 %), mais il est en diminution par rapport aux résultats enregistrés les années précédentes au programme 621. La fusion des deux directions s’est accompagnée de chantiers RH très importants (en termes d’intégration des personnels Documentation française dans l’outil de gestion, de rapprochement des rémunérations, de mobilité interne et d’organisation du dialogue social), qui n’ont pas permis de réduire l’effectif gérant, alors que les effectifs ont continué de diminuer en 2010. De plus, cet objectif s’enrichit d'un nouvel indicateur en 2011 permettant de mesurer la part des effectifs occupée par les bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987 relative à l’emploi des travailleurs handicapés. Par ailleurs, figure parmi les grandes orientations stratégiques de la DILA, la rationalisation de son parc immobilier. Constituée en objectif dès 2010, celui-ci est assorti d’un indicateur permettant de mesurer l’efficience de la gestion immobilière de la direction. Cet indicateur devra prendre en compte à terme les évolutions liées à la libération des locaux occupés sur le site d’Aubervilliers, promis à la vente, et de l’implantation simultanée d’une partie des services de la DILA (110 agents) sur le site ministériel du 20 avenue de Ségur (VIIème arrondissement de Paris) en novembre 2010, ainsi qu’à la fermeture des 9 CIRA et à la création du centre d’appel téléphonique de Metz fin 2009. Une fois le site d’Aubervilliers définitivement fermé, le ratio d’occupation devrait se situer à moins de 11 m² par agent dans les surfaces de bureau. Tout comme le programme 623, le programme 624 participe également à l’effort de réduction des effectifs de la DILA. C’est ainsi qu’entre 2009 et 2010, les effectifs réalisés en ETPT évoluent de 392 à 372, soit une diminution de 20 ETPT. Avec un budget de 98,4 M€ d’AE et 93,3 M€ en 2010 (hors reports et virement de crédits), contre respectivement 94,04 M€ et 95,07 M€ en 2009 (budget retraité au format 2010), le programme 624 finance toutes les dépenses de soutien et des activités de promotion de la DILA, ainsi que la caisse des pensions du personnel de la SACI-JO et des agents de droit privé de l’ex-DJO (18,8 M€) et les plans de départ en retraite anticipée (5,5 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications RAPPORT ANNUEL DE PERFORMANCES Programme n° 624 49 -->
 
 Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8 M€ pour une prévision initiale de 41,2 M€ ramenée à 40,6 M€ compte tenu du virement de 0,6 M€ effectué sur le programme 623 de la mission. On observera ici que les dépenses de personnel sont supérieures aux dépenses du titre 2 en raison de la comptabilisation dans des comptes de charges de personnel (64) du versement des subventions à la CGOS et à l’association sportive des Journaux officiels ainsi que des frais de restauration administrative des sites d’Aubervilliers et du Quai Voltaire pour 0,7 M€ en AE et à 0,5M€ en CP. Les crédits de fonctionnement ont été consommés pour 45 M€ d’AE (89% des crédits ouverts) et pour 40,1 M€ de CP (84% des crédits ouverts). Les crédits d’investissement ont été consommés à hauteur de 5,1 M€ en AE et 3,3 M€ en CP dans le cadre de la poursuite ou du démarrage d’opérations informatiques (voir JPE). Dans un volume de 6,4M € d’AE et de 4,3 M€ de CP, majoré respectivement d’un report de 2,5M € d’AE affectées non engagées au 31/12/2009 et 1,7 M€ de CP au titre du report autorisé plafonné à 3% des crédits du titre 5 inscrits en LFI 2009, c’est incontestablement le moins bon résultat de consommation de crédits du programme (59% pour les AE et 55% pour les CP). Néanmoins, les crédits du programme 624 ont été consommés globalement à hauteur de 91% des AE et 89% des CP inscrits en LFI 2010. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1421,7 +1381,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1464,7 +1423,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications CRÉDITS DU PROGRAMME Programme n° 624 51 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1489,7 +1447,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1514,7 +1471,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications CRÉDITS DU PROGRAMME Programme n° 624 53 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1546,7 +1502,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1575,7 +1530,6 @@ Les crédits du titre 2 ont été exécutés en 2010 à hauteur de 98% avec 39,8
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 624 Pilotage et activités de développement des publications 55 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1596,7 +1550,6 @@ Action n°01 (82,54%)
 Action n°02 (17,46%)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1607,7 +1560,6 @@ ACTION n° 01 : Pilotage, modernisation et activités numériques
 ACTION n° 02 : Promotion et distribution des publications
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1654,7 +1606,6 @@ Mode de calcul : Cet indicateur interministériel correspond au ratio : effectif
 Le nouveau département des systèmes d’information a enregistré en 2010 des coûts bureautiques de 487 € par poste en moyenne (indicateur 1.1), soit un total de dépenses (achats de postes fixes et portables, imprimantes, serveurs et licences bureautiques, maintenance, support, formations, etc.) de 487 300 € divisé par 1 000 postes installés. Ce coût moyen se situe juste en dessous de la prévision initiale et à un niveau sensiblement inférieur à la réalisation 2009 (-21%), qui avait été impactée par l’acquisition de nouveaux postes de travail pour le centre d’appel de Metz (Allô 39 39). Tandis que le Département des systèmes d’information est engagé dans de nombreux et importants projets d’infrastructures et de développements informatiques, une attention particulière est apportée à ce ratio. Quelque 120 personnes ont déménagé, fin novembre 2010, depuis le site d’Aubervilliers vers le site de l’avenue de Ségur, ce qui a nécessité plusieurs semaines de préparation pour les équipes informatiques. Parallèlement, l’installation de la téléphonie sur IP a été réalisée pour le site Desaix. L’installation d’une nouvelle salle informatique, pleinement sécurisée, dans l’immeuble de la rue Desaix représente une opération de grande envergure en 2011. Elle s’accompagne sur le plan bureautique, du passage à Open Office, selon un calendrier aménagé.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Le ratio d’efficience de la gestion des ressources humaines (indicateur 1.2) s’établit à 2,92 % en 2010, contre 3,26 % en 2009, soit un effectif gérant de 29,35 ETPT et un effectif géré de 1006 agents, mesuré en fiches de paie par mois. Ce mode de calcul permet de tenir compte de la charge de travail particulière de l’équipe RH de la DILA, accrue par l’importance des mouvements d’entrées-sorties à comparer avec ceux d’autres directions (439 mouvements au total dans l’année), dont une majorité de CDD (incluant plus de 75 étudiants l’été). En outre, dans le cadre de la fusion des 2 directions, le département des ressources humaines a eu à gérer plusieurs chantiers très importants en termes d’intégration des personnels de la Documentation française dans l’outil de gestion, de rapprochement des rémunérations, de mobilité interne, de dialogue social et de gestion des risques psychosociaux ; il n’a donc pas été possible de réduire l’effectif gérant, alors que les effectifs gérés ont continué de diminuer en 2010. Il convient de rappeler, avant toute comparaison interministérielle, que la DILA assure aussi la paie des agents, la gestion des pensions de retraite et le versement des indemnités de chômage, compte tenu de l’emploi d’une majorité de salariés de droit privé. OBJECTIF n° 2 : Rationaliser l’occupation du parc immobilier
 
@@ -1681,7 +1632,6 @@ L’année 2010 a été marquée par deux opérations immobilières importantes 
 - l’installation définitive à Metz du centre d’appel unique qui remplace les neuf CIRA auparavant installés dans différentes métropoles régionales. Il n’est pas inutile de préciser que le déménagement avenue de Ségur de quelque 120 agents n’était pas encore prévu en janvier 2010 et a nécessité d’importants travaux d’adaptation des locaux et de peinture et revêtements avant l’arrivée des agents, travaux réalisés dans des délais très contraints. Fin 2010, la DILA occupe donc quatre sites : rue Desaix (785 personnes y compris les agents de la SACI-JO), quai Voltaire (175 personnes), avenue de Ségur (115 personnes) et Metz (50 personnes ; à terme une soixantaine). Les surfaces du site de Metz sont intégrées dans les ratios présentés ci-après. Celles du site Ségur seront intégrées en 2011. De ce fait, l’indicateur d’efficience de la gestion immobilière est encore en construction et sera stabilisé ultérieurement. Les locaux du site Desaix sont adaptés à des activités industrielles d’impression et de stockage et comprennent d’importantes surfaces d’ateliers. Pour faciliter les comparaisons interministérielles, seules les surfaces de bureaux sur les quatre sites sont comptabilisées pour le ratio SUN (surface unité nette) et sont mesurées avec les effectifs y travaillant (sans les métiers industriels). Il est tenu compte en 2010 des effectifs hors plafond, incluant les agents mis à disposition à Metz par d’autres ministères et les emplois temporaires annualisés sur les autres sites, compte tenu du nombre significatif de CDD. Des travaux de génie civil importants ont aussi été menés en 2010, rue Desaix, pour permettre l’installation d’une nouvelle rotative. Ils sont considérés comme travaux « structurants » à hauteur de 1,2 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p060-t127 pages=60 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1730,7 +1680,6 @@ La réalisation des dépenses de personnel 2010 est nette des cotisations au CAS
 Les mouvements des entrées et des sorties du programme 624 comprennent notamment les entrées et sorties de 31 ETP correspondants aux étudiants recrutés pendant la période estivale ainsi que les 21 entrées et seulement 7 sorties d’agents de catégorie C en CDD.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1775,7 +1724,6 @@ Les effectifs réalisés sur le programme 624 sont de 372 ETPT pour un plafond d
 L’exécution 2009 T2 hors CAS Pension est issue du retraitement du RAP 2009 au format du programme 624 (37 694 499 €).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’impact du schéma d’emplois se décompose comme suit :
 
@@ -1822,7 +1770,6 @@ L’impact du schéma d’emplois se décompose comme suit :
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
 <!-- tableau id=p063-t135 pages=63 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1869,7 +1816,6 @@ Le taux de la contribution employeur au régime des pensions civiles et militair
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : ACTION SOCIALE
@@ -1888,7 +1834,6 @@ Le taux de la contribution employeur au régime des pensions civiles et militair
 L’action sociale en fonctionnement en 2010 représente d’une part, la prise en charge des repas pris par les agents dans les quatre restaurants administratifs mis à leur disposition sur les sites de Desaix, du Quai Voltaire, d’Aubervilliers et de Ségur à hauteur de 502 474 €. D’autre part, 402 100 € ont été versés, à titre de subvention, au Comité de Gestion des Œuvres Sociales de la DILA (378 000 €), à l’Association Sportive des Journaux Officiels (15 600 €), à l’Association « Culture et Loisirs » (2 500 €) et à l’Association pour la Promotion des Activités Sportives et Socioculturelles Interministérielle (6 000 €). Bien qu’étant des dépenses de fonctionnement, ces dépenses ressortent néanmoins au niveau de la présentation des crédits selon la nomenclature comptable en dépenses de personnel en AE et en CP ce qui explique le déséquilibre entre les consommations d’AE et de CP de ce poste qui, s’il n’était composé que d’éléments de titre 2, serait équilibré.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
 <!-- tableau id=p065-t184 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1919,7 +1864,6 @@ L’action sociale en fonctionnement en 2010 représente d’une part, la prise 
 Le solde des engagements non couverts par des paiements au 31 décembre 2010 se décompose de la façon suivante : Restes à payer en fonctionnement :  11 495 431 Restes à payer en investissement :     2 309 386 Charges à payer :                                3 244 845 -----------------Total :                                                17 049 662
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1983,7 +1927,6 @@ CP ;
 - La maintenance et les développements des applications informatiques : 3 492 805 € en AE et 1 746 137 € en CP ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 67 -->
 
 - L’assistance à maîtrise d’ouvrage : 334 633 € en AE et 253 984 € en CP ;
 
@@ -2032,7 +1975,6 @@ Les autres charges de gestion courante représentent les redevances de licences 
 Les charges exceptionnelles représentent des intérêts moratoires : 59 212 € en AE et en CP 59 172€ en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -2067,7 +2009,6 @@ La consommation des crédits d’investissement sur le programme 624 s’est él
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
 <!-- tableau id=p069-t160 pages=69 -->
 - **Titre** : ACTION n° 02 : Promotion et distribution des publications

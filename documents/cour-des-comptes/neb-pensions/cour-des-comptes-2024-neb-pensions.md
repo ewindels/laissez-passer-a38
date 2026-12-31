@@ -85,7 +85,6 @@ Les recettes du CAS ont été de 64,7 Md€ en 2024, en progression de 2,4 % (+ 
 Cette croissance des recettes est similaire à celle constatée en 2023 (2,3 %). Elle s’explique principalement par les effets sur les cotisations des mesures salariales entrées en vigueur en juillet 2023 (augmentation de 1,5 % du point d’indice) et 2024 (attribution de 5 points d’indice majoré à compter du 1er janvier 2024 pour tous les agents publics). La dynamique des recettes a toutefois été freinée par la sous-réalisation des schémas d’emploi de certains ministères employeurs par rapport à leurs prévisions et par la tendance de fond au recrutement de personnels contractuels, qui, relevant du régime général, ne donnent pas lieu à cotisations affectés au CAS.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des conditions de retour à l’équilibre du CAS à définir
 
@@ -128,7 +127,6 @@ Le programme 743 – Pensions militaires d’invalidité et des victimes de guer
 [^2]: 2 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents contractuels relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’Ircantec ou l’Agirc-Arrco pour leur retraite complémentaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t138 pages=10 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI et disponibles pour 2024 par programme, en M€
@@ -238,7 +236,6 @@ Source : Cour des comptes
 [^10]: 10 000
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : variation annuelle du solde (en M€)
 
@@ -313,7 +310,6 @@ Les dépenses réalisées sur l’exercice 2024 ont été de 302 M€ supérieur
 Les recettes ont progressé de 1 533 M€ en 2024 même si elles sont de 411 M€ inférieures à la prévision. Leur croissance est nettement moins rapide que celle des dépenses puisqu’elles enregistrent une hausse de 2,4 % en 2024. Cette augmentation est toutefois similaire à celle de l’année précédente (2,3 %) et supérieure à la tendance (+ 1,0 % par an en moyenne sur la période 2018-2023).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les principales raisons de ces évolutions sont détaillées dans les parties II à IV ci-dessous.
 
@@ -382,7 +378,6 @@ Les contributions employeurs sont calculées sur la base du traitement indiciair
 [^3]: 3 Les agents contractuels relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’Ircantec ou l’Agirc-Arrco pour leur retraite complémentaire.
 
 <!-- p. 15 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 15 -->
 
 Les taux de contribution des employeurs sont fixés par décret. En 2024, ils étaient de 74,28 % pour les fonctionnaires civils5 (inchangé depuis 2014), de 126,07 % pour les militaires (inchangé depuis 2013) et de 0,32% pour les ATI (inchangé depuis 2013). Le taux de contribution pour les fonctionnaires civils a été porté à 78,28 % au 1er janvier 2025.
 
@@ -403,7 +398,6 @@ Cette sous-réalisation s’explique principalement par des recettes de contribu
 [^4]: 4 Dont les corps de fonctionnaires ont été mis en extinction. 5 Hors fonctionnaires employés par Orange et La Poste, pour lesquels un taux d’équité concurrentielle est calculé chaque année. En 2024, il était respectivement de 51,50 % et 18,05 %. 6 À l’issue de cette période de convergence, le taux de cotisation salariale des fonctionnaires de l’État est depuis 2020 de 0,21 point inférieur à celui des régimes de droit commun (sur la partie des salaires inférieure au plafond annuel de la sécurité sociale) du fait de l’absence de répercussion des hausses de taux de cotisation salariale du régime complémentaire Agirc-Arrco décidées en mars 2013, octobre 2015 et novembre 2017. 7 Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Comme les années précédentes, ces écarts entre la prévision et l’exécution du produit des contributions employeurs sont expliquées par la difficulté à anticiper les choix de gestion des employeurs et la réalisation de leurs schémas d’emploi : gestion des effectifs, répartition entre titulaires et contractuels, entre les différentes catégories statutaires etc. L’augmentation tendancielle de la part des contractuels et la tendance globale à sous-réaliser les schémas d’emplois conduisent chaque année à des recettes moindre qu’anticipées en LFI.
 
@@ -436,7 +430,6 @@ Les mêmes facteurs ont conduit à une sous-réalisation équivalente (- 0,6 %) 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 17 -->
 
 #### B - Les dépenses du programme 741
 
@@ -453,7 +446,6 @@ Les crédits ouverts en LFI ont été abondés en cours d’exercice par le repo
 Les dépenses exécutées au cours de l’exercice ont été de 64,5 Md€, soit une sur-exécution de 217 M€ par rapport aux crédits prévus en LFI mais une sous-exécution de 972 M€ par rapport au total des crédits disponibles. Les dépenses du programme ont augmenté de 5,8 % par rapport à 2023, une hausse nettement supérieure à celle observée l’année précédente (3,6 %).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t138 pages=18 -->
 - **Titre** : Tableau n° 4 : dépenses du programme 741, crédits de paiement, en M€
@@ -491,7 +483,6 @@ L’année 2024 a en effet été marquée par un recul du nombre de nouvelles pe
 Les décès de pensionnés ont été plus nombreux qu’anticipés (3 200 sorties de pension de plus, soit 4,0 %).
 
 <!-- p. 19 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 19 -->
 
 Il en résulte un solde démographique faiblement positif (+ 3 400 pensionnés), très inférieur à la prévision faite en LFI (+ 9 900).
 
@@ -521,7 +512,6 @@ Source : DGFIP/SRE
 Les dépenses relatives aux allocations temporaires d’invalidité ont été conformes à la prévision (142 M€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les dépenses autres que de pensions représentent 853 M€, soit 1,3 % du total. Elles portent principalement sur des transferts entre régimes de retraite (versements à la CNRACL, affiliation rétroactives, compensations démographiques…), d’un montant de 729 M€ contre 632 M€ l’année précédente. Cette augmentation des dépenses de transferts témoigne de la dégradation relative de la situation démographique du régime de l’État par rapport aux autres régimes de retraite.
 
@@ -564,7 +554,6 @@ Le nombre de nouvelles pensions est en recul de 12,9 % en 2024 tandis que celui 
 [^1]: 1 500 000
 
 <!-- p. 21 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 21 -->
 
 ###### Graphique n° 8 : évolution des entrées et sorties de pensions et du solde
 
@@ -625,7 +614,6 @@ Ce déséquilibre démographique est censé être compensé par des mécanismes 
 [^8]: 8 Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droit direct (hors pensions de droit dérivé). 9 Cour des comptes, « La compensation démographique entre régimes de retraite : un dispositif complexe, artificiel et mal géré », in La sécurité sociale, mai 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’âge de départ en retraite est l’un des principaux facteurs explicatifs de la démographie du régime. Le régime des fonctionnaires civils et militaires de l’État a des règles particulières en matière d’âge légal d’ouverture des droits, qui dépend de la situation des agents concernés. Pour les fonctionnaires civils exerçant un emploi de catégorie dite « sédentaire », il est identique à celui des salariés du privé et passera donc de 62 à 64 ans à l’issue de la réforme de 2023. Des règles spécifiques sont appliquées aux fonctionnaires qui ont occupé des emplois présentant un risque particulier ou conduisant à une usure prématurée (catégories dites « actives »)10. Les militaires ne sont pas soumis à une condition d’âge mais à une obligation de durée de services effectifs.
 
@@ -656,7 +644,6 @@ L’âge moyen de départ en retraite a progressé sous l’effet des réformes 
 [^10]: 10 Cela concerne notamment certains agents de la police nationale, de l’administration pénitentiaire et des douanes.
 
 <!-- p. 23 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 23 -->
 
 ###### Graphique n° 10 : évolution de l’âge moyen de départ en retraite
 
@@ -685,7 +672,6 @@ Le montant moyen des nouvelles pensions liquidées en 2024 a progressé de 1,9 %
 [^11]: 11 Article L. 16 du code des pensions civiles et militaires de retraite et articles L. 161-23-1 et L. 161-25 du code de la sécurité sociale. Le taux de revalorisation au 1er janvier de l’année N est calculé sur la base des douze derniers indices connus, de novembre N-2 à octobre N-1. 12 Articles L. 27 à L. 30 ter, L. 34 et L. 50 du code des pensions civiles et militaires de retraite.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolution du montant moyen des pensions en stock et des nouvelles pensions, en euros courants
 
@@ -716,7 +702,6 @@ Afin de tenir compte de l’augmentation de la valeur du point d’indice interv
 Les cotisations sociales et les compensations inter-régimes ne couvrant que 20 % des dépenses du régime, l’État verse des subventions d’équilibre au Fspoeie et au fonds Ratocem. La contribution au Fspoeie est financée par huit programmes du budget général et un programme du budget annexe « Contrôle et exploitation aériens », au prorata des effectifs des pensionnés de chaque programme. La contribution au Ratocem est prise en charge par le ministère des armées.
 
 <!-- p. 25 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 25 -->
 
 La LFI pour 2024 prévoyait des subventions à hauteur de 1 692 M€, en hausse de 5,2 % (83 M€) par rapport à la LFI pour 2023.
 
@@ -757,7 +742,6 @@ Les autres dépenses du programme sont principalement constituées :
 Les crédits ouverts en LFI ont été abondés en cours d’exercice par un report des crédits non consommés l’année précédente à hauteur de 95 M€. Au total, les crédits disponibles sur le programme étaient de 2 148 M€ en 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 2 - L’exécution des dépenses
 
@@ -790,7 +774,6 @@ a) La démographie du régime
 Le régime de retraite des ouvriers des établissements industriels de l’État se caractérise par un nombre de pensionnés très supérieur à celui des cotisants. Ce déséquilibre est accentué par une baisse de l’effectif cotisant plus rapide que celle de l’effectif des pensionnés : entre 2018 et 2023, le nombre de cotisants a diminué de 29 % tandis que celui des pensionnés n’a baissé que de 7 %. Il en résulte une nette dégradation du ratio démographique.
 
 <!-- p. 27 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 27 -->
 
 ###### Graphique n° 12 : effectifs des cotisants et pensionnés et ratio démographique du régime des ouvriers des établissements industriels de l’État
 
@@ -857,7 +840,6 @@ Ces prévisions ont été modifiées à l’occasion de la loi de finances de fi
 [^13]: 13 Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 2 - L’exécution des recettes
 
@@ -890,7 +872,6 @@ Les recettes couvrant exactement les dépenses réalisées, l’écart entre la 
 Le programme couvre principalement les pensions militaires d’invalidité et des victimes de guerre et l’allocation de reconnaissance du combattant, qui représentent 95 % du total des dépenses. Plus marginalement, il comporte les traitements attachés à la Légion d’honneur et à la Médaille militaire ainsi que divers dispositifs spécifiques (pensions des ministres des cultes d’Alsace-Moselle, reconnaissance des anciens supplétifs, invalidité des sapeurs-pompiers etc.).
 
 <!-- p. 29 -->
-<!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 29 -->
 
 En dépit de la revalorisation régulière des pensions, ces dépenses sont tendanciellement en baisse du fait de la diminution de l’effectif pensionné. Les principaux déterminants des dépenses du programme 743 sont en effet le nombre de bénéficiaires des différents dispositifs et les modalités de calcul des pensions (valeur du point PMI, taux d’invalidité des bénéficiaires etc.).
 
@@ -924,7 +905,6 @@ Une partie significative de la sur-exécution par rapport à la LFI est liée à
 [^14]: 14 Arrêté du 26 décembre 2023 pris en application du décret n° 2022-128 du 4 février 2022 modifiant les modalités de fixation de la valeur du point de pension militaire d’invalidité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les dépenses supplémentaires liées à l’allocation de reconnaissance des anciens supplétifs ont été financées par les crédits non consommés l’année précédente et reportés en 2024. L’écart de 16 M€ (39 %) avec la prévision initiale s’explique principalement par la mise en place depuis le 1er janvier 2024 d’une rente viagère venant en complément du capital versé à certains bénéficiaires15 et la revalorisation des allocations de reconnaissance et des allocations viagères à compter du 1er octobre 202416.
 
@@ -947,7 +927,6 @@ Le CAS Pensions a été abondé de 1 Md€ à sa création en 2006 et a été co
 [^17]: 17 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : évolution des recettes, des dépenses et du solde annuel du CAS, en M€
 
@@ -1041,7 +1020,6 @@ La présentation d’une trajectoire triennale constitue une amélioration de l�
 [^18]: 18 Cour des comptes, Compte d’affectation spéciale « Pensions », Analyse de l’exécution budgétaire 2022, avril 2023 19 Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. 20 Décret n° 2025-61 du 22 janvier 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### III - Des conditions de retour à l’équilibre qui restent à définir
 
@@ -1135,7 +1113,6 @@ Chaque année, les crédits non consommés sont intégralement reportés sur l�
 Alors que Le montant des crédits non consommés et reportés sur l’exercice suivant avait augmenté de 14 % entre 2021 et 2023, il est en baisse de 22 % en 2024 par rapport à l’exercice précédent.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Tableau n° 13 : crédits non consommés et reportés sur l’exercice suivant, en M€
 
@@ -1219,7 +1196,6 @@ Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pension
 [^26]: 26 Voir notamment le référé du Premier président de la Cour des comptes, Mutualisation des systèmes d’information du service des retraites de l’État et de la Caisse des dépôts et consignations, mars 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t151 pages=40 -->
 - **Titre** : Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
@@ -1295,7 +1271,6 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 [^28]: 28 Cour des comptes, Analyse de l’exécution budgétaire 2022, Compte d’affectation spéciale « Pensions », avril 2023. 29 Cour des comptes, Analyse de l’exécution budgétaire 2023, Compte d’affectation spéciale « Pensions », avril 2024. 30 Voir notamment Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - l’écart global entre la prévision et l’exécution ;
 
@@ -1368,7 +1343,6 @@ Le second indicateur mesure la dépense de gestion pour 100 € de pensions vers
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le coût de gestion pour 100 € de pensions versés en 2024 est en augmentation par rapport à 2023 malgré la progression du montant total des prestations servies. La CDC explique cette hausse par l’augmentation des coûts de maintenance du système d’information et des frais bancaires.
 
@@ -1425,7 +1399,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1453,4 +1426,3 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->

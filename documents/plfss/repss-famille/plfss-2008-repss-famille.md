@@ -846,7 +846,6 @@ Il existe une quatrième forme d’aide, l’allocation de logement temporaire (
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 40 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°1 : contribuer à la compensation financière des charges de famille.
 
@@ -943,7 +942,6 @@ Construction de l’indicateur : les estimations opérées mobilisent les mêmes
 Précisions méthodologiques : les conventions méthodologiques retenues sont similaires à celles de l’indicateur n°1-1.
 
 <!-- p. 44 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°2 : aider les familles vulnérables
 
@@ -973,7 +971,6 @@ Précisions méthodologiques : l’indicateur est calculé à partir des donnée
 Les revenus d’activité et les pensions sont évalués nets des prélèvements sociaux, mais bruts des impôts.
 
 <!-- p. 46 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°2 : aider les familles vulnérables.
 
@@ -1110,7 +1107,6 @@ Précisions méthodologiques : les calculs réalisés par la DREES sont issus de
 Pour estimer le nombre de places auprès d’assistants maternels en exercice la DREES calcule dans un premier temps le nombre moyen de places autorisées par agréments sur la base du calcul suivant : Nombre moyen de places autorisées par agréments = nombre de places autorisées par les conseils généraux / nombre d’assistants maternels autorisés Dans un second temps, pour obtenir l’indicateur recherché, ce nombre moyen de places autorisées par agréments est multiplié par le nombre d’assistants maternels en exercice.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1175,7 +1171,6 @@ L’indicateur sera produit par la CNAF pour le PLFSS 2009. Il portera sur des d
 Précisions méthodologiques : les données seront issues d’une extraction de la base SIAS, applicatif informatique servant à la liquidation des prestations de services par les CAF.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1279,7 +1274,6 @@ Ces indicateurs sont dérivés de l'enquête communautaire sur les forces de tra
 Précisions méthodologiques : source Eurostat. L’enquête communautaire sur les forces de travail (EFT) sur laquelle se fonde l’indicateur ne couvre pas le champ des personnes vivant dans des ménages collectifs (pensions, cités universitaires, établissements hospitaliers). Les notions de taux d’emploi obtenues grâce à l’enquête sont uniformisées au niveau européen afin de présenter des valeurs comparables d’un pays à l’autre ; elles peuvent toutefois différer des notions usuellement retenues par les instituts statistiques des Etats membres et entraîner de ce fait des écarts avec les sources nationales. La comparaison des taux d’emploi des différents pays présente par ailleurs une limite importante dans la mesure où ces taux sont construits par agrégation de valeurs sensiblement variables selon l’âge alors que les situations démographiques des pays de l’Union peuvent différer.
 
 <!-- p. 62 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1332,7 +1326,6 @@ Construction de l’indicateur : identique, concernant l’emploi, à celle du 1
 Précisions méthodologiques : identiques à celles du premier sous-indicateur.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1385,7 +1378,6 @@ Construction de l’indicateur : ces indicateurs sont dérivés de l’enquête 
 Précisions méthodologiques : source EUROSTAT. Les estimations sont des moyennes annuelles des quatre estimations trimestrielles de l’année. Les notions de taux d’activité obtenues grâce à l’enquête sont uniformisées au niveau européen afin de présenter des valeurs comparables d’un pays à l’autre ; elles peuvent toutefois différer des notions usuellement retenues par les instituts statistiques des Etats membres et entraîner de ce fait des écarts avec les sources nationales. L’étude de la DREES repose sur l’exploitation des enquêtes Emploi annuelles de l’INSEE de 1993 à 2002.
 
 <!-- p. 66 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1436,7 +1428,6 @@ Construction de l’indicateur : l’indicateur consiste à dénombrer les bén�
 Précisions méthodologiques : données issues du Fichier des Prestations Légales et d’Action Sociale (FILEAS) de la CNAF. Le champ correspond au régime général. Toutefois, il a été élargi aux allocataires de La Poste le 1er juillet 2004, à ceux de la Fonction Publique et de France Télécom le 1er janvier 2005, et à ceux de l’Education nationale le 1er juillet 2006.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1461,7 +1452,6 @@ Construction de l’indicateur : L’indicateur devra a priori être constitué 
 Précisions méthodologiques : l’étude de la DREES repose sur l’exploitation des enquêtes Emploi annuelles (INSEE) de 1993 à 2002. Ces enquêtes ne fournissent pas d’information directe sur le fait qu’un ménage perçoit ou non l’APE. L’analyse est effectuée en reconstituant des « pseudo cohortes » de femmes. Par exemple, une année N, sont observées les femmes qui ont donné naissance à un enfant à une date donnée ; lors de l’année N+1, pour simuler des trajectoires professionnelles, sont observées celles ayant un enfant d’un an plus âgé. Cette méthode ne simule qu’imparfaitement des trajectoires dans la mesure où les personnes dont les caractéristiques familiales changent (rupture d’union, troisième naissance,…) sortent de la cohorte.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°3 : concilier vie familiale et vie professionnelle.
 
@@ -1504,7 +1494,6 @@ Précisions méthodologiques : les données sont recueillies par la DREES auprè
 Des sources administratives ont été utilisées par la DREES pour redresser des biais de réponses liés au mode de collecte, le taux de recours au congé paternité obtenu dans l’enquête.
 
 <!-- p. 72 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°4 : garantir la viabilité financière de la branche famille.
 
@@ -1532,7 +1521,6 @@ Construction de l’indicateur : fondé sur les comptes du régime général de 
 Précisions méthodologiques : champ CNAF, milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et ANV sur actifs circulants (admissions en non-valeur de dettes qui n’ont plus de chances raisonnables d’être recouvrées). Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants.
 
 <!-- p. 73 -->
-<!-- entete-page: Programme famille – Partie II « Objectifs / résultats » -->
 
 #### Objectif n°4 : Garantir la viabilité financière de la branche famille.
 

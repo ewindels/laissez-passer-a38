@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -81,7 +80,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Publications officielles et information administrative Mission 7 -->
 
 ##### MISSION
 
@@ -95,7 +93,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -104,7 +101,6 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 L’année 2012 sera la troisième année d’existence de la Direction de l’information légale et administrative (DILA). Après des débuts en 2010 marqués par la fusion des deux anciennes Direction des Journaux officiels et de la Documentation française, la DILA monte progressivement en régime. Issue de la Révision générale des politiques publiques, la création de la DILA se traduit par des résultats économiques favorables. Ainsi, après un premier exercice 2010 excédentaire de plus de 49 M€, les premiers résultats intermédiaires 2011 laissent augurer une performance supérieure à la prévision initiale (28 M€ d’excédent à la LFI 2011). De même, le projet de budget 2012 de la DILA, avec 181 M€ d’autorisation d’engagement (AE), 187 M€ de crédits de paiement (CP) et des recettes prévisionnelles de 200 M€, permet d’envisager un excédent de plus de 13 M€. Il est important de souligner que les crédits demandés pour 2012 sont inférieurs de 1,75 M€ en AE et de plus de 6 M€ en CP par rapport à la LFI 2011. Cette rationalisation budgétaire s’inscrit dans la droite ligne de l’objectif de réduction des dépenses de fonctionnement dans lequel l’État s’est engagé, tout en maintenant l’effort en matière d’investissement. Enfin, la DILA poursuivra en 2012 ses efforts de réduction d’effectifs comme en 2010 et en 2011. Ainsi, ce sont 16 emplois de moins qui sont demandés pour 2012, avec 834 équivalents temps plein travaillés (ETPT) contre 850 en 2011. Cet effort de rationalisation s’accompagne de mesures de développement. A cet égard, le projet de modernisation de l’imprimerie, avec l’acquisition et l’installation d’une nouvelle rotative, sera définitivement achevé en 2012 et l’activité d’impression pourra se développer progressivement dans le double objectif, d’une part, de permettre de réaliser des économies en diminuant sensiblement le recours à la sous-traitance, et d’autre part, de développer de nouvelles prestations commerciales en matière d’impression. Ainsi, par le renforcement de cette activité, la DILA entend conforter sa place d’éditeur et d’imprimeur public de référence, avec l’aide des recommandations formulées par le conseil d’orientation de l’édition et de publication de l’information publique et le réseau reprographie de l’État. Par ailleurs, la politique éditoriale de la DILA a été redéfinie en 2011 ce qui se traduit en 2012 par l’arrêt des périodiques problèmes politiques et sociaux et regards sur l’actualité et par la création d’une collection au format de poche. Ces mesures devraient contribuer à dynamiser les activités et recettes de publication, dans un contexte commercial tendu. 2012 permettra également de mesurer en année pleine l’impact de la mise en œuvre des abonnements forfaitaires aux annonces de marchés publics qui paraissent au Bulletin officiel des annonces de marchés publics (BOAMP) à la disposition des administrations publiques dès le 1er juillet 2011, en complément des annonces à l’unité. Les effets de cette nouvelle offre doivent encore être étudiés sur plus d’un exercice budgétaire pour pouvoir les apprécier pleinement. Néanmoins, les premiers résultats observés au tout début de cette nouvelle offre laissent à penser qu’elle répond bien à une attente de la clientèle de la DILA. Reste que, au-delà des ventes des forfaits, c’est leur mode d’utilisation qui doit encore être analysé, afin de préciser les types de procédures de publications de marché qui sont faites par ce moyen. C’est la raison pour laquelle il est apparu prématuré d’assujettir tous les forfaits de publication à la taxe sur la valeur ajoutée (TVA) dès 2012. La décision de différer l’application de la TVA sur les annonces des marchés publics a pour conséquence en 2012 un surcroît mécanique de recettes et de dépenses budgétaires respectivement de 10 M€ et 2,5 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 En outre, la DILA est positionnée comme un acteur majeur en matière d’offres numériques. C’est particulièrement le cas s’agissant de la mise à disposition des données immatérielles, la DILA étant l’opérateur de la mission et du projet « ETALAB », dont l’objectif principal est la création d’un portail unique d’accès aux informations publiques de l’État « data.gouv.fr », et qui se poursuivra en 2012 pour être achevé en 2013. Il en va de même pour les projets SOLON (Système d’Organisation en Ligne des Opérations Normatives), tandis que le projet de Nouvelle Plate forme de Production Éditoriale (NPPE) est redéfini en vue de son développement à partir de 2012. De nouveaux projets, initiés en 2011, se poursuivront en 2012, comme la consultation de Légifrance à partir des téléphones mobiles, l’adaptation aux modes de communication des réseaux sociaux et le développement de l’attractivité des sites internet de la DILA. Enfin, la DILA poursuivra en 2012 la rénovation de son mode de fonctionnement. Ainsi, l’engagement pris en 2010 de mieux prendre en compte le développement durable dans tous les travaux et projets de la DILA sera également maintenu en 2012. L’accompagnement à la mobilité et la formation professionnelle des agents seront renforcés, le dialogue social développé et la prévention des risques sociaux accrue. Enfin, la mise en chantier de la phase 2 de la restructuration de la DILA, amorcée en 2011, sera proposée au secrétaire général du gouvernement en 2012.
 
@@ -138,7 +134,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond aux autorisations de crédits pour 2012 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre et de transferts impactant la mission. Il est précisé que le budget annexe « Publications officielles et information administrative » (BAPOIA) n’est pas intégré dans la LPFP 2011-13.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 Les principales évolutions des crédits pour 2012 sont les suivantes :
 
@@ -159,7 +154,6 @@ La principale réforme en 2012 consiste en la poursuite de la restructuration de
 Les principaux indicateurs de la mission sont sans changement pour 2012. Ainsi, l’attention portera de nouveau prioritairement sur les indicateurs de coût. En effet, afin de poursuivre ses efforts d’optimisation de production et de diffusion des données, la DILA doit veiller tout particulièrement à la maîtrise de ses coûts de fonctionnement de ses sites internet et du renseignement administratif téléphonique qui, rapportés au nombre de visites et d’appels donne une vision claire de la charge consacrée à ces services publics vis-à-vis du contribuable. Toutefois, la DILA étant marquée par l’obligation de prendre à son compte des charges qui, pour ses concurrents, sont supportés par la collectivité nationale (notamment en termes de fin d’activité), ses coûts ont été retraités pour rendre compte au plus juste de son efficacité économique à périmètre comparable. Dans le même objectif, les coûts complets de traitement des départements d’édition et de publication doivent être toujours mieux maîtrisés afin d’en analyser leur performance par rapport au nombre de pages publiées, en équivalent du format PDF, pour l’ensemble des éditions papier et électronique. En outre, afin de rationaliser le coût de la fonction support, la DILA continuera en 2012 de veiller à la pertinence de ses coûts de bureautique et de gestion des ressources humaines.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Publications officielles et information administrative TABLEAU D’ÉQUILIBRE Mission 11 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -204,7 +198,6 @@ Les principaux indicateurs de la mission sont sans changement pour 2012. Ainsi, 
 [^2]: 2 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -284,7 +277,6 @@ Total recettes nettes y.c. FDC et ADP 203 500 000 200 290 794 -3 209 206
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 13 -->
 
 Les prévisions de recettes pour 2012 tiennent compte des bons résultats obtenus en 2010 pour les annonces mais également de la baisse des recettes des autres activités de la DILA (ventes de publications, prestations et travaux d’édition, autres activités). Les recettes 2012 peuvent être estimées aux alentours de 200 M€. Les prévisions de recettes des annonces s’établissent pour 2012 à 174 M€ contre 170 M€ en LFI 2011, pour une réalisation 2010 de 184,5 M€. Les prévisions de recettes 2012 inscrites en loi de programmation pluriannuelle des finances publiques intégraient l’assujettissement à la TVA des annonces des marchés publics dans les recettes issues d’annonces. Le produit de cette taxe devait être de 10 M€ par an, atténué par un surcroît de TVA déductible de 2,5 M€ par an. Le non assujettissement à la TVA sur les annonces des marchés publics en 2012 génère mécaniquement 10M € de recettes et 2,5 M€ de dépenses budgétaires supplémentaires. Les recettes et les dépenses budgétaires devaient donc être amputées du montant de cette TVA supplémentaire. Mais la mise en œuvre des abonnements forfaitaires sur les annonces des marchés publics dès le 1er juillet 2011 et la complexité de leur assujettissement ne permettent pas, comme annoncé en LFI 2011, d’appliquer cette mesure en 2012.
 
@@ -293,7 +285,6 @@ De plus, un rendement un peu moins élevé du produit des annonces est attendu e
 S’agissant des recettes hors annonces, la prévision tient compte de leur tendance systématiquement baissière ces derniers exercices, notamment pour celles relatives aux prestations et travaux d’édition, liée à la hausse de la dématérialisation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -311,7 +302,6 @@ S’agissant des recettes hors annonces, la prévision tient compte de leur tend
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -336,7 +326,6 @@ S’agissant des recettes hors annonces, la prévision tient compte de leur tend
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -367,7 +356,6 @@ S’agissant des recettes hors annonces, la prévision tient compte de leur tend
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -400,7 +388,6 @@ S’agissant des recettes hors annonces, la prévision tient compte de leur tend
 # PROGRAMME 623
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Edition et diffusion Programme n° 623 19 -->
 
 ##### PROGRAMME 623
 
@@ -418,7 +405,6 @@ S’agissant des recettes hors annonces, la prévision tient compte de leur tend
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Edition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -435,7 +421,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 - celui du renforcement de son rôle d’acteur économique en développant son offre commerciale au travers des actions menées sur le programme 624 « Pilotage et activités de développement des publications ». Ce programme prend en charge également les travaux d’entretien et de réparation à effectuer sur les sites de Desaix, du Quai Voltaire et de Ségur à Paris. Surtout, il finance les opérations d’investissement conduites par la DILA dans le cadre de sa politique immobilière et de modernisation de ses outils de production. Les indicateurs attachés à ce programme permettre de mesurer la qualité et l’attractivité de la réponse aux usagers faite par la DILA dans une optique de rationalisation des coûts. Les crédits demandés pour le programme 623 en 2012 s’élèvent à 95 051 077 € en AE et à 98 160 045 € en CP. Les dépenses de personnel sont prévues à hauteur de 31 810 533 € alors que les autres dépenses sont évaluées pour 2012 à 63 240 544 € en AE et 66 349 512 € en CP, dont 2 780 000 € d’AE et 5 816 447 € de CP consacrés à l’investissement. Les ETPT demandés pour ce programme sont de 436 en 2012 contre 448 en 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 623 Edition et diffusion 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -460,7 +445,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 ##### INDICATEUR 2.5 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Edition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -487,7 +471,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 623 Edition et diffusion 23 -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -509,7 +492,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Edition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ##### ACTION n° 02 : Edition et information administratives
 
@@ -542,7 +524,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 623 Edition et diffusion 25 -->
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -575,7 +556,6 @@ Le programme 623 regroupe les départements chargés des publications légales, 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Edition et diffusion Programme n° 623 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -596,7 +576,6 @@ Action n° 01 (37,85 %)
 Action n° 02 (62,15 %)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 623 Edition et diffusion 27 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -611,7 +590,6 @@ ACTION n° 01 : Diffusion légale
 ACTION n° 02 : Edition et information administratives
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Edition et diffusion Programme n° 623 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ##### PRÉSENTATION DES ACTIONS
 
@@ -646,7 +624,6 @@ Le budget prévisionnel de l’action 2 est de 59 072 540 € en AE et de 62 003
 La mesure de ses performances est assurée au travers des indicateurs 1-2 « satisfaction des visiteurs du site Service-public.fr», 3.2 « nombre de téléchargements de documents numériques » et en partie 2.1 pour le coût de la visite sur le site Service-public.fr.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -659,7 +636,6 @@ La direction de l’information légale et administrative (DILA) poursuit active
 - le site « Circulaires » a été créé à la suite du décret du 8 décembre 2008 relatif aux conditions d’accès des instructions et circulaires. Il constitue un nouveau développement de l’accès aux données juridiques, qui est une des missions importantes de la DILA. Ouvert en moins de cinq mois en mai 2009, il a pour but de faciliter l’applicabilité des instructions et circulaires ainsi publiées ; sa consultation restant limité, il devrait être intégré au portail Légifrance, par souci de simplification. Le second axe de modernisation tracé par le Secrétaire général du gouvernement - en application des préconisations du Conseil de modernisation des politiques publiques - vise à rendre plus efficace la contribution de la nouvelle direction à l’information administrative. Cet axe de modernisation est mobilisateur pour l’ensemble des équipes de la nouvelle direction. Cependant, l’on peut considérer que c’est le site « Service-Public », portail de l’administration française en constante évolution, qui incarne encore le mieux cette contribution. L’indicateur de performance déjà suivi depuis plus de cinq années a été pérennisé ; il combine le taux de satisfaction des usagers (94%) et la progression du nombre de visites sur ce site. Ce choix est d’autant plus justifié que de nouveaux développements ont été mis en œuvre avec succès sur le portail : messagerie électronique, fusion avec « Administration 24 heures sur 24 » en février 2008, intégration en janvier 2009 de télé-procédures (telles que les demandes d’acte d’état civil en ligne), nouveau moteur de recherche plus interactif et nouvelle version du site en mars 2010. Parallèlement, le nouveau centre d’appels téléphonique unique à Metz répond aux demandes de renseignements administratifs des usagers qui ne disposent pas d’internet ou recherchent des renseignements plus personnalisés ; plus d’1,1 million d’appels au service « Allo 39-39 » ont été traités en 2010, avec un raccourcissement des délais d’attente. De nouvelles actions de modernisation sont engagées : accès sur téléphone mobile (c’est déjà le cas depuis l’automne 2010 pour « Légifrance ») ; accessibilité accrue aux personnes handicapées ; partenariat renouvelé avec la direction générale de la modernisation de l’État (DGME) ; soutien financier et logistique au projet « Etalab » ; etc.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Les 3 indicateurs associés à la poursuite de cet objectif de modernisation ont été choisis en 2009 pour compléter le dispositif déjà connu de suivi des résultats d’audience des 2 principaux sites, afin de mesurer le développement des usages numériques du public sur les différentes ressources, notamment juridiques, et les informations administratives. Ils sont extraits de l’appareil statistique mensuel mis en œuvre pour suivre la fréquentation et les téléchargements.
 
@@ -697,7 +673,6 @@ Précisions méthodologiques
 L’indicateur de satisfaction des usagers du portail internet « Service-Public.fr » est relativement simple par rapport à l’ensemble des éléments qui concourent à la qualité globale du service rendu à l’usager. C’est à la fois un indicateur de performance (par la progression du nombre de visites des internautes depuis 2000) et un indicateur de qualité (par le coefficient de satisfaction des usagers mesuré par une enquête d’opinion externe). En effet, la Documentation française avait déjà porté ses efforts sur la qualité technique et la performance des sites en termes d’accessibilité, de rapidité d’affichage des pages et de faible nombre de pages d’erreur, mais aussi sur l’ergonomie, la fiabilité des informations, la rapidité de mise à jour, l’efficacité du moteur de recherche, etc., toutes dimensions qui sont maintenues au plus haut niveau.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 31 -->
 
 Plutôt qu’un indicateur composite fondé sur ces éléments de nature différente, c’est un indicateur à la fois plus simple à mesurer et plus « lisible » qui a été retenu depuis plusieurs années. L’indicateur combine le taux de satisfaction des usagers et le nombre annuel des visites pour déterminer le nombre total de « visites satisfaites » (nombre de visites multiplié par le taux de satisfaction). Le taux de satisfaction (mesuré par une société spécialisée en enquêtes d’opinion) est déterminé en additionnant les usagers « très satisfaits » et « plutôt satisfaits » (4 choix de réponse possibles dans le questionnaire). Ce dispositif a été complété lors de la dernière étude par une notation sur 10 en fonction de 4 critères. La nouvelle enquête, menée fin 2010, a été réalisée sur le site, par des fenêtres de sollicitation, et a porté sur 8 100 réponses (2 fois plus qu’en 2008). Explication des valeurs cibles
 
@@ -723,14 +698,12 @@ Dans les deux cas, un automate décompte les téléchargements opérés par les 
 Les prévisions 2011, 2012 et 2013 ont été réajustées et tiennent compte des résultats mesurés pour 2010 et le premier trimestre 2011. Elles s’appuient aussi sur les efforts d’information réalisés pour faire connaître au public l’offre de ces documents, qui intéressent un public diversifié pour les codes officiels, les conventions collectives et les rapports officiels. Après le record de téléchargements de rapports officiels enregistré en 2010 (plus de 1 142 000), on constate un ralentissement au cours des premiers mois 2011. Cette évolution incite à la prudence pour les années 2011 à 2013. De nombreux rapports sont en effet mis en ligne dès leur présentation sur d’autres sites, ministériels ou de presse, parfois avec plus d’écho. Les prévisions sont révisées à la baisse à 1 107 000 pour 2012, et 1 140 000 pour 2013. La bibliothèque des rapports publics (BRP) reste le fonds documentaire en ligne le plus complet pour ce type de documents. Une nouvelle progression des téléchargements est attendue d’ici 2013 pour les codes officiels et les conventions collectives, favorisée par la mise à jour quotidienne des documents sur Légifrance. La prévision de ces téléchargements a été relevée à 1 300 000 en 2011, 1 400 000 en 2012 et 1 470 000 en 2013. La notoriété du site est forte auprès des professionnels du droit et d’un nombre croissant d’usagers ; en 2010, le site a enregistré plus de 65 millions de visites (+13%) et 526 millions de pages vues (+4%).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ##### OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
 La DILA est l’opérateur de quatre services publics majeurs de la diffusion légale et de l’information administrative des usagers : avec les trois sites internet « Légifrance », « Journal officiel », « Service-Public » et le service de renseignement téléphonique « Allô 39-39 ». Le site « Légifrance » est depuis 2002 la pierre angulaire du service public de l’accès gratuit au droit et répond à la préoccupation de mise à disposition du citoyen des données juridiques essentielles (la Constitution, les traités, les codes en vigueur, les textes législatifs et réglementaires, la jurisprudence, les bulletins officiels, les conventions collectives, etc.). Le site « Journal officiel » est à la fois le site internet d’accès au journal officiel électronique authentifié et le site de consultation des annonces officielles (annonces de marchés publics, créations et vie des associations, annonces légales obligatoires, publicité légale des sociétés et commerçants, informations financières des sociétés cotées), mais 3 sites spécifiques, accessibles directement, ont été ouverts en 2008 et 2009 pour les annonces BOAMP, BODACC et BALO, ce qui provoque une diminution des accès sur le site « Journal officiel ». Le site « Service-Public » est le portail de l’administration française. Il a pour mission d'informer l'usager et de l'orienter vers les services (accueil dans les organismes publics, services en ligne, services de renseignement tous supports, etc.) qui lui permettent de connaître ses obligations, d'exercer ses droits et d'accomplir ses démarches (fiches pratiques). Il est structuré en fonction des sujets de préoccupation des usagers et non à partir de l'organisation administrative. « Service-Public.fr » est utilisé soit comme point d'entrée sur le web public, soit comme carrefour pour passer d'un service ou d'un site à l'autre. Le service « Allô 39-39 », créé en 2006, permet de répondre de manière personnalisée aux appels téléphoniques avec un objectif de rapidité et de précision optimales, en évitant à l’usager d’avoir à rechercher quel service appeler parmi les différentes collectivités publiques. A la suite d’enquêtes qualitatives, le service a été recentré en 2009, en lien avec d’autres centres d’appels (cf. infra), faute de pouvoir répondre seul à toutes les questions des usagers. L’objectif commun à ces quatre services publics est d’apporter une réponse efficace et de qualité aux usagers à coût optimal, notamment en maîtrisant les dépenses correspondantes, en proportion du volume des demandes. La présentation des indicateurs avait été harmonisée pour le PLF 2010 et c’est le coût unitaire par visite sur les trois sites internet ou par appel au service « Allô 39-39 » qui est désormais évalué. Il permet de suivre l’évolution de l’efficacité socio-économique de ce dispositif (le plus consulté des sites publics) et les efforts de réduction ou de limitation des coûts de sa mise à disposition de l’usager. La méthode d’imputation des coûts a été changée dans le cadre de la fusion pour intégrer les coûts complets et tenir compte des usages numériques croissants des usagers. Les valeurs cibles – réévaluées par rapport à 2010, en raison du changement de méthode - restent fondées sur la maîtrise ou la diminution du coût unitaire, nonobstant la progression attendue des visites (directes et indirectes) et des appels téléphoniques du public. Simultanément, la direction de l’information légale et administrative reprend au présent programme deux indicateurs de performance importants de la direction des Journaux officiels. Il s’agit de mesurer la performance des équipes en charge de la diffusion légale en phase de production amont : en termes de délai, avec le pourcentage d’annonces traitées au BOAMP en moins de 6 jours, et en termes de maîtrise des coûts de l’ensemble de la chaîne éditoriale, avec le coût moyen de traitement de la page équivalent PDF. Ces 4 indicateurs d’efficience, axés sur les coûts ou les délais de traitement, sont un facteur de responsabilisation, même si les coûts unitaires ne peuvent pas être suivis mois par mois et nécessitent une consolidation de comptabilité analytique. L’indicateur du pourcentage d’annonces traitées en 5 jours et moins est suivi tous les mois.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 33 -->
 
 ##### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
@@ -765,7 +738,6 @@ Précisions méthodologiques
 Pour le calcul du coût d’un renseignement administratif délivré par téléphone, le prévisionnel a été construit en prenant en compte toutes les charges prévues pour le fonctionnement du service « Allo 39-39 » et notamment celles du centre d’appel de Metz, qui s’est substitué aux 9 Centres interministériels de renseignement administratif (CIRA). Les coûts des personnels d’autres ministères mis à disposition au centre d’appel de Metz – non connus par la DILA – ne sont toutefois pas pris en compte. Le coût unitaire d’un renseignement administratif par téléphone inclut à la fois le coût des appels traités sur la plateforme externalisée, pour les réponses de « premier niveau », et le coût des appels transmis aux services « experts » du centre d’appel de Metz, pour les réponses de « deuxième niveau ». Pour des raisons de coûts et d’efficacité, le périmètre des appels transférés au niveau expert de Metz a été volontairement limité en 2009 à 4 secteurs (Travail, Justice, Intérieur, Logement), tandis que le partenariat continue avec 2 autres services de renseignements (le Centre Impôts Service et l’Info Service Consommation). Explication des valeurs cibles
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L’extension des horaires d’ouverture du service et la suppression de la surtaxe d’appel téléphonique à compter du mois de mai 2008, conformément à des préconisations RGPP, n’avaient pas permis de faire diminuer le coût unitaire en 2009, comme cela était prévu antérieurement. Le regroupement des 9 centres CIRA en un seul centre a contribué en revanche à la diminution du coût unitaire en 2010 (4,79€). La baisse progressive du coût unitaire reste une priorité, mais la nature même du renseignement téléphonique personnalisé ne le permet pas facilement. Une approche du coût à la minute est en cours d’étude pour nuancer le coût unitaire par appel et compléter l’analyse de ce service personnalisé rendu aux usagers. Une autre priorité est la qualité du service rendu (plutôt que la quantité des appels reçus et traités) et la satisfaction des usagers. Les nouvelles prévisions pour 2011 (4.61 €) et 2012 (4,50 €) s’appuient sur une projection du nombre d’appels à 1 150 000 appels en 2011 (+2%) et 1 200 000 appels en 2012 (+4%) et, parallèlement, sur une diminution des coûts directs en 2011 par rapport à 2010 (travaux d’installation du centre), mais une progression des coûts en 2012, corrélée au nombre d’appels. Il convient de préciser que plus de 50% du coût unitaire ressort de l’exécution du marché avec le prestataire du premier niveau (renouvelé fin 2010). La cible 2013 reste fixée à 4,4 €.
 
@@ -802,7 +774,6 @@ Indicateur d’efficience de gestion : il s’agit de mesurer les efforts de pro
 - des services de production pré-presse (studio des éditions / informatique prépresse DGPO / photocomposition et correction SACI-JO / sous-traitance éventuelle).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 35 -->
 
 Au dénominateur figure le nombre de pages publiées en équivalent PDF des éditions « papier » ou « électronique » (ramenées au format A4) pour l’ensemble de l’activité éditoriale. Source des données : système de comptabilité analytique interne. Explication des valeurs cibles
 
@@ -825,7 +796,6 @@ La DILA est l’éditeur public de référence dans les domaines des sciences ju
 Il est recherché de faire progresser le chiffre d’affaires moyen des nouveautés pour donner une dynamique supplémentaire à l’édition et à la diffusion des publications de la nouvelle entité et d’élargir son public. La politique éditoriale est orientée vers des publics plus larges et les actions de promotion ont été diversifiées. Le résultat 2010 (24,8 K€ en moyenne) a été meilleur que prévu, mais cela ne préjuge pas des résultats 2011 et 2012, compte tenu de la baisse des ventes des publications en sciences humaines et juridiques constatée sur le marché de l’édition en France depuis quelques années. Les prévisions ont été ajustées pour 2011 (24,5 K€) et 2012 (24,7 K€), compte tenu d’une érosion des ventes d’abonnements à certains périodiques. La cible 2013 est maintenue (25 K€), mais sera peut-être plus difficile à atteindre en raison d’une révision de la politique éditoriale (lancement d’une collection d’ouvrages au format poche et arrêt de 2 revues périodiques).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -866,7 +836,6 @@ Les variations sensibles entre les ETPT demandés entre 2011 et 2012 résultent,
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -915,7 +884,6 @@ En matière de recrutement, la DILA appliquera en 2012 la règle du remplacement
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p038-t137 pages=38 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -957,7 +925,6 @@ Les crédits inscrits en Projet de Loi de Finances pour 2012 correspondent aux p
 La spécificité de la DILA est la coexistence de deux régimes de rémunérations - public et privé – et ainsi de combiner l’application du point indiciaire de la Fonction Publique applicable à ses personnels titulaires avec les augmentations prévues dans le cadre des conventions collectives de la presse quotidienne, dont relèvent les personnels contractuels de droit privé de l’ex-direction des Journaux Officiels. Pour 2012, les mesures générales ne devraient concerner que cette seconde population : elles ont été valorisées, à un montant estimatif de 0.137 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 39 -->
 
 <!-- tableau id=p039-t135 pages=39 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1006,7 +973,6 @@ Le taux de CAS pension utilisé pour 2012 est de 68,92 %, conformément à la ci
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ##### ACTION SOCIALE – HORS TITRE 2
 
@@ -1017,7 +983,6 @@ Les prévisions de dépenses d’action sociale 2012 pour l’ensemble de la DIL
 Les projets relatifs aux systèmes d’information sont concentrés sur le programme 624.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1053,7 +1018,6 @@ Les projets relatifs aux systèmes d’information sont concentrés sur le progr
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant de CP nécessaires au-delà de 2014 pour couvrir les engagements 2012 non couverts au 31 décembre 2012 constitue une estimation maximale qui ne prend en compte les éventuels désengagements de crédits pouvant être rendus nécessaires en gestion. Ces engagements 2012 non couverts par des CP 2012 peuvent être constitués dans la majeure partie des cas par des restes à payer sur des engagements juridiques pris dans le cadre d’opérations d’investissement pluri-annuelles initiées en 2012 et avant, comme, par exemple, l’opération de regroupement de services et de redistribution des surfaces en ce qui concerne le programme 623.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -1082,7 +1046,6 @@ Ce poste de dépenses regroupe les crédits demandés pour les activités centr�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 43 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1151,7 +1114,6 @@ Nationale aux abonnés pour 5 510 000 € en AE et en CP ;
 743 344 € de CP ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - la numérisation de données papier pour 91 000 € de CP ;
 
@@ -1209,10 +1171,8 @@ Les crédits d’investissement de l’action 2 du programme 623 pour 2012 s’�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 45 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Edition et diffusion Programme n° 623 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1268,7 +1228,6 @@ Edition et information administratives
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 623 Edition et diffusion 47 -->
 
 ##### OBSERVATIONS
 
@@ -1295,7 +1254,6 @@ Du fait du déversement d’une partie des actions 1 et 2 du programme 624, par 
 # PROGRAMME 624
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications Programme n° 624 49 -->
 
 ##### PROGRAMME 624
 
@@ -1313,7 +1271,6 @@ Du fait du déversement d’une partie des actions 1 et 2 du programme 624, par 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et activités de développement des publications Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1359,7 +1316,6 @@ La part des crédits demandés au titre des investissements pour 2012 est de 6 2
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 624 Pilotage et activités de développement des publications 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1386,7 +1342,6 @@ La part des crédits demandés au titre des investissements pour 2012 est de 6 2
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1420,7 +1375,6 @@ La part des crédits demandés au titre des investissements pour 2012 est de 6 2
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 624 Pilotage et activités de développement des publications 53 -->
 
 ##### ACTION n° 02 : Promotion et distribution des publications
 
@@ -1440,7 +1394,6 @@ La part des crédits demandés au titre des investissements pour 2012 est de 6 2
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1472,7 +1425,6 @@ La part des crédits demandés au titre des investissements pour 2012 est de 6 2
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 624 Pilotage et activités de développement des publications 55 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1493,7 +1445,6 @@ Action n° 01 (67,79 %)
 Action n° 02 (32,21 %)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -1512,7 +1463,6 @@ ACTION n° 01 : Pilotage, modernisation et activités numériques
 ACTION n° 02 : Promotion et distribution des publications
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 624 Pilotage et activités de développement des publications 57 -->
 
 ##### PRÉSENTATION DES ACTIONS
 
@@ -1541,7 +1491,6 @@ Dotée d’un effectif de 105 ETPT (contre 114 en 2011), d’un budget de 27 719
 Afin de mesurer la performance de cette action, son activité est intégrée à l’objectif 2 (« rationnaliser l’occupation du parc immobilier »).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1584,7 +1533,6 @@ Précisions méthodologiques
 Sont pris en compte au numérateur les effectifs gérants (en ETPT) consacrant la majeure partie de leur temps à la gestion des RH (formation, conditions de travail, pilotage, administration, paye, gestion des pensions et prévoyance), rapportés aux effectifs gérés (effectif physique moyen rémunéré).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 59 -->
 
 Il est à noter que cet indicateur ne rend pas totalement compte de la complexité de gestion des ressources humaines à la DILA, dans le cadre de mesures de modernisation nécessitant un accompagnement particulier des personnels (formations et mobilités internes et externes). Source des données : Département des ressources humaines. Explication des valeurs cibles
 
@@ -1623,7 +1571,6 @@ L’installation du centre d’appel téléphonique est effective (inauguré fin
 Le second chantier immobilier urgent, consistant à établir une implantation rationnelle de l’ensemble des services de la DILA, se poursuit en 2011 rue Desaix avec l’installation de 2 départements sur des plateaux réaménagés et la création d’une nouvelle salle informatique (pouvant, à terme, être certifiée).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L’indicateur ci-dessous, mis en construction en 2009, a été mis à jour avec les données à fin 2010. Les prévisions concernant 2011 et 2012 ont été finalisées, incluant les surfaces des sites Ségur et Metz. Les ratios 2010 et les prévisions 2011 et 2012 ne sont donc pas strictement comparables.
 
@@ -1652,7 +1599,6 @@ SHON = 36 638 m² sur les 4 sites Desaix, Voltaire, Ségur et Metz (fermeture du
 Le chantier engagé par la DILA, suite à la fusion des deux entités, rendait difficile l’évaluation précise de l’évolution de ces ratios sur 2011 et 2012. Mais la situation est maintenant clarifiée. La première tendance pour 2011 et 2012 est celle d’une diminution des dépenses d’entretien du fait de l’achèvement de plusieurs chantiers importants (dont l’implantation avenue de Ségur) et de la fermeture du site Aubervilliers. La deuxième tendance est celle d’une nouvelle diminution des effectifs (cf. prévisions par ailleurs). Les prévisions de dépenses pour 2013 sont données sous toute réserve, puisque le site Ségur doit être désamianté (travaux à charge des Services du Premier ministre), nécessitant un déménagement des services qui y sont implantés pendant les travaux (selon des modalités qui ne sont pas encore fixées ni évaluées). Nota : Sur la soixantaine d’agents travaillant au centre d’appel de Metz à la fin du premier semestre, moins d’une dizaine sont comptabilisés dans l’effectif total ETPT ; les autres étant mis à disposition.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1698,7 +1644,6 @@ La variation réelle entre 2012 et 2011 est donc de 0 et non pas +1 pour la cat�
 - les prestations sociales pour 952 760 € ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - la rémunération des attachés commerciaux pour 266 400 € ;
 
@@ -1750,7 +1695,6 @@ L’exercice 2012 ne devrait pas voir de départ de titulaire de la fonction pub
 La DILA poursuivra en 2012 le plan de réduction d’emplois engagé les années précédentes par la DDF et la DJO puis à partir de 2010 par la DILA : les réductions d’emplois opérées s’élèveront à 4 emplois sur le programme 624 « pilotage et activités de développement des publications » conformément aux prévisions retenues pour le triennal.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
 Chaque programme est ainsi appelé à fournir un effort d’une intensité voisine : 8 suppressions chacun s’inscrivant dans des ensembles présentant des effectifs proches.
 
@@ -1798,7 +1742,6 @@ Les réductions d’emplois opérées porteront sur des emplois libérés soit p
 Si les deux programmes 623 et 624 de la mission présentent des plafonds d’emplois comparables, respectivement 436 et 398 ETPT, le programme « Pilotage et activités de développement des publications » supporte seul les charges communes hors plafond et présente en conséquence des crédits significativement plus importants (43,72 M€ contre 31,81 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les dépenses hors plafond regroupent les dépenses qui n’ont pas le caractère de charges directes de rémunérations mais se rapportent à des dispositifs ou actions de diverses natures.
 
@@ -1837,7 +1780,6 @@ Pour 2012, les mesures générales ne devraient concerner que cette seconde popu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
 2012 verra la mise en place de la 3e et dernière phase de la démarche d’harmonisation des rémunérations initiée en 2010 par le secrétaire général du gouvernement. Le coût 2012 de ce plan sera de 0,42 M€ (dont 0,221 M€ sur le programme 624).
 
@@ -1892,7 +1834,6 @@ Le taux du CAS Pension appliqué pour 2012 est de 68,92 % conformément à la ci
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 L’action sociale conduite par la DILA en 2012 se traduit par la prise en charge de la restauration des agents situés sur les sites du Quai Voltaire et de Ségur à hauteur de 255 000 € et du versement de subventions à la Commission de Gestion des Œuvres Sociales (378 000 €), à l’Association Sportive des Journaux Officiels (15 600 €), à l’association Culture et Loisirs des Services du Premier ministre (2 500 €) et à l’association pour la Promotion des Activités Sportives et Socioculturelles Interministérielle (6 000 €). Ces dépenses de personnel sont enregistrées en comptabilité générale comme des dépenses de fonctionnement. GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1919,7 +1860,6 @@ Ce projet prend la suite de celui lancé en 2005 dont la finalité était la ré
 La mise en place d’un portail unique, « data.gouv.fr », donnant accès aux informations publiques des entités administratives (ministères, établissements publics administratifs, collectivités locales,…) est de nature à favoriser considérablement leur réutilisation. Ce portail permettra une meilleure connaissance des données publiques existantes par les différents acteurs et l’identification de nouveaux gisements. En outre, il facilitera une meilleure diffusion ainsi qu’une réutilisation plus large, de nature à contribuer au développement et à répondre aux besoins de l’économie numérique. La réalisation de ce projet a été confiée à la DILA début 2011 et doit être abouti fin 2013. Le budget en investissement est de 2 810 000 € et de 1 240 000 € en fonctionnement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 67 -->
 
 La situation prévisionnelle de ces grands projets en 2012 est la suivante :
 
@@ -1936,7 +1876,6 @@ La situation prévisionnelle de ces grands projets en 2012 est la suivante :
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p068-t173 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1972,7 +1911,6 @@ La situation prévisionnelle de ces grands projets en 2012 est la suivante :
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant de CP nécessaires au-delà de 2012 pour couvrir les engagements 2012 non couverts au 31 décembre 2012 constitue une estimation maximale qui ne prend en compte les éventuels désengagements de crédits pouvant être rendus nécessaires en gestion. Ces engagements 2012 non couverts par des CP 2012 peuvent être constitués dans la majeure partie des cas par des restes à payer sur des engagements juridiques pris dans le cadre d’opérations d’investissement pluri annuelles initiées en 2012 et avant comme, par exemple, les opérations « SOLON V2 », « NPPE » et « SCOPE » en ce qui concerne le programme 624.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -2024,7 +1962,6 @@ Les crédits inscrits en 2012 pour les achats et services extérieurs de l’act
 - l’externalisation de la restauration administrative du site Desaix et de l’accueil du public, l’assistance à la rédaction des marchés publics et les prestations nécessaires à l’organisation des services généraux sur les différents sites de la DILA pour 601 000 € en AE et en CP ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - l’affranchissement du courrier pour 641 000 € d’AE et 681 000 € de CP ;
 
@@ -2095,7 +2032,6 @@ Elles concernent les opérations d’investissement en informatique et s’élè
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 71 -->
 
 <!-- tableau id=p071-t289 pages=71 -->
 - **Titre** : ACTION n° 02 : Promotion et distribution des publications
@@ -2149,14 +2085,12 @@ AE et en CP ;
 - l’adhésion au Groupement d’Etudes et de Normalisation des Fabricants (GENFA) dans le cadre de l’application des codes barres sur les ouvrages pour 1 500 € en AE et en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ##### AUTRES CHARGES DE GESTION COURANTE
 
 Elles représentent la redevance annuelle versée au Centre Interdépartemental de Gestion de la Petite Couronne (CIGPC), dans le cadre de la convention de délégation de service public entre cet organisme et la DILA, pour un montant de 360 000 € en AE et en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications ANALYSE DES COÛTS Programme n° 624 73 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2196,7 +2130,6 @@ Promotion et distribution des publications
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pilotage et activités de développement des publications Programme n° 624 ANALYSE DES COÛTS PLF 2012 -->
 
 ##### OBSERVATIONS
 
@@ -2249,7 +2182,6 @@ Les crédits non déversés de tous titres (T2, T3 et T5) portent sur :
 Hormis les cinq éléments non déversables évoqués ci-dessus, l’action 1 « pilotage, modernisation et activités numériques » du programme 624 regroupe l’ensemble des crédits et effectifs dédiés au pilotage et au soutien de la mission BAPOIA, en totalité pour le programme 623 « Edition et diffusion » et pour une partie résiduelle du programme 624.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 Pilotage et activités de développement des publications ANALYSE DES COÛTS Programme n° 624 75 -->
 
 ##### Concernant l’action 2 « promotion et distribution des publications »
 

@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recherche et enseignement supérieur
 
@@ -55,7 +54,6 @@ errata: []
 Source : Cour des comptes.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 3 -->
 
 # Synthèse
 
@@ -81,7 +79,6 @@ Source : Cour des comptes.
 1 Hors LFR, fonds de concours et attributions de produits. 2 Subventions pour charges de service public. Source : crédits ouverts en LFI – titre 3 – catégorie 32. 3 NB : ce chiffre consolidé n’inclut pas les dépenses d’enseignement supérieur effectuées par d’autres missions ministérielles– cf. section 3.7.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 la seconde année consécutive, sur le plan de l’exécution budgétaire 2021, de la crise sanitaire liée à la pandémie de Covid 19, qui a eu des effets importants sur la MIRES, et supérieurs en termes de dépenses supplémentaires à l’exercice précédent (554,31 M€ en 2021 contre 454,5 M€ en 2020).
 
@@ -96,7 +93,6 @@ Concernant les moindres dépenses, celles-ci s’élèvent à 8,53 M€ en 2021 
 ###### Par ailleurs, les opérateurs de la mission MIRES semblent plus épargnés et les effets négatifs constatés de nature bien moindre qu’en 2020, même si les données financières utilisées par les rapporteurs sont encore à parfaire par les résultats définitifs qui ne seront disponibles qu’en mars 2022.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 5 -->
 
 Les dépenses supplémentaires liées à la crise ont été financées par des ouvertures de crédits en LFR 2021 concernant le P231, et des dégels complémentaires de la réserve de précaution des programmes 150 et 172, ainsi que par des transferts en provenance de la mission Plan de relance dans le cas du programme 190.
 
@@ -111,7 +107,6 @@ Il convient de souligner que les efforts liés à la crise et à la relance exc�
 Pour le programme 193 - Recherche spatiale, à la différence de l’année 2020, l’opérateur principal du programme, le CNES, n’est pas impacté négativement mais le programme souffre d’une redéfinition de la maquette budgétaire qui transfère temporairement à la mission Plan de relance, les crédits du programme 191 - Recherche duale (civile et militaire) (150 M€ en 2021) qui lui-même finance le Centre national d’études spatiales (CNES) ainsi que le Commissariat à l’énergie atomique et aux énergies alternatives (CEA). Par ailleurs, dès son démarrage en exécution, le programme 193 anticipait le dégel de sa réserve de précaution pour s’acquitter des contributions obligatoires de la France vis-à-vis de l’Agence spatiale européenne (ESA) ce qui ne participe pas d’une programmation initiale complètement sincère.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 S’agissant des autres programmes de la MIRES, le programme 190 - Recherche dans les domaines de l’énergie, du développement et de la mobilité durables se distingue dans la mesure où il a bénéficié des mesures issues du plan de soutien de l'État à la filière aéronautique à hauteur de 744 M€ d’AE et 233 M€ de CP additionnels pour le seul exercice 2021.
 
@@ -124,7 +119,6 @@ Au titre du programme 191 - Recherche duale (civile et militaire), aucune diffic
 ###### D’autres effets indirects probables, plus difficiles à mesurer à ce stade, concernent les opérateurs dont les états financiers définitifs n’étaient
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 7 -->
 
 pas encore arrêtés lors de la rédaction de la présente note. L’ensemble des données comptables provisoires disponibles pour 2021 a ainsi été analysé par la Cour en regard des exercices 2018, 2019 et 2020 afin d’appréhender les premiers effets de la crise sur les opérateurs de la MIRES qui représentent 85 % des crédits de la mission et plus de la moitié des opérateurs de l’État. Les établissements disposant de nombreuses ressources propres sont les principaux opérateurs impactés par la crise : les CROUS, opérateurs du programme 231 au titre de la restauration et du logement étudiant, les opérateurs des programmes 192 et 190 en ce qui concerne les écoles du groupe Mines – Télécom dont l’activité de recherche partenariale avec le secteur privé est intense, et l’Institut français du pétrole - Énergies nouvelles (IFPEN), établissement à caractère industriel et commercial (EPIC). Les opérateurs du programme 172 représentent une exception dans ce contexte de crise, dans la mesure où ils semblent afficher de bons résultats financiers, à l’exception notable de l’Agence nationale de la recherche (ANR) pour laquelle une analyse qui dépasse le calendrier imparti à la NEB paraît nécessaire.
 
@@ -135,7 +129,6 @@ L’année 2021 et de manière prospective l’année 2022 constituent à plus d
 Concernant 2022, le programme 191 - Recherche duale (civile et militaire) demeure rattaché dans son exécution à la mission Plan de relance (programme 363- Compétitivité) et le programme 193 - Recherche spatiale, dont le MESRI a assuré la gestion transitoirement en 2021 par délégation du ministre de l’économie, des finances et de la relance, désormais compétent, ce dernier ayant intégralement repris la gestion du programme à compter de 2022.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La question de la préservation du caractère interministériel de la mission Recherche et enseignement supérieur est toujours posée après le retrait du programme 186 - Recherche culturelle et culture scientifique4 et le maintien des crédits du programme 191 dans la mission Plan de relance dont on connait le caractère temporaire mais qui n’élude pas la nécessité de le conserver au sein d’une mission qui contient également le programme 193, son pendant dans le financement d’opérateurs tels que le CNES. Les directions sollicitées dans la phase de contradiction partagent la position de la Cour quant au maintien du caractère interministériel de la mission.
 
@@ -148,12 +141,10 @@ S’agissant de l’élaboration d’un budget vert, la mission bénéficie de n
 4 Dont les crédits ont été transférés aux programmes de la mission Culture. 5 La réduction d'impôt pour frais de scolarité dans l'enseignement supérieur (200 M€) et l’exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures (350 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 9 -->
 
 ###### infléchissent les indicateurs du « verdissement » laissent encore peu de place à un échange entre ministères et direction du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -170,7 +161,6 @@ S’agissant de l’élaboration d’un budget vert, la mission bénéficie de n
 \6. Poursuivre la démarche de transparence de la « contribution vie étudiante et de campus », rendre compte de l’usage des fonds alloués aux opérateurs par la mise en place de comptes d’emploi, et en assurer la publication, (2018, reformulée en 2021, MESRI).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 11 -->
 
 ## Sommaire
 
@@ -199,7 +189,6 @@ S’agissant de l’élaboration d’un budget vert, la mission bénéficie de n
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # Introduction
 
@@ -212,7 +201,6 @@ L’architecture de la MIRES qui n’avait pas évolué depuis 2016, a connu une
 6 P363 - compétitivité, action « 02 – Souveraineté technologique et résilience », sous-action : « Soutien au secteur spatial et financement de la recherche duale ». 7 Le programme 191 a cependant été maintenu mais est doté pour mémoire en 2021, comme en 2022, de 0 € en AE et CP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 13 -->
 
 ###### supérieur, de la recherche et de l’innovation (MESRI) qui est mise à sa disposition.
 
@@ -231,7 +219,6 @@ L’exécution du budget de la MIRES pour l’année 2021 a été encore marqué
 8 Nombre actualisé au 1er octobre 2021 – cf. Jaune Opérateurs de l’État 2022. 9 La communauté d’universités et établissements Université Angers – Le Mans. 10 Intégration de l’école nationale d’ingénieurs de Saint-Etienne à l’école centrale de Lyon.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : répartition des crédits au sein des programmes de la MIRES (LFI 2021, en CP, en M€) - Total : 28 476 M€
 
@@ -250,7 +237,6 @@ Source : Cour des comptes d’après LFI 2021
 11 Moyenne calculée depuis les premiers décaissements constatés en 2013 pour le PIA 1 et depuis 2016 pour le PIA 2. 12 Exemples : Équipements d’excellence, Idex, Plateau de Saclay et fonds national de valorisation, nucléaire de demain, aéronautique, etc.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 15 -->
 
 ###### - aux crédits de la nouvelle mission Plan de relance estimés à 923 M€.
 
@@ -267,7 +253,6 @@ La MIRES représente 5,54 % des crédits de paiement (CP) du budget général de
 13 Hors programme 191 dont les crédits sont de 0 € en AE et CP, hors programme 186 qui a été supprimé de la MIRES et ses crédits transférés à la mission Culture, et hors crédits transférés à la mission Défense et à la mission Investissements d’avenir.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 tranche d’exécution est intervenue en 2021, auxquels s’ajoutent des canaux de financement connexes comme les PIA dans son 4ème volet notamment (ouvertures d’AE et de CP en 2021 mais aucune consommation de CP) et les actions de la mission Plan de relance, étoffent significativement les moyens consacrés à l’enseignement supérieur et la recherche (ESR), tout en en complexifiant le paysage et les capacités de suivi.
 
@@ -282,7 +267,6 @@ Pointée par le rapport de l’OCDE publié en 202014, la dépense d’éducatio
 14 OCDE - Regards sur l’éducation 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 17 -->
 
 ###### parait pas dans un tout premier temps, avoir ralenti cette érosion, ses effets ne pouvant s’apprécier qu’ex post.
 
@@ -297,14 +281,12 @@ La direction du budget dans sa réponse aux observations provisoires a souhaité
 ###### -la crise sanitaire a eu un impact sur l’effet prix. Le déflateur permettant le passage des euros courants aux euros constants utilise le PIB qui a été lourdement affecté par la crise sanitaire. En euros courants, la DIE est en fait en hausse avec 33,198 Md€ en 2019 en 2019 (définitif) pour 33,761 Md€ en prévision 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ailleurs, malgré la progression régulière des crédits de la MIRES en volume, l’effort de recherche des administrations françaises (mesuré par le ratio dépense intérieure de recherche des administrations15 sur produit intérieur brut16) est également en recul depuis 10 ans, passant de 0,79 % en 2009 à 0,75 % en 201917.
 
 15 Les administrations désignent les organismes publics de recherche (établissements publics à caractère scientifique et technique, EPST et EPIC), les services ministériels (y compris les armées), les autres établissements publics, tous les établissements d’enseignement supérieur et de recherche – sous tutelle simple, multiple ou hors tutelle du MESRI – les centres hospitaliers universitaires (CHU et CHRU), les centres de lutte contre le cancer (CLCC), les associations et les fondations. 17 Cf. note flash n°1 du Systèmes d’information et études statistiques(SIES) de janvier 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 19 -->
 
 # Chapitre I
 
@@ -319,7 +301,6 @@ L’année 2021 se caractérise par un changement significatif de périmètre, i
 18 Les programmes 150 et 142 contribuent directement sur leur titre T2 aux dépenses de pensions civiles pour 229 M€, tandis que les opérateurs passés aux responsabilités et compétences élargies (RCE) contribuent sur leur budget au CAS Pensions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution de LFI à LFI des crédits de paiement ouverts sur la MIRES 2016-2022
 
@@ -332,7 +313,6 @@ La loi de programmation de la recherche20 (LPR) a organisé des ouvertures de cr
 19 Retraitement 2021 : crédits du P191 rapportés à 0 (- 154 M€), crédits P186 retirés (- 109,8 M€) et retrait des montants transférés au P146 (- 100 M€) et au P425 (- 112,9 M€) (cf. section 1.1.1). 20 La loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur - cf. annexe 3 pour plus de détails.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 21 -->
 
 ###### Graphique n° 7 : évolution des crédits de la MIRES entre la LFI 2020 et la LFI 2021 en CP (en % et en volume en M€)
 
@@ -347,7 +327,6 @@ La hausse des crédits profite en premier lieu aux programmes 150 - Formations s
 21 Dont - 100 M€ de transfert au programme 146 - Équipement des forces de la mission Défense. 22 Dont - 112,9 M€ de transfert au programme 425 - Financement structurel des écosystèmes d’innovation de la mission Investissements d’avenir.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 gouvernement ont procédé à une minoration des crédits demandés au PLF 2021, ce qui représente 0,04 % des crédits totaux de la mission. Les programmes 150 (- 8,46 M€), 190 (- 2,95 M€) et 142 (- 0,795 M€) sont concernés (cf. annexe 3).
 
@@ -368,7 +347,6 @@ L’évolution à la baisse des CP de la LFI 2020 à la LFI 2021 (- 188 M€) s�
 23 Voir le détail des mesures en annexe 3.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 23 -->
 
 -le transfert de 100 M€ en AE/CP du programme 193 - Recherche spatiale au programme 146 - Équipement des forces, au titre d’une contribution du ministère des armées à la subvention pour charge de service public du Centre national d’études spatiales (CNES) ;
 
@@ -391,7 +369,6 @@ L’évolution à la baisse des CP de la LFI 2020 à la LFI 2021 (- 188 M€) s�
 -le programme 150 - Formations supérieures et recherche universitaires avec une hausse de 0,7 M€ en AE et  69,2 M€ en CP liée à la poursuite à la fois de la mise en œuvre du protocole « parcours professionnels, carrières et rémunérations » (+ 12,5 M€), de la loi orientation et réussite des étudiants
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 (+ 54 M€), de la compensation aux établissements des frais d'inscription des étudiants boursiers (+ 2,7 M€) de la réforme des études de santé avec le lancement du 2ème cycle (+ 19 M€), hausse compensée par un recul des dépenses immobilières en raison du lancement d’une nouvelle génération de CPER dont l’impact budgétaire ira grandissant les années suivantes. (- 19 M€) ;
 
@@ -410,7 +387,6 @@ La LPR a pour objectif de « porter la dépense intérieure de recherche et dév
 24 Article 1er de la loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 (LPR) et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur. 25 Voir détail de la programmation pluriannuelle en annexe 3.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 25 -->
 
 <!-- tableau id=p025-t186 pages=25 -->
 - **Titre** : Tableau n° 2 : répartition des crédits programmés par la LPR en 2021
@@ -436,7 +412,6 @@ La LPR a pour objectif de « porter la dépense intérieure de recherche et dév
 26- 2,71 M€ en AE et CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 supplémentaires sont destinés aux moyens de fonctionnement des laboratoires : 22 M€ de plus de « dotations de base » et 5 M€ pour que les nouveaux chercheurs disposent d’une enveloppe moyenne d’au moins 10 000 € à leur arrivée, afin qu’ils puissent amorcer leur projet de recherche.
 
@@ -471,7 +446,6 @@ supplémentaires sont destinés aux moyens de fonctionnement des laboratoires : 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 27 -->
 
 Source : Cour des comptes d’après RPROG – Évolution à périmètre constant (hors P191 et P186)
 
@@ -488,7 +462,6 @@ Les paramètres de calcul de la réserve de précaution des opérateurs de l’�
 En effet, les crédits à destination des OSI et des très grandes infrastructures de recherches/infrastructures de recherche (TGIR/IR*) inscrits en LFI 2021 ont tenu compte des besoins de financement prévisionnels de celles-ci. En outre, à compter de l’exercice 2021, des crédits supplémentaires ont été ouverts sur ces dispositifs en vue de neutraliser les effets du taux de mise en réserve (mesure dite de « sincérisation des OSI »). Ainsi, les crédits ouverts en LFI pour les OSI et les TGIR/IR* internationales relevant du P172 sont passés de 491,6 M€ en AE et 505,1 M€ en CP en 2020 à 519,3 M€ en AE et 521,1 M€ en CP en 2021, soit une hausse de 28 M€ en AE et de 16 M€ en CP, qui s’explique essentiellement par une hausse des crédits destinés au
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### CERN27 et l’intégration de FAIR28 dans les TGIR/IR* internationales des dépenses d’intervention (titre 6).
 
@@ -503,7 +476,6 @@ En fin de gestion, aucun dégel n’a été requis pour assurer la couverture de
 27 Organisation européenne pour la recherche nucléaire. 28 Principe « FAIR » applicable aux données des TGIR/IR : findable, accessible, interoperable et reusable/faciles à trouver, accessibles, interopérables et réutilisables. 29 Centre européen de prévisions météorologiques à moyen terme. 30 Circulaire de la DB 1-BE-3927 du 10 novembre 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 29 -->
 
 l'aéronautique civile » a fait l’objet d’une mise en réserve de précaution alors que les crédits du plan de relance reçus par la DGAC sur cette action étaient exonérés de mise en réserve, conformément aux prescriptions de la circulaire DF-1BE-202-3927 du 10 novembre 2020 de la direction du Budget. Le montant de la réserve initiale était de 27,2 M€ en AE et de 20,9 M€ en CP. Un dégel de 8,6 M€ a été effectué en gestion en AE/CP (cf. section 2.2.7).
 
@@ -514,7 +486,6 @@ Dans le contexte décrit ci-dessus et, eu égard aux mesures prises de sincéris
 Recommandation n°   1. (recommandations n°1 datant de 2013 et n°2 datant de 2012 fusionnées et reformulées en 2021, MESRI) : Éviter l’anticipation du dégel de la réserve de précaution dans les documents prévisionnels de gestion soumis au visa du CBCM, dès lors que cette levée de réserve est destinée à couvrir les dépenses de contributions obligatoires aux OSI et inscrire les dépenses de contributions aux OSI au niveau adéquat.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2 - Les autres mouvements en gestion
 
@@ -529,7 +500,6 @@ Source : Cour des comptes
 31 Le détail des autres mouvements figure en annexe 4. 32 Ces crédits ont été ouverts sur le programme 142 par la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 et reportés lors de chacun des exercices suivants.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 31 -->
 
 ###### - des répartitions (art 11 LOLF) pour 8,29 M€ en AE et CP concernant le P150 liées à une dotation de 8,25 M€ dans le cadre de la « convergence indemnitaire » des agents en activité en Ile-de-France et de 36 608 € pour la prime de mobilité durable ;
 
@@ -546,7 +516,6 @@ La première LFR n° 2021-953) du 19 juillet 2021 a ouvert 154,54 M€ en AE et 
 Ils étaient destinés à couvrir d’éventuels aléas du projet de regroupement d’AgroParisTech que le programme 142 a, jusqu’en 2021, toujours su absorber. Ce report d’autorisations d’engagement non engagées à hauteur de 88,5 M€ depuis 9 ans aurait pu faire l’objet d’une réévaluation à la baisse, au fur et à mesure de la réalisation du budget et d’une meilleure appréciation des aléas résiduels, le projet d’implantation devant s’achever en 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Tous les programmes ont subi des annulations de leurs crédits gelés mis en réserve de précaution33, à l’exception du P231 qui a reçu des crédits supplémentaires à hauteur de 31,46 M€ en AE et 32,25 M€ en CP afin de financer les bourses sur critères sociaux et leur revalorisation à la rentrée 2021 non prévue en LFI (de + 1 %), la mise en œuvre de l’indemnité inflation de 100 € (cf. infra section 1.2) annoncée en octobre 2021 (+ 63 M€), ainsi que l’impact sur le réseau des œuvres du déploiement d’aides renforcées pour accompagner les étudiants pendant la crise sanitaire (7,5 M€ selon l’exposé des motifs du PLFR 2). À cet égard, il importe de constater que les incertitudes pesant sur l’activité des CROUS en raison de la crise sanitaire avaient été d’ores et déjà été soulignées par le projet de loi de finances 2021, qui précisait que les hypothèses faites lors de son élaboration devraient « très probablement être amendées en cours d’année afin de tenir compte au plus juste de l’évolution de la situation sanitaire et de ses effets ».
 
@@ -574,7 +543,6 @@ Contrairement à l’exercice 2020 où l’écart entre crédits ouverts en LFI 
 33 Le programme 142 a connu en fin de gestion une annulation de crédits en hors titre 2 (- 4,2 M€ en AE et - 4,5 M€ en CP) dépassant la seule réserve de précaution encore disponible (3,5 M€). En raison de l’annulation supérieure de 1 M€ en CP à la seule mise en réserve de précaution, le paiement du solde du financement de certaines petites opérations immobilières a été reporté en 2022 pour prioriser le versement des bourses sur critères sociaux aux étudiants via les CROUS. L’annulation de crédits est une résultante du report des mobilités internationales, du retard dans l’avancement de travaux faisant l’objet d’un soutien financier du P142 ainsi que du report sur 2022, de la signature des CPER 2021/2027.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 33 -->
 
 du même niveau que l’écart prévu entre LFI 2020 et LFI 2021 (+ 81 M€ de crédits supplémentaires finalement ouverts contre + 76 M€ au stade de la LFI). Cependant, les programmes ont été différemment impactés. Si la baisse de crédits du P193 prévue en LFI 2021 par rapport à la LFI 2020 se trouve finalement minorée de - 129 M€ (- 258 M€ au lieu de - 386 M€ prévu en LFI), celle du P192 est majorée de + 18,4 M€. De même le programme 142 est majoré de + 2,76 M€. (+ 9,14 M€ ouverts en lieu et place de + 6,37 M€).
 
@@ -589,7 +557,6 @@ Pour le programme 150 - Formations supérieures et recherche universitaire hors 
 34 En raison des mesures liées à la crise sanitaire annoncées en décembre 2020 et janvier 2021 (tutorat étudiants, plan « santé mentale », tests Covid, prolongation des contrats doctoraux, post-doctoraux et d’ATER) et des acquisitions foncières pour le centre hospitalier universitaire du nord grand Paris (CHUNGP). 35 Cette révision à la baisse des besoins non financés en LFI est notamment due à la réévaluation des mesures sociales liées à la crise Covid (prolongation des contrats doctoraux, tutorats, recrutement de 80 psychologues et mise en place du chèque consultation) estimées à 60 M€ dans le CRG 2 (par rapport à 110 M€ dans le DPG), ainsi qu’à une montée en puissance plus lente qu’envisagée des mesures RH prévues par la LPR.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### qu’une mesure de fongibilité asymétrique « technique » de 2,2 M€ complétés par une ouverture de 21,3 M€ en AE.
 
@@ -606,7 +573,6 @@ L’exécution du programme est ainsi inférieure à l’enveloppe de crédits o
 36 Indemnité inflation ou prime inflation annoncée par le Premier ministre le 21 octobre 2021 et concernant environ 38 millions de personnes : salariés, indépendants, retraités, chômeurs, allocataires des minima sociaux, étudiants boursiers, exploitants agricoles, invalides.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 35 -->
 
 ###### rapport à 61,7 M€ exécutés – une partie de la sous-consommation de la prime inflation s’expliquant néanmoins par la restriction de son versement en 2021 aux seuls boursiers enregistrés au 31 octobre 202137).
 
@@ -621,7 +587,6 @@ S’agissant du programme 193 –Recherche spatiale, le paiement de la contribut
 37 Les boursiers enregistrés en novembre et en décembre 2021 avec un effet rétroactif au 1er septembre 2021 percevront ainsi la prime inflation en 2022. 38 Comme pour l’exercice 2020, le programme 193, qui ne dispose pas de crédits de titre 2, s’est vu appliquer un taux de mise en réserve de 4 % corrigé par une modulation : Un taux de mise en réserve de 0,5 % au lieu de 4 % a été appliqué à la part de la subvention (SCSP) du CNES correspondant à la masse salariale.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 contribution obligatoire et honorer les engagements internationaux pris par la France. Le CBCM a acté sans émettre de réserve ces besoins en crédits supplémentaire au bénéfice de l’ESA nécessitant le dégel de la réserve de précaution. La budgétisation des OSI du programme 193 (ESA, EUMETSAT) en 2021 comprenait pourtant la totalité des programmations fournies par celles-ci. Ainsi, les moyens ouverts sont passés, pour ces deux OSI, de 1 447,07 M€ en AE et CP en 2020 à 1 144,33 M€ en AE et CP en 2021. Cette baisse provient essentiellement de l’évolution des besoins de financement de l’ESA en 2021. Après le pic de 2020 (1 401,01 M€), destiné à solder fin 2020 la dette de financement de la France auprès de l’ESA, elle était estimée fin 2019 à 253 M€, la contribution française évolue à la baisse en 2021 (1 075,32 M€) en cohérence avec les besoins de financement actualisés exprimés par l’Agence pour 2021. En revanche, les crédits disponibles à destination d’Eumetsat étaient suffisants pour couvrir l’appel à contribution d’Eumetsat pour 2021, lequel était inférieur de 4,62 M€ à la prévision retenue en LFI pour 2021 et de 1,86 M€ par rapport aux crédits disponibles en 2021. C’est pourquoi, la direction générale des entreprises (MEFR), qui assure la gestion complète du P193 à partir de 2022, a demandé le report en 2022 de ces 1,86 M€ de crédits disponibles non engagés en 2021 afin de pallier, à l’inverse, un appel de fonds pour 2022 d’Eumetsat supérieur aux prévisions de la LFI 2022. D’après le MESRI, la prévision des besoins de financement fournies par Eumetsat sont particulièrement fluctuantes tout au long de l’année et rendent difficile l’exercice de programmation budgétaire.
 
@@ -634,7 +599,6 @@ D’autres mouvements sont intervenus en gestion, au-delà des dégels et des an
 Le programme 172 a enregistré un premier dégel de sa réserve de précaution pour un montant de 31 M€ en AE et CP validé par le « tamponné » n° 4 du 27 mai 2021 visant à financer le comité CAPNET dans le cadre de la gestion de la crise sanitaire. Un second mouvement de dégel de la réserve de précaution est intervenu par « tamponné » n° 20 du 18 novembre 2021 pour un montant de 12,96 M€ en AE et 12,956 M€ en CP afin d’assurer le financement de l’impact sur 2021 des prolongations
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 37 -->
 
 ###### des contrats de recherche finalement évalués à 11,2 M€ et la prolongation des contrats CIFRE pour un coût évalué à 1,7 M€.
 
@@ -649,7 +613,6 @@ Le programme 142 a fait l’objet en fin de gestion d’un dégel de 0,370 M€ 
 Enfin, un « tamponné » de dégel de 8,6 M€ est intervenu en fin de gestion afin de compléter le transfert de crédits du plan de relance dans le secteur aéronautique à destination de l’ONERA (Office national d’études et de recherches aérospatiales) au sein du programme 190, en sus des crédits additionnels précédemment ouverts en LFR 1 en provenance du PIA et destinés à l’opérateur (37,4 M€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -662,7 +625,6 @@ Source : Cour des comptes – à périmètre constant (hors P186 et P191)
 ###### À périmètre constant, pour l’ensemble de la mission, les crédits de paiement exécutés augmentent de 1,85 Md€ entre 2017 et 2021, soit + 6,9 %.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 39 -->
 
 ###### Graphique n° 11 : évolution des crédits exécutés par programme
 
@@ -673,7 +635,6 @@ Source : Cour des comptes
 Source : Cour des comptes- à périmètre constant (hors P186 et P191)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : LFI et exécution 2017-2021 (CP, Md€)
 
@@ -686,7 +647,6 @@ Le programme 190 enregistre l’écart le plus important à la hausse entre cré
 39 Transfert de 744 M€ en AE et de 232 M€ de CP au P190 – cf. section 2.2.7.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 41 -->
 
 #### B - Évolution de la dépense par titre
 
@@ -697,7 +657,6 @@ Source : Cour des comptes - à périmètre constant (hors P186 et P191)
 ###### Les dépenses du titre 3 (dépenses de fonctionnement) sont pour l’essentiel des dépenses de subventions qui couvrent donc la masse salariale des opérateurs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t200 pages=42 -->
 - **Titre** : Tableau n° 5 : crédits de paiement de la mission – Exécution 2021 par titre et par catégories de dépenses
@@ -734,7 +693,6 @@ Les dépenses qui connaissent la plus forte progression au cours de la même pé
 Le programme 172 mérite à cet égard une attention particulière en ce qu’il traduit les effets de l’augmentation des crédits liée à la LPR. Alors qu’entre 2019 et 2020, les crédits du P172 sont restés stables, l’évolution à la hausse constatée en 2021 traduit en effet une première étape de la mise en œuvre de la LPR. Ceci explique l’accroissement des AE entre 2019 et
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 43 -->
 
 ###### 2021 de l’ordre de + 7 %. Au sein du programme, certaines actions bénéficient d’augmentations plus remarquables.
 
@@ -759,7 +717,6 @@ Sur les autres actions et notamment l’action 14 « moyens généraux et d’ap
 S’agissant de l’action 02 « ANR », l’augmentation des crédits en AE de + 20,3 % correspond aux crédits d’intervention de l’ANR dont la LPR prévoit l’augmentation substantielle sur le long terme afin d’accroitre son champ d’intervention et améliorer sensiblement les taux de
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### sélection/succès à ses appels d’offre (23,25 % en 2021). Les dépenses d’intervention (titre 6) exécutées en CP en 2021 s’élèvent à 895 M€ dont 693,9 M€ pour l’ANR et 78 M€ pour les Instituts Pasteur et Curie.
 
@@ -776,7 +733,6 @@ Cette mesure a aussi eu pour conséquence une baisse du plafond d’emploi depui
 40 Article 11 de la LPFP 2018 - 2022 du 22 janvier 2018 : « A compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, (…) ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 45 -->
 
 2021) – bien que cette diminution s’explique également par la poursuite du passage aux responsabilités et compétences élargies des opérateurs qui entraîne un transfert d’effectifs du T2 ministériel vers le T3 des opérateurs41 (cf. section 1.3.4).
 
@@ -791,7 +747,6 @@ Dans la loi de finances initiale pour 2021, le plafond d’emplois rémunérés 
 41 Entre 2018 et 2021, 584 ETPT ont ainsi été transférés.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 À la date de délibéré du rapport provisoire, les ministères ne disposaient pas des données actualisées d’exécution des plafonds d’emplois pour l’exercice 2021. La Cour souhaite en être destinataire à l’occasion de la contradiction.
 
@@ -825,7 +780,6 @@ Concernant le programme 192 - Recherche et enseignement supérieur en matière �
 42 École nationale d’ingénieurs de Saint-Etienne (par intégration dans Centrale Lyon), INSA de Lyon, École nationale des Chartes.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 47 -->
 
 ###### (régimes indemnitaires PRES, pôles de recherche et d’enseignement supérieur, et PES, prime d’excellence scientifique) et deux virements des programmes 14343 et 21544 soit 228,45 M€ au total.
 
@@ -840,7 +794,6 @@ Les dépenses d’intervention représentent 5,9 Md€ de CP en exécution 2021,
 43 Programme Enseignement technique agricole de la mission interministérielle Enseignement scolaire. 44 Programme Conduite et pilotage des politiques de l’agriculture de la mission Agriculture, alimentation, forêt et affaires rurales. 45 2 757 ETPT sont rémunérés sur le titre 2 du programme 142, les 50 autres concernant des postes affectés dans ces mêmes établissements mais non imputés sur leurs dotations (chefs de projet, doctorants) ou consacrés à la convention de coopération territoriale "Alliance agreenium ». 46 Rémunérés par les SCSP versées aux établissements à partir du programme 142.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### et 895,07 M€ pour entre autres, l’ANR et les instituts Pasteur et Curie) ainsi que le programme 193 - Recherche spatiale (1,14 Md€ pour les OSI).
 
@@ -857,7 +810,6 @@ Le budget de fonctionnement de l’ANR est de 29,5 M€ au titre de la SCSP 2021
 47 En LFI, la direction du budget indique pour sa part que les crédits en AE et CP hors budget de fonctionnement s’élevaient à 894,5M€ et 742,8M€. l.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 49 -->
 
 Les crédits d’intervention versés à l’ANR abondent les programmes de recherche de l’agence. Ils financent ainsi les appels à projets des acteurs de la R&D. Ces crédits évoluent de la façon suivante, marquant une très nette progression des AE et des CP en 2021 sous l’impulsion des crédits alloués au titre de la LPR.
 
@@ -907,7 +859,6 @@ S’agissant du CEA, les dépenses d’intervention se sont élevées à 211,34 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### F - Les dépenses d’investissement
 
@@ -945,7 +896,6 @@ Une partie des dépenses d’investissement est réalisée directement par les o
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 51 -->
 
 L’opération Campus et les contrats de plan État-régions (CPER) sont les principales opérations et concernent surtout le programme 150 - Formations supérieures et recherche universitaire et, dans une moindre mesure, le programme 231 - Vie étudiante.
 
@@ -958,7 +908,6 @@ Lancée en 2008, l’opération Campus avait pour objectif de rénover massiveme
 48 Dix sites, sélectionnés dans le cadre d’un appel à projet en 2008, se partagent une dotation exceptionnelle extrabudgétaire de 5 Md€, dont les revenus permettent de rémunérer les titulaires de contrats de partenariat ou de marchés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t200 pages=52 -->
 - **Titre** : Tableau n° 10 :  état des versements effectués sur le programme 150 au titre de l’opération Campus (exercice 2021)
@@ -999,7 +948,6 @@ Dans le cadre de la génération des CPER 2015-2020, 500 opérations ont été p
 Au terme de l’exercice budgétaire 2021, le taux d’exécution en autorisations d’engagement est de plus de 90 % pour le programme 150 et de plus de 98 % pour le programme 231. La couverture en crédits de paiement des autorisations d’engagement ouvertes s’élève à 63,8 % pour le programme 150 et à 91,4 % pour le programme 231.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 53 -->
 
 <!-- tableau id=p053-t198 pages=53 -->
 - **Titre** : Tableau n° 11 : crédits mobilisés de 2015 à 2021 au titre de l’exécution des CPER 2015-2020
@@ -1032,7 +980,6 @@ L’état d’avancement des négociations de la génération de CPER 2021-2027 
 49 Soit une reconduction de l’enveloppe CPER 2015-2020 étendue à une 7ème année.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### en s’appuyant sur un système d’information en cours de développement par la direction générale des collectivités locales.
 
@@ -1043,7 +990,6 @@ S’agissant des dépenses d’investissement qui concernent le programme 172, l
 50 Établissement public d’aménagement universitaire d’Ile-de-France. 51 Suite au lancement officiel du projet Val-de-Grâce par le Président de la République le 4 décembre 2020, le site de l’ancien hôpital d’instruction des armées sera réhabilité, afin d’y établir un campus de formation, de recherche et d’innovation de rang mondial sur le thème de la santé numérique nommé « PariSanté Campus ». Une répartition des surfaces sera effectuée entre celles destinées à abriter des activités relevant du champ concurrentiel (hôtels d’entreprise, incubateur, logements étudiants…), nécessairement majoritaires, et celles relevant du secteur public, à travers l’association de cinq opérateurs publics au projet. En attendant l’achèvement de l’opération immobilière, un lieu préfigurateur (Paris 15ème arrondissement) permet de donner corps dès 2021 au projet. Ce lieu préfigurateur, incluant un hôtel d'entreprises et un incubateur, accueille étudiants, enseignants-chercheurs, chercheurs issus des opérateurs associés au projet : INSERM, INRIA, PSL, « Health Data Hub » et Agence du numérique en santé. Une enveloppe dédiée au financement de ce lieu préfigurateur a été ouverte au titre du plan de relance pour un montant de 45 M€. Le reste du financement sera apporté par les partenaires publics ainsi que par l’exploitation des espaces dédiés à l’activité d’hôtel d’entreprises et d’incubateur. 52 A l’instar du projet immobilier de l’Université de Toulouse 3.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 55 -->
 
 <!-- tableau id=p055-t198 pages=55 -->
 - **Titre** : Tableau n° 13 : opérations « d’investissement » financées par les crédits de la mission Plan de relance sous gestion du MESRI
@@ -1072,7 +1018,6 @@ Les grandes évolutions structurelles qui vont jouer sur la soutenabilité de la
 ###### Les dettes non financières (DNF) correspondent aux engagements juridiques (AE consommées) pour lesquelles le service a été fait mais qui n’ont pas encore fait l’objet d’un décaissement (CP non encore
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 consommés)53. Il s’agit de dettes certaines et exigibles qui devront faire l’objet d’un report de crédits en 2022. L’évaluation des dettes fournisseurs n’étant pas connue avec précision pour tous les programmes, l’analyse s’est donc concentrée sur l’évaluation des charges à payer (CAP). L’évolution d’ensemble des CAP de 2020 à 2021est retracée dans le tableau ci-après :
 
@@ -1101,7 +1046,6 @@ consommés)53. Il s’agit de dettes certaines et exigibles qui devront faire l�
 53 Sur un plan formel, les DNF sont composées des dettes fournisseurs et des charges à payer (voir l’annexe n° 5 pour de plus amples détails). Certains gestionnaires de programmes qualifient abusivement les DNF de « charges à payer au sens large) ou de charges à payer (dettes fournisseurs incluses). 54 Frais de gestion des CROUS. 55 Selon le fascicule Macro-Processus n° 3 Exécution de la dépense édité par la direction du budget.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 57 -->
 
 ###### n'ont pas intégralement donné lieu à décaissement en 2021. Il peut s'agir de soldes restant à verser sur 2021 comme de versements obéissant à des échéanciers plus longs.
 
@@ -1116,7 +1060,6 @@ Les charges à payer du programme 190 concernent, pour la quasi-totalité, le BO
 ###### Les restes à payer (RAP) résultent de la différence entre les engagements juridiques (AE consommées) et les décaissements (CP consommés), sans considération du service fait. Leur existence est inéluctable en raison de la généralisation de la double budgétisation introduite par la LOLF56.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Les restes à payer (RAP) en fin d'exercice 2021 sur le périmètre des programmes ministériels de la MIRES figurent dans le tableau ci-après :
 
@@ -1147,7 +1090,6 @@ Entre 2020 et 2021, le rythme des paiements a été inférieur à celui des enga
 56 Aux termes de l’article 8 de la loi organique relative aux lois de finances, la double budgétisation en autorisations d’engagements (AE) et en crédits de paiement (CP) correspond à la différence entre l’engagement de l’État à réaliser une dépense et le paiement effectif de celle-ci.  Si ces deux opérations peuvent coïncider, par exemple en matière de dépenses de personnel, il est également possible que l’engagement et le paiement n’aient pas lieu la même année. Les restes à payer peuvent donc s’expliquer par un décalage normal entre engagement budgétaire et paiement. 57 Incluant les programmes 186 et 191. 58 Hors programmes 186 et 191.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 59 -->
 
 190 (59,1 %), 192 (ratio de 53 %), 172 (10,3 %) et 150 (6,8 %). Cet ordre varie peu par rapport à 2020. Mais il convient toutefois de noter la hausse relative des RAP particulièrement importante pour ce qui concerne le programme 190 (+ 37,6 points). Les autres programmes de la MIRES sont caractérisés par des ratios plus faibles, et représentent en comparaison des volumes de RAP variant de 6,39 M€ à 944,03 M€ en volume financier.
 
@@ -1164,7 +1106,6 @@ Les restes à payer du programme 231 portent principalement sur des opérations 
 L’évolution des restes à payer du P142 fait notamment suite aux observations formulées par le CBCM au ministère demandant d’expertiser les restes à payer et de procéder aux retraits d’engagements nécessaires, afin de fiabiliser le niveau des restes à payer du programme. En fin de gestion 2021, 18 engagements juridiques ont fait l’objet d’un retrait d’engagement pour un montant total de 1,307 M€, les plus importants
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### retraits portant sur l’École nationale vétérinaire d’Alfort (ENVA) (- 785 000 €) et l’École nationale vétérinaire de Toulouse (ENVT) (- 227 000 €).
 
@@ -1181,7 +1122,6 @@ Les AE qui n’ont pas été engagées (AE affectées et non-engagées, ou AENE)
 59 Arrêté du 31 janvier 2022 portant reports de crédits. 60 D’après le MAA, ces crédits sont des « AE […] destinées à l'opération Saclay, mais elles ne sont pas affectées. Autrement dit, elles ne figurent pas dans une tranche fonctionnelle ». Formellement, ces crédits prennent la forme de reports assimilés par la Cour à des AENE comme en 2020 (cf. NEB MIRES 2020) afin d’offrir un cadre de lecture homogène des programmes concernant les projets immobiliers de la MIRES.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 61 -->
 
 #### C - La trajectoire à long terme : une norme de dépense dépassée sous le double effet de la crise et de la relance
 
@@ -1206,7 +1146,6 @@ En dehors des programmes du MESRI, s’agissant du programme 190, l’écart de 
 61 Loi n° 2018-938 du 30 octobre 2018 tendant à l’amélioration de l’équilibre des relations commerciales dans le secteur agricole et alimentaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t200 pages=62 -->
 - **Titre** : Tableau n° 16 : écart entre l’exécution 2021 et la norme de dépense de la LPFP.
@@ -1235,7 +1174,6 @@ D’après le MESRI, et comme il l’avait déjà précisé l’an passé, il do
 62 Voir l’avis du Conseil d’État portant sur un projet de loi de programmation pluriannuelle de la recherche pour les années 2021 à 2030 : « […] les prévisions et trajectoires que présente [la] loi de programmation des finances publiques sont aujourd’hui largement caduques, en raison des effets de la crise sanitaire survenue depuis son adoption […]. » Lien : https://www.conseil-etat.fr/ressources/avis-aux-pouvoirs-publics/derniers-avis-publies/avis-sur-un-projet-de-loi-de-programmation-pluriannuelle-de-la-recherche-pour-les-annees-2021-a-2030 63 Voir l’avis du Haut Conseil des finances publiques n°HCFP-2020-1 relatif au premier projet de loi de finances rectificative pour 2020 : « Le Haut Conseil estime que la crise sanitaire et ses répercussions économiques et financières constituent des faits inhabituels indépendants de la volonté du Gouvernement et relèvent donc des « circonstances exceptionnelles » telles que mentionnées à l’article 3 du Traité sur la stabilité, la coordination et la gouvernance ». Lien : https://www.hcfp.fr/sites/default/files/2020-03/Avis_HCFP-01-2020-PLFR.pdf
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 63 -->
 
 Les impacts de la Covid en 2021 pour la MIRES et ses programmes sont quant à eux abordés à titre principal dans la section 2.1. Certains de ces impacts pourraient se faire sentir jusqu’en 2023 comme dans le cas des mesures d’urgence pour soutenir les jeunes chercheurs (voir 2.1.2). La section 3.2 aborde l’enjeu de la crise pour les opérateurs qui sont particulièrement nombreux dans le cas de la MIRES et dont la crise a pu fragiliser les finances pour les plus dépendants aux ressources propres privées. En parallèle, la mission Plan de relance, constitue une source de crédits publics nouveaux pour les opérateurs, et au premier chef pour l’ANR.
 
@@ -1252,7 +1190,6 @@ Ce changement de périmètre fait suite au rapport publié en septembre 2019 par
 64 Rapport d’information n° 2210 de M. Saint-Martin, député, enregistré à la présidence le 11 septembre 2019, proposition n° 20 et développements des pages 73 et 74. 65 Dans sa proposition n° 20, la MILOLF proposait de « recentrer le périmètre de la MIRES sur les quatre programmes gérés par le ministère de l’enseignement supérieur, de la recherche et de l’innovation et redistribuer les autres programmes dans le champ de compétence ministériel auxquels ils appartiennent [et de] compléter la nouvelle mission créée par un document de politique transversale pour garantir la qualité de l’information transmise au Parlement ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 des finances et de la relance (MEFR)66, la responsabilité du programme 193 revient à la DGE en 2022. Concernant la gestion 2021, le PAP 2021 précisait que la DGRI continuerait à assurer le rôle de responsable du programme 19367. Ce service du MESRI a été mis à disposition du MEFR conformément au décret d’attributions du ministre précité. La Cour s’interroge sur les conséquences à terme de cette évolution de gouvernance notamment liée aux enjeux du « NewSpace »68. Elle pourrait conduire à un transfert du programme 193 vers une autre mission, par exemple la mission Économie, réduisant en cela encore davantage le caractère interministériel de la MIRES.
 
@@ -1265,7 +1202,6 @@ La Cour s’interroge sur la pérennité de ce redécoupage et ses conséquences
 66 Cf. page 15du rapport. 67 Ce qui a été confirmé depuis l’ouverture de la gestion 2021 par la conclusion d’une convention de délégation de gestion entre services de l’État entre le MEFR et le MESRI. 68 Bpifrance donne la définition suivante de ce concept : « Avec l’entrée sur ce marché de nouveaux acteurs venus du digital avec « un nouvel état d’esprit, une approche différente », le monde du spatial connait de profonds bouleversements. C’est cette transformation qui donne naissance au New Space. Dans cette course à la démocratisation De l’espace, les derniers événements marquants relèvent du lancement de Dragon/Crew 1 de la société Space X, premier vol d’acheminement d’un équipage de la station spatiale internationale par des moyens privés contractés par la Nasa et des vols privés courts dans l’espace (Virgin Galactic, Blue origin).
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 65 -->
 
 ###### l’exercice par le MEFR de sa pleine responsabilité sur les crédits du programme 193.
 
@@ -1282,7 +1218,6 @@ L’État apporte des crédits supplémentaires en faveur de l’enseignement su
 69 Cf. article 2 de la LPR. 70 D’après l’INSEE, le PIB de la France pour 2018 s’élève à 2 353,1 Md€ (https://www.insee.fr/fr/statistiques/4238363) Un point de PIB représente donc 23,5 Md€. Pour 2018, le SIES du MESRI a estimé la DIRD à 51,8 Md€, dont 17,9 Md€ pour la DIRDA (cf. note flash n°15 de septembre 2020). L’écart à la cible fixée par la LPR est donc de l’ordre de 5,6 Md€, un montant en deçà des 5,1 Md€ de CP supplémentaires programmés à l’horizon 2030 par la LPR.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### section 3.5), ainsi que par les crédits apportés par la mission Plan de relance à hauteur de 923 M€ (cf. section 3.6).
 
@@ -1299,7 +1234,6 @@ Le rapport est institué par l’article 179 de la loi n° 2019-1479 du 28 déce
 ###### Depuis le PLF 2021, ce document se substitue au rapport intitulé « Financement de la transition écologique : les instruments économiques,
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 67 -->
 
 fiscaux et budgétaires au service de l’environnement et du climat », issu de la fusion de trois documents budgétaires en application de l’article 206 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. Il offre ainsi une vision exhaustive et consolidée de l’information disponible en matière de moyens consacrés aux politiques environnementales.
 
@@ -1316,7 +1250,6 @@ Le rapport estime que les dépenses ayant un impact favorable sur les objectifs 
 71 Cf. rapport « GreenBudgeting: proposition de méthode pour une budgétisation environnementale », 25 septembre 2019.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 190 - Recherche dans les domaines de l’énergie, du développement et de la mobilité durable.
 
@@ -1331,7 +1264,6 @@ Les dépenses liées aux programmes de lanceurs spatiaux (programme 193 action 0
 72 Action 16 du P190.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 69 -->
 
 « adaptation et atténuation climat » et neutre sur l’axe « déchets » – cette dernière cotation ayant été revue cette année pour tenir compte des conclusions du rapport d’experts indépendants citées supra. Les charges nucléaires de long terme73 des installations du CEA visant à prévoir le démantèlement sont cotées favorables sur l’axe « déchets ».
 
@@ -1344,7 +1276,6 @@ Enfin l’évolution des cotations entre le PLF 2021 et le PLF 2022 met en lumi�
 73 Action 15 du P190.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Dans le cadre du plan de relance, le MESRI va bénéficier d’une mesure relevant de la thématique « écologie », visant à permettre la rénovation thermique des bâtiments publics (programme 362 - Écologie, action 01 « rénovation énergétique »). Le plan de relance consacre en effet 3,7 Md€ au total, dont 1,6 Md€ dès 2021, à la rénovation thermique des bâtiments publics.
 
@@ -1361,7 +1292,6 @@ Pour l’enseignement supérieur (hors recherche et établissements supérieurs 
 Un suivi précis des projets, dont ceux relevant de l’enseignement supérieur, a été mis en place à travers un outil en ligne de suivi du plan de relance conçu par la direction de l’immobilier de l’État (DIE). Cet outil, utilisé par la direction du budget, la DIE, les préfets de région, la direction générale des enseignements supérieurs et de l’insertion professionnelle (DGESIP) et le recteur de région académique, conditionne le versement des crédits. Les projets retenus devaient très rapidement être mis en œuvre : notification des marchés de travaux au plus tard le 31 décembre 2021 et date limite de livraison des chantiers en 2023, voire 2024 pour les projets les plus complexes. L’échéance de notification des marchés au plus tard le 31 décembre 2021 a été globalement respectée. Deux projets seulement devraient faire l’objet d’une dérogation pour un engagement des marchés entre janvier et février 2022 et quatre projets ont été gelés (deux parce qu’ils n’entraient pas dans le champ des travaux prévus au titre du plan de relance et en raison des délais et coûts qui ne pouvaient être respectés).
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 71 -->
 
 Les crédits du plan de relance pour le volet rénovation énergétique pour les bâtiments de l’enseignement supérieur sont portés par le programme 362 - Écologie dont la direction du budget est responsable de programme, la DIE responsable de BOP et la DGESIP responsable d’UO. Cette UO unique au niveau national héberge l’ensemble des crédits destinés aux projets de l’enseignement supérieur (CROUS, universités, grands établissements, écoles d’ingénieurs…). Au 31 décembre 2021, les crédits consommés sur l’UO dont la DGESIP est responsable sont :
 
@@ -1376,7 +1306,6 @@ Le MESRI a dans son périmètre budgétaire des dépenses vertes éligibles dans
 Enfin les opérateurs de recherche français sont vivement incités à participer activement et coordonner des projets de recherche dans le cadre du nouveau programme-cadre de recherche et d’innovation de l’Union européenne « Horizon Europe » et dans le plan de relance européen. Ces deux programmes comportent également une large part de soutien à la relance verte, que ce soit via le programme de travail d’Horizon Europe (en particulier sur les « clusters » 4, 5 et 6), les nombreux partenariats (notamment énergie, transport, hydrogène) et le nouvel instrument « mission ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 L’ensemble des administrations interrogées lors des premiers entretiens menés fin 2021 ont souligné l’intérêt porté à la démarche de « green budgeting ». Le champ d’action de la MIRES constitue par nature, une politique publique à même de porter de façon privilégiée les actions concourant à la réduction et à l’amélioration de l’impact des activités sur l’environnement. Mais les interlocuteurs de la Cour ont précisé ne pas porter de commentaire sur la méthodologie, n’étant pas associés directement à l’élaboration de ce budget vert.
 
@@ -1393,7 +1322,6 @@ La Cour relève le caractère expérimental de cette démarche dont la direction
 ###### Par ailleurs considéré comme un « jaune » budgétaire à part entière car annexé au PLF en application d ‘une disposition de loi de finances, l’élaboration de ce document nécessite de s’insérer dans le processus classique de co-construction (ministères – direction du budget) des documents budgétaires.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -1410,7 +1338,6 @@ Cependant, il convient de distinguer dans ces dépenses celles qui relèvent du 
 Concernant les mesures de soutien au secteur de l’enseignement supérieur et de la recherche et à la vie étudiante en réponse à la crise, les dépenses sont presque moitié moindres que l’an passé et estimées à 206 M€ contre 369 M€ en 2020. Trois programmes sont cette année encore affectés par la crise de manière importante : tout d’abord le programme 231 - Vie étudiante, en soutien aux étudiants boursiers confrontés à une précarité accrue et dont les mesures d’accompagnement perdurent, malgré une diminution de leur montant de moitié par rapport à 2020 (121 M€ contre 246 M€) ; en deuxième lieu le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, marqué par les dépenses liées à la prolongation de contrats doctoraux et au soutien à la priorisation de la recherche dans la lutte contre la Covid 19 (comité CAPNET) à hauteur de 44 M€ (contre 61,1 M€ en 2020) ; enfin le programme 150 - Formations supérieures et recherche universitaire, essentiellement du fait de la montée en charge des dépenses liées à la prolongation de contrats doctoraux, avec une dépense supplémentaire évaluée à 48,6 M€ (contre 53,7 M€ en 2020) (cf. sections 2.1.3 et 2.1.4).
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 75 -->
 
 La taxe affectée « Contribution de vie étudiante et de campus (CVEC) » avait été de manière dérogatoire mobilisée en 2020 pour soutenir la vie étudiante et lutter contre la précarité. Les dépenses effectuées à ce titre sont moitié moindres en 2021 (16,7 M€ contre 31,7 M€).
 
@@ -1427,7 +1354,6 @@ S’agissant des autres programmes de la MIRES, le programme 190 se distingue da
 En 2021, comme en 2020, la crise sanitaire n’a pas eu d’impact non maitrisé sur les programmes du MESRI. Toutes les mesures de soutien en été décidées et pilotées en cohérence avec les crédits disponibles sinon les ouvertures adéquates ont été décidées en LFR. A la date de clôture de l’instruction, aussi pour 2022, aucun élément ne permet de penser qu’il
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### n’en sera pas de même. Les crédits mis en réserve devraient permettre de couvrir les conséquences résiduelles inévitables de la crise, sous réserve de ce qui suit.
 
@@ -1446,7 +1372,6 @@ En 2021, la gestion de ce programme reste particulièrement impactée par la cri
 ###### Les principaux effets de la crise relevés ont un impact direct sur les opérateurs qu’il ne sera possible d’évaluer avec précision qu’une fois les
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 77 -->
 
 comptes financiers arrêtés. Le ministère estime les dépenses supplémentaires liées à la crise à 48,6 M€ en 2021 (53,7 M€ en 2020).
 
@@ -1473,7 +1398,6 @@ En raison de la crise sanitaire, la mise en œuvre de l’indexation annuelle de
 L’année 2021 ne semble pas s’être inscrite dans la même nécessité de prendre des mesures d’urgence mais est plutôt caractérisée par des incertitudes et un chiffrage du coût encore incertain au début de l’année 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 L’exécution 2021 a été marquée par de fortes incertitudes qui tenaient de l’activité de soins vétérinaires dans les écoles nationales vétérinaires en rebond mais, en revanche, d’activités de formation continue et de logement des étudiants qui ont subi une baisse importante d’activité et partant sur les ressources propres des établissements.
 
@@ -1486,7 +1410,6 @@ L’impact sur le budget des établissements ne pourra être mesuré qu’après
 74 L’évaluation des bourses sur critères sociaux par le P142 a conduit le ministère à signaler dès le début d’exercice au CBCM des difficultés à établir une prévision sur des sous-jacents manquants (données des CROUS notamment). Mais en prenant comme hypothèse la reconduction en 2021 des subventions allouées en 2020 aux établissements au titre des compensations des exonérations des droits d’inscription des étudiants boursiers, en ajoutant ¼ de la première dotation versée au titre de l’année 2021-2022, en ne corrigeant pas le différentiel sur la hausse des taux (1 point en trop, soit 0,089 M€ en année pleine) et en ne retirant pas de la base de calcul la mesure exceptionnelle à 150 € attribuée fin 2020 aux étudiants boursiers, la prévision annuelle du MAA était encore surestimée de plus de 2 M€ lors du CRG 2 de l’année 2021 (méthode d’évaluation retenue par le CBCM du MAA). 75 Première année commune des écoles nationales vétérinaires.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 79 -->
 
 #### A - Des ouvertures de crédits sur le programme 231 pour faire face à la précarité étudiante, aux effets renforcés par le contexte de crise sanitaire
 
@@ -1503,7 +1426,6 @@ Les crédits ouverts pour les dépenses d’intervention (titre 6) de l’action
 76 Rapport ONVE sur les effets de la crise sanitaire sur l’année universitaire 2020-2021« Une année seule ensemble » - novembre 2021. 77 Cette estimation porte sur les quatre semaines précédant la réponse des étudiants à l’enquête. Cet indicateur est donc en forte hausse par rapport aux précédentes enquêtes de l’observatoire (estimé à 29 % en 2019-2020 et 30 % lors du premier confinement).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : évolution des dépenses de l’action 01 – « aides directes »
 
@@ -1514,7 +1436,6 @@ Source : Cour des comptes à partir des rapports annuels de performance et des d
 ###### L’exécution des dépenses d’intervention sur cette action 01 est détaillée dans le tableau suivant.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 81 -->
 
 ###### Tableau n° 17 : évolution entre 2020 et 2021 des aides directes versées par le réseau des œuvres sociales (en M€)
 
@@ -1527,7 +1448,6 @@ Les aides directes versées ont ainsi généré près de 122 M€ de dépenses n
 L’action 02 – « aides indirectes » du programme 231 - Vie étudiante couvre les prestations d’hébergement et de restauration assurées par le réseau des œuvres universitaires au profit des étudiants. Hors dépenses d’investissement et d’opérations financières, 98 % des crédits ouverts en LFI constituent la part de subvention pour charges de service public versée
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### par l’État au réseau des œuvres universitaires destinée à la gestion de l’hébergement et de la restauration.
 
@@ -1544,7 +1464,6 @@ Pour 2021, les pertes d’exploitation des CROUS sont estimées par le ministèr
 78 Annoncée en juillet 2020 et mise en place à compter de septembre 2020, cette mesure a été étendue à l’ensemble des étudiants, boursiers ou non, à compter du 25 janvier 2021. Concernant l’année universitaire 2021-2022, le tarif spécifique à 1 € a été prolongé à compter du 31 août 2021 pour les étudiants boursiers et ceux se trouvant en situation de précarité.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 83 -->
 
 ###### 156 M€, et dont 100 M€ devaient être financés par le ministère (à ce titre, 80 M€ avaient été versés en 2020 et le reliquat était prévu pour 2021).
 
@@ -1589,7 +1508,6 @@ L’examen des balances provisoires montre ainsi qu’en dépit d’une amélior
 79 En excluant le CROUS de Pointe-à-Pitre pour lequel les données n’étaient pas disponibles.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### du repas à 1 €, même limitée aux étudiants boursiers, qui auront des effets de long terme compromettant en tout état de cause le retour au niveau des ressources d’avant crise en l’absence d’effort symétrique sur les coûts.
 
@@ -1602,7 +1520,6 @@ Le MESRI a fait le choix d’imputer les prolongations de contrats pour les jeun
 80 La loi n° 2020-734 du 17 juin 2020 portant diverses dispositions urgentes pour faire face aux conséquences de l’épidémie de Covid-19 a prévu à son article 36 que les établissements publics de l’enseignement supérieur et de la recherche sont autorisés à prolonger des contrats doctoraux et post doctoraux afin de poursuivre les activités de travaux et de recherche en cours pendant la période de l’état d’urgence sanitaire déclaré par l’article 4 de la loi n° 2020-290 du 23 mars 2020. Une circulaire du MESRI du 26 juin 2020 relative à la prolongation de ces contrats précise les modalités juridiques de mise en œuvre de ces prolongations. Sont visés les contrats doctoraux conclus en application de l’article L. 412-2 du code de la recherche, les contrats d’attachés temporaire d’enseignement et de recherche (ATER) et les contrats postdoctoraux régis par la loi n° 84-16 du 11 janvier 1984 (statut général des fonctionnaires de l’État). Les établissements employeurs concernés identifient et préviennent les personnes susceptibles de bénéficier du dispositif (ces dernières pouvaient formuler une demande jusqu’au 31 décembre 2020), recensent les demandes de prolongations et procèdent à la remontée des données au MESRI. Ces demandes doivent être motivées et démontrer un empêchement de poursuite des activités et de travaux de recherche durant la période de l’état d’urgence.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 85 -->
 
 ###### mais dont la majorité se poursuivra au-delà, puisque la plupart des demandeurs sont des doctorants financés par des contrats triennaux.
 
@@ -1633,7 +1550,6 @@ S’agissant du programme 172, une couverture budgétaire du surcoût lié aux p
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### L’augmentation des crédits octroyés au titre des prolongations des contrats doctoraux concerne dans des proportions remarquables : le CNRS, l’INSERM, le CEA, l’IRD, le CIRAD, et l’IFREMER.
 
@@ -1648,7 +1564,6 @@ La Cour s’interroge encore sur le calendrier et sur cette démarche et la cons
 81 Association nationale de la recherche et de la technologie. 82 D’après le CRG 1 du MESRI du 14 mai 2021 estimant à 11,2 M€ le besoin de crédits liés aux prolongations de contrat et aux CIFRE puis le CRG 2 du MESRI du 17 septembre 2021 concernant notamment les programmes 150 et 172, le surcoût de la prolongation des contrats doctoraux a été estimé à 33,8 M€ en AE = CP au titre de 2021 pour le programme 150 et à 13,08 M€ au total pour le programme 172 (11,2 M€ liés aux prolongations de contrats au titre des EPST et 1,88 M€ au titre de la prolongation des conventions CIFRE). 83 Le principe de sincérité budgétaire a été consacré par l'article 32 de la LOLF : « Les lois de finances présentent de façon sincère l'ensemble des ressources et des charges de l'État. Leur sincérité s'apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler. »
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 87 -->
 
 contexte de crise et le temps nécessaire à l’instruction des demandes de prolongement à déposer avant le 31 décembre 2020 d’après une circulaire spécifique adressée par le ministère aux opérateurs rendaient difficiles tout chiffrage précis pour la préparation du PLF 2021. En revanche, la Cour estime qu’une information même non-chiffrée des coûts de la prolongation des contrats et CIFRE en 2022 à destination du Parlement et intégrée au PLF 2022 aurait toutefois été appréciable, au-delà de l’inscription de la mesure pérenne d’augmentation du nombre de contrats CIFRE ouverts en 2022 à hauteur de 1 650 contre 1 550 en 2021.
 
@@ -1669,7 +1584,6 @@ Au regard de la réponse apportée par le ministère, la Cour ne réitère pas s
 84 Objectif national de dépenses d’assurance maladie.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### PNR par le CAPNET en 2021, après évaluation par le conseil scientifique de l’ANRS-MIE85.
 
@@ -1696,7 +1610,6 @@ La part du budget issue du programme 172 a été versée par le MESRI à l’ANR
 85 ANRS-Maladies infectieuses émergentes.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 89 -->
 
 -Le financement de l’ANRS-MIE elle-même : l’agence ANRS-MIE a été créée en janvier 2021 par fusion de l’ANRS et du consortium REACTing86. L’objectif de cette fusion était le renforcement de la préparation par la recherche aux crises sanitaires dues à des pathogènes émergents qui était opérée jusque-là par REACTing dont l’envergure était insuffisante pour faire face à des crises majeures comme la crise Covid-19. Le budget de l’ANRS-MIE pour 2021 est constitué, au sein de la SCSP de l’INSERM, du budget historique dédié à l’ANRS auquel s’ajoute le budget récurrent de REACTing et celui de projets sur les MIE et sur la Covid-1987.
 
@@ -1711,7 +1624,6 @@ Les six agences sont collectivement engagées dans le développement de la deuxi
 86 Réseau collaboratif interdisciplinaire d’institutions de recherche françaises travaillant sur les maladies infectieuses émergentes. 87 Renvoi au rapport public thématique sur « La recherche en infectiologie, un enjeu fort insuffisamment piloté », février 2022 –Cour des comptes, disponible sur le site www.ccomptes.fr. 88 Agence de l’environnement et de la maitrise de l’énergie. 89 Institut national du cancer.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 candidatures sur ce portail unique qui s’accompagnera de l’harmonisation du dossier de candidature entre les agences ainsi que de la simplification de l’identification et du CV du chercheur. La mobilisation des chercheurs, bénéficiaires directs du portail tout au long du projet est maintenue comme dans la première phase du projet et constitue, selon l’administration, un gage de succès.
 
@@ -1732,7 +1644,6 @@ Les moyens alloués aux établissements d’enseignement supérieur au titre de 
 90 Agence de mutualisation des universités et établissements.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 91 -->
 
 aux établissements « dans le cadre du financement de dispositifs de réussite […] au titre du développement du tutorat étudiant ». Ce dispositif a été financé par le dégel de la réserve de précaution, aux côtés de l’accompagnement psychologique des étudiants (4,0 M€) et de la prolongation des contrats doctoraux, post-doctoraux et d’ATER (33,8 M€).
 
@@ -1749,7 +1660,6 @@ L’année 2021 correspond à la quatrième année de mise en œuvre du dialogue
 91 Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr. 92 Les moyens accordés leur offraient la possibilité de recruter jusqu’à 1 617 ETPT supplémentaires jusqu’en 2021 (le ministère fixe la valeur brute d’un emploi à une moyenne de 60 000 € par an.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### -75 M€ pour les créations de places et les dispositifs de réussite financés par la loi ORE et le plan de relance ;
 
@@ -1772,7 +1682,6 @@ La Cour prend note de cette évolution positive. Néanmoins, elle invite le mini
 93 Selon les données du ministère, 420 projets auront été soumis à la DGESIP par les rectorats dont 190 dédiés à la recherche, l’innovation et le transfert. 317 projets ont fait l’objet d’un financement pour un montant total de 39 M€. 94 Ce périmètre couvrira ainsi tous les établissements RCE de plus de 500 étudiants et quelques établissements non RCE, dont notamment les IEP, qui intègreront le DSG en 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 93 -->
 
 Cette exigence rejoint les constats faits dans la communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale publiée le 27 février 2020 précitée, dans laquelle la Cour soulignait le fait que « le dialogue de gestion doit reposer sur des objectifs clairement définis et mesurables permettant de ne pas reconduire des crédits alloués si les objectifs ne sont pas atteints. ».
 
@@ -1793,7 +1702,6 @@ Par ailleurs, dans la NEB pour l’exercice 2020, la Cour maintenait ses observa
 ###### Interrogé sur la mise en œuvre de cette recommandation, le ministère a une nouvelle fois rappelé que « le CNOUS, en sa qualité de tête
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 de réseau, s’est rapproché des services de la DGFiP95 pour fixer un cadre juridique et comptable ainsi qu’une méthodologie solide, validée et commune à l’ensemble des CROUS, afin que ceux-ci mènent à bien d’ici trois ans l’intégration comptable du stock de contrats en cours et soient mieux préparés pour gérer tout nouveau contrat ».
 
@@ -1812,7 +1720,6 @@ Le résultat de l’enquête 2021 indique que 35 926 nouvelles places ont été 
 95 Direction générale des finances publiques. 96 Direction régionale de l’environnement, de l’aménagement et du logement.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 95 -->
 
 ###### démarre en janvier 2022. ». Un bilan global de la mise en œuvre du plan logement pourra être tiré dans le cadre de la NEB 2022.
 
@@ -1831,7 +1738,6 @@ Les crédits alloués à l’ANR en LFI 2021 sur le programme 172 sont de 904,67
 97 On dénombre par ailleurs 30 000 logements étudiants construits et gérés directement par des bailleurs sociaux et 30 000 logements étudiants construits par les bailleurs sociaux et gérés par des associations spécialisées. Les places proposées par les résidences étudiantes privées, par les bailleurs privés, en copropriété (montage en défiscalisation) ou en propriété unique (investisseur gestionnaire) sont estimées à 140 000. 98 Effectifs sous plafond hors PIA 1 et 2 et hors plafonds en LFI 2021 : 304 ETPT. Emplois en fonction à l’ANR en 2021 : 317,8 ETPT pour 23,65 M€ de masse salariale hors œuvres sociales (0,12 M€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Le suivi de l’Agence est particulièrement éclairant pour mesurer l’effort entrepris en faveur de la recherche et des porteurs de projets à la lumière nouvelle de la loi de programmation de la recherche. Mesurer l’évolution de cet effort est un point particulièrement important en période de crise notamment pour apprécier le caractère incitatif des appels à projets ciblés sur la Covid mais également sur un plan structurel alors que la première tranche de crédits supplémentaires au titre de la LPR a été mise en œuvre en 2021. Sur longue période, les crédits versés à l’ANR ont augmenté sans discontinuer depuis 2015, traduisant un effort global en faveur des programmes de recherche que l’établissement finance.
 
@@ -1842,7 +1748,6 @@ En 2021 et c’est un fait notable, l’augmentation significative du budget de 
 99 Nombre de projets sélectionnés / nombre de projets recevables.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 97 -->
 
 ###### Graphique n° 20 : évolution de la sélection entre projets recevables et projets sélectionnés et du taux de succès des projets présentés à l’ANR entre 2009 et 2021
 
@@ -1901,7 +1806,6 @@ Source : DAF du MESRI. Pour l’exercice 2021, on note par rapport à 2019 une n
 Source ; DAF du MESRI; pour l’exercice 2021, les 2 310 dossiers sélectionnés ont donné lieu à un montant moyen de financement de 397 901 € contre 362 047 € en 2020.pour 1 712 dossiers sélectionnés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 La LPR vise donc à amplifier cette évolution à la hausse, en lien avec d’autres dispositifs comme le PIA 4 qui est entré en application en 2021 également et le plan de relance (cf. section 1.4.4.). L’objectif de progression des crédits, réaffirmé dans la LPR et les documents budgétaires, est donc d’accroître le taux de succès100, afin d’inciter la communauté des chercheurs à la présentation de projets de recherche et de doter substantiellement et individuellement chaque projet sélectionné.
 
@@ -1918,7 +1822,6 @@ Comme l’indique le « jaune budgétaire » 2022 et comme pour le millésime 20
 100 Cf. rapport annexé à la LPR : « La hausse du taux de succès est indispensable pour soutenir la recherche et l'innovation de qualité, en particulier les projets les plus risqués et originaux. Le taux de succès "cible" se situe à 30 %, ce qui nécessite une augmentation substantielle des moyens de l'ANR. » 101 Note d’exécution budgétaire MIRES 2018, annexe 4.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 99 -->
 
 ###### œuvre des suites à donner au rapport de la Cour des Comptes sur le pilotage et le financement des TGIR publié le 17 juillet 2019 ».
 
@@ -1935,7 +1838,6 @@ Le PAP (bleu budgétaire) de la mission pour 2022 (page 44), détaille par TGIR 
 Enfin, une nouvelle édition de la Feuille de route nationale des infrastructures de recherche (édition 2018 recensant 99 TGIR) est en cours d’élaboration et sera publiée au cours du premier semestre 2022. À cette occasion le label IR* devrait se substituer au label TGIR, le qualificatif « Très Grandes » étant mal approprié. En effet, certaines « petites » TGIR coexistent avec des très grandes IR. L’importance stratégique croissante du dispositif des infrastructures de recherche a conduit l’État à ouvrir un chantier « clarifier la gestion des TGIR » dans le cadre du plan de transformation ministériel en vue d’en donner une plus grande lisibilité et visibilité. Ce chantier est par ailleurs stimulé par les recommandations du rapport de la Cour. Budgétairement, les IR ne font pas l’objet d’une dotation particulière. En effet, l’organisme dont elles relèvent reçoit une subvention pour charges de service public (SCSP-Titre 3), à charge pour ce dernier d’attribuer des crédits selon les besoins des infrastructures. De ce fait, elles ne font pas l’objet d’un suivi budgétaire spécifique de la part de la DGRI et ne font pas l’objet de discussion sur ce point avec la direction du budget (DB). Le financement des TGIR est lui aussi compris dans la subvention pour charges de service public allouée aux organismes de recherche.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 La Cour prend note de certaines évolutions et de la prise en compte de sa recommandation. Dans l’attente de chiffres réellement consolidés portant sur l’ensemble des ressources budgétaires et extrabudgétaires102 versées par les opérateurs aux TGIR et TGIRI, sa recommandation est reconduite.
 
@@ -1948,7 +1850,6 @@ En 2018, la Cour s’était interrogée sur les conditions de réalisation du tr
 ###### 102 Voir https://www.ccomptes.fr/fr/publications/les-tres-grandes-infrastructures-de-recherche-tgir
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 101 -->
 
 subventions de l’État103 et de la région104, une avance remboursable105 ainsi que des emprunts106. Les incertitudes apparues en 2018 sur la dévolution domaniale et le produit de cession ont donc été levées et le financement de l’opération se déroule selon le plan initial. Cependant, des difficultés ont été confirmées en 2021. Ainsi, l’hypothèse de l’entrée dans les locaux à l’occasion de la rentrée universitaire 2021 a été remise en cause du fait des retards pris suite au mouvement social de l’hiver 2019-2020, de la pandémie Covid et des relations tendues avec la société qui souhaitait réévaluer le prix, compte tenu d’une évolution alléguée de l’indice du coût de la construction largement supérieure à celle prévue initialement. L’entrée dans les locaux est repoussée à la rentrée universitaire 2022 avec livraison des locaux le 31 décembre 2021 et un déménagement en mai-juin 2022. Ce décalage d’une année n’aura pas de conséquence sur le P142 selon le CBCM du MAA. Campus-Agro, SAS (CASAS), société de réalisation créée par AgroParisTech, l’INRAE et la Caisse des Dépôts et consignations dans le cadre d’un PPP107, a été autorisée à signer un protocole transactionnel à hauteur de 14 M€ afin de clore le litige avec le groupement d’entreprises, qui contestait l’actualisation des coûts de construction, fondés, selon lui, sur des taux trop faibles, sachant que d’autres éléments ont perturbé la conduite du chantier sans qu’il soit possible d’en déterminer précisément les parts respectives (crise sanitaire, grèves, défauts de construction imputable au groupement). Le risque d’une condamnation devant les tribunaux commerciaux était évalué à 60 M€. Le risque de réévaluation du coût du projet n’est pas exclu, mais il devrait revenir à la charge d’AgroParisTech (APT) et ne pas avoir de conséquence sur la soutenabilité du P142. La vente du site de Grignon, liée au regroupement des activités d’AgroParisTech sur le site de Saclay, est quant à elle en cours, pour une libération prévue à fin 2022. Les locaux du site
 
@@ -1957,7 +1858,6 @@ subventions de l’État103 et de la région104, une avance remboursable105 ains
 107 Partenariat public privé.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### Claude-Bernard seront bien libérés à la rentrée 2022 et les étudiants situés sur le site de Massy seront également sur le nouveau site à la rentrée 2022.
 
@@ -1970,7 +1870,6 @@ En ce qui concerne le choix entre le renforcement des quatre écoles nationales 
 108 Montpellier Sup Agro. 109 Agrocampus Ouest.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 103 -->
 
 Par ailleurs, pour faire face à une démographie étudiante dynamique, et en l’absence a priori évoquée par le ministère, de difficultés financières des établissements d’enseignement supérieur agricole, le MAA a demandé à ses établissements d'accompagner cette évolution en accueillant à horizon 2025, 16 000 étudiants sans bénéficier à due concurrence de crédits supplémentaires, ce qui pourrait placer les établissements en situation difficile pour les gestions à venir. Ainsi sur les huit dernières années, les effectifs étudiants des écoles nationales vétérinaires ont augmenté de 35 %.
 
@@ -1981,7 +1880,6 @@ Aussi, après la quasi-stabilisation des dépenses du programme entre les LFI 20
 La rentrée 2021 s’est ainsi marquée par une augmentation des effectifs d’étudiants vétérinaires, ingénieurs et paysagistes de + 6 % dans les établissements publics et privés par rapport à la rentrée 2020, ce qui entraine des besoins grandissants en matière d’encadrement, de dépenses de fonctionnement ou de crédits d’investissement comme indiqué supra.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : évolution des effectifs d’étudiants dans les établissements financés sur le P142 de 2015 à 2021
 
@@ -1996,7 +1894,6 @@ Par ailleurs, la LPR a ouvert la possibilité aux établissements supérieurs ag
 La LPR intègre un important volet « ressources humaines » qui, dans le périmètre du ministère de l’agriculture et de l’alimentation concerne les enseignants-chercheurs (900 ETPT environ au MAA sous statut analogue au MESRI mais propre au ministère) et la filière formation-recherche (1 200 ETPT environ au MAA également sous statut analogue au MESRI mais propre au ministère et commun avec celui des personnels enseignants, techniques relevant de l’ANSES110). La LPR a introduit des dispositions qui répondent à l’objectif de renforcement de l’attractivité des métiers scientifiques, notamment en début de carrière, via la revalorisation des rémunérations et des carrières des enseignants chercheurs et plus généralement des personnels de recherche (y compris les agents contractuels). Des textes seront à prendre pour traduire certaines mesures dans les corps particuliers du MAA.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 105 -->
 
 À ce stade, aucun crédit T2 ou HT2 n’a été ouvert en LFI 2021 sur le programme 142. Le financement devra s’opérer par transfert en gestion 2022 à partir des programmes du MESRI. L’impact sur les crédits HT2 correspond aux mesures suivantes :
 
@@ -2013,7 +1910,6 @@ Parallèlement, les crédits de la recherche duale (P191 pour 150 M€ en LFI 20
 110 Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail. 111 Décret précité n° 2020-871 du 15 juillet 2020 relatif aux attributions du ministre de l’économie, des finances et de la relance. 112 Action n° 3 du programme 191 : 130 M€ de crédits en LFI 2020 sur les 154 M€ ouverts sur ce programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 conserve pour autant le programme 191 dans la mission MIRES, doté pour mémoire de 0 € en AE et en CP en 2021. Par ailleurs le programme 146 de la mission Défense a financé à hauteur de 100 M€ le CNES, en compensation d’une réduction équivalente des crédits du programme 193 (mesure de périmètre 2021 du P193 vers le P146).
 
@@ -2050,7 +1946,6 @@ conserve pour autant le programme 191 dans la mission MIRES, doté pour mémoire
 Les résultats provisoires du CNES pour l’exercice 2021 montrent une diminution des produits (-5,8 %) et des charges dans une proportion plus importante (- 10,3 %) par rapport à l’exercice 2020 conduisant à un résultat (produits- charges) positif de + 13,2 M€ et à une progression de ce résultat de + 124 % par rapport au résultat négatif de 2020 (- 55,5 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 107 -->
 
 En outre, comme l’indiquait le procès-verbal du conseil d’administration du CNES du 14 décembre 2020, « la programmation [du Centre] repose sur l’hypothèse qu’au-delà de 2022, les ressources issues du programme 193 croissent en conformité avec la loi de programmation de la recherche (cf. section 1.4.4.2) sur les deux volets multilatéral [actions du CNES hors-ESA] et ESA [contribution du CNES à l’ESA], et que s’agissant du programme 191, elles soient stabilisées en euros courants à leur niveau de 2022 » (cf. tableau ci-dessous). Cette hypothèse de financement se confirme.
 
@@ -2069,7 +1964,6 @@ Les crédits versés à l’Agence spatiale européenne (ESA) par le programme 1
 ###### Soutien aux projets d'investissement de rupture
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### L’exécution des crédits du programme en 2021 s'explique par le soutien du programme 192 aux deux grands projets d’innovation de celui-ci, le plan Nano 2022 et le plan Batteries.
 
@@ -2086,7 +1980,6 @@ En 2021, l’action Nano 2022 a bénéficié d’un financement du PIA 3 de 110 
 113 Le fonds pour l’innovation et l’industrie est présenté en partie 3.4.2
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 109 -->
 
 ###### sur le fonds de concours du programme 192 (décision du Premier ministre du 24 juillet 2021).
 
@@ -2107,7 +2000,6 @@ Aux termes de l’article L. 131-7 du code de la sécurité sociale, les exonér
 ###### En 2020, le dispositif JEI avait fait l’objet d'un mécanisme inédit de plafonnement de la contribution à l'ACOSS permettant d’éviter que ne se reproduisent les dépassements régulièrement constatés du fait du succès du dispositif. En effet, le coût du dispositif JEI a régulièrement été sous-évalué depuis sa création alors même que ce dispositif connaît, sur le fond, une demande croissante du nombre de bénéficiaires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Le nombre d’entreprises bénéficiaires est ainsi passé de 1 300 en 2004 à plus de 4 455 en 2020 (cf. tableau n° 23). De même, le coût du volet social du dispositif a augmenté de 7 % par an en moyenne depuis sa création. Cette sous-évaluation continue a nécessité, jusqu’en 2019, de prélever les moyens manquants sur la réserve de précaution et, plus récemment, à procéder au redéploiement de crédits d’intervention destinés à abonder la dotation de Bpifrance pour les aides individuelles à l’innovation, afin de financer la surexécution de ce dispositif.
 
@@ -2132,7 +2024,6 @@ Ainsi, l'article 25- V de la loi de financement de la sécurité sociale pour 20
 En 2020, le mécanisme de plafonnement a joué puisque le coût du dispositif s’est établi à 219 M€ (197,4 M€ étaient provisionnés en LFI). Pour l’année 2021, les prévisions de l’ACOSS établies en février 2022 font état d’une dépense prévisionnelle attendue de 252,1 M€, ce qui
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 111 -->
 
 ###### représenterait un reste à financer à environ 48 M€ pour l’État, soit près de 30 M€ de plus qu’en 2019 (hors mécanisme de plafonnement).
 
@@ -2159,7 +2050,6 @@ Au regard de la dépense dynamique de ce dispositif, la Cour ne peut qu'encourag
 114 Le dispositif « Jeune entreprise innovante » a dynamisé les jeunes entreprises de services de R & D, Claire Lelarge, Le 4 Pages du SESSI N°245, mai 2008. 115 Évaluation du dispositif JEI, Sébastien Hallépée et Antoine Houlou Garcia, DGCIS, septembre 2012.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 gouvernement en octobre 2020116. Enfin, une récente étude de l’INSEE a été publiée en octobre 2021117 : si ces études (dont l’incidence sur la dépense fiscale sont détaillés à la partie 3.1), démontrent généralement des effets favorables au sein des entreprises bénéficiaires, sur la dynamique d'emploi notamment, il demeure encore difficile à ce stade de démontrer un impact définitif de l’aide lorsque celle-ci s'adresse à des entreprises matures. Le rapport de BPI France d’octobre 2020 rappelle à ce titre que les entreprises faisant partie du dispositif JEI sont par nature très spécifiques : il s’agit d’entreprises jeunes, majoritairement installées en Île-de-France, et, pour beaucoup, exerçant dans les secteurs d’activité d’information-communication. La dernière étude de l’INSEE, à portée méthodologique, se montre, quant-à-elle, plus sévère estimant un effet faible et incertain sur l’emploi des entreprises bénéficiaires. L’INSEE estime ainsi que le recours au dispositif JEI « aurait un effet positif sur l’emploi salarié total et sur l’emploi dédié à la recherche et au développement pour seulement 16 % des entreprises bénéficiaires à partir de leur 2ème année d'existence » tandis que le dispositif « n’aurait aucun effet sur l’emploi des entreprises ayant recours au dispositif à partir de leur 4ème année d'existence et jamais d’effet sur la rémunération versée aux salariés ». En outre, « du fait du recours plus fréquent aux Crédit impôt recherche et innovation et aux aides BpiFrance des JEI, ce résultat ne serait pas nécessairement attribuable au seul dispositif JEI ».
 
@@ -2174,7 +2064,6 @@ Enfin, le guichet « aides à l’innovation » de l'opérateur Bpifrance, dont 
 116 Jean-Michel Charpin, Vincent Dortet-Bernadet, Benjamin Hadjibeyli, Rapport Régime cadre 40391 d’aide d’État à la RDI, Octobre 2020 et Rapport BPI France : Évaluation des aides à l’innovation de Bpifrance, du dispositif des JEI, des aides aux projets de R&D, des IRT et ITE, des CIFRE. 117 INSEE, Évaluation du dispositif Jeune entreprise innovante (JEI), publication n° 68, 28 octobre 2021.
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 113 -->
 
 multiplication de circuits extrabudgétaires pouvant être sources inutiles de complexité. L'offre de soutien à l'innovation reste, pour l'heure, foisonnante et cofinancée par de multiples dispositifs. Consolider une architecture budgétaire et de services plus lisibles, plus simples et plus accessibles tant du côté des gestionnaires de programmes que des entreprises bénéficiaires reste un objectif essentiel.
 
@@ -2189,7 +2078,6 @@ Si l'évolution de la maquette du programme 192 tend ainsi à se simplifier et �
 118 Cour des comptes, Les aides publiques à l’innovation des entreprises, mai 2021 disponible sur www.ccomptes.fr.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Par ailleurs, la simplification des objectifs assignés au programme au sein des projets annuels de performance intervenue en 2021 peut être soulignée avec la rédaction d’un nouvel objectif 1 « Optimiser la valorisation de la recherche et développer l'efficience des formations des écoles du programme » tandis que l’ajout dans le PAP 2022 d’un nouvel indicateur dédié à l’évaluation de l’objectif 2 du programme « Favoriser l’innovation par les entreprises », à savoir « Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022 a été inséré afin d'améliorer la mesure de la performance de la politique d'innovation.
 
@@ -2204,7 +2092,6 @@ Le dispositif « Régime d’appui à l’innovation duale » (RAPID), dont la g
 119 Le GENES et l'Institut Mines télécom étant dorénavant, tous deux, passés au régime des responsabilités et compétences élargies (RCE) depuis le 1er janvier 2020, conduisant à transférer les crédits du titre 2 vers leurs subventions pour charges de services public HT2 à cette même date. 120 Cette opération s’est matérialisée dans le décret n° 2021-831 du 28 juin 2021 portant transfert de crédits.
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 115 -->
 
 <!-- tableau id=p115-t198 pages=115 -->
 - **Titre** : Tableau n° 26 : décomposition des retraits d’engagements d’AE intervenus en 2021 (M€)
@@ -2234,7 +2121,6 @@ Le financement du programme 190 apparaît comme particulièrement dynamique du c
 ###### De même, l’exécution du programme a également été dynamique avec l’ouverture de crédits en LFR de 18,7 M€ en AE et 25,1 M€ en CP, ainsi que
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 le transfert déjà mentionné de 744 M€ en AE et 233 M€ en CP en provenance de la mission Plan de relance pour financer le plan de relance aéronautique. L’exécution du programme est ainsi en hausse de près de 40 % en AE et 10 % en CP (2 675,9 M€ en AE et 2 013,55 M€ en CP ont été consommés en 2021 contre 1 931,27 M€ en AE 1 826,96 M€ en CP en 2020).
 
@@ -2257,7 +2143,6 @@ Par ailleurs, dans le cadre du plan de soutien au secteur nucléaire du gouverne
 -39 M€ destinés à la création et la rénovation de deux installations expérimentales du CEA (projets New Tamaris et New Plinius) qui permettront d’améliorer la connaissance des enjeux de sûreté des installations nucléaires ;
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 117 -->
 
 -25 M€ s’agissant du déploiement du multi-recyclage du combustible nucléaire dans les réacteurs à eau pressurisée (REP) par un consortium rassemblant le CEA, Orano, EDF et Framatome ;
 
@@ -2280,14 +2165,12 @@ En effet, une convention-cadre, signée le 19 octobre 2010 entre l'État et le C
 ###### Comme la Cour le rappelait dans la NEB 2020, bien que la structuration de l’action 15 respecte la lettre du droit budgétaire, cette situation est problématique pour le programme 190 car un accroissement
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 de charges a d’ores et déjà été anticipé. En effet, depuis 2016, l’État alloue 740 M€ au CEA au titre de cette action 15 pour financer ces opérations d’assainissement et de démantèlement (A & D), avec un montant en augmentation depuis 2015121 et qui, d’après les budgets prévisionnels, devra faire l’objet d’une réévaluation à la hausse dès 2023. La Cour remarque que les charges prévisionnelles ne sont pas entièrement financées, avec un déficit de ressources qui excéderait les 15 M€ à l’horizon 2027. Par ailleurs, d’après le responsable du programme, l’activité d’A & D du CEA devrait continuer au-delà de cette date, pour courir, a minima, jusqu’à la mise en œuvre du projet de centre industriel de stockage géologique (CIGEO) des déchets radioactifs en profondeur122. Pour l’ensemble de ces raisons, la Cour considère à nouveau cette année que la réalisation de l’action 15 comporte un risque élevé à moyen terme de ponction sur les autres actions du programme 190 qui recouvrent des enjeux importants liés à la transition écologique.
 
 121 Comme le rappelait le rapporteur spécial de la mission MIRES au PLF 2017 concernant le périmètre du programme 190, en 2016, « le Parlement avait en effet décidé d'inscrire 321 M€ supplémentaires au sein du programme 190, dans le cadre d'un transfert depuis le programme 731 - Opérations en capital intéressant les participations financières de l'État du compte d'affectation spéciale Participations financières de l'État. » 122 D’après le site officiel du projet, le début de l’exploitation est prévu pour l’année 2035 (https://www.cigeo.gouv.fr/cigeo-les-grandes-etapes-139).
 
 <!-- p. 119 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 119 -->
 
 ###### Tableau n° 27 : dépenses et les ressources relatives aux opérations d’assainissement et de démantèlement (A & D) du CEA
 
@@ -2300,7 +2183,6 @@ Les ressources prévisionnelles pour 2021 sont de 743,5 M€ en 2021 (612,9 M€
 Si les objectifs et indicateurs du programme 190 sont généralement clairs et recouvrent bien les activités financées, le 3ème objectif correspondant à l’action 15 précitée a régulièrement suscité les réserves de la Cour : « accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l’ensemble du cycle ». Les instructions successives ne fournissaient pas d’éléments justifiant en quoi la bonne gestion des conséquences de la recherche en énergie nucléaire permettrait d’atteindre ce 3ème objectif du programme, d’autant plus que la recherche associée aux activités d’A & D représente une faible portion des dépenses. En outre, l’interprétation des
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ###### résultats de l’indicateur associé, appelé « maîtrise du déroulement de certains grands projets du CEA »123, n’apparaît pas évidente à réaliser.
 
@@ -2319,7 +2201,6 @@ En 2021, ces indicateurs de performance ont fait l’objet d’un traitement sp�
 123 Comme le précise le RAP 2018, cet indicateur est calculé par le « taux de grands projets d’investissement n’ayant pas dépassé de plus de 10 % le coût à terminaison incluant la marge pour aléas sur responsabilité CEA. [Cet indicateur] mesure l’écart entre les prévisions de coûts des grands projets d’investissement du CEA validés par le comité des engagement et l’actualisation de leurs coûts. On ne retient ici que les projets relevant du programme 190. »
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 121 -->
 
 ###### Si la formulation de l’objectif n’a pas connu d’évolution similaire, la Cour relève néanmoins le développement de ces nouveaux indicateurs qui complètent utilement l’appréciation de la maîtrise du déroulement des grands projets du CEA.
 
@@ -2338,7 +2219,6 @@ En 2020, le BOP « Aéro » avait bénéficié des premières mesures issues du 
 124 Appellation liée à la gestion de cette action sur un BOP unique. 125 Ce budget annexe finance notamment l’école nationale de l’aviation civile.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### plan de relance dans le secteur aérien (incluant les crédits provisionnés en LFI et les transferts en gestion, cf. tableau n°27).
 
@@ -2363,7 +2243,6 @@ Le transfert des crédits issus de la mission Plan de relance vers le programme 
 126 Le décret n°2021-84 du janvier 2021 portant transfert de crédits a accordé au programme 279 M€ en AE et 88,80 M€ en CP au titre du plan de relance dans le secteur aérien, crédits dépensés en 2021 ; Le décret n°2021-831 du 28 juin 2021 portant transfert de crédits a accordé au programme 372 M€ en AE et 114,17 M€ en CP au titre du plan de relance dans le secteur aérien, crédits dépensés en 2021 ; Le décret n°2021-1509 du 19 novembre 2021 portant transfert de crédits a accordé au programme 93 M€ en AE et 30 M€ en CP au titre du plan de relance dans le secteur aérien, crédits dépensés en 2021
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 123 -->
 
 ###### Par ailleurs, il est à noter que la LFR 2 a ouvert 8,66 M€ en AE et en CP au titre du plan de relance dans le secteur aérien qui furent directement transférés à l’ONERA, crédits dépensés en 2021127.
 
@@ -2374,7 +2253,6 @@ Concernant les principaux bénéficiaires des crédits, le choix des bénéficia
 127 En LFR 1, il avait été procédé à l’ouverture de 46 M€ (AE=CP) correspondant à des subventions pour permettre le financement du projet de l’avion à hydrogène via l’action « Recherche aéronautique » du PIA. Ces crédits avaient abondé la dotation de la direction générale de l’aviation civile (DGAC), qui les a ensuite reversés à l’opérateur désigné pour cette opération : l’Office national d’études et de recherches aérospatiales (ONERA) chargé de l’opération par le SGPI.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### Tableau n° 29 : bénéficiaires des crédits du Plan relance du « BOP Aéro »
 
@@ -2387,7 +2265,6 @@ Pour appuyer et éclairer ses choix, la DGAC s’appuie, depuis juillet 2008 dat
 128 Groupement des industries françaises aéronautiques et spatiales, organisation professionnelle du secteur.
 
 <!-- p. 125 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 125 -->
 
 En 2021 comme en 2020, l’exécution du programme a correspondu à la prévision associée à la dernière LFR, l’intégralité des AE ayant été engagée et la totalité des CP consommée (100 % en 2021, 99,9 % en 2020).
 
@@ -2406,7 +2283,6 @@ La gestion des crédits ouverts en LFI 2021 à hauteur de 150 M€ en AE/CP (con
 129 P363 -Compétitivité, action « 02 – Souveraineté technologique et résilience », sous-action : « Soutien au secteur spatial et financement de la recherche duale ». 130 Cf. NEB Plan de relance 2021.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Dans sa note d’exécution budgétaire de 2020131, la Cour exprimait la crainte que ce nouveau circuit budgétaire puisse entraîner des tensions en gestion. Le constat dressé est cependant celui d’une exécution 2021 réalisée sans difficultés, à l’instar des années précédentes. Les crédits ont été ouverts à temps pour être reversés sous forme de subventions aux deux opérateurs du programme, le Centre nationale d’études spatiales (CNES) et le Commissariat à l’énergie atomique et aux énergies alternatives (CEA). 100 % des crédits ouverts en AE/CP ont été consommés. En ce sens, le financement de la recherche duale contribue au premier indicateur de performance du programme Compétitivité; fondé sur la rapidité de consommation des crédits en AE et CP du programme (prévu à 100 % en AE et en CP dans le projet annuel de performance du programme 2021).
 
@@ -2417,7 +2293,6 @@ Dans sa réponse au relevé d’observations provisoires, la direction général
 131 NEB MIRES 2020, février 2021. 132 P363 Compétitivité, action « 02 – Souveraineté technologique et résilience », sous-action : « Soutien au secteur spatial et financement de la recherche duale »
 
 <!-- p. 127 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 127 -->
 
 <!-- tableau id=p127-t186 pages=127 -->
 - **Titre** : Tableau n° 30 : évolution des crédits votés par opérateur en CP
@@ -2438,7 +2313,6 @@ Cette trajectoire budgétaire fera l’objet d’une attention continue de la Co
 133 Contre 192 M€ en 2015.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -2459,7 +2333,6 @@ Si le montant total est estimatif, ces dépenses ont pourtant pris une part croi
 134 Voir en annexe n° 7. 135 Voir annexe n° 7 les évolutions d’estimation du CIR entre les différents PLF. 136 Montant prévisionnel 2021 selon PLF 2021 : 7,1 Md€ et crédits CP en LFI 2021 : 28,475 M€. 137 Selon l’annexe Voies et Moyens tome II 2021. 138 Montant prévisionnel 2021 selon PLF 2022 : 7,362 Md€ et exécuté CP 2021 MIRES : 28,77 Md€.
 
 <!-- p. 129 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 129 -->
 
 ###### prévisionnels pour2021. Le montant de dépenses fiscales estimé pour 2021 est en baisse prévisionnelle par rapport à 2020 de – 925 M€, après une hausse constante sur la période 2015-2020.
 
@@ -2472,7 +2345,6 @@ Source : Cour des comptes d’après Chorus et Voies et moyens tome II 2022
 Source : Cour des comptes d’après Évaluations des voies et moyens T2 et les NEB
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les dépenses fiscales sont inégalement réparties sur la mission MIRES. Elles affectent prioritairement trois139 programmes budgétaires : le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et le programme 231 - Vie étudiante.
 
@@ -2487,7 +2359,6 @@ A l’exclusion du CIR dont le coût n’a cessé de croître depuis sa mise en 
 139 Si l’on compte en réalité quatre programmes budgétaires auxquels sont rattachées des dépenses fiscales, on ignore le montant de la dépense impactant le programme 142. Il semblerait qu’elle soit faible. 140 Crédit Impôt Recherche. 141 Voir Annexe n° 7.
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 131 -->
 
 ###### Tableau n° 31 : évolution des dépenses fiscales hors CIR (M€)
 
@@ -2502,7 +2373,6 @@ Le paysage de dispositifs existant concourant à deux grandes finalités (augmen
 142 Les dépenses fiscales n 300207 et n°220105 n’ont plus d’incidence financière depuis 2020 et les dépenses n° 230504 et n°320139 ont été abrogées par la loi de finances pour 2019. Cf . NEB MIRES 2020. Par ailleurs, la dépense fiscale n° 140124 rattachée au programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et relative à l’exonération des dividendes perçus par l'associé unique d’une société unipersonnelle d'investissement à risque, n’a plus d’incidence budgétaire depuis 2019, suite à la fin d'incidence budgétaire en 2019 de l'exonération des sociétés unipersonnelles d'investissement à risque (SUIR, DFI n° 300207), éteinte faute de prorogation.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Parmi ceux-ci, trois dispositifs ciblent l’augmentation des dépenses de recherche des entreprises. Le principal soutien fiscal est apporté par le crédit d’impôt recherche (CIR), complété par des dispositifs spécifiques à destination des PME, le crédit d’impôt innovation (CII), et à destination des jeunes entreprises innovantes (JEI) et jeunes entreprises universitaires (JEU). Deux autres dispositifs d’un plus faible montant concourent également à l’objectif d’augmentation de la dépense intérieure de recherche en ciblant les établissements publics scientifiques.
 
@@ -2528,7 +2398,6 @@ Parmi ceux-ci, trois dispositifs ciblent l’augmentation des dépenses de reche
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 133 -->
 
 ##### 1 - Le crédit d’impôt à la recherche, principale dépense fiscale rattachée à titre principal à la MIRES et dont l’évaluation est globalement positive pour les PME
 
@@ -2545,7 +2414,6 @@ Le CIR, créé en 1983 et réformé profondément de 2004 à 2008, est devenu la
 Le montant du crédit d'impôt recherche demeure difficile à anticiper : la dépense fiscale dépend de la dynamique de la créance, mais aussi de l'impôt sur les sociétés et des demandes de remboursement immédiat des entreprises, dont les règles ont varié depuis 2008, notamment durant le plan de relance de 2009 -2010, puis avec la généralisation aux PME (au sens communautaire) de la possibilité d'un remboursement immédiat. La part des entreprises bénéficiaires du droit au remboursement immédiat et en demandant l'application peut en effet fluctuer selon les exercices et expliquer les variations de la dépense fiscale constatées en exécution.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Le CIR profite majoritairement aux grandes entreprises qui déclarent en volume le plus de dépenses de R&D : celles-ci représentaient 3 % des bénéficiaires en 2019 et ont reçu 45 % de la créance totale, alors que les PME représentaient 83 % des bénéficiaires et en ont reçu 28 % des créances. En termes sectoriels, l’industrie a représenté 61,4 % de la créance de CIR en 2019 contre 36,2 % pour les activités de service143.
 
@@ -2568,7 +2436,6 @@ Pour 2021, le montant prévisionnel de CIR est de 6,5 Md€. La baisse par rappo
 143 MESRI-DGRI-Sittar, GECIR juin 2021 (données provisoires) et Insee, répertoire Sirene.
 
 <!-- p. 135 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 135 -->
 
 ###### constatée à fin 2020, ce qui restreint l’ampleur des imputations et restitutions concernant ces millésimes sur les années suivantes.
 
@@ -2593,7 +2460,6 @@ Pour 2022, il est attendu un rebond de la dépense de CIR au même niveau que 20
 144 Cf. graphique n°1 en annexe 7. 145 Dans le cadre de la crise sanitaire, le ministère de l’économie, des finances et de la relance avait ouvert la possibilité pour les entreprises éligibles (PME, start-up et/ou jeunes entreprises innovantes (JEI)) de demander, sans attendre le dépôt de la déclaration de résultat (« liasse fiscale »), le remboursement anticipé de la créance de CIR 2019. L’effet s’était fait instantanément ressentir sur la vitesse de restitution du CIR qui avait connu un pic du fait de cette mesure au 1er semestre 2020.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ###### Un dispositif réformé en 2021
 
@@ -2606,7 +2472,6 @@ L'impact financier de cette suppression, sous l’hypothèse d’une assiette co
 146 Cette mesure avait été préconisée par la Cour des comptes dans son rapport en 2013 sur « l’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche » : recommandation n °14 : « […] suppression du doublement d’assiette pour la recherche partenariale ». 147 Cf. exposé des motifs de l’article 8 du projet de loi de finances pour 2021. 148 Dépenses engagées à partir de 2022. Nb : le CIR est imputé sur l’impôt sur les bénéfices dû par le contribuable au titre de l’année au cours de laquelle il a exposé les dépenses ouvrant droit au crédit d’impôt (au titre de N) et au titre des trois années suivantes (N+1 à N+3), en application des articles 199 ter B et 220 B du CGI.
 
 <!-- p. 137 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 137 -->
 
 cette perte. La direction du budget considère que cette évaluation est contestable car elle ne tient pas compte d’un potentiel effet d’aubaine de l’actuel doublement d’assiette, qui serait, selon la direction, lié au fait que dans certains domaines de recherche, seul un nombre restreint d’organismes de recherche intervient et sont en capacité de répondre aux demandes des entreprises, comme dans le cas de la recherche nucléaire.
 
@@ -2623,7 +2488,6 @@ En mars 2019, la commission nationale d’évaluation des politiques d’innovat
 150 Rapport n° 2010M03502 de septembre 2010. 151 Études portant sur l’impact économique du CIR en termes de croissance économique, de création d’emploi, d’attractivité du territoire pour les talents, la pour appréhender l’efficacité réelle de ce dispositif fiscal. Les résultats ont été rendus publics en juin 2021 par un second avis du CNEPI fondé sur les conclusions du rapport de l’Institut des politiques publiques remis en mai 2021 et une méthodologie comprenant certaines limites (difficulté de constitution d’un contrefactuel, estimations sur la base de données anciennes, etc.).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ###### Les principales conclusions de ces dernières études de 2021 sont les suivantes152 :
 
@@ -2642,7 +2506,6 @@ Interrogée sur les éventuelles autres modifications qui pourraient être appor
 recherche et la production ; l’impact du CIR sur l’entrée de nouvelles entreprises dans l’activité de R&D. 152 Voir compléments en annexe.
 
 <!-- p. 139 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 139 -->
 
 (CPO) considère de son côté que le CIR est « un instrument perfectible » en se référant à des études de l’OCDE qui indiquent que « les incitations fiscales à la dépense de R&D sont plus efficaces sur les entreprises qui effectuent peu de R&D que sur celles qui en effectuent beaucoup » et qui « recommande, en conséquence, de plafonner les dispositifs tels que les crédits d’impôt ». Le CPO conclue que « les résultats nuancés du CIR plaident pour une réflexion sur la place qu’il occupe dans la politique française de soutien à l’innovation ».
 
@@ -2657,7 +2520,6 @@ En décembre 2019, le plan d’évaluation du CII mené par l’Institut nationa
 153 Source : MESRI-DGRI-Sittar, GECIR juin 2021 (données provisoires) et Insee, répertoire Sirene. 154 Simon Bunel et Benjamin Hadjibeyli, Evaluation du Crédit d’impôt innovation, Document de travail de l’Insee N°G2019/12, 3 décembre 2019.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### sur l’emploi des bénéficiaires du CII, ainsi qu’un effet positif à moyen terme sur le chiffre d’affaires.
 
@@ -2672,7 +2534,6 @@ Cette dépense fiscale représente un faible montant de 12,5 M€/an en moyenne 
 155 Adoptée le 31 décembre 2021. 156 Cette suppression répond également selon le MESRI à une exigence de la Commission européenne en la matière. 157 S’applique aux entreprises existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2022.
 
 <!-- p. 141 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 141 -->
 
 ###### des exonérations de charges sociales dont le montant prévisionnel pour 2021 est de 235 M€158.
 
@@ -2689,7 +2550,6 @@ Bornée dans le temps, cette dépense fiscale est a priori vouée à disparaîtr
 160 INSEE Analyses, n°68 – octobre 2021. 161 Amendement I-1248 rectifié.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ##### 4 - La réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation (FCPI)
 
@@ -2708,7 +2568,6 @@ Les différentes évaluations des aides publiques à l’innovation convergent p
 162 12 000 € pour une personne seule, 24 000 € pour un couple. 163 Cf. rapport de la Cour des comptes de mai 2021 « Les aides publiques à l'innovation des entreprises ».
 
 <!-- p. 143 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 143 -->
 
 France se classait en 2021 au 10ème rang en termes d’innovation mais au 31ème rang en ce qui concerne les collaborations entre industrie et universités en matière de R&D. Les questions de propriété intellectuelle restent souvent une source de tension entre industriels et laboratoires publics de recherche. Pour y remédier, la loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 vise notamment à favoriser la diffusion de la recherche dans l’économie. À ce titre, elle a assoupli le régime du chercheur-entrepreneur, prévu des mécanismes de soutien à la recherche partenariale et simplifié les régimes de cumul d’activité. L’impact de ces mesures nouvelles devra être évalué dans les années à venir164. Cependant, des améliorations sont relevées notamment dans les domaines de la pré-maturation et de la maturation où les sociétés d’accélération de transferts de technologies (SATT) y ont pris une part active depuis leur création en 2012165.
 
@@ -2721,7 +2580,6 @@ En tout, quatre dépenses sur les onze encore existantes en 2021 n’ont jamais 
 164 Cour des comptes, note structurelle « Adapter la politique industrielle aux nouveaux enjeux », décembre 2021. 165 Étude nationale de Deloitte pour le réseau des SATT, « Analyse de la création de valeur financière des startups accompagnées par les SATT 2021 », novembre 2021. 166 Les dépenses n°s 140124, 300201, 120132 et 300208. Voir annexe n° 7. 167 La direction de la législation fiscale indique que le bornage du dispositif ne signifie pas nécessairement que celui-ci ne sera pas prorogé, mais il permet d’inciter le ministère responsable du programme de rattachement de la DF à mener une évaluation pour justifier de la nécessité de sa reconduction.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 pourtant 350 M€ telle qu’estimée en 2021, dont le nombre de bénéficiaires reste non déterminé, ainsi que de la dépense n° 300208 – « Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public » dont le montant est inconnu (« nc ») et le nombre de bénéficiaires non déterminé.
 
@@ -2734,7 +2592,6 @@ La direction de la législation fiscale rappelle dans sa réponse aux observatio
 168 Rapport « les droits d’inscription dans l’enseignement public » de novembre 2018.
 
 <!-- p. 145 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 145 -->
 
 sociétés mais pouvaient bénéficier dans les faits d’une tolérance administrative. La DLF n’est pas favorable à sa suppression qui pourrait avoir pour conséquence de contraindre l’État à subventionner ces organismes, compte tenu de la fiscalisation induite s’agissant des activités relevant de leurs missions de service public. En revanche, la DLF indique qu’un bornage dans le temps de la dépense fiscale pourrait être envisagé afin d’inciter le ministère de l’enseignement supérieur, de la recherche et de l’innovation à en mener une évaluation. Elle rappelle qu’en 2011 le comité d’évaluation des dépenses fiscales et des niches sociales avait mis en exergue le manque de suivi de ce dispositif et la nécessité d’en faire une évaluation approfondie, sans pour autant remettre en cause l’intention du législateur d’aménager un régime fiscal spécifique pour ces établissements.
 
@@ -2749,7 +2606,6 @@ Enfin, concernant la dépense fiscale n° 120132 - « Exonération d'impôt sur 
 169 Cf. rapport de la Cour des comptes de mai 2021 « Les aides publiques à l'innovation des entreprises » - Recommandation n° 2 : approfondir l’évaluation des aides publiques à l’innovation pour mieux analyser les impacts des différents dispositifs, suivre leur distribution territoriale et s’assurer de l’absence d’éviction des financements privés (DGE, DGRI, SGPI, France stratégie).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Projet de recommandation n° 5. (2015, reformulée en 2021, MESRI) : Borner dans le cadre d’une évaluation impérative la dépense fiscale n° 300208 – « Exonération des établissements publics de recherche, des EPES, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public » et lancer des évaluations des dépenses n° 110242 – « Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur » et n° 120132 - « Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures », dans la perspective d’une suppression éventuelle.
 
@@ -2764,7 +2620,6 @@ Les chiffres communiqués sur l’incidence budgétaire 2021 de la Covid-19 doiv
 ###### Depuis 2008, le nombre des opérateurs MIRES a été réduit, passant de 320 à 223, (- 30 % en 13 ans). L’année 2021 se caractérise cependant par une certaine stabilité, avec la création d’une nouvelle entité170 et la disparition d’un établissement en raison de sa fusion avec un opérateur existant171.
 
 <!-- p. 147 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 147 -->
 
 Les opérateurs de la mission représentent toujours plus de la moitié des opérateurs de l’État (51 % des 437 opérateurs de l’État au 1er octobre 2021), près des trois-quarts des crédits alloués sous forme de SCSP, et 64 % des emplois sous plafond des opérateurs de l'État en ETPT172.
 
@@ -2777,7 +2632,6 @@ Source : Jaune opérateurs (PLF 2022)
 170 La communauté d’universités et établissements Université Angers – Le Mans. 171 Intégration de l’école nationale d’ingénieurs de Saint-Etienne à l’école centrale de Lyon. 172 259 825 sur un total au budget général de 405 143 en LFI 2021.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Les balances comptables provisoires déposées par 182 opérateurs (sur les 223 que compte la mission) sur l’infocentre de la DGFiP permettent d’avoir une première vision de leur situation financière. Alors qu’ils étaient 41 en 2020, 30 opérateurs affichent encore un résultat préliminaire négatif pour l’exercice 2021. 72 opérateurs affichent encore un résultat dégradé par rapport à l’année précédente (ils étaient 88 en 2020 par rapport à l’année 2019), dont 39 se distinguent par une diminution supérieure à 50 % (53 en 2020). 28 opérateurs ont en revanche vu leurs ressources propres diminuer en 2021, lorsqu’ils étaient 123 en 2020.
 
@@ -2788,7 +2642,6 @@ Ces résultats semblent corroborer un impact moindre de la crise en 2021 qu’en
 En LFI 2021, les crédits ouverts au titre de la subvention pour charges de service public versée aux opérateurs du programme 150 étaient en augmentation de 266 M€ par rapport à l’année précédente (13,1 Md€ par rapport à 12,8 Md€ en 2020 en CP). Hors projets immobiliers et hors prise en compte des transferts, les moyens nouveaux accordés aux opérateurs avaient principalement vocation à financer la mise en œuvre de la loi de programmation de la recherche pour plus de la moitié (164,2 M€ en LFI), la poursuite de la mise en œuvre de la loi ORE et de la réforme des études de santé, les mesures du protocole relatif aux parcours professionnels, carrières et rémunérations (PPCR), ainsi que l’extension du dialogue stratégique de gestion (section 2.2.1.2).
 
 <!-- p. 149 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 149 -->
 
 ###### Graphique n° 28 : répartition des moyens nouveaux 2021 attribués aux opérateurs du programme 150
 
@@ -2812,7 +2665,6 @@ En exécution, la mise en œuvre de la loi de programmation de la recherche s’
 S’agissant du protocole PPCR, le financement initial inscrit en loi de finances initiale 2021 s’élevait à 12,5 M€. Les financements alloués au titre des mesures de revalorisation et de promotion ont été ventilés entre les établissements sur la base des consommations définitives observées en 2020 (ETPR) et issues de l’outil de remontée de des données de paye à façon (OREMS, données DGFiP). Le montant réparti 2021 entre établissements s’élève à 8,9 M€. Le reliquat a notamment permis d’apporter un soutien à quelques établissements.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Par ailleurs, la suite des rendez-vous salariaux de juillet 2021, un dispositif d’alignement des régimes indemnitaires entre les services déconcentrés et l’administration centrale a été mis en œuvre dans la plupart des départements ministériels en Ile-de-France. L’enveloppe budgétaire consacrée (6,5 M€ pour les établissements ayant accédé aux RCE) a été exclusivement utilisée pour l’augmentation des montants de l‘indemnité de fonctions, de sujétions et d’expertise (IFSE) servie aux agents de la filière administrative. De plus, a été décidée la revalorisation indemnitaire des médecins du travail (2,3 M€) et des assistants de service social et des conseillers techniques de services sociaux (0,6 M€).
 
@@ -2821,7 +2673,6 @@ Par ailleurs, la suite des rendez-vous salariaux de juillet 2021, un dispositif 
 Dans l’ensemble, les opérateurs de recherche qui relèvent du MESRI semblent avoir été très faiblement impactés par la pandémie voire voient leurs résultats provisoires s’améliorer considérablement en particulier s’agissant du CNRS, de l’Inserm et de l’Inrae. Un rebond important des résultats prévisionnels 2021 est constaté alors que la tendance constatée pour 2019 et 2020 en regard de l’exercice 2018 était à la baisse. Cette tendance s’explique par le fait que les produits ont largement crû en 2021 notamment pour les opérateurs actifs dans les secteurs de recherche en lien avec la crise sanitaire. (Voir tableau ci-dessous). Il convient de relever la dégradation des résultats pour l’ANR qu’il conviendra d’examiner lorsque les résultats seront définitivement connus. Il est à noter que le CEA et le CIRAD ne sont pas inclus dans cette analyse car ils ne déposent pas leurs comptes sur l’infocentre de la DGFiP.
 
 <!-- p. 151 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 151 -->
 
 <!-- tableau id=p151-t198 pages=151 -->
 - **Titre** : Tableau n° 36 : évolution pluriannuelle des résultats pour les opérateurs de recherche du MESRI 2018 -2021 (montants en M€)
@@ -2856,7 +2707,6 @@ Cette observation de meilleure performance financière apparente à ce stade, es
 ###### Le ministère suggère même, pour justifier cette augmentation des produits, qu’est intervenue une reprise des activités de recherche, amplifiée par le contexte de 2021.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ###### À contrecourant du mouvement général observé d’amélioration des résultats qui va au-delà des augmentations constatées, l’ANR connaît une dégradation de son résultat.
 
@@ -2898,7 +2748,6 @@ Cette observation de meilleure performance financière apparente à ce stade, es
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 153 -->
 
 Source : Données MESRI-DAF retraitées par le Cour.
 
@@ -2913,7 +2762,6 @@ Concernant la politique des achats, les organismes (CNRS et Amue notamment) ont 
 173 Schémas pluriannuels de stratégie immobilière. 174 Le CNES étant passé sous tutelle du ministre de l’économie, des finances et de la relance en juillet 2020, le SPSI de cet établissement sera désormais suivi par le MEFR. Concernant les SPSI des treize opérateurs du programme 172 soumis à l’obligation d’en produire un, dix ont été rédigés et rendus, parmi lesquels six ont été validés définitivement (ANR, BRGM, CEA, Génopole, Ifremer, IRD), un est validé en décembre 2021 (CIRAD), alors que deux n’ont pas été validés car la période couverte n’était pas assez prospective (CNRS et INED). L’Inrae doit pour sa part refaire un document pour l’organisme fusionné (Les SPSI de l’Inra et de l’Irstéa avaient été rejetés sur ce motif). Trois SPSI sont par ailleurs encore en cours d’élaboration : Inria et Inserm, Ipev. 175 Institut national de la santé et de la recherche médicale. 176 Institut national de recherche en sciences et technologies du numérique. 177 Centre national de la recherche scientifique. 178 Centre international de coopération en recherche agronomique. 179 Institut national de recherche pour l’agriculture, l’alimentation et l’environnement.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ###### chaque établissement lors de l'attribution et du suivi de l'exécution des marchés.
 
@@ -2936,7 +2784,6 @@ L’année 2021 est marquée également pour les opérateurs de recherche par la
 ###### L’augmentation sur les quatre dernières années de la masse salariale en CP des opérateurs relevant du programme 172 est de + 7,5 %.
 
 <!-- p. 155 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 155 -->
 
 Le rendez-vous salarial de juillet 2021 n’a pas eu de traduction dans les organismes de recherche. Les mesures concernent en effet des corps qui ne sont pas représentés dans ces établissements. Le protocole relatif aux parcours professionnels, carrières et rémunérations (PPCR) est mis en œuvre dans les EPST et le financement cumulé versé aux organismes depuis 2016 a été de 109 M€ soit, en 2021, +2.7 M€ par rapport à la LFI 2020.
 
@@ -2966,7 +2813,6 @@ La loi de programmation de la recherche s’est traduite par un financement comp
 Lors de la réunion de présentation du CRG n° 2 du 11 octobre 2021, le ministère a indiqué que la situation financière des établissements ne s’était pas autant dégradée que prévu en 2020, même si certaines dépenses nouvelles ont été financées par redéploiement (augmentation des dépenses d’équipements informatiques et numériques pour assurer la continuité de l’activité d’enseignement en contrepartie d’une diminution des dépenses de déplacements, séminaires internationaux…).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Les modalités générales de répartition des dotations aux opérateurs n’ont pas évolué en 2021 et n'évolueront pas en 2022, les modalités de la répartition marginale des compléments de subvention sont calculées pour compenser partiellement l’augmentation des effectifs étudiants et l’évolution de la masse salariale des agents contractuels sur budget (ACB).
 
@@ -2975,7 +2821,6 @@ Cependant, sur la partie « recherche » de la dotation, trois indicateurs perme
 D’après les données non fiabilisées à la date de clôture de l’instruction, le ministère de l’agriculture et de l’alimentation ne signale pas de difficultés financières sur les opérateurs relevant du programme 142. Pour VetAgroSup, il y aurait eu un effet d’aubaine avec les recettes liées aux activités de tests Covid avec un remboursement par la sécurité sociale quatre fois supérieur aux coûts.
 
 <!-- p. 157 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 157 -->
 
 <!-- tableau id=p157-t198 pages=157 -->
 - **Titre** : Tableau n° 39 : subventions pour charges de service public allouées aux opérateurs relevant du programme 142 en 2021
@@ -3016,7 +2861,6 @@ Les établissements d’enseignement supérieur agricole du MAA n’ayant pas ac
 Sur leur budget, les établissements portent la seule masse salariale des contractuels sur budget (ACB). La réévaluation de la rémunération de certains d’entre eux (équivalent GVT) a été prise en charge pour partie via une augmentation des SCSP allouées en 2021, les établissements devant
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### dégager des ressources propres ou prendre des mesures en gestion pour en financer la totalité.
 
@@ -3037,7 +2881,6 @@ De même, un transfert180 est intervenu en fin de gestion en provenance du progr
 [^180]: 180 Décret n° 2021-1598 du 8 décembre 2021.
 
 <!-- p. 159 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 159 -->
 
 ###### 2021, avec le transfert sur titre 3 de la masse salariale de titre 2 (94,1 M€) du Groupe Mines Télécom.
 
@@ -3060,7 +2903,6 @@ En matière de gestion des emplois, IFPEN a décidé, dès le mois de mai 2020 e
 ###### Concernant les crédits de la mission Plan de relance, l’IFPEN a déposé 9 projets dans le cadre de la mesure de préservation de l’emploi opérée par l’ANR. Les 9 projets ont été acceptés, pour un montant total de subventions demandé de 1,2 M€. En 2021, IFPEN a perçu 0,2 M€.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Concernant, enfin, la situation de l’Institut de radioprotection et de sûreté nucléaire (IRSN), n’a pas rencontré de difficulté financière particulière en 2021. L’IRSN intervient néanmoins dans un contexte qui reste marqué par une forte demande d’expertise dans ses différents champs d’intervention.
 
@@ -3075,7 +2917,6 @@ Conformément à l’article L.841-5 du code de l’éducation, la CVEC doit fin
 ###### Depuis 2019, le plafond applicable au produit de la CVEC est relevé chaque année. La loi de finances pour 2021 fixe ce montant à 150 M€.
 
 <!-- p. 161 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 161 -->
 
 Au titre de l’exercice 2021, la collecte s’est élevée à 155 M€, entraînant le reversement par le CNOUS de 4,71 M€ au budget général de l’État en toute fin d’année. En 2021, comme l’année précédente, une partie de la CVEC a été utilisée pour accompagner et soutenir les étudiants fragilisés en raison de la crise sanitaire. En 2021, le montant de CVEC exceptionnellement utilisé par les établissements pour soutenir les étudiants dans le contexte de crise sanitaire est estimé à 9 M€ par le ministère (entre le 1er janvier 2021 et le 8 octobre 2021) et à 7,7 M€ s’agissant des dispositifs propres au CNOUS.
 
@@ -3088,7 +2929,6 @@ Dans les NEB des exercices 2018 et 2019, la Cour avait insisté sur la nécessit
 181 La période couverte s’arrête au 31 décembre 2019.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ###### portant sur les deux premières années de collecte constitue une évolution positive, elle constate que le suivi de l’usage de la CVEC reste incomplet.
 
@@ -3107,7 +2947,6 @@ Ces fonds n’échappent pas aux critiques d’ordre général visant les FSPJ. 
 182 Les FSPJ sont des véhicules financiers contrôlés par l’État dont la gestion est confiée à un tiers. L’État a confié la gestion de ces fonds sans personnalité juridique à des acteurs de natures diverses. Ces fonds recouvrent des situations variées, mais ont en commun que tout ou partie de leurs recettes ou de leurs dépenses, qui pourraient ou devraient s’exécuter au sein du budget de l’État, ne sont plus retracées entièrement ou fidèlement dans la comptabilité des opérations budgétaires.
 
 <!-- p. 163 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 163 -->
 
 De façon générale, la Cour estimait nécessaire une remise en ordre des FSPJ. En vue d’un retour éventuel vers le budget de l’État, la Cour indiquait en particulier que les conventions relatives aux FSPJ créés pour les PIA et le plan très haut débit devraient désormais s’inscrire dans le cadre créé par la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises. Celle-ci a considérablement élargi la possibilité de confier, par des conventions, à un organisme tiers, public ou privé, l'encaissement de recettes ou le paiement de dépenses. Conclues après avis conforme du comptable public, ces conventions doivent prévoir la réintégration dans sa comptabilité des opérations effectuées sous mandat.
 
@@ -3120,7 +2959,6 @@ Comme indiqué dans le projet annuel de performance du programme 425 - Financeme
 La rationalisation engagée par le PIA 4 n’est cependant pas parvenue à son terme en laissant les actions financées par le FII à part, ce qui nuit à l’unité budgétaire et à l’exhaustivité de l’information du Parlement sur des actions cofinancées par plusieurs sources.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### Graphique n° 29 : financement des aides à l’innovation avant et après le PIA4
 
@@ -3129,7 +2967,6 @@ Source : SGPI
 ###### Un bilan financier du FII pour les années 2018 à 2021 est présenté dans le tableau ci-après.
 
 <!-- p. 165 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 165 -->
 
 <!-- tableau id=p165-t186 pages=165 -->
 - **Titre** : Tableau n° 40 : bilan financier du FII des exercices 2018 à 2021
@@ -3164,7 +3001,6 @@ Source : SGPI
 La programmation des engagements du FII pour 2022, adoptée au conseil d’administration de l’EPIC Bpifrance en décembre 2021, s’élève à 165 M€ dont 25 M€ sur le plan Nano 2022 et 140 M€ sur les aides à l’innovation et aides « deep tech ».
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Par ailleurs, en 2021, le seul fonds sans personnalité juridique direct du programme 192 est le Fonds unique interministériel (FUI) des pôles de compétitivité. Le FUI finançait les projets collaboratifs labellisés par les pôles de compétitivité. Dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements de l’État soutenant les projets collaboratifs de R&D (FUI, fonds Projets Structurants Pour la Compétitivité) ont été regroupés dans une enveloppe unique au sein du Programme d’investissements d’avenir (PIA) à compter de 2019. Dans ce contexte, le FUI a été mis en gestion extinctive sur le programme 192. 56,2 M€ en LFI 2021 (CP) étaient maintenus afin d’effectuer les versements aux partenaires des projets sélectionnés dans le cadre des appels à projets du FUI engagés sur le programme 192 jusqu’en 2018 (restes à payer).
 
@@ -3179,7 +3015,6 @@ Il regroupe les volets « sociétés d’accélération de transfert de technolo
 -Volet « société d'accélération de transfert de technologie » 863 M€ (suite à des redéploiements) venant du PIA 1 en fonds propres et quasi-fonds propres. Au 31 décembre 2021, ont été décaissés au titre de l’apport en capital (pour l’ensemble des actionnaires) et des apports en compte
 
 <!-- p. 167 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 167 -->
 
 ###### courant d’associés (CCA) ou recapitalisation, un total de 759 811 668 €. Au total, sur les SATT, 794 396 783 € ont été décaissés.
 
@@ -3206,7 +3041,6 @@ Les quatre programmes d’investissements d’avenir (PIA) constituent une sourc
 L’ensemble des crédits budgétaires a été voté en AE et CP sur des programmes éphémères au sein de plusieurs missions, principalement Recherche et enseignement supérieur, Économie et Écologie, développement et mobilité durables, et versé aux opérateurs du PIA dès les premières années. Les AE=CP ont été respectivement ouverts par la loi de finances rectificative pour 2010 et la loi de finances initiale pour 2014 et sont aujourd’hui entièrement consommées d’un point de vue budgétaire.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ###### Le tableau ci-après présente l’évolution des enveloppes de crédits des PIA 1&2 sur le périmètre MIRES. Le total est de 27,47 Md€ à fin 2021, dont 22,5 Md€ au titre du PIA 1 et 4,98 Md€ au titre du PIA 2.
 
@@ -3234,7 +3068,6 @@ L’ANR est également un opérateur majeur du 3ème volet du programme d’Inve
 183 Cf. liste des conventions dans la NEB PIA 2021.
 
 <!-- p. 169 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 169 -->
 
 <!-- tableau id=p169-t198 pages=169 -->
 - **Titre** : Tableau n° 42 : enveloppe allouée à l’ANR dans les actions des PIA 3 et 4 (AE en M€ au 31 décembre 2021)
@@ -3263,7 +3096,6 @@ Une refonte globale de la méthode de facturation des frais de gestion dans le c
 184 Son plafond d’emplois financé par l’État via sa SCSP a été relevé à hauteur de 39 ETPT en 2016 + 5 ETPT (intégrés au plafond de l’agence par la LFI 2017, était auparavant remboursés par le SGPI.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ###### Chaque convention passée avec les bénéficiaires sélectionnés dans le cadre des appels à projets, fait l’objet d’un suivi propre.
 
@@ -3284,7 +3116,6 @@ En revanche, elle relève un bilan plus en retrait en termes de performance pour
 ###### - mieux articuler le PIA avec la politique universitaire française qui doit trouver une concrétisation par l’articulation PIA/LPR ;
 
 <!-- p. 171 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 171 -->
 
 ###### - intégrer davantage les enjeux économiques dans les stratégies de recherche des universités ;
 
@@ -3305,7 +3136,6 @@ L’action 03 « Équipements structurants de recherche » (ESR) est dotée de 1
 S’agissant du programme 422 - Valorisation de la recherche, l’action 05 « Accélération du développement des écosystèmes d’innovation performants », comprend 4 volets : accélération des SATT (200 M€), recherche hospitalo-universitaire (95 M€), technologies numériques (688 M€ dont 98 M€ pour le plan Nano 2017, 200 M€ sur le programme 876 - Prêts octroyés dans le cadre des programmes des investissements d’avenir  368 M€ pour le plan Nano 2022 et 22 M€ pour le calcul intensif) et transports et mobilité durables (125 M€). La forte augmentation des CP sur l’action 05 s’explique principalement par la montée en puissance du financement PIA à partir de 2021 du plan Nano 2022 à hauteur de 110 M€ (besoin de 237 M€ en 2022 permettant de clôturer l’action).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Pour rappel, le plan Nano 2022 est doté de 368 M€ en subventions et de 200 M€ en prêts portés par le programme 876 précité du compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés. 215 M€ sont décaissés au troisième trimestre 2021. 126 M€ ont été versées pour le P876 entre 2020 et 2021. Des interrogations persistent sur de possibles phénomènes de substitution entre les financements du plan Nano 2022 d’autant plus que le PIA 4 articule les crédits de la mission Investissements d’avenir avec les subventions financées par le FII.
 
@@ -3324,7 +3154,6 @@ L’année 2021 a marqué la mise en place d’un quatrième volet du programme 
 185 Cf. NEB Investissements d’avenir 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 173 -->
 
 ###### sélection de secteurs stratégiques ou technologies émergentes, prioritaires pour la compétitivité de notre économie, la transition écologique et la souveraineté sous forme de stratégies d’accélération.
 
@@ -3345,7 +3174,6 @@ Concrètement, la majorité des crédits (à hauteur de 3 Md€) est destiné à
 ###### 5,5 Md€ de crédits au sein du PIA 4 sont fléchés dans le cadre du Plan « France Relance » vers le soutien et le développement de l’enseignement supérieur et de la recherche. Cette enveloppe globale se répartit comme suit186 :
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 -Une enveloppe de 3,1 Md€ « stratégies nationales » au titre du volet « dirigé » du PIA 4 (programme 424), destinée à soutenir et transformer les écosystèmes d’enseignement supérieur, de recherche et d’innovation en poursuivant et amplifiant la transformation des sites académiques et renforçant l’effort de transfert technologique.
 
@@ -3362,7 +3190,6 @@ En termes d’avancement, ce volet a organisé une première vague de l’appel 
 187 15 lauréats retenus, cf. annexe 6.
 
 <!-- p. 175 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 175 -->
 
 ##### 3 - L’exécution budgétaire du PIA 4 en 2021
 
@@ -3383,7 +3210,6 @@ Si le PIA n’était pas conçu pour apporter une réponse de court terme, il a 
 - Un appel à projets (AAP) pour développer des solutions thérapeutiques contre la Covid-19 dans le cadre de l’action « Soutien à l’innovation collaborative » du PIA 3. Le gouvernement a souhaité soutenir les entreprises et partenaires publics qui proposent des solutions thérapeutiques contre la Covid-19, en finançant des essais cliniques sur le sol français, jusqu'à 50 millions d'euros par projet. 9 projets ont été sélectionnés pour un montant d’aide de 130 M€. Ils réunissent 21 partenaires (neuf entreprises et 15 laboratoires /structures hospitalières). Ils sont à ce jour contractualisés et en cours de mise en œuvre.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 - Un appel à manifestation d'intérêt (AMI) intitulé « capacity building » a été lancé afin d'identifier et de soutenir les projets innovants dont le potentiel repose sur le développement de nouvelles capacités de fabrication en France, de production de médicaments impliqués dans la prise en charge des patients atteints de la Covid-19. Au total sur 2020 et 2021, 17 projets ont été financés pour 165 M€ dans le cadre de cette action. La nouvelle vague lancée en 2021 est à présent financée par le volet « dirigé » du PIA 4.
 
@@ -3392,7 +3218,6 @@ Si le PIA n’était pas conçu pour apporter une réponse de court terme, il a 
 En outre, un AAP intitulé « Hybridation des formations de l’enseignement supérieur » a permis de répondre aux conséquences de la crise. Il s'est inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires, notamment de confinement total ou partiel, liées à la lutte contre la Covid 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. La rapidité d’exécution de cet AAP a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020-2021. 15 lauréats vont bénéficier d’une aide de 21,7 M€.
 
 <!-- p. 177 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 177 -->
 
 ## VI - Le plan « France relance »
 
@@ -3403,7 +3228,6 @@ Le ministère de l’enseignement supérieur, de la recherche et de l’innovati
 188 Source : Jaune budgétaire 2022 « Rapport sur les politiques nationales de recherche et de formations supérieures ».
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Source : Dossier de presse France relance « 1 an d’actions dans l’enseignement supérieur, la recherche et l’innovation » - septembre 2021.
 
@@ -3424,7 +3248,6 @@ D’autres mesures du plan « France relance » concernent des programmes de la 
 189 Rénovation énergétique des bâtiments publics, soutien au secteur spatial et financement de la recherche duale en matière spatiale, formation sur les métiers d’avenir, renforcement des moyens de l’Agence nationale de la recherche (ANR), programme d’investissement dans les compétences/digitalisation de la formation, ticket de restaurants universitaires à 1 €, augmentation de la dotation du fonds de garantie des prêts étudiants par l’État, etc.
 
 <!-- p. 179 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 179 -->
 
 ###### Tableau n° 43 : liste des actions du plan « France relance »
 
@@ -3458,7 +3281,6 @@ D’autres mesures du plan « France relance » concernent des programmes de la 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 <!-- tableau id=p180-t200 pages=180 -->
 - **Titre** : Tableau n° 44 : crédits de paiement exécutés par programme de la mission Plan de relance au profit de l’ESR
@@ -3483,7 +3305,6 @@ Le graphique ci-après illustre la consolidation des montants de crédits budgé
 Source : Cour des comptes d’après les documents annexés aux lois de finances, de Chorus et des données du MESRI. Note : les montants au titre du PIA sont la moyenne annuelle des décaissements observés depuis 2010 en matière de soutien à l’enseignement et à la recherche et de valorisation de la recherche.
 
 <!-- p. 181 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 181 -->
 
 ###### Toutefois le graphique ci-dessus ne rend pas compte de la totalité de la dépense publique en matière d’ESR.
 
@@ -3496,7 +3317,6 @@ Il exclut en revanche d’autres dépenses du budget de l’Etat consacrées à 
 191 Selon le Jaune 2022, le MESRI représenterait en données provisoires 2020, 49,8 % de la dépense intérieure d’éducation pour l’enseignement supérieur, le MENJS 10,3 %, les autres ministères 6,3 %, les collectivités territoriales 8,6 %, les autres administrations et l’Union européenne 4,2 %, les entreprises et autres financeurs privés 11,6 %, et les ménages 9,3 %.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : estimation de la dépense consolidée de l’État en matière de recherche et d’enseignement supérieur (en M€ de CP exécutés au titre 2021, sauf précision contraire)
 
@@ -3509,7 +3329,6 @@ L’exécution cumulée du budget de la MIRES, des crédits de la mission Plan d
 192 Données d’exécution 2021 comprenant les fonds de concours.
 
 <!-- p. 183 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 183 -->
 
 # ANNEXES
 
@@ -3529,7 +3348,6 @@ L’exécution cumulée du budget de la MIRES, des crédits de la mission Plan d
 <!-- /sommaire -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -3548,7 +3366,6 @@ L’exécution cumulée du budget de la MIRES, des crédits de la mission Plan d
 - Cour des comptes, Communication à la commission des finances du Sénat, L’enseignement supérieur en arts plastiques, décembre 2020, disponible sur www.ccomptes.fr
 
 <!-- p. 185 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 185 -->
 
 ###### Cour des comptes, Communication au comité d’évaluation et de
 
@@ -3658,7 +3475,6 @@ remontées par les établissements est actuellement en cours, conformément aux 
 ###### * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ### Annexe n° 3 : : mesures en budgétisation initiale 2021
 
@@ -3681,7 +3497,6 @@ Les mouvements de transfert relatif au titre 2 représentent – 213 ETPT. Ces m
 Le solde des mesures de périmètre et de transfert est de - 2,7 M€ et se décompose entre une mesure de périmètre entrant de + 3 M€ relatif à la reprise des missions de l’Institut national de la transfusion sanguine (INTS) à l’occasion de sa dissolution par l’Institut national de santé et de recherche médicale (Inserm), et de diverses mesures de transfert sortants pour un total de - 5,7 M€, dont la principale concerne le remboursement des mises à dispositions vers les délégations régionales académiques à la recherche et à l'innovation (DRARI) prises en charge par le programme 214 - Soutien de la politique de l'éducation nationale.
 
 <!-- p. 195 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 195 -->
 
 ###### Pour le programme 193 - Recherche spatiale
 
@@ -3704,7 +3519,6 @@ Un transfert de - 112,9 M€ en AE et CP sur le programme 192 - Recherche et ens
 ###### 2. Détail des amendements apportés lors du débat parlementaire apportés lors du débat sur le PLF 2021
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 <!-- tableau id=p196-t188 pages=196 -->
 - **Titre** : Tableau n° 1 : évolution des crédits PLF-LFI 2021
@@ -3730,7 +3544,6 @@ Un transfert de - 112,9 M€ en AE et CP sur le programme 192 - Recherche et ens
 194 La ligne « Investissement supérieur public HCPER » a été minorée de 386 453€ en AE et 378 183 € en CP, et la ligne « Établissements supérieurs publics CPER » de 408 290€ en AE et 416 560€ en CP.
 
 <!-- p. 197 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 197 -->
 
 ###### -Concernant le P 150
 
@@ -3757,7 +3570,6 @@ Un transfert de - 112,9 M€ en AE et CP sur le programme 192 - Recherche et ens
 Au titre du programme 150 - Formations supérieures et recherche universitaires , la LFI présente une hausse de 0,7 M€ en AE et  69 M€ en CP liée à la poursuite à la fois de la mise en œuvre du protocole PPCR « parcours professionnels, carrières et rémunérations » (+ 15 M€), de la loi ORE, orientation et réussite des étudiants (+ 54 M€), de la réforme des études de santé avec le lancement du 2ème cycle (+ 19 M€), hausse compensée par un recul des dépenses immobilières en raison du lancement d’une nouvelle génération de CPER dont l’impact budgétaire ira grandissant les années suivantes. (- 19 M€).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ###### Au titre du programme 231 - Vie étudiante, la hausse globale tendancielle de 56,7 M€ en AE et 54,2 M€ en CP est relative à la hausse du nombre de boursiers sur critères sociaux (+ 51 M€) et à la titularisation des personnels ouvriers du réseau des œuvres universitaires et scolaires (+ 6 M€).
 
@@ -3778,7 +3590,6 @@ La principale mesure nouvelle est l’augmentation de moyens à hauteur de + 224
 195 Depuis la rentrée 2018, les établissements publics relevant de l’enseignement supérieur agricole accueillent un nombre croissant d’étudiants (+20 % d’augmentation des effectifs étudiants dans les cursus de vétérinaire, ingénieurs, paysagistes sur la mandature 2017-2022, qui dans le cursus vétérinaire s’ajoutent aux augmentations de la précédente mandature pour représenter une hausse sur 8 ans de + 35 % du nombre d’étudiants vétérinaires dans les écoles nationales vétérinaires).
 
 <!-- p. 199 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 199 -->
 
 ###### Au titre du programme 193 - Recherche spatiale
 
@@ -3813,7 +3624,6 @@ Cet accroissement de 5,1 Md€ de crédits budgétaires pour la MIRES ne sera pa
 197 D’après l’INSEE, le PIB de la France pour 2018 s’élève à 2 353,1 Md€ (https://www.insee.fr/fr/statistiques/4238363). Un point de PIB représente donc 23,5 Md €. Pour 2018, le SIES du MESRI a estimé la DIRD à 51,8 Md€, dont 17,9 Md€ pour la DIRDA (cf. note flash n° 15 de septembre 2020). L’écart à la cible fixée par la LPR est donc de l’ordre de 5,6 Md€, un montant en deçà des 5,1 Md€ de CP supplémentaires programmés à l’horizon 2030 par la LPR.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ### Annexe n° 4 : : mouvements en cours de gestion 2021
 
@@ -3856,7 +3666,6 @@ Cet accroissement de 5,1 Md€ de crédits budgétaires pour la MIRES ne sera pa
 ###### La mise en réserve initiale s’est réalisée ainsi qu’il suit pour les programmes 150, 231 ,172 et 193 :
 
 <!-- p. 201 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 201 -->
 
 <!-- tableau id=p201-t198 pages=201 -->
 - **Titre** : Tableau n° 4 : évolution de la mise en réserve initiale de crédits en AE/CP entre 2020 et 2021
@@ -3906,7 +3715,6 @@ Le décret n° 2021-84 du janvier 2021 portant transfert de crédits a accordé 
 ###### Le décret n° 2021-831 du 28 juin 2021 portant transfert de crédits a majoré les crédits du programme de 865,9 k€ en AE/CP.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 Le décret de transfert n° 2021-1509 du 19 novembre 2021 acte le transfert sortant de 10,88 M€ en AE et 4,5 M€ en CP vers le programme 425 Financement structurel des écosystèmes d’innovation de la mission Investissements d’avenir.
 
@@ -3935,7 +3743,6 @@ Le programme a reçu des crédits en provenance du programme 362 - Écologie de 
 ###### Concernant les transferts du programme 142 :
 
 <!-- p. 203 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 203 -->
 
 S’agissant des crédits hors titre 2, dans le cadre du versement de « l’indemnité inflation » aux élèves boursiers de l’enseignement supérieur agricole, le décret n° 2021-1598 du 8 décembres 2021 portant transfert de crédits a autorisé le transfert de 415 600 € en provenance du programme 231 - Vie étudiante au titre de l’indemnité inflation pour les 4 156 élèves boursiers de l’enseignement supérieur agricole.
 
@@ -3958,7 +3765,6 @@ S’agissant des crédits hors titre 2, dans le cadre du versement de « l’ind
 ###### Un décret d’annulation du 1er février 2022 a annulé des crédits 2021 sur le programme 172 à hauteur de 6 566 € en AE/CP.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ### Annexe n° 5 : : les mouvements de fin de gestion et l’analyse de la soutenabilité de la trajectoire budgétaire
 
@@ -3977,7 +3783,6 @@ Les RAP correspondent à l’ensemble cumulé des AE consommées à date qui n�
 [^198]: 198 L’article 94 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique prévoit à cet effet que la soutenabilité de la programmation budgétaire au regard de l’autorisation se vérifie si dépenses obligatoires et dépenses inéluctables sont couvertes, si les documents de programmation et de répartition des crédits sont cohérents, et si les conséquences budgétaires de cette programmation sur les exercices ultérieurs sont appréciées. 199 Source : Fipeco, fiche consacrée à la soutenabilité des finances publiques. 200 Les engagements qui ne donneront pas lieu à des services faits n’auront pas à être payés.
 
 <!-- p. 205 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 205 -->
 
 distinction entre DF et CAP201 tient au fait que la facture correspondant au service fait n’a pas encore été reçue dans le cas des seules CAP. Les CAP, et a fortiori les DF, donneront nécessairement lieu à des reports de charges et d’ouverture de CP sur le budget suivant dans la mesure où ces charges constituent des dettes certaines et exigibles à court-terme qui relèvent de la catégorie des dépenses obligatoires202. Il s’en suit que les CAP et les DF de 2020 sont nécessairement venues grever le budget de 2021.
 
@@ -3996,7 +3801,6 @@ La soustraction des DNF aux RAP correspond aux engagements budgétaires sans ser
 [^203]: 203 En comptabilité, une dette non-financière désigne une dette liée à des opérations courantes dont l’échéance est à moins d’un an. À l’opposé, une dette financière court sur plusieurs années.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### Au final, les reports de CP vont nécessairement correspondre à une fraction des RAP dans ses deux composantes principales (DNF à titre prioritaire et EBSSF à titre secondaire), ainsi qu’à une part des AENE.
 
@@ -4031,7 +3835,6 @@ La soustraction des DNF aux RAP correspond aux engagements budgétaires sans ser
 ###### Les reports de crédits et autres mouvements de fin de gestion
 
 <!-- p. 207 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 207 -->
 
 ###### Tableau n° 7 : synthèse des arrêtés de report 2021 vers 2022
 
@@ -4050,7 +3853,6 @@ Source : Cour des comptes – Situation au 14/02/2022
 - Un arrêté du 28 février 2022 reporte, de 2021 à 2022, 84 113 € en AE et 1 129 74 € en CP sur le programme 190.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ### Annexe n° 6 : : programmes Investissements d’avenir
 
@@ -4129,14 +3931,12 @@ Source : MESRI – Chiffres cumulés
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 211 -->
 
 ###### Tableau n° 13 : liste des 15 lauréats de la 1ère vague « Excellence sous toutes ces formes »
 
 Source : ANR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ### Annexe n° 7 : : les dépenses fiscales
 
@@ -4156,7 +3956,6 @@ Source : ANR
 204 Les dépenses fiscales pour lesquelles la fiabilité n'est pas précisée sont les dépenses non chiffrées. En effet, en l'absence de chiffrage, la fiabilité de celui-ci est sans objet.
 
 <!-- p. 213 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 213 -->
 
 <!-- tableau id=p213-t178 pages=213 -->
 - **Titre** : Tableau n° 15 : évolution des dépenses fiscales de la MIRES par programme budgétaire 2018-2021
@@ -4181,7 +3980,6 @@ En effet, deux dépenses n’ont plus d’incidence financière en 2020 : dépen
 Par ailleurs, la dépense n°140124 : Exonération des dividendes perçus par l'associé unique d'une SNUIR (IR) (art 163 quinquies C bis CGI) s’est éteinte en 2020. Les SUIR créées avant le 1er juillet 2018 bénéficiaient d’une exonération d’impôt sur les sociétés jusqu'à la clôture du dixième exercice suivant celui de leur création (CGI, art. 208 D). Par ailleurs, l’associé unique bénéficie d’une exonération d’impôt sur le revenu (ou de retenue à la source s’agissant d’un non résident) à raison des distributions effectuées par la SNUIR et prélevées sur ses bénéfices exonérés (CGI, art 163 quinquies C bis). Ce régime de faveur applicable sur une période de 10 ans s’est donc éteint naturellement sur le flux à compter de 2019.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 <!-- tableau id=p214-t159 pages=214 -->
 - **Titre** : Tableau n° 16 : ancienneté et fins programmées des dispositifs de dépenses fiscales
@@ -4203,7 +4001,6 @@ Par ailleurs, la dépense n°140124 : Exonération des dividendes perçus par l'
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 215 -->
 
 <!-- tableau id=p215-t164 pages=215 -->
 - **Titre** : Tableau n° 17 : historique des évaluations des dispositifs de dépenses fiscales
@@ -4226,7 +4023,6 @@ Par ailleurs, la dépense n°140124 : Exonération des dividendes perçus par l'
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 <!-- tableau id=p216-t220 pages=216 -->
 - **Titre** : Tableau n° 18 : évolution des estimations du montant de la dépense fiscale relative au CIR
@@ -4261,7 +4057,6 @@ Par ailleurs, la dépense n°140124 : Exonération des dividendes perçus par l'
 205Théoriquement, le CIR de l’année N vient diminuer l’IS entre N+1 et N+4 selon les règles suivantes : i) les PME (près du tiers de la créance CIR) peuvent bénéficier d’une restitution totale en N+1, ii) les autres entreprises imputent leur créance CIR sur l’IS des années N+1 à N+3 (par ordre de priorité) avec un reliquat restitué en N+4. Par ailleurs, il est fait l’hypothèse que le reliquat de créance non consommé au terme de N+6 est considéré comme jamais consommé.
 
 <!-- p. 217 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 217 -->
 
 ###### coût observé de la dépense fiscale pour 2020 (7,5 Md€). Celui-ci concerne les millésimes de créances de 2014 à 2019.
 
@@ -4270,7 +4065,6 @@ Par ailleurs, la dépense n°140124 : Exonération des dividendes perçus par l'
 Source : Direction de la législation fiscale.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ### Annexe n° 8 : : dépenses supplémentaires et moindres dépenses liées à la crise sanitaire
 
@@ -4289,7 +4083,6 @@ Source : Direction de la législation fiscale.
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 219 -->
 
 <!-- tableau id=p219-t164 pages=219 -->
 | Numéro Progr. | Intitulé de la dépense | Montant de CP 2020 (M€) | Montant de CP 2021 (M€) |
@@ -4333,7 +4126,6 @@ Source : Direction de la législation fiscale.
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 <!-- tableau id=p220-t200 pages=220 -->
 - **Titre** : Tableau n° 20 : évolution 2020-2021 de l’utilisation de la taxe affectée CVEC en soutien aux étudiants en période de crise sanitaire (M€)

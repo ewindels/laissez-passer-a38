@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Depuis 2018, l’apprentissage s’ouvre -->
 
 # massivement aux formations du supérieur et des services
 

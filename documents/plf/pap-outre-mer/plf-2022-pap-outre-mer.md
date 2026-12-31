@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -128,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## OUTRE-MER
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -155,7 +153,6 @@ Pour apprécier l’évolution de l’enveloppe totale des crédits de la missio
 Déduction faite de ces éléments, le reste des crédits de la mission est en hausse de 52,6  M€ en AE et de 109 M€ en CP, attestant de la prise en compte de la dynamique de l’effort de concrétisation des projets dans les territoires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Outre-mer Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -199,7 +196,6 @@ Déduction faite de ces éléments, le reste des crédits de la mission est en h
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -231,7 +227,6 @@ Déduction faite de ces éléments, le reste des crédits de la mission est en h
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Outre-mer Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -276,7 +271,6 @@ Déduction faite de ces éléments, le reste des crédits de la mission est en h
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -302,7 +296,6 @@ Déduction faite de ces éléments, le reste des crédits de la mission est en h
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Outre-mer Mission 13 -->
 
 <!-- tableau id=p013-t168 pages=13 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -336,7 +329,6 @@ Déduction faite de ces éléments, le reste des crédits de la mission est en h
 ### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES OUTRE-MER
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -365,7 +357,6 @@ L’amélioration de la qualification professionnelle des actifs ultramarins rep
 - Les jeunes ultramarins souhaitant accéder à une offre de formation diversifiée et en adéquation avec leur projet professionnel, en dépit de l’éloignement géographique, peuvent séjourner dans l’hexagone ou à l’étranger pour améliorer leur employabilité. Le ministère des outre-mer s’appuie à cet effet sur son opérateur unique, l’Agence de l’outre-mer pour la mobilité (LADOM), qui bénéficiera, en 2022, d’un soutien budgétaire constant de 23,7 M€ d'AE et 18,5 M€ de CP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Emploi outre-mer Programme n° 138 17 -->
 
 Le programme 138 permettra aussi de doter de 2,5 M€ l’Institut de formation aux carrières administratives, sanitaires et sociales (IFCASS), chargé spécifiquement de conduire les actions de formation des jeunes ultramarins dans ces domaines.
 
@@ -382,7 +373,6 @@ Le programme 138 permettra aussi de doter de 2,5 M€ l’Institut de formation
 ### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -423,7 +413,6 @@ Période de référence : les données prises en compte pour le calcul de cet i
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 19 -->
 
 Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est identique au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
@@ -470,7 +459,6 @@ L'insertion se matérialise par l'obtention d'un contrat de travail (de CDD d'un
 Ces résultats sont recueillis par l'état-major du SMA grâce au Logiciel d’Administration et de Gestion Outre-mer Nouvelle génération (LAGON), système d’information (SI) déployé dans les unités du SMA et devenu le SI métier de référence depuis le 1 er janvier 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les données sont saisies par les régiments responsables de l'archivage de toutes les pièces justificatives.
 
@@ -522,7 +510,6 @@ Enfin, le sous-indicateur 2.1.2 « Taux d'insertion des volontaires féminines 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Emploi outre-mer Programme n° 138 21 -->
 
 Précisions méthodologiques
 
@@ -543,7 +530,6 @@ Comme pour le SMA, la crise sanitaire liée à la COVID-19 continue d’avoir de
 Le sous-indicateur 2.2.2 « Taux d'insertion professionnelle des bénéficiaires féminines » permet de mieux mesurer l'impact de LADOM dans le cadre de la politique de promotion de l'égalité hommes-femmes. LADOM s'est fixé, comme objectif global de faire progresser l’insertion des femmes grâce à un programme spécifique en direction des jeunes mères.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -574,7 +560,6 @@ Le sous-indicateur 2.2.2 « Taux d'insertion professionnelle des bénéficiaire
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 23 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -603,7 +588,6 @@ Le sous-indicateur 2.2.2 « Taux d'insertion professionnelle des bénéficiaire
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p024-t226 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -628,7 +612,6 @@ Le sous-indicateur 2.2.2 « Taux d'insertion professionnelle des bénéficiaire
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 25 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -659,7 +642,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 #### Non applicabilité provisoire de la TVA en Guyane et à Mayotte (710105)
 
@@ -688,7 +670,6 @@ Dans un objectif de soutien économique à des entreprises implantées dans cert
 L’article 4 de la loi n°2009-594 du 27 mai 2009 pour le développement économique des outre-mer a instauré un mécanisme d’abattement sur les bénéfices, codifié à l’article 44 quaterdecies du CGI et octroyé aux petites et moyennes entreprises établies dans les départements d’outre-mer (DOM).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Emploi outre-mer Programme n° 138 27 -->
 
 Ce dispositif a concouru à améliorer la rentabilité des entreprises des DOM. Toutefois, ce dispositif était jugé trop complexe, insuffisamment ciblé et tendait à perdre en efficacité du fait de la réduction progressive des taux d’exonération qui étaient octroyés.
 
@@ -701,7 +682,6 @@ Le dispositif s’accompagne d’un volet en matière de fiscalité directe loca
 Ce dispositif en vigueur pour les exercices ouverts depuis le 1 er janvier 2019 n’a pas pu faire l’objet d’une évaluation suffisante à ce jour, du fait de la pandémie liée à l’émergence du coronavirus ayant eu pour effet de freiner l’activité économique de manière très importante depuis mars 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -732,7 +712,6 @@ Ce dispositif en vigueur pour les exercices ouverts depuis le 1 er janvier 2019 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 29 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -773,7 +752,6 @@ L'année 2022 correspond à la première phase de mise en État du projet SMA 20
 En outre, l’année 2022 se traduit par un renforcement de l’encadrement à hauteur de +27 ETP, afin de continuer d'améliorer les conditions d'encadrement des volontaires pour consolider les acquis et terminer la mise en État du projet SMA 6000.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -825,7 +803,6 @@ Le plafond d’emplois ministériel indiqué pour le programme 138 « Emploi Ou
 Le service militaire adapté n'accueillera pas d'apprentis en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 31 -->
 
 <!-- tableau id=p031-t150 pages=31 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -875,7 +852,6 @@ Cet indicateur permet de singulariser la gestion et l’administration RH direct
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’année 2022 se traduit par la mise en État du projet SMA 2025+ qui voit les effectifs du SMA augmenter de +202 ETP.
 
@@ -927,7 +903,6 @@ Aucun crédit destiné à l’allocation d’aide au retour à l’emploi (ARE) 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 33 -->
 
 Les principaux facteurs d’évolution de la masse salariale en 2022 sont liés :
 
@@ -960,7 +935,6 @@ Précisions méthodologiques : Ces coûts moyens ont été déterminés à part
 Pour des raisons d’emplois fonctionnels, le personnel qui entre et sort des formations du SMA détient en moyenne le même niveau de grade et d’ancienneté. Les coûts moyens d’entrée et de sortie sont donc identiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -996,7 +970,6 @@ L’autre mesure catégorielle attendues pour 2022 concerne la revalorisation an
 Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L’action sociale du SMA est portée par le programme 212 « Soutien de la politique de la défense » de la mission « Défense ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1013,7 +986,6 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1048,7 +1020,6 @@ Ainsi que cela a pu être constaté au cours des exercices antérieurs et tradui
 Les restes à payer attendus portent pour l’essentiel sur les opérations d’infrastructures engagées dans le cadre de la montée en puissance du SMA ainsi que sur des suites de parcours au titre du passeport de la mobilité de la formation professionnelle (PMFP) et dans une moindre mesure sur les subventions versées dans le cadre de l'aide au fret, dont les versements interviennent pour l'essentiel la seconde année.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1082,7 +1053,6 @@ Ce dispositif a connu une importante refonte de son périmètre en 2019, et un a
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -1113,7 +1083,6 @@ De ce fait, c’est un niveau de zéro cotisations sociales patronales qui est a
 - soit relèvent des secteurs de l’environnement, de l’industrie, de l’agronutrition, des énergies renouvelables, des nouvelles technologies de l’information et de la communication, des centres d’appel, de la pêche et des cultures marines, de l’aquaculture, de l’agriculture, du tourisme (y compris les activités de loisirs s’y rapportant, du nautisme, de l’hôtellerie, de la recherche et du développement), de la presse (depuis le 1er janvier 2020) et de la production audiovisuelle (depuis le 1er janvier 2021) ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 39 -->
 
 - soit, sont situés en Guyane et exercent une activité principale relevant de l'un des secteurs d'activité éligibles à la réduction d'impôt prévue à l'article 199 undecies B du code général des impôts, ou correspondant à l'une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques.
 
@@ -1132,7 +1101,6 @@ Ce dispositif vise à favoriser la régularisation du travail non déclaré en d
 Les montants alloués pour 2022 aux compensations des exonérations de charges spécifiques à l’outre-mer s’établissent à 1 478 041 760 € en AE et CP. La baisse de 78,6 M€ de la prévision entre 2021 et 2022 est strictement liée à la crise sanitaire et au recours massif à l'activité partielle par les entreprises, notamment ultramarines.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 15,6 %
 
@@ -1158,7 +1126,6 @@ Par ailleurs, la participation au fonctionnement et à l’investissement de l'I
 Le ministère des outre-mer pilote également une politique publique en faveur de l’inclusion dans l’emploi des jeunes ultramarins par des mesures spécifiques dans les collectivités du Pacifique.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1200,7 +1167,6 @@ L’évolution de ce dispositif vers le SMA 2025+ se caractérise par 8 axes :
 - Savoir lire – écrire – compter – accéder à ses droits en ligne et surfer en sécurité sur internet. Avec un taux d’illettrisme atteignant 42 % en 2020 au sein de sa population de volontaires, il apparaît clairement qu’une réponse aux vulnérabilités passe nécessairement par un parcours dédié à l’apprentissage des savoirs de base avec un accent mis sur la lutte contre l’illectronisme compte tenu de la place centrale du numérique dans notre société.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Rallier les mineurs décrocheurs en accueillant tout au long de l’année ces jeunes identifiés par leurs lycées pour les rallier sur la voie de leurs études plutôt que de basculer vers la marginalisation et la violence.
 
@@ -1231,7 +1197,6 @@ Ces grandes orientations permettent au SMA de maintenir son haut niveau de perfo
 En cours de gestion, le BOP SMA sera abondé de fonds de concours et d’attributions de produits. Il s’agit essentiellement de subventions issues du Fonds social européen (FSE), de l’Initiative Emploi Jeunes (IEJ) et des collectivités locales. Les rattachements sont évalués à 20 M€ en AE=CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 43 -->
 
 #### Dépenses liées à la formation professionnelle :
 
@@ -1282,7 +1247,6 @@ Il s’agit des dépenses liées à la mutation des cadres affectés au SMA ains
 Cette dépense permet de financer les baux destinés à l’hébergement des agents civils et militaires d’encadrement. Ce poste de dépense augmente compte tenu de l’affectation de cadres supplémentaires en 2022 et de la création de la compagnie à Mayotte. Cette maîtrise des dépenses est due à un effort important de réhabilitation de logements domaniaux et de rationalisation du parc locatif privé afin de l’adapter au juste besoin tout en maîtrisant le coût des loyers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CATÉGORIE 32- SUBVENTION POUR CHARGES DE SERVICE PUBLIC
 
@@ -1317,7 +1281,6 @@ Les dépenses d’infrastructures se répartissent de la façon suivante (opéra
 Pour le RSMA-Guyane, il s’agira de poursuivre le projet de construction de logements domaniaux pour accueillir les nouveaux cadres (offre de location étant très faible) par la passation des marchés d'architecture. En Guadeloupe, le régiment poursuivra les études d'extension d’un bâtiment pour déplacer un plateau pédagogique qui doit permettre d’offrir aux stagiaires un cadre de formation plus adapté et aux normes, et débutera la construction de la crèche cofinancée par la CAF et le FEADER. En Nouvelle-Calédonie, la création d’un réseau courant faible sur le site de Bourail ainsi que la construction d’une clôture du site de Koumac seront initiés. Enfin, à TUBUAI, le RSMA-Polynésie procédera à l’achat de 2 villas, le manque de logement faisant là aussi fortement défaut.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 45 -->
 
 - Travaux structurants : 6,4 M€ en AE et 4,1 M€ en CP.
 
@@ -1340,7 +1303,6 @@ Les CP couvrent les restes à payer sur les acquisitions effectuées en 2021 et 
 Suite à l’annonce faite par le Président de la République, à l'occasion de son voyage en Polynésie française, du 24 au 28 juillet 2021 d’ouvrir une compagnie supplémentaire pour le RSMA de Polynésie Française à HAO (archipels des TUAMOTU : île de 1000 habitants à 950 km de Tahiti) à horizon 2022 ou au plus tard 2023, une évaluation du besoin en investissement pour 2022 est en cours par le COMSMA.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES D'INTERVENTION
 
@@ -1369,7 +1331,6 @@ Ces actions de formation en mobilité au profit des ressortissants des départem
 - l’accompagnement post-mobilité (APM) permet également au stagiaire d’assurer les dépenses liées à sa recherche d’emploi pendant une période de deux mois suivant sa sortie de formation. La stratégie de LADOM consiste à élaborer des offres de parcours qui répondent aux besoins des entreprises en termes d’emplois et de métiers en tension ou émergents selon les différentes collectivités ultramarines. L’orientation du candidat par LADOM tient compte des compétences et des motivations requises pour les métiers identifiés, avec un plan de formation adapté à chaque situation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 47 -->
 
 Les formations professionnelles en mobilité, se déclinent en trois catégories:
 
@@ -1400,7 +1361,6 @@ L’objectif de ce dispositif est de proposer une formation, une connaissance du
 Ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, favorise l’insertion des jeunes en difficulté de Nouvelle-Calédonie. L’objectif est de permettre la résorption du chômage des jeunes âgés de 18 à 26 ans. Ce dispositif limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaire. La durée du stage ne peut être inférieure à deux mois, ni excéder une année. L’insertion professionnelle des populations les plus démunies constitue une priorité qui se traduit dans le cadre du PLF 2022, par une stabilité de la subvention allouée à ces programmes spécifiques d’insertion professionnelle. Ce dispositif montera en puissance tout au long de l’exercice.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CATEGORIE 63 - TRANSFERT AUX COLLECTIVITES TERRITORIALES
 
@@ -1427,7 +1387,6 @@ Un accompagnement pédagogique ainsi que le versement de prestations financière
 Le dispositif de soutien à la formation en mobilité des étudiants mahorais défini par les articles L.1803-17 et L.1803-18 du code des transports est une forme particulière du passeport pour la mobilité des études qui vise à favoriser la formation de cadres moyens et supérieurs devant exercer leur activité dans le département de Mayotte. Il a pour objectif d’assurer une meilleure adéquation entre les formations supérieures suivies par les étudiants mahorais et les besoins prioritaires de Mayotte en matière d’emplois dans les secteurs déficitaires ou porteurs en termes de développement économique. Il prévoit ainsi la mise en œuvre d’un accompagnement renforcé tout au long de leur parcours de formation. A cet effet, et conformément aux dispositions de l’article L.1803-18 susvisé, cette forme du passeport pour la mobilité des études contribue, sous conditions de ressources et en sus de la participation aux frais de déplacement aller et retour vers le lieu de formation, au financement des frais d’installation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 49 -->
 
 En contrepartie, l’étudiant devra justifier de son assiduité et signer un engagement à retourner à Mayotte dans les huit mois suivant la fin de sa formation en mobilité, à y rechercher activement un emploi correspondant au diplôme obtenu et à y exercer son activité professionnelle pendant au moins une fois et demie la durée du versement de l’indemnité mensuelle perçue au cours de son parcours de formation, avec un minimum de trois ans et un maximum de cinq ans.
 
@@ -1452,7 +1411,6 @@ La gestion financière du dispositif sera également assurée par l’opérateur
 Le programme MBA (Master of Business Administration), mis en place en 2014 conformément aux orientations du XIe Comité des signataires d’octobre 2013, permet à des personnes déjà engagées dans des postes à responsabilités au sein des collectivités publiques et des entreprises calédoniennes de suivre une formation de haut niveau. Ces formations font l’objet d’un partenariat avec l’École des hautes études commerciales de Paris (HEC), l’École supérieure des sciences économiques et commerciales (ESSEC) et Sciences Po.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1481,7 +1439,6 @@ Enfin, le ministère des outre-mer et l’Agence nationale de lutte contre l’i
 Les bourses d'enseignement supérieur de la Province des îles Loyauté (territoires des communes de Maré, Lifou et Ouvéa) constituent une aide spécifique inscrite dans le cadre du contrat de développement 2017-2027 État-Province des Îles Loyauté à laquelle l’État contribue à hauteur de 75 %, et conventionnée pour l’année 2021 uniquement hors contrat de développement. Destinée aux jeunes titulaires du baccalauréat, cette aide financière a pour objectif de favoriser la poursuite d’études supérieures, en leur permettant notamment l’accès à des structures d’enseignement n’existant pas localement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 51 -->
 
 ### ACTION 0,1 %
 
@@ -1523,7 +1480,6 @@ Une convention de gestion passée entre les deux ministères détermine les cond
 Les crédits inscrits à l’action 3 sont destinés au financement des dépenses de fonctionnement du cabinet du ministre, de la direction générale des outre-mer (DGOM), de la délégation interministérielle à l’égalité des chances des Français d’outre-mer et la visibilité des outre-mer (DIECFOMVI).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces crédits permettent de couvrir les dépenses de type fournitures et matériels de bureau, documentation, déplacements frais de communication et de représentation, et plus généralement toutes les dépenses individualisables.
 
@@ -1568,7 +1524,6 @@ Par ailleurs, une aide au fret spécifique aux entreprises situées en Guadeloup
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 53 -->
 
 ### DEPENSES D'INTERVENTION
 
@@ -1605,7 +1560,6 @@ L’objet de ce prêt est de financer le besoin en fonds de roulement des entrep
 Ce prêt, sans garantie personnelle et à taux bonifié, compris entre 10 k€ et 300 k€ et d’une maturité de cinq ans après un différé de remboursement d’un an, est réservé aux entreprises de plus de trois ans. Pour répondre aux besoins de reconstruction, ce prêt a été adapté à Saint-Martin et à Saint- Barthélémy, pour y être accessible aux entreprises de moins de 3 ans et avec un différé de remboursement porté à deux ans.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Pour répondre aux besoins des entreprises de moins de trois ans qui ont particulièrement besoin d’être soutenues par la banque publique dans leur phase d’amorçage et de développement, et couvrir le préfinancement du crédit d’impôt outre-mer qui nécessite des besoins de financement supérieur au plafond de 300 k€ sur plus de 12 mois, il a été décidé de doter ce prêt de 10 M€. Cet accroissement vise à élargir les critères d’attribution du prêt de développement outre-mer aux entreprises situées dans les collectivités du Pacifique et à élargir les critères d’intervention aux entreprises de moins de trois ans. Le PDOM sera ainsi divisé en deux compartiments qui obéiront aux règles de Bpifrance :
 
@@ -1628,7 +1582,6 @@ Aussi, il est proposé de doter à hauteur de 4 M€ un dispositif d’appels �
 - La subvention d’innovation a pour objectif de financer les besoins des sociétés innovantes des départements et régions des outre-mer en matière d’industrialisation et de déploiement de leurs projets de recherche et développement (R&D) présentant un programme de dépenses éligibles supérieur à 30 k€. Elle s’adresse aux PME de plus de 7 ans ayant bénéficié d’une aide à la recherche-développement et innovation (RDI) ou du crédit impôt recherche depuis moins de trois ans, ou étant hébergées par une structure d’accompagnement. Le montant de l’aide peut couvrir jusqu’à 100 % des dépenses éligibles prévisionnelles dans limite du respect des plafonds d’aide autorisés par bénéficiaire au titre du règlement de minimis (maximum 200 k€ cumulés d’aides relevant du régime de minimis sur les trois derniers exercices fiscaux) et pour un maximum de 100 000 €.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 55 -->
 
 ### CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -1653,7 +1606,6 @@ Enfin, à l’initiative du ministère des outre-mer figure dans la convention 2
 Concernant ce dernier point, le ministère des outre-mer soutient également France Active au travers de la convention du 30 juin 2021, qui porte sur la période 2021-2023 et prévoit un appui de 300 000  €. Dans ce cadre, France Active entend continuer à assurer le déploiement de son offre de services comprenant conseil, financement et mise en réseau au profit des entrepreneurs d’Outre-mer. La convention prévoit la mise en œuvre du plan d’action suivant :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Apporter une réponse opérationnelle aux sollicitations des entrepreneurs de Guadeloupe, Guyane et Mayotte avec une solution d’accompagnement et un déploiement partiel des outils de financement ;
 
@@ -1662,7 +1614,6 @@ Concernant ce dernier point, le ministère des outre-mer soutient également Fra
 - Lancer des démarches exploratoires en Polynésie Française et en Nouvelle-Calédonie, en identifiant des solutions pour le déploiement expérimental de l’offre France Active dans ces territoires. Il s’agit de mener une étude d’opportunités visant à définir les premières hypothèses de déploiement et à développer des premiers contacts avec les acteurs locaux.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 57 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1694,7 +1645,6 @@ Concernant ce dernier point, le ministère des outre-mer soutient également Fra
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p058-t140 pages=58 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1713,7 +1663,6 @@ Concernant ce dernier point, le ministère des outre-mer soutient également Fra
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Emploi outre-mer Programme n° 138 59 -->
 
 ## OPÉRATEURS
 
@@ -1738,7 +1687,6 @@ Parallèlement aux dispositifs de formation professionnelle en mobilité relevan
 - le deuxième vise à assurer, dans les territoires d’outre-mer où elle a un mandat, la gestion des dispositifs du fonds de continuité territoriale (FCT) définis soit pour les déplacements des personnes inscrites en passeport pour la mobilité de la formation professionnelle (PMFP), soit en formation initiale avec le passeport pour la mobilité des études (PME), le passeport pour la mobilité en stage professionnel (PMSP) et le dispositif « Cadres de Mayotte », soit en faveur des personnes à faibles ressources avec l’aide à la continuité territoriale (ACT) et l’aide à la continuité territoriale funéraire (aides au déplacement et au transport de corps).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2022 -->
 
 - Activité :
 
@@ -1777,7 +1725,6 @@ L’Agence continue d’optimiser son système informatique à travers :
 - La modernisation et l’adaptation des outils permettant de gérer le PMFP (SIAM) et du logiciel ACT/PME sont également essentielles. La maîtrise de ces outils et leur utilisation rigoureuse contribueront à la qualité du service rendu aux bénéficiaires, mais également à l’efficacité de la chaîne de la dépense. Ce projet a débuté fin 2020 et sera finalisé au second semestre 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Emploi outre-mer Programme n° 138 61 -->
 
 La mise en place de ce nouvel outil métier fait partie de l’évolution de LADOM dans son rapprochement avec Pôle Emploi.
 
@@ -1826,7 +1773,6 @@ Les orientations et objectifs ainsi prévus devront concrètement se traduire pa
 - la contribution à l’efficacité de la mise en œuvre du plan « France relance » ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2022 -->
 
 - la contribution à la mise en œuvre du plan « 1 jeune 1 solution » présenté le 23 juillet 2020 par le gouvernement, relative à la refondation économique, sociale et écologique du pays ;
 
@@ -1866,7 +1812,6 @@ Le COP 2021-23 traduit donc les travaux et réflexions qui ont conduit à l'évo
 Les transferts en provenance du P138 sont stables, la seule évolution correspond à l'adhésion de l'opérateur à l'action sociale interministérielle. Au contraire, les transferts en provenance du P123 évoluent tant en AE qu'en CP. Ces évolutions permettent d'ajuster les dotations aux besoins réels de l'opérateur au titre du fonds de continuité territoriale. En raison de la crise sanitaire, les voyages entre les outre-mer et l'hexagone ont connu une forte baisse en 2020 et en 2021 qui explique ces ajustements. Pour 2022, le niveau des CP progresse permettant de financer le retour à un niveau normal des liaisons aériennes.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Emploi outre-mer Programme n° 138 63 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1901,7 +1846,6 @@ En PLF 2022, conformément à l'objectif de redressement des comptes publics et 
 ### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES OUTRE-MER
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1943,7 +1887,6 @@ L’enveloppe totale du programme 123 est en nette progression en crédits de pa
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1993,7 +1936,6 @@ N1 = Somme des emménagements dans les logements locatifs proposés à la locati
 N2 = Somme des logements locatifs loués ou proposés à la location depuis au moins un an. Les premières mises en location ne sont pas comptabilisées.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2049,7 +1991,6 @@ Le sous-indicateur s'appuie sur l'état de la dépense de la subvention octroyé
 Le sous-indicateur "Taux de réalisation des projets financés par les contrats de convergence et de transformation" mesure le taux de réalisation des projets subventionnés par le programme 123 via les CCT.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 69 -->
 
 Sources de données : remontées des préfectures
 
@@ -2068,7 +2009,6 @@ Le taux de réalisation des projets financés par le fonds exceptionnel d'invest
 La cible 2021 du taux de réalisation des projets financés par les contrats de convergence et de transformation a été revue à la baisse pour tenir compte des différentes contraintes mises en place pour répondre à la crise sanitaire. Pour 2022, la cible est estimée à 67 % conformément aux prévisions initiales. La cible 2023 n'est, à ce jour, pas connue.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2107,7 +2047,6 @@ La cible 2021 du taux de réalisation des projets financés par les contrats de 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 71 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2144,7 +2083,6 @@ La cible 2021 du taux de réalisation des projets financés par les contrats de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p072-t226 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2164,7 +2102,6 @@ La cible 2021 du taux de réalisation des projets financés par les contrats de 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 73 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2210,10 +2147,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 75 -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2244,7 +2179,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 77 -->
 
 #### Niveau des taux de TVA en Guadeloupe, en Martinique et à La Réunion (710103)
 
@@ -2271,7 +2205,6 @@ Par conséquent, l’application de la TICPE entraînerait une sur taxation des 
 Les contraintes des opérateurs économiques situés dans les départements et collectivités d’outre-mer ainsi que la Nouvelle Calédonie entravent leur développement économique et social, l’accès au financement y étant particulièrement complexe. Afin de pallier ces difficultés, l’État a mis en place des dispositifs fiscaux destinés à encourager notamment l’investissement sur le territoire de ces collectivités.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 C’est dans ce cadre que le régime d’aide fiscale à l’investissement productif a été instauré. Les divers dispositifs d’aide sont destinés à attirer des capitaux en outre-mer ou à réduire le coût des investissements, dans un objectif global de développement de l’économie ultramarine.
 
@@ -2304,7 +2237,6 @@ Aussi, le législateur a réduit le montant des plafonds de réfaction à compte
 Ces montants permettent d’assurer davantage d’équité entre les populations tout en assurant un meilleur contrôle de la dépense publique.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 79 -->
 
 #### Réduction d’impôt au titre du logement (110210)
 
@@ -2341,7 +2273,6 @@ Dans les trois départements où la TVA s’applique, les transports maritimes d
 Si ce dispositif s’applique à un nombre limité d’assujettis redevables de la taxe (le tome 2 des voies et moyens pour le dernier projet de loi de finances faisant état de 68 bénéficiaires de la mesure), il constitue en revanche un régime important dans la mesure où il bénéficie en définitive aux populations ultramarines effectuant des trajets quotidiens et acquittant, à cet égard, des prix inférieurs pour de tels trajets.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 Il demeure donc un outil indispensable pour préserver le pouvoir d’achat des habitants des trois départements concernés.
 
@@ -2370,7 +2301,6 @@ Ce régime a été pérennisé et les taux applicables à compter des imposition
 Ces divers dispositifs sont destinés à ne pas faire peser une charge trop importante sur l’outil de production ultramarin.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 81 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2405,7 +2335,6 @@ Ces divers dispositifs sont destinés à ne pas faire peser une charge trop impo
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2446,7 +2375,6 @@ La répartition des AE et CP par territoire est établie comme suit :
 - s'agissant des prévisions 2022 et 2023 et suivants, les annuités théoriques des CCT en AE et les clefs d'écoulement des CP constatées au cours des dernières années. Ces données ne prennent pas en compte les avenants d'élargissement de la contractualisation des CCT prévue dans le cadre du plan de relance.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 83 -->
 
 Les contrats de convergence et de transformation sont retracés dans l'action n° 2 du programme. Ils ont été conclus pour 4 ans et ont été signés en deux phases :
 
@@ -2488,7 +2416,6 @@ Totaux 695 075 290 476 026 862 423 117 388 1 050 695 637
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant des engagements non couverts par des paiements au 31 décembre 2021 devrait s’établir à 1 797 M€. Toutefois, ce montant reste prévisionnel et devrait être réduit à l’issue de l’exercice 2021, en raison des clôtures d’opérations en cours et à venir, procédures qui ne sont pas prises en compte à ce stade. A titre indicatif, elles s’élèvent au 31 août 2021 à 75 M€, compte tenu des recyclages d’autorisation d’engagement accordés.
 
@@ -2511,7 +2438,6 @@ En effet, ainsi que cela a pu être constaté au cours des exercices antérieurs
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2551,7 +2477,6 @@ La situation des départements et régions d’outre-mer en matière de logement
 Les évolutions démographiques liées soit au vieillissement de la population (Martinique, Guadeloupe), soit à la forte croissance de la population (Guyane, Mayotte), associées à l’évolution des modes de vie et aux caractéristiques propres de la structure des ménages (importance des familles monoparentales, aspiration croissante des plus jeunes à la décohabitation, etc.) rendent nécessaire un effort permanent et soutenu en matière de construction.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Parallèlement, la préservation de la qualité de l’habitat impose que soient prises des mesures en faveur de l’amélioration et de la réhabilitation des logements, compte tenu des caractéristiques propres aux outre-mer : rapidité des dégradations des logements liée aux caractéristiques climatiques, prévention des risques majeurs.
 
@@ -2584,7 +2509,6 @@ En accompagnement des projets de construction ou de réhabilitation de logements
 Les départements d’outre-mer se caractérisent par un double phénomène de prévalence de l’habitat insalubre, près de 110 000 logements étant concernés sur un parc total de 900 000 logements (soit 13 %), et de développement de l’habitat illégal et spontané, en particulier en Guyane et à Mayotte.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 87 -->
 
 L’État est par conséquent particulièrement engagé dans la lutte contre l’habitat insalubre, dans le cadre des politiques d’accession à la propriété ou d’amélioration de l’habitat privé et la résorption des poches d’habitat illégal, notamment à travers des emprises foncières nécessaires à la réalisation de programmes d’infrastructures publiques et de logement.
 
@@ -2623,7 +2547,6 @@ Sur l’ensemble des territoires ultra-marins, le dispositif d’aide à l’am�
 Conformément aux conclusions de la conférence logement, le ministère des outre-mer a initié en 2021 la révision des arrêtés encadrant les aides à l’amélioration de l’habitat pour les harmoniser entre les différents territoires et renforcer l’efficacité de cette aide. Par ailleurs, une convention a été signée début 2021 par les ministères du logement et des outre-mer et l’Anah afin de renforcer le partenariat avec l’agence.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En 2022, l’éligibilité de l’aide à l’amélioration de l’habitat LBU jusque-là ouverte aux propriétaires occupants très modestes, sera étendue aux propriétaires occupants modestes pour un montant de 6 M€ AE et 3 M€ CP en 2022. Cette mesure vise à traiter les situations ultra-marines à égalité avec les situations identiques hexagonales, en s’appuyant sur la répartition opérationnelle existante en ce qui concerne les publics pris en charge par l’Anah d’une part et par le MOM d’autre part (propriétaires occupants/propriétaires bailleurs). Cette mesure s’inscrit également dans la convention MOM/ANAH/ML qui organise une meilleure articulation des interventions MOM/ANAH notamment à travers les plans nationaux tels qu'Action Cœur de ville et petites villes de demain.
 
@@ -2652,7 +2575,6 @@ Il est également prévu de renforcer les partenariats avec les collectivités t
 La construction de logements locatifs sociaux constitue toujours un axe majeur de la politique du logement du ministère des outre-mer, même si l’on note, dans certains territoires un renforcement des besoins de réhabilitation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 89 -->
 
 Elle recouvre le logement locatif social (LLS) et très social (LLTS) ainsi que des logements spécifiques (logements foyers, hébergements villages relais, etc.). Un objectif de 5 200 logements locatifs dont 400 logements locatifs spécifiques est fixé pour 2022, tous financements confondus, pour l’ensemble des départements et régions d’outre-mer.
 
@@ -2677,7 +2599,6 @@ Enfin, conformément au PLOM, à Mayotte et en Guyane, la construction de centre
 Les subventions versées aux bailleurs sociaux pour la réhabilitation du parc locatif social sont réglementées par les articles R. 323-13 à R. 323-21 du code de la construction et de l’habitation, l’arrêté du 27 décembre 2001 (financement des travaux d’amélioration des logements locatifs sociaux dans les DOM) et les circulaires du 27 juin 2002 (réhabilitation des logements locatifs sociaux) et du 14 juin 2002 (financement des travaux d'amélioration de la qualité de service dans le parc social).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La réhabilitation d’un parc social vieillissant est un sujet majeur sur plusieurs territoires, notamment aux Antilles. Les coûts de réhabilitation sont très élevés et les opérateurs ne peuvent pas les prendre intégralement à leur charge.
 
@@ -2702,7 +2623,6 @@ Des aménagements devront être particulièrement engagés en Guyane et à Mayot
 La mise en place d’une OIN en Guyane, la première dans les outre-mer, se justifie au regard des procédures et des moyens exceptionnels (ingénierie, moyens financiers) à mettre en œuvre pour apporter une réponse à la hauteur des enjeux précités. Cette opération vient donc concrétiser une action partenariale (gouvernance paritaire État/Collectivités territoriales) pour partager une vision stratégique à long terme, et anticiper et organiser les mutations les plus structurantes de l’aménagement du territoire. Depuis début 2017, des études techniques sont engagées en matière d’aménagement sur les territoires circonscrits aux communes qui ont accepté ce soutien. L’opération concernera une superficie totale multi-sites de 5 800 hectares dont l’exécution opérationnelle est confiée à l’établissement public d’aménagement de Guyane pour la période 2016-2030.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 91 -->
 
 #### L’établissement public foncier et d’aménagement à Mayotte (EPFAM) et l’Opération d’Intérêt national à Mayotte
 
@@ -2735,7 +2655,6 @@ Ces textes donnent aussi davantage de souplesse à l’action publique dans des 
 Dans tous les cas, ce sont les conditions objectives d’insalubrité, de danger des conditions d’habitat ou de dégradation du quartier qui justifient une intervention publique forte et qui déterminent le taux d’aide de l’État. Une instruction technique précise les différentes procédures disponibles de lutte contre l’habitat indigne et encourage les collectivités à se doter de plans intercommunaux pluriannuels de lutte contre l’habitat indigne.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 24,7 %
 
@@ -2775,7 +2694,6 @@ b) d’autre part, les contrats de développement et de projets avec les collect
 - le financement d’études et d’évaluation des politiques publiques menées par le ministère des outre-mer et notamment rendues obligatoires par la Commission européenne.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 93 -->
 
 <!-- tableau id=p093-t187 pages=93 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2808,7 +2726,6 @@ Le ministère des outre-mer, gère une enveloppe annuelle de 90 000 € qui per
 331 500 € sont attendus en gestion par voie de fonds de concours, correspondant à la contribution de l’Union européenne à ce programme.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D'INVESTISSEMENT
 
@@ -2843,7 +2760,6 @@ Conformément au Pacte pour la départementalisation de Mayotte du 29 mars 2009,
 Ainsi, en 2022, 3 M€ en AE et 6,4 M€ en CP sont prévus en PLF, destinés à soutenir le rattrapage du département de Mayotte dans ces domaines et à apurer les mandatements des opérations engagées lors des exercices antérieurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 95 -->
 
 ### Autres interventions : relance du tourisme outre-mer (AE = CP : 400 000 €)
 
@@ -2876,7 +2792,6 @@ Les caractéristiques de ces contrats sont les suivantes :
 - élargissement du champ des partenariats au-delà du niveau régional, en incluant le niveau départemental et surtout les EPCI ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - prise en compte de façon transversale des 17 objectifs de développement durable, et plus particulièrement des besoins spécifiques des personnes en situation de handicap et de l’approche intégrée de l’égalité femmes-hommes.
 
@@ -2917,7 +2832,6 @@ La première phase de ce plan a permis d’engager des opérations notables de d
 Les crédits du plan séisme porté par le programme 123 ne concernent que des mesures de construction ou de renforcement parasismique d’établissements scolaires. À l’instar de l’exercice précédent, l’effort budgétaire du ministère des outre-mer pour 2022 est renforcé à hauteur de 3,16 M€ en AE et 3,8 M€ en CP, notamment, au profit des opérations des exercices antérieurs. Ces crédits font l’objet d’une répartition entre la Guadeloupe et la Martinique sur la base d’une programmation établie localement, tenant compte du degré d’urgence et de maturité des projets.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 97 -->
 
 Il convient de signaler que les contrats de convergence et de transformation intègrent un volet thématique « Territoires résilients », avec comme Objectif stratégique n°1, la prévention des risques naturels dont les crédits viendront compléter les actions au titre du PSA pour les territoires concernés.
 
@@ -2960,7 +2874,6 @@ En PLF 2022, 1 400 000 € en AE=CP sont inscrits pour leur financement.
 Dans le cadre du plan de transformation 2021-2025 de l'Office national des forêt (ONF), il a été décidé d'apporter un soutien au travers de subventions exceptionnelles, sur 2021-2023 (30 M€ en 2021, 20 M€ en 2022 et 10 M€ en 2023), et d’une réévaluation du financement apporté au titre des missions d’intérêt général. Au sein de ces subventions, le ministère des outre-mer apportera, a titre des missions réalisées dans les territoires ultramarins, un soutien de 2,5  M€ (AE=CP) à compter de l’année 2022.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Actions dans le domaine de l’environnement (AE = 6 370 000 € CP = 7 608 900 €)
 
@@ -2995,7 +2908,6 @@ Une participation du ministère des outre-mer d’un montant de 1 200 000 € e
 Renforcée et étendue par la loi n° 2012-1270 relative à la régulation économique outre-mer du 20 novembre 2012, l’action de ces observatoires, présents dans les cinq départements et collectivités uniques d’outre-mer, ainsi qu’à Saint-Pierre-et-Miquelon et Wallis-et-Futuna, porte sur l’amélioration de la capacité d’information des consommateurs et des pouvoirs publics. La loi n° 2015-1268 du 14 octobre 2015 d’adaptation du droit des outre-mer a consacré la création de deux nouveaux observatoires des prix, à Saint-Martin et Saint-Barthélemy.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 99 -->
 
 ### ACTION 5,3 %
 
@@ -3023,7 +2935,6 @@ Au-delà de la politique nationale de continuité territoriale, il peut s’avé
 Le dispositif d’aide a évolué en 2021 suite à une réflexion initiée par le ministère des outre-mer. Notamment, les montants de l’aide à la continuité territoriale ont été révisés et la gradation de l’aide en fonction des ressources a été supprimée et l’éventail des formations éligibles au PMFP a été élargi. Les aides à vocation funéraire (ACT obsèques et aide au transport de corps) ont été améliorées et le dispositif pour les cadres de Mayotte, un volet particulier du PME, a intégré des améliorations issues du retour d’expérience des deux premières années de fonctionnement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p100-t150 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3055,7 +2966,6 @@ Le fonds de continuité territoriale finance, sous condition de ressources et en
 - Le passeport pour la mobilité des études (PME) finance une partie du déplacement des étudiants de l’enseignement supérieur inscrits en dehors de leur collectivité de résidence, lorsque l’inscription dans cet établissement est justifiée par l’impossibilité de suivre localement un cursus universitaire dans la filière d’étude choisie. Le taux de prise en charge est différent selon que le bénéficiaire est ou non titulaire d’une bourse d’État sur critères sociaux. Les lycéens de Saint-Pierre-et-Miquelon et de Saint-Barthélemy ont également accès à cette aide, avec un montant d’aide de 100 % du coût du billet d’avion. Les étudiants de Mayotte qui s’engagent dans la formation des « cadres de Mayotte » bénéficient en outre des frais d’installation des étudiants (montant maximal de 800 euros) et d’une indemnité mensuelle pendant une durée maximale de cinq ans dont le montant est fixé par le décret n° 2018-780 du 10 septembre 2018 relatif à la politique de formation des cadres exerçant dans le département de Mayotte ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 101 -->
 
 - Le passeport pour la mobilité de la formation professionnelle (PMFP) est attribué aux personnes poursuivant une formation professionnelle prescrite dans le cadre de la politique de l’emploi, en dehors de leur collectivité de résidence faute de disposer dans celle-ci de la filière de formation correspondant à leur projet professionnel. Dans ce contexte, l’aide couvre cinq actions :
 
@@ -3085,7 +2995,6 @@ Cette aide permet également aux résidents ultramarins de se présenter aux ép
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p102-t114 pages=102 -->
 | Destinations | Métropole ; vers la métropole ou de la métropole vers l'outre-mer ou entre outre-mer si le motif est la participation à des obsèques | Métropole, outre-mer français, UE | Métropole, outre-mer français, UE | Métropole, outre-mer français, UE | Métropole et outre-mer (lieu à la fois de la résidence habituelle du défunt et des funérailles), également entre outre-mer en cas de décès survenu au cours ou à la suite d'une évacuation sanitaire |
@@ -3118,7 +3027,6 @@ Dans le contexte de confinement et d’incertitudes sur les calendriers de repri
 S’agissant de la desserte maritime, la nouvelle délégation de service public (DSP) relative au transport international a été conclue au premier semestre de 2021, pour une durée de trois ans et demi à compter du 1er juillet 2021. Elle intègre l’ensemble des opérations portuaires en amont et en aval du segment maritime, ainsi que les opérations de manutention pour le groupage/dégroupage et l’empotage/dépotage des marchandises et les mouvements de marchandises « conteneurisées » sur les terminaux portuaires.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 103 -->
 
 S’agissant du volet aérien, une nouvelle délégation de service public permettant la desserte aérienne de Saint-Pierre-et-Miquelon a été conclue le 8 décembre 2017, entre l’État et la compagnie Air Saint-Pierre, pour la période du 1 er janvier 2018 au 31 décembre 2022.
 
@@ -3147,7 +3055,6 @@ Pour permettre au territoire de remplir ses obligations contractuelles, l’Éta
 Dans le cadre de la politique menée par le ministère des outre-mer en faveur de la jeunesse ultramarine, l’État met en place un Fonds dont la vocation est de contribuer à la prise en charge financière des dépenses liées aux frais de transport dans le cadre d’échanges éducatifs, culturels et sportifs (article 40 de la Loi d’orientation pour l’outre-mer n° 2000-1207 du 13 décembre 2000). Le FEBECS a ainsi pour objectif prioritaire de soutenir les déplacements des jeunes résidents des DROM et des COM, depuis 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En effet, lors de l’examen du budget 2020 pour les outre-mer, un amendement du Gouvernement, en date du 4 décembre 2019, a été adopté qui rend la Nouvelle-Calédonie, la Polynésie française et Wallis-et-Futuna éligibles au FEBECS, dans les conditions de droit commun. Cet amendement va permettre de contribuer pour ces territoires à la prise en charge financière de dépenses liées aux frais de transport dans le cadre de déplacements occasionnés par des manifestations ou voyages culturels, séjours linguistiques, compétitions ou rencontres sportives.
 
@@ -3187,7 +3094,6 @@ Dans le domaine de la nutrition, la prévalence de l’obésité et des maladies
 Parallèlement, les contextes socio-économiques des outre-mer accentuent certains phénomènes de marginalisation sociale : femmes en situation de détresse, pratiques addictives (alcoolisme, toxicomanie), décrochage scolaire, etc.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 105 -->
 
 Cette situation rend particulièrement nécessaire le renforcement des actions menées dans le domaine sanitaire et social, qui s’appuient sur la complémentarité de l’intervention du ministère des outre-mer avec les politiques publiques menées par les autres ministères concernés.
 
@@ -3230,7 +3136,6 @@ Il convient de souligner par ailleurs que le programme 123 concourt au financeme
 Une dotation de 5 650 000 € en AE et CP est affectée aux dispositifs concourant à la politique en faveur du sanitaire, du social, de la culture, de la jeunesse et du sport.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CATÉGORIE 63 – TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 
@@ -3263,7 +3168,6 @@ Le ministère des outre-mer accorde des subventions à certaines associations su
 Le ministère des outre-mer participe, dans un cadre interministériel, à plusieurs plans nationaux (VIH, lutte contre les addictions, nutrition et lutte contre l’obésité, environnement, cancer, etc.) et mobilise à ce titre des financements, principalement en faveur du tissu associatif.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 107 -->
 
 ### SUBVENTIONS DANS LE DOMAINE DE LA CULTURE, DE LA JEUNESSE ET DES SPORTS (AE=CP : 2 000 000 €)
 
@@ -3313,7 +3217,6 @@ L’action recouvre donc trois types de crédits concernant :
 - les dotations aux collectivités territoriales et financements adaptés à leurs spécificités ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - les secours d’urgence et de solidarité nationale lies aux calamités ;
 
@@ -3353,7 +3256,6 @@ Le ministère des outre-mer participe également dans ce cadre aux coûts d’ut
 Dans le cadre de la mission Harpie de lutte contre l’exploitation illégale des ressources du sol guyanais, cette dotation permet à la préfecture de la Guyane d’affréter des moyens aériens privés (hélicoptères) permettant de projeter les forces de gendarmerie sur les sites d’orpaillage clandestin ou de saisir les matériels et équipements.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 109 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3388,7 +3290,6 @@ Le régime d’aide de l’État à la reconversion de l’économie polynésien
 L'article 168 de la loi de finances pour 2011 a créé une dotation territoriale pour l'investissement affectée au financement des projets des communes de la Polynésie française et de leurs établissements en matière de traitement des déchets, d'adduction d'eau, d'assainissement des eaux usées, d'adaptation ou d'atténuation face aux effets du changement climatique et des projets de constructions scolaires pré-élémentaires et élémentaires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le décret n°2011-959 du 10 août 2011 relatif aux modalités de répartition et de gestion de la dotation territoriale pour l'investissement des communes de la Polynésie française prévoit la création de deux sections au sein du fonds intercommunal de péréquation pour la Polynésie française : la première est constituée des crédits provenant de la fiscalité prélevée sur le territoire de la Polynésie française, la seconde, des crédits dédiés à la dotation territoriale pour l'investissement des communes. Les ressources sont réparties entre les deux sections par le comité des finances locales. Le décret fixe également les modalités de répartition, par le comité des finances locales, de la dotation territoriale pour l'investissement entre les communes et leurs établissements
 
@@ -3415,7 +3316,6 @@ La signature d’un accord structurel en 2021 entre l'État et la collectivité 
 En signant le Plan d’urgence pour la Guyane en avril 2017, l’État s’est engagé à mettre en œuvre un ensemble de mesures en faveur du développement de la Guyane. Ces mesures doivent permettre d’amorcer une dynamique nouvelle, de valoriser les potentiels locaux et de favoriser la montée en puissance du territoire dans les domaines de l’économie, de la santé, du social ou encore de l’éducation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 111 -->
 
 Concernant l’éducation, la dotation spéciale d’équipement scolaire en Guyane vise ainsi à compenser les importants retards constatés en matière d’équipements scolaires. Le besoin en constructions et extensions d’écoles est accentué par une pression démographique constante. Chaque année, la population scolarisable dans les écoles primaires et élémentaires progresse en effet de 2 à 3 %, rendant nécessaire une remise à niveau permanente des infrastructures.
 
@@ -3444,7 +3344,6 @@ En application du décret n° 2014-616 du 12 juin 2014 relatif aux modalités de
 Au titre de l’exercice 2022, l’enveloppe budgétaire de la DSCEES prévue en PLF devrait s’établir à 23 914 899  € en AE et 16 155 352 € en CP, soit une progression de près de 6 M€ en CP afin de prendre en compte les besoins supplémentaires dans le premier degré.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dotation globale de construction et d’équipement des collèges de Nouvelle-Calédonie (DGCEC)
 
@@ -3483,7 +3382,6 @@ La participation financière du ministère des outre-mer, prévue par l’articl
 L’agence de développement économique de la Nouvelle-Calédonie a été fondée le 20 janvier 1995 par les pouvoirs publiques (l’État, le Gouvernement de la Nouvelle-Calédonie et les trois provinces – Nord, Sud et Iles Loyautés) et bénéficie du soutien des milieux d’affaires qui sont aussi représentés à son Conseil d’Administration.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 113 -->
 
 Elle joue un rôle de plate-forme administrative et financière pour promouvoir le potentiel économique de la Nouvelle-Calédonie, mener à bien des actions telles que le suivi du programme ZoNéCo (pour l’identification et l’évaluation des ressources marines de la zone économique exclusive de la Nouvelle-Calédonie), la gestion de conventions pour la mise en État de la politique d’insertion de la Nouvelle-Calédonie dans la région ainsi que l’aide au développement des relations économiques extérieures.
 
@@ -3519,7 +3417,6 @@ Dans le cadre du PLF 2022, la mission outre-mer envisage de contribuer financiè
 Les collectivités territoriales disposent d'un rôle d'initiatrices en matière internationale, en pleine coopération avec les services de l'État afin d'assurer la cohérence de l'action de la France dans la zone géographique concernée. Leurs compétences en matière internationale visent à favoriser l'intégration des collectivités ultramarines dans leur environnement régional.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L'insertion des collectivités ultramarines dans leur environnement régional, soutenue, en partie, au sein du budget de la mission « Outre-mer », par les crédits de l'action 07 « Insertion économique et coopérations régionales » du programme 123 « Conditions de vie outre-mer » permet en effet à la fois aux collectivités d'affirmer leur potentiel économique, culturel, scientifique et technique, mais aussi de contribuer au rayonnement de la France dans toutes les zones du monde.
 
@@ -3552,7 +3449,6 @@ Ces crédits sont destinés à financer la participation du ministère des outre
 Ils permettent en outre le financement de conférences de coopération régionale organisées, sur le fondement de l’article L 4433-4-7 du code général des collectivités locales, par les préfets et les ambassadeurs à la coopération, qui y associent les acteurs régionaux engagés dans le développement social et économique.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 115 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3590,7 +3486,6 @@ L’objet du fonds exceptionnel d’investissement (FEI) est d’apporter une ai
 Le FEI est régi par le décret n° 2009-1776 du 30 décembre 2009 sera mis à jour des évolutions réglementaires.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Au titre de 2022, le FEI continuera d’accompagner les collectivités locales ultra-marines dans le financement des projets structurants avec pour perspective notamment de :
 
@@ -3645,7 +3540,6 @@ Ces investissements ont concerné principalement les domaines suivants :
 - Infrastructures numériques ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 117 -->
 
 - Infrastructures accueil des entreprises ;
 
@@ -3702,7 +3596,6 @@ L’objet du dispositif porté par cette action est de favoriser les investissem
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3729,7 +3622,6 @@ La bonification des prêts aux collectivités territoriales est modulée entre :
 - une bonification de 127 points de base consacrée au préfinancement du fonds de compensation de la taxe sur la valeur ajoutée (FCTVA) des collectivités de Mayotte (collectivités territoriales uniques, régions et départements ; communes ; groupements de communes).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 119 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

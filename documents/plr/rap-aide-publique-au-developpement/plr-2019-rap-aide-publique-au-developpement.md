@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aide publique au développement
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -136,7 +133,6 @@ La mission interministérielle « Aide publique au développement » regroupe le
 En 2019, les crédits de paiement (CP) exécutés ont été inférieurs à ceux prévus en LFI (1 075 M€ en LFI contre 994 M€ en exécution). S’agissant des autorisations d’engagement (AE), l’exécution a été également moins élevée que les crédits inscrits en LFI (1 306 M€ prévus contre 999 M€ exécutés hors retrait d’AE sur exercices antérieurs). Ces écarts s’expliquent principalement par la baisse du besoin initial de bonifications des prêts de l’Agence française de développement (AFD) liée à un environnement de taux bas et à l’ajustement du calendrier de décaissement de la contribution française au Fonds vert pour le climat. Les contributions aux institutions multilatérales de développement ont été versées selon les engagements triennaux en cours (574 M€ sur les 617 M€ de l’action 1 « Aide économique et financière multilatérale»).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 9 -->
 
 S’agissant de l’aide bilatérale (action 2 « Aide économique et financière bilatérale »), l’année 2019 a été marquée par la nouvelle reconstitution du Fonds français pour l’environnement mondial (120 M€ en AE), par le financement sur le programme 110 du fonds d’expertise technique et d’échange d’expérience FEXTE (30 M€) auparavant porté par la part.de taxe sur les transactions financières affectée à l’AFD et par le doublement des engagements des bonifications des prêts de l’AFD.
 
@@ -157,7 +153,6 @@ La composante bilatérale et la part de dons dans l’APD continueront de progre
 Dans le même temps, la France augmente ses contributions aux organisations et fonds multilatéraux, en lien avec les priorités politiques définies par le CICID. Elle reste le deuxième contributeur du Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP), avec une contribution en hausse (1 296 M€ pour 2020-2022, soit + 20% par rapport au triennum précédent), annoncée lors de la conférence de reconstitution de Lyon en octobre 2019. La France est également le quatrième bailleur du Partenariat mondial pour l’éducation (PME), auquel elle contribue à hauteur de 200 M€ sur 2018-2020 (soit une multiplication par dix de sa contribution par rapport au triennum précédent). Dans le cadre du partenariat renouvelé avec l’Afrique et conformément aux engagements pris lors de sa présidence du G7 en 2019, la France contribue à l’initiative Affirmative Finance Action for Women in Africa (AFAWA) de la Banque africaine de développement, afin de soutenir l’autonomisation économique des femmes entrepreneures en Afrique, ainsi qu’au Fonds Mukwege, en appui aux victimes de violences sexuelles dans les conflits.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Pour que la France soit au rendez-vous des défis posés par la réalisation des ODD, le CICID de 2018 a fixé cinq priorités thématiques : les crises et les fragilités ; la lutte contre le changement climatique ; l’éducation ; l’égalité entre les femmes et les hommes ; et le renforcement des systèmes de santé. Ces priorités thématiques font l’objet d’engagements majeurs :
 
@@ -213,10 +208,8 @@ Au 31 décembre 2019, le solde du FSD est de 2,66 M€.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -250,7 +243,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -280,7 +272,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -322,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 110 -->
 
 # Aide économique et financière au développement
 
@@ -338,7 +328,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -361,7 +350,6 @@ Le programme 110 dont le niveau d’exécution s’établit à 998,7 M€ en AE
 Au niveau multilatéral, l’Association internationale de développement (AID) et le Fonds africain de développement (FAD), qui sont respectivement les guichets de financement concessionnel de la Banque mondiale et de la Banque africaine de développement, représentent la moitié des crédits de paiement (CP). Ces paiements correspondent à des autorisations d’engagement (AE) datant de 2017 pour l’AID et pour le FAD. Les contributions à ces deux grands fonds sont établies sur une base triennale.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement BILAN STRATÉGIQUE Programme n° 110 17 -->
 
 Au niveau bilatéral, le programme contribue notamment à financer l’activité de prêts aux États étrangers de l’AFD au travers des crédits de bonification des prêts aux États étrangers. L’effort en faveur de l’Afrique subsaharienne (ASS) passe non seulement par la bonification des prêts de l’AFD envers les pays de cette zone mais aussi par les Aides budgétaires globales (ABG), qui constituent un soutien budgétaire afin de stabiliser la situation économique et financière de certains États fragiles ou en sortie de crise.
 
@@ -390,7 +378,6 @@ Dans ce contexte, de nouveaux indicateurs de performance ont été définis en 2
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -436,7 +423,6 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 19 -->
 
 ### OBJECTIF 2
 
@@ -488,7 +474,6 @@ A partir de 2020, cet indicateur est modifié. Il mesurera l'impact en APD des b
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -515,7 +500,6 @@ En 2019, la part des projets de l'AFD ayant fait l’objet d’un rapport d’ac
 En 2019, le taux de satisfaction (part des projets de la Banque mondiale jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement) calculé en estimation glissante sur les 3 dernières années (2016 à 2018) est de 77 % contre un objectif de 76 %, soit une progression de 1 point par rapport à 2018. Sur 313 projets réalisés, 240 ont été jugés « satisfaisants.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -557,7 +541,6 @@ En 2019, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -611,7 +594,6 @@ En 2019, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -642,7 +624,6 @@ En 2019, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -669,7 +650,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -707,7 +687,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -727,7 +706,6 @@ L’annulation de 80,2 M€ en CP est liée à l'annulation de l'intégralité 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 27 -->
 
 <!-- tableau id=p027-t157 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -761,7 +739,6 @@ L’annulation de 80,2 M€ en CP est liée à l'annulation de l'intégralité 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Compte-tenu des engagements pluriannuels du programme 110 (fonds multilatéraux, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d'engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
@@ -814,10 +791,8 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -862,7 +837,6 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 La France participe depuis 2008 au financement d’un fonds fiduciaire dédié à la lutte contre le blanchiment de capitaux et le financement du terrorisme (LAB/LAT), créé par le Fonds monétaire international (FMI). Ce fonds finance les évaluations des dispositifs nationaux LAB/LAT effectuées par le FMI, ainsi que des missions d’assistance technique en faveur des pays émergents qui rencontrent des difficultés à se conformer aux standards du Groupe d’action financière (GAFI).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 Le dernier engagement portant sur la phase II a été réalisé pour un montant total de 1  M$ (757 576 €) en 2014, couvrant des décaissements de 200 000 $ (environ 151 515 €) par an entre 2014 et 2018, complété en 2015 pour tenir compte des fluctuations du taux de change, par un engagement de 148 000 €.
 
@@ -912,7 +886,6 @@ Le FMI a mis en place neuf centres régionaux d'assistance technique, dont les C
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le Middle East Regional Technical Assistance Center (METAC) est le centre d’assistance technique du FMI aux pays du Moyen-Orient, situé à Beyrouth, dont l’installation a été fortement soutenue par la France en 2004. Il intervient depuis sa création en Afghanistan, Egypte, Irak, Jordanie, Liban, Libye, Palestine, Soudan, Syrie et Yémen. Dans le cadre de sa phase en cours (2016-2021), ses activités ont été étendues à l'Algérie, au Maroc, à la Tunisie et à Djibouti. Les crédits de paiement (CP) sont déterminés par l’engagement pris par la France lors de la reconstitution en 2016, soit 2 000 000 € d’AE et 400 000 € de CP par an étalés sur la période 2016-2020.
 
@@ -956,7 +929,6 @@ Le montant exécuté en crédit de paiement en 2019 pour 56,62 M€ correspond �
 La France a annoncé lors de la COP24 qui s’est tenue du 2 au 14 décembre 2018 à Katowice une contribution de 35 M€ en dons, sur les années 2018 (22,5 M€) et 2019 (12,5 M€), au bénéfice de deux fonds climatiques (Fonds d’adaptation et Fonds pour les pays les moins avancés) finançant des projets d’adaptation au changement climatique dans les pays en développement. Ces annonces s’inscrivent dans le cadre des orientations inscrites dans les conclusions du comité interministériel de la coopération internationale et du développement (CICID) du 8 février 2018 sur l’augmentation de la part des financements liés à l’adaptation au titre la contribution financière de la France à la lutte contre le changement climatique et la priorité donnée à l’Afrique et aux pays les moins avancés en matière d’aide au développement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 Le Fonds pour les pays les moins avancés (Fonds PMA ou Least Developed Countries Fund) est un fonds fiduciaire du Fonds pour l’environnement mondial (FEM) créé en 2001 et dédié exclusivement à l’adaptation au changement climatique dans les pays les moins avancés. En pratique les 2/3 des financements vont vers l’Afrique, dont environ 25% vers les PMA africains francophones. Il a pour priorité de financer la préparation et la mise en œuvre des plans nationaux d’adaptation (PNA) dans ces pays.
 
@@ -997,7 +969,6 @@ Suite aux négociations tardives de cette reconstitution, il n’a pas été pos
 En revanche, un premier versement dans le cadre de cette reconstitution pour un montant de 153,67 M€ a été réalisé fin 2019 via le Fonds de solidarité pour le développement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVÉ
 
@@ -1043,7 +1014,6 @@ La France a renouvelé sa contribution à hauteur de 4,5 M€ pour la période 2
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 Contrairement au fonds de Doha, le fonds Cadre intégré renforcé (CIR), créé en 1997, est exclusivement dédié aux pays les moins avancés (PMA) et vise à financer des projets d’aide au commerce. Le cadre intégré est une initiative internationale par laquelle la Banque mondiale, le Centre du commerce international (CCI), la Conférence des Nations unies sur le commerce et le développement (CNUCED), le Fonds monétaire international (FMI), l'Organisation mondiale du commerce (OMC) et le Programme des Nations unies pour le développement (PNUD) joignent leurs efforts à ceux des donateurs et des PMA pour répondre aux besoins de ces derniers en matière de développement du commerce. Il a pour objectif d’aider les PMA à intégrer leur politique commerciale dans leur stratégie de développement national.
 
@@ -1080,7 +1050,6 @@ L’engagement de la France à ce mécanisme innovant de financement de l’aide
 Ce mécanisme est financé, en France, à travers deux tranches d’engagements représentant un montant total de 1,239 Md€ jusqu’en 2026. La première est financée via le Fonds de solidarité de développement (FSD), abondé par la taxe de solidarité sur les billets d’avion et une partie de la taxe sur les transactions financières. La seconde a été financée par le programme 110 jusqu’au 31/12/2016. Un engagement supplémentaire de 150 M€ sur la période 2022 à 2026 a été annoncé par la Secrétaire d’État au développement et à la francophonie à la conférence de reconstitution de GAVI à Berlin, fin janvier 2015. Au total, les engagements de la France envers l’IFFIm s’élèvent donc à 1 390 M€ sur la période 2007-2026.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La participation de la France, au titre du programme 110, relève de la contractualisation par l’État d’un engagement envers l’IFFIm signé le 7 décembre 2007 et correspondant à 867,16 M€ en AE, engagées en 2007. Au 31 décembre 2016, il restait à couvrir par des CP un montant de 619,99 M€ sur la tranche contractualisée le 7 décembre 2007, courant jusqu’en 2026. Depuis 2017, ces engagements sont financés via le Fonds de solidarité pour le développement (FSD)
 
@@ -1132,7 +1101,6 @@ Les CP 2019 correspondant aux bonifications du prêt au CTF représentent 5,16 M
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 La France a décidé, en complément de sa contribution en dons au Fonds vert pour le climat (contribution pour la période 2015-2018), d’accorder à ce dernier un prêt très concessionnel, porté par l’AFD, de 285  M€ sur 25 ans, dont 5 ans de grâce, à taux nul. Il est financé, à l’instar du prêt au CTF, par des bonifications portées par le programme  110, pour un coût réel s’élevant à 61,4 M€.
 
@@ -1173,7 +1141,6 @@ Le coût réel des bonifications, arrêté lorsque l’AFD a effectué la totali
 En 2019, les premières échéances semestrielles de bonification du prêt ont été décaissées pour 12,32 M€   dont 0,08 M€ pour la rémunération AFD. Le prêt ayant été octroyé en 2019, le montant de l’échéance 2019 n’était pas connu lors du dépôt du PLF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1223,7 +1190,6 @@ Le montant de 123,17 M€ pour 2019 correspond au versement de la troisième et 
 Le Fonds asiatique de développement (FAsD) est le guichet en dons de la Banque asiatique de développement (BAsD) qui accompagne les pays les plus pauvres et les plus vulnérables dans la mise en œuvre de leurs politiques de développement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 Les négociations pour la onzième reconstitution du FAsD (FAsD-12) ont été menées en 2015 et 2016 pour couvrir la période 2017-2020. La France s’est engagée en 2016 à contribuer à hauteur de 46  M€ au FAsD-12, ce qui lui a permis de maintenir son rang de cinquième contributeur non-régional. Le montant des CP versés en 2019 sur cette ligne, soit 11,50 M€, correspond au versement de la troisième tranche de cette reconstitution.
 
@@ -1253,7 +1219,6 @@ Les CP 2019 de 12,32 M€ correspondent au paiement de la première tranche de l
 Les dépenses de fonctionnement comptabilisées sur l'action 1 multilatérale du programme 110 concerne la rémunération de l'Agence française de développement (AFD) et relève des opérations de bonifications pour les prêts réalisés par l'Agence française de développement (AFD) au Fonds international de développement  agricole (FIDA) et pour le prêt à l'Association internationale de développement (AID) présentées dans le paragraphe des dépenses d'intervention, partie 3 - Bonifications des prêts à des institutions et fonds internationaux. Une modification des deux engagements juridiques a été réalisée afin d'imputer ces dépenses en dépense de fonctionnement et non en dépense d'intervention.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -1303,7 +1268,6 @@ La présente ligne couvre la rémunération de l’Agence française de dévelop
 - au Programme de renforcement des capacités commerciales (PRCC), au financement des facilités de prêt concessionnel du Fonds monétaire international et aux opérations spécifiques pour le compte de l’État (dont un prêt d’ajustement structurel au Liban), pour lesquels la rémunération de l’AFD est déterminée dans des conventions spécifiques signées par l’État et l’AFD,
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 - à la gestion par l’AFD du prêt réalisé pour le compte de l’État à l’Association internationale de développement et au Fonds africain de développement, à hauteur de 0,01 % du capital restant dû ;
 
@@ -1346,7 +1310,6 @@ Une évaluation dure plusieurs mois et se déroule souvent sur deux exercices bu
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La direction des activités institutionnelles de Natixis (Natixis-DAI) reçoit une rémunération au titre de l’activité de gestion des prêts du Trésor concessionnels ou non concessionnels (prêts directs) et des dons aux États étrangers (Fonds d’étude et d’aide au secteur privé), mission qu’elle s’est vue confier, au nom et pour le compte de l’État français. Les montants inscrits en exécution correspondent quasi-exclusivement au versement du montant fixe annuel (2,5 M€ en AE=CP) servi à Natixis-DAI conformément à la convention-cadre signée le 10 mai 2017 et applicable jusqu’au 31 décembre 2019. En effet, compte tenu du contexte politique international, la gestion spécifique des outils d’aide-projet en Iran n’a fait l’objet d’aucune dépense en 2019.
 
@@ -1391,7 +1354,6 @@ Depuis l’exercice 2010, les AE ont été intégralement transférées au progr
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 Les bonifications de taux d’intérêt versées par l'État français à l’Agence française de développement permettent d’abaisser les taux de sortie proposés par l’AFD aux bénéficiaires de ses prêts dans les États étrangers. Le niveau de bonification consenti dépend du niveau de développement du pays considéré, du niveau de son endettement et, le cas échéant, du type de projet financé. La bonification est versée par l’État français tout au long de la durée de remboursement par l’État étranger du prêt considéré et est calculée sur la base de la charge d’intérêts. Ainsi la demande d’AE d’une année donnée se traduit par un besoin de CP étalé sur les 15 à 20 années suivantes (durée moyenne des prêts), selon une courbe en cloche culminant sept années environ après le décaissement du prêt. Le besoin de CP d’une année donnée résulte donc essentiellement des engagements pris les années antérieures et n’est lié que marginalement aux engagements de l’année en cours.
 
@@ -1427,7 +1389,6 @@ La stratégie 2019-2022 du FFEM, adoptée par son comité de pilotage fin 2018, 
 Le FFEM a été reconstitué pour la période 2019-2022 à hauteur de 120 M€. La consommation de CP s’élève à 19,9 M€, incluant les frais de fonctionnement du FFEM.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p044-t133 pages=44 -->
 - **Titre** : Aides budgétaires globales (ABG)
@@ -1472,7 +1433,6 @@ Les CP d’une année ne sont que marginalement liés aux AE de l’année en co
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 Le Fonds d’expertise technique et d’échange d’expériences (FEXTE) a été créé en 2013 dans un contexte de recentrage et de recherche d’une plus grande efficacité de l’aide au développement française, afin de compléter la panoplie d’outils disponibles. Cet outil financier a pour finalité de répondre aux demandes et besoins d’expertise française des pays émergents et des pays à revenu intermédiaire à croissance rapide, tout en créant les conditions favorables aux intérêts économiques français. Il permet ainsi de financer des programmes de coopération technique tels que de l’assistance technique résidente, de l’expertise court terme, des actions de formation, des partenariats stratégiques entre institutions publiques, etc., sur un champ sectoriel prioritaire, comme la croissance verte et solidaire ou la gouvernance économique et financière. Le FEXTE vise in fine à établir un environnement institutionnel, normatif et technique propice au choix d’une offre française, dans des secteurs où ses avantages comparatifs sont établis.
 
@@ -1507,7 +1467,6 @@ S’agissant de la dotation à Expertise France au titre de l’année 2019, les
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La France s’est engagée à soutenir le renforcement des capacités commerciales des pays en développement au travers du Programme de renforcement des capacités commerciales (PRCC) géré par l’Agence française de développement (AFD). Cet engagement résulte de ceux pris par l’Union européenne en décembre 2005 à la conférence ministérielle de Hong Kong de l’Organisation mondiale du commerce (OMC) d’augmenter substantiellement l’aide au commerce des pays en développement.
 
@@ -1554,7 +1513,6 @@ En 2019, trois versements de 2,5 M€, 1,5 M€ et 1M€ ont été effectués a
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
 Les accords de Dakar I et II, ainsi que ceux de la Conférence de Paris, prévoient l'annulation d’échéances en principal et en intérêts dues à compter du 1er janvier 1989 au titre de prêts accordés par la France aux conditions de l'aide publique au développement. La convention passée entre l’État et l’AFD, organisme gestionnaire de ces prêts, sur l'application de ces annulations, précise que cette dernière sera indemnisée pour ces annulations au fur et à mesure de la tombée des échéances.
 
@@ -1599,14 +1557,12 @@ Le montant de CP pour l’année 2019 s’est élevé à 50,39 M€ et correspo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette des PPTE envers le FAD est mise en œuvre à travers l’Initiative d’allégement de la dette multilatérale (IADM). La France s’est engagée, comme ses partenaires, à compenser auprès de la Banque africaine de développement (BAfD) le coût de cette annulation, de sorte que sa capacité d’intervention dans les pays pauvres soit maintenue. Ainsi, à ce jour, le montant total d’AE engagées sur cette ligne depuis 2006 s’élève à 498,24 M€ (le montant des AE sur cette ligne est actualisé tous les trois ans au moment de la reconstitution du FAD, le dernier engagement a eu lieu en mars 2017 à hauteur de 111,56  M€ pour couvrir les engagements de la France vis-à-vis du FAD au titre de l’IADM jusqu’en 2029).
 
 Le montant de CP pour l’année 2019 s’est élevé à 22,76 M€ et correspond au quatorzième versement de la France.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 209 -->
 
 # Solidarité à l'égard des pays en développement
 
@@ -1622,7 +1578,6 @@ Le montant de CP pour l’année 2019 s’est élevé à 22,76 M€ et correspo
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Solidarité à l'égard des pays en développement Programme n° 209 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1653,7 +1608,6 @@ Le Directeur général de la mondialisation, de la culture, de l’enseignement 
 Conformément aux objectifs fixés par le Comité interministériel pour la coopération internationale et le développement (CICID) du 8 février 2018, les actions du programme 209 ont permis de contribuer aux priorités sectorielles (crises et fragilités, climat, éducation, égalité femmes-hommes et santé), tout en veillant à concentrer l’aide sur les pays prioritaires, qui appartiennent tous à la catégorie des pays les moins avancés (PMA) d’Afrique subsaharienne ainsi qu'Haïti. Pour cela, 1 Md€ d’autorisations d’engagement supplémentaires ont été octroyés à l’AFD au titre du don-projet dès 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement BILAN STRATÉGIQUE Programme n° 209 51 -->
 
 - Face à l’augmentation des fragilités dans le monde, la France renforce son action dans les pays en crise, en sortie de crise et en situation de fragilité. Dans ce contexte, les moyens alloués à l’aide humanitaire et à la sortie de crise à travers les instruments bilatéraux du CDCS et de l’Aide alimentaire programmée (AAP) continuent d’augmenter, dans le cadre de la cible présidentielle de 500 M€ consacrés à l’aide humanitaire en 2022. Les moyens du Fonds « paix et résilience » (Minka) mis en œuvre par l’AFD atteindront 200 M€ par an en 2020 (en autorisations d’engagement), conformément aux conclusions d CICID de 2018.
 
@@ -1676,7 +1630,6 @@ Le CICID de 2018 prévoit également le doublement, entre 2017 et 2022, des fond
 La priorité accordée à l’aide bilatérale se traduit également par l’augmentation des capacités d’intervention du MEAE via les Fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain (FSPI), dont une partie est mise en œuvre par les postes diplomatiques. Cet outil, qui s’inscrit dans la continuité du Fond de solidarité prioritaire (FSP) abrogé en décembre 2018, permet à nos ambassades de mener des actions à impact rapide et visible au bénéfice des populations locales tout en concourant à la mise en œuvre de nos objectifs en matière de développement. Il est l’instrument privilégié des postes en termes de partenariat institutionnel avec les États, de concertation avec les bailleurs de fonds pour multiplier les sources de financements et de lutte contre la pauvreté à travers des opérations en faveur de la société civile. Conformément à la volonté du Ministre, les moyens alloués à cet instrument vont significativement augmenter dans les années à venir.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l'égard des pays en développement Programme n° 209 BILAN STRATÉGIQUE PLR 2019 -->
 
 Le MEAE soutient le volontariat international d’échange et de solidarité qui permet aux associations de mobiliser des ressources humaines au bénéfice de leurs partenaires ou directement sur leurs projets de terrain. En 2019, les crédits alloués au volontariat se sont élevés à 20 M€, témoignant d’une relation active entre l’État et les associations au service des objectifs partagés de lutte contre la pauvreté et l’inégalité et de protection des biens publics mondiaux.
 
@@ -1695,7 +1648,6 @@ En 2019, les 19 pays prioritaires de la politique de développement de la France
 La transparence de la politique de développement est un enjeu majeur pour la France. Depuis la Déclaration de Paris (2005) et les Forums de haut niveau d’Accra (2008) et de Busan (2011) sur l’efficacité de l’aide, la France a consolidé le système de redevabilité de sa politique de développement afin d’en renforcer le pilotage et l’appropriation par les pays partenaires. Elle publie depuis 2016 les données relatives au suivi des projets bilatéraux mis en œuvre par le MEAE et l’AFD sur un portail unique2 selon les standards de l’Initiative Internationale pour la Transparence de l’Aide (IITA), à laquelle elle a adhéré en 2016. La France transmet chaque année au Comité d’aide au développement (CAD) de l’OCDE les données statistiques de l’APD française, provenant de vingt-quatre programmes budgétaires et des opérateurs de la politique de développement. Ces données publiques et exhaustives répondent à une nomenclature précise endossée par le CAD et permettent de définir et de comparer les flux internationaux d’APD.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement BILAN STRATÉGIQUE Programme n° 209 53 -->
 
 Le projet de loi de programmation relative à la politique de développement et à la lutte contre les inégalités mondiales, qui sera porté par le ministre de l’Europe et des Affaires étrangères devant le Parlement en 2020, rénovera les méthodes de la politique de développement. Il prévoit en particulier la création d’une commission d’évaluation qui permettra de renforcer l’évaluation externe de la politique de développement et d’évaluer son impact, ainsi que les coûts de gestion des différents canaux d’acheminement de l’aide. Le renforcement de la transparence et de la visibilité de la politique de développement favorisera une meilleure appropriation citoyenne.
 
@@ -1727,7 +1679,6 @@ S’agissant de la concentration géographique, les 19 pays prioritaires de la p
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1784,7 +1735,6 @@ Chaque indicateur se calcule comme suit :
 Périmètre : P209. En 2019, contrairement aux années précédentes, le FSD ne finance pas d’aide bilatérale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 55 -->
 
 ### INDICATEUR 1.2 Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
@@ -1851,7 +1801,6 @@ Composante multilatérale : L’APD multilatérale imputée à destination des 
 1- Pour chaque organisation multilatérale (OM) à laquelle le P209 et/ou le FSD contribuent, calcul de la part d’APD allouée par l’OM à ces pays, en pourcentage de l'APD totale.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 2- Pour chaque OM, ce pourcentage est appliqué à la contribution brute versée à cette OM par la France via le P209 et/ou le FSD.
 
@@ -1880,7 +1829,6 @@ La France s'engage avec détermination en faveur de la mise en œuvre irréversi
 Commentaires :  Les financements bilatéraux du MEAE en faveur de l'éducation proviennent en majeure partie du programme budgétaire 185 (action culturelle, enseignement du français à l’étranger). Les crédits bilatéraux du programme 209 en faveur de l’éducation sont principalement mis en œuvre par les Services de coopération et d’action culturelle (SCAC) et la coopération décentralisée (appels à projets de la DAECT). La part des crédits bilatéraux pour l’éducation s’élève à 7,7%, au-dessus de la prévision actualisée.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 57 -->
 
 En complément de la contribution française au Partenariat mondial pour l’éducation (200 M€ sur 2018-2020), le MEAE a fixé un objectif de +100 M€ d’activité AFD dans le domaine de l’éducation de base sur 2018-2020, sur la base du milliard d’euros additionnel en don octroyé à l’agence en 2019. Le plan d’affaires de l’AFD prévoit 120,8 M€ de don-projet consacré à l’éducation de base en 2019, qui se traduiront en APD au fur et à mesure des décaissements. En 2019, l’AFD a engagé 40 nouveaux projets (hors facilité de préparation des projets) dans le secteur de l’éducation dans les Etats étrangers (contre 21 en 2018 et 14 en 2017). Les octrois au secteur de l’éducation s’élèvent à 264 M€ en subvention, dont 174M€ ont bénéficié à des projets pour l’éducation de base primaire et secondaire (subvention du P209 ou délégation du Partenariat mondial pour l’éducation).
 
@@ -1905,7 +1853,6 @@ Commentaires :  La France concentre des moyens importants, à la fois bilatérau
 En 2019, 71,4 millions d’euros d’APD multilatérale de la France ont contribué au secteur de l’éducation, soit 9,8% des crédits multilatéraux. 51,0 millions d’euros ont été comptabilisés en APD pour le seul PME, 10,1 millions pour l’UNRWA et 1,6 millions pour l’Unesco. Les contributions française à ces OI sont valorisées à hauteur la part de l’APD de ces OI dans le secteur de l’éducation, déterminées par le CAD de l’OCDE (UNRWA : 60% ; Unesco : 32%).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 La réalisation 2019 est plus élevée que la prévision actualisée de 2019 en raison de l’inclusion des données de l’UNRWA (conformément aux règles du CAD de l’OCDE, 60% de la contribution de la France à l’UNRWA, soit 10 millions d’euros, peuvent être imputés à l’éducation) et d’autres agences onusiennes (Unicef, FNUAP …) dans le calcul de l’indicateur, ce qui n’avait pas pu être fait auparavant.
 
@@ -1940,7 +1887,6 @@ Commentaires techniques
 La méthode utilisée par l’OCDE pour le recensement de l’APD transitant par les OSC n’étant pas identique à celle du Ministère de l'Europe et des Affaires étrangères, les chiffres diffèrent légèrement. Effectivement, la méthode de l’OCDE ne reflète pas de manière exhaustive la part de l’APD française transitant par les OSC. Une convergence des deux méthodologies aura lieu en 2020.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 59 -->
 
 Sous-indicateur 2.1.1 « Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale»
 
@@ -1993,7 +1939,6 @@ Sont exclues du périmètre :
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -2028,7 +1973,6 @@ Par ailleurs, les prévisions tiennent compte au cours de l'année de plusieurs 
 Le cofinancement des projets des collectivités territoriales reste tributaire, dans certaines zones géographiques, de contextes très incertains.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 61 -->
 
 ### Sous-indicateur 2.3.1 « Volume de l’activité des opérateurs AFD et Expertise France en gestion déléguée par l’Union européenne »
 
@@ -2069,7 +2013,6 @@ Sources des données: Commission européenne, DG DEVCO, Unité R1 – Planificat
 Les données relatives aux réalisations de l'année 2019 sont des résultats partiels. Les valeurs indicatives de la Commission sont généralement accessibles au mois de mai de l’année N+1. Les chiffres définitifs sont présentés dans le rapport annuel sur les politiques de l’Union européenne en matière de développement et d’aide extérieure et leur mise en œuvre, publié par DEVCO généralement en fin d'année N+1.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2094,7 +2037,6 @@ D'importants programmes ont été adoptés en 2019 sur cet enjeu prioritaire. A 
 [^1]: [1] Programmation, moyenne sur la période 2014-2020
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 63 -->
 
 ### Sous-indicateur 3.1.3 « Part des engagements du FED pour le sujet égalité hommes/femmes »
 
@@ -2147,7 +2089,6 @@ Calcul du ratio : rémunération totale AFD sur le montant total versé à l'AFD
 Périmètre : P209 et taxes affectées.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 4.3 Frais de gestion
 
@@ -2204,7 +2145,6 @@ Du fait de l'augmentation du volume de crédits notifiés à l'AFD à partir de 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 65 -->
 
 ### Sous-indicateur 4.3.1 « Frais de gestion sur le canal multilatéral»
 
@@ -2215,7 +2155,6 @@ Commentaires :  Les frais de gestion sur le canal multilatéral diffèrent en fo
 Commentaires :  Les frais de gestion du FED demeurent relativement stables sur la période 2017-2019. Ils représentent sur la totalité de la période de programmation pluriannuelle (2014-2020) une part de près de 3,50%. Cette augmentation est due en partie à la nécessité de recruter du personnel pour suivre et mettre en œuvre la programmation du FED, tant au siège qu'en Délégations de l’Union européenne dans les pays partenaires, et d'assurer la sécurité nécessaire à leur travail. Par ailleurs, les dépenses d’appui ont été impactées par certaines initiatives telles que la création et la mise en œuvre du Fonds fiduciaires d'urgence pour l'Afrique (FFU), financé en partie par le FED, auquel sont imputés des frais de gestion spécifiques. Les frais de gestion peuvent en outre évoluer d'une année sur l'autre, en fonction de nouveaux besoins et de nouvelles initiatives.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2264,7 +2203,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 67 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2307,7 +2245,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -2346,7 +2283,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 69 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2392,7 +2328,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p070-t136 pages=70 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2422,7 +2357,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2464,7 +2398,6 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 Les crédits hors titre 2 du programme 209 ont été réduits de 15 000 000 € par un amendement gouvernemental, justifié par la révision à la baisse du plafond de contribution au fonds européen de développement, pour 2019, intervenue postérieurement au dépôt du projet de loi de finances.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -2507,7 +2440,6 @@ Trois fonds de concours ont été abondés en AE & CP sur le programme 209 pour 
 - N°1-3-00287 : participation de gouvernements étrangers aux projets de coopération menés par la France : 1 606 079 €
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2558,7 +2490,6 @@ L’ensemble des crédits de titre 2 mis en réserve (684 283 € de crédits ho
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La présente partie (« Emplois et dépenses de personnel ») restitue les informations relatives aux emplois et aux dépenses de rémunération des personnels du programme 209. Toutefois, elle peut inclure des éléments agrégés, qui sont alors identifiés comme tels, concernant l’ensemble des programmes ministériels, étendus à la Mission Action Extérieure de l’État (cf infra, explication de l’évolution du plafond d’emploi ministériel). Lorsqu’une information ou une série d’informations concernent strictement le programme 209, leur présentation s’y réfère explicitement.
 
@@ -2609,7 +2540,6 @@ Par catégorie LOLF, l’exécution 2019 s’établit comme suit :
 - catégorie G5 : la consommation se situe à 4940,55 ETPT, soit 98,48% du plafond.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 75 -->
 
 La consommation du programme 209 s’établit au total à 1522,6 ETPT pour une dotation de 1483 ETPT (soit 102,67% de la dotation).
 
@@ -2652,7 +2582,6 @@ Les résultats présentés ci-dessous constituent le solde des mesures prises à
 Dans le cadre de la réforme des réseaux de l’Etat à l’étranger, le MEAE est conduit à mettre en oeuvre plusieurs leviers d’action pour  parvenir à l'objectif d'économie de sa masse salariale à l'étranger, fixé à -45,1 M€ d'ici fin 2022 : suppressions nettes de postes de travail ; recours à des profils moins coûteux (notamment des contrats de recrutement sur place - CRSP) ; transformation en poste de droit local ; réduction du taux de fonctions soutien, ajustement des missions ; mutualisation de compétences à l'échelle régionale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p076-t114 pages=76 -->
 | Catégories d'emplois | Solde des mesures à l'étranger |
@@ -2693,7 +2622,6 @@ Dans le cadre de la réforme des réseaux de l’Etat à l’étranger, le MEAE 
 AMB/Ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel, CAE/conseiller des affaires étrangères, SAE/secrétaire des affaires étrangères, ASIC/attaché des systèmes d’information et de communication, SCH/secrétaire de chancellerie, SESIC/secrétaire des systèmes d’information et de communication, ADJCH/adjoint administratif de chancellerie, ADJTEC/adjoint technique de chancellerie.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 77 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2733,7 +2661,6 @@ En 2019, le ministère de l’Europe et des affaires étrangères comptait trent
 En 2019, le ratio gérants-gérés s’élève à 2,24%. Malgré l’application du schéma d’emploi (-160),  le nombre des effectifs gérés augmente par rapport à 2018, principalement du fait du transfert de 394 agents au ministère de l’Europe et des affaires étrangères dans le cadre de la réforme des réseaux de l’État à l'étranger. Les effectifs de la direction des ressources humaines restant stables, l’augmentation des effectifs gérés se traduit donc par une baisse du ratio en 2019.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p078-t136 pages=78 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2793,7 +2720,6 @@ Le montant au titre du versement de l'allocation d'aide au retour à l'emploi (A
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 79 -->
 
 Le socle de l’exécution 2018 hors CAS pensions a fait l’objet des retraitements suivants :
 
@@ -2838,7 +2764,6 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 Les coûts d’entrée et de sortie ci-dessus sont calculés sur l’ensemble du périmètre ministériel.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour ces trois catégories d'emplois, les coûts ont été consolidés sur la base de flux d'entrée et sortie en cohérence avec les données issues du nouveau SIRH ministériel SIRHius déployé a l'été 2015. La comparaison entre prévision et réalisation doit tenir compte du profil de rémunération des agents recrutés par le ministère, mais aussi de l'évolution d'une année sur l'autre de la part des recrutements par type de contrat (contractuels expatriés, contractuels en administration centrale) s'agissant des G3.
 
@@ -2871,7 +2796,6 @@ L’enveloppe de 4,1M€ dédiée aux mesures catégorielles pour l’ensemble d
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracés plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 81 -->
 
 <!-- tableau id=p081-t157 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2905,12 +2829,10 @@ Le budget de l'action sociale relevant du programme 105, les dépenses (hors tit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’augmentation des restes à payer en 2019 est essentiellement liée à la montée en puissance de l’aide-projet AFD (1 422 483 400 € en AE et 280 845 605 € en CP) conformément aux orientations fixées par le CICID de février 2018 sur le rééquilibrage en faveur des dons et de l’aide bilatérale. Ces dispositifs sont caractérisés par des décaissements sur plusieurs années des engagements pris sur un exercice.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2956,7 +2878,6 @@ Les crédits d'appui logistique aux projets de coopération, utilisés principal
 Ces crédits permettent notamment de financer la réalisation d'études sur des thèmes relevant de la politique française d’aide au développement, d’appuyer le travail d’experts techniques internationaux (ETI), ou encore de soutenir la mise en œuvre d'actions de communication et de sensibilisation sur des thèmes globaux ou en lien avec des actions de coopérations spécifiques.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, à titre d’exemple les projets qui ont émargé sur cette ligne sont les suivants :
 
@@ -3003,7 +2924,6 @@ En 2019 ces crédits ont financé 463 missions et 636 invitations, soit 1 099 b�
 - des personnalités étrangères invitées en France (personnalités de haut niveau invitées par leurs homologues français : ministres, parlementaires, hauts-fonctionnaires, avocats,…). En 2019, le coût moyen d’une invitation est de l’ordre de 300 € par jour pour une durée moyenne de 4,54 jours ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 85 -->
 
 - des experts français en mission à l’étranger (chargés de l’organisation de séminaires ou d’apporter leur expertise sur un secteur donné : droits de l’homme, modernisation de l’administration, création d’un « Barreau »,…). En 2019, le coût moyen d’une mission est de l’ordre de 171,40 € par jour pour une durée moyenne de 5,7 jours.
 
@@ -3044,7 +2964,6 @@ L’objectif d’autofinancement, défini dans le COM 2016-2018 n’a pas été 
 Le projet de COM 2020-2022 qui sera présenté aux commissions parlementaires au 1 er semestre 2020 est structuré en quatre parties qui portent respectivement sur la réorientation des activités de l’agence sur des domaines et géographies prioritaires de l’État, la structuration et la consolidation de l’agence, la définition d’un modèle économique soutenable et l’intégration d’EF au sein du groupe AFD. Cette intégration est prévue au 1 er janvier 2021 et sera inscrite dans le projet de loi de programmation relatif au développement solidaire et à la lutte contre les inégalités mondiales.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p086-t147 pages=86 -->
 - **Titre** : Canal France International
@@ -3084,7 +3003,6 @@ En juin 2019, le projet Infos droits a été lancé en Mauritanie afin de renfor
 Dans le cadre d'un FSPI (fonds de solidarité pour les projets innovants), CFI a lancé en avril 2019, le projet Mékong info durable qui vise à promouvoir un journalisme contribuant au développement durable dans la région du Mékong.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 87 -->
 
 D'une durée de 2 ans, le projet est financé à hauteur de 800 K€ et couvre 4 pays: l e Cambodge, le Laos, le Myanmar et le Vietnam.
 
@@ -3133,7 +3051,6 @@ Le montant décaissé en 2019 a été versé en deux tranches de 45 903 448 €
 Début 2020, comme il est d'usage chaque année, il sera procédé à une régularisation sur la base des montants réellement versés à l’Agence en 2019.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Transfert aux collectivités territoriales
 
@@ -3175,7 +3092,6 @@ Une troisième partie de ce budget, à hauteur de 1,2 M€, a été destinée à
 Le reste a permis d’assurer le secrétariat de la Commission nationale de la coopération décentralisée (CNCD), ainsi que le fonctionnement de la DAECT (frais de mission, indemnités des stagiaires).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 89 -->
 
 <!-- tableau id=p089-t147 pages=89 -->
 - **Titre** : Pour les AAP, les résultats globaux sont les suivants :
@@ -3232,7 +3148,6 @@ Les dotations pour opérations, allouées aux EAF, permettent la mise en œuvre 
 ### Poste de Mexico / dotation pour opérations à l'IFAL (institut français d'Amérique latine) : 148 518 €
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Projet « Coopération technique »
 
@@ -3274,7 +3189,6 @@ Appui aux actions développées dans le cadre du centre de recherche-action plac
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 91 -->
 
 Ces crédits permettent aux directions sectorielles de l'administration centrale ainsi qu'aux services de coopération et d'action culturelle des ambassades (SCAC) de mettre en œuvre des actions en faveur du développement durable. Ces actions se traduisent par le versement de subventions à des ONG françaises ou locales ou encore à des organisations internationales, et permettent également l'achat par les SCAC de matériels et de prestations de services (actions de formations, de communication en particulier) qui concourent au soutien d'actions de coopération mises en œuvre avec des partenaires locaux.
 
@@ -3304,7 +3218,6 @@ La très forte augmentation des crédits versés à l’AFD en 2019 au titre des
 Les autorisations d'engagement déléguées par le ministère à l'AFD ont donné lieu à des octrois et les crédits de paiement délégués à des versements de l'AFD dont la répartition par aire géographique pour 2019 est présentée dans le tableau ci-dessous. Conformément aux objectifs de la politique française de développement, le continent africain et l’espace méditerranéen continuent de concentrer la majorité de l’effort en subvention (66% des AE et des CP)).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p092-t159 pages=92 -->
 - **Titre** : Ventilation géographique des consommations d'AE et de CP de l'AFD sur dons-projets 2018 (hors PRCC – DGT, microfinance RSUB, I3S) :
@@ -3355,7 +3268,6 @@ En 2019, les octrois et les versements opérés par l'AFD correspondant à des d
 Sur le plan sectoriel, ces crédits ont permis à l’Agence d’engager de nombreux projets en cohérence avec les priorités de la politique française de développement (traitement des crises et fragilités ; éducation et formation professionnelle ; climat et biodiversité ; égalité femmes-hommes ; santé).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 93 -->
 
 En lien avec la hausse sans précédent des moyens alloués à l'AFD sur les crédits du programme 209 en 2019, un dispositif de pilotage sectoriel plus fin des dons-projets a été mis en place lors du comité d'orientation stratégique (COS) du 25 juillet 2018. Des objectifs sectoriels précis – et correspondant aux priorités identifiées par le CICID – ont ainsi été fixés à l'AFD, sous-forme de fourchette d'activité pour sept secteurs et thématiques transversales et douze sous-secteurs. L'ensemble de ces objectifs ont été atteints en 2019. Les crédits subventionnels additionnels alloués à l'AFD ont ainsi permis de réinvestir massivement les secteurs sociaux (éducation et santé) et la promotion de l'égalité femmes-hommes, en finançant des projets concrets allant de l'éducation de base dans les pays francophones (programmes APPRENDRE, ELAN3, Ressources éducatives), à la lutte contre les maladies tropicales négligées en passant par l'amélioration de la santé sexuelle et reproductive au Sahel (en lien avec la Croix Rouge française) et la prise en charge des femmes victimes de violence en Centrafrique (en lien avec la fondation du Dr. Mukwege). La disponibilité de ressources subventionnelles additionnelles a également permis de renforcer les financements de projets sans rentabilité économique mais à fort impact environnemental, notamment en lien avec la protection de la biodiversité (création d'une « facilité biodiversité » de 10 M€ pour accompagner 16 pays pour la production de leurs contributions nationales en prévision de la CoP15, financement du Critical Ecosystem Partnership Fund,etc.) et l'adaptation au changement climatique (lancement de l'Initiative Pacifique pour l'adaptation et la biodiversité, dotée de 31 M€ sur 5 ans).
 
@@ -3383,7 +3295,6 @@ L’année 2019 a marqué l’anniversaire des dix ans du dispositif de soutien 
 Ces crédits sont mis en œuvre par la Direction de la Coopération de sécurité et de Défense (DCSD), et sont majoritairement dédiés aux projets de coopération et d’aide publique au développement, dont les objectifs visent à renforcer les capacités des États partenaires dans les domaines de la sécurité intérieure et de la protection civile. L'enveloppe de ces crédits, nette de réserve, s'est établie à 2 375 000 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, dans le domaine de la sécurité intérieure, un effort de 595 000 € a été porté au profit du Burkina Faso, du Mali et du Niger dans le cadre du projet d'Appui au Développement des Forces de Sécurité Intérieure (ADeFSI) qui vise au renforcement capacitaire des forces de sécurité locales dans le domaine de la formation (police judiciaire, primo-intervenants sur scène de crime, techniques d’intervention, …) et de l’appui logistique (matériel de protection individuelle et balistique, matériel de surveillance, aménagement de locaux, achat de véhicules,…).
 
@@ -3424,7 +3335,6 @@ L'ensemble de ces projets ont été mis en œuvre pour l'essentiel dans des pays
 Les projets s'inscrivent aussi dans le respect des thématiques sectorielles prioritaires du CICID, à savoir la santé (5 projets pour 5 % des crédits de l'enveloppe globale), l’éducation et la francophonie (20 projets, soit 19,5 % de l'enveloppe globale), l'égalité de genre et la jeunesse (12 projets pour 12 % de l'enveloppe globale) et finalement le climat (5 projets, 5 % de l'enveloppe globale)
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 95 -->
 
 A titre d'exemple :
 
@@ -3469,7 +3379,6 @@ Depuis 2001, la France a signé trente-sept contrats avec dix-huit États (seize
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p096-t147 pages=96 -->
 - **Titre** : Aide budgétaire post-conflit et sortie de crise
@@ -3512,7 +3421,6 @@ Sur un budget global 2019 de 92 M€, le CDCS a consommé 89,4 M€ en AE (soit 
 - Sur le fonds pour les minorités religieuses, le CDCS a engagé 5,04 M€ en CP en 2019. Par ailleurs, 5,22 M€ ont été consacrés à dix-sept projets de déminage dans les neuf pays suivants : Bénin, Burkina Faso, Irak, Liban, Libye, Mauritanie, Territoires Palestiniens, Syrie, Tchad.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 97 -->
 
 Le rapprochement de la Mission pour l'action humanitaire avec la Mission pour la stabilisation a pour conséquence de raisonner plus en termes de zones géographiques d'intervention que par mission. Pour une meilleure lisibilité, les crédits mis en œuvre par le CDCS sont présentés dans le tableau suivant par zones géographiques :
 
@@ -3559,7 +3467,6 @@ Les principaux objectifs poursuivis étaient de répondre, par des projets d’a
 L’Aide d’urgence en réponse à la crise humanitaire dans la région d’Idlib a représenté à elle seule 18,8 M€ (+25% par rapport à 2018) dédiés à l’assistance humanitaire en réponse aux déplacements de plus de 700 000 personnes à la suite de l’offensive du régime syrien et de ses alliés (fourniture d’eau potable, de kits d’hygiène, d’abris et d’équipements pour faire face à l’hiver au bénéfice des populations déplacées, prise en charge médicale des femmes enceintes, nouveaux nés et jeunes enfants, activités de soutien psychosocial et de protection de l’enfance.)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans le cadre des actions de stabilisation et d’assistance aux déplacés dans le nord-est syrien, 21,3 M€ ont été consacrés à l’aide aux déplacés et l’amélioration des conditions de vie dans les territoires libérés de Daech. L’accent a été mis sur l’accès à la santé et à l’éducation, la relance économique et agricole, la sécurité alimentaire et le déminage.
 
@@ -3598,7 +3505,6 @@ En plus des crédits exceptionnels pour la Syrie, le CDCS a renforcé son action
 Pays limitrophes de la Syrie : la crise syrienne continue d’impacter fortement les pays limitrophes, notamment le Liban et la Jordanie, dans un contexte de baisse des financements internationaux. Aussi, le CDCS a contribué au soutien de programmes d’urgence, au soutien des réfugiés syriens et irakiens et à la promotion de l’éducation par des associations locales.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 99 -->
 
 Territoires palestiniens : réponse d’urgence à Gaza dans le domaine de la santé.
 
@@ -3641,7 +3547,6 @@ L’effort en Irak demeure important, dans un contexte de transition fragile ver
 - la construction d’un bloc opératoire au sein du dispensaire de la ville de Sinjar pour répondre aux besoins chirurgicaux les plus urgents ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Un engagement accru au Sahel: l'action s'est concentrée dans la région des trois frontières, où la situation s’est fortement dégradée en 2019 avec une augmentation des violences au Mali, au Burkina Faso et au Niger.
 
@@ -3677,7 +3582,6 @@ La dégradation de l'insécurité alimentaire dans le monde se poursuit, avec un
 En 2019, le budget total de l’aide alimentaire programmée (AAP), géré par le Ministère de l’Europe et des Affaires étrangères, s’est élevé à 39 003 000 €. 56,93% de cette aide ont été attribués aux 19 pays prioritaires de l’aide au développement française, désignés par le CICID. Les conséquences humanitaires de la crise syrienne, affectant le Liban, la Jordanie et la Syrie, ont fortement mobilisé le dispositif, et 4,6 M€ ont été alloués à cette zone. La situation humanitaire implique une importante réponse internationale en soutien aux pays d’accueil des réfugiés afin d’éviter une déstabilisation généralisée de la région. La France focalise son aide vers des outils soutenant notamment le commerce local dans les pays hôtes, comme par exemple des projets de distribution de coupons alimentaires au Liban et en Jordanie. Le montant alloué à l'Irak a été de 0,75 M€. Le Yémen fait face à un conflit majeur qui se prolonge et les populations de certaines zones se sont retrouvées au bord de la famine. Dans ce contexte, 3 M€ ont été attribués, permettant notamment la distribution de vivres dans les régions les plus vulnérables. La France est également restée engagée dans les Territoires palestiniens (2 M€).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 101 -->
 
 Le nombre de crises n’a pas diminué en Afrique. Un équilibre a dû être trouvé entre l’importance de poursuivre l’aide dans les pays en insécurité alimentaire très grave, souvent depuis plusieurs années, et la nécessité de maintenir un engagement important dans les régions vulnérables, comme dans les pays sahéliens. La mobilisation des moyens en faveur de l’Afrique de l’Ouest a été de 10,8 M€ à destination du Mali, du Sénégal, de la Mauritanie, du Burkina Faso, du Nigeria (crise Boko Haram) et du Niger. En Afrique centrale, ce sont 8,3M€ qui ont été alloués, principalement à des projets de relance agricole et de nutrition ; l’instabilité politique en République centrafricaine a fait l’objet d’un engagement fort de la France, en RCA, mais également à destination des réfugiés centrafricains au Cameroun. Le soutien s’est poursuivi en République démocratique du Congo, toujours frappée par Ebola et la persistance des conflits dans différentes régions. Par ailleurs, la crise alimentaire due aux agissements de Boko Haram se poursuit et a impliqué des soutiens au Tchad et au Cameroun. En Afrique australe et orientale, 3,5M€ ont été alloués, dans des zones fortement touchées par une sécheresse qui se poursuit depuis plusieurs années, en Éthiopie, à Djibouti, et à Madagascar ; le Burundi, l’un des pays où le taux de malnutrition des enfants est le plus élevé au monde, ainsi que l’Ouganda qui accueille de très nombreux réfugiés de plusieurs provenances, ont bénéficié également de l’aide de la France.
 
@@ -3705,7 +3609,6 @@ Le soutien du ministère au volontariat international d’échanges et de solida
 - la plate-forme France Volontaires (10 M€ d’AE et 9,56 M€ de CP versés en 2019).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le MEAE a également soutenu en 2019 différentes initiatives de communication et de valorisation des engagements volontaires (soutien à la plate-forme de volontariat international Business France, subventions à des acteurs de l’engagement citoyen : Par le Monde, Youth ID).
 
@@ -3741,7 +3644,6 @@ Avec l’objectif de favoriser le développement durable de la région, le Fonds
 Pour être éligible, un projet doit concourir à l’insertion des collectivités françaises océaniennes dans leur environnement régional, conformément au décret précisant le fonctionnement du comité directeur du Fonds Pacifique. En pratique, cela se traduit par des financements concernant à la fois un ou plusieurs États du Pacifique et l’une au moins des collectivités françaises. Les cofinancements du Fonds sont par ailleurs destinés à produire un effet de levier et ne doivent donc pas dépasser un maximum de 50% du montant global de chaque projet. En moyenne, les cofinancements du Fonds sont de l’ordre du tiers avec un montant d’environ 30 000 euros par projet.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 103 -->
 
 La dotation du Fonds Pacifique pour l’exercice 2019 nette de réserve était de 1 425 000 € et a été attribuée via deux comités :
 
@@ -3787,7 +3689,6 @@ Sur les cinquante-cinq projets subventionnés sur l’exercice 2019, trente-cinq
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Dépenses de fonctionnement
 
@@ -3832,7 +3733,6 @@ Notre contribution à l’UNICEF (11,7 M€) augmente de 1 M€ et permet de sou
 Enfin, une contribution de 1,2 M€ destinée à soutenir l’engagement des Nations Unies en faveur de la paix durable, de la prévention des conflits et de la pérennisation de la paix a été allouée au PeaceBuilding Fund (fond de consolidation de la paix) et au DOP (Département des opérations paix).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 105 -->
 
 Sur ce même thématique prioritaire, la hausse de la contribution de 5 M€ en faveur de l’UNESCO a permis le soutien de programmes dans la région d’Afrique de l’Ouest-Sahel, portant sur l’éducation des filles et la production de biens publics mondiaux (renforcement des systèmes de collecte de données en éducation notamment).
 
@@ -3882,7 +3782,6 @@ volontaires
 L'écart entre la LFI et la consommation s'explique en grande majorité par la décision interministérielle prise après la budgétisation du programme de contribuer à la Facility for refugees in Turkey (FRIT) à hauteur de 34,2 M€. Pour l'année 2019, les objets financés au titre des « autres contributions volontaires » sont le Partenariat mondial pour l'éducation dont le financement d'un bureau en France, les contributions pour le climat et l'environnement ainsi que ainsi que la contribution à la FRIT.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Partenariat mondial pour l’éducation ( 27,6 M€ en AE et 26,6 M€ en CP)
 
@@ -3922,7 +3821,6 @@ En outre, il convient de noter que la France a soutenu financièrement la tenue 
 En 2019, le MEAE a apporté son soutien à l’Agence Universitaire de la Francophonie (AUF) qui fédère 990 établissements dans près de 115 pays, développe un réseau de campus numériques qui offre à des étudiants et à des chercheurs des possibilités nouvelles d’échanges et d’accès aux savoirs et aux compétences et participe activement à la mise en œuvre de plusieurs actions émanant du plan du président de la République du 20 mars 2018 (notamment à travers le programme Apprendre).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 107 -->
 
 Le ministère a également poursuivi son appui à l’Association Internationale des Maires Francophones (AIMF) qui a organisé à Phnom Penh un Congrès qui a accueilli plus de 400 élus locaux, experts et partenaires, et a versé une contribution à l’Université Senghor d’Alexandrie, plus particulièrement orientée vers l’Afrique, ainsi qu’à l’Assemblée Parlementaire de la Francophonie (APF). La France a par ailleurs accordé un soutien financier exceptionnel à a Conférence des ministres de la jeunesse et des sports (CONFEJES), notamment dans le cadre d'une réflexion générale sur le sport comme vecteur de la lutte contre la radicalisation dans la jeunesse.
 
@@ -3959,7 +3857,6 @@ En 2019, 10 Jeunes Experts des Nations unies ont été financés sur le programm
 Deux postes de JEA à la Banque mondiale ont également été financés sur le P209, dans les secteurs de l’éducation et de l’énergie durable (une première année et une deuxième année de contrat).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En outre, le MEAE finance des postes de Volontaires des Nations unies (VNU), spécialistes et jeunes. Sur les crédits 2019, 3 nouveaux postes de VNU Jeunes ont été financés sur le P209 pour une durée d'un an, reflétant nos priorités géographiques et sectorielles : éducation et autonomisation des filles au Sénégal (à l'UNICEF), gouvernance à Djibouti (au PNUD) et ODD et financement islamique en Indonésie (au PNUD) et 7 nouveaux postes de VNU Spécialistes pour une durée de 2 an : en résilience communautaire au Burkina Faso (au PNUD), sur la protection du droit des filles au Bénin (UNICEF), sur le financement des ODD en Inde (au PNUD), en santé au Niger (au FNUAP), en santé infantile en Côte d'Ivoire (à l'OMS), en BIOFIN en Turquie (au PNUD) et en nutrition et intégration sociale en Ethiopie (au FIDA).
 
@@ -3993,7 +3890,6 @@ Dans l’ensemble de ces institutions clés, au regard de ses priorités, le MEA
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 109 -->
 
 En 2018, le plafond des contributions au FED atteint 4,5 Mds€, 4.7 Mds€, en 2019 puis en 2020, 4 Mds€ en 2021, 3Mds€ en 2022 et enfin 2,1Mds€ en 2023. Cette courbe répond à plusieurs aspects de la programmation financière du FED : i) tout d’abord le besoin de rattraper entre 2018-2020 le retard pris par la ratification du 11ème FED en 2015, ii) la nécessité de financer de nouvelles initiatives politiques (Fonds fiduciaire d’urgence, réabondement de la Facilité africaine de paix, Fonds de garanties du FEDD), iii) la progressive diminution des contributions des Etats membres du fait de la fin de la période de programmation au 31/12/2020 (fin de l’adoption de nouveaux programmes), iv) la poursuite des décaissements du FED après 2020 avec les programmes toujours en cours de réalisation.
 
@@ -4014,7 +3910,6 @@ Les modalités d’intervention du FED correspondent à celles privilégiées pa
 Enfin, les retombées économiques pour les entreprises et opérateurs français sont globalement très positives. Elles sont traçables dans le FED à travers deux rubriques en gestion directe : les subventions et les passations de marchés de services, fournitures et travaux.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 08
 
@@ -4058,7 +3953,6 @@ Enfin, les retombées économiques pour les entreprises et opérateurs français
 Aucune dépense n’a été mise en œuvre sur cette action : il s’agit d’erreurs d’imputation qui ont été retraitées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 111 -->
 
 <!-- tableau id=p111-t145 pages=111 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4076,7 +3970,6 @@ Aucune dépense n’a été mise en œuvre sur cette action : il s’agit d’e
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4140,7 +4033,6 @@ Aucune dépense n’a été mise en œuvre sur cette action : il s’agit d’e
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 113 -->
 
 Concernant Campus France, le montant de 7,3 M€ correspond aux bourses et échanges d’expertise (missions et invitations), mais également les Fonds de solidarité pour les projets innovants (FSPI) mis en œuvre par Campus France. Le détail de ces actions est précisé au sein de la partie « justification au premier euro).
 

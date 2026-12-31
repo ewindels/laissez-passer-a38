@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -132,7 +129,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de ser
 d) les contributions versées par l’État aux régions au titre de sa participation aux coûts d’exploitation des services nationaux de transports de voyageurs conventionnés par les régions à compter de 2017 et antérieurement conventionnés par l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Services nationaux de transport conventionnés de voyageurs PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -164,7 +160,6 @@ Trois objectifs ont été définis pour cette mission :
 - « l’amélioration de l'utilisation du matériel roulant », dont l’atteinte est mesurée par le nombre de trains fortement impactés à cause d’une défaillance de matériel roulant.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -183,7 +178,6 @@ Trois objectifs ont été définis pour cette mission :
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -200,7 +194,6 @@ Trois objectifs ont été définis pour cette mission :
 Pour 2020, les recettes allouées au compte d’affectation spéciale s’élèvent à 312,7 M€ réparties entre 226 M€ taxe sur le résultat des entreprises ferroviaires (TREF), 70,7 M€ de taxe d’aménagement du territoire (TAT) et 16 M€ de contribution de solidarité territoriale (CST). Les montants des deux taxes acquittées par SNCF Mobilités sont inchangés pour 2020. La fraction de TAT affectée au compte d’affectation spéciale en 2020 est en baisse de 46,5 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -233,7 +226,6 @@ Pour 2020, les recettes allouées au compte d’affectation spéciale s’élèv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -264,7 +256,6 @@ Pour 2020, les recettes allouées au compte d’affectation spéciale s’élèv
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -282,7 +273,6 @@ Pour 2020, les recettes allouées au compte d’affectation spéciale s’élèv
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -303,7 +293,6 @@ C’est également la contractualisation d’efforts commerciaux et de productiv
 Enfin, une attention renforcée est apportée la qualité de service offerte. En termes d’investissements, cela passe avant tout par le renouvellement et la modernisation du matériel roulant vétuste. Au-delà du soutien apporté par l’État au renouvellement des matériels roulants des lignes TET reprises par les régions, soit à travers des contributions financières, laissant le choix aux Régions du matériel le mieux adapté, soit à travers la fourniture de rames Alstom neuves, l’État s'est également engagé – via l’AFITF - dans le renouvellement du matériel roulant des lignes TET du périmètre conventionné. Le matériel roulant des lignes d’aménagement du territoire Nantes-Bordeaux, Nantes-Lyon et Toulouse-Hendaye s’est ainsi achevé en 2019 avec la mise en service de 9 nouvelles rames sur la ligne Toulouse-Hendaye. Les résultats de l’appel d’offres spécifique relatif au renouvellement du matériel roulant des lignes TET structurantes Paris-Limoges-Toulouse et Paris-Clermont-Ferrand (dont la mission parlementaire flash menée en septembre 2018 a confirmé la pertinence et l’intérêt) devraient en outre être connus à l’automne 2019, pour un coût prévisionnel d’environ 800 M€ auxquels pourraient s’ajouter 400 M€ pour la ligne Bordeaux-Toulouse-Marseille, dont les modalités de renouvellement du matériel restent à définir à partir de 2024. Le calendrier de livraison des rames dépend du scénario de programmation retenu dans le cadre de la loi d’orientation des mobilités (LOM) et devrait débuter à l’horizon de la fin d’année 2023, Enfin, l’État a annoncé à la rentrée 2018 l’engagement d’un programme de rénovation et de modernisation du matériel roulant des deux lignes TET de nuit pour une réalisation d’ici à 2023, d’un montant compris entre 30 et 40 M€, contribuant à assurer la pérennité de ces lignes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés PRÉSENTATION STRATÉGIQUE Programme n° 785 17 -->
 
 Le présent programme (n° 785) a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire. La part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance et à la rénovation du matériel roulant existant, relève du second programme (n° 786) du compte d’affectation spéciale.
 
@@ -330,7 +319,6 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR Régularité des services nationaux de transport conventionnés à 5 minutes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -375,7 +363,6 @@ La contribution à l’exploitation correspond :
 - pour l’exercice 2018, au montant de la contribution d’exploitation sollicitée par SNCF Mobilités dans le cadre du projet de facture relatif à l’exécution réelle du service TET pour l’année 2018 (environ 286 M€ contre 308,5 M€ prévus dans la trajectoire conventionnelle prévisionnelle). En termes d’exécution budgétaire, le versement d’un premier acompte à la contribution d’exploitation est intervenu en 2018 (277,65 M€), mais le versement du solde relatif à cette contribution n’interviendra qu’au deuxième semestre 2019, après contrôle par l’État des justificatifs relatifs au service réellement exécuté ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 - pour l’exercice 2019, au montant de la contribution d’exploitation prévisionnelle totale issu de l’instruction du devis de SNCF Mobilités relatif à l’exécution du service TET pour l’année 2019 (environ 245,8 M€ contre 259,6 M€ prévu dans la trajectoire conventionnelle prévisionnelle). Comme pour l’exercice 2018, le versement d’un premier acompte à cette contribution d’exploitation devrait intervenir d’ici à la fin de l’année 2019 (242 M€) mais le versement du solde relatif à cette contribution n’interviendra que dans le courant de l’année 2020 après contrôle par l’État du projet de facture de SNCF Mobilités relatif à l’exécution réelle du service et des justificatifs associés ;
 
@@ -406,7 +393,6 @@ Pour l’exercice 2019, la prévision s’établit à 11,6 €/train-km, soit un
 Enfin, pour l’exercice 2020, la prévision de l’indicateur s’établit à environ 15,8 € par train-kilomètre. Cette évolution de l’indicateur par rapport aux années précédentes s’explique notamment par la modification du périmètre conventionné avec la reprise des lignes Paris-Rouen-Le Havre, Paris-Caen-Cherbourg/Trouville-Deauville, Paris-Evreux-Serquigny, Paris-Granville et Caen-Le Mans-Tours par la région Normandie au 1 er janvier 2020, dont le niveau de contribution à l’exploitation aux trains-km est plus faible en moyenne que celui des lignes TET restant conventionnées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Il convient néanmoins de signaler que les travaux de première révision de la trajectoire financière conventionnelle, conclus au début de l’année 2019, ont néanmoins permis de revoir de façon importante le montant du déficit conventionnel prévisionnel pour l’exercice 2020 (235,7 M€ au lieu des 286,5 M€ prévus initialement), et donc à modérer la dégradation initialement pressentie pour cet indicateur en 2020.
 
@@ -449,7 +435,6 @@ Pour l’exercice 2020, la prévision, établie sur la base des travaux de proje
 Les travaux de seconde révision de la trajectoire financière conventionnelle, engagés à la fin du mois de mars 2019, devraient cependant conduire à réviser la prévision de fréquentation prise en compte pour l’année 2020, et donc à revoir la valeur de cet indicateur.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 21 -->
 
 ### OBJECTIF
 
@@ -506,14 +491,12 @@ La régularité moyenne de chacune des lignes du périmètre conventionné sur l
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La prévision 2020 pour cet indicateur est fixée à 71,4 % pour les TET de jour et les TET de nuit. Elle est établie sur la base des prévisions de régularité fixés initialement à l’opérateur pour l’année 2019 (71,1 % pour les lignes de jour – hors lignes normandes devant être reprises au 1er janvier 2020 par la région – et 74,2 % pour les lignes de nuit), reconduites à l’identique pour l’année 2020. La baisse de cet indicateur par rapport à la projection réalisée pour l’année 2019 s’explique par le retrait du périmètre conventionné des 5 lignes normandes au 1 er janvier 2020 qui présentent une régularité moyenne globalement meilleure que celles des lignes conservées au sein du périmètre conventionné.
 
 Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fixée à 71,4  % en cohérence avec la prévision 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -542,7 +525,6 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -569,7 +551,6 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 25 -->
 
 <!-- tableau id=p025-t226 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -585,7 +566,6 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -601,7 +581,6 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -633,7 +612,6 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -678,7 +656,6 @@ Conformément à la volonté de l’État de renforcer son rôle d’autorité o
 L’action n° 02 couvre ainsi le financement des dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d’études, de fonctionnement et de missions de conseil juridique, financier ou technique, y compris relatives au matériel roulant, directement liés à l'exercice des responsabilités d’autorité organisatrice. À cet effet, il est ainsi prévu une dotation de 1,5 M€ pour l’année 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -716,7 +693,6 @@ Les crédits de l’action n° 03 correspondent ainsi aux contributions qui sero
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -734,7 +710,6 @@ Les crédits de l’action n° 03 correspondent ainsi aux contributions qui sero
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -761,7 +736,6 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 ### INDICATEUR Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -807,7 +781,6 @@ Les prévisions 2019 sont réalisées par l’État en extrapolant, à partir de
 La prévision 2020 correspond enfin à la prolongation sur cet exercice des objectifs de régularité par lignes fixés à l’opérateur pour l’année 2019 (à périmètre conventionné comparable).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -863,7 +836,6 @@ Pourcentage de trains en grand retard à cause d’une défaillance
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 35 -->
 
 Pourcentage de trains en grand retard à cause d’une défaillance
 
@@ -886,7 +858,6 @@ La prévision 2020 pour cet indicateur est fixée à 1,89 %. Elle est établie 
 Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fixée à 1,89  % en cohérence avec la prévision 2020.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -913,7 +884,6 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 37 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -936,7 +906,6 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p038-t226 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -949,7 +918,6 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -964,7 +932,6 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1000,7 +967,6 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 41 -->
 
 ### JUSTIFICATION PAR ACTION
 

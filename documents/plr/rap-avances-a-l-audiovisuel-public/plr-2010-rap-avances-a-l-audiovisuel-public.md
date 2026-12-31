@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -110,7 +109,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 7 -->
 
 #### PRÉSENTATION DU COMPTE
 
@@ -141,7 +139,6 @@ Par ailleurs, certains organismes de l’audiovisuel public continueront de bén
 - le groupe France Télévisions recevra également, outre la dotation inscrite sur le programme 841 du compte de concours financiers « Avances à l’audiovisuel public », une dotation du budget général inscrite sur le programme 313 : « Contribution au financement de l’audiovisuel » de la mission Médias.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -186,7 +183,6 @@ Par ailleurs, certains organismes de l’audiovisuel public continueront de bén
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 9 -->
 
 #### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -215,7 +211,6 @@ Le produit des encaissements bruts de contribution à l’audiovisuel public s�
 Enfin, les dégrèvements de contribution à l’audiovisuel public pris en charge par le budget général se sont élevés à 564,1 M€. Ils sont imputés sur le programme « Remboursements et dégrèvements d’impôts d’État » de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -249,7 +244,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -271,7 +265,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -297,7 +290,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 841
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 France Télévisions Programme n° 841 15 -->
 
 #### PROGRAMME 841
 
@@ -314,7 +306,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -349,7 +340,6 @@ Les engagements pris par France Télévisions dans le cadre du COM 2007-2010 et 
 En 2010, France Télévisions a continué à jouer pleinement son rôle de moteur du financement de la création audiovisuelle française et européenne. Son audience cumulée hebdomadaire affiche une légère progression qui témoigne de sa capacité à s'adresser à une large part de la population. La part d'audience des chaînes de France Télévisions est toutefois en diminution dans un contexte d'une concurrence accrue de la TNT. Les performances sont cependant contrastées suivant les chaînes, France 4 s'inscrivant dans le mouvement de croissance de la TNT tandis que France 3 est la chaîne historique qui résiste le moins bien à cette concurrence. La structure de l’audience de France Télévisions en termes d'âge reste toutefois déséquilibrée au profit des plus de 50 ans, bien que stabilisée grâce à France 4. France Télévisions assure depuis février 2010 le sous-titrage de l'intégralité de ses programmes nationaux, hors publicité et habillage antenne. La société développe désormais le service d'audiodescription des programmes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 17 -->
 
 Enfin, France Télévisions a pleinement pris part au lancement de la TNT en outre-mer le 30 novembre 2010 puisque l'ensemble de ses chaînes (France 2, France 3, France 4, France 5, Outremer Première - ex-Télépays de RFO - et France Ô) y sont diffusées. La chaîne France Ô est diffusée sur l'ensemble de la métropole depuis juin 2010.
 
@@ -380,7 +370,6 @@ La négociation d'un nouveau COM pour la période 2011-2015 s'est engagée débu
 #### INDICATEUR 3.2 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -413,7 +402,6 @@ La négociation d'un nouveau COM pour la période 2011-2015 s'est engagée débu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 841 France Télévisions 19 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -440,7 +428,6 @@ La négociation d'un nouveau COM pour la période 2011-2015 s'est engagée débu
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -458,7 +445,6 @@ La négociation d'un nouveau COM pour la période 2011-2015 s'est engagée débu
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 841 France Télévisions 21 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -485,7 +471,6 @@ La négociation d'un nouveau COM pour la période 2011-2015 s'est engagée débu
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -526,7 +511,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 841 France Télévisions 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -540,7 +524,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -559,7 +542,6 @@ Le programme 841 vise à financer la société France Télévisions. La loi n° 
 ACTION n° 01 : France Télévisions
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +601,6 @@ Pourcentage des téléspectateurs ayant regardé les chaînes du groupe France T
 Sources des données : Médiamétrie et France Télévisions.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 <!-- tableau id=p026-t126 pages=26 -->
 - **Titre** : Indicateur de contexte 1-2-1 : Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
@@ -675,7 +656,6 @@ Commentaires techniques
 Nombre d’internautes distincts étant venus sur les sites de France Télévisions sur un mois donné rapporté au nombre d’internautes actifs sur le même mois en France. Cet indicateur permet de neutraliser l’effet de croissance structurelle d’internet et de véritablement analyser la performance de France Télévisions. Sources des données : Médiamétrie et France Télévisions.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 27 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -696,7 +676,6 @@ La part d'audience de l'ensemble des chaînes du groupe est toutefois en baisse 
 La structure de l’audience du groupe France Télévisions en termes d'âge reste toutefois déséquilibrée (bien que stabilisée), au profit des plus de 50 ans. L'effet de France 4, intégrée depuis 2010 seulement à la mesure de l'indice d'attractivité auprès des 4-49 ans, permet de stabiliser la représentation de ceux-ci au sein du public de France Télévisions, en compensant la baisse de l'attractivité de France 2, France 3 et France 5 sur les 4-49 ans.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
@@ -735,7 +714,6 @@ Sources des données : France Télévisions.
 France Télévisions indique que la croissance du coût de grille qui est supérieure à la croissance des autres charges opérationnelles du diffuseur devrait permettre à France Télévisions d’atteindre l’objectif fixé pour 2012.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 29 -->
 
 #### OBJECTIF n° 3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -792,7 +770,6 @@ Sources des données : France Télévisions.
 Commentaires techniques  : En cohérence avec l’indicateur 3-2, les ressources propres hors publicité sont constituées du parrainage, des recettes diverses des diffuseurs et des recettes nettes des autres activités (résultat opérationnel du producteur, résultat opérationnel de gestion de droits, résultat opérationnel des autres activités et résultat financier). Le chiffre de réalisation 2010 correspond en réalité à la reprévision budgétaire présentée au conseil d'administration de France Télévisions du 26 octobre. Sources des données : France Télévisions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -809,7 +786,6 @@ L’augmentation des ressources propres de France Télévisions (et en particuli
 Les ressources propres hors publicité progressent également entre 2009 et 2010.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -830,7 +806,6 @@ Les ressources propres hors publicité progressent également entre 2009 et 2010
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p032-t180 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -865,7 +840,6 @@ Les ressources propres hors publicité progressent également entre 2009 et 2010
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 33 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -907,7 +881,6 @@ La diffusion de France Ô, chaîne de la diversité, a été élargie à l’ens
 France Télévisions a pleinement participé au lancement de la TNT en outre-mer. En effet, la TNT a été lancée dans l'ensemble des collectivités d'outre-mer le 30 novembre 2010 grâce au déploiement d'un multiplexe comportant huit chaînes publiques (France 2, France 3, France 4, France 5, Outremer Premières qui remplacent les anciennes Télé Pays, pour France Télévisions, ainsi que Arte et France 24) et jusqu'à deux chaînes privées locales selon les territoires. Avant le déploiement de la TNT, l'offre de chaînes publiques en analogique était seulement constituée des Télé Pays et de Tempo qui assurait la reprise de certains programmes métropolitains (cette chaîne a été éteinte à l'occasion du démarrage de la TNT).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les téléspectateurs ultramarins ont désormais accès à l'intégralité de l'offre de France Télévisions. Les Outremer Premières connaissent un renforcement éditorial pour devenir des chaînes locales de plein exercice qui tirent parti de leur syndication.
 
@@ -938,7 +911,6 @@ Les principaux agrégats financiers présentent les caractéristiques suivantes 
 - le résultat net part du groupe au 31/12/10 s’élève à 12,8 M€, contre - 44,3 M€ pour le budget.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 35 -->
 
 <!-- tableau id=p035-t143 pages=35 -->
 - **Titre** : COMPTE DE RESULTAT PAR METIER
@@ -978,7 +950,6 @@ Les principaux agrégats financiers présentent les caractéristiques suivantes 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p036-t163 pages=36 -->
 - **Titre** : COMPTE DE RESULTAT PAR NATURE
@@ -1017,7 +988,6 @@ Les principaux agrégats financiers présentent les caractéristiques suivantes 
 # PROGRAMME 842
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Programme n° 842 ARTE France 39 -->
 
 #### PROGRAMME 842
 
@@ -1034,7 +1004,6 @@ Les principaux agrégats financiers présentent les caractéristiques suivantes 
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1073,7 +1042,6 @@ En revanche, la chaîne voit ses audiences en télévision diminuer et ne parvie
 Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies, que ce soit par le développement d’offres innovantes sur Internet, par sa diffusion sur la TNT Outre-mer depuis le 30 novembre 2010 ou par sa participation active à la généralisation de la diffusion numérique sur le territoire métropolitain dans la perspective de la fin de la diffusion analogique en 2011.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1091,7 +1059,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1124,7 +1091,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 842 ARTE France 43 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1151,7 +1117,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p044-t236 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1169,7 +1134,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 842 ARTE France 45 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1196,7 +1160,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1210,7 +1173,6 @@ Enfin, ARTE a poursuivi en 2010 son effort en faveur des nouvelles technologies,
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 842 ARTE France 47 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1225,7 +1187,6 @@ ARTE France fait partie d’une structure tripolaire comprenant ARTE France, la 
 ACTION n° 01 : ARTE France
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1278,7 +1239,6 @@ Commentaires techniques : part des investissements dans la création audiovisuel
 Commentaires techniques : part des œuvres de création européenne (fiction, cinéma, animation, documentaire, spectacle vivant) dans les œuvres diffusées. Pour des raisons techniques, le calcul de ce quota est légèrement différent de celui prévu par la réglementation française, à laquelle ARTE n’est pas soumise : le volume horaire des œuvres est approché en retirant l’information et les magazines d’information ; il y reste certains magazines. Sources des données : ARTE GEIE et COM 2007-2011.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 49 -->
 
 #### INDICATEUR 1.2 : Audience
 
@@ -1331,7 +1291,6 @@ En 2010, ARTE a totalement rempli son rôle de soutien actif à la création cin
 La chute apparente du taux de progression des investissements dans la création pour 2010 par rapport à la réalisation 2009 est essentiellement imputable à la mise en rapport des montants estimés avec ceux arrêtés pour 2009, qui ont été bien meilleurs que prévu (les engagements dans la création se sont élevés à 63,5 M€ pour un objectif minimum de 62,1 M€). Ainsi, en valeur absolue les dépenses d'investissement d'ARTE France dans les œuvres de création européennes progressent sensiblement, passant de 63,5 à 65 M€. ARTE France prévoit donc de remplir l'objectif d'engagements dans la création tel qu'il figure dans son contrat d'objectifs et de moyens 2007-2011 modifié par avenant, à savoir une contribution minimum de 62,3 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 En outre, on peut noter que la progression des investissements dans la création rapportée à la progression de la ressource publique est légèrement plus élevée que le prévoyaient les dernières estimations suite à des redéploiements par genres intervenus en fin d’année 2010.
 
@@ -1364,7 +1323,6 @@ Il faut également rappeler que les audiences sur Internet de la chaîne, qui ne
 Conformément à la loi du 11 février 2005 pour l’égalité des chances, la participation et la citoyenneté des personnes handicapées, qui fixe un objectif d’adaptation de la totalité des programmes des grandes chaînes en février 2010, le COM 2007-2011 a fixé à ARTE France des cibles annuelles permettant d’adapter l’ensemble de ses programmes aux personnes sourdes et malentendantes. Aujourd'hui, l'objectif fixé par la loi a été quasiment atteint par ARTE qui prévoit un volume d'heures adaptées de 100 % en 2011.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 51 -->
 
 #### OBJECTIF n° 2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes
 
@@ -1413,7 +1371,6 @@ Somme du budget permanent et du budget renfort et remplacement, rapportée aux d
 Sources des données : ARTE France et COM 2007-2011.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1430,7 +1387,6 @@ De nombreux développements informatiques ont été réalisés durant l’exerci
 Le résultat 2010 (7,4 %) est conforme à la prévision du PAP et aux objectifs fixés dans le cadre du COM (part des charges de personnel dans les dépenses totales inférieure à 7,7 %). Les frais de personnel s'élèvent à 17,96 M€. Le dépassement de 0,1 M€ du budget « renforts et remplacements » étant financé par des économies équivalentes sur le budget « Intéressement », l’indicateur 2010 est conforme à la prévision. Les effectifs en équivalents temps plein (ETP) sont globalement stables depuis le début du COM (232 à fin 2007, 231 à fin 2008, 233,5 à fin 2009) grâce une mobilité interne renforcée qui a permis de gérer les besoins d’effectifs liés à la réorganisation de la société début 2008 et au renforcement de l’activité Internet.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1451,7 +1407,6 @@ Le résultat 2010 (7,4 %) est conforme à la prévision du PAP et aux objectifs 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p054-t180 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1486,7 +1441,6 @@ Le résultat 2010 (7,4 %) est conforme à la prévision du PAP et aux objectifs 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1528,7 +1482,6 @@ Elle a été marquée par les éléments suivants :
 - concernant la HD, une des priorités du COM, ARTE France a continué à fournir un signal HD à diverses plateformes de diffusion : satellite, câble, ADSL. La diffusion d’ARTE en HD sur la TNT a démarré le 30 octobre 2008 sur le Multiplex R4 couvrant 87 % de la population. Plus de 700 programmes en HD ont été engagés par ARTE France sur l’exercice 2010, contre 180 prévus dans le COM.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 2. Les comptes d’ARTE France en 2010 :
 
@@ -1543,7 +1496,6 @@ La masse salariale s’élève à 20,2 M€ pour un effectif de 236 équivalents
 Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version provisoire :
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 57 -->
 
 <!-- tableau id=p057-t114 pages=57 -->
 | C O M P T E D E R E S U L T A T | + | EXERCICE 2010 › FRANCE | EXPORT | EXERCICE 2010 › TOTAL | 2009 › TOTAL |
@@ -1602,7 +1554,6 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p058-t114 pages=58 -->
 | E X C E P | COMPTE DE RESULTAT ( SUITE ) Produits exceptionnels sur opérations de gestion Produits exceptionnels sur opérations en capital Reprises sur provisions et transferts de charges | 2010 39.000 4.034.500 20.032.263 | 2009 19.323 3.666.564 16.738.750 |
@@ -1617,7 +1568,6 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 59 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
 | P A S S I F | + | 2010 | 2009 |
@@ -1662,7 +1612,6 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 # PROGRAMME 843
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Programme n° 843 Radio France 61 -->
 
 #### PROGRAMME 843
 
@@ -1679,7 +1628,6 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1710,7 +1658,6 @@ En 2010, un léger fléchissement de l'audience cumulée de Radio France s'obser
 S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 respectent les cibles fixées par le COM 2010-2014 et traduisent l’attention portée par l’entreprise à la maîtrise de ses principales charges et au développement de ses ressources propres. Le chantier de réhabilitation de la Maison de Radio France, entamé en juin 2009 et qui doit durer jusque 2016, s'est poursuivi en 2010.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 63 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1733,7 +1680,6 @@ S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 r
 #### INDICATEUR 3.2 Part des ressources propres dans les ressources totales
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1766,7 +1712,6 @@ S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 r
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 843 Radio France 65 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1793,7 +1738,6 @@ S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 r
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p066-t236 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1811,7 +1755,6 @@ S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 r
 (*) y.c. FDC et ADP
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 843 Radio France 67 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1838,7 +1781,6 @@ S'agissant de la gestion, les indicateurs calculés sur l’extrapolation 2010 r
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1864,7 +1806,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 843 Radio France 69 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1878,7 +1819,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1897,7 +1837,6 @@ Enfin, Radio France est un acteur culturel de premier plan, du fait de la progra
 ACTION n° 01 : Radio France
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 71 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1957,7 +1896,6 @@ Commentaires techniques : part de l’audience de France Inter et de France Bleu
 Commentaires techniques : audience cumulée des 13-34 ans (respectivement des 35-49 ans) de Radio France sur audience cumulée structure des 13-34 ans (respectivement 35-49 ans) du total radio x 100. Cet indicateur était auparavant intitulé indice d’attractivité. Cet indicateur permet de rendre compte de l’évolution de la structure de l’audience de Radio France par rapport à la structure de l’audience globale de la radio. Il mesure en effet le poids des 13-34 ans et des 35-49 ans dans l’audience de Radio France rapporté à leur poids dans l’audience globale de la radio. Une valeur inférieure à 100 traduit donc une sous représentation des 13-34 ans et des 35-49 ans. Sources des données : Médiamétrie étude 126 000 radio et Radio France.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### INDICATEUR 1.2 : Diversité de la programmation musicale sur les antennes de Radio France
 
@@ -1995,7 +1933,6 @@ L'analyse de la structure d'audience par tranches d'âge montre que la tranche d
 Par ailleurs, Radio France enregistre une moyenne de 8,7 millions de podcasts téléchargés par mois en 2010, en nette progression par rapport à 2009 (moyenne de 5,8 millions par mois). En 2010, 35 % du volume horaire de programmes hebdomadaires est mis à disposition en podcast et 58 % est mis à disposition en écoute à la demande. Cette augmentation s’explique essentiellement par la mise à disposition de programmes supplémentaires de certaines chaînes (France Inter, France Culture, France Info et France Bleu).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 73 -->
 
 #### Diversité de la programmation musicale sur les antennes de Radio France
 
@@ -2036,7 +1973,6 @@ Les charges de programmes (hors diffusion) sont rapportées aux charges opérati
 Sources des données : Radio France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2083,7 +2019,6 @@ Les ressources propres, constituées des ressources publicitaires et de parraina
 Sources des données : Radio France.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 75 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2096,7 +2031,6 @@ L’indicateur calculé sur la base des données de l’extrapolation 2010 s’�
 L’indicateur calculé sur la base des éléments de l’extrapolation 2010 s’élève à 9,0 % et dépasse la cible (la cible fixée par le COM 2010-2014 est de rester supérieur ou égal à 7,9 %). L’amélioration par rapport à la reprévision 2010 (8,9 %) est liée à la meilleure performance des recettes publicitaires (+ 1,2 M€). La part des ressources propres dans les ressources totales de Radio France affiche donc une quasi-stabilité en 2010, à cadre juridique inchangé. En valeur absolue, les ressources propres de Radio France (hors partenariats) sont passées de 53,2 M€ en 2009 à 54,4 M€ en 2010 (extrapolation) soit + 2,1 %.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2117,7 +2051,6 @@ L’indicateur calculé sur la base des éléments de l’extrapolation 2010 s�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 77 -->
 
 <!-- tableau id=p077-t180 pages=77 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2152,7 +2085,6 @@ L’indicateur calculé sur la base des éléments de l’extrapolation 2010 s�
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2194,7 +2126,6 @@ Outre l’axe fort que représente pour les chaînes l’accès à la culture, l
 L’année 2010 a été marquée par le lancement du nouveau site www.franceculture.com, dans le même temps que la refonte des sites des autres chaînes était engagée. Plus globalement, la société a travaillé sur sa stratégie et son positionnement sur le multimédia et la vidéo.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 79 -->
 
 - l’amélioration et la modernisation de la gestion des ressources :
 
@@ -2231,7 +2162,6 @@ Les investissements passent de 51,0 M€ en 2009 à 67,2 M€ en 2010, en raison
 Le montant élevé de ces investissements, financés en partie seulement sur l’année 2010 par une dotation d’équipement de l’État de 22,3 M€ pour les travaux de réhabilitation, a amené la société à mobiliser sa capacité d’autofinancement mais aussi à commencer à prélever sur la trésorerie constituée les années précédentes. Celle-ci diminue donc, s’établissant à la clôture à 67,5 M€ contre 90,5 M€ au 31 décembre 2009.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les principales données financières clés issues du projet de comptes 2010 sont présentées ci-après :
 
@@ -2265,7 +2195,6 @@ Les principales données financières clés issues du projet de comptes 2010 son
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 81 -->
 
 <!-- tableau id=p081-t127 pages=81 -->
 - **Titre** : BILAN - PASSIF
@@ -2291,7 +2220,6 @@ Les principales données financières clés issues du projet de comptes 2010 son
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p082-t129 pages=82 -->
 - **Titre** : BILAN - ACTIF
@@ -2327,7 +2255,6 @@ Les principales données financières clés issues du projet de comptes 2010 son
 # PROGRAMME 844
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 85 -->
 
 #### PROGRAMME 844
 
@@ -2343,7 +2270,6 @@ Les principales données financières clés issues du projet de comptes 2010 son
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2370,7 +2296,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 - TV5 Monde a renforcé sa présence dans le paysage audiovisuel mondial et a développé son offre « média global » dans le cadre de la deuxième année de la mise en œuvre de son plan stratégique 2009-2012.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure CRÉDITS DU PROGRAMME Programme n° 844 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2403,7 +2328,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2430,7 +2354,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure CRÉDITS DU PROGRAMME Programme n° 844 89 -->
 
 <!-- tableau id=p089-t236 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2448,7 +2371,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2475,7 +2397,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 844 91 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2489,7 +2410,6 @@ En 2010, le groupe AEF, accompagné par un effort financier important de l'État
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2518,7 +2438,6 @@ Ayant pour mission de véhiculer les valeurs de la France, la chaîne a élabor�
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magasines d’actualité et des programmes musicaux.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 844 93 -->
 
 #### TV5 Monde
 
@@ -2535,7 +2454,6 @@ Plus particulièrement, TV5 Monde cherche à atteindre la plus grande audience, 
 ACTION n° 01 : Contribution au financement d’action audiovisuelle extérieure
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2556,7 +2474,6 @@ ACTION n° 01 : Contribution au financement d’action audiovisuelle extérieure
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 95 -->
 
 <!-- tableau id=p095-t184 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2594,7 +2511,6 @@ ACTION n° 01 : Contribution au financement d’action audiovisuelle extérieure
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2640,7 +2556,6 @@ L’année 2010 a été marquée par l’accélération de la mise en œuvre de 
 Fin 2010, France 24 évalue son audience hebdomadaire à 27,9 millions de visiteurs.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 97 -->
 
 #### 3. L'activité de RFI en 2010 : la mise en place d'une nouvelle grille et la poursuite de la stratégie de media global
 
@@ -2691,7 +2606,6 @@ En 2010, la mise en œuvre du plan stratégique a permis :
 Le réseau de distribution atteint 215,6 millions de foyers : la progression est de 4 % par rapport à 2009. Entre juillet 2008 et juin 2010, la distribution a progressé de + 14,57 % soit  27,4 millions de foyers supplémentaires. Les progressions annuelles les plus fortes se situent aux États-Unis (+ 36 %), en Afrique de l'Est (+ 26,2 %) et en Asie (+ 22,5 %).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L'impact de ce premier axe du plan stratégique, dont le sous-titrage constitue le levier essentiel, est visible dans toutes les zones non francophones : Asie, Amérique latine, États-Unis, Maghreb, Europe non francophone et Afrique non francophone aussi bien en termes de distribution (Asie : + 39 %, États–Unis : + 30 %, Europe de l’Est : + 36 %, Afrique de l’Est : + 56,3 % ; en 2 ans) que de recettes commerciales (Asie : + 164 %, Amérique Latine : + 45 %, Europe : + 163 % ; en 2 ans) et d'audiences (audience des cases sous-titrées multipliée par 3 aux Pays-Bas).
 
@@ -2730,7 +2644,6 @@ En 2010, les ressources publiques allouées à AEF se sont élevées à 326,4 M�
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 99 -->
 
 #### 1. La situation financière de la société holding AEF en 2010 : un résultat net à l'équilibre
 
@@ -2773,7 +2686,6 @@ Les produits d’exploitation s'élèvent à 142,6 M€ dont 145,2 M€ de resso
 Les charges sont maîtrisées et s’élèvent à 141,3 M€. Elles sont marquées par les conséquences du plan de sauvegarde de l’emploi (baisse des charges de personnel) et par un effort accentué pour accroître la notoriété de RFI via des campagnes de communication et le développement du référencement sur internet (achats de mots clés).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les charges d’exploitation tiennent compte de la diminution des frais de diffusion (notamment une baisse de 0,5 M€ du contrat TDF entre 2009 et 2010), d’une actualisation limitée des frais de fonctionnement, du financement des filiales (accompagnement du développement de la filiale MCD) et des projets de développement (swahili, nouveaux émetteurs, …). Elles se décomposent en 35 % liés à la rédaction, 16 % de charges techniques, 17 % de charges liées à la distribution, 12 % de charges liées aux fonctions support, 10% de dépenses communes, 10% de charges liées aux filiales.
 
@@ -2800,7 +2712,6 @@ Les principales dépenses de TV5 MONDE en 2010 ont porté sur l’antenne et les
 Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire du fait de la comptabilisation des amortissements en charges d’exploitation alors que les reprises de subvention d’investissement sont comptabilisées en produits exceptionnels) est en amélioration par rapport à l’exercice précédent (0,08 M€ en 2010, contre - 0,3 M€ en 2009). Le compte de résultat présente un montant stable au titre des traitements et salaires, alors que les charges d’exploitation progressent de 2,9%. Le résultat financier reste positif mais s’est, en revanche, dégradé (+ 59 K€ contre + 255 K€ en 2009), en raison de la baisse des taux des placements et des différences de change sur les dépenses en devises. Le résultat exceptionnel positif de 157 K€, essentiellement lié aux reprises de subventions d’investissement, est relativement stable. Les comptes 2010 de la SA TV5 MONDE sont arrêtés avec un résultat net positif de 46 K€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 101 -->
 
 <!-- tableau id=p101-t118 pages=101 -->
 | produits / (charges) › Montants en millions d'euros | AEF | Comptes prévisionnels 2010 (hors coût projet immobilier) › France 24 | Comptes prévisionnels 2010 (hors coût projet immobilier) › RFI Conso | Comptes prévisionnels 2010 (hors coût projet immobilier) › Total (hors TV5) | Comptes prévisionnels 2010 (hors coût projet immobilier) › TV5 MONDE | Total consolidé |
@@ -2840,7 +2751,6 @@ Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire 
 # PROGRAMME 845
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 Institut national de l’audiovisuel Programme n° 845 103 -->
 
 #### PROGRAMME 845
 
@@ -2857,7 +2767,6 @@ Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire 
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2890,7 +2799,6 @@ En ce qui concerne la sauvegarde et la valorisation du patrimoine audiovisuel, l
 En matière de gestion, la part des charges de personnel est en ligne avec la prévision du projet annuel de performances, conséquence de la politique menée par l’INA de maîtrise de l’ensemble de ses charges. Le poids des frais généraux dans les charges d’exploitation est également maitrisé. Enfin, la part des ressources propres de l’INA rapportée aux ressources totales est en recul par rapport à 2009 du fait d’une baisse des recettes de l’Institut due, pour une large part, à la mauvaise conjoncture économique.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 845 Institut national de l’audiovisuel 105 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2911,7 +2819,6 @@ En matière de gestion, la part des charges de personnel est en ligne avec la pr
 #### INDICATEUR 2.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2944,7 +2851,6 @@ En matière de gestion, la part des charges de personnel est en ligne avec la pr
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 845 Institut national de l’audiovisuel 107 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2971,7 +2877,6 @@ En matière de gestion, la part des charges de personnel est en ligne avec la pr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p108-t236 pages=108 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2989,7 +2894,6 @@ En matière de gestion, la part des charges de personnel est en ligne avec la pr
 (*) y.c. FDC et ADP
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 845 Institut national de l’audiovisuel 109 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3016,7 +2920,6 @@ En matière de gestion, la part des charges de personnel est en ligne avec la pr
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3042,7 +2945,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 845 Institut national de l’audiovisuel 111 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3056,7 +2958,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l’audiovisuel Programme n° 845 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3099,7 +3000,6 @@ En perpétuelle croissance, les fonds du patrimoine audiovisuel gérés par l’
 ACTION n° 01 : Institut national de l’audiovisuel
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 113 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3154,7 +3054,6 @@ Nombre d’heures disponibles sur Internet pour les particuliers.
 Sources des données : INA, rapport d’exécution du COM 2005-2009 et COM 2010-2014.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3201,7 +3100,6 @@ Frais généraux / charges d’exploitation.
 Sources des données : INA, résultat 2010 de l'INA, rapport d’exécution du COM 2005-2009 et COM 2010-2014.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 115 -->
 
 #### INDICATEUR 2.3 : Part des ressources propres rapportées aux ressources totales
 
@@ -3236,7 +3134,6 @@ Le rapport des frais généraux sur le total des charges d’exploitation est en
 Enfin, les ressources propres de l’INA passent de 38,1 M€ en 2009 à 37,4 M€ en 2010. Cette baisse de 0,7 M€ provient essentiellement du pôle « Enseignement et Recherche » déjà touché par la morosité économique en 2009.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3257,7 +3154,6 @@ Enfin, les ressources propres de l’INA passent de 38,1 M€ en 2009 à 37,4 M�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 117 -->
 
 <!-- tableau id=p117-t180 pages=117 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3292,7 +3188,6 @@ Enfin, les ressources propres de l’INA passent de 38,1 M€ en 2009 à 37,4 M�
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3338,7 +3233,6 @@ Sur le plan de l'édition, l'année 2010 a été marquée par une production doc
 Dans le secteur de l’enseignement, la première estimation du taux d’insertion professionnelle des diplômés s’élève à 93 % en 2010. En ce qui concerne la formation continue, le taux de remplissage des stages sur catalogue s'élève à 79 % en 2010.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 119 -->
 
 Sur le plan de la recherche, une moyenne de 6 doctorants par an sont accueillis à l’INA. Ils contribuent à maintenir la réputation scientifique de l’INA et participent aux développements de ses projets industriels. L’INA a poursuivi en 2010 la coordination du programme européen PrestoPrime (2009/2012), un projet de recherche focalisé sur la permanence des collections numérisées. Également engagé dans le projet européen Vitalas, l’INA a participé à l’élaboration de 2 prototypes applicatifs (recherche de logos, analyse du flux TV). L’INA participe aussi à QUAERO, un programme fédérateur de projets de recherche et d’innovation industrielle rassemblés sous un thème commun : les technologies de recherche et l'analyse de données et contenus multimédias. Enfin, le site de l’INA a intégré, lors de sa refonte, le mediagraph, une cartographie développée par les chercheurs de l’INA et qui permet un déploiement des extraits vidéos les plus proches.
 
@@ -3367,7 +3261,6 @@ Enfin, l’année 2010 se caractérise par un montant important de reprises de p
 Le résultat financier est en revanche inférieur au budget (65 M€ contre 400 M€) du fait d’une rémunération plus faible de la trésorerie de l’INA.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p120-t144 pages=120 -->
 - **Titre** : Compte de résultat « gestion » :
@@ -3422,11 +3315,9 @@ En 2010, l’INA a bénéficié d’une redevance d’investissement de 5,8 M€
 En prévision de la baisse du chiffre d'affaires pour 2010, les investissements de l'INA ont été gérés de façon prudente et ont été ralentis en cours d'année.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 121 -->
 
 #### L'actif détaillé :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Le passif détaillé :

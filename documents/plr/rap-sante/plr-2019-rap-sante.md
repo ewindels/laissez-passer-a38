@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -116,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ La sécurité sanitaire est également un champ important du programme afin de g
 Les objectifs poursuivis en 2019 ont été les suivants : prévenir le développement de pathologies, assurer à la population un égal accès aux soins sur l’ensemble du territoire, préparer, coordonner et piloter les opérations de gestion de crises sanitaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 La prévention et l’éducation pour la santé sont ainsi au cœur des politiques du programme. Leur efficacité est mesurée à moyen, voire à long terme mais parfois également à court terme. C’est pourquoi, les indicateurs réunis sous l’objectif « Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé  » permettent notamment de mesurer l’efficacité de la politique de prévention par le dépistage des cancers, la lutte contre l’augmentation du tabagisme, tout comme la priorité donnée à la couverture vaccinale.
 
@@ -170,7 +166,6 @@ Le Gouvernement entend accentuer les efforts sur la gestion des dispositifs et a
 Des réflexions sur la mise en place d’éléments de comptabilité analytique ont été initiées, en lien avec les services du ministère de l’action et des comptes publics. Il s’agit, en se basant notamment sur des données issues de la comptabilité générale, de procéder au calcul de différents coûts en vue d’éclairer les décisions d’organisation et de gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -235,7 +230,6 @@ Mode de calcul de l’indicateur :
 L’EVSI correspond au nombre moyen d’années vécues sans incapacité dans les conditions de mortalité et de santé du moment. On obtient cet indicateur en décomposant les années vécues d’une table de mortalité en années vécues avec et sans incapacité. Pour ce faire, on utilise la méthode de Sullivan (Sullivan DF. A single index of mortality and morbidity. HSMHA Health Rep. 1971;86(4):347-54), qui permet d’obtenir ces estimations à partir des données d’une enquête transversale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 11 -->
 
 Cet indicateur est basé sur des données auto-déclarées et est donc, dans une certaine mesure, affecté par la perception subjective des répondants, ainsi que par leur origine sociale et culturelle. L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être limitées dans leur activité que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données sous-estime le pourcentage de la population limitée dans ses activités.
 
@@ -266,7 +260,6 @@ En 2018, 77,5 % des 16 ans et plus déclarent être en bonne ou très bonne sant
 Données non-disponibles.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -300,7 +293,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -332,7 +324,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -368,7 +359,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention sécurité sanitaire et offre de soins
 
@@ -385,7 +375,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention sécurité sanitaire et offre de soins Programme n° 204 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -414,7 +403,6 @@ Sept priorités spécifiques à la politique de santé de l’enfant, de l’ado
 La SNS, comme les plans et programmes nationaux, a donné lieu à un suivi annuel ainsi qu’à des évaluations pluriannuelles permettant d’apprécier les résultats sanitaires obtenus et l’impact sanitaire, social et économique au regard des ressources mobilisées, et d’en tirer les enseignements nécessaires à l’adaptation des politiques publiques. Les résultats du suivi annuel et des évaluations sont soumis pour avis à la Conférence nationale de santé et au Haut-conseil de santé publique, avant d’être rendus publics.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins BILAN STRATÉGIQUE Programme n° 204 17 -->
 
 Ces priorités recouvrent largement les axes principaux du programme 204 :
 
@@ -443,7 +431,6 @@ Des efforts particuliers ont été consacrés au développement des interactions
 Le développement de systèmes d’informations (SI) sécurisés et accessibles y compris en situation de mobilité a été poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace terroriste renforcée, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (attaque par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), etc.) a été poursuivi, en lien avec les travaux interministériels.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention sécurité sanitaire et offre de soins Programme n° 204 BILAN STRATÉGIQUE PLR 2019 -->
 
 Cet axe a été accompagné par la mise en place de moyens adaptés et par le renforcement du dispositif de formation à l’attention de l’ensemble des acteurs de crise sanitaire. Une attention particulière a été accordée aux mesures d’accompagnement et de suivi des victimes, autour du renforcement du réseau des cellules d’urgence médico-psychologiques et du système de gestion sanitaire des victimes d’attentats dont le déploiement a été poursuivi en lien avec celui des SAMU pour permettre une identification rapide des victimes et le suivi de leur parcours de soins.
 
@@ -475,7 +462,6 @@ Une attention particulière est également prêtée aux spécificités des outre
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -524,7 +510,6 @@ Source des données  :
 ANSP pour le traitement, à partir des données fournies par les structures de gestion des programmes de dépistage des cancers.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Mode de calcul de l’indicateur :
 
@@ -575,7 +560,6 @@ La participation de la population au programme de dépistage du cancer colorecta
 La cible d’un taux de participation de 50 % au moins en 2020 conformément aux préconisations européennes semble difficile à atteindre en France. Parmi les actions engagées pour atteindre cet objectif, un arrêté du 19 mars 2018 facilite désormais la mise à disposition des kits de dépistage pour la population.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 La progression enregistrée sur la période précédente est la conséquence du remplacement de l’ancien test au gaïac par un test immunologique plus simple d’utilisation pour les personnes. Le nouveau test était en outre très attendu des médecins car ses performances sont bien meilleures en termes de détection de sang dans les selles.
 
@@ -620,7 +604,6 @@ Nombre d’unités de distribution (UDI) d’eau potable présentant des dépass
 Compte tenu des aléas liés à l’échantillonnage et au contexte de la production des eaux, cet indicateur se fonde sur le respect des limites de qualité microbiologique (Escherichia coli et entérocoques) pour 95 % des prélèvements réalisés annuellement dans le cadre du contrôle sanitaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 2.2 Pourcentage de signalements traités en 1h
 
@@ -686,7 +669,6 @@ Nombre de jours entre la date de réception effective par l’ANSM des dossiers 
 Cet indicateur ne sera plus suivi sur le P204, suite au transfert des crédits Etat à l’AM.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -705,7 +687,6 @@ Instruction des AMM nationales : Le processus optimisé a été déployé à par
 Notification des AMM issues des procédures européennes MRP/DCP (Traductions des AMM initiales et modifications d'AMM) : la mise en œuvre et le pilotage du processus optimisé a permis une amélioration des délais.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -739,7 +720,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 <!-- tableau id=p025-t164 pages=25 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -769,7 +749,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -822,7 +801,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -858,7 +836,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -909,7 +886,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -920,7 +896,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -954,10 +929,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1009,7 +982,6 @@ Le montant des crédits prévus en PLF a été modifié par :
 - l'amendement n°II-962 voté en deuxième lecture au Sénat majorant les crédits du programme de 0,5 M€ en AE/CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 Au total, les crédits du programme 204 ont été minorés de -1 542 639 € en AE et CP par rapport au montant inscrit dans le projet de loi de finances.
 
@@ -1057,7 +1029,6 @@ La réserve initiale, de 10 1254 863 € en AE et 10 193 863 € en CP, a été
 Par la loi de finances rectificatives n°2019-1270 du 2 décembre 2019, la réserve de précaution a été annulée à hauteur de 34 222 226 €. Seule la réserve de précaution calculée sur les crédits alloués à l'agence de Wallis et Futuna, a été maintenue pour permettre un versement complémentaire sur la subvention de l'agence.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p034-t157 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1091,7 +1062,6 @@ Par la loi de finances rectificatives n°2019-1270 du 2 décembre 2019, la rése
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1135,7 +1105,6 @@ Ce dispositif a permis un rétablissement de crédit à hauteur de 1,4 M€ en f
 Ce dispositif a permis un rétablissement de crédit à hauteur de 1,28 M€ en fin de gestion 2019, qui se traduit budgétairement par une minoration de la dépense.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Partenariat associatif
 
@@ -1164,7 +1133,6 @@ La mandature de la présidence s’est achevée en février 2019. Les mois qui o
 La nouvelle mandature a pu être inaugurée le 12 février 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 ### Outre-mer (78,2 K€ en AE et 76,7 K€ en CP)
 
@@ -1205,7 +1173,6 @@ Ces crédits mis en œuvre en administration centrale ont permis de financer :
 - le programme de recherche en santé publique coordonné par l’institut de recherche en santé publique (IReSP). L’accent particulier est mis sur le développement de la recherche dans le domaine de la prévention et sur les projets pluridisciplinaires portant sur les services de santé mais aussi plus largement sur le système de santé, en mettant l’accent sur la coordination et les parcours de soins, les patients-usagers, les transformations et innovations, l’équité et les inégalités de santé, et l’évaluation ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - le soutien au développement de l’expertise épidémiologique et en santé publique nécessaire à l’élaboration et à la mise en œuvre des politiques de santé (en appui des sociétés savantes) ;
 
@@ -1240,7 +1207,6 @@ Ces crédits ont principalement été consacrés au développement de systèmes 
 - SICAP Toxicovigilance : Une refonte technique globale de ce système d’information a été lancée. Deux modules sont concernés : le module « service des cas médicaux » (SCM) et le module « service décisionnel » (SID). Le premier module est destiné à multiplier les fonctionnalités de gestion d’un appel reçu dans un centre antipoison (tâches de suivi, transfert vers un autre centre antipoison, etc.). Des formations des référents formateurs sont confirmées, en lien avec l’ouverture aux utilisateurs du module SCM. Par ailleurs, le financement d’une homologation sécurité du module SCM est impérative. La refonte technique du module service des agents et compositions interviendra en 2020 ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 - CertDc : La maîtrise d’ouvrage déléguée auprès de l’Inserm a encore été nécessaire en 2019 pour ce SI de dématérialisation des certificats de décès. Le maintien en conditions opérationnelles ainsi que l’hébergement de ce système d’information ont fait partie du programme de travail. Une refonte technique interviendra en 2020 ; dès lors, de l’assistance à maîtrise d’ouvrage a été nécessaire pour préparer le cadrage de la refonte technique (prestation externe ayant rendu une proposition de CCTP en février 2020). Le transfert du portail des opérateurs funéraires vers le ministère de l’intérieur est effectif depuis fin 2019 ;
 
@@ -1271,7 +1237,6 @@ La subvention pour charges de service public allouée à l’ANSP est définie e
 La présentation détaillée de l'ANSP figure dans la partie « Opérateurs » du présent rapport annuel de performance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 12
 
@@ -1310,7 +1275,6 @@ Des crédits ont été utilisés pour soutenir l’Institut national d’études
 L’exécution est inférieure aux prévisions. Cette différence est liée principalement au fait que les crédits relatifs à la prévention des grossesses non désirées et à l’accès à l’interruption volontaire de grossesse relèvent désormais de la sous-action 14.06 du programme. Cette sous-action regroupe en effet les opérations s’inscrivant dans le cadre de la stratégie nationale de santé sexuelle.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 Les crédits imputés sur la sous-action 12-03 ont notamment été utilisés pour financer la coordination nationale des réseaux de santé en périnatalité. Des actions concernant la prévention et la prise en charge de la douleur de l’enfant ont également été soutenues.
 
@@ -1351,7 +1315,6 @@ Cette action concerne donc une très grande diversité de pathologies (maladies 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Maladies neurodégénératives et maladies liées au vieillissement : 0,18 M€ en AE/CP
 
@@ -1386,7 +1349,6 @@ Les actions particulièrement soutenues concernent la prévention du suicide et 
 Des crédits ont été engagés (0,2 M€ en AE) concernant le financement de la réalisation d’une évaluation nationale de l’expérimentation 2016-2022 de projets pilotes d’accompagnement à l’autonomie en santé. Seule l’avance forfaitaire du marché correspondant a été payée en 2019.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 Les autres dépenses (0,53 M€ en AE/CP) ont concerné le soutien à des associations têtes de réseau national contribuant à la promotion de la prévention des maladies chroniques ainsi qu’à l’accompagnement des personnes atteintes de maladies chroniques et de leurs proches. Un soutien a été apporté aux acteurs de la plate-forme maladies rares pour la diffusion d’informations relatives aux maladies rares.
 
@@ -1413,7 +1375,6 @@ La subvention pour charges de service public allouée à l'INCa est définie en 
 La présentation détaillée de l'INCa figure dans la partie « Opérateurs » du présent rapport annuel de performance.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 15
 
@@ -1453,7 +1414,6 @@ Ces crédits ont financé des actions concernant la sensibilisation, la formatio
 La DGS a également cofinancé le CODEX Alimentarius pour 2019 et financé la promotion de la charte des villes actives plan national nutrition santé avec le réseau. Des crédits ont aussi été mobilisés en 2019 pour le financement de l’Observatoire de la qualité des aliments (OQALI) via l’ANSES et l’INRA.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 ### Environnement et santé (2,62 M€ en AE et 2,59 M€ en CP)
 
@@ -1485,7 +1445,6 @@ Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » perm
 Une attention particulière est également apportée à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS) et à  la base de données du système d’alerte des établissements de santé.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1525,7 +1484,6 @@ Des crédits ont en outre mobilisés pour la politique de planification d’exer
 Des crédits étaient prévus pour financer plusieurs numéros verts gérés par la plate-forme téléphonique Sitel (anciennement Acticall) de réponse aux alertes sanitaires d’ampleur nationale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 Cette plateforme a été activée lors de la canicule sur la période de l’été 2019. La facturation n’a pas pu être effective (pour des raisons administratives de la société) en gestion 2019, et est reportée sur la gestion 2020.
 
@@ -1574,7 +1532,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 Le financement alloué aux comités de protection des personnes (CPP) a permis à ces 39 structures de veiller à la protection des personnes participant aux recherches impliquant la personne humaine en s’assurant du bien-fondé d’un projet de recherche d’un point de vue scientifique et éthique. L’année 2019 a été marquée par une phase d’audit des autorisations de recherches impliquant la personne humaine, à l’issue duquel un plan d’actions a été présenté en octobre. Ces actions auront vocation à consolider l’organisation des comités de protection des personnes et à optimiser leurs procédures.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Autres actions : 0,08 M€ en AE et à 0,21 M€ en CP
 
@@ -1609,7 +1566,6 @@ La présentation détaillée de l'ANSM figure dans la partie « Opérateurs » d
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 ### Action 19
 
@@ -1649,7 +1605,6 @@ L’action 19 du programme 204, qui finance notamment l’Agence de santé du te
 Les dépenses de fonctionnement de l’action 19, autres que celles de personnel, contribuent au développement d’études, d’enquêtes et d’expertises par le recours à des intervenants extérieurs : consultants en appui pour la conduite de différents projets relatifs aux chantiers de réformes structurantes liées aux mises en œuvre de la stratégie nationale de santé (SNS), de la stratégie de transformation du système de santé (STSS) « Ma santé 2022 », de la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé et des dispositions à destination des professionnels du système de santé notamment en termes de qualité de vie au travail. Une partie de ces crédits est, également, destinée à la passation de conventions ou l’achat de prestations diverses.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ces crédits concourent également à l’assistance à la maîtrise d’ouvrage (AMOA) dans le développement et l’exploitation de différents systèmes informatiques (SI) dans le domaine de l’offre de soins compte tenu de l’usage des outils numériques devenu aujourd’hui indispensable pour améliorer leur qualité (hôpital numérique, télémédecine, etc.).
 
@@ -1690,7 +1645,6 @@ Pour autant, dans la mesure où les crédits ouverts en LFI pour le fonctionneme
 Malgré les efforts entrepris pour développer l’offre de soins et renforcer son plateau technique, le poste de dépenses liées aux évacuations sanitaires reste significatif (40 % du total des dépenses en 2019) dans la mesure où elles représentent un aléa difficilement maîtrisable compte tenu de la nature des pathologies de plus en plus lourdes et croissantes en volume, du vieillissement de la population et d’une amélioration du dépistage et du diagnostic.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 - Le Groupement d’intérêt public ASIP Santé : 0,485 M€ en AE et CP :
 
@@ -1705,7 +1659,6 @@ Le GIP ASIP Santé est principalement financé par des crédits de l'assurance m
 Ces crédits ont permis notamment de financer des fédérations de professionnels de santé.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1754,7 +1707,6 @@ La SCSP de l'Agence nationale de santé publique (ANSP) a été minorée à haut
 Outre les subventions pour charges de service public versées en 2019 aux établissement publics sous tutelle ou co-tutelle de la direction générale de la santé (ANSP, ANSM, ANSéS et INCa), le tableau ci-dessus précise les subventions spécifiques versées aux autres organismes soumis au contrôle de l’État et imputées en 2019 dans la catégorie « subvention pour charge de service public ». Ces subventions sont présentées dans les actions 11, 12, 14, 15, 16 et 19 de la Justification au premier euro (JPE).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -1804,7 +1756,6 @@ Outre les subventions pour charges de service public versées en 2019 aux établ
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p054-t145 pages=54 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS
@@ -1818,7 +1769,6 @@ Outre les subventions pour charges de service public versées en 2019 aux établ
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 55 -->
 
 ## OPÉRATEURS
 
@@ -1879,7 +1829,6 @@ L’année 2019 constitue la finalisation du Contrat d’objectifs et de perform
 - Maintenir un niveau d’exigence élevée de maîtrise des risques en matière de déontologie et de lutte anti-corruption ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 - Mobiliser des gains d’efficience en optimisant le pilotage interne et en développant la coopération inter-établissements ;
 
@@ -1925,7 +1874,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 57 -->
 
 <!-- tableau id=p057-t141 pages=57 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -1967,7 +1915,6 @@ Il en résulte un solde budgétaire positif de 5,714 M€, soit 4,5 % du budget 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p058-t130 pages=58 -->
 - **Unité** : (en milliers d'euros)
@@ -2031,7 +1978,6 @@ Il en résulte un solde budgétaire positif de 5,714 M€, soit 4,5 % du budget 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 59 -->
 
 <!-- tableau id=p059-t250 pages=59 -->
 - **Unité** : (en milliers d'euros)
@@ -2075,7 +2021,6 @@ En 2019 se sont ajoutées les opérations dans le cadre de la reprise par l’AN
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 Le niveau des ETPT sous plafond s’établit au 31 décembre 2019 à 912 pour un plafond d’emploi fixé à 912. Celui des ETPT hors plafond en 2019 s’établit à 28,9 ETPT pour un plafond fixé à 33 ETPT.
 
@@ -2106,7 +2051,6 @@ Afin de répondre à des objectifs de professionnalisation et de rationalisation
 En région, conformément à l’article L.1413-2, l’agence dispose, sous son autorité de cellules d’intervention placées auprès des directeurs généraux des agences régionales de santé. Santé publique France a ainsi signé une convention avec chacune des ARS conformément à l’article R.1413-44 du code de la santé publique.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 61 -->
 
 La démarche de gestion des risques initiée sous l’impulsion de la DGS avec l’actualisation de la cartographie générale des risques, une cotation du niveau de risque et la mise en œuvre d’un plan d’action en matière de maîtrise des risques a été poursuivie. L’une des actions marquantes pour l’année 2019 a été notamment la démarche d’audition par les pairs réalisée par l’IANPHI (international association or national public health institute).   En matière de risque financier, SpF prévoit en 2020 de mettre un œuvre un plan d’action suite à l’audit comptable et budgétaire réalisé en fin d’année 2019 par la mission du Contrôle général économique et financier.
 
@@ -2137,7 +2081,6 @@ La SCSP nette attribuée à Santé publique France en 2019 s’est élevée à 1
 En fin d’année, la subvention attribuée a fait l’objet d’un ré-ajustement supplémentaire à 147 493 695 € pour tenir compte du remboursement par le Conseil départemental de Mayotte de l’achat des vaccins utilisés lors de la campagne vaccinale menée en 2018.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -2187,7 +2130,6 @@ Le compte de résultat de Santé publique France présente en 2019 un solde net 
 En effet, ce solde net positif est fortement impacté par les écritures liées à la gestion des stocks. Sur l’exercice 2019, le niveau de ces stocks est en recul de 86,7 M€ en lien notamment avec les importantes campagnes de destruction de médicaments et de matériels arrivés à péremption. En parallèle de ces destructions, les dotations constituées les années antérieures pour dépréciations ont donc fait l’objet d’une reprise comptable à hauteur de 96,9 M€, engendrant une recette d’ordre de même montant sur l’exercice. Ainsi, en 2019, les écritures comptables liées aux stocks représentent 10 M€ sur les 24,9 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 63 -->
 
 A côté de la problématique des stocks, il convient également d’isoler, dans le solde net positif du compte de résultat, les écritures liées à la production immobilisée. En effet, Santé publique France intègre désormais en exercice courant, certaines productions immobilisées. La technique de la production immobilisée permet de neutraliser, en opération d’inventaire, au compte de résultat, les charges constatées pendant l’année par un produit «  d’ordre » avec en contrepartie la constatation de l’immobilisation. Ainsi, l’impact de cette technique comptable de production immobilisée génère 17,1 M€ sur les 24,9 M€ du solde net positif.
 
@@ -2238,7 +2180,6 @@ La variation annuelle du fonds de roulement résulte de la différence entre la 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p064-t141 pages=64 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2298,7 +2239,6 @@ La variation annuelle du fonds de roulement résulte de la différence entre la 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 65 -->
 
 <!-- tableau id=p065-t136 pages=65 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -2338,7 +2278,6 @@ Le législateur a confié à l’INCa en 2019 une nouvelle mission visant à pro
 L’INCa inscrit son action dans le cadre d’une stratégie globale de maîtrise des finances publiques. Le budget de l’INCa est principalement constitué des subventions des ministères chargés de la santé et de la recherche, complété des contributions des autres membres du GIP et de ressources complémentaires issues de partenariats avec des organismes publics et privés.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2374,7 +2313,6 @@ L’INCa a poursuivi en 2019 des efforts de maîtrise de ses dépenses à l’ap
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 67 -->
 
 La subvention pour charges de service public (SCSP) de 41 059 963 € (contre 41 248 606 € en 2018), versée par l’État, représente 48% des recettes globalisées de l’Institut national du cancer enregistrées en 2019.
 
@@ -2423,7 +2361,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 Le résultat bénéficiaire 2019 est conjoncturel et s’explique notamment par les éléments suivants :
 
@@ -2502,7 +2439,6 @@ Le résultat bénéficiaire 2019 est conjoncturel et s’explique notamment par 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 69 -->
 
 <!-- tableau id=p069-t448 pages=69 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2542,7 +2478,6 @@ Le résultat bénéficiaire 2019 est conjoncturel et s’explique notamment par 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2019 -->
 
 La trésorerie fléchée est abondée de 14 480 458 € en 2019.
 
@@ -2585,7 +2520,6 @@ Pour faire face au retour à temps plein des personnels en congé parental 2 ET
 11 ETPT "hors plafond" correspondent à un contrat de professionnalisation et à des salariés recrutés en contrat à durée déterminée à objet défini (CDDOD) leur coût est couvert par des recettes spécifiques.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -2601,7 +2535,6 @@ Pour faire face au retour à temps plein des personnels en congé parental 2 ET
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2628,7 +2561,6 @@ Concernant l’AME, les délais moyens d’attribution sont de 24 jours en 2019,
 Le second indicateur du programme porte sur les actions de contrôles menées sur les dossiers AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, qui représentent à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution des droits à tort. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME. Alors que l’objectif de contrôle était fixé à 10 % pour l’année 2019, les caisses ont dépassé cet objectif en réalisant 11,4 % de contrôles. Les résultats obtenus en 2019 (11,4 %) sont donc encourageants car très proches de l'objectif-cible fixé pour 2020 à 12 %.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Protection maladie Programme n° 183 73 -->
 
 D’autres actions de contrôles sont également effectuées sur les bénéficiaires de l’AME, non renseignées au sein de l’indicateur mais détaillées dans le cadre de ce rapport annuel.
 
@@ -2655,7 +2587,6 @@ Le délai moyen de présentation des offres s'élève à 4 mois, toutes catégor
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2706,7 +2637,6 @@ Le délai moyen d’instruction des dossiers de demande d’AME s’établit à 
 Ces données s’inscrivent dans le contexte particulier de la mise en œuvre de la centralisation de l’instruction des demandes d’AME au sein des trois caisses de Paris, Bobigny et Marseille sur le dernier trimestre de l’année. Ces trois pôles centralisateurs ont ainsi repris de façon échelonnée l’ensemble des dossiers gérés par les caisses en métropole, tout en faisant face à des mouvements sociaux au mois de décembre (grèves des transports et mouvements de personnels). Grâce aux actions mises en œuvre par les pôles pour y remédier, notamment au travers de renforts de personnels, 70 % de dossiers ont pu être traités sur le dernier trimestre, avec des délais d’instruction satisfaisants puisqu’ils s’établissent en moyenne à 15 jours pour la caisse de Paris, 18 jours pour celle de Bobigny et 21 jours pour celle de Marseille. Les pôles poursuivent leurs efforts sur le premier trimestre 2020 pour traiter l’ensemble des dossiers avec des délais réduits, malgré une hausse constatée des demandes, afin d’atteindre l’objectif de 20 jours de délai moyen en 2020.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 75 -->
 
 Concernant les départements d’outre-mer, la CGSS de Guyane qui concentre 90 % des bénéficiaires de l’AME au 30/09/2019, bénéficie des retombées des efforts conséquents mis en œuvre afin de réduire ses délais d’instruction, rallongés en raison de précédents mouvements sociaux. Le délai moyen d’instruction sur l’année 2019 s’établit ainsi à 30 jours sur le dernier trimestre 2019, contre 59 jours un an auparavant.
 
@@ -2735,7 +2665,6 @@ Ensuite, les bénéficiaires de l’AME sont inclus dans les programmes nationau
 - Des contrôles ciblés sur les consommations de médicaments ou produits de la liste des produits et prestations (LPP) des assurés et bénéficiaires de l’AME présentant des montants élevés, des anomalies ou atypies, afin de détecter des recours aux soins abusifs ou des utilisations frauduleuses de la carte Vitale ou AME. Des contrôles sont effectués en parallèle auprès des professionnels de santé pour déceler les fraudes lors des prescriptions ou facturations, notamment pour des traitements de substitution aux opiacés (TSO). En 2018, 571 dossiers de fraudes et activités fautives portant sur les médicaments ou les dispositifs médicaux (y compris trafic) ont été traités pour un préjudice détecté et évité de 4 388 678 euros. Enfin, deux programmes nationaux de contrôle visent les médecins généralistes (débuté en avril 2014) et les chirurgiens-dentistes (débuté en juillet 2018), notamment ceux accueillant un fort taux de patientèle CMU-c/ACS/AME. En 2018 ces contrôles ont permis de cibler 121 dossiers de médecins généralistes. 13 suites contentieuses ont été mises en œuvre pour un montant de préjudice de 638 050 euros, dont 7 plaintes pénales en cours pour un montant de 616 268 euros. S’agissant des chirurgiens-dentistes, 195 dossiers ont été ciblés. 6 suites contentieuses sont terminées, allant de la lettre de rappel à la réglementation à la saisine ordinale en passant par le prononcé de pénalité financière. Le préjudice subi depuis la mise en œuvre de ce programme est de 57 319 euros.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - Un programme national de contrôle rénové est mis en œuvre depuis juin 2019 afin de vérifier la stabilité de la résidence des assurés et bénéficiaires de l’AME, sur la base de requêtes dans les bases de données détectant les multi-hébergeurs, d’échanges avec les consulats, de l’exploitation des signalements d’organismes externes (CAF, Pôle Emploi, DGFIP, consulats) et internes (Centre national des soins à l’étranger). Ces contrôles permettent de vérifier que les bénéficiaires et assurés résident en France depuis au moins 3 mois à l’ouverture des droits, puis au moins six mois pendant l’année de versement des prestations.
 
@@ -2766,7 +2695,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 77 -->
 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -2806,7 +2734,6 @@ A cet égard, il convient de rappeler les facteurs qui contribuent à limiter l�
 - ceux de la commission d’examen des circonstances de l’exposition à l’amiante (CECEA) qui intervient pour toutes les pathologies à la fois non reconnues comme MP et non visées par l’arrêté du 5 mai 2002 pour lesquelles le lien de causalité avec l’exposition à l’amiante ne peut donc être présumé ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - les délais inhérents à la reconnaissance en maladie professionnelle des victimes par les organismes de sécurité sociale (OSS). En effet, lorsque cela est nécessaire, le FIVA réalise une offre partielle pour les préjudices extrapatrimoniaux autres que l’incapacité fonctionnelle qui sera indemnisée dans un second temps par une offre complémentaire après réception de la reconnaissance en maladie professionnelle de l’OSS.
 
@@ -2817,7 +2744,6 @@ En 2019, le délai moyen de paiement respecte le délai légal de 2 mois pour to
 L’objectif cible en termes de délai de paiement des offres est atteint s’agissant des victimes atteintes d’une pathologie bénigne (97 %) et dépassé s’agissant de celles atteintes d’une pathologie grave (96 %)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2856,7 +2782,6 @@ L’objectif cible en termes de délai de paiement des offres est atteint s’ag
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2906,7 +2831,6 @@ L’objectif cible en termes de délai de paiement des offres est atteint s’ag
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 81 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2937,7 +2861,6 @@ L’objectif cible en termes de délai de paiement des offres est atteint s’ag
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2966,7 +2889,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3011,7 +2933,6 @@ Par ailleurs, une participation transversale à l’effort sur les finances publ
 La maquette n'a pas été modifiée.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3041,7 +2962,6 @@ Pour couvrir ces dépenses prévisionnelles, et afin de ne pas creuser la dette 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 85 -->
 
 <!-- tableau id=p085-t157 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3075,7 +2995,6 @@ Pour couvrir ces dépenses prévisionnelles, et afin de ne pas creuser la dette 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3123,7 +3042,6 @@ e montant des dépenses d’intervention de l’action n°02 totalise 934 390 77
 L’évolution de l’exécution des crédits pour 2019, en hausse de 4 % (soit +36 M€), s’élève à 939  452 266 €. Elle intègre l‘actualisation du tendanciel de dépenses d’AME de droit commun, effectuée en septembre 2019 sur la base des dernières données relatives au nombre de bénéficiaires et du niveau de dépenses. Il en était ressorti que la dépense serait très légèrement plus dynamique que prévue et atteindrait 898 M€ en 2019, du fait de la hausse des effectifs (+3,5 %) et de l’évolution du coût moyen (+2,3 %).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 87 -->
 
 A noter que la dotation de l’État au titre des soins urgents est de 40 000 000 €, les 6 705 € supplémentaires relevant d’une erreur d’imputation dans le logiciel d’exécution des dépenses.
 
@@ -3148,7 +3066,6 @@ Plus précisément, les dépenses enregistrées par la CNAM en 2019 s’élève
 - une hausse de 11 % des dépenses hospitalières (+55 M€).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour mémoire, les prévisions des dépenses d’AME reposent d’une part sur des prévisions du nombre de bénéficiaires et d’autre part sur des hypothèses concernant l’évolution du coût moyen, correspondant au ratio des dépenses sur le nombre moyen de bénéficiaires.
 
@@ -3175,7 +3092,6 @@ Ces éléments sont transmis par l’ATIH (Agence technique de l'information sur
 L’état de santé des personnes prises en charge apparaît fortement dégradé, comme en témoigne la proportion de séjours sévères (séjours longs présentant certaines complications ou comorbidités associées), qui s’élève à 43 % des séjours. Ceux-ci représentent les ¾ du volume économique total des séjours MCO pris en charge au titre des soins urgents (valorisation des séjours selon les tarifs nationaux des GHS, hors séances, obstétrique et séjours pour maladies dues à une infection par le VIH). Ainsi, quelle que soit la tranche d’âge, le nombre moyen de journées d’hospitalisation par séjour est plus élevé parmi les patients pris en charge au titre des « soins urgents » que parmi l’ensemble des assurés (respectivement 9,3 journées et 5 journées).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 89 -->
 
 Dans un souci d’efficience de gestion, le traitement des factures de « soins urgents » est centralisé depuis le 11 juin 2018 au sein de 2 CNSU (Centres nationaux de traitement des soins urgents) :
 
@@ -3202,7 +3118,6 @@ La consommation globale de ces crédits dont la gestion est déléguée aux serv
 Les crédits consommés correspondent au remboursement direct et ponctuel de prises en charge exceptionnelles décidées par le ministre chargé de l’action sociale en faveur de personnes françaises ou étrangères ne résidant pas en France (AME dite « humanitaire » en application de l’article L.251-1 CASF) et au remboursement des frais pharmaceutiques et dépenses de soins infirmiers pour les personnes gardées à vue prévu à l’article L.251-1 CASF (décret d’application n° 2009-1026 du 25 août 2009).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -3251,7 +3166,6 @@ La dotation de l’État au FIVA s’élevait à 8 M€ en  LFI. La réserve d
 Lecture du tableau : les charges sont constituées des versements aux victimes directes et aux ayants-droit, ainsi que des charges administratives. Les produits sont constitués des dotations respectives de l’État et de la branche AT/MP de la sécurité sociale. Les reprises sur provisions correspondent à des offres émises n’ayant pas été acceptées au cours de l’année précédente.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 91 -->
 
 ### 1) Le montant des charges du FIVA s’élève à 351,2 M€ en 2019
 
@@ -3288,7 +3202,6 @@ Le nombre de demandes pour l’indemnisation des victimes directes pour 2019 (7 
 Le nombre de demandes pour l’indemnisation des ayants droit augmente par ailleurs : 12 220 demandes d’ayants droit ont été enregistrées en 2019, contre 11 544 en 2018, et au lieu des 9 695 attendues en LFI 2019.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Il convient de noter que le stock des dossiers n’ayant donné lieu à aucune offre à fin 2019 (2 184) est resté proche des 2000, soit proche d’un niveau plancher au regard des délais de traitement incompressibles. Sur ce stock, 818 dossiers correspondent à des demandes parvenues au FIVA au deuxième semestre de l’année 2019 et qui sont recevables, leur instruction devrait intervenir pour la plupart en début d’année 2020.
 

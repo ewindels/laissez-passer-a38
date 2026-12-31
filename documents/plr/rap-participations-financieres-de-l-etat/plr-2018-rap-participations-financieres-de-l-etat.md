@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -120,7 +117,6 @@ Les opérations retracées sur le compte sont de deux types : 1. L’investissem
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -167,7 +163,6 @@ Le 24 septembre 2018, Bpifrance Financement a procédé au remboursement anticip
 L’État a cédé, le 31 juillet 2018, 11 111 111 titres ENGIE à la société ENGIE, soit 0,45 % du capital de la société, pour un montant total de 151,66 M€ (soit 13,65 € par actions), en vue de leur rétrocession aux salariés et anciens salariés éligibles du groupe ENGIE dans le cadre du programme d’actionnariat salarié Link 2018 réalisé le 2 août 2018. Cette cession fait suite à l’opération de cession de titres ENGIE par l’État du 10 janvier 2017, conformément aux dispositions de l’article 31-2 de l’ordonnance n°2014-948.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 Les autres recettes du compte, pour un montant de 994 M€ , sont principalement issues des opérations suivantes :
 
@@ -200,7 +195,6 @@ Conformément à l’arrêté en date du 28 juin 2018, l’État a cédé,  le 2
 Dans le cadre des Programmes d’investissement d’avenir (PIA3), 750 M€ ont été versés sur le CAS PFE en provenance des Programmes 421 (« Soutien des progrès de l’enseignement et de la recherche »), 422 (« Valorisation de la Recherche ») et 423 (« Accélération de la modernisation des entreprises »). Par ailleurs, 10 M€ ont été versés sur le CAS PFE en provenance du Programme 144 (« Environnement et prospective de la politique de Défense »), préalablement au reversement de cette somme à Bpifrance Investissement en tant que gestionnaire du fonds commun de placement dénommé «Definvest». Enfin, 0,831 M€ ont été versés depuis le ministère des Outre-mer (Programme 123 «Conditions de vie outre-mer») au titre de la recapitalisation de la société immobilière de Guyane (SIGUY).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### - Reversement du montant souscrit mais non libéré attaché aux 100 000 parts A du Fonds FSN-PME – Ambition numérique : 59 M€
 
@@ -215,7 +209,6 @@ Au titre des conventions du Programme d’investissement d’avenir (PIA3) - Act
 Tout au long de l’année 2018, différents retours de fonds d’investissements gérés par la Direction générale du Trésor (FNA - Fonds national d’amorçage, FPCR -Fonds public pour le capital-risque, FFT3 - Fonds de fonds technologique 3, FPCR 2000-Fonds public pour le capital-risque 2000) sont intervenus pour 14,77 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -268,7 +261,6 @@ Le reversement de dotations en capital et de produits de réduction de capital o
 Le calendrier et les montants de ces opérations n’étaient pas connus lors de l’élaboration du PLF 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 13 -->
 
 #### Ligne 04 :
 
@@ -307,7 +299,6 @@ Les versements du Budget général sur le CAS PFE ont été effectués pour un m
 Seule l’opération concernant la SIGUY était connue de l’APE au moment de l’élaboration du PLF 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -330,7 +321,6 @@ Seule l’opération concernant la SIGUY était connue de l’APE au moment de l
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -348,7 +338,6 @@ Seule l’opération concernant la SIGUY était connue de l’APE au moment de l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -363,7 +352,6 @@ Seule l’opération concernant la SIGUY était connue de l’APE au moment de l
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -379,7 +367,6 @@ Seule l’opération concernant la SIGUY était connue de l’APE au moment de l
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -416,7 +403,6 @@ Outre ces objectifs, l’APE assure un suivi renforcé des résultats et des per
 Les moyens humains et de fonctionnement utilisés par l’APE sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». La présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire, produit par l’APE et annexé chaque année au projet de loi de finances.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -435,7 +421,6 @@ Les moyens humains et de fonctionnement utilisés par l’APE sont retracés dan
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -490,7 +475,6 @@ Commentaires techniques
 Source des données :    seul le portefeuille coté, soit 12 participations sur un total de 81, à la date de rédaction du RAP 2018, est pris en compte pour le calcul du TSR, cours de bourse, données budgétaires pour les dividendes perçus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Explication sur la construction de l’indicateur :
 
@@ -516,7 +500,6 @@ Concernant l’indicateur 1.3 : Le taux de rendement de l’actionnaire (TSR) re
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -576,7 +559,6 @@ Les coûts incluent :
 - les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents, sont envisageables en fonction des opérations :
 
@@ -603,7 +585,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 - Pour 2018 : cession de titres SAFRAN. Le taux particulièrement bas (0,007 %) des commissions de placement provient de ce que – dans la majorité des cessions – l’État ne rémunère les syndicats bancaires que sous la forme d’un partage de la sur-performance (prix de cession effectif au-dessus du prix garanti par le syndicat). Lorsque le prix de cession correspond à celui qui était garanti contractuellement, la commission est nulle.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -652,7 +633,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -693,7 +673,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -713,7 +692,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -734,7 +712,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -772,7 +749,6 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 <!-- tableau id=p029-t161 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -808,7 +784,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -845,7 +820,6 @@ Les opérations de l’année 2018 intéressent les entités suivantes :
 - Laboratoire français du Fractionnement et de Biotechnologies (LFB) : En 2015, l’État a souscrit pour un montant de 230 M€ à l’augmentation de capital du LFB afin d’accompagner son développement dans les médicaments plasmatiques et dans les biotechnologies. Après trois versements d’un montant global de 190 M€ en 2015, 2016 et 2017, le reliquat a été versé le 3 avril 2018 pour un montant de 40 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 - Compagnie Générale Maritime et Financière (CGMF) : Afin de permettre à la CGMF de reconstituer ses capitaux propres à hauteur de plus de la moitié du capital social avant le 31 décembre 2017, l’État, associé unique, a décidé de souscrire à une augmentation de capital d'un montant de 15 M€. Une première libération est intervenue lors de la souscription à hauteur de 9 M€, dont 7 M€ par incorporation du solde de l'avance d'actionnaire consentie par l’État en 2013 et 2 M€ sous forme d'un versement en numéraire. Une deuxième libération en numéraire du capital souscrit est intervenue le 14 décembre 2018 pour un montant de 1,5 M€.
 
@@ -876,7 +850,6 @@ En 2015, l’État et l’AFD se sont engagés à soutenir la recapitalisation d
 Enfin, dans le cadre des Programmes d’investissement d’avenir du PIA3, et conformément aux décisions du Premier ministre, il a été procédé au versement d’un montant 100 M€ en 2018 au titre de l’action 1 répartis comme suit : 50 M€ sur le PIA Action « Sociétés universitaires de Recherche », 50 M€ sur le PIA « Action Démonstrateurs et Territoires d’Innovation de Grande Ambition ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p032-t162 pages=32 -->
 - **Titre** : ACTION N° 03 Achats ou souscriptions de titres, parts ou droits de société
@@ -926,7 +899,6 @@ Le versement est intervenu en deux temps :
 Conformément à l’arrêté du ministre de l’économie et des finances et du secrétaire d’État auprès du Premier ministre, chargé du numérique, en date du 11 octobre 2018, l’État a souscrit le 31 octobre 2018 au capital social de la société coopérative d’intérêt collectif #APTIC à hauteur de 0,01 M€, (soit 200 parts sociales de 50 € chacune ), ladite société ayant vocation à permettre le déploiement sur l’ensemble du territoire du Pass numérique dans le cadre de la stratégie nationale pour un numérique inclusif portée par le Secrétariat d’État au Numérique. Cette société relève du périmètre de compétence de l’Agence du Numérique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 Conformément au décret du 19 juin 2018, l’État a souscrit le 6 juillet 2018 au capital de l‘Agence pour le développement d’Al Ula à hauteur de 1 000 € (soit 1000 actions de 1 euro chacune). Cette agence est chargée de mettre en œuvre la coopération entre la France et l’Arabie Saoudite dans le cadre du développement touristique de la région saoudienne d’Al Ula conformément à l’accord intergouvernemental signé le 10 avril 2018 entre la France et l’Arabie Saoudite. Cette société relève du périmètre de compétence du ministère chargé des Affaires étrangères et de la Direction générale du Trésor.
 
@@ -961,7 +933,6 @@ Afin d’accompagner la croissance et de soutenir l’ancrage français des PME 
 Enfin, un appel de fonds a été émis par Bpifrance Investissement au titre du Fonds public pour le capital-risque 2000 (FPCR 2000) à hauteur de 0,10 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ces opérations ne relèvent pas du périmètre APE.
 
@@ -1003,7 +974,6 @@ c) Frais liés aux déclarations de franchissement de seuil suite à la cession 
 Ces opérations relèvent du périmètre APE.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -1019,7 +989,6 @@ Ces opérations relèvent du périmètre APE.
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1040,7 +1009,6 @@ Les cessions des participations permises par le projet de loi PACTE devront éga
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1089,7 +1057,6 @@ Concernant l’indicateur 2.1 : Après avoir contribué en décembre 2017 à la 
 Concernant l’indicateur 2.2 : Le ratio de 2,57 % résulte de la part affectée au désendettement (100 M€) par rapport à celle affectée au réinvestissement établie à hauteur de 3 888 M€ au titre de 2018. L’ augmentation par rapport au ratio de 2017 s’explique par un niveau de réinvestissements moindre en 2018 par rapport à 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1124,7 +1091,6 @@ Concernant l’indicateur 2.2 : Le ratio de 2,57 % résulte de la part affectée
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 39 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1151,7 +1117,6 @@ Concernant l’indicateur 2.2 : Le ratio de 2,57 % résulte de la part affectée
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1170,7 +1135,6 @@ Concernant l’indicateur 2.2 : Le ratio de 2,57 % résulte de la part affectée
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1201,7 +1165,6 @@ Concernant l’indicateur 2.2 : Le ratio de 2,57 % résulte de la part affectée
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1237,7 +1200,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 ### JUSTIFICATION PAR ACTION
 

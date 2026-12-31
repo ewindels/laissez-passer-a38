@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # POUVOIRS PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2022 -->
 
 # RÉCAPITULATION DES CRÉDITS
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 9 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -137,7 +134,6 @@ La mise en œuvre de ces leviers devrait permettre un gain d’au moins 0,5 M�
 Des prélèvements sur trésorerie avaient été annoncés en LFI pour équilibrer les budgets successifs et financer l’important effort d’investissement étalé sur plusieurs exercices : ils étaient respectivement de 4 M€ en 2020, 2,5 M€ en
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2022 -->
 
 2021 et 1 M€ en 2022, soit un total de 7,5 M€ sur trois ans. Pour autant, en exécution, le solde budgétaire s’est établi à +0,1 M€ en 2019, +0,2 M€ en 2020 et devrait, à la date du présent document, être à l’équilibre fin 2021, soit un excédent cumulé de trésorerie d’au moins +0,3 M€.
 
@@ -166,7 +162,6 @@ Les crédits nécessaires, dont le détail vous est présenté infra, ont été 
 Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de loi de finances initiale pour 2022 s’établit à 105,300 M€. Il est stable par rapport aux montants sollicités en 2020 et en 2021, conformément aux engagements pris par la présidence de la République.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 11 -->
 
 <!-- tableau id=p011-t114 pages=11 -->
 | DÉPENSES | BUDGET 2021 › AE | BUDGET 2021 › CP | BUDGET 2022 › AE | BUDGET 2022 › CP | Part dans le budget › AE | Part dans le budget › CP |
@@ -221,7 +216,6 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2022 -->
 
 ## LES DÉPENSES DE PERSONNEL (71 150 000 €)
 
@@ -252,7 +246,6 @@ Par ailleurs, comme dans les autres administrations (et plus largement les organ
 L’opération de purge des réseaux mise à part, la progression des dépenses de fonctionnement reste limitée à 0,54  % à la faveur d’actions pérennes de maîtrise portant sur plusieurs champs : rationalisation de certains postes de dépenses (parc automobile, téléphonie…), renforcement de la mise en concurrence et extension de la couverture par des marchés, définition d’une stratégie achats, mise en œuvre des recommandations du contrôleur de gestion…
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 13 -->
 
 Ces mesures sont complétées par la poursuite de certains objectifs spécifiques du plan de performance :
 
@@ -285,7 +278,6 @@ Ces crédits représentent, en 2022, 5,76 % du budget total en AE contre 8,08 % 
 La répartition de cette dotation est décrite infra.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2022 -->
 
 ## LES TÉLÉCOMMUNICATIONS, L’INFORMATIQUE, LE NUMÉRIQUE ET LES MOYENS AUDIOVISUELS DE COMMUNICATION (2,610 M€ EN AE, 2,610 M€ EN CP)
 
@@ -333,7 +325,6 @@ Les crédits nécessaires à l’exécution du budget 2022 s’élèvent à 109,
 - les recettes propres pour un montant total de 3,880 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 15 -->
 
 <!-- tableau id=p015-t114 pages=15 -->
 | Enveloppe | Montant (en M€) |
@@ -357,7 +348,6 @@ Sans méconnaître les aléas susceptibles de caractériser une année électora
 Le montant de la dotation demandée pour le fonctionnement des services de la présidence de la République est stable à 105,300 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 # ASSEMBLÉES PARLEMENTAIRES
 
@@ -386,7 +376,6 @@ Les produits d’exploitation dans la nomenclature budgétaire des Assemblées s
 Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuvent différer de celles utilisées dans la comptabilité budgétaire de l’État et ne pas être identiques entre les deux Assemblées. Les dépenses sont présentées principalement par nature (achats, personnel…) et non par destination (les actions qu’elles permettent de mettre en œuvre). Les chiffres des emplois correspondent à des effectifs physiques, les Assemblées ne suivant pas leurs effectifs en équivalents temps plein (ETP) ou en en équivalents temps plein travaillés (ETPT) contrairement aux autres programmes compris dans le budget de l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 17 -->
 
 S’agissant des dotations destinées aux deux chaînes télévisuelles, La Chaîne parlementaire-Assemblée nationale (LCP-AN) et Public Sénat, en application de l’article 45-2 de la loi du 30 septembre 1986 relative à la liberté de communication, « chaque société de programme conclut annuellement avec l’Assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette Assemblée ».
 
@@ -399,7 +388,6 @@ Une autre particularité de 2022 serait l’engagement, par chacune des Assembl�
 [^1]: [1] Au titre du budget 2022, les deux magistrats désignés sont M. Hervé Boullanger, conseiller maître et M. Jérôme Véronneau, conseiller référendaire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -430,7 +418,6 @@ Le résultat comptable montre que, dans le même temps les produits financiers r
 [^3]: [3] Les années d’élections législatives engendrent un pic de dépenses lié au renouvellement des députés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 19 -->
 
 ## Graphique n° 1 : Dépenses de l’Assemblée nationale en budget initial et en exécution (2012-2020)
 
@@ -453,7 +440,6 @@ La crise sanitaire a engendré, au 30 juin 2021, des dépenses nouvelles à haut
 [^4]: [4] Ces deux opérations auraient dû être réalisées en quasi-totalité en 2020.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 ## LE PROJET DE BUDGET POUR 2022
 
@@ -499,7 +485,6 @@ L’hypothèse d’un taux de renouvellement de 50 % qui fonde la construction 
 Les investissements seraient en hausse de 37,9 %, en partie à cause de l’impact de la crise sanitaire sur l’avancement d’opérations immobilières poursuivies par l’Assemblée mais aussi du fait de l’utilisation de la période de l’interlégislature pour réaliser certains travaux, au premier rang desquels la rénovation de l’hémicycle et de l’hôtel de Lassay. Cette conjonction porte le montant des dépenses d’investissement à un niveau inédit.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 21 -->
 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2020.
 
@@ -543,7 +528,6 @@ Malgré des ressources budgétaires propres s’élevant à 4,95 M€, en hauss
 L’Assemblée nationale réfléchit à l’établissement d’une programmation budgétaire pluriannuelle, qui n’existe pas encore. Le tableau et le graphique ci-après présentent l’évolution pluriannuelle des dépenses depuis 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 <!-- tableau id=p022-t126 pages=22 -->
 - **Titre** : Tableau n° 3 : Dépenses budgétaires de 2012 à 2022
@@ -571,7 +555,6 @@ L’Assemblée nationale réfléchit à l’établissement d’une programmation
 Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 23 -->
 
 ## LES DÉPENSES
 
@@ -608,7 +591,6 @@ Les crédits pour charges parlementaires sont prévus à 343,06 M€, en hausse
 [^6]: [6] Cf. la décision du Conseil constitutionnel n° 2021-814 DC du 1er avril 2021 censurant la résolution modifiant le règlement de l’Assemblée nationale en ce qui concerne l’organisation des travaux parlementaires en période de crise.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 - l’avance pour frais de mandat[8] (37,2 M€), reconduite à l’identique par rapport à 2021 ;
 
@@ -643,7 +625,6 @@ Ce ressaut de dépenses caractérise chaque renouvellement et début de mandatur
 [^12]: [12] Qui correspondait à la 5ème année de la précédente mandature, tout comme 2021 pour l’actuelle.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 25 -->
 
 ## 3- Les indemnités parlementaires des 577 députés pour un montant de 51 M€, soit 14,9 % du total.
 
@@ -680,7 +661,6 @@ Enfin, la hausse de 2,11 M€ de budget à budget sur le poste « autres charg
 La DMD, dont le plafond annuel par député est passé de 18 950 € à 21 700 € (+ 15 %) en 2021, qui inclut désormais l’ancien crédit d’équipement téléphonique et informatique (CETI[17]), s’élèverait à 9,26 M€ en 2022 contre 8,19 M€ en 2021. Ce montant est fondé sur le niveau moyen des consommations observées entre 2018 et 2020, auxquelles sont ajoutés, d’une part, le coût de l’extension de la DMD aux frais de mise sous pli et d’impression [18] (0,3 M€) et, d’autre part, les dépenses résultant de deux tendances inverses :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 - au premier semestre 2022, la consommation de la DMD devrait être restreinte, en raison de la législation relative au financement des campagnes électorales et d’un moindre recours à des achats d’équipement informatique et téléphonique en fin de législature ;
 
@@ -715,7 +695,6 @@ Les crédits consacrés à la formation et à l’accompagnement professionnel d
 [^20]: [20] En 2017, 107 anciens députés étaient allocataires du FAMDRE.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 27 -->
 
 ## Les charges de personnel
 
@@ -751,7 +730,6 @@ Le coût total des agents contractuels de la présidence est évalué à 4,5 M�
 Les charges sociales et diverses auxquelles se rattachent la subvention et les contributions de l’Assemblée au fonds de sécurité sociale des personnels et à la Caisse de retraites des personnels, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges de recrutement et de formation professionnelle du personnel, s’établiraient à 61,63 M€, en hausse de 2 % par rapport à la prévision pour 2021 (60,43 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 La principale dépense concernée est la contribution de l’Assemblée nationale à la Caisse de retraites des personnels (50,09 M€). Les projections effectuées sur les charges de cette caisse font apparaître un nouvel alourdissement de ses dépenses à l’horizon 2022, à hauteur de 55,96 M€ contre 55,30 M€ estimés pour 2021 (+ 1,2 %). Cette évolution intègre :
 
@@ -790,7 +768,6 @@ Le principal poste concerné est celui des services extérieurs qui augmente de 
 [^24]: [24] Tout en restant inférieures aux niveaux connus antérieurement au début de législature : 18,5 M€ en 2018, 17,8 M€ en 2019 et 17,6 M€ en 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 29 -->
 
 - les dépenses de communication : 1,73 M€, soit 5 % ;
 
@@ -819,7 +796,6 @@ Les impôts et taxes[30], d’un montant de 4,59 M€ sont aussi en hausse (+ 
 [^28]: [28] En 2022, les besoins en agents contractuels ont été revus à la baisse à hauteur de 4 postes. À terme ce sont 7 équivalents temps plein (ETP) de gardiens-surveillants et 7 ETP d’agents affectés à des fonctions de surveillance qui devraient être supprimés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 ## LES DÉPENSES D’INVESTISSEMENT
 
@@ -862,7 +838,6 @@ Les crédits d’immobilier pour des opérations « non identifiées » (trava
 [^33]: [33] Cette opération de rénovation, la plus importante en montant sur la mandature, présente désormais un coût total prévisionnel de 23,39 M€, contre une estimation initiale, fin 2017, de 21,58 M€, soit une hausse de 8,3 %. La mise en service de cet immeuble acquis auprès de l’État, en 2016, pour 63 M€ présentera un coût total de l’ordre de 87 M€ pour l’Assemblée nationale. De par son ampleur, cette opération contribue à rigidifier le budget d’investissement de l’Assemblée nationale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 31 -->
 
 <!-- tableau id=p031-t126 pages=31 -->
 - **Titre** : Tableau n° 5 : Programmation pluriannuelle des travaux immobiliers actualisée
@@ -898,7 +873,6 @@ Les autres investissements, qui représentaient 0,47 M€ dans le budget 2021, 
 [^34]: [34] Pour 2021, l’écart de 3,8 M€ entre les dépenses prévisionnelles et celles programmées résulte notamment d’opérations dont le solde du paiement initialement prévu en 2020 a été reporté en 2021 (0,9 M€), d’opérations nouvelles non prévues dans le PPTI (1 M€), de l’absence de prise en compte, pour les opérations de 2022, des avances sur travaux à verser (3,7 M€), de la conclusion attendue d’un précontentieux relatif à l’opération d’emmarchement (0,5 M€). Pour 2022, certaines des dépenses engagées au second semestre 2021 ne seront payées qu’en 2022, mais cet effet sera limité, la quasi-totalité des crédits d’investissement immobilier ayant été engagée dès le 1 er semestre 2021. Il n’existe pas de mécanisme de reports partiels des crédits d’investissement immobilier d’une année sur l’autre.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 ## LES RESSOURCES BUDGÉTAIRES
 
@@ -937,7 +911,6 @@ Il existe aussi des différences significatives entre le solde budgétaire prév
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 33 -->
 
 Il est par ailleurs rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2020, était de 5,5 M€ (contre 0,5 M€ au 31 décembre 2019)[39]. En outre, l’Assemblée disposait également à cette date de valeurs mobilières de placement d’une valeur de 4,2 M€ (contre 21,1 M€, fin 2019) et de titres placés dans un fonds commun de placement, inscrit au bilan pour sa valeur historique (104,60 M€), mais dont la valeur liquidative était de 285,9 M€ au 31 décembre 2020 (contre 283,2 M€ au 31 décembre 2019). Même si l’évolution de ces actifs au 31 décembre 2022 - actifs inégalement mobilisables - est difficile à prévoir[40], ils permettront de financer les besoins de trésorerie liés au déficit comptable et aux investissements.
 
@@ -976,7 +949,6 @@ Le pourcentage de députés réélus a été de 25 % en 2017 mais de 60 % en 2
 [^40]: [40] Sa valeur liquidative au 20 mai 2021 était de 290,24 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
 La demande d’une dotation complémentaire exceptionnelle s’inscrit dans un contexte où le projet de budget pour 2022 de l’Assemblée se caractérise par trois incertitudes : le taux de renouvellement effectif, l’évolution de la situation sanitaire et un programme d’investissement particulièrement ambitieux (41,2 M€), dont le taux de réalisation effectif est par nature soumis à des aléas, comme l’ont été les programmes des années antérieures.
 
@@ -989,7 +961,6 @@ L’exercice 2022 montre que les dépenses de l’Assemblée nationale gagneraie
 [^42]: [42] Alors que les charges de retraite des députés et des personnels représentaient 19,7 % des dépenses de l’Assemblée nationale en 2012, ce ratio était de 22,2 % en 2020. Si elles n’en constituent que 20,5 % dans le budget initial pour 2022, il faut tenir compte de l’écart usuel entre la prévision et l’exécution, qui minore leur poids réel et surtout des dépenses ponctuelles liées au renouvellement ; retraité de ces dépenses spécifiques, ce ratio serait de 22 %. Ce poids accru est un enjeu de premier ordre pour l’Assemblée nationale car, contrairement au Sénat où les caisses de retraite ne sont pas dans le périmètre budgétaire et sont adossées à des réserves, les charges de retraite font partie intégrante de son budget.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 35 -->
 
 ## SÉNAT
 
@@ -1016,7 +987,6 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 Les principaux chantiers de 2020 se sont partagés entre construction pour 7,1 M€ (-31,81 %) et installations techniques pour 3,9 M€ (-21,65 %). Ils ont concerné essentiellement l’immeuble de bureaux des sénateurs des 26-36 rue de Vaugirard (5,3 M€ en 2020, contre 10,2 M€ en 2019), le précâblage des réseaux téléphoniques et Ethernet (2018-2021), le système de contrôle d’accès et la future mise en place de régies audiovisuelles devant permettre la captation des travaux dans les neuf salles de commission et délégation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 <!-- tableau id=p036-t126 pages=36 -->
 - **Titre** : Évolution des dépenses constatées du Sénat
@@ -1051,7 +1021,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^4]: [4] Hors reports d’opérations pluriannuelles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 37 -->
 
 ## LE BUDGET RÉPARTI 2021 ET SON ÉVOLUTION PAR RAPPORT AU BUDGET RÉPARTI 2020
 
@@ -1080,7 +1049,6 @@ La crise sanitaire, déjà prise en compte lors de l’élaboration du budget 20
 [^7]: [7] Hors reports d’opérations pluriannuelles. Le concept de budget réparti n’est pas utilisé par l’Assemblée nationale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 ## LE PROJET DE BUDGET POUR 2022
 
@@ -1107,7 +1075,6 @@ Les ressources sont constituées en premier lieu de la dotation de l’État (cf
 Les produits budgétaires divers sont inscrits pour 5,77 M€ en 2022, ce qui représente une augmentation de 7,68 %. Le principal produit budgétaire est constitué par les redevances annuelles de gestion versées au Sénat par les caisses autonomes de sécurité sociale et de retraite du Sénat (2,77 M€). Pour 2022, le montant global des redevances est inscrit pour 3,30 M€, ce qui représente une quasi-stabilité (+ 0,11 %).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 39 -->
 
 Les dépenses de fonctionnement (329,2 M€) dépasseraient la dotation de l’État (323,58 M€) telle qu’elle avait été fixée les années précédentes. Ce niveau de dotation et les produits (5,77 M€ selon la prévision) couvriraient les charges de fonctionnement mais les dépenses d’investissement seraient à couvrir par le prélèvement sur disponibilités et une majoration de la dotation de l’État.
 
@@ -1122,7 +1089,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^8]: [8] Dans le graphique, les budgets 2012 à 2021 sont les budgets répartis, le budget 2022 est le budget initial.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 ## SÉNAT (ACTION N° 1)
 
@@ -1145,7 +1111,6 @@ Les deux principaux postes de la section de fonctionnement sont les dépenses en
 Outre les indemnités versées aux sénateurs, ces dépenses au titre des 348 sénateurs comprennent les charges de sécurité sociale et de retraite et les aides à l’exercice du mandat parlementaire. Globalement, les crédits liés au mandat parlementaire augmentent de 0,9 %.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 41 -->
 
 <!-- tableau id=p041-t126 pages=41 -->
 - **Titre** : Dépenses liées au mandat parlementaire
@@ -1181,7 +1146,6 @@ L’AGAS assure, pour le compte du Sénat, la gestion administrative, salariale 
 [^10]: [10] Pour mémoire, les régimes de retraites du Sénat, qui se caractérisent par un système mixte entre répartition et capitalisation, équilibrent leurs charges à court, moyen et long termes sans solliciter de subvention de la part de l’État. Les actifs financiers qui viennent en couverture des engagements de retraite et avantages similaires sont par nature distincts des disponibilités telles que décrites précédemment.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 <!-- tableau id=p042-t147 pages=42 -->
 - **Titre** : Collaborateurs des sénateurs (moyenne annuelle, en personnel physique)
@@ -1228,7 +1192,6 @@ Le Comité de déontologie interroge alors les sénateurs sur ces dépenses rest
 En application de l’article 99 ter du Règlement du Sénat, ces procédures peuvent aboutir à une sanction disciplinaire, prononcée par le Bureau du Sénat sur proposition de son Président, en cas de manquement grave par un sénateur aux principes déontologiques, comme le principe de probité ou d’intégrité.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 43 -->
 
 - La subvention aux groupes politiques Les crédits prévus pour la subvention aux groupes politiques du Sénat (12,00 M€) sont en légère augmentation par rapport à l’exécution 2020 (11,73 M€) et au budget réparti 2021 (11,67 M€). Toutefois, ce montant est par nature conventionnel du fait de l’impossibilité de prévoir le nombre des groupes en 2022. L’hypothèse retenue pour le présent budget est de 9 groupes[11].
 
@@ -1267,7 +1230,6 @@ L’augmentation prévue en 2022 résulte essentiellement de celle  des  créd
 [^12]: [12] Le Sénat utilise la somme des points rémunérés sur l’exercice (masse indiciaire) pour calculer les traitements et indemnités, et les charges qui s’y rapportent.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 - Les achats
 
@@ -1306,7 +1268,6 @@ Les produits divers sont marqués par des prévisions budgétaires traditionnell
 [^13]: [13] Les montants indiqués ici comprennent, outre les dépenses d’investissement, les honoraires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 45 -->
 
 <!-- tableau id=p045-t140 pages=45 -->
 - **Titre** : Ressources du Sénat (action n° 1)
@@ -1340,7 +1301,6 @@ Le budget 2022 est fixé à 12 648 100 €, en baisse de 2,33 % par rapport au
 S’agissant des investissements, la restauration de la Fontaine Médicis et l’opération d’abattage et de replantation d’arbres doivent se terminer en 2021. En conséquence, le budget d’investissement diminue de 20,78 % pour s’établir à 1 430 000 €, avec la poursuite des travaux de restauration des grilles et des murets du Jardin du Luxembourg.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 Les dépenses de fonctionnement s’établissent à 11 218 100 €, en hausse de 0,66 % par rapport au réparti pour 2021 (11 144 400 €). Les effectifs sont stables, avec 107 emplois budgétaires fin 2021 comme fin 2022, et les dépenses de rémunération augmentent de 1 %. Les services extérieurs sont en hausse de 7,26 % (+ 90 000 €). Le compte 615 « entretien, réparations, restauration » est en augmentation de 14,57 % (+ 85 000 €) et doit notamment financer des travaux d’entretien et de réparation des biens immobiliers portant sur des réfections de sols, de pavillon et de serres. Le compte 605 « achats de matériel, équipements et travaux - télécoms » est en baisse de 60 000 €.
 
@@ -1369,7 +1329,6 @@ Depuis 2010, la gestion du musée du Luxembourg a été confiée à la RMN dans 
 Cette délégation prévoit une redevance d’exploitation dont la partie fixe est de 150  000 €, une partie variable additionnelle assise sur le chiffre d’affaires pouvant être acquittée en cas de dépassement du seuil prévu dans la convention liant le Sénat à la RMN.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 47 -->
 
 Sauf exception (gros travaux incombant au propriétaire, crise sanitaire…), le budget du musée du Luxembourg est structurellement excédentaire pour le Sénat. Cet excédent s’est élevé à 118 612 € en exécution 2019. En 2020, alors que le budget réparti prévoyait pour le Sénat un excédent de 14 300 €, un déficit de 5 057 € a été enregistré. En effet, la crise sanitaire a provoqué un effondrement des dépenses, mais encore plus des recettes, la redevance due au titre du dernier trimestre 2020 ayant dû faire l’objet d’une remise gracieuse. Le budget réparti 2021 prévoit un prélèvement sur les disponibilités du Sénat de 68 200 €, qui serait encore de 18 200 € en 2022.
 
@@ -1396,7 +1355,6 @@ Le résultat budgétaire global des trois entités prévu pour 2022 est un défi
 Il convient de rappeler que la définition du résultat budgétaire utilisée par le Sénat est sensiblement différente de celle de résultat comptable. D’une part, le résultat budgétaire agrège aux dépenses de fonctionnement tous les investissements de l’exercice, qui en comptabilité générale ne figurent que pour les amortissements constatés. D’autre part, le résultat comptable tient compte de divers produits et charges (notamment les amortissements) qui ne figurent pas dans le résultat budgétaire. Enfin, il ne peut être rapproché du résultat budgétaire que les données relatives aux comptes du Sénat pour son entité institutionnelle, à l’exclusion des comptabilités annexes constituées des régimes sociaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
 Ainsi, le résultat budgétaire réalisé de 2020 (- 1,4 M€), sur lequel l’impact des investissements était très important (près de 20 M€ par exercice, 15 M€ en 2022 du fait de la crise sanitaire), était différent du résultat comptable pour ce même exercice (+ 7,27 M€) et par construction, il est très probable qu’il en sera de même en 2021 et 2022.
 
@@ -1444,7 +1402,6 @@ Le prélèvement sur disponibilités peut différer entre son montant inscrit au
 Comme indiqué précédemment, la valeur nette des disponibilités du Sénat en valeur de marché s’élève à 133,2 M€ fin 2020. Le Sénat ne dispose pas d’autres disponibilités. À la clôture 2020, en valeur comptable, les actifs mobilisables s’élèvent à 136,31 M€ (immobilisations financières nettes ou RSI, créances diverses et autres disponibilités) desquels il faut déduire les dettes à court terme (notamment factures non parvenues à la clôture) pour 24,54 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 49 -->
 
 ## LES PERSPECTIVES PLURIANNUELLES
 
@@ -1467,7 +1424,6 @@ Le caractère impératif des travaux à entreprendre au cours d’une année 202
 Comme le rapport de la commission commune de l’an passé l’indiquait, l’établissement d’une analyse budgétaire fonctionnelle sous la forme d’une action spécifique permettant d’identifier les travaux relevant de la mission d’entretien patrimonial confié au Sénat par la Nation permettrait de mieux appréhender les besoins de financement nouveaux suscités par cet entretien. Pour les années à venir, l’évolution de la dotation pourrait être évaluée en fonction du double impératif d’entretien du Palais du Luxembourg et de la nécessité de maintenir les disponibilités à un niveau prudentiel adapté.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 51 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -1492,7 +1448,6 @@ Les dépenses de LCP-AN se répartissent comme indiqué dans le tableau ci-aprè
 [^1]: [1] Cette nomenclature est celle adoptée par toutes les chaînes de télévision.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pouvoirs publics Mission LA CHAÎNE PARLEMENTAIRE PLF 2022 -->
 
 ## Budget 2021 de La Chaîne parlementaire – Assemblée nationale
 
@@ -1507,7 +1462,6 @@ Les dépenses d’investissement (1,56 M€ en 2022, en progression de 0,19 M�
 Les ressources propres de la chaîne, déjà très limitées, diminuent entre le budget révisé 2021 et 2022 et se situeraient à 0,07 M€. Pour augmenter ses ressources propres, la chaîne a retenu trois options : la rémunération de campagnes d’intérêt général, le parrainage d’antenne et les refacturations d’émissions communes avec Public Sénat. En tout état de cause, le surcroît de recettes propres demeurerait limité.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 53 -->
 
 ## ACTION N° 2 : LA CHAÎNE PARLEMENTAIRE – PUBLIC SÉNAT
 
@@ -1546,7 +1500,6 @@ Le budget d’exploitation de Public Sénat s’élève à 17 718 000 €, en au
 [^5]: [5] La chaîne est ainsi passée de 12 coproductions engagées en 2017 à 40 en 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pouvoirs publics Mission LA CHAÎNE PARLEMENTAIRE PLF 2022 -->
 
 Le budget d’investissement s’établit à 530 000 € (intégralement financés par la subvention), en diminution de 50,14 %, à la suite de l’effort d’investissement consenti en 2021 pour la refonte de la régie d’exploitation, pour un montant de 532 898 €, et couvre notamment :
 
@@ -1557,7 +1510,6 @@ Le budget d’investissement s’établit à 530 000 € (intégralement financ
 [^6]: [6] « Valoriser le travail du Sénat et des sénateurs, dans le respect du pluralisme politique » ; « accentuer la représentation de la diversité des territoires » ; « consacrer du temps au débat et aux programmes de décryptage » ; « assurer la transformation de Public Sénat en média à 360°, accessible sur tous les canaux et pour tous les publics » ; « développer les synergies éditoriales avec LCP-AN » ; « favoriser les mutualisations techniques et la mise en commun de moyens » ; « assurer la visibilité et la notoriété de Public Sénat » ; « mettre en place un plan d'actions RSE » ; « accompagner les salariés dans leur développement professionnel » ; « respecter la stabilité budgétaire en recherchant des leviers de développement propres ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 55 -->
 
 ## ENSEMBLE DES BUDGETS DU PARLEMENT
 
@@ -1583,7 +1535,6 @@ Le tableau suivant récapitule les crédits demandés pour 2022 par l’Assembl�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 57 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -1621,7 +1572,6 @@ Le programme d’investissement pour l’année 2022 s’ordonne autour, d’une
 Le budget prévoit les dépenses pour l’élection présidentielle sur le modèle de celui mobilisé il y a cinq ans et en tenant compte des charges nouvelles qui pèsent sur le Conseil constitutionnel. Il représente un budget d’un montant de 2,5 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pouvoirs publics Mission COUR DE JUSTICE DE LA RÉPUBLIQUE PLF 2022 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 
@@ -1668,7 +1618,6 @@ La gardienne qui assure également l’entretien des locaux part à la retraite 
 En septembre 2021 un audit de sûreté va être réalisé par les services de la Préfecture de police de Paris, à la suite duquel des travaux de sécurisation du site pourraient être envisagés. Si la somme affectée aux frais de justice n’est pas utilisée entièrement elle pourrait être réservée à cet aménagement courant 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 COUR DE JUSTICE DE LA RÉPUBLIQUE Pouvoirs publics Mission 59 -->
 
 ## FRAIS DE JUSTICE
 

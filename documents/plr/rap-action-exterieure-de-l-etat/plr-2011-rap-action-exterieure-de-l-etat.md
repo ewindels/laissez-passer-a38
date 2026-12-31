@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -94,7 +93,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Action extérieure de l’État Mission 7 -->
 
 #### MISSION
 
@@ -105,7 +103,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 15
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Centre de crise (CDC).
 Le MAEE s’est attaché tout au long de l’année 2011 à remplir ses objectifs politiques et stratégiques. La France a œuvré pour renforcer le multilatéralisme et s’impliquer dans la résolution des crises régionales par le déploiement de moyens diplomatiques et financiers supplémentaires sur des foyers majeurs tels que l’Afghanistan ou encore l’Afrique du Nord et le Moyen-Orient dans le cadre de « la révolution du monde arabe » (en Tunisie, en Égypte, en Libye…). Son implication dans les crises s’est par ailleurs traduite par la mobilisation du CDC à la suite du séisme au Japon en mars 2011.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 9 -->
 
 #### Français à l’étranger et affaires consulaires (151)
 
@@ -179,7 +175,6 @@ La France a exercé tout au long de l’année 2011 la présidence du G20 (depui
 - une gestion plus efficace et un suivi rigoureux des crédits fondés sur la recherche d’économies d’échelle ou la mutualisation des dépenses, en particulier pour celles qui sont interministérielles par nature (cas du site internet de la présidence).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 Sur le total de 80 M€ dont a été doté ce programme, un montant de 20 M€ de CP est prévu pour 2012 afin de couvrir le solde des dépenses engagées tout au long de l’année 2011.
 
@@ -206,7 +201,6 @@ L’adaptation de nos réseaux diplomatique, consulaire et culturel répond à u
 Au total, le ministère des Affaires étrangères aura vu son plafond d’emplois ministériel diminuer de 1 150 ETP entre 2009 et 2013. Pour répondre à cette contrainte le ministère a notamment mis en place une modulation des missions des ambassades : une répartition des ambassades en trois catégories de postes (missions élargies, missions prioritaires, présence diplomatique) a été mise en œuvre et s’accompagne d’une démarche de modulation des missions et d’allocation des moyens adaptée en fonction de nos besoins et intérêts stratégiques et bilatéraux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 11 -->
 
 Après avoir restructuré ses services afin de renforcer l’expertise et les capacités d’analyse et d’anticipation (création de la direction de la prospective, outil d’analyse des évolutions à moyen et long terme des relations internationales, et de la direction générale de la Mondialisation, du Développement et des partenariats) le ministère des affaires étrangères a consacré l’année 2011 à trois thèmes prioritaires.
 
@@ -227,7 +221,6 @@ Les services de coopération culturelle des ambassades et les centres culturels 
 Le nouveau portail web de services consulaires « monconsulat.fr » ouvert aux 2 millions de Français établis hors de France pour leur permettre de réaliser certaines démarches administratives à distance (consulter leur dossier, procéder à la mise à jour de données personnelles ou s’inscrire sur les listes électorales…) a été mis en fonction. Le développement de la dématérialisation des démarches administratives est non seulement un gage d’amélioration de la qualité du service public mais aussi des conditions de travail des agents. Initié en avril 2011, ce projet est entré dans sa phase de déploiement en décembre 2011. Plus de 100 000 comptes personnels ont été créés depuis son lancement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 Pour ce qui relève de la sécurité des Français, de nouveaux services ont été développés ou approfondis courant 2011, parmi lesquelles :
 
@@ -276,7 +269,6 @@ Pour ce qui relève de la sécurité des Français, de nouveaux services ont ét
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Action extérieure de l’État 13 -->
 
 #### OBJECTIF : Réussir l’organisation de la présidence française des sommets du G20/G8
 
@@ -309,14 +301,12 @@ La satisfaction de ces derniers passe naturellement par des délais rapides de t
 L’évolution des délais en  2011 est contrastée, à la baisse (la délivrance des passeports, État-civil) ou à la hausse (cartes nationales d’identité, visas court séjour).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 #### Niveau de satisfaction des personnes participant aux réunions organisées sous l’égide de la présidence française du G20 et du G8 (indicateur de mission 332-1.1)
 
 La réussite de l’organisation de la présidence française des deux sommets du G8 et du G20 a constitué une priorité forte de l’année 2011. L’objectif de l’indicateur était d’évaluer la qualité de l’organisation matérielle (accueil, restauration, équipements, hébergements, transports…) par la satisfaction de l’ensemble des personnes accréditées. Pour ce faire, des questionnaires anonymes ont été diffusés auprès des participants et journalistes assistant aux réunions tenues au titre de la présidence française. Les indices globaux de satisfaction obtenus se sont élevés à 77 %, donc proches de l’objectif de 80 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Action extérieure de l’État 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -361,7 +351,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -422,10 +411,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Action extérieure de l’État 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action extérieure de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -490,14 +477,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Action extérieure de l’État 19 -->
 
 <!-- p. 20 -->
 
 # PROGRAMME 105
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde Programme n° 105 21 -->
 
 #### PROGRAMME 105
 
@@ -517,7 +502,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -538,7 +522,6 @@ Le Partenariat mondial contre la prolifération des armes de destruction massive
 Sur le plan européen, grâce à l’impulsion de l’initiative Weimar lancée à la fin de l’année 2010 qui soulignait la volonté de la France, de la Pologne et de l’Allemagne de progresser dans le développement et le renforcement de la Politique de Sécurité et de Défense commune (PSDC) nous avons obtenu des avancées concrètes. L’initiative Weimar portait sur quatre volets : le renforcement des capacités de planification et de conduite des opérations ; l’emploi en opérations des groupements tactiques ; l’amélioration de la coopération UE-OTAN et le développement des capacités de défense en Europe. Le Conseil des Affaires des étrangères du 1er décembre 2011 a adopté une série de mesures importantes pour la PSDC sur l’ensemble des volets envisagés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 105 Action de la France en Europe et dans le monde 23 -->
 
 Par ailleurs, nous avons pleinement mis à profit la présidence française du G8 pour faire valoir nos priorités dans tous les domaines : non prolifération, poursuite des actions du G8 en matière de lutte contre le terrorisme international, soutien au processus de démocratisation dans les pays arabes avec le lancement du partenariat de Deauville, soutien à l’Afghanistan à travers le lancement de l’Initiative pour la Prospérité des Régions frontalières qui a contribué à la dynamique actuelle en matière de coopération régionale économique, notamment sur des secteurs-clefs pour le désenclavement de l’Afghanistan et son développement, lutte contre le trafic de drogue, le MAEE ayant été étroitement associé à la négociation d’un plan d’action sur les routes transatlantiques du trafic de cocaïne. Du point de vue interne au ministère, l’année 2011 a été marquée pour le Programme 105 par :
 
@@ -563,7 +546,6 @@ Le Programme 105 a fait face à plusieurs dépenses non prévues, qu’il a fina
 - la surconsommation sur les lignes de frais de mission et de frais de valise liée à l’impact des crises politiques du printemps 2011 (augmentation du nombre de missions, rapatriement et expédition de matériels via la valise).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -598,7 +580,6 @@ Le Programme 105 a fait face à plusieurs dépenses non prévues, qu’il a fina
 #### INDICATEUR 4.6 Respect des coûts et délais des grands projets d’investissement
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -653,7 +634,6 @@ Le Programme 105 a fait face à plusieurs dépenses non prévues, qu’il a fina
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -704,7 +684,6 @@ Le Programme 105 a fait face à plusieurs dépenses non prévues, qu’il a fina
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 27 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -725,7 +704,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p028-t236 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -767,7 +745,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 29 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -809,7 +786,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p030-t137 pages=30 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -865,7 +841,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 105 Action de la France en Europe et dans le monde 31 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -898,7 +873,6 @@ Action n°06 (13,68 %)
 Action n°07 (28,74 %)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -917,7 +891,6 @@ L’action comprend :
 Cette action regroupe l’ensemble des contributions aux 72 organisations internationales et autres instruments internationaux auxquels la France est partie et qui sont rattachés pour leur gestion au programme, y compris les contributions ayant trait à la sécurité internationale et notamment aux opérations de maintien de la paix (OMP) décidées par l’ONU. Seules les contributions internationales au Conseil de l’Europe et à quelques organisations européennes (hors UE) ne figurent pas dans cette action, mais à «l’Action européenne» (action 02 du programme).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 105 Action de la France en Europe et dans le monde 33 -->
 
 Conformément aux engagements pris pour la Révision générale des politiques publiques (RGPP), certaines contributions versées par le MAEE ont été transférées aux ministères techniques compétents. 05 - « Coopération de sécurité et de défense »
 
@@ -946,7 +919,6 @@ ACTION n° 06 : Soutien
 ACTION n° 07 : Réseau diplomatique
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -970,7 +942,6 @@ Commentaires techniques
 Source des données : RPUE (Représentation Permanente auprès de l’Union européenne) et DUE (direction de l'Union européenne). Sous-Indicateur 1 - « Encadrement UE » Objectif : compenser l’érosion mécanique de la présence française par une attention accrue à la qualité des postes sur lesquels la France souhaite disposer d’un relais. Il est basé sur le nombre d’administrateurs français/nombre d’administrateurs. Bilan 2011 : De manière générale et en dépit d’une certaine forme d’érosion inéluctable mentionnée ci-dessus, la présence française dans les institutions européennes et au SEAE demeure globalement satisfaisante. Au sein de la Commission : les Français représentent 11% de l’ensemble du personnel (fonctionnaires, agents temporaires, contractuels). S’agissant des administrateurs, la France reste la mieux placée avec 10,9% des effectifs totaux, devant l’Allemagne (10,6%) et la Belgique (9,9%). S’agissant de la présence dans les cabinets de commissaires, la France occupe la 2ème place avec 23 agents contre 24 pour l’Allemagne. Elle n’occupe en revanche que deux places de Chef de cabinet (contre 4 pour l’Allemagne et le Royaume-Uni) et 4 postes de Chef adjoint (à égalité avec l’Allemagne). Au sein du Parlement européen : la présence française est satisfaisante avec 11,32% des effectifs de fonctionnaires fin 2011. Abstraction faite des traducteurs-interprètes, la France est la mieux représentée en termes d’administrateurs avec 130 agents, devant l’Allemagne (115) et l’Italie (105). Enfin, l’année 2011 a été marquée par un recrutement favorable de fonctionnaires français au sein du SEAE. Le nombre de Français s’élevait ainsi fin décembre 2011 à 297 (182 au siège et 115 dans les délégations de l’UE). Les chiffres en termes d’administrateurs sont très satisfaisants : 120 fonctionnaires sur un total de 818 (14,6%). Une trentaine d’Experts nationaux détachés sont par ailleurs mis à disposition du SEAE, sur un total de 289 (11%). Une trentaine de fonctionnaires occupent des postes à responsabilité au sein du SEAE, avec notamment le poste de Secrétaire général exécutif, de directrice de l’Agence européenne de défense, de directeur général Afrique du Nord Moyen-Orient, 14 chefs de délégation de l’UE ou encore deux représentants spéciaux de l’UE. Sous-indicateur 2 : « Usage du français à l’Union européenne » Objectif : promouvoir l’utilisation du français dans l’Union élargie. Il est basé sur le nombre de documents rédigés en français/nombre total des documents établis par la Commission. Bilan 2011 : Si la classification par « langue source » des documents traduits en 2010 par la DG traduction de la Commission européenne témoigne d’une poursuite de l’érosion de l’usage du français, la prépondérance de l’anglais s’est en revanche stabilisée au sein du Secrétariat général du Conseil en 2010. Les semestres de présidence belge et espagnole du Conseil ont même contribué à accroître le nombre de pages rédigées en français. En ce qui concerne le Parlement européen, l’usage du français comme langue source a connu en 2010 une légère baisse alors que l’anglais semble se stabiliser à la moitié des documents produits par le Parlement. En termes de communication, le site du Parlement européen continue de faire figure d’exemple en termes de multilinguisme. En ce qui concerne la Commission européenne, seuls 18 des sites internet des 27 commissaires et 28 directions générales sur 32 disposent d’une version française. Il convient par ailleurs de relever que la DG Justice, dirigée par une Française, a mis en ligne en juillet 2011 une version entièrement renouvelée de son site internet en français. Enfin, l’année 2011 fut marquée par l’entrée en vigueur du SEAE. Si l’usage du français y reste fréquent à l’oral, la situation à l’écrit est autrement moins favorable et l’anglais semble s’imposer dans les faits comme principale langue de travail. Le recours quasiment exclusif à l’anglais comme langue de travail par la Haute Représentante (de nationalité britannique et non francophone) ne contribue vraisemblablement pas à donner au français le statut qui lui revient en tant que langue de travail de la PESC (Politique étrangère et de sécurité commune).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 35 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -991,7 +962,6 @@ Au-delà de la mise en œuvre du traité de Lisbonne, les travaux menés en 2011
 Ces évolutions, couplées aux réformes institutionnelles introduites par le traité de Lisbonne et désormais pleinement applicables, ont permis au processus décisionnel de gagner en efficacité et doivent désormais être stabilisées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### - Élargissement
 
@@ -1010,7 +980,6 @@ Finalité : contribuer à la prospérité et à la stabilité des pays aux front
 Le sommet du Partenariat Oriental qui s’est tenu à Varsovie, le 30 septembre 2011, a permis de constater les progrès effectués avec les pays du Partenariat oriental. Les négociations concernant un accord d’association avec l’Ukraine se sont achevées lors du sommet UE-Ukraine du 19 décembre mais le traité n’a pu être signé en raison des atteintes aux droits de l’homme dans ce pays et d’une évolution peu démocratique du régime. Avec la Moldavie, nous avons lancé en décembre les négociations pour un accord de libre-échange global et approfondi. En janvier, un plan d’action pour la libéralisation du régime des visas avait été accordé. S’agissant du Caucase, le 1er mars 2011, un accord de facilitation des visas est entré en vigueur avec la Géorgie, et en décembre des négociations pour un accord de libre-échange global et approfondi ont été lancées. S’agissant du voisinage sud, un nouveau Secrétaire Général pour l’UpM, M. Amrani a été désigné et six projets ont été labellisés par le Secrétariat Général de l’UpM (dont une usine de dessalement d’eau à Gaza). Les révolutions issues du printemps arabe ont bouleversé la donne. Les changements de régime ont conduit l’Union européenne à redéfinir sa politique européenne de voisinage en y introduisant davantage de conditionnalité, en liant ces évolutions à une lutte plus importante contre l’immigration illégale et en accroissant les moyens à disposition du voisinage sud (la communication de la Haute représentante de l’Union pour les affaires étrangères et la politique de sécurité et de la Commission du 8 mai a ainsi dégagé 1,2 milliards d’euros supplémentaires, relevé les plafonds d’intervention de la FEMIP (Facilité euro-méditerranéenne d’investissement et de partenariat) d’un milliard d’euros et suggéré une extension de l’action de la BERD (Banque européenne pour la reconstruction et le développement) aux pays du voisinage sud. Le dialogue a été renoué avec la Libye où une délégation de l’Union européenne a été ouverte. L’Union européenne a également inscrit son action dans le cadre du partenariat de Deauville qui a repris les engagements pris bilatéralement par l’UE pour les inscrire dans un cadre plus global. Par ailleurs, il a été décidé de confier des mandats de négociations à la Commission pour que soient négociés des accords de libre-échange globaux et approfondis avec quatre pays du Partenariat de Deauville (Tunisie, Maroc, Égypte, Jordanie). A noter enfin que l’Union européenne a nommé un RSUE (Représentant Spécial de l’Union Européenne), M. Bernardino Leon, en charge des questions de transition, en juillet 2011. Le rôle de ce dernier est de permettre une meilleure articulation entre les différents acteurs européens. Il a réuni en novembre dernier une Task force sur la Tunisie pour évaluer les besoins de cette dernière.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 37 -->
 
 #### 2. Budget de l’Union européenne
 
@@ -1035,7 +1004,6 @@ Dans ce contexte, la France s’est efforcée de faire valoir l’approche sur l
 - la résorption des sources majeures de fragmentation du marché intérieur qui demeurent (au premier chef, la fiscalité) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 - la nécessité de conjuguer dimension économique et dimension sociale du marché intérieur pour stimuler la croissance mais aussi restaurer la confiance ;
 
@@ -1054,7 +1022,6 @@ Finalité : consolider l’espace de liberté, sécurité et justice.
 L'année 2011, très riche en matière de JAI, a d’abord été marquée par le "Printemps arabe" et ses conséquences en termes de pression migratoire à la frontière méridionale de l'UE. Le Conseil européen s'est largement saisi de cette problématique et a adopté, le 11 mars puis les 23-24 juin, des conclusions sur les questions de frontières, de migrations et d'asile. Dans le prolongement, un dialogue sur les migrations, la mobilité et la sécurité a été entamé avec le Maroc et la Tunisie en octobre dernier (l'Égypte et la Libye n'étant pas prêtes pour l'heure). Ce dialogue pourrait aboutir à un partenariat pour la mobilité dès 2012. Ensuite, le Conseil européen des 23-24 juin 2011 est venu rappeler l'objectif de réalisation du régime d'asile européen commun d'ici 2012. Il a toutefois souligné, comme nous le souhaitions, que la mise en place de hauts standards de protection devait être combinée avec des procédures susceptibles de prévenir les abus comme d'assurer un examen rapide des demandes aux fins de garantir la soutenabilité du système. En outre, ce même Conseil européen a plaidé en faveur d'une réforme de l'évaluation et de la gouvernance de l'espace Schengen pour répondre aux situations de crise. La Commission a ainsi présenté le 16 septembre 2011 ses propositions qui visent à renforcer le système d'évaluation et de suivi et à définir une nouvelle procédure de décision pour le rétablissement des contrôles aux frontières (en cas d'afflux massif de migrants illégaux en provenance d'un autre État membre ou en cas de défaillances graves et persistantes d'un État membre à assurer le contrôle de ses frontières extérieures constatées dans le cadre du mécanisme d'évaluation). Ce sujet revêt une importance majeure pour la France. La question de l’adhésion de la Bulgarie et de la Roumanie à l'espace Schengen demeure pendante. Alors que le couple franco-allemand a poussé pour une solution en deux étapes (dans un premier temps ouverture des frontières aériennes et maritimes puis décision sur l'ouverture des frontières), aucune décision n'a encore pu être prise dans la mesure où les Pays-Bas continuent de s’y opposer (le sujet pourrait être cependant examiné lors du Conseil européen des 1er et 2 mars 2012).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 39 -->
 
 Par ailleurs, les travaux relatifs à l'adhésion de l'Union européenne à la Convention européenne de sauvegarde des droits de l'Homme et des libertés fondamentales (CEDH) (adhésion prévue par le traité de Lisbonne) se poursuivent. En effet, si le projet d'accord d'adhésion a fait l'objet d'une présentation aux États membres du Conseil de l'Europe en octobre 2011, la France et le Royaume-Uni, qui sont en désaccord avec certaines dispositions (notamment, pour le côté français, sur le contrôle par la CEDH des actes adoptés dans le cadre de la PESC et la participation de l'UE aux organes du Conseil de l'Europe), ont souhaité que ce projet fasse l'objet de discussions en groupe de travail afin de trouver un consensus. Enfin, la troisième conférence ministérielle euro-africaine sur la migration et le développement (dit "processus de Rabat/Paris"), qui s'est tenue à Dakar le 23 novembre 2011, a réuni quarante États. Cette conférence ministérielle a permis de dresser un bilan des actions en matière de migration et développement entreprises depuis les conférences de Rabat (juillet 2006) et de Paris (novembre 2008) et d'envisager les initiatives futures. La France, qui avait beaucoup œuvré en faveur de la première conférence en 2006, reste attachée à ce processus. 6. Relations de l’UE avec ses grands partenaires
 
@@ -1083,7 +1050,6 @@ Finalité :
 - œuvrer en faveur d’un renforcement des structures et des institutions PSDC (Politique de sécurité et de défense commune), dans le contexte de l’entrée en vigueur du traité de Lisbonne et notamment de la mise en place du Service européen d’action extérieure (SEAE), pour leur donner plus de cohérence, de visibilité et d’efficacité, en particulier sur le plan opérationnel, le rôle de la France étant décisif dans la construction de l’Europe de la défense.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Bilan 2011 :
 
@@ -1118,7 +1084,6 @@ Commentaires techniques
 Source des données : DCSD (Direction de la Coopération de Sécurité et de Défense). Le périmètre de cet indicateur a été modifié dans le PAP 2011 et s’intitule désormais « Taux de hauts responsables étrangers en activité, formés par la France (sous l’égide de la DCSD) ». C’est pourquoi aucune donnée chiffrée ne peut être fournie pour le réalisé 2009.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 41 -->
 
 L'objectif de cette modification était de mieux mesurer le "retour sur investissement" des crédits consacrés par la DCSD à ces formations. Dans sa formulation précédente, l'indicateur se limitait à mesurer le "taux de coopérants placés auprès des élites militaires étrangères" ce qui, compte tenu du fait que les dits coopérants sont financés par le programme 105, faisait trop mécaniquement dépendre la réalisation de la cible des ressources qui y étaient directement consacrées. Sous-indicateur : « Taux de hauts responsables étrangers en activité, formés par la France (sous l’égide de la DCSD) »
 
@@ -1148,7 +1113,6 @@ Le Centre de Crise s'emploie donc à systématiser ses procédures de gestion de
 Objectif : la nouvelle architecture du logiciel PHEDRE III mise en place en 2010 intègre une composante d'actualisation automatique des plans de sécurité (exemple : données sur la communauté française importées directement de Racine et actualisées à chaque ouverture du logiciel). Le système d'alerte qui sera mis en place permettra d'accroître le nombre de postes qui actualiseront les plans, au moins pour les pays soumis à de nombreux risques. Bilan 2011 : En 2011, 58 % de plans supplémentaires ont été actualisés et validés, soit un total de 129 (sur 222 plans). Le logiciel Phèdre III (qui a pour but de permettre un traitement automatisé des plans de sécurité) n'ayant été mis à disposition de l'ensemble des postes diplomatiques et consulaires qu'à compter de février 2012, soit avec plus d'un an de retard, les prévisions 2011 fixées à 100 % (qui supposaient le déploiement complet de Phèdre III dès janvier 2011) n'ont pu être réalisées en l'absence de l'outil informatique correspondant. Pour autant, il convient de relever que l'actualisation manuelle des plans de sécurité a continué à fortement progresser (58 % en 2011, contre 47% en 2010), soit un taux d'effort supplémentaire de 11 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1173,7 +1137,6 @@ Finalité : proposer des options politiques au Ministre pour contribuer à réso
 L’année 2011 a été consacrée au règlement de la grave crise postélectorale qui a suivi la tenue des élections présidentielles et législatives en Côte d’Ivoire fin 2010. Ces élections ont été voulues justes, transparentes, libres et démocratiques et devaient marquer une étape décisive du processus de sortie de crise politico-militaire pour le pays. Le premier tour de l’élection présidentielle s’est déroulé le 31 octobre 2010. A l’issue du second tour qui s’est tenu le 28 novembre, alors que la Commission électorale indépendante avait annoncé la victoire d’Alassane Ouattara, Laurent Gbagbo s’est toutefois maintenu au pouvoir en nommant son propre « gouvernement » et en opérant un blocus de l’Hôtel du Golf où étaient installés le Président Ouattara et le gouvernement légitime. Le Conseil de sécurité des Nations Unies a adopté à l’unanimité le 20 décembre 2010 la résolution 1962 prolongeant pour une durée de 6 mois le mandat de l’Opération des Nations Unies en Côte d’Ivoire (ONUCI). Face au refus persistant de l’ancien président de quitter le pouvoir, l’Union Européenne a pris des sanctions ciblées contre Laurent Gbagbo, son entourage et ceux qui le finançaient. Le 4 avril 2011, l’ONUCI et Licorne (sur demande expresse du SGNU) ont mis en œuvre cette résolution en attaquant les sites d’armes lourdes menaçant les civils. Laurent Gbagbo a été arrêté dans sa résidence d'Abidjan par les Forces républicaines de Côte d’Ivoire (FRCI) le 11 avril ainsi que son épouse et a été transféré à l’Hôtel du Golf, puis en résidence surveillée dans le Nord. L’intervention de la France en Côte d’Ivoire en 2011, sous mandat des Nations Unies, a contribué à mettre fin à la crise postélectorale et à assurer la prise de pouvoir effective du président élu. Ce retour à la normale a permis la réunification du pays par le redéploiement de l’État sur l’ensemble du territoire. L’action de la France a depuis été orientée vers l’aide à la reconstruction et à la réconciliation du pays.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 43 -->
 
 #### Grands lacs
 
@@ -1196,7 +1159,6 @@ Tchad
 La France a contribué, en liaison avec l’UE, au soutien de la démocratie au Tchad, en participant notamment à la Mission d’Observation Électorale envoyée pour les élections législatives du 13 février 2011, qui se sont déroulées dans le calme et ont permis la participation de tous les partis. Nous avons encouragé les autorités tchadiennes et la classe politique à maintenir le Comité de suivi des accords du 13 août 2007 afin de poursuivre le dialogue politique, dans la perspective des élections présidentielles qui se sont tenues le 25 avril 2011, mais qui ont été boycottées par une partie de l’opposition, et des élections locales qui ont été reportées plusieurs fois. Le maintien du Comité de suivi a permis d’insister sur des parties de l’accord qui n’ont pas encore été totalement mises en œuvre, notamment sur la neutralité politique de l’administration et des autorités locales. Nous sommes intervenus à l’occasion de nombreux contacts politiques avec des responsables tchadiens (gouvernement, opposition, société civile) pour rappeler l’engagement de la France à ce que les recommandations de la Commission d’enquête sur les événements de février 2008 (disparition de l’opposant Ibni Oumar Saleh) soient mises en œuvre. Deux experts juridiques internationaux désignés par l’OIF (Organisation Internationale de la Francophonie) et l’UE ont été nommés au sein du Comité de suivi de ces recommandations, ont effectué plusieurs missions pour travailler avec les Tchadiens et ont fait des recommandations destinées à renforcer la crédibilité de leur action (notamment sur la composition du comité de suivi et son fonctionnement) qui ont été suivies d’effet.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Tchad-Soudan Sur le plan régional, les accords de paix signés entre le Tchad et le Soudan ont renforcé la stabilité intérieure tchadienne et ont affaibli les rébellions. Nous avons encouragé le Tchad à poursuivre le ralliement des rebelles et à faciliter leur retour. La France s’est engagée à soutenir les projets de restructuration de l’armée tchadienne et de réinsertion des anciens soldats et rebelles afin de renforcer la sécurité intérieure de ce pays et de lui permettre de consacrer plus de ressources à son développement économique et social.
 
@@ -1207,7 +1169,6 @@ La France a poursuivi en 2011 son engagement en faveur de la mise en œuvre de l
 Finalité : favoriser la stabilité régionale, et en particulier celle de la Somalie, dans une région fragile où est stationnée la première base militaire française à l’étranger (Djibouti, 2 700 hommes). Veiller à la diminution du risque terroriste dans la région et des actes de piraterie au large des côtes somaliennes. Favoriser le développement économique de la région.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 ##### Bilan 2011
 
@@ -1224,7 +1185,6 @@ c) Tensions entre l’Éthiopie et l’Érythrée
 La situation est restée figée depuis la fin de la guerre de 1998-2000 : l’Éthiopie refuse d’appliquer la décision de la Commission arbitrale d’avril 2002 attribuant la ville de Badme à l’Érythrée et les autorités éthiopiennes accusent l’Érythrée de soutenir des groupes terroristes en Éthiopie. En 2011, la France a décidé de maintenir un canal de dialogue avec l’Érythrée pour tenter de faire évoluer le régime. Un message clair a été passé à plusieurs reprises et à différents niveaux aux autorités érythréennes : la France est prête à maintenir une attitude constructive vis-à-vis de l’Érythrée et à éviter un renforcement tous azimuts des sanctions à condition que les autorités érythréennes fassent un geste d’ouverture sur les questions considérées comme fondamentales pour la stabilisation de la Corne de l’Afrique : différend frontalier avec Djibouti ; différend frontalier avec l’Éthiopie ; soutien à Al Shabaab en Somalie.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Cette position française a été explicitée aux autorités éthiopiennes qui la comprennent et l’absence de geste d’ouverture des autorités érythréennes a conduit la France à voter le renforcement des sanctions à l’égard de l’Érythrée. 2. Zone Amérique et Caraïbes
 
@@ -1251,7 +1211,6 @@ Finalité :
 - assurer un suivi attentif de la bonne poursuite du processus électoral alors que, après les élections présidentielles et provinciales de 2009 et les législatives de 2010, sont prévues en 2011 des élections municipales et de district ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 - poursuivre le renforcement de la cohérence d’ensemble des actions menées par la France en Afghanistan, tant civiles que militaires, et notamment consolider le dispositif civil français en Kapisa et dans le district de Surobi avec la mise en place en 2010 d’un pôle stabilité dirigé par un responsable civil de haut niveau agissant sous l’autorité de l’Ambassadeur de France. Bilan 2011
 
@@ -1266,7 +1225,6 @@ Finalité : favoriser la mise en œuvre complète des accords du 12 août et du 
 La France a continué d’œuvrer en 2011 pour la mise en œuvre complète des accords du 12 août et du 8 septembre 2008 en incitant les parties à mettre en œuvre la totalité des engagements auxquels elles ont souscrit en signant les accords susmentionnés, en les encourageant à poursuivre le dialogue dans le cadre des discussions de Genève co-présidées par l’UE, l’ONU et l’OSCE, en les poussant à utiliser le mécanisme de prévention et de règlement des incidents avec les autorités de facto sud-ossètes et abkhazes et en soutenant les efforts du gouvernement géorgien pour développer une stratégie d’engagement par l’attractivité à l’égard des populations des entités séparatistes. La visite du Président de la République en Géorgie le 7 octobre 2011 a été l’occasion de réaffirmer publiquement et de la manière la plus solennelle notre soutien à la mise en œuvre de ces accords. Toutes les occasions ont été saisies pour encourager les parties à poursuivre le dialogue, que ce soit dans le cadre des discussions de Genève ou ailleurs, et à maintenir le contact au sein des différents mécanismes de prévention et de règlement des incidents. Nous avons en particulier encouragé les deux parties et la Suisse, qui a joué un rôle de médiateur d’une importance déterminante, à trouver un accord concernant l’adhésion de la Russie à l’OMC. Cet accord trouvé en décembre 2011 a levé le dernier obstacle à l’adhésion de la Russie à l’OMC et démontré la capacité des deux pays à rétablir un dialogue constructif. Nous avons soutenu le gouvernement géorgien dans ses efforts pour renforcer son « attractivité » vis-à-vis des populations des entités séparatistes. Dans cette perspective, le 1er mars 2011, sont entrés en vigueur des accords de facilitation pour la délivrance des visas de court séjour et de réadmission entre l’UE et la Géorgie dont le principe avait été acté sous Présidence française de l’UE (second semestre 2008). Comme l’a rappelé le Président de la République lors de sa visite à Tbilissi, la France soutient le rapprochement de la Géorgie avec l’UE et œuvre en ce sens aussi bien à Bruxelles que, concrètement sur le terrain, en aidant les administrations géorgiennes à mettre en œuvre les réformes structurelles nécessaires. La France a continué en 2011 à défendre l’intégrité territoriale de la Géorgie, en effectuant des démarches dans tous les pays qui auraient pu avoir la tentation de reconnaître comme des États indépendants les régions géorgiennes séparatistes. Kosovo
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Finalité : poursuivre la consolidation du nouvel État, indépendant depuis le 17 février 2008, en interne, dans la région et au sein de la communauté internationale.
 
@@ -1281,7 +1239,6 @@ Finalité : favoriser, par médiation entre l’Arménie et l’Azerbaïdjan, un
 En 2011, les co-présidents français, russe et américain du Groupe de Minsk ont poursuivi leurs efforts pour convaincre l’Arménie et l’Azerbaïdjan d’accepter les grandes lignes d’un règlement pacifique de la question du Haut-Karabagh (« principes de Madrid »). En marge du G8 de Deauville en mai 2011, les Présidents français, américain et russe ont publié une déclaration conjointe invitant l’Arménie et l’Azerbaïdjan à parvenir à un accord sur les principes de Madrid à l’occasion du sommet de Kazan prévu quelques semaines plus tard. Cette déclaration conjointe faisait suite aux déclarations tripartites de L’Aquila (2009) et de Muskoka (2010). Depuis 2010, avec le soutien des co-présidents français et américain, des rencontres régulières entre les Présidents Aliev et Sarkissian sont organisées par le Président de la Fédération de Russie. Ces rencontres ont débouché sur le sommet de Kazan (Russie) le 24 juin 2011 qui n’a malheureusement pas permis d’arriver à un accord. La volonté des parties de poursuivre le dialogue a cependant été exprimée à plusieurs reprises après le sommet de Kazan et confirmée par la tenue d’un nouveau sommet à Sotchi le 23 janvier 2012, à l’issue duquel les deux parties ont publié une déclaration conjointe avec le Président russe pour accélérer la recherche d’un compromis sur les principes de Madrid. Les Présidents arménien et azerbaïdjanais ont souhaité la poursuite des efforts du groupe de Minsk, dans sa composition actuelle, et ont donné leur accord pour  le développement de contacts humanitaires. Les trois co-présidents ont participé au sommet de Sotchi. Ils avaient par ailleurs négocié une déclaration commune avec les ministres des affaires étrangères arménien et azerbaïdjanais en marge de la réunion interministérielle de l’OSCE à Vilnius début décembre 2011. Lors des déplacements des trois co-présidents dans la région, ceux-ci ont effectué des franchissements à pied de la ligne de contact et participé à des monitorings de la ligne de contact avec le représentant personnel de la présidence en exercice de l’OSCE. Ces actions ont contribué à démontrer qu’une coopération entre les parties était possible, ainsi qu’à augmenter la visibilité de la médiation et à renforcer la confiance dans les médiateurs. Le Président de la République a en outre évoqué le Haut-Karabagh avec les Présidents arménien et azerbaïdjanais pendant sa visite à Erevan et à Bakou les 6 et 7 octobre 2011. Tout en rappelant que la France était l’amie des deux pays, il a insisté pour que les deux chefs d’État « prennent le risque de la paix ». 5. Zone Moyen-Orient
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 49 -->
 
 #### Iran
 
@@ -1298,7 +1255,6 @@ Finalité : accompagner le processus de reconstruction et de redressement nation
 La France a poursuivi en 2011 l’action engagée en 2008 en faveur de la reconstruction de l’Irak. Elle a poursuivi des efforts significatifs pour relancer la relation bilatérale. L’ambassade a maintenu des contacts politiques réguliers avec l’ensemble des parties politiques irakiennes (primature, sadristes, Kurdes, sunnites), pour lesquelles elle est un interlocuteur écouté et apprécié. La France a également renforcé son action en faveur de la gouvernance et du renforcement de l’État de droit. Le poste, en lien avec le Département, a ainsi conçu un projet de Fonds de solidarité prioritaire (FSP) intitulé « réforme des systèmes de sécurité (RSS) en Irak », qui se décline en deux composantes - renforcement de l’État de droit et sécurité. Par ailleurs, la formation en France de policiers, magistrats et cadres de l’administration pénitentiaire se poursuit dans le cadre de la mission communautaire Eujust-Lex. Le Département est également pleinement impliqué dans la préparation de la saison culturelle irakienne qui aura lieu en 2014 en partenariat avec le Louvre et l’Institut du monde arabe. Enfin, l’ouverture en octobre 2011 d’une antenne de l’Institut français du Proche Orient (IFPO) à Erbil a vocation à dynamiser la recherche universitaire dans les domaines de l’archéologie, de l’histoire et des sciences sociales en Irak. Le renforcement de notre dispositif institutionnel, commercial et financier avait également pour objectif de soutenir nos entreprises dans un marché fortement concurrentiel. A cet égard, la visite du secrétaire d’État au commerce extérieur M. Pierre Lellouche à la foire de Bagdad et à Erbil en octobre 2011 a conforté l’intérêt de la France pour le marché irakien. De même, la venue en décembre 2011 du premier ministre du gouvernement de la région autonome kurde d’Irak M. Barham Saleh, pour participer à une conférence sur les affaires dans le Kurdistan d’Irak, à l’occasion de laquelle il a été reçu par le ministre des affaires étrangères, a confirmé l’intérêt de la France et des entreprises françaises pour le Kurdistan irakien. La France travaille par ailleurs en étroite liaison avec les Nations Unies en Irak, principalement sur la question du camp d’Ashraf, où résident près de 3.200 membres de l’organisation des Moudjahidines du peuple. Afin d’éviter un risque d’affrontement, la France, avec ses partenaires européens, a appuyé les efforts des Nations unies en faveur d’un transfert progressif des résidents du camp d’Ashraf vers le camp Liberty, en vue ensuite de leur réinstallation, dans le cadre d’un examen au cas par cas réalisé par le Haut Commissariat des Nations Unies pour les Réfugiés (HCR), vers des pays tiers. Syrie et Liban
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Finalité : accompagner le processus de stabilisation au Liban ainsi que la normalisation des relations syro-libanaises. Favoriser les volets syro-israélien et libano-israélien du processus de paix. Favoriser l’ouverture de la Syrie. Approfondir les relations bilatérales de la France avec la Syrie et le Liban.
 
@@ -1313,7 +1269,6 @@ Finalité : dynamiser le processus politique afin de conclure et mettre en œuvr
 Tout en soutenant les efforts visant à relancer les négociations directes entre Israéliens et Palestiniens, la France n’a cessé de rappeler que l’impasse actuelle des efforts de paix doit conduire à engager une réflexion en profondeur sur la méthode d’accompagnement international du processus de paix, soulignant la nécessité de mieux associer les pays arabes et européens. Dans le contexte des initiatives palestiniennes aux Nations Unies, le Président de la République s’est prononcé dans son discours à l’AGNU le 21 septembre 2011 en faveur d’une résolution de l’AGNU rehaussant le statut de la Palestine aux Nations Unies à celui d’État non membre observateur, afin de permettre notamment la relance de négociations sans préalables et selon un calendrier court et prédéfini. C’est dans cet esprit que la France a voté en faveur de l’admission de la Palestine à l’UNESCO. Nous avons toutefois marqué notre intention de nous abstenir en cas de vote au CSNU, considérant que la démarche de demande d’adhésion pleine et entière engagée dans cette enceinte était porteuse de risques de confrontation et de blocage.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
 Alors que nous n'étions plus formellement dans le cadre des engagements de la conférence de Paris de 2007, l’aide de la France aux Territoires palestiniens s'est maintenue à un niveau élevé, atteignant 55,8 millions d'euros pour l'année 2011 - dont 20 M€ d'aide budgétaire directe à l'Autorité palestinienne, 27,3 M€ d'aide-projets et 8,5 M€ d'aide humanitaire et alimentaire. La France reste disponible pour organiser à Paris une nouvelle conférence des donateurs, mais celle-ci ne saurait se tenir sans la relance d’une dynamique politique. Enfin, à l’initiative de la France, le Conseil « Affaires étrangères » a adopté le 23 mai 2011 des conclusions rappelant le soutien de l’UE à la réconciliation inter-palestinienne et sa disponibilité à travailler avec un gouvernement qui s’engagerait en faveur de la non-violence et d’une solution à deux États et accepterait les accords et obligations passés, y compris le droit d’Israël à exister.
 
@@ -1354,7 +1309,6 @@ b. Dans le domaine des armes biologiques et chimiques :
 - renforcer les moyens nationaux de lutte contre la prolifération et mettre en place des procédures correctives de nature coopérative et coercitive (Proliferation Security Initiative, résolution 1540, éventuelle résolution du Conseil de Sécurité des Nations Unies) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 - renforcer l'universalisation et la mise en œuvre des conventions (Convention sur l’Interdiction des Armes
 
@@ -1381,7 +1335,6 @@ G8, d’un Plan d’action sur le trafic transatlantique de cocaïne par une vin
 Stratégie de l’UE dans le Sahel, permettant une approche d’ensemble en matière de lutte contre le terrorisme, mais aussi contre le trafic de drogue et la criminalité transnationale organisée. Par ailleurs, le lancement du Forum Mondial contre le Terrorisme (GCTF), dont un des sous-groupes régionaux est consacré au Sahel, a contribué à relancer la coopération entre les États de la région.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 53 -->
 
 #### 4. Maîtrise des armements et lutte contre la dissémination des armes classiques et illicites
 
@@ -1423,7 +1376,6 @@ Stratégie de l’UE dans le Sahel, permettant une approche d’ensemble en mati
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -1448,7 +1400,6 @@ Bilan 2011 :
 Le budget consacré au déploiement d’experts français en 2011 est resté le même qu’en 2010. Le déploiement d’experts sur le terrain occupant des postes stratégiques permet de renforcer l’action multilatérale de la France en adéquation avec les priorités politiques. A travers cette action, la France consolide une politique active et ciblée de présence et d’influence françaises dans les missions civiles de l’Union Européenne et au sein d’organisations internationales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 55 -->
 
 L'écart entre la prévision PAP 2011 et la réalisation 2011 s'explique par le fait que le nombre d'experts effectivement déployés est soumis à l'émission effective d'appels à candidatures par les structures d'emploi en cours d'année, aux candidatures que le Département est effectivement en mesure de proposer, au résultat positif ou négatif des procédures de sélection par rapport aux candidatures proposées par le Département ainsi qu'aux éventuelles démissions d'experts en cours ou en fin de mission.
 
@@ -1483,7 +1434,6 @@ Parallèlement, la diplomatie française accompagne activement la redéfinition 
 Par ailleurs, la présence française dans les instances de décision des grandes enceintes multilatérales est à la fois indicateur et vecteur de la capacité à assurer efficacement, sur la scène internationale, la promotion des positions de la France. Les efforts menés par la France afin de maintenir, voire accroître la présence française dans ces instances se poursuivent. Cette présence continue de se renforcer au sein des institutions onusiennes. Le succès des candidatures françaises aux différentes élections internationales participe à cette dynamique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Suite à la réflexion menée sur les indicateurs de performance des programmes et sur l’inadéquation d’une évaluation chiffrée d’une partie de l’action diplomatique, le nombre d’indicateurs du programme est passé de 14 à 8 dans le PAP 2010. Le contenu des indicateurs supprimés a cependant été maintenu dans les PAP AEE 2010, 2011 et 2012 sous forme de sous-objectifs sans évaluation chiffrée, afin de continuer à retracer les principales avancées dans divers domaines tels que, dans l’objectif 3, les négociations et les réformes du système multilatéral. Par conséquent, ces sous-objectifs continuent à être présentés dans les RAP également, en sus des indicateurs chiffrés retenus à partir du PAP 2010.
 
@@ -1510,7 +1460,6 @@ Finalité : poursuite de nos efforts, dans l’ensemble des enceintes des Nation
 A l'occasion de la 54ème session de la commission des stupéfiants fin mars 2011, la France et le Burkina Faso ont organisé conjointement un événement de haut niveau sur les trafics de drogue et la criminalité organisée en tant que menace à la sécurité en l'Afrique de l'Ouest. Cet événement a permis, d'une part, à des pays africains directement frappés par ces trafics de mieux faire entendre leur voix et de jeter les bases d'un dialogue en vue d'une plus grande efficacité de la coopération internationale et régionale et, d'autre part, de valoriser l'engagement de la France dans la lutte contre les trafics de stupéfiants en Afrique de l'Ouest, notamment dans le cadre de la réunion ministérielle du G8 sur les routes transatlantiques de la cocaïne (10 mai 2011).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 57 -->
 
 #### 4. Enfants dans les conflits armés
 
@@ -1531,7 +1480,6 @@ Finalité : création par le Conseil des droits de l’homme d’un rapporteur s
 Au Conseil des droits de l’homme, la France a atteint son objectif en obtenant l’adoption d’une résolution prévoyant la création d’un groupe de travail sur la question de la discrimination à l'égard des femmes dans la loi et dans la pratique (septembre 2010). Ce groupe de travail, le CAHVIO (Comité ad hoc pour prévenir et combattre la violence a l’égard des femmes et la violence domestique), a été effectivement mis en place en mai 2011. Au Conseil de l’Europe, la France a pris une part active à la négociation dans le cadre de ce comité d’experts d’un projet de « Convention sur la prévention et la lutte contre la violence a l’égard des femmes et la violence domestique », dont elle a été l'un des premiers signataires en mai 2011. Cette convention est en cours de ratification. La France est particulièrement engagée au sein du Conseil de sécurité dans la lutte contre les violences sexuelles, utilisées comme arme de guerre et dans la mise en œuvre des résolutions « Femmes, paix et sécurité » (résolutions 1325, 1820, 1888, 1889 et 1960). Elle a mis en place à titre national un plan d'action sur ce sujet en octobre 2010 pour la mise en œuvre duquel plusieurs réunions ont été organisées par le ministère des affaires étrangères et européennes en 2011. La thématique « Femmes, paix et sécurité » a été mise à l'ordre du jour du G8 sous présidence française. La France soutient également l’action d’ONU-Femmes, entité des Nations unies pour l’égalité des sexes et l’autonomisation des femmes, dont elle était membre du Conseil d'administration en 2011.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### LES PRINCIPALES RÉFORMES APPORTÉES AU FONCTIONNEMENT ET À L'ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -1575,7 +1523,6 @@ Numérateur : nombre de demandes de copies d’actes d’état-civil  adressées
 Dénominateur : nombre total de demandes reçues par le SCEC (service central d’état-civil).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 59 -->
 
 Commentaires :
 
@@ -1633,7 +1580,6 @@ Et L 5112.13 du code du travail, rémunérées au 1er janvier suivant l’année
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -1683,7 +1629,6 @@ L’indicateur a été développé suivant une méthodologie interministérielle
 Le projet Magellan a pour objectif de poser les fondations d’un système d’information des ressources humaines (SIRH) rénové et d’en assurer le déploiement pour les gestionnaires et les agents. La trajectoire du projet a fortement été modifiée du fait du chantier ONP (Opérateur National de
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 61 -->
 
 Paye). L’obligation interministérielle de converger vers un SIRH compatible ONP nécessite la mise en œuvre d’un projet en 3 phases étalées sur près de 7 ans. Conformément aux prévisions, La phase 1 (Marhs) a été mise en œuvre avec succès en janvier 2011, conformément au planning et au financement actualisés en 2009. Les phases suivantes (Sirhius et ONP) sont désormais traitées en projet interministériel ou le MAEE est minoritaire (pilotage par la Mission SIRHIUS rattachée au MINEFI). Ces phases ne sont donc plus éligibles aux grands projets d’investissement MAEE.
 
@@ -1716,12 +1661,10 @@ Les efforts menés dans le cadre de la modernisation de la gestion des ressource
 Les travaux de rationalisation entrepris sur les dépenses informatiques ont contribué à faire diminuer de 4 % le coût du poste bureautique mesuré par l’indicateur d’efficience bureautique, en réduisant notamment les frais liés aux volets infogérance-maintenance et gestion du matériel. De plus, les grands projets informatiques présentés dans l’indicateur 4.6 n’ont fait l’objet d’aucun dépassement de coût. Le seul retard de réalisation relevé résulte de facteurs extra-informatiques (réaménagement de locaux).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Enfin, les travaux sur la gestion du parc immobilier du MAEE se poursuivent. Les grands projets immobiliers sont établis et suivis avec la volonté de respecter les coûts et les délais. Les dépassements constatés résultent d’aléas tels que la découverte de problèmes en cours de chantier et l’évolution des coûts de construction.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1766,7 +1709,6 @@ Le programme 105 a été concerné par deux lois de finances rectificatives (LFR
 Le décret d’avance n°2011-1695 a annulé 7,75 M€ en AE et 2,49 M€ en CP hors titre 2. Par ailleurs, le décret d’avance a ouvert des crédits de titre 2 à hauteur de 18,92 M€ en AE et CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Hors titre 2, le programme 105 a bénéficié de transferts de crédits à hauteur de 4,5 M€ en AE et en CP, qui se décomposent de la manière suivante :
 
@@ -1805,7 +1747,6 @@ Un premier dégel au printemps (1,8 M€) a permis de redoter l’enveloppe de c
 La fongibilité est régulièrement utilisée tant par les postes que par le Département pour ajuster les dépenses aux priorités identifiées en cours d’année. Il peut s’agir de financement de petits travaux d’entretiens, d’achat de mobilier, voire de gratifications dues aux stagiaires.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 65 -->
 
 <!-- tableau id=p065-t143 pages=65 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1856,7 +1797,6 @@ centrale).
 Le décompte des effectifs titulaires et contractuels civils de droit français (catégories d’emploi G1 à G3), issu des applications de gestion RH du ministère des affaires étrangères et européennes, est cohérent avec les données issues des restitutions de l’outil de décompte des emplois interministériel (ODE) sur l’ensemble de l’année 2011 (différence de moins de 20 ETPT). S’agissant des militaires hors budget (catégorie d’emploi G4), les données sont communiquées par les deux services utilisateurs du ministère (direction de la coopération de sécurité et de défense, service de la sécurité diplomatique). La consommation d’ETPT des agents de droit local (catégorie d’emploi G5), dont la gestion et la paye sont largement déconcentrées, s’appuie sur les données communiquées mensuellement par chacun des postes à l’étranger et sur le suivi de gestion à l’administration centrale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La consommation d’ETPT s’établit à 14.888 ETPT, soit 96,66% du plafond d’emplois ministériel (15.402 ETPT), contre 97,34%, en 2010.
 
@@ -1896,7 +1836,6 @@ La consommation d’ETPT des effectifs contractuels (contractuels en administrat
 - au rapatriement de Volontaires Internationaux du SAHEL, en raison de conditions de sécurité insuffisantes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 67 -->
 
 Le schéma d’emplois réalisé en 2011, hors mesures de transfert, s’établit de ce fait à -35 ETP. La consommation d’ETPT des militaires hors budget, catégorie d’emploi G4 (coopération militaire et de défense, gendarmes gardes de sécurité) est inférieure d’environ 61 ETPT à la répartition initiale du plafond (soit une consommation de 91,67% de la dotation) qui s’explique essentiellement par des congés de fin de campagne inférieures aux prévisions et par les aléas des projets de coopération dans le domaine défense/armement. Le schéma d’emplois réalisé en 2011, hors mesures de transfert, s’établit à -18 ETP. Enfin, la consommation d’ETPT d’agents de droit local (catégorie d’emploi G5) est inférieure d’environ 168 ETPT à la répartition initiale du plafond d’emploi (soit une consommation de 96,88% de la dotation). Cette consommation comprend des vacations, qui représentent environ 3% de la consommation d’ETPT de cette catégorie. Or, ces vacations connaissent de fortes variations conjoncturelles, particulièrement en 2011 du fait des renforts accordés, en fin d’année, pour la préparation des listes électorales. Le schéma d’emplois réalisé en 2011, hors mesures de transfert, s’établit à -13 ETP.
 
@@ -1935,7 +1874,6 @@ Le reliquat de 2,17 M€ de crédits non utilisés résulte de plusieurs facteur
 - un reliquat de crédits de contribution aux pensions (CAS pensions civiles et militaires) non utilisés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Coûts moyens
 
@@ -1988,7 +1926,6 @@ La consommation des crédits du Titre 2 s’est établie à 99,95% des crédits 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 69 -->
 
 <!-- tableau id=p069-t162 pages=69 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -2020,7 +1957,6 @@ La consommation des crédits du Titre 2 s’est établie à 99,95% des crédits 
 Le ratio global gérants/gérés, qui s’établit à 2,27%, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère est très centralisée, et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les postes de travail des gestionnaires sont imputés sur le programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi, les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel. Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en administration centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des personnels de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du temps de travail. Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la Mission pour l’action sociale (MAS). Les ETP organisant la formation appartiennent au Département de la formation et à l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les « autres agents » suscitent également tous les actes de gestion normale. Les 1274 agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par leur administration d’origine. Enfin, les gestionnaires assurent  également la gestion administrative des agents hors plafond d’emplois : 243 agents en disponibilité, 29 en congés parental, 163 détachés sortants, 17 en congés sans traitement et 130 agents affectés dans le cadre d’une convention de délégation de gestion au ministère chargé de l’immigration. Ces agents suscitent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au ministère de l’immigration génèrent également au ministère des Affaires étrangères et européennes des activités d’affectation. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p070-t163 pages=70 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2050,7 +1986,6 @@ Le ratio global gérants/gérés, qui s’établit à 2,27%, fait l’objet d’
 Le retraitement de l’exécution 2010 hors CAS Pensions correspond aux changements de périmètre liés aux transferts intervenus en PLF 2011 et en gestion, soit 0,46 M€. Les dépenses non reconductibles intervenues en 2010 (-0,24 M€) sont également débasées et concernent les dispositifs tels que la garantie individuelle du pouvoir d’achat (GIPA), le compte épargne-temps (CET) et les mesures de restructuration. Dans le cadre du programme 105, l’impact du schéma d’emploi (extension en année pleine des suppressions réalisées en 2010 et impact des suppressions réalisées en 2011) a conduit à réaliser une économie évaluée à 9,86 M€. Pour l’ensemble du ministère, l’économie liée au schéma d’emploi est de 16 M€, contre 7 M€ de programmés. Les économies supplémentaires tiennent à l’avance prise sur la suppression d’ETPT, à hauteur de -235 ETPT, contre une programmation en LFI de -85 ETPT (hors mesure de correction technique du plafond d’emploi de -75 ETPT et hors transfert de -27 ETPT en PLF 2011). Les diverses mesures de revalorisation des rémunérations ont relevé à la fois des mesures catégorielles et générales (dont l’effet report de la revalorisation du point d’indice intervenu au 1er juillet 2010). La ligne « Autres » regroupe l’impact du change-prix sur les rémunérations des agents titulaires et contractuels à l’étranger, l’évolution de la dépense de rémunération des agents de droit local dont la perte au change, le paiement de dépenses exceptionnelles et non reconductibles (entre autres indus sur rémunérations non pris en compte dans le logiciel Chorus en 2011, paiement d’indemnités exceptionnelles CSG et d’indemnités de sujétion spéciale pour les personnels policiers, paiement à jour de cotisations de protection sociale pour les volontaires internationaux, transferts en gestion). Elle comprend également les mesures de restructuration, la dépense liée au compte épargne temps et la variation des prestations sociales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 71 -->
 
 <!-- tableau id=p071-t113 pages=71 -->
 | Catégorie d’emplois | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -2069,7 +2004,6 @@ Le retraitement de l’exécution 2010 hors CAS Pensions correspond aux changeme
 L’extension en année pleine de l’augmentation du point d’indice 2010 s’est élevée à 1,07 M€. Pour le seul programme 105, le coût en année pleine de cette augmentation est estimé à 0,74 M€, en 2011. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a représenté pour le ministère un coût de 0,15 M€, dont 0,08 M€ pour le seul programme 105.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p072-t135 pages=72 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -2105,7 +2039,6 @@ Les crédits du retour catégoriel ont été principalement consacrés aux mesur
 La contribution du programme 105 au CAS Pensions s’élève à 92,9 M€, soit 73,2% de la contribution de la mission « Action extérieure de l’Etat » qui s’élève à 126,8 M€. La cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires du ministère a été de 3,9 M€. La cotisation employeur au Fonds national d’aide au logement a été de 0,7 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
 
 <!-- tableau id=p073-t150 pages=73 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2141,7 +2074,6 @@ Nota bene : les bénéficiaires sont des effectifs physiques. Les dépenses au t
 Le chiffre de 264 023 indiqué pour la restauration correspond au nombre de repas servis. L’intégralité de la dépense réalisée par le ministère des Affaires étrangères et européennes au titre de l’action sociale est imputée sur le programme 105. La dépense réalisée au titre de la restauration concerne le coût social des repas pris dans les trois restaurants administratifs du ministère (236 929 repas servis) ainsi que dans les restaurants inter-administratifs ou d’entreprise pour les agents travaillant sur des sites extérieurs en région parisienne (27 094 repas servis). Les 1 084 820 € consacrés au logement ont permis, d’une part, la réservation de quinze nouveaux logements sociaux et, d’autre part, le règlement des soldes dus pour une dizaine de logements livrés en 2011 au titre des réservations souscrites en 2010. Malgré une dotation complémentaire de 500 000 €, il n’a pas été possible de satisfaire l’intégralité des demandes en attente ni de maintenir au niveau de 2010 le nombre de réservations de logements (42 en 2010 contre 15 en 2011). En 2011, 1 451 520 € ont été versés au titre des différentes œuvres d’action sociale, dont 1 211 520 € à l’Association des Œuvres Sociales (ADOS) et 240 000 € à six associations à caractère social. La contribution financière à la Mutuelle des Affaires étrangères a été de 1 300 000 €. La dépense de prévention représente uniquement le coût de la médecine de prévention, dont l’activité ordinaire s’est traduite par 3 193 consultations en 2011, plus de la moitié concernant les visites de départ en poste, les autres étant dédiées notamment au recrutement, à la titularisation, à la visite quinquennale ou à une surveillance médicale spéciale. Les autres types de dépenses, soit 255 436 €, concernent le coût de la réservation de 20 berceaux en crèche à proximité du site de La Convention ainsi que l’accompagnement de personnes souffrant de déficiences auditives.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 75 -->
 
 <!-- tableau id=p075-t170 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2177,7 +2109,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2192,7 +2123,6 @@ Les engagements non couverts par des paiements au 31/12/2011 concernent principa
 - des opérations sur marchés pluriannuels dont une grande partie correspond à des AE placés sur marchés à bons de commande dans Accord, basculées sur des réservations de crédits dans Chorus mais dont le solde non consommé sera annulé fin 2012.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 77 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2252,7 +2182,6 @@ Consommation AE : 13,61 M€ Consommation CP : 14,09 M€ Les crédits de foncti
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### a/ Conférences internationales et Voyages Officiels
 
@@ -2275,7 +2204,6 @@ Les crédits prévus en LFI pour l’interprétation et la traduction se sont r�
 En 2011, les missions organisées au titre des voyages officiels, ont représenté 0,68 M€ en AE et 0,92 M€, le programme 332 ayant pris en charge l’ensemble des missions préparatoires au G8 et à la présidence française du G20. Les enveloppes de frais de missions du programme 105 portent les dépenses afférentes aux frais de déplacements des précurseurs de l’Élysée et de Matignon ainsi que les voyages internationaux du Premier Ministre. De nombreux déplacements ont eu lieu vers Nice, Cannes et Marseille et la dotation de LFI 2011 (0,38 M€ en AE=CP) n’a pas suffi à couvrir l’ensemble des frais et a du être réabondée. Cette ligne budgétaire varie fortement d’une année sur l’autre, ce qui rend sa programmation budgétaire particulièrement difficile.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 79 -->
 
 #### b/ Les dépenses d’État major
 
@@ -2300,7 +2228,6 @@ L’écart de consommation constaté entre AE et CP résulte notamment d’une r
 Les dépenses d’acquisition d’ouvrages, documentation et abonnements sont inférieures de 0,73 M€ en AE et de 0,21 M€ en CP à la LFI. L’écart en AE provient essentiellement de reprises de crédits (EBSCO et ERWAN), dont le montant est de 0,62 M€. L’écart en CP s’explique quant à lui par des services faits qui n'ont pu être payés en fin de gestion. A noter, sur cette ligne d'activité, un effort important de rationalisation des abonnements en version papier, qui sont progressivement remplacés par des abonnements électroniques. Cet effort a permis de générer une économie de 12% sur les abonnements version papier en 2011.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En ce qui concerne l’activité « Publication, promotion de la France à l'étranger », l’exécution 2011 est inférieure de 0,14 M€ en AE et de 0,24 M€ en CP à la LFI. Le montant des charges à payer sur cette ligne s’élève à 0,11 M€. Le niveau de consommation des crédits s’explique notamment par :
 
@@ -2345,7 +2272,6 @@ Les dépenses de fonctionnement exécutées en 2011 sont de 1,8 M€ supérieure
 La comptabilisation en crédits d’investissement sur l’action 1 est due à une erreur d’imputation : s’agissant en réalité de dépenses de fonctionnement, elles auraient dues êtres imputées sur du titre 3.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2377,7 +2303,6 @@ Les dépenses de subventions, d’un montant total de 85 000 euros, comprennent 
 - 20 000 euros au profit de la Fédération Nationale des Victimes d’Accidents Collectifs (FENVAC). Ces subventions étaient supportées jusqu'en 2010 par la Direction des Français à l'étranger.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les subventions versées à des associations de presse diplomatique s’élevaient en prévision LFI à 0,34M€. Consommation AE : 0,30 M€ Consommation CP : 0,30 M€
 
@@ -2409,7 +2334,6 @@ Les subventions versées à des associations de presse diplomatique s’élèven
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2444,7 +2368,6 @@ La différence entre la consommation de crédits du titre 6 indiquée ci-dessus 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p084-t160 pages=84 -->
 - **Titre** : ACTION n° 04 : Contributions internationales
@@ -2494,7 +2417,6 @@ Le mécanisme d’achat à terme de dollars via l’Agence France Trésor a ét�
 - 160 MUSD à échéance du 1er mars 2012 au taux moyen de 0,739563 soit 118,33 M€. Le budget des contributions internationales et des OMP a bénéficié en fin d’année du dégel d’une partie de la réserve de précaution résiduelle (16,2 M€ en AE et 19,9 M€ en CP) complété par un transfert d’AE de 3,7 M€. Par ailleurs, 2,86 M€ ont été transférés vers le programme 144 « environnement et prospective de la politique de défense » du ministère de la Défense pour le paiement de la contribution 2011 du MAEE au programme mondial G8
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 85 -->
 
 (PMG8) dans le cadre de la lutte contre les menaces nucléaires, biologiques et chimiques et de l’amélioration de la sûreté nucléaire.
 
@@ -2537,7 +2459,6 @@ La LFI a alloué 161,2  M€ aux contributions internationales payables en euros
 Le montant exécuté est légèrement inférieur à la LFI 2011 (écart de 0,87 M€ en AE et 0,86 M€ en CP), les appels ayant été inférieurs à la prévision pour plusieurs organisations, en particulier l’OTAN. Comme en 2010, les contributions payables en euros représentent 19 % de l’ensemble des contributions internationales. Les appels reçus en 2011 ont été payés en totalité.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p086-t143 pages=86 -->
 - **Titre** : Le tableau ci-dessous détaille les contributions versées aux principales organisations :
@@ -2598,7 +2519,6 @@ La consommation totale des crédits a été de 212,28 M€ en AE et CP, soit  25
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 87 -->
 
 <!-- tableau id=p087-t147 pages=87 -->
 - **Titre** : ACTION n° 05 : Coopération de sécurité et de défense
@@ -2647,7 +2567,6 @@ En programmation l’action 5 prévoyait en recettes 830 000 € de fonds de con
 - 0,6 M€ au titre des produits des retenues logements effectuées sur les émoluments des agents en poste à l’étranger.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Ces crédits n’ont pas été reçus par la DCSD. Les remboursements attendus des États étrangers (0,2 M€) ont été différés et le fonds de concours permettant de recueillir les redevances logement payées par les coopérants (0,6 M€) a été supprimé.
 
@@ -2668,7 +2587,6 @@ La réserve légale a été affectée au plan SAHEL, qui reste une priorité con
 Globalement, la dotation destinée à l’ingénierie a permis d’améliorer les conditions de gestion des projets relatifs à l’expertise auprès des armées, au renforcement de l’État de droit et de la sécurité intérieure, à l’appui au commandement et au renforcement des capacités opérationnelles.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 89 -->
 
 <!-- tableau id=p089-t147 pages=89 -->
 - **Titre** : ACTION n° 06 : Soutien
@@ -2716,7 +2634,6 @@ En réalité, les dépenses de fonctionnement sur l’action 6 se sont élevées
 Les dépenses de fonctionnement courant des services d’administration centrale sont inférieures de 1,80 M€ en AE et de 0,09 M€ en CP à la dotation en LFI. Ceci reflète les efforts conduits par le ministère en vue de limiter ses dépenses de fonctionnement. Toutefois, la dotation de fonctionnement des services nantais, insuffisante pour assurer le minimum des prestations à engager, a bénéficié d’un redéploiement de 0,48 M€ en AE et de 0,47 M€ en CP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En outre, les prestations de service sont revues à la hausse chaque année, du fait des révisions de prix prévues dans les marchés. La consommation sur ces lignes n’a pu être maîtrisée que grâce à une politique de réduction des dépenses et des redéploiements internes. Frais de représentation
 
@@ -2755,7 +2672,6 @@ En 2011, les frais d’agence ont consommé 0,25 M€ d’AE et 0,59 M€ de CP.
 En 2011, la consommation totale du service des Archives s’est élevée à 0,28 M€ d’AE et 0,38 M€ de CP, dont 0,02 M€ en AE et en CP ont été imputés par erreur sur l’Action 7.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 91 -->
 
 Au cours de l’année 2011, seuls deux marchés sur cinq, ont pu être conclus : l’un en octobre, l’autre en décembre. Le non-renouvellement des autres marchés, du fait d’offres non conformes ou de notification tardive, ont de facto entrainé une sous-consommation des autorisations d’engagement et des crédits de paiement. Les trois marchés non conclus en 2011 ont été passés début 2012.
 
@@ -2800,7 +2716,6 @@ L’exécution des dépenses de formation en 2011 est inférieure de 0,82 M€ e
 - enfin, le recours aux nouveaux outils de la formation professionnelle par les agents du MAEE est resté encore limité. (Ceci ne devrait pas être la tendance en 2012, et dans les années suivantes, avec le développement du coaching, notamment individuel, et des bilans professionnels).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p092-t143 pages=92 -->
 - **Titre** : Action sociale
@@ -2852,7 +2767,6 @@ Cette ligne couvre les domaines suivants : le remboursement des mises à disposi
 L’entretien et la maintenance ont coûté 4,84 M€ en AE et 6,47 M€ en CP. Ces dépenses dépassent la LFI de 0,64 M€ en CP. Le ministère a dû régler en 2011 des factures de 2010 qui n'avaient pu être payées avant la clôture budgétaire, d'où la surconsommation en crédits de paiement. Le dépassement est également du au fait que les économies escomptées avec l’entrée dans de nouveaux locaux se sont avérées inférieures aux prévisions. Par ailleurs, le report de l’opération de rénovation du Quai d’Orsay génère des dépenses d’entretien jusqu’alors différées dans l’attente des travaux. Locations
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 93 -->
 
 Les dépenses de location dépassent le montant prévu en LFI de 0,33 M€ en AE et de 1,50 M€ en CP. Ce dépassement s’explique par le versement imprévu d’une indemnité à l'Institut des études et de sécurité de l'Union européenne (IESUE) dans le cadre de l’opération de réaffectation des locaux de l’ex-UEO. Le ministère a été chargé du portage de l’ensemble de l’opération : rachat de leur quote-part du bâtiment aux autres États membres, travaux de réhabilitation mais aussi réallocation plus rationnelle des espaces. De ce fait, il a du indemniser l’IESUE lui-même conduit à déménager. L’ensemble des dépenses a été couvert par des crédits octroyés par la loi de finances rectificative du 29 décembre 2010, qui ont été reportés en 2011, ainsi que par le dégel d’une partie de la réserve de précaution fin 2011. Énergie
 
@@ -2883,7 +2797,6 @@ Initiée en décembre 2010, une étude minutieuse menée sur les loyers budgéta
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Sécurité passive de l’administration centrale
 
@@ -2924,7 +2837,6 @@ Les 0,26 M€ AE et 0,42 M€ CP restants correspondent, pour l’essentiel, aux
 4,24 M€ d’AE et 4,45 M€ de CP ont été consommés pour les missions de renfort et d’audit de sécurité. Les conséquences du « printemps arabe » ont imposé au service de la sécurité diplomatique de maintenir la sécurisation des sites du MAEE à son meilleur niveau notamment à Tunis, Benghazi, Tripoli et Damas en envoyant des missionnaires chargés de renforcer les dispositifs de sécurité active. De même, à Bamako, le contexte sécuritaire a exigé de dépêcher seize missionnaires afin d’assurer la protection du site et veiller au bon déroulement des travaux de mise à niveau de la sécurité passive. Frais de déménagement des gendarmes
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 95 -->
 
 En 2011, 2,08 M€ en AE et en CP ont été consommés, par facturation interne du ministère de la Défense, sur la ligne des déménagements gendarmes. 66 relèves de poste ont eu lieu en 2011 au lieu de 107 en 2010 pour un coût de 3,59 M€. Contrats de gardiennage en France
 
@@ -2953,7 +2865,6 @@ La DSI, du fait même de la nature de ses activités, ne fait pas la distinction
 11,72 M€ d’AE et 22,24 M€ de CP ont été consacrés au fonctionnement des matériels et des infrastructures. L’écart de consommation a été rendu possible par la fongibilité des crédits ainsi que par les crédits devenus disponibles en raison du retard pris dans l’avancement du projet SIRHIUS ayant permis d’en différer le paiement. En dehors du maintien opérationnel de la téléphonie, des consommables, des communications et de l’infogérance de gestion du parc, la DSI a poursuivi en 2011 la modernisation de ses infrastructures : réseaux terrestres de données avec extension des débits et amélioration de la qualité ; amélioration du parc bureautique ; modernisation des autocommutateurs ; développement des solutions « nomades » ; infrastructure SAN du Datacenter avec généralisation du virtuel ; nouveau logiciel de gestion de parc ITSM programmé pour en 2012 ; acquisition des licences pour le déploiement d’EOLE 3. Exploitation et soutien
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 0,57 M€ d’AE et 0,28 M€ de CP ont été consacrés à l’exploitation et au soutien. La sous-consommation correspond à un changement de périmètre :
 
@@ -2978,7 +2889,6 @@ La DSI, du fait même de la nature de ses activités, ne fait pas la distinction
 Les dépenses d’investissement justifiées ci-dessous se sont élevées en réalité à 35,94 M€ en AE et à 32,45 M€ en CP. Le montant restitué par Farandole ne tient pas compte d’opérations imputées à tort sur l’action 7 au lieu de l’être sur l’action 6 à hauteur de 1,32 M€ en AE et de 1,35 M€ en CP. Par ailleurs, des achats de véhicules blindés pour un montant total de 2,17 M€ en AE et 0,65 M€ en CP ont été imputés par erreur sur l’action 2 au lieu de l’être sur l’action 6.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 97 -->
 
 L’écart résiduel de 0,14 M€ en CP s’explique par l’achat de pièces détachées pour les véhicules blindés, imputées en dépenses de titre 3 mais dont il est rendu compte dans cette rubrique. L'écart résiduel de 2,52 M€ en AE s’explique pour l’essentiel par des opérations de retraitement et d'annulations d'AE.
 
@@ -3025,7 +2935,6 @@ Aucune dépense d’entretien lourd n’était prévue dans le PLF 2011. Toutefo
 Le détail des opérations conduites étant commun pour les titres 3 et 5, il figure, à quelques exceptions près, dans la partie DEPENSES DE FONCTIONNEMENT (cf. supra).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Matériels et infrastructures 9,52 M€ d’AE et 4,11 M€ de CP ont été investis pour des matériels et des infrastructures. Les crédits dégagés grâce au retard pris par le projet SIRHIUS ont été utilisés pour avancer l’achat de matériels et le renouvellement des licences Microsoft, initialement programmés pour 2012. Projets applicatifs 0,17 M€ d’AE et de CP ont été consacrés aux projets applicatifs. Pilotage 0,10 M€ en AE et CP ont servi au pilotage.
 
@@ -3079,7 +2988,6 @@ Ce montant de consommation est dû à des erreurs d’imputation.
 Ce montant de consommation est dû à des erreurs d’imputation.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 99 -->
 
 <!-- tableau id=p099-t160 pages=99 -->
 - **Titre** : ACTION n° 07 : Réseau diplomatique
@@ -3151,7 +3059,6 @@ En 2011, plusieurs facteurs ont conduit à une exécution supérieure à la pré
 - la hausse des achats de consommables informatiques résulte d’une sous-dotation chronique par rapport aux besoins des postes.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Par ailleurs, le détail de l’exécution fait apparaitre des dépenses réduites en matière de :
 
@@ -3190,7 +3097,6 @@ Depuis 2008, le nombre de mouvements de mise en route des agents à l’étrange
 Enfin, deux nouveaux postes ont été créés en 2011 : transformation du consulat général à Djouba en ambassade du Soudan du Sud en juillet 2011 et ouverture d’un bureau français à Pyongyang en Corée du Nord. Par ailleurs, le consulat de Moscou est devenu en 2011 un consulat général. Dans le même temps, deux consulats généraux ont fermé en Belgique (Anvers et Liège) ; le consulat de général de Djibouti, le consulat de Cotonou, et le consulat de Luxembourg ont été transformés en sections consulaires d’ambassades.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3233,7 +3139,6 @@ La comptabilisation de dépenses d’intervention sur l’action 7 est due à de
 La comptabilisation de dépenses d’opérations financières sur l’action 7 est due à des erreurs d’imputation de la part des postes. S’agissant en réalité de dépenses d’investissement, elles auraient dues êtres imputées sur le titre 5.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3308,7 +3213,6 @@ SOLIDARITE A L’EGARD DES PAYS EN
 DEVELOPPEMENT
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 103 -->
 
 <!-- tableau id=p103-t147 pages=103 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3354,7 +3258,6 @@ Les mêmes règles de déversement ont été appliquées sur la LFI et son exéc
 - les dépenses d’investissement et d’équipement immobilier sont réparties en fonction des projets en cours. La répartition par programme est fonction de la destination de ces projets. Lorsque ceux-ci concernent plusieurs actions, la répartition est réalisée au prorata des effectifs. Ainsi, la proportion attribuable aux projets immobiliers relatifs à des résidences est affectée à l’action 1 « Coordination de l’action diplomatique » du programme 105 « Action de la France en Europe et dans le monde» ; celle concernant la construction d’antennes consulaires est ventilée sur l’ensemble des actions du programme « Français à l’étranger et étrangers en France ». La proportion relative aux projets communs est répartie sur l’ensemble des programmes ; les autres dépenses de soutien sont ventilées au prorata des ETP analytiques de chaque action politique des quatre programmes du Ministère des Affaires Étrangères et Européennes (MAEE).Par ailleurs, les dépenses d’animation du réseau logées dans l’action « Réseau » ont été réparties au prorata des ETP analytiques sur chaque action politique des quatre programmes du MAEE.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2011 -->
 
 Les crédits du programme 105 de l’action 06 « Soutien » contribuent à hauteur de 47,4% de 266 M€, soit 126,1 M€, au fonctionnement des autres actions du programme, dans les proportions suivantes :
 
@@ -3407,7 +3310,6 @@ L’écart total de 5,4 M€ entre la LFI 2011 (1 816,7 M€) et l’exécution 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 105 -->
 
 Modalités de déversement
 
@@ -3482,7 +3384,6 @@ Les dépenses du programme contribuent à hauteur de 248,9 M€ au fonctionnemen
 - action 06 «Soutien » : 139,8 M€ – action 07 «Réseau diplomatique» : 109,1 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2011 -->
 
 S’y ajoutent en 2011, les déversements externes de 4,8 M€ en provenance d’autres programmes de la mission « Défense » :
 
@@ -3524,7 +3425,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 107 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -3539,7 +3439,6 @@ Les coûts directs du programme 105 comprennent les charges décaissées (person
 # PROGRAMME 185
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence Programme n° 185 109 -->
 
 #### PROGRAMME 185
 
@@ -3560,7 +3459,6 @@ Les coûts directs du programme 105 comprennent les charges décaissées (person
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d’influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3591,7 +3489,6 @@ Le ministère des Affaires étrangères et européennes met au cœur de la polit
 #### Pour poursuivre sa politique de soutien à l’exportation des industries culturelles françaises, au développement du débat d’idées et des échanges artistiques, le MAEE s’appuie en particulier sur l’Institut français, opérateur unique de
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 185 Diplomatie culturelle et d’influence 111 -->
 
 l’action culturelle extérieure de la France créé par la loi du 27 juillet 2010, dont il a élaboré le contrat d’objectifs et de moyens et dont il assure la tutelle.
 
@@ -3614,7 +3511,6 @@ Par ailleurs, la quasi-totalité des pays avec lesquels la France entretient des
 Enfin, le MAEE encourage l’usage du français dans les institutions européennes et internationales. Il propose aux commissaires européens et aux membres de leur cabinet des formations individualisées en langue française. Il contribue à la formation en français des hauts fonctionnaires des pays membres et voisins de l’Union européenne.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d’influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 #### 3. Mettre en œuvre une politique d’attractivité en direction des élites étrangères
 
@@ -3639,7 +3535,6 @@ Les partenariats scientifiques de haut niveau et les échanges d’expertise ont
 Les biens publics mondiaux (environnement, santé, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance), qui représentent un nouvel enjeu international, sont au centre des actions du MAEE. Alors que les aspects opérationnels liés à ces thématiques relèvent du programme 209 (« Solidarité à l’égard des pays en développement »), les moyens dont dispose la France pour peser sur les réflexions et débats menés au sein des instances internationales et auprès des pays partenaires sont affectés sur le programme 185. Ainsi, les actions mises en œuvre sur ce programme entrent dans le cadre d’échanges et de réflexions sur les politiques publiques en matière de biens publics mondiaux à travers sa participation à des forums, la mise en place de campagnes de mobilisation sur les problématiques environnementales, la rédaction de plaidoyers, la formation, etc.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 185 Diplomatie culturelle et d’influence 113 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3662,7 +3557,6 @@ Les biens publics mondiaux (environnement, santé, stabilité financière et éc
 #### INDICATEUR 3.3 Coût moyen par élève pour l’État (AEFE)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d’influence Programme n° 185 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3717,7 +3611,6 @@ Les biens publics mondiaux (environnement, santé, stabilité financière et éc
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 185 Diplomatie culturelle et d’influence 115 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3756,7 +3649,6 @@ Les biens publics mondiaux (environnement, santé, stabilité financière et éc
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d’influence Programme n° 185 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3777,7 +3669,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 185 Diplomatie culturelle et d’influence 117 -->
 
 <!-- tableau id=p117-t236 pages=117 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3818,7 +3709,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d’influence Programme n° 185 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3874,7 +3764,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 185 Diplomatie culturelle et d’influence 119 -->
 
 <!-- tableau id=p119-t302 pages=119 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -3895,7 +3784,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d’influence Programme n° 185 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3928,7 +3816,6 @@ Action n°05 (57,01 %)
 Action n°06 (12,02 %)
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 185 Diplomatie culturelle et d’influence 121 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3963,7 +3850,6 @@ Il s'appuie par ailleurs sur les opérateurs suivants, parmi lesquels trois cré
 - l’AEFE (Agence pour l’enseignement français à l’étranger).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d’influence Programme n° 185 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -3980,7 +3866,6 @@ ACTION n° 05 : Agence pour l’enseignement français à l’étranger
 ACTION n° 06 : Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence"
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 123 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4016,7 +3901,6 @@ Le réseau des Conseillers et attachés scientifiques et technologiques (CAST) c
 La valeur du « coût moyen d’une visite sur le site de l’ADIT dédié à la base de connaissances produite par les services scientifiques » (sous-indicateur 1.1.1) est en diminution constante. Cette baisse a été très importante entre 2010 et 2011 (soit -44 %). Ceci est dû principalement à la diminution des budgets alloués à l’opérateur pour la valorisation et la diffusion de la veille scientifique des postes diplomatiques, combinée à l’augmentation du nombre de visiteurs. La valeur du « Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produite par les services scientifiques » (sous-indicateur 1.1.2) a progressé en 2011 par rapport à 2010 (+2 %), ce qui correspond à un dépassement de la prévision de près de 1 million de visiteurs. Cette croissance a été moins importante que celle de l’année précédente, sans doute en relation avec un ralentissement des investissements des entreprises.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Malgré ce contexte défavorable, la fréquentation de la base de connaissances a augmenté, pour plusieurs raisons :
 
@@ -4043,7 +3927,6 @@ En Azerbaïdjan, l’ambassade a favorisé la signature d’un accord de coopér
 En Lettonie, le poste appuie l’initiative Ampère en apportant un soutien financier à la mobilité des chercheurs entre le France et la Lettonie (réunion de travail, conférence) et en proposant des bourses doctorales. L’initiative Ampère est un projet dans le domaine de la Magnétohydrodynamique qui associe le CEA (du côté français), l'Université de Lettonie et l'Institut de Physique de l'Université de Lettonie (côté letton).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 125 -->
 
 La promotion de la coopération scientifique est un axe prioritaire de l’ambassade de France au Luxembourg, plusieurs actions ont été menées en vue de promouvoir notamment la coopération transfrontalière en médecine nucléaire.
 
@@ -4064,7 +3947,6 @@ Lors du G20 Agriculture, le plan d’action sur la volatilité des prix et l’a
 A travers le G20 social, la dimension sociale de la mondialisation est désormais prise en compte avec le renforcement de la coopération en matière d’emploi et la reconnaissance de l’importance des socles de protection sociale. Sur le G8, le sommet de Deauville a notamment apporté une réponse aux Printemps arabes, avec le lancement du Partenariat de Deauville qui porte à la fois sur un soutien financier et un appui aux réformes de gouvernance dans les pays en transition démocratique. L’invitation de plusieurs chefs d’État africains nouvellement élus a ainsi marqué le soutien au processus démocratique. Au cours du forum « e-G8 », les questions liées au développement d’Internet dans toutes ses dimensions ont été abordées : politique, économique, sociale, juridique, sécuritaire.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### OBJECTIF n° 2 : Renforcer l’influence de la France en Europe et dans le monde
 
@@ -4123,7 +4005,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 127 -->
 
 Commentaires techniques
 
@@ -4160,7 +4041,6 @@ Des manifestations ponctuelles sont également organisées, en partenariat avec 
 A noter également pour 2011, l'effort accompli dans le domaine du numérique avec le développement d'outils mutualisés par l’Institut français destinés au réseau et aux professionnels étrangers, qui seront opérationnels au premier semestre 2012.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### SOUTIEN AU DÉBAT D’IDÉES
 
@@ -4187,7 +4067,6 @@ L’essentiel de l’activité de ces établissements repose sur les cours de la
 - l’Asie, où, à l’exception de la péninsule indochinoise, qui fait l’objet de projets spécifiques, le français n’est pas une langue d’héritage, mais de spécialisation et de différenciation, est la cible de stratégies orientées autour de la conquête de nouveaux publics et de l’expertise. Nos actions développent l’offre de français au sein des établissements d’élite, de façon à créer des viviers nationaux de hauts cadres francophones. Les établissements d’enseignement du français (CCF, Instituts français, Alliances françaises) développent les cours propres à mobiliser de nouveaux publics, notamment à destination des professionnels et des entreprises (français sur objectifs spécifiques). Dans les pays les plus développés, notre coopération porte sur la valorisation de l’enseignement de notre langue au niveau secondaire, de façon à favoriser la mobilité étudiante, et la promotion des certifications en langue française. Enfin, de nombreuses coopérations voient le jour à la demande des pays partenaires, qui sollicitent l’expertise de la France dans les domaines de l’innovation scientifique et technique (formation des élites locales) ou de la réforme de leurs systèmes éducatifs nationaux (introduction d’une LV2, création de corps d’inspection, etc.) ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 129 -->
 
 - l’Océanie enfin, longtemps oubliée, est une zone d’engagement renforcé autour de deux axes. Le premier est également la conquête de nouveaux publics, notamment en Nouvelle-Zélande et en Australie, mais aussi dans les îles voisines, où la maîtrise d’une seconde langue est un enjeu émergent sur le marché du travail. Les dynamiques de régionalisation, autour de la Nouvelle-Zélande, en quête d’une visibilité extérieure accrue, de la Nouvelle-Calédonie, dont l’autonomie grandissante se traduit par un fort activisme régional, et du Vanuatu, qui a fait le choix du trilinguisme bislama-français-anglais, permettent de diffuser le français comme langue régionale. En parallèle, les certifications impliquent les centres d’examen dans une démarche qualité et constituent un élément de motivation pour les apprenants. Les diplômes délivrés sont des outils de politique linguistique reconnus qui représentent un levier important dans le cadre de nos partenariats avec les autorités éducatives étrangères (sous-indicateur 2.1.4). Le Canada progresse régulièrement en nombre de candidats depuis quatre ans grâce à l’implication des partenaires (enseignants et décideurs éducatifs) et à l’effort financier important de la part des institutions canadiennes pour former des évaluateurs DELF-DALF (3 millions de dollars canadiens pour former quelques 500 évaluateurs). Le nombre des inscrits aux diplômes et tests de français en 2011 progresse légèrement par rapport à 2010 (+0,26 %). L’écart par rapport à la prévision actualisée du PAP 2011 s’explique notamment par un plafonnement du nombre d’inscriptions au DELF et DALF en Allemagne et en Grèce. La stagnation de ces deux marchés arrivés à maturité n’est pas encore compensée par les augmentations dans d’autres pays tels que le Canada, et les États-Unis (cf. Louisiane) en phase de démarrage. A noter par ailleurs que certains pays organisent des sessions d’examens ou de tests au dernier trimestre 2011 (ex. : la Colombie et les États-Unis) et que ces données ne seront intégrées aux statistiques qu’en avril 2012. Parallèlement, les sections bilingues dispensent un enseignement francophone à coûts réduits pour le contribuable français car la scolarité des élèves est à la charge du pays partenaire. Présentes dans une quarantaine de pays dans le monde, elles représentent la garantie d’un enseignement d’excellence. Alors qu’ils étaient presque inexistants il y a une vingtaine d’années, ces dispositifs d’enseignement bilingue connaissent une réelle expansion et accueillent en 2011 plus d’un million et demi d’élèves (sous-indicateur 2.1.1). Les chiffres recensés ne reflètent pas l’ensemble des sections bilingues, en particulier dans les pays très décentralisés où l’enseignement bilingue est assuré par le secteur privé. Dans un pays comme l’Italie, les filières bilingues sont passées en une dizaine d’années de 21 sections à 173, soit 17.600 élèves concernés. Elles se sont développées de façon exponentielle à partir du moment où a été introduit un diplôme de fin d’études secondaires bivalent qui est aussi bien reconnu par les autorités françaises qu’italiennes. En Espagne, la création de filières bilingues permet d’endiguer une baisse de l’enseignement du français en faveur de l’anglais. En Bulgarie, les sections bilingues s’étendent à l’enseignement professionnel ce qui est un processus novateur. Il est à noter que l’Ile Maurice et l’Algérie n’ayant pas de sections bilingues conformément à la définition retenue, ne sont plus pris en compte.
 
@@ -4196,7 +4075,6 @@ Cet instrument de renforcement de l’influence de la France est complémentaire
 Premiers ambassadeurs de la langue française, les professeurs de français constituent un relais essentiel et constituent un groupe d’influence auprès de leurs gouvernements pour défendre la présence et la qualité de l’enseignement du français dans le monde. C’est pourquoi nos actions portent prioritairement sur la formation initiale et continue des enseignants et la valorisation de leur travail. Cela se traduit par un partenariat étroit avec les associations de professeurs de français nationales et avec la Fédération internationale des professeurs de français. Le plan de formation de 10 000 professeurs de français dans le monde, tout particulièrement en Afrique et dans les grands pays émergents (Asie, Amérique latine) a pour objet de remédier à la crise de l’enseignement de notre langue liée à la difficile relève des générations d’enseignants. Ce plan triennal (2007-2010) a été reconduit en 2011.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### POLITIQUE D’ATTRACTIVITÉ
 
@@ -4223,7 +4101,6 @@ L’accroissement de la mobilité étudiante et donc la formation en France des 
 Ces établissements de droit local bénéficient d’une ingénierie pédagogique « à la française » et d’une importante contribution aux enseignements et à la recherche conjointe, fournies le plus souvent par des établissements et organismes de recherches français constitués en consortium ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 131 -->
 
 - l’aide à la projection à l’international de consortiums scientifiques régionaux en direction de pays à fort potentiel, en cofinancement paritaire avec les régions, s’appuyant sur les pôles de recherche et les pôles de compétitivité (ex : programme ARCUS) ;
 
@@ -4278,7 +4155,6 @@ Les frais de scolarité sont perçus en monnaie locale et convertis en euros à 
 Subvention de fonctionnement = dotation versée par le MAEE au cours de l'année N sur les deux programmes finançant l’AEFE (185 et 151). Elle comprend le financement des bourses scolaires et de la prise en charge (PEC) des élèves français et celui des bourses spécifiques (bourses d'excellence, bourses hors réseau). Les montants estimés des bourses et prise en charge versées aux établissements uniquement homologués ainsi que la partie exécutée en 2011 de la dotation exceptionnelle votée en LFR 2010 pour l’immobilier ont été déduit. On obtient un montant de 499 M€ en 2011.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Sous indicateur 3.1.3 « Taux d’autofinancement des établissements culturels »:
 
@@ -4339,7 +4215,6 @@ Subvention de fonctionnement = Subvention versée par le MAEE au cours de l'ann�
 On obtient ainsi un montant de 499 M€ et un nombre total d’élèves de 181 470, en 2011.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 133 -->
 
 Sous indicateur 3.3.2 « Coût moyen par élève pour l’État hors bourses et PEC (Prise en charge) » :
 
@@ -4362,7 +4237,6 @@ L’effet de levier est de 2,5 en moyenne (1 € de financement des postes rappo
 A Taiwan, le service de coopération a largement contribué à concilier des approches muséologiques très différentes des partenaires français et taïwanais pour permettre l’exposition des chefs d’œuvre du musée national Picasso. Le coût de l’opération de 4,2 M€ a été presque entièrement financé par une société privée. L’exposition a été ensuite prolongée en Chine. En 2011, la saison culturelle France Maroc compte 113 représentations, soit 333 jours de manifestations sur l’ensemble du territoire marocain. De nombreux festivals co-organisés par les postes constituent des évènements culturels phare du pays d’accueil tels que : La Fête en Thaïlande, Voilà à Singapour, Croisements en Chine … Dans ces circonstances exceptionnelles le rôle des services de coopération s’est révélé particulièrement déterminant. Au Japon, dans un contexte de crise après le 11 mars, la mobilisation du poste a permis le maintien de l’exposition « French Window » qui constitue la plus importante exposition d’artistes français contemporains et la « Folle Journée », premier festival de musique classique qui a accueilli 800.000 spectateurs.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Concernant les bourses
 
@@ -4377,7 +4251,6 @@ La capacité des opérateurs de lever des ressources propres est également suiv
 En 2011, le taux d’autofinancement des établissements culturels (sous-indicateur 3.1.3) est estimé à 51,1 % sur 88 pays, soit un taux comparable à 2010. Il est à noter que la fusion SCAC-EAF pourrait avoir comme effet une baisse en 2012 de cet indicateur en raison de la mise en œuvre des activités régaliennes dans les domaines linguistique, universitaire, audiovisuel etc., dont certaines n’ont pas vocation à être autofinancées. En 2012, la mise en œuvre d’un progiciel comptable commun pour l’ensemble des établissements culturels permettra une remontée plus rapide et plus fiable des informations financières et un pilotage efficace des moyens alloués.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 135 -->
 
 #### LA PERFORMANCE DES OPÉRATEURS
 
@@ -4392,7 +4265,6 @@ Le contrat d’objectifs et les indicateurs qui l’accompagnent ont été adopt
 Ces indicateurs font l’objet d’un suivi attentif. En 2011, l’opérateur a su, d’une part, participer de façon efficace et réaliste à l’élaboration des indicateurs et des prévisions qui les accompagnent et, d’autre part, pour la très grande majorité d’entre eux, atteindre les objectifs fixés (sous-indicateur 3.2.2). Dans un contexte général marqué par la crise mondiale, une actualité internationale mouvementée et un cadre budgétaire contraint- y compris les nouvelles dispositions sur l’emprunt pour les opérateurs de l’État dans le domaine immobilier - l’AEFE a su conserver sa progression dynamique. L’Agence continue son travail de modernisation dans les domaines de la pédagogie et de la communication, de rationalisation de sa gestion budgétaire et des moyens humains. Elle s’est également impliquée, à la demande du ministère, dans l’effort de diversification de la présence éducative de la France à l’étranger, puisqu’elle est l’opérateur et le gestionnaire du nouveau LabelFrancÉducation. Pour ce qui concerne les sous-indicateurs 3.3.1 « Coût moyen par élève pour l’État avec bourses scolaires et PEC (Prise en Charge) » et 3.3.2 « Coût moyen par élève pour l’État hors bourses et PEC (Prise en Charge) », la prévision au PAP 2011 est confirmée en exécution, attestant ainsi un pilotage proactif par l’opérateur de ses moyens financiers.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4433,7 +4305,6 @@ La programmation du programme 185 en PLF 2011 a intégré d’importants changem
 Les transferts liés au changement de maquette ont conduit à des erreurs d’imputation liées à la découverte des nouveaux périmètres par les services de coopération et d’action culturelle des ambassades (SCAC).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 137 -->
 
 ##### Les transferts liés au changement de maquette : au total 161,4 M€ ont été transférés du programme 209 au programme 185
 
@@ -4476,7 +4347,6 @@ Le programme 185 a été concerné par deux lois de finances rectificatives et u
 La LFR n° 2011-1117 du 19 septembre 2011 a réduit de 4 539 000 € en AE=CP les crédits gelés au titre de la réserve légale de précaution. Le décret d’avance n°2011-1695 du 30 novembre 2011 a annulé 6 516 000 € en AE et 6 463 000 € en CP sur les crédits mis en réserve et qui n’ont pas fait l’objet d’une demande de dégel et ouvert 138 708 € en AE=CP sur le titre 2.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -4512,7 +4382,6 @@ Conformément à la lettre plafond 2011, une part de la réserve légale à haut
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 139 -->
 
 <!-- tableau id=p139-t149 pages=139 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4546,7 +4415,6 @@ La consommation des crédits du titre 2 s’est élevée à 99,82 % des crédits
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4597,7 +4465,6 @@ Les effectifs consacrés aux conditions de travail regroupent les agents de la M
 Les ETP organisant la formation appartiennent au Département de la formation et à l’Institut de formation aux affaires administratives et consulaires.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 141 -->
 
 Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ». Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les « autres agents » suscitent également tous les actes de gestion normale. Les 1274 agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par leur administration d’origine.
 
@@ -4631,7 +4498,6 @@ Enfin, les gestionnaires assurent également la gestion administrative des agent
 Le retraitement de l’exécution 2010 hors CAS Pensions correspond aux changements de périmètre liés aux transferts intervenus en PLF 2011 et en gestion, soit -1,06 M€. Les dépenses non reconductibles intervenues en 2010 (-0,01 M€) sont également débasées et concernent les dispositifs tels que la garantie individuelle du pouvoir d’achat (GIPA), le compte épargne-temps (CET) et les mesures de restructuration. L’impact du schéma d’emplois (extension en année pleine des suppressions réalisées en 2010 et impact des suppressions réalisées en 2011) a conduit à réaliser une économie évaluée à 1,18 M€. Pour l’ensemble du ministère, l’économie liée au schéma d’emploi est de 16 M€, contre 7 M€ de programmés. Les économies supplémentaires tiennent à l’avance prise sur la suppression d’ETPT, à hauteur de -235 ETPT, contre une programmation en LFI de -85 ETPT (hors mesure de correction technique du plafond d’emploi de -75 ETPT et hors transfert de -27 ETPT en PLF 2011). Les diverses mesures de revalorisation des rémunérations ont, quant à elles, relevé à la fois des mesures catégorielles et générales (dont l’effet d’extension en année pleine de la revalorisation du point d’indice intervenu au 1er juillet 2010).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La ligne « Autres » regroupe : l’impact du change-prix sur les rémunérations des agents titulaires et contractuels à l’étranger, l’évolution de la dépense de rémunération des agents de droit local dont la perte au change, le paiement de dépenses exceptionnelles et non reconductibles (entre autres indus sur rémunérations non pris en compte dans le logiciel Chorus en 2011, paiement d’indemnités exceptionnelles CSG et d’indemnités de sujétion spéciale pour les personnels policiers, paiement à jour de cotisations de protection sociale pour les volontaires internationaux). Elle comprend également les mesures de restructuration, la dépense liée au compte épargne temps et la variation des prestations sociales.
 
@@ -4656,7 +4522,6 @@ Pour les trois catégories d’emploi G2, G3 et G4 regroupant l’ensemble des a
 L’extension en année pleine de l’augmentation du point d’indice 2010 s’est élevée à 1,07 M€. Pour le seul programme 185, le coût en année pleine de cette augmentation est estimé à 0,02 M€, en 2011. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008 a représenté pour le ministère un coût de 0,15 M€, dont 0,014 M€ pour le seul programme 185.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 143 -->
 
 <!-- tableau id=p143-t135 pages=143 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -4693,7 +4558,6 @@ Le montant de la contribution du programme 185 au CAS Pensions s’élève à 10
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires du ministère a été de 0,3 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,1 M€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4731,7 +4595,6 @@ Les principales erreurs d’imputations résultent de :
 - le changement de maquette budgétaire générant des erreurs d’imputation entre les programmes notamment pour la mise en œuvre d’échanges d’expertise et la bascule progressive sur le programme 185 de certaines récurrences de bourses précédemment rattachées au programme 209.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 145 -->
 
 La présentation de l’exécution des crédits du programme 185 intègre ces erreurs d’imputation et précise pour les rubriques concernées le montant réellement consommé après corrections.
 
@@ -4784,7 +4647,6 @@ Egypte)
 Les principales disciplines étudiées par les BGF sont l’ingénierie et les sciences appliquées (21 %), suivies par l’administration, économie/gestion (20 %), les disciplines linguistiques et artistiques (18 %) et les sciences fondamentales (13 %).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 25%
 
@@ -4829,7 +4691,6 @@ La recherche de partenariat avec le secteur privé est un vecteur déterminant d
 Pour l’année universitaire 2011-2012, le partenariat avec Air Liquide a permis l’accueil en France de deux étudiants indiens, deux Turcs, un Ghanéen et un Camerounais. De même, le programme avec Orange a permis d’accueillir six lauréats indiens. En outre, le programme initié avec le groupe Crédit Agricole S.A. a, pour sa deuxième promotion, décerné un total de huit bourses à des étudiants italiens, grecs, polonais, serbes, japonais et hongkongais. Ces bourses cofinancées permettent aux lauréats de poursuivre une année d’études en master 2, Master of Sciences ou Master spécialisé, dans des écoles prestigieuses telles Polytechnique, Centrale Paris, l’ESSEC, HEC ou Sciences-Po, qu’ils achèvent par un stage au sein de l’une des entités françaises de l’entreprise décernant la bourse. A l’issue de cette année d’études, une éventuelle embauche peut être proposée aux lauréats au sein des filiales locales de ces entreprises dans leur pays d’origine.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 147 -->
 
 ### Répartition géographique des bourses Quai d'Orsay entreprises
 
@@ -4866,7 +4727,6 @@ Par ailleurs, afin de développer sa politique d’attractivité en direction de
 Les missions et invitations sont exécutées sur les actions 02, 03 et 04. En 2011, le coût moyen d’une mission est de l’ordre de 1340 € (voyage inclus) pour une durée moyenne inférieure à 7 jours. Le coût moyen d’une invitation se situe autour de 1600 € (voyage inclus) pour une durée moyenne de séjour comprise entre 6 et 7 jours. Ces coûts moyens, en diminution par rapport à 2010, doivent être considérés avec précaution compte tenu de l’écart type élevé qui existe au sein ces deux dispositifs d’échange et dont la gamme d’instruments reste très variée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En outre, la durée moyenne des séjours est à la baisse en raison des contraintes pesant sur les enveloppes budgétaires des postes diplomatiques, expliquant en partie la diminution du coût moyen des échanges d’expertise, de même que le coût des voyages resté à un niveau relativement bas. La baisse sensible du coût moyen constaté pour les invitations s’explique par le recours accru à des formules réduisant autant que possible le niveau des prestations offertes aux personnalités étrangères invitées en France. Pour les missions, la baisse du coût moyen s’explique notamment par le partage plus fréquent de la prise en charge financière avec des partenaires extérieurs, ainsi que par les formules de missions circulaires permettant à un même missionnaire de se rendre successivement dans deux ou trois pays.
 
@@ -4895,7 +4755,6 @@ La différence observée avec le montant global de l’année 2010 et les répar
 Par ailleurs, 2 588 180 € en AE=CP ont été versés au titre des allocations archéologiques pour la commission des fouilles du MAEE.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 149 -->
 
 <!-- tableau id=p149-t170 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4931,7 +4790,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4982,7 +4840,6 @@ Après correction des erreurs d’imputation et des opérations techniques de re
 Des dotations de fonctionnement ont été versées en 2011 aux EAF culturels pour un montant de 35 344 447 €, supérieurs aux prévisions de la LFI.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 151 -->
 
 L'écart entre l'enveloppe prévue en LFI et la consommation s'explique d’une part, par l’abondement supplémentaire de 1 933 152 € au titre des crédits de restructuration. Concernant les EAF, ces crédits ont contribué à l’aménagement des locaux, à l’amélioration de l’identité visuelle des établissements et aux plans de restructuration principalement dans le cadre de la fusion SCAC/EAF.
 
@@ -5026,7 +4883,6 @@ En LFI, les crédits mentionnés dans la rubrique « crédits de restructuration
 345 644 € en AE et 341 458 € en CP ont été imputés en dépenses d’investissement au titre d’un marché informatique. Ces dépenses correspondent à l’achat du logiciel AGE, destiné au suivi comptable et financier des EAF unifiés dans le cadre de la fusion SCAC/EAF. La différence entre AE et CP correspond à un report de charges qui seront payées en gestion 2012.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p152-t163 pages=152 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5078,7 +4934,6 @@ En LFI, les crédits mentionnés dans la rubrique « transferts aux autres colle
 Le niveau de consommation des AE sur cette rubrique est en outre minoré de 2 244 011 € en raison des opérations techniques résultant de la bascule des engagements de 2010 sur 2011, correspondant à un FSP imputé par erreur sur le programme 185. Le montant des engagements 2011 sur cette rubrique, net de ces opérations techniques, s’établit à 2 765 645 €.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 153 -->
 
 <!-- tableau id=p153-t203 pages=153 -->
 - **Titre** : ACTION n° 02 : Coopération culturelle et promotion du français
@@ -5122,7 +4977,6 @@ Ainsi, après correction, la consommation des crédits de soutien aux actions de
 L’écart observé entre le niveau de consommation des crédits en AE et en CP correspond au décalage chronologique qui peut exister entre engagements et liquidations pour certaines opérations.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p154-t143 pages=154 -->
 - **Titre** : Subvention pour charges de service public à l’Institut français
@@ -5183,7 +5037,6 @@ La consommation de crédits sur cette ligne correspond à une erreur d’imputat
 Cette rubrique correspond aux crédits versés à EGIDE et au CNOUS au titre des bourses du gouvernement français mises en œuvre par les SCAC et par l’administration centrale.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 155 -->
 
 Les dépenses dédiées aux bourses dans le domaine de la culture et du français sont supérieures aux prévisions de la LFI. Cet écart résulte d’erreurs d’imputations liées à l’utilisation, début 2011, d’un référentiel d’activités provisoire, dans lequel l’activité « bourses » était rattachée exclusivement à l’action 02. Ainsi, 3 805 793 € correspondent aux bourses d’attractivité rattachées à l’action 04.
 
@@ -5235,7 +5088,6 @@ Les transferts aux entreprises imputés sur l'action 2 concernent des erreurs d�
 - les crédits versés à EGIDE et au CNOUS au titre des échanges d’expertise pour 813 682 € (cf. supra) ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - les crédits versés à EGIDE au titre des échanges scientifiques qui ont été consommés sur la ligne « échanges d’expertise et scientifiques » de l’action 4 pour 226 000 € ;
 
@@ -5289,7 +5141,6 @@ Le réseau des Alliances françaises contribue largement à l’action culturell
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 157 -->
 
 La consommation des crédits destinés aux autres moyens bilatéraux d’influence est supérieure aux prévisions de la LFI. Cet écart s’explique en partie par la mise en place, dans le cadre du passage à Chorus en 2011, d’un référentiel d’activités provisoire mais incomplet, conduisant à l’imputation par défaut sur cette rubrique et sur cette action de nombreuses dépenses passées par les SCAC notamment. En ce qui concerne les « autres moyens bilatéraux d’influence » exécutés en 2011 dans le secteur de la culture et du français, le MAEE verse des subventions ou des contributions à des associations ou organismes, opérant dans les domaines culturel, audiovisuel et linguistique :
 
@@ -5317,7 +5168,6 @@ La consommation des crédits destinés aux autres moyens bilatéraux d’influen
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p158-t143 pages=158 -->
 - **Titre** : Le soutien aux actions de coopération en matière d’enjeux globaux
@@ -5371,7 +5221,6 @@ Les dépenses dédiées aux bourses en matière d’enjeux globaux sont inférie
 Pour plus de détails sur les bourses mises en place par le ministère des Affaires étrangères et européennes, se référer à la partie « Coûts synthétiques transversaux ».
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 159 -->
 
 <!-- tableau id=p159-t143 pages=159 -->
 - **Titre** : Échanges d’expertises :
@@ -5430,7 +5279,6 @@ La consommation des dépenses en dotations pour opérations aux EAF s’élève 
 Les dotations pour opérations versés aux EAF en matière d’enjeux globaux s’élèvent à 511 593 €, conformément aux prévisions de la LFI.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p160-t143 pages=160 -->
 - **Titre** : Autres moyens bilatéraux d’influence
@@ -5480,7 +5328,6 @@ Le montant des crédits consommés sur la rubrique « autres moyens bilatéraux 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 161 -->
 
 <!-- tableau id=p161-t143 pages=161 -->
 - **Titre** : Le soutien aux actions de coopération universelle et scientifique
@@ -5528,7 +5375,6 @@ La subvention pour charges de service public à Campus France a été imputée s
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### Transferts aux ménages
 
@@ -5571,7 +5417,6 @@ En matière d’échanges scientifiques, les Partenariats Hubert Curien (PHC) so
 Après correction de l’imputation erronée de dépenses correspondant à des échanges scientifiques sur la rubrique « transfert aux entreprises » de l’action 2 (226 000 €) et de l’action 4 (909 516 €), la consommation de crédits dédiés aux échanges d’expertise et aux échanges scientifiques s’élève à 11 027 093 € et est globalement conforme aux prévisions de la LFI.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 163 -->
 
 A ces crédits versés aux opérateurs EGIDE et CNOUS, s’ajoutent les échanges d’expertise et scientifiques mis en œuvre directement par les SCAC ainsi que les allocations versées par les services centraux pour la recherche archéologique à l’étranger. Ces dépenses sont présentées ci-après dans la rubrique « autres transferts aux ménages » pour les échanges d’expertise et « autres moyens bilatéraux d’influence » pour les échanges scientifiques.
 
@@ -5624,7 +5469,6 @@ Après correction, les dotations pour opérations versés aux EAF en matière d�
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La subvention pour charges de service public de Campus France a été imputée par erreur sur cette rubrique, pour un montant de 1 122 704 €, conformément à la LFI.
 
@@ -5658,7 +5502,6 @@ L’écart observé entre le niveau de consommation des crédits en AE et en CP 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 165 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5689,7 +5532,6 @@ Cependant, la loi de programmation des finances publiques (2011-2014) interdit a
 L'Agence perçoit par ailleurs des crédits sur le programme 151 au titre des bourses scolaires et de la prise en charge des élèves français. En raison de la prise en charge des frais de scolarité des lycéens français, la dotation budgétaire annuelle globale consacrée à l’aide à la scolarité a fortement augmenté et s’élève en 2011 à 117,7 M€, soit une augmentation de 157 % sur la période 2006-2011.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p166-t163 pages=166 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5709,7 +5551,6 @@ L'Agence perçoit par ailleurs des crédits sur le programme 151 au titre des bo
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 167 -->
 
 ## OPÉRATEURS
 
@@ -5740,7 +5581,6 @@ En 2011, le montant des subventions pour charges de service public versées aux 
 - l’Agence pour l’enseignement français à l’étranger : 416 205 826 €, – Campus France : 1 122 704 €, – l’Institut français : 32 376 351 €.. Les écarts entre la prévision et la réalisation 2011 sont justifiés dans chacune des parties dédiées aux opérateurs.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 #### CONSOLIDATION DES EMPLOIS
 
@@ -5760,7 +5600,6 @@ En 2011, le montant des subventions pour charges de service public versées aux 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 169 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5791,7 +5630,6 @@ Les investissements de l’Agence s’élèvent à 36,3 M€ en 2011 (20,6 M€ 
 L’Agence fait état d’une sous-consommation en 2011. Pour les expatriés, celle-ci résulte principalement des crises survenues notamment en Syrie et en Libye, et par les postes non pourvus dans les zones peu attractives. Pour les résidents, la différence s’explique principalement par les résidents à recrutement différé et les crises.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p170-t159 pages=170 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5833,7 +5671,6 @@ Programme 185 La réalisation 2011 correspond, pour la SCSP, à la dotation insc
 (1) voté
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 171 -->
 
 <!-- tableau id=p171-t131 pages=171 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5863,7 +5700,6 @@ Pour les services centraux, le montant des investissements s’élève à 20,6 M
 Pour les EGD, le taux d’exécution est de 67 %.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5907,7 +5743,6 @@ En ce qui concerne le siège, les postes vacants au 31 décembre 2011 sont en co
 La différence entre LFI et réalisation pour les expatriés résulte principalement des crises survenues notamment en Syrie et en Libye, et par les postes non pourvus dans les zones peu attractives. Pour les résidents, la différence s’explique par les résidents à recrutement différé (qui sont comptabilisés à partir du 1er décembre et ne figurent donc pas dans le tableau des emplois du RAP qui présente les emplois au 1er septembre), les crises, les ruptures de temps partiel non compensées et les délais de traitement entre le recrutement et la prise en charge en paie.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 173 -->
 
 #### CAMPUS FRANCE - AGENCE DE PROMOTION DES FORMATIONS ET DES ÉCHANGES ÉDUCATIFS ET SCIENTIFIQUES (EGIDE + CAMPUS FRANCE)
 
@@ -5940,7 +5775,6 @@ L’écart constaté dans le tableau d’emplois de l’EPIC en 2011 est lié :
 - à l’absence de nouveaux projets remportés par le GIP Campus France, ce qui explique que les emplois hors plafond ne soient pas pourvus en 2011.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p174-t159 pages=174 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5984,7 +5818,6 @@ de 370 K€ ;
 Ces transferts sont en effet des fonds gérés pour le compte de l’État et transitent par des comptes de tiers. Seuls les frais de gestion, afférents à ces activités, perçus par l’opérateur apparaissent en ressources propres dans ses comptes financiers.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 175 -->
 
 #### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -6027,7 +5860,6 @@ Les données des colonnes « comptes financiers » font référence aux comptes 
 L’EPIC Campus France présente un budget 2011 de 25,13 M€ en exécution avec un déficit de -2,849 M€ supérieur à la prévision (-1,58 M€). La neutralisation du coût du plan de départs volontaires qui a concerné 30 agents de l’association Egide réduirait le déficit de l’EPIC à -1M€ en exécution, soit un déficit inférieur à la prévision 2011. A périmètre constant, les gains de masse salariale résultant de ce plan de départs volontaires permettent d’équilibrer le budget. Enveloppe personnel Mis en œuvre au 2eme semestre 2011, le plan de départs volontaires effectué chez Égide a induit des économies de masse salariale sur la deuxième moitié de l’année. Elles n’ont toutefois pas permis sur l’année 2011 de compenser la totalité du coût de ce plan (1,838 M€) d’où une sur-exécution de la masse salariale d’environ 800 K€. Ce plan de départs volontaires dégagerait à périmètre constant une économie de masse salariale en année pleine de 1,5 M€. Enveloppe fonctionnement L’écart de -280 K€ constaté sur le fonctionnement est lié à la diminution des comptes achats et autres services extérieurs directement corrélés à l’activité de gestion des bourses.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 Recettes L’écart de -703 K€ entre le BP et l’exécution est lié pour moitié, d’une part, à une surbudgétisation en BP des ressources financières, d’autre part, à des subventions sur projets du GIP Campus France (-378 K€) d’autre part. Le rythme d'avancement constaté sur les principaux projets gérés par le GIP au cours de l'année 2011 a été plus lent que prévu.
 
@@ -6069,7 +5901,6 @@ Compte tenu de l’application de la circulaire du 11 juin 2010 relative à la f
 Par ailleurs, 5 ETPT en 2011 sont mis à disposition par le programme 150.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 177 -->
 
 #### INSTITUT FRANÇAIS
 
@@ -6104,7 +5935,6 @@ Mexique ;
 - d’une baisse de 3 M€ de la subvention de fonctionnement du ministère des Affaires étrangères et européennes en recettes (0,8 M€ de baisse de la subvention du Ministère des Affaires étrangères et européennes ayant déjà été inscrite en BP). Les enveloppes de dépenses varient corrélativement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 #### Tableau de financement
 
@@ -6155,7 +5985,6 @@ La différence entre le montant de la subvention pour charges de service public 
 - au titre des frais d'installation dans ses nouveaux locaux (opérations de câblage par exemple) passés sur les marchés du MAEE pour des raisons de délais contraints ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 179 -->
 
 - au titre des appels à projets passés par les postes en raison de difficultés de procédure. Afin de pallier la contrainte des délais de mise en œuvre de ces projets, les crédits correspondants ont donc été délégués directement par le MAEE aux postes expérimentateurs.
 
@@ -6204,7 +6033,6 @@ Enveloppe personnel La sous-exécution de 7 % est liée principalement à des re
 Enveloppe fonctionnement L’écart de +1 M€ entre le BP et l’exécution provient d’économies sur le fonctionnement de base (-0,06 M€) et de charges exceptionnelles liées à la création de l’EPIC telles que le déménagement, la prise à bail et des dotations aux amortissements et provisions.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Diplomatie culturelle et d’influence Programme n° 185 OPÉRATEURS PLR 2011 -->
 
 Enveloppe intervention La hausse de 3,2 M€ résulte principalement de l’affectation en dépenses des reports de crédits 2010 (+8 M€), d’un ajustement à la baisse du financement des activités par le MAEE (-1,7 M€) et d’une contraction des recettes du mécénat et des collectivités locales (-2 M€) suite à l’annulation de la saison Mexique.
 
@@ -6254,12 +6082,10 @@ Les dotations aux amortissements et provisions ont été déduites du fonctionne
 La sous-exécution à hauteur de -18 ETP sous plafond est liée aux délais de recrutement du personnel dans le cadre de la mise en place du nouvel EPIC.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2011 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 181 -->
 
 Les emplois rémunérés par l’État s’établissent à 11 ETPT en exécution 2011 au lieu de 7 ETPT indiqués en LFI. Ils concernent 6 mises à disposition (MAD) du ministère de l’Éducation nationale, 4 MAD du ministère de la culture et de la communication et 1 MAD du MAEE. Cette augmentation est conforme aux précisions indiquées dans le PAP 2011, dans lequel il était prévu que le nombre de MAD pourrait augmenter en 2011 compte tenu de la mise en place de l’EPIC.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6330,7 +6156,6 @@ Dépenses de personnel concourant au programme "Diplomatie culturelle et d’inf
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 185 Diplomatie culturelle et d’influence 183 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6363,7 +6188,6 @@ Les mêmes règles de déversement sont appliquées en exécution et en LFI. Le 
 Pour le programme 185 « Diplomatie culturelle et d’influence », l’écart entre la prévision de la LFI 2011 (759,5 M€) et l’exécution 2011 (736,4 M€) après ventilation interne, est de 23,1M€.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p184-t143 pages=184 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -6426,7 +6250,6 @@ La méthodologie d’identification et de ventilation des crédits de cette acti
 - 121,9 M€ au titre des crédits de fonctionnement support (loyers, charges de fonctionnement, système d’information et de télécommunications).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 185 Diplomatie culturelle et d’influence 185 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6464,7 +6287,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLR 2011 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -6479,7 +6301,6 @@ L’analyse des coûts directs par action « se calque » sur l’analyse des d�
 # PROGRAMME 151
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires Programme n° 151 189 -->
 
 #### PROGRAMME 151
 
@@ -6500,7 +6321,6 @@ L’analyse des coûts directs par action « se calque » sur l’analyse des d�
 <!-- /sommaire -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l’étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6529,7 +6349,6 @@ En matière de performance, ces actions se déclinent autour de l’unique objec
 - La préparation de échéances électorales de 2012 (élection présidentielle et élections des onze députés qui représenteront les Français de l’étranger); cette activité s’est traduite par la poursuite de la mise à jour des listes électorales consulaires et des travaux permettant le recours au vote par Internet pour l’élection des députés de l’étranger avec pour enjeu d’encourager la participation de nos compatriotes à ces deux scrutins.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et affaires consulaires 191 -->
 
 - L’aide à la scolarité des élèves français inscrits au sein du réseau de l’AEFE par l’octroi de bourses (24 700 bénéficiaires en 2011) ainsi que la prise en charge des enfants français élèves dans les classes de lycée (7 680 attribuées). Cette dépense est la plus importante du Programme 151 si on excepte les dépenses en personnel. En 2011 le financement de l’aide à la scolarité a nécessité le dégel partiel de la réserve de précaution. Comme lors des exercices budgétaires précédents l’année 2011 a confirmé la tendance du poids croissant de l’aide à la scolarité sur le budget du Programme 151 qui pose à terme la question de son financement pour ne pas mettre en péril son équilibre budgétaire. A travers leurs activités nombreuses et diversifiées, les services consulaires assurent une véritable mission de service public en faveur des Français résidants ou de passage à l’étranger et des étrangers désirant se rendre en France (service des visas). Ils œuvrent en particulier pour la sécurité de nos compatriotes à l’étranger qui demeure une priorité constante des Pouvoirs publics. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6542,7 +6361,6 @@ En matière de performance, ces actions se déclinent autour de l’unique objec
 #### INDICATEUR 1.3 Nombre de documents délivrés par ETPT
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l’étranger et affaires consulaires Programme n° 151 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6585,7 +6403,6 @@ En matière de performance, ces actions se déclinent autour de l’unique objec
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires CRÉDITS DU PROGRAMME Programme n° 151 193 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6620,7 +6437,6 @@ En matière de performance, ces actions se déclinent autour de l’unique objec
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l’étranger et affaires consulaires Programme n° 151 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6638,7 +6454,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires CRÉDITS DU PROGRAMME Programme n° 151 195 -->
 
 <!-- tableau id=p195-t236 pages=195 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6678,7 +6493,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l’étranger et affaires consulaires Programme n° 151 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6723,7 +6537,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires CRÉDITS DU PROGRAMME Programme n° 151 197 -->
 
 <!-- tableau id=p197-t137 pages=197 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -6764,7 +6577,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Français à l’étranger et affaires consulaires Programme n° 151 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6788,7 +6600,6 @@ Action n°02 (32,96 %)
 Action n°03 (12,37 %)
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 151 Français à l’étranger et affaires consulaires 199 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6829,7 +6640,6 @@ La DFAE assure le secrétariat général de l’Assemblée des Français de l’
 A l’étranger, les missions du programme sont assurées par les 233 postes (92 consulats généraux et consulats, 5 chancelleries détachées, 135 sections consulaires d’ambassade, 1 antenne consulaire) et quelque 500 agences consulaires qui offrent aux Français établis ou de passage hors de France une protection et un large éventail de services administratifs, instruisent les demandes de visas des étrangers et entretiennent des liens réguliers avec les autorités du pays d’accueil au titre de leurs activités d’analyse et d’influence.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Français à l’étranger et affaires consulaires Programme n° 151 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### Opérateur
 
@@ -6850,7 +6660,6 @@ ACTION n° 02 : Accès des élèves français au réseau AEFE
 ACTION n° 03 : Instruction des demandes de visa
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 201 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6885,7 +6694,6 @@ Le délai de transcription des actes dans le réseau est une moyenne, pondérée
 Le « Délai moyen de délivrance des visas de court séjour » correspond à une moyenne, pondérée par les quantités traitées, des délais de délivrance des visas de court séjour sans consultation établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des visas refusés ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 #### INDICATEUR 1.2 : Coût par type de document
 
@@ -6915,7 +6723,6 @@ L’indicateur relatif à l’exploitation des actes établis est toujours calcu
 Instruction d’une demande de visa (réseau) : cet indicateur (en charges de personnel uniquement) correspond à la moyenne pondérée des coûts observés dans les postes pilotes du contrôle de gestion. Il n’intègre pas les coûts d’administration centrale. Rappelons encore que le coût du visa présenté n’intègre ni les charges induites par le passage à la biométrie ni celles versées par le programme 105 en comptabilité d’analyse des coûts (gaz, immobilier, mobilier, électricité, fournitures etc.).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 203 -->
 
 #### INDICATEUR 1.3 : Nombre de documents délivrés par ETPT
 
@@ -6951,7 +6758,6 @@ Le délai moyen de délivrance des 87 925 Cartes Nationales d’Identité Sécur
 CNIS au Centre de Traitements des Documents Sécurisées (CTDS) sur l'ensemble de l'année. Ceci du fait de la prise en charge de nouvelles tâches, en particulier l’assistance fonctionnelle à l'utilisation du système TES à partir du mois d'avril.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Français à l’étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 La diminution des délais d’acheminement des titres en 2011 (20,8 jours, contre 21,5 en 2010), qui a pu être obtenue malgré la réduction du nombre de valises diplomatiques à destination de certains postes, s’explique par l’augmentation du nombre de postes concernés par l’acheminement direct des CNIS depuis le centre de production de Limoges (109 postes en 2011, contre 64 en 2010) au Service de la Valise Diplomatique. État-civil
 
@@ -6972,7 +6778,6 @@ Le nombre total de demandes d'exploitation d'actes d'état-civil (copies ou extr
 En 2011, plus de 2 400 000 visas ont été demandés dans l’ensemble du réseau, soit 8 % de plus que l’an passé. Le coût moyen d’instruction d’une demande de visa (calculé uniquement sur la base du montant des rémunérations des agents affectés au traitement des demandes de visas, dans les 40 postes consulaires couverts par les indicateurs de contrôle de gestion) est en baisse par rapport à l’an passé ; il s’établit à 16 €. La réduction de ce coût s’explique notamment par la hausse de la demande (+13 % dans ce panel de postes dont +15 % pour les postes « externalisés ») ; mais aussi par la souplesse d’ajustement des ressources humaines dans les postes par le biais des vacations. Les variations de coût, parfois importantes, enregistrées d’un poste à l’autre s’expliquent par les différences de rémunération du personnel dans le pays considéré, les types de visas demandés et surtout par le volume de la demande (conditionnant la réalisation d’économies d’échelle).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 205 -->
 
 #### NOMBRE DE DOCUMENTS DÉLIVRÉS PAR ETPT
 
@@ -6985,7 +6790,6 @@ Conformément à la tendance indiquée dans le PAP 2011, le nombre de documents 
 Dans les services des visas des postes, le nombre de demandes traitées par ETPT est en légère hausse et s’établit à 350. L’augmentation de la demande de visas entre 2010 et 2011, conjuguée à un nombre d’ETPT quasi stable, est à l’origine de cette augmentation.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7030,7 +6834,6 @@ Le décret d’avance n°2011-1695 a annulé en hors T2 1 030 000 en AE et 1 020
 Le programme a également bénéficié d’un transfert de crédits à hauteur de 1 M€ en provenance du ministère de l’Intérieur pour le financement des dépenses liées à l’organisation des élections de 2012 à l’étranger.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 207 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -7068,7 +6871,6 @@ Les crédits du programme ont fait l’objet d’un gel initial de 5 % pour l’
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p208-t137 pages=208 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7118,7 +6920,6 @@ La consommation des crédits du Titre 2 s’établit à 99,82% des crédits ouve
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 209 -->
 
 <!-- tableau id=p209-t135 pages=209 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -7162,7 +6963,6 @@ Enfin, les gestionnaires assurent  également la gestion administrative des agen
 Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p210-t150 pages=210 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -7210,7 +7010,6 @@ La ligne « Autres » regroupe : l’impact du change-prix sur les rémunératio
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 211 -->
 
 Nota sur les coûts d’entrée et de sortie : le calcul des coûts moyens selon le périmètre requis (hors CAS) est complexe compte tenu de la nomenclature des catégories d’emplois LOLF. D'une part, elles ne recouvrent pas les regroupements statutaires ou de corps. D'autre part, la catégorie d’emploi G3 agrège des agents contractuels CCD et des agents titulaires détachés sur emplois. Enfin, les agents titulaires et CDI du ministère sont amenés à permuter entre les deux catégories d’emploi G1 et G2, selon leur affectation en France ou à l'étranger (les durées moyennes d’affectation étant de trois ans). Retenir les entrants et sortants « définitifs » du ministère nécessitent d’importants retraitements des flux.
 
@@ -7244,7 +7043,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 Les crédits du retour catégoriel ont été principalement consacrés aux mesures en faveur des agents de droit local pour près de la moitié de l'enveloppe et à la revalorisation de la rémunération des agents de catégorie C (30 % de l’enveloppe). Cette revalorisation comprend la mise en place de la fonctionnalisation des indemnités de résidence à l’étranger (IRE) entrée en vigueur au 1er septembre 2011, induisant une revalorisation des IRE pour 43 % des agents C en poste à l’étranger ainsi que l'augmentation des primes en administration centrale des agents de catégorie C.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p212-t150 pages=212 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -7285,7 +7083,6 @@ Nota bene : les bénéficiaires sont des effectifs physiques Les dépenses au ti
 L’intégralité des dépenses réalisées au titre de l’action sociale est présentée dans la partie « Justification au premier euro » du programme 105 « Action de la France en Europe et dans le monde ».
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 213 -->
 
 <!-- tableau id=p213-t170 pages=213 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7321,7 +7118,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -7365,7 +7161,6 @@ Dotation en LFI 2011 : 0,59 M€ Consommation AE : 1,73 M€ Consommation CP : 0
 La préparation des élections de 2012 qui, pour la première fois, verront l’élection par nos compatriotes à l’étranger de députés des Français de l’étranger, s’est accompagnée en 2011 de dépenses de communication (location d’espaces médias) visant à informer les électeurs sur le corps électoral, les modalités de vote et les inciter à s’inscrire sur les listes électorales consulaires (pour un montant de 0,96 M€). Plusieurs dépenses ayant été engagées au cours du dernier trimestre, l’essentiel des CP correspondants a fait l’objet d’une demande de report pour un paiement en 2012.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 215 -->
 
 Par ailleurs, des crédits (0,77 M€) ont été délégués aux postes afin d’accompagner la mise à jour des listes électorales consulaires (recherche des électeurs dont la trace avait été perdue – actualisation des coordonnées des électeurs) : ils correspondent à des envois (courriers, courriels et SMS) frais de téléphone et frais de tournées consulaires.
 
@@ -7392,7 +7187,6 @@ Le SCEC reste, en ce qui concerne ses dépenses, tributaire des demandes d'actes
 Les dépenses de 2011 reflètent la stabilité de la demande d'actes d'état civil. Le nombre de courriers expédiés (2 066 000) a légèrement baissé en 2011 par rapport à 2010 (-4 %). Cette légère baisse  est la conséquence des simplifications administratives décidées au printemps 2010 pour les demandes de documents d'identité et de voyage. Les  frais d’affranchissement (-2 %) avoisine 1 M€. Le léger fléchissement du nombre d'envois a permis de compenser la hausse des tarifs postaux de 3,4 % intervenue en juillet.  Enfin quelques économies, bien qu'à la marge, peuvent être signalées. La passation d'un marché partagé pour la location et l'entretien de machines à affranchir a permis une économie estimée à 0,01 M€ ; l'achat de certaines fournitures, notamment d'enveloppes imprimées, a été réduit en 2011, notamment par l'utilisation de stocks. Le recours à des enveloppes non imprimées devra permettre de contenir ce poste de dépenses.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### - Achats de documents sécurisés
 
@@ -7419,7 +7213,6 @@ Le SAI a par ailleurs poursuivi sa politique de communication avec notamment la 
 Une erreur d’imputation entre la ligne d’activité « adoption internationale » du T3 et celle du T6 a majoré par erreur la consommation des crédits à 0,06 au lieu de 0,04 M€.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 217 -->
 
 #### - Maison des Français de l’étranger
 
@@ -7462,7 +7255,6 @@ La répartition des dépenses réalisées sur cette ligne budgétaire est la sui
 - au titre des frais de représentation, 1,86 M€ ont été délégués à 92 consulats et consulats généraux, pour leurs activités de réception, y compris celle organisée pour la célébration de la fête nationale ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Si l’enveloppe globale allouée aux frais de tournées a légèrement augmenté en 2011 (0,56 M€ consommé en 2010), les crédits destinés aux frais de représentation ont diminué (2,23 M€ consommés en 2010), pour être redéployés vers des actions prioritaires, comme la préparation des élections.
 
@@ -7501,7 +7293,6 @@ Les crédits alloués en 2011 au pôle « télé-administration - accueil » cor
 La priorité a été donnée à ce troisième type de dépense, au détriment du développement de projets qui ont été reportés en 2012, mais tout en respectant l’obligation de maintenance des principales applications. Des redéploiements internes ont permis de faire face au surcroît des dépenses en cours d’année, nécessaires pour respecter les délais de développement de la machine de vote. Ainsi, ces crédits ont permis non seulement l’adaptation des logiciels consulaires dans la perspective des élections (Registre, Electis, Racine…) mais également de couvrir les coûts de mise en place de la machine de vote et ceux du « test grandeur nature » visant à vérifier son caractère opérationnel et à identifier les axes d’amélioration nécessaires.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7554,7 +7345,6 @@ S’agissant de l’enveloppe globale des CCPAS Les dépenses en aides sociales 
 S’agissant du nombre de bénéficiaires de prestations mensuelles On enregistre une diminution (-6,24 %) du nombre global des allocataires, 5.032 personnes ayant bénéficié d’une prestation mensuelle en 2011 contre 5.367 en 2010. Cette tendance générale masque des évolutions contrastées : baisse du nombre d’allocataires de solidarité, d’allocataires « handicapés », d’allocataires temporaires (bénéficiant d’une allocation à durée déterminée) et, comme en 2010, très nette augmentation des bénéficiaires de secours mensuels spécifiques enfants (+19,79 %).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 S’agissant de l’activité par type d’allocation : Le montant des allocations de solidarité est quasi identique à celui de 2010 (7,40 M€). Les allocations versées aux handicapés -adultes et enfants confondus- sont en légère baisse (5,93 M€ en 2010). Le nombre d’allocataires dans ces catégories diminue (-6,62 % pour les personnes âgées ; -11,74 % pour les adultes handicapés et -6 % pour les enfants handicapés) La somme consacrée aux allocations temporaires (à durée déterminée) a sensiblement baissé (0,13 M€ en 2010), le MAEE ayant privilégié, lors de l’instruction des dossiers 2011, l’attribution d’aides plus pérennes (secours mensuels spécifiques enfants ou allocations de solidarité dérogatoires en cas d’inaptitude au travail) Le montant alloué aux secours mensuels spécifiques enfants a augmenté dans les mêmes proportions que le nombre de bénéficiaires. En 2011, 448 enfants (+19,79 %) ont été aidés pour un montant de 0,59 M€ (0,49 M€ en 2010). Ceci représente un engagement de l’État près de 10 fois supérieur à celui de 2005, année de mise en œuvre de cette mesure (0,06 M€). En ce qui concerne les aides ponctuelles :
 
@@ -7577,7 +7367,6 @@ Le nombre de Français, résident ou de passage à l’étranger, dont le rapatr
 Comparé à 2010, année où 0,70 M€ avait été dépensé en matière de rapatriements, la baisse de la consommation de l’enveloppe rapatriements s’explique par un nombre moins important de rapatriements, et notamment d’évacuations sanitaires, ainsi que par le recours systématique, lorsque cela est possible, à un financement au moins partiel par les familles ou les assurances. Toutefois, l’année 2011 se présente comme une exception (en 2009, 443 rapatriements avaient été organisés pour un montant de 588 000 euros).
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 221 -->
 
 #### - Hospitalisations d’urgence
 
@@ -7626,7 +7415,6 @@ En 2011, 0,80 M€ a été décaissé et réparti de la manière suivante :
 0,5 M€ inscrit en loi de finances ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - 0,45 M€ au titre d’une avance pour 2012.
 
@@ -7667,7 +7455,6 @@ Ainsi, plusieurs partenaires participent également au financement :
 Une erreur d’imputation majore artificiellement la consommation des crédits d’intervention de la ligne budgétaire « emploi et formation professionnelle » de 0,01 M€.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 223 -->
 
 #### - Centres médico-sociaux (CMS)
 
@@ -7704,7 +7491,6 @@ Dotation en LFI 2011 : 0,49 M€ Consommation AE : 0,42 M€ Consommation CP : 0
 La différence entre la dotation et la consommation provient de plusieurs subventions qui n’ont pas été affectées ou de projets qui ont avorté après délégation, suscitant des remontées de fonds libres non utilisés avec accord des parlementaires concernés.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p224-t147 pages=224 -->
 - **Titre** : ACTION n° 02 : Accès des élèves français au réseau AEFE
@@ -7757,7 +7543,6 @@ S’agissant de la charge de travail pour les postes consulaires et pour l’Age
 [^61]: 61 %
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 225 -->
 
 ##### Évolution budgétaire
 
@@ -7811,12 +7596,10 @@ Les crédits du fonds de concours Fonds européen pour les Frontières extérieu
 - la lutte contre la fraude documentaire (stages, levées d'actes, missions) et le contrôle des prestataires par le biais de missions (titre 3).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les dépenses afférentes à ces deux domaines font en majorité partie de projets du Fonds européen pour les Frontières extérieures et seront proposées en remboursement à la Commission européenne à concurrence de 50 % au vu des factures produites. Les dépenses de fonctionnement couvrent les dépenses en administration centrale, les frais de voyage et missions ainsi que des frais d’honoraires et de levées d’actes et, pour partie, la rénovation des services des visas. En administration centrale, la consommation 2011 s’élève à 0,094 M€. Le montant délégué aux postes s’élève à 1,67  M€ et a été consommé dans sa quasi-totalité. Toutefois, l’enveloppe Voyages et Missions (VEM) de la Mission pour la politique des visas a été ré abondée à hauteur de 0,04 M€ dans le cadre des stages de formation pour la lutte contre la fraude documentaire. Cette dépense n’est pas comptabilisée dans les dépenses de fonctionnement de l’action 3, mais elle est prise en compte dans la catégorie « Fonctionnement courant de la DFAE ».
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires OPÉRATEURS Programme n° 151 227 -->
 
 ## OPÉRATEURS
 
@@ -7834,7 +7617,6 @@ Les dépenses afférentes à ces deux domaines font en majorité partie de proje
 Pour mémoire, les crédits de transfert correspondent aux versements de la part du programme 151 à l’Agence pour l’enseignement du français à l’étranger (AEFE) au titre des bourses et de la prise en charge des frais de scolarité. L’ensemble des financements de l’État destinés à l’AEFE est retracé dans la présentation détaillée de l’opérateur qui est rattaché au programme 185.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7888,7 +7670,6 @@ MONDE
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 229 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -7926,7 +7707,6 @@ Modalités de déversement
 Les mêmes règles de déversement ont été appliquées en LFI en 2011 et en exécution. Le programme « Action de la France en Europe et dans le monde » comprend deux actions de soutien à l’ensemble des actions des autres programmes du MAEE : l’action « Réseau diplomatique » et l’action « Soutien».
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLR 2011 -->
 
 - Action «Soutien »
 
@@ -7963,7 +7743,6 @@ L’action « offre d’un service public de qualité aux français de l’étra
 L’action « instruction de demandes de visas » représente, après répartition, 73,4 M€ dont 29,2 M€ provenant des actions de soutien du programme « action de la France en Europe et dans le monde ». S’y soustraient en 2011, des déversements externes de 1 M€ à destination d’un programme de la mission « Administration générale et territoriale de l’État » : Programme 232 « Vie politique, culturelle, et associative ».
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2011 Français à l’étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 231 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -8007,7 +7786,6 @@ Il est à noter également que le temps de travail de certains consuls (consulat
 # PROGRAMME 332
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2011 Présidence française du G20 et du G8 Programme n° 332 233 -->
 
 #### PROGRAMME 332
 
@@ -8022,7 +7800,6 @@ Il est à noter également que le temps de travail de certains consuls (consulat
 <!-- /sommaire -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Présidence française du G20 et du G8 Programme n° 332 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8037,7 +7814,6 @@ La France a exercé, à compter du sommet de Séoul de novembre 2010, la présid
 Ce programme a été doté d’une enveloppe globale de près de 80 M€ en AE et CP, soit en AE 20 M€ en 2010 et 59,95 M€ en 2011, et en CP 10 M€ en 2010, 49,95 M€ en 2011, 19,99 M€ en 2012. Il couvre spécifiquement les dépenses liées à la préparation, l’organisation et le déroulement des deux sommets, à l’action diplomatique conduite en vue de leur tenue (notamment les déplacements du Président de la République auprès des États membres de chacun des groupes ou des entités associés), aux réunions relevant de la compétence du ministère des Affaires étrangères et européennes, à celles relevant des ministères financiers, ainsi que les dépenses interministérielles transversales, dites « biens collectifs ».
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 332 Présidence française du G20 et du G8 235 -->
 
 La création d’un programme spécifique pour la présidence française du G20 et du G8 avait pour objectif :
 
@@ -8056,7 +7832,6 @@ La création d’un programme spécifique pour la présidence française du G20 
 #### INDICATEUR 2.1 Impact de nos présidences, mesuré par la fréquentation des sites internet G20/G8
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Présidence française du G20 et du G8 Programme n° 332 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8087,7 +7862,6 @@ La création d’un programme spécifique pour la présidence française du G20 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 332 Présidence française du G20 et du G8 237 -->
 
 <!-- tableau id=p237-t254 pages=237 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -8114,7 +7888,6 @@ La création d’un programme spécifique pour la présidence française du G20 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Présidence française du G20 et du G8 Programme n° 332 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p238-t236 pages=238 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8143,7 +7916,6 @@ La création d’un programme spécifique pour la présidence française du G20 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 332 Présidence française du G20 et du G8 239 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8178,7 +7950,6 @@ La création d’un programme spécifique pour la présidence française du G20 
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Présidence française du G20 et du G8 Programme n° 332 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8211,7 +7982,6 @@ Action n°05 (11,97 %)
 Action n°06 (3,98 %)
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 332 Présidence française du G20 et du G8 241 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8236,7 +8006,6 @@ ACTION n° 05 : Organisation de réunions relevant de la compétence du ministè
 ACTION n° 06 : Activités interministérielles
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Présidence française du G20 et du G8 Programme n° 332 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8281,7 +8050,6 @@ CSA (Conseil Sondage Analyse) a réalisé une enquête auto administrée en lign
 - la restauration évaluée sur la base des horaires d’ouverture, de la qualité de l’alimentation et du cadre, de l’amabilité des personnels. Sur cette base est calculé un indice de satisfaction noté sur 5. Mode de calcul : perception par les participants de l’organisation de la présidence des diverses réunions (indice de satisfaction = cumul des notes constatées rapporté au nombre de questionnaires renseignés au cours de la présidence française sur l’ensemble des réunions et des sommets). Explication des valeurs cibles : cet indicateur permet de connaître le degré de satisfaction des personnes participant aux réunions organisées par la présidence française du G20 et du G8. Le périmètre de cet indicateur concerne uniquement l’organisation matérielle des deux sommets et des réunions. L’évaluation concernant le contenu des réunions n’est pas prise en compte. L’indice global, soit 77 %, agrège le taux de satisfaction de chaque réunion, pondéré par son importance relative, mesurée à partir du coût budgétaire. L’objectif qui avait été ciblé pour la présidence française des sommets G20 G8, soit un indice global de satisfaction supérieur à 4/5, soit 80 %, était ambitieux. Il a été effectivement atteint pour le sommet du G8 tenu à Deauville les 26 et 27 mai (80 % de satisfaits) et approché de prés (75 % de satisfaits) pour l’organisation du sommet du G20 à Cannes les 3 et 4 novembre.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 332 Présidence française du G20 et du G8 243 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8306,14 +8074,12 @@ Commentaires techniques
 Source des données : un suivi régulier a été effectué par le Webmestre du site officiel de la présidence Française G20 et G8 sur le taux de fréquentation, à la demande du secrétariat général de la présidence française du G20 et du G8. Mode de calcul : comptabilisation du nombre de consultations cumulées par mois sur le site de la présidence française du G20 et du G8 et du temps passé sur le site. Explication des valeurs cibles : cet indicateur permet de connaître avec précision le nombre des visiteurs et le temps passé par les internautes sur les pages web du site.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Présidence française du G20 et du G8 Programme n° 332 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 La mesure de la fréquentation du site devait permettre de refléter l’impact de la présidence française des G20 et G8. L’objectif de fréquentation cumulée des deux sites officiels de la présidence française des sommets G8 et G20 en 2011 était  de 400 000 consultations par mois en moyenne. ANALYSE DES RÉSULTATS
 
 Les données chiffrées relevées au cours de la présidence française du G20 et du G8 ne correspondent pas aux chiffres prévus ou ciblés dans le PAP, soit un objectif de 400 000 visites par mois. En effet, il a été décidé d’ouvrir un site unique traitant à la fois du G8 et du G20 et non un pour chaque présidence comme envisagé dans un premier temps. De plus, ce site a été conçu comme un portail permettant, en plus de fournir des informations de base, d’orienter les internautes vers les nombreux autres sites traitant dans le détail de ces questions. D’une façon générale l’importance de l’actualité renforçant encore le retentissement déjà considérable en temps normal des sommets a conduit à une très large diffusion des informations, et à une dissémination des données sur l’ensemble du réseau internet, et plus largement, dans tous les médias. De plus des sites internet spécifiques ont été ouverts pour certaines réunions ministérielles (Économie et finances, Coopération). Enfin, le site de la présidence de la République a également offert une très large couverture de la problématique des sommets. Au total, le portail G8/G20 mis en place au secrétariat général début janvier 2011 a reçu au cours de l’année 476 040 visites en moyenne mensuelle. Chaque visiteur a vu en moyenne 3,06 pages et y a passé 2 minutes 46 secondes. 1 457 469 pages ont été consultées au total. Pendant les sommets, la fréquentation du site s’est accélérée : ainsi, sur la période du sommet du G8, (15 jours du 19 mai au 2 juin), 82 249 visiteurs ont vu 270 140 pages, passant sur  le site 2 minutes 35 en moyenne. Pour le sommet du G20 le nombre des visiteurs passe à 140 291, consultant 370 897 pages pour un temps moyen de 2 minutes 47. Près de la moitié des visiteurs sont français (219 492 visites), suivis par 35 803 américains, 23 842 britanniques, 18 878 allemands, 17 554 italiens, 16 678 canadiens, 15 025 belges, 12 339 japonais, 7 933 suisses et 7 807 russes. Ce site a été accompagné d'ouvertures de comptes sur les réseaux sociaux Facebook et Twitter. En décembre 2011, le nombre d’internautes abonnés représentait 1343 « fans » sur Facebook et 4 702 « followers » sur Twitter. Sur ces réseaux sociaux, la progression des communautés Twitter et Facebook a été constante tout au long de l’année. Deux pics ont été enregistrés pendant les sommets, notamment grâce à la publication sur Twitter de live-tweets (publication de messages et de photos décrivant les évènements en temps réel) très appréciés tant par la presse que par l’ensemble des utilisateurs intéressés par les thématiques du G20 et du G8.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 332 Présidence française du G20 et du G8 245 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8356,7 +8122,6 @@ Le programme 332 a été créé en LFI 2011. Des reports de crédits de provenan
 Ces fonds de concours proviennent de la Société Générale (50 000 €), de la Caisse des dépôts et consignations (150 000 €) et surtout  de la Banque de France pour 4 976 127 €. Une convention avec la Banque de France prévoyait en effet que la plus grande partie des événements relevant de la filière finances seraient organisés en commun et cofinancés à 50 %.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Présidence française du G20 et du G8 Programme n° 332 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 En plus de ces fonds de concours, on peut évaluer à plus de 2,2 M€ les participations « en nature » de diverses entreprises, grandes ou petites, au titre du mécénat, qui sont venues réduire d’autant la dépense publique, qu’il s’agisse de véhicules mis à disposition par les constructeurs, de gratuités sur la SNCF ou Air France, ou d’objets promotionnels (produits représentatifs de l’industrie française du luxe) qu’il est de tradition d’offrir aux délégations, et qu’il n’a pas été besoin d’acheter.
 
@@ -8367,7 +8132,6 @@ La réserve légale de précaution est de 5 % en 2011. Au total, la réserve lé
 Le dégel de crédits s’élève à 2 949 123 € en AE  (tamponné n°45). Il est intervenu le 28 octobre 2011 pour permettre l’engagement des dépenses liées à l’organisation du sommet du G20 à Cannes (3-4 novembre).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 332 Présidence française du G20 et du G8 247 -->
 
 <!-- tableau id=p247-t170 pages=247 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8403,14 +8167,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Présidence française du G20 et du G8 Programme n° 332 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### ANALYSE DES RÉSULTATS
 
 La consommation de CP s’établit à 61 547 349 € en 2011, dont 2 679 969 € sur AE 2010 et 58 867 380 € sur AE 2011. Les engagements non couverts en CP fin 2011 sont de 13 575 153 € et auront été intégralement réglés fin 2012, le P332 étant un programme temporaire.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 332 Présidence française du G20 et du G8 249 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8452,7 +8214,6 @@ Compte tenu de la date d’organisation du sommet (27/28 mai), ces chiffres sont
 L’essentiel du dépassement budgétaire constaté sur cette action (9,5 M€ sur 11,5 M€) est imputable à la seule construction du centre de presse, les autres dépassements provenant de l’évolution du format du sommet.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Présidence française du G20 et du G8 Programme n° 332 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p250-t147 pages=250 -->
 - **Titre** : ACTION n° 02 : Organisation du sommet du G20
@@ -8492,7 +8253,6 @@ La dépense à fin 2011 est de 25,178 M€ en AE et 13,19 M€ en CP. Compte ten
 La dépense imputée sur cette rubrique, pour un montant de 5 000 €, correspond au versement d’une contribution financière pour l’organisation d’un séminaire dans le cadre du G20.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 332 Présidence française du G20 et du G8 251 -->
 
 <!-- tableau id=p251-t147 pages=251 -->
 - **Titre** : ACTION n° 03 : Activités diplomatiques préparatoires aux sommets du G20 et du G8
@@ -8536,7 +8296,6 @@ G8. L’enveloppe budgétaire prévisionnelle était fondée sur l’hypothèse 
 Des délégations de crédits aux ambassades pour des dépenses liées aux déplacements présidentiels (précurseurs principalement) ont dans certains cas été comptabilisées par erreur dans Chorus comme des contributions à des tiers imputées sur le titre 6. Elles auraient du être imputées sur le titre 3.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Présidence française du G20 et du G8 Programme n° 332 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p252-t159 pages=252 -->
 - **Titre** : ACTION n° 04 : Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes
@@ -8581,7 +8340,6 @@ Les services gestionnaires du programme ont scruté de près chaque devis de res
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 332 Présidence française du G20 et du G8 253 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8637,7 +8395,6 @@ Il s’agit des réunions organisées en France ou à l’étranger par le minis
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Présidence française du G20 et du G8 Programme n° 332 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Des contributions financières ont été versées au titre de manifestations organisées par des tiers à hauteur de 0,16 M€ en AE et CP au titre de la gestion 2011. Une contribution de 0,09 M€ en AE et CP a été versée au titre de la gestion 2010 à partir du programme 218 sur lequel une action 06 « Présidence française du G8/G20 »avait été créée. ACTION n° 06 : Activités interministérielles
 

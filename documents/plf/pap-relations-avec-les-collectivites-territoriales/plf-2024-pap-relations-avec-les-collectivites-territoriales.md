@@ -120,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -143,7 +142,6 @@ En 2023, la loi de finances avait ouvert 4,5 Md€ de crédits de paiement au t
 La totalité des AE ouvertes a été engagée fin 2021, tandis qu’au 31 décembre 2022, 352,2 M€ de CP ont été décaissés, soit un taux d’exécution équivalent à 37 % du total engagé en 2020 et 2021. 215,4 M€ de CP de DSIL exceptionnelle ont été ouverts par la LFI 2023. Pour 2024, 110,9 M€ de CP de DSIL exceptionnelle ont été inscrits en PLF. Le rythme de décaissement a vocation à ralentir progressivement au fur et à mesure de la réalisation des projets subventionnés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Relations avec les collectivités territoriales Mission 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -176,7 +174,6 @@ L’objectif de péréquation des ressources financières des collectivités loc
 Cette péréquation peut être verticale (de l’échelon national vers l’échelon local) ou horizontale (entre collectivités de même niveau).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### Indicateur 2.1 : Contribution de la péréquation verticale à la réduction des écarts de richesses
 
@@ -219,7 +216,6 @@ Le sous-indicateur relatif à la péréquation verticale régionale a été supp
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités percevant de la DGF. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l’augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). En effet, les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges destinés à cibler spécifiquement les communes les plus fragiles financièrement. Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Relations avec les collectivités territoriales Mission 11 -->
 
 ##### Indicateur 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
@@ -244,7 +240,6 @@ Le sous-indicateur relatif à la péréquation horizontale départementale corre
 L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI pour 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds. Ce fonds était en voie d’extinction en 2021 et donc d’un montant réduit. Il est remplacé à compter de 2022 par un fonds de solidarité régional au montant sensiblement réduit.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -282,7 +277,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -320,7 +314,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -346,7 +339,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -377,7 +369,6 @@ Enfin, le programme 119 porte les dotations de décentralisation, qui compensent
 - L’action n° 6 « dotation générale de décentralisation - concours particuliers » (265,5 M€)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Présentation stratégique Programme n° 119 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -390,7 +381,6 @@ Enfin, le programme 119 porte les dotations de décentralisation, qui compensent
 ##### INDICATEUR 1.3 : Effet de levier des dotations de soutien à l'investissement des collectivités territoriales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -424,7 +414,6 @@ En 2024, trois indicateurs ont été retenus pour évaluer l’atteinte de cet o
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 19 -->
 
 Précisions méthodologiques
 
@@ -476,7 +465,6 @@ Le délai séparant la décision de subvention DETR de la fin de réalisation du
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -489,7 +477,6 @@ Explications sur la construction de l’indicateur : Les données de l’indica
 Le relèvement de la cible de la DETR de 3,5 à 4 vise à augmenter le nombre de projets financés et à inciter les collectivités à mobiliser d’autres sources de financement, y compris l’emprunt. La cible des autres dotations (DSIL, DPV, DSID) reste inchangée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 21 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -542,7 +529,6 @@ Le relèvement de la cible de la DETR de 3,5 à 4 vise à augmenter le nombre de
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p022-t227 pages=22 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -573,7 +559,6 @@ Le relèvement de la cible de la DETR de 3,5 à 4 vise à augmenter le nombre de
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 23 -->
 
 ## Justification au premier euro
 
@@ -610,7 +595,6 @@ Le relèvement de la cible de la DETR de 3,5 à 4 vise à augmenter le nombre de
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -646,7 +630,6 @@ Le relèvement de la cible de la DETR de 3,5 à 4 vise à augmenter le nombre de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 25 -->
 
 ### Justification par action
 
@@ -680,7 +663,6 @@ La DPV est répartie au sein d’enveloppes départementales, les préfets allou
 Portée à 100 M€ en 2014 puis 150 M€ depuis 2017, elle sera maintenue à ce niveau en 2024. Les CP ont été portés à 127,8 M€, contre 130 M€ en 2023, afin de tenir compte de la légère diminution des engagements liée au ralentissement de l’investissement des collectivités en 2020 et 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 ##### DSIL – Dotation de soutien à l’investissement des communes et de leurs groupements (570 M€ en AE et 549,4 M€ en CP)
 
@@ -705,7 +687,6 @@ La Première ministre a annoncé l’objectif de porter ce délai moyen à 20 jo
 Les coûts de production, fonctionnement et maintenance des stations sont quant à eux directement pris en charge par l’Agence nationale des titres sécurisés (ANTS).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 27 -->
 
 ##### IRPM - Dotation « régisseurs de police municipale » (0,25 M€ en AE = CP)
 
@@ -740,7 +721,6 @@ Après 30 M€ en 2023, il est prévu d’ouvrir 32,7 M€ de CP en 2024 pour 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 #### ACTION (3,3 %)
 
@@ -780,7 +760,6 @@ Ainsi, pour les communes et leurs groupements, les transferts de compétences on
 - au titre du transfert de compétence prévu à l’article L.631-7-1 du code de la construction et de l’habitat (0,5 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -820,7 +799,6 @@ Quant à la dotation exceptionnelle créée en LFI 2022 pour soutenir les invest
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 #### ACTION (6,4 %)
 
@@ -865,7 +843,6 @@ L’action n° 05 regroupe la dotation générale de décentralisation (DGD) at
 Dans le cadre de la réforme des concours financiers initiée en 2004, tout comme la DGD des départements, la DGD des régions a fait l’objet d’un transfert financier important vers la DGF : 95 % des crédits de la DGD 2003 ont été intégrés dans la DGF 2004 (la DGF des régions ayant été créée à cette occasion). Les 5 % restants permettent d’une part de compenser de nouveaux transferts (lycées à sections binationales ou internationales, monuments historiques, etc.) et, d’autre part, de procéder à des ajustements, notamment pour les services régionaux de voyageurs (SRV).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 31 -->
 
 Elle comprend notamment :
 
@@ -898,7 +875,6 @@ En 2024, la dotation de compensation de la baisse des frais de gestion de CVAE/C
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 #### ACTION (6,4 %)
 
@@ -940,7 +916,6 @@ Le concours particulier de la DGD relatif aux bibliothèques comprend désormais
 - une deuxième fraction, plafonnée à 15 % du montant du concours particulier, qui est mobilisable pour les projets structurant d’intérêt régional ou national permettant le développement d’actions de coopération avec les différents organismes en charge du livre et de la lecture. Si l’attribution de crédits est soumise à des conditions de population et de surface (cf. article R. 1614-89 du CGCT), elle relève directement de la responsabilité des ministres des relations avec les collectivités territoriales et de la culture.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 33 -->
 
 ##### DGD – Concours particulier relatif au domaine public fluvial (2,9 M€ en AE = CP)
 
@@ -977,7 +952,6 @@ En 2024, le montant de cette dotation est fixé à 9,3 M€ en AE=CP.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : ACTION 08 – Concours exceptionnels pour l'achat de masques
@@ -1022,7 +996,6 @@ La totalité des AE ouvertes a été engagée fin 2021, tandis qu’au 31 décem
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1051,7 +1024,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’u
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Concours spécifiques et administration Programme n° 122 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1084,7 +1056,6 @@ La prévision de l’indicateur pour l’année 2023 est de 16,98 mois et devrai
 Depuis 2021, plusieurs mesures ont été prises pour accélérer l’instruction des dossiers et la délégation des crédits. Le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l’État aux collectivités territoriales et à la péréquation des ressources fiscales a précisé le rôle et le délai d’intervention des services de l’État chargés de procéder à l’évaluation des dégâts. En outre, afin de mieux informer les collectivités et les services instructeurs des procédures et des règles applicables à la DSEC, deux guides réalisés par l’IGA et l’IGEDD relatifs à la mise en œuvre de la DSEC ont été diffusés aux préfectures en 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1121,7 +1092,6 @@ Depuis 2021, plusieurs mesures ont été prises pour accélérer l’instruction
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 39 -->
 
 <!-- tableau id=p039-t227 pages=39 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1168,7 +1138,6 @@ Depuis 2021, plusieurs mesures ont été prises pour accélérer l’instruction
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1198,7 +1167,6 @@ Depuis 2021, plusieurs mesures ont été prises pour accélérer l’instruction
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Concours spécifiques et administration Programme n° 122 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1234,7 +1202,6 @@ Totaux 215 728 646 65 435 841 24 409 927 56 859 173
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1274,7 +1241,6 @@ L’action 01 du programme « Concours spécifiques et administration » porte
 En application des dispositions de l’article L. 2335-2-1 du code général des collectivités territoriales (CGCT), un fonds de soutien aux communes touchées par le re-déploiement territorial des armées (FSCT) a été institué depuis 2009. La mission « relations avec les collectivités territoriales » comprend dans l’action 1 du programme 122 la mise en œuvre de ce dispositif qui contribue à l’accompagnement des communes concernées par la restructuration territoriale des implantations du ministère de la Défense. Le dispositif a fait l’objet d’une ouverture de crédits à hauteur de 0,3 M€ en AE et en CP en loi de finances initiales pour 2023, montant reconduit en 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Concours spécifiques et administration Programme n° 122 43 -->
 
 ##### Fonds de reconstruction – tempête Alex (11,65 M€ en CP)
 
@@ -1320,7 +1286,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les 
 - la création et la distribution d’une carte à l’ensemble des maires et adjoints aux maires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2024 -->
 
 1) Le budget prévisionnel de fonctionnement interne de la direction générale des collectivités locales couvre les dépenses de fournitures de bureau, de maintenances diverses, de reprographie, d’affranchissement, de télécommunications, de missions, les frais d’entretien du parc automobile ainsi que la politique de travaux de d’aménagement et d’entretien des locaux qui lui sont dédiés. La direction générale des collectivités locales intègre en son sein un département de documentation et de publication. Outre la fonction de documentation, elle assume aussi une mission de publication à destination du public et en particulier des élus locaux.
 
@@ -1341,7 +1306,6 @@ Les projets informatiques structurants de la DGCL feront l’objet au 1er janvie
 Ces crédits transférés s’ajouteront à ceux qui étaient financés par la DGCL pour les refontes des systèmes d’information existants, les nouveaux outils informatiques structurants nécessaires à l’administration, à l’amélioration et à la simplification des relations avec les collectivités. Pour 2024, ces crédits sont estimés à 5,32 M€ en autorisations d’engagement et à 5,69 M€ en crédits de paiement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Concours spécifiques et administration Programme n° 122 45 -->
 
 <!-- tableau id=p045-t157 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1379,7 +1343,6 @@ Aux termes de l’article 55 de la loi organique n° 99-209 du 19 mars 1999, la
 En outre, par exception, et conformément à l’article 55-1 de la loi organique précitée, le droit à compensation des charges d’investissement dans les lycées évolue chaque année dans la même proportion que la variation de la moyenne sur 4 trimestres de l’indice du coût de la construction en Nouvelle-Calédonie. Au titre de 2024, ce taux est de +7,68 %. Pour 2024, cette indexation représente au total une hausse de +2,2 M€ de la DGC par rapport à la LFI 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2024 -->
 
 ##### 3) Dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés (2 259 658 € en AE = CP)
 
@@ -1406,7 +1369,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 # ANNEXES
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLF 2024 -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1423,7 +1385,6 @@ Enfin, il est instauré en 2024 un nouveau PSR au titre de la compensation de la
 En outre, la péréquation assise sur les ressources des collectivités territoriales (péréquation horizontale) a connu un essor important depuis une dizaine d’années. Ainsi, après la création du fonds de péréquation des droits de mutation à titre onéreux (DMTO) des départements et du fonds de péréquation des ressources intercommunales et communales (FPIC, 1 Md€ répartis depuis 2016), qui sont venus s’ajouter au fonds de solidarité des communes de la région d’Île-de-France (FSRIF, 330 M€ répartis en 2019 et 350 M€ depuis 2020), deux autres fonds de péréquation, l’un portant sur la CVAE perçue par les départements (55,5 M€ répartis en 2019,63,4 M€ en 2020 et 62 M€ en 2021), et l’autre portant sur les ressources post taxe professionnelle des régions (135 M€ répartis en 2019,184,5 M€ en 2020 et 41,2 M€ en 2021), ont été créés par la loi de finances pour 2013. La loi de finances initiale pour 2014 a poursuivi ce processus en mettant en place un fonds de solidarité en faveur des départements, alimenté par un prélèvement correspondant à 0,35 % des bases des DMTO perçus l’année précédant la répartition. Elle a par ailleurs créé un fonds de solidarité des départements d’Île-de-France, pour un montant de 60 M€. Plus récemment la loi de finances pour 2019 a créé un fonds de soutien interdépartemental de 250 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 49 -->
 
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,91 Md€ en 2023.
 
@@ -1436,7 +1397,6 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 Ils disposent néanmoins d’un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2024 -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -1477,7 +1437,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 51 -->
 
 ##### Justification de la prévision et de la cible
 
@@ -1508,7 +1467,6 @@ La péréquation verticale concerne également la DGF des établissements public
 Les dispositifs de péréquation horizontale communaux visent à réduire les écarts de richesse entre les collectivités du bloc communal en prélevant une partie des ressources des communes et des EPCI les mieux dotés pour les reverser aux collectivités moins favorisées. Ce mécanisme, dont le coût pour l’État est nul, contribue à l’objectif de péréquation en répartissant de manière plus équitable les ressources au sein du bloc communal. Au fonds de solidarité des communes de la région Île-de-France (FSRIF), doté de 350 M€ par an depuis 2019 et destiné à réduire les inégalités entre les collectivités de la région d’Île-de-France, est venu s’ajouter depuis 2012 un dispositif à l’échelle nationale, le fonds national de péréquation des ressources intercommunales et communales (FPIC), dont l’objectif de ressources est fixé à 1 Md€ depuis 2016.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2024 -->
 
 ##### La péréquation entre les départements
 
@@ -1548,7 +1506,6 @@ Le sous-indicateur relatif à la péréquation régionale a été supprimé, la 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités percevant de la DGF. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l’augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). En effet, les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges destinés à cibler spécifiquement les communes les plus fragiles financièrement. Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement(DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 53 -->
 
 ##### Justification de la prévision et de la cible
 
@@ -1576,7 +1533,6 @@ Pour les communes, sont prises en compte dans le calcul du potentiel financier a
 Pour les départements, la péréquation verticale inclut la dotation de fonctionnement minimale et la dotation de péréquation urbaine. La péréquation horizontale prend en compte le solde des fonds DMTO et CVAE ainsi que du FSDRIF.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2024 -->
 
 ##### Justification de la prévision et de la cible
 
@@ -1611,7 +1567,6 @@ Pour le bloc communal, la prévision 2024 reflète la stabilité de la péréqua
 Pour les départements, la progression observée en 2023 tient à la hausse du montant reversé en 2023 par le fonds national de péréquation des DMTO (1,9 Md€ contre 1,7 Md€ en 2022), liée à la légère hausse des produits de DMTO perçus par les départements en 2022 (+2 % par rapport à 2021) mais surtout à l’absence de mise en réserve en 2023, alors que 191 M€ avaient été retirés par le CFL de la masse à répartir en 2022 pour abonder la réserve du fonds. Il est attendu que l’indicateur progresse sur les prochaines années en cas de libération des réserves du fonds national de péréquation des DMTO. Cette progression sera toutefois tempérée par la suppression dès 2023 du fonds de péréquation de la CVAE perçue par les départements, prévue en loi de finances pour 2023 et qui avait redistribué 58 M€ en 2022.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 55 -->
 
 Pour les régions, la suppression de la CVAE régionale a entraîné la mise en extinction du fonds de péréquation des ressources des régions (FPRR) : les montants redistribués en 2020 ont été « basés » dans la fraction de TVA attribuée aux régions en remplacement de la CVAE à compter de 2021 ; le fonds s’est limité en 2021 à répartir la seule dynamique de la CVAE régionale observée entre 2019 et 2020. Son montant est donc passé de 185 M€ en 2020 à 41,2 M€ en 2021.
 
@@ -1630,7 +1585,6 @@ L’émiettement communal français pose la question de la mise en commun des mo
 Il s’agit de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local. Pour illustrer cet objectif, un indicateur a été retenu : le niveau du coefficient d’intégration fiscale (CIF), qui permet de mesurer la part des compétences effectivement exercées par le groupement. Cet indicateur a été renforcé en 2020 pour également retranscrire le niveau d’intégration des communautés urbaines et métropoles.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2024 -->
 
 INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 

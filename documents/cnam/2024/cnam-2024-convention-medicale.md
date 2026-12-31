@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Décrets, arrêtés, circulaires
 
@@ -47,7 +46,6 @@ Arrêtent : Art. 1er. – Est approuvée la convention nationale organisant les 
 ## Le ministre délégué auprès de la ministre du travail, de la santé et des solidarités, chargé de la santé et de la prévention, FRÉDÉRIC VALLETOUX
 
 <!-- p. 2 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## ANNEXE
 
@@ -74,7 +72,6 @@ La présente convention définit les rapports entre les organismes d'Assurance m
 - améliorer l’accessibilité territoriale aux soins par le renforcement de l’accès aux soins de premier et de second recours ainsi qu’aux soins spécialisés, y compris pour les soins non programmés ;
 
 <!-- p. 3 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - renforcer la logique d’une médecine de parcours et de proximité organisée autour du patient, coordonnée par le médecin traitant, en lien avec les différents médecins correspondants et les autres professionnels de santé ;
 
@@ -103,7 +100,6 @@ La présente convention est conclue pour une durée de 5 ans à compter de sa da
 -les conditions de mise en œuvre des mesures de revalorisations ; - les conditions de mise en œuvre et les premiers résultats des actions dédiées à l’accès aux soins et à la qualité et à la pertinence des soins. Ils pourront décider de toute mesure permettant d’adapter par avenant la présente convention pour en renforcer les effets. Elle est renouvelée par tacite reconduction par période de même durée, sauf opposition formée au plus tard six mois avant sa date d’échéance par les organisations syndicales représentatives, dans les conditions définies au chapitre 2 du titre VI du livre Ier du code de la sécurité sociale.
 
 <!-- p. 4 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 5. Résiliation de la convention
 
@@ -134,7 +130,6 @@ La convention et ses avenants entrent en vigueur le lendemain de la publication 
 - les médecins remplaçants exclusifs ;
 
 <!-- p. 5 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - les assistants et les adjoints ;
 
@@ -155,7 +150,6 @@ Le médecin qui adhère à la convention bénéficie des droits inscrits dans la
 Les caisses d’Assurance maladie respectent les dispositions prévues par la présente convention. Les organismes complémentaires d’Assurance maladie respectent les textes conventionnels et réglementaires qui les concernent.
 
 <!-- p. 6 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 8. Adhésion du médecin à la convention nationale
 
@@ -168,7 +162,6 @@ Tout médecin exerçant en libéral entrant dans le champ de la convention tel q
 Le médecin a la possibilité de résilier, à tout moment, son adhésion à la convention par lettre adressée à sa caisse de rattachement par tout moyen permettant de conférer date certaine à sa réception. Cette résiliation prend effet dans un délai d'un mois à compter de la date de réception de la lettre par la caisse. À compter de l’entrée en vigueur de la présente convention, un médecin libéral conventionné qui renonce au conventionnement pourra adhérer de nouveau à la convention dans un délai de 2 ans à compter de la date de résiliation. À l'issue de ce délai, le médecin peut formuler une nouvelle demande d’adhésion en conservant le secteur d’exercice auquel il appartenait, au moment de sa sortie de la convention.
 
 <!-- p. 7 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 2 : L’exercice conventionnel
 
@@ -191,7 +184,6 @@ Le médecin a la possibilité de résilier, à tout moment, son adhésion à la 
 - Au titre du cabinet d’exercice secondaire Les médecins conventionnés qui souhaitent facturer à l’Assurance maladie les actes réalisés dans le cadre d’un cabinet d’exercice distinct du cabinet d’exercice principal (lieu d’exercice secondaire) effectuent les démarches nécessaires auprès de la caisse du ressort du lieu d’exercice distinct, afin d’obtenir un identifiant leur permettant d’effectuer cette facturation. Le médecin doit préalablement déclarer l’ouverture d’un lieu d’exercice distinct au conseil départemental de l’Ordre des médecins dans le ressort duquel se situe l’activité envisagée afin que celui-ci l’enregistre au RPPS. Le médecin se voit attribuer autant d’identifiants Assurance maladie (dits « numéros AM ») que de lieux d’activités et doit se servir de ces numéros spécifiques différenciés au moment de la facturation, selon qu’il intervient dans l’un ou l’autre de ses cabinets. Les démarches à effectuer auprès de la caisse du lieu d’exercice distinct sont identiques à celles à effectuer au titre de l’exercice principal.
 
 <!-- p. 8 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 9-2 : Dans le cadre d’une modification des conditions d’exercice
 
@@ -212,7 +204,6 @@ Au sein des sociétés d’exercice, les médecins, quel que soit leur statut, a
 ### Article 10-2 : Les collaborateurs libéraux
 
 <!-- p. 9 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le médecin collaborateur libéral adhère personnellement à la présente convention médicale. Il effectue en propre les démarches nécessaires auprès de la caisse pour se faire enregistrer et attribuer un identifiant lui permettant de facturer ses actes, conserve le choix de son secteur d’exercice et le bénéfice des dispositions conventionnelles. Il informe la caisse de l’identité du ou des médecin(s) titulaire(s) du ou des cabinets au sein desquels il exerce sa collaboration.
 
@@ -229,7 +220,6 @@ Le médecin salarié par un médecin libéral, dit collaborateur salarié, ne pe
 - Le médecin remplacé Le médecin remplacé vérifie que le médecin remplaçant remplit bien toutes les conditions nécessaires à l'exercice du remplacement dans le cadre de la présente convention.
 
 <!-- p. 10 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Il s'engage à porter à la connaissance de son remplaçant les dispositions de la présente convention et à l'informer des droits et obligations qui s'imposent à lui dans ce cadre. Sauf exceptions prévues par les dispositions de l’article R. 4127-65 du code de la santé publique, durant la période effective de son remplacement, le médecin remplacé s'interdit toute activité libérale rémunérée dans le cadre conventionnel. Un médecin interdit d'exercice ou de donner des soins aux assurés sociaux ne peut se faire remplacer pendant la durée de la sanction disciplinaire.
 
@@ -246,7 +236,6 @@ Un médecin peut être autorisé temporairement par l’Ordre des médecins dans
 - Actes réalisés dans un établissement de santé mentionné au d) de l'article L. 162-22 du code de la sécurité sociale Les médecins libéraux conventionnés peuvent exercer au sein des établissements de santé privés mentionnés au d) de l'article L. 162-22 du code de la sécurité sociale (cliniques privées dites ex-OQN).
 
 <!-- p. 11 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les actes et les consultations réalisés dans ces établissements par ces médecins, lors d’une hospitalisation avec ou sans hébergement, sont inscrits sur le support de facturation de l’établissement dit "bordereau de facturation" (bordereau S3404) et sont pris en charge par l’Assurance maladie. Lorsque le médecin opte pour la dispense d'avance des frais, la part garantie par la caisse peut être versée selon son choix :
 
@@ -269,7 +258,6 @@ Le choix du secteur conventionnel du médecin est réalisé lors de sa primo ins
 ### Article 11-1 : Le respect des tarifs opposables
 
 <!-- p. 12 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les médecins adhérant à la convention médicale en secteur à honoraires opposables, dit secteur 1, s'engagent à respecter les tarifs qui sont fixés en annexe 1 de la présente convention. Le respect des tarifs opposables ainsi que les modalités d'utilisation des possibilités de dépassements limitativement énumérées aux paragraphes suivants s'imposent aux médecins pour leur activité exercée dans le cadre de la présente convention.
 
@@ -284,7 +272,6 @@ Les médecins adhérant à la convention médicale en secteur à honoraires oppo
 -pour les actes cliniques, appliquer à la consultation ainsi qu'un dépassement ne pouvant excéder le montant de la majoration de coordination prévue dans le parcours de soins coordonnés ;
 
 <!-- p. 13 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 -pour les actes techniques, appliquer les tarifs issus des listes mentionnées à l'article L. 162-1-7 du code de la sécurité sociale et de la présente convention. Le médecin informe le patient du montant du dépassement autorisé non remboursé par l'Assurance maladie et lui en explique le motif. Le DA ne peut pas se cumuler avec un dépassement pour exigence particulière du patient (DE).
 
@@ -313,7 +300,6 @@ titres hospitaliers publics français visé dans le cadre de la procédure de l�
 - et sont titulaires de l’un des titres hospitaliers, strictement énumérés ci-après, acquis en France dans les établissements publics de santé ou au sein de la Faculté libre de médecine de Lille :
 
 <!-- p. 14 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 -ancien chef de clinique des universités - assistant des hôpitaux dont le statut relève du décret n°2021-1645 du 13 décembre 2021; - ancien assistant hospitalier universitaire dont le statut relève du décret n°2021-1645 du 13 décembre 2021 ; - ancien chef de clinique des universités de médecine générale dont le statut relève du décret n°2008-744 du 28 juillet 2008 ; - ancien assistant des hôpitaux dont le statut est régi par les articles R. 6152-501 et suivants du code de la santé publique (une année réalisée sous le statut de docteur junior est désormais comptabilisée à raison d’une année pour acquérir le titre d’ancien assistant spécialiste des hôpitaux) ; - médecin des armées dont le titre relève du chapitre 2 du décret n°2008-933 du 12 septembre 2008 portant statut particulier des praticiens des armées ; - les praticiens hospitaliers dont le statut relève des articles R. 6152-1 et suivants du code de la santé publique :
 
@@ -334,7 +320,6 @@ Le médecin doit faire la demande d’accès direct au secteur 2 auprès de la c
 - et sont titulaires d’un titre ou d’un cursus professionnel pouvant faire l’objet d’une procédure d’équivalence avec les titres hospitaliers publics visé dans le cadre de la procédure de l’accès direct :
 
 <!-- p. 15 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### − titres acquis en France dans les ESPIC (en dehors du cas spécifique de l’affectation qui s’inscrit dans la
 
@@ -361,7 +346,6 @@ Le médecin autorisé à pratiquer des honoraires différents peut revenir sur s
 ### Article 15-2 : Dispositions dérogatoires en cas de changement de spécialité Pour toute installation en secteur à honoraires différents dans le cadre d’un changement de spécialité, le médecin doit préalablement avoir occupé des fonctions correspondant aux titres requis dans le cadre de cette nouvelle
 
 <!-- p. 16 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 spécialité, après avoir obtenu le diplôme de la nouvelle spécialité acquise. Les titres acquis antérieurement à la création du nouveau diplôme sont recevables uniquement s’ils sont en lien direct avec la nouvelle spécialité d’inscription à l’Ordre des médecins.
 
@@ -380,7 +364,6 @@ spécialité, après avoir obtenu le diplôme de la nouvelle spécialité acquis
 Les médecins titulaires du droit à dépassement permanent à la date d'entrée en vigueur de la présente convention en conservent le bénéfice. Il n’est plus possible d’accéder à ce secteur.
 
 <!-- p. 17 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 3 : Les dispositifs visant à garantir l’accès à un médecin traitant
 
@@ -415,7 +398,6 @@ Les médecins titulaires du droit à dépassement permanent à la date d'entrée
 - contribuer à la participation de ses patients aux actions de prévention (vaccination, prévention des pratiques addictives, de l’obésité, notamment chez les enfants…), de dépistage (cancer colorectal, cancer du sein, cancer du col de l’utérus,…) et de promotion de la santé (habitudes alimentaires, arrêt du tabac et de l’alcool, conduites à risques,…) ;
 
 <!-- p. 18 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - informer le patient qui ne s’est pas opposé à la création de Mon espace santé du versement dans son dossier médical partagé et de l’envoi via sa messagerie de santé des documents et informations mentionnés par l’arrêté du 26 avril 2022 fixant la liste des documents soumis à l'obligation prévue à l'article L. 1111-15 du code de la santé publique modifié ainsi que ceux que le médecin juge pertinents. Il l’invite à s’y reporter grâce à l’activation de son profil ;
 
@@ -442,7 +424,6 @@ Le médecin traitant choisi peut être un médecin généraliste ou un autre sp�
 ## Article 18-3 : Les médecins assimilés au médecin traitant Lorsque le médecin traitant désigné est indisponible, les partenaires conventionnels estiment que peuvent être considérés, dans le cadre du parcours de soins, comme médecin traitant :
 
 <!-- p. 19 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - le médecin remplaçant qui assure, pour la continuité des soins, la prise en charge du patient ;
 
@@ -471,7 +452,6 @@ Le médecin traitant choisi peut être un médecin généraliste ou un autre sp�
 - La demande d’avis ponctuel Lorsqu’à la demande du médecin traitant, le médecin correspondant est sollicité pour un avis ponctuel de consultant, il adresse au médecin traitant ses conclusions et propositions thérapeutiques. Il s’engage à ne pas donner au patient de soins continus et à laisser au médecin traitant la charge d’instaurer les prescriptions, sauf urgence ou cas particuliers, et d’en surveiller l’application. Dans le cadre de l’hospitalisation et lorsqu’un patient n’a pas de médecin traitant, le médecin spécialiste peut facturer un avis expertal dans les mêmes conditions qu’un médecin correspondant, selon des modalités définies dans la liste des actes et prestations. Les partenaires conventionnels engageront, dès l’entrée en vigueur de la présente convention, un travail sur le champ de l’avis ponctuel de consultant pour proposer des évolutions afin d’améliorer la qualité, la simplicité et
 
 <!-- p. 20 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## la pertinence du parcours de soins des patients. Un groupe de travail dédié à ce sujet rendra ses conclusions et ses préconisations avant l’été 2025.
 
@@ -492,7 +472,6 @@ Le médecin traitant choisi peut être un médecin généraliste ou un autre sp�
 Par exception au principe de consultation préalable du médecin traitant, les médecins relevant de certaines spécialités et pour des actes précisés (soins de première intention) peuvent être consultés directement. Le patient est alors réputé respecter le parcours de soins coordonné et le médecin est rémunéré comme tel. Ces médecins veillent cependant à tenir informé, avec l’accord du patient, le médecin traitant de leurs constatations et lui transmettent, dans les délais raisonnables, nécessaires à la continuité des soins et compatibles avec la situation médicale du patient, les éléments objectifs utiles à la prise en charge par le médecin traitant. Dans leur domaine, ils contribuent à la participation de leurs patients aux actions de prévention (vaccination, prévention des pratiques addictives, de l’obésité, notamment chez les enfants…), de dépistage (cancer du sein, cancer du col de l’utérus, …) et de promotion de la santé (habitudes alimentaires, arrêt du tabac et de l’alcool, conduites à risques…).
 
 <!-- p. 21 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Le médecin spécialiste consulté en accès direct est tenu aux mêmes engagements en termes de coordination que le médecin correspondant. Il apprécie la nécessité de conseiller à son patient de consulter son médecin traitant.
 
@@ -515,12 +494,10 @@ Par exception au principe de consultation préalable du médecin traitant, les m
 ## Travaux prospectifs
 
 <!-- p. 22 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Les partenaires conventionnels s’accordent pour mettre en place un groupe de travail relatif aux conditions de l’accès spécifique, notamment pour les gynécologues et les psychiatres et proposer, le cas échéant, des évolutions.
 
 <!-- p. 23 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 4 : Rémunérations forfaitaires
 
@@ -533,7 +510,6 @@ La refonte des rémunérations forfaitaires interviendra en 2026. Elle aura pour
 Afin de valoriser la fonction de médecin traitant au regard de son rôle clé dans le parcours de soins des patients, un forfait socle dit « forfait médecin traitant » (FMT) est versé annuellement au médecin traitant au titre de chacun des patients de sa « patientèle médecin traitant ». Le « forfait médecin traitant » rémunère le suivi au long cours du patient, en sus de la rémunération à l’activité et indépendamment de l’activité. Il est calibré selon la complexité de ce suivi, et donc selon les caractéristiques spécifiques du patient, indépendamment du nombre de fois où ce patient a été vu dans l’année : son âge, le fait qu’il soit porteur d’au moins une pathologie chronique, son niveau de précarité, son parcours de prévention. Le calcul du « forfait médecin traitant » est établi de sorte à ce qu’il soit toujours plus incitatif de prendre un patient dont le suivi est plus complexe. Ce forfait est cofinancé par l’Assurance maladie obligatoire et les organismes complémentaires d’Assurance maladie. Les partenaires conventionnels conviennent de mettre en place dès 2024 un groupe de travail conventionnel destiné à examiner les évolutions possibles des modalités de participation des OCAM au financement du forfait MT. Tous les patients, majeurs ou mineurs, pour lesquels le médecin est enregistré comme médecin traitant dans les bases de l’Assurance maladie de l’ensemble des régimes obligatoires de base sont pris en compte dans le calcul du FMT. La rémunération associée à chaque patient est modulée en fonction de leurs caractéristiques (âge ou ALD) et est décrite dans le tableau ci-dessous. Les valeurs présentes dans le tableau ne sont pas applicables aux patients faisant partie de la patientèle médecin traitant qui n’ont pas eu d’actes facturés par le médecin traitant ou son collaborateur dans les deux années précédant la date du constat de la patientèle médecin traitant (du 31/12/n-3 au 31/12/n-1). Seuls les actes des collaborateurs salariés du médecin concerné et des collaborateurs libéraux ayant signé un contrat de collaboration avec un médecin libéral installé sont pris en compte dans le calcul. Les actes des collaborateurs ayant signé un contrat de collaboration avec une société (SEL, SELARL, …) sont exclus du calcul de ce dispositif.
 
 <!-- p. 24 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Pour les patients faisant partie de la patientèle médecin traitant mais n’ayant pas consulté dans les deux dernières années leur médecin traitant ou son collaborateur, une rémunération équivalente à 5 euros est appliquée dans le cadre du FMT (partie socle).
 
@@ -560,7 +536,6 @@ Le nombre de patients et les critères de pondération sont constatés à partir
 - Novembre n. Les majorations décrites infra sont quant à elles versées annuellement. L’assurance maladie s’engage à mener des travaux pour étudier la faisabilité d’un versement de ces majorations intégré au versement trimestriel. Ce forfait dit forfait socle s’entend donc hors rémunération patientèle précaire C2S et hors majorations spécifiques éventuelles décrites aux articles suivants. Les médecins en cessation d'activité peuvent bénéficier du versement du forfait médecin traitant au prorata temporis de son activité sur l'année de sa cessation. Les partenaires conventionnels reconnaissent la nécessité de mesurer le recours aux soins médicaux, notamment les consultations avec le médecin traitant, des patients hébergés au sein d’une structure médico-sociale dont le financement intègre la prise en charge des soins réalisées par des professionnels de ville.
 
 <!-- p. 25 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 21-2 : Critères d’éligibilité Le forfait patientèle médecin traitant est réservé aux médecins en activité au 31 décembre de l’année n-1 remplissant l’une des deux conditions suivantes :
 
@@ -588,7 +563,6 @@ Une majoration d’un montant de 10 euros est appliquée pour chaque patient de 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Patient non vu dans les deux dernières années par le médecin
 
@@ -617,7 +591,6 @@ L’assurance maladie s’engage à restituer au médecin, pour chacun de ses pa
 - Mesurabilité et transparence : chaque indicateur ainsi que la méthodologie de mesure sont définis conjointement par les partenaires conventionnels et sont décrits en annexe 5.
 
 <!-- p. 27 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ce tableau de bord, qui contiendra initialement 15 indicateurs pourra progressivement être enrichi d’indicateurs complémentaires, validés scientifiquement, auxquels les médecins traitants et les autorités sanitaires portent un intérêt. Ces indicateurs de prévention pourront faire l’objet d’une rémunération pérenne ou temporaire, selon l’évolution des recommandations scientifiques et des priorités de santé publique : la majoration de prévention. Le choix des indicateurs faisant l’objet d’une incitation financière est déterminé par les partenaires conventionnels.
 
@@ -638,7 +611,6 @@ Les indicateurs sont restitués sur amelipro sous forme d’un tableau de bord c
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p028-t111 pages=28-31 -->
 |  | Vaccination contre le covid | Parmi les personnes de 65 ans et plus ou celles de 6 mois et plus et à risque de covid sévère, l’indicateur est validé pour celles ayant reçu au moins une dose de vaccin contre le covid lors de la campagne de vaccination en cours. Les campagnes de l’hémisphère Nord et de l’hémisphère Sud sont concaténées pour couvrir une période de 1 an, allant du 1er avril au 31 mars de l’année suivante. Les personnes à risque de covid sévère sont celles en ALD 1à 3, 5 à 10, 12 à 16, 18 à 22, 23 à 25, 27, 28 et 30, ou celles ayant reçu au moins 4 délivrances de médicaments bronchodilatateurs (classe ATC R03) dans les 12 derniers mois. |
@@ -659,7 +631,6 @@ Les indicateurs sont restitués sur amelipro sous forme d’un tableau de bord c
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Afin de faciliter l’atteinte de ces objectifs, l’assurance maladie s’engage à mener des actions visant à améliorer :
 
@@ -670,7 +641,6 @@ Afin de faciliter l’atteinte de ces objectifs, l’assurance maladie s’engag
 En sus du forfait socle et de la majoration précarité, le forfait médecin traitant comprend des majorations venant rémunérer le parcours de prévention du patient.  Ces majorations de prévention reposent sur les indicateurs susmentionnés, calculés pour chaque patient pour lesquels le médecin est déclaré médecin traitant.
 
 <!-- p. 32 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Chaque indicateur validé majore le forfait médecin traitant du patient (quel que soit le professionnel de santé qui aura réalisé l’action permettant de valider de l’indicateur). Cette rémunération vise à valoriser le rôle du médecin traitant en matière de promotion de la santé, et l’effort lié au suivi et la coordination des actions de prévention du médecin auprès de sa patientèle. Les indicateurs portent sur les actions de prévention telles que la vaccination, les dépistages et le suivi de populations spécifiques ou de patients atteints de maladies chroniques. Chaque patient a un parcours de prévention qui lui est propre - selon son âge, son sexe, ses affections, son historique de prévention – et est à ce titre éligible à une fraction d’indicateurs qui évoluent au cours de sa vie.
 
@@ -689,7 +659,6 @@ Les commissions paritaires nationale, régionales et locales assurent le suivi d
 ### Article 23-8 : Entrée en vigueur du dispositif Le dispositif précité entre en vigueur à partir du 1er janvier 2026.
 
 <!-- p. 33 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## À titre provisoire et jusqu’à cette date, les dispositions relatives à la rémunération sur objectifs de santé publique (ROSP) définies à l’annexe 7 s’appliquent.
 
@@ -710,7 +679,6 @@ Afin d’accompagner les médecins dans leur première installation en libéral 
 Afin d’inciter les médecins à maintenir leur activité, une majoration de 10% est appliquée à la partie socle telle qu’explicitée à l’ Article 21 du forfait médecin traitant. Cette majoration est ouverte aux médecins ayant 67 ans ou plus au 31 décembre n-1 de l’année au titre de laquelle le forfait est versé. Titre 2 : Valorisation spécifiques
 
 <!-- p. 34 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 25. Dispositifs visant à garantir l'accès territorial aux soins
 
@@ -735,7 +703,6 @@ Afin d’accompagner les médecins s’installant pour la première fois en lib�
 - s’installer pour la première fois en exercice libéral conventionné (cabinet principal) ; • pratiquer dans le secteur à honoraires opposables (secteur 1), ou dans le secteur à honoraires différents et ayant adhéré aux options de pratique tarifaire maîtrisée (secteur 2 OPTAM et OPTAM ACO) ;
 
 <!-- p. 35 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - s’installer dans une zone dite d’action complémentaire caractérisée par une insuffisance de l’offre de soins ou des difficultés d’accès aux soins définies au 1° de l’article L. 1434-4 du code de la santé publique (les zones concernées par cette majoration sont les - ZAC). Dès son installation dans la zone concernée, le médecin bénéficie du versement d’une aide forfaitaire unique de 5 000 € par la caisse de son lieu d’exercice principal dans les trois mois suivants son installation.
 
@@ -752,7 +719,6 @@ Afin d’accompagner les médecins qui souhaitent ouvrir un cabinet secondaire a
 Afin d’inciter les médecins généralistes et spécialistes n’exerçant pas régulièrement dans une zone caractérisée par une insuffisance de l’offre de soins ou par des difficultés dans l’accès aux soins définie au 1° de l’article L. 1434-4 du code de la santé publique, à consacrer une partie de leur activité libérale pour répondre aux besoins de la population dans les zones précitées, un dispositif de consultations ponctuelles dites « consultations avancées » est créé. Le médecin conventionné qui n’est pas installé en zone d’intervention prioritaire (ZIP) et qui souhaite y intervenir ponctuellement dans le cadre de consultations avancées peut, bénéficier d’un forfait valorisé à hauteur de 200 € par demi-journée d’intervention, dans la limite de 6 demi-journées par mois. Pour bénéficier de ce forfait, les médecins de secteur 2 non adhérents au dispositif OPTAM ou OPTAM-ACO tel que décrit à l’Article 41 réalisant des consultations avancées doivent délivrer les soins à tarifs opposables. Les médecins ayant un cabinet principal ou secondaire installé en ZIP et exerçant donc régulièrement dans ces zones ne sont pas concernés par le dispositif des consultations avancées.
 
 <!-- p. 36 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Les modalités d’organisation des consultations avancées mentionnées au présent article font l’objet de travaux partagés entre ESS, CPTS, CPAM et ARS du territoire.
 
@@ -773,7 +739,6 @@ Afin d’inciter les médecins généralistes et spécialistes n’exerçant pas
 - pour les médecins ayant adhéré au COTRAM, leur adhésion est maintenue et il sera possible de renouveler le contrat 1 fois si celui-ci n’a pas encore été renouvelé. Ils ne pourront cependant plus adhérer à un COSCOM à l’issu du COTRAM, s’ils décident de poursuivre leur activité libérale. Dans ce dernier
 
 <!-- p. 37 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## cas, ils se verront alors appliquer la majoration ZIP de la partie socle du forfait médecin traitant mentionnée à l’Article 21. S’agissant des aides démographiques au bénéfice des médecins effectuant des consultations en ZIP :
 
@@ -800,7 +765,6 @@ Afin d’inciter les médecins généralistes et spécialistes n’exerçant pas
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 de mon espace santé par
 
@@ -821,7 +785,6 @@ Les partenaires conventionnels souhaitent valoriser l’usage des outils numéri
 - ce forfait est porté à 3 000 euros si le médecin a élaboré des VSM pour 90% de sa patientèle ALD et que ces VSM alimentent le DMP.
 
 <!-- p. 39 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Il est pondéré par la taille de la patientèle médecin traitant du médecin sur la base de la patientèle de référence soit 800 patients. Ce forfait est valable si le VSM est établi en format non structuré. Afin d’inciter à la structuration des VSM, laquelle demande plus de temps, le forfait est majoré de 20% si plus d’un tiers des VSM alimentant le DMP sont générés de manière structurée dans le format conforme au Cadre d’interopérabilité des Systèmes d’information de Santé (CI-SIS).
 
@@ -844,7 +807,6 @@ Les médecins libéraux contribuent à de nombreuses actions en sus des actes et
 - Accepter d’interfacer sa solution de prise de rendez-vous avec la plateforme numérique SAS pour une mise en visibilité de ses disponibilités en cas de besoin de la régulation libérale du SAS ou participer à une organisation territoriale validée par le SAS du département et interfacée avec la plateforme nationale. Cette rémunération entre en vigueur à compter du 1er janvier 2026 et s’élève à 1 000 € par an.
 
 <!-- p. 40 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les modalités de valorisation de la participation au SAS tiendront compte des modalités définies dans le décret SAS en cours de concertation.
 
@@ -863,7 +825,6 @@ Afin de valoriser le travail en coopération avec les infirmières de pratique a
 -Au moins 10 patients : 100€ - Au moins 35 patients : 400€ - Au moins 100 patients : 1000€ Cette rémunération est également ouverte aux médecins spécialistes et est fonction du nombre de patients de leur file active orientés vers une infirmière de pratique avancée libérale selon les mêmes modalités. Cette rémunération est calculée au 31/12/n de chaque année et versée dans le courant de l’année n+1. Cette mesure entre en vigueur à compter du 1er janvier 2025.
 
 <!-- p. 41 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Titre 5 : Les mesures en faveur de l’accompagnement des patients
 
@@ -884,7 +845,6 @@ Afin de renforcer la qualité de prise en charge des pathologies lourdes, les pa
 Les médecins qui ne souhaitent pas bénéficier des rémunérations forfaitaires de la présente convention ont la possibilité de notifier leur choix par écrit à la caisse primaire dont ils relèvent, par tout moyen permettant d’apporter la preuve de la réception. Ce refus doit être notifié par les médecins dans les trois mois suivant la publication au Journal Officiel de la présente convention ou suivant leur demande de conventionnement pour les médecins non adhérents à cette même date. En cas de refus exprimé selon ces modalités, le médecin renonce à la totalité des rémunérations forfaitaires pour la durée de la convention.
 
 <!-- p. 42 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 5 : Accès aux soins Titre 1 : Le dispositif d’aide à l’emploi d’un assistant médical
 
@@ -905,7 +865,6 @@ Toutes les spécialités médicales sont éligibles à l’aide conventionnelle,
 Un seuil minimal de patients est requis pour bénéficier du contrat. Ce seuil est fixé au 30e percentile de la distribution nationale des patientèles pour chaque spécialité médicale éligible au 31 décembre 2021 pour la durée de la convention. Pour les médecins qualifiés ou spécialistes en médecine générale - médecins à exercice particulier (MEP) inclus, le seuil porte sur la patientèle « médecin traitant » déclarée (adultes et enfants) ; pour les autres spécialités le seuil porte sur la patientèle « file active ».
 
 <!-- p. 43 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ces seuils sont indiqués en annexe 10. Selon la date de signature du contrat d’aide conventionnelle, la patientèle de départ prise en compte pour définir l’éligibilité d’un médecin est la patientèle la plus récente disponible. Elle est arrêtée par l’Assurance maladie au 30 juin et au 31 décembre de chaque année.
 
@@ -922,7 +881,6 @@ Ces seuils sont indiqués en annexe 10. Selon la date de signature du contrat d�
 Les médecins éligibles à l’aide conventionnelle formalisent leur engagement avec l’Assurance maladie sous la forme d’un contrat type figurant en annexe 11 de la présente convention. Toutes les pièces justificatives listées à ce contrat type doivent être fournies par le médecin lors de la signature du contrat avec la caisse. La caisse d’Assurance maladie organise a minima tous les 6 mois un point d’échange avec les médecins bénéficiaires de l’aide conventionnelle avec une attention particulière portée aux médecins primo-installés. Lorsque la caisse constate des difficultés pour remplir les engagements au contrat, elle prend contact avec le médecin pour examiner les éventuels freins à l’augmentation de sa patientèle et l’aider à anticiper, le cas échéant, les conséquences sur le maintien des aides pour les années suivantes.
 
 <!-- p. 44 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Elle prend également en compte les évènements extérieurs pouvant impacter l’atteinte des objectifs (par exemple des maladies longues durées du médecin ou de l’assistant médical). Si 18 mois après la signature du contrat, le niveau de patientèle du médecin démontre un écart important par rapport à l’objectif fixé dans le contrat, un rendez-vous est systématiquement proposé par la caisse. Un bilan de ces entretiens est présenté en CPL pouvant conduire à des recommandations.
 
@@ -949,7 +907,6 @@ Le montant de l’aide conventionnelle varie selon :
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les partenaires conventionnels proposent de mettre en place un suivi régulier en CPN de la montée en charge du dispositif et d’ajuster, le cas échéant, en faveur des médecins, les modalités d’accompagnement financier.
 
@@ -978,7 +935,6 @@ Un avenant au contrat est signé pour modifier l’option à la date anniversair
 ### Article 36-1 : Revalorisation du montant de l’aide pour les contrats d’aide conventionnelle signés avant la présente convention
 
 <!-- p. 46 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les montants de l’aide conventionnelle définis à l’article 87 bénéficient automatiquement à tous les contrats d’aide signés avant l’entrée en vigueur de la présente convention, et toujours en cours à l’entrée en vigueur de celle-ci. Cette revalorisation intervient à la date d’anniversaire du contrat suivant l’entrée en vigueur de la présente convention. Cette revalorisation ne s'applique qu’au montant de l’aide des années suivant la date anniversaire du contrat postérieure à l’entrée en vigueur de la présente convention. Les contrats signés avec l’option de temps de travail 1/3 ETP sont également concernés par la revalorisation selon le tableau ci-dessous :
 
@@ -1001,7 +957,6 @@ En contrepartie de l’aide conventionnelle, le médecin s’engage à prendre e
 - La patientèle File active (PFA) correspond au nombre total de patients (adultes et enfants), ayant consulté le médecin signataire du contrat au moins une fois au cours de ces 12 derniers mois, que ce médecin soit le médecin traitant déclaré de ces patients ou non. Est indiquée en annexe 10 et sur ameli.fr la méthodologie de calcul des objectifs de patients supplémentaires à prendre en charge ou à maintenir selon l’option de temps de travail de l’assistant médical choisie par le médecin et la spécialité médicale du médecin.
 
 <!-- p. 47 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Pour les médecins qualifiés ou spécialistes en médecine générale (MEP inclus) et les pédiatres, il est demandé, en fonction de son niveau de patientèle, une augmentation ou un maintien du nombre de patients dans la patientèle médecin traitant (PMT) et dans la patientèle file active (PFA). Pour les autres spécialités éligibles à l’aide conventionnelle, il est demandé une augmentation ou un maintien du nombre de patients dans la patientèle file active (PFA).
 
@@ -1020,7 +975,6 @@ Pour les médecins qualifiés ou spécialistes en médecine générale (MEP incl
 - Pour les médecins en exercice mixte Sont considérés en exercice mixte les médecins ayant une activité médicale à la fois libérale conventionnée et une activité médicale non libérale, notamment salariée.
 
 <!-- p. 48 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 De ce fait, l’activité libérale de ces médecins ne correspond pas à leur activité totale. Ces activités médicales ou assimilées, complémentaires à l’exercice médical libéral sont ainsi définies :
 
@@ -1031,7 +985,6 @@ De ce fait, l’activité libérale de ces médecins ne correspond pas à leur a
 -dès l’atteinte par le médecin d’une patientèle équivalente en nombre de patients au P50 de la distribution nationale de la spécialité du médecin ; - ou à la fin de la troisième année du contrat, si le médecin a atteint le P50 de la distribution nationale de la spécialité de ce médecin - ou le seuil minimal équivalent au P30 de la distribution nationale de la spécialité de ce médecin. Ce nouvel objectif fixé par avenant au contrat initial sur la base de la patientèle nouvellement acquise, selon la méthode décrite en annexe 10, est à atteindre dans un délai de 2 ans à compter de la date de signature de l’avenant. À la fin de la deuxième année suivant la signature de l’avenant, le montant de l’aide conventionnelle sera proratisé sur la base du taux d’atteinte de l’objectif. Pour le médecin primo-installé avec une activité mixte, son objectif sera modulé en fonction de son temps d’activité libérale réel tout en respectant un objectif minimum du P30 de sa spécialité. De ce fait, son objectif à atteindre dans un délai maximum de trois ans ne pourra être inférieur au P30.
 
 <!-- p. 49 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Mutualisation de l’emploi d’un assistant médical Les partenaires conventionnels conviennent de l’intérêt de proposer, aux médecins libéraux exerçant dans un même cabinet ou dans une même maison de santé pluridisciplinaire qui le souhaitent, la possibilité de mutualiser les objectifs en terme de patients supplémentaires et les rémunérations associées liés à l’emploi d’un assistant médical. Et plus globalement, d’ouvrir la possibilité à un groupe de médecin de souscrire à un contrat collectif d’emploi d’un ETP d’assistant médial. À cette fin, les conditions de cette mutualisation seront présentées en CPN pour une entrée en vigueur en 2025.
 
@@ -1055,7 +1008,6 @@ Dans le cas où l’assistant médical était déjà salarié par un ou plusieur
 ### ↓* Diminution par rapport à la patientèle de départ En cas de diminution de la patientèle (PMT ou PFA) par rapport à la patientèle initiale, l’aide n’est pas versée, sauf en cas de circonstancielles exceptionnelles définies par la CPN à l’Article 101
 
 <!-- p. 50 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Pour les médecins des autres spécialités médicales éligibles Pour ces médecins auxquels est demandé comme objectif une augmentation ou un maintien du nombre de patients dans la patientèle file active (PFA), l’atteinte des objectifs est appréciée selon les règles suivantes :
 
@@ -1089,7 +1041,6 @@ La CPN établit, au plus tard 6 mois après l’entrée en vigueur de la présen
 ### Article 37-2 : Résiliation des contrats
 
 <!-- p. 51 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Une résiliation anticipée du contrat est possible à la demande du médecin signataire, à la date anniversaire de son contrat ou à l’initiative de la caisse en cas de non-respect manifeste des engagements par le médecin signataire. En cas de résiliation anticipée du contrat, l’Assurance maladie procède à la récupération des sommes indument versées, le cas échéant, au prorata de la durée restant à courir du contrat au moment de la résiliation demandée par le médecin ou par la caisse. Il n’est pas possible de signer un nouveau contrat d’aide à l’emploi d’un assistant médical pour un médecin qui a déjà bénéficié d’un contrat ayant été résilié à l’initiative de la caisse, en raison de la non atteinte des objectifs contractuels, avant un délai de 2 ans.
 
@@ -1110,7 +1061,6 @@ Article 37-5 : Durée des contrats conclus à compter de l’entrée en vigueur 
 ### Le médecin signataire du contrat s’engage à vérifier l’obtention des certifications nécessaire à l’emploi d’un assistant médical avant le recrutement ou à défaut, à inscrire son assistant médical à la formation dédiée et à l’obtention des
 
 <!-- p. 52 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 certifications exigées par la branche des personnels des cabinets médicaux dans un délai de 2 ans à compter de la signature du contrat. Les partenaires conventionnels conviennent de la nécessité de faire évoluer les modalités de formation des assistants médicaux et de mobiliser, pour ce faire, les acteurs qui en sont les parties prenantes pour garantir :
 
@@ -1135,7 +1085,6 @@ Les partenaires conventionnels apportent leur soutien au déploiement de l'assoc
 L’option pratique tarifaire maîtrisée (OPTAM) et l’option pratique tarifaire maîtrisée anesthésie-chirurgie-obstétrique (OPTAM-ACO) ont pour objectif d’améliorer la prise en charge des patients dans le cadre du parcours de soins coordonnés en développant l’activité à tarif opposable et en améliorant le niveau de remboursement par l’Assurance maladie. Dans cet objectif, l’Assurance maladie s’engage à faire bénéficier les médecins souscrivant à ces options, outre des incitations financières, à des tarifs de remboursement applicables aux médecins exerçant en secteur à honoraires opposables (secteur 1). L'objectif est de favoriser l’activité à tarifs opposables et l'attractivité de ces options. L’Assurance maladie s’engage à accompagner les médecins adhérents ou éligibles à l’une des deux options tout au long de la présente convention notamment concernant les modalités techniques de mise en œuvre de ce dispositif. Aussi, l’Assurance maladie adressera à tous les médecins éligibles une proposition de contrat, en clarifiant les différents avantages financiers que celui-ci emporte, y compris l’impact des modificateurs sur le niveau de dépassement du praticien. Les médecins qui pourraient devenir éligibles grâce à l’augmentation des modificateurs prévus dans la présente convention seront spécifiquement contactés afin que leur éligibilité nouvelle leur soit connue. Le cadre de l’OPTAM et de l’OPTAM ACO a vocation à être revu dans le cadre de l’avenant conventionnel qui portera la refonte de la CCAM, puisque les tarifs des actes seront amenés à être modifiés de manière substantielle. Aussi, les nouveaux contrats proposés aux médecins à l’entrée en vigueur de la présente convention doivent s’entendre comme des contrats à durée déterminée, qui prendront fin à l’entrée en vigueur de la nouvelle CCAM, pour être remplacés par un nouveau dispositif qui devra être bâti et intégré dans l’avenant CCAM avec les partenaires conventionnels.
 
 <!-- p. 53 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 41-1 : Les médecins éligibles aux options Peuvent adhérer aux options de pratique tarifaire maîtrisée, quelle que soit leur spécialité d’exercice, les médecins :
 
@@ -1152,7 +1101,6 @@ L’option anesthésie-chirurgie-obstétrique est ouverte aux médecins exerçan
 ### Engagements du médecin à une option
 
 <!-- p. 54 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le bénéfice des options pratiques tarifaires maîtrisées repose sur le respect de deux indicateurs définis ci-après. Les rémunérations forfaitaires sont exclues des honoraires pris en compte pour le calcul de ces indicateurs.
 
@@ -1177,7 +1125,6 @@ remboursables recalculés sur la période de référence)
 L’engagement sur le taux d’activité à tarif opposable repose sur le taux d’activité à tarif opposable constaté recalculé sur la période de référence. Le taux d’activité à tarif opposable constaté est défini comme le rapport du total des honoraires réalisés à tarif opposable aux honoraires remboursables annuels calculé pour les deux années de la période de référence.
 
 <!-- p. 55 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Taux d’activité à tarif opposable constaté = ∑ (honoraires à tarifs opposable constatés sur la période de
 
@@ -1198,14 +1145,12 @@ référence) / ∑ (honoraires remboursables recalculés sur la période de réf
 [^1]: 1 Les médecins dits éligibles sont les médecins dont le taux de dépassement recalculé est inférieur ou égal à 100%
 
 <!-- p. 56 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - au taux moyen national (moyenne, pondérée par les effectifs des taux d’actes à tarifs opposables recalculés pour les médecins éligibles à l’option conventionnelle à tarifs maîtrisés sur la période de référence de la même spécialité France entière) pour les spécialités d’anatomie et cytologie pathologiques, de gériatrie, de médecine interne, de néphrologie, de radiothérapie, de médecine nucléaire, de chirurgie cardio-vasculaire et thoracique, de chirurgie infantile et de neurochirurgie ;
 
 - au taux moyen régional (moyenne, pondérée par les effectifs présents au moment de l’entrée en vigueur de la convention, des taux d’activité à tarifs opposables recalculés pour les médecins adhérents à l’option conventionnelle à tarifs maîtrisés ayant une activité sur la période de référence de la même spécialité et de la même région au moment de l’entrée en vigueur de la convention) pour les autres spécialités. Par dérogation, les médecins qui intègrent un groupe ou une structure dans les conditions définies dans le présent article, peuvent adhérer sur la base des taux retenus pour les membres du groupe (taux définis au regard de la moyenne des taux des médecins du groupe). Cas particulier des médecins ayant une activité mixte en cabinet de ville libéral et une activité libérale dans des structures dont le financement inclut la rémunération des médecins Par dérogation, pour le suivi des taux d’engagement dans les options des médecins ayant une activité mixte en cabinet de ville libéral et une activité libérale dans des structures dont le financement inclut la rémunération des médecins, il est tenu compte de l’activité à tarif opposable réalisée au sein de ces structures. Dans ce cadre, le médecin fournit des documents émanant des structures dans lesquelles il exerce précisant le nombre d’actes réalisés et le montant des honoraires réalisés à tarif opposable effectués par le médecin. Les taux d’engagement dans l’option sont fixés en tenant uniquement compte de la pratique tarifaire, de l’activité réalisée à titre libéral, au cours de la période de référence. Cas particulier des médecins titulaires des titres visés à l’Article 12 n’exerçant pas dans le secteur à honoraires différents ou non titulaire du droit permanent à dépassement et installés en secteur 1 avant le 1er janvier 2013 : Le taux de dépassement applicable à ces médecins ne peut être supérieur au taux moyen régional susmentionné sur la période de référence définie au présent article à l’exception des spécialités d’anatomo-cytopathologie, de gériatrie, de médecine interne, de néphrologie, de radiothérapie et de médecine nucléaire, de chirurgie cardio- vasculaire et thoracique, de chirurgie infantile et de neurochirurgie pour lesquelles le taux moyen national est retenu. Le taux d’activité réalisé à tarif opposable ne peut être inférieur au taux moyen régional susmentionné.
 
 <!-- p. 57 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 41-4 : Engagement de l’Assurance maladie
 
@@ -1230,7 +1175,6 @@ Cette rémunération est calculée comme le produit du taux de cotisations moyen
 - Ecart supérieur à 5 points : aucun versement de la rémunération spécifique.
 
 <!-- p. 58 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le montant calculé pour une année N est versé chaque année au médecin au moment de la vérification du respect de ses engagements contractuels (en juillet de l’année N+1). Montant Prime = Honoraires remboursables constatés x le taux d’opposable constaté x le taux de la spécialité défini à l’annexe 12 x le niveau de respect Les médecins éligibles à l’OPTAM-ACO, qui choisiraient néanmoins d’adhérer à l’OPTAM, bénéficient du modificateur T. Ils peuvent bénéficier du modificateur K lorsque les actes sont facturés à tarifs opposables aux patients bénéficiant de la complémentaire santé solidaire, sans ou avec participation financière, ou pris en charge en urgence.
 
@@ -1247,7 +1191,6 @@ Les médecins adhérents à l’OPTAM-ACO peuvent appliquer le modificateur K ap
 Pendant la durée des options, les hausses des tarifs de remboursement donnent lieu à un avenant à l’option soumis au médecin. Cet avenant comporte le taux de dépassement et le taux d’activité réalisée à tarif opposable recalculés en fonction des nouveaux tarifs de remboursement modifiés conformément aux dispositions ci-dessous. Afin que l’augmentation des tarifs de remboursement bénéficie à la fois aux patients en améliorant la prise en charge des soins et aux médecins qui, tout en réduisant leur taux de dépassement, doivent pouvoir conserver une certaine latitude dans la fixation de leurs tarifs, un avenant à l’option est soumis aux médecins adhérant à chaque hausse de tarifs de remboursement pendant la durée de la convention. Figurent dans cet avenant, les taux de dépassement et d’activité à tarifs opposables recalculés en fonction des nouveaux tarifs de remboursement.
 
 <!-- p. 59 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ces nouveaux taux d’engagement sont fixés de manière à ce que le gain lié aux revalorisations des tarifs de remboursement de la présente convention soit partagé entre les médecins et l’Assurance maladie. Ce partage de gain est dépendant du dernier niveau de respect disponible constaté dans l’option pratique tarifaire maitrisée du médecin par l’Assurance maladie :
 
@@ -1268,7 +1211,6 @@ Le médecin déclare son souhait d’adhérer à une option auprès de la caisse
 ### Article 41-7 : Modalités de suivi des engagements de l’option À compter de la date d’adhésion à l’option, l’Assurance maladie informe mensuellement le médecin adhérant sur le suivi de sa pratique tarifaire : taux de dépassement des tarifs conventionnels constaté, part de l’activité réalisée au
 
 <!-- p. 60 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 tarif opposable, montant des honoraires sans dépassement et montant des honoraires avec dépassements des tarifs conventionnels. Un suivi des données de résultats du médecin adhérent au regard de ses objectifs sur les 3 derniers mois glissants consolidés est présenté via Amelipro tout au long de l’année, lui permettant de vérifier s’il respecte ou non ses engagements contractuels. À l’issue de chaque année civile, quelle que soit la date d’adhésion à l’option dans l’année, l’Assurance maladie procède à la vérification du respect des engagements dans l’option. Cette vérification intervient lorsque les données consolidées de l’année n sont disponibles (activité en date de soins réalisée sur l’année n et liquidée à la date du 31 mars de l’année n+1).
 
@@ -1279,14 +1221,12 @@ tarif opposable, montant des honoraires sans dépassement et montant des honorai
 - Modalités de résiliation par la caisse : A/ Résiliation pour non-respect des engagements La caisse qui, à l’issue de l’année civile considérée, constate le non-respect par un médecin de ses engagements, lui adresse un courrier par tout moyen donnant date certaine à la réception. Ce courrier doit comporter l’ensemble des anomalies constatées et les différentes étapes de la procédure décrite ci-après. Le médecin dispose d’un délai de deux mois à compter de la réception du courrier pour faire connaître ses observations écrites à la caisse. Il peut dans ce même délai être entendu par le directeur de la caisse ou l’un de ses représentants, ainsi que, s’il le souhaite, un praticien-conseil du service médical ou par la commission paritaire locale. Le cas échéant, à l’issue de ce délai, la caisse notifie au médecin la fin de son adhésion à l’option par tout moyen permettant de rapporter la preuve de sa date de réception au médecin. À compter de la date de réception de ce courrier, il est mis fin aux avantages conférés par l’option. Le cas échéant, la caisse engage, à l’encontre des médecins qui n’ont pas respecté les termes de leur contrat, une récupération des sommes versées dans le cadre de l’option au cours de la dernière année ; lorsque le non-respect est strictement supérieur à 10 points, la récupération des sommes versées est systématiquement engagée simultanément à la résiliation. B/ Résiliation pour absence de signature du médecin de l’avenant prévu à l’Article 41 La caisse qui constate l’absence de signature du médecin de l’avenant, dans un délai de deux mois suivant l’envoi par la caisse de la proposition d’avenant à son option, lui adresse un courrier par tout moyen donnant date certaine à la réception. Ce courrier doit constater l’absence de signature de l’avenant à l’option. Le médecin dispose d’un délai de deux mois à compter de la réception du courrier pour faire connaître ses observations écrites à la caisse. Il peut dans ce même délai être entendu par le directeur de la caisse ou l’un de ses représentants, ainsi que, s’il le souhaite, un praticien-conseil du service médical ou par la commission paritaire locale. À l’issue de ce délai, la caisse peut notifier au médecin la fin de son adhésion à l’option par tout moyen permettant de rapporter la preuve de sa date de réception au médecin. À compter de la date de réception de ce courrier, il est mis fin aux avantages conférés par l’option. Par ailleurs, l’Assurance maladie procède à la récupération des sommes versées (modificateurs notamment), pour la période entre l’envoi de notifications d’avenant et la résiliation de l’option.
 
 <!-- p. 61 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Article 41-9 : Impact de la nouvelle convention sur les anciennes options pratiques tarifaires maitrisées prévues par la convention médicale approuvée par arrêté du 20 octobre 2016 et prorogée par le règlement arbitral approuvé par arrêté du 28 avril 2023 Les options pratiques tarifaires maîtrisées (OPTAM et OPTAM-CO) souscrites dans le cadre des dispositions de la convention médicale approuvée par arrêté du 20 octobre 2016 et prorogée par le règlement arbitral approuvé par arrêté du 28 avril 2023, en cours à la date d’entrée en vigueur de la présente convention sont prorogées jusqu’au 31 décembre 2024 dans les conditions définies en annexe 15. Les médecins qui, à la date d’entrée en vigueur de la présente convention, ne sont pas adhérents à l’OPTAM et l’OPTAM-CO définies dans la convention médicale approuvée par arrêté du 20 octobre 2016 ont la possibilité d’adhérer à ces contrats. Aucune adhésion aux options pratiques tarifaires maîtrisées issues de la convention médicale approuvée par arrêté du 20 octobre 2016 dans les conditions définies à l’annexe 15 n’est possible à compter du 1er janvier 2025.
 
 ## Article 41-10 : Modalités de mise en œuvre des options OPTAM et OPTAM-ACO Les options tarifaires OPTAM et OPTAM-ACO telles que définies dans la présente convention sont ouvertes au 1er janvier 2025.
 
 <!-- p. 62 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Les médecins adhérents aux options OPTAM et OPTAM-CO issu de la convention médicale approuvée par arrêté du 20 octobre 2016 et définies à l’annexe 15 de la présente convention se voient proposer d’adhérer à la nouvelle option en signant un avenant au contrat.
 
@@ -1323,7 +1263,6 @@ Conformément à l’article L.861-3 du code de la sécurité sociale, le tiers-
 - les soins délivrés aux personnes en aménagement de peine (article L. 381-30-1 du code de la sécurité sociale) ;
 
 <!-- p. 63 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - les actes réalisés pour les dépistages dits organisés, effectués au titre des programmes prévus à l'article L. 1411-2 du code de la santé publique ;
 
@@ -1346,7 +1285,6 @@ Dans le cadre d’une intervention du médecin d’astreinte consécutive à la 
 Afin de pallier l'absence d'officine dans certaines communes, l'article L. 4211-3 du code de la santé publique précise que les médecins qualifiés de propharmaciens peuvent être autorisés par l’ARS à délivrer, aux personnes auxquelles ils donnent leurs soins, les médicaments et certains dispositifs médicaux, dont la liste est fixée par arrêté, nécessaires à la poursuite du traitement qu'ils ont prescrit.
 
 <!-- p. 64 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les médecins ainsi habilités et régis par la présente convention peuvent adhérer à des conventions locales leur permettant de pratiquer la dispense d'avance des frais au profit des assurés sociaux pour la seule part des remboursements correspondant à la prise en charge des régimes d'Assurance maladie obligatoire. Ces conventions locales sont conformes à une convention type approuvée par le conseil d'administration de la CNAM le 28 novembre 2000.
 
@@ -1381,7 +1319,6 @@ Les médecins des spécialités définies à l’Article 43-1 peuvent être cons
 - soins chirurgicaux : avulsions dentaires, lésions osseuses et lésions gingivales ;
 
 <!-- p. 65 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - soins de prothèse dentaire ;
 
@@ -1402,7 +1339,6 @@ Le médecin des spécialités définies à l’Article 43-1 établit ses honorai
 Les tarifs des soins prothétiques et orthodontiques des médecins des spécialités définies à Article 43-1 peuvent faire l’objet de dépassement d’honoraires, en entente directe (ED) avec le patient, sauf celui-ci bénéficie de la couverture santé solidaire (C2S). Un devis doit alors être établi par ces médecins, dans les conditions prévues à l’Article 44. En cas d’entente directe portant sur la réalisation soins prothétiques ou orthodontiques, la caisse ne prend pas en charge le montant des honoraires supplémentaires. Le médecin des spécialités précitées porte alors la mention « ED » sur la feuille de soins bucco-dentaires à la suite de l’indication du montant des honoraires perçus. Pour la réalisation de soins prothétiques, le médecin est tenu de respecter les honoraires limites de facturations et les montants maximum applicables aux bénéficiaires de la C2S tels que définis à l’annexe 16 de la présente convention.
 
 <!-- p. 66 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 44-3 : Devis obligatoire
 
@@ -1421,7 +1357,6 @@ Les tarifs des actes CCAM et des modificateurs ouverts à la facturation par les
 ### Article 44-5 : Prise en charge de nouveaux actes
 
 <!-- p. 67 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les créations d’actes pour lesquels un avis de la Haute Autorité de santé (HAS) a déjà été retenu doivent faire l’objet d’une inscription préalable à la liste visée à l’article L. 162-1-7 du code de la sécurité sociale, par décision UNCAM. Les créations d’actes pour lesquels un avis de la HAS est attendu devront, après publication de cet avis HAS, faire aussi l’objet d’une inscription préalable à la liste visée à l’article L. 162-1-7 du code de la sécurité sociale, par décision UNCAM. Sous réserve de l’avis de la HAS, les partenaires conventionnels décident de la prise en charge pour tous les patients des actes suivants :
 
@@ -1446,7 +1381,6 @@ Les créations d’actes pour lesquels un avis de la Haute Autorité de santé (
 ### Article 45-1 : Principe Par l’action combinée de la prévention et d’une meilleure valorisation des actes bucco-dentaires conservateurs, les
 
 <!-- p. 68 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 partenaires conventionnels souhaitent tendre vers une première « génération sans carie ». Le principe de cette « génération sans carie » consiste à renforcer dès le plus jeune âge, celui au cours duquel s’acquièrent les « bons gestes », les examens de prévention, en les annualisant et en les revalorisant. Il est aussi question de mieux valoriser et de permettre l’accès aux soins conservateurs pour les patients âgés au départ de 3 à 24 ans, afin de leur éviter ensuite le recours aux actes prothétiques et implantaires lors de leur vie d’adultes. Cet objectif majeur de santé publique dentaire sera soutenu et accompagné dans la durée par la mise en place de campagnes de sensibilisation de ces publics à la santé orale et à la réalisation annuelle de l’examen bucco-dentaire (EBD). Le dispositif « génération sans carie » s’adresse aux ayants droit ou assurés sociaux remplissant les conditions d’ouverture des droits aux prestations de l’Assurance maladie âgés de 3 à 24 ans inclus.
 
@@ -1469,7 +1403,6 @@ Article 45-3 : Contenu de l’examen bucco-dentaire (EBD) Cet examen comprend ob
 - l’établissement d’un éventuel programme de soins qui une fois établi lors de l’examen bucco-dentaire. Dans le cas où il n’y a qu’un seul acte à réaliser (un seul code CCAM listé dans l’annexe 16 de la présente convention), celui-ci peut être exécuté au cours de la même séance que l’examen de prévention. Il ne peut y avoir, au cours d’une même séance, facturation d’une consultation spécialiste (CS) et d’un examen de prévention.
 
 <!-- p. 69 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 45-4 : Soins complémentaires à l’examen bucco-dentaire (EBD)
 
@@ -1494,7 +1427,6 @@ Afin d’assurer le recours annuel aux examens bucco-dentaires et aux soins comp
 ### Article 45-6 : Modalités pratiques
 
 <!-- p. 70 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Chaque année, l'assuré ou l'ayant droit reçoit, de la caisse d'Assurance maladie dont il relève, une invitation en fonction de son âge l’incitant à réaliser l’examen bucco-dentaire annuel accompagnée de l’imprimé de prise en charge. Pour bénéficier des avantages du dispositif, l'enfant, l'adolescent ou le jeune adulte peut consulter le médecin des spécialités définies à l’Article 43 de son choix, ou du choix de ses parents ou de son représentant légal, dans les 12 mois qui suivent la date d'anniversaire. À terme, si l’assuré ou l’ayant droit dispose d’un compte Ameli, il pourra recevoir pour lui-même ou pour son ayant droit, en le demandant préalablement dans le compte Ameli, un bon digital de prise en charge identifié à son nom pour bénéficier de l'examen de prévention sans avance de frais. Il présente l'imprimé de prise en charge identifié à son nom ou digitalisé pour bénéficier de l'examen de prévention sans avance de frais. La facture de l’examen est télétransmise. À terme, les partenaires conventionnels s’engagent à ce que les médecins des spécialités précités réalisant l’EBD puissent systématiquement enrichir ces données médicales dans Mon espace santé et notamment l’indice carieux chez le patient ayant bénéficié d’un EBD.
 
@@ -1513,7 +1445,6 @@ Les partenaires conventionnels s’accordent sur la nécessité de définir et d
 - un indicateur social de suivi : l’évolution du recours aux soins et à l’EBD de cette population, par tranche d’âge et par cible. Cette évaluation s’appuie sur les données saisies par les médecins lors de la réalisation de l’EBD. Les partenaires s’engagent à soutenir la réalisation et l’usage par les médecins des spécialités précités d’outils numériques de renseignement et de collecte de telles données médicales, au sein par exemple, de Mon espace santé.
 
 <!-- p. 71 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 45-9 : Engagements du médecin Les médecins des spécialités définies à l’Article 43-1 s’engagent à :
 
@@ -1550,7 +1481,6 @@ Les femmes enceintes ayant droit ou assurées sociales remplissant les condition
 - une information sur l’étiologie et la prévention de la carie de la petite enfance : mesures d’hygiène nécessaires dès l’éruption des premières dents de l’enfant afin de sensibiliser la future mère bénéficiant du dispositif. Ces informations et conseils d’éducation sanitaire sont délivrés oralement par les médecins lors de la consultation de prévention, et peuvent se matérialiser par la remise d’une plaquette synthétisant ces conseils.
 
 <!-- p. 72 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 L’examen est complété, si elles sont médicalement indispensables, par :
 
@@ -1569,7 +1499,6 @@ L’examen est complété, si elles sont médicalement indispensables, par :
 ### Article 47-1 : Contenu des paniers du 100% santé dentaire L’offre « 100% Santé dentaire » constitue un ensemble d’actes prothétiques pour lesquels, selon le panier auxquels ils
 
 <!-- p. 73 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 appartiennent, le reste à charge pour le patient est nul ou maitrisé via une prise en charge par l’Assurance maladie obligatoire (AMO) et par les organismes d’Assurance maladie complémentaires (AMC). Cette offre comprend trois paniers d’actes prothétiques décrits ci-dessous. Le détail et la répartition des actes contenus dans ces trois paniers ainsi que les honoraires limites de facturation des actes pouvant faire l’objet de dépassements d’honoraires, en entente directe se trouvent dans l’annexe 16. Les médecins des spécialités définies à l’Article 43-1 peuvent pratiquer au-delà de la base de remboursement, par entente directe et sur devis, des dépassements d’honoraires qui sont, pour les actes des paniers « reste à charge zéro » et « reste à charge modéré », plafonnés selon des honoraires limites de facturation.
 
@@ -1588,7 +1517,6 @@ Dans le panier « reste à charge maîtrisé » (RAC M), des honoraires limites 
 [^2]: 2 Code acte temporaire en attendant que le code CCAM définitif soit déterminé lors de la création des 2 actes
 
 <!-- p. 74 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 47-4 : Panier à tarif libre
 
@@ -1615,7 +1543,6 @@ Article 48-1 : Instauration d’un bilan dentaire spécifique lors de l’entré
 - évaluation de la salive : quantité et qualité.
 
 <!-- p. 75 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 \3. Une évaluation de l'hygiène bucco-dentaire : vérifier la routine de brossage et donner des conseils sur les techniques de brossage adaptées à l’état du patient. Pour les personnes non autonomes les recommandations en matière d’hygiène alimentaire seraient confiées au personnel des établissements ;
 
@@ -1644,7 +1571,6 @@ Les partenaires conventionnels souhaitent renforcer la continuité des soins et 
 - Rendre la régulation médicale téléphonique efficiente, en journée et sur les horaires PDSA afin de protéger le système de santé des demandes de soins non programmées mais non urgentes ; ✓ Favoriser pour les médecins traitants l’accueil des SNP en journée pour leur patientèle traitante ; ✓ Couvrir l’ensemble du territoire d’un dispositif de permanence et de continuité des soins en journée (SAS), la nuit le week-end et les jours fériés (PDSA) afin de répondre à l’ensemble des besoins de soins et d’éviter les recours inutiles au système hospitalier ;
 
 <!-- p. 76 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Favoriser la participation du plus grand nombre de médecins au SAS et à la PDSA afin de limiter la charge individuelle que représente la permanence et la continuité des soins sur un territoire. L’organisation des soins non programmés comporte deux volets, un volet non régulé et un volet régulé reposant sur le SAS et la PDSA selon les horaires. Les partenaires conventionnels souhaitent améliorer la prise en charge des soins non programmés tout en évitant certaines dérives constatées. Ainsi, ils soutiennent toutes les organisations qui permettent de répondre aux besoins de soins non programmés, particulièrement dans un cadre régulé, lorsque ces organisations sont conformes aux attentes et besoins des acteurs de soins du territoire. Un groupe de travail conventionnel est créé pour accompagner la mise en œuvre de ces mesures et, en lien avec le ministère chargé de la santé et le Conseil de l’Ordre des médecins, travailler aux adaptations du cadre de la prise en charge des soins non programmés et définir un cahier des charges de bonnes pratiques relatives à l’organisation de la régulation. L’ensemble des mesures ayant pour effet une revalorisation des tarifs des honoraires et frais accessoires seront mises en œuvre sous réserve de la modification de la liste des actes et prestations définies à l’article L. 162-1-7 du code de la sécurité sociale et applicables, sauf mention contraire, à l’issue du délai défini à l’article L. 162-14-1-1 du code de la sécurité sociale.
 
@@ -1659,7 +1585,6 @@ Le service d’accès aux soins vise à réguler les demandes de soins non progr
 - Valorisation des consultations réalisées à la demande du SAS en dehors de la patientèle du médecin traitant
 
 <!-- p. 77 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 La consultation réalisée sous 48 heures par le médecin correspondant autre que le médecin traitant sollicité par le médecin régulateur du Service d’accès aux soins, est valorisée par la majoration « SNP ». Lorsque le médecin accepte de prendre en charge le patient entre 19h et 21h sur demande de la régulation SAS, il peut facturer en sus de la cotation SNP, une nouvelle majoration « SHE » de 5 euros. Le nombre de majorations SNP facturées suite à régulation du SAS est limité à 20 par semaine et par médecin.
 
@@ -1676,7 +1601,6 @@ Le fonctionnement de la régulation libérale est organisé sous l’autorité d
 - Les consultations réalisées en urgence par le médecin traitant en réponse à une demande du centre de régulation des appels dans le cadre de l’aide médicale urgente La majoration d’un montant de 15 euros dénommée MRT (majoration médecin traitant régulation) valorise la consultation réalisée en urgence par le médecin traitant, quel que soit son secteur d’exercice, pour l’un de ses patients, dans les 48 heures suivant la demande du centre de régulation médicale des urgences pendant les horaires habituels de ses consultations. Le médecin doit pouvoir attester d’avoir été appelé par la régulation médicale. Cette majoration peut être facturée uniquement en cas de respect des tarifs opposables et n’est pas cumulable avec les autres majorations qui peuvent exister dans le cadre de la permanence des soins. Lorsque le médecin accepte de prendre en charge le patient entre 19h et 21h sur demande de la régulation médicale, il peut facturer en sus de la cotation MRT, une nouvelle majoration « SHE » de 5 euros.
 
 <!-- p. 78 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Les consultations réalisées par un médecin correspondant pour un patient adressé par son médecin traitant À La prise en charge par le médecin correspondant sollicité par le médecin traitant doit intervenir dans les 4 jours ouvrés suivants l’adressage par le médecin traitant À compter du 1er janvier 2026, la consultation du médecin traitant adressant le patient à un autre spécialiste pour une intervention dans les 4 jours ouvrés est valorisée par la majoration spécifique, dénommée MUT (Majoration d’Urgence du médecin Traitant). À compter du 1er janvier 2026, la consultation réalisée dans les 4 jours ouvrés par le médecin correspondant sollicité par le médecin traitant, le médecin urgentiste exerçant au sein d’un service d’urgence autorisé ou le médecin régulateur du Centre 15 est valorisée par la majoration spécifique dénommée MCU (Majoration Correspondant Urgence). Ce même délai s’applique à la consultation du psychiatre MCY prévue à l’article 15.2.4 de la NGAP. Les majorations et cotation ne sont pas cumulables avec les autres majorations applicables dans le cadre de la permanence des soins. Ces majorations et cotation ne peuvent être facturées qu’en cas de respect des tarifs opposables.
 
@@ -1691,7 +1615,6 @@ L’accès aux soins doit être garanti aux patients en dehors des heures ouvrab
 ### 3 L’arrêté du 20 avril 2011 relatif à la rémunération des médecins participant à la permanence des soins en médecine ambulatoire fixe un plancher des forfaits d’astreinte
 
 <!-- p. 79 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Des majorations d’actes spécifiques sont également applicables. Ainsi, lorsque le médecin - inscrit sur le tableau tenu par le conseil départemental de l’Ordre des médecins en son nom ou au titre de l’association de permanence des soins à laquelle il appartient - intervient à la demande du médecin chargé de la régulation ou du centre d’appel de l’association de permanence des soins, il facture ses actes à tarif opposable et bénéficie de majorations spécifiques (définies à l’annexe 1). Les partenaires conventionnels conviennent d’inscrire ces majorations dans la nomenclature générale des actes professionnels (NGAP) selon les règles suivantes :
 
@@ -1704,7 +1627,6 @@ Des majorations d’actes spécifiques sont également applicables. Ainsi, lorsq
 - Elles ne sont pas cumulables avec les rémunérations forfaitaires de régulation dans la même plage horaire. Les assurés bénéficient, pour les actes réalisés dans le cadre de la permanence des soins régulée, d’une dispense d’avance des frais.
 
 <!-- p. 80 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 50-2 : Les soins non programmés aux horaires de PDSA, hors régulation
 
@@ -1717,7 +1639,6 @@ Les consultations et visites non régulées, réalisées aux horaires de PDSA, b
 -détresse respiratoire ; - détresse cardiaque ; - détresse d'origine allergique ; - état aigu d'agitation ; - état de mal comitial ; - détresse d'origine traumatique - est de facto facturé dans les situations où l’intervention du médecin est suivie d’un passage aux urgences et/ou d’une hospitalisation. La modification du libellé de l’acte sera introduite au 1er janvier 2025. La CPN définit le cadre dans lequel certaines organisations de soins ambulatoires peuvent être éligibles à cette cotation après validation en CPL. Préalablement à l’examen en CPL, la caisse de rattachement de l’organisation échange avec l’ARS sur la cohérence du projet par rapport à l’organisation territoriale des soins.
 
 <!-- p. 81 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Article 50-3 : Les consultations à domicile en période de permanence des soins ambulatoire (PDSA) Afin de soutenir la réalisation de consultations à domicile (après régulation ou non) le tarif des visites aux horaires de PDSA est revalorisé de 6,50 euros le 1er janvier 2026 lorsqu’elles sont facturées à tarif opposable. L’entrée en vigueur des mesures est subordonnée à la modification préalable de la liste des actes et prestations définies à l’article L. 162-1-7 du code de la sécurité sociale.
 
@@ -1736,7 +1657,6 @@ Face aux difficultés d’accès aux soins spécialisés en raison d’une offre
 4Arrêté du 18 juin 2013 relatif aux montants et aux conditions de versement de l'indemnité forfaitaire aux médecins libéraux participant à la mission de permanence des soins en établissement de santé pris en application de l’article R. 6112-28 du code de la santé publique
 
 <!-- p. 82 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 53. Missions socles
 
@@ -1766,7 +1686,6 @@ Pour bénéficier des financements prévus par la présente convention, les ESS 
 - Périmètre médical : l’ESS traite de problématiques liées à une spécialité médicale et non d’une pathologie ; Articulation avec les structures existantes : l’ESS collabore avec les CPTS, les autres ESS et les DAC et son territoire ;
 
 <!-- p. 83 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Intégration des professionnels hospitaliers : l’ESS collabore avec les professionnels hospitaliers et formaliser ses liens avec les établissements de santé. À titre dérogatoire, il pourra être fait exception à ces seuils minimaux ou au principe d’unicité de spécialité en raison de circonstances particulières sous réserve de validation de la CPN.
 
@@ -1791,7 +1710,6 @@ La gouvernance de l’ESS est assurée par l’équipe de soins. Les acteurs de 
 Une déclaration, incluant la lettre d’intention, auprès de l’ARS et la ou les CPAM des territoires concernés doit être réalisée sur démarche simplifiée. L’ESS est réputée validée sauf avis contraire de l’ARS et/ou la CPAM dans un délai de 2 mois post réception du projet de santé. L’avis contraire est motivé sur la base de la non adéquation entre les critères du cahier des charges soumis par les porteurs et les critères conventionnels. Titre 6 : Engagements collectifs liés à l’accès aux soins
 
 <!-- p. 84 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 59. Observatoire conventionnel de l’accès aux soins
 
@@ -1810,7 +1728,6 @@ Les engagements conventionnels collectifs ont vocation à améliorer globalement
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Ajustement des courriers adressés aux médecins pour prendre des nouveaux patients territoire, y compris les jeunes installés, pour leur trouver une solution
 
@@ -1833,7 +1750,6 @@ Le choc d’attractivité attendu par cette convention doit être suivi d’effe
 Comme indiqué au 2eme objectif, la réponse aux besoins de la population passe par l’installation rapide de nouveaux médecins qui doit néanmoins s’accompagner d’une répartition plus homogène des médecins sur le territoire et donc d’un accroissement des installations dans les zones sous dotées. Aujourd’hui, seulement 11% des primo-installations se font en zone sous dense. Or, compte tenu, d’une part, de l’accroissement de l’étendue de ces zones avec le zonage 2022, et, d’autre part, d’une nombre encore peu élevé d’installations de médecins dans ces zones, proportionnellement à leur couverture territoriale, un rythme d’installations, dans ces zones, supérieur à celui observé au niveau national est une ambition nécessaire et raisonnable, soutenue par les mesures de la présente convention d’accompagnement à l’installation et au maintien durable dans ces zones, sur laquelle les partenaires conventionnels s’engagent.
 
 <!-- p. 86 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Les engagements de l’Assurance maladie Les engagements collectifs des médecins
 
@@ -1864,7 +1780,6 @@ Voir 5 5. Augmenter la file active moyenne des médecins libéraux Sur les objec
 ### libéraux
 
 <!-- p. 87 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Revalorisation, assouplissement et simplification du dispositif « assistants médicaux »
 
@@ -1901,7 +1816,6 @@ Bien que le médecin généraliste soit au cœur du parcours de soins, le recour
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 les patients adressés par les médecins traitants soient priorisés
 
@@ -1932,7 +1846,6 @@ La dynamique de signature des contrats d’aide à l’emploi d’un assistant m
 \8. Augmenter le nombre de médecins affiliés à l’OPTAM pour maîtriser le reste à charge des patients Outre l’accès physique et géographique aux soins, il est indispensable de lever les freins à l’accès financier aux soins des assurés sociaux. Pour ce faire, les partenaires conventionnels s’engagent à limiter les dépassements d’honoraires. Or, la dynamique moyenne d’adhésion à l’OPTAM a été de 5% par an en moyenne sur la période de la dernière convention. Il convient donc de maintenir la même ambition sur la période de la présente convention avec un OPTAM rénové.
 
 <!-- p. 89 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p089-t111 pages=89 -->
 | Les engagements de l’Assurance maladie | Les engagements collectifs des médecins libéraux |
@@ -1955,7 +1868,6 @@ Toute la population doit pouvoir avoir accès à une prise en charge des soins u
 ### Selon les dernières données du baromètre d’handifaction qui mesure en temps réel l’accès aux soins des personnes vivant avec un handicap, 28 % des répondants (plus de 11600 personnes) n'ont pas pu accéder aux soins dont ils
 
 <!-- p. 90 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 avaient besoin. 17 % ont subi un refus de soin et 28% abandonnent à l’issue de ce refus, 12% ont vu leur accompagnant être refusé par le soignant et enfin 62 % n’ont pas pu se faire soigner lorsqu'ils n'avaient pas de médecin traitant.
 
@@ -1990,7 +1902,6 @@ La levée des difficultés d’accès aux soins de ces assurés sociaux que ces 
 Ces engagements feront l’objet d’un suivi par indicateur qui seront publiés chaque trimestre. Des points d’étape réguliers, au minimum semestriels seront réalisés de manière à garantir que les évolutions constatées permettent d’atteindre ces engagements. Ces analyses seront partagées dans le cadre d’un observatoire conventionnel de l’accès aux soins. Cet observatoire sera mis en place au niveau national, placé sous l’égide de la commission paritaire nationale. L’objectif de cet observatoire est de :
 
 <!-- p. 91 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - suivre les indicateurs d’engagements collectifs partagés, en annexe 17 de la présente convention ;
 
@@ -1999,7 +1910,6 @@ Ces engagements feront l’objet d’un suivi par indicateur qui seront publiés
 - prendre collégialement toutes mesures correctives facilitant l’atteinte des engagements. Les indicateurs trimestriels et l’ensemble de ces travaux seront rendus publics. Une déclinaison locale en CPL sera également mise en place pour suivre et accompagner les dynamiques locales au plus près des enjeux du terrain, notamment pour répondre aux enjeux spécifiques de certains territoires (QPV, territoires ruraux…).
 
 <!-- p. 92 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 6 : Pertinence et qualité des soins
 
@@ -2034,7 +1944,6 @@ Des engagements communs et réciproques sont pris pour constituer des programmes
 - Réduction de la polymédication
 
 <!-- p. 93 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Conformité des prescriptions médicales aux indications thérapeutiques remboursables (ITR)
 
@@ -2065,7 +1974,6 @@ Des engagements communs et réciproques sont pris pour constituer des programmes
 - Renforcer les dispositifs de retour d’informations auprès des médecins :
 
 <!-- p. 94 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### o Partager avec l’ensemble des professionnels les référentiels de bonne pratique définis par la HAS et le ministère en charge de la santé et les informer des mises à jour ; o Informer les assurés et les médecins conventionnés sur les conditions de prise en charge et
 
@@ -2098,7 +2006,6 @@ Maladie, des délégués au numérique en santé, les entretiens confraternels).
 ## Article 61. Les 15 programmes de pertinence
 
 <!-- p. 95 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p095-t123 pages=95 -->
 |  | Champ |  | Programme |  | Ambition |  | Objectif |
@@ -2111,7 +2018,6 @@ Maladie, des délégués au numérique en santé, les entretiens confraternels).
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p096-t111 pages=96 -->
 |  | Analgésiques | Compte tenu des risques liés à la consommation d’opioïdes, limiter le recours aux analgésiques de niveau 2 à risque de dépendance, notamment en recourant à l’ordonnance sécurisée pour le tramadol | Diminuer de 10 % les volumes d’analgésiques de palier 2 prescrits et délivrés |
@@ -2125,7 +2031,6 @@ Maladie, des délégués au numérique en santé, les entretiens confraternels).
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p097-t111 pages=97 -->
 |  | Examens biologiques Ordonnance bizone Dépistages précoces | mode de transport à l’état de santé du patient, renforcer la pertinence de la prescription de transports en limitant le nombre de transports en ambulance et en généralisant la prescription de transports partagés lorsque l’état de santé du patient le permet Réduire drastiquement les remboursements d’examens biologiques inutiles en diminuant le nombre de ces actes dans le cadre d’une liste à définir entre les partenaires et qui contiendra au minimum la vitamine D, la T3/T4 en première intention sans résultat de TSH selon les recommandations HAS, le groupe sanguin en double détermination hors cadre de contexte transfusionnel avéré, la vitesse de sédimentation en première intention Renforcer le juste recours à l’ordonnance bizone pour les patients en ALD, laquelle distingue les soins liés à la pathologie chronique éligibles au remboursement à 100% Assurer le dépistage des maladies cardio-vasculaires et associées chez les personnes à risque, ainsi que le dépistage organisé des cancers, pour favoriser l’entrée précoce dans les parcours de soins | Réduire drastiquement les remboursements d’examens biologiques inutiles en diminuant d’au moins 80% le nombre de ces actes Renforcer le respect de l’ordonnance bizone [Près de 12 millions de personnes sont bénéficiaires du dispositif des ALD30] Les objectifs collectifs de dépistage sont les suivants : Dépistage du cancer du sein : 70 % Dépistage du cancer colorectal : 65 % Dépistage du cancer du col de l’utérus : 80 % Dépistage du diabète : 94 % Dépistage de la MRC : 70 % |
@@ -2134,7 +2039,6 @@ Maladie, des délégués au numérique en santé, les entretiens confraternels).
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ambition : Accroître la pertinence des prescriptions d’arrêts de travail et ralentir l’évolution du nombre de jours d’arrêts de travail indemnisés de 2 % par an en agissant auprès de l’ensemble des acteurs et des publics concernés (employeurs, assurés, prescripteurs). Identification des indemnités journalières comme un thème à retenir parmi les 15 priorités conventionnelles de pertinence. L’arrêt de travail est un élément de la stratégie thérapeutique au même titre que le médicament et les soins. Il peut tenir une place importante dans le parcours de soins et de vie du patient, l’objectif pour le système de santé étant de garantir un revenu au patient lorsqu’il n’est pas en mesure de travailler tout en luttant contre la désinsertion professionnelle, laquelle emporte des conséquences sanitaires et sociales. De ce fait, les parties conventionnelles décident d’aborder cette thématique en termes de renforcement de la pertinence de leur prescription et de valoriser leur action notamment au travers d’un objectif quantifié portant sur le ralentissement de l’évolution du nombre de jours d’arrêts de travail indemnisés par an. Les arrêts de travail représentent une assiette annuelle de dépense de près de 16 milliards d’euros. Ce poste de dépenses est particulièrement dynamique depuis plusieurs années avec +3,8% de croissance annuelle en moyenne pour les arrêts de travail maladie et AT-MP remboursés entre 2010 et 2022 et +5,7% pour l’année 2023. Cette tendance ne s’explique que partiellement par l’évolution de la démographie, de la population active et de la durée des carrières. De nombreux acteurs sont concernés par les enjeux de pertinence des arrêts de travail (prescripteurs libéraux et hospitaliers, assurés et entreprises) et devront donc être associés aux actions identifiées. L’existence de référentiels de « durée » d’arrêts de travail portant sur 67 motifs d’arrêts de travail, publiés entre mars 2010 et décembre 2017 après avoir été élaborés en s’appuyant sur une analyse des données de la littérature scientifique, en collaboration avec des sociétés savantes et la HAS, représentent autant d’outils indicatifs sur lesquels fonder la réflexion des actions conjointes d’amélioration de la pertinence.
 
@@ -2151,7 +2055,6 @@ Ambition : Accroître la pertinence des prescriptions d’arrêts de travail et 
 ### o Des actions renforcées d’information, d’accompagnement et de contrôle à l’endroit des employeurs et des assurés ; o Un accompagnement personnalisé dispensé par l’Assurance maladie sur le thème des arrêts de travail proposé à chaque médecin nouvellement installé sur un territoire (parcours pédagogique
 
 <!-- p. 99 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 d’une durée de 12 à 18 mois comprenant des temps d’échange avec un délégué de l’Assurance maladie, un praticien conseil ou encore un délégué numérique en santé de l’Assurance maladie).
 
@@ -2166,7 +2069,6 @@ dispositifs de MSO-MSAP (nombre de professionnels ciblés, sous-jacents statisti
 [^5]: 5 Pour le cancer du sein, l’Assurance maladie travaille à un accompagnement selon un double axe : un axe médical avec une information sur les prises en charge susceptibles d’agir sur les effets indésirables les plus fréquents liés au cancer et à ses traitements et un axe socio professionnel pour mettre en visibilité les acteurs et les dispositifs bénéfiques pour le maintien en emploi pendant ou après un cancer du sein. Dans les facteurs limitant le retour à l’emploi, sont identifiés des facteurs d’ordre médical comme le type de chimiothérapie, le lymphœdème, les troubles anxio dépressifs, l’asthénie, les effets secondaires des traitements physiques ou cognitifs, les douleurs dont des douleurs neuropathiques, les troubles du sommeil. Mais l’aspect médical n’est pas le seul obstacle. Les échanges avec des associations de patientes et de structures accompagnant vers la reprise au travail ont montré que même lorsque la femme est demandeuse du maintien en emploi pendant ou après un cancer du sein, il existe des obstacles d’ordre socio professionnel importants aussi bien du côté de l’assuré que de l’employeur : méconnaissance des différents acteurs et dispositifs du maintien en emploi, méconnaissance du cadre réglementaire pour le maintien du lien employeur salarié, méconnaissance des dispositifs d’aide possibles pour les travailleurs indépendants, etc...
 
 <!-- p. 100 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### déroulement de la procédure, modalités de recours, exceptions...) selon des modalités qui seront partagées lors d’un groupe de travail dédié avec les partenaires conventionnels. Que les engagements collectifs des médecins conventionnés sont :
 
@@ -2185,7 +2087,6 @@ Article 61-2 : Lutte contre l’antibiorésistance Ambition : Diminution de 25 %
 - Informer :
 
 <!-- p. 101 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### o Partager avec l’ensemble des professionnels les référentiels de bonne pratique et les avis de l’ANSM, et les informer des mises à jour ; o Mener des campagnes d’accompagnement sur les antibiotiques auprès des prescripteurs de
 
@@ -2222,7 +2123,6 @@ Article 61-3 : Réduction de la polymédication Ambition : Diminuer respectiveme
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p102-t111 pages=102 -->
 | Agents modifiant les lipides › Médicaments pour les troubles de l'acidité › Bétabloquants › Psycholeptiques | 3,6M › 3,3M › 2,8M › 2M |
@@ -2259,7 +2159,6 @@ o Coopérer avec le pharmacien lorsqu’il identifie un risque iatrogène au mom
 dans la « boîte à outil » mise en ligne sur Ameli.fr.
 
 <!-- p. 103 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Article 61-4 : Conformité des prescriptions médicales aux indications thérapeutiques relatives (ITR) Ambition : Utiliser les outils d’accompagnement à la prescription de l’Assurance maladie pour les molécules sélectionnées par le ministère. Pour pouvoir être disponible sur le marché, un médicament doit obtenir une autorisation de mise sur le marché (AMM) auprès des autorités sanitaires européennes ou françaises (EMA ou ANSM). Cette AMM correspond aux indications pour lesquelles le laboratoire a mené des études lui permettant d’attester d’une balance bénéfice/risque favorable. En vue de son admission au remboursement, le médicament est évalué par la Haute Autorité de santé (HAS) qui se positionne sur l’intérêt thérapeutique du produit au regard des alternatives thérapeutiques et sa place dans la stratégie thérapeutique. On parle alors d’indications thérapeutiques remboursables (ITR). Il peut y avoir une différence entre l’AMM d’un produit et ses ITR dès lors que l’évaluation menée par la HAS restreint les indications du produit compte tenu des résultats des études menées et des alternatives. Dans tous les cas, c’est le champ couvert par l’ITR d’un produit qui donne accès au remboursement et non le champ couvert par l’AMM. A titre d’exemple, on estime qu’un tiers des remboursements actuels de médicament de la classe des AGLP - 1 est hors ITR. Conformément aux engagements réciproques définis pour répondre aux enjeux globaux de pertinence et d’efficience en matière de conformité des prescriptions, les partenaires conventionnels décident : Que les engagements de l’Assurance maladie sont :
 
@@ -2286,7 +2185,6 @@ au moment de la dispensation, coopération facilitée par l’ordonnance numéri
 en démarrant avec le dispositif d’accompagnement à la prescription sur les AGLP-1.
 
 <!-- p. 104 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Article 61-5 : Développement des biosimilaires Ambition : Obtenir un taux de pénétration de l’ensemble des médicaments biosimilaires de 80% en ville en décembre 2025. Les médicaments biosimilaires sont similaires à un médicament biologique de référence dont le brevet et le procédé de fabrication sont tombés dans le domaine public. Les premiers médicaments biosimilaires sont apparus en 2006. Ces produits représentent un intérêt de santé publique en multipliant l’offre thérapeutique existante et économique du fait d’une tarification plus basse que les médicaments biologiques de référence. Ils sont sûrs et efficaces. Les médicaments biosimilaires et leurs médicaments biologiques de référence sont référencés dans la liste des groupes biologiques similaires mise à jour par l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) sur son site internet. En 2023, un taux de pénétration de 32% était observé en ville sur les produits pour lesquelles il existe un biosimilaire. Des niveaux élevés (> 80%) de pénétration des médicaments génériques et des médicaments biosimilaires constituent un enjeu majeur pour la soutenabilité du système de santé et notre capacité à financer un égal accès de tous à l’innovation thérapeutique. Les engagements réciproques pour répondre aux enjeux de pertinence et d’efficience de la prescription de biosimilaires. Conformément aux engagements réciproques définis pour répondre aux enjeux globaux de pertinence et d’efficience en matière de prescription de biosimilaires, les partenaires conventionnels décident : Que les engagements de l’Assurance maladie sont :
 
@@ -2309,7 +2207,6 @@ o Au sein d’une même classe privilégier les produits biosimilaires :
 - Modifier lors des renouvellements les prescriptions pour atteindre au global un taux de pénétration de biosimilaires de 80%. o Porter une attention particulière à la prescription des biosimilaires pour le traitement de la DMLA et sur les anti-TNF.
 
 <!-- p. 105 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 La pénétration des biosimilaires sera évaluée via la base Medic’AM.
 
@@ -2336,7 +2233,6 @@ Article 61-6 : Sécurisation du recours aux analgésiques de palier 2 Ambition :
 - Demander préalablement au patient s’il a déjà des boîtes de paracétamol avant de lui en prescrire.
 
 <!-- p. 106 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 61-7 : Renforcer la pertinence et dispensation des dispositifs médicaux dits « du quotidien »
 
@@ -2355,7 +2251,6 @@ Ambition : Garantir une juste prescription des CNO quand le besoin est avéré e
 Lors des consultations suivantes, la réévaluation doit être réalisée systématiquement et doit s’arrêter en cas de récupération d’un poids de forme et la reprise d’une alimentation suffisamment riche pour garantir un poids de forme. Article 61-7-2. Dispositifs d’autosurveillance de la glycémie
 
 <!-- p. 107 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ambition : lutter contre le gaspillage en garantissant une juste prescription du matériel d’autosurveillance de la glycémie pour les patients diabétiques de type 2 non traités par insuline en respectant le seuil réglementaire de 200 bandelettes par an en accord avec les recommandations de la HAS. L’autosurveillance de la glycémie fait partie intégrante de la prise en charge des patients diabétiques. Les objectifs de contrôle de la glycémie doivent être définis individuellement par le médecin en lien avec son patient. Elle n’est ni systématique ni identique pour tous les patients diabétiques. Conformément aux recommandations de la Haute Autorité de santé, chez certains patients diabétiques de type 2 non insulino-requérants (exclusion des patients diabétiques de type 2 sous insuline, des patients diabétiques de type 1 et de la présence d’un diabète gestationnel), l’autosurveillance glycémique n’est pas systématiquement pluriquotidienne. L’arrêté du 25 février 2011 définit ainsi le plafond de prise en charge des bandelettes glycémiques nécessaires à l’autosurveillance pour les patients diabétiques de type 2 non insulino-requérants à 200 unités par an. Les engagements de l’Assurance maladie pour répondre aux enjeux de pertinence et d’efficience de la prescription de dispositifs d’auto-surveillance de la glycémie sont les suivants :
 
@@ -2376,7 +2271,6 @@ Ambition : lutter contre le gaspillage en garantissant une juste prescription du
 Ambition : Diminuer les volumes remboursés de pansements techniques prescrits en post-opératoire de 5 % dès 2025. L’utilisation importante et en première intention de pansements dits « techniques » sur des plaies non compliquées est en contradiction avec les recommandations émises en 2022 par la Haute Autorité de Santé pour l’utilisation des pansements pour plaies suturées, à la suite d’une intervention chirurgicale et représente donc un surcoût inutile pour l’Assurance maladie. Un fort gaspillage est de surcroît constaté par les infirmiers libéraux qui changent les pansements des patients et doivent adapter le matériel prescrit en conséquence.
 
 <!-- p. 108 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Les engagements de l’Assurance maladie pour améliorer la pertinence du recours aux pansements sont les suivants :
 
@@ -2407,7 +2301,6 @@ Article 61-8 : Pertinence des traitements pour apnée du sommeil Ambition : En c
 - Utiliser la nouvelle DAP dématérialisée pour la prescription de la PPC.
 
 <!-- p. 109 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Article 61-9 : Pertinence des prescriptions d’inhibiteurs de la pompe à protons (IPP) Ambition : Diminuer de 20 % chez l’adulte et limiter chez l’enfant les prescriptions aux seules indications recommandées par la Haute Autorité de santé. En 2020, d'après la HAS, 16 millions de patients avaient reçu un IPP soit environ 1/4 de la population. Plus de 50 % des usages ne seraient pas justifiés (fiche BUM HAS). Ces traitements sont souvent prescrits de manière trop systématique ou pour des durées trop longues. Au-delà de représenter des dépenses supplémentaires pour l’Assurance maladie, cette utilisation peut entrainer des effets indésirables pour les patients dont les patients pédiatriques. Les engagements de l’Assurance maladie pour la pertinence des prescriptions d’IPP sont les suivants :
 
@@ -2434,7 +2327,6 @@ o Limiter les renouvellements si non nécessaires et déprescrire dès que possi
 Article 61-10 : Diminution des actes d’imagerie redondants Ambition : Diminuer les actes d’imagerie redondants voire inutiles et améliorer la pertinence des demandes. En 2023, l’imagerie médicale représente plus de de 5 milliards d’euros de dépenses pour l’Assurance maladie, dont un tiers de cette dépense est imputable aux forfaits techniques des examens en coupe (scanner, IRM, TEP). Les actes d’échographies se développent par ailleurs fortement en dehors des spécialités classiques réalisant ces examens, atteignant près de 44% des dépenses d’imagerie hors forfaits techniques (et 13% des dépenses de la CCAM). Enfin, la dynamique des dépenses s’est ainsi accrue de plus de 200M€ à fin 2023 par rapport au tendanciel de ces dernières années (hors rattrapage lié à la pandémie Covid-19). Les engagements de l’assurance maladie pour la pertinence des demandes d’imagerie sont les suivants :
 
 <!-- p. 110 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Informer :
 
@@ -2469,7 +2361,6 @@ Santé » et le DMP, avant chaque demande d’imagerie. Par ailleurs, et au-del�
 Article 61-11 : Qualité des prescriptions des actes infirmiers Ambition : Accompagner un accroissement de la qualité des prescriptions des actes infirmiers comme le renseignement des informations nécessaires à la bonne exécution de la prescription et la validation des BSI. Les actes infirmiers représentent une assiette annuelle de dépense de plus de 9 milliards d’euros en 2022, 64% des honoraires étant consacrés aux actes eux-mêmes, 18% aux déplacements et 15% aux majorations.
 
 <!-- p. 111 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les prescriptions de soins infirmiers nécessitent de la part des prescripteurs une grande précision quant aux actes demandés (notamment injection, pansement, administration et surveillance d’une thérapeutique, surveillance et observation, actes de surveillance du diabète, perfusion, …). Parallèlement, les infirmiers libéraux qui exécutent les prescriptions de soins doivent pouvoir justifier la réalisation effective de leurs actes, au risque d’être redevables d’indus auprès de l’Assurance maladie. Dans ce contexte, les infirmiers libéraux peuvent être amenés à demander la réécriture des ordonnances pour davantage de précision, occasionnant ainsi une charge administrative supplémentaire pour les médecins comme pour les infirmiers, de la perte de temps, et dans les situations les plus complexes, peuvent occasionner des retards de prise en charge. Le bilan de soins infirmiers (BSI) permet à l’infirmier, à la suite d'une prescription de soins pour dépendance, de faire une évaluation de l’état de santé du patient dépendant afin d’établir un plan de soins infirmiers personnalisé. Depuis le 1er janvier 2022, l’outil BSI est étendu à l’ensemble des patients dépendants, quel que soit leur âge et il est devenu facturable depuis le 3 octobre 2022. Les engagements de l’Assurance maladie pour améliorer la qualité des prescriptions d’actes infirmiers sont les suivants :
 
@@ -2494,7 +2385,6 @@ o Valider systématiquement les bilans de soins infirmiers de ses patients ; o R
 Article 61-12 : Pertinence et qualité de la prescription de transport Ambition : Au regard de l’impact environnemental et économique des transports sanitaires, renforcer la pertinence de la prescription de transports en fonction de l’état de santé du patient en limitant le nombre de transports en ambulance et en facilitant le recours au transport partagé lorsque l’état de santé du patient le permet. Les dépenses de transport représentent une assiette annuelle de dépense de près de 5 milliards d’euros. Ce poste de dépenses est particulièrement dynamique depuis plusieurs années avec une accentuation plus marquée en 2022 et 2023 avec des augmentations respectives de +7,5% et de +9,3%.
 
 <!-- p. 112 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le tiers de ces dépenses transports sont liées à des prescriptions réalisées par des prescripteurs libéraux. Parmi les prescriptions de libéraux, 58% des montants remboursés correspondent à des prescriptions de généralistes. Le mode de transport prescrit est le levier le plus puissant, car selon que le transport est assuré en transports en commun, en transport assis professionnalisé, ou en transport couché en ambulance, les dépenses engagées par la collectivité varient respectivement dans des rapports de 1, 4 et 10. De plus, le transport représente 9 %, des émissions de gaz à effet de serre du système de santé, dont il faut maitriser les évolutions. De nombreux acteurs sont concernés par les enjeux de pertinence sur la thématique du transport (prescripteurs libéraux et hospitaliers, effecteurs du transport, assurés, …) et seront donc associés aux actions identifiées. Les engagements de l’Assurance maladie pour répondre aux enjeux de pertinence et d’efficience des prescriptions de transport sont les suivants :
 
@@ -2519,7 +2409,6 @@ o En prescrivant le mode de transport adapté à l’état de la santé du patie
 ### o En respectant le règle de la prescription du transport le moins onéreux compatible avec l’état de santé du patient ; o Ne prescrire une ambulance que dans les seuls cas où est nécessaire un brancardage, un transport en position allongée ou semi-assise, une surveillance particulière ou dans des conditions d'asepsie ; o Orienter les patients pouvant se déplacer sans assistance vers l’utilisation d’un véhicule personnel ou des transports en commun ; o Encourager le transport partagé (sauf exception liée à l’état de santé du patient).
 
 <!-- p. 113 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Respecter le cadre de qualité technique des prescriptions avec la systématisation progressive des prescriptions de transport au format dématérialisé permettant ainsi de favoriser la lutte contre les abus et la fraude en s’assurant de la cohérence entre la prescription et la prestation réellement facturée.
 
@@ -2554,7 +2443,6 @@ mésusage très important est constaté :
 - Respecter le principe de sobriété des prescriptions o Éviter les actes inutiles dans les indications non recommandées par la HAS (voir ci-dessus).
 
 <!-- p. 114 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### o Veiller à la non-redondance des prescriptions (consultation du DMP du patient, envoi au MT via la
 
@@ -2581,7 +2469,6 @@ Article 61-15 : Dépistage précoce des maladies cardio-vasculaires et des cance
 - la systématisation du repérage et du dépistage des pathologies chroniques cardiovasculaires et associées selon les recommandations de la HAS (exemples : repérage du diabète par FINDRISK et dépistage par glycémie à jeun, dépistage de la MRC par créatininémie et ratio albuminurie/créatininurie, …) ;
 
 <!-- p. 115 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - le renforcement des actions d’information et d’accompagnement visant à faire bénéficier l’ensemble des patients éligibles aux dépistages organisés des cancers (colorectal, sein, col de l’utérus). Les engagements de l’Assurance maladie pour améliorer le dépistage des pathologies chroniques :
 
@@ -2624,7 +2511,6 @@ Article 61-15 : Dépistage précoce des maladies cardio-vasculaires et des cance
 - Utiliser les outils et informations mis à disposition par l’Assurance maladie, notamment les outils de diagnostic territorial, les listes de patients non dépistés, les informations sur les patients ;
 
 <!-- p. 116 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - Assurer la pertinence des prescriptions dans le respect des recommandations HAS, notamment en prenant en compte l’historique de consommation de soins et les données médicales disponibles dans Mon Espace Santé pour chaque patient.
 
@@ -2649,7 +2535,6 @@ L’objectif du dispositif est de limiter la consommation d’IPP dans les situa
 - chez le patient de plus de 65 sous prescription d’IPP et consommant sur une durée de plus de 8 semaines sans justification particulière. L’intéressement à la dé-prescription prévoit le partage, entre les médecins concernés et l’Assurance maladie, des économies générées par la mise en conformité des prescriptions d’IPP avec les indications médicales et les référentiels de bon usage pour cette classe thérapeutique.
 
 <!-- p. 117 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Ce dispositif entre en vigueur au 1er janvier 2025 et prendra fin 3 ans après son démarrage. Le dispositif pourra être renouvelé au regard des résultats après avis de la CPN. Les modalités pratiques du dispositif sont détaillées à l’annexe 18.
 
@@ -2664,7 +2549,6 @@ Afin de favoriser la prise en charge des patients souffrant d’insuffisance car
 -Nombre de patient en ALD 5 pour IC : 250 € si supérieur à 40 patients en 2026 (50 en 2027 et 60 en 2028) ; - Part des patients ALD 5 pour IC vus au moins une fois par an : si supérieur à 50 % ; - Part de patients ALD 5 vus dans les 2 mois en sortie d’hospitalisation si supérieur à 50 % ; - Nombre de patients mis en télésurveillance suite à hospitalisation pour IC : si supérieur au seuil de 5 patients. Cette rémunération est calculée au 31/12/n de chaque année et versée en n+1. La CPN sera chargée notamment de déterminer les règles de calcul des indicateurs, préciser les objectifs et les seuils minimaux à atteindre. Des réflexions sur l’intégration d’autres indicateurs pourraient également être menées dans ce cadre. Cette rémunération entre en vigueur à compter du 1er janvier 2026.
 
 <!-- p. 118 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les partenaires conventionnels conviennent que l’accompagnement d’autres pathologies pourront faire l’objet d’une valorisation par l’Assurance Maladie.
 
@@ -2685,7 +2569,6 @@ Afin d’accompagner la baisse de l’empreinte carbone des médecins convention
 - Les médicaments pris en compte dans le calcul l’indicateur Seuls les médicaments dont les prescriptions initiales ont été effectuées à au moins 50% par des omnipraticiens libéraux conventionnés entre octobre 2022 et septembre 2023 sont intégrés dans l’indicateur. Une prescription d’un médicament à un patient est considérée comme une prescription initiale lorsqu’aucun autre médecin, libéral ou salarié d’un centre de santé ou d’un établissement hospitalier, n’a déjà prescrit à ce patient un même médicament dans les six mois précédents cette prescription. Sont considérées comme des prescriptions d’un même médicament, les prescriptions portant sur des médicaments appartenant à la même classe ATC niveau 5, c’est-à-dire par substance chimique. Les vaccins sont exclus de l’indicateur. Les médicaments intégrés dans l’indicateur doivent avoir été délivrés en officine de ville et avoir donné lieu à un remboursement par l’Assurance maladie. Seules les dispensations issues des prescriptions par le médecin traitant à sa patientèle médecin traitant sont prises en compte dans l’indicateur. Sont donc exclues les dispensations issues des prescriptions faites par un autre médecin que le médecin traitant.
 
 <!-- p. 119 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 68. Méthodologie de calcul du ratio de sobriété annuel
 
@@ -2708,7 +2591,6 @@ En année N, pour souligner l’investissement en faveur de la sobriété des pr
 - avec un ratio de sobriété compris entre le 3e et le 6e décile en année N et dont le ratio de sobriété a diminué d’au moins 10% entre l’année N-1 et l’année N. Le bonus versé pour chaque médecin bénéficiaire est égal à 1 000 € multiplié par un coefficient de pondération. Ce coefficient est égal, pour chaque médecin au titre de l’année N, au rapport entre l’effectif de la patientèle médecin traitant de ce médecin prise en compte dans le calcul du ratio de sobriété et l’effectif moyen de la patientèle médecin traitant pour l’ensemble des médecins généralistes concernés par l’indicateur. Ce dispositif entrera en vigueur en 2025 avec un premier versement du bonus en 2026 au titre de l’année 2025, en lien avec les prescriptions de médicaments des années 2024 et 2025 en date de remboursement.
 
 <!-- p. 120 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Titre 4 : Formation professionnelle et groupes d’amélioration des pratiques
 
@@ -2729,7 +2611,6 @@ Les modalités de mise en place des groupes d’amélioration des pratiques (GAP
 Les parties signataires conviennent de la mise en œuvre d’un observatoire national conventionnel de la pertinence et de la qualité des soins.
 
 <!-- p. 121 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Cet observatoire qui se réunira, a minima deux fois par an dans le cadre de la CPN, aura vocation à :
 
@@ -2760,7 +2641,6 @@ Dans le cadre des modifications de la nomenclature portée par la présente conv
 Dans le cadre de la valorisation de l’activité clinique du médecin, les tarifs indiqués dans les articles de ce chapitre sont ceux applicables en Métropole, et désignés en Annexe 1 qui comprend les tarifs applicables dans les autres départements.
 
 <!-- p. 122 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 74. La consultation de référence
 
@@ -2789,7 +2669,6 @@ Reconnaissant la spécificité des prises en charge de certaines spécialités e
 - La consultation de référence des psychiatres et des neurologues (code spécialité 17, 32, 33 ou 75) est revalorisée à 50€ puis à 52 € au 1er juillet 2025 (soit 55€ puis 57 € au 1er juillet 2025 en association avec la MCS) ;
 
 <!-- p. 123 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - La consultation de référence des gynécologues médicaux (code spécialité 70 ou 79) est revalorisée à 32 € puis 35 € au 1er juillet 2025 (soit 37 € puis 40 € au 1er juillet 2025 en association avec la MCS) ;
 
@@ -2820,7 +2699,6 @@ Lorsqu’à l’occasion d’une consultation, le médecin correspondant a factu
 Article 76. Les consultations de l’enfant
 
 <!-- p. 124 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### 1 -Les examens obligatoires de l’enfant
 
@@ -2847,7 +2725,6 @@ La majoration NFP (prévue à l’article 14.6.1 de la NGAP) sera exclusivement 
 Les majorations MEP et NFE (prévues à l’article 14.6.3 de la NGAP) sont supprimées à la date d’entrée en vigueur des mesures tarifaires mentionnées supra.
 
 <!-- p. 125 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Compte tenu de la suppression de ces majorations, les codes spécifiques pour les consultations à distance des enfants sont créées pour les pédiatres exerçant en secteur à tarif opposable ou ayant adhéré à l’option pratique tarifaire maîtrisée ou en secteur à honoraires différents lorsque la consultation ou la visite est facturée à tarif opposable : la téléconsultation  des enfants de 0 à moins de 2 ans sera facturée avec le code TCH ;  la téléconsultation des enfants de 2 ans à moins de 6 ans sera facturée avec le code TCK ; la téléconsultation pour les 6 ans et plus sera facturée avec le code TCS à tarif identique à celle du médecin spécialiste hors psychiatrie, neurologie et gynécologie médicale.
 
@@ -2876,7 +2753,6 @@ Soucieux de prendre en compte la spécificité des prises en charge des médecin
 le psychiatre, définies à l′article 15.2.4 de la NGAP sont valorisées à 23€ puis à 25 € au 1er juillet 2025.
 
 <!-- p. 126 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 78. Les consultations spécifiques de prise en charge de patients présentant une situation clinique très complexe [Consultations très complexes]
 
@@ -2911,7 +2787,6 @@ Une consultation avec remplissage du dossier pour l’obtention de l’allocatio
 ### Dans le cadre de la prise en charge des patients en fin de vie, le médecin traitant du patient pourra réaliser une consultation à destination de l’un des aidants via la cotation MIS définie à l’article 15. 9 – Consultations et
 
 <!-- p. 127 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 majorations très complexes de la NGAP pour définir un parcours d’accompagnement. Les modalités de recours à cette majoration seront définies par décision de l’UNCAM au regard de la réglementation en vigueur.
 
@@ -2948,7 +2823,6 @@ Par ailleurs, dans une logique de gradation de l′expertise rendue il est propo
 ### Le rôle d’expertise de second recours des pédiatres est reconnu par la création d’une consultation de recours CEP valorisée à 60€ le 1er juillet 2025, à tarif opposable, sur adressage écrit du service de protection maternelle et
 
 <!-- p. 128 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 infantile (PMI), de la médecine scolaire, d'une sage-femme, d’un orthophoniste ou d’un orthoptiste. Le pédiatre fait un retour écrit au demandeur et, au médecin traitant.
 
@@ -2983,7 +2857,6 @@ indemnités kilométriques prévues à l′article 13 de la NGAP sont revaloris�
 caractère d′« île-montagne », les partenaires conviennent que l′ensemble du territoire de la Collectivité de Corse bénéficie des dispositions applicables aux communes relevant de la loi Montagne le 01 janvier 2026.
 
 <!-- p. 129 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 81. La surveillance médicale des patients en établissements
 
@@ -3012,7 +2885,6 @@ lorsque le passage en service d′urgence est suivi d′une hospitalisation du p
 réglementaire et afin de renforcer l′activité d′urgentiste au sein des structures, les partenaires conventionnels souhaitent revaloriser les tarifs de ces consultants, tenant compte également des revalorisations portées par la présente convention. Aussi, leurs tarifs sont revalorisés à 35 € puis à 40€ au 1 juillet 2025 pour les U03 et à 48 € puis à 50€ au 1er juillet 2025 les U45.
 
 <!-- p. 130 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Par ailleurs, reconnaissant la lourdeur de la prise en charge de certains patients, il est prévu la création d′une majoration MVU de la consultation lorsque le passage est suivi de l’hospitalisation du patient de plus de 75 ans qui
 
@@ -3047,7 +2919,6 @@ Un suivi régulier des différentes mesures mises en place pour les spécialité
 ## Article 84. Révision, rénovation de la CCAM
 
 <!-- p. 131 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Les partenaires conventionnels soulignent leur soutien à la révision de la CCAM portée par le Haut Conseil des
 
@@ -3070,7 +2941,6 @@ La fin des travaux techniques marquée par une réunion de conclusion sera prév
 ### Livre II de la liste des actes et prestations, mentionnée à l′article L. 162-1-7 du code de la sécurité sociale, en avance
 
 <!-- p. 132 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 de phase et à tarification inchangée, les actes redécrits et validées par le HCN afin d′anticiper les évolutions de pratiques de cotation.
 
@@ -3093,7 +2963,6 @@ spécialités médicales ayant une forte dominante technique. Sans attendre la r
 ### Article 85-2 : Réajustement des tarifs des actes de radiothérapie
 
 <!-- p. 133 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les partenaires conventionnels conviennent d’ajuster les honoraires de certains actes compte tenu de l’évolution des techniques et des coûts. Ils décident de baisser de 5% au 1er janvier 2025 les tarifs de l’ensemble des actes de traitement par irradiation y compris les actes de préparation et à l’exclusion des actes de curiethérapie.
 
@@ -3122,7 +2991,6 @@ Le déploiement de la télémédecine (téléexpertise et téléconsultation) pa
 ### Article 87-1 : Champ d’application de la téléconsultation
 
 <!-- p. 134 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 La consultation à distance réalisée entre un patient et un médecin dit « téléconsultant » est définie comme suit (article 14.9.3 de la NGAP) : « est entendue comme téléconsultation, la consultation à distance réalisée entre un médecin, dit « téléconsultant », quel que soit son secteur d’exercice et sa spécialité médicale, et un patient, ce dernier pouvant, le cas échéant, être assisté par un autre professionnel de santé. » L’opportunité du recours à la téléconsultation est appréciée au cas par cas par le médecin.
 
@@ -3151,7 +3019,6 @@ La téléconsultation doit être effectuée dans le respect du principe de terri
 - patients recourant à une spécialité en accès direct spécifique ;
 
 <!-- p. 135 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - patients ne disposant pas de médecin traitant désigné ou dont le médecin traitant n’est pas disponible dans le délai compatible avec leur état de santé ;
 
@@ -3178,7 +3045,6 @@ L’alternance nécessaire de consultation présentielle et téléconsultation n
 La prise en charge de patients, exclusivement en téléconsultation, pourrait porter atteinte aux exigences déontologiques de qualité, de sécurité et de continuité des soins. L’activité de consultation d’un médecin ne peut ainsi pas être majoritairement exercée à distance. Les partenaires conventionnels s’accordent pour considérer un seuil maximal d’actes réalisés en téléconsultation à hauteur de 20% du volume d’activité globale conventionnée du médecin, sur une année civile. Pour les psychiatres, ce seuil est porté à 40%.
 
 <!-- p. 136 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 N’entrent pas dans le champ de l’encadrement de l’activité réalisée à distance, les téléconsultations du médecin traitant auprès de sa patientèle médecin traitant, ni les téléexpertises. Des exceptions à ce seuil maximal d’actes, notamment pour les médecins retraités, pourront être décidées en CPN. Ces seuils s’appliquent à titre individuel aux médecins salariés des plateformes de téléconsultations.
 
@@ -3199,7 +3065,6 @@ L’acte de téléconsultation doit faire l’objet d’un compte rendu établi 
 ### Article 88-3 : Modalités de facturation de l’acte de téléconsultation L’acte de téléconsultation est valorisé dans le respect des règles de facturation prévues à l’article 14.9.3 de la NGAP.
 
 <!-- p. 137 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Les données nécessaires à la facturation sont les suivantes :
 
@@ -3226,7 +3091,6 @@ L’ensemble des patients peut a priori bénéficier de téléexpertise. Les pat
 - la confidentialité des échanges entre les médecins ;
 
 <!-- p. 138 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - la sécurisation des données transmises (confidentialité, protection des données personnelles, etc) et la traçabilité de la facturation des actes réalisés ;
 
@@ -3245,7 +3109,6 @@ L’acte de téléexpertise doit faire l’objet d’un compte rendu, établi pa
 ## Article 91. Les modalités de facturation de l’acte de téléexpertise
 
 <!-- p. 139 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 91-1 : Les modalités de facturation de l’acte de téléexpertise Les données nécessaires à la facturation sont les suivantes :
 
@@ -3262,7 +3125,6 @@ En l’absence de possibilité d’utiliser la carte vitale du patient, la factu
 Le non-respect des conditions de réalisation ou de facturation des actes de télémédecine telles que définies dans la présente convention ou de la règle selon laquelle l’activité de téléconsultation d’un médecin ne peut pas être majoritairement exercée à distance est susceptible d’enclencher la procédure de sanction conventionnelle et pourra donner lieu à la récupération des sommes indûment versées au titre des téléconsultations réalisées au-delà du seuil susvisé, dans le respect du contradictoire et après avertissement du professionnel.
 
 <!-- p. 140 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 8 : Dispositif collectif de rémunération forfaitaire
 
@@ -3289,7 +3151,6 @@ Le périmètre du paiement forfaitaire inclut les consultations et visites médi
 Seuls les patients de la patientèle médecin traitant au 31/12 de l’année N pourront être intégrés dans le paiement forfaitaire collectif. La file active en dehors de la patientèle concernée par le paiement par forfait collectif reste dans le cadre du paiement à l’acte. Le paiement forfaitaire s’applique à l’ensemble de la patientèle médecin traitant. Un cahier des charges viendra préciser la possibilité de restreindre ce paiement à une sous-population de patients médecin traitant en fonction de critères objectifs et mesurables dans les données médico-administrative de l’Assurance maladie.
 
 <!-- p. 141 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 93-3 : Les principes pour le calcul de la rémunération des structures
 
@@ -3300,7 +3161,6 @@ Chaque structure participante se voit verser une rémunération globale en rempl
 Le directeur général de l’UNCAM définit le cahier des charges après avoir recueilli l’avis de la CPN médecins avant la fin d’année 2024. La commission rend son avis dans un délai d’un mois à compter de sa saisine. À défaut d’avis dans ce délai, l’avis de la CPN est réputé rendu. Les cabinets de groupe et les maisons de santé pluridisciplinaires souhaitant mettre en œuvre le paiement forfaitaire dans leur structure devront se signaler auprès de leur CPAM de rattachement en répondant à ce cahier des charges. Le cahier des charges précisera les critères d’éligibilité des structures, les modalités de calcul du paiement forfaitaire, de gestion de ce paiement aux professionnels de santé ainsi que les modalités de sortie en cours d’expérimentation.
 
 <!-- p. 142 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 9 : Les pratiques éco-responsables et durables
 
@@ -3311,7 +3171,6 @@ Parce que les enjeux écologiques sont des enjeux de santé, la présente conven
 - la prévention des risques environnementaux et la promotion de la santé environnementale par le médecin auprès de ses patients. Les partenaires conventionnels partagent la nécessité de voir l’ensemble des acteurs du système de santé se former aux enjeux de la transformation écologique du système de santé, de la santé environnementale et de l’adaptation aux changements climatiques. D’une part, les partenaires conventionnels conviennent de mettre en place des dispositifs répondant à un besoin de santé publique tout en s’inscrivant dans une démarche de sobriété environnementale et de décarbonation du système de santé. Ainsi, les partenaires conventionnels conviennent de développer l’ecoprescription, de rechercher et mettre en œuvre toutes les actions de pertinence notamment s’agissant des prescriptions de produits de santé, d’actes médicaux, des prescriptions de transports ou encore des arrêts de travail. Dans cette même optique de réduction des émissions de gaz à effet de serre, l’Assurance maladie propose également d’évaluer l’impact de la télésanté sur les déplacements des patients et des médecins afin d’identifier les situations dans lesquelles son développement pourrait être accentué. D’autre part, les partenaires conventionnels proposent de lancer un groupe de travail pour la construction d’une démarche écoresponsable du cabinet permettant de valoriser de manière graduée l’engagement environnemental du professionnel et de son équipe. Ce dispositif permettrait au médecin de s’inscrire dans une démarche progressive d’intégration des enjeux environnementaux dans sa pratique quotidienne, qu’il s’agisse de la gestion de son cabinet comme des soins dispensés aux patients. Par ailleurs, la présente convention souhaite affirmer le rôle incontournable des médecins en matière de prévention des risques environnementaux en intégrant la santé environnementale au contenu de leurs consultations. Pour les appuyer, l’Assurance maladie s’engage à mettre à disposition des médecins des contenus informatifs et données pratiques. En complément, les partenaires conventionnels s’engagent à la co-construction de supports d’information et de sensibilisation à destination du grand public. L’Assurance maladie s’engage également à mettre à disposition des médecins des outils leur permettant notamment de s’approprier facilement les pratiques de soins écoresponsables qui auront été recensées et validées dans le cadre des travaux menés en 2024 avec le Ministère et l’ANAP. Les modalités de mise en œuvre de ces engagements seront définis dans le cadre de groupes techniques conventionnels et feront l’objet d’un avenant à la présente convention.
 
 <!-- p. 143 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 10 : Dispositions sociales Titre 1 : La participation au financement des cotisations sociales des médecins de secteur 1
 
@@ -3326,7 +3185,6 @@ En application du 5° de l’article L. 162-14-1 du code de la sécurité social
 Le montant de la participation de l’Assurance maladie au financement des cotisations dues par les médecins sur les revenus conventionnés nets de dépassements d’honoraires est assis sur le montant total des revenus tirés de l’activité conventionnée multiplié par le taux d’honoraires sans dépassement défini ci-après.
 
 <!-- p. 144 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le taux d’honoraires sans dépassement est calculé pour chaque professionnel en rapportant le montant total des honoraires tirés de l’activité conventionnée déduction faite des dépassements d’honoraires au montant total des honoraires tirés de l’activité conventionnée. Le montant de la participation est ensuite calculé en appliquant à cette assiette les taux de cotisations prises en charge définis à la section suivante.
 
@@ -3350,7 +3208,6 @@ La participation de l’Assurance maladie au financement des cotisations dues pa
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p145-t147 pages=145 -->
 - **Titre** : La participation de l’Assurance maladie au financement des cotisations dues par les médecins au titre des cotisations vieillesse du régime de base est fixée de la manière suivante :
@@ -3381,7 +3238,6 @@ Une aide financière conventionnelle à destination des médecins installés en 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 <!-- tableau id=p146-t111 pages=146 -->
 | ou adoption | 3 100 € / mois | 2 325 € / mois | 1 550 € / mois | 2 066 € / mois | 1 550 € / mois | 1 033 € / mois |
@@ -3402,7 +3258,6 @@ Une aide financière conventionnelle à destination des médecins installés en 
 L’aide est versée le mois suivant le début de l’arrêt de travail, selon la durée légale du congé et dans la limite de 3 mois. Elle est versée en une seule fois pour le congé paternité au titre des 25 jours et chaque mois pour le congé maternité et adoption. Elle vient en complément des autres prestations perçues au titre de la protection sociale comme les indemnités journalières.
 
 <!-- p. 147 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 11 : Vie conventionnelle et sanctions Titre 1 : Instances paritaires conventionnelles (CPN, CPR, CPL)
 
@@ -3431,7 +3286,6 @@ Les parties signataires affirment leur attachement à une gestion paritaire de l
 -de la section professionnelle ; - des praticiens de la section sociale. Afin d’assurer la parité, les praticiens de la section sociale se répartissent le même nombre de voix que les praticiens de la section professionnelle.
 
 <!-- p. 148 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 La commission se réunit en « formation médecins » lorsqu’il s’avère nécessaire d’entendre un médecin sur sa pratique ou d’examiner des documents comportant des informations à caractère médical concernant des assurés.
 
@@ -3470,7 +3324,6 @@ La CPN a pour rôle le suivi, l’orientation et la coordination des actions nat
 ### Article 101-2 : Rôle et missions de la Commission paritaire régionale (CPR) La CPR est chargée de la coordination de la politique conventionnelle au niveau de la région. Ses missions sont les suivantes :
 
 <!-- p. 149 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - organiser une concertation régulière sur le plan régional entre les caisses et les représentants des médecins concernant l'application de la convention (la CPR est notamment informée des travaux des instances locales de la région) ;
 
@@ -3513,7 +3366,6 @@ Le CTPPN est composé :
 - d’une section professionnelle composée de 6 représentants titulaires (3 généralistes et 3 spécialistes autres que généralistes) et, le cas échéant, de 6 suppléants désignés par les organisations syndicales représentatives signataires ;
 
 <!-- p. 150 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - d’une section sociale composée d’un nombre de représentants de l’UNCAM égal au nombre de membres de la section professionnelle. Sous réserve de son adhésion à la convention médicale, participe également, à titre consultatif un représentant titulaire (et en cas d’absence un représentant suppléant) de l’UNOCAM. Le CTPPN peut recourir à la compétence de conseillers techniques sur les sujets requérant leur compétence.
 
@@ -3550,7 +3402,6 @@ En cas de non-respect par le médecin des règles organisant ses rapports avec l
 - la non inscription, de façon répétée, du montant des honoraires perçus dans la facturation du médecin, au sens de la présente convention et de la réglementation ;
 
 <!-- p. 151 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 - le non-respect, de façon répétée, des dispositions de l’article L. 162-1-7 du code de la sécurité sociale ;
 
@@ -3595,7 +3446,6 @@ En cas de sursis, la sanction de déconventionnement peut être rendue exécutoi
 L’ensemble de la procédure est réalisé par la caisse de rattachement du médecin pour son compte et celui de l’ensemble des caisses des régimes membres de l’Uncam.
 
 <!-- p. 152 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 105. Procédure préalable d’échanges contradictoires
 
@@ -3620,7 +3470,6 @@ Lorsque la CPAM de rattachement du médecin constate un non-respect par le méde
 - le délai maximal d’un mois laissé au médecin pour adresser ses observations écrites ou demander à être entendu par le directeur de la caisse ou son représentant ainsi que, s’il le souhaite, un praticien-conseil du service médical. Le médecin dispose d’un délai d’un mois à compter de la réception du relevé de constatation pour transmettre ses observations écrites au directeur de la caisse ou demander à être entendu. En cas d’observations écrites du médecin, le directeur de la caisse peut solliciter un entretien avec celui-ci. L’entretien doit alors se tenir dans le délai de 15 jours suivant la réception des observations écrites. Si le médecin souhaite formuler des observations orales, la caisse a 15 jours pour organiser l’entretien à compter de la réception de la demande faite par le médecin.
 
 <!-- p. 153 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Lors de l’entretien, le médecin peut se faire assister d’un confrère ou d’un avocat ou des deux. La caisse dresse un compte rendu d’entretien qu’elle adresse au médecin par tout moyen permettant de rapporter la preuve de sa date de réception dans un délai de 8 jours suivant l’entretien, pour contreseing. L'absence de signature par le médecin ne fait pas obstacle à la poursuite de la procédure. À l'issue du délai d'un mois à compter de la réception du relevé de constatations ou à l’issue du délai de 8 jours suivant l’entretien susmentionné si celui-ci intervient postérieurement à l'expiration de ce délai, le directeur de la caisse peut décider de l’abandon de la procédure ou de sa poursuite dans les conditions décrites ci-après.
 
@@ -3637,7 +3486,6 @@ Dans un délai d’un mois suivant la réception de l’avis de la CPL, le direc
 - les voies et délais de recours dont le médecin dispose pour contester cette décision devant la juridiction compétente.
 
 <!-- p. 154 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Sauf exercice par le médecin d’un recours en appel devant la CPR ou la CPN qui a caractère suspensif, l’application de cette décision ne peut intervenir qu’après un délai de deux mois à compter de la date de sa notification. Ce délai est porté à 1 mois en cas de fraude telle que définie à l’article R. 147-11 du code de la sécurité sociale. La CPL est informée de la décision notifiée. En cas de déconventionnement et de suspension ou suppression du droit à dépassements d’honoraires, la décision est également notifiée à l’UNOCAM.
 
@@ -3660,7 +3508,6 @@ Sauf exercice par le médecin d’un recours en appel devant la CPR ou la CPN qu
 La saisine par le médecin de la commission en appel doit intervenir dans un délai de 2 mois suivant la date de réception de la notification de la décision de sanction ou de 1 mois en cas de fraude telle que définie à l’article R. 147-11 du code de la sécurité sociale. Lorsque la « formation médecins » de la CPL a rendu un avis, la CPR ou la CPN doit être saisie dans ces mêmes conditions. La saisine est adressée par tout moyen permettant de rapporter la preuve de sa date de réception au secrétariat de l’instance conventionnelle concernée.
 
 <!-- p. 155 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Le secrétariat de la commission d’appel informe la caisse primaire d’Assurance maladie ayant prononcé la sanction du recours.
 
@@ -3675,7 +3522,6 @@ En cas d’urgence et de violation particulièrement grave des dispositions lég
 ## Article 110. Appréciation du caractère excessif de la pratique tarifaire et procédure de sanction applicable
 
 <!-- p. 156 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 110-1 : Propos liminaire
 
@@ -3704,14 +3550,12 @@ Conformément aux principes de sélection définis par le Directeur général de
 À l’issue du délai de 2 mois laissé au médecin pour modifier sa pratique, s’il est constaté que ce dernier n’a pas modifié ladite pratique tarifaire, un relevé de constatations lui est adressé, par tout moyen donnant date certaine à sa réception. Si, dans un délai de 3 ans suivant la réception du courrier d’avertissement, il est constaté que le médecin a renouvelé les mêmes faits reprochés, la caisse procède à l’envoi du relevé de constatations et la procédure d’avertissement est réputée effectuée. Le relevé de constatations détaille les éléments susceptibles de caractériser une pratique tarifaire excessive selon les critères définis plus haut. Doivent être également communiquées au médecin, les valeurs moyennes des critères lui permettant de comparer sa pratique tarifaire à celle des médecins de la même spécialité au niveau national et régional et/ou départemental. Le relevé expose également les sanctions encourues et précise les délais de réponse et la possibilité d’entretien et de transmission d’observations écrites prévus aux alinéas suivants. Le médecin dispose d’un délai d’un mois à compter de la réception du relevé de constatations pour transmettre ses observations écrites au directeur de la caisse ou demander à être entendu. En cas d’observations écrites du médecin, le directeur de la caisse peut solliciter un entretien avec celui-ci. L’entretien doit alors se tenir dans le délai de 15 jours suivant la réception des observations écrites. Si le médecin souhaite formuler des observations orales, la caisse a 15 jours pour organiser l’entretien à compter de la demande faite par le médecin. Lors de l’entretien, le médecin peut se faire assister d’un confrère ou d’un avocat ou des deux. La caisse dresse un compte rendu d’entretien signé par le directeur qu’elle adresse au médecin dans un délai de 8 jours suivant l’entretien, pour contreseing. L'absence de signature par le médecin ne fait pas obstacle à la poursuite de la procédure. À l'issue du délai d’un mois à compter de la réception du relevé de constatations ou à l’issue du délai de 8 jours suivant l’entretien si celui-ci intervient postérieurement à l'expiration de ce délai, le directeur de la caisse peut décider de l’abandon de la procédure ou de sa poursuite dans les conditions décrites ci-après.
 
 <!-- p. 157 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 110-5 : Avis de la commission paritaire régionale
 
 Lorsque les faits reprochés justifient la poursuite de la procédure, le directeur de la caisse demande au Président de la CPR de réunir cette dernière par tout moyen permettant de rapporter la preuve de la date de la saisine. La CPR doit se tenir dans un délai maximal de 2 mois à compter de la demande du directeur. À l’issue de ce délai, l’avis de la CPR est réputé rendu. Le cas échéant, le courrier d’avertissement, le relevé de constatations, les observations du médecin, le compte rendu d’entretien le cas échéant, et tout document utile sont joints à l'ordre du jour. Lorsque la CPR juge nécessaire de recueillir, auprès du médecin, des éléments d’information relatifs à sa pratique médicale ou d’examiner des documents comportant des informations à caractère médical concernant des assurés, elle se réunit en « formation médecins ». Le médecin est convoqué, par tout moyen donnant date certaine à la réception, dans un délai minimal d’un mois précédant la réunion. À cette occasion, il peut se faire assister, d’un confrère ou d’un avocat ou des deux. Il peut envoyer au secrétariat de la commission ses observations écrites (mémoire en défense) au plus tard 7 jours avant la date de la réunion. La commission délibère et émet un avis sur la décision à prendre, après avoir entendu l'intéressé. En cas d'absence du médecin non motivée par la force majeure, la commission en prend acte, instruit le dossier et délibère. En cas de partage des voix des membres de la CPR, l’avis est réputé rendu et le directeur de la caisse peut arrêter librement la sanction qu’il décide.
 
 <!-- p. 158 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 L'avis de la CPR, signé par le Président et le Vice-Président de la commission, est adressé dans le délai d’un mois suivant la réunion au directeur de la caisse et au médecin, par tout moyen donnant date certaine à sa réception. Sans préjudice du déroulement de la procédure, si la CPR estime que le dossier met en évidence une suspicion de manquement à la déontologie médicale, elle élabore un argumentaire afin de demander au directeur de la caisse de porter plainte à l’encontre du médecin auprès du conseil départemental de l’Ordre.
 
@@ -3736,7 +3580,6 @@ Le médecin peut présenter un recours en appel auprès de la CPN contre toute s
 ### Article 110-9 : Délai et modalités de saisine de la commission en appel La saisine, par le médecin ou le directeur de la caisse, de la commission en appel doit intervenir dans un délai d’un mois suivant la date de réception de la notification de la décision de sanction.
 
 <!-- p. 159 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Elle est adressée, par tout moyen donnant date certaine à la réception, au secrétariat de la CPN. Le secrétariat de la CPN informe du recours, réalisé par le médecin, la CPAM ayant prononcé la sanction.
 
@@ -3753,7 +3596,6 @@ La CPN se réunit en formation « restreinte », c’est-à-dire sans le représ
 Le directeur de la caisse prend une décision, qui ne peut excéder les sanctions envisagées par la CPN si celle-ci s’est prononcée. Cette décision définitive, à laquelle est joint, le cas échéant, l’avis de la CPN, est notifiée au médecin, dans un délai de 15 jours, par tout moyen donnant date certaine à sa réception. La décision définitive précise les voies et délais de recours de droit commun dont dispose le médecin pour contester la décision devant la juridiction compétente, ainsi que la date d’application de celle-ci. Celle-ci ne peut intervenir qu’à l’issue d’un délai de 15 jours à compter de la date de réception de la décision par le médecin. La décision est alors exécutoire. La CPN est informée de la décision notifiée.
 
 <!-- p. 160 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 En cas de déconventionnement et de suspension ou suppression du droit à dépassements d’honoraires, la décision est également notifiée à l’UNOCAM.
 
@@ -3770,7 +3612,6 @@ Les caisses portent à la connaissance des assurés sociaux, par affichage dans 
 Les procédures conventionnelles en cours à la date d’application de la convention se poursuivent et sont examinées au regard des dispositions de la présente convention. Les sanctions conventionnelles en cours d'exécution au moment de l'entrée en vigueur de la présente convention s'appliquent jusqu'à leur terme sans changement.
 
 <!-- p. 161 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 # Partie 12 : Modalités des échanges entre l’Assurance maladie et les médecins
 
@@ -3791,7 +3632,6 @@ La réalisation et l’émission de FSE conformément aux spécifications SESAM-
 La « carte Vitale » est utilisée pour identifier et authentifier électroniquement l’assuré afin de permettre la prise en charge des soins par les organismes gestionnaires de l’Assurance maladie. La « carte Vitale » se présente sous la forme d’une carte physique ou sous la forme d’une application sur un terminal mobile. La facturation à l’Assurance maladie intervient par principe selon une transmission électronique sécurisée. Le médecin vérifie l’ouverture du droit aux prestations de l’assuré ou de ses ayants droit sur les données contenues dans la carte d’Assurance maladie dite « Vitale » sous la forme d’une carte physique. L’assuré peut mettre à jour sa carte Vitale physique en pharmacie. Afin de sécuriser la facturation et éviter certains rejets liés aux droits aux prestations de l’assuré ou de ses ayants droit, le médecin a recours autant que possible au service d’acquisition des informations relatives à la situation administrative de l’assuré, intégré au poste de travail (ADRi). Ce service permet au médecin d’obtenir une situation de droit à jour pour le patient lors de l’établissement de la feuille de soin électronique, en interrogeant directement les droits de ce dernier dans les bases de données de l’Assurance maladie. L’utilisation de la carte Vitale sous sa forme application mobile fait appel systématiquement au service en ligne de consultation des droits des assurés de l’Assurance maladie. La situation ainsi obtenue par appel au service d’acquisition des droits de l’assuré est opposable à la caisse gestionnaire de la même manière que le sont les données de droits présentes dans la « carte Vitale » physique. L'appréciation de la justification de l'ouverture des droits s'effectue à la date des soins. Les organismes d’Assurance maladie s’engagent, lorsque le médecin pratique la dispense d’avance des frais sur la part couverte par l’Assurance maladie obligatoire, à effectuer le paiement de la part obligatoire des actes facturés en mode sécurisé via la carte vitale (physique ou application mobile), sur la base des informations relatives à la couverture maladie obtenue quel que soit le support utilisé (physique ou application mobile) à la date de la réalisation de l’acte. En cas de tiers-payant intégral coordonné par l’assurance de maladie obligatoire pour les bénéficiaires de la complémentaire santé solidaire (C2S), les organismes d’Assurance maladie s’engagent à effectuer le paiement de la part obligatoire et de la part complémentaire des FSE sur la base des informations relatives à la couverture maladie obtenues via la carte vitale (physique ou application mobile) à la date de réalisation de l’acte.
 
 <!-- p. 162 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 114-4 : La qualité de service des caisses d’Assurance maladie Les caisses s’engagent à maintenir un niveau et une qualité de service informatique afin d’assurer le règlement des FSE dans les conditions prévues par la présente convention.
 
@@ -3808,7 +3648,6 @@ La « carte Vitale » est utilisée pour identifier et authentifier électroniqu
 Le médecin a la liberté de choix de l’équipement informatique grâce auquel il effectue la télétransmission des feuilles de soins électroniques (FSE), sous réserve que la solution informatique soit agréée par le Centre national de dépôt et d’agrément (CNDA) de l’Assurance maladie, ou homologuée par le GIE SESAM-Vitale. La télétransmission des feuilles de soins électroniques nécessite une connexion à un réseau de transmission utilisant un protocole internet conforme aux spécifications du système SESAM-Vitale. Le médecin a le libre choix de son fournisseur d’accès internet ou de tout service informatique dès lors qu’ils sont conformes aux spécifications du système SESAM-Vitale et compatibles avec la configuration de son équipement.
 
 <!-- p. 163 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 Il peut aussi recourir à un organisme concentrateur technique (OCT), dans le respect des dispositions légales et réglementaires ayant trait à l’informatique, aux fichiers et aux libertés, et relatives à la confidentialité et l’intégrité des flux de FSE. Cet organisme tiers, dont le médecin a le libre choix, agit pour le compte et sous la responsabilité du médecin avec lequel il conclut un contrat à cet effet. Lorsqu’il souhaite utiliser les services d’un OCT, le médecin doit impérativement s’assurer que les procédures mises en œuvre par l’OCT sont conformes aux spécifications de SESAM-Vitale et, le cas échéant, aux autres procédures convenues entre ledit OCT et les organismes destinataires de feuilles de soins électroniques, pour la part couverte par les régimes obligatoires.
 
@@ -3825,7 +3664,6 @@ Le médecin doit s’assurer, dans tous les cas, du respect de la réglementatio
 En cas d’échec d’émission d’une FSE, le médecin fait une nouvelle tentative dans les délais réglementairement prévus. En cas de nouvel échec de la télétransmission de la FSE et selon les conditions décrites par le code de la sécurité sociale, le médecin établit un duplicata sous forme papier de la FSE. Ce duplicata mentionne expressément le motif de sa délivrance et les références de la feuille de soins électronique non transmise (numéros de FSE et de lot). En cas de duplicata d’une feuille de soins établie sans dispense d’avance des frais à l’assuré, le médecin signe le duplicata et le remet à l’assuré. En cas de duplicata avec dispense totale ou partielle des frais consentie à l’assuré, le médecin adresse à la caisse d’affiliation de l’assuré le duplicata de la feuille de soins signé par lui-même et par l’assuré. À défaut, si l’assuré n’est pas en mesure de signer la feuille de soins, le médecin l’adresse lui-même à la caisse d’affiliation de l’assuré en indiquant que l’assuré n’a pas pu signer la feuille de soins. Dans les autres cas d’impossibilité de produire une feuille de soins électronique, le médecin remplit une feuille de soins papier.
 
 <!-- p. 164 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 115. Les autres procédures de facturation
 
@@ -3840,7 +3678,6 @@ Article 115-2 : Dématérialisation de la transmission de la feuille de soins �
 La pièce numérique est considérée comme la « pièce justificative » ouvrant droit au remboursement et à la prise en charge conformément à la réglementation en vigueur. Dès lors que le processus d’envoi et de réception de la pièce numérique est réalisé dans les conditions définies dans la présente convention, le médecin se trouve dispensé d’adresser à l’organisme de prise en charge le duplicata ou la copie de la feuille de soins sur support papier. Le médecin est responsable de l’établissement de la pièce numérique et de sa fidélité à la feuille de soins papier.
 
 <!-- p. 165 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 115-4 : Principe de la numérisation de la feuille de soins
 
@@ -3863,7 +3700,6 @@ En cas d’impossibilité technique de télétransmettre la PJ numérique, le m�
 En cas de non réception par l’organisme de prise en charge malgré un ARL PJ positif de télétransmission, ce dernier prend contact avec le point d’accueil inter régimes qui lui transmet à nouveau le lot. À défaut de réception d’un ARL positif, le médecin transmet à nouveau la pièce numérique qu’il a conservée dans les conditions définies par les dispositions du présent article en cas d’échec de la transmission de la PJ dû à un dysfonctionnement. Au-delà du délai de conservation des pièces numériques par le médecin prévu par le présent article sur la conservation des preuves et de la protection des données, il est fait application des dispositions ci-après portants sur les modalités d’acheminement des PJ sur support papier.
 
 <!-- p. 166 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ### Article 115-10 : La conservation des preuves et de la protection des données
 
@@ -3880,7 +3716,6 @@ L’ensemble des régimes obligatoires d’Assurance maladie s’engagent à har
 - La garantie de paiement (article L. 161-36-3 du code de la sécurité sociale) se fait sur la base de l’utilisation de la carte Vitale du patient (carte physique ou sous forme d’application mobile). L’utilisation du seul service ADRi sans lecture de carte Vitale sous forme physique ou application mobile ne donne pas droit à la garantie de paiement. L’Assurance maladie s’engage à renforcer l’accompagnement des médecins rencontrant des rejets de facturation. À cette fin, les médecins concernés recevront systématiquement un mail d’information et pourront bénéficier le cas échéant d’un contact sortant, réalisé par un agent de la caisse de rattachement du patient, lorsque l'anomalie s'avère récurrente ou significative (en nombre ou en montant). Cette action pourra venir en complément ou en substitut d'autres actions plus spécifiques du type : guide d'aide à la facturation, visites de délégués du numérique en santé (DNS). L’Assurance maladie s’engage par ailleurs à développer un nouveau service progressivement généralisé à tous sur tout le territoire : l’application carte Vitale. Porteur d’enrichissement du service et de la relation tant pour les professionnels de santé que pour les assurés, l’application carte Vitale induit une optimisation des processus de facturation. L’application carte Vitale permet de limiter les oublis et les pertes de carte Vitale physique, elle apportera aussi de nouvelles fonctionnalités pour les assurés (télésanté, fiabilisation des données d’identification des patients lors de la pré-admission/admission à l’hôpital, accès facilité à Mon Espace Santé, prêt temporaire de l’usage de l’application à un tiers de confiance par exemple). Par ailleurs, dans le processus de paiement, l’appli carte Vitale permet de réduire le volume de feuilles de soins papier et de garantir que les droits des assurés sont bien à jour, ce qui limite les rejets de facturations. Le médecin soutient le développement de l’appli carte Vitale en s’équipant de matériel compatible et accompagne ses patients dans son utilisation.
 
 <!-- p. 167 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Article 117. Facturation des honoraires et rédaction des ordonnances
 
@@ -3893,7 +3728,6 @@ Article 117-2 : Facturation des actes effectués par le personnel agissant sous 
 ### Article 117-3 : Rédaction des ordonnances L’ensemble des mentions prévues par la réglementation en vigueur doivent apparaître lisiblement sur l’ordonnance.
 
 <!-- p. 168 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 L’ordonnance doit permettre l’identification de son auteur et, en conséquence, mentionner les informations suivantes :
 
@@ -3910,7 +3744,6 @@ L’ordonnance doit permettre l’identification de son auteur et, en conséquen
 - d'examens des laboratoires d’analyse médicale. Le médecin ne peut utiliser que des ordonnances pré imprimées, sauf dans le cas où il précise les modalités pratiques de préparation à un examen ou une intervention. Toutefois, il peut s’appuyer, s’il l’estime utile, pour établir sa prescription, sur des modèles type de prescription ou des aides à la prescription élaborés dans le champ de la liste des produits et prestations mentionnée à l’article L. 165-1 du code de la sécurité sociale. Il se les procure en ligne, sur le site de l’Assurance maladie, ou auprès de la caisse dans la circonscription de laquelle il exerce. Les modalités du déploiement du dispositif ordonnance numérique (e-prescription) dont la généralisation est prévue au plus tard le 31 décembre 2024 sont définies à l’annexe 20.
 
 <!-- p. 169 -->
-<!-- entete-page: 21 juin 2024 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 22 sur 110 -->
 
 ## Fait à Paris, le 4 juin 2024
 

@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -134,14 +133,12 @@ Le rapport ci-présent, rédigé par la direction du budget en lien avec la dire
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 5 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
 # Partie I La retraite des agents publics : un enjeu déterminant pour les finances publiques
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -322,7 +319,6 @@ Source : Rapport sur les comptes de la sécurité sociale, septembre 2019, retra
 [^1]: 1 Hors contrats aidés, chiffres DGAFP à fin 2016 (issus du rapport annuel édition 2018).
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 7 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -363,7 +359,6 @@ Les autres régimes obligatoires du système de retraite français sont constitu
 [^7]: 7 Les salariés cadres et non-cadres sont affiliés à l’Arrco ; les cadres sont, en plus, affiliés à l’Agirc. Ces deux régimes, gérés par les partenaires sociaux, fusionneront au 1er janvier 2019, date à laquelle, en outre, les paramètres de liquidation et les taux et assiettes de cotisation évolueront significativement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -382,7 +377,6 @@ Nota : Le 2nd camembert, qui présente le nombre de retraites servies dans chaqu
 [^9]: 9 Les régimes de base sont présentés dans la version du rapport publiée en septembre, les régimes complémentaires sont ajoutés dans la version du rapport publiée en novembre.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 9 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -429,7 +423,6 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 [^15]: 15 Les élus locaux ne sont affiliés à la Cnav qu’en cas de cessation de leurs autres activités professionnelles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 <!-- tableau id=p010-t096 pages=10 -->
 - **Titre** : PARTIE I : ENJEUX FINANCIERS
@@ -464,7 +457,6 @@ Les régimes de retraite subventionnés par l’État sont pour la plupart ancie
 Les caractéristiques démographiques de ces régimes sont proches, et marquées par un fort déséquilibre entre les cotisants et les pensionnés. Ce déséquilibre est maximal pour des régimes fermés comme celui des mines ou de la SEITA. Il est encore très important dans les régimes des marins, des agents SNCF ou bien de la RATP. Ces régimes sont donc dans l’impossibilité de s’autofinancer et doivent faire appel à la solidarité nationale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 11 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -507,7 +499,6 @@ L’ensemble de ces financements, incluant les taxes affectées à la CRPCEN et 
 Par ailleurs, en termes d’affectations de taxe, deux régimes, qui ne sont pas des régimes spéciaux, bénéficient d’un nombre important de taxes affectées, pour un total de 3,2 Md€ : le régime de base des non-salariés agricoles et le régime complémentaire des non-salariés agricoles (RCO).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -534,7 +525,6 @@ Il est à noter que la LFI 2019 a prévu la suppression au 1er janvier 2020 de l
 En 2018, la dépense totale de l’État vers les régimes de retraite, hors financements du CAS Pensions, représentent ainsi 11,7 Md€, dont 6,8 Md€ de subventions et 5,0 Md€ de taxes affectées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 13 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -561,7 +551,6 @@ La croissance des dépenses de pensions des fonctionnaires civils et militaires 
 [^16]: 16 Nota : les montants pour la CNRACL sont présentés en comptabilité en droits constatés (les montants perçus au cours de l’année N au titre de l’année N-1 sont comptés dans l’année N-1) alors que les valeurs pour l’État sont en comptabilité budgétaire (les recettes de l’année N sont comptabilisées dans tous les cas en année N).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -584,7 +573,6 @@ Depuis que les pensions des agents publics sont revalorisées selon les mêmes r
 [^18]: 18 Les pensions des agents publics sont indexées sur les prix depuis 2003, comme pour les pensions de base des salariés du secteur privé (avant 2003, leur revalorisation était liée à celle du traitement indiciaire des actifs).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 15 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -599,7 +587,6 @@ Les dépenses de pensions des fonctionnaires territoriaux et hospitaliers progre
 L’évolution des dépenses de pensions des ouvriers d’État est plus lente (+2,1 % par an en moyenne depuis 1990), en raison de la faible décroissance des effectifs de pensionnés (-0,7 % en moyenne par an depuis 2000),
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -682,7 +669,6 @@ Cotisations Effectifs de cotisants Taux de cotisation (sal + empl.) Rémunérati
 Source : Caisse des dépôts et consignations.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 17 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -697,7 +683,6 @@ Entre 2006 et 2018, 28 % de la progression des dépenses du budget général de 
 [^19]: 19 Cf. section II.2.a
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -737,7 +722,6 @@ Le montant de 2 080 Md€ correspond au taux d’actualisation de -0,30 % net d�
 [^21]: 21 Ce taux d’actualisation correspond au taux des OAT€i 2032 au 31 décembre 2018. Conformément aux recommandations de la Cour des comptes, le référentiel du taux d'actualisation a été modifié en 2014 pour mieux tenir compte de la duration du régime. Si la duration du régime est inférieure à 10 ans, le taux d’actualisation qu’il convient d’utiliser est le taux spot au 31/12/2018 du rendement de l'OAT€i 2024, soit -0,96 %. Dans le cas contraire, la référence du taux d'actualisation à prendre en compte est le taux spot au 31/12/2018 du rendement de l'OAT€i 2032, soit -0,30 %. Pour rappel, la notion de duration correspond à l’estimation de la durée de vie moyenne pondérée des flux de l’engagement du régime.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 19 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -773,7 +757,6 @@ La valeur du « besoin de financement actualisé » du régime des fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -800,7 +783,6 @@ Les principales hypothèses retenues sont :
 L’application de la méthode des unités de crédits projetées aux cotisants et pensionnés du FSPOEIE présents au 31 décembre 2018 aboutit à une évaluation des engagements de l’ordre de 45 Md€, avec un taux d’actualisation réel de -0,30 %. Sur ce total, près de 72 % concernent les agents déjà à la retraite.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 21 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -835,12 +817,10 @@ Figure 10 : Besoin de financement du régime de retraite du FSPOEIE
 Source : Paragraphe 33.3 de l’annexe au Compte général de l’État (CGE) 2018
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 23 -->
 
 # Partie II Présentation des régimes de retraite des personnels de la fonction publique
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 ### II.1 Les personnels de la fonction publique cotisent à plusieurs régimes de retraite
 
@@ -876,7 +856,6 @@ retraites des agents des collectivités locales (CNRACL), créée en 1945. Le ta
 [^22]: 22 Le taux de cotisation salariale applicable aux agents affiliés au régime des pensions civiles et militaires de retraite converge progressivement, depuis 2010, vers celui du régime général, conformément à la loi portant réforme des retraites du 9 novembre 2010 (cf. Partie III). Il était de 10,56 % en 2018, 10,29 en 2017, 9,94 % en 2016 et de 9,54 % en 2015 pour ne citer que les années les plus récentes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 25 -->
 
 En outre, les pensions versées aux agents des trois versants de la fonction publique sont complétées depuis 2005 par une prestation additionnelle, versée par le régime de retraite additionnelle de la fonction publique (RAFP) créé par la réforme des retraites de 2003. Ce régime additionnel obligatoire par points, fonctionnant en capitalisation, concerne l’ensemble des fonctionnaires, à qui il versera une prestation fonction des points acquis au cours de la carrière au moyen d’une cotisation supplémentaire, assise sur la part indemnitaire de la rémunération (les primes) dans la limite de 20 % du traitement indiciaire, au taux de 10 % réparti à part égale entre l’employeur et le salarié. Ces points sont convertis en euros en fonction de leur valeur de service, fixée par le conseil d’administration de l’établissement public gestionnaire du régime.
 
@@ -897,7 +876,6 @@ L’assiette de cotisation est constituée de la rémunération répartie en deu
 [^25]: 25 Les taux sont fixés par l'article 7 du décret n°70-1277 du 23 déc. 1970. Le taux d'appel (125 %) est fixé par l'article 9 bis de l'arrêté du 30 décembre 1970.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 #### II.1.b Les régimes des agents publics ont initié une convergence sur les régimes de droit commun.
 
@@ -928,7 +906,6 @@ Ces trois vagues d’augmentations portent finalement le taux de cotisation sala
 Le taux de cotisation salariale des fonctionnaires demeurera cependant inférieur, en 2020, de 0,21 point au taux de cotisation salariale sous le plafond annuel de la sécurité sociale (PASS) des régimes de droit commun, du fait de la non-répercussion sur le taux des fonctionnaires, des hausses de taux de cotisation salariale du régime complémentaire Agirc-Arrco décidées lors des accords de mars 2013 (deux hausses de +0,05 % intervenues en 2014 et en 2015) d’octobre 2015 et de novembre 2017. Outre la fusion Agirc-Arrco et la simplification des tranches, l’accord de 2015 a en effet prévu une augmentation du taux d’appel de 125 % à 127 % à partir de 2019 qui a pour conséquence, à cette date, une nouvelle augmentation de +0,05 % du taux de cotisation sous le PASS. Enfin, l’accord de 2017 conduit à une harmonisation par le haut des taux de cotisation sous le PASS entre Agirc et Arrco.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 27 -->
 
 <!-- tableau id=p027-t193 pages=27 -->
 - **Titre** : Tableau 12 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
@@ -959,7 +936,6 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 -Les taux de contribution employeur du régime général ont été assez stables dans le temps : les taux de 8,2 % sur le salaire limité au PASS et de 1,6 % sur la totalité du salaire ont été en vigueur de 1991 à 2005. Le taux principal de 8,2 % a été porté à 8,3 % en 2006 puis a connu quelques relèvements rapprochés entre 2012 et 2016 pour atteindre aujourd’hui 8,55 %. En revanche, dans le même temps, les taux en vigueur dans les régimes complémentaires de droit commun Arrco et Agirc ont beaucoup progressé (pour un non-cadre, le taux appliqué à la rémunération sous plafond est passé de 3,0 % en 1961 à 5,7 % en
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 2010). S’agissant de l’Ircantec, le taux de cotisation patronale sous plafond de la sécurité sociale qui était de 3,38 % depuis 1992, a été porté à 3,41 % en 2011 et 3,53 % en 2012. Dans une logique similaire à celle de l’Agirc-Arrco, il a été augmenté progressivement jusqu’à 4,20 %, en 2017.
 
@@ -992,7 +968,6 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 29 -->
 
 #### II.1.c Une surreprésentation des polypensionnés dans les trois versants de la fonction publique
 
@@ -1057,7 +1032,6 @@ Source : EIR 2012 (Drees, traitement DGAFP - département des études, des stati
 La part des polypensionnés parmi les femmes est sensiblement inférieure à celle parmi les hommes, dans l’ensemble des régimes de la fonction publique. Ceci témoigne d’une disparité importante de la mobilité au cours de la carrière professionnelle passée selon le sexe. Parmi les pensionnés du régime de la FPT, il y a ainsi une proportion deux fois plus faible de mono pensionnés parmi les hommes (11 %) que parmi les femmes (21 %, cf. graphique 16).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Graphique 15 : Part des polypensionnés selon le sexe et les régimes d’affiliation
 
@@ -1106,7 +1080,6 @@ Aucun pensionné ne cumule une pension civile de l'État et une pension de la CN
 Entre 6 % et 10 % des pensionnés des régimes de retraite des fonctionnaires des trois versants de la fonction publique, des militaires et des ouvriers d'État cumulent aussi en parallèle une pension de l’Ircantec. Une proportion non négligeable de pensionnés, allant de 6 % (parmi les pensionnés civils de l'État) à 15 % (parmi ceux de l’Ircantec), bénéficie également d'une pension auprès de la Mutualité sociale agricole (MSA).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 31 -->
 
 ### II.2 Le régime de retraite de la fonction publique d’État
 
@@ -1127,7 +1100,6 @@ L’article 51 de la loi de finances pour 2006 définit la structure du CAS Pens
 Graphique 16 : Dépenses du compte d’affectation spéciale Pensions en 2018 (Md€)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Le programme 741, « Pensions civiles et militaires de retraite et allocations temporaires d’invalidité » concentre l’essentiel des enjeux financiers du CAS « Pensions » et retrace les opérations relatives au régime de retraite et d’invalidité des fonctionnaires de l’État. Dans la fonction publique, les risques vieillesse et invalidité sont articulés, puisqu’en cas d’incapacité permanente, le fonctionnaire est mis à la retraite indépendamment de son âge et de sa durée de service et perçoit une pension civile de retraite (cf. Section III.3.b). Si l’invalidité n’empêche pas la reprise des fonctions, l’agent perçoit seulement une allocation temporaire d’invalidité.
 
@@ -1146,7 +1118,6 @@ La mise en place du CAS Pensions a également permis d’améliorer l’efficaci
 [^26]: 26 L’article 54 de la LOLF précise que « le compte général de l’État (…) comprend (…) une évaluation des engagements hors bilan de l’État » dans son annexe. La norme 13 du recueil des normes comptables de l’État prévoit, quant à elle, la mention des engagements de retraite de l’État dans le hors-bilan du compte général de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 33 -->
 
 Article 51 de loi n°2005-1719 du 30 décembre 2005 de finances pour 2006
 
@@ -1163,7 +1134,6 @@ a) Les dépenses relatives au régime des pensions des ouvriers des établisseme
 II. - En complément du versement annuel prévu pour 2006 au IV de l'article 46 de la loi de finances pour 1997 (n° 96-1181 du 30 décembre 1996), l'établissement public de gestion de la contribution exceptionnelle de France Télécom verse, à titre exceptionnel, au plus tard le 20 janvier 2006, une somme de 1 milliard d'euros au profit de la première section du compte d'affectation spéciale. »
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Le programme 741 comporte, en dépenses :
 
@@ -1184,7 +1154,6 @@ Le programme 741 reçoit également, comme recettes, la cotisation destinée à 
 Graphique 17 : Dépenses et recettes du programme 741 en 2018 (Md€)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 35 -->
 
 ##### 3) Le régime de retraite des fonctionnaires de l’État est équilibré par l’ajustement des taux de contributions employeurs lors de chaque loi de finances, de façon à respecter l’exigence d’équilibre financier posée par la LOLF.
 
@@ -1205,7 +1174,6 @@ Le tableau ci-dessous retrace l’évolution des taux de cotisation employeur, i
 [^28]: 28 Le principal avantage spécifique de retraite est la jouissance anticipée de la pension, qui permet, par exemple, à un militaire non - officier radié au terme de 17 années de services de jouir immédiatement de sa pension militaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 <!-- tableau id=p036-t112 pages=36 -->
 - **Titre** : Tableau 18 : Évolution des taux de cotisation employeur au régime de la fonction publique d’État
@@ -1252,7 +1220,6 @@ Le tableau ci-dessous retrace l’évolution des taux de cotisation employeur, i
 Pour assurer le respect de l’obligation d’équilibre prévue par l’article 21-II de la LOLF, le CAS Pensions est doté, depuis sa création, d'une marge de trésorerie correspondant à son solde budgétaire cumulé. Le niveau de ce solde budgétaire cumulé constaté en exécution peut être rendu différent de celui prévu en budgétisation par des aléas en dépenses comme en recettes. D’une part, la masse des prestations est sensible aux choix comportementaux des agents en matière de départ en retraite ainsi qu’aux variations de l’inflation. D’autre part, l’essentiel des recettes est constitué par des contributions des employeurs publics dont les assiettes ne peuvent pas être prévues parfaitement. Le CAS a donc besoin d’une réserve couvrant les aléas de prévisions, en plus de la nécessaire réserve qu’implique le décalage temporel entre les décaissements et les encaissements.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 37 -->
 
 Le solde cumulé a été initié par la loi de finances initiale pour 2006, qui a doté le CAS Pensions d’une recette exceptionnelle de 1 Md€. Le solde cumulé a évolué au cours des années suivantes ; il était égal à 6,6 Md€ en fin d’exercice 2018.
 
@@ -1286,7 +1253,6 @@ Afin de consolider la qualité des données contenues dans les CIR, les obligati
 Le SRE offre une information régulière à l'assuré tout au long de sa carrière dans le cadre du droit à l'information retraite. En 2014, il a complété l'offre réglementaire d’une offre de services adaptée et personnalisée pour les employeurs ayant décidé de lui transférer également le conseil en matière de retraite, offre qui a été certifiée ISO 9001/2015 en juin 2016. Cette certification a été renouvelée en août 2018, pour la troisième année consécutive.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Les objectifs poursuivis depuis plusieurs années visent à faciliter les démarches dans le domaine de la retraite tant pour les actifs que pour les retraités en diversifiant les modalités d'accès. Le site retraitesdeletat.gouv.fr, adapté aux appareils mobiles, a ouvert en juin 2016. Il intègre des simulateurs de retraite, dont un spécifiquement adapté aux carrières militaires, et permet de contacter en ligne le régime pour toutes demandes ou déclarations.
 
@@ -1299,7 +1265,6 @@ L’extension de ce parcours usagers rénovés est appuyé par un dispositif de 
 Enfin, dans le cadre du renouvellement du label « statistique publique » obtenu en 2017, la diffusion statistique en ligne sur le portail retraitesdeletat.gouv.fr a été entièrement revue et enrichie. Cette action se poursuit en 2019 avec l’extension à de nouveaux indicateurs et la possibilité de télécharger directement des données concernant les régimes gérés par le SRE.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 39 -->
 
 <!-- tableau id=p039-t121 pages=39 -->
 - **Titre** : Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État I. Données juridiques
@@ -1325,7 +1290,6 @@ Enfin, dans le cadre du renouvellement du label « statistique publique » obten
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 ### II.3 Le régime de retraite des fonctionnaires hospitaliers et territoriaux
 
@@ -1356,7 +1320,6 @@ Le conseil d’administration de la CNRACL se réunit une fois par trimestre en 
 [^32]: 32 Fixé à 27,30 % en 2012, ce taux a augmenté de 1,55 point en 2013 et de 1,55 point au 1er janvier 2014 conformément au décret n° 91-613 du 28 juin 1991 modifié fixant les taux des cotisations de divers régimes spéciaux de sécurité sociale. Ce taux de contribution employeur a été augmenté de 0,10 point en 2015, 0,10 point en 2016 et 0,05 point en 2017.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 41 -->
 
 Le conseil peut émettre des avis sur tout sujet concernant la CNRACL. Le décret n° 2007-173 du 7 février 2007 prévoit qu’une convention d’objectifs et de gestion (COG) est conclue entre la CNRACL, la CDC et l’État en vue de définir des objectifs pluriannuels de gestion et de moyens auxquels est tenu le gestionnaire. La seconde COG du régime, couvrant les années 2010 à 2013, fixait des objectifs de qualité de service et de performance au service gestionnaire, notamment en matière de fiabilisation des comptes de droit, de liquidation des pensions ou d’accueil téléphonique, et prévoyait les moyens budgétaires afférents. La troisième COG, couvrant les années 2014 à 2017, a consolidé les acquis de la précédente COG notamment au regard des objectifs de qualité de service et de performance assignés au service gestionnaire mais érige en objectif central l’effort de simplification des procédures et de dématérialisation des échanges. Enfin, elle prévoit les moyens budgétaires afférents permettant d’assurer une gestion performante et efficiente du régime.
 
@@ -1379,7 +1342,6 @@ En 2018, avec 2 199 679 cotisants et 1 352 460 retraités au 31 décembre 2018, 
 [^33]: 33 Le résultat 2012, proche de l’équilibre, s’est amélioré par rapport aux exercices 2010 et 2011 principalement grâce à la comptabilisation d’un produit exceptionnel de 690 M€ correspondant au transfert à la CNRACL, fin 2012, des réserves du fonds ATIACL pour 450 M€ et du fonds FCCPA pour 240 M€ (fonds de compensation de la cessation progressive d’activité).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 <!-- tableau id=p042-t112 pages=42 -->
 - **Titre** : Tableau 20 : Évolution de la démographie de la CNRACL
@@ -1410,7 +1372,6 @@ Enfin, les dépenses au titre de la compensation démographique (1,2 Md€) sont
 [^34]: 34 La compensation spécifique a été mise en extinction par le décret n°2006-161 du 13 février 2006, en application de l’article 9 de la loi n°2003-775 du 21 août 2003 portant réforme des retraites, la mise en extinction ayant été réalisée progressivement par la réduction progressive du taux d'application (12 % en 2009, 8 % en 2010, 4 % en 2011 et 0 en 2012).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 43 -->
 
 <!-- tableau id=p043-t122 pages=43 -->
 - **Titre** : Caisse nationale de retraites des agents des collectivités locales (CNRACL) I. Données juridiques
@@ -1436,7 +1397,6 @@ Enfin, les dépenses au titre de la compensation démographique (1,2 Md€) sont
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 ### II.4 Le régime de retraite additionnelle de la fonction publique (RAFP)
 
@@ -1475,7 +1435,6 @@ Le régime additionnel est un régime entièrement contributif, qui prévoit le 
 [^39]: 39 En cas d'unions successives, la prestation de réversion est calculée au prorata de la durée des différentes unions.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 45 -->
 
 ##### 2) Gouvernance et pilotage du régime
 
@@ -1518,7 +1477,6 @@ La gestion administrative du régime est confiée à la Caisse des dépôts et c
 La caisse des dépôts assure le versement des prestations aux retraités de la FPT-FPH. Pour les pensionnés du régime des pensions civiles et militaires de retraite de l'État, le versement est effectué par la DGFiP, dans le cadre d'une convention signée entre l'État et le président de l'établissement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Figure 22 : Le partage des responsabilités à l’ERAFP
 
@@ -1737,7 +1695,6 @@ L’obligation de couverture à tout moment des engagements du régime nécessit
 [^41]: 41 Idem.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 47 -->
 
 - Le taux d’actualisation des provisions
 
@@ -1780,7 +1737,6 @@ La valeur d’acquisition du point, fixé initialement à 1 € en 2005, a été
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 #### II.4.b Financement et évolution de la gestion financière
 
@@ -1817,7 +1773,6 @@ Enfin, les charges de gestion du régime s’élèvent à 34 M€. Elles représ
 [^44]: 44 Estimation au 31/12/2018 (Source : Rapport annuel 2018 du RAFP).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 49 -->
 
 - Les placements
 
@@ -1836,7 +1791,6 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 À fin 2018, le portefeuille de l’ERAFP en valeur boursière représente un actif financier de 29,6 Md€ et est composé à 34,8 % d’obligations d’État, dont 7,6 % indexées sur l’inflation, à 16,2 % d’obligations d’entreprises (crédit Euro), à 2,5 % d’obligations d’entreprises internationales (crédit International), à 30,3 % d’actions, à 2,4 % d’obligations convertibles, à 9,2 % d’immobilier et à 4,8 % répartis entre les actifs de diversification et le non coté (3,7 %), la couverture de change (0,6 %) et des liquidités (0,5 %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 <!-- tableau id=p050-t127 pages=50 -->
 - **Titre** : Établissement de retraite additionnelle de la fonction publique (ERAFP) I. Données juridiques
@@ -1861,7 +1815,6 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 51 -->
 
 ### II.5 Le Fonds spécial des ouvriers des établissements industriels de l’État (FSPOEIE)
 
@@ -1896,7 +1849,6 @@ En matière de retraite, les règles sont très largement alignées sur celles a
 [^47]: 47 La loi n° 2003-775 du 21 août 2003 portant réforme des retraites a modifié la réglementation relative aux retraites des ouvriers des établissements industriels de l’État (articles 40, 42 à 64 et 66). Les décrets d’application (pour le Fonds spécial) n° 2004 -1056 et n° 2004-1057 ont été publiés au Journal officiel le 7 octobre 2004. L’article 51 du décret n° 2004-1056 a abrogé, à l’exception des annexes, les décrets de 1965 et 1967 (décrets n° 65-836 et n° 67-711) qui étaient alors les textes de référence du régime.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 ##### - Le montant de la pension des ouvriers rémunérés sur la base d’un salaire national (moins de 4 % des cas) est égal à :
 
@@ -1923,7 +1875,6 @@ Enfin, de nombreuses pensions sont payées « sous avances ». Cette particulari
 [^49]: 49 Entre le 1er janvier 2004 et le 31 décembre 2008, le taux était de + 0,75 %.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 53 -->
 
 #### II.5.b Financement et évolution des comptes
 
@@ -1958,7 +1909,6 @@ Ce régime se caractérise par la baisse progressive de l’effectif des cotisan
 [^50]: 50 Retenues à la charge des ouvriers et contribution des établissements employeurs 51 Le décret n° 2013-1290 du 27 décembre 201351 modifiant les taux de cotisations d’assurance vieillesse de divers régimes de sécurité sociale et des cotisations familiales
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Le solde budgétaire du programme 742 fait apparaître, en 2018, un résultat positif de 53 M€.
 
@@ -1989,7 +1939,6 @@ Le programme 742 « Ouvriers des établissements industriels de l’État » est
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 55 -->
 
 Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPOEIE)
 
@@ -2016,7 +1965,6 @@ Fonds spécial des pensions des ouvriers des établissements industriels d’Ét
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 ### II.6 L’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
@@ -2051,7 +1999,6 @@ Les taux de cotisation applicables sont fonction de la tranche et sont répartis
 [^54]: 54 Le taux de cotisation réel est défini comme le taux théorique multiplié par le taux d’appel, fixé à 125 % depuis le début des années 1990. Le calcul des points de retraite n’est basé que sur le taux théorique.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 57 -->
 
 <!-- tableau id=p057-t111 pages=57 -->
 - **Titre** : Tableau 25 : Taux de cotisation selon la tranche entre 1992 et 2019
@@ -2083,7 +2030,6 @@ L’Ircantec est administrée par un conseil d’administration de 34 membres, d
 Au titre de l’année 2018, s’agissant des produits de gestion technique du régime, environ 55 000 employeurs ont versé 3 478,9 M€ de cotisations à l’institution, soit une progression de 1,6 % par rapport à 2017.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 En 2017, 2,94 millions d’agents non titulaires ont cotisé à l’Ircantec55, chiffre relativement stable par rapport à 2016. Au cours des dix dernières années, le nombre de cotisants a progressé de plus de 11 %.
 
@@ -2126,7 +2072,6 @@ Les dernières projections font état de l’apparition d’un solde technique n
 [^60]: 60 Scénario médian, source : rapport technique 2018 IRCANTEC.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 59 -->
 
 Graphique 26 : Évolution des réserves en valeur de marché (en nombre d'années de prestations)
 
@@ -2149,7 +2094,6 @@ Aux 2,94 millions d’actifs cotisants qui y sont affiliés en 2017, s'ajoutent 
 [^61]: 61 Statistiques sur le champ des affiliés présentés dans le Rapport annuel de la Fonction publique, excluant notamment les salariés de certains établissements (La Poste, sociétés audiovisuelles, Banque de France, etc.) et les élus locaux.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Graphique 27 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en
 
@@ -2194,7 +2138,6 @@ Tableau 28 : Répartition des nouveaux retraités de droit direct du régime sal
 (2) Ces pensionnés ont ainsi cotisé à l'Ircantec uniquement au sein du secteur semi-public (la Poste, industries électriques et gazières, Banque de France, audiovisuel, associations, etc.).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 61 -->
 
 ##### 2) …entrainant une grande diversité des allocations versées
 
@@ -2235,7 +2178,6 @@ L’âge moyen des bénéficiaires d’une pension s’élève à 73 ans et 11 m
 Enfin, concernant les nouveaux retraités 2018, l’âge moyen de liquidation s’établit à 63 ans et 5 mois pour les droits propres hors capitaux uniques. L’âge moyen de liquidation a reculé depuis 2011 (62 ans et 5 mois) du fait des réformes des retraites de 2010 et 2014 (décalage des âges de départ à la retraite et allongement des durées d’assurance).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2020 -->
 
 Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
@@ -2281,12 +2223,10 @@ Institution de retraite complémentaire des agents non titulaires de l’État e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 63 -->
 
 # Partie III Règles juridiques
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Aux termes de l’article 20, alinéa 3, de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires : « les fonctionnaires sont affiliés à des régimes spéciaux de retraite et de sécurité sociale ». Les fonctionnaires de l’État, les magistrats et les militaires sont affiliés au régime des pensions civiles et militaires de retraite de l’État, dont les règles juridiques sont codifiées dans le code des pensions civiles et militaires de retraite (CPCMR). Les fonctionnaires territoriaux et hospitaliers sont, quant à eux62, affiliés au régime de la Caisse nationale de retraites des agents des collectivités locales (CNRACL), dont les droits à retraite sont identiques à ceux des fonctionnaires de l’État
 
@@ -2332,7 +2272,6 @@ Ainsi, la loi n° 2003-775 du 21 août 2003 portant réforme des retraites, à u
 [^64]: 64 Cette caisse de retraite des fonctionnaires hospitaliers et territoriaux a été ensuite organisée par le décret n°47-1846 du 19 septembre 1947.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 65 -->
 
 #### III.1.a Les grandes étapes du rapprochement des règles entre fonctionnaires et salariés
 
@@ -2355,7 +2294,6 @@ L’article 5 de la loi du 21 août 2003 a acté une poursuite de l’allongemen
 [^66]: 66 La loi du 20 janvier 2014 a ramené cette échéance à 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 La loi du 9 novembre 2010 est venue compléter ces dispositions en prévoyant, pour les assurés nés à compter du 1er janvier 1955, que cette durée d'assurance est fixée par décret pris après avis technique du Conseil d'orientation des retraites (COR), et publié avant le 31 décembre de l'année au cours de laquelle ces assurés atteignent l’âge de 56 ans. Compte tenu des gains d’espérance de vie constatés et conformément aux dispositions introduites par la loi du 9 novembre 2010, la durée d’assurance nécessaire pour obtenir le taux plein a été fixée à 165 trimestres pour les assurés nés en 1953 et 1954 (décret n° 2010-1734 du 30 décembre 2010), 166 trimestres, soit 41,5 annuités, pour les assurés nés en 1955 (décret n° 2011-916 du 1er août 2011), en 1956 (décret n°2012-1487 du 27 décembre 2012), et en 1957 (décret n° 2013-1155 du 13 décembre 2013).
 
@@ -2405,7 +2343,6 @@ Avant 2004, les pensions étaient revalorisées selon différentes modalités68,
 [^68]: 68 Augmentations générales des traitements, attributions de points d’indice, transposition de mesures statutaires.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 67 -->
 
 Son coût financier et les iniquités qui en découlaient (différences dans l’évolution du pouvoir d’achat des retraités en fonction du corps auquel ils avaient appartenu pendant la période d’activité), mis en évidence par la Cour des comptes69, ont conduit à réformer ce mode d’indexation par la loi du 21 août 2003 portant réforme des retraites.
 
@@ -2439,7 +2376,6 @@ Enfin, l’accord de 2017 met en place une contribution d’équilibre général
 [^69]: 69 Cour des comptes, Les pensions des fonctionnaires civils de l’État, rapport public particulier, éditions du JO, avril 2003, pages 111 à 130.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 <!-- tableau id=p068-t129 pages=68 -->
 - **Titre** : Tableau 36 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
@@ -2477,7 +2413,6 @@ La loi du 9 novembre 2010 et le décret du 30 juin 2011 modifiant respectivement
 [^71]: 71 Cette mesure est applicable aux militaires recrutés à compter du 1 er janvier 2014. 72 L’article L. 25 du CPCMR prévoit toutefois un droit à liquidation de la pension à 52 ans pour les militaires qui ont accompli au moins 15 ans de services effectifs.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 69 -->
 
 Pour les pensions liquidées à compter du 1er juillet 2011, la rémunération est désormais interrompue à compter du jour de la cessation d’activité, comme c’est le cas pour les salariés. Si les conditions d’ouverture du droit sont remplies, la pension est due à compter du premier jour du mois qui suit le départ de l’agent et est versée à la fin de ce mois. Toutefois, la pension est versée à compter de la cessation d’activité pour les fonctionnaires radiés des cadres par limite d’âge ou pour invalidité.
 
@@ -2508,7 +2443,6 @@ Les parents qui remplissaient la double condition de trois enfants et au moins q
 Par définition, ces exceptions n’ont plus cours. Le graphique ci-dessous montre la baisse progressive du nombre de bénéficiaires du dispositif, après le pic de départs en 2011 (18 010). Compte tenu des paramètres adoptés pour la phase transitoire, le nombre de départs devrait continuer à diminuer dans les prochaines années. La hausse des durées d’assurance et des taux moyens de liquidation observée depuis 2012 s’explique par l’importance des départs d’assurés à plus de cinq ans de leur âge d’ouverture des droits en 2011 (cf. Jaune pensions 2013, partie 4.7).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Tableau 37 : Pensions civiles de l'État de droit direct entrées en paiement de 2010 à 2018 au titre du dispositif de
 
@@ -2535,7 +2469,6 @@ Si les conditions requises pour bénéficier du minimum garanti ont été align�
 Les articles 19 et 20 de la loi du 20 janvier 2014 ont modifié les modalités de cumul des pensions de retraite servies aux fonctionnaires avec des revenus d’activité. Ces modifications ne concernent toutefois que les assurés dont la première pension civile est liquidée à partir du 1er janvier 2015 : demeurent régies par les règles applicables avant l’entrée en vigueur de la loi du 20 janvier 2014 les pensions civiles liquidées antérieurement à cette date. Par ailleurs, les pensions militaires restent exonérées des contraintes du cumul emploi-retraite, quelle que soit la date de la liquidation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 71 -->
 
 La réforme tend à aligner les règles de cumul emploi-retraite sur celles du secteur privé et apporte deux modifications majeures :
 
@@ -2569,7 +2502,6 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 Pour les fonctionnaires appartenant à la catégorie active, c'est-à-dire appartenant à un corps dont l’âge d’ouverture des droits était, avant l’entrée en vigueur de la loi du 9 novembre 2010, inférieur à 60 ans, l’âge d’ouverture des droits a été relevé de deux ans dans les mêmes conditions que pour les fonctionnaires de la catégorie sédentaire. L’âge d’ouverture des droits des fonctionnaires dits « super actifs », autrefois fixé à 50 ans, est désormais de 52 ans à compter de 2017 (génération 1965 et suivantes) ; l’âge d’ouverture des droits des fonctionnaires dits actifs, autrefois fixé à 55 ans, est désormais de 57 ans (générations 1960 et suivantes).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 <!-- tableau id=p072-t114 pages=72 -->
 | Pour les agents dont l’AOD était de 55 ans avant la loi du 9 novembre 2010 | Pour les agents dont l’AOD était de 55 ans avant la loi du 9 novembre 2010 | Pour les agents dont l’AOD était de 55 ans avant la loi du 9 novembre 2010 |
@@ -2615,7 +2547,6 @@ Pour la catégorie sédentaire, cette limite d’âge est augmentée de 4 mois �
 De même, pour les catégories actives, leur limite d’âge connaît la même évolution que l’âge d’ouverture des droits. Ainsi, lorsque la limite d’âge était auparavant de 60 ans, elle est augmentée de 4 mois à compter de la génération née après le 1er juillet 1956, puis de 5 mois chaque année à compter de la génération née après le 1er janvier 1957. Elle est désormais de 62 ans pour les générations 1960 et suivantes. De même, pour certains fonctionnaires de la police nationale et de l’administration pénitentiaire, la limite d’âge a été portée à 57 ans à partir de la génération 1965 (cf. tableaux ci-dessous).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 73 -->
 
 <!-- tableau id=p073-t113 pages=73 -->
 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
@@ -2657,7 +2588,6 @@ La limite d’âge des ingénieurs du contrôle de la navigation aérienne (ICNA
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 - Le relèvement de deux ans de l’âge d’annulation de la décote
 
@@ -2686,7 +2616,6 @@ Pour la catégorie sédentaire, l’âge d’annulation de la décote passe de 6
 S’agissant des catégories actives, l’âge d’annulation de la décote connaît la même évolution que l’âge d’ouverture des droits. Ainsi, il augmente de 57 ans pour les affiliés nés avant le 1er janvier 1956 à 62 ans à partir des affiliés nés à compter du 1er janvier 1963, soit un relèvement de 5 ans sur sept générations, pour les fonctionnaires dits actifs, tandis qu’il augmente de 52 à 57 ans pour les fonctionnaires de la police nationale et de l’administration pénitentiaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 60 ans avant la loi du 9 novembre 2010 |
@@ -2733,7 +2662,6 @@ L’âge d’annulation de la décote des ICNA a évolué différemment dans la 
 Par ailleurs, les durées de services actifs effectifs exigées pour le bénéfice du départ anticipé au titre de la catégorie active (10, 15 ou 25 ans) sont majorées dans les mêmes conditions que l’âge d’ouverture des droits suite à la loi de novembre 2010 et à la loi de financement de la sécurité sociale pour 2012 (+4 mois pour les fonctionnaires qui atteignent entre le 1er juillet et le 31 décembre 2011 la durée requise antérieurement, puis +5 mois par génération pour les fonctionnaires qui atteignent cette durée à compter de 2012). Ainsi, depuis le 1er janvier 2015, elles sont de 12 ans lorsqu’elles étaient de 10 ans, de 17 ans lorsqu’elles étaient de 15 ans et de 27 ans lorsqu’elles étaient de 25 ans (cf. section III.2).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 ##### 2) L’instauration des mécanismes de décote et de surcote : des modalités de calcul de la pension identiques à celles des salariés du privé
 
@@ -2770,7 +2698,6 @@ Un exemple est présenté dans les deux dernières colonnes du tableau ci-après
 Afin de prendre en compte certaines situations spécifiques, la décote ne s’applique pas dans plusieurs cas, même si le fonctionnaire ne justifie pas de la durée d’assurance requise. Ainsi, pour limiter les effets de la décote pour les carrières les plus courtes, il est prévu un âge auquel la retraite est automatiquement accordée à taux plein et sans décote, même si la durée d’assurance nécessaire est incomplète, dit « âge d’annulation de la décote » (AAD).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 77 -->
 
 À terme, l’âge d’annulation de la décote correspondra à la limite d’âge applicable à chaque agent. L’article 66 de la loi 21 août 2003 portant réforme des retraites a cependant prévu une montée en charge progressive de l’âge auquel s’annule la décote, pour les générations dont les années d'ouverture des droits à pension s'échelonnent de 2005 à 2020. Pour les générations 1958 et suivantes et hors catégories actives, l’âge d’annulation de la décote sera de 67 ans, comme dans le secteur privé.
 
@@ -2822,7 +2749,6 @@ Un coefficient de majoration, pour les fonctionnaires civils, accroît le montan
 Entre le 1er janvier 2004 et le 31 décembre 2008, le taux de majoration par trimestre supplémentaire cotisé était de 0,75 %. La loi de financement de la sécurité sociale pour 2009 a porté ce coefficient à 1,25 % par trimestre supplémentaire travaillé pour l’ensemble des régimes, à compter du 1er janvier 2009. Une personne atteignant le taux plein à 62 ans (pour les assurés nés à compter du 1er janvier 1955), mais poursuivant son activité pendant 5 ans, peut ainsi voir sa pension majorée de 25 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Par ailleurs, le plafonnement à 20 trimestres de la surcote a été supprimé par la loi du 9 novembre 2010.
 
@@ -2851,7 +2777,6 @@ Enfin, l’article 41 de la loi n° 2017-1836 du 30 décembre 2017 de financemen
 [^74]: 74 La revalorisation des pensions est ainsi fondée sur les dernières données d’inflation (hors tabac) publiées par l’INSEE et appréciées en moyenne annuelle sur les douze derniers mois, soit la progression de la valeur moyenne de l’indice sur la période février N-1 à janvier N par rapport à la valeur moyenne de l’indice sur la période février N-2 à janvier N-1 pour les revalorisations intervenant au 1er avril et la progression de la valeur moyenne de l’indice sur la période août N-1 à juillet N par rapport à la valeur moyenne de l’indice sur la période août N-2 à juillet N-1 pour les revalorisations intervenant au 1er octobre.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 79 -->
 
 Tableau 40: Évolution des prix hors tabac et taux de revalorisation des pensions civiles et militaires entre 2004 et
 
@@ -2903,7 +2828,6 @@ Le décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du d
 -la double condition de durée d’assurance validée et de durée d’assurance cotisée est supprimée, il ne demeure désormais qu’une seule condition de durée d’assurance cotisée ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 -les conditions de prise en compte des périodes n’ayant pas donné lieu à cotisation (trimestres « réputés cotisés ») sont assouplies.
 
@@ -2934,7 +2858,6 @@ Les conditions actuelles sont donc :
 -les nouvelles conditions ouvertes par le décret n° 2014-350 du 19 mars 2014 sont applicables aux pensions prenant effet à compter du 1er avril 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 81 -->
 
 <!-- tableau id=p081-t128 pages=81 -->
 - **Titre** : Tableau 42 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
@@ -2989,7 +2912,6 @@ L’article L. 9 bis du code des pensions civiles et militaires de retraite lais
 -obtenir les deux résultats précédents à la fois : les années d’études rachetées sont prises en compte dans la durée d’assurance et dans la durée de liquidation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Figure 43 : Effets sur les durées et donc sur la pension des trois formules alternatives de rachat d’années d’études
 
@@ -3048,7 +2970,6 @@ D’une part, tous les salariés du secteur privé à temps partiel peuvent dés
 [^75]: 75 Le principe de neutralité actuarielle pour le régime signifie que pour les deux régimes de retraite des fonctionnaires (régime du CPCMR et régime de la CNRACL), le choix individuel fait par le fonctionnaire ou le militaire de racheter ses années d’études ne doit pas peser sur l’équilibre financier de ces régimes. Dès lors, les cotisations actualisées versées pour racheter les périodes d’études devront être égales aux suppléments de pension actualisés obtenus par les bénéficiaires, pendant leur durée moyenne de retraite calculée sur la base de l’espérance de vie à 62 ans.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 83 -->
 
 D’autre part, la faculté de surcotiser a été ouverte aux fonctionnaires, dans les conditions fixées à l’article L. 11 bis du code des pensions civiles et militaires de retraite (CPCMR). Depuis le 1er janvier 2004, les fonctionnaires stagiaires ou titulaires peuvent demander à surcotiser pour la retraite sur la base du traitement soumis à retenue pour pension correspondant à un fonctionnaire de même grade, échelon et indice travaillant à temps plein. La surcotisation permet d’améliorer la durée des services prise en compte pour la liquidation, dans la limite de 4 trimestres. Le taux de cotisation applicable, défini par l’article 2 du décret n° 2004-678 du 8 juillet 2004 et modifié par le décret n° 2014-1026 du 8 septembre 2014, est fonction de la quotité de travail travaillée.
 
@@ -3079,7 +3000,6 @@ La loi du 20 janvier 2014 garantissant l’avenir et la justice du système de r
 La feuille de route 2019-2020 conclue entre l’État et le GIP Union retraite et adoptée en conseil d’administration le 22 novembre 2018 traduit l’extension des missions de l’organisme en proposant quatre axes de travail : la modernisation du droit à l’information, le développement de l’offre de services inter-régimes (ouverture du service « demander ma retraite » le 14 mars 2019), la mutualisation des outils et des procédures et l’amélioration de l’efficience de l'inter-régimes. À titre principal, le GIP Union retraite porte aujourd’hui deux projets d’envergure pour l’inter-régimes : le développement du répertoire de gestion des carrières uniques (RGCU) et la mutualisation du contrôle d’existence (MCE).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 ##### Les documents d’information adressés aux usagers
 
@@ -3126,7 +3046,6 @@ L’estimation du montant de la retraite est établie suivant les hypothèses su
 L’EIG est adressée aux personnes âgées de 55 ans, puis tous les 5 ans jusqu’à leur départ en retraite.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 85 -->
 
 - Le renforcement du droit à l’information
 
@@ -3149,7 +3068,6 @@ Lors de cet entretien, l'assuré se verra communiquer des simulations du montant
 La loi du 20 janvier 2014 a créé un entretien spécifique pour tout assuré ayant un projet d’expatriation afin de présenter les règles de coordination en matière de retraite entre les pays et les dispositifs permettant de valider des services en France pendant une expatriation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 ### III.2 Les droits retraite dans la fonction publique conservent certaines spécificités par rapport au régime général
 
@@ -3190,7 +3108,6 @@ Dans certaines conditions, il est possible de maintenir en activité un fonction
 [^77]: 77 Définie à l’article L. 13 du CPCMR.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 87 -->
 
 -enfin, l’article 1-3 de la loi du 13 septembre 1984 (issu de l’article 93 de la loi n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009) met fin aux clauses « couperets » dans la fonction publique en permettant aux fonctionnaires qui appartiennent à un corps dont la limite d’âge est inférieure à 67 ans (fonctionnaires dont l’emploi est classé dans la catégorie active, essentiellement), un maintien en activité jusqu’à cet âge, sous réserve de leur demande et de leur aptitude physique.
 
@@ -3216,7 +3133,6 @@ Dans certaines conditions, il est possible de maintenir en activité un fonction
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 #### III.2.b Les règles de calcul de la pension
 
@@ -3229,7 +3145,6 @@ Nb : le montant de la pension n’inclut pas les accessoires de pension, dont no
 [^78]: 78 Ce taux du régime général plu bas que pour les fonctionnaires s’explique par l’existence pour les salariés du privé d’un régi me complémentaire (Agirc-Arrco), qui ne doit pas être omis dans les comparaisons entre fonctionnaires et salariés. Le régime des fonctionnaires couvrant à la fois le champ du régime de base des salariés et de leur régime complémentaire, un taux plus élev é est justifié.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 89 -->
 
 #### III.2.c Le minimum garanti
 
@@ -3271,7 +3186,6 @@ La loi du 21 août 2003 a prévu une augmentation progressive de l’indice de r
 [^80]: 80 Articles L. 16 du code des pensions civiles et militaires et L. 161-23-1 du code de la sécurité sociale.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Le niveau de ce minimum dépend également de la durée de services82. Il présente la particularité, par rapport au minimum contributif applicable au régime général, de ne pas être strictement proportionnel à la durée de services. Le montant du minimum garanti est donc supérieur au montant qui résulterait de la proratisation du montant maximal selon les annuités validées dans le régime.
 
@@ -3356,7 +3270,6 @@ Figure 47 : Proratisation du minimum garanti en fonction de la durée de service
 [^82]: 82 La durée retenue pour le calcul inclut aussi quelques bonifications pour le décompte de la période comprise entre quinze et t rente ans de services effectifs. Il s’agit des bénéfices de campagne et des bonifications pour l’exécution d’un service aérien ou sous-marin.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 91 -->
 
 <!-- tableau id=p091-t129 pages=91 -->
 - **Titre** : Tableau 48 : Formule de calcul du minimum garanti
@@ -3403,7 +3316,6 @@ L’application de cette formule aboutit aux montants ci-dessous :
 Montant mensuel de pension = pension principale sans accessoires.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 #### III.2.d Les bonifications et majorations de durée d’assurance
 
@@ -3446,7 +3358,6 @@ Les majorations de durée d’assurance et les bonifications réduisent l’éve
 [^84]: 84 Policiers : article 1er de la loi n° 57-444 du 8 avril 1957 ; ICNA : article 5 de la loi n° 89-1007 du 31 décembre 1989 ; surveillants pénitentiaires : article 24 (II) de la loi n° 96-452 du 28 mai 1996 ; douaniers : article 93 (I) de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 93 -->
 
 - Effet sur le calcul du taux de liquidation des fonctionnaires
 
@@ -3475,7 +3386,6 @@ La bonification est accordée à l’agent qui a réduit son activité pour s’
 [^85]: 85 Pour des précisions, voir Jaune Pensions 2013 page 77, section 3.2.4.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 - Majoration de durée d’assurance d’un semestre et validation gratuite des périodes d’interruption pour les enfants nés à compter du 1er janvier 2004
 
@@ -3500,7 +3410,6 @@ La Cour de justice de l’Union européenne, par sa décision du 17 juillet 2014
 La bonification de dépaysement (articles L. 12 a, R.11,  R.12, D. 8 et D. 9, du CPCMR et 4° du I de l’article 15 du décret n°2003-1306 du 26 décembre 2003) s’ajoute aux services effectivement accomplis par le fonctionnaire civil qui en bénéficie. Elle est égale à une fraction variable, selon le territoire concerné, de la durée de ces services.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 95 -->
 
 L’article R. 11 du code précise la valeur de la bonification de dépaysement en fonction du lieu où ont été accomplis les services considérés :
 
@@ -3540,7 +3449,6 @@ En dehors de la campagne double, le militaire peut prétendre à différents ava
 [^87]: 87 Trois extensions de la campagne double ont été effectuées par décret : les militaires ayant participé à la « guerre du Golfe » en 1991 par le décret n°2005-169 du 23 février 2005, les militaires ayant été exposés à des situations de combat en Algérie, au Maroc, en Tunisie, entre le 1er janvier 1952 et le 2 juillet 1962 par le décret n° 2010-890 du 29 juillet 2010 et les militaires ayant été exposés à des situations de combat sur le territoire de l'Afghanistan à compter du 3 octobre 2001 par le décret n° 2011-1459 du 8 novembre 2011.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 <!-- tableau id=p096-t128 pages=96 -->
 - **Titre** : Tableau 4 : Bénéfices de campagne acquis en fonction du territoire
@@ -3585,7 +3493,6 @@ La majoration est fixée à 4 trimestres par période de 10 années de services 
 [^88]: 88 La réduction de la condition de fidélité pour les agents civils et militaires, de 15 à 2 années, intervenue dans le cadre des lois portant réforme des retraites du 9 novembre 2010 et du 20 janvier 2014 a conduit à préciser par une disposition que le bénéfice des bonifications attribuées au titre du dépaysement, des bénéfices de campagne et des services aériens ou sous-marins commandés (articles L. 12 a, c et d du CPCMR et 15-I-1°, 4° et 6° du décret n° 2003-1306) resterait réservé aux agents qui comptent au moins quinze années de services effectifs ou qui sont radiés des cadres pour invalidité.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 97 -->
 
 - Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut médico-légal
 
@@ -3624,7 +3531,6 @@ Tableau 53 : Pourcentage de retraités bénéficiaires d’une bonification de p
 (2) Les bonifications non L12 recouvrent en pratique la bonification du cinquième pour les catégories actives régaliennes : polices, surveillants pénitentiaires, douaniers de la branche surveillance, ingénieurs du contrôle de la navigation aérienne (ICNA), sapeurs-pompiers professionnels.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 #### III.2.e Les majorations du montant de la pension
 
@@ -3659,7 +3565,6 @@ n.s. : secret statistique ou non significatif.
 [^89]: 89 Cette condition d’éducation n’est pas exigée des parents d’enfants décédés par faits de guerre.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 99 -->
 
 Tableau 55 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
@@ -3703,7 +3608,6 @@ La majoration spéciale est accordée pour une période de cinq ans. À l’expi
 Cette majoration peut également être accordée au fonctionnaire retraité (même pour un autre motif que l’invalidité donnant droit à la rente viagère d’invalidité), atteint d’une maladie professionnelle dont l’imputabilité au service est reconnue par la commission de réforme après la date de la radiation des cadres.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 ##### Encart statistique 3 : les bénéficiaires de majorations de pension (nouveaux retraités en 2018)
 
@@ -3754,7 +3658,6 @@ La réforme opère une distinction entre deux catégories de bénéficiaires :
 [^90]: 90 Complété par les décrets n° 2009-114 du 30 janvier 2009 et n° 2009-290 du 13 mars 2009.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 101 -->
 
 -les bénéficiaires de l’indemnité temporaire de retraite, pouvant justifier d’une date de résidence antérieure au 13 octobre 200891, sont soumis au « régime ancien modifié » ;
 
@@ -3787,7 +3690,6 @@ Cette mesure ne touchait que les montants les plus élevés versés au titre de 
 [^91]: 91 Cette date, correspondant au moment où la réforme a été portée à connaissance, a été fixée afin d’éviter les effets d’aubaine .
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Par ailleurs, les paramètres techniques pour les indemnités temporaires de retraite octroyées après le 1er janvier 2009 évoluent au cours de la période transitoire devant aboutir à l’extinction de l’indemnité :
 
@@ -3842,7 +3744,6 @@ Toutefois, la loi n°2014-40 du 20 janvier 2014 garantissant l’avenir et la ju
 -les cotisations vieillesse versées au titre des revenus tirés de la nouvelle activité ne sont pas créatrices de droits nouveaux à retraite (article L. 161-22-A du CSS). Cette règle s’applique à l’ensemble des régimes légaux, mais pas aux bénéficiaires d’une pension militaire.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 103 -->
 
 Il existe et demeure une spécificité du régime des fonctionnaires, issue des règles statutaires qui le régissent ; la limite d’âge, notion sans équivalent dans le secteur privé. La règle de la limite d’âge conditionne la reprise d’une activité professionnelle dans la fonction publique.
 
@@ -3883,7 +3784,6 @@ Enfin, la reprise d’activité sur un emploi de fonctionnaire titulaire (repris
 [^92]: 92 Ainsi, un fonctionnaire radié des cadres à sa limite d’âge (65 ou 67 ans selon son année de naissance) pourra reprendre une activité professionnelle dans le secteur privé mais ne pourra pas se faire recruter par un employeur public comme agent contractuel, sauf en cas de dérogations très particulières.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 ##### Encart statistique 4 : les retraités fonctionnaires ou militaires ayant cumulé leur pension avec les revenus d’une activité (ensemble des retraités en 2008)
 
@@ -3942,7 +3842,6 @@ Ce dispositif est plafonné. Ainsi, le total des pensions attribuées au conjoin
 Depuis la loi n° 2013-404 du 17 mai 2013 ouvrant le mariage aux couples de personnes de même sexe, une pension de réversion peut être ouverte au titre d’un mariage entre personnes de même sexe. Les conjoints survivants de cette union comme les enfants orphelins adoptés par un couple de même sexe peuvent donc bénéficier d'une fraction de la pension de retraite revenant à un parent ou conjoint décédé.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 105 -->
 
 Tableau 60 : Comparaison des règles d’attribution d’une pension de réversion
 
@@ -3970,7 +3869,6 @@ Cette différence d’objectif se traduit par l’existence de spécificités. A
 -le fonctionnaire décédé bénéficiait ou pouvait bénéficier d’une pension d’invalidité et le mariage a eu lieu avant l’événement qui a entraîné sa mise à la retraite ou son décès.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 A l’inverse, le régime général subordonne à des conditions d’âge et de ressources le versement de la pension de réversion, ce qui n’est pas le cas dans le régime des fonctionnaires et des militaires.
 
@@ -3991,7 +3889,6 @@ Le Conseil constitutionnel a jugé que cette disposition entraînait une inégal
 L’article 162 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est venu modifier les règles relatives à la répartition de la pension de réversion. Ainsi depuis le 1er janvier 2012, les orphelins bénéficient d’un même montant de pension de réversion, indépendamment du nombre d’orphelins dans chaque lit ou de la durée du mariage de leurs parents. Cette disposition s’applique à tous les ayants cause, quelle que soit la date du décès du fonctionnaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 107 -->
 
 ### III.3 Les différents droits au départ en retraite anticipée
 
@@ -4034,7 +3931,6 @@ Le dispositif de la décote est applicable aux militaires, avec certains aménag
 [^93]: 93 Les limites d’âge de chaque grade sont fixées à l’article L. 4139-16 du code de la défense.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Les militaires ne peuvent pas bénéficier du mécanisme de la surcote.
 
@@ -4067,7 +3963,6 @@ Sont classés dans la catégorie active les emplois présentant un risque partic
 Le code des pensions civiles et militaires de retraite (article L. 24) et ses dérogations pour les fonctionnaires civils de l’État ainsi que le décret n° 2003-1306 du 26 décembre 2003 pour la CNRACL (fonctionnaires territoriaux et hospitaliers) prévoient une ouverture anticipée des droits à la retraite, à l’âge de 52, 55, 56 ou 57 ans, pour les personnes ayant accompli au moins 17 ans de services actifs (27 ans ou 32 ans pour certains corps). En outre, le décret n° 2011-2103 du 30 décembre 2011, qui a notamment procédé au relèvement des bornes d'âge de la retraite des fonctionnaires, a progressivement relevé, dans son article 2, les âges d’ouverture du droit à pension de retraite, selon l’année de naissance de l’agent concerné: si cet âge était de 50 ans, il passe à 52 ans, s’il était de 53, 54 ou 55 ans, il passe respectivement à 55, 56 ou 57 ans.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 109 -->
 
 La durée des services et bonifications exigée (durée de référence qui permet de calculer le taux de liquidation) évolue également, en fonction de la date de liquidation des droits de l’assuré. L’article L. 13 du CPCMR prévoit en effet que « (…) la durée des services et bonifications exigée des fonctionnaires de l'État et des militaires qui remplissent les conditions de liquidation d'une pension avant l'âge de soixante ans est celle exigée des fonctionnaires atteignant cet âge l'année à compter de laquelle la liquidation peut intervenir.»
 
@@ -4107,7 +4002,6 @@ Tableau 61 : Âges d’ouverture des droits et limites d’âge des principaux e
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 (1) Âges après application du relèvement de 2 ans prévu par la loi du 9 novembre 2010 (2) 60 ans pour les commissaires et les commissaires principaux ; 61 ans pour les commissaires divisionnaires et les commissaires généraux ; 62 ans pour les directeurs des services actifs de la police nationale et de la préfecture de police, les chefs de service de l'IGPN, les inspecteurs généraux de la police nationale et les contrôleurs généraux des services actifs de la police nationale. (3) Corps de catégorie B mis en extinction par le décret du 23 décembre 2003 et remplacé progressivement par le corps de professeur des écoles (catégorie A). (4) Seuls les agents recrutés dans le corps des agents de surveillance de la préfecture de Police ayant fait l’objet d’un transfert à la Mairie de Paris dans le cadre du transfert de compétence peuvent bénéficier du départ anticipé catégorie active (possibilité de parfaire la condition des 17 ans de services actifs dans le corps des agents de surveillance de la Ville de Paris). Les services accomplis par les agents recrutés directement dans le corps des agents de surveillance de la Ville de Paris (i.e. après transfert de compétence) relèvent de la catégorie sédentaire. (5) Les cadres d’emploi des cadres de santé territoriaux, des infirmiers territoriaux et des puéricultrices territoriales ont fait l’objet de réforme dans le cadre de l’article 37 de la loi n°2010-751. (6) La loi n° 2010-751 du 5 juillet 2010 relative à la rénovation du dialogue social et comportant diverses dispositions relatives à la fonction publique prévoit, en son article 37, que les personnels infirmiers et paramédicaux classés en catégorie active ainsi que les personnels relevant du corps des cadres de santé et autres corps ou cadres d'emplois de personnels paramédicaux ayant occupé des emplois ainsi classés, peuvent opter :
 
@@ -4145,7 +4039,6 @@ Nota bene : Pour la FPT et la FPH, ce tableau présente l'effectif complet des p
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 111 -->
 
 ##### 2) La prise en charge de l’invalidité par les régimes de retraite des fonctionnaires
 
@@ -4184,14 +4077,12 @@ L’ATI est attribuée pour une période initiale de 5 ans à l’issue de laque
 [^94]: 94 Lorsque le régime général maintien du côté de l’activité des personnes dont l’aptitude au travail est plus ou moins diminuée (les indemnisations proviennent de la CNAM et non de la CNAV), le régime spécial des fonctionnaires les fait basculer, sauf cas particuliers, du côté de la retraite.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2020 -->
 
 Un cas spécifique existe pour l’assuré qui, à l'issue d'un congé de maladie pour maladie non professionnelle, est atteint d'une invalidité réduisant sa capacité de travail au moins des 2/3 et qui ne peut ni reprendre ses fonctions ni être mis en retraite pour invalidité. Il peut alors prétendre à l'allocation d'invalidité temporaire (AIT) qui s’apparente à la pension d’invalidité d’un salarié de droit privé. En vertu du principe d’auto-assurance, l’employeur public finance et verse lui-même cette prestation95.
 
 [^95]: 95 Cette situation demeure marginale (elle est généralement associée à la mise en disponibilité d’office pour raison de santé). Le cas le plus fréquent reste la mise à la retraite pour invalidité.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 113 -->
 
 Figure 63 : Prise en charge de l’invalidité dans la fonction publique
 
@@ -4294,14 +4185,12 @@ Aussi, la loi n° 2012-347 du 12 mars 2012 relative à l’accès à l’emploi 
 Le régime des fonctionnaires est désormais aligné sur celui du régime général. La loi du 20 janvier 2014 en a étendu le champ des bénéficiaires : auparavant réservée aux assurés handicapés atteint d’une incapacité permanente d’au moins 80 % ou reconnus comme travailleur handicapé, la retraite anticipée pour handicap est désormais possible pour tout assuré justifiant, alors qu’il était atteint d’une incapacité permanente de 50 %, d’une certaine durée d’assurance et d’assurance cotisée
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 115 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
 # Partie IV Les principales données concernant les pensions des fonctionnaires
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4336,7 +4225,6 @@ Figure 65 : Nombre de pensionnés des régimes de retraite de la fonction publiq
 Sources : DGFiP (Service des retraites de l’État), CNRACL, FSPOEIE. Champ : Ayants droit et ayants cause. Pour l’État : ensemble des pensionnés du régime, hors ATI, quel que soit leur ancien employeur (ministères, établissements publics, La Poste, Orange SA…). Pour la CNRACL : Ensemble des pensionnés du régime.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 117 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4357,7 +4245,6 @@ Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et c
 [^97]: 97 Pensions versées à un agent du fait de son activité professionnelle, par opposition aux pensions de droit dérivé qui sont ver sées au conjoint ou aux enfants (orphelins) suite au décès du pensionné de droit direct y compris avant la liquidation de sa retraite.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4378,7 +4265,6 @@ Les liquidations de droits dérivés (pensions de réversion), moins volatiles q
 [^99]: 99 Le taux élevé du régime des militaires s’explique en outre par le taux de féminisation très faible.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 119 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4393,7 +4279,6 @@ Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et c
 Le nombre total de liquidations (droits directs + droits dérivés) pour les trois fonctions publiques et les ouvriers d’État est stable en 2018 (182 000, comme en 2017), qui fait suite à une hausse de 9,5 % entre 2016 et 2017. Le niveau annuel atteint redevient comparable à celui constaté sur la période 2003-2011 après le creux lié à la réforme des retraites de 2010 (cf. partie VI). En outre, alors qu’entre 1990 et 2000 les départs suivaient une progression régulière, à partir de 2001-2002 les effectifs de nouveaux retraités ont fortement augmenté puis ont présenté une volatilité importante d’une année à l’autre, notamment depuis 2010.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4426,7 +4311,6 @@ Les entrées en paiement de pensions de droit direct ont augmenté de 0,4 % en 2
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 121 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4462,7 +4346,6 @@ En 2018, l’âge moyen de radiation des cadres des agents des trois fonctions p
 Pour les fonctionnaires dits « sédentaires » des trois fonctions publiques, qui ne remplissent pas les conditions permettant de partir au titre de la catégorie active et dont l’âge d’ouverture des droits est de 62 ans, l’âge de radiation des cadres atteint désormais 63 ans et 0 mois.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4513,7 +4396,6 @@ L’existence de possibilité de départs en retraite avant l’âge de 62 ans p
 (*) Âge moyen de liquidation des fonctionnaires civils de l’État, catégories actives et sédentaires confondues. L’année 2011 présente une baisse exceptionnelle de l’âge de départ en retraite en raison de la mise en extinction du dispositif de départ anticipé pour les parents de 3 enfants, qui a provoqué 16 098 départs anticipés à ce titre. (**) Âge moyen de liquidation au régime général. Source : Base des pensions du Service des retraites de l’État, données Cnav. Champ : Pensions de retraite civiles d'ayants-droit entrées en paiement l’année considérée.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 123 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4549,7 +4431,6 @@ Dans la fonction publique territoriale, les agents de la catégorie sédentaire 
 [^101]: 101 Cf. tableaux B3, B-3bis, B-4 et B-5 de l’annexe statistique, et les tableaux de la série C- pour les départs anticipés.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4600,7 +4481,6 @@ Fonctionnaires de l'État civils Fonction publique territoriale Fonction publiqu
 Sources : DGFiP (Service des retraites de l’État) ; CNRACL. Lecture : Parmi les agents civils de la FPE, 47,6 % liquident une pension pour ancienneté, 18,8 % liquident une pension pour catégorie active à l’âge de 57 ans, 16,2 % liquident une pension pour carrière longue, 6,9 % liquident une pension pour motifs familiaux, 5,8 % liquident une pension pour invalidité et 4,7 % liquident une pension pour catégorie active à l’âge légal de 52 ans.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 125 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4635,7 +4515,6 @@ Fonction publique d'État - civils Fonction publique d'État - militaires Foncti
 Sources : Base des pensions de la DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations Champ : Pensions de retraite d'ayants droit entrées en paiement en 2018.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4656,7 +4535,6 @@ Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans ce
 (*) Y compris anciens agents d’Orange et de La Poste. (**) Y compris pensions payées sous avance. Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations. Champ : Flux de pensionnés de droit direct dont la pension est entrée en paiement en 2018.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 127 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4733,7 +4611,6 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 Sur la période 2000-2018, la progression de la pension moyenne a été dans tous les cas supérieure à l’évolution des prix hors tabac, les progressions les plus importantes ayant concerné les pensions des ouvriers d’État et de la fonction publique hospitalière.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4783,7 +4660,6 @@ Le ralentissement, puis le gel entre 2010 et 2016 de la valeur du point d’indi
 [^102]: 102 Y compris soldes de réserve.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 129 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4878,7 +4754,6 @@ Les différences de montant de pension entre les versants de la fonction publiqu
 [^103]: 103 Auxquelles s’ajoutent des pensions militaires d’invalidité, également versée par le SRE, mais en application du Code des pensions militaires d'invalidité et des victimes de la guerre (CPMIVG) et non du Code des pensions civiles et militaires de retraite.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4921,7 +4796,6 @@ En 2018, le minimum garanti a bénéficié à 5,1 % des femmes et 4,2 % des homm
 [^108]: 108 Source : Les chiffres clés des retraites de l’État – Service des retraites de l’État
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 131 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4960,7 +4834,6 @@ Pensions civiles FPT
 Champ : Pensions civiles des FPE, FPT et FPH et pensions militaires d’ayants droit entrées en paiement en 2017 et portées au minimum garanti. Sources : Base des pensions de la DGFiP (Service des retraites de l'État) ; CNRACL.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5051,7 +4924,6 @@ Enfin, pour ce qui concerne le temps partiel, il est, hors temps partiel de droi
 [^111]: 111 Dans le cas le plus défavorable (et théorique), d’un agent rémunéré à l’indice 355 (catégorie C échelle 3 dernier échelon) au bout de 40 ans, la pension correspondante serait de 1 212 € en 2010 (hors surcote / décote), soit 14 % au-dessus du minimum de pension. Dans le cas suivant, plus probable (catégorie C, échelle 4, dernier échelon), l’agent serait rémunéré à l’indice 369 au bout de 40 ans soit une pension correspondante de 1 259 €, soit 18 % de plus que le minimum garanti.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 133 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5093,7 +4965,6 @@ n.s. non significatif. Champ : pensions ayants droit entrées en paiement en 201
 Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 20 %. En 2017, il est légèrement plus élevé dans les fonctions publiques territoriale et hospitalière que dans la FPE. Il correspond à un supplément moyen de pension de 104 € mensuels pour les civils de la FPE. Pour les militaires, le gain est plus faible (23 € par mois), en lien avec les indices et les durées très faibles des bénéficiaires militaires.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5113,7 +4984,6 @@ PARTIE IV : PRINCIPALES DONNÉES
 Jusqu'en 2003, le niveau le plus élevé du minimum garanti était atteint pour 25 années de services effectifs. Son montant correspondait à celui de l'indice 216, soit un niveau de pension de 1 045 euros brut par mois fin 2010. Pour les durées inférieures, son montant était proportionnel à ce niveau. La réforme du minimum garanti réalisée dans le cadre de la réforme des retraites de 2003, et montée en charge entre 2004 et 2013, a introduit une modification des règles de calcul renforçant le caractère incitatif du minimum garanti à la prolongation d’activité. Elle encourage ainsi financièrement les reports y compris chez les carrières longues. En effet, le montant maximum est désormais acquis pour quarante années de services afin d'inciter les personnels à prolonger leur activité, et notamment pour favoriser ceux qui travaillent pendant une durée supérieure à 25 ans. Toutefois, cet effet incitatif reste limité par la faiblesse de la progressivité du montant : ainsi, 15 années de services suffisent à obtenir presque 60 % du montant « plein », tandis que l’incitation au-delà de la 30e année est particulièrement faible.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 135 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5142,7 +5012,6 @@ Les modalités de mise en œuvre des mesures de l’article 211 de la loi de fin
 La valeur du point de base a été alignée automatiquement sur le niveau français dès le 1er janvier 2011 ; cette décristallisation a été mise en œuvre automatiquement, par une adaptation de l’application de paiement des
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5181,14 +5050,12 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 137 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
 # Partie V Perspectives démographiques et financières
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -5293,7 +5160,6 @@ Champ FPT et FPH : France hors collectivités d'outre-mer, hors élus, hors empl
 Pour la FPE, la FPT et la FPH, le passage à Siasp en 2009 ne permet pas d’établir une évolution entre 2008 et 2009.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 139 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -5362,7 +5228,6 @@ Champ : France hors collectivités d'outre-mer, hors emplois aidés, hors engag�
 [^112]: 112 C’est-à-dire la différence entre les effectifs de fonctionnaires de la FPE âgés de 59 ans l’année N-1 et ceux de fonctionnaires de la FPE âgés de 60 ans l’année N, rapportée aux effectifs de fonctionnaires de la FPE âgés de 59 ans de l’année N-1.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -5653,7 +5518,6 @@ NB : La catégorie "Autres catégories et statuts" recouvre principalement des e
 [^1]: 1 000
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 141 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -5714,7 +5578,6 @@ Sources : données CNRACL ; Siasp, Insee. Traitement DGAFP, département des ét
 [^114]: 114 C’est-à-dire la différence entre les effectifs de fonctionnaires de la FPT âgés de 59 ans l’année N-1 et ceux de fonctionnaires de la FPT âgés de 60 ans l’année N, rapportée aux effectifs de fonctionnaires de la FPT âgés de 59 ans de l’année N-1.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -5809,7 +5672,6 @@ La part des fonctionnaires quittant la FPH à l’âge de 60 ans parmi les fonct
 [^115]: 115 C’est-à-dire la différence entre les effectifs de fonctionnaires de la FPH âgés de 59 ans l’année N-1 et ceux de fonctionnaires de la FPH âgés de 60 ans l’année N, rapportée aux effectifs de fonctionnaires de la FPH âgés de 60 ans de l’année N-1.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 143 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6042,7 +5904,6 @@ Source : SIASP, Insee. Traitement DGAFP, département des études, des statistiq
 [^1]: 1 000
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6135,7 +5996,6 @@ Secteur privé Secteur public
 Source : enquête Emploi Insee, 4ème trimestre 2015. Traitement DGAFP, département des études, des statistiques et des systèmes d’information. Champ : France métropolitaine, salariés hors entreprises publiques, hors intérimaires, apprentis, contrats aidés et stagiaires.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 145 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6178,7 +6038,6 @@ Ensuite, la réforme de 2010 a modifié les paramètres du régime de retraite d
 Cette réforme de 2010 comportait également des mesures spécifiques de convergence vers les paramètres des régimes de droit commun, qui ont conduit à l’évolution des modalités d’attribution et de calcul du minimum garanti, à la mise en extinction progressive du droit au départ anticipé des fonctionnaires parents de trois enfants et à la hausse du taux de cotisation salariale des fonctionnaires de 7,85 % en 2010 à 10,55 % en 2020.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6219,7 +6078,6 @@ Les leviers de la réforme de 2003 (augmentation de la durée d’assurance, dé
 Dès lors, la progressivité de la mise en place des facteurs d’incitation au maintien en activité diffère l’atteinte du plein effet de ces mesures, les générations étant progressivement concernées ; ainsi en 2010, moins de 40 % des fonctionnaires partant en retraite sont soumis aux paramètres de l’année 2010, en particulier à la durée d’assurance minimale de 40,5 ans. Cette tendance reste la même en 2011 : seulement 24 % des fonctionnaires ont liquidé leur pension dans l’année avec une durée d’assurance de 163 trimestres. Toutefois, sur les flux récents de nouveaux pensionnés, un phénomène de report des départs commence à apparaître : en 2012 et 2013, près de 90 % des départs pour ancienneté ont une durée de référence de plus de 158 trimestres. En 2014 et 2015,
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 147 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6268,7 +6126,6 @@ Tableau 98 : Durée moyenne des services et bonifications acquis selon le sexe e
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6327,7 +6184,6 @@ Le nombre annuel de départs en retraite des militaires est largement détermin�
 Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 149 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6362,7 +6218,6 @@ La modification du statut des militaires intervenue en 2005, élargissant l’ou
 Si on ne prend en compte que les pensions militaires non radiées pour invalidité (tableau ci-dessous), l’ensemble des indicateurs a fléchi en 2006, puis progressé en 2007 avant de se stabiliser en 2008 et de progresser sensiblement en 2009 puis de façon un peu plus atténuée en 2010. Comme en 2011, les données 2012 et 2013 montrent un tassement des principaux indicateurs des pensions militaires d’ayants droit entrant en paiement et non radiées pour invalidité. Les militaires sont assez peu touchés par la réforme de 2010 puisqu’ils étaient déjà nombreux à partir après 17 ans de services pour les non-officiers et après 27 ans pour les officiers. Depuis 2014, la hausse de la durée moyenne des services et bonifications et du montant moyen annuel (hors accessoires) est expliquée par l’entrée en vigueur du dispositif de la pension afférente au grade supérieur (PAGS), qui constitue l’une des mesures d’incitation au départ mises en place par la loi de programmation militaire 2014-2019.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6433,7 +6288,6 @@ S’agissant des fonctions publiques territoriale et hospitalière relevant du r
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 151 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6460,7 +6314,6 @@ En 2015, les départs des agents de catégorie sédentaire se font pour 82 % ava
 Il est difficile de distinguer les effets dus aux réformes des retraites de 2003 et de 2010, ceux dus aux mesures catégorielles (qui peuvent inciter les agents à différer leurs départs afin que leurs pensions intègrent les revalorisations indiciaires correspondantes) et ceux liés à la conjoncture économique. Il est en effet possible que ce report résulte pour partie de la mise en œuvre de mesures catégorielles, et notamment la création d’échelons terminaux supplémentaires incitant les agents à différer leurs départs afin d’engranger les effets de ces mesures pour le calcul de leurs retraites. Les mesures catégorielles récentes ont de fait concerné plus particulièrement les corps classés en catégorie active (corps des instituteurs transformés en corps des professeurs des écoles, policiers, …). La conjoncture économique peut aussi jouer dans les choix individuels de départ à la retraite, comme cela a été le cas en 2009, où l’augmentation de l’âge de départ a été particulièrement marquée.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6493,7 +6346,6 @@ Par rapport à 2017, l’âge moyen au départ observé en 2018 progresse d’en
 Toutes catégories confondues, l’âge moyen de départ des femmes reste supérieur à celui des hommes, de près de 4 mois en 2018. Cet écart se réduit progressivement : il était de 6 mois en 2015.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 153 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6552,7 +6404,6 @@ Les règles concernant la surcote ont été modifiées par la loi de financement
 [^116]: 116 La part des catégories actives dans le flux de départs et celle des parents de trois enfants diminuent entre 2002 et 2011.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6596,7 +6447,6 @@ La perte mensuelle moyenne de pension était de 7 € mensuels en 2006, elle s�
 [^117]: 117 En 2012, l’effectif de nouveaux retraités avait connu une forte baisse (- 34 %), principalement liée au contrecoup des départs anticipés massifs pour parents de trois enfants de 2011 et à la montée en charge de la mesure d’âge. De ce fait, alors que l’effectif de surcotés se réduisait à 16 910 concernés contre 21 000 en 2011, la part des surcotés avait progressée.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 155 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6670,7 +6520,6 @@ Sur le flux 2018 des pensionnés vieillesse de droit direct, la perte moyenne oc
 Le taux moyen de liquidation (égal à 75% x (durée de services et bonifications / durée de référence) x (1 + surcote - décote) ) est en diminution depuis la mise en œuvre de la réforme des retraites de 2003. Cependant, cette baisse est nettement moindre que celle du taux de rémunération du trimestre sur la même période mise en
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6712,7 +6561,6 @@ La réforme de 2010 a induit des conditions plus restrictives dans l’attributi
 S’agissant du montant principal moyen, il augmente de 1,2 % entre 2010 et 2015 (dont - 3,3 % en 2011, + 2 % en 2012 et + 2,6 % en 2013). Entre 2015 et 2018, ce montant est relativement stable. Toutefois, les effets du durcissement d’accès au minimum garanti sont délicats à mesurer. À peine 12 nouveaux retraités en 2014 (21 en 2013 et 27 en 2012) ne bénéficient plus du minimum garanti du fait de la modification de cette règle. En revanche, on peut présumer qu’une part des personnes qui auraient perdu l’accès au minimum garanti ont reporté leur départ. Il est délicat d’être plus affirmatif sur les effets de cette mesure de 2014 à 2018.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 157 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6753,7 +6601,6 @@ Par ailleurs, la suppression du plafonnement appliqué jusqu’en 2003 (37,5 % d
 La réforme de 2010 a supprimé, à compter du 1er juillet 2011, la règle de versement du traitement jusqu’à la fin du mois de radiation. Cela a des conséquences sur le choix de la date de radiation : les départs qui avaient lieu en début de mois sont maintenant anticipés à la fin du mois précédent ; aussi, le paiement de la pension commence un mois plus tôt. Les effets les plus marqués de cette mesure concernent les départs à la retraite des enseignants au moment de la rentrée scolaire qui ont eu lieu en septembre pour leur plus grande part en 2011 alors qu’ils avaient lieu en octobre précédemment. Globalement, cela a induit 1 479 départs supplémentaires en 2011. Ce décalage des départs a eu un impact à la hausse de 0,06 milliard d’euros sur la dépense 2011.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6787,7 +6634,6 @@ L’élargissement de ce dispositif est financé par une hausse des cotisations 
 Pour ce qui concerne le régime de retraite de la FPE, l’augmentation du taux de contribution employeur n’est pas directement transposable au régime, puisque ce dernier (dont les dépenses et les recettes sont retracées dans le compte d’affectation spéciale « Pensions ») est équilibré chaque année par un ajustement de ces taux de
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 159 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6816,7 +6662,6 @@ L’extension de l’accès aux carrières longues a permis à 2 915 fonctionnai
 Depuis 2012, les femmes sont davantage concernées par le dispositif. En 2010, moins de quatre départs sur dix concernaient des femmes contre plus d’un départ sur deux en 2017. L’impact sur les dépenses pour le régime de la FPE est très limité en 2012 puisque la mesure ne s’est appliquée que sur 2 mois. En 2013, la mesure a pris son plein effet, représentant 70 M€. En 2018, l’effet de ce dispositif a atteint 260 M€.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6853,7 +6698,6 @@ Tableau 715 : Amélioration de la situation financière des régimes de retraite
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique 161 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6882,7 +6726,6 @@ Sources : Rapports de juin 2018 et de juin 2019 du COR. Nota : les projections d
 Lecture : en 2070, le solde du système de retraite serait de -1,0 point de PIB dans le scénario « 1,0 % » du rapport 2019 du COR.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Rapport sur les pensions de retraite de la fonction publique PLF 2020 -->
 
 PARTIE V : PERSPECTIVES DÉMOGRAPHIQUES ET FINANCIÈRES
 
@@ -6903,7 +6746,6 @@ Enfin, on peut noter que le COR a retenu en scénario central, comme les années
 [^118]: 118 Selon la convention COR, le taux de la contribution employeur est supposé fixe en projection sur l’ensemble de la période 2019-2070. Le montant des contributions de l’État-employeur évolue donc proportionnellement à la masse des traitements bruts, alors même que le besoin du régime décroit à très long terme lors de la fin du « papy-boom ». Par opposition à la présentation des comptes issus de la commission des comptes de la Sécurité sociale (CCSS), dans laquelle la contribution de l’État-employeur est recalculée chaque année de manière à équilibrer le solde élargi du régime.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 163 -->
 
 # Annexes – données statistiques et glossaire
 
@@ -6912,7 +6754,6 @@ En 2018, le Service des Retraites de l’État (SRE) a revu le contenu et la for
 Désormais, toutes les données et indicateurs du SRE intègrent désormais les pensions d’orphelins, les pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM) mais excluent les soldes de réserve. Les séries longues n’ont toutefois été ajustées qu’à compter de l’année 2013, ce qui peut induire sur certains tableaux des rupture de champ entre 2012 et 2013. De ce fait, certaines moyennes de séries longues sont calculées sur 5 ans dans ce document, et non plus sur 10 ans comme lors des années précédentes.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ### Tableaux statistiques sur les pensions de retraite de la fonction publique
 
@@ -6965,7 +6806,6 @@ Désormais, toutes les données et indicateurs du SRE intègrent désormais les 
 - Tableau n°B-14 : Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2008 et 2018
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 165 -->
 
 - Tableau n°B-15 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement en 2017 et 2018 (flux)
 
@@ -7016,7 +6856,6 @@ Désormais, toutes les données et indicateurs du SRE intègrent désormais les 
 - Tableau n°D-5 : Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ### A/ Séries sur le stock de retraités en 2018
 
@@ -7061,7 +6900,6 @@ Effectifs de retraités des régimes des pensions civiles et militaires de retra
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 167 -->
 
 ##### TABLEAU N°A-2
 
@@ -7128,7 +6966,6 @@ Effectifs de retraités des régimes des pensions civiles et militaires de retra
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°A-3
 
@@ -7197,7 +7034,6 @@ précédents. (1) Concernant les pensions d'orphelins, seules les pensions princ
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 169 -->
 
 ##### TABLEAU N°A-5
 
@@ -7257,7 +7093,6 @@ Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en 
 n.c. : non communiqué
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°A-7
 
@@ -7295,7 +7130,6 @@ n.c. : non communiqué
 - pour les douaniers : article 93 (I) de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003. Note : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications. n.s. : non significatif. n.d. : non disponible.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 171 -->
 
 ### B/ Séries sur le flux de retraités en 2018 : effectifs, montant de pension, bonifications
 
@@ -7362,7 +7196,6 @@ n.c. : non communiqué
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80 %, les durées d'assurance et de trimestres cotisés fixées par décret. Les données transmises par la CNRACL n'incluent pas cette quatrième situation. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p. = non pertinent : seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-2
 
@@ -7409,7 +7242,6 @@ n.c. : non communiqué
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 173 -->
 
 ##### TABLEAU N°B-3
 
@@ -7469,7 +7301,6 @@ n.c. : non communiqué
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80 %, les durées d'assurance et de trimestres cotisés fixées par décret. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (9) On considère que les départs avec bénéfice d'une catégorie active ne concernent que les départs pour ancienneté. (10) n.s. = non significatif.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-3BIS
 
@@ -7524,7 +7355,6 @@ n.c. : non communiqué
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80%, les durées d'assurance et de trimestres cotisés fixées par décret. Toutefois, pour le régime de la CNRACL, dans les tableaux de la série B, les départs pour handicap sont classés parmi les départs pour ancienneté. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 175 -->
 
 ##### TABLEAU N°B-4
 
@@ -7563,7 +7393,6 @@ n.c. : non communiqué
 (1) Pour les départs pour ancienneté uniquement, hors carrières longues. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (3) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. (4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (5) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (6) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (7) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-5
 
@@ -7609,7 +7438,6 @@ n.c. : non communiqué
 Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : Dans le tableau B-5, il est question du motif de départ : 2 511 agents pour la FPT sont partis à la retraite au titre de la catégorie active (ou insalubre). Le tableau B-3BIS étudie les agents ayant 17 ans de services en catégorie active quel que soit leur type de départ : 2 569 agents de la FPT totalisaient au moment de leur départ la durée nécessaire de services relevant de la catégorie active pour prétendre à un départ en catégorie active.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 177 -->
 
 ##### TABLEAU N°B-6
 
@@ -7661,7 +7489,6 @@ Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : 
 - pour les agents ayant plus de 15 ans de services, qui sont (ou leur conjoint) atteints d'une infirmité ou d'une maladie incurable empêchant toute activité professionnelle ; Les départs anticipés pour handicap sont ouverts aux fonctionnaires handicapés qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80%, les durées d'assurance et de trimestres cotisés fixées par décret. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-7
 
@@ -7705,7 +7532,6 @@ Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 179 -->
 
 ##### TABLEAU N°B-8
 
@@ -7751,7 +7577,6 @@ Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : 
 (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-9
 
@@ -7797,7 +7622,6 @@ Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : 
 relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 181 -->
 
 ##### TABLEAU N°B-10
 
@@ -7806,7 +7630,6 @@ relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (1) 
 Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions civiles sont ventilées par administration selon le code de rattachement des services des employeurs. Cette ventilation ne correspond pas nécessairement à celle des ministères. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Service départemental d'incendie et de secours. Remarque : Comptabilisation La Poste-Orange : l'écart entre les lignes 5 et 6 (pensions civiles et pensions civiles hors Laposte et Orange) ne correspond pas à la somme des lignes d'administration de La Poste et d'Orange. Cela provient du fait que le classements par administration s'appuie sur l'analyse du libellé de l'administration, alors que les pensions La Poste et Orange sont ciblées par des code service particuliers. Dans le cas présent, 2 pensions du flux 2016 ont bien un tel libellé mais le code service diffère, d'où l'écart.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-11
 
@@ -7868,7 +7691,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 (1) Pensionnés en titre définitif + avances depuis 2004. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) Seules les pensions principales d'orphelin majeur infirme sont incluses.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 183 -->
 
 ##### TABLEAU N°B-13
 
@@ -7895,7 +7717,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-14
 
@@ -7914,7 +7735,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 (2)  Les données sont issues des titres définitifs uniquement. Les pensions en état d'avances ne sont pas prises en compte. (3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte. (4) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (5)  partir de 2016 : Hors pensions portées au minimum garanti. n.s = non significatif; seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n'est pas soumise au minimum garanti.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 185 -->
 
 ##### TABLEAU N°B-15
 
@@ -7949,7 +7769,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-16
 
@@ -7978,7 +7797,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 187 -->
 
 ##### TABLEAU N°B-17
 
@@ -8008,7 +7826,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Montant moyen de pension y compris accessoires.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-18
 
@@ -8062,7 +7879,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 189 -->
 
 ##### TABLEAU N°B-20
 
@@ -8102,7 +7918,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°B-22
 
@@ -8133,7 +7948,6 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) Les pensions ci
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée). NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications. n.s. : non significatif
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 191 -->
 
 ### C/ Séries sur le flux de départs anticipés hors invalidité en 2018
 
@@ -8146,7 +7960,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 - les départs pour conjoint invalide, - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité (ces deux premiers motifs sont des départs pour motifs familiaux), - les départs pour handicap.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°C-2
 
@@ -8192,7 +8005,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 193 -->
 
 ##### TABLEAU N°C-4
 
@@ -8250,7 +8062,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 - Les données 2011 à 2012 sont disponibles dans les rapports précédents.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°C-5
 
@@ -8297,7 +8108,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données 2011 à 2012 sont disponibles dans les rapports précédents.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 195 -->
 
 ##### TABLEAU N°C-7
 
@@ -8349,7 +8159,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) A partir de 2016, seuls sont retenus les départs anticipés avant l’âge légal, tandis que de 2011 à 2015, l'ensemble des personnes faisant valoir un motif de départ anticipé, même au-delà de l'âge légal, était pris en compte. NB : Les données 2011 et 2012 sont disponibles dans les rapports précédents.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°C-8
 
@@ -8394,7 +8203,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données 2011 sont disponibles dans les rapports précédents.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 197 -->
 
 ### D/ Séries sur la situation financière et démographique des régimes de retraite en 2018
 
@@ -8443,7 +8251,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°D-2 ET N°D-2BIS
 
@@ -8489,7 +8296,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 199 -->
 
 ##### TABLEAU N°D-3
 
@@ -8547,7 +8353,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### TABLEAU N°D-5
 
@@ -8596,7 +8401,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 (1) Y compris pensionnés La Poste et Orange, et hors bénéficiaires d'une ATI seule. (2) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés en moyenne annuelle, sauf pour les pensions civiles de l'État où il est calculé sur les données au 31 décembre. (3) Concernant 2017, l’effectif des cotisants est provisoire, l’ensemble des déclarations individuelles n’ayant pas encore été traité à l’heure où est réalisé ce tableau. (4) Les pensions en « état d’avances » du FSPOEIE sont des pensions dont le dossier est en cours. Les éléments de calcul sont provisoires, mais pour ne pas pénaliser le retraité, une avance sur pension est effectuée. Les données ne sont disponibles qu'à partir de 2004. (5) Pour la CNRACL et le FSPOEIE : à partir de l'année 2010, il a été procédé à un changement de méthode pour déterminer le nombre des cotisants. Il est désormais obtenu grâce aux déclarations individuelles de cotisations transmises par les employeurs.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 201 -->
 
 ### E/ Glossaire
 
@@ -8623,7 +8427,6 @@ Suppléments de durée liés à la situation et à la carrière personnelle des 
 Organisme gérant un ou plusieurs régimes de retraite (ex. : caisse nationale d'assurance vieillesse (Cnav), caisses ARRCO ou AGIRC,...).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### Capitalisation
 
@@ -8654,7 +8457,6 @@ Code des pensions militaires d’invalidité et des victimes de guerre. Cumul em
 Possibilité de reprendre une activité professionnelle après la liquidation de la pension de retraite et de cumuler, sous certaines conditions, la pension et les revenus d’activité.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 203 -->
 
 ## D Décote
 
@@ -8682,7 +8484,6 @@ Dans la fonction publique, la limite d’âge est l’âge auquel le fonctionnai
 Loi organique relative aux lois de finances. Puissant levier de réforme de l’État, la LOLF promulguée en 2001 enclenche un processus de transformation radicale des règles budgétaires et comptables de l’État, afin d'instaurer une gestion plus démocratique et plus efficace des dépenses publiques. M
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### Majoration
 
@@ -8711,7 +8512,6 @@ Régime de retraite additionnelle de la fonction publique, fonctionnant en capit
 Deuxième niveau de retraite obligatoire, complétant le régime de base (par exemple, le régime Arrco pour tous les salariés et l’Agirc pour les salariés cadres, le régime Ircantec pour les agents non titulaires de l'État et des collectivités publiques, le RCI pour les artisans-commerçants. Régime de base
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 Rapport sur les pensions de retraite de la fonction publique ANNEXES 205 -->
 
 Premier niveau de retraite obligatoire (ex. : régime général, régime des salariés agricoles, régimes des professions non-salariés...). Régime de retraite
 
@@ -8750,7 +8550,6 @@ Dans les régimes de salariés, montant - appelé également "salaire de référ
 Service des retraites de l’État. Service à compétence nationale rattaché à la direction générale des finances publiques (DGFiP), chargé de liquider les pensions sur la base des informations fournies par les ministères employeurs et de coordonner les acteurs de la chaîne des pensions.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2020 -->
 
 ##### Surcote
 

@@ -45,7 +45,6 @@ Sénateur et Sénatrices
 spéciale dans les conditions prévues par le Règlement.)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 ## EXPOSÉ DES MOTIFS
 
@@ -64,7 +63,6 @@ L’encadrement des loyers est un mécanisme de justice locative qui limite, dan
 [^1]: 1 Tableau de bord de l’économie française : https://www.insee.fr/fr/outil-interactif/5367857/tableau/30_RPC/35_CEM#:~:text=Cette%20progression%20globale%20recouvre%20 de,%2C6%20%25%20en%202024).
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 Ce dispositif a été instauré par la loi ALUR du 24 mars 2014, qui visait à corriger les dérives d’un marché immobilier devenu hors de contrôle. Paris fut la première ville à le mettre en œuvre entre 2015 et 2017, avant une suspension par le tribunal administratif. En 2019, le Conseil d’État a confirmé la légalité du dispositif, ouvrant la voie à son retour.
 
@@ -77,7 +75,6 @@ Plusieurs villes ont à leur tour instauré l’encadrement : Lille, Hellemmes e
 Contrairement aux idées reçues, l’encadrement des loyers a fait ses preuves : l’encadrement des loyers est l’un des rares outils publics qui a démontré son efficacité face à la flambée des prix du logement. Selon l’Observatoire des loyers de l’agglomération parisienne (OLAP), la part des loyers dépassant les plafonds a diminué de manière significative entre 2015 et 2017, passant de 26 % à 21 %. À Paris, l’Atelier parisien d’urbanisme (APUR) a estimé qu’entre juillet 2023 et juin 2024, l’encadrement a permis aux locataires d’éviter une hausse moyenne de 141 euros par mois, soit 1 649 euros sur l’année. Dans une ville où plus de 60 % des habitants sont locataires, c’est une mesure concrète qui a des conséquences directes sur des milliers de locataires.
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 Au total, l’APUR estime que depuis 2019, l’encadrement a permis aux locataires parisiens d’économiser près de 1 700 euros par an, et que ces économies auraient été deux fois supérieures si l’ensemble des bailleurs avait respecté la loi. Toujours selon l’APUR, en moyenne, l’encadrement a permis de réduire le niveau des loyers de - 4,4 % dans l’ensemble des cinq villes étudiées hors Paris : Lille, Bordeaux, Montpellier, Lyon, Villeurbanne.
 
@@ -92,7 +89,6 @@ L’expérimentation actuelle impose des conditions administratives restrictives
 Aujourd’hui, 32 % des loyers dépassent encore les plafonds fixés par la loi, un chiffre en hausse de quatre points par rapport à 2024. Les dépassements moyens atteignent 237 euros par mois à Paris, soit près de 2 800 euros par an. La charge du respect de la loi repose essentiellement sur le locataire, souvent isolé et mal informé. L’article 3 propose de renverser cette logique : l’autorité administrative pourra désormais engager d’office la procédure de mise en demeure.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Pour rendre ce contrôle systématique, nous proposons à l’article 4 un enregistrement obligatoire et simplifié de tous les baux d’habitation. Le bailleur y indiquera les caractéristiques du logement, le montant du loyer et le complément éventuel. Cet enregistrement facilitera le contrôle, permettra une meilleure connaissance du parc locatif privé et renforcera la lutte contre les logements indignes. Afin de garantir l’effectivité de cette obligation, une sanction administrative est créée en cas de non-enregistrement, avec un mécanisme de réitération mensuelle tant que le manquement persiste.
 
@@ -105,7 +101,6 @@ Le complément de loyer demeure le principal moyen de contourner la loi. Seules 
 De nombreux bailleurs contournent l’encadrement par des baux civils ou des contrats de coliving, qui ne relèvent pas de la loi de 1989. L’article 11 met fin à ces contournements en soumettant tout logement constituant la résidence principale du locataire au dispositif d’encadrement, quel que soit le type de contrat. Les plateformes d’annonces devront indiquer la position du loyer par rapport à la fourchette encadrée et justifier tout complément, sous peine de sanctions administratives (article 12).
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 En zone tendue, les délais actuels de congé ; six mois pour un bail nu, trois mois pour un meublé ; ne permettent pas aux locataires de retrouver un logement. Ils peuvent même être utilisés comme moyen de pression. Nous proposons d’allonger ces délais à 18 mois pour un bail de trois ans et à neuf mois pour un bail d’un an, afin d’éviter les congés dits de « représailles » et de sécuriser les locataires (article 13).
 
@@ -114,7 +109,6 @@ L’article 14 permet de compenser les charges supplémentaires pour les collect
 Enfin, l’encadrement des loyers a démontré son efficacité : il permet de contenir la hausse des loyers, de rétablir une cohérence sur le marché locatif et de redonner du pouvoir d’achat à des millions de ménages. Mais sans réforme, il disparaîtra en 2026, au moment même où le logement devient la première source d’inégalités dans notre pays. Pérenniser et renforcer ce dispositif, c’est affirmer un choix politique clair : celui du droit au logement effectif, d’une régulation juste du marché, et d’une action publique forte face à la spéculation. Parce qu’aucun ménage ne devrait choisir entre se loger et vivre dignement, cette proposition de loi vise à rendre l’encadrement des loyers permanent, lisible, juste et pleinement efficace. L’outil existe. Il fonctionne. Il est temps désormais de lui donner toute sa portée.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## Proposition de loi visant à pérenniser, généraliser et améliorer le dispositif
 
@@ -157,7 +151,6 @@ Le II de l’article 140 de la loi n° 2018-1021 du 23 novembre 2018 portant év
 # 3
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 « Le maire ou le président de l’établissement public de coopération intercommunale compétent en matière d’habitat fixe, par arrêté, le taux d’encadrement applicable sur le territoire de la commune ou de l’établissement. Ce taux, exprimé en pourcentage du loyer de référence, détermine le loyer maximal applicable et ne peut être supérieur à 10 %. Le loyer maximal applicable correspond au loyer de référence majoré du taux ainsi fixé. »
 
@@ -190,7 +183,6 @@ II. – L’article 1714 du code civil est complété par deux alinéas ainsi r�
 # 5
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ## Article 5
 
@@ -227,7 +219,6 @@ Après le quatrième alinéa du B du III de l’article 140 de la loi n° 2018-1
 # 2
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## Article 8
 
@@ -262,7 +253,6 @@ Le sixième alinéa du B du III de l’article 140 de la loi n° 2018-1021 du 23
 # 2
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## Article 10
 
@@ -301,7 +291,6 @@ Le VII de l’article 140 de la loi n° 2018-1021 du 23 novembre 2018 portant é
 # 3
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## Article 13
 

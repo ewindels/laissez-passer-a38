@@ -69,12 +69,10 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 PLF – PAP – Budget général / Budget annexe -->
 
 # MISSION : Crédits non répartis
 
 <!-- p. 7 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 7 -->
 
 ## Récapitulation des crédits
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -147,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -176,7 +172,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 <!-- tableau id=p011-t236 pages=11 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -207,7 +202,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -227,7 +221,6 @@ La « dotation pour mesures générales en matière de rémunération » assure 
 La dotation du programme 551 « Provision relative aux rémunérations publiques » s’élève à 70 M€ pour 2025.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ### Dépenses pluriannuelles
 
@@ -263,7 +256,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -288,7 +280,6 @@ Total 70 000 000 70 000 000 0 0
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -317,7 +308,6 @@ Total 70 000 000 70 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 <!-- tableau id=p017-t236 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -348,7 +338,6 @@ Total 70 000 000 70 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -370,7 +359,6 @@ La dotation inscrite sur le présent programme n’est pas destinée à alimente
 Pour la période 2025-2027, la programmation pluriannuelle de la mission CNR retrouve une trajectoire conventionnelle. La différence de 300 M€ entre AE et CP est liée à la constitution d’une provision spécifique en AE destinée à faire face à des besoins d’engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors d’éventuelles prises à bail des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu’elles peuvent résulter de décisions urgentes de relocalisation de certaines administrations, à l’initiative des bailleurs ou de l’administration, lorsqu’une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur le passé. La signature d’un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas dix, voire vingt-cinq ans.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ### Dépenses pluriannuelles
 
@@ -406,7 +394,6 @@ Totaux 125 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
