@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-127779 anomalies dans 3671 documents : 127775 à examiner, 4 venant de la source (`errata` sans `correct`).
+127695 anomalies dans 3668 documents : 127691 à examiner, 4 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -17,27 +17,27 @@
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 496 | 0 | 267 |
 | `cellules-indiscernables` | 62 | 0 | 34 |
-| `chevron-seul` | 15999 | 0 | 2193 |
+| `chevron-seul` | 15995 | 0 | 2191 |
 | `contradiction` | 174 | 4 | 165 |
-| `couverture-en-titres` | 2687 | 0 | 2687 |
+| `couverture-en-titres` | 2684 | 0 | 2684 |
 | `donnee-en-tete` | 224 | 0 | 37 |
-| `en-tete-repete` | 25928 | 0 | 2406 |
+| `en-tete-repete` | 25921 | 0 | 2403 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1155 | 0 | 549 |
 | `montant-illisible` | 674 | 0 | 200 |
-| `nombres-isoles` | 9558 | 0 | 1353 |
-| `note-en-double-page` | 436 | 0 | 286 |
+| `nombres-isoles` | 9541 | 0 | 1350 |
+| `note-en-double-page` | 434 | 0 | 284 |
 | `pied-de-tableau-hors-bloc` | 752 | 0 | 562 |
 | `plusieurs-montants` | 4965 | 0 | 1206 |
 | `rangee-coupee` | 995 | 0 | 515 |
-| `saut-niveau-titre` | 49970 | 0 | 3346 |
+| `saut-niveau-titre` | 49922 | 0 | 3343 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
 | `somme-des-actions` | 6 | 0 | 4 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
 | `tableau-texte-non-type` | 8113 | 0 | 1270 |
 | `tableau-une-colonne` | 106 | 0 | 73 |
-| `titre-courant-en-texte` | 220 | 0 | 220 |
+| `titre-courant-en-texte` | 217 | 0 | 217 |
 | `titre-numero` | 638 | 0 | 10 |
 | `total-hors-tableau` | 1499 | 0 | 600 |
