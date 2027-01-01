@@ -1,0 +1,1885 @@
+lieu	position	valeur	facteur	tags
+*	*			calcul:moyenne edition:2026 population:menages produit:gaz-naturel publication:rapport statut:realisation unite:euro-par-megawattheure-pcs
+p001-t002	*:1			exercice:2007
+p001-t002	*:2			exercice:2008
+p001-t002	*:3			exercice:2009
+p001-t002	*:4			exercice:2010
+p001-t002	*:5			exercice:2011
+p001-t002	*:6			exercice:2012
+p001-t002	*:7			exercice:2013
+p001-t002	*:8			exercice:2014
+p001-t002	*:9			exercice:2015
+p001-t002	*:10			exercice:2016
+p001-t002	*:11			exercice:2017
+p001-t002	*:12			exercice:2018
+p001-t002	*:13			exercice:2019
+p001-t002	*:14			exercice:2020
+p001-t002	*:15			exercice:2021
+p001-t002	*:16			exercice:2022
+p001-t002	*:17			exercice:2023
+p001-t002	*:18			exercice:2024
+p001-t002	*:19			exercice:2025
+p001-t002	0:*			grandeur:prix-hors-toutes-taxes
+p001-t002	1:*			grandeur:prix-hors-tva
+p001-t002	2:*			grandeur:prix-toutes-taxes-comprises
+p001-t002	0:1	45.2		
+p001-t002	0:2	48		
+p001-t002	0:3	49.8		
+p001-t002	0:4	47.3		
+p001-t002	0:5	52.1		
+p001-t002	0:6	56.9		
+p001-t002	0:7	60.1		
+p001-t002	0:8	62.7		
+p001-t002	0:9	59.9		
+p001-t002	0:10	54		
+p001-t002	0:11	52.6		
+p001-t002	0:12	54.7		
+p001-t002	0:13	59.4		
+p001-t002	0:14	55.5		
+p001-t002	0:15	55.4		
+p001-t002	0:16	71.3		
+p001-t002	0:17	87.3		
+p001-t002	0:18	92.3		
+p001-t002	0:19	99.9		
+p001-t002	1:1	45.2		
+p001-t002	1:2	48		
+p001-t002	1:3	49.8		
+p001-t002	1:4	48		
+p001-t002	1:5	53.6		
+p001-t002	1:6	58.5		
+p001-t002	1:7	61.7		
+p001-t002	1:8	65.1		
+p001-t002	1:9	64.3		
+p001-t002	1:10	60		
+p001-t002	1:11	60.7		
+p001-t002	1:12	65.6		
+p001-t002	1:13	70.5		
+p001-t002	1:14	66.6		
+p001-t002	1:15	66.2		
+p001-t002	1:16	82.4		
+p001-t002	1:17	98.6		
+p001-t002	1:18	112		
+p001-t002	1:19	120.2		
+p001-t002	2:1	52.9		
+p001-t002	2:2	56.2		
+p001-t002	2:3	58.3		
+p001-t002	2:4	56.1		
+p001-t002	2:5	62.6		
+p001-t002	2:6	68.2		
+p001-t002	2:7	72.1		
+p001-t002	2:8	75.9		
+p001-t002	2:9	74.9		
+p001-t002	2:10	69.6		
+p001-t002	2:11	70.7		
+p001-t002	2:12	76.2		
+p001-t002	2:13	82		
+p001-t002	2:14	77.1		
+p001-t002	2:15	76.8		
+p001-t002	2:16	96		
+p001-t002	2:17	114.9		
+p001-t002	2:18	130.3		
+p001-t002	2:19	141.4		
+p002-t003	*			grandeur:prix-toutes-taxes-comprises
+p002-t003	*:1			exercice:2019
+p002-t003	*:2			exercice:2020
+p002-t003	*:3			exercice:2021
+p002-t003	*:4			exercice:2022
+p002-t003	*:5			exercice:2023
+p002-t003	*:6			exercice:2024
+p002-t003	*:7			exercice:2025
+p002-t003	0:*			poste:reseau
+p002-t003	1:*			poste:fourniture
+p002-t003	2:*			poste:contribution-tarifaire-d-acheminement
+p002-t003	3:*			poste:accise
+p002-t003	4:*			poste:tva
+p002-t003	0:1	25.2		
+p002-t003	0:2	24.4		
+p002-t003	0:3	22.9		
+p002-t003	0:4	24.5		
+p002-t003	0:5	26.4		
+p002-t003	0:6	28.6		
+p002-t003	0:7	33.8		
+p002-t003	1:1	34.2		
+p002-t003	1:2	31		
+p002-t003	1:3	32.5		
+p002-t003	1:4	46.8		
+p002-t003	1:5	61		
+p002-t003	1:6	63.8		
+p002-t003	1:7	66.1		
+p002-t003	2:1	2.7		
+p002-t003	2:2	2.7		
+p002-t003	2:3	2.4		
+p002-t003	2:4	2.7		
+p002-t003	2:5	2.9		
+p002-t003	2:6	3.3		
+p002-t003	2:7	3.8		
+p002-t003	3:1	8.5		
+p002-t003	3:2	8.5		
+p002-t003	3:3	8.4		
+p002-t003	3:4	8.4		
+p002-t003	3:5	8.4		
+p002-t003	3:6	16.4		
+p002-t003	3:7	16.5		
+p002-t003	4:1	11.5		
+p002-t003	4:2	10.5		
+p002-t003	4:3	10.6		
+p002-t003	4:4	13.6		
+p002-t003	4:5	16.3		
+p002-t003	4:6	18.3		
+p002-t003	4:7	21.2		
+p002-t003	5:1	82		
+p002-t003	5:2	77.1		
+p002-t003	5:3	76.8		
+p002-t003	5:4	96		
+p002-t003	5:5	114.8		
+p002-t003	5:6	130.3		
+p002-t003	5:7	141.4		
+p009-t005	*			grandeur:prix-toutes-taxes-comprises
+p009-t005	*:3			poste:reseau
+p009-t005	*:4			poste:fourniture
+p009-t005	*:5			poste:taxes-hors-tva
+p009-t005	*:6			poste:tva
+p009-t005	0:*			exercice:2025 territoire:autriche
+p009-t005	1:*			exercice:2024 territoire:autriche
+p009-t005	2:*			exercice:2023 territoire:autriche
+p009-t005	3:*			exercice:2022 territoire:autriche
+p009-t005	4:*			exercice:2021 territoire:autriche
+p009-t005	5:*			exercice:2020 territoire:autriche
+p009-t005	6:*			exercice:2019 territoire:autriche
+p009-t005	7:*			exercice:2018 territoire:autriche
+p009-t005	8:*			exercice:2017 territoire:autriche
+p009-t005	9:*			exercice:2025 territoire:bosnie-herzegovine
+p009-t005	10:*			exercice:2024 territoire:bosnie-herzegovine
+p009-t005	11:*			exercice:2023 territoire:bosnie-herzegovine
+p009-t005	12:*			exercice:2022 territoire:bosnie-herzegovine
+p009-t005	13:*			exercice:2021 territoire:bosnie-herzegovine
+p009-t005	14:*			exercice:2020 territoire:bosnie-herzegovine
+p009-t005	15:*			exercice:2019 territoire:bosnie-herzegovine
+p009-t005	16:*			exercice:2018 territoire:bosnie-herzegovine
+p009-t005	17:*			exercice:2017 territoire:bosnie-herzegovine
+p009-t005	18:*			exercice:2025 territoire:belgique
+p009-t005	19:*			exercice:2024 territoire:belgique
+p009-t005	20:*			exercice:2023 territoire:belgique
+p009-t005	21:*			exercice:2022 territoire:belgique
+p009-t005	22:*			exercice:2021 territoire:belgique
+p009-t005	23:*			exercice:2020 territoire:belgique
+p009-t005	24:*			exercice:2019 territoire:belgique
+p009-t005	25:*			exercice:2018 territoire:belgique
+p009-t005	26:*			exercice:2017 territoire:belgique
+p009-t005	27:*			exercice:2025 territoire:bulgarie
+p009-t005	28:*			exercice:2024 territoire:bulgarie
+p009-t005	29:*			exercice:2023 territoire:bulgarie
+p009-t005	30:*			exercice:2022 territoire:bulgarie
+p009-t005	31:*			exercice:2021 territoire:bulgarie
+p009-t005	32:*			exercice:2020 territoire:bulgarie
+p009-t005	33:*			exercice:2019 territoire:bulgarie
+p009-t005	34:*			exercice:2018 territoire:bulgarie
+p009-t005	35:*			exercice:2017 territoire:bulgarie
+p009-t005	36:*			exercice:2025 territoire:republique-tcheque
+p009-t005	37:*			exercice:2024 territoire:republique-tcheque
+p009-t005	38:*			exercice:2023 territoire:republique-tcheque
+p009-t005	39:*			exercice:2022 territoire:republique-tcheque
+p009-t005	40:*			exercice:2021 territoire:republique-tcheque
+p009-t005	41:*			exercice:2020 territoire:republique-tcheque
+p009-t005	42:*			exercice:2019 territoire:republique-tcheque
+p009-t005	43:*			exercice:2018 territoire:republique-tcheque
+p009-t005	44:*			exercice:2017 territoire:republique-tcheque
+p009-t005	45:*			exercice:2025 territoire:allemagne
+p009-t005	46:*			exercice:2024 territoire:allemagne
+p009-t005	47:*			exercice:2023 territoire:allemagne
+p009-t005	48:*			exercice:2022 territoire:allemagne
+p009-t005	49:*			exercice:2021 territoire:allemagne
+p009-t005	50:*			exercice:2020 territoire:allemagne
+p009-t005	51:*			exercice:2019 territoire:allemagne
+p009-t005	54:*			exercice:2025 territoire:danemark
+p009-t005	55:*			exercice:2024 territoire:danemark
+p009-t005	56:*			exercice:2023 territoire:danemark
+p009-t005	57:*			exercice:2022 territoire:danemark
+p009-t005	58:*			exercice:2021 territoire:danemark
+p009-t005	59:*			exercice:2020 territoire:danemark
+p009-t005	60:*			exercice:2019 territoire:danemark
+p009-t005	61:*			exercice:2018 territoire:danemark
+p009-t005	62:*			exercice:2017 territoire:danemark
+p009-t005	63:*			exercice:2025 territoire:zone-euro
+p009-t005	64:*			exercice:2024 territoire:zone-euro
+p009-t005	65:*			exercice:2023 territoire:zone-euro
+p009-t005	66:*			exercice:2022 territoire:zone-euro
+p009-t005	67:*			exercice:2021 territoire:zone-euro
+p009-t005	68:*			exercice:2020 territoire:zone-euro
+p009-t005	69:*			exercice:2019 territoire:zone-euro
+p009-t005	70:*			exercice:2018 territoire:zone-euro
+p009-t005	71:*			exercice:2017 territoire:zone-euro
+p009-t005	72:*			exercice:2025 territoire:estonie
+p009-t005	73:*			exercice:2024 territoire:estonie
+p009-t005	74:*			exercice:2023 territoire:estonie
+p009-t005	75:*			exercice:2022 territoire:estonie
+p009-t005	76:*			exercice:2021 territoire:estonie
+p009-t005	77:*			exercice:2020 territoire:estonie
+p009-t005	78:*			exercice:2019 territoire:estonie
+p009-t005	79:*			exercice:2018 territoire:estonie
+p009-t005	80:*			exercice:2017 territoire:estonie
+p009-t005	81:*			exercice:2025 territoire:grece
+p009-t005	82:*			exercice:2024 territoire:grece
+p009-t005	83:*			exercice:2023 territoire:grece
+p009-t005	84:*			exercice:2022 territoire:grece
+p009-t005	85:*			exercice:2021 territoire:grece
+p009-t005	86:*			exercice:2020 territoire:grece
+p009-t005	87:*			exercice:2019 territoire:grece
+p009-t005	88:*			exercice:2018 territoire:grece
+p009-t005	90:*			exercice:2025 territoire:espagne
+p009-t005	91:*			exercice:2024 territoire:espagne
+p009-t005	92:*			exercice:2023 territoire:espagne
+p009-t005	93:*			exercice:2022 territoire:espagne
+p009-t005	94:*			exercice:2021 territoire:espagne
+p009-t005	95:*			exercice:2020 territoire:espagne
+p009-t005	96:*			exercice:2019 territoire:espagne
+p009-t005	99:*			exercice:2025 territoire:union-europeenne
+p009-t005	100:*			exercice:2024 territoire:union-europeenne
+p009-t005	101:*			exercice:2023 territoire:union-europeenne
+p009-t005	102:*			exercice:2022 territoire:union-europeenne
+p009-t005	103:*			exercice:2021 territoire:union-europeenne
+p009-t005	104:*			exercice:2020 territoire:union-europeenne
+p009-t005	105:*			exercice:2019 territoire:union-europeenne
+p009-t005	106:*			exercice:2018 territoire:union-europeenne
+p009-t005	107:*			exercice:2017 territoire:union-europeenne
+p009-t005	108:*			exercice:2025
+p009-t005	109:*			exercice:2024
+p009-t005	110:*			exercice:2023
+p009-t005	111:*			exercice:2022
+p009-t005	112:*			exercice:2021
+p009-t005	113:*			exercice:2020
+p009-t005	114:*			exercice:2019
+p009-t005	115:*			exercice:2018
+p009-t005	116:*			exercice:2017
+p009-t005	117:*			exercice:2025 territoire:georgie
+p009-t005	118:*			exercice:2024 territoire:georgie
+p009-t005	119:*			exercice:2023 territoire:georgie
+p009-t005	120:*			exercice:2022 territoire:georgie
+p009-t005	121:*			exercice:2021 territoire:georgie
+p009-t005	122:*			exercice:2020 territoire:georgie
+p009-t005	123:*			exercice:2019 territoire:georgie
+p009-t005	124:*			exercice:2018 territoire:georgie
+p009-t005	126:*			exercice:2025 territoire:croatie
+p009-t005	127:*			exercice:2024 territoire:croatie
+p009-t005	128:*			exercice:2023 territoire:croatie
+p009-t005	129:*			exercice:2022 territoire:croatie
+p009-t005	130:*			exercice:2021 territoire:croatie
+p009-t005	131:*			exercice:2020 territoire:croatie
+p009-t005	132:*			exercice:2019 territoire:croatie
+p009-t005	133:*			exercice:2018 territoire:croatie
+p009-t005	134:*			exercice:2017 territoire:croatie
+p009-t005	135:*			exercice:2025 territoire:hongrie
+p009-t005	136:*			exercice:2024 territoire:hongrie
+p009-t005	137:*			exercice:2023 territoire:hongrie
+p009-t005	138:*			exercice:2022 territoire:hongrie
+p009-t005	139:*			exercice:2021 territoire:hongrie
+p009-t005	140:*			exercice:2020 territoire:hongrie
+p009-t005	141:*			exercice:2019 territoire:hongrie
+p009-t005	142:*			exercice:2018 territoire:hongrie
+p009-t005	143:*			exercice:2017 territoire:hongrie
+p009-t005	144:*			exercice:2025 territoire:irlande
+p009-t005	145:*			exercice:2024 territoire:irlande
+p009-t005	146:*			exercice:2023 territoire:irlande
+p009-t005	147:*			exercice:2022 territoire:irlande
+p009-t005	148:*			exercice:2021 territoire:irlande
+p009-t005	149:*			exercice:2020 territoire:irlande
+p009-t005	150:*			exercice:2019 territoire:irlande
+p009-t005	151:*			exercice:2018 territoire:irlande
+p009-t005	152:*			exercice:2017 territoire:irlande
+p009-t005	153:*			exercice:2025 territoire:italie
+p009-t005	154:*			exercice:2024 territoire:italie
+p009-t005	155:*			exercice:2023 territoire:italie
+p009-t005	156:*			exercice:2022 territoire:italie
+p009-t005	157:*			exercice:2021 territoire:italie
+p009-t005	158:*			exercice:2020 territoire:italie
+p009-t005	159:*			exercice:2019 territoire:italie
+p009-t005	160:*			exercice:2018 territoire:italie
+p009-t005	162:*			exercice:2025 territoire:liechtenstein
+p009-t005	163:*			exercice:2024 territoire:liechtenstein
+p009-t005	164:*			exercice:2023 territoire:liechtenstein
+p009-t005	165:*			exercice:2022 territoire:liechtenstein
+p009-t005	166:*			exercice:2021 territoire:liechtenstein
+p009-t005	167:*			exercice:2020 territoire:liechtenstein
+p009-t005	168:*			exercice:2019 territoire:liechtenstein
+p009-t005	169:*			exercice:2018 territoire:liechtenstein
+p009-t005	170:*			exercice:2017 territoire:liechtenstein
+p009-t005	171:*			exercice:2025 territoire:lituanie
+p009-t005	172:*			exercice:2024 territoire:lituanie
+p009-t005	173:*			exercice:2023 territoire:lituanie
+p009-t005	174:*			exercice:2022 territoire:lituanie
+p009-t005	175:*			exercice:2021 territoire:lituanie
+p009-t005	176:*			exercice:2020 territoire:lituanie
+p009-t005	177:*			exercice:2019 territoire:lituanie
+p009-t005	178:*			exercice:2018 territoire:lituanie
+p009-t005	179:*			exercice:2017 territoire:lituanie
+p009-t005	180:*			exercice:2025 territoire:luxembourg
+p009-t005	181:*			exercice:2024 territoire:luxembourg
+p009-t005	182:*			exercice:2023 territoire:luxembourg
+p009-t005	183:*			exercice:2022 territoire:luxembourg
+p009-t005	184:*			exercice:2021 territoire:luxembourg
+p009-t005	185:*			exercice:2020 territoire:luxembourg
+p009-t005	186:*			exercice:2019 territoire:luxembourg
+p009-t005	187:*			exercice:2018 territoire:luxembourg
+p009-t005	188:*			exercice:2017 territoire:luxembourg
+p009-t005	189:*			exercice:2025 territoire:lettonie
+p009-t005	190:*			exercice:2024 territoire:lettonie
+p009-t005	191:*			exercice:2023 territoire:lettonie
+p009-t005	192:*			exercice:2022 territoire:lettonie
+p009-t005	193:*			exercice:2021 territoire:lettonie
+p009-t005	194:*			exercice:2020 territoire:lettonie
+p009-t005	195:*			exercice:2019 territoire:lettonie
+p009-t005	196:*			exercice:2018 territoire:lettonie
+p009-t005	197:*			exercice:2017 territoire:lettonie
+p009-t005	198:*			exercice:2025 territoire:moldavie
+p009-t005	199:*			exercice:2024 territoire:moldavie
+p009-t005	200:*			exercice:2023 territoire:moldavie
+p009-t005	201:*			exercice:2022 territoire:moldavie
+p009-t005	202:*			exercice:2021 territoire:moldavie
+p009-t005	203:*			exercice:2020 territoire:moldavie
+p009-t005	204:*			exercice:2019 territoire:moldavie
+p009-t005	205:*			exercice:2018 territoire:moldavie
+p009-t005	206:*			exercice:2017 territoire:moldavie
+p009-t005	207:*			exercice:2025 territoire:macedoine-du-nord
+p009-t005	208:*			exercice:2024 territoire:macedoine-du-nord
+p009-t005	209:*			exercice:2023 territoire:macedoine-du-nord
+p009-t005	210:*			exercice:2022 territoire:macedoine-du-nord
+p009-t005	211:*			exercice:2021 territoire:macedoine-du-nord
+p009-t005	212:*			exercice:2020 territoire:macedoine-du-nord
+p009-t005	213:*			exercice:2019 territoire:macedoine-du-nord
+p009-t005	214:*			exercice:2018 territoire:macedoine-du-nord
+p009-t005	215:*			exercice:2017 territoire:macedoine-du-nord
+p009-t005	216:*			exercice:2025 territoire:pays-bas
+p009-t005	217:*			exercice:2024 territoire:pays-bas
+p009-t005	218:*			exercice:2023 territoire:pays-bas
+p009-t005	219:*			exercice:2022 territoire:pays-bas
+p009-t005	220:*			exercice:2021 territoire:pays-bas
+p009-t005	221:*			exercice:2020 territoire:pays-bas
+p009-t005	222:*			exercice:2019 territoire:pays-bas
+p009-t005	223:*			exercice:2018 territoire:pays-bas
+p009-t005	224:*			exercice:2017 territoire:pays-bas
+p009-t005	225:*			exercice:2025 territoire:pologne
+p009-t005	226:*			exercice:2024 territoire:pologne
+p009-t005	227:*			exercice:2023 territoire:pologne
+p009-t005	228:*			exercice:2022 territoire:pologne
+p009-t005	229:*			exercice:2021 territoire:pologne
+p009-t005	230:*			exercice:2020 territoire:pologne
+p009-t005	231:*			exercice:2019 territoire:pologne
+p009-t005	232:*			exercice:2018 territoire:pologne
+p009-t005	233:*			exercice:2017 territoire:pologne
+p009-t005	234:*			exercice:2025 territoire:portugal
+p009-t005	235:*			exercice:2024 territoire:portugal
+p009-t005	236:*			exercice:2023 territoire:portugal
+p009-t005	237:*			exercice:2022 territoire:portugal
+p009-t005	238:*			exercice:2021 territoire:portugal
+p009-t005	239:*			exercice:2020 territoire:portugal
+p009-t005	240:*			exercice:2019 territoire:portugal
+p009-t005	241:*			exercice:2018 territoire:portugal
+p009-t005	242:*			exercice:2017 territoire:portugal
+p009-t005	243:*			exercice:2025 territoire:roumanie
+p009-t005	244:*			exercice:2024 territoire:roumanie
+p009-t005	245:*			exercice:2023 territoire:roumanie
+p009-t005	246:*			exercice:2022 territoire:roumanie
+p009-t005	247:*			exercice:2021 territoire:roumanie
+p009-t005	248:*			exercice:2020 territoire:roumanie
+p009-t005	249:*			exercice:2019 territoire:roumanie
+p009-t005	250:*			exercice:2018 territoire:roumanie
+p009-t005	251:*			exercice:2017 territoire:roumanie
+p009-t005	253:*			exercice:2024 territoire:serbie
+p009-t005	254:*			exercice:2023 territoire:serbie
+p009-t005	256:*			exercice:2021 territoire:serbie
+p009-t005	257:*			exercice:2020 territoire:serbie
+p009-t005	258:*			exercice:2019 territoire:serbie
+p009-t005	259:*			exercice:2018 territoire:serbie
+p009-t005	260:*			exercice:2017 territoire:serbie
+p009-t005	261:*			exercice:2025 territoire:suede
+p009-t005	263:*			exercice:2023 territoire:suede
+p009-t005	264:*			exercice:2022 territoire:suede
+p009-t005	265:*			exercice:2021 territoire:suede
+p009-t005	266:*			exercice:2020 territoire:suede
+p009-t005	267:*			exercice:2019 territoire:suede
+p009-t005	268:*			exercice:2018 territoire:suede
+p009-t005	269:*			exercice:2017 territoire:suede
+p009-t005	270:*			exercice:2025 territoire:slovenie
+p009-t005	271:*			exercice:2024 territoire:slovenie
+p009-t005	272:*			exercice:2023 territoire:slovenie
+p009-t005	273:*			exercice:2022 territoire:slovenie
+p009-t005	274:*			exercice:2021 territoire:slovenie
+p009-t005	275:*			exercice:2020 territoire:slovenie
+p009-t005	276:*			exercice:2019 territoire:slovenie
+p009-t005	277:*			exercice:2018 territoire:slovenie
+p009-t005	278:*			exercice:2017 territoire:slovenie
+p009-t005	279:*			exercice:2025 territoire:slovaquie
+p009-t005	280:*			exercice:2024 territoire:slovaquie
+p009-t005	281:*			exercice:2023 territoire:slovaquie
+p009-t005	282:*			exercice:2022 territoire:slovaquie
+p009-t005	283:*			exercice:2021 territoire:slovaquie
+p009-t005	284:*			exercice:2020 territoire:slovaquie
+p009-t005	285:*			exercice:2019 territoire:slovaquie
+p009-t005	286:*			exercice:2018 territoire:slovaquie
+p009-t005	287:*			exercice:2017 territoire:slovaquie
+p009-t005	288:*			exercice:2025 territoire:turquie
+p009-t005	289:*			exercice:2024 territoire:turquie
+p009-t005	290:*			exercice:2023 territoire:turquie
+p009-t005	291:*			exercice:2022 territoire:turquie
+p009-t005	292:*			exercice:2021 territoire:turquie
+p009-t005	293:*			exercice:2020 territoire:turquie
+p009-t005	294:*			exercice:2019 territoire:turquie
+p009-t005	295:*			exercice:2018 territoire:turquie
+p009-t005	296:*			exercice:2017 territoire:turquie
+p009-t005	302:*			exercice:2020 territoire:ukraine
+p009-t005	303:*			exercice:2019 territoire:ukraine
+p009-t005	304:*			exercice:2018 territoire:ukraine
+p009-t005	312:*			exercice:2019 territoire:royaume-uni
+p009-t005	313:*			exercice:2018 territoire:royaume-uni
+p009-t005	314:*			exercice:2017 territoire:royaume-uni
+p009-t005	0:3	24.6		
+p009-t005	0:4	63		
+p009-t005	0:5	16.9		
+p009-t005	0:6	20.9		
+p009-t005	0:7	125.4		
+p009-t005	1:3	20.8		
+p009-t005	1:4	78.8		
+p009-t005	1:5	10.3		
+p009-t005	1:6	22		
+p009-t005	1:7	131.9		
+p009-t005	2:3	19.9		
+p009-t005	2:4	101		
+p009-t005	2:5	6.4		
+p009-t005	2:6	25.5		
+p009-t005	2:7	152.8		
+p009-t005	3:3	17.9		
+p009-t005	3:4	60.2		
+p009-t005	3:5	6.8		
+p009-t005	3:6	16.9		
+p009-t005	3:7	101.8		
+p009-t005	4:3	17.4		
+p009-t005	4:4	31.6		
+p009-t005	4:5	6.9		
+p009-t005	4:6	11.2		
+p009-t005	4:7	67.1		
+p009-t005	5:3	17.1		
+p009-t005	5:4	30.8		
+p009-t005	5:5	6.9		
+p009-t005	5:6	11		
+p009-t005	5:7	65.8		
+p009-t005	6:3	17.9		
+p009-t005	6:4	31.2		
+p009-t005	6:5	7		
+p009-t005	6:6	11.2		
+p009-t005	6:7	67.3		
+p009-t005	7:3	20		
+p009-t005	7:4	30.4		
+p009-t005	7:5	7		
+p009-t005	7:6	11.5		
+p009-t005	7:7	68.9		
+p009-t005	8:3	21.9		
+p009-t005	8:4	29.9		
+p009-t005	8:5	7		
+p009-t005	8:6	11.8		
+p009-t005	8:7	70.6		
+p009-t005	9:3	3.7		
+p009-t005	9:4	39.2		
+p009-t005	9:5	0		
+p009-t005	9:6	7.3		
+p009-t005	9:7	50.2		
+p009-t005	10:3	3.9		
+p009-t005	10:4	41.1		
+p009-t005	10:5	0		
+p009-t005	10:6	7.6		
+p009-t005	10:7	52.6		
+p009-t005	11:3	3.9		
+p009-t005	11:4	44.1		
+p009-t005	11:5	0		
+p009-t005	11:6	8.2		
+p009-t005	11:7	56.2		
+p009-t005	12:3	3.8		
+p009-t005	12:4	39.9		
+p009-t005	12:5	0		
+p009-t005	12:6	7.4		
+p009-t005	12:7	51.1		
+p009-t005	13:3	3.9		
+p009-t005	13:4	25.1		
+p009-t005	13:5	0		
+p009-t005	13:6	4.9		
+p009-t005	13:7	33.9		
+p009-t005	14:3	3.7		
+p009-t005	14:4	25.8		
+p009-t005	14:5	0		
+p009-t005	14:6	5		
+p009-t005	14:7	34.5		
+p009-t005	15:3	3.6		
+p009-t005	15:4	24.9		
+p009-t005	15:5	0		
+p009-t005	15:6	4.8		
+p009-t005	15:7	33.3		
+p009-t005	16:3	3.9		
+p009-t005	16:4	24		
+p009-t005	16:5	0		
+p009-t005	16:6	4.7		
+p009-t005	16:7	32.6		
+p009-t005	17:3	3.9		
+p009-t005	17:4	24		
+p009-t005	17:5	0		
+p009-t005	17:6	4.7		
+p009-t005	17:7	32.6		
+p009-t005	18:3	19.3		
+p009-t005	18:4	57.7		
+p009-t005	18:5	9.8		
+p009-t005	18:6	5.2		
+p009-t005	18:7	92		
+p009-t005	19:3	17.3		
+p009-t005	19:4	54.7		
+p009-t005	19:5	9.8		
+p009-t005	19:6	4.9		
+p009-t005	19:7	86.7		
+p009-t005	20:3	16.9		
+p009-t005	20:4	77.9		
+p009-t005	20:5	6.6		
+p009-t005	20:6	6.1		
+p009-t005	20:7	107.5		
+p009-t005	21:3	16		
+p009-t005	21:4	86.9		
+p009-t005	21:5	2.1		
+p009-t005	21:6	11		
+p009-t005	21:7	116		
+p009-t005	22:3	14.3		
+p009-t005	22:4	31.5		
+p009-t005	22:5	2.3		
+p009-t005	22:6	9.9		
+p009-t005	22:7	58		
+p009-t005	23:3	14.4		
+p009-t005	23:4	25.2		
+p009-t005	23:5	2.3		
+p009-t005	23:6	8.6		
+p009-t005	23:7	50.5		
+p009-t005	24:3	16.5		
+p009-t005	24:4	28.9		
+p009-t005	24:5	2		
+p009-t005	24:6	9.8		
+p009-t005	24:7	57.2		
+p009-t005	25:3	17.6		
+p009-t005	25:4	28.8		
+p009-t005	25:5	2.2		
+p009-t005	25:6	10.1		
+p009-t005	25:7	58.7		
+p009-t005	26:3	16.3		
+p009-t005	26:4	28.3		
+p009-t005	26:5	1.8		
+p009-t005	26:6	9.8		
+p009-t005	26:7	56.2		
+p009-t005	27:3	19		
+p009-t005	27:4	39.9		
+p009-t005	27:5	0		
+p009-t005	27:6	11.8		
+p009-t005	27:7	70.7		
+p009-t005	28:3	15.3		
+p009-t005	28:4	37.9		
+p009-t005	28:5	0		
+p009-t005	28:6	10.6		
+p009-t005	28:7	63.8		
+p009-t005	29:3	15.6		
+p009-t005	29:4	53.8		
+p009-t005	29:5	0		
+p009-t005	29:6	10.5		
+p009-t005	29:7	79.9		
+p009-t005	30:3	14.7		
+p009-t005	30:4	79		
+p009-t005	30:5	-8.1		
+p009-t005	30:6	12.2		
+p009-t005	30:7	97.8		
+p009-t005	31:3	14.3		
+p009-t005	31:4	33.1		
+p009-t005	31:5	-2.4		
+p009-t005	31:6	9		
+p009-t005	31:7	54		
+p009-t005	32:3	13.5		
+p009-t005	32:4	17.7		
+p009-t005	32:5	0		
+p009-t005	32:6	6.2		
+p009-t005	32:7	37.4		
+p009-t005	33:3	13.3		
+p009-t005	33:4	24		
+p009-t005	33:5	0		
+p009-t005	33:6	7.5		
+p009-t005	33:7	44.8		
+p009-t005	34:3	13.3		
+p009-t005	34:4	20.9		
+p009-t005	34:5	0		
+p009-t005	34:6	6.8		
+p009-t005	34:7	41		
+p009-t005	35:3	12.6		
+p009-t005	35:4	17		
+p009-t005	35:5	0		
+p009-t005	35:6	5.9		
+p009-t005	35:7	35.5		
+p009-t005	36:3	22.8		
+p009-t005	36:4	62.6		
+p009-t005	36:5	0.1		
+p009-t005	36:6	18		
+p009-t005	36:7	103.5		
+p009-t005	37:3	20.5		
+p009-t005	37:4	70.3		
+p009-t005	37:5	0.1		
+p009-t005	37:6	19		
+p009-t005	37:7	109.9		
+p009-t005	38:3	15		
+p009-t005	38:4	79.6		
+p009-t005	38:5	0.1		
+p009-t005	38:6	19.8		
+p009-t005	38:7	114.5		
+p009-t005	39:3	14.8		
+p009-t005	39:4	60.8		
+p009-t005	39:5	0.1		
+p009-t005	39:6	15.9		
+p009-t005	39:7	91.6		
+p009-t005	40:3	5.9		
+p009-t005	40:4	44.8		
+p009-t005	40:5	0.1		
+p009-t005	40:6	8.9		
+p009-t005	40:7	59.7		
+p009-t005	41:3	5.8		
+p009-t005	41:4	43.1		
+p009-t005	41:5	0.1		
+p009-t005	41:6	10.3		
+p009-t005	41:7	59.3		
+p009-t005	42:3	6		
+p009-t005	42:4	45.5		
+p009-t005	42:5	0.1		
+p009-t005	42:6	10.8		
+p009-t005	42:7	62.4		
+p009-t005	43:3	13.4		
+p009-t005	43:4	39		
+p009-t005	43:5	0.1		
+p009-t005	43:6	11		
+p009-t005	43:7	63.5		
+p009-t005	44:3	13.5		
+p009-t005	44:4	36		
+p009-t005	44:5	0.1		
+p009-t005	44:6	10.4		
+p009-t005	44:7	60		
+p009-t005	45:3	23.5		
+p009-t005	45:4	59.7		
+p009-t005	45:5	19.2		
+p009-t005	45:6	19.4		
+p009-t005	45:7	121.8		
+p009-t005	46:3	19.7		
+p009-t005	46:4	69.5		
+p009-t005	46:5	16.5		
+p009-t005	46:6	14.9		
+p009-t005	46:7	120.6		
+p009-t005	47:3	19.6		
+p009-t005	47:4	75.3		
+p009-t005	47:5	16.5		
+p009-t005	47:6	7.8		
+p009-t005	47:7	119.2		
+p009-t005	48:3	14.8		
+p009-t005	48:4	47.6		
+p009-t005	48:5	11.8		
+p009-t005	48:6	11.1		
+p009-t005	48:7	85.3		
+p009-t005	49:3	15.4		
+p009-t005	49:4	29.3		
+p009-t005	49:5	10.8		
+p009-t005	49:6	10.5		
+p009-t005	49:7	66		
+p009-t005	50:3	15.8		
+p009-t005	50:4	29.2		
+p009-t005	50:5	6.3		
+p009-t005	50:6	9.1		
+p009-t005	50:7	60.4		
+p009-t005	51:3	14.9		
+p009-t005	51:4	27.8		
+p009-t005	51:5	6.3		
+p009-t005	51:6	9.3		
+p009-t005	51:7	58.3		
+p009-t005	54:3	23.4		
+p009-t005	54:4	47.8		
+p009-t005	54:5	36.4		
+p009-t005	54:6	26.9		
+p009-t005	54:7	134.5		
+p009-t005	55:3	23.7		
+p009-t005	55:4	43.1		
+p009-t005	55:5	35		
+p009-t005	55:6	25.5		
+p009-t005	55:7	127.3		
+p009-t005	56:3	17.8		
+p009-t005	56:4	65.2		
+p009-t005	56:5	32.5		
+p009-t005	56:6	28.9		
+p009-t005	56:7	144.4		
+p009-t005	57:3	14.4		
+p009-t005	57:4	129.8		
+p009-t005	57:5	-8		
+p009-t005	57:6	44.1		
+p009-t005	57:7	180.3		
+p009-t005	58:3	11.9		
+p009-t005	58:4	41.5		
+p009-t005	58:5	32		
+p009-t005	58:6	21.4		
+p009-t005	58:7	106.8		
+p009-t005	59:3	12.7		
+p009-t005	59:4	16		
+p009-t005	59:5	31.4		
+p009-t005	59:6	15		
+p009-t005	59:7	75.1		
+p009-t005	60:3	13		
+p009-t005	60:4	20.9		
+p009-t005	60:5	31.1		
+p009-t005	60:6	16.2		
+p009-t005	60:7	81.2		
+p009-t005	61:3	14		
+p009-t005	61:4	25.9		
+p009-t005	61:5	31.4		
+p009-t005	61:6	17.8		
+p009-t005	61:7	89.1		
+p009-t005	62:3	15.7		
+p009-t005	62:4	23.4		
+p009-t005	62:5	31.3		
+p009-t005	62:6	17.6		
+p009-t005	62:7	88		
+p009-t005	63:3	26		
+p009-t005	63:4	62.3		
+p009-t005	63:5	20.2		
+p009-t005	63:6	19.6		
+p009-t005	63:7	128.1		
+p009-t005	64:3	23.4		
+p009-t005	64:4	65.3		
+p009-t005	64:5	19.3		
+p009-t005	64:6	16.6		
+p009-t005	64:7	124.6		
+p009-t005	65:3	21.9		
+p009-t005	65:4	79.5		
+p009-t005	65:5	8.7		
+p009-t005	65:6	10.9		
+p009-t005	65:7	121		
+p009-t005	66:3	17.9		
+p009-t005	66:4	60.4		
+p009-t005	66:5	12.6		
+p009-t005	66:6	11.3		
+p009-t005	66:7	102.2		
+p009-t005	67:3	17.9		
+p009-t005	67:4	31.5		
+p009-t005	67:5	14.4		
+p009-t005	67:6	11.5		
+p009-t005	67:7	75.3		
+p009-t005	68:3	18.6		
+p009-t005	68:4	30.2		
+p009-t005	68:5	12.8		
+p009-t005	68:6	11.2		
+p009-t005	68:7	72.8		
+p009-t005	69:3	18.3		
+p009-t005	69:4	31.9		
+p009-t005	69:5	12.1		
+p009-t005	69:6	11.5		
+p009-t005	69:7	73.8		
+p009-t005	70:3	19.6		
+p009-t005	70:4	30.3		
+p009-t005	71:3	18.4		
+p009-t005	71:4	29.5		
+p009-t005	72:3	13.9		
+p009-t005	72:4	46.3		
+p009-t005	72:5	5.6		
+p009-t005	72:6	15.1		
+p009-t005	72:7	80.9		
+p009-t005	73:3	12.8		
+p009-t005	73:4	43.2		
+p009-t005	73:5	4.2		
+p009-t005	73:6	13.2		
+p009-t005	73:7	73.4		
+p009-t005	74:3	9.3		
+p009-t005	74:4	65.2		
+p009-t005	74:5	3.8		
+p009-t005	74:6	15.6		
+p009-t005	74:7	93.9		
+p009-t005	75:3	7.3		
+p009-t005	75:4	75.1		
+p009-t005	75:5	3.7		
+p009-t005	75:6	17.3		
+p009-t005	75:7	103.4		
+p009-t005	76:3	7.7		
+p009-t005	76:4	36.1		
+p009-t005	76:5	3.8		
+p009-t005	76:6	9.5		
+p009-t005	76:7	57.1		
+p009-t005	77:3	6.8		
+p009-t005	77:4	24		
+p009-t005	77:5	4.9		
+p009-t005	77:6	7.1		
+p009-t005	77:7	42.8		
+p009-t005	78:3	6		
+p009-t005	78:4	25.3		
+p009-t005	78:5	6		
+p009-t005	78:6	7.5		
+p009-t005	78:7	44.8		
+p009-t005	79:3	5.3		
+p009-t005	79:4	23.9		
+p009-t005	79:5	4.8		
+p009-t005	79:6	6.8		
+p009-t005	79:7	40.8		
+p009-t005	80:3	7.3		
+p009-t005	80:4	23.4		
+p009-t005	80:5	3.8		
+p009-t005	80:6	6.9		
+p009-t005	80:7	41.4		
+p009-t005	81:3	23.5		
+p009-t005	81:4	60.1		
+p009-t005	81:5	2.2		
+p009-t005	81:6	5.2		
+p009-t005	81:7	91		
+p009-t005	82:3	21.8		
+p009-t005	82:4	54.9		
+p009-t005	82:5	2.1		
+p009-t005	82:6	6.1		
+p009-t005	82:7	84.9		
+p009-t005	83:3	20.1		
+p009-t005	83:4	85		
+p009-t005	83:5	2.9		
+p009-t005	83:6	6		
+p009-t005	83:7	114		
+p009-t005	84:3	16.1		
+p009-t005	84:4	84.2		
+p009-t005	84:5	1.9		
+p009-t005	84:6	4.8		
+p009-t005	84:7	107		
+p009-t005	85:3	27.3		
+p009-t005	85:4	44.4		
+p009-t005	85:5	1.5		
+p009-t005	85:6	3.2		
+p009-t005	85:7	76.4		
+p009-t005	86:3	19.3		
+p009-t005	86:4	25.8		
+p009-t005	86:5	1.7		
+p009-t005	86:6	2.7		
+p009-t005	86:7	49.5		
+p009-t005	87:3	20		
+p009-t005	87:4	33.8		
+p009-t005	87:5	1.5		
+p009-t005	87:6	5.8		
+p009-t005	87:7	61.1		
+p009-t005	88:3	20		
+p009-t005	88:4	31.1		
+p009-t005	88:5	1.3		
+p009-t005	88:6	6.8		
+p009-t005	88:7	59.2		
+p009-t005	90:3	20.7		
+p009-t005	90:4	51.2		
+p009-t005	90:5	5		
+p009-t005	90:6	16.2		
+p009-t005	90:7	93.1		
+p009-t005	91:3	18.9		
+p009-t005	91:4	53		
+p009-t005	91:5	4.5		
+p009-t005	91:6	16.1		
+p009-t005	91:7	92.5		
+p009-t005	92:3	18.3		
+p009-t005	92:4	77.6		
+p009-t005	92:5	4.3		
+p009-t005	92:6	5		
+p009-t005	92:7	105.2		
+p009-t005	93:3	13.8		
+p009-t005	93:4	64.6		
+p009-t005	93:5	12.7		
+p009-t005	93:6	19.1		
+p009-t005	93:7	110.2		
+p009-t005	94:3	32.6		
+p009-t005	94:4	31.3		
+p009-t005	94:5	4.7		
+p009-t005	94:6	14.4		
+p009-t005	94:7	83		
+p009-t005	95:3	32.5		
+p009-t005	95:4	27.7		
+p009-t005	95:5	6.1		
+p009-t005	95:6	13.9		
+p009-t005	95:7	80.2		
+p009-t005	96:3	30.8		
+p009-t005	96:4	31.8		
+p009-t005	96:5	6.2		
+p009-t005	96:6	14.4		
+p009-t005	96:7	83.2		
+p009-t005	99:3	24.4		
+p009-t005	99:4	58.6		
+p009-t005	99:5	17		
+p009-t005	99:6	18.4		
+p009-t005	99:7	118.4		
+p009-t005	100:3	21.9		
+p009-t005	100:4	61.1		
+p009-t005	100:5	16.3		
+p009-t005	100:6	15.9		
+p009-t005	100:7	115.2		
+p009-t005	101:3	20.9		
+p009-t005	101:4	74.5		
+p009-t005	101:5	7.9		
+p009-t005	101:6	10.9		
+p009-t005	101:7	114.2		
+p009-t005	102:3	16.7		
+p009-t005	102:4	58.1		
+p009-t005	102:5	10.3		
+p009-t005	102:6	10.9		
+p009-t005	102:7	96		
+p009-t005	103:3	16.4		
+p009-t005	103:4	30.6		
+p009-t005	103:5	12.3		
+p009-t005	103:6	10.9		
+p009-t005	103:7	70.2		
+p009-t005	104:3	17.1		
+p009-t005	104:4	29.1		
+p009-t005	104:5	11.1		
+p009-t005	104:6	10.6		
+p009-t005	104:7	67.9		
+p009-t005	105:3	17		
+p009-t005	105:4	31		
+p009-t005	105:5	10.5		
+p009-t005	105:6	11.1		
+p009-t005	105:7	69.6		
+p009-t005	106:3	16.8		
+p009-t005	106:4	28.4		
+p009-t005	107:3	16.2		
+p009-t005	107:4	27.5		
+p009-t005	108:3	33.8		
+p009-t005	108:4	66.1		
+p009-t005	108:5	20.3		
+p009-t005	108:6	21.2		
+p009-t005	108:7	141.4		
+p009-t005	109:3	28.6		
+p009-t005	109:4	63.8		
+p009-t005	109:5	19.6		
+p009-t005	109:6	18.3		
+p009-t005	109:7	130.3		
+p009-t005	110:3	26.4		
+p009-t005	110:4	61		
+p009-t005	110:5	11.2		
+p009-t005	110:6	16.3		
+p009-t005	110:7	114.9		
+p009-t005	111:3	24.5		
+p009-t005	111:4	46.8		
+p009-t005	111:5	11		
+p009-t005	111:6	13.6		
+p009-t005	111:7	95.9		
+p009-t005	112:3	22.9		
+p009-t005	112:4	32.5		
+p009-t005	112:5	10.8		
+p009-t005	112:6	10.6		
+p009-t005	112:7	76.8		
+p009-t005	113:3	24.4		
+p009-t005	113:4	31		
+p009-t005	113:5	11.2		
+p009-t005	113:6	10.5		
+p009-t005	113:7	77.1		
+p009-t005	114:3	25.2		
+p009-t005	114:4	34.2		
+p009-t005	114:5	11.1		
+p009-t005	114:6	11.5		
+p009-t005	114:7	82		
+p009-t005	115:3	23		
+p009-t005	115:4	31.7		
+p009-t005	115:5	10.9		
+p009-t005	115:6	10.6		
+p009-t005	115:7	76.2		
+p009-t005	116:3	21.5		
+p009-t005	116:4	31		
+p009-t005	116:5	8.1		
+p009-t005	116:6	10		
+p009-t005	116:7	70.6		
+p009-t005	117:3	7.2		
+p009-t005	117:4	6.5		
+p009-t005	117:5	0		
+p009-t005	117:6	2.5		
+p009-t005	117:7	16.2		
+p009-t005	118:3	7.6		
+p009-t005	118:4	7.1		
+p009-t005	118:5	0		
+p009-t005	118:6	2.6		
+p009-t005	118:7	17.3		
+p009-t005	119:3	7.6		
+p009-t005	119:4	7.3		
+p009-t005	119:5	0		
+p009-t005	119:6	2.7		
+p009-t005	119:7	17.6		
+p009-t005	120:3	7.1		
+p009-t005	120:4	8.2		
+p009-t005	120:5	0		
+p009-t005	120:6	2.7		
+p009-t005	120:7	18		
+p009-t005	121:3	5.5		
+p009-t005	121:4	5.8		
+p009-t005	121:5	0		
+p009-t005	121:6	2		
+p009-t005	121:7	13.3		
+p009-t005	122:3	4.6		
+p009-t005	122:4	5.9		
+p009-t005	122:5	0		
+p009-t005	122:6	1.9		
+p009-t005	122:7	12.4		
+p009-t005	123:3	4.6		
+p009-t005	123:4	7.5		
+p009-t005	123:5	0		
+p009-t005	123:6	2.2		
+p009-t005	123:7	14.3		
+p009-t005	124:3	4.9		
+p009-t005	124:4	8		
+p009-t005	124:5	0		
+p009-t005	124:6	2.3		
+p009-t005	124:7	15.2		
+p009-t005	126:3	9.8		
+p009-t005	126:4	38.3		
+p009-t005	126:5	0		
+p009-t005	126:6	2.4		
+p009-t005	126:7	50.5		
+p009-t005	127:3	9.3		
+p009-t005	127:4	34.7		
+p009-t005	127:5	0		
+p009-t005	127:6	2.2		
+p009-t005	127:7	46.2		
+p009-t005	128:3	9		
+p009-t005	128:4	34.4		
+p009-t005	128:5	0		
+p009-t005	128:6	2.1		
+p009-t005	128:7	45.5		
+p009-t005	129:3	9		
+p009-t005	129:4	29.2		
+p009-t005	129:5	0		
+p009-t005	129:6	5		
+p009-t005	129:7	43.2		
+p009-t005	130:3	9.4		
+p009-t005	130:4	22.1		
+p009-t005	130:5	0		
+p009-t005	130:6	7.9		
+p009-t005	130:7	39.4		
+p009-t005	131:3	7.9		
+p009-t005	131:4	23.4		
+p009-t005	131:5	0		
+p009-t005	131:6	7.8		
+p009-t005	131:7	39.1		
+p009-t005	132:3	8.6		
+p009-t005	132:4	22.9		
+p009-t005	132:5	0		
+p009-t005	132:6	7.9		
+p009-t005	132:7	39.4		
+p009-t005	133:3	8.6		
+p009-t005	133:4	21.2		
+p009-t005	133:5	0		
+p009-t005	133:6	7.4		
+p009-t005	133:7	37.2		
+p009-t005	134:3	9		
+p009-t005	134:4	20.6		
+p009-t005	134:5	0		
+p009-t005	134:6	7.4		
+p009-t005	134:7	37		
+p009-t005	135:3	10.4		
+p009-t005	135:4	14.9		
+p009-t005	135:5	0		
+p009-t005	135:6	6.8		
+p009-t005	135:7	32.1		
+p009-t005	136:3	10.9		
+p009-t005	136:4	11.8		
+p009-t005	136:5	0		
+p009-t005	136:6	6.1		
+p009-t005	136:7	28.8		
+p009-t005	137:3	15.2		
+p009-t005	137:4	11		
+p009-t005	137:5	0		
+p009-t005	137:6	7.1		
+p009-t005	137:7	33.3		
+p009-t005	138:3	8.3		
+p009-t005	138:4	15.2		
+p009-t005	138:5	0		
+p009-t005	138:6	6.4		
+p009-t005	138:7	29.9		
+p009-t005	139:3	7.7		
+p009-t005	139:4	16.4		
+p009-t005	139:5	0		
+p009-t005	139:6	6.5		
+p009-t005	139:7	30.6		
+p009-t005	140:3	8.7		
+p009-t005	140:4	15.6		
+p009-t005	140:5	0.3		
+p009-t005	140:6	6.7		
+p009-t005	140:7	31.3		
+p009-t005	141:3	8		
+p009-t005	141:4	18.4		
+p009-t005	141:5	0		
+p009-t005	141:6	7.1		
+p009-t005	141:7	33.5		
+p009-t005	142:3	9.1		
+p009-t005	142:4	18.3		
+p009-t005	142:5	0		
+p009-t005	142:6	7.4		
+p009-t005	142:7	34.8		
+p009-t005	143:3	9.6		
+p009-t005	143:4	19		
+p009-t005	143:5	0		
+p009-t005	143:6	7.7		
+p009-t005	143:7	36.3		
+p009-t005	144:3	36		
+p009-t005	144:4	68.9		
+p009-t005	144:5	10.5		
+p009-t005	144:6	10.4		
+p009-t005	144:7	125.8		
+p009-t005	145:3	31		
+p009-t005	145:4	81.2		
+p009-t005	145:5	9.5		
+p009-t005	145:6	10.8		
+p009-t005	145:7	132.5		
+p009-t005	146:3	30.1		
+p009-t005	146:4	110.2		
+p009-t005	146:5	7.9		
+p009-t005	146:6	13		
+p009-t005	146:7	161.2		
+p009-t005	147:3	29.6		
+p009-t005	147:4	63.7		
+p009-t005	147:5	6.6		
+p009-t005	147:6	10.3		
+p009-t005	147:7	110.2		
+p009-t005	148:3	21.9		
+p009-t005	148:4	34.9		
+p009-t005	148:5	5.8		
+p009-t005	148:6	7.9		
+p009-t005	148:7	70.5		
+p009-t005	149:3	24.4		
+p009-t005	149:4	32.5		
+p009-t005	149:5	4.4		
+p009-t005	149:6	8		
+p009-t005	149:7	69.3		
+p009-t005	150:3	24.3		
+p009-t005	150:4	35.1		
+p009-t005	150:5	3.6		
+p009-t005	150:6	8.3		
+p009-t005	150:7	71.3		
+p009-t005	151:3	27.7		
+p009-t005	151:4	30.4		
+p009-t005	151:5	3.7		
+p009-t005	151:6	7.2		
+p009-t005	151:7	69		
+p009-t005	152:3	23.5		
+p009-t005	152:4	30.2		
+p009-t005	152:5	3.7		
+p009-t005	152:6	7.4		
+p009-t005	152:7	64.8		
+p009-t005	153:3	29.3		
+p009-t005	153:4	70.3		
+p009-t005	153:5	17.1		
+p009-t005	153:6	20.4		
+p009-t005	153:7	137.1		
+p009-t005	154:3	29.6		
+p009-t005	154:4	69.4		
+p009-t005	154:5	15.6		
+p009-t005	154:6	16.2		
+p009-t005	154:7	130.8		
+p009-t005	155:3	26.2		
+p009-t005	155:4	87.2		
+p009-t005	155:5	-5		
+p009-t005	155:6	5.2		
+p009-t005	155:7	113.6		
+p009-t005	156:3	20.2		
+p009-t005	156:4	75.4		
+p009-t005	156:5	10.1		
+p009-t005	156:6	5.3		
+p009-t005	156:7	111		
+p009-t005	157:3	17.3		
+p009-t005	157:4	35.4		
+p009-t005	157:5	17.3		
+p009-t005	157:6	10.9		
+p009-t005	157:7	80.9		
+p009-t005	158:3	18.1		
+p009-t005	158:4	32.7		
+p009-t005	158:5	17.1		
+p009-t005	158:6	12.3		
+p009-t005	158:7	80.2		
+p009-t005	159:3	17.6		
+p009-t005	159:4	36.6		
+p009-t005	159:5	16.9		
+p009-t005	159:6	12.6		
+p009-t005	159:7	83.7		
+p009-t005	160:5	0		
+p009-t005	160:6	16.3		
+p009-t005	160:7	16.3		
+p009-t005	162:3	37.3		
+p009-t005	162:4	58.4		
+p009-t005	162:5	23.1		
+p009-t005	162:6	9.6		
+p009-t005	162:7	128.4		
+p009-t005	163:3	37.8		
+p009-t005	163:4	83.9		
+p009-t005	163:5	22.8		
+p009-t005	163:6	11.7		
+p009-t005	163:7	156.2		
+p009-t005	164:3	33.4		
+p009-t005	164:4	132.4		
+p009-t005	164:5	22.8		
+p009-t005	164:6	14.5		
+p009-t005	164:7	203.1		
+p009-t005	165:3	31.2		
+p009-t005	165:4	77.8		
+p009-t005	165:5	22.2		
+p009-t005	165:6	10.1		
+p009-t005	165:7	141.3		
+p009-t005	166:3	25.9		
+p009-t005	166:4	31.9		
+p009-t005	166:5	16.3		
+p009-t005	166:6	5.7		
+p009-t005	166:7	79.8		
+p009-t005	167:3	26.9		
+p009-t005	167:4	25.7		
+p009-t005	167:5	16		
+p009-t005	167:6	5.3		
+p009-t005	167:7	73.9		
+p009-t005	168:3	26		
+p009-t005	168:4	29.3		
+p009-t005	168:5	15.8		
+p009-t005	168:6	5.5		
+p009-t005	168:7	76.6		
+p009-t005	169:3	25.8		
+p009-t005	169:4	25.3		
+p009-t005	169:5	15.2		
+p009-t005	169:6	5.1		
+p009-t005	169:7	71.4		
+p009-t005	170:3	24.5		
+p009-t005	170:4	25.7		
+p009-t005	170:5	13		
+p009-t005	170:6	5.1		
+p009-t005	170:7	68.3		
+p009-t005	171:3	14.3		
+p009-t005	171:4	44.9		
+p009-t005	171:5	0.1		
+p009-t005	171:6	12.5		
+p009-t005	171:7	71.8		
+p009-t005	172:3	16.2		
+p009-t005	172:4	42.3		
+p009-t005	172:5	1.4		
+p009-t005	172:6	12.6		
+p009-t005	172:7	72.5		
+p009-t005	173:3	18.7		
+p009-t005	173:4	124.2		
+p009-t005	173:5	0		
+p009-t005	173:6	30		
+p009-t005	173:7	172.9		
+p009-t005	174:3	10.9		
+p009-t005	174:4	61.8		
+p009-t005	174:5	1.3		
+p009-t005	174:6	15.6		
+p009-t005	174:7	89.6		
+p009-t005	175:3	12.2		
+p009-t005	175:4	18.2		
+p009-t005	175:5	2.6		
+p009-t005	175:6	6.7		
+p009-t005	175:7	39.7		
+p009-t005	176:3	9.5		
+p009-t005	176:4	18.3		
+p009-t005	176:5	2.2		
+p009-t005	176:6	6.4		
+p009-t005	176:7	36.4		
+p009-t005	177:3	10.1		
+p009-t005	177:4	23.8		
+p009-t005	177:5	4.7		
+p009-t005	177:6	8.1		
+p009-t005	177:7	46.7		
+p009-t005	178:3	10.3		
+p009-t005	178:4	21.6		
+p009-t005	178:5	3.9		
+p009-t005	178:6	7.5		
+p009-t005	178:7	43.3		
+p009-t005	179:3	13.8		
+p009-t005	179:4	17.4		
+p009-t005	179:5	3.7		
+p009-t005	179:6	7.3		
+p009-t005	179:7	42.2		
+p009-t005	180:3	23.7		
+p009-t005	180:4	52.1		
+p009-t005	180:5	8.5		
+p009-t005	180:6	6.7		
+p009-t005	180:7	91		
+p009-t005	181:3	22		
+p009-t005	181:4	68.3		
+p009-t005	181:5	-14.3		
+p009-t005	181:6	6.1		
+p009-t005	181:7	82.1		
+p009-t005	182:3	17.6		
+p009-t005	182:4	110.9		
+p009-t005	182:5	-47.5		
+p009-t005	182:6	5.7		
+p009-t005	182:7	86.7		
+p009-t005	183:3	15		
+p009-t005	183:4	84.6		
+p009-t005	183:5	-18.8		
+p009-t005	183:6	6.5		
+p009-t005	183:7	87.3		
+p009-t005	184:3	14.4		
+p009-t005	184:4	29.1		
+p009-t005	184:5	5		
+p009-t005	184:6	4		
+p009-t005	184:7	52.5		
+p009-t005	185:3	13.7		
+p009-t005	185:4	21.2		
+p009-t005	185:5	1		
+p009-t005	185:6	3		
+p009-t005	185:7	38.9		
+p009-t005	186:3	13		
+p009-t005	186:4	25.8		
+p009-t005	186:5	1		
+p009-t005	186:6	3.3		
+p009-t005	186:7	43.1		
+p009-t005	187:3	13.9		
+p009-t005	187:4	24.5		
+p009-t005	187:5	1.1		
+p009-t005	187:6	3.2		
+p009-t005	187:7	42.7		
+p009-t005	188:3	14.7		
+p009-t005	188:4	21.6		
+p009-t005	188:5	1		
+p009-t005	188:6	3		
+p009-t005	188:7	40.3		
+p009-t005	189:3	35.4		
+p009-t005	189:4	47.2		
+p009-t005	189:5	3.9		
+p009-t005	189:6	18.2		
+p009-t005	189:7	104.7		
+p009-t005	190:3	33.8		
+p009-t005	190:4	52.5		
+p009-t005	190:5	2		
+p009-t005	190:6	18.5		
+p009-t005	190:7	106.8		
+p009-t005	191:3	24.2		
+p009-t005	191:4	90.5		
+p009-t005	191:5	2		
+p009-t005	191:6	24.5		
+p009-t005	191:7	141.2		
+p009-t005	192:3	18.8		
+p009-t005	192:4	73		
+p009-t005	192:5	1.7		
+p009-t005	192:6	17.6		
+p009-t005	192:7	111.1		
+p009-t005	193:3	16.4		
+p009-t005	193:4	18.4		
+p009-t005	193:5	1.7		
+p009-t005	193:6	7.7		
+p009-t005	193:7	44.2		
+p009-t005	194:3	16.2		
+p009-t005	194:4	13.3		
+p009-t005	194:5	1.7		
+p009-t005	194:6	6.6		
+p009-t005	194:7	37.8		
+p009-t005	195:3	15.9		
+p009-t005	195:4	22.7		
+p009-t005	195:5	1.7		
+p009-t005	195:6	8.5		
+p009-t005	195:7	48.8		
+p009-t005	196:3	12.4		
+p009-t005	196:4	23		
+p009-t005	196:5	1.7		
+p009-t005	196:6	7.8		
+p009-t005	196:7	44.9		
+p009-t005	197:3	12.4		
+p009-t005	197:4	20.7		
+p009-t005	197:5	1.7		
+p009-t005	197:6	7.3		
+p009-t005	197:7	42.1		
+p009-t005	198:3	27.3		
+p009-t005	198:4	60.5		
+p009-t005	198:5	0		
+p009-t005	198:6	7		
+p009-t005	198:7	94.8		
+p009-t005	199:3	25.4		
+p009-t005	199:4	50.9		
+p009-t005	199:5	0		
+p009-t005	199:6	6.1		
+p009-t005	199:7	82.4		
+p009-t005	200:3	14.7		
+p009-t005	200:4	80.8		
+p009-t005	200:5	0		
+p009-t005	200:6	7.6		
+p009-t005	200:7	103.1		
+p009-t005	201:3	12.1		
+p009-t005	201:4	74.5		
+p009-t005	201:5	0		
+p009-t005	201:6	6.9		
+p009-t005	201:7	93.5		
+p009-t005	202:3	7.9		
+p009-t005	202:4	23.2		
+p009-t005	202:5	0		
+p009-t005	202:6	2.5		
+p009-t005	202:7	33.6		
+p009-t005	203:3	6.5		
+p009-t005	203:4	19.4		
+p009-t005	203:5	0		
+p009-t005	203:6	2.1		
+p009-t005	203:7	28		
+p009-t005	204:3	6.5		
+p009-t005	204:4	21		
+p009-t005	204:5	0		
+p009-t005	204:6	2.2		
+p009-t005	204:7	29.7		
+p009-t005	205:3	6.5		
+p009-t005	205:4	18.6		
+p009-t005	205:5	0		
+p009-t005	205:6	2		
+p009-t005	205:7	27.1		
+p009-t005	206:3	5		
+p009-t005	206:4	23.4		
+p009-t005	206:5	0		
+p009-t005	206:6	2.2		
+p009-t005	206:7	30.6		
+p009-t005	207:3	8.5		
+p009-t005	207:4	90.6		
+p009-t005	207:5	0		
+p009-t005	207:6	17.8		
+p009-t005	207:7	116.9		
+p009-t005	208:3	6.9		
+p009-t005	208:4	79.5		
+p009-t005	208:5	0		
+p009-t005	208:6	15.5		
+p009-t005	208:7	101.9		
+p009-t005	209:3	6.2		
+p009-t005	209:4	76.9		
+p009-t005	209:5	0		
+p009-t005	209:6	15		
+p009-t005	209:7	98.1		
+p009-t005	210:3	4.8		
+p009-t005	210:4	101.4		
+p009-t005	210:5	0		
+p009-t005	210:6	19.1		
+p009-t005	210:7	125.3		
+p009-t005	211:3	5		
+p009-t005	211:4	39.6		
+p009-t005	211:5	0		
+p009-t005	211:6	8		
+p009-t005	211:7	52.6		
+p009-t005	212:3	5		
+p009-t005	212:4	38		
+p009-t005	212:5	0		
+p009-t005	212:6	7.7		
+p009-t005	212:7	50.7		
+p009-t005	213:3	4.9		
+p009-t005	213:4	45.4		
+p009-t005	213:5	0		
+p009-t005	213:6	9		
+p009-t005	213:7	59.3		
+p009-t005	214:3	6		
+p009-t005	214:4	35.7		
+p009-t005	214:5	0		
+p009-t005	214:6	7.5		
+p009-t005	214:7	49.2		
+p009-t005	215:3	4.8		
+p009-t005	215:4	37.1		
+p009-t005	215:5	0		
+p009-t005	215:6	7.5		
+p009-t005	215:7	49.4		
+p009-t005	216:3	20.9		
+p009-t005	216:4	60.4		
+p009-t005	216:5	59.2		
+p009-t005	216:6	29.5		
+p009-t005	216:7	170		
+p009-t005	217:3	19.5		
+p009-t005	217:4	61.7		
+p009-t005	217:5	59.7		
+p009-t005	217:6	29.6		
+p009-t005	217:7	170.5		
+p009-t005	218:3	17.7		
+p009-t005	218:4	110.7		
+p009-t005	218:5	19.4		
+p009-t005	218:6	31		
+p009-t005	218:7	178.8		
+p009-t005	219:3	14.6		
+p009-t005	219:4	79.3		
+p009-t005	219:5	36.5		
+p009-t005	219:6	19.7		
+p009-t005	219:7	150.1		
+p009-t005	220:3	14.3		
+p009-t005	220:4	30		
+p009-t005	220:5	44.4		
+p009-t005	220:6	18.6		
+p009-t005	220:7	107.3		
+p009-t005	221:3	14		
+p009-t005	221:4	31.6		
+p009-t005	221:5	42		
+p009-t005	221:6	18.4		
+p009-t005	221:7	106		
+p009-t005	222:3	13.2		
+p009-t005	222:4	33.9		
+p009-t005	222:5	35.3		
+p009-t005	222:6	17.4		
+p009-t005	222:7	99.8		
+p009-t005	223:3	14.7		
+p009-t005	223:4	30.6		
+p009-t005	223:5	29.5		
+p009-t005	223:6	15.8		
+p009-t005	223:7	90.6		
+p009-t005	224:3	13.1		
+p009-t005	224:4	29.3		
+p009-t005	224:5	27.5		
+p009-t005	224:6	14.6		
+p009-t005	224:7	84.5		
+p009-t005	225:3	20.2		
+p009-t005	225:4	55.2		
+p009-t005	225:5	0.6		
+p009-t005	225:6	17.5		
+p009-t005	225:7	93.5		
+p009-t005	226:3	14.5		
+p009-t005	226:4	53.1		
+p009-t005	226:5	0.6		
+p009-t005	226:6	15.7		
+p009-t005	226:7	83.9		
+p009-t005	227:3	12.4		
+p009-t005	227:4	48		
+p009-t005	227:5	0.6		
+p009-t005	227:6	14		
+p009-t005	227:7	75		
+p009-t005	228:3	11.5		
+p009-t005	228:4	43		
+p009-t005	228:5	0.5		
+p009-t005	228:6	0.1		
+p009-t005	228:7	55.1		
+p009-t005	229:3	10.6		
+p009-t005	229:4	23.6		
+p009-t005	229:5	0.5		
+p009-t005	229:6	8		
+p009-t005	229:7	42.7		
+p009-t005	230:3	11.3		
+p009-t005	230:4	24.3		
+p009-t005	230:5	0.5		
+p009-t005	230:6	8.3		
+p009-t005	230:7	44.4		
+p009-t005	231:3	13		
+p009-t005	231:4	27.4		
+p009-t005	231:5	0.5		
+p009-t005	231:6	9.4		
+p009-t005	231:7	50.3		
+p009-t005	232:3	12		
+p009-t005	232:4	24.6		
+p009-t005	232:5	0.3		
+p009-t005	232:6	8.5		
+p009-t005	232:7	45.4		
+p009-t005	233:3	12.6		
+p009-t005	233:4	23.7		
+p009-t005	233:5	1		
+p009-t005	233:6	8.6		
+p009-t005	233:7	45.9		
+p009-t005	234:3	41		
+p009-t005	234:4	65.4		
+p009-t005	234:5	17.9		
+p009-t005	234:6	27.6		
+p009-t005	234:7	151.9		
+p009-t005	235:3	36.7		
+p009-t005	235:4	67.9		
+p009-t005	235:5	17.3		
+p009-t005	235:6	26.4		
+p009-t005	235:7	148.3		
+p009-t005	236:3	33.5		
+p009-t005	236:4	94.2		
+p009-t005	236:5	11.2		
+p009-t005	236:6	30.4		
+p009-t005	236:7	169.3		
+p009-t005	237:3	31.7		
+p009-t005	237:4	57.5		
+p009-t005	237:5	8.9		
+p009-t005	237:6	21.4		
+p009-t005	237:7	119.5		
+p009-t005	238:3	30.7		
+p009-t005	238:4	34.1		
+p009-t005	238:5	8.6		
+p009-t005	238:6	15.8		
+p009-t005	238:7	89.2		
+p009-t005	239:3	30.3		
+p009-t005	239:4	35.7		
+p009-t005	239:5	8.8		
+p009-t005	239:6	16.3		
+p009-t005	239:7	91.1		
+p009-t005	240:3	32		
+p009-t005	240:4	34.7		
+p009-t005	240:5	5.6		
+p009-t005	240:6	16.6		
+p009-t005	240:7	88.9		
+p009-t005	241:3	34.3		
+p009-t005	241:4	32.6		
+p009-t005	241:5	5.6		
+p009-t005	241:6	16.7		
+p009-t005	241:7	89.2		
+p009-t005	242:3	35.2		
+p009-t005	242:4	33.3		
+p009-t005	242:5	7.2		
+p009-t005	242:6	17.4		
+p009-t005	242:7	93.1		
+p009-t005	243:3	15.2		
+p009-t005	243:4	31.4		
+p009-t005	243:5	0		
+p009-t005	243:6	9.2		
+p009-t005	243:7	55.8		
+p009-t005	244:3	13.3		
+p009-t005	244:4	34.2		
+p009-t005	244:5	0		
+p009-t005	244:6	9		
+p009-t005	244:7	56.5		
+p009-t005	245:3	10.9		
+p009-t005	245:4	35.9		
+p009-t005	245:5	0		
+p009-t005	245:6	8.9		
+p009-t005	245:7	55.7		
+p009-t005	246:3	8.8		
+p009-t005	246:4	63.4		
+p009-t005	246:5	0		
+p009-t005	246:6	13.7		
+p009-t005	246:7	85.9		
+p009-t005	247:3	7.8		
+p009-t005	247:4	23.7		
+p009-t005	247:5	0		
+p009-t005	247:6	6		
+p009-t005	247:7	37.5		
+p009-t005	248:3	7.7		
+p009-t005	248:4	19.2		
+p009-t005	248:5	0		
+p009-t005	248:6	5.1		
+p009-t005	248:7	32		
+p009-t005	249:3	8.3		
+p009-t005	249:4	20.4		
+p009-t005	249:5	0		
+p009-t005	249:6	5.5		
+p009-t005	249:7	34.2		
+p009-t005	250:3	8.3		
+p009-t005	250:4	19.7		
+p009-t005	250:5	0		
+p009-t005	250:6	5.3		
+p009-t005	250:7	33.3		
+p009-t005	251:3	8.6		
+p009-t005	251:4	16.8		
+p009-t005	251:5	0		
+p009-t005	251:6	4.8		
+p009-t005	251:7	30.2		
+p009-t005	253:3	4.8		
+p009-t005	253:4	40		
+p009-t005	253:5	0.1		
+p009-t005	253:6	4.5		
+p009-t005	253:7	49.4		
+p009-t005	254:3	4.8		
+p009-t005	254:4	35.1		
+p009-t005	254:5	0.1		
+p009-t005	254:6	4		
+p009-t005	254:7	44		
+p009-t005	256:3	4.8		
+p009-t005	256:4	26.3		
+p009-t005	256:5	0.2		
+p009-t005	256:6	3.1		
+p009-t005	256:7	34.4		
+p009-t005	257:3	4.8		
+p009-t005	257:4	26.5		
+p009-t005	257:5	0.2		
+p009-t005	257:6	3.1		
+p009-t005	257:7	34.6		
+p009-t005	258:3	4.8		
+p009-t005	258:4	26.7		
+p009-t005	258:5	0		
+p009-t005	258:6	3.2		
+p009-t005	258:7	34.7		
+p009-t005	259:3	4.8		
+p009-t005	259:4	26.6		
+p009-t005	259:5	0		
+p009-t005	259:6	3.1		
+p009-t005	259:7	34.5		
+p009-t005	260:3	4.7		
+p009-t005	260:4	26.4		
+p009-t005	260:5	0		
+p009-t005	260:6	3.1		
+p009-t005	260:7	34.2		
+p009-t005	261:3	144.5		
+p009-t005	261:4	122.5		
+p009-t005	261:5	33.3		
+p009-t005	261:6	75.1		
+p009-t005	261:7	375.4		
+p009-t005	263:3	69		
+p009-t005	263:4	104.5		
+p009-t005	263:5	27.9		
+p009-t005	263:6	50.3		
+p009-t005	263:7	251.7		
+p009-t005	264:3	59.3		
+p009-t005	264:4	131.2		
+p009-t005	264:5	27.6		
+p009-t005	264:6	54.5		
+p009-t005	264:7	272.6		
+p009-t005	265:3	49.9		
+p009-t005	265:4	73.9		
+p009-t005	265:5	28.9		
+p009-t005	265:6	38.2		
+p009-t005	265:7	190.9		
+p009-t005	266:3	50.1		
+p009-t005	266:4	47.6		
+p009-t005	266:5	28.2		
+p009-t005	266:6	31.5		
+p009-t005	266:7	157.4		
+p009-t005	267:3	28.1		
+p009-t005	267:4	39.7		
+p009-t005	267:5	26.9		
+p009-t005	267:6	23.7		
+p009-t005	267:7	118.4		
+p009-t005	268:3	29.8		
+p009-t005	268:4	40.5		
+p009-t005	268:5	27.1		
+p009-t005	268:6	24.3		
+p009-t005	268:7	121.7		
+p009-t005	269:3	35.8		
+p009-t005	269:4	31.4		
+p009-t005	269:5	28.6		
+p009-t005	269:6	23.9		
+p009-t005	269:7	119.7		
+p009-t005	270:3	12.7		
+p009-t005	270:4	51.8		
+p009-t005	270:5	5.8		
+p009-t005	270:6	15.5		
+p009-t005	270:7	85.8		
+p009-t005	271:3	12.8		
+p009-t005	271:4	58.2		
+p009-t005	271:5	5.8		
+p009-t005	271:6	16.9		
+p009-t005	271:7	93.7		
+p009-t005	272:3	13.3		
+p009-t005	272:4	71.8		
+p009-t005	272:5	4.9		
+p009-t005	272:6	12.7		
+p009-t005	272:7	102.7		
+p009-t005	273:3	12.5		
+p009-t005	273:4	50.4		
+p009-t005	273:5	5.1		
+p009-t005	273:6	12.6		
+p009-t005	273:7	80.6		
+p009-t005	274:3	12.8		
+p009-t005	274:4	26.4		
+p009-t005	274:5	6.6		
+p009-t005	274:6	10.1		
+p009-t005	274:7	55.9		
+p009-t005	275:3	14.4		
+p009-t005	275:4	25.4		
+p009-t005	275:5	6.7		
+p009-t005	275:6	10.2		
+p009-t005	275:7	56.7		
+p009-t005	276:3	13.2		
+p009-t005	276:4	26.7		
+p009-t005	276:5	6.6		
+p009-t005	276:6	10.3		
+p009-t005	276:7	56.8		
+p009-t005	277:3	13.2		
+p009-t005	277:4	25.5		
+p009-t005	277:5	6.6		
+p009-t005	277:6	10		
+p009-t005	277:7	55.3		
+p009-t005	278:3	13.2		
+p009-t005	278:4	24.3		
+p009-t005	278:5	6.7		
+p009-t005	278:6	9.7		
+p009-t005	278:7	53.9		
+p009-t005	279:3	19.6		
+p009-t005	279:4	30.9		
+p009-t005	279:5	0		
+p009-t005	279:6	11.6		
+p009-t005	279:7	62.1		
+p009-t005	280:3	20.5		
+p009-t005	280:4	31		
+p009-t005	280:5	0		
+p009-t005	280:6	10.3		
+p009-t005	280:7	61.8		
+p009-t005	281:3	20.3		
+p009-t005	281:4	30.7		
+p009-t005	281:5	0		
+p009-t005	281:6	10.2		
+p009-t005	281:7	61.2		
+p009-t005	282:3	16.7		
+p009-t005	282:4	26		
+p009-t005	282:5	0		
+p009-t005	282:6	8.5		
+p009-t005	282:7	51.2		
+p009-t005	283:3	16.5		
+p009-t005	283:4	19.5		
+p009-t005	283:5	0		
+p009-t005	283:6	7.2		
+p009-t005	283:7	43.2		
+p009-t005	284:3	16.4		
+p009-t005	284:4	24		
+p009-t005	284:5	0		
+p009-t005	284:6	8.1		
+p009-t005	284:7	48.5		
+p009-t005	285:3	16.7		
+p009-t005	285:4	23.4		
+p009-t005	285:5	0		
+p009-t005	285:6	8		
+p009-t005	285:7	48.1		
+p009-t005	286:3	16.2		
+p009-t005	286:4	21.8		
+p009-t005	286:5	0		
+p009-t005	286:6	7.6		
+p009-t005	286:7	45.6		
+p009-t005	287:3	15.7		
+p009-t005	287:4	21.3		
+p009-t005	287:5	0		
+p009-t005	287:6	7.4		
+p009-t005	287:7	44.4		
+p009-t005	288:3	4.4		
+p009-t005	288:4	11.9		
+p009-t005	288:5	0.2		
+p009-t005	288:6	3.3		
+p009-t005	288:7	19.8		
+p009-t005	289:3	3.6		
+p009-t005	289:4	10.5		
+p009-t005	289:5	0.2		
+p009-t005	289:6	2.9		
+p009-t005	289:7	17.2		
+p009-t005	290:3	2.5		
+p009-t005	290:4	10.5		
+p009-t005	290:5	0.1		
+p009-t005	290:6	2.4		
+p009-t005	290:7	15.5		
+p009-t005	291:3	2.9		
+p009-t005	291:4	12.4		
+p009-t005	291:5	0.1		
+p009-t005	291:6	2.8		
+p009-t005	291:7	18.2		
+p009-t005	292:3	2.8		
+p009-t005	292:4	11		
+p009-t005	292:5	0.2		
+p009-t005	292:6	2.5		
+p009-t005	292:7	16.5		
+p009-t005	293:3	3.6		
+p009-t005	293:4	12.6		
+p009-t005	293:5	0.3		
+p009-t005	293:6	2.9		
+p009-t005	293:7	19.4		
+p009-t005	294:3	4		
+p009-t005	294:4	14.2		
+p009-t005	294:5	0.4		
+p009-t005	294:6	3.3		
+p009-t005	294:7	21.9		
+p009-t005	295:3	3.3		
+p009-t005	295:4	11.8		
+p009-t005	295:5	0.3		
+p009-t005	295:6	2.8		
+p009-t005	295:7	18.2		
+p009-t005	296:3	4.3		
+p009-t005	296:4	15.9		
+p009-t005	296:5	0.5		
+p009-t005	296:6	3.7		
+p009-t005	296:7	24.4		
+p009-t005	302:3	2.7		
+p009-t005	302:4	18.3		
+p009-t005	302:5	0		
+p009-t005	302:6	4.2		
+p009-t005	302:7	25.2		
+p009-t005	303:3	0		
+p009-t005	303:4	0		
+p009-t005	303:5	0		
+p009-t005	303:6	0		
+p009-t005	303:7	0		
+p009-t005	304:3	0		
+p009-t005	304:4	0		
+p009-t005	304:5	0		
+p009-t005	304:6	0		
+p009-t005	304:7	0		
+p009-t005	312:3	11.2		
+p009-t005	312:4	34.6		
+p009-t005	312:5	2.6		
+p009-t005	312:6	2.4		
+p009-t005	312:7	50.8		
+p009-t005	313:3	11.6		
+p009-t005	313:4	32.9		
+p009-t005	313:5	2.3		
+p009-t005	313:6	2.3		
+p009-t005	313:7	49.1		
+p009-t005	314:3	13.1		
+p009-t005	314:4	30.8		
+p009-t005	314:5	1.5		
+p009-t005	314:6	2.3		
+p009-t005	314:7	47.7		

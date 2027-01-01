@@ -111,3 +111,6 @@ valeurs:
     nom: "Étudiants de deuxième cycle"
   etudiants-de-troisieme-cycle:
     nom: "Étudiants de troisième cycle, internes compris"
+  menages:
+    nom: "Ménages"
+    # pour un prix de l'énergie, les clients résidentiels

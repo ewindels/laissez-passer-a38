@@ -77,3 +77,7 @@ valeurs:
     nom: "Poppers"
   protoxyde-d-azote:
     nom: "Protoxyde d'azote"
+  electricite:
+    nom: "Électricité"
+  gaz-naturel:
+    nom: "Gaz naturel"

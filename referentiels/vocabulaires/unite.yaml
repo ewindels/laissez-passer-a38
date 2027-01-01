@@ -110,3 +110,9 @@ valeurs:
     nom: "Euro par mètre carré"
   euro-par-habitant:
     nom: "Euro par habitant"
+  euro-par-megawattheure:
+    nom: "Euro par mégawattheure"
+    # 10 €/MWh font 1 centime par kWh
+  euro-par-megawattheure-pcs:
+    nom: "Euro par mégawattheure PCS"
+    # pouvoir calorifique supérieur, l'unité des factures de gaz

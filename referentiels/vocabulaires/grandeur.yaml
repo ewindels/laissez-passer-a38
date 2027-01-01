@@ -783,3 +783,17 @@ valeurs:
   emplois-mobilises:
     nom: "Emplois mobilisés"
     # emplois affectés à une mesure, créés ou redéployés
+  prix-toutes-taxes-comprises:
+    nom: "Prix toutes taxes comprises"
+    # payé par le client, TVA et taxes propres au produit comprises
+    alias:
+    - Prix TTC
+  prix-hors-tva:
+    nom: "Prix hors TVA"
+    # taxes propres au produit comprises
+    alias:
+    - Prix HTVA
+  prix-hors-toutes-taxes:
+    nom: "Prix hors toutes taxes"
+    alias:
+    - Prix HTT
