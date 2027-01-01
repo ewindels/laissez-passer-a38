@@ -9,7 +9,7 @@ from outils import verifier
 
 
 def doc(racine, chemin, **meta):
-    meta = {"titre": "T", "source": {"sha256": "ab"}, **meta}
+    meta = {"titre": "T", "source": {"sha256": chemin}, **meta}
     f = racine / chemin
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(fmt.ecrire_document(meta, []))
@@ -116,6 +116,16 @@ class TestVerifier(unittest.TestCase):
         for chemin, morceau in attendu.items():
             self.assertIn(morceau, e.get(chemin, ""), chemin)
         self.assertIn("rangée dans plusieurs dossiers", e["plf/z/plf-2025-y.md"])
+
+    def test_source_en_double(self):
+        source = {"sha256": "ab"}
+        e = self.erreurs(
+            ("cdc/2024/cdc-2024-a.md", {"id": "cdc-2024-a", "millesime": 2024, "source": source}),
+            ("cdc/2024/cdc-2024-b.md", {"id": "cdc-2024-b", "millesime": 2024, "source": source}),
+            ("cdc/2024/cdc-2024-c.md", {"id": "cdc-2024-c", "millesime": 2024}),
+        )
+        self.assertEqual(set(e), {"cdc/2024/cdc-2024-a.md", "cdc/2024/cdc-2024-b.md"})
+        self.assertIn("même source (sha256) que cdc/2024/cdc-2024-b.md", e["cdc/2024/cdc-2024-a.md"])
 
 
 if __name__ == "__main__":

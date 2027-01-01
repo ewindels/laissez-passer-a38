@@ -6,7 +6,8 @@
 
 Deux passes. Les documents nommés (ou changés depuis `--depuis`, ou tous avec `--tout`) sont lus en entier par
 `format.lire`. Les en-têtes de tout le corpus sont lus pour ce qu'un fichier seul ne dit pas : un `id` unique,
-des relations vers des documents qui existent, une série par dossier, une édition par série et par année.
+une source lue une seule fois (`source.sha256`), des relations vers des documents qui existent, une série par
+dossier, une édition par série et par année.
 Une modification du lecteur ou du vérificateur fait lire tout le corpus. Les vocabulaires des tags
 (`referentiels/vocabulaires/`) et la forme de l'état (`etat/`) sont toujours vérifiés (`outils/vocabulaires.py`,
 `outils/etat.py`). Code de sortie 1 s'il y a une erreur.
@@ -64,6 +65,7 @@ def corpus(metas):
     """Ce qui ne se voit qu'en lisant tous les en-têtes : {chemin: [erreurs]}."""
     erreurs = collections.defaultdict(list)
     par_id = collections.defaultdict(list)
+    par_source = collections.defaultdict(list)
     series_du_dossier, dossiers_de_serie = (
         collections.defaultdict(set),
         collections.defaultdict(set),
@@ -71,6 +73,7 @@ def corpus(metas):
     editions = collections.defaultdict(list)
     for rel, m in metas.items():
         par_id[m["id"]].append(rel)
+        par_source[m["source"]["sha256"]].append(rel)
         if m.get("serie"):
             dossier = rel.parent.as_posix()
             series_du_dossier[dossier].add(m["serie"])
@@ -81,6 +84,12 @@ def corpus(metas):
             for rel in rels:
                 erreurs[rel].append(
                     f"id {i} employé aussi par {', '.join(str(r) for r in rels if r != rel)}"
+                )
+    for rels in par_source.values():
+        if len(rels) > 1:
+            for rel in rels:
+                erreurs[rel].append(
+                    f"même source (sha256) que {', '.join(str(r) for r in rels if r != rel)} : un document en double"
                 )
     for (serie, annee), rels in editions.items():
         if len(rels) > 1:
