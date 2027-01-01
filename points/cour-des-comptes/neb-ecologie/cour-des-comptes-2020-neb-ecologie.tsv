@@ -1,5 +1,30 @@
 lieu	position	valeur	facteur	tags
+p056-t314	*			dispositif:bonus-ecologique exercice:2020
+p056-t314	*:1			etape:lfi
+p056-t314	*:2			statut:realisation
+p056-t314	1:*			grandeur:depense population:personnes-morales unite:euro
+p056-t314	2:*			grandeur:beneficiaires population:personnes-morales unite:vehicule
+p056-t314	4:*			grandeur:depense population:personnes-physiques unite:euro
+p056-t314	5:*			grandeur:beneficiaires population:personnes-physiques unite:vehicule
+p056-t314	1:1	197500000	1000000	
+p056-t314	1:2	205700000	1000000	
+p056-t314	2:1	57500		
+p056-t314	2:2	41689		
+p056-t314	4:1	197500000	1000000	
+p056-t314	4:2	398600000	1000000	
+p056-t314	5:1	57500		
+p056-t314	5:2	70080		
+p056-t315	*			dispositif:bonus-ecologique statut:realisation
+p056-t315	*:1			exercice:2019
+p056-t315	*:2			calcul:evolution exercice:2020
+p056-t315	0:*			grandeur:depense
+p056-t315	1:*			grandeur:beneficiaires
+p056-t315	0:1	314000000	1000000	unite:euro
+p056-t315	0:2	92		
+p056-t315	1:1	64229		unite:vehicule
+p056-t315	1:2	74		
 p057	*			exercice:2020
+p057	[102 995] bonus ont été attribués à des voitures particulières	102995		dispositif:bonus-ecologique grandeur:beneficiaires produit:voitures-particulieres statut:realisation unite:vehicule
 p057	[469 260] véhicules ont fait	469260		grandeur:redevables impot:malus-automobile statut:realisation unite:vehicule
 p057	malus ([28,8 %] des immatriculations)	28.8		indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales statut:realisation unite:pourcentage
 p057	pour une recette de [569 M€]	569000000	1000000	budget:budget-general etape:execution grandeur:recette impot:malus-automobile unite:euro

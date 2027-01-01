@@ -1,6 +1,22 @@
 lieu	position	valeur	facteur	tags
-*	*			exercice:2021
-p029	le chèque énergie ([1,10 Md€])	1100000000	1000000000	budget:budget-general dispositif:cheque-energie etape:execution grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
+p029	le chèque énergie ([1,10 Md€])	1100000000	1000000000	budget:budget-general dispositif:cheque-energie etape:execution exercice:2021 grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
+p051-t340	*			dispositif:bonus-ecologique
+p051-t340	*:1			etape:lfi exercice:2021
+p051-t340	*:2			exercice:2021 statut:realisation
+p051-t340	*:4			exercice:2020 statut:realisation
+p051-t340	*:5			calcul:evolution exercice:2021 statut:realisation
+p051-t340	0:*			grandeur:depense
+p051-t340	3:*			grandeur:beneficiaires
+p051-t340	0:1	738000000	1000000	unite:euro
+p051-t340	0:2	1070000000	1000000	unite:euro
+p051-t340	0:4	643600000	1000000	unite:euro
+p051-t340	0:5	66		
+p051-t340	1:2	429000000	1000000	grandeur:depense programme:p174 unite:euro
+p051-t340	3:1	197000		unite:vehicule
+p051-t340	3:2	270214		unite:vehicule
+p051-t340	3:4	117196		unite:vehicule
+p051-t340	3:5	131		
+p052	*			exercice:2021
 p052	[536 596] véhicules (dont	536596		grandeur:redevables impot:malus-automobile statut:realisation unite:vehicule
 p052	dont près de [430 000] voitures neuves	430000		grandeur:redevables impot:malus-automobile produit:voitures-particulieres-neuves statut:realisation unite:vehicule
 p052	pour une recette de [536,7 M€]	536700000	1000000	budget:budget-general etape:execution grandeur:recette impot:malus-automobile unite:euro

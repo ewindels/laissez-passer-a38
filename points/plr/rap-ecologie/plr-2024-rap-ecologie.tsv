@@ -2847,6 +2847,9 @@ p446	dispositifs chèque énergie ([38,9 M€] en AE	38900000	1000000	grandeur:a
 p447	*			budget:budget-general dispositif:cheque-energie etape:execution exercice:2024 mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
 p447	Chèque énergie ([810 241 975 €] en AE	810241975		grandeur:ae
 p447	en AE et [753 644 752 €] en CP)	753644752		grandeur:cp
+p449	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p449	242 000 (contre [357 000] en 2023)	357000		exercice:2023
+p449	le nombre de bonus écologiques attribués s’élève à [242 000] (contre	242000		exercice:2024
 p490-t244	*			budget:budget-general exercice:2024 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p490-t244	*:2			etape:execution titre:t3
 p490-t244	*:3			titre:t6

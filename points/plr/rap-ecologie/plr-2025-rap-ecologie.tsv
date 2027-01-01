@@ -2842,6 +2842,9 @@ p422	Chèque énergie ([646 985 492 €] en AE	646985492		budget:budget-general 
 p422	[3,8] millions de bénéficiaires ont été identifiés automatiquement	3800000	1000000	dispositif:cheque-energie-campagne-annuelle grandeur:beneficiaires situation:attribution-automatique statut:realisation unite:menage
 p422	dispositifs chèque énergie ([30,24 M€] en AE	30240000	1000000	budget:budget-general dispositif:cheque-energie etape:execution grandeur:ae mission:ecologie-developpement-et-mobilite-durables poste:frais-de-gestion programme:p174 unite:euro
 p422	en AE et [502 665 763 €] en CP)	502665763		budget:budget-general dispositif:cheque-energie etape:execution grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
+p424	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p424	121 000 (contre [242 000] en 2024)	242000		exercice:2024
+p424	le nombre de bonus écologiques attribués s’élève à [121 000] (contre	121000		exercice:2025
 p465-t244	*			budget:budget-general exercice:2025 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p465-t244	*:2			etape:execution titre:t3
 p465-t244	*:3			titre:t6

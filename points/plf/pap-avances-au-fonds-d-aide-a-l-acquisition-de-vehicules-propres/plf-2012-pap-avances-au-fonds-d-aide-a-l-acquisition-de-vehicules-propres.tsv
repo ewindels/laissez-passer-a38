@@ -99,6 +99,13 @@ p022-t418	0:4	10.7		edition:2011 exercice:2011 statut:prevision
 p022-t418	0:5	10		edition:2012 exercice:2011 statut:prevision
 p022-t418	0:6	15.7		edition:2012 exercice:2012 statut:prevision
 p022-t418	0:7	10.7		edition:2012 exercice:2013 statut:objectif
+p023-t158	*			indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p871 publication:plf unite:pourcentage
+p023-t158	0:2	55.51		edition:2012 exercice:2009 statut:realisation
+p023-t158	0:3	49.9		edition:2012 exercice:2010 statut:realisation
+p023-t158	0:4	43		edition:2011 exercice:2011 statut:prevision
+p023-t158	0:5	31		edition:2012 exercice:2011 statut:prevision
+p023-t158	0:6	24.5		edition:2012 exercice:2012 statut:prevision
+p023-t158	0:7	24.5		edition:2012 exercice:2013 statut:objectif
 p024-t221	*			budget:comptes-speciaux etape:plf exercice:2012 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p024-t221	*:3			grandeur:ae titre:hors-t2
 p024-t221	*:4			grandeur:ae

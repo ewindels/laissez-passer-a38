@@ -89,6 +89,9 @@ p019-t224	5:2	265601999
 p019-t224	5:3	265601999		
 p019-t224	5:5	258873298		
 p019-t224	5:6	258873298		
+p022	*			dispositif:bonus-ecologique exercice:2017 statut:realisation
+p022	[24 595] dossiers ont été traités	24595		grandeur:dossiers produit:vehicules-electriques unite:nombre
+p022	un nombre stable d’aides a été versé par l’Agence de Services et de paiement ([3 648])	3648		grandeur:beneficiaires produit:vehicules-hybrides-rechargeables unite:vehicule
 p025-t255	*			budget:comptes-speciaux exercice:2017 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
 p025-t255	*:1			titre:t6
 p025-t255	2:*			etape:lfi

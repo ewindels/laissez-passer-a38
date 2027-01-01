@@ -23,6 +23,9 @@ p011-t226	2:1	-13254594
 p011-t226	2:3	2863352		
 p011-t226	3:1	-13254594		
 p011-t226	3:3	2863352		
+p016	*			dispositif:bonus-ecologique grandeur:population-eligible produit:voitures-particulieres-neuves statut:realisation unite:vehicule
+p016	En 2010, [1 103 911] véhicules neufs émettant moins de 125 g de CO2/km et pouvant bénéficier du bonus	1103911		exercice:2010
+p016	pouvant bénéficier du bonus (émettant moins de 131 g de CO2/km) était de [1 259 464]	1259464		exercice:2009
 p018-t254	*			budget:comptes-speciaux exercice:2010 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p018-t254	*:3			titre:t7
 p018-t254	*:4			etape:lfi fonds-de-concours:inclus
@@ -79,6 +82,12 @@ p024-t256	0:3	8.89		exercice:2009 publication:plr statut:realisation
 p024-t256	0:4	15.2		exercice:2010 publication:plf statut:prevision
 p024-t256	0:5	9.8		exercice:2010 publication:plr statut:prevision
 p024-t256	0:6	9.7		exercice:2010 publication:plr statut:realisation
+p024-t468	*			edition:2010 indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p871 unite:pourcentage
+p024-t468	0:2	44.3		exercice:2008 publication:plr statut:realisation
+p024-t468	0:3	55.51		exercice:2009 publication:plr statut:realisation
+p024-t468	0:4	57.9		exercice:2010 publication:plf statut:prevision
+p024-t468	0:5	49.2		exercice:2010 publication:plr statut:prevision
+p024-t468	0:6	49.9		exercice:2010 publication:plr statut:realisation
 p026-t221	*			budget:comptes-speciaux exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p026-t221	*:4			grandeur:ae titre:hors-t2
 p026-t221	*:5			grandeur:ae

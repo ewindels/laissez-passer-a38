@@ -2849,6 +2849,9 @@ p440	En 2023, environ [5,6] millions de ménages ont bénéficié	5600000	100000
 p440	Un montant de [792,07 M€] a été engagé pour les chèques	792070000	1000000	budget:budget-general dispositif:cheque-energie-campagne-annuelle etape:execution grandeur:ae mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
 p440	en AE et [1 245 253 999 €] en CP)	1245253999		budget:budget-general dispositif:cheque-energie etape:execution grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:intervention programme:p174 unite:euro
 p440-t486	1:2	614100000	1000000	budget:budget-general dispositif:cheque-energie-campagne-annuelle etape:execution exercice:2023 grandeur:cp mission:ecologie-developpement-et-mobilite-durables poste:exercice-courant programme:p174 unite:euro
+p442	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p442	le nombre de bonus écologiques attribués s’élève à [357 000] dont	357000		exercice:2023
+p442	rapport aux [326 000] bonus attribués en 2022	326000		exercice:2022
 p480-t244	*			budget:budget-general exercice:2023 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p480-t244	*:2			etape:execution titre:t3
 p480-t244	*:3			titre:t6

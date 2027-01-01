@@ -2716,6 +2716,9 @@ p423-t132	*			budget:budget-general etape:execution exercice:2021 grandeur:cp mi
 p423-t132	1:1	51800000	1000000	dispositif:cheque-energie-campagne-annuelle poste:exercice-precedent
 p423-t132	1:2	680000000	1000000	dispositif:cheque-energie-campagne-annuelle poste:exercice-courant
 p423-t132	1:3	362900000	1000000	dispositif:cheque-energie-exceptionnel poste:intervention
+p424	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p424	le nombre de bonus attribués s’élève à [270 000] dont	270000		exercice:2021
+p424	rapport aux [117 000] bonus attribués en 2020	117000		exercice:2020
 p463-t263	*			budget:budget-general exercice:2021 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p463-t263	*:2			titre:t3
 p463-t263	*:3			titre:t6

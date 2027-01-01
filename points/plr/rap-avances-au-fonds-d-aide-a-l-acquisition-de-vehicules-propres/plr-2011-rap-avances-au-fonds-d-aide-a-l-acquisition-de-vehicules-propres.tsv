@@ -104,6 +104,13 @@ p023-t256	0:4	10.7		exercice:2011 publication:plf statut:prevision
 p023-t256	0:5	10		exercice:2011 publication:plr statut:prevision
 p023-t256	0:6	11.6		exercice:2011 publication:plr statut:realisation
 p023-t256	0:7	10.7		exercice:2011 publication:plf statut:objectif
+p023-t437	*			edition:2011 indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p871 unite:pourcentage
+p023-t437	0:2	55.51		exercice:2009 publication:plr statut:realisation
+p023-t437	0:3	49.9		exercice:2010 publication:plr statut:realisation
+p023-t437	0:4	43		exercice:2011 publication:plf statut:prevision
+p023-t437	0:5	31		exercice:2011 publication:plr statut:prevision
+p023-t437	0:6	31.9		exercice:2011 publication:plr statut:realisation
+p023-t437	0:7	43		exercice:2011 publication:plf statut:objectif
 p025-t221	*			budget:comptes-speciaux exercice:2011 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p025-t221	*:4			grandeur:ae titre:hors-t2
 p025-t221	*:5			grandeur:ae

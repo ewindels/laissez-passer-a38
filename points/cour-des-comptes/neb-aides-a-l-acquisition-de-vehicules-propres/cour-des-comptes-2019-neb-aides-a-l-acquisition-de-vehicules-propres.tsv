@@ -1,0 +1,85 @@
+lieu	position	valeur	facteur	tags
+p020	*			dispositif:bonus-ecologique grandeur:beneficiaires produit:vehicules-hors-velos-a-assistance-electrique statut:realisation unite:vehicule
+p020	45 508 en 2018, [63 325] en 2019	63325		exercice:2019
+p020	50 823 en 2017, [45 508] en 2018	45508		exercice:2018
+p020	évolution des seuls bonus automobiles présente une autre trajectoire, avec une hausse marquée en 2019 : [50 823] en 2017	50823		exercice:2017
+p021-t569	*			dispositif:bonus-ecologique
+p021-t569	*:1			edition:2019 exercice:2019 publication:plf statut:prevision
+p021-t569	*:2			exercice:2019 statut:realisation
+p021-t569	*:4			exercice:2018 statut:realisation
+p021-t569	*:5			calcul:evolution exercice:2019 statut:realisation
+p021-t569	0:*			grandeur:depense
+p021-t569	1:*			grandeur:beneficiaires
+p021-t569	2:*			calcul:moyenne grandeur:depense unite:euro
+p021-t569	0:1	291000000	1000000	unite:euro
+p021-t569	0:2	314000000	1000000	unite:euro
+p021-t569	0:4	237000000	1000000	unite:euro
+p021-t569	0:5	32		
+p021-t569	1:1	57000		unite:vehicule
+p021-t569	1:2	64229		unite:vehicule
+p021-t569	1:4	144656		unite:vehicule
+p021-t569	1:5	-56		
+p021-t569	2:1	5105		
+p021-t569	2:2	4889		
+p021-t569	2:4	1641		
+p022-t283	*			dispositif:bonus-ecologique exercice:2019
+p022-t283	*:1			edition:2019 grandeur:beneficiaires publication:plf statut:prevision unite:vehicule
+p022-t283	*:2			grandeur:beneficiaires statut:realisation unite:vehicule
+p022-t283	*:4			edition:2019 grandeur:depense publication:plf statut:prevision unite:euro
+p022-t283	*:5			grandeur:depense statut:realisation unite:euro
+p022-t283	0:*			produit:voitures-particulieres
+p022-t283	1:*			produit:deux-ou-trois-roues-et-quadricycles-electriques
+p022-t283	2:*			produit:vehicules-utilitaires-legers
+p022-t283	3:*			produit:velos-a-assistance-electrique
+p022-t283	0:1	40000		
+p022-t283	0:2	43707		
+p022-t283	0:4	240000000	1000000	
+p022-t283	0:5	261200000	1000000	
+p022-t283	1:1	10000		
+p022-t283	1:2	12268		
+p022-t283	1:4	9000000	1000000	
+p022-t283	1:5	8800000	1000000	
+p022-t283	2:1	7000		
+p022-t283	2:2	7350		
+p022-t283	2:4	42000000	1000000	
+p022-t283	2:5	43900000	1000000	
+p022-t283	3:1	500		
+p022-t283	3:2	904		
+p022-t283	3:4	100000	1000000	
+p022-t283	3:5	85000	1000000	
+p022-t283	4:1	57500		
+p022-t283	4:2	64229		
+p022-t283	4:4	291100000	1000000	
+p022-t283	4:5	314000000	1000000	
+p026-t193	*			dispositif:aides-a-l-acquisition-de-vehicules-propres statut:realisation
+p026-t193	*:1			grandeur:depense poste:frais-de-gestion unite:euro
+p026-t193	*:2			grandeur:depense unite:euro
+p026-t193	*:4			grandeur:dossiers unite:nombre
+p026-t193	0:*			exercice:2019
+p026-t193	1:*			exercice:2018
+p026-t193	2:*			exercice:2017
+p026-t193	3:*			exercice:2016
+p026-t193	4:*			exercice:2015
+p026-t193	5:*			exercice:2014
+p026-t193	6:*			exercice:2013
+p026-t193	0:1	9613798		
+p026-t193	0:2	1134145149		
+p026-t193	0:4	441060		
+p026-t193	1:1	9793308		
+p026-t193	1:2	614709971		
+p026-t193	1:4	353215		
+p026-t193	2:1	1246863		
+p026-t193	2:2	235690707		
+p026-t193	2:4	240470		
+p026-t193	3:1	863524		
+p026-t193	3:2	247413855		
+p026-t193	3:4	76481		
+p026-t193	4:1	453766		
+p026-t193	4:2	201750408		
+p026-t193	4:4	93199		
+p026-t193	5:1	684406		
+p026-t193	5:2	232166103		
+p026-t193	5:4	247561		
+p026-t193	6:1	1687594		
+p026-t193	6:2	329054175		
+p026-t193	6:4	567794		

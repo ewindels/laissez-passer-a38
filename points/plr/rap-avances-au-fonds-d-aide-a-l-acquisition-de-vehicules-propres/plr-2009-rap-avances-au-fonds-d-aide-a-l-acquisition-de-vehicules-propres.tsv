@@ -27,6 +27,7 @@ p011-t226	3:1	27300000
 p011-t226	3:2	-13254594		
 p011-t226	3:3	11182054		
 p011-t226	3:4	2863352		
+p016	[1 259 464] émettant au maximum 130 g de CO2/km ont bénéficié d’un bonus	1259464		dispositif:bonus-ecologique exercice:2009 grandeur:population-eligible produit:voitures-particulieres-neuves statut:realisation unite:vehicule
 p018-t254	*			budget:comptes-speciaux exercice:2009 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p018-t254	*:3			titre:t7
 p018-t254	*:4			etape:lfi fonds-de-concours:inclus
@@ -83,6 +84,12 @@ p024-t262	0:3	14		exercice:2008 publication:plr statut:realisation
 p024-t262	0:4	17		exercice:2009 publication:plf statut:prevision
 p024-t262	0:5	11.1		exercice:2009 publication:plr statut:prevision
 p024-t262	0:6	8.8		exercice:2009 publication:plr statut:realisation
+p024-t415	*			edition:2009 indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p871 unite:pourcentage
+p024-t415	0:2	30		exercice:2007 publication:plr statut:realisation
+p024-t415	0:3	44.7		exercice:2008 publication:plr statut:realisation
+p024-t415	0:4	40		exercice:2009 publication:plf statut:prevision
+p024-t415	0:5	55.6		exercice:2009 publication:plr statut:prevision
+p024-t415	0:6	55.5		exercice:2009 publication:plr statut:realisation
 p025-t221	*			budget:comptes-speciaux exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
 p025-t221	*:4			grandeur:ae titre:hors-t2
 p025-t221	*:5			grandeur:ae

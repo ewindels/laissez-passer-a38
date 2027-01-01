@@ -59,6 +59,13 @@ p015-t423	0:4	15.7		edition:2012 exercice:2012 statut:prevision
 p015-t423	0:5	16.3		edition:2013 exercice:2012 statut:prevision
 p015-t423	0:6	18.1		edition:2013 exercice:2013 statut:prevision
 p015-t423	0:7	18.1		edition:2013 exercice:2015 statut:objectif
+p016-t158	*			indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:aides-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p791 publication:plf unite:pourcentage
+p016-t158	0:2	49.9		edition:2013 exercice:2010 statut:realisation
+p016-t158	0:3	31.9		edition:2013 exercice:2011 statut:realisation
+p016-t158	0:4	24.5		edition:2012 exercice:2012 statut:prevision
+p016-t158	0:5	21.1		edition:2013 exercice:2012 statut:prevision
+p016-t158	0:6	34.8		edition:2013 exercice:2013 statut:prevision
+p016-t158	0:7	34.8		edition:2013 exercice:2015 statut:objectif
 p017-t254	*			budget:comptes-speciaux etape:plf exercice:2013 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres titre:t6 unite:euro
 p017-t254	0:2	402000000		action:p791-01
 p017-t254	1:2	402000000		programme:p791
