@@ -806,3 +806,7 @@ valeurs:
     nom: "Prix hors toutes taxes"
     alias:
     - Prix HTT
+  dividendes-recus:
+    nom: "Dividendes reçus"
+    # comptes nationaux (opération D421, avec `methode:comptabilite-nationale`) : y compris les dividendes non soumis à
+    # l'impôt (PEA) ; les dividendes déclarés à l'impôt sur le revenu sont dans `montant-declare`, avec leur `dispositif`

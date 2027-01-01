@@ -911,3 +911,10 @@ valeurs:
     # grande section, CP et CE1
   dedoublement-et-plafonnement-des-classes:
     nom: "Dédoublement et plafonnement des classes"
+  dividendes-ouvrant-droit-a-abattement:
+    nom: "Dividendes ouvrant droit à abattement"
+    # case 2DC de la déclaration de revenus, montant avant abattement ; depuis 2018, l'abattement de 40 % ne s'applique
+    # que sur option pour le barème. De 2008 à 2012, sans les dividendes de la case 2DA (valeur suivante)
+  prelevement-forfaitaire-liberatoire-sur-les-dividendes:
+    nom: "Prélèvement forfaitaire libératoire sur les dividendes"
+    # case 2DA, sur option, revenus 2008 à 2012 : ces dividendes s'ajoutent à ceux de la case 2DC
