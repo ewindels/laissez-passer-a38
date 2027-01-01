@@ -1,6 +1,7 @@
 cle: chaussee
 sens: "la forme de la chaussée (séparation centrale, nombre de voies) sur laquelle porte la valeur"
 absent: "toutes les chaussées"
+frontieres: "Uniquement la géométrie de la chaussée (chaussées séparées, chaussée simple à N voies) ; le milieu et la catégorie de route vont dans `reseau-routier` / `categorie-de-route`."
 # Catégories du fichier national des accidents (ONISR). Se croise avec `reseau-routier`, qui dit le milieu. Hors
 # agglomération et hors autoroute, `chaussee-simple` est ce qui approche le mieux les routes bidirectionnelles passées à
 # 80 km/h en 2018 ; elle compte aussi les chaussées à une voie. Jusqu'en 2016, beaucoup d'accidents sont en

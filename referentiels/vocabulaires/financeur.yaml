@@ -1,6 +1,7 @@
 cle: financeur
 sens: l'acteur qui finance la dépense, lorsqu'elle est ventilée entre plusieurs payeurs (santé, formation…)
 absent: tous les financeurs
+frontieres: "Qui paie lorsqu'une dépense est ventilée entre plusieurs payeurs (publics ou privés : ménages, employeurs, organismes, État…) ; l'administration qui porte la recette ou le budget public va dans `administration`."
 # Ne pas confondre avec `administration` (qui désigne l'administration publique qui porte une recette ou une dépense dans les comptes publics).
 valeurs:
   securite-sociale:

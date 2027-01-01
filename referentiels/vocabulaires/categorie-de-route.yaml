@@ -1,6 +1,7 @@
 cle: categorie-de-route
 sens: "la catégorie administrative de la route sur laquelle porte la valeur"
 absent: "toutes les catégories de route"
+frontieres: "Catégorie administrative pure (autoroute, route nationale, route départementale, voie communale) ; le milieu et le régime de vitesse vont dans `reseau-routier`, la géométrie dans `chaussee`."
 # Se croise avec `reseau-routier`, qui dit le milieu (autoroute, agglomération, hors agglomération).
 valeurs:
   reseau-autoroutier:

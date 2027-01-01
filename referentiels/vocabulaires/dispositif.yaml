@@ -1,6 +1,7 @@
 cle: dispositif
 sens: un dispositif de politique publique ou fiscal (hors dépense fiscale, prestation sociale et total de catégorie d'exonérations)
 absent: tous les dispositifs (ou une catégorie dans `categorie-exoneration`)
+frontieres: "Dispositif nominatif (hors dépense fiscale → `depense-fiscale`, prestation sociale → `prestation`, impôt → `impot`, et total de catégorie d'exonérations → `categorie-exoneration`)."
 exclusif-avec: [categorie-exoneration]
 # Catalogue des dispositifs de politique publique ou d'exonération (hors `depense-fiscale`, `prestation` et
 # totaux dans `categorie-exoneration`). Un dispositif renommé reçoit un motif de plus, pas une valeur de plus,

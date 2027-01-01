@@ -1,6 +1,7 @@
 cle: prestation
 sens: la prestation sociale versée
 absent: la valeur ne porte pas sur une prestation
+frontieres: "Prestation sociale versée (RSA, AAH, APL, prime d'activité, minima de pension…) ; un autre dispositif de politique publique va dans `dispositif`."
 valeurs:
   minima-sociaux:
     nom: Ensemble des minima sociaux

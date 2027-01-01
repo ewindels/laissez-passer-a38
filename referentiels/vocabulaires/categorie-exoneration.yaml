@@ -1,6 +1,7 @@
 cle: categorie-exoneration
 sens: une catégorie d'exonérations de cotisations sociales, pour un total qui n'est pas un dispositif
 absent: toutes les exonérations (ou un dispositif, qui ne porte pas sa catégorie)
+frontieres: "Uniquement pour les totaux de catégories d'exonérations ; un dispositif précis va dans `dispositif` (jamais les deux ensemble)."
 exclusif-avec: [dispositif]
 # Seulement sur les totaux : un dispositif ne porte pas sa catégorie.
 valeurs:

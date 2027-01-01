@@ -1,6 +1,7 @@
 cle: grandeur
 sens: la quantité de base que mesure la valeur (sans sa transformation statistique, portée par `calcul`)
 absent: la quantité est déjà portée par la clé indicateur
+frontieres: "Quantité de base uniquement (jamais de `moyen`/`moyenne`, de préfixe `nombre-de-`, ni de part/évolution générique qui vont dans `calcul`). Pour un indicateur de performance PAP/RAP, utiliser `indicateur`."
 exclusif-avec: [indicateur]
 # ae et cp sont des sigles officiels de la LOLF, comme plf et lfi.
 # Les parts, évolutions, variations et moyennes génériques vont dans `calcul` (+ `repartition` si besoin),

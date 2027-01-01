@@ -1,6 +1,7 @@
 cle: revenu
 sens: la tranche de niveau de vie ou de revenu des personnes ou ménages
 absent: tous les niveaux de revenu
+frontieres: "Tranches de revenu, niveaux de vie ou catégories de barème (ménages modestes, très modestes…) ; ne pas recoder dans `population` ni `categorie-sociale`."
 valeurs:
   mensuel-par-uc-jusqu-a-870-euros:
     nom: Revenu mensuel par UC jusqu'à 870 euros

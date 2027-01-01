@@ -1,6 +1,7 @@
 cle: reseau-routier
 sens: "le milieu, la géométrie ou le régime de vitesse du réseau routier (la catégorie administrative pure va dans `categorie-de-route`)"
 absent: "tout le réseau routier"
+frontieres: "Milieu (agglomération, hors agglomération) et régime de vitesse du réseau routier ; la géométrie de chaussée (séparée, nombre de voies) va dans `chaussee`."
 valeurs:
   routes-passees-a-80-km-h:
     nom: "Routes passées à 80 km/h"
