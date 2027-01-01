@@ -1,0 +1,74 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			grandeur:indice-des-prix-a-la-consommation statut:realisation unite:indice
+p001-t001	0:3	67.4		exercice:1990
+p001-t001	1:3	69.6		exercice:1991
+p001-t001	2:3	71.2		exercice:1992
+p001-t001	3:3	72.7		exercice:1993
+p001-t001	4:3	73.9		exercice:1994
+p001-t001	5:3	75.3		exercice:1995
+p001-t001	6:3	76.8		exercice:1996
+p001-t001	7:3	77.7		exercice:1997
+p001-t001	8:3	78.2		exercice:1998
+p001-t001	9:3	78.6		exercice:1999
+p001-t001	10:3	79.9		exercice:2000
+p001-t001	11:3	81.2		exercice:2001
+p001-t001	12:3	82.8		exercice:2002
+p001-t001	13:3	84.5		exercice:2003
+p001-t001	14:3	86.3		exercice:2004
+p001-t001	15:3	87.9		exercice:2005
+p001-t001	16:3	89.33		exercice:2006
+p001-t001	17:3	90.66		exercice:2007
+p001-t001	18:3	93.21		exercice:2008
+p001-t001	19:3	93.29		exercice:2009
+p001-t001	20:3	94.71		exercice:2010
+p001-t001	21:3	96.71		exercice:2011
+p001-t001	22:3	98.6		exercice:2012
+p001-t001	23:3	99.46		exercice:2013
+p001-t001	24:3	99.96		exercice:2014
+p001-t001	25:3	100		exercice:2015
+p001-t001	26:3	100.18		exercice:2016
+p001-t001	27:3	101.22		exercice:2017
+p001-t001	28:3	103.09		exercice:2018
+p001-t001	29:3	104.23		exercice:2019
+p001-t001	30:3	104.73		exercice:2020
+p001-t001	31:3	106.45		exercice:2021
+p001-t001	32:3	112.01		exercice:2022
+p001-t001	33:3	117.47		exercice:2023
+p001-t001	34:3	119.82		exercice:2024
+p001-t001	35:3	120.95		exercice:2025
+p001-t001	36:3	55.5		exercice:1990 produit:services-de-restauration
+p001-t001	37:3	58.2		exercice:1991 produit:services-de-restauration
+p001-t001	38:3	60.6		exercice:1992 produit:services-de-restauration
+p001-t001	39:3	62.8		exercice:1993 produit:services-de-restauration
+p001-t001	40:3	64.4		exercice:1994 produit:services-de-restauration
+p001-t001	41:3	65.9		exercice:1995 produit:services-de-restauration
+p001-t001	42:3	67.4		exercice:1996 produit:services-de-restauration
+p001-t001	43:3	68.6		exercice:1997 produit:services-de-restauration
+p001-t001	44:3	69.7		exercice:1998 produit:services-de-restauration
+p001-t001	45:3	70.8		exercice:1999 produit:services-de-restauration
+p001-t001	46:3	71.9		exercice:2000 produit:services-de-restauration
+p001-t001	47:3	73.5		exercice:2001 produit:services-de-restauration
+p001-t001	48:3	76.3		exercice:2002 produit:services-de-restauration
+p001-t001	49:3	78.2		exercice:2003 produit:services-de-restauration
+p001-t001	50:3	80.2		exercice:2004 produit:services-de-restauration
+p001-t001	51:3	82.2		exercice:2005 produit:services-de-restauration
+p001-t001	52:3	83.9		exercice:2006 produit:services-de-restauration
+p001-t001	53:3	85.92		exercice:2007 produit:services-de-restauration
+p001-t001	54:3	88.32		exercice:2008 produit:services-de-restauration
+p001-t001	55:3	89.46		exercice:2009 produit:services-de-restauration
+p001-t001	56:3	89.85		exercice:2010 produit:services-de-restauration
+p001-t001	57:3	91.34		exercice:2011 produit:services-de-restauration
+p001-t001	58:3	93.89		exercice:2012 produit:services-de-restauration
+p001-t001	59:3	96		exercice:2013 produit:services-de-restauration
+p001-t001	60:3	98.69		exercice:2014 produit:services-de-restauration
+p001-t001	61:3	100		exercice:2015 produit:services-de-restauration
+p001-t001	62:3	101.56		exercice:2016 produit:services-de-restauration
+p001-t001	63:3	103.02		exercice:2017 produit:services-de-restauration
+p001-t001	64:3	104.6		exercice:2018 produit:services-de-restauration
+p001-t001	65:3	106.01		exercice:2019 produit:services-de-restauration
+p001-t001	66:3	107.36		exercice:2020 produit:services-de-restauration
+p001-t001	67:3	107.99		exercice:2021 produit:services-de-restauration
+p001-t001	68:3	112.22		exercice:2022 produit:services-de-restauration
+p001-t001	69:3	118.2		exercice:2023 produit:services-de-restauration
+p001-t001	70:3	121.9		exercice:2024 produit:services-de-restauration
+p001-t001	71:3	124.46		exercice:2025 produit:services-de-restauration

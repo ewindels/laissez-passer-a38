@@ -778,6 +778,9 @@ valeurs:
     # en euros par mois (`euro`) ou en euros par mètre carré et par mois (`euro-par-metre-carre`)
   indice-des-loyers:
     nom: "Indice des loyers à parc comparable (base 100 en 1987)"
+  indice-des-prix-a-la-consommation:
+    nom: "Indice des prix à la consommation (IPC), ensemble des ménages (base 100 en 2015)"
+    # moyenne annuelle ; sans `produit`, l'indice d'ensemble, tabac compris
   indice-de-reference-des-loyers:
     nom: "Indice de référence des loyers (IRL), raccordé à l'indice du coût de la construction (base 100 en 1987)"
   indice-du-cout-de-la-construction:

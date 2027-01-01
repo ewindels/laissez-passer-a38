@@ -101,3 +101,6 @@ valeurs:
     nom: "Électricité"
   gaz-naturel:
     nom: "Gaz naturel"
+  services-de-restauration:
+    nom: "Services de restauration"
+    # Coicop 11.1 : restaurants et cafés, restauration rapide et à emporter, cantines ; sans l'hébergement
