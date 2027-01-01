@@ -1,4 +1,7 @@
 {"controle": "chevron-seul", "tableau": "p100-t230"}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-neb-ecologie#p051-t340", "cour-des-comptes-2026-filiere-automobile#p109-t394", "plr-2020-rap-ecologie#p417", "plr-2021-rap-ecologie#p424", "senat-2026-r504-filiere-automobile#p199-t394"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-neb-ecologie#p051-t340", "cour-des-comptes-2026-filiere-automobile#p109-t394", "plr-2021-rap-ecologie#p424", "plr-2022-rap-ecologie#p451", "senat-2026-r504-filiere-automobile#p199-t394"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-neb-ecologie#p051-t340", "cour-des-comptes-2026-filiere-automobile#p109-t394", "senat-2026-r504-filiere-automobile#p199-t394"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p035-t210"}
 {"controle": "en-tete-repete", "tableau": "p100-t230"}

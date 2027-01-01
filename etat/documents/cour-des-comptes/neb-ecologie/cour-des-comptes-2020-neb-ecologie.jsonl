@@ -1,11 +1,13 @@
 {"controle": "caractere-prive", "page": 85}
 {"controle": "chevron-seul", "tableau": "p022-t143"}
 {"controle": "chevron-seul", "tableau": "p093-t240"}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2019-neb-aides-a-l-acquisition-de-vehicules-propres#p021-t569", "cour-des-comptes-2019-neb-aides-a-l-acquisition-de-vehicules-propres#p022-t283", "cour-des-comptes-2020-neb-ecologie#p056-t315", "cour-des-comptes-2026-filiere-automobile#p109-t394", "plr-2020-rap-ecologie#p417", "senat-2026-r504-filiere-automobile#p199-t394"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2019-neb-aides-a-l-acquisition-de-vehicules-propres#p021-t569", "cour-des-comptes-2019-neb-aides-a-l-acquisition-de-vehicules-propres#p022-t283", "cour-des-comptes-2020-neb-ecologie#p056-t315", "cour-des-comptes-2026-filiere-automobile#p109-t394", "senat-2026-r504-filiere-automobile#p199-t394"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2020-neb-ecologie#p057", "plr-2020-rap-ecologie#p417"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p022-t143"}
 {"controle": "en-tete-repete", "tableau": "p036-t410"}
 {"controle": "en-tete-repete", "tableau": "p050-t188"}
-{"controle": "en-tete-repete", "tableau": "p056-t314"}
 {"controle": "en-tete-repete", "tableau": "p093-t240"}
 {"controle": "nombres-isoles", "page": 26}
 {"controle": "nombres-isoles", "page": 72}
