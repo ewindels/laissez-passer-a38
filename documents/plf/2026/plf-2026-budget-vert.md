@@ -1240,41 +1240,33 @@ P105 : Action de la France en Europe et dans le monde ; P151 : Français à l'é
 
 P185 : Diplomatie culturelle et d'influence
 
-<!-- tableau id=p054-t385 pages=54 -->
+<!-- figure id=p054-f01 pages=54 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : 0,02 Md€
-
-1 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 3,23 Md€
-
-Non cotés : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,02 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 3,23 Md€ |
+| › Non cotés | – |
+| Favorables | 1 % |
+| Neutres | 99 % |
+<!-- /figure -->
 
 Au sein de la mission « Action extérieure de l’État », dont l’impact est majoritairement neutre sur l’environnement, les contributions internationales liées à des objectifs environnementaux ont été cotées comme favorables sur tous les axes environnementaux (19,6 M€ en PLF pour 2026). Des efforts sur les dépenses de fonctionnement notamment les modalités de chauffage, de traitement des déchets, d’entretien des espaces verts et sur les réseaux numériques sont également conduits activement par le ministère pour favoriser les dépenses cotées comme vertes.
-
-[^99]: 99 %
 
 <!-- p. 55 -->
 
 <!-- tableau id=p055-t095 pages=55 -->
 - **Titre** : Détail des classifications environnementales
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Crédits budgétaires | Exec 24 | LFI 25 | Climat (atténuation) Climat (adaptation) Biodiversité Pollutions Déchets Eau PLF 26 Classification |
-| › Action extérieure | 9,9 M€ | 19,6 M€ | 19,6 M€ |
-| Programme 105 : Action de la France en Europe et dans le monde |  |  |  |
-| › Contributions internationales liées à des objectifs environnementaux - 3% | 9,9 M€ | 19,6 M€ | 19,6 M€ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action extérieure | 9,9 M€ | 19,6 M€ | 19,6 M€ |  |  |  |  |  |  |  |
+| › Programme 105 : Action de la France en Europe et dans le monde |  |  |  |  |  |  |  |  |  |  |
+| ›› Contributions internationales liées à des objectifs environnementaux - 3% | 9,9 M€ | 19,6 M€ | 19,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1295,31 +1287,23 @@ Dépenses fiscales : 0,00 Md€
 
 P216 : Conduite et pilotage des politiques de l'intérieur ; P232 : Vie politique ; P354 : Administration territoriale de l'État
 
-<!-- tableau id=p056-t345 pages=56 -->
+<!-- figure id=p056-f01 pages=56 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires et taxes affectées : |
-<!-- /tableau -->
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | 0,11 Md€ |
+| › Neutres | 3,22 Md€ |
+| › Non cotés | 1,21 Md€ |
+| Défavorables | 2 % |
+| Neutres | 71 % |
+| Non cotés | 27 % |
+<!-- /figure -->
 
-Favorables : –
-
-2 %
-
-Mixtes : –
-
-Défavorables : 0,11 Md€
-
-27 %
-
-Neutres : 3,22 Md€
-
-Non cotés : 1,21 Md€
-
-71 %
-
-##### La quasi-totalité des crédits de la mission « Administration générale et territoriale de l’État » n’ont pas d’impact significatif sur le climat. En effet, la majorité des actions correspondent à des dépenses régaliennes, cotées neutres par convention.
+La quasi-totalité des crédits de la mission « Administration générale et territoriale de l’État » n’ont pas d’impact significatif sur le climat. En effet, la majorité des actions correspondent à des dépenses régaliennes, cotées neutres par convention.
 
 Une part de la mission se voit néanmoins attribuer une quote-part défavorable. Ainsi, les dépenses de fonctionnement, d’investissement et de personnels liées à l’organisation des élections sont composées de crédits dédiés à la propagande électorale, à hauteur de 36,1 % en loi de finances initiale pour 2025 et de 52,1 % en projet de loi de finances pour 2026 (correspondant respectivement à 8,15 M€ en LFI 2025 et 109,62 M€ en PLF 2026, les montants variant en fonction du calendrier électoral).
 
@@ -1330,14 +1314,12 @@ Cette part est cotée défavorablement sur l’objectif de gestion des déchets 
 <!-- tableau id=p057-t095 pages=57 -->
 - **Titre** : Détail des classifications environnementales
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Crédits budgétaires | Exec 24 | LFI 25 | Climat (atténuation) Climat (adaptation) Biodiversité Pollutions Déchets Eau PLF 26 Classification |
-| › Autres | 181,6 M€ | 8,2 M€ | 109,6 M€ |
-| Programme 232 : Vie politique |  |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres | 181,6 M€ | 8,2 M€ | 109,6 M€ |  |  |  |  |  |  |  |
+| › Programme 232 : Vie politique |  |  |  |  |  |  |  |  |  |  |
+| ›› Organisation des élections - part défavorable | 181,6 M€ | 8,2 M€ | 109,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
-
-Organisation des élections - part défavorable 181,6 M€ 8,2 M€ 109,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
 
 <!-- p. 58 -->
 
@@ -1357,49 +1339,37 @@ Dépenses fiscales : 3,12 Md€
 
 P149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt ; P206 : Sécurité et qualité sanitaires de l'alimentation ; P215 : Conduite et pilotage des politiques de l'agriculture ; P381 : Allègements du coût du travail en agriculture (TODE-AG)
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p058-f01 pages=58 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires et taxes affectées :
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 0,83 Md€ |
+| › Mixtes | 0,38 Md€ |
+| › Défavorables | – |
+| › Neutres | 2,74 Md€ |
+| › Non cotés | 0,32 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 0,47 Md€ |
+| › Mixtes | 0,12 Md€ |
+| › Défavorables | 1,70 Md€ |
+| › Neutres | 0,82 Md€ |
+| › Non cotées | – |
+| Favorables | 18 % |
+| Mixtes | 7 % |
+| Défavorables | 23 % |
+| Neutres | 48 % |
+| Non cotés | 4 % |
+<!-- /figure -->
 
-Favorables : 0,83 Md€
-
-Mixtes : 0,38 Md€
-
-4 %
-
-18 %
-
-Défavorables : –
-
-Neutres : 2,74 Md€
-
-7 %
-
-Non cotés : 0,32 Md€
-
-Dépenses fiscales :
-
-Favorables : 0,47 Md€
-
-Mixtes : 0,12 Md€
-
-Défavorables : 1,70 Md€
-
-Neutres : 0,82 Md€
-
-Non cotées : –
-
-##### Au sein de la mission « Agriculture, alimentation, forêt et affaires rurales » (AAFAR), les crédits budgétaires, taxes affectées et dépenses fiscales ayant un impact favorable ou mixte sur l’environnement s’élèvent à 1,8 Md€ en PLF pour 2026.
-
-[^48]: 48 %
-
-[^23]: 23 %
+Au sein de la mission « Agriculture, alimentation, forêt et affaires rurales » (AAFAR), les crédits budgétaires, taxes affectées et dépenses fiscales ayant un impact favorable ou mixte sur l’environnement s’élèvent à 1,8 Md€ en PLF pour 2026.
 
 <!-- p. 59 -->
 
 Les crédits budgétaires favorables du programme 149 dans le cadre des décisions relatives à la planification écologique octroient 178 M€ dans le PLF 2026 afin de financer des mesures telles que le soutien au renouvellement forestier, le fonds en faveur de la souveraineté alimentaire et des transitions et le Plan haies. En dehors de ces dépenses de planification, les crédits budgétaires du P149 ayant un impact favorable ou mixte sur l’environnement recouvrent principalement les mesures en faveur de la gestion durable de la forêt (0,3 Md€ en PLF 2026 comme en LFI 2025) et celles en faveur de la gestion équilibrée et durable des territoires (0,5 Md€ en PLF 2026). Cette dernière action, dont les crédits sont conservés au même niveau qu’en LFI 2025, finance les dispositifs de soutien aux acteurs de la transition agricole, notamment les mesures agro-environnementales et climatiques qui rémunèrent les surcoûts liés à la mise en œuvre de pratiques respectueuses de l’environnement et le soutien à l’agriculture biologique qui nécessite un cofinancement national. Toutefois, les indemnités compensatoires de handicaps naturels qui sont également financées par cette action (384 M€) font désormais l’objet d’une cotation globale mixte en raison de l’impact défavorable sur l’axe « Atténuation » des émissions de méthane associées à l’élevage, même extensif.
 
-##### Par ailleurs, 470 M€ de dépenses fiscales, dont le crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique (168 M€), incitent à des actions et comportements en faveur de l’environnement.
+Par ailleurs, 470 M€ de dépenses fiscales, dont le crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique (168 M€), incitent à des actions et comportements en faveur de l’environnement.
 
 Néanmoins, en niveau, les dépenses fiscales rattachées à la mission AAFAR sont majoritairement cotées défavorablement en raison de l’impact défavorable sur le climat et la lutte contre la pollution du tarif réduit pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers (1,7 Md€ en PLF 2026).
 
@@ -1412,84 +1382,64 @@ La stratégie Ecophyto 2030, publiée en mai 2024, est également financée par 
 <!-- tableau id=p060-t095 pages=60 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 281,7 M€ 290,2 M€ 289,8 M€ Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Gestion durable de la forêt et développement de la filière 281,7 M€ 290,2 M€ 289,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable bois | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 281,7 M€ 290,2 M€ 289,8 M€ Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Gestion durable de la forêt et développement de la filière 281,7 M€ 290,2 M€ 289,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable bois | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 281,7 M€ 290,2 M€ 289,8 M€ Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Gestion durable de la forêt et développement de la filière 281,7 M€ 290,2 M€ 289,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable bois |
-| --- | --- | --- |
-| Agriculture | 1 064,1 M€ 1 039,8 M€ 897,8 M€ |  |
-| Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |
-| › Fonds avenir bio | 16,4 M€ 10,0 M€ 8,0 M€ 142,3 M€ 130,6 M€ 132,4 M€ 378,1 M€ 384,5 M€ 384,1 M€ 2,8 M€ 2,8 M€ 3,7 M€ 338,5 M€ 257,1 M€ 178,3 M€ 30,1 M€ 34,3 M€ 33,5 M€ 93,7 M€ 117,9 M€ 115,4 M€ 62,2 M€ 102,5 M€ 42,4 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Gestion équilibrée et durable des territoires Indemnités compensatoires de handicaps naturels Agence Bio Planification écologique Programme 206 : Sécurité et qualité sanitaires de l'alimentation Santé, qualité et protection des végétaux Actions transversales Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ressources naturelles | 281,7 M€ | 290,2 M€ | 289,8 M€ |  |  |  |  |  |  |  |
+| › Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
+| ›› Gestion durable de la forêt et développement de la filière bois | 281,7 M€ | 290,2 M€ | 289,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Agriculture | 1 064,1 M€ | 1 039,8 M€ | 897,8 M€ |  |  |  |  |  |  |  |
+| › Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
+| ›› Fonds avenir bio | 16,4 M€ | 10,0 M€ | 8,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Gestion équilibrée et durable des territoires | 142,3 M€ | 130,6 M€ | 132,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Indemnités compensatoires de handicaps naturels | 378,1 M€ | 384,5 M€ | 384,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Agence Bio | 2,8 M€ | 2,8 M€ | 3,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Planification écologique | 338,5 M€ | 257,1 M€ | 178,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 206 : Sécurité et qualité sanitaires de l'alimentation |  |  |  |  |  |  |  |  |  |  |
+| ›› Santé, qualité et protection des végétaux | 30,1 M€ | 34,3 M€ | 33,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Actions transversales | 93,7 M€ | 117,9 M€ | 115,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | 62,2 M€ | 102,5 M€ | 42,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 61 -->
 
 <!-- tableau id=p061-t071 pages=61 -->
-| Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification 27,7 M€ 24,7 M€ 24,7 M€ 4,5 M€ 4,6 M€ 4,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 15,0 M€ 10,5 M€ 10,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 4,0 M€ 5,4 M€ 5,4 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ 4,2 M€ 4,2 M€ 4,2 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |
-| --- | --- |
-| Agriculture Programme 206 : Sécurité et qualité sanitaires de l'alimentation Taxe annuelle portant sur les autorisations de médicaments vétérinaires et les autorisations d'établissements pharmaceutiques vétérinaires - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) Taxe annuelle relative à l'évaluation et au contrôle de la mise sur le marché des produits phytopharmaceutiques et à leurs adjuvants - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) Taxe liée aux dossiers de demande concernant les médicaments vétérinaires ou les établissements pharmaceutiques vétérinaires - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) Taxe sur la vente des produits phytopharmaceutiques disposant d'une autorisation de mise sur le marché (AMM) - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | Favorable Favorable Favorable Favorable |
+| Taxes affectées plafonnées | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agriculture | 27,7 M€ | 24,7 M€ | 24,7 M€ |  |  |  |  |  |  |  |
+| › Programme 206 : Sécurité et qualité sanitaires de l'alimentation |  |  |  |  |  |  |  |  |  |  |
+| ›› Taxe annuelle portant sur les autorisations de médicaments vétérinaires et les autorisations d'établissements pharmaceutiques vétérinaires - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | 4,5 M€ | 4,6 M€ | 4,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe annuelle relative à l'évaluation et au contrôle de la mise sur le marché des produits phytopharmaceutiques et à leurs adjuvants - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | 15,0 M€ | 10,5 M€ | 10,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe liée aux dossiers de demande concernant les médicaments vétérinaires ou les établissements pharmaceutiques vétérinaires - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | 4,0 M€ | 5,4 M€ | 5,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe sur la vente des produits phytopharmaceutiques disposant d'une autorisation de mise sur le marché (AMM) - affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | 4,2 M€ | 4,2 M€ | 4,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
-Climat (atténuation)
-
-Climat (adaptation)
-
-Biodiversité
-
-Pollutions
-
-Déchets
-
-Dépenses fiscales Exec 24 LFI 25 PLF 26
-
-Eau
-
-Classification
-
-Énergie 108,0 M€ 109,0 M€ 122,0 M€
-
-Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
-
-Taux de 10 % applicable aux livraisons de bois de chauffage
-
-108,0 M€ 109,0 M€ 122,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-et produits de bois assimilés
-
-<!-- p. 62 -->
-
-<!-- tableau id=p062-t089 pages=62 -->
-|  |  |  |  |  |  |  |  |  |  |  |
+<!-- tableau id=p062-t089 pages=61-63 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 108,0 M€ | 109,0 M€ | 122,0 M€ |  |  |  |  |  |  |  |
+| › Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
+| ›› Taux de 10 % applicable aux livraisons de bois de chauffage et produits de bois assimilés | 108,0 M€ | 109,0 M€ | 122,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
 | Ressources naturelles | 117,0 M€ | 123,0 M€ | 126,0 M€ |  |  |  |  |  |  |  |
-| Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
-| › Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole | 50,0 M€ | 50,0 M€ | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Exonération partielle des bois et forêts, des parts de |  |  |  |  |  |  |  |  |  |  |
-| › groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA | 46,0 M€ | 49,0 M€ | 52,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole | 50,0 M€ | 50,0 M€ | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA | 46,0 M€ | 49,0 M€ | 52,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Crédit d'impôt au titre d’investissements et travaux forestiers et cotisations d'assurance de bois et forêts | 20,0 M€ | 22,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés | ε | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés | ε | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Exonération en faveur des terrains plantés en bois | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Agriculture | 2 205,0 M€ | 2 527,0 M€ | 2 047,0 M€ |  |  |  |  |  |  |  |
-| Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
-| › Tarif réduit (remboursement) pour le gaz naturel et le méthane utilisés pour les travaux agricoles et forestiers | 5,0 M€ | 9,0 M€ | 8,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Agriculture | 2 205,0 M€ | 2 527,0 M€ | 2 047,0 M€ |  |  |  |  |  |  |  |
+| › Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt |  |  |  |  |  |  |  |  |  |  |
+| ›› Tarif réduit (remboursement) pour le gaz naturel et le méthane utilisés pour les travaux agricoles et forestiers | 5,0 M€ | 9,0 M€ | 8,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 | ›› Tarif réduit pour le gaz naturel consommé pour déshydrater les légumes et plantes aromatiques, autres que les pommes de terres, les champignons et les truffes, par les entreprises pour lesquelles cette consommation est supérieure à 800 wattheures par euro de valeur ajoutée | 2,0 M€ | 3,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Tarif réduit (remboursement) pour les gazoles, les fiouls |  |  |  |  |  |  |  |  |  |  |
-| › lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers | 1 754,0 M€ | 2 147,0 M€ | 1 693,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit (remboursement) pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers | 1 754,0 M€ | 2 147,0 M€ | 1 693,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 | ›› Taux de 10% applicable aux éléments constitutifs des aliments pour animaux producteurs de denrées alimentaires destinés à la consommation humaine, aux engrais, aux amendements calcaires et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d'origine organique agricole | 10,0 M€ | 10,0 M€ | 11,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou délivrée au cours de l’une des années 2022,2023 ou 2024 | 18,0 M€ | 13,0 M€ | 13,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d’impôt en faveur des entreprises agricoles qui n’utilisent pas de produits phytopharmaceutiques contenant la substance active du glyphosate au cours des années 2021 et 2022 | 167,0 M€ | 75,0 M€ | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique | 146,0 M€ | 168,0 M€ | 168,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération totale en faveur des terres agricoles situées en Corse | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 % | 101,0 M€ | 100,0 M€ | 150,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 63 -->
-
-<!-- tableau id=p063-t078 pages=63 -->
-| Crédit d’impôt en faveur des entreprises agricoles disposant |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou | 18,0 M€ | 13,0 M€ | 13,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| › délivrée au cours de l’une des années 2022,2023 ou 2024 |  |  |  |  |  |  |  |  |  |  |
-| Crédit d’impôt en faveur des entreprises agricoles qui |  |  |  |  |  |  |  |  |  |  |
-| › n’utilisent pas de produits phytopharmaceutiques contenant la substance active du glyphosate au cours des années 2021 et | 167,0 M€ | 75,0 M€ | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| 2022 |  |  |  |  |  |  |  |  |  |  |
-| › Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique | 146,0 M€ | 168,0 M€ | 168,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Exonération totale en faveur des terres agricoles situées en Corse | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 % | 101,0 M€ | 100,0 M€ | 150,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-<!-- /tableau -->
 
 <!-- p. 64 -->
 
@@ -1507,75 +1457,66 @@ Dépenses fiscales : 0,00 Md€
 
 ##### Programmes de la mission
 
-###### P110 : Aide économique et financière au développement ; P209 : Solidarité à l'égard des pays en développement ;
+P110 : Aide économique et financière au développement ; P209 : Solidarité à l'égard des pays en développement ;
 
-###### P365 : Renforcement des fonds propres de l’Agence française de développement ; P370 : Restitution des "biens mal acquis" ; P384 : Fonds de solidarité pour le développement
+P365 : Renforcement des fonds propres de l’Agence française de développement ; P370 : Restitution des "biens mal acquis" ; P384 : Fonds de solidarité pour le développement
 
-<!-- tableau id=p064-t420 pages=64 -->
+<!-- figure id=p064-f01 pages=64 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 1,08 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 2,42 Md€ |
+| › Non cotés | 0,18 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,00 Md€ |
+| › Non cotées | – |
+| Favorables | 29 % |
+| Neutres | 66 % |
+| Non cotés | 5 % |
+<!-- /figure -->
 
-Favorables : 1,08 Md€
-
-Mixtes : –
-
-5 %
-
-Défavorables : –
-
-29 %
-
-Neutres : 2,42 Md€
-
-Non cotés : 0,18 Md€
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 0,00 Md€
-
-Non cotées : –
-
-##### Au sein de la mission « Aide publique au développement », les dépenses favorables à l’environnement s’élèvent à 1,1 Md€, soit près de 30 % des crédits de paiement inscrits au projet de loi de finances pour 2026 pour cette mission.
-
-[^66]: 66 %
+Au sein de la mission « Aide publique au développement », les dépenses favorables à l’environnement s’élèvent à 1,1 Md€, soit près de 30 % des crédits de paiement inscrits au projet de loi de finances pour 2026 pour cette mission.
 
 <!-- p. 65 -->
 
 Ceux-ci recouvrent tout d’abord les contributions françaises, le plus souvent sous forme de dons, aux fonds multilatéraux spécifiquement dédiés aux problématiques environnementales (Fonds vert pour le climat, Fonds pour l’environnement mondial, etc.), la part des contributions françaises aux fonds généralistes (Fonds concessionnels des banques multilatérales de développement, Fonds européen pour le développement, etc.) correspondant aux actions en faveur du climat, et enfin, en matière bilatérale, les crédits de l’AFD (bonifications de prêts, aide-projet) et du ministère de l’Europe et des affaires étrangères (Fonds équipe France) dédiés à l’environnement.
 
-<!-- tableau id=p065-t223 pages=65 -->
+<!-- tableau id=p065-t223 pages=65-66 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Action extérieure | 1 507,9 M€ 1 241,3 M€ 1 076,3 M€ |  |
-| Programme 110 : Aide économique et financière au développement |  |  |
-| › Association internationale de développement - part climat | 216,8 M€ 179,0 M€ 64,9 M€ 101,8 M€ 64,2 M€ 55,5 M€ 5,0 M€ 4,2 M€ 4,1 M€ 14,1 M€ 22,2 M€ 21,8 M€ 308,3 M€ 139,2 M€ 149,1 M€ 0,0 M€ 0,0 M€ 0,0 M€ 3,1 M€ 7,0 M€ 6,5 M€ 262,3 M€ 286,5 M€ 347,0 M€ 2,4 M€ 2,0 M€ 2,0 M€ 63,3 M€ 53,8 M€ 53,0 M€ 11,1 M€ 16,2 M€ 17,2 M€ 0,0 M€ 0,0 M€ 0,0 M€ 64 | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Fonds africain de développement - part climat Fonds asiatique de développement - part climat Agriculture (FIDA) - part climat 45% Fonds environnementaux multilatéraux (FVC, FEM, etc.) Bonifications des prêts à des institutions ou fonds internationaux - part climat Rémunération de l'Agence française de développement (AFD) - part climat Bonifications des prêts de l'AFD aux États étrangers Bonifications des prêts de l'AFD aux collectivités locales Dispositifs environnementaux bilatéraux (FFEM, etc.) Expertise France Aide au commerce des pays en développement - part climat |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action extérieure | 1 507,9 M€ | 1 241,3 M€ | 1 076,3 M€ |  |  |  |  |  |  |  |
+| › Programme 110 : Aide économique et financière au développement |  |  |  |  |  |  |  |  |  |  |
+| ›› Association internationale de développement - part climat | 216,8 M€ | 179,0 M€ | 64,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonds africain de développement - part climat | 101,8 M€ | 64,2 M€ | 55,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonds asiatique de développement - part climat | 5,0 M€ | 4,2 M€ | 4,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Agriculture (FIDA) - part climat 45% | 14,1 M€ | 22,2 M€ | 21,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonds environnementaux multilatéraux (FVC, FEM, etc.) | 308,3 M€ | 139,2 M€ | 149,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Bonifications des prêts à des institutions ou fonds internationaux - part climat | 0,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Rémunération de l'Agence française de développement (AFD) - part climat | 3,1 M€ | 7,0 M€ | 6,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Bonifications des prêts de l'AFD aux États étrangers | 262,3 M€ | 286,5 M€ | 347,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Bonifications des prêts de l'AFD aux collectivités locales | 2,4 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Dispositifs environnementaux bilatéraux (FFEM, etc.) | 63,3 M€ | 53,8 M€ | 53,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Expertise France | 11,1 M€ | 16,2 M€ | 17,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Aide au commerce des pays en développement - part climat | 0,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 209 : Solidarité à l'égard des pays en développement |  |  |  |  |  |  |  |  |  |  |
+| ›› Coopération bilatérale - part climat 19,1% | 315,6 M€ | 298,0 M€ | 202,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Coopération multilatérale - contributions climat et environnement | 31,6 M€ | 10,5 M€ | 2,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Coopération communautaire - part climat 11% | 30,7 M€ | 16,7 M€ | 14,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 384 : Fonds de solidarité pour le développement |  |  |  |  |  |  |  |  |  |  |
+| ›› Fonds de solidarité pour le développement - part favorable | 141,8 M€ | 141,8 M€ | 135,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 66 -->
-
-<!-- tableau id=p066-t114 pages=66 -->
-- **Titre** : Programme 209 : Solidarité à l'égard des pays en développement
-
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Coopération bilatérale - part climat 19,1% | 315,6 M€ | 298,0 M€ | 202,9 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| › Coopération multilatérale - contributions climat et environnement | 31,6 M€ | 10,5 M€ | 2,6 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Coopération communautaire - part climat 11% | 30,7 M€ | 16,7 M€ | 14,4 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Programme 384 : Fonds de solidarité pour le développement Fonds de solidarité pour le développement - part favorable | 141,8 M€ | 141,8 M€ | 135,1 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-<!-- /tableau -->
 
 <!-- p. 67 -->
 
@@ -1597,41 +1538,30 @@ P109 : Aide à l'accès au logement ; P112 : Impulsion et coordination de la pol
 
 P135 : Urbanisme, territoires et amélioration de l'habitat ; P147 : Politique de la ville ; P162 : Interventions territoriales de l'État ; P177 : Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p067-f01 pages=67 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires et taxes affectées :
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 2,81 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 20,32 Md€ |
+| › Non cotés | 0,14 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 1,80 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,60 Md€ |
+| › Neutres | 9,20 Md€ |
+| › Non cotées | 0,07 Md€ |
+| Favorables | 13 % |
+| Défavorables | 2 % |
+| Neutres | 84 % |
+| Non cotés | 1 % |
+<!-- /figure -->
 
-Favorables : 2,81 Md€
-
-13 %
-
-Mixtes : –
-
-1 %
-
-Défavorables : –
-
-2 %
-
-Neutres : 20,32 Md€
-
-Non cotés : 0,14 Md€
-
-Dépenses fiscales :
-
-Favorables : 1,80 Md€
-
-Mixtes : –
-
-Défavorables : 0,60 Md€
-
-Neutres : 9,20 Md€
-
-Non cotées : 0,07 Md€
-
-##### Une large partie de l’impact environnemental de la mission « Cohésion des territoires » est neutre, en raison notamment du poids des crédits budgétaires finançant les aides personnelles au logement, l’hébergement d’urgence et la politique de la ville.
-
-[^84]: 84 %
+Une large partie de l’impact environnemental de la mission « Cohésion des territoires » est neutre, en raison notamment du poids des crédits budgétaires finançant les aides personnelles au logement, l’hébergement d’urgence et la politique de la ville.
 
 <!-- p. 68 -->
 
@@ -1648,100 +1578,68 @@ Plusieurs autres dépenses fiscales, pour un montant de 1,8 Md€, sont cotées 
 <!-- tableau id=p069-t099 pages=69 -->
 - **Titre** : Détail des classifications environnementales
 
-| Crédits budgétaires Exec 24 Bâtiments 1 284,3 M€ Programme 135 : Urbanisme, territoires et amélioration de l'habitat | LFI 25 2 090,8 M€ | PLF 26 1 773,6 M€ | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- |
-| Construction locative et amélioration du parc - rénovation énergétique du parc social 0,0 M€ | 50,5 M€ | 70,7 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| › Réglementation, politique technique et qualité de la construction - ANAH part rénovation énergétique 977,2 M€ | 1 721,5 M€ | 1 302,7 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Urbanisme et aménagement 307,1 M€ | 268,9 M€ | 284,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| Programme 147 : Politique de la ville |  |  |  |  |
-| › Rénovation urbaine et amélioration du cadre de vie 0,0 M€ | 50,0 M€ | 116,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Ressources naturelles 13,4 M€ | 8,0 M€ | 8,0 M€ |  |  |
-| Programme 162 : Interventions territoriales de l'État |  |  |  |  |
-| › Eau - Agriculture en Bretagne 6,4 M€ | 1,7 M€ | 1,7 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Reconquête de la qualité des cours d'eau en Pays de la Loire 0,6 M€ | 0,0 M€ | 0,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ››› Service d'incendie et de secours à Wallis-et-Futuna 1,9 M€ | 2,0 M€ | 2,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Plan Sargasses II 4,5 M€ | 4,2 M€ | 4,2 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 1 284,3 M€ | 2 090,8 M€ | 1 773,6 M€ |  |  |  |  |  |  |  |
+| › Programme 135 : Urbanisme, territoires et amélioration de l'habitat |  |  |  |  |  |  |  |  |  |  |
+| ›› Construction locative et amélioration du parc - rénovation énergétique du parc social | 0,0 M€ | 50,5 M€ | 70,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réglementation, politique technique et qualité de la construction - ANAH part rénovation énergétique | 977,2 M€ | 1 721,5 M€ | 1 302,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Urbanisme et aménagement | 307,1 M€ | 268,9 M€ | 284,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 147 : Politique de la ville |  |  |  |  |  |  |  |  |  |  |
+| ›› Rénovation urbaine et amélioration du cadre de vie | 0,0 M€ | 50,0 M€ | 116,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Ressources naturelles | 13,4 M€ | 8,0 M€ | 8,0 M€ |  |  |  |  |  |  |  |
+| › Programme 162 : Interventions territoriales de l'État |  |  |  |  |  |  |  |  |  |  |
+| ›› Eau - Agriculture en Bretagne | 6,4 M€ | 1,7 M€ | 1,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Reconquête de la qualité des cours d'eau en Pays de la Loire | 0,6 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Service d'incendie et de secours à Wallis-et-Futuna | 1,9 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Plan Sargasses II | 4,5 M€ | 4,2 M€ | 4,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 70 -->
 
 <!-- tableau id=p070-t071 pages=70 -->
-| Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification 1 015,5 M€ 1 023,0 M€ 1 033,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| Bâtiments |  |  | Favorable Favorable Favorable Favorable |  |
-| › Programme 135 : Urbanisme, territoires et amélioration de l'habitat Recettes issues des enchères de quotas carbone - affectée à l'Agence nationale de l'habitat (ANAH) Taxe spéciale d'équipement " 50 pas géométriques " en Guadeloupe - affectée à l'Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Guadeloupe Taxe spéciale d'équipement " 50 pas géométriques " en Martinique - affectée à l'Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Martinique Taxes spéciales d'équipement - EPF - affectée aux Établissements publics fonciers (EPF, un par région) | 700,0 M€ 700,0 M€ 700,0 M€ 1,0 M€ 1,0 M€ 1,4 M€ 1,0 M€ 1,0 M€ 1,4 M€ 313,5 M€ 321,0 M€ 330,2 M€ |  |  |  |
-| ›› (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification |  |  |  |  |
-| ›› Transports | 4,0 M€ 5,0 M€ 8,0 M€ |  |  |  |
-| Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire |  |  |  |  |
-| › Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse | 3,0 M€ 3,0 M€ 4,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  | Défavorable |
-| ›› Minoration de tarif pour les essences commercialisées en Corse | 1,0 M€ 2,0 M€ 4,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  | Défavorable |
+| Taxes affectées plafonnées | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 1 015,5 M€ | 1 023,0 M€ | 1 033,0 M€ |  |  |  |  |  |  |  |
+| › Programme 135 : Urbanisme, territoires et amélioration de l'habitat |  |  |  |  |  |  |  |  |  |  |
+| ›› Recettes issues des enchères de quotas carbone - affectée à l'Agence nationale de l'habitat (ANAH) | 700,0 M€ | 700,0 M€ | 700,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe spéciale d'équipement " 50 pas géométriques " en Guadeloupe - affectée à l'Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Guadeloupe | 1,0 M€ | 1,0 M€ | 1,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe spéciale d'équipement " 50 pas géométriques " en Martinique - affectée à l'Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Martinique | 1,0 M€ | 1,0 M€ | 1,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxes spéciales d'équipement - EPF - affectée aux Établissements publics fonciers (EPF, un par région) | 313,5 M€ | 321,0 M€ | 330,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
-<!-- p. 71 -->
-
-<!-- tableau id=p071-t071 pages=71 -->
-|  | 2 110,8 M€ 2 192,2 M€ 2 390,2 M€ |
-| --- | --- |
-| Bâtiments |  |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat |  |
-| › Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 % - part artificialisante 20% | 112,0 M€ 112,0 M€ 124,0 M€ |
-| ›› Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" - part artificialisante 16% | 104,3 M€ 111,5 M€ 134,1 M€ |
-| ›› Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire - part artificialisante 20% | 4,0 M€ 3,2 M€ 3,2 M€ |
-| ›› Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu'en 2009 et SCELLIER ZRR à compter de 2009 - part artificialisante 20% | 1,0 M€ 1,0 M€ 1,0 M€ |
-| ›› Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL - part artificialisante 20% | 3,2 M€ 2,8 M€ 2,4 M€ |
-| ›› Déduction des dépenses de réparations et d'amélioration - part rénovation énergétique 23% | 457,7 M€ 457,7 M€ 457,7 M€ |
-| ›› Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) - part artificialisante 20% | 293,8 M€ 291,8 M€ 269,8 M€ |
-| ›› Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire - part artificialisante 20% | 37,8 M€ 33,8 M€ 35,2 M€ |
-| ›› Réduction d'impôt sur le revenu en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans les zones présentant un déséquilibre entre l'offre et la demande de logements (sous conditions de loyer) : Dispositif SCELLIER - part artificialisante 20% | 6,8 M€ 6,0 M€ 7,6 M€ |
-| ›› Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle (dispositif Censi-Bouvard) - part artificialisante 20% | 7,8 M€ 7,0 M€ 7,4 M€ |
+<!-- tableau id=p071-t071 pages=70-72 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 4,0 M€ | 5,0 M€ | 8,0 M€ |  |  |  |  |  |  |  |
+| › Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse | 3,0 M€ | 3,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Minoration de tarif pour les essences commercialisées en Corse | 1,0 M€ | 2,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Bâtiments | 2 110,8 M€ | 2 192,2 M€ | 2 390,2 M€ |  |  |  |  |  |  |  |
+| › Programme 135 : Urbanisme, territoires et amélioration de l'habitat |  |  |  |  |  |  |  |  |  |  |
+| ›› Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 % - part artificialisante 20% | 112,0 M€ | 112,0 M€ | 124,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" - part artificialisante 16% | 104,3 M€ | 111,5 M€ | 134,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire - part artificialisante 20% | 4,0 M€ | 3,2 M€ | 3,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu'en 2009 et SCELLIER ZRR à compter de 2009 - part artificialisante 20% | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL - part artificialisante 20% | 3,2 M€ | 2,8 M€ | 2,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction des dépenses de réparations et d'amélioration - part rénovation énergétique 23% | 457,7 M€ | 457,7 M€ | 457,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) - part artificialisante 20% | 293,8 M€ | 291,8 M€ | 269,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire - part artificialisante 20% | 37,8 M€ | 33,8 M€ | 35,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt sur le revenu en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans les zones présentant un déséquilibre entre l'offre et la demande de logements (sous conditions de loyer) : Dispositif SCELLIER - part artificialisante 20% | 6,8 M€ | 6,0 M€ | 7,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle (dispositif Censi-Bouvard) - part artificialisante 20% | 7,8 M€ | 7,0 M€ | 7,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Créance à l’impôt sur les sociétés en faveur des investisseurs institutionnels qui détiennent des logements locatifs intermédiaires | 0,2 M€ | 1,2 M€ | 1,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés | 935,0 M€ | 940,0 M€ | 1 050,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d'impôt "Eco prêt à taux zéro" | 102,0 M€ | 178,0 M€ | 255,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération temporaire des plus-values de cession d'un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l'habitation | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Doublement du plafond du déficit foncier imputable sur le revenu global pour les propriétaires bailleurs réalisant des travaux de rénovation énergétique | 10,0 M€ | 10,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Déduction spécifique sur les revenus fonciers des logements donnés en location dans le cadre d’une convention ANAH : dispositif COSSE | 26,0 M€ | 22,0 M€ | 17,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 1er janvier 1999) pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif BESSON neuf | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré - part artificialisante 20% | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d’impôt sur le revenu en faveur des logements donnés en location dans le cadre d’une convention ANAH (dispositif Loc’Avantages) | 5,0 M€ | 10,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie) | 1,2 M€ | 1,2 M€ | 1,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
 
 <!-- p. 72 -->
-
-<!-- tableau id=p072-t079 pages=72 -->
-| Créance à l’impôt sur les sociétés en faveur des investisseurs |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| institutionnels qui détiennent des logements locatifs intermédiaires | 0,2 M€ | 1,2 M€ | 1,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Taux de 5,5% pour les travaux d'amélioration de la qualité |  |  |  |  |  |  |  |  |  |  |
-| › énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés | 935,0 M€ | 940,0 M€ | 1 050,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Crédit d'impôt "Eco prêt à taux zéro" | 102,0 M€ | 178,0 M€ | 255,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Exonération temporaire des plus-values de cession d'un droit |  |  |  |  |  |  |  |  |  |  |
-| › de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l'habitation | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Doublement du plafond du déficit foncier imputable sur le |  |  |  |  |  |  |  |  |  |  |
-| › revenu global pour les propriétaires bailleurs réalisant des travaux de rénovation énergétique | 10,0 M€ | 10,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Déduction spécifique sur les revenus fonciers des logements |  |  |  |  |  |  |  |  |  |  |
-| › donnés en location dans le cadre d’une convention ANAH : | 26,0 M€ | 22,0 M€ | 17,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› dispositif COSSE |  |  |  |  |  |  |  |  |  |  |
-| ›› Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 1er janvier 1999) | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif |  |  |  |  |  |  |  |  |  |  |
-| BESSON neuf |  |  |  |  |  |  |  |  |  |  |
-| Déduction dégressive sur les revenus des logements loués à |  |  |  |  |  |  |  |  |  |  |
-| › usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré - part artificialisante 20% | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Réduction d’impôt sur le revenu en faveur des logements |  |  |  |  |  |  |  |  |  |  |
-| › donnés en location dans le cadre d’une convention ANAH | 5,0 M€ | 10,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› (dispositif Loc’Avantages) |  |  |  |  |  |  |  |  |  |  |
-| ››› Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie) | 1,2 M€ | 1,2 M€ | 1,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-<!-- /tableau -->
 
 <!-- p. 73 -->
 
@@ -1761,27 +1659,23 @@ Dépenses fiscales : 0,00 Md€
 
 P751 : Structures et dispositifs de sécurité routière ; P753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers ; P754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières ; P755 : Désendettement de l'État
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p073-f01 pages=73 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
-
-Favorables : 0,20 Md€
-
-Mixtes : –
-
-17 %
-
-Défavorables : –
-
-Neutres : 0,10 Md€
-
-Non cotés : 0,87 Md€
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,20 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,10 Md€ |
+| › Non cotés | 0,87 Md€ |
+| Favorables | 17 % |
+| Neutres | 9 % |
+| Non cotés | 74 % |
+<!-- /figure -->
 
 Au sein du CAS « Contrôle de la circulation et du stationnement routiers », les dépenses en faveur de la modernisation et du maintien en condition opérationnelle des dispositifs de contrôle de la circulation routière (205 M€ en 2026), financées par le programme 751, sont cotées favorablement sur les axes « Atténuation climat » et « Pollutions ». L'entretien et l'amélioration (modernisation) du parc de dispositifs de contrôle routier (radars, etc.) permet en effet de s'assurer du respect du seuil de vitesse maximale et ainsi de diminuer globalement les émissions de CO2 (qui sont, par exemple, moindres à 80 km/h qu'à 90 km/h pour une même distance parcourue).
-
-[^9]: 9 %
-
-[^74]: 74 %
 
 <!-- p. 74 -->
 
@@ -1792,14 +1686,12 @@ Les versements aux collectivités territoriales financés depuis le compte d’a
 <!-- tableau id=p074-t293 pages=74 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- |
-| Transports | 196,3 M€ 196,5 M€ 204,5 M€ |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 196,3 M€ | 196,5 M€ | 204,5 M€ |  |  |  |  |  |  |  |
+| › Programme 751 : Structures et dispositifs de sécurité routière |  |  |  |  |  |  |  |  |  |  |
+| ›› Dispositifs de contrôle | 196,3 M€ | 196,5 M€ | 204,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
-
-Programme 751 : Structures et dispositifs de sécurité routière
-
-Dispositifs de contrôle 196,3 M€ 196,5 M€ 204,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
 
 <!-- p. 75 -->
 
@@ -1819,35 +1711,28 @@ Dépenses fiscales : 0,05 Md€
 
 P612 : Navigation aérienne ; P613 : Soutien aux prestations de l'aviation civile ; P614 : Transports aériens, surveillance et certification
 
-<!-- tableau id=p075-t384 pages=75 -->
+<!-- figure id=p075-f01 pages=75 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : –
-
-2 %
-
-Mixtes : –
-
-4 %
-
-Défavorables : 0,41 Md€
-
-19 %
-
-Neutres : 1,58 Md€
-
-Non cotés : 0,09 Md€
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : 0,05 Md€
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | 0,41 Md€ |
+| › Neutres | 1,58 Md€ |
+| › Non cotés | 0,09 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | 0,05 Md€ |
+| › Défavorables | – |
+| › Neutres | – |
+| › Non cotées | – |
+| Mixtes | 2 % |
+| Défavorables | 19 % |
+| Neutres | 74 % |
+| Non cotés | 4 % |
+<!-- /figure -->
 
 <!-- tableau id=p075-t572 pages=75 -->
 - **Titre** : Défavorables : –
@@ -1858,35 +1743,29 @@ Mixtes : 0,05 Md€
 | Non cotées : – |
 <!-- /tableau -->
 
-##### La majorité des crédits de la mission « Contrôle et exploitation aériens » est cotée neutre, car ces crédits concernent les ressources humaines, la politique immobilière, les systèmes d’information, ou encore des opérations de surveillance.
+La majorité des crédits de la mission « Contrôle et exploitation aériens » est cotée neutre, car ces crédits concernent les ressources humaines, la politique immobilière, les systèmes d’information, ou encore des opérations de surveillance.
 
 Cependant l’action « Exploitation et innovation de la Navigation aérienne » (413 M€ en PLF 2026) a été cotée défavorablement sur les axes « Atténuation climat » et « Pollutions » car cette dépense finance les dépenses de fonctionnement des services nécessaires au maintien et au développement du transport aérien en métropole et en Outre-Mer, qui engendre des émissions de gaz à effet de serre et de polluants atmosphériques.
-
-[^74]: 74 %
 
 <!-- p. 76 -->
 
 <!-- tableau id=p076-t095 pages=76 -->
 - **Titre** : Détail des classifications environnementales
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Crédits budgétaires | Exec 24 | LFI 25 | Climat (atténuation) Climat (adaptation) Biodiversité Pollutions Déchets Eau PLF 26 Classification |
-| › Transports | 334,8 M€ | 386,8 M€ | 412,8 M€ |
-| Programme 612 : Navigation aérienne |  |  |  |
-| › Exploitation et innovation de la Navigation aérienne | 334,8 M€ | 386,8 M€ | 412,8 M€ Défavorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |
-| ›› Dépenses fiscales | Exec 24 | LFI 25 | Climat (atténuation) Climat (adaptation) Biodiversité Pollutions Déchets Eau PLF 26 Classification |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 334,8 M€ | 386,8 M€ | 412,8 M€ |  |  |  |  |  |  |  |
+| › Programme 612 : Navigation aérienne |  |  |  |  |  |  |  |  |  |  |
+| ›› Exploitation et innovation de la Navigation aérienne | 334,8 M€ | 386,8 M€ | 412,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
 
-Transports 0,0 M€ 0,0 M€ 50,0 M€
-
-Programme 614 : Transports aériens, surveillance et certification
-
-Crédit d'impôt au titre des dépenses d’achat de carburants
-
---50,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-d’aviation durables
+<!-- tableau id=p076-t367 pages=76 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 0,0 M€ | 0,0 M€ | 50,0 M€ |  |  |  |  |  |  |  |
+| › Programme 614 : Transports aériens, surveillance et certification |  |  |  |  |  |  |  |  |  |  |
+| ›› Crédit d'impôt au titre des dépenses d’achat de carburants d’aviation durables | - | - | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+<!-- /tableau -->
 
 <!-- p. 77 -->
 
@@ -1906,31 +1785,26 @@ Dépenses fiscales : 1,18 Md€
 
 P131 : Création ; P175 : Patrimoines ; P224 : Soutien aux politiques du ministère de la culture ; P361 : Transmission des savoirs et démocratisation de la culture
 
-<!-- tableau id=p077-t384 pages=77 -->
+<!-- figure id=p077-f01 pages=77 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires et taxes affectées : |
-<!-- /tableau -->
-
-Favorables : –
-
-0 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 3,55 Md€
-
-Non cotés : –
-
-Dépenses fiscales :
-
-Favorables : 0,01 Md€
-
-Mixtes : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 3,55 Md€ |
+| › Non cotés | – |
+| Dépenses fiscales |  |
+| › Favorables | 0,01 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 1,17 Md€ |
+| › Non cotées | – |
+| Favorables | 0 % |
+| Neutres | 100 % |
+<!-- /figure -->
 
 <!-- tableau id=p077-t572 pages=77 -->
 - **Titre** : Défavorables : –
@@ -1943,8 +1817,6 @@ Mixtes : –
 
 Au sein de la mission « Culture » dont l’impact sur l’environnement est quasi intégralement neutre, seule la réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) est cotée favorablement sur les axes « Atténuation climat » et « Adaptation climat ».
 
-[^100]: 100 %
-
 <!-- p. 78 -->
 
 En effet, cette dépense fiscale (45 M€ prévus au titre de l’année 2026), appelée dispositif « Malraux » constitue entre autres un levier de lutte contre l’habitat indigne en incitant à l'amélioration, l'entretien, et la réparation d’immeubles bâtis, et notamment d’habitats anciens dégradés, contribuant ainsi à améliorer le bilan énergétique des sites et bâtiments rénovés. 23 % du montant de cette dépense est coté favorablement, correspondant à la part estimée du dispositif ayant un impact positif sur l’environnement (rénovation thermique).
@@ -1952,12 +1824,12 @@ En effet, cette dépense fiscale (45 M€ prévus au titre de l’année 2026), 
 <!-- tableau id=p078-t218 pages=78 -->
 - **Titre** : Détail des classifications environnementales
 
-| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- | --- |
-| Bâtiments | 8,5 M€ | 10,1 M€ | 10,4 M€ |  |  |
-| Programme 175 : Patrimoines |  |  |  |  |  |
-| › Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux - part rénovation énergétique 23 % | 8,5 M€ | 10,1 M€ | 10,4 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Exonérations de taxe d’archéologie préventive | nc | nc | nc | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 8,5 M€ | 10,1 M€ | 10,4 M€ |  |  |  |  |  |  |  |
+| › Programme 175 : Patrimoines |  |  |  |  |  |  |  |  |  |  |
+| ›› Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux - part rénovation énergétique 23 % | 8,5 M€ | 10,1 M€ | 10,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonérations de taxe d’archéologie préventive | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -1978,27 +1850,21 @@ Dépenses fiscales : 0,00 Md€
 
 P775 : Développement et transfert en agriculture ; P776 : Recherche appliquée et innovation en agriculture
 
-<!-- tableau id=p079-t371 pages=79 -->
+<!-- figure id=p079-f01 pages=79 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : 0,17 Md€
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : –
-
-Non cotés : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,17 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | – |
+| › Non cotés | – |
+| Favorables | 100 % |
+<!-- /figure -->
 
 Dotée d’un budget alimenté par le prélèvement de la taxe sur le chiffre d’affaires des exploitations agricoles prévue à l’article 302 bis du code général des impôts, la mission « Développement agricole et rural » a pour objectif d’accompagner la transformation des systèmes agricoles ainsi que les transitions indispensables des filières et des territoires pour faire face aux défis auxquels est confrontée l’agriculture. Il s’agit notamment de renforcer la souveraineté alimentaire et la résilience de l’agriculture aux aléas économiques, aux changements climatiques et aux risques sanitaires, notamment via la transition agro-écologique des exploitations agricoles vers des systèmes sobres en intrants et en énergie, capables de stocker le carbone et favorables à la protection de la biodiversité.
-
-[^100]: 100 %
 
 <!-- p. 80 -->
 
@@ -2007,11 +1873,15 @@ Sa mise en œuvre s’inscrit dans le cadre du Programme national de développem
 <!-- tableau id=p080-t252 pages=80 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- |
-| Agriculture | 143,6 M€ 146,0 M€ 171,0 M€ |
-| Programme 775 : Développement et transfert en agriculture Développement et transfert 65,1 M€ 67,9 M€ 67,9 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Fonction support 0,0 M€ 0,1 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Programme 776 : Recherche appliquée et innovation en agriculture Recherche appliquée et innovation 78,4 M€ 77,6 M€ 102,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Fonction support 0,1 M€ 0,5 M€ 0,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |  |
-| Fonction support Programme 776 : Recherche appliquée et innovation en agriculture Recherche appliquée et innovation Fonction support |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agriculture | 143,6 M€ | 146,0 M€ | 171,0 M€ |  |  |  |  |  |  |  |
+| › Programme 775 : Développement et transfert en agriculture |  |  |  |  |  |  |  |  |  |  |
+| ›› Développement et transfert | 65,1 M€ | 67,9 M€ | 67,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonction support | 0,0 M€ | 0,1 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 776 : Recherche appliquée et innovation en agriculture |  |  |  |  |  |  |  |  |  |  |
+| ›› Recherche appliquée et innovation | 78,4 M€ | 77,6 M€ | 102,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonction support | 0,1 M€ | 0,5 M€ | 0,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2034,39 +1904,29 @@ P113 : Paysages, eau et biodiversité ; P159 : Expertise, information géographi
 
 P205 : Affaires maritimes, pêches et aquaculture ; P217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables ; P235 : Sûreté nucléaire et radioprotection ; P345 : Service public de l'énergie ; P380 : Fonds d'accélération de la transition écologique dans les territoires ; P362 : Écologie - mise en extinction du plan de relance
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p081-f01 pages=81 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires et taxes affectées :
-
-Favorables : 21,18 Md€
-
-Mixtes : 2,23 Md€
-
-Défavorables : 0,51 Md€
-
-Neutres : 3,51 Md€
-
-Non cotés : 0,11 Md€
-
-Dépenses fiscales :
-
-Favorables : 1,63 Md€
-
-Mixtes : 2,52 Md€
-
-Défavorables : 2,48 Md€
-
-Neutres : 0,63 Md€
-
-Non cotées : –
-
-[^12]: 12 % 0 %
-
-[^9]: 9 %
-
-[^14]: 14 %
-
-[^66]: 66 %
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 21,18 Md€ |
+| › Mixtes | 2,23 Md€ |
+| › Défavorables | 0,51 Md€ |
+| › Neutres | 3,51 Md€ |
+| › Non cotés | 0,11 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 1,63 Md€ |
+| › Mixtes | 2,52 Md€ |
+| › Défavorables | 2,48 Md€ |
+| › Neutres | 0,63 Md€ |
+| › Non cotées | – |
+| Favorables | 66 % |
+| Mixtes | 14 % |
+| Défavorables | 9 % |
+| Neutres | 12 % |
+| Non cotés | 0 % |
+<!-- /figure -->
 
 <!-- p. 82 -->
 
@@ -2076,7 +1936,7 @@ Dans le secteur des transports, la part des taxes affectées à l’Agence de fi
 
 Les dépenses vertes associées au soutien à la production d’électricité renouvelable en métropole s’établissent à 7,2 Md€, témoignant de la poursuite du développement des filières renouvelables (éolien, photovoltaïque, biogaz, biomasse) et d’un contexte de prix de l’électricité désormais stabilisé après la crise énergétique.
 
-##### À compter du 1er mai 2026, le soutien à la cogénération et au biométhane sera financé par fiscalité affectée, la majeure partie des coûts associés à ces dispositifs n’est désormais plus comptabilisée dans le périmètre des dépenses de l’État.
+À compter du 1er mai 2026, le soutien à la cogénération et au biométhane sera financé par fiscalité affectée, la majeure partie des coûts associés à ces dispositifs n’est désormais plus comptabilisée dans le périmètre des dépenses de l’État.
 
 Le PLF 2026 traduit également la mise en œuvre de la réforme du financement de la péréquation tarifaire dans les zones non interconnectées (ZNI), entrée en vigueur le 1er août 2025. Le financement de la péréquation passe désormais par l’affectation d’une fraction d’accise sur les énergies de chauffage (combustibles et électricité). Cette réforme s’applique à l’ensemble des ZNI, à l’exception de Saint-Martin et Saint-Barthélemy et conduit également à une réduction du périmètre des dépenses de l’État.
 
@@ -2100,287 +1960,220 @@ La mission portait également les mesures exceptionnelles de protection des cons
 
 <!-- p. 84 -->
 
-<!-- tableau id=p084-t097 pages=84 -->
+<!-- tableau id=p084-t097 pages=84-87 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Énergie | 3 703,9 M€ 7 250,7 M€ 9 895,5 M€ |  |
-| Programme 174 : Énergie, climat et après-mines |  |  |
-| › Politique de l'énergie | 93,9 M€ 181,1 M€ 134,0 M€ 22,9 M€ 6,2 M€ 5,9 M€ 789,2 M€ 889,1 M€ 1 059,4 M€ 214,9 M€ 212,2 M€ 216,0 M€ 138,7 M€ 135,3 M€ 121,5 M€ 165,1 M€ 247,2 M€ 1 132,2 M€ 259,2 M€ 644,9 M€ 892,6 M€ 18,8 M€ 73,0 M€ 109,3 M€ 457,0 M€ 2 766,1 M€ 4 141,0 M€ 252,4 M€ 334,5 M€ 455,5 M€ 184,1 M€ 285,6 M€ 388,9 M€ 0,0 M€ 29,9 M€ 83,3 M€ 263,9 M€ 407,7 M€ 533,4 M€ 0,0 M€ 0,0 M€ 13,4 M€ 0,0 M€ 270,3 M€ 100,6 M€ 0,0 M€ 244,0 M€ 315,3 M€ 162,3 M€ 187,0 M€ 146,6 M€ 681,4 M€ 336,6 M€ 33,5 M€ 0,0 M€ 0,0 M€ 13,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Soutien Programme 181 : Prévention des risques Agence de l'environnement et de la maîtrise de l'énergie (ADEME) Programme 235 : Sûreté nucléaire et radioprotection Personnels œuvrant pour la politique en matière de sûreté nucléaire et radio-protection Sûreté nucléaire et radio-protection Programme 345 : Service public de l'énergie Métropole continentale - Éolien terrestre Métropole continentale - Éolien en mer Métropole continentale - Solaire photovoltaïque au sol Métropole continentale - Solaire photovoltaïque sur toiture Métropole continentale - Biogaz Métropole continentale - Biomasse Métropole continentale - Hydraulique Soutien à l'injection de biométhane Soutien à la transition énergétique dans les ZNI Mécanismes de solidarité avec les ZNI Soutien à la cogénération au gaz naturel et autres moyens thermiques Soutien aux effacements Mesures exceptionnelles de protection des consommateurs Soutien hydrogène |  |  |
-<!-- /tableau -->
-
-<!-- p. 85 -->
-
-Bâtiments 97,9 M€ 97,9 M€ 97,9 M€
-
-Programme 159 : Expertise, information géographique et météorologie
-
-Recherche dans le domaine des transports, de la construction
-
-97,9 M€ 97,9 M€ 97,9 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-et de l'aménagement
-
-Transports 5 818,0 M€ 4 507,6 M€ 4 308,0 M€
-
-<!-- tableau id=p085-t262 pages=85 -->
-- **Titre** : Programme 159 : Expertise, information géographique et météorologie
-
-| Etudes et expertise en matière de développement durable Programme 174 : Énergie, climat et après-mines Mesure carburant Aides à l'acquisition de véhicules propres / prime au rétrofit Aides au retrait de véhicules polluants Programme 203 : Infrastructures et services de transports Ferroviaire Voies navigables Transports collectifs Transports combinés Transport aérien | 193,2 M€ 191,6 M€ 186,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| --- | --- | --- | --- |
-|  | 0,0 M€ 0,0 M€ 0,0 M€ 1 722,7 M€ 493,8 M€ 93,8 M€ 184,1 M€ 0,0 M€ 0,0 M€ 2 962,6 M€ 3 068,5 M€ 3 223,1 M€ 254,9 M€ 254,6 M€ 254,4 M€ 339,2 M€ 312,2 M€ 330,9 M€ 131,7 M€ 150,4 M€ 156,2 M€ 29,5 M€ 36,5 M€ 63,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable Favorable Mixte Favorable Favorable Favorable Favorable Défavorable |
-| › Collectivités | 569,9 M€ 1 124,0 M€ 1 085,8 M€ |  |  |
-| Programme 380 : Fonds d'accélération de la transition écologique dans les territoires |  |  |  |
-| › Performance environnementale | 273,1 M€ 562,2 M€ 491,7 M€ 105,9 M€ 221,2 M€ 191,0 M€ 191,0 M€ 340,6 M€ 403,1 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |  |
-| ›› Adaptation des territoires au changement climatique Amélioration du cadre de vie |  |  |  |
-<!-- /tableau -->
-
-<!-- p. 86 -->
-
-<!-- tableau id=p086-t077 pages=86 -->
-|  |  |  |  |  |  |  |  |  |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 3 703,9 M€ | 7 250,7 M€ | 9 895,5 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Politique de l'énergie | 93,9 M€ | 181,1 M€ | 134,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien | 22,9 M€ | 6,2 M€ | 5,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 181 : Prévention des risques |  |  |  |  |  |  |  |  |  |  |
+| ›› Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 789,2 M€ | 889,1 M€ | 1 059,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 235 : Sûreté nucléaire et radioprotection |  |  |  |  |  |  |  |  |  |  |
+| ›› Personnels œuvrant pour la politique en matière de sûreté nucléaire et radio-protection | 214,9 M€ | 212,2 M€ | 216,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Sûreté nucléaire et radio-protection | 138,7 M€ | 135,3 M€ | 121,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 345 : Service public de l'énergie |  |  |  |  |  |  |  |  |  |  |
+| ›› Métropole continentale - Éolien terrestre | 165,1 M€ | 247,2 M€ | 1 132,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Éolien en mer | 259,2 M€ | 644,9 M€ | 892,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Solaire photovoltaïque au sol | 18,8 M€ | 73,0 M€ | 109,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Solaire photovoltaïque sur toiture | 457,0 M€ | 2 766,1 M€ | 4 141,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Biogaz | 252,4 M€ | 334,5 M€ | 455,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Biomasse | 184,1 M€ | 285,6 M€ | 388,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Métropole continentale - Hydraulique | 0,0 M€ | 29,9 M€ | 83,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien à l'injection de biométhane | 263,9 M€ | 407,7 M€ | 533,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien à la transition énergétique dans les ZNI | 0,0 M€ | 0,0 M€ | 13,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Mécanismes de solidarité avec les ZNI | 0,0 M€ | 270,3 M€ | 100,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Soutien à la cogénération au gaz naturel et autres moyens thermiques | 0,0 M€ | 244,0 M€ | 315,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien aux effacements | 162,3 M€ | 187,0 M€ | 146,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Mesures exceptionnelles de protection des consommateurs | 681,4 M€ | 336,6 M€ | 33,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Soutien hydrogène | 0,0 M€ | 0,0 M€ | 13,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Bâtiments | 97,9 M€ | 97,9 M€ | 97,9 M€ |  |  |  |  |  |  |  |
+| › Programme 159 : Expertise, information géographique et météorologie |  |  |  |  |  |  |  |  |  |  |
+| ›› Recherche dans le domaine des transports, de la construction et de l'aménagement | 97,9 M€ | 97,9 M€ | 97,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Transports | 5 818,0 M€ | 4 507,6 M€ | 4 308,0 M€ |  |  |  |  |  |  |  |
+| › Programme 159 : Expertise, information géographique et météorologie |  |  |  |  |  |  |  |  |  |  |
+| ›› Etudes et expertise en matière de développement durable | 193,2 M€ | 191,6 M€ | 186,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Mesure carburant | 0,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Aides à l'acquisition de véhicules propres / prime au rétrofit | 1 722,7 M€ | 493,8 M€ | 93,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Aides au retrait de véhicules polluants | 184,1 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| › Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |  |
+| ›› Ferroviaire | 2 962,6 M€ | 3 068,5 M€ | 3 223,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Voies navigables | 254,9 M€ | 254,6 M€ | 254,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transports collectifs | 339,2 M€ | 312,2 M€ | 330,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transports combinés | 131,7 M€ | 150,4 M€ | 156,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transport aérien | 29,5 M€ | 36,5 M€ | 63,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Collectivités | 569,9 M€ | 1 124,0 M€ | 1 085,8 M€ |  |  |  |  |  |  |  |
+| › Programme 380 : Fonds d'accélération de la transition écologique dans les territoires |  |  |  |  |  |  |  |  |  |  |
+| ›› Performance environnementale | 273,1 M€ | 562,2 M€ | 491,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Adaptation des territoires au changement climatique | 105,9 M€ | 221,2 M€ | 191,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Amélioration du cadre de vie | 191,0 M€ | 340,6 M€ | 403,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | Ressources naturelles | 476,9 M€ | 514,6 M€ | 476,9 M€ |  |  |  |  |  |  |  |
-| Programme 113 : Paysages, eau et biodiversité |  |  |  |  |  |  |  |  |  |  |
-| › Sites, paysages, publicité | 7,9 M€ | 10,4 M€ | 9,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 113 : Paysages, eau et biodiversité |  |  |  |  |  |  |  |  |  |  |
+| ›› Sites, paysages, publicité | 7,9 M€ | 10,4 M€ | 9,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Eau et ressources minérales | 19,4 M€ | 25,1 M€ | 24,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Opérateurs de l'eau et de la biodiversité | 130,5 M€ | 129,1 M€ | 128,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Espaces marins | 25,3 M€ | 26,9 M€ | 25,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Actions transversales eau et biodiversité | 5,0 M€ | 22,1 M€ | 10,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Ecosystèmes terrestres | 174,2 M€ | 190,9 M€ | 186,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Programme 205 : Affaires maritimes, pêches et aquaculture |  |  |  |  |  |  |  |  |  |  |
-| › Surveillance et sûreté maritimes | 37,9 M€ | 32,7 M€ | 33,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Opérateurs de l'eau et de la biodiversité | 130,5 M€ | 129,1 M€ | 128,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Espaces marins | 25,3 M€ | 26,9 M€ | 25,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Actions transversales eau et biodiversité | 5,0 M€ | 22,1 M€ | 10,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Ecosystèmes terrestres | 174,2 M€ | 190,9 M€ | 186,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 205 : Affaires maritimes, pêches et aquaculture |  |  |  |  |  |  |  |  |  |  |
+| ›› Surveillance et sûreté maritimes | 37,9 M€ | 32,7 M€ | 33,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Action interministérielle de la mer | 11,3 M€ | 23,1 M€ | 24,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Pêche et aquaculture - part défavorable | 24,6 M€ | 4,3 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›››› Pêche et aquaculture - Suivi scientifique et données | 23,7 M€ | 25,0 M€ | 11,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Pêche et aquaculture - Systèmes d'information pêche et aquaculture | 7,7 M€ | 18,9 M€ | 15,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Planification et économie bleue - part favorable (fonds d'intervention maritime) | 9,3 M€ | 6,0 M€ | 7,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Plan de relance | 1 766,2 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
-<!-- /tableau -->
-
-<!-- tableau id=p086-t459 pages=86-87 -->
-| Programme 362 : Écologie - mise en extinction du plan de relance |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rénovation énergétique | 476,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| › Biodiversité, lutte contre l'artificialisation | 245,2 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Pêche et aquaculture - part défavorable | 24,6 M€ | 4,3 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Pêche et aquaculture - Suivi scientifique et données | 23,7 M€ | 25,0 M€ | 11,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Pêche et aquaculture - Systèmes d'information pêche et aquaculture | 7,7 M€ | 18,9 M€ | 15,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Planification et économie bleue - part favorable (fonds d'intervention maritime) | 9,3 M€ | 6,0 M€ | 7,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Plan de relance | 1 766,2 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
+| › Programme 362 : Écologie - mise en extinction du plan de relance |  |  |  |  |  |  |  |  |  |  |
+| ›› Rénovation énergétique | 476,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Biodiversité, lutte contre l'artificialisation | 245,2 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Décarbonation de l'industrie | 66,4 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Économie circulaire et circuits courts | 72,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Transition agricole | 114,3 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Mer | 16,4 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Infrastructures et mobilité vertes | 352,1 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Énergies et technologies vertes | 355,8 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Dotation régionale d'investissement | 67,9 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Autres | 1 884,4 M€ | 1 981,6 M€ | 2 032,8 M€ |  |  |  |  |  |  |  |
-| Programme 159 : Expertise, information géographique et météorologie |  |  |  |  |  |  |  |  |  |  |
-| › Gouvernance, évaluation, études et prospective en matière de développement durable | 16,9 M€ | 18,6 M€ | 18,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Économie circulaire et circuits courts | 72,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transition agricole | 114,3 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Mer | 16,4 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Infrastructures et mobilité vertes | 352,1 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Énergies et technologies vertes | 355,8 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Dotation régionale d'investissement | 67,9 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Autres | 1 884,4 M€ | 1 981,6 M€ | 2 032,8 M€ |  |  |  |  |  |  |  |
+| › Programme 159 : Expertise, information géographique et météorologie |  |  |  |  |  |  |  |  |  |  |
+| ›› Gouvernance, évaluation, études et prospective en matière de développement durable | 16,9 M€ | 18,6 M€ | 18,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Information géographique et cartographique | 90,7 M€ | 100,7 M€ | 100,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Météorologie | 202,7 M€ | 207,9 M€ | 267,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Programme 174 : Énergie, climat et après-mines Lutte contre le changement climatique et pour la qualité de l'air | 50,4 M€ | 78,6 M€ | 78,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Programme 181 : Prévention des risques Prévention des risques technologiques et des pollutions | 72,5 M€ | 62,8 M€ | 62,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Prévention des risques naturels et hydrauliques | 36,0 M€ | 37,8 M€ | 37,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | 45,4 M€ | 42,4 M€ | 42,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Institut national de l'environnement industriel et des risques (INERIS) | 38,8 M€ | 38,8 M€ | 38,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Fonds de prévention des risques naturels majeurs | 236,6 M€ | 272,4 M€ | 228,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Retrait Gonflement des Argiles | 0,0 M€ | 15,0 M€ | 15,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Programme 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Pilotage, support, audit et évaluations | 579,0 M€ | 605,5 M€ | 634,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Personnels oeuvrant pour la politique de l'eau et de la biodiversité | 188,6 M€ | 196,4 M€ | 196,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Personnels oeuvrant pour la politique de la prévention des risques | 214,2 M€ | 207,5 M€ | 211,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Personnels oeuvrant pour les politiques de l'énergie et du climat | 66,3 M€ | 52,5 M€ | 54,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Commission nationale du débat public | 2,4 M€ | 3,5 M€ | 4,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››››› Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1,6 M€ | 1,7 M€ | 1,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | 42,2 M€ | 39,5 M€ | 38,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Météorologie | 202,7 M€ | 207,9 M€ | 267,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Lutte contre le changement climatique et pour la qualité de l'air | 50,4 M€ | 78,6 M€ | 78,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 181 : Prévention des risques |  |  |  |  |  |  |  |  |  |  |
+| ›› Prévention des risques technologiques et des pollutions | 72,5 M€ | 62,8 M€ | 62,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Prévention des risques naturels et hydrauliques | 36,0 M€ | 37,8 M€ | 37,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | 45,4 M€ | 42,4 M€ | 42,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Institut national de l'environnement industriel et des risques (INERIS) | 38,8 M€ | 38,8 M€ | 38,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Fonds de prévention des risques naturels majeurs | 236,6 M€ | 272,4 M€ | 228,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Retrait Gonflement des Argiles | 0,0 M€ | 15,0 M€ | 15,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
+| ›› Pilotage, support, audit et évaluations | 579,0 M€ | 605,5 M€ | 634,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Personnels oeuvrant pour la politique de l'eau et de la biodiversité | 188,6 M€ | 196,4 M€ | 196,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Personnels oeuvrant pour la politique de la prévention des risques | 214,2 M€ | 207,5 M€ | 211,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Personnels oeuvrant pour les politiques de l'énergie et du climat | 66,3 M€ | 52,5 M€ | 54,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Commission nationale du débat public | 2,4 M€ | 3,5 M€ | 4,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1,6 M€ | 1,7 M€ | 1,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | 42,2 M€ | 39,5 M€ | 38,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 87 -->
 
 <!-- p. 88 -->
 
-<!-- tableau id=p088-t071 pages=88 -->
-| Taxes affectées plafonnées Exec 24 LFI 25 PLF 26 Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité Classification Énergie 55,0 M€ 55,0 M€ 55,0 M€ Programme 174 : Énergie, climat et après-mines Taxe additionnelle à la taxe sur les INB dite "recherche" - affectée à l'Agence nationale pour la gestion des déchets radioactifs (ANDRA) 55,0 M€ 55,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable 3 447,8 M€ 3 165,7 M€ 3 524,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |  |  |
-| --- | --- | --- |
-| Transports |  |  |
-| › Programme 203 : Infrastructures et services de transports Agence de financement des infrastructures de transport de France (AFITF) - Aménagements et développements routiers Agence de financement des infrastructures de transport de France (AFITF) - Régénération et modernisation des lignes ferroviaires et du matériel roulant Agence de financement des infrastructures de transport de France (AFITF) - Construction de nouvelles lignes ferroviaires Agence de financement des infrastructures de transport de France (AFITF) - Régénération et modernisation des voies fluviales Agence de financement des infrastructures de transport de France (AFITF) - Construction de nouvelles voies fluviales Agence de financement des infrastructures de transport de France (AFITF) - Transports collectifs et mobilités actives Imposition IFER - affectée à la Société des Grands Projets (SGP) Redevance hydraulique - affectée à Voies navigables de France (VNF) Taxe additionnelle régionale de 15% à la taxe de séjour IDF - affectée à la Société des Grands Projets (SGP) Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement perçue dans la région Ile-de-France (TSB) - affectée à la Société des Grands Projets (SGP) Taxe spéciale d'équipement - affectée à la Société des Grands Projets (SGP) Taxe sur les nuisances sonores aériennes - affectée aux personnes publiques ou privées exploitant des aérodromes Taxe sur les surfaces de stationnement - affectée à la Société des Grands Projets (SGP) | 419,0 M€ 270,1 M€ 312,3 M€ 352,4 M€ 167,8 M€ 194,0 M€ 791,6 M€ 994,5 M€ 1 149,8 M€ 124,7 M€ 112,0 M€ 129,5 M€ 45,2 M€ 40,6 M€ 47,0 M€ 600,3 M€ 407,4 M€ 471,0 M€ 84,0 M€ 89,6 M€ 90,5 M€ 145,6 M€ 143,1 M€ 150,3 M€ 15,0 M€ 20,0 M€ 21,3 M€ 718,0 M€ 782,0 M€ 832,5 M€ 67,1 M€ 67,1 M€ 67,1 M€ 55,0 M€ 52,7 M€ 40,0 M€ 30,0 M€ 18,9 M€ 19,4 M€ |  |
-| ›› |  | Défavorable Favorable Mixte Favorable Mixte Favorable Mixte Favorable Mixte Mixte Mixte Favorable Mixte |
+<!-- tableau id=p088-t071 pages=88-89 -->
+| Taxes affectées plafonnées | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 55,0 M€ | 55,0 M€ | 55,0 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Taxe additionnelle à la taxe sur les INB dite "recherche" - affectée à l'Agence nationale pour la gestion des déchets radioactifs (ANDRA) | 55,0 M€ | 55,0 M€ | 55,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Transports | 3 447,8 M€ | 3 165,7 M€ | 3 524,5 M€ |  |  |  |  |  |  |  |
+| › Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |  |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Aménagements et développements routiers | 419,0 M€ | 270,1 M€ | 312,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Régénération et modernisation des lignes ferroviaires et du matériel roulant | 352,4 M€ | 167,8 M€ | 194,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Construction de nouvelles lignes ferroviaires | 791,6 M€ | 994,5 M€ | 1 149,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Régénération et modernisation des voies fluviales | 124,7 M€ | 112,0 M€ | 129,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Construction de nouvelles voies fluviales | 45,2 M€ | 40,6 M€ | 47,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Agence de financement des infrastructures de transport de France (AFITF) - Transports collectifs et mobilités actives | 600,3 M€ | 407,4 M€ | 471,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Imposition IFER - affectée à la Société des Grands Projets (SGP) | 84,0 M€ | 89,6 M€ | 90,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Redevance hydraulique - affectée à Voies navigables de France (VNF) | 145,6 M€ | 143,1 M€ | 150,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe additionnelle régionale de 15% à la taxe de séjour IDF - affectée à la Société des Grands Projets (SGP) | 15,0 M€ | 20,0 M€ | 21,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement perçue dans la région Ile-de-France (TSB) - affectée à la Société des Grands Projets (SGP) | 718,0 M€ | 782,0 M€ | 832,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Taxe spéciale d'équipement - affectée à la Société des Grands Projets (SGP) | 67,1 M€ | 67,1 M€ | 67,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Taxe sur les nuisances sonores aériennes - affectée aux personnes publiques ou privées exploitant des aérodromes | 55,0 M€ | 52,7 M€ | 40,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taxe sur les surfaces de stationnement - affectée à la Société des Grands Projets (SGP) | 30,0 M€ | 18,9 M€ | 19,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| Ressources naturelles | 2 387,6 M€ | 2 387,6 M€ | 2 440,1 M€ |  |  |  |  |  |  |  |
+| › Programme 113 : Paysages, eau et biodiversité |  |  |  |  |  |  |  |  |  |  |
+| ›› Taxe annuelle sur les engins maritimes à usage personnel (ex-DAFN) - affectée au Conservatoire de l'espace littoral et des rivages lacustres (CELRL) | 40,0 M€ | 40,0 M€ | 42,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Redevance pour obstacle sur les cours d'eau - affectée aux Agences de l'eau | 2 347,6 M€ | 2 347,6 M€ | 2 397,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 89 -->
 
-<!-- tableau id=p089-t087 pages=89 -->
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Ressources naturelles | 2 387,6 M€ | 2 387,6 M€ | 2 440,1 M€ |  |  |
-| › Programme 113 : Paysages, eau et biodiversité Taxe annuelle sur les engins maritimes à usage personnel (ex-DAFN) - affectée au Conservatoire de l'espace littoral et des | 40,0 M€ | 40,0 M€ | 42,5 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› rivages lacustres (CELRL) Redevance pour obstacle sur les cours d'eau - affectée aux Agences de l'eau | 2 347,6 M€ | 2 347,6 M€ | 2 397,6 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ››› Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| ›››› Énergie | 66,0 M€ | 94,0 M€ | 97,0 M€ |  |  |
-| Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |
-| › Tarif particulier (nul) de l'usage combustible du biogaz non injecté dans le réseau de gaz naturel | 6,0 M€ | 10,0 M€ | 7,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Taux de 5,5% pour la fourniture par réseaux d'énergie d'origine renouvelable | 55,0 M€ | 56,0 M€ | 62,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ››› Exonération des produits de la vente d'électricité issue de l'énergie radiative du soleil | 5,0 M€ | 6,0 M€ | 6,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ››› Taux de 5,5 % pour la livraison et l’installation, dans les logements, d’équipements de production d’électricité utilisant l’énergie radiative du soleil d’une puissance inférieure ou égale à | - | 22,0 M€ | 22,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| 9 kilowatts-crête respectant des critères environnementaux fixés par arrêté |  |  |  |  |  |
-| Programme 345 : Service public de l'énergie |  |  |  |  |  |
-| Tarif particulier d’accise sur l’électricité d’origine |  |  |  |  |  |
-| › renouvelable produite par de petites installations pour la part consommée par le producteur ou par les consommateurs participant à une opération d'autoconsommation collective | nc | nc | nc | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-<!-- /tableau -->
-
-<!-- p. 90 -->
-
-<!-- tableau id=p090-t071 pages=90 -->
-|  | 5 842,0 M€ 5 384,0 M€ 5 103,0 M€ |
-| --- | --- |
-| Transports |  |
-| Programme 174 : Énergie, climat et après-mines |  |
-| › Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 20 grammes par kilomètre, ou d'un CV, par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer fiscal est d’au moins trois | 21,0 M€ 22,0 M€ 22,0 M€ |
-| ›› Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d'énergie comprend le superéthanol E85 | 35,0 M€ 9,0 M€ 9,0 M€ |
-| ›› Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de certaines activités extractives soumises à une forte concurrence internationale (niveau d'intensité énergétique de l'entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 0,0 M€ 18,0 M€ 18,0 M€ |
-| ›› Tarif particulier pour le superéthanol E85, carburant essence comprenant au moins 65 % d'éthanol | 501,0 M€ 501,0 M€ 360,0 M€ |
-| ›› Tarif particulier pour le B100, carburant diesel synthétisé à partir d'acides gras | 148,0 M€ 148,0 M€ - |
-| ›› Tarif particulier pour l'E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol | 176,0 M€ 194,0 M€ 213,0 M€ |
-| ›› Taux de 5,5 % pour les prestations de pose, d’installation et d’entretien d’infrastructures de recharge pour véhicules électriques | 4,0 M€ 5,0 M€ 5,0 M€ |
-| ›› Réduction d’impôt « Prêt à taux zéro » pour l’acquisition de véhicules légers peu polluants | 32,0 M€ 32,0 M€ ε |
-| ›› Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique | 13,0 M€ 23,0 M€ 23,0 M€ |
-| ›› Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 80 grammes par kilomètre, ou de 4 CV, pour les véhicules comportant au moins 8 places assises dont disposent les personnes morales | 700,0 M€ 578,0 M€ 578,0 M€ |
-| ›› Minoration du montant de la taxe de manière à ce que, cumulé avec le malus CO2, il n’excède pas le montant maximal dudit malus | 13,0 M€ 4,0 M€ 4,0 M€ |
-| ›› Réduction de la masse en ordre de marche, prise en compte dans le tarif de la taxe, à hauteur de 400 kg pour les véhicules comportant au moins huit places assises dont disposent les personnes morales | 142,0 M€ 103,0 M€ 103,0 M€ |
-| ›› Exonération pour les véhicules de tourisme pour les véhicules hybrides électriques présentant une autonomie en mode tout électrique supérieure à 50 km | 1 199,0 M€ 402,0 M€ 402,0 M€ |
-| ›› Exonération pour les véhicules dont la source d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux | 1 091,0 M€ 1 399,0 M€ 1 399,0 M€ |
-<!-- /tableau -->
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte
-
-<!-- p. 91 -->
-
-<!-- tableau id=p091-t078 pages=91 -->
-| Abattement de malus masse au profit des véhicules hybrides |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| non rechargeables et des véhicules hybrides rechargeables moins performants | 107,0 M€ | 136,0 M€ | 136,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
-| Abattement pour les véhicules dont la source d’énergie est |  |  |  |  |  |  |  |  |  |
-| › exclusivement l'électricité qui ne sont pas à faible empreinte carbone | - | - | nc ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |
-| › Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de l'activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d'intensité énergétique de l'entreprise au moins égal à 3 % en | 0,0 M€ | 11,0 M€ | 11,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› valeur de production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |
-| ››› Réduction d'impôt pour mise à disposition d'une flotte de vélos | 3,0 M€ | 4,0 M€ | 4,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Exonération pour les véhicules utilisés pour les besoins des |  |  |  |  |  |  |  |  |  |
-| › jeux et manèges forains, des cirques, des centres équestres et des récoltes agricoles | nc | nc | nc ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› Exonération pour les véhicules de collection | nc | nc | - ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Exonération pour les véhicules utilisés pour certains services |  |  |  |  |  |  |  |  |  |
-| › publiques et missions d'intérêt général (la défense nationale, la protection civile, la lutte contre les incendies, les secours, le maintien de l’ordre et l’entretien des voies de circulation) | nc | nc | nc ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Tarif réduit pour l'électricité fournie aux aéronefs lors de leur |  |  |  |  |  |  |  |  |  |
-| › stationnement dans les aérodromes ouverts à la circulation aérienne publique | - | nc | nc ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarif réduit pour l’électricité directement fournie, lors de leur |  |  |  |  |  |  |  |  |  |
-| › stationnement à quai dans les ports, aux navires utilisés à des fins commerciales ou pour les besoins des autorités publiques | ε | ε | ε ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarif réduit pour l’électricité consommée par les exploitants |  |  |  |  |  |  |  |  |  |
-| › d'aérodromes électro-intensifs ouverts à la circulation aérienne | 2,0 M€ | 3,0 M€ | 2,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› publique (niveau d'électro-intensivité au moins égal à 0,5%) |  |  |  |  |  |  |  |  |  |
-| Tarif réduit pour l’électricité consommée par les transports |  |  |  |  |  |  |  |  |  |
-| › collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus) | 139,0 M€ | 219,0 M€ | 209,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarif réduit pour les gazoles utilisés pour le transport |  |  |  |  |  |  |  |  |  |
-| › ferroviaire de personnes ou de marchandises sur le réseau ferré national | 45,0 M€ | 60,0 M€ | 60,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarif réduit (remboursement) pour les gazoles utilisés dans les |  |  |  |  |  |  |  |  |  |
-| › massifs montagneux pour le damage des pistes et le déneigement des voies ouvertes à la circulation publique | 0,0 M€ | 10,0 M€ | 10,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Tarif réduit (remboursement) pour les gazoles utilisés comme |  |  |  |  |  |  |  |  |  |
-| › carburant des véhicules de transport public collectif de voyageurs | 183,0 M€ | 183,0 M€ | 183,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarif réduit (remboursement) pour les gazoles utilisés comme |  |  |  |  |  |  |  |  |  |
-| › carburant par les véhicules routiers de transport de | 1 178,0 M€ | 1 178,0 M€ | 1 178,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› marchandises d'au moins 7,5 tonnes |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
-
-<!-- p. 92 -->
-
-<!-- tableau id=p092-t076 pages=92-93 -->
-|  |  |  |  |  |  |  |  |  |  |  |
+<!-- tableau id=p089-t087 pages=89-94 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tarif réduit (remboursement) pour les carburants utilisés par les taxis | 59,0 M€ | 59,0 M€ | 59,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| › Tarif particulier pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| Énergie | 66,0 M€ | 94,0 M€ | 97,0 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Tarif particulier (nul) de l'usage combustible du biogaz non injecté dans le réseau de gaz naturel | 6,0 M€ | 10,0 M€ | 7,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taux de 5,5% pour la fourniture par réseaux d'énergie d'origine renouvelable | 55,0 M€ | 56,0 M€ | 62,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération des produits de la vente d'électricité issue de l'énergie radiative du soleil | 5,0 M€ | 6,0 M€ | 6,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taux de 5,5 % pour la livraison et l’installation, dans les logements, d’équipements de production d’électricité utilisant l’énergie radiative du soleil d’une puissance inférieure ou égale à 9 kilowatts-crête respectant des critères environnementaux fixés par arrêté | - | 22,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 345 : Service public de l'énergie |  |  |  |  |  |  |  |  |  |  |
+| ›› Tarif particulier d’accise sur l’électricité d’origine renouvelable produite par de petites installations pour la part consommée par le producteur ou par les consommateurs participant à une opération d'autoconsommation collective | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Transports | 5 842,0 M€ | 5 384,0 M€ | 5 103,0 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 20 grammes par kilomètre, ou d'un CV, par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer fiscal est d’au moins trois | 21,0 M€ | 22,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d'énergie comprend le superéthanol E85 | 35,0 M€ | 9,0 M€ | 9,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de certaines activités extractives soumises à une forte concurrence internationale (niveau d'intensité énergétique de l'entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 0,0 M€ | 18,0 M€ | 18,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif particulier pour le superéthanol E85, carburant essence comprenant au moins 65 % d'éthanol | 501,0 M€ | 501,0 M€ | 360,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Tarif particulier pour le B100, carburant diesel synthétisé à partir d'acides gras | 148,0 M€ | 148,0 M€ | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Tarif particulier pour l'E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol | 176,0 M€ | 194,0 M€ | 213,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Taux de 5,5 % pour les prestations de pose, d’installation et d’entretien d’infrastructures de recharge pour véhicules électriques | 4,0 M€ | 5,0 M€ | 5,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réduction d’impôt « Prêt à taux zéro » pour l’acquisition de véhicules légers peu polluants | ε | 32,0 M€ | 32,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique | 13,0 M€ | 23,0 M€ | 23,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 80 grammes par kilomètre, ou de 4 CV, pour les véhicules comportant au moins 8 places assises dont disposent les personnes morales | 700,0 M€ | 578,0 M€ | 578,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Minoration du montant de la taxe de manière à ce que, cumulé avec le malus CO2, il n’excède pas le montant maximal dudit malus | 13,0 M€ | 4,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction de la masse en ordre de marche, prise en compte dans le tarif de la taxe, à hauteur de 400 kg pour les véhicules comportant au moins huit places assises dont disposent les personnes morales | 142,0 M€ | 103,0 M€ | 103,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération pour les véhicules de tourisme pour les véhicules hybrides électriques présentant une autonomie en mode tout électrique supérieure à 50 km | 1 199,0 M€ | 402,0 M€ | 402,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Exonération pour les véhicules dont la source d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux | 1 091,0 M€ | 1 399,0 M€ | 1 399,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Abattement de malus masse au profit des véhicules hybrides non rechargeables et des véhicules hybrides rechargeables moins performants | 107,0 M€ | 136,0 M€ | 136,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Abattement pour les véhicules dont la source d’énergie est exclusivement l'électricité qui ne sont pas à faible empreinte carbone | - | - | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |  |
+| ›› Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de l'activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d'intensité énergétique de l'entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 0,0 M€ | 11,0 M€ | 11,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt pour mise à disposition d'une flotte de vélos | 3,0 M€ | 4,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération pour les véhicules utilisés pour les besoins des jeux et manèges forains, des cirques, des centres équestres et des récoltes agricoles | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Exonération pour les véhicules de collection | nc | nc | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Exonération pour les véhicules utilisés pour certains services publiques et missions d'intérêt général (la défense nationale, la protection civile, la lutte contre les incendies, les secours, le maintien de l’ordre et l’entretien des voies de circulation) | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit pour l'électricité fournie aux aéronefs lors de leur stationnement dans les aérodromes ouverts à la circulation aérienne publique | - | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit pour l’électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires utilisés à des fins commerciales ou pour les besoins des autorités publiques | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit pour l’électricité consommée par les exploitants d'aérodromes électro-intensifs ouverts à la circulation aérienne publique (niveau d'électro-intensivité au moins égal à 0,5%) | 2,0 M€ | 3,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus) | 139,0 M€ | 219,0 M€ | 209,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit pour les gazoles utilisés pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national | 45,0 M€ | 60,0 M€ | 60,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit (remboursement) pour les gazoles utilisés dans les massifs montagneux pour le damage des pistes et le déneigement des voies ouvertes à la circulation publique | 0,0 M€ | 10,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit (remboursement) pour les gazoles utilisés comme carburant des véhicules de transport public collectif de voyageurs | 183,0 M€ | 183,0 M€ | 183,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit (remboursement) pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes | 1 178,0 M€ | 1 178,0 M€ | 1 178,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit (remboursement) pour les carburants utilisés par les taxis | 59,0 M€ | 59,0 M€ | 59,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif particulier pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
 | ›› Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) destinés aux moteurs d'aéronefs et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs | 28,0 M€ | 28,0 M€ | 28,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Tarif réduit (nul) pour les produits énergétiques (hors gaz |  |  |  |  |  |  |  |  |  |  |
-| › naturels et charbons) utilisés pour la navigation intérieure à des fins commerciales ou pour les besoins des autorités publiques | 53,0 M€ | 53,0 M€ | 53,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) utilisés pour la navigation intérieure à des fins commerciales ou pour les besoins des autorités publiques | 53,0 M€ | 53,0 M€ | 53,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Exonération des plus-values de cession de bateaux affectés au transport fluvial de marchandises | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Programme 205 : Affaires maritimes, pêches et aquaculture |  |  |  |  |  |  |  |  |  |  |
-| › Déduction exceptionnelle en faveur des navires, bateaux ou équipements répondant à des enjeux écologiques | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Bâtiments | 148,0 M€ | 148,0 M€ | 148,0 M€ |  |  |  |  |  |  |  |
-| Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
-| Dégrèvement égal au quart des dépenses à raison des travaux |  |  |  |  |  |  |  |  |  |  |
-| › d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM | 148,0 M€ | 148,0 M€ | 148,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Ressources naturelles | 14,0 M€ | 14,0 M€ | 14,0 M€ |  |  |  |  |  |  |  |
-| ››› Programme 113 : Paysages, eau et biodiversité |  |  |  |  |  |  |  |  |  |  |
-| ››› Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral | 12,0 M€ | 12,0 M€ | 12,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 205 : Affaires maritimes, pêches et aquaculture |  |  |  |  |  |  |  |  |  |  |
+| ›› Déduction exceptionnelle en faveur des navires, bateaux ou équipements répondant à des enjeux écologiques | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Bâtiments | 148,0 M€ | 148,0 M€ | 148,0 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM | 148,0 M€ | 148,0 M€ | 148,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Ressources naturelles | 14,0 M€ | 14,0 M€ | 14,0 M€ |  |  |  |  |  |  |  |
+| › Programme 113 : Paysages, eau et biodiversité |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral | 12,0 M€ | 12,0 M€ | 12,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 | ›› Exonération en faveur des parcelles NATURA 2000 | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Programme 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
-| Exonération des dons et legs consentis à des associations |  |  |  |  |  |  |  |  |  |  |
-| › d'utilité publique de protection de l'environnement et de défense des animaux | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Industrie | 1 659,0 M€ | 1 684,0 M€ | 1 261,0 M€ |  |  |  |  |  |  |  |
-| ›› Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
-| Déductibilité de la composante "émissions dans l'air" des |  |  |  |  |  |  |  |  |  |  |
-| › contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air | 23,0 M€ | 22,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› Tarif réduit pour les charbons consommés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 | 14,0 M€ | 9,0 M€ | 6,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› % en valeur de production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
-| ››› Tarif réduit (nul) pour les charbons consommés pour les besoins de la valorisation de la biomasse par les entreprises soumises au régime des quotas d'émision de gaz à effet de serre du dispositif ETS (ou à un dispositif poursuivant des objectifs équivalents) et dont les achats de combustibles et d'électricité utilisés pour cette valorisation représentent au moins 3 % de leur valeur de production | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›››› Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d'énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d'intensité | 116,0 M€ | 157,0 M€ | 117,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›››› énergétique au moins égal à 3 % en valeur de production ou 0,5 |  |  |  |  |  |  |  |  |  |  |
-| % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
-| › Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique | 673,0 M€ | 783,0 M€ | 507,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
-| ››› Tarif réduit des gazoles non routiers autre que celui utilisé pour les usages agricoles | 713,0 M€ | 589,0 M€ | 466,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Déduction exceptionnelle de 40% en faveur des entreprises |  |  |  |  |  |  |  |  |  |  |
-| › investissant dans des équipements de réfrigération et de traitement de l’air utilisant des fluides autres que les hydrofluorocarbures (HFC) | 6,0 M€ | 5,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Déduction exceptionnelle en faveur des acquisitions de |  |  |  |  |  |  |  |  |  |  |
-| › véhicules de 3,5 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au | 9,0 M€ | 13,0 M€ | 17,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| B100, ou au dual fuel de type 1 A |  |  |  |  |  |  |  |  |  |  |
+| › Programme 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de défense des animaux | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Industrie | 1 659,0 M€ | 1 684,0 M€ | 1 261,0 M€ |  |  |  |  |  |  |  |
+| › Programme 174 : Énergie, climat et après-mines |  |  |  |  |  |  |  |  |  |  |
+| ›› Déductibilité de la composante "émissions dans l'air" des contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air | 23,0 M€ | 22,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit pour les charbons consommés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 14,0 M€ | 9,0 M€ | 6,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit (nul) pour les charbons consommés pour les besoins de la valorisation de la biomasse par les entreprises soumises au régime des quotas d'émision de gaz à effet de serre du dispositif ETS (ou à un dispositif poursuivant des objectifs équivalents) et dont les achats de combustibles et d'électricité utilisés pour cette valorisation représentent au moins 3 % de leur valeur de production | 2,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d'énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 116,0 M€ | 157,0 M€ | 117,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 673,0 M€ | 783,0 M€ | 507,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit des gazoles non routiers autre que celui utilisé pour les usages agricoles | 713,0 M€ | 589,0 M€ | 466,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Déduction exceptionnelle de 40% en faveur des entreprises investissant dans des équipements de réfrigération et de traitement de l’air utilisant des fluides autres que les hydrofluorocarbures (HFC) | 6,0 M€ | 5,0 M€ | 4,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Déduction exceptionnelle en faveur des acquisitions de véhicules de 3,5 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au B100, ou au dual fuel de type 1 A | 9,0 M€ | 13,0 M€ | 17,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 181 : Prévention des risques |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération des réceptions de déchets non dangereux par les installations de co-incinération | 2,0 M€ | 4,0 M€ | 5,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarifs réduits de la composante « déchets » pour les collectivités d'outre-mer relevant de l'article 73 de la Constitution | 21,0 M€ | 20,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Tarif réduit de la composante "déchets" pour la réception de résidus à haut pouvoir calorifique issus des opérations de tri performantes dans une installation de valorisation énergétique dont le rendement excède 0,7 | 2,0 M€ | 2,0 M€ | 3,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Taux de 5,5 % applicable aux prestations de collecte séparée, de collecte en déchetterie, de tri et de valorisation matière des déchets des ménages et assimilés | 78,0 M€ | 78,0 M€ | 88,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Tarif réduit de la composante « déchets » de la TGAP en Corse | - | - | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| › Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |  |
+| ›› Tarif particulier (nul) pour divers gaz à usage combustible (gaz de houille, gaz à l'eau, gaz pauvres et gaz similaires) | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
-
-<!-- p. 93 -->
 
 <!-- p. 94 -->
-
-<!-- tableau id=p094-t101 pages=94 -->
-- **Titre** : Programme 181 : Prévention des risques
-
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Exonération des réceptions de déchets non dangereux par les installations de co-incinération | 2,0 M€ | 4,0 M€ | 5,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Tarifs réduits de la composante « déchets » pour les |  |  |  |  |  |  |  |  |  |  |
-| › collectivités d'outre-mer relevant de l'article 73 de la | 21,0 M€ | 20,0 M€ | 22,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Constitution |  |  |  |  |  |  |  |  |  |  |
-| Tarif réduit de la composante "déchets" pour la réception de |  |  |  |  |  |  |  |  |  |  |
-| › résidus à haut pouvoir calorifique issus des opérations de tri performantes dans une installation de valorisation énergétique | 2,0 M€ | 2,0 M€ | 3,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› dont le rendement excède 0,7 |  |  |  |  |  |  |  |  |  |  |
-| Taux de 5,5 % applicable aux prestations de collecte séparée, |  |  |  |  |  |  |  |  |  |  |
-| › de collecte en déchetterie, de tri et de valorisation matière des déchets des ménages et assimilés | 78,0 M€ | 78,0 M€ | 88,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Tarif réduit de la composante « déchets » de la TGAP en Corse | - | - | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Programme 203 : Infrastructures et services de transports |  |  |  |  |  |  |  |  |  |  |
-| › Tarif particulier (nul) pour divers gaz à usage combustible (gaz de houille, gaz à l'eau, gaz pauvres et gaz similaires) | nc | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-<!-- /tableau -->
 
 <!-- p. 95 -->
 
@@ -2402,39 +2195,30 @@ P134 : Développement des entreprises et régulations ; P220 : Statistiques et �
 
 P305 : Stratégies économiques ; P343 : Plan France Très haut débit ; P367 : Financement des opérations patrimoniales en 2025 sur le compte d'affectation spéciale « Participations financières de l'État »
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p095-f01 pages=95 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires et taxes affectées :
-
-Favorables : 0,27 Md€
-
-2 % 0 %
-
-Mixtes : –
-
-10 %
-
-Défavorables : –
-
-Neutres : 3,03 Md€
-
-Non cotés : 0,94 Md€
-
-Dépenses fiscales :
-
-Favorables : 0,14 Md€
-
-Mixtes : –
-
-Défavorables : 0,00 Md€
-
-Neutres : 12,01 Md€
-
-Non cotées : 0,86 Md€
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 0,27 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 3,03 Md€ |
+| › Non cotés | 0,94 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 0,14 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,00 Md€ |
+| › Neutres | 12,01 Md€ |
+| › Non cotées | 0,86 Md€ |
+| Favorables | 2 % |
+| Défavorables | 0 % |
+| Neutres | 87 % |
+| Non cotés | 10 % |
+<!-- /figure -->
 
 La mission « Économie » se distingue par une majorité de dépenses dont l’impact environnemental est soit neutre, soit non-cotable en l’état actuel des connaissances scientifiques. Dans la continuité des budgets verts précédents, les aides aux entreprises non éco-conditionnées demeurent cotées neutres.
-
-[^87]: 87 %
 
 <!-- p. 96 -->
 
@@ -2453,54 +2237,36 @@ Conformément aux annonces dans le cadre du projet de loi relatif à l’industr
 <!-- tableau id=p097-t095 pages=97 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Énergie 954,6 M€ 0,0 M€ 0,0 M€ Programme 134 : Développement des entreprises et régulations Industrie et services - aide aux industries énergo-intensives 954,6 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Énergie 954,6 M€ 0,0 M€ 0,0 M€ Programme 134 : Développement des entreprises et régulations Industrie et services - aide aux industries énergo-intensives 954,6 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable |
-| --- | --- |
-| Industrie | 218,5 M€ 185,5 M€ 272,5 M€ |
-| Programme 134 : Développement des entreprises et régulations Industrie et services - garanties Bpifrance pour la 18,9 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable décarbonation de l'industrie Programme 343 : Plan France Très haut débit Réseaux d'initiative publique 198,1 M€ 165,6 M€ 258,4 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Autres projets concourant à la mise en œuvre du plan France 1,5 M€ 19,8 M€ 14,1 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable très haut débit |  |
-| Industrie et services - garanties Bpifrance pour la décarbonation de l'industrie Programme 343 : Plan France Très haut débit Réseaux d'initiative publique Autres projets concourant à la mise en œuvre du plan France très haut débit |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 954,6 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
+| › Programme 134 : Développement des entreprises et régulations |  |  |  |  |  |  |  |  |  |  |
+| ›› Industrie et services - aide aux industries énergo-intensives | 954,6 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Industrie | 218,5 M€ | 185,5 M€ | 272,5 M€ |  |  |  |  |  |  |  |
+| › Programme 134 : Développement des entreprises et régulations |  |  |  |  |  |  |  |  |  |  |
+| ›› Industrie et services - garanties Bpifrance pour la décarbonation de l'industrie | 18,9 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 343 : Plan France Très haut débit |  |  |  |  |  |  |  |  |  |  |
+| ›› Réseaux d'initiative publique | 198,1 M€ | 165,6 M€ | 258,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Autres projets concourant à la mise en œuvre du plan France très haut débit | 1,5 M€ | 19,8 M€ | 14,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
-Climat (atténuation)
-
-Climat (adaptation)
-
-Biodiversité
-
-Pollutions
-
-Déchets
-
-Dépenses fiscales Exec 24 LFI 25 PLF 26
-
-Eau
-
-Classification
-
-Transports 0,0 M€ 0,0 M€ 0,0 M€
-
-Programme 134 : Développement des entreprises et régulations
-
-Déduction exceptionnelle en faveur des simulateurs
-
-ε ε ε ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-d'apprentissage de la conduite
+<!-- tableau id=p098-t071 pages=97-98 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 0,0 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
+| › Programme 134 : Développement des entreprises et régulations |  |  |  |  |  |  |  |  |  |  |
+| ›› Déduction exceptionnelle en faveur des simulateurs d'apprentissage de la conduite | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Bâtiments | 7,0 M€ | 9,0 M€ | 3,0 M€ |  |  |  |  |  |  |  |
+| › Programme 134 : Développement des entreprises et régulations |  |  |  |  |  |  |  |  |  |  |
+| ›› Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire | 4,0 M€ | 6,0 M€ | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux dont la surface d’habitation représente au moins 75% ou à y construire de tels locaux dans un délai de 4 ans, ou un délai de 6 ans s’agissant des programmes immobiliers les plus importants. Une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur. | 3,0 M€ | 3,0 M€ | 3,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Industrie | 4,0 M€ | 143,0 M€ | 143,0 M€ |  |  |  |  |  |  |  |
+| › Programme 134 : Développement des entreprises et régulations |  |  |  |  |  |  |  |  |  |  |
+| ›› Déduction exceptionnelle en faveur de l’investissement des entreprises utilisatrices d’engins fonctionnant au GNR dans l’acquisition de matériels fonctionnant avec des carburants alternatifs | 4,0 M€ | 3,0 M€ | 3,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Crédit d'impôt au titre des investissements dans l'industrie verte (C3IV) | 0,0 M€ | 140,0 M€ | 140,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+<!-- /tableau -->
 
 <!-- p. 98 -->
-
-<!-- tableau id=p098-t071 pages=98 -->
-| Bâtiments 7,0 M€ 9,0 M€ 3,0 M€ Programme 134 : Développement des entreprises et régulations Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage 4,0 M€ 6,0 M€ - tertiaire Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux dont la surface d’habitation représente au 3,0 M€ 3,0 M€ 3,0 M€ moins 75% ou à y construire de tels locaux dans un délai de 4 ans, ou un délai de 6 ans s’agissant des programmes immobiliers les plus importants. Une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur. Industrie 4,0 M€ 143,0 M€ 143,0 M€ |
-| --- |
-| Industrie |
-<!-- /tableau -->
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
-
-⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable
 
 <!-- p. 99 -->
 
@@ -2522,37 +2288,29 @@ P114 : Appels en garantie de l'État (crédits évaluatifs) ; P117 : Charge de l
 
 P369 : Amortissement de la dette de l'Etat liée à la covid-19
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p099-f01 pages=99 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
-
-Favorables : –
-
-2 % 1 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 1,10 Md€
-
-Non cotés : –
-
-Dépenses fiscales :
-
-Favorables : 0,20 Md€
-
-Mixtes : –
-
-Défavorables : 0,06 Md€
-
-Neutres : 6,66 Md€
-
-Non cotées : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 1,10 Md€ |
+| › Non cotés | – |
+| Dépenses fiscales |  |
+| › Favorables | 0,20 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,06 Md€ |
+| › Neutres | 6,66 Md€ |
+| › Non cotées | – |
+| Favorables | 2 % |
+| Défavorables | 1 % |
+| Neutres | 97 % |
+<!-- /figure -->
 
 L’impact sur l’environnement des dépenses rattachées à la mission « Engagements financiers de l’État » est très majoritairement neutre. C’est le cas des dépenses budgétaires liées aux primes sur les produits d’épargne-logement : le plan d’épargne logement (PEL) et compte épargne logement (CEL) (96 M€ en PLF 2026).
-
-[^97]: 97 %
 
 <!-- p. 100 -->
 
@@ -2577,21 +2335,20 @@ Les dépenses fiscales associées aux exonérations d’intérêt sur ces trois 
 <!-- tableau id=p101-t099 pages=101 -->
 - **Titre** : Détail des classifications environnementales
 
-| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- | --- |
-| Bâtiments | 308,1 M€ | 340,3 M€ | 258,7 M€ |  |  |
-| Programme 145 : Épargne |  |  |  |  |  |
-| › Exonération des intérêts des livrets A - part favorable 10% | 95,0 M€ | 104,5 M€ | 79,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Exonération des intérêts des livrets A - part défavorable 5% | 47,5 M€ | 52,3 M€ | 39,7 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
-| ››› Exonération des intérêts des livrets bleus - part favorable 10% | 8,0 M€ | 8,5 M€ | 6,2 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›››› Exonération des intérêts des livrets bleus - part défavorable 5% | 4,0 M€ | 4,3 M€ | 3,1 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
-| ››››› Exonération des intérêts des livrets de développement durable - part favorable 35% | 134,4 M€ | 149,5 M€ | 114,1 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›››› Exonération des intérêts des livrets de développement durable - part défavorable 5% | 19,2 M€ | 21,4 M€ | 16,3 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
-| ›› Autres | 0,0 M€ | 0,0 M€ | 0,0 M€ |  |  |
-| Programme 145 : Épargne |  |  |  |  |  |
-| › Exonération d’impôt sur le revenu des dividendes capitalisés sur un plan d’épargne avenir climat (PEAC) | 0,0 M€ | nc | nc | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| Exonération d’impôt sur le revenu des gains de cession de |  |  |  |  |  |
-| › valeurs mobilières réalisés dans le cadre d’un plan d’épargne avenir climat (PEAC) | 0,0 M€ | nc | nc | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 308,1 M€ | 340,3 M€ | 258,7 M€ |  |  |  |  |  |  |  |
+| › Programme 145 : Épargne |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération des intérêts des livrets A - part favorable 10% | 95,0 M€ | 104,5 M€ | 79,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération des intérêts des livrets A - part défavorable 5% | 47,5 M€ | 52,3 M€ | 39,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Exonération des intérêts des livrets bleus - part favorable 10% | 8,0 M€ | 8,5 M€ | 6,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération des intérêts des livrets bleus - part défavorable 5% | 4,0 M€ | 4,3 M€ | 3,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Exonération des intérêts des livrets de développement durable - part favorable 35% | 134,4 M€ | 149,5 M€ | 114,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération des intérêts des livrets de développement durable - part défavorable 5% | 19,2 M€ | 21,4 M€ | 16,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Autres | 0,0 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
+| › Programme 145 : Épargne |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération d’impôt sur le revenu des dividendes capitalisés sur un plan d’épargne avenir climat (PEAC) | 0,0 M€ | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Exonération d’impôt sur le revenu des gains de cession de valeurs mobilières réalisés dans le cadre d’un plan d’épargne avenir climat (PEAC) | 0,0 M€ | nc | nc | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 102 -->
@@ -2614,49 +2371,47 @@ P139 : Enseignement privé du premier et du second degrés ; P140 : Enseignement
 
 ; P141 : Enseignement scolaire public du second degré ; P143 : Enseignement technique agricole ; P214 : Soutien de la politique de l'éducation nationale ; P230 : Vie de l'élève
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p102-f01 pages=102 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,10 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,00 Md€ |
+| › Neutres | 63,56 Md€ |
+| › Non cotés | 0,83 Md€ |
+| Favorables | 0 % |
+| Défavorables | 0 % |
+| Neutres | 99 % |
+| Non cotés | 1 % |
+<!-- /figure -->
 
-Favorables : 0,10 Md€
+La quasi-totalité des crédits de cette mission a été cotée neutre car la majorité des crédits relatifs à l’éducation sont considérés comme n’ayant pas d’impact significatif direct sur l’environnement (ex. crédits finançant les bourses scolaires ou autres crédits pédagogiques).
 
-0 % 0 %
-
-1 %
-
-Mixtes : –
-
-Défavorables : 0,00 Md€
-
-Neutres : 63,56 Md€
-
-Non cotés : 0,83 Md€
-
-##### La quasi-totalité des crédits de cette mission a été cotée neutre car la majorité des crédits relatifs à l’éducation sont considérés comme n’ayant pas d’impact significatif direct sur l’environnement (ex. crédits finançant les bourses scolaires ou autres crédits pédagogiques).
-
-##### Certaines cotations favorables ou défavorables ont tout de même été appliquées dans le secteur des mobilités et du numérique au sein du programme 214.
-
-[^99]: 99 %
+Certaines cotations favorables ou défavorables ont tout de même été appliquées dans le secteur des mobilités et du numérique au sein du programme 214.
 
 <!-- p. 103 -->
 
 C’est notamment le cas des crédits couvrant les subventions de l’État allouées aux familles en vue de la prise en charge partielle des transports scolaires de 18 723 élèves en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna (3 M€). Cotée favorablement dans les éditions précédentes, cette mesure de soutien des politiques éducatives fait désormais l’objet d’une cotation différenciée à l’aide de quotes-parts suivant les différents modes de transport qu’elle finance (terrestre, aérien et maritime). Les cotations usuelles pour ces moyens de transport ont été reprises.
 
-##### Dans le domaine du numérique, 94 M€ ont été cotés favorablement car ces crédits permettent d’améliorer la gestion des données des administrations et de diminuer l’impact environnemental de leurs systèmes d’informations et applicatifs.
+Dans le domaine du numérique, 94 M€ ont été cotés favorablement car ces crédits permettent d’améliorer la gestion des données des administrations et de diminuer l’impact environnemental de leurs systèmes d’informations et applicatifs.
 
 <!-- tableau id=p103-t267 pages=103 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Transports | 3,4 M€ 3,3 M€ 3,3 M€ |  |
-| Programme 214 : Soutien de la politique de l'éducation nationale |  |  |
-| › Transports scolaires - terrestre | 1,4 M€ 1,4 M€ 1,4 M€ 1,0 M€ 1,0 M€ 1,0 M€ 0,9 M€ 0,9 M€ 0,9 M€ 105,2 M€ 89,1 M€ 93,8 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Transports scolaires - aérien Transports scolaires - maritime |  |  |
-| ›› Autres |  |  |
-| Programme 214 : Soutien de la politique de l'éducation nationale |  |  |
-| › Logistique et système d'information (hors personnel) - services applicatifs | 57,3 M€ 46,1 M€ 50,0 M€ 47,8 M€ 43,0 M€ 43,8 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Logistique et système d'information (hors personnel) - services infrastructures |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 3,4 M€ | 3,3 M€ | 3,3 M€ |  |  |  |  |  |  |  |
+| › Programme 214 : Soutien de la politique de l'éducation nationale |  |  |  |  |  |  |  |  |  |  |
+| ›› Transports scolaires - terrestre | 1,4 M€ | 1,4 M€ | 1,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transports scolaires - aérien | 1,0 M€ | 1,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Transports scolaires - maritime | 0,9 M€ | 0,9 M€ | 0,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Autres | 105,2 M€ | 89,1 M€ | 93,8 M€ |  |  |  |  |  |  |  |
+| › Programme 214 : Soutien de la politique de l'éducation nationale |  |  |  |  |  |  |  |  |  |  |
+| ›› Logistique et système d'information (hors personnel) - services applicatifs | 57,3 M€ | 46,1 M€ | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Logistique et système d'information (hors personnel) - services infrastructures | 47,8 M€ | 43,0 M€ | 43,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -2679,27 +2434,24 @@ Dépenses fiscales : 0,00 Md€
 
 P793 : Électrification rurale ; P794 : Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p104-f01 pages=104 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,33 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,03 Md€ |
+| › Non cotés | – |
+| Favorables | 91 % |
+| Neutres | 9 % |
+<!-- /figure -->
 
-Favorables : 0,33 Md€
-
-9 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 0,03 Md€
-
-Non cotés : –
-
-##### La quasi-totalité des crédits du compte d’affectation spéciale relatif au financement des aides aux collectivités pour l’électrification rurale (CAS Facé) a été cotée favorablement, pour un total de 333 M€.
+La quasi-totalité des crédits du compte d’affectation spéciale relatif au financement des aides aux collectivités pour l’électrification rurale (CAS Facé) a été cotée favorablement, pour un total de 333 M€.
 
 Au sein du programme 793 « Électrification rurale », 330 M€ de crédits de paiement ont été cotés favorablement sur l’axe « Adaptation climat » : les travaux de renforcement et de sécurisation des réseaux contribuent par exemple à rendre ces derniers plus résilients face aux conséquences du changement climatique (intempéries, inondations etc.).
-
-[^91]: 91 %
 
 <!-- p. 105 -->
 
@@ -2708,12 +2460,23 @@ L’ensemble du programme 794 « Opérations de maîtrise de la demande d'élect
 <!-- tableau id=p105-t209 pages=105 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Énergie | 330,9 M€ 334,6 M€ 332,6 M€ |  |
-| Programme 793 : Électrification rurale |  |  |
-| › Renforcement des réseaux | 176,2 M€ 192,3 M€ 179,4 M€ 46,2 M€ 46,2 M€ 42,0 M€ 2,2 M€ 0,0 M€ 0,0 M€ 5,8 M€ 0,0 M€ 0,0 M€ 0,5 M€ 0,1 M€ 0,2 M€ 12,5 M€ 3,0 M€ 18,0 M€ 81,6 M€ 90,0 M€ 90,0 M€ 0,3 M€ 0,3 M€ 0,5 M€ 0,8 M€ 0,5 M€ 0,5 M€ 0,0 M€ 0,1 M€ 0,5 M€ 4,8 M€ 2,0 M€ 1,0 M€ 0,0 M€ 0,1 M€ 0,5 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Enfouissement et pose en façade Sécurisation des fils nus (hors faible section) Sécurisation des fils nus de faible section Déclaration d'utilité publique (Très haute tension) Intempéries Sécurisation de fils nus Programme 794 : Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Sites isolés Installations de proximité en zone non interconnectée Maîtrise de la demande d'énergie Transition énergétique Appel à projets innovants |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 330,9 M€ | 334,6 M€ | 332,6 M€ |  |  |  |  |  |  |  |
+| › Programme 793 : Électrification rurale |  |  |  |  |  |  |  |  |  |  |
+| ›› Renforcement des réseaux | 176,2 M€ | 192,3 M€ | 179,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Enfouissement et pose en façade | 46,2 M€ | 46,2 M€ | 42,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Sécurisation des fils nus (hors faible section) | 2,2 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Sécurisation des fils nus de faible section | 5,8 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Déclaration d'utilité publique (Très haute tension) | 0,5 M€ | 0,1 M€ | 0,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Intempéries | 12,5 M€ | 3,0 M€ | 18,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Sécurisation de fils nus | 81,6 M€ | 90,0 M€ | 90,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 794 : Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |  |  |  |
+| ›› Sites isolés | 0,3 M€ | 0,3 M€ | 0,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Installations de proximité en zone non interconnectée | 0,8 M€ | 0,5 M€ | 0,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Maîtrise de la demande d'énergie | 0,0 M€ | 0,1 M€ | 0,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Transition énergétique | 4,8 M€ | 2,0 M€ | 1,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Appel à projets innovants | 0,0 M€ | 0,1 M€ | 0,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -2734,41 +2497,38 @@ Dépenses fiscales : 0,00 Md€
 
 P721 : Contribution des cessions immobilières au désendettement de l'État ; P723 : Opérations immobilières et entretien des bâtiments de l'État
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p106-f01 pages=106 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
-
-Favorables : 0,24 Md€
-
-Mixtes : –
-
-25 %
-
-Défavorables : –
-
-Neutres : 0,08 Md€
-
-Non cotés : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,24 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,08 Md€ |
+| › Non cotés | – |
+| Favorables | 75 % |
+| Neutres | 25 % |
+<!-- /figure -->
 
 Une partie des dépenses de la mission « Gestion du patrimoine immobilier de l’État » (242 M€ en PLF 2026) sont cotées favorablement sur les axes « Atténuation climat » et « Adaptation climat ». Les travaux structurants, qui permettent de requalifier un bâtiment existant en lui apportant une modification structurelle (rénovation, avec un changement possible de destination de l'immeuble), et les travaux de gros entretien (permettant d’assurer la pérennité d’un bâtiment sur le long terme) sont deux dépenses de réhabilitation/rénovation qui permettent de réduire la dépendance aux énergies fossiles et d’améliorer la performance environnementale du parc immobilier de l’État.
 
-[^75]: 75 %
-
 <!-- p. 107 -->
 
-##### L’amélioration de l’isolation des bâtiments contribue également à une meilleure adaptation des bâtiments aux épisodes de canicules ou de grands froids, dont le risque et la fréquence sont augmentés du fait du dérèglement climatique.
+L’amélioration de l’isolation des bâtiments contribue également à une meilleure adaptation des bâtiments aux épisodes de canicules ou de grands froids, dont le risque et la fréquence sont augmentés du fait du dérèglement climatique.
 
 Les quatre autres axes sont cotés neutres. Il n’y a en effet pas d’impact défavorable significatif sur l’axe « Biodiversité », car ces travaux ne sont pas à l’origine de nouvelles constructions génératrices d’artificialisation des sols. La cotation neutre sur les axes « Déchets » a été retenue au regard de l’équilibre entre la production de déchets pour les travaux, et les améliorations permises par ces travaux sur le bâti (consommation d’énergie, utilisation de matériaux plus écologiques). La labellisation d'un projet immobilier de travaux structurants financé sur le programme 723 implique spécifiquement la prise en compte d’enjeux liés à la transition écologique parmi les critères essentiels de sa validation. Les travaux de gros entretien sont par ailleurs également réalisés dans une optique de conditionnement à des pratiques plus écologiques : la direction de l'immobilier de l'État oriente les porteurs de projets vers l'utilisation de solutions économes en consommation d'énergie ou de recours à des matériaux durables.
 
 <!-- tableau id=p107-t319 pages=107 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Bâtiments 223,2 M€ 239,7 M€ 241,5 M€ |
-| --- |
-| Bâtiments |
-| Programme 723 : Opérations immobilières et entretien des bâtiments de l'État Opérations structurantes et cessions - rénovation énergétique 142,3 M€ 99,7 M€ 161,5 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable et rationalisation Gros entretien, réhabilitation, mise en conformité et remise 80,8 M€ 140,0 M€ 80,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable en état - rénovation énergétique |
-| Opérations structurantes et cessions - rénovation énergétique et rationalisation |
-| Gros entretien, réhabilitation, mise en conformité et remise en état - rénovation énergétique |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 223,2 M€ | 239,7 M€ | 241,5 M€ |  |  |  |  |  |  |  |
+| › Programme 723 : Opérations immobilières et entretien des bâtiments de l'État |  |  |  |  |  |  |  |  |  |  |
+| ›› Opérations structurantes et cessions - rénovation énergétique et rationalisation | 142,3 M€ | 99,7 M€ | 161,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Gros entretien, réhabilitation, mise en conformité et remise en état - rénovation énergétique | 80,8 M€ | 140,0 M€ | 80,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -2793,29 +2553,25 @@ P423 : Accélération de la modernisation des entreprises ; P424 : Financement d
 
 P425 : Financement structurel des écosystèmes d’innovation
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p108-f01 pages=108 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires :
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 1,93 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 2,66 Md€ |
+| › Non cotés | 0,91 Md€ |
+| Favorables | 35 % |
+| Neutres | 48 % |
+| Non cotés | 17 % |
+<!-- /figure -->
 
-Favorables : 1,93 Md€
-
-Mixtes : –
-
-17 %
-
-Défavorables : –
-
-35 %
-
-Neutres : 2,66 Md€
-
-Non cotés : 0,91 Md€
-
-##### En 2026, les crédits de la mission « Investir pour la France de 2030 » financent à hauteur de 1,93 Md€ des projets cotés comme favorables à l’environnement et la transition écologique au titre du PIA 3 et de France 2030 (intégrant désormais le PIA 4).
+En 2026, les crédits de la mission « Investir pour la France de 2030 » financent à hauteur de 1,93 Md€ des projets cotés comme favorables à l’environnement et la transition écologique au titre du PIA 3 et de France 2030 (intégrant désormais le PIA 4).
 
 S’agissant du PIA 3, sur le programme 421, les programmes prioritaires de recherche (7,8 M€, après application d’une quote-part de 25 % à l’enveloppe totale de 31 M€ en PLF 2026) ont été cotés comme ayant un impact favorable sur l’environnement en tant qu’ils financent des appels à projets à l’image de « Un océan de solutions », visant à promouvoir la recherche sur les espaces maritimes qui constituent des lieux stratégiques pour la transition.
-
-[^48]: 48 %
 
 <!-- p. 109 -->
 
@@ -2825,44 +2581,41 @@ S’agissant de France 2030, incluant le PIA 4, la cotation des crédits pour le
 
 Les autres crédits budgétaires prévus au titre du PIA 3, du PIA 4 et de France 2030 sont considérés neutres ou non cotés en vertu de la méthodologie du budget vert (ex : appels à projets non cotés liés aux stratégies d’accélération dans le domaine du numérique : intelligence artificielle, cybersécurité, quantique, ou encore 5G).
 
-<!-- tableau id=p109-t487 pages=109 -->
+<!-- tableau id=p109-t487 pages=109-110 -->
 - **Titre** : Détail des classifications environnementales
 
-| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- | --- |
-| Industrie | 2 368,0 M€ | 2 585,4 M€ | 1 928,4 M€ |  |  |
-| Programme 421 : Soutien des progrès de l'enseignement et de la recherche |  |  |  |  |  |
-| › Programmes prioritaires de recherche - part favorable 25% | 16,5 M€ | 10,0 M€ | 7,8 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›› Programme 422 : Valorisation de la recherche Démonstrateurs et territoires d'innovation de grande ambition - Volet Ademe | 10,0 M€ | 50,0 M€ | 4,8 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ››› Démonstrateurs et territoires d'innovation de grande ambition - CDC favorable | 25,0 M€ | 25,0 M€ | 0,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
-| ›››› Accélération du développement des écosystèmes d'innovation performants - ADEME | 0,0 M€ 108 | 2,0 M€ | 2,5 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Industrie | 2 368,0 M€ | 2 585,4 M€ | 1 928,4 M€ |  |  |  |  |  |  |  |
+| › Programme 421 : Soutien des progrès de l'enseignement et de la recherche |  |  |  |  |  |  |  |  |  |  |
+| ›› Programmes prioritaires de recherche - part favorable 25% | 16,5 M€ | 10,0 M€ | 7,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 422 : Valorisation de la recherche |  |  |  |  |  |  |  |  |  |  |
+| ›› Démonstrateurs et territoires d'innovation de grande ambition - Volet Ademe | 10,0 M€ | 50,0 M€ | 4,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Démonstrateurs et territoires d'innovation de grande ambition - CDC favorable | 25,0 M€ | 25,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Accélération du développement des écosystèmes d'innovation performants - ADEME | 0,0 M€ | 2,0 M€ | 2,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 424 : Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |  |
+| ›› Programmes et équipements prioritaires de recherche ANR favorable | 22,2 M€ | 4,5 M€ | 97,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Maturation de technologies, R&D, valorisation de la recherche - ADEME | 6,0 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Maturation de technologies, R&D, valorisation de la recherche - ANR favorable | 127,2 M€ | 30,3 M€ | 126,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Maturation de technologies, R&D, valorisation de la recherche - BPI favorable | 119,6 M€ | 23,0 M€ | 41,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Démonstration en conditions réelles, amorçage et premières commerciales - CDC favorable | 135,3 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Démonstration en conditions réelles, amorçage et premières commerciales - DGAC favorable | 210,0 M€ | 320,0 M€ | 277,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Démonstration en conditions réelles, amorçage et premières commerciales - ADEME | 150,0 M€ | 100,0 M€ | 270,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Démonstration en conditions réelles, amorçage et premières commerciales - BPI favorable | 133,5 M€ | 79,1 M€ | 85,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien au déploiement - BPI favorable | 306,6 M€ | 239,3 M€ | 304,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien au déploiement - ADEME | 87,0 M€ | 40,0 M€ | 10,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien au déploiement - CDC favorable | 69,7 M€ | 15,5 M€ | 132,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien au déploiement - ANR favorable | 29,5 M€ | 3,0 M€ | 26,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Accélération de la croissance - Ademe Invest | 0,0 M€ | 0,0 M€ | 75,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Accélération de la croissance - BPI (fonds propres) - favorable | 94,6 M€ | 378,4 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Industrialisation et déploiement - BPI favorable | 373,0 M€ | 337,8 M€ | 179,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Industrialisation et déploiement - ADEME | 346,0 M€ | 825,0 M€ | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| › Programme 425 : Financement structurel des écosystèmes d’innovation |  |  |  |  |  |  |  |  |  |  |
+| ›› Aides à l'innovation « bottom-up » - BPI favorable | 18,6 M€ | 16,9 M€ | 153,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Aides à l’innovation « bottom-up » (fonds propres) - CDC favorable | 87,8 M€ | 85,6 M€ | 85,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 110 -->
-
-<!-- tableau id=p110-t084 pages=110 -->
-| Programme 424 : Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programmes et équipements prioritaires de recherche ANR favorable | 22,2 M€ | 4,5 M€ | 97,5 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| › Maturation de technologies, R&D, valorisation de la recherche - ADEME | 6,0 M€ | 0,0 M€ | 0,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Maturation de technologies, R&D, valorisation de la recherche - ANR favorable | 127,2 M€ | 30,3 M€ | 126,6 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Maturation de technologies, R&D, valorisation de la recherche - BPI favorable | 119,6 M€ | 23,0 M€ | 41,1 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Démonstration en conditions réelles, amorçage et premières commerciales - CDC favorable | 135,3 M€ | 0,0 M€ | 0,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Démonstration en conditions réelles, amorçage et premières commerciales - DGAC favorable | 210,0 M€ | 320,0 M€ | 277,2 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Démonstration en conditions réelles, amorçage et premières commerciales - ADEME | 150,0 M€ | 100,0 M€ | 270,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Démonstration en conditions réelles, amorçage et premières commerciales - BPI favorable | 133,5 M€ | 79,1 M€ | 85,1 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Soutien au déploiement - BPI favorable | 306,6 M€ | 239,3 M€ | 304,8 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Soutien au déploiement - ADEME | 87,0 M€ | 40,0 M€ | 10,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Soutien au déploiement - CDC favorable | 69,7 M€ | 15,5 M€ | 132,1 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Soutien au déploiement - ANR favorable | 29,5 M€ | 3,0 M€ | 26,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ››› Accélération de la croissance - Ademe Invest | 0,0 M€ | 0,0 M€ | 75,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Accélération de la croissance - BPI (fonds propres) - favorable | 94,6 M€ | 378,4 M€ | 0,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Industrialisation et déploiement - BPI favorable | 373,0 M€ | 337,8 M€ | 179,6 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›››› Industrialisation et déploiement - ADEME | 346,0 M€ | 825,0 M€ | 50,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| Programme 425 : Financement structurel des écosystèmes d’innovation |  |  |  |  |  |  |  |  |  |
-| › Aides à l'innovation « bottom-up » - BPI favorable | 18,6 M€ | 16,9 M€ | 153,2 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-| ›› Aides à l’innovation « bottom-up » (fonds propres) - CDC favorable | 87,8 M€ | 85,6 M€ | 85,0 M€ ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
-<!-- /tableau -->
 
 <!-- p. 111 -->
 
@@ -2882,33 +2635,28 @@ Dépenses fiscales : 0,86 Md€
 
 P180 : Presse et médias ; P334 : Livre et industries culturelles
 
-<!-- tableau id=p111-t369 pages=111 -->
+<!-- figure id=p111-f01 pages=111 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires et taxes affectées : |
-<!-- /tableau -->
-
-Favorables : 0,02 Md€
-
-1 %6 %
-
-1 %
-
-Mixtes : –
-
-Défavorables : 0,10 Md€
-
-Neutres : 0,63 Md€
-
-Non cotés : 0,02 Md€
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 0,02 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,10 Md€ |
+| › Neutres | 0,63 Md€ |
+| › Non cotés | 0,02 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,86 Md€ |
+| › Non cotées | – |
+| Favorables | 1 % |
+| Défavorables | 6 % |
+| Neutres | 91 % |
+| Non cotés | 1 % |
+<!-- /figure -->
 
 <!-- tableau id=p111-t557 pages=111 -->
 - **Titre** : Défavorables : –
@@ -2921,15 +2669,13 @@ Mixtes : –
 
 Les crédits rattachés à la mission « Médias, livre et industries culturelles » sont très majoritairement cotés neutres, exception faite de certaines aides à la presse qui représentent un total de 118,1 M€ en PLF 2026. Les aides de nature fiscale, les principales étant la TVA super-réduite à 2,10 % (62 M€) pour la presse (papier ou numérique) et la TVA à 10 % pour les abonnements à des services de télévision (175 M€), ont été considérées comme neutres.
 
-##### Au sein du programme P180 « Presse et Médias », les aides à la presse recouvrent à la fois des aides à la modernisation (24 M€), des aides au pluralisme (23 M€) et des aides à la diffusion (130 M€).
-
-[^91]: 91 %
+Au sein du programme P180 « Presse et Médias », les aides à la presse recouvrent à la fois des aides à la modernisation (24 M€), des aides au pluralisme (23 M€) et des aides à la diffusion (130 M€).
 
 <!-- p. 112 -->
 
 Les aides à la modernisation, qui avaient jusqu’à présent une quote-part défavorable, sont désormais non cotées. La quote-part défavorable était relative aux dépenses d’aide à la distribution de la presse quotidienne nationale d’information politique et générale vendue au numéro, cotées défavorablement car finançant la livraison d’exemplaires via des modes de transport carbonés. Ces dépenses sont maintenant basculées dans les aides à la diffusion. Les aides à la modernisation concernent désormais principalement la transition au numérique, la monétisation de l’information, le big data ou l’informatisation des points de vente presse. Elles forment un soutien au développement du numérique dont l’impact environnemental n’est pas encore consensuel et sont donc non-cotées.
 
-##### Les aides au pluralisme restent cotées neutres.
+Les aides au pluralisme restent cotées neutres.
 
 En ce qui concerne les aides à la diffusion, de nouvelles données nous permettent de mettre à jour la quote-part favorable pour le transport bas-carbone. La Poste précise notamment que 32 % des kilomètres parcourus sont faits avec des véhicules bas carbone biogaz ou électrique, ou à vélo. Une quote-part favorable de 32 % a donc été attribuée à l’aide au transport postal de la presse. Le reste de ces aides à la diffusion (hors exonérations de charges patronales pour les salariés des sociétés de portage de presse : 11,6 M€) est coté défavorablement car elles représentent des aides directes à l’acheminement des exemplaires papiers au domicile des abonnés, par voie postale ou par portage ainsi que la distribution d’exemplaires aux marchands de journaux. L’aide à l’exemplaire porté ne présente pas de conditionnalités écologiques particulières portant sur les flottes de véhicules utilisés, elle subventionne ainsi le transport et la livraison par camion/camionnette, qui est source d’émissions de CO2 et de polluants atmosphériques (NOx, PM) du fait de leur motorisation diesel encore prédominante (au moins sur le segment longue distance de l’acheminement) et demeure donc cotée défavorablement sur les axes « Atténuation climat » et « Pollutions ».
 
@@ -2944,11 +2690,16 @@ Enfin, le ministère de la culture initie un travail de consultation auprès des
 <!-- tableau id=p113-t095 pages=113 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Transports 22,7 M€ 21,2 M€ 19,8 M€ Programme 180 : Presse et médias Aides à la diffusion - aide au transport postal de la presse - 22,7 M€ 21,2 M€ 19,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable transports décarbonés | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Transports 22,7 M€ 21,2 M€ 19,8 M€ Programme 180 : Presse et médias Aides à la diffusion - aide au transport postal de la presse - 22,7 M€ 21,2 M€ 19,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable transports décarbonés |
-| --- | --- |
-| Autres | 113,2 M€ 96,9 M€ 98,4 M€ |
-| Programme 180 : Presse et médias Aides à la diffusion - aide au transport postal de la presse - 47,5 M€ 44,3 M€ 41,3 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable transport thermique Aide à la diffusion - distribution de la presse quotidienne 28,2 M€ 18,9 M€ 23,4 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable nationale vendue au numéro Aides à la diffusion - aide au portage de la presse 37,6 M€ 33,7 M€ 33,7 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable |  |
-| Aide à la diffusion - distribution de la presse quotidienne nationale vendue au numéro Aides à la diffusion - aide au portage de la presse |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 22,7 M€ | 21,2 M€ | 19,8 M€ |  |  |  |  |  |  |  |
+| › Programme 180 : Presse et médias |  |  |  |  |  |  |  |  |  |  |
+| ›› Aides à la diffusion - aide au transport postal de la presse - transports décarbonés | 22,7 M€ | 21,2 M€ | 19,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Autres | 113,2 M€ | 96,9 M€ | 98,4 M€ |  |  |  |  |  |  |  |
+| › Programme 180 : Presse et médias |  |  |  |  |  |  |  |  |  |  |
+| ›› Aides à la diffusion - aide au transport postal de la presse - transport thermique | 47,5 M€ | 44,3 M€ | 41,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Aide à la diffusion - distribution de la presse quotidienne nationale vendue au numéro | 28,2 M€ | 18,9 M€ | 23,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Aides à la diffusion - aide au portage de la presse | 37,6 M€ | 33,7 M€ | 33,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
 
 <!-- p. 114 -->
@@ -2969,43 +2720,35 @@ Dépenses fiscales : 0,00 Md€
 
 P158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ; P169 : Liens entre la Nation et son armée
 
-<!-- tableau id=p114-t388 pages=114 -->
+<!-- figure id=p114-f01 pages=114 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,00 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 1,74 Md€ |
+| › Non cotés | – |
+| Favorables | 0 % |
+| Neutres | 100 % |
+<!-- /figure -->
 
-Favorables : 0,00 Md€
-
-0 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 1,74 Md€
-
-Non cotés : –
-
-##### La quasi-totalité des crédits de la mission « Monde combattant, mémoire et liens avec la Nation » n'ont pas d'impact significatif sur l'environnement.
+La quasi-totalité des crédits de la mission « Monde combattant, mémoire et liens avec la Nation » n'ont pas d'impact significatif sur l'environnement.
 
 Une part de la mission se voit néanmoins attribuer une cotation favorable en ce qu'elle favorise l'utilisation du transport ferroviaire. Il s'agit de la prise en charge par l'État des réductions sur les tarifs du réseau ferroviaire accordées aux personnes invalides. Cette dépense est cotée favorablement sur les axes « atténuation » et « pollutions » car elle soutient le moyen de transport le plus décarboné et le moins émetteur de polluants atmosphériques.
-
-[^100]: 100 %
 
 <!-- p. 115 -->
 
 <!-- tableau id=p115-t095 pages=115 -->
 - **Titre** : Détail des classifications environnementales
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Crédits budgétaires | Exec 24 | LFI 25 | Climat (atténuation) Climat (adaptation) Biodiversité Pollutions Déchets Eau PLF 26 Classification |
-| › Transports | 2,4 M€ | 1,7 M€ | 2,8 M€ |
-| Programme 169 : Liens entre la Nation et son armée |  |  |  |
-| › Remboursement des réductions de transport accordées aux invalides | 2,4 M€ | 1,7 M€ | 2,8 M€ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 2,4 M€ | 1,7 M€ | 2,8 M€ |  |  |  |  |  |  |  |
+| › Programme 169 : Liens entre la Nation et son armée |  |  |  |  |  |  |  |  |  |  |
+| ›› Remboursement des réductions de transport accordées aux invalides | 2,4 M€ | 1,7 M€ | 2,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -3026,35 +2769,28 @@ Dépenses fiscales : 5,14 Md€
 
 P123 : Conditions de vie outre-mer ; P138 : Emploi outre-mer
 
-<!-- tableau id=p116-t367 pages=116 -->
+<!-- figure id=p116-f01 pages=116 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : 0,01 Md€
-
-0 %
-
-Mixtes : –
-
-8 %
-
-21 %
-
-Défavorables : 0,10 Md€
-
-Neutres : 1,99 Md€
-
-Non cotés : 0,67 Md€
-
-Dépenses fiscales :
-
-Favorables : 0,01 Md€
-
-Mixtes : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,01 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,10 Md€ |
+| › Neutres | 1,99 Md€ |
+| › Non cotés | 0,67 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 0,01 Md€ |
+| › Mixtes | – |
+| › Défavorables | 1,54 Md€ |
+| › Neutres | 3,59 Md€ |
+| › Non cotées | – |
+| Favorables | 0 % |
+| Défavorables | 21 % |
+| Neutres | 71 % |
+| Non cotés | 8 % |
+<!-- /figure -->
 
 <!-- tableau id=p116-t555 pages=116 -->
 - **Titre** : Défavorables : 1,54 Md€
@@ -3067,8 +2803,6 @@ Mixtes : –
 
 Les principaux dispositifs portés par la mission « Outre-mer » ayant des incidences négatives sur l’environnement sont des dépenses fiscales. Il s’agit notamment de l’application de la taxe spéciale de consommation au département de Mayotte et en Guadeloupe, Guyane, Martinique et à La Réunion, à la place de l’accise sur l’énergie, pour un coût estimé à 1,5 Md€ pour 2026. Ces exonérations désincitent à une moindre consommation de carburants par rapport à un contrefactuel d’absence de dépense fiscale et sont donc cotées défavorablement sur les axes « Atténuation climat » et « Pollutions ».
 
-[^71]: 71 %
-
 <!-- p. 117 -->
 
 Certains des crédits budgétaires de la mission Outre-mer ont également été cotés comme ayant une incidence négative sur l’environnement. C’est notamment le cas des dépenses de soutien aux déplacements entre la métropole et les territoires ultramarins (77 M€ en PLF pour 2026), au titre de la politique de continuité territoriale, qui favorisent les trajets longue distance en avion ou en bateau.
@@ -3080,43 +2814,41 @@ Dans cette sixième édition, les actions 123-06 Collectivités territoriales et
 <!-- tableau id=p117-t385 pages=117 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Transports 77,5 M€ 74,8 M€ 76,8 M€ Programme 123 : Conditions de vie outre-mer Continuité territoriale 77,5 M€ 74,8 M€ 76,8 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable |  |  |
-| Continuité territoriale |  |  |
-| › Bâtiments | 25,5 M€ 27,6 M€ 31,4 M€ |  |
-| Programme 123 : Conditions de vie outre-mer |  |  |
-| › Logement - part artificialisante 9,4 % | 16,2 M€ 17,5 M€ 19,9 M€ 9,3 M€ 10,1 M€ 11,5 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Logement - part rénovation énergétique 5,4 % |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 77,5 M€ | 74,8 M€ | 76,8 M€ |  |  |  |  |  |  |  |
+| › Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Continuité territoriale | 77,5 M€ | 74,8 M€ | 76,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Bâtiments | 25,5 M€ | 27,6 M€ | 31,4 M€ |  |  |  |  |  |  |  |
+| › Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Logement - part artificialisante 9,4 % | 16,2 M€ | 17,5 M€ | 19,9 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Logement - part rénovation énergétique 5,4 % | 9,3 M€ | 10,1 M€ | 11,5 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 118 -->
 
-<!-- tableau id=p118-t071 pages=118 -->
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification Agriculture 11,0 M€ 11,0 M€ 11,0 M€ Programme 123 : Conditions de vie outre-mer Exonération partielle des terres agricoles situées dans les 11,0 M€ 11,0 M€ 11,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable départements d'outre-mer Transports 1 516,0 M€ 1 516,0 M€ 1 521,0 M€ Programme 123 : Conditions de vie outre-mer Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes ε ε - ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable effectuant une croisière Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 1 466,0 M€ 1 466,0 M€ 1 466,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs Programme 138 : Emploi outre-mer Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à 50,0 M€ 50,0 M€ 55,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Défavorable La Réunion |
-| --- |
-| Favorable |
-| Défavorable |
-| Défavorable |
-| Défavorable |
+<!-- tableau id=p118-t071 pages=118-119 -->
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agriculture | 11,0 M€ | 11,0 M€ | 11,0 M€ |  |  |  |  |  |  |  |
+| › Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération partielle des terres agricoles situées dans les départements d'outre-mer | 11,0 M€ | 11,0 M€ | 11,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Transports | 1 516,0 M€ | 1 516,0 M€ | 1 521,0 M€ |  |  |  |  |  |  |  |
+| › Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière | ε | ε | - | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l'article 73 de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs | 1 466,0 M€ | 1 466,0 M€ | 1 466,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| › Programme 138 : Emploi outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération de certains produits et matières premières ainsi que des produits pétroliers en Guadeloupe, en Martinique et à La Réunion | 50,0 M€ | 50,0 M€ | 55,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| Bâtiments | 21,6 M€ | 20,0 M€ | 20,6 M€ |  |  |  |  |  |  |  |
+| › Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
+| ›› Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer - part artificialisante 20% | 4,2 M€ | 4,0 M€ | 4,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d’impôt sur les sociétés à raison des investissements productifs neufs et des investissements dans le secteur du logement intermédiaire et social réalisés dans les collectivités d’outre-mer et en Nouvelle-Calédonie - part artificialisante 20% | 6,2 M€ | 6,2 M€ | 6,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER - part artificialisante 20% | 8,2 M€ | 7,4 M€ | 7,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER OUTRE-MER - part artificialisante 20% | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie - part artificialisante 20% | 3,0 M€ | 2,4 M€ | 2,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
 
 <!-- p. 119 -->
-
-<!-- tableau id=p119-t089 pages=119 -->
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments | 21,6 M€ | 20,0 M€ | 20,6 M€ |  |  |  |  |  |  |  |
-| Programme 123 : Conditions de vie outre-mer |  |  |  |  |  |  |  |  |  |  |
-| › Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer - part artificialisante 20% | 4,2 M€ | 4,0 M€ | 4,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ›› Réduction d’impôt sur les sociétés à raison des investissements productifs neufs et des investissements dans le secteur du logement intermédiaire et social réalisés dans les collectivités d’outre-mer et en Nouvelle-Calédonie - part artificialisante 20% | 6,2 M€ | 6,2 M€ | 6,2 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| ››› Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER - part artificialisante 20% | 8,2 M€ | 7,4 M€ | 7,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| Réduction d'impôt sur le revenu en faveur des investissements |  |  |  |  |  |  |  |  |  |  |
-| › locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER OUTRE- | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-| MER - part artificialisante 20% |  |  |  |  |  |  |  |  |  |  |
-| Réduction d'impôt au titre des investissements effectués dans |  |  |  |  |  |  |  |  |  |  |
-| › le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie - part artificialisante 20% | 3,0 M€ | 2,4 M€ | 2,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
-<!-- /tableau -->
 
 <!-- p. 120 -->
 
@@ -3142,47 +2874,32 @@ P192 : Recherche et enseignement supérieur en matière économique et industrie
 
 P231 : Vie étudiante
 
-<!-- tableau id=p120-t488 pages=120 -->
+<!-- figure id=p120-f01 pages=120 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires et taxes affectées : |
-<!-- /tableau -->
-
-Favorables : 5,34 Md€
-
-Mixtes : –
-
-Défavorables : 0,52 Md€
-
-Neutres : 23,17 Md€
-
-Non cotés : 2,58 Md€
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 8,70 Md€
-
-Non cotées : –
-
-[^6]: 6 %
-
-[^13]: 13 %
-
-[^1]: 1 %
-
-[^79]: 79 %
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 5,34 Md€ |
+| › Mixtes | – |
+| › Défavorables | 0,52 Md€ |
+| › Neutres | 23,17 Md€ |
+| › Non cotés | 2,58 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 8,70 Md€ |
+| › Non cotées | – |
+| Favorables | 13 % |
+| Défavorables | 1 % |
+| Neutres | 79 % |
+| Non cotés | 6 % |
+<!-- /figure -->
 
 <!-- p. 121 -->
 
-##### Au sein de la mission « Recherche et enseignement supérieur », les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 5,3 Md€ en PLF 2026.
+Au sein de la mission « Recherche et enseignement supérieur », les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 5,3 Md€ en PLF 2026.
 
 Ainsi 3,2 Md€ sur le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » sont cotés favorablement, portés majoritairement par les crédits finançant les recherches scientifiques dans le domaine de l’énergie et de l’environnement, représentant respectivement 0,9 Md€ et 1,3 Md€. Celles-ci visent à développer les connaissances dans les domaines des technologies bas carbone, des énergies alternatives, d’une part ; et à apporter un appui aux politiques publiques et plans nationaux relatifs à l’environnement (adaptation au changement climatique, gestion de la biodiversité), d’autre part. Les crédits (1 Md€) dédiés à l’Agence nationale de la recherche (ANR) sont également cotés favorablement car elle finance majoritairement des projets de recherche orientés vers les objectifs de développement durable.
 
@@ -3227,10 +2944,11 @@ Enfin, 1,7 Md€ de crédits budgétaires et taxes affectées répartis au sein 
 <!-- p. 123 -->
 
 <!-- tableau id=p123-t076 pages=123 -->
-| Taxes affectées plafonnées Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- |
-| Énergie 240,0 M€ | 240,0 M€ | 175,0 M€ |  |  |
-| › Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Taxe sur les installations nucléaires de base - affectée au 240,0 M€ Commissariat à l'énergie atomique (CEA) | 240,0 M€ | 175,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
+| Taxes affectées plafonnées | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Énergie | 240,0 M€ | 240,0 M€ | 175,0 M€ |  |  |  |  |  |  |  |
+| › Programme 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables |  |  |  |  |  |  |  |  |  |  |
+| ›› Taxe sur les installations nucléaires de base - affectée au Commissariat à l'énergie atomique (CEA) | 240,0 M€ | 240,0 M€ | 175,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 124 -->
@@ -3251,50 +2969,46 @@ Dépenses fiscales : 0,00 Md€
 
 P119 : Concours financiers aux collectivités territoriales et à leurs groupements ; P122 : Concours spécifiques et administration
 
-<!-- tableau id=p124-t385 pages=124 -->
+<!-- figure id=p124-f01 pages=124 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,63 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | – |
+| › Non cotés | 3,30 Md€ |
+| Favorables | 16 % |
+| Non cotés | 84 % |
+<!-- /figure -->
 
-Favorables : 0,63 Md€
-
-Mixtes : –
-
-16 %
-
-Défavorables : –
-
-Neutres : –
-
-Non cotés : 3,30 Md€
-
-##### Au sein de la mission « Relations avec les collectivités territoriales », la grande majorité des actions, porteuses de dotations, sont « non cotées » en raison de la liberté d’emploi de ces crédits par les collectivités.
+Au sein de la mission « Relations avec les collectivités territoriales », la grande majorité des actions, porteuses de dotations, sont « non cotées » en raison de la liberté d’emploi de ces crédits par les collectivités.
 
 S’agissant des projets relatifs à la transition écologique, les subventions permettent de financer des projets en lien avec les mobilités (création de pistes cyclables, aménagement de voies vertes…), la rénovation énergétique des bâtiments publics ou encore le cadre de vie (aménagement de parcs et d’espaces verts, végétalisation des centres urbains, etc.). Les objectifs environnementaux visés étant multiples et différents selon les projets, une cotation favorable sur tous les axes est retenue par convention.
-
-[^84]: 84 %
 
 <!-- p. 125 -->
 
 En 2026, la création du fonds d’investissement pour les territoires (FIT) en lieu et place de la DSIL, de la DETR et de la DPV conduit à fixer une cible de 25 % des AE attribuées à des projets favorables à l’environnement, tenant compte des anciens objectifs de verdissement de la DETR (25 %), de la DSIL (35%) et de l’intégration au sein de ce fonds de la DPV, qui n’avait pas vocation à financer des projets favorables à l’environnement mais des actions inscrites dans les contrats de ville. La quote-part favorable appliquée ex ante sur les dotations intégrant le nouveau fonds correspond ainsi à un pourcentage de 25 % de l’enveloppe totale de ce fonds, soit 354 M€ d’AE et 377 M€ de CP en PLF 2026.
 
-##### La DSID conserve une cotation avec une quote-part favorable de 30 % (64 M€ d’AE et 50 M€ de CP), en cohérence avec les objectifs de financement de projets verts qui lui sont attribués.
+La DSID conserve une cotation avec une quote-part favorable de 30 % (64 M€ d’AE et 50 M€ de CP), en cohérence avec les objectifs de financement de projets verts qui lui sont attribués.
 
 Enfin, la dotation de soutien aux communes pour les aménités rurales, qui est stable par rapport à la LFI 2025 (110 M€ en PLF 2026), est cotée favorablement sur l’axe biodiversité car elle permet d’accompagner les communes qui font face à des charges résultant de leur appartenance à une zone protégée, au titre du dispositif « Natura 2000 », ou des parcs nationaux ou marins.
 
 <!-- tableau id=p125-t344 pages=125 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 100,0 M€ 110,0 M€ 110,0 M€ Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements Dotation de soutien aux communes pour la protection de la 100,0 M€ 110,0 M€ 110,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable biodiversité et pour la valorisation des aménités rurales | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 100,0 M€ 110,0 M€ 110,0 M€ Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements Dotation de soutien aux communes pour la protection de la 100,0 M€ 110,0 M€ 110,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable biodiversité et pour la valorisation des aménités rurales | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Ressources naturelles 100,0 M€ 110,0 M€ 110,0 M€ Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements Dotation de soutien aux communes pour la protection de la 100,0 M€ 110,0 M€ 110,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable biodiversité et pour la valorisation des aménités rurales |
-| --- | --- | --- |
-| Dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales |  |  |
-| › Collectivités | 478,7 M€ 542,2 M€ 522,3 M€ |  |
-| Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements |  |  |
-| › Soutien aux projets des communes et groupements de communes - FIT 25 % favorable | 336,5 M€ 377,4 M€ 377,3 M€ 37,4 M€ 50,3 M€ 50,0 M€ 104,9 M€ 114,4 M€ 95,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Soutien aux projets des départements et des régions - DSID 30% favorable Dotation de soutien à l'investissement local exceptionnelle |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ressources naturelles | 100,0 M€ | 110,0 M€ | 110,0 M€ |  |  |  |  |  |  |  |
+| › Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements |  |  |  |  |  |  |  |  |  |  |
+| ›› Dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales | 100,0 M€ | 110,0 M€ | 110,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Collectivités | 478,7 M€ | 542,2 M€ | 522,3 M€ |  |  |  |  |  |  |  |
+| › Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements |  |  |  |  |  |  |  |  |  |  |
+| ›› Soutien aux projets des communes et groupements de communes - FIT 25 % favorable | 336,5 M€ | 377,4 M€ | 377,3 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Soutien aux projets des départements et des régions - DSID 30% favorable | 37,4 M€ | 50,3 M€ | 50,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Dotation de soutien à l'investissement local exceptionnelle | 104,9 M€ | 114,4 M€ | 95,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -3319,41 +3033,28 @@ Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement
 
 Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR)
 
-<!-- tableau id=p126-t418 pages=126 -->
+<!-- figure id=p126-f01 pages=126 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires et taxes affectées : |
-<!-- /tableau -->
-
-Favorables : 0,03 Md€
-
-1 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 1,64 Md€
-
-Non cotés : –
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 0,71 Md€
-
-Non cotées : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | 0,03 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 1,64 Md€ |
+| › Non cotés | – |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,71 Md€ |
+| › Non cotées | – |
+| Favorables | 1 % |
+| Neutres | 99 % |
+<!-- /figure -->
 
 Au sein de la mission « Santé », dont l’impact est très majoritairement neutre sur l’environnement, les dépenses de prévention des risques liés à l’environnement à l’alimentation, rattachées au programme 204 « Prévention, sécurité sanitaire et offre de soins », ont été cotées comme favorables sur l’ensemble des axes environnementaux excepté le volet « Atténuation climat ». 28 M€ sont ainsi consacrés au financement d’actions conduites dans le cadre de différents plans et stratégies de l’État dans le domaine de la santé-environnement, principalement sous la forme de transferts vers des organismes spécifiques (ANSES, INRAE, Fredon France…) ou des collectivités territoriales.
-
-[^99]: 99 %
 
 <!-- p. 127 -->
 
@@ -3362,11 +3063,11 @@ C’est le cas des plans et stratégies suivants : plan national santé environn
 <!-- tableau id=p127-t287 pages=127 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Autres | 28,7 M€ 28,3 M€ 28,1 M€ |  |
-| Programme 204 : Prévention, sécurité sanitaire et offre de soins |  |  |
-| › Prévention des risques liés à l'environnement et à l'alimentation | 28,7 M€ 28,3 M€ 28,1 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres | 28,7 M€ | 28,3 M€ | 28,1 M€ |  |  |  |  |  |  |  |
+| › Programme 204 : Prévention, sécurité sanitaire et offre de soins |  |  |  |  |  |  |  |  |  |  |
+| ›› Prévention des risques liés à l'environnement et à l'alimentation | 28,7 M€ | 28,3 M€ | 28,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 128 -->
@@ -3387,33 +3088,27 @@ Dépenses fiscales : 0,11 Md€
 
 P152 : Gendarmerie nationale ; P161 : Sécurité civile ; P176 : Police nationale ; P207 : Sécurité et éducation routières
 
-<!-- tableau id=p128-t384 pages=128 -->
+<!-- figure id=p128-f01 pages=128 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : 0,57 Md€
-
-3 %
-
-Mixtes : –
-
-14 %
-
-Défavorables : –
-
-Neutres : 14,64 Md€
-
-Non cotés : 2,48 Md€
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,57 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 14,64 Md€ |
+| › Non cotés | 2,48 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,09 Md€ |
+| › Non cotées | 0,02 Md€ |
+| Favorables | 3 % |
+| Neutres | 83 % |
+| Non cotés | 14 % |
+<!-- /figure -->
 
 <!-- tableau id=p128-t572 pages=128 -->
 - **Titre** : Défavorables : –
@@ -3426,8 +3121,6 @@ Mixtes : –
 
 Au sein de la mission « Sécurités », les dépenses en faveur de la prévention et de la gestion de crises (action 11 du programme 161 « Sécurité civile »), qui représentent 62 M€ de CP en PLF pour 2026, ont un impact favorable sur l’ensemble des objectifs environnementaux. Ces crédits permettent en effet de financer l’identification de risques et menaces potentiels, émergents ou avérés (menaces nucléaire, radiologique, biologique et chimique) et l’anticipation des crises, notamment naturelles.
 
-[^83]: 83 %
-
 <!-- p. 129 -->
 
 Les services d'incendie et de secours (SIS) réalisent par exemple les schémas départementaux d'analyse et de couvertures des risques (SDACR) et participent à l'élaboration des plans de sauvegarde (plans d'opération interne et plans particuliers d'intervention) mis en place par les exploitants de matières dangereuses, en application de la directive européenne Seveso, contribuant à la prévention des risques technologiques et à la minimisation des impacts d'accidents industriels. Cette action finance également la prévention opérationnelle et la protection des populations, en particulier en soutien aux acteurs de la prévention des feux de forêts. Les actions menées en partenariat avec l’Office national des forêts (ONF), comme les patrouilles de surveillance et les opérations de sensibilisation aux risques et bonnes pratiques, contribuent à une meilleure adaptation des comportements à l'augmentation de la survenance d’incendies.
@@ -3437,12 +3130,12 @@ Par ailleurs, les dépenses relatives à la préparation et aux interventions sp
 <!-- tableau id=p129-t416 pages=129 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- |
-| Ressources naturelles | 634,4 M€ 504,1 M€ 565,8 M€ |  |
-| Programme 161 : Sécurité civile |  |  |
-| › Prévention et gestion de crises | 79,3 M€ 57,8 M€ 61,8 M€ 555,1 M€ 446,3 M€ 504,1 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable |
-| ›› Préparation et interventions spécialisées des moyens nationaux |  |  |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ressources naturelles | 634,4 M€ | 504,1 M€ | 565,8 M€ |  |  |  |  |  |  |  |
+| › Programme 161 : Sécurité civile |  |  |  |  |  |  |  |  |  |  |
+| ›› Prévention et gestion de crises | 79,3 M€ | 57,8 M€ | 61,8 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Préparation et interventions spécialisées des moyens nationaux | 555,1 M€ | 446,3 M€ | 504,1 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -3463,43 +3156,30 @@ Dépenses fiscales : 12,22 Md€
 
 P137 : Égalité entre les femmes et les hommes ; P157 : Handicap et dépendance ; P304 : Inclusion sociale et protection des personnes
 
-<!-- tableau id=p130-t404 pages=130 -->
+<!-- figure id=p130-f01 pages=130 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 29,48 Md€ |
+| › Non cotés | – |
+| Dépenses fiscales |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | 0,00 Md€ |
+| › Neutres | 12,22 Md€ |
+| › Non cotées | – |
+| Défavorables | 0 % |
+| Neutres | 100 % |
+<!-- /figure -->
 
-Favorables : –
-
-0 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 29,48 Md€
-
-Non cotés : –
-
-Dépenses fiscales :
-
-Favorables : –
-
-Mixtes : –
-
-Défavorables : 0,00 Md€
-
-Neutres : 12,22 Md€
-
-Non cotées : –
-
-##### Les crédits rattachés à la mission « Solidarité, insertion et égalité des chances » ont très majoritairement un impact neutre sur l’environnement.
+Les crédits rattachés à la mission « Solidarité, insertion et égalité des chances » ont très majoritairement un impact neutre sur l’environnement.
 
 Certaines dépenses fiscales ayant un objectif social soutiennent indirectement l’achat de véhicules majoritairement thermiques, et sont donc cotées défavorablement du point de vue des axes « Atténuation » et « Pollutions », ainsi que sur l’axe « Déchets ». C’est le cas de celle accessible à des personnes en situation de handicap, présente au sein du programme 157 ; ou de celle dédiée aux familles nombreuses, contenue dans le programme 304.
-
-[^100]: 100 %
 
 <!-- p. 131 -->
 
@@ -3508,14 +3188,14 @@ La cotation négative s’applique lorsque la dépense fiscale est associée à 
 <!-- tableau id=p131-t226 pages=131 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification |  |  | (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Dépenses fiscales Exec 24 LFI 25 PLF 26 Classification |
-| --- | --- | --- | --- |
-| Transports | 1,0 M€ 2,0 M€ 2,0 M€ |  |  |
-| Programme 157 : Handicap et dépendance |  |  |  |
-| › Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité | ε ε ε | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
-| ›› Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité | ε ε ε | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
-| Programme 304 : Inclusion sociale et protection des personnes |  |  |  |
-| › Réduction de la masse en ordre de marche, prise en compte dans le tarif de la taxe, à hauteur de 200 kg par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer fiscal est d’au moins trois | 1,0 M€ 2,0 M€ 2,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Défavorable |
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 1,0 M€ | 2,0 M€ | 2,0 M€ |  |  |  |  |  |  |  |
+| › Programme 157 : Handicap et dépendance |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| ›› Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité | ε | ε | ε | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
+| › Programme 304 : Inclusion sociale et protection des personnes |  |  |  |  |  |  |  |  |  |  |
+| ›› Réduction de la masse en ordre de marche, prise en compte dans le tarif de la taxe, à hauteur de 200 kg par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer fiscal est d’au moins trois | 1,0 M€ | 2,0 M€ | 2,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Défavorable |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -3534,33 +3214,25 @@ Dépenses fiscales : 0,00 Md€
 
 ##### Programmes de la mission
 
-###### P148 : Fonds d'accompagnement interministériel Ressources humaines ; P348 : Performance et résilience des bâtiments de l’État et de ses opérateurs ; P349 : Transformation publique ; P352 : Innovation et transformation numériques ; P368 : Conduite et pilotage de la transformation et de la fonction publiques
+P148 : Fonds d'accompagnement interministériel Ressources humaines ; P348 : Performance et résilience des bâtiments de l’État et de ses opérateurs ; P349 : Transformation publique ; P352 : Innovation et transformation numériques ; P368 : Conduite et pilotage de la transformation et de la fonction publiques
 
-<!-- tableau id=p132-t401 pages=132 -->
+<!-- figure id=p132-f01 pages=132 -->
 - **Titre** : Synthèse des classifications environnementales
 
-|  |
-| --- |
-| Crédits budgétaires : |
-<!-- /tableau -->
-
-Favorables : 0,20 Md€
-
-Mixtes : –
-
-7 %
-
-Défavorables : –
-
-Neutres : 0,28 Md€
-
-39 %
-
-Non cotés : 0,04 Md€
+|  |  |
+| --- | --- |
+| Crédits budgétaires |  |
+| › Favorables | 0,20 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 0,28 Md€ |
+| › Non cotés | 0,04 Md€ |
+| Favorables | 39 % |
+| Neutres | 53 % |
+| Non cotés | 7 % |
+<!-- /figure -->
 
 Les crédits rattachés à la mission « Transformation et fonction publiques » ont majoritairement un impact neutre sur l’environnement, ou sont non cotés, à l’exception de ceux du programme 348 « Performance et résilience des bâtiments de l’État et de ses opérateurs » (204 M€ en PLF 2026).
-
-[^53]: 53 %
 
 <!-- p. 133 -->
 
@@ -3569,9 +3241,17 @@ En PLF 2026, toutes les actions de ce programme ont un impact favorable sur les 
 <!-- tableau id=p133-t226 pages=133 -->
 - **Titre** : Détail des classifications environnementales
 
-| (atténuation) (adaptation) Biodiversité Pollutions Déchets Climat Climat Eau Crédits budgétaires Exec 24 LFI 25 PLF 26 Classification Bâtiments 398,9 M€ 300,1 M€ 203,7 M€ Programme 348 : Performance et résilience des bâtiments de l’État et de ses opérateurs Etudes 16,6 M€ 24,5 M€ 17,6 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Travaux et gros entretien à la charge du propriétaire 205,8 M€ 220,9 M€ 145,7 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Acquisitions, construction 47,4 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Mixte Résilience 129,0 M€ 54,7 M€ 40,4 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable Industrie 17,7 M€ 0,0 M€ 0,0 M€ Programme 352 : Innovation et transformation numériques Fonds pour l'accélération du financement des start-up d'État - 17,7 M€ 0,0 M€ 0,0 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ Favorable part accompagnement de la transition écologique 71% |
-| --- |
-| Fonds pour l'accélération du financement des start-up d'État - part accompagnement de la transition écologique 71% |
+| Crédits budgétaires | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments | 398,9 M€ | 300,1 M€ | 203,7 M€ |  |  |  |  |  |  |  |
+| › Programme 348 : Performance et résilience des bâtiments de l’État et de ses opérateurs |  |  |  |  |  |  |  |  |  |  |
+| ›› Etudes | 16,6 M€ | 24,5 M€ | 17,6 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Travaux et gros entretien à la charge du propriétaire | 205,8 M€ | 220,9 M€ | 145,7 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| ›› Acquisitions, construction | 47,4 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Mixte |
+| ›› Résilience | 129,0 M€ | 54,7 M€ | 40,4 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
+| Industrie | 17,7 M€ | 0,0 M€ | 0,0 M€ |  |  |  |  |  |  |  |
+| › Programme 352 : Innovation et transformation numériques |  |  |  |  |  |  |  |  |  |  |
+| ›› Fonds pour l'accélération du financement des start-up d'État - part accompagnement de la transition écologique 71% | 17,7 M€ | 0,0 M€ | 0,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 134 -->
@@ -3592,39 +3272,29 @@ Dépenses fiscales : 11,98 Md€
 
 P102 : Accès et retour à l'emploi ; P103 : Accompagnement des mutations économiques et développement de l'emploi ; P111 : Amélioration de la qualité de l'emploi et des relations du travail ; P155 : Soutien des ministères sociaux
 
-##### Synthèse des classifications environnementales
+<!-- figure id=p134-f01 pages=134 -->
+- **Titre** : Synthèse des classifications environnementales
 
-Crédits budgétaires et taxes affectées :
-
-Favorables : –
-
-1 %
-
-0 %
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 28,49 Md€
-
-Non cotés : 0,01 Md€
-
-Dépenses fiscales :
-
-Favorables : 0,25 Md€
-
-Mixtes : –
-
-Défavorables : –
-
-Neutres : 11,73 Md€
-
-Non cotées : –
+|  |  |
+| --- | --- |
+| Crédits budgétaires et taxes affectées |  |
+| › Favorables | – |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 28,49 Md€ |
+| › Non cotés | 0,01 Md€ |
+| Dépenses fiscales |  |
+| › Favorables | 0,25 Md€ |
+| › Mixtes | – |
+| › Défavorables | – |
+| › Neutres | 11,73 Md€ |
+| › Non cotées | – |
+| Favorables | 1 % |
+| Neutres | 99 % |
+| Non cotés | 0 % |
+<!-- /figure -->
 
 Au sein de la mission « Travail et Emploi » dont l’impact sur l’environnement est majoritairement neutre, seule l’exonération partielle de la prise en charge par un employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail (250 M€ en PLF 2026) a été cotée comme favorable sur les axes « Atténuation climat » et « Pollutions ».
-
-[^99]: 99 %
 
 <!-- p. 135 -->
 
@@ -3633,12 +3303,11 @@ Cette dépense fiscale, à travers la prise en charge d’une partie des titres 
 <!-- tableau id=p135-t232 pages=135 -->
 - **Titre** : Détail des classifications environnementales
 
-| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) Climat (adaptation) Eau Déchets Pollutions Biodiversité | Classification |
-| --- | --- | --- | --- | --- | --- |
-| Transports | 217,0 M€ | 239,0 M€ | 250,0 M€ |  |  |
-| Programme 111 : Amélioration de la qualité de l'emploi et des relations du travail |  |  |  |  |  |
-| Exonération partielle de la prise en charge par l'employeur, |  |  |  |  |  |
-| › une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail | 217,0 M€ | 239,0 M€ | 250,0 M€ | ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ | Favorable |
+| Dépenses fiscales | Exec 24 | LFI 25 | PLF 26 | Climat (atténuation) | Climat (adaptation) | Eau | Déchets | Pollutions | Biodiversité | Classification |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transports | 217,0 M€ | 239,0 M€ | 250,0 M€ |  |  |  |  |  |  |  |
+| › Programme 111 : Amélioration de la qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |  |  |  |
+| ›› Exonération partielle de la prise en charge par l'employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail | 217,0 M€ | 239,0 M€ | 250,0 M€ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | Favorable |
 <!-- /tableau -->
 
 <!-- p. 136 -->
