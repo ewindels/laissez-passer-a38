@@ -77,6 +77,10 @@ valeurs:
     nom: Contribution exceptionnelle sur les hauts revenus
     alias:
     - CEHR
+  contribution-differentielle-sur-les-hauts-revenus:
+    nom: Contribution différentielle sur les hauts revenus
+    alias:
+    - CDHR
   taxes-sur-les-tabacs:
     nom: Taxes sur les tabacs (droit de consommation et droit de licence)
   droit-de-consommation-sur-les-tabacs:
