@@ -28,6 +28,11 @@ outils de vérification (`outils/`).
    etc., et ajouter un `alias` plutôt qu'un nouvel `id` en cas de synonyme).
 5. **Écrire les `.tsv` au format canonique factorisé** via `outils.points.ecrire` (lignes de portée `*`, tags
    triés par clé, pas de tags déduits par `implique`).
+6. **Collecter sobrement.** Pour répondre à une demande de données, une courbe essentielle suffit : celle qu'un lecteur
+   serait surpris de ne pas voir. Chercher d'abord dans `points/`, puis dans `documents/`, puis l'édition manquante d'une
+   collection suivie. Un document nouveau par demande au plus ; au-delà, demander l'accord de l'humain. S'arrêter quand
+   la tendance est lisible : des années manquantes ne justifient pas un import. Cela ne limite ni les corrections, ni les
+   points d'un tableau qu'on tagge.
 
 ## Vérifications obligatoires avant d'ouvrir une PR
 
