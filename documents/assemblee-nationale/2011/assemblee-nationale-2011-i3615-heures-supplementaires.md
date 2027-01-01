@@ -17,7 +17,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 164
+    imprime: "1990-2008"
+    correct: "1990-2009"
+    motif: "le tableau, sa source et sa note de lecture vont jusqu'à 2009"
 ---
 
 <!-- p. 1 -->
@@ -3302,7 +3306,7 @@ DURÉE HEBDOMADAIRE MOYENNE DU TRAVAIL
 <!-- tableau id=p164-t130 pages=164 -->
 - **Titre** : 1990-2008
 
-| (1) Année | Pour les salariés à temps complet |
+| Année (1) | Pour les salariés à temps complet |
 | --- | --- |
 | 1990 | 39,6 |
 | 1991 | 39,7 |

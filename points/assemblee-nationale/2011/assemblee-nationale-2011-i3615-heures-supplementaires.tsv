@@ -68,3 +68,24 @@ p073-t206	0:3	677508794
 p073-t206	0:4	704024920		exercice:2010
 p073-t206	1:2	6000000	1000000	
 p073-t206	1:3	5160000	1000000	
+p164-t130	*			grandeur:duree-hebdomadaire-habituelle-du-travail population:salaries temps-de-travail:temps-complet territoire:france-metropolitaine unite:heure
+p164-t130	0:1	39.6		exercice:1990 serie:avant-rupture
+p164-t130	1:1	39.7		exercice:1991 serie:avant-rupture
+p164-t130	2:1	39.7		exercice:1992 serie:avant-rupture
+p164-t130	3:1	39.8		exercice:1993 serie:avant-rupture
+p164-t130	4:1	39.9		exercice:1994 serie:avant-rupture
+p164-t130	5:1	39.9		exercice:1995 serie:avant-rupture
+p164-t130	6:1	39.9		exercice:1996 serie:avant-rupture
+p164-t130	7:1	39.8		exercice:1997 serie:avant-rupture
+p164-t130	8:1	39.7		exercice:1998 serie:avant-rupture
+p164-t130	9:1	39.6		exercice:1999 serie:avant-rupture
+p164-t130	10:1	38.9		exercice:2000 serie:avant-rupture
+p164-t130	11:1	38.3		exercice:2001 serie:avant-rupture
+p164-t130	12:1	37.7		exercice:2002 serie:avant-rupture
+p164-t130	13:1	38.8		exercice:2003
+p164-t130	14:1	38.9		exercice:2004
+p164-t130	15:1	39.1		exercice:2005
+p164-t130	16:1	39.1		exercice:2006
+p164-t130	17:1	39.2		exercice:2007
+p164-t130	18:1	39.3		exercice:2008
+p164-t130	19:1	39.4		exercice:2009
