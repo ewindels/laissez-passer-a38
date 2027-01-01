@@ -15,13 +15,18 @@ reutilisation:
   regime: information-publique
   licence: etalab-2.0
 errata:
+  - page: 163
+    tableau: p163-f01
+    cellule: ["Enseignants, professeurs", "Garçons"]
+    imprime: "51"
+    motif: "impossible : l'ensemble (59) est au-dessus des filles (56) et des garçons ; la barre du graphique va jusqu'à 61 environ"
   - page: 224
-    tableau: p224-t082
+    tableau: p223-t082
     cellule: ["Bien cuit", "55-79 ans"]
     imprime: "54,6 (36,8–45,1)"
     motif: "54,6 est hors de son intervalle, qui répète celui de la ligne « À point » ; les cinq cuissons font 100 avec 54,6"
   - page: 226
-    tableau: p226-t082
+    tableau: p223-t082
     cellule: ["Très cuit", "Global"]
     imprime: "7,3 (9,1–8,3)"
     motif: "intervalle impossible : la borne basse dépasse la borne haute et la valeur ; les cinq cuissons font 100 avec 7,3"
@@ -83,702 +88,400 @@ L’unité Observatoire des consommations alimentaires - Épidémiologie nutriti
 
 # Sommaire
 
-Liste des tableaux  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8
-
-Liste des figures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .12
-
-Liste des abréviations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .16
-
-\1. Introduction générale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
-
-\2. L’étude INCA 2 : objectifs, méthodologie, population, analyses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .18
-
-2.1 Les objectifs de l’étude INCA 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .18
-
-2.2 Méthodologie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19 2.2.1 Travaux préalables - Étude pilote . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19 2.2.2 Échantillonnage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .19 2.2.3 Le recueil des données alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 2.2.4 Les autres données . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 2.2.4.1 La socio-démographie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 2.2.4.2 L’activité physique et la sédentarité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 2.2.4.3 Les variables anthropométriques . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .21 2.2.4.4 La consommation de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .22 2.2.4.5 Autres données (attitude par rapport à l’alimentation, risques…). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .22 2.2.5 Mode opérationnel de l’étude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .22 2.2.5.1 Recrutement des participants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .22 2.2.5.2 Première visite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .25 2.2.5.3 Entre la première et la seconde visite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .25 2.2.5.4 Seconde visite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.5.5 Fin de participation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.6 Préparation des données à l’analyse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.6.1 Vérification des données. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.6.2 Saisie des données . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.6.3 Nomenclature, composition et codification des aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26 2.2.6.3.1 La nomenclature de classification et de description des aliments . . . . . . . . . . . . . . . . . . . 26 2.2.6.3.2 Composition nutritionnelle des aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .27 2.2.6.3.3 Codification des aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28 2.2.6.4 Nomenclature, composition et codification des compléments alimentaires . . . . . . . . . . . . . . . . 29
-
-2.3 Population . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29 2.3.1 Taux de participation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29 2.3.2 Description de l’échantillon des adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29 2.3.3 Description de l’échantillon des enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
-
-2.4 Analyse des données . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .32 2.4.1 Pondérations et redressement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .32 2.4.1.1 Pondérations initiales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .32 2.4.1.2 Variables socio-démographiques retenues pour le calage d’INCA 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . .32 2.4.1.3 Variable de saisonnalité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .32 2.4.1.4 Source externe à retenir pour le calage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .33 2.4.1.5 Mise en œuvre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .33 2.4.2 Identification des sous-estimateurs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34 2.4.2.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34 2.4.2.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34 2.4.3 Résultats présentés. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
-
-<!-- p. 5 -->
-
-\3. Les consommations alimentaires des adultes et des enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .37
-
-3.1 Occasions et lieux des prises alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .37 3.1.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .37 3.1.1.1 Régularité des prises alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .37 3.1.1.2 Lieux de consommation des repas principaux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39 3.1.1.3 Compagnie au moment des repas principaux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .40 3.1.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .41 3.1.2.1 Régularité des prises alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .41 3.1.2.2 Lieux de consommation des repas principaux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44 3.1.2.3 Compagnie au moment des repas principaux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
-
-3.2 Les consommations alimentaires des adultes selon les groupes d’aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48 3.2.1 Consommations des groupes d’aliments selon le sexe et l’âge. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48 3.2.1.1 Consommations alimentaires selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48 3.2.1.2 Consommations alimentaires selon l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51 3.2.2 Les variations de consommations des groupes d’aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .52 3.2.2.1 Variations des consommations alimentaires selon le niveau d’éducation. . . . . . . . . . . . . . . . . . . . . .52 3.2.2.2 Variations des consommations alimentaires selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . 54 3.2.2.3 Variations saisonnières des consommations alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56 3.2.2.4 Répartition des consommations alimentaires selon les occasions de consommation . . . . . . .57 3.2.2.5 Répartition des consommations alimentaires selon le lieu de consommation . . . . . . . . . . . . . . . 59 3.2.2.6  Répartition des consommations alimentaires selon le type de jour (semaine ou week-end) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .61
-
-3.3 Les consommations alimentaires des enfants selon les groupes d’aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62 3.3.1 Consommations des groupes d’aliments selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62 3.3.1.1 Consommations alimentaires selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62 3.3.1.2 Consommations alimentaires selon l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64 3.3.2 Les variations de consommations des groupes d’aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65 3.3.2.1 Variations des consommations alimentaires selon le niveau d’éducation du représentant 65 3.3.2.2 Variations des consommations alimentaires selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . . 67 3.3.2.3 Variations saisonnières des consommations alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .69 3.3.2.4 Répartition des consommations alimentaires selon les occasions de consommation . . . . . . .71 3.3.2.5 Répartition des consommations alimentaires selon le lieu de consommation . . . . . . . . . . . . . . . .73 3.3.2.6  Répartition des consommations alimentaires selon le type de jour (semaine ou week-end) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
-
-\4. Les apports en énergie et nutriments des adultes et des enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .75
-
-4.1 Les apports nutritionnels et leurs vecteurs chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .75 4.1.1 Les apports nutritionnels des adultes selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .75 4.1.1.1 Les apports nutritionnels selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .75 4.1.1.2 Les apports nutritionnels selon l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78 4.1.2 Les variations des apports nutritionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78 4.1.2.1 Variations des apports nutritionnels selon le niveau d’éducation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78 4.1.2.2 Variations des apports nutritionnels selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .81 4.1.2.3 Variations saisonnières des apports nutritionnels. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83 4.1.2.4 Répartition des apports nutritionnels selon les occasions de consommation . . . . . . . . . . . . . . . . 85 4.1.2.5 Répartition des apports nutritionnels selon le lieu de consommation . . . . . . . . . . . . . . . . . . . . . . . . . 87 4.1.2.6 Répartition des apports nutritionnels selon le type de jour (semaine ou week-end) . . . . . . . 88 4.1.3 Les groupes d’aliments vecteurs de nutriments chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89
-
-4.2 Les apports nutritionnels et leurs vecteurs chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89 4.2.1 Les apports nutritionnels des enfants selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89 4.2.1.1 Les apports nutritionnels selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .90 4.2.1.2 Les apports nutritionnels selon l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .91 4.2.2 Les variations des apports nutritionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 92 4.2.2.1 Variations des apports nutritionnels selon le niveau d’éducation du représentant . . . . . . . . . 92 4.2.2.2 Variations des apports nutritionnels selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94 4.2.2.3 Variations saisonnières des apports nutritionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .96 4.2.2.4 Répartition des apports nutritionnels selon les occasions de consommations . . . . . . . . . . . . . . 98 4.2.2.5 Répartition des apports nutritionnels selon le lieu de consommation . . . . . . . . . . . . . . . . . . . . . . .100 4.2.2.6 Répartition des apports nutritionnels selon le type de jour (semaine ou week-end) . . . . . . .101 4.2.3 Les groupes d’aliments vecteurs de nutriments chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102
-
-<!-- p. 6 -->
-
-###### 5. Les évolutions des consommations et des apports nutritionnels par rapport à INCA 1 . . . . . . . . . . . . . . . . . . . . . . 103
-
-5.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103 5.1.1 Les occasions de consommations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103 5.1.2 Les consommations des groupes d’aliments. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104 5.1.2.1 Évolutions des consommations de féculents depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104 5.1.2.2 Évolutions des consommations d’aliments sucrés depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 105 5.1.2.3 Évolutions des consommations de produits laitiers depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . .106 5.1.2.4  Évolutions des consommations de viandes, produits de la mer et ovoproduits depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 107 5.1.2.5 Évolutions des consommations de fruits et légumes depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . 108 5.1.2.6 Évolutions des consommations de plats composés depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . .109 5.1.3 Les apports nutritionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .110
-
-5.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 111 5.2.1 Les occasions de consommations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 111 5.2.2 Les consommations des groupes d’aliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112 5.2.2.1 Évolutions des consommations de féculents depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112 5.2.2.2 Évolutions des consommations d’aliments sucrés depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112 5.2.2.3 Évolutions des consommations de produits laitiers depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . 113 5.2.2.4  Évolutions des consommations de viandes, produits de la mer et ovoproduits depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .114 5.2.2.5 Évolutions des consommations de fruits et légumes depuis 1998-99 . . . . . . . . . . . . . . . . . . . . . . . . . 115 5.2.3 Les apports nutritionnels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115
-
-5.3 Bilan des évolutions chez les enfants et les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .116
-
-\6. Le surpoids et l’obésité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .118
-
-6.1 Les prévalences chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .118 6.1.1 Les prévalences du surpoids et de l’obésité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .118 6.1.2 Comparaisons à d’autres études . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .119 6.1.3 Variation de la prévalence d’obésité selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .119 6.1.4 Variation de la prévalence d’obésité selon le niveau d’éducation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120
-
-6.2 Les prévalences chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .121 6.2.1 Les prévalences de l’excès pondéral. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 121 6.2.2 Comparaisons à d’autres études . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .122 6.2.3 Variation de la prévalence de l’excès pondéral selon les grandes régions . . . . . . . . . . . . . . . . . . . . . . . . . . . .122 6.2.4  Variation de la prévalence de l’excès pondéral selon le niveau d’éducation du représentant de l’enfant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .123
-
-\7. L’activité physique et la sédentarité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 124
-
-7.1 L’activité physique et la sédentarité chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 124 7.1.1 L’activité physique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 124 7.1.2 La sédentarité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126
-
-7.2 L’activité physique et la sédentarité chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 129 7.2.1 L’activité physique chez les adolescents de 15-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 129 7.2.2 L’activité physique chez les adolescents de 11-14 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 130 7.2.3 L’activité physique chez les enfants de 3-10 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .132 7.2.4 La sédentarité chez les enfants de 3 à 17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .135
-
-\8. Les consommations de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 138
-
-8.1 La prévalence de consommation de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 138 8.1.1 La prévalence de consommation de compléments alimentaires chez les adultes . . . . . . . . . . . . . . . . . . . 138 8.1.2 La prévalence de consommation de compléments alimentaires chez les enfants . . . . . . . . . . . . . . . . . . 140
-
-8.2 La composition et les types de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 142 8.2.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 142 8.2.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 143
-
-<!-- p. 7 -->
-
-8.3 Les attitudes et les modes de consommation des compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . 144 8.3.1 Les motivations d’achat de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 144 8.3.1.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 144 8.3.1.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 145 8.3.2 Les lieux d’achat des compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146 8.3.2.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146 8.3.2.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .147 8.3.3 Les attentes vis-à-vis de la consommation de compléments alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . 148 8.3.3.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 148 8.3.3.2 Chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 149 8.3.4  Le mode de consommation des compléments alimentaires sur l’année et la saison de prédilection pour la consommation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 149
-
-\9. Les attitudes et comportements alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .151
-
-9.1 Les choix alimentaires et les revendications nutritionnelles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151 9.1.1 La consommation d’aliments porteurs d’allégations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151 9.1.2 La consommation ou l’achat d’aliments enrichis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .152
-
-9.2 Les attitudes et opinions vis-à-vis de l’alimentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .153 9.2.1 L’intérêt pour l’alimentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .153 9.2.1.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .153 9.2.1.2 Chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 156 9.2.2 Les principaux critères de choix des produits alimentaires . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 159 9.2.3 Les sources d’information en matière d’alimentation et de nutrition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .160 9.2.3.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .160 9.2.3.2 Chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162 9.2.4 La lecture des étiquettes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 164 9.2.4.1 Chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 164 9.2.4.2 Chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 167
-
-9.3 Les risques liés aux comportements des consommateurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 167 9.3.1 La conservation des produits . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 167 9.3.1.1 La température des réfrigérateurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 167 9.3.1.1.1 La température moyenne estimée d’un réfrigérateur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 168 9.3.1.1.2 La présence d’un thermomètre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .169 9.3.1.1.3 La température mesurée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .169 9.3.1.2 L’emplacement des aliments crus dans le réfrigérateur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 171 9.3.1.3 La protection des restes et des aliments entamés dans le réfrigérateur . . . . . . . . . . . . . . . . . . . . . . .172 9.3.1.4 La durée de vie des produits chez le consommateur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .173 9.3.1.4.1 Le respect des dates limites de consommation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .173 9.3.1.4.2 La durée de conservation des produits à la coupe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .175 9.3.1.4.3 Le nombre de services d’aliments pré-emballés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 176 9.3.1.4.4 La consommation des restes de plats « maison » . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 178 9.3.2 Les habitudes de cuisson . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 178 9.3.2.1 La consommation d’aliments sans cuisson . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 178 9.3.2.2 Les habitudes de cuisson des viandes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 180
-
-\10. Bilan et perspectives . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 182
-
-\11. Références . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183
-
-<!-- p. 8 -->
-
-\12. Annexes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 185
-
-Annexe 1 : Nomenclature de l’étude INCA 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 185
-
-Annexe 2 : Marges pour le calage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 188
-
-###### Annexe 3 : Les consommations alimentaires des adultes selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .190
-
-###### Annexe 4 : Les consommations alimentaires des enfants selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 195
-
-###### Annexe 5 : Les apports énergétiques et nutritionnels des adultes selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . . 200
-
-###### Annexe 6 : Les apports énergétiques et nutritionnels des enfants selon le sexe et l’âge . . . . . . . . . . . . . . . . . . . . . . .204
-
-###### Annexe 7 : Contributions moyennes des groupes d’aliments aux apports en nutriments
-
-chez les adultes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .208
-
-###### Annexe 8 : Contributions moyennes des groupes d’aliments aux apports en nutriments
-
-chez les enfants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 214
-
-###### Annexe 9 : Consommation de denrées crues et degré de cuisson des viandes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .220
+<!-- sommaire -->
+- Liste des tableaux — p. 8
+- Liste des figures — p. 12
+- Liste des abréviations — p. 16
+- 1. Introduction générale — p. 17
+- 2. L’étude INCA 2 : objectifs, méthodologie, population, analyses — p. 18
+  - 2.1 Les objectifs de l’étude INCA 2 — p. 18
+  - 2.2 Méthodologie — p. 19
+    - 2.2.1 Travaux préalables - Étude pilote — p. 19
+    - 2.2.2 Échantillonnage — p. 19
+    - 2.2.3 Le recueil des données alimentaires — p. 20
+    - 2.2.4 Les autres données — p. 20
+      - 2.2.4.1 La socio-démographie — p. 20
+      - 2.2.4.2 L’activité physique et la sédentarité — p. 20
+      - 2.2.4.3 Les variables anthropométriques — p. 21
+      - 2.2.4.4 La consommation de compléments alimentaires — p. 22
+      - 2.2.4.5 Autres données (attitude par rapport à l’alimentation, risques…) — p. 22
+    - 2.2.5 Mode opérationnel de l’étude — p. 22
+      - 2.2.5.1 Recrutement des participants — p. 22
+      - 2.2.5.2 Première visite — p. 25
+      - 2.2.5.3 Entre la première et la seconde visite — p. 25
+      - 2.2.5.4 Seconde visite — p. 26
+      - 2.2.5.5 Fin de participation — p. 26
+    - 2.2.6 Préparation des données à l’analyse — p. 26
+      - 2.2.6.1 Vérification des données — p. 26
+      - 2.2.6.2 Saisie des données — p. 26
+      - 2.2.6.3 Nomenclature, composition et codification des aliments — p. 26
+        - 2.2.6.3.1 La nomenclature de classification et de description des aliments — p. 26
+        - 2.2.6.3.2 Composition nutritionnelle des aliments — p. 27
+        - 2.2.6.3.3 Codification des aliments — p. 28
+      - 2.2.6.4 Nomenclature, composition et codification des compléments alimentaires — p. 29
+  - 2.3 Population — p. 29
+    - 2.3.1 Taux de participation — p. 29
+    - 2.3.2 Description de l’échantillon des adultes — p. 29
+    - 2.3.3 Description de l’échantillon des enfants — p. 31
+  - 2.4 Analyse des données — p. 32
+    - 2.4.1 Pondérations et redressement — p. 32
+      - 2.4.1.1 Pondérations initiales — p. 32
+      - 2.4.1.2 Variables socio-démographiques retenues pour le calage d’INCA 2 — p. 32
+      - 2.4.1.3 Variable de saisonnalité — p. 32
+      - 2.4.1.4 Source externe à retenir pour le calage — p. 33
+      - 2.4.1.5 Mise en œuvre — p. 33
+    - 2.4.2 Identification des sous-estimateurs — p. 34
+      - 2.4.2.1 Chez les adultes — p. 34
+      - 2.4.2.2 Chez les enfants — p. 34
+    - 2.4.3 Résultats présentés — p. 34
+- 3. Les consommations alimentaires des adultes et des enfants — p. 37
+  - 3.1 Occasions et lieux des prises alimentaires — p. 37
+    - 3.1.1 Chez les adultes — p. 37
+      - 3.1.1.1 Régularité des prises alimentaires — p. 37
+      - 3.1.1.2 Lieux de consommation des repas principaux — p. 39
+      - 3.1.1.3 Compagnie au moment des repas principaux — p. 40
+    - 3.1.2 Chez les enfants — p. 41
+      - 3.1.2.1 Régularité des prises alimentaires — p. 41
+      - 3.1.2.2 Lieux de consommation des repas principaux — p. 44
+      - 3.1.2.3 Compagnie au moment des repas principaux — p. 46
+  - 3.2 Les consommations alimentaires des adultes selon les groupes d’aliments — p. 48
+    - 3.2.1 Consommations des groupes d’aliments selon le sexe et l’âge — p. 48
+      - 3.2.1.1 Consommations alimentaires selon le sexe — p. 48
+      - 3.2.1.2 Consommations alimentaires selon l’âge — p. 51
+    - 3.2.2 Les variations de consommations des groupes d’aliments — p. 52
+      - 3.2.2.1 Variations des consommations alimentaires selon le niveau d’éducation — p. 52
+      - 3.2.2.2 Variations des consommations alimentaires selon les grandes régions — p. 54
+      - 3.2.2.3 Variations saisonnières des consommations alimentaires — p. 56
+      - 3.2.2.4 Répartition des consommations alimentaires selon les occasions de consommation — p. 57
+      - 3.2.2.5 Répartition des consommations alimentaires selon le lieu de consommation — p. 59
+      - 3.2.2.6 Répartition des consommations alimentaires selon le type de jour (semaine ou week-end) — p. 61
+  - 3.3 Les consommations alimentaires des enfants selon les groupes d’aliments — p. 62
+    - 3.3.1 Consommations des groupes d’aliments selon le sexe et l’âge — p. 62
+      - 3.3.1.1 Consommations alimentaires selon le sexe — p. 62
+      - 3.3.1.2 Consommations alimentaires selon l’âge — p. 64
+    - 3.3.2 Les variations de consommations des groupes d’aliments — p. 65
+      - 3.3.2.1 Variations des consommations alimentaires selon le niveau d’éducation du représentant 65 3.3.2.2 Variations des consommations alimentaires selon les grandes régions — p. 67
+      - 3.3.2.3 Variations saisonnières des consommations alimentaires — p. 69
+      - 3.3.2.4 Répartition des consommations alimentaires selon les occasions de consommation — p. 71
+      - 3.3.2.5 Répartition des consommations alimentaires selon le lieu de consommation — p. 73
+      - 3.3.2.6 Répartition des consommations alimentaires selon le type de jour (semaine ou week-end) — p. 74
+- 4. Les apports en énergie et nutriments des adultes et des enfants — p. 75
+  - 4.1 Les apports nutritionnels et leurs vecteurs chez les adultes — p. 75
+    - 4.1.1 Les apports nutritionnels des adultes selon le sexe et l’âge — p. 75
+      - 4.1.1.1 Les apports nutritionnels selon le sexe — p. 75
+      - 4.1.1.2 Les apports nutritionnels selon l’âge — p. 78
+    - 4.1.2 Les variations des apports nutritionnels — p. 78
+      - 4.1.2.1 Variations des apports nutritionnels selon le niveau d’éducation — p. 78
+      - 4.1.2.2 Variations des apports nutritionnels selon les grandes régions — p. 81
+      - 4.1.2.3 Variations saisonnières des apports nutritionnels — p. 83
+      - 4.1.2.4 Répartition des apports nutritionnels selon les occasions de consommation — p. 85
+      - 4.1.2.5 Répartition des apports nutritionnels selon le lieu de consommation — p. 87
+      - 4.1.2.6 Répartition des apports nutritionnels selon le type de jour (semaine ou week-end) — p. 88
+    - 4.1.3 Les groupes d’aliments vecteurs de nutriments chez les adultes — p. 89
+  - 4.2 Les apports nutritionnels et leurs vecteurs chez les enfants — p. 89
+    - 4.2.1 Les apports nutritionnels des enfants selon le sexe et l’âge — p. 89
+      - 4.2.1.1 Les apports nutritionnels selon le sexe — p. 90
+      - 4.2.1.2 Les apports nutritionnels selon l’âge — p. 91
+    - 4.2.2 Les variations des apports nutritionnels — p. 92
+      - 4.2.2.1 Variations des apports nutritionnels selon le niveau d’éducation du représentant — p. 92
+      - 4.2.2.2 Variations des apports nutritionnels selon les grandes régions — p. 94
+      - 4.2.2.3 Variations saisonnières des apports nutritionnels — p. 96
+      - 4.2.2.4 Répartition des apports nutritionnels selon les occasions de consommations — p. 98
+      - 4.2.2.5 Répartition des apports nutritionnels selon le lieu de consommation — p. 100
+      - 4.2.2.6 Répartition des apports nutritionnels selon le type de jour (semaine ou week-end) — p. 101
+    - 4.2.3 Les groupes d’aliments vecteurs de nutriments chez les enfants — p. 102
+- 5. Les évolutions des consommations et des apports nutritionnels par rapport à INCA 1 — p. 103
+  - 5.1 Chez les adultes — p. 103
+    - 5.1.1 Les occasions de consommations — p. 103
+    - 5.1.2 Les consommations des groupes d’aliments — p. 104
+      - 5.1.2.1 Évolutions des consommations de féculents depuis 1998-99 — p. 104
+      - 5.1.2.2 Évolutions des consommations d’aliments sucrés depuis 1998-99 — p. 105
+      - 5.1.2.3 Évolutions des consommations de produits laitiers depuis 1998-99 — p. 106
+      - 5.1.2.4 Évolutions des consommations de viandes, produits de la mer et ovoproduits depuis 1998-99 — p. 107
+      - 5.1.2.5 Évolutions des consommations de fruits et légumes depuis 1998-99 — p. 108
+      - 5.1.2.6 Évolutions des consommations de plats composés depuis 1998-99 — p. 109
+    - 5.1.3 Les apports nutritionnels — p. 110
+  - 5.2 Chez les enfants — p. 111
+    - 5.2.1 Les occasions de consommations — p. 111
+    - 5.2.2 Les consommations des groupes d’aliments — p. 112
+      - 5.2.2.1 Évolutions des consommations de féculents depuis 1998-99 — p. 112
+      - 5.2.2.2 Évolutions des consommations d’aliments sucrés depuis 1998-99 — p. 112
+      - 5.2.2.3 Évolutions des consommations de produits laitiers depuis 1998-99 — p. 113
+      - 5.2.2.4 Évolutions des consommations de viandes, produits de la mer et ovoproduits depuis 1998-99 — p. 114
+      - 5.2.2.5 Évolutions des consommations de fruits et légumes depuis 1998-99 — p. 115
+    - 5.2.3 Les apports nutritionnels — p. 115
+  - 5.3 Bilan des évolutions chez les enfants et les adultes — p. 116
+- 6. Le surpoids et l’obésité — p. 118
+  - 6.1 Les prévalences chez les adultes — p. 118
+    - 6.1.1 Les prévalences du surpoids et de l’obésité — p. 118
+    - 6.1.2 Comparaisons à d’autres études — p. 119
+    - 6.1.3 Variation de la prévalence d’obésité selon les grandes régions — p. 119
+    - 6.1.4 Variation de la prévalence d’obésité selon le niveau d’éducation — p. 120
+  - 6.2 Les prévalences chez les enfants — p. 121
+    - 6.2.1 Les prévalences de l’excès pondéral — p. 121
+    - 6.2.2 Comparaisons à d’autres études — p. 122
+    - 6.2.3 Variation de la prévalence de l’excès pondéral selon les grandes régions — p. 122
+    - 6.2.4 Variation de la prévalence de l’excès pondéral selon le niveau d’éducation du représentant de l’enfant — p. 123
+- 7. L’activité physique et la sédentarité — p. 124
+  - 7.1 L’activité physique et la sédentarité chez les adultes — p. 124
+    - 7.1.1 L’activité physique — p. 124
+    - 7.1.2 La sédentarité — p. 126
+  - 7.2 L’activité physique et la sédentarité chez les enfants — p. 129
+    - 7.2.1 L’activité physique chez les adolescents de 15-17 ans — p. 129
+    - 7.2.2 L’activité physique chez les adolescents de 11-14 ans — p. 130
+    - 7.2.3 L’activité physique chez les enfants de 3-10 ans — p. 132
+    - 7.2.4 La sédentarité chez les enfants de 3 à 17 ans — p. 135
+- 8. Les consommations de compléments alimentaires — p. 138
+  - 8.1 La prévalence de consommation de compléments alimentaires — p. 138
+    - 8.1.1 La prévalence de consommation de compléments alimentaires chez les adultes — p. 138
+    - 8.1.2 La prévalence de consommation de compléments alimentaires chez les enfants — p. 140
+  - 8.2 La composition et les types de compléments alimentaires — p. 142
+    - 8.2.1 Chez les adultes — p. 142
+    - 8.2.2 Chez les enfants — p. 143
+  - 8.3 Les attitudes et les modes de consommation des compléments alimentaires — p. 144
+    - 8.3.1 Les motivations d’achat de compléments alimentaires — p. 144
+      - 8.3.1.1 Chez les adultes — p. 144
+      - 8.3.1.2 Chez les enfants — p. 145
+    - 8.3.2 Les lieux d’achat des compléments alimentaires — p. 146
+      - 8.3.2.1 Chez les adultes — p. 146
+      - 8.3.2.2 Chez les enfants — p. 147
+    - 8.3.3 Les attentes vis-à-vis de la consommation de compléments alimentaires — p. 148
+      - 8.3.3.1 Chez les adultes — p. 148
+      - 8.3.3.2 Chez les enfants — p. 149
+    - 8.3.4 Le mode de consommation des compléments alimentaires sur l’année et la saison de prédilection pour la consommation — p. 149
+- 9. Les attitudes et comportements alimentaires — p. 151
+  - 9.1 Les choix alimentaires et les revendications nutritionnelles — p. 151
+    - 9.1.1 La consommation d’aliments porteurs d’allégations — p. 151
+    - 9.1.2 La consommation ou l’achat d’aliments enrichis — p. 152
+  - 9.2 Les attitudes et opinions vis-à-vis de l’alimentation — p. 153
+    - 9.2.1 L’intérêt pour l’alimentation — p. 153
+      - 9.2.1.1 Chez les adultes — p. 153
+      - 9.2.1.2 Chez les adolescents de 11-17 ans — p. 156
+    - 9.2.2 Les principaux critères de choix des produits alimentaires — p. 159
+    - 9.2.3 Les sources d’information en matière d’alimentation et de nutrition — p. 160
+      - 9.2.3.1 Chez les adultes — p. 160
+      - 9.2.3.2 Chez les adolescents de 11-17 ans — p. 162
+    - 9.2.4 La lecture des étiquettes — p. 164
+      - 9.2.4.1 Chez les adultes — p. 164
+      - 9.2.4.2 Chez les adolescents de 11-17 ans — p. 167
+  - 9.3 Les risques liés aux comportements des consommateurs — p. 167
+    - 9.3.1 La conservation des produits — p. 167
+      - 9.3.1.1 La température des réfrigérateurs — p. 167
+        - 9.3.1.1.1 La température moyenne estimée d’un réfrigérateur — p. 168
+        - 9.3.1.1.2 La présence d’un thermomètre — p. 169
+        - 9.3.1.1.3 La température mesurée — p. 169
+      - 9.3.1.2 L’emplacement des aliments crus dans le réfrigérateur — p. 171
+      - 9.3.1.3 La protection des restes et des aliments entamés dans le réfrigérateur — p. 172
+      - 9.3.1.4 La durée de vie des produits chez le consommateur — p. 173
+        - 9.3.1.4.1 Le respect des dates limites de consommation — p. 173
+        - 9.3.1.4.2 La durée de conservation des produits à la coupe — p. 175
+        - 9.3.1.4.3 Le nombre de services d’aliments pré-emballés — p. 176
+        - 9.3.1.4.4 La consommation des restes de plats « maison » — p. 178
+    - 9.3.2 Les habitudes de cuisson — p. 178
+      - 9.3.2.1 La consommation d’aliments sans cuisson — p. 178
+      - 9.3.2.2 Les habitudes de cuisson des viandes — p. 180
+- 10. Bilan et perspectives — p. 182
+- 11. Références — p. 183
+- 12. Annexes — p. 185
+- Annexe 1 : Nomenclature de l’étude INCA 2 — p. 185
+- Annexe 2 : Marges pour le calage — p. 188
+- Annexe 3 : Les consommations alimentaires des adultes selon le sexe et l’âge — p. 190
+- Annexe 4 : Les consommations alimentaires des enfants selon le sexe et l’âge — p. 195
+- Annexe 5 : Les apports énergétiques et nutritionnels des adultes selon le sexe et l’âge — p. 200
+- Annexe 6 : Les apports énergétiques et nutritionnels des enfants selon le sexe et l’âge — p. 204
+- Annexe 7 : Contributions moyennes des groupes d’aliments aux apports en nutriments chez les adultes — p. 208
+- Annexe 8 : Contributions moyennes des groupes d’aliments aux apports en nutriments chez les enfants — p. 214
+- Annexe 9 : Consommation de denrées crues et degré de cuisson des viandes — p. 220
+<!-- /sommaire -->
 
 <!-- p. 9 -->
 
 # Liste des tableaux
 
-###### Tableau 1. Caractéristiques socio-démographiques de l’échantillon des adultes d’INCA 2
-
-et comparaison avec les données nationales INSEE 2005 (18-79 ans) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .30
-
-###### Tableau 2. Caractéristiques socio-démographiques de l’échantillon des enfants d’INCA 2
-
-et comparaison avec les données nationales INSEE 2005 (3-17 ans) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
-
-Tableau 3.  Répartition des enquêtes selon la saison . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
-
-Tableau 4.  Compagnie (% et IC à 95 %) au moment des repas principaux selon l’âge,
-
-chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
-
-###### Tableau 5. Compagnie (% et IC à 95 %) au moment des repas principaux selon le type de jour (semaine/week-end), chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) . . . . . .42
-
-Tableau 6.  Compagnie (% et IC à 95 %) au moment des repas principaux selon l’âge,
-
-chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .46
-
-###### Tableau 7. Compagnie (% et IC à 95 %) au moment des repas principaux selon le type de jour (semaine/week-end), chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas). . . . . . . .47
-
-###### Tableau 8. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j)
-
-selon le sexe des 43 groupes d’aliments chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . .49
-
-###### Tableau 9. Consommation moyenne ajustée sur l’âge et le sexe (ESM) (g/j) des 43 groupes d’aliments
-
-selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
-
-###### Tableau 10. Consommations moyennes (+ ET) (g/j) des 43 groupes d’aliments selon les gradients Nord-Sud
-
-et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .54
-
-###### Tableau 11. Consommations moyennes (g/j) ajustées sur le sexe (ESM) des 43 groupes d’aliments
-
-selon la saison, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .56
-
-###### Tableau 12. Répartition (%) des consommations alimentaires des 43 groupes d’aliments
-
-selon le type de repas, chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .58
-
-###### Tableau 13. Répartition (%) des consommations alimentaires des trois repas principaux pour les 43 groupes d’aliments selon le lieu de prise (hors-foyer ou à domicile), chez les adultes de 18-79 ans . . . . . . . . . . 60
-
-###### Tableau 14. Répartition (%) des consommations alimentaires des 43 groupes d’aliments
-
-selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
-
-###### Tableau 15. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j)
-
-selon le sexe des 43 groupes d’aliments chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . .59
-
-###### Tableau 16. Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon le niveau d’éducation
-
-du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
-
-###### Tableau 17. Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon les gradients Nord-Sud
-
-et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68
-
-Tableau 18.  Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon la saison,
-
-chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69
-
-###### Tableau 19. Répartition (%) des consommations alimentaires des 43 groupes d’aliments
-
-selon le type de repas, chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 71
-
-###### Tableau 20. Répartition (%) des consommations alimentaires des trois repas principaux pour les 43 groupes d’aliments selon le lieu de prise (hors-foyer ou à domicile), chez les enfants de 3-17 ans . . . . . . . . . . . 73
-
-###### Tableau 21. Répartition (%) des consommations alimentaires des 43 groupes d’aliments
-
-selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . .74
-
-###### Tableau 22. Apports quotidiens moyens (ET) et médians en énergie et macronutriments (hors compléments alimentaires) selon le sexe, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . .76
-
-###### Tableau 23. Apports quotidiens moyens (ET) et médians en vitamines et minéraux (hors compléments alimentaires) selon le sexe, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . 77
-
-<!-- p. 10 -->
-
-Tableau 24.  Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires),
-
-ajustés sur l’âge et le sexe (ESM) selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .74
-
-Tableau 25.  Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires),
-
-ajustés sur l’âge et le sexe (ESM) selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80
-
-###### Tableau 26. Apports quotidiens moyens (ET) en énergie et macronutriments
-
-(hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81
-
-###### Tableau 27. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
-selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .82
-
-###### Tableau 28. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires)
-
-ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . .83
-
-###### Tableau 29. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires)
-
-ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . .84
-
-###### Tableau 30. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-(hors compléments alimentaires) selon le type de repas, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .85
-
-###### Tableau 31. Répartition (%) des apports quotidiens moyens en vitamines et minéraux
-
-(hors compléments alimentaires) selon le type de repas, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .86
-
-###### Tableau 32. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-(hors compléments alimentaires) des trois repas principaux selon le lieu de consommation (hors-foyer ou à domicile), chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .87
-
-###### Tableau 33. Répartition (%) des apports quotidiens moyens en vitamines et minéraux des trois repas
-
-principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .87
-
-###### Tableau 34. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-(hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .88
-
-###### Tableau 35. Répartition (%) des apports quotidiens moyens en vitamines et minéraux
-
-(hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .88
-
-###### Tableau 36. Apports quotidiens moyens (ET) et médians en énergie et macronutriments (hors compléments alimentaires) selon le sexe, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . 90
-
-###### Tableau 37. Apports quotidiens moyens (ET) et médians en vitamines et minéraux (hors compléments alimentaires) selon le sexe, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . 91
-
-###### Tableau 38. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires)
-
-selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .92
-
-###### Tableau 39. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires)
-
-selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .93
-
-###### Tableau 40. Apports quotidiens moyens (ET) en énergie et macronutriments
-
-(hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .94
-
-###### Tableau 41. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
-selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .95
-
-###### Tableau 42. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires) selon la saison, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . 96
-
-###### Tableau 43. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
-selon la saison, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .97
-
-<!-- p. 11 -->
-
-###### Tableau 44. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-(hors compléments alimentaires) selon le type de repas, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 98
-
-###### Tableau 45. Répartition (%) des apports quotidiens moyens en vitamines et minéraux
-
-(hors compléments alimentaires) selon le type de repas, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 99
-
-###### Tableau 46. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100
-
-###### Tableau 47. Répartition (%) des apports quotidiens moyens en vitamines et minéraux
-
-des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100
-
-###### Tableau 48. Répartition (%) des apports quotidiens moyens en énergie et macronutriments
-
-(hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
-
-###### Tableau 49. Répartition (%) des apports quotidiens moyens en vitamines et minéraux
-
-(hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
-
-###### Tableau 50. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de féculents depuis INCA 1 (1998-99), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .105
-
-###### Tableau 51. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-d’aliments sucrés depuis INCA 1 (1998-99), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . .105
-
-###### Tableau 52. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de produits laitiers depuis INCA 1 (1998-99), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . 106
-
-###### Tableau 53. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de viandes, produits de la mer et ovoproduits depuis INCA 1 (1999), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .107
-
-###### Tableau 54. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de fruits et légumes, de compotes et fruits cuits et de fruits secs depuis INCA 1 (1999), chez les adultes de 18-79 ans. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 108
-
-###### Tableau 55. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de plats composés depuis INCA 1 (1999), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 109
-
-###### Tableau 56. Évolution des apports nutritionnels (hors compléments alimentaires)
-
-depuis INCA 1 (1998-99), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 110
-
-###### Tableau 57. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de féculents depuis INCA 1 (1998-99), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112
-
-###### Tableau 58. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-d’aliments sucrés depuis INCA 1 (1998-99), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .113
-
-###### Tableau 59. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de produits laitiers depuis INCA 1 (1998-99), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . .113
-
-###### Tableau 60. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de viandes, produits de la mer et ovoproduits depuis INCA 1 (1999), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 114
-
-###### Tableau 61. Évolution des taux de consommateurs et des consommations quotidiennes moyennes
-
-de fruits et légumes, de compotes et fruits cuits et de fruits secs depuis INCA 1 (1999), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .115
-
-Tableau 62.  Évolution des apports nutritionnels depuis INCA 1 (1998-99) selon l’âge,
-
-chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .115
-
-Tableau 63.  Prévalences du surpoids et de l’obésité (% et IC à 95 %) selon le sexe et l’âge,
-
-chez les adultes de 18-79 ans (n=2 594) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
-
-###### Tableau 64. Distribution de l’IMC selon le sexe et l’âge chez les adultes de 18-79 ans (n=2 594) . . . . . . . . . . . . . . . . . 118
-
-###### Tableau 65. Prévalences du surpoids et de l’obésité chez les adultes estimées à partir
-
-d’autres enquêtes nationales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 119
-
-<!-- p. 12 -->
-
-###### Tableau 66. Prévalences du surpoids et de l’obésité (% et IC à 95 %, définition IOTF)
-
-selon le sexe et l’âge, chez les enfants de 3-17 ans (n=1 446) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 121
-
-###### Tableau 67. Prévalences du surpoids et de l’obésité chez les enfants à partir d’autres enquêtes nationales
-
-(définition IOTF) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 122
-
-###### Tableau 68. Proportions (%) d’adultes de 18-79 ans pratiquant une activité physique favorable
-
-à la santé (questionnaire IPAQ) selon le sexe (n=2 596) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .124
-
-Tableau 69.  Indices de sédentarité (moyenne, ET, médiane) selon le sexe et l’âge,
-
-chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .126
-
-###### Tableau 70. Indices de sédentarité (moyenne, ET, médiane) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . .128
-
-Tableau 71.  Indices de sédentarité (moyenne, ET, médiane) selon le niveau d’éducation,
-
-chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .128
-
-Tableau 72.  Indices d’activité physique (moyenne, ET, médiane) selon le sexe,
-
-chez les adolescents de 11-14 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .130
-
-Tableau 73.  Indices de sédentarité (moyenne, ET, médiane) selon le sexe et l’âge,
-
-chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135
-
-###### Tableau 74. Indices de sédentarité (moyenne, ET, médiane) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . 137
-
-###### Tableau 75. Indices de sédentarité (moyenne, ET, médiane) selon le niveau d’éducation du représentant
-
-de l’enfant, chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 137
-
-###### Tableau 76. Prévalences de consommation (% et IC à 95 %) de compléments alimentaires
-
-sur les 7 jours de l’étude et sur les 12 derniers mois, selon le sexe et l’âge, chez les adultes de 18-79 ans (n=2 624) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .138
-
-###### Tableau 77. Prévalence de consommation (% et IC à 95 %) de compléments alimentaires
-
-sur les 7 jours de l’étude et sur les 12 derniers mois, selon le sexe et l’âge, chez les enfants de 3-17 ans (n=1 455) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 122
-
-###### Tableau 78. Équipement en thermomètre (% et IC à 95 %) du réfrigérateur selon la tranche d’âge
-
-et le niveau d’études du chef de famille . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169
-
-###### Tableau 79. Respect des préconisations concernant la température du réfrigérateur (% et IC à 95 %)
-
-selon la tranche d’âge et le niveau d’études du chef de famille . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .170
-
-###### Tableau 80. Habitudes de rangement des aliments crus dans le réfrigérateur (% et IC à 95 %)
-
-selon la tranche d’âge et le niveau d’études du chef de famille . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 172
-
-###### Tableau 81. Habitudes de protection des aliments entamés et des restes dans le réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famill . . . . . . . . . . . . . . . . . . . . . . . 172
-
-###### Tableau 82. Consommation après la limite de consommation (LC) de certains aliments (% et IC à 95 %)
-
-###### selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) . . . . . . . . . . . 174
-
-###### Tableau 83. Consommation plus de trois jours après achat d’aliments non pré-emballés (% et IC à 95 %)
-
-###### selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) . . . . . . . . . . .176
-
-Tableau 84. Nombre de services pour quelques aliments pré-emballés (% et IC à 95 %),
-
-selon l’âge et le niveau d’études du chef de famille (seuls consommateurs) . . . . . . . . . . . . . . . . . . . . . . . . . 177
-
-###### Tableau 85. Consommation différée des plats de fabrication « maison » (% et IC à 95 %)
-
-###### selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) . . . . . . . . . . .178
-
-###### Tableau 86. Prévalences de consommation de denrées en l’absence de cuisson (% et IC à 95 %)
-
-selon le sexe, la classe d’âge et le niveau d’études chez les adultes de 18-79 ans seuls consommateurs des denrées . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 180
+<!-- sommaire -->
+- Tableau 1. Caractéristiques socio-démographiques de l’échantillon des adultes d’INCA 2 et comparaison avec les données nationales INSEE 2005 (18-79 ans) — p. 30
+- Tableau 2. Caractéristiques socio-démographiques de l’échantillon des enfants d’INCA 2 et comparaison avec les données nationales INSEE 2005 (3-17 ans) — p. 31
+- Tableau 3. Répartition des enquêtes selon la saison — p. 33
+- Tableau 4. Compagnie (% et IC à 95 %) au moment des repas principaux selon l’âge, chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) — p. 41
+- Tableau 5. Compagnie (% et IC à 95 %) au moment des repas principaux selon le type de jour (semaine/week-end), chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) — p. 42
+- Tableau 6. Compagnie (% et IC à 95 %) au moment des repas principaux selon l’âge, chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas) — p. 46
+- Tableau 7. Compagnie (% et IC à 95 %) au moment des repas principaux selon le type de jour (semaine/week-end), chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas) — p. 47
+- Tableau 8. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j) selon le sexe des 43 groupes d’aliments chez les adultes de 18-79 ans (n=1 918) — p. 49
+- Tableau 9. Consommation moyenne ajustée sur l’âge et le sexe (ESM) (g/j) des 43 groupes d’aliments selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918) — p. 52
+- Tableau 10. Consommations moyennes (+ ET) (g/j) des 43 groupes d’aliments selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans — p. 54
+- Tableau 11. Consommations moyennes (g/j) ajustées sur le sexe (ESM) des 43 groupes d’aliments selon la saison, chez les adultes de 18-79 ans (n=1 918) — p. 56
+- Tableau 12. Répartition (%) des consommations alimentaires des 43 groupes d’aliments selon le type de repas, chez les adultes de 18-79 ans — p. 58
+- Tableau 13. Répartition (%) des consommations alimentaires des trois repas principaux pour les 43 groupes d’aliments selon le lieu de prise (hors-foyer ou à domicile), chez les adultes de 18-79 ans — p. 60
+- Tableau 14. Répartition (%) des consommations alimentaires des 43 groupes d’aliments selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans — p. 61
+- Tableau 15. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j) selon le sexe des 43 groupes d’aliments chez les enfants de 3-17 ans (n=1 444) — p. 59
+- Tableau 16. Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) — p. 66
+- Tableau 17. Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans — p. 68
+- Tableau 18. Consommations moyennes (ET) (g/j) des 43 groupes d’aliments selon la saison, chez les enfants de 3-17 ans (n=1 444) — p. 69
+- Tableau 19. Répartition (%) des consommations alimentaires des 43 groupes d’aliments selon le type de repas, chez les enfants de 3-17 ans — p. 71
+- Tableau 20. Répartition (%) des consommations alimentaires des trois repas principaux pour les 43 groupes d’aliments selon le lieu de prise (hors-foyer ou à domicile), chez les enfants de 3-17 ans — p. 73
+- Tableau 21. Répartition (%) des consommations alimentaires des 43 groupes d’aliments selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans — p. 74
+- Tableau 22. Apports quotidiens moyens (ET) et médians en énergie et macronutriments (hors compléments alimentaires) selon le sexe, chez les adultes de 18-79 ans (n=1 918) — p. 76
+- Tableau 23. Apports quotidiens moyens (ET) et médians en vitamines et minéraux (hors compléments alimentaires) selon le sexe, chez les adultes de 18-79 ans (n=1 918) — p. 77
+- Tableau 24. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires), ajustés sur l’âge et le sexe (ESM) selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918) — p. 74
+- Tableau 25. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires), ajustés sur l’âge et le sexe (ESM) selon le niveau d’éducation, chez les adultes de 18-79 ans (n=1 918) — p. 80
+- Tableau 26. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans — p. 81
+- Tableau 27. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans — p. 82
+- Tableau 28. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918) — p. 83
+- Tableau 29. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918) — p. 84
+- Tableau 30. Répartition (%) des apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le type de repas, chez les adultes de 18-79 ans (n=1 918) — p. 85
+- Tableau 31. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de repas, chez les adultes de 18-79 ans (n=1 918) — p. 86
+- Tableau 32. Répartition (%) des apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) des trois repas principaux selon le lieu de consommation (hors-foyer ou à domicile), chez les adultes de 18-79 ans (n=1 918) — p. 87
+- Tableau 33. Répartition (%) des apports quotidiens moyens en vitamines et minéraux des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les adultes de 18-79 ans (n=1 918) — p. 87
+- Tableau 34. Répartition (%) des apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans (n=1 918) — p. 88
+- Tableau 35. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans (n=1 918) — p. 88
+- Tableau 36. Apports quotidiens moyens (ET) et médians en énergie et macronutriments (hors compléments alimentaires) selon le sexe, chez les enfants de 3-17 ans (n=1 444) — p. 90
+- Tableau 37. Apports quotidiens moyens (ET) et médians en vitamines et minéraux (hors compléments alimentaires) selon le sexe, chez les enfants de 3-17 ans (n=1 444) — p. 91
+- Tableau 38. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) — p. 92
+- Tableau 39. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) — p. 93
+- Tableau 40. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans — p. 94
+- Tableau 41. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans — p. 95
+- Tableau 42. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires) selon la saison, chez les enfants de 3-17 ans (n=1 444) — p. 96
+- Tableau 43. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon la saison, chez les enfants de 3-17 ans (n=1 444) — p. 97
+- Tableau 44. Répartition (%) des apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le type de repas, chez les enfants de 3-17 ans (n=1 444) — p. 98
+- Tableau 45. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de repas, chez les enfants de 3-17 ans (n=1 444) — p. 99
+- Tableau 46. Répartition (%) des apports quotidiens moyens en énergie et macronutriments des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les enfants de 3-17 ans (n=1 444) — p. 100
+- Tableau 47. Répartition (%) des apports quotidiens moyens en vitamines et minéraux des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les enfants de 3-17 ans (n=1 444) — p. 100
+- Tableau 48. Répartition (%) des apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans (n=1 444) — p. 101
+- Tableau 49. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans (n=1 444) — p. 101
+- Tableau 50. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de féculents depuis INCA 1 (1998-99), chez les adultes de 18-79 ans — p. 105
+- Tableau 51. Évolution des taux de consommateurs et des consommations quotidiennes moyennes d’aliments sucrés depuis INCA 1 (1998-99), chez les adultes de 18-79 ans — p. 105
+- Tableau 52. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de produits laitiers depuis INCA 1 (1998-99), chez les adultes de 18-79 ans — p. 106
+- Tableau 53. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de viandes, produits de la mer et ovoproduits depuis INCA 1 (1999), chez les adultes de 18-79 ans — p. 107
+- Tableau 54. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de fruits et légumes, de compotes et fruits cuits et de fruits secs depuis INCA 1 (1999), chez les adultes de 18-79 ans — p. 108
+- Tableau 55. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de plats composés depuis INCA 1 (1999), chez les adultes de 18-79 ans — p. 109
+- Tableau 56. Évolution des apports nutritionnels (hors compléments alimentaires) depuis INCA 1 (1998-99), chez les adultes de 18-79 ans — p. 110
+- Tableau 57. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de féculents depuis INCA 1 (1998-99), chez les enfants de 3-17 ans — p. 112
+- Tableau 58. Évolution des taux de consommateurs et des consommations quotidiennes moyennes d’aliments sucrés depuis INCA 1 (1998-99), chez les enfants de 3-17 ans — p. 113
+- Tableau 59. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de produits laitiers depuis INCA 1 (1998-99), chez les enfants de 3-17 ans — p. 113
+- Tableau 60. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de viandes, produits de la mer et ovoproduits depuis INCA 1 (1999), chez les enfants de 3-17 ans — p. 114
+- Tableau 61. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de fruits et légumes, de compotes et fruits cuits et de fruits secs depuis INCA 1 (1999), chez les enfants de 3-17 ans — p. 115
+- Tableau 62. Évolution des apports nutritionnels depuis INCA 1 (1998-99) selon l’âge, chez les enfants de 3-17 ans — p. 115
+- Tableau 63. Prévalences du surpoids et de l’obésité (% et IC à 95 %) selon le sexe et l’âge, chez les adultes de 18-79 ans (n=2 594) — p. 118
+- Tableau 64. Distribution de l’IMC selon le sexe et l’âge chez les adultes de 18-79 ans (n=2 594) — p. 118
+- Tableau 65. Prévalences du surpoids et de l’obésité chez les adultes estimées à partir d’autres enquêtes nationales — p. 119
+- Tableau 66. Prévalences du surpoids et de l’obésité (% et IC à 95 %, définition IOTF) selon le sexe et l’âge, chez les enfants de 3-17 ans (n=1 446) — p. 121
+- Tableau 67. Prévalences du surpoids et de l’obésité chez les enfants à partir d’autres enquêtes nationales (définition IOTF) — p. 122
+- Tableau 68. Proportions (%) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe (n=2 596) — p. 124
+- Tableau 69. Indices de sédentarité (moyenne, ET, médiane) selon le sexe et l’âge, chez les adultes de 18-79 ans — p. 126
+- Tableau 70. Indices de sédentarité (moyenne, ET, médiane) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans — p. 128
+- Tableau 71. Indices de sédentarité (moyenne, ET, médiane) selon le niveau d’éducation, chez les adultes de 18-79 ans — p. 128
+- Tableau 72. Indices d’activité physique (moyenne, ET, médiane) selon le sexe, chez les adolescents de 11-14 ans — p. 130
+- Tableau 73. Indices de sédentarité (moyenne, ET, médiane) selon le sexe et l’âge, chez les enfants de 3-17 ans — p. 135
+- Tableau 74. Indices de sédentarité (moyenne, ET, médiane) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les enfants de 3-17 ans — p. 137
+- Tableau 75. Indices de sédentarité (moyenne, ET, médiane) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans — p. 137
+- Tableau 76. Prévalences de consommation (% et IC à 95 %) de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois, selon le sexe et l’âge, chez les adultes de 18-79 ans (n=2 624) — p. 138
+- Tableau 77. Prévalence de consommation (% et IC à 95 %) de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois, selon le sexe et l’âge, chez les enfants de 3-17 ans (n=1 455) — p. 122
+- Tableau 78. Équipement en thermomètre (% et IC à 95 %) du réfrigérateur selon la tranche d’âge et le niveau d’études du chef de famille — p. 169
+- Tableau 79. Respect des préconisations concernant la température du réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille — p. 170
+- Tableau 80. Habitudes de rangement des aliments crus dans le réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille — p. 172
+- Tableau 81. Habitudes de protection des aliments entamés et des restes dans le réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famill — p. 172
+- Tableau 82. Consommation après la limite de consommation (LC) de certains aliments (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) — p. 174
+- Tableau 83. Consommation plus de trois jours après achat d’aliments non pré-emballés (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) — p. 176
+- Tableau 84. Nombre de services pour quelques aliments pré-emballés (% et IC à 95 %), selon l’âge et le niveau d’études du chef de famille (seuls consommateurs) — p. 177
+- Tableau 85. Consommation différée des plats de fabrication « maison » (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs) — p. 178
+- Tableau 86. Prévalences de consommation de denrées en l’absence de cuisson (% et IC à 95 %) selon le sexe, la classe d’âge et le niveau d’études chez les adultes de 18-79 ans seuls consommateurs des denrées — p. 180
+<!-- /sommaire -->
 
 <!-- p. 13 -->
 
 # Liste des figures
 
-<!-- tableau id=p013-t152 pages=13 -->
-| Figure 1. | Déroulement de l’étude INCA 2 avec prise de contact téléphonique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 |
-| --- | --- |
-| Figure 2. | Déroulement de l’étude INCA 2 avec prise de contact en face-à-face . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .24 |
-| › Figure 3. | Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37 |
-| › Figure 4. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le sexe, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . .38 |
-| › Figure 5. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . .38 |
-| › Figure 6. | Lieu des 3 repas principaux (%) chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .39 |
-| › Figure 7. | Lieu des déjeuners et des dîners pris hors domicile chez les adultes de 18-79 ans (hors non-réponses, base : 3 277 déjeuners et 1 520 dîners) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .39 |
-| › Figure 8. | Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon l’âge, chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40 |
-| › Figure 9. | Compagnie (%) au moment des 3 repas principaux chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41 |
-| › Figure 10. | Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .43 |
-| › Figure 11. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . .43 |
-| › Figure 12. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .44 |
-| › Figure 13. | Lieu des 3 repas principaux (%) chez les enfants de 3-17 ans (hors non-réponses, base : 26 310 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .44 |
-| › Figure 14. | Lieu des déjeuners et des dîners pris hors domicile chez les enfants de 3-17 ans (hors non-réponses, base : 3 577 déjeuners et 955 dîners) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .45 |
-| › Figure 15. | Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (hors non-réponses, base : 26 180 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .63 |
-| › Figure 16. | Compagnie (%) au moment des 3 repas principaux chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .46 |
-| › Figure 17. | Composition moyenne (%) de la ration journalière selon le sexe, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .48 |
-| › Figure 18. | Composition moyenne (%) de la ration journalière selon l’âge, chez les adultes de 18-79 ans (n=1 918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51 |
-| › Figure 19. | Composition moyenne (%) de la ration journalière selon le sexe, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .62 |
-| › Figure 20. | Composition moyenne (%) de la ration journalière selon l’âge, chez les enfants de 3-17 ans (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .65 |
-| › Figure 21. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918) . . . . . . . . .103 |
-| › Figure 22. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918) . . . . . 104 |
-| › Figure 23. | Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans dans INCA 1 (n=1 128) et INCA 2 (n=1 444) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .111 |
-<!-- /tableau -->
-
-<!-- p. 14 -->
-
-###### Figure 24. Évolution des consommations apparentes pour différents groupes d’aliments
-
-de 1998 à 2005 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .117
-
-###### Figure 25. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . .120
-
-###### Figure 26. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon le sexe et le niveau
-
-d’éducation, chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .120
-
-###### Figure 27. Prévalences du surpoids (obésité incluse) (% et borne supérieure de l’IC à 95 %)
-
-###### selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans . . . . . . . . . . . . . . 123
-
-###### Figure 28. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant
-
-une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue) . . . . . . . . . . . . . . . . . . . 125
-
-###### Figure 29. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant
-
-une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe et le niveau d’éducation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 125
-
-###### Figure 30. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe . . . . . 127
-
-###### Figure 31. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans
-
-ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 127
-
-###### Figure 32. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant
-
-une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe . . . . . . . . . . . . . . . . . . . . . . . .129
-
-###### Figure 33. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant
-
-une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue) . . . . . . . . . . . . . . . . . . . . .130
-
-###### Figure 34. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine
-
-précédant l’interview) selon le moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .131
-
-###### Figure 35. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine
-
-précédant l’interview) en fonction de la fréquence de cours d’éducation physique à l’école selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .131
-
-###### Figure 36. Répartition (%) des adolescents de 11 à 14 ans (ayant eu un cours d’éducation physique
-
-à l’école la semaine précédant l’interview) en fonction de la durée effective de cours selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 132
-
-###### Figure 37. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école
-
-la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours entiers d’école selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 132
-
-###### Figure 38. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école
-
-la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours avec peu ou sans école selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 133
-
-###### Figure 39. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés
-
-(et ayant été à l’école la semaine précédant l’interview) en fonction du nombre de cours ou entraînements de sport extra-scolaires selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 133
-
-###### Figure 40. Répartition (%) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine
-
-précédant l’interview) en fonction du moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .134
-
-###### Figure 41. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés
-
-en fonction du type de jeux entrepris à la récréation selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .134
-
-###### Figure 42. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 2 heures
-
-ou plus en moyenne par jour devant la télévision selon l’âge et le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .136
-
-###### Figure 43. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe . . . . . . . . . . . .136
-
-###### Figure 44. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments
-
-alimentaires au cours des 12 derniers mois, selon le niveau d’éducation et le sexe, chez les adultes de 18-79 ans (n=2 624) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .139
-
-<!-- p. 15 -->
-
-Figure 45.  Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois,
-
-selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue) et le sexe, chez les adultes de 18-79 ans (n=2 271) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .139
-
-###### Figure 46. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude
-
-et sur les 12 derniers mois selon le nombre de produits consommés, chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 140
-
-###### Figure 47. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments
-
-alimentaires au cours des 12 derniers mois, selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 455) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 141
-
-Figure 48.  Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois,
-
-selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans (n=1 207) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 141
-
-###### Figure 49. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude
-
-et sur les 12 derniers mois selon le nombre de produits consommés, chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .142
-
-###### Figure 50. Composition des 505 compléments alimentaires différents consommés par les adultes
-
-de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .143
-
-###### Figure 51. Composition des 109 compléments alimentaires différents consommés
-
-par les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .143
-
-###### Figure 52. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %)
-
-par les consommateurs de compléments alimentaires au cours des 12 derniers mois selon le sexe, chez les adultes de 18-79 ans (n=559) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .144
-
-###### Figure 53. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %)
-
-chez les consommateurs de compléments alimentaires au cours des 12 derniers mois, chez les enfants de 3-17 ans (n=183) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .145
-
-###### Figure 54. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les adultes de 18-79 ans au cours des 12 derniers mois (base : 1 019 CA) . . . . . . . . . . . .146
-
-###### Figure 55. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les enfants de 3-17 ans au cours des 12 derniers mois (base : 223 CA) . . . . . . . . . . . . . . . 147
-
-###### Figure 56. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments
-
-alimentaires, selon le sexe, chez les adultes de 18-79 ans en ayant consommé au moins un au cours des 12 derniers mois (n=559) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .148
-
-###### Figure 57. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments
-
-alimentaires chez les enfants de 3-17 ans en ayant consommé au moins un au cours des 12 derniers mois (n=183) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .149
-
-###### Figure 58. Fréquence (%) de consommation des compléments alimentaires par les adultes de 18-79 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 1 019 CA) . . . .150
-
-###### Figure 59. Fréquence (%) de consommation des compléments alimentaires par les enfants de 3-17 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 223 CA) . . . . .150
-
-###### Figure 60. Choix de produits (% des ménages) revendiquant un intérêt nutritionnel . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151
-
-Figure 61.  Consommation (% et borne supérieure de l’IC à 95 %) d’aliments enrichis selon le sexe,
-
-chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 152
-
-###### Figure 62. Consommation ou achat (% et borne supérieure de l’IC à 95 %) d’aliments enrichis
-
-chez les enfants de 3-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 153
-
-###### Figure 63. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . 153
-
-###### Figure 64. Degré d’intérêt pour l’alimentation (%) selon l’âge, chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . .154
-
-###### Figure 65. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans citant les différents
-
-motifs d’intérêt pour l’alimentation selon le sexe - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 155
-
-###### Figure 66. Proportions d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1 999) . . . . . . . . . .156
-
-###### Figure 67. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adolescents de 11-17 ans . . . . . . . . . . . .156
-
-<!-- p. 16 -->
-
-###### Figure 68. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents
-
-motifs d’intérêt pour l’alimentation selon le sexe - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 157
-
-###### Figure 69. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents
-
-motifs d’intérêt pour l’alimentation selon l’âge - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .158
-
-###### Figure 70. Principaux critères de choix des produits alimentaires
-
-(cumul des 3 réponses possibles, % des ménages) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .159
-
-###### Figure 71. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition
-
-selon le sexe, chez les adultes de 18-79 ans. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160
-
-Figure 72.  Sources d’information (%) sur l’alimentation et la nutrition selon l’âge,
-
-chez les adultes de 18-79 ans (1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
-
-Figure 73.  Sources d’information (%) sur l’alimentation et la nutrition selon l’âge,
-
-chez les adultes de 18-79 ans (2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
-
-###### Figure 74. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition
-
-selon le sexe, chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .162
-
-###### Figure 75. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition
-
-selon l’âge, chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .163
-
-Figure 76.  Fréquence (%) de lecture des étiquettes des aliments achetés selon le sexe,
-
-chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .164
-
-Figure 77.  Fréquence (%) de lecture des étiquettes des aliments achetés selon l’âge,
-
-chez les adultes de 18-79 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .164
-
-Figure 78.  Informations lues sur l’étiquette (% et borne supérieure de l’IC à 95 %) selon le sexe,
-
-chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes . . . . . . . . . . . . . . . . . . .165
-
-###### Figure 79. Influence (%) des informations lues sur l’étiquette selon le sexe, chez les adultes de 18-79 ans
-
-lisant rarement, souvent ou toujours les étiquettes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 166
-
-Figure 80.  Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans lisant rarement,
-
-souvent ou toujours les étiquettes et influencés dans leur achat (parfois ou toujours) par cette lecture, selon le sexe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 166
-
-Figure 81.  Fréquence (%) de lecture des étiquettes des aliments consommés,
-
-chez les adolescents de 11-17 ans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .167
-
-###### Figure 82. Température moyenne estimée à laquelle devrait être un réfrigérateur
-
-(% et borne supérieure de l’IC à 95 %) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .168
-
-###### Figure 83. Température du réfrigérateur mesurée par l’enquêté selon la classe d’âge du chef de famille
-
-(% et borne supérieure de l’IC à 95 %) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169
-
-###### Figure 84. Température du réfrigérateur mesurée par l’enquêté selon le niveau d’études du chef de famille
-
-(% et borne supérieure de l’IC à 95 %) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .170
-
-###### Figure 85. Différence entre la température mesurée et la température estimée du réfrigérateur (% et borne supérieure de l’IC à 95 %) selon la classe d’âge du chef de famille. . . . . . . . . . . . . . . . . . . . . . . . 171
-
-###### Figure 86. Délai maximum de consommation de certains aliments pré-emballés (%) . . . . . . . . . . . . . . . . . . . . . . . . . . . 173
-
-###### Figure 87. Délai maximum de conservation après achat de certains aliments non pré-emballés (%) . . . . . . . . . 175
-
-###### Figure 88. Consommation de denrées en absence de cuisson (%) chez les adultes de 18-79 ans (n= 2 617) . . . .179
-
-###### Figure 89. Degré de cuisson habituel des viandes (%) par les adultes de 18-79 ans (seuls consommateurs) . . 181
+<!-- sommaire -->
+- Figure 1. Déroulement de l’étude INCA 2 avec prise de contact téléphonique — p. 23
+- Figure 2. Déroulement de l’étude INCA 2 avec prise de contact en face-à-face — p. 24
+- Figure 3. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les adultes de 18-79 ans (n=1 918) — p. 37
+- Figure 4. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le sexe, chez les adultes de 18-79 ans (n=1 918) — p. 38
+- Figure 5. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes de 18-79 ans (n=1 918) — p. 38
+- Figure 6. Lieu des 3 repas principaux (%) chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas) — p. 39
+- Figure 7. Lieu des déjeuners et des dîners pris hors domicile chez les adultes de 18-79 ans (hors non-réponses, base : 3 277 déjeuners et 1 520 dîners) — p. 39
+- Figure 8. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon l’âge, chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas) — p. 40
+- Figure 9. Compagnie (%) au moment des 3 repas principaux chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas) — p. 41
+- Figure 10. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les enfants de 3-17 ans (n=1 444) — p. 43
+- Figure 11. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans (n=1 444) — p. 43
+- Figure 12. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444) — p. 44
+- Figure 13. Lieu des 3 repas principaux (%) chez les enfants de 3-17 ans (hors non-réponses, base : 26 310 repas) — p. 44
+- Figure 14. Lieu des déjeuners et des dîners pris hors domicile chez les enfants de 3-17 ans (hors non-réponses, base : 3 577 déjeuners et 955 dîners) — p. 45
+- Figure 15. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (hors non-réponses, base : 26 180 repas) — p. 63
+- Figure 16. Compagnie (%) au moment des 3 repas principaux chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas) — p. 46
+- Figure 17. Composition moyenne (%) de la ration journalière selon le sexe, chez les adultes de 18-79 ans (n=1 918) — p. 48
+- Figure 18. Composition moyenne (%) de la ration journalière selon l’âge, chez les adultes de 18-79 ans (n=1 918) — p. 51
+- Figure 19. Composition moyenne (%) de la ration journalière selon le sexe, chez les enfants de 3-17 ans (n=1 444) — p. 62
+- Figure 20. Composition moyenne (%) de la ration journalière selon l’âge, chez les enfants de 3-17 ans (n=1 444) — p. 65
+- Figure 21. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918) — p. 103
+- Figure 22. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918) — p. 104
+- Figure 23. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans dans INCA 1 (n=1 128) et INCA 2 (n=1 444) — p. 111
+- Figure 24. Évolution des consommations apparentes pour différents groupes d’aliments de 1998 à 2005 — p. 117
+- Figure 25. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans — p. 120
+- Figure 26. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon le sexe et le niveau d’éducation, chez les adultes de 18-79 ans — p. 120
+- Figure 27. Prévalences du surpoids (obésité incluse) (% et borne supérieure de l’IC à 95 %) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans — p. 123
+- Figure 28. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue) — p. 125
+- Figure 29. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe et le niveau d’éducation — p. 125
+- Figure 30. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe — p. 127
+- Figure 31. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe — p. 127
+- Figure 32. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe — p. 129
+- Figure 33. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue) — p. 130
+- Figure 34. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview) selon le moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe — p. 131
+- Figure 35. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la fréquence de cours d’éducation physique à l’école selon le sexe — p. 131
+- Figure 36. Répartition (%) des adolescents de 11 à 14 ans (ayant eu un cours d’éducation physique à l’école la semaine précédant l’interview) en fonction de la durée effective de cours selon le sexe — p. 132
+- Figure 37. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours entiers d’école selon le sexe — p. 132
+- Figure 38. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours avec peu ou sans école selon le sexe — p. 133
+- Figure 39. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du nombre de cours ou entraînements de sport extra-scolaires selon le sexe — p. 133
+- Figure 40. Répartition (%) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe — p. 134
+- Figure 41. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés en fonction du type de jeux entrepris à la récréation selon le sexe — p. 134
+- Figure 42. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe — p. 136
+- Figure 43. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe — p. 136
+- Figure 44. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation et le sexe, chez les adultes de 18-79 ans (n=2 624) — p. 139
+- Figure 45. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue) et le sexe, chez les adultes de 18-79 ans (n=2 271) — p. 139
+- Figure 46. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les adultes de 18-79 ans — p. 140
+- Figure 47. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 455) — p. 141
+- Figure 48. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans (n=1 207) — p. 141
+- Figure 49. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les enfants de 3-17 ans — p. 142
+- Figure 50. Composition des 505 compléments alimentaires différents consommés par les adultes de 18-79 ans — p. 143
+- Figure 51. Composition des 109 compléments alimentaires différents consommés par les enfants de 3-17 ans — p. 143
+- Figure 52. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %) par les consommateurs de compléments alimentaires au cours des 12 derniers mois selon le sexe, chez les adultes de 18-79 ans (n=559) — p. 144
+- Figure 53. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %) chez les consommateurs de compléments alimentaires au cours des 12 derniers mois, chez les enfants de 3-17 ans (n=183) — p. 145
+- Figure 54. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les adultes de 18-79 ans au cours des 12 derniers mois (base : 1 019 CA) — p. 146
+- Figure 55. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les enfants de 3-17 ans au cours des 12 derniers mois (base : 223 CA) — p. 147
+- Figure 56. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires, selon le sexe, chez les adultes de 18-79 ans en ayant consommé au moins un au cours des 12 derniers mois (n=559) — p. 148
+- Figure 57. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires chez les enfants de 3-17 ans en ayant consommé au moins un au cours des 12 derniers mois (n=183) — p. 149
+- Figure 58. Fréquence (%) de consommation des compléments alimentaires par les adultes de 18-79 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 1 019 CA) — p. 150
+- Figure 59. Fréquence (%) de consommation des compléments alimentaires par les enfants de 3-17 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 223 CA) — p. 150
+- Figure 60. Choix de produits (% des ménages) revendiquant un intérêt nutritionnel — p. 151
+- Figure 61. Consommation (% et borne supérieure de l’IC à 95 %) d’aliments enrichis selon le sexe, chez les adultes de 18-79 ans — p. 152
+- Figure 62. Consommation ou achat (% et borne supérieure de l’IC à 95 %) d’aliments enrichis chez les enfants de 3-17 ans — p. 153
+- Figure 63. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adultes de 18-79 ans — p. 153
+- Figure 64. Degré d’intérêt pour l’alimentation (%) selon l’âge, chez les adultes de 18-79 ans — p. 154
+- Figure 65. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999) — p. 155
+- Figure 66. Proportions d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1 999) — p. 156
+- Figure 67. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adolescents de 11-17 ans — p. 156
+- Figure 68. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510) — p. 157
+- Figure 69. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510) — p. 158
+- Figure 70. Principaux critères de choix des produits alimentaires (cumul des 3 réponses possibles, % des ménages) — p. 159
+- Figure 71. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adultes de 18-79 ans — p. 160
+- Figure 72. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans (1) — p. 161
+- Figure 73. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans (2) — p. 161
+- Figure 74. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adolescents de 11-17 ans — p. 162
+- Figure 75. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon l’âge, chez les adolescents de 11-17 ans — p. 163
+- Figure 76. Fréquence (%) de lecture des étiquettes des aliments achetés selon le sexe, chez les adultes de 18-79 ans — p. 164
+- Figure 77. Fréquence (%) de lecture des étiquettes des aliments achetés selon l’âge, chez les adultes de 18-79 ans — p. 164
+- Figure 78. Informations lues sur l’étiquette (% et borne supérieure de l’IC à 95 %) selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes — p. 165
+- Figure 79. Influence (%) des informations lues sur l’étiquette selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes — p. 166
+- Figure 80. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes et influencés dans leur achat (parfois ou toujours) par cette lecture, selon le sexe — p. 166
+- Figure 81. Fréquence (%) de lecture des étiquettes des aliments consommés, chez les adolescents de 11-17 ans — p. 167
+- Figure 82. Température moyenne estimée à laquelle devrait être un réfrigérateur (% et borne supérieure de l’IC à 95 %) — p. 168
+- Figure 83. Température du réfrigérateur mesurée par l’enquêté selon la classe d’âge du chef de famille (% et borne supérieure de l’IC à 95 %) — p. 169
+- Figure 84. Température du réfrigérateur mesurée par l’enquêté selon le niveau d’études du chef de famille (% et borne supérieure de l’IC à 95 %) — p. 170
+- Figure 85. Différence entre la température mesurée et la température estimée du réfrigérateur (% et borne supérieure de l’IC à 95 %) selon la classe d’âge du chef de famille — p. 171
+- Figure 86. Délai maximum de consommation de certains aliments pré-emballés (%) — p. 173
+- Figure 87. Délai maximum de conservation après achat de certains aliments non pré-emballés (%) — p. 175
+- Figure 88. Consommation de denrées en absence de cuisson (%) chez les adultes de 18-79 ans (n= 2 617) — p. 179
+- Figure 89. Degré de cuisson habituel des viandes (%) par les adultes de 18-79 ans (seuls consommateurs) — p. 181
+<!-- /sommaire -->
 
 <!-- p. 17 -->
 
@@ -842,15 +545,13 @@ En 2004 une étude pilote a été conduite dans 3 départements (Indre-et-Loire,
 
 Deux populations ont été incluses dans l’étude INCA 2 : les enfants de 3 à 17 ans et les adultes de 18 à 79 ans. Les participants ont été inclus entre fin décembre 2005 et avril 2007, en 3 vagues afin de tenir compte des variations saisonnières de l’alimentation. La sélection des participants a été réalisée selon un plan de sondage stratifié à 3 degrés dont la méthodologie a été définie par l’Unité de Méthodologie Statistique (UMS) de l’INSEE :
 
-1 • er degré : tirage au sort d’unités primaires (UP) qui sont constituées, en zone rurale, de regroupements de communes et, en zone urbaine, d’unités urbaines ou d’associations d’unités urbaines. Ce tirage au sort a été stratifié selon le degré d’urbanisation (5 classes) et la région (8 régions). Le tirage était à probabilités inégales, proportionnelles à la taille de l’UP en nombre de résidences principales, et équilibré sur l’âge moyen du chef de ménage et le revenu. Le tirage au sort de ces 181 UP a été réalisé conjointement avec celui des UP de l’étude ENNS de l’InVS de manière à pouvoir rassembler les échantillons des 2 études pour effectuer des analyses nécessitant un nombre plus élevé de sujets ;
+- 1er degré : tirage au sort d’unités primaires (UP) qui sont constituées, en zone rurale, de regroupements de communes et, en zone urbaine, d’unités urbaines ou d’associations d’unités urbaines. Ce tirage au sort a été stratifié selon le degré d’urbanisation (5 classes) et la région (8 régions). Le tirage était à probabilités inégales, proportionnelles à la taille de l’UP en nombre de résidences principales, et équilibré sur l’âge moyen du chef de ménage et le revenu. Le tirage au sort de ces 181 UP a été réalisé conjointement avec celui des UP de l’étude ENNS de l’InVS de manière à pouvoir rassembler les échantillons des 2 études pour effectuer des analyses nécessitant un nombre plus élevé de sujets ;
 
-2 • e degré : au sein de chacune des unités primaires tirées au sort, deux échantillons de logements ont été constitués. La base de sondage utilisée pour tirer les logements (résidences principales) est le Recensement général de la Population de 1999 (RP99) de l’INSEE complété par la Base de sondage de logements neufs (BSLN) et la base SITADEL (1). Concernant le tirage dans le recensement de la population, un premier échantillon destiné au recrutement des enfants était composé uniquement de ménages avec au moins un enfant de moins de 11 ans lors du recensement de la population de 1999. Le second échantillon destiné à recruter des adultes était composé de ménages avec ou sans enfants. Le tirage dans les bases des logements neufs se faisait de manière aléatoire (avec davantage de logements pour l’échantillon des enfants) car aucune information n’était disponible sur l’occupation des logements.
+- 2e degré : au sein de chacune des unités primaires tirées au sort, deux échantillons de logements ont été constitués. La base de sondage utilisée pour tirer les logements (résidences principales) est le Recensement général de la Population de 1999 (RP99) de l’INSEE complété par la Base de sondage de logements neufs (BSLN) et la base SITADEL (1). Concernant le tirage dans le recensement de la population, un premier échantillon destiné au recrutement des enfants était composé uniquement de ménages avec au moins un enfant de moins de 11 ans lors du recensement de la population de 1999. Le second échantillon destiné à recruter des adultes était composé de ménages avec ou sans enfants. Le tirage dans les bases des logements neufs se faisait de manière aléatoire (avec davantage de logements pour l’échantillon des enfants) car aucune information n’était disponible sur l’occupation des logements.
 
-###### Le tirage était à probabilités égales, non stratifié en zone rurale et petite zone urbaine et stratifié en zone
+Le tirage était à probabilités égales, non stratifié en zone rurale et petite zone urbaine et stratifié en zone urbaine (distinction entre les communes centre et les communes de banlieue, et pour l’unité primaire de Paris qui comprend la ville de Paris et les départements 75, 77, 78, 91, 92, 93, 94, 95, une stratification par département et en deux groupes d’arrondissements pour la ville de Paris a été effectuée) ;
 
-urbaine (distinction entre les communes centre et les communes de banlieue, et pour l’unité primaire de Paris qui comprend la ville de Paris et les départements 75, 77, 78, 91, 92, 93, 94, 95, une stratification par département et en deux groupes d’arrondissements pour la ville de Paris a été effectuée) ;
-
-3 • e degré : tirage d’un individu au sein d’un logement selon la méthode de la date anniversaire (tirage au sort de la personne du foyer dont la date anniversaire était la plus proche de la date du contact). Au sein des logements de l’échantillon destiné au recrutement des adultes, un seul adulte est tiré au sort par logement et au sein des logements de l’échantillon destiné au recrutement des enfants, un seul enfant est tiré au sort par logement.
+- 3e degré : tirage d’un individu au sein d’un logement selon la méthode de la date anniversaire (tirage au sort de la personne du foyer dont la date anniversaire était la plus proche de la date du contact). Au sein des logements de l’échantillon destiné au recrutement des adultes, un seul adulte est tiré au sort par logement et au sein des logements de l’échantillon destiné au recrutement des enfants, un seul enfant est tiré au sort par logement.
 
 L’INSEE a fourni 19 908 fiches adresses dont 12 461 destinées à la base Adultes et 7 447 à celle des enfants.
 
@@ -870,7 +571,9 @@ Le participant devait également inscrire, dans une colonne prévue à cet effet
 
 Enfin, pour chaque aliment ou boisson, le participant devait indiquer s’il s’agissait d’un produit :
 
-###### allégé en graisses, en sucres, enrichi, diététique ; • frais, en conserve, surgelé ou autre ; • industriel, fait par la personne ou un proche, autre origine. •
+- allégé en graisses, en sucres, enrichi, diététique ;
+- frais, en conserve, surgelé ou autre ;
+- industriel, fait par la personne ou un proche, autre origine.
 
 Les informations relatives à la marque et au nom du produit ainsi que la caractéristique « enrichi » ont permis d’identifier précisément les aliments enrichis.
 
@@ -898,7 +601,8 @@ des recommandations internationales actuellement en vigueur (18, 20). Ce seuil c
 
 Adolescents de 11 à 14 ans. Le questionnaire utilisé par les Centers for Disease Control (CDC) aux États-Unis dans un contexte de surveillance des comportements à risque des adolescents (Youth Risk Behaviour Surveillance System, YRBSS) a été retranscrit en Français et posé en face-à-face aux adolescents âgés de 11 à 14 ans (21). Des questions permettent d’évaluer la fréquence (nombre de jours sur la semaine passée) des activités physiques intenses (4) (au moins 20 min) et modérées (5) (au moins 30 min). Pour les enfants ayant été au moins un jour à l’école la semaine précédant l’interview s’ajoutent des questions sur :
 
-###### le moyen de transport le plus fréquemment utilisé pour se rendre à l’école ; • le nombre et la durée des cours d’éducation physique. •
+- le moyen de transport le plus fréquemment utilisé pour se rendre à l’école ;
+- le nombre et la durée des cours d’éducation physique.
 
 Enfants de 3 à 10 ans. Des questions sur l’activité physique ont également été posées aux représentants des enfants âgés de 3 à 10 ans et concernent : la fréquence des jeux en plein air (6), des cours ou entraînements sportifs en dehors de l’école(6), la participation à une/des compétition(s) sportives(6), le moyen de transport le plus fréquemment utilisé pour se rendre à l’école(6), la participation à des cours d’activité sportive à l’école(6), le type de jeux choisis à la récréation(6), la perception du degré d’activité de l’enfant par son représentant.
 
@@ -950,17 +654,10 @@ Ce questionnaire permettait d’étudier les compléments alimentaires (5 au max
 
 L’étude a également recueilli au moyen d’un questionnaire auto-administré des informations qualitatives relatives :
 
-###### à certaines habitudes alimentaires : lieu du repas de midi en semaine, consommation entre les repas, •
-
-fréquentation des lieux de restauration rapide… ;
-
-###### à l’utilisation des matières grasses et du sel à la cuisine ou à table ; • aux risques liés aux comportements des consommateurs : conservation et stockage des aliments, respect des •
-
-dates limites de consommation, degré de cuisson des viandes, consommation de viandes-poissons-œufs crus, rangement des aliments dans le réfrigérateur… ;
-
-###### aux attitudes et opinions vis-à-vis de l’alimentation : intérêt pour l’alimentation, source d’information en •
-
-matière d’alimentation et de nutrition, lecture des étiquettes des aliments…
+- à certaines habitudes alimentaires : lieu du repas de midi en semaine, consommation entre les repas, fréquentation des lieux de restauration rapide… ;
+- à l’utilisation des matières grasses et du sel à la cuisine ou à table ;
+- aux risques liés aux comportements des consommateurs : conservation et stockage des aliments, respect des dates limites de consommation, degré de cuisson des viandes, consommation de viandes-poissons-œufs crus, rangement des aliments dans le réfrigérateur… ;
+- aux attitudes et opinions vis-à-vis de l’alimentation : intérêt pour l’alimentation, source d’information en matière d’alimentation et de nutrition, lecture des étiquettes des aliments…
 
 ### 2.2.5 Mode opérationnel de l’étude
 
@@ -976,111 +673,39 @@ Les logements destinés à recruter des enfants dans lesquels aucun enfant âgé
 
 La Figure 1 et la Figure 2 présentent schématiquement le déroulement de l’étude, selon le mode de prise de contact (téléphonique ou en face-à-face).
 
-###### Figure 1. Déroulement de l’étude INCA 2 avec prise de contact téléphonique
+<!-- figure id=p024-f01 pages=24 -->
+- **Titre** : Figure 1. Déroulement de l’étude INCA 2 avec prise de contact téléphonique
 
-d’information
+|  |
+| --- |
+| Envoi courrier d’information + plaquettes |
+| 1er contact téléphonique (12 essais)<br>• Présentation étude<br>• Liste des membres et tirage au sort du participant<br>• Accord de participation<br>• Prise de rendez-vous au domicile<br>+ Envoi courrier confirmation RDV |
+| ≅ 7 jours |
+| 1re visite au domicile (V1)<br>• Accord définitif de participation<br>• Explications remplissage<br>- Carnets consommation<br>- Auto-questionnaire |
+| Appel de relance à J-1 si J1 > V1+3 |
+| J1 – J7 : Volet alimentaire Carnets de consommation 7 jours |
+| Appel de soutien J3 |
+| 2e visite (V2)<br>• Administration du questionnaire CAPI<br>• Vérification des auto-questionnaires et des carnets de consommation |
+| Retour d’information au participant + cadeau |
 
-au participant
-
-- Vérification des auto-questionnaires et des carnets de consommation
-
-- Administration du questionnaire CAPI
-
-+ cadeau
-
-+ plaquettes Retour
-
-2e visite (V2)
-
-J7
-
-Carnets de consommation
-
-Appel de soutien J3
-
-Volet alimentaire
-
-7 jours
-
-Appel de relance à J-1
-
-J1
-
-si J1 > V1+3
-
-- Liste des membres et tirage au sort du participant
-
-1er contact téléphonique (12 essais)
-
-- Prise de rendez-vous au domicile
-
-- Accord définitif de participation
-
-- Explications remplissage - Carnets consommation
-
-- Accord de participation
-
-1re visite au domicile (V1)
-
-- Auto-questionnaire
-
-- Présentation étude confirmation RDV
-
-Envoi courrier
-
-≅ 7 jours
-
-Envoi courrier
-
-d'information
+<!-- /figure -->
 
 <!-- p. 25 -->
 
-###### Figure 2. Déroulement de l’étude INCA 2 avec prise de contact en face-à-face
+<!-- figure id=p025-f01 pages=25 -->
+- **Titre** : Figure 2. Déroulement de l’étude INCA 2 avec prise de contact en face-à-face
 
-- Vérification des auto-questionnaires et des carnets de consommation d’information au participant
+|  |
+| --- |
+| 1er contact face-à-face (4 tentatives)<br>• Présentation étude<br>• Liste des membres et tirage au sort<br>• Accord de participation<br>• RDV avec personne sélectionnée<br>• Remise plaquettes, courrier d’accréditation |
+| 1re visite au domicile (V1) = 1er contact ou différence (V1)<br>• Accord définitif de participation<br>• Explications remplissage<br>- Carnets consommation<br>- Auto-questionnaire |
+| Appel de relance à J-1 si J1 > V1+3 |
+| J1 – J7 : Volet alimentaire Carnets de consommation 7 jours |
+| Appel de soutien J3 |
+| 2e visite (V2)<br>• Administration du questionnaire CAPI<br>• Vérification des auto-questionnaires et des carnets de consommation |
+| Retour d’information au participant + cadeau |
 
-- Administration du questionnaire CAPI
-
-+ cadeau
-
-Retour
-
-2e visite (V2)
-
-J7
-
-Carnets de consommation
-
-Appel de soutien J3
-
-Volet alimentaire
-
-7 jours
-
-Appel de relance à J-1
-
-J1
-
-- Accord définitif de participation si J1 > V1+3
-
-1re visite au domicile (V1) = 1er contact ou différence (V1)
-
-- Explications remplissage - Carnets consommation
-
-- Auto-questionnaire
-
-1er contact face-à-face (4 tentatives)
-
-- RDV avec personne sélectionnée
-
-- Remise plaquettes, courrier d’accréditation
-
-- Accord de participation
-
-- Présentation étude
-
-- Liste des membres et tirage au sort
+<!-- /figure -->
 
 <!-- p. 26 -->
 
@@ -1341,13 +966,8 @@ Pour chaque strate, les probabilités d’inclusion ont été calculées au nive
 
 Après cette première pondération, deux types de redressements ont été effectués à l’issue de la collecte : la correction de la non-réponse totale et le redressement pour fluctuation d’échantillonnage.
 
-###### La correction de la non-réponse totale consiste à effectuer une modification des poids bruts des individus •
-
-pour prendre en compte le fait que tous n’ont pas répondu. Cela consiste en une re-pondération par post-stratification et vise à réduire le biais occasionné par les non-répondants.
-
-###### Le redressement pour prendre en compte les fluctuations d’échantillonnage consiste à utiliser des données •
-
-d’une source extérieure fiable pour effectuer un calage sur des variables que l’on souhaite contrôler par rapport aux variables d’intérêt de l’étude et ainsi réduire la variance d’échantillonnage.
+- La correction de la non-réponse totale consiste à effectuer une modification des poids bruts des individus pour prendre en compte le fait que tous n’ont pas répondu. Cela consiste en une re-pondération par post-stratification et vise à réduire le biais occasionné par les non-répondants.
+- Le redressement pour prendre en compte les fluctuations d’échantillonnage consiste à utiliser des données d’une source extérieure fiable pour effectuer un calage sur des variables que l’on souhaite contrôler par rapport aux variables d’intérêt de l’étude et ainsi réduire la variance d’échantillonnage.
 
 Comme les variables de calage sont aussi celles qui expliquent la non-réponse totale, le calage a été réalisé directement en une seule étape pour corriger simultanément la non-réponse et les fluctuations d’échantillonnage.
 
@@ -1357,9 +977,12 @@ L’unité statistique interrogée étant l’individu, le redressement a donc �
 
 Les variables à retenir pour effectuer un redressement doivent être des variables bien corrélées avec la variable d’intérêt de l’enquête. Les variables très corrélées avec la consommation alimentaire à introduire pour le calage sont les suivantes :
 
-###### région (8 modalités) ; • taille agglomération (5 modalités) ; • taille du ménage (5 modalités) ; • sexe (2 modalités) ; • âge (5 modalités pour les adultes et 3 modalités pour les enfants) ; •
-
-###### PCS du chef de famille (8 modalités). •
+- région (8 modalités) ;
+- taille agglomération (5 modalités) ;
+- taille du ménage (5 modalités) ;
+- sexe (2 modalités) ;
+- âge (5 modalités pour les adultes et 3 modalités pour les enfants) ;
+- PCS du chef de famille (8 modalités).
 
 Les variables sexe, âge, taille d’agglomération et taille du ménage sont des variables classiques connues pour avoir un effet sur la non-réponse : en effet, il est fréquent d’observer des taux de non-réponses plus élevés chez les hommes, les personnes âgées, les personnes seules et dans les grandes agglomérations.
 
@@ -1379,9 +1002,9 @@ Si la collecte s’était déroulée de manière uniforme sur tous les mois de l
 |  | Répartition observée | Répartition souhaitée |
 | --- | --- | --- |
 | Hiver (janvier, février, mars) | 36,5 % | 25 % |
-| › Printemps (avril, mai, juin) | 21,3 % | 25 % |
-| › Été (juillet, août, septembre) | 17,2 % | 25 % |
-| › Automne (octobre, novembre, décembre) | 25,0 % | 25 % |
+| Printemps (avril, mai, juin) | 21,3 % | 25 % |
+| Été (juillet, août, septembre) | 17,2 % | 25 % |
+| Automne (octobre, novembre, décembre) | 25,0 % | 25 % |
 | TOTAL | 100,0 % | 100 % |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
@@ -1433,13 +1056,10 @@ En plus des associations avec le sexe et l’âge, des comparaisons ont égaleme
 
 Le niveau d’éducation a été classé en 4 catégories :
 
-###### primaire : aucun diplôme, certificat d’étude, diplôme de fin d’études obligatoires ; • collège : arrêt de la scolarité au collège, certificat d’aptitude professionnelle, brevet élémentaire, brevet •
-
-d’enseignement professionnel, brevet d’études du premier cycle du second degré, brevet d’enseignement primaire supérieur, brevet de technicien, brevet professionnel, brevet d’enseignement agricole, hôtelier, industriel, commercial ;
-
-###### lycée : arrêt de la scolarité au lycée, bac technologique, professionnel, général ; • supérieur : brevet de technicien supérieur, diplôme universitaire de technologie, diplôme d’enseignement •
-
-supérieur technique, diplôme d’études universitaires générales, paramédical, 2e-3e cycle universitaire, grande école.
+- primaire : aucun diplôme, certificat d’étude, diplôme de fin d’études obligatoires ;
+- collège : arrêt de la scolarité au collège, certificat d’aptitude professionnelle, brevet élémentaire, brevet d’enseignement professionnel, brevet d’études du premier cycle du second degré, brevet d’enseignement primaire supérieur, brevet de technicien, brevet professionnel, brevet d’enseignement agricole, hôtelier, industriel, commercial ;
+- lycée : arrêt de la scolarité au lycée, bac technologique, professionnel, général ;
+- supérieur : brevet de technicien supérieur, diplôme universitaire de technologie, diplôme d’enseignement supérieur technique, diplôme d’études universitaires générales, paramédical, 2e-3e cycle universitaire, grande école.
 
 Pour les analyses en lien avec le niveau d’éducation, chez les adultes, des ajustements sur le sexe et l’âge ont été effectués. En effet, les proportions de femmes et de personnes de 55 à 79 ans étaient nettement plus importantes dans la catégorie de niveau « primaire » alors que les hommes étaient sur-représentés dans le niveau « Collège » et les 18-34 ans dans le niveau « Lycée ». Chez les enfants, il n’y avait pas de différences de répartition des enfants entre les 4 catégories selon leur classe d’âge et leur sexe.
 
@@ -1447,23 +1067,13 @@ Pour les analyses en lien avec le niveau d’éducation, chez les adultes, des a
 
 L’étude INCA 2 n’a pas pour but de fournir des estimations régionales. Par conséquent, nous avons effectué des comparaisons 2 à 2 entre les régions du Nord de la France et celles du Sud d’une part, et entre celles de l’Est et de l’Ouest d’autre part. Chacune des régions administratives représentées, à l’exception de l’Île-de-France, a été classée soit dans le Sud ou dans le Nord et, soit dans l’Est ou dans l’Ouest. La répartition entre le Sud et le Nord a été la suivante :
 
-###### Nord : Nord, Picardie, Champagne-Ardenne, Lorraine, Alsace, Franche-Comté, Bourgogne, Centre, Haute-•
-
-Normandie, Basse-Normandie, Bretagne, Pays de la Loire ;
-
-###### Sud : Poitou-Charentes, Limousin, Auvergne, Rhône-Alpes, Provence-Alpes-Côte d’Azur, Languedoc-Roussillon, •
-
-Midi-Pyrénées, Aquitaine.
+- Nord : Nord, Picardie, Champagne-Ardenne, Lorraine, Alsace, Franche-Comté, Bourgogne, Centre, Haute-Normandie, Basse-Normandie, Bretagne, Pays de la Loire ;
+- Sud : Poitou-Charentes, Limousin, Auvergne, Rhône-Alpes, Provence-Alpes-Côte d’Azur, Languedoc-Roussillon, Midi-Pyrénées, Aquitaine.
 
 La répartition entre l’Est et l’Ouest a été la suivante :
 
-###### Est : Champagne-Ardenne, Lorraine, Alsace, Franche-Comté, Bourgogne, Auvergne, Rhône-Alpes, Provence-•
-
-Alpes-Côte d’Azur, Languedoc-Roussillon ;
-
-###### Ouest : Nord, Picardie, Centre, Haute-Normandie, Basse-Normandie, Bretagne, Pays de la Loire, Poitou-•
-
-Charentes, Limousin, Midi-Pyrénées, Aquitaine.
+- Est : Champagne-Ardenne, Lorraine, Alsace, Franche-Comté, Bourgogne, Auvergne, Rhône-Alpes, Provence-Alpes-Côte d’Azur, Languedoc-Roussillon ;
+- Ouest : Nord, Picardie, Centre, Haute-Normandie, Basse-Normandie, Bretagne, Pays de la Loire, Poitou-Charentes, Limousin, Midi-Pyrénées, Aquitaine.
 
 Selon la thématique et les croisements effectués, les effectifs et le type de valeurs présentées diffèrent.
 
@@ -1475,19 +1085,16 @@ Pour les analyses en lien avec le niveau d’éducation, chez les adultes, la mo
 
 Pour les analyses en lien avec les saisons, le découpage a été réalisé ainsi :
 
-###### Hiver : janvier, février, mars ; •
-
-###### Printemps : avril, mai, juin ; •
-
-###### Été : juillet, août, septembre ; •
-
-###### Automne : octobre, novembre, décembre. •
+- Hiver : janvier, février, mars ;
+- Printemps : avril, mai, juin ;
+- Été : juillet, août, septembre ;
+- Automne : octobre, novembre, décembre.
 
 Étant donné qu’il existait une plus forte proportion d’hommes interrogés en automne, les analyses ont été ajustées sur le sexe. Les résultats par saison sont donc les moyennes ajustées avec leurs écarts-types.
 
 Enfin, la répartition des consommations alimentaires des 43 groupes et celle des 35 nutriments par repas (petit-déjeuner, déjeuner, dîner, goûter, autres encas), par lieu des prises (hors-foyer et domicile) et par type de jour (semaine et week-end) sont présentées sous la forme de la moyenne des contributions individuelles et de son écart-type. La contribution individuelle (Cijk) d’un repas i (ou d’un lieu ou d’un jour) à la consommation d’un groupe d’aliment j (Aj) a été estimée de la manière suivante pour un individu k :
 
-###### Cijk = (Aijk/Ajk)*100
+Cijk = (Aijk/Ajk)*100
 
 Les non-consommateurs d’un groupe d’aliments ont donc été logiquement exclus de ces estimations.
 
@@ -1515,9 +1122,8 @@ Les consommations alimentaires issues de l’étude INCA 2 sont décrites à par
 
 Le carnet de consommation élaboré pour l’étude INCA 2 permet de relever les consommations journalières des individus, selon un découpage quotidien en six prises alimentaires (11) :
 
-###### les trois repas principaux : petit-déjeuner, déjeuner et dîner ; • les prises alimentaires éventuelles entre les repas (ou collations) : collation matinale entre le petit-déjeuner et •
-
-le déjeuner, collation de l’après-midi (goûter) entre le déjeuner et le dîner et collation du soir après le dîner.
+- les trois repas principaux : petit-déjeuner, déjeuner et dîner ;
+- les prises alimentaires éventuelles entre les repas (ou collations) : collation matinale entre le petit-déjeuner et le déjeuner, collation de l’après-midi (goûter) entre le déjeuner et le dîner et collation du soir après le dîner.
 
 Le lieu ainsi que la compagnie au cours du repas étaient également renseignés pour les trois repas principaux.
 
@@ -1529,108 +1135,56 @@ Les fréquences hebdomadaires des prises alimentaires ont été estimées à par
 
 Parallèlement, les consommations en dehors des repas sont régulières chez les adultes, notamment dans l’après-midi. Moins de 10 % d’entre eux ne prennent jamais de collation l’après-midi et plus de 35 % en prennent systématiquement (Figure 3). Les collations matinales ou après le dîner sont également courantes : seul un quart des adultes environ n’en prend jamais mais elles sont moins systématiques que les consommations de l’après-midi puisque seuls 17 % des individus en prennent tous les jours.
 
-###### Figure 3. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les adultes de 18-79 ans (n=1 918)
+<!-- figure id=p038-f01 pages=38 -->
+- **Titre** : Figure 3. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les adultes de 18-79 ans (n=1 918)
 
-Petit-déjeuner
+|  | Jamais | 1 à 3 fois par semaine | 4 à 6 fois par semaine | Tous les jours de la semaine |
+| --- | --- | --- | --- | --- |
+| Petit-déjeuner | 1 | 2 | 12 | 85 |
+| Collation matin | 23 | 30 | 30 | 17 |
+| Déjeuner |  | 1 | 12 | 87 |
+| Collation après-midi | 9 | 17 | 37 | 37 |
+| Dîner |  |  | 12 | 88 |
+| Collation soir | 28 | 31 | 24 | 17 |
 
-85 12
-
-21 1
-
-Collation matin
-
-23
-
-30 30 17
-
-12
-
-87
-
-Déjeuner
-
-37 17 9
-
-37
-
-Collation après-midi
-
-Dîner
-
-12
-
-88
-
-Collation soir
-
-28 31 24 17
-
-Jamais
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (11) Une prise alimentaire est définie par l’ingestion d’au moins un aliment ou d’au moins une boisson.
-
-[^0]: 0 % 20 % 40 % 60 % 80 % 100 %
-
-[^1]: 1 à 3 fois par semaine 4 à 6 fois par semaine Tous les jours de la semaine
 
 <!-- p. 39 -->
 
 Les femmes se caractérisent par une consommation entre les repas plus fréquente que les hommes, notamment dans l’après-midi (Figure 4) : 43 % des femmes contre 30 % des hommes prennent une collation tous les après-midi (p<0,001). Bien que les différences soient moins marquées, elles sont également plus nombreuses à prendre une collation tous les matins (p<0,05) et tous les soirs (p<0,05). En revanche, la régularité du rythme alimentaire concernant les principaux repas est similaire entre les hommes et les femmes.
 
-###### Figure 4. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le sexe, chez les adultes de 18-79 ans (n=1 918)
+<!-- figure id=p039-f01 pages=39 -->
+- **Titre** : Figure 4. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le sexe, chez les adultes de 18-79 ans (n=1 918)
 
-100 %
+|  | Hommes | Femmes |
+| --- | --- | --- |
+| Petit-déjeuner | 83 | 86 |
+| Collation matin | 14 | 19 |
+| Déjeuner | 88 | 86 |
+| Goûter | 30 | 43 |
+| Dîner | 90 | 87 |
+| Collation soir | 14 | 19 |
 
-<!-- tableau id=p039-t200 pages=39 -->
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | Hommes Femmes |
-| › 86 83 |  | 88 86 |  | 90 87 |  |
-| › |  |  | 43 |  |  |
-|  | 19 14 |  | 30 |  | 19 14 |
-| › Petit-déjeuner | Collation matin | Déjeuner | Goûter | Dîner | Collation soir |
-<!-- /tableau -->
-
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Si le rythme alimentaire traditionnel avec ses trois repas quotidiens semble bien respecté aussi bien chez les hommes que chez les femmes, la régularité des prises alimentaires augmente progressivement avec l’âge des individus : moins d’un jeune adulte sur deux prend trois repas quotidiennement alors qu’ils sont deux fois plus nombreux à le faire chez les adultes de 55-79 ans (p<0,001) (Figure 5). Seuls 61 % et 73 % des 18-34 ans prennent un petit-déjeuner et un déjeuner tous les jours, contre respectivement 96 % et 97 % des 55-79 ans. Les différences en fonction de l’âge sont atténuées au dîner qui représente le repas le plus régulier chez les jeunes adultes.
 
-<!-- tableau id=p039-t549 pages=39 -->
+<!-- figure id=p039-f02 pages=39 -->
 - **Titre** : Figure 5. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes de 18-79 ans (n=1 918)
 
-|  |  |  |  |
+|  | 18-34 ans | 35-54 ans | 55-79 ans |
 | --- | --- | --- | --- |
-| 92 96 | 87 97 | 91 89 83 | 86 |
-| 61 | 73 |  | 74 44 |
-<!-- /tableau -->
+| Petit-déjeuner | 61 | 92 | 96 |
+| Déjeuner | 73 | 87 | 97 |
+| Dîner | 83 | 89 | 91 |
+| 3 repas/jour | 44 | 74 | 86 |
 
-Petit-déjeuner Déjeuner Dîner 3 repas/jour
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^100]: 100 % 18-34 ans 35-54 ans 55-79 ans
-
-[^80]: 80 %
-
-[^60]: 60 %
-
-[^40]: 40 %
-
-[^20]: 20 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 40 -->
 
@@ -1642,88 +1196,47 @@ L’information sur le lieu du repas est disponible pour 92,3 % des petits-déje
 
 Les repas sont majoritairement pris à domicile quel que soit le repas : 95,0 % (IC95 % : 94,3-95,7) des petits-déjeuners, 73,7 % (IC95 % : 72,2-75,2) des déjeuners et 86,9 % (IC95 % : 86,0-87,9) des dîners (Figure 6). La part des repas hors domicile est plus importante au déjeuner, ce qui peut aisément s’expliquer par les contraintes de déplacement liées au travail qui obligent souvent à déjeuner à l’extérieur. Ainsi, les déjeuners pris hors-foyer sont principalement pris à la cantine ou au restaurant (Figure 7). Une part importante des déjeuners hors domicile est également reportée dans la catégorie « Autres » (40,2 % - IC95 % : 37,5-42,9) qui peut inclure des repas pris sur le lieu du travail. En effet, les données de l’auto-questionnaire de l’étude INCA 2 montrent que 40 % des déjeuners hors-foyer sont habituellement pris sur le lieu de travail même quand il n’y a pas de cantine (paniers repas, sandwichs…). Au dîner, les repas hors-foyer sont généralement pris chez des amis, au restaurant, ou au fast-food. Là encore une part non négligeable de ces dîners est classée en « Autres » et peut également inclure des repas pris sur le lieu du travail par des individus travaillant tard ou en horaires décalés.
 
-###### Figure 6. Lieu des 3 repas principaux (%) chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas)
+<!-- figure id=p040-f01 pages=40 -->
+- **Titre** : Figure 6. Lieu des 3 repas principaux (%) chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas)
 
-95
+|  | Domicile | Hors domicile |
+| --- | --- | --- |
+| Petit-déjeuner | 95 | 5 |
+| Déjeuner | 74 | 26 |
+| Dîner | 87 | 13 |
 
-5
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-Domicile Hors domicile
+<!-- figure id=p040-f02 pages=40 -->
+- **Titre** : Figure 7. Lieu des déjeuners et des dîners pris hors domicile chez les adultes de 18-79 ans (hors non-réponses, base : 3 277 déjeuners et 1 520 dîners)
 
-Petit-déjeuner
+|  | Déjeuners | Dîners |
+| --- | --- | --- |
+| À la cantine | 24 % | 5 % |
+| Au fast-food | 5 % | 10 % |
+| Au restaurant, café… | 21 % | 21 % |
+| Chez des amis | 10 % | 34 % |
+| Autres | 40 % | 30 % |
 
-74 26
-
-Déjeuner
-
-13 87
-
-Dîner
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 7. Lieu des déjeuners et des dîners pris hors domicile chez les adultes de 18-79 ans (hors non-réponses, base : 3 277 déjeuners et 1 520 dîners)
-
-###### Déjeuners
-
-###### Dîners
-
-À la cantine 5 % Au fast-food 10 %
-
-À la cantine 24 %
-
-Autres
-
-Autres
-
-40 %
-
-30 %
-
-Au restaurant, café… 21 %
-
-Au fast-food 5 %
-
-Au restaurant, café… 21 %
-
-Chez des amis
-
-Chez des amis
-
-10 %
-
-34 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 41 -->
 
 Les repas pris hors domicile sont plus fréquents chez les plus jeunes (p<0,001), quel que soit le repas (Figure 8), même s’ils restent rares au petit-déjeuner. Au déjeuner, une différence importante est notée entre les 18-54 ans, étudiants ou actifs dont une part non négligeable des repas est prise hors domicile et les 55-79 ans, majoritairement retraités et pouvant déjeuner à leur domicile. Au dîner, la vie plus nomade des jeunes adultes se reflète dans la part plus élevée de dîners pris en dehors du domicile. Indépendamment de l’âge, les individus ayant un niveau d’éducation élevé prennent également plus régulièrement leurs déjeuners et leurs dîners hors domicile que les individus ayant un niveau d’éducation équivalent au cycle primaire (p<0,001 et p<0,05).
 
-###### Figure 8. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon l’âge, chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas)
+<!-- figure id=p041-f01 pages=41 -->
+- **Titre** : Figure 8. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon l’âge, chez les adultes de 18-79 ans (hors non-réponses, base : 35 600 repas)
 
-40 % 18-34 ans 35-54 ans 55-79 ans
+|  | 18-34 ans | 35-54 ans | 55-79 ans |
+| --- | --- | --- | --- |
+| Petit-déjeuner | 8 | 6 | 2 |
+| Déjeuner | 35 | 33 | 14 |
+| Dîner | 21 | 12 | 8 |
 
-<!-- tableau id=p041-t222 pages=41 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 35 | 33 |  | 21 |  |  |
-| 8 | 6 | 2 |  |  | 14 |  | 12 | 8 |
-<!-- /tableau -->
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Petit-déjeuner Déjeuner Dîner
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La part des déjeuners et des dîners pris hors-foyer varie de façon inverse entre les jours de semaine et ceux de week-end (p<0,001). Ainsi, les déjeuners sont plus souvent pris au domicile le week-end (80,3 % (IC95 % : 78,6-82,0) versus 71,2 % (IC95 % : 69,4-72,9) en semaine) alors que les dîners le sont moins fréquemment (80,8 % (IC95 % : 79,2-82,4) versus 89,3 % (IC95 % : 88,4-90,3) en semaine). La part des repas pris chez des amis augmente dans les deux cas au moment du week-end (p<0,001).
 
@@ -1735,29 +1248,17 @@ En 2006-07, les déjeuners et les dîners demeurent un moment de partage familia
 
 <!-- p. 42 -->
 
-###### Figure 9. Compagnie (%) au moment des 3 repas principaux chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas)
+<!-- figure id=p042-f01 pages=42 -->
+- **Titre** : Figure 9. Compagnie (%) au moment des 3 repas principaux chez les adultes de 18-79 ans (hors non-réponses, base : 36 847 repas)
 
-55
+|  | Seul | En famille | Avec des amis | Autre |
+| --- | --- | --- | --- | --- |
+| Petit-déjeuner | 55 | 42 | 2 | 1 |
+| Déjeuner | 23 | 61 | 9 | 7 |
+| Dîner | 16 | 74 | 8 | 2 |
 
-1 2 42
-
-Seul En famille Avec des amis Autre
-
-Petit-déjeuner
-
-23
-
-61 9 7
-
-Déjeuner
-
-16 74 8 2
-
-Dîner
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Les 18-34 ans présentent certaines spécificités. Ils déjeunent et dînent moins souvent en famille mais plus régulièrement avec des amis que les adultes de plus de 35 ans (p<0,001) (Tableau 4). Ils prennent leurs petits-déjeuners plus souvent seuls (p<0,001). Cela peut aisément s’expliquer par la part d’étudiants et de célibataires plus élevée dans cette classe d’âge. Néanmoins, la convivialité du repas est conservée en substituant les amis à la famille.
 
@@ -1769,14 +1270,14 @@ Par ailleurs, la catégorie « Autres » au déjeuner concerne plus spécifiquem
 |  |  | Seul | En famille | Avec des amis | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Petit-déjeuner | 18-34 ans | 62,1 % (57,7 - 66,4) | 32,6 % (28,5 - 36,8) | 2,4 % (1,6 - 3,2) | 2,9 % (1,7 - 4,2) | 100 % |
-| › | 35-54 ans | 54,9 % (52,3 - 57,4) | 42,4 % (39,9 - 44,9) | 1,3 % (0,6 - 1,9) | 1,4 % (1,0 - 1,9) | 100 % |
-| › | 55-79 ans | 50,9 % (47,0 - 54,9) | 47,9 % (44,0 - 51,9) | 0,9 % (0,4 - 1,3) | 0,3 % (0,2 - 0,4) | 100 % |
-| › Déjeuner | 18-34 ans | 23,9 % (21,3 - 26,4) | 52,7 % (49,2 - 56,2) | 13,8 % (11,7 - 15,9) | 9,6 % (7,9 - 11,3) | 100 % |
-| › | 35-54 ans | 23,7 % (21,4 - 25,9) | 57,3 % (54,4 - 60,2) | 8,7 % (7,5 - 10,0) | 10,3 % (9,1 - 11,6) | 100 % |
-| › | 55-79 ans | 22,6 % (19,9 - 25,2) | 68,9 % (66,2 - 71,7) | 5,6 % (4,6 - 6,7) | 2,9 % (1,9 - 3,9) | 100 % |
-| › Dîner | 18-34 ans | 14,3 % (12,0 - 16,6) | 69,1 % (66,0 - 72,2) | 13,8 % (11,9 - 15,8) | 2,8 % (1,9 - 3,7) | 100 % |
-| › | 35-54 ans | 13,2 % (11,7 - 14,7) | 78,1 % (76,3 - 79,8) | 6,6 % (5,8 - 7,5) | 2,1 % (1,5 - 2,8) | 100 % |
-| › | 55-79 ans | 19,3 % (16,6 - 22,0) | 74,4 % (71,5 - 77,3) | 5,5 % (4,6 - 6,4) | 0,8 % (0,5 - 1,1) | 100 % |
+| Petit-déjeuner | 35-54 ans | 54,9 % (52,3 - 57,4) | 42,4 % (39,9 - 44,9) | 1,3 % (0,6 - 1,9) | 1,4 % (1,0 - 1,9) | 100 % |
+| Petit-déjeuner | 55-79 ans | 50,9 % (47,0 - 54,9) | 47,9 % (44,0 - 51,9) | 0,9 % (0,4 - 1,3) | 0,3 % (0,2 - 0,4) | 100 % |
+| Déjeuner | 18-34 ans | 23,9 % (21,3 - 26,4) | 52,7 % (49,2 - 56,2) | 13,8 % (11,7 - 15,9) | 9,6 % (7,9 - 11,3) | 100 % |
+| Déjeuner | 35-54 ans | 23,7 % (21,4 - 25,9) | 57,3 % (54,4 - 60,2) | 8,7 % (7,5 - 10,0) | 10,3 % (9,1 - 11,6) | 100 % |
+| Déjeuner | 55-79 ans | 22,6 % (19,9 - 25,2) | 68,9 % (66,2 - 71,7) | 5,6 % (4,6 - 6,7) | 2,9 % (1,9 - 3,9) | 100 % |
+| Dîner | 18-34 ans | 14,3 % (12,0 - 16,6) | 69,1 % (66,0 - 72,2) | 13,8 % (11,9 - 15,8) | 2,8 % (1,9 - 3,7) | 100 % |
+| Dîner | 35-54 ans | 13,2 % (11,7 - 14,7) | 78,1 % (76,3 - 79,8) | 6,6 % (5,8 - 7,5) | 2,1 % (1,5 - 2,8) | 100 % |
+| Dîner | 55-79 ans | 19,3 % (16,6 - 22,0) | 74,4 % (71,5 - 77,3) | 5,5 % (4,6 - 6,4) | 0,8 % (0,5 - 1,1) | 100 % |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -1791,11 +1292,11 @@ La part des petits-déjeuners pris en famille augmente de façon importante le w
 |  |  | Seul | En famille | Avec des amis | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Petit-déjeuner | Semaine | 58,9 % (56,6 - 61,2) | 38,4 % (36,2 - 40,7) | 1,4 % (0,9 - 1,8) | 1,3 % (1,0 - 1,6) | 100 % |
-| › | Week-end | 45,3 % (43,1 - 47,7) | 51,7 % (49,3 - 54,0) | 1,5 % (1,1 - 1,9) | 1,5 % (0,9 - 2,0) | 100 % |
-| ›› Déjeuner | Semaine | 27,4 % (25,7 - 29,0) | 54,2 % (52,1 - 56,5) | 9,1 % (8,1 - 10,0) | 9,3 % (8,2 - 10,5) | 100 % |
-| ››› | Week-end | 13,1 % (11,9 - 14,3) | 76,0 % (74,2 - 77,8) | 8,4 % (7,4 - 9,4) | 2,5 % (1,9 - 3,1) | 100 % |
-| ››› Dîner | Semaine | 17,1 % (15,7 - 18,4) | 74,7 % (73,1 - 76,3) | 6,4 % (5,8 - 7,1) | 1,8 % (1,4 - 2,1) | 100 % |
-| ›› | Week-end | 12,1 % (10,8 - 13,4) | 73,5 % (71,6 - 75,4) | 12,4 % (11,0 - 13,6) | 2,0 % (1,5 - 2,6) | 100 % |
+| Petit-déjeuner | Week-end | 45,3 % (43,1 - 47,7) | 51,7 % (49,3 - 54,0) | 1,5 % (1,1 - 1,9) | 1,5 % (0,9 - 2,0) | 100 % |
+| Déjeuner | Semaine | 27,4 % (25,7 - 29,0) | 54,2 % (52,1 - 56,5) | 9,1 % (8,1 - 10,0) | 9,3 % (8,2 - 10,5) | 100 % |
+| Déjeuner | Week-end | 13,1 % (11,9 - 14,3) | 76,0 % (74,2 - 77,8) | 8,4 % (7,4 - 9,4) | 2,5 % (1,9 - 3,1) | 100 % |
+| Dîner | Semaine | 17,1 % (15,7 - 18,4) | 74,7 % (73,1 - 76,3) | 6,4 % (5,8 - 7,1) | 1,8 % (1,4 - 2,1) | 100 % |
+| Dîner | Week-end | 12,1 % (10,8 - 13,4) | 73,5 % (71,6 - 75,4) | 12,4 % (11,0 - 13,6) | 2,0 % (1,5 - 2,6) | 100 % |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -1810,117 +1311,56 @@ Chez les enfants, la prise de collations s’effectue principalement l’après-
 
 <!-- p. 44 -->
 
-###### Figure 10. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les enfants de 3-17 ans (n=1 444)
+<!-- figure id=p044-f01 pages=44 -->
+- **Titre** : Figure 10. Fréquence (%) des prises alimentaires au cours de la semaine d’étude selon le type de repas, chez les enfants de 3-17 ans (n=1 444)
 
-4
+|  | Jamais | 1 à 3 fois par semaine | 4 à 6 fois par semaine | Tous les jours de la semaine |
+| --- | --- | --- | --- | --- |
+| Petit-déjeuner | 1 | 4 | 20 | 75 |
+| Collation matin | 34 | 45 | 19 | 2 |
+| Déjeuner |  | 1 | 12 | 87 |
+| Collation après-midi | 4 | 16 | 43 | 37 |
+| Dîner |  |  | 15 | 85 |
+| Collation soir | 49 | 36 | 12 | 3 |
 
-75 20
-
-Petit-déjeuner
-
-1
-
-34
-
-45 19
-
-Collation matin
-
-2
-
-Déjeuner
-
-12
-
-87
-
-1
-
-37 16 4
-
-43
-
-Collation après-midi
-
-15
-
-85
-
-Dîner
-
-49 36 12
-
-3
-
-Collation soir
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Jamais
-
-1 à 3 fois par semaine 4 à 6 fois par semaine Tous les jours de la semaine
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La régularité de prise des différents repas diminue progressivement à partir de 10 ans (p<0,001) : seuls 71 % des 11-14 ans et 50 % des 15-17 ans prennent un petit-déjeuner chaque matin (Figure 11). Les adolescents de 15-17 ans sautent également plus souvent le déjeuner et le dîner que les enfants plus jeunes. Le rythme alimentaire traditionnel à trois repas quotidiens est donc peu suivi par ces adolescents (34 %), à l’inverse des enfants les plus jeunes (74 %), probablement davantage contrôlés par leurs parents. Les 11-14 ans se positionnent de manière intermédiaire (61 %), ce qui laisse imaginer qu’ils tendent à adopter le comportement alimentaire de leurs aînés.
 
 La prise moins fréquente des repas principaux n’est pas compensée par une consommation plus systématique de collations de la part des adolescents de 15-17 ans. Ainsi, la collation de l’après-midi est systématique pour un enfant de 3-10 ans sur deux, mais elle devient plus irrégulière avec l’âge (16 % des 15-17 ans en prennent une tous les jours) sans pour autant disparaître complètement (seulement 8,7 % des 15-17 ans n’en prennent jamais).
 
-<!-- tableau id=p044-t552 pages=44 -->
+<!-- figure id=p044-f02 pages=44 -->
 - **Titre** : Figure 11. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans (n=1 444)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 87 | 89 89 77 |  | 9084 74 |  |
-| › 71 50 |  | 49 |  | 74 61 |
-| ›› |  | 28 16 |  | 34 |
-| › Petit-déjeuner | Déjeuner | Goûter | Dîner | 3 repas/jour |
-<!-- /tableau -->
+|  | 3-10 ans | 11-14 ans | 15-17 ans |
+| --- | --- | --- | --- |
+| Petit-déjeuner | 87 | 71 | 50 |
+| Déjeuner | 89 | 89 | 77 |
+| Goûter | 49 | 28 | 16 |
+| Dîner | 90 | 84 | 74 |
+| 3 repas/jour | 74 | 61 | 34 |
 
-3-10 ans 11-14 ans 15-17 ans
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^100]: 100 %
-
-[^80]: 80 %
-
-[^60]: 60 %
-
-[^40]: 40 %
-
-[^20]: 20 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 45 -->
 
 La régularité de prise quotidienne des trois repas principaux augmente parallèlement au niveau d’éducation du représentant de l’enfant (p<0,001) (Figure 12). En effet, seuls 40,4 % des enfants dont le représentant a un niveau d’éducation équivalent au primaire prennent systématiquement leurs trois repas par jour contre 75,6 % de ceux dont le représentant a un niveau d’éducation supérieur au bac. Cette différence s’explique principalement par la prévalence de consommation systématique du petit-déjeuner, faible chez les premiers. La régularité de consommation d’aliments ou de boissons au cours de l’après-midi est également croissante avec le niveau d’éducation du représentant de l’enfant (p<0,001).
 
-###### Figure 12. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
+<!-- figure id=p045-f01 pages=45 -->
+- **Titre** : Figure 12. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
 
-100 %
-
-Primaire Collège Lycée Supérieur
-
-<!-- tableau id=p045-t236 pages=45 -->
-|  |  |  |  |  |
+|  | Primaire | Collège | Lycée | Supérieur |
 | --- | --- | --- | --- | --- |
-| 49 76 85 71 | 86 92 82 83 | 29 39 47 21 | 80 88 82 87 | 40 63 76 54 |
-| › Petit-déjeuner | Déjeuner | Collation après-midi | Dîner | 3 repas/jour |
-<!-- /tableau -->
+| Petit-déjeuner | 49 | 71 | 76 | 85 |
+| Déjeuner | 82 | 83 | 86 | 92 |
+| Collation après-midi | 21 | 29 | 39 | 47 |
+| Dîner | 80 | 82 | 87 | 88 |
+| 3 repas/jour | 40 | 54 | 63 | 76 |
 
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 #### 3.1.2.2 Lieux de consommation des repas principaux
 
@@ -1928,95 +1368,49 @@ Le lieu du repas est indiqué pour 92,9 % de petits-déjeuners, 94,4 % de déjeu
 
 Les enfants prennent majoritairement leurs repas à domicile : 94,8 % (IC95 % : 93,9-95,6) des petits-déjeuners, 62,0 % (IC95 % : 60,2-63,8) des déjeuners et 89,3 % (IC95 % : 88,3-90,3) des dîners (Figure 13). La part des repas pris hors-foyer est comparable entre enfants et adultes pour les petits-déjeuners et les dîners. En revanche, les enfants déjeunent plus régulièrement en dehors de leur domicile (62 % contre 74 % chez les adultes), le plus souvent à la cantine (63 %). Le profil des dîners pris hors-foyer rejoint celui observé chez les adultes (chez des amis, au restaurant ou au fast-food) (Figure 14).
 
-###### Figure 13. Lieu des 3 repas principaux (%) chez les enfants de 3-17 ans (hors non-réponses, base : 26 310 repas)
+<!-- figure id=p045-f02 pages=45 -->
+- **Titre** : Figure 13. Lieu des 3 repas principaux (%) chez les enfants de 3-17 ans (hors non-réponses, base : 26 310 repas)
 
-95
+|  | Domicile | Hors domicile |
+| --- | --- | --- |
+| Petit-déjeuner | 95 | 5 |
+| Déjeuner | 62 | 38 |
+| Dîner | 89 | 11 |
 
-5
-
-Domicile Hors domicile
-
-Petit-déjeuner
-
-62 38
-
-Déjeuner
-
-11 89
-
-Dîner
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 20 % 40 % 60 % 80 % 100 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 46 -->
 
-###### Figure 14. Lieu des déjeuners et des dîners pris hors domicile chez les enfants de 3-17 ans (hors non-réponses, base : 3 577 déjeuners et 955 dîners)
+<!-- figure id=p046-f01 pages=46 -->
+- **Titre** : Figure 14. Lieu des déjeuners et des dîners pris hors domicile chez les enfants de 3-17 ans (hors non-réponses, base : 3 577 déjeuners et 955 dîners)
 
-###### Déjeuners
+|  | Déjeuners | Dîners |
+| --- | --- | --- |
+| À la cantine | 63 % | 3 % |
+| Au fast-food | 3 % | 10 % |
+| Au restaurant, café… | 4 % | 10 % |
+| Chez des amis | 9 % | 37 % |
+| Autres | 21 % | 40 % |
 
-###### Dîners
-
-À la cantine 3 % Au fast-food 10 %
-
-Autres
-
-21 %
-
-Autres
-
-40 %
-
-À la cantine 63 %
-
-Au restaurant, café… 10 %
-
-Chez des amis
-
-9 %
-
-Au restaurant, café… 4 %
-
-Au fast-food
-
-Chez des amis 37 %
-
-3 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Aucune différence avec l’âge des enfants n’est observée sur la part des repas pris en dehors du domicile. En revanche, elle varie fortement selon le niveau d’éducation du représentant de l’enfant, notamment au déjeuner (p<0,001) (Figure 15). En effet, les enfants dont le représentant a un niveau d’éducation supérieur au bac ont davantage tendance à déjeuner en dehors du domicile (43,2 % versus 24,2 % lorsque le représentant a un niveau d’éducation équivalent au primaire), et ce plus particulièrement à la cantine. En effet, 60,6 % des enfants dont le représentant a un niveau d’éducation supérieur au bac mangent à la cantine au moins une fois dans la semaine, contre 31,5 % des enfants dont le représentant a un niveau d’éducation équivalent au primaire.
 
-###### Figure 15. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (hors non-réponses, base : 26 180 repas)
+<!-- figure id=p046-f02 pages=46 -->
+- **Titre** : Figure 15. Part (% et borne supérieure de l’IC à 95 %) des repas pris hors domicile selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (hors non-réponses, base : 26 180 repas)
 
-50 %
+|  | Primaire | Collège | Lycée | Supérieur |
+| --- | --- | --- | --- | --- |
+| Petit-déjeuner | 3 | 5 | 4 | 6 |
+| Déjeuner | 24 | 35 | 40 | 43 |
+| Dîner | 6 | 12 | 10 | 11 |
 
-<!-- tableau id=p046-t448 pages=46 -->
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 43 40 |  |  |  |
-|  |  |  |  | 35 24 |  |  |  |
-| 3 | 5 | 4 | 6 |  | 6 | 12 | 11 10 |
-<!-- /tableau -->
-
-Primaire Collège Lycée Supérieur
-
-40 %
-
-30 %
-
-Petit-déjeuner Déjeuner Dîner
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La part des déjeuners et des dîners pris hors-foyer varie entre les jours de semaine et les jours de week-end. Comme observé chez les adultes, les déjeuners hors domicile sont plus fréquents en semaine (p<0,001) : 45,4% (IC95 % : 43,1-47,8) contre 18,6 % (IC95 % : 16,9-20,3) le week-end ; à l’inverse les dîners hors-foyer sont plus nombreux le week-end (p<0,001) : 17,5% (IC95 % : 15,7-19,2) versus 8,1 % (IC95 % : 7,1-9,0) en semaine. Les repas pris chez des amis sont plus fréquents le week-end aussi bien au déjeuner qu’au dîner (p<0,001).
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
 
 <!-- p. 47 -->
 
@@ -2026,33 +1420,17 @@ La compagnie avec laquelle les enfants ont pris leur repas est renseignée pour 
 
 Plus que les adultes, les enfants prennent leur repas en famille (Figure 16). Cela est particulièrement vérifié le soir (91,7 % - IC95 % : 90,9-92,6), où parents et enfants se retrouvent traditionnellement autour du repas. Toutefois, le petit-déjeuner est parfois pris seul (31,1 % - IC95 % : 28,8-33,5) alors que cela est très rarement le cas au déjeuner ou au dîner. Les enfants déjeunent souvent avec des amis, qui peuvent être assimilés à leurs camarades de classe avec lesquels ils prennent leur repas à la cantine.
 
-###### Figure 16. Compagnie (%) au moment des 3 repas principaux chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas)
+<!-- figure id=p047-f01 pages=47 -->
+- **Titre** : Figure 16. Compagnie (%) au moment des 3 repas principaux chez les enfants de 3-17 ans (hors non-réponses, base : 26 834 repas)
 
-31
+|  | Seul | En famille | Avec des amis | Autre |
+| --- | --- | --- | --- | --- |
+| Petit-déjeuner | 31 | 66 | 2 | 1 |
+| Déjeuner | 4 | 67 | 20 | 9 |
+| Dîner | 3 | 92 | 4 | 1 |
 
-66
-
-1 2
-
-Seul En famille Avec des amis Autre
-
-Petit-déjeuner
-
-4
-
-67 20 9
-
-Déjeuner
-
-3 92 4
-
-1
-
-Dîner
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La compagnie au moment du repas évolue avec l’âge, quel que soit le repas (p<0,001) (Tableau 6). Les plus jeunes prennent plus souvent leur repas en famille. La place de la famille diminue ensuite progressivement avec l’âge au profit des repas pris seul ou avec des amis. Ainsi, 17 % des petits-déjeuners sont pris seuls par les enfants de 3 à 10 ans contre 59 % chez les adolescents de 15 à 17 ans. Ces évolutions reflètent la prise d’autonomie progressive des enfants concernant la préparation et la consommation de leur repas.
 
@@ -2062,14 +1440,14 @@ La compagnie au moment du repas évolue avec l’âge, quel que soit le repas (p
 |  |  | Seul | En famille | Avec des amis | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Petit-déjeuner | 3-10 ans | 17,4 % (15,1 – 19,6) | 80,4 % (78,0 - 82,8) | 0,7 % (0,2 - 1,2) | 1,5 % (0,9 - 2,3) | 100 % |
-| › | 11-14 ans | 41,0 % (36,5 – 45,5) | 56,4 % (51,7 - 61,0) | 2,2 % (1,4 - 3,0) | 0,4 % (0,1 - 0,7) | 100 % |
-| ›› | 15-17 ans | 59,2 % (54,8 – 63,6) | 34,9 % (30,9 - 38,8) | 4,8 % (3,0 - 6,7) | 1,1 % (0,3 - 1,9) | 100 % |
-| ››› Déjeuner | 3-10 ans | 1,2 % (0,7 - 1,7) | 72,2 % (69,9 - 74,5) | 13,0 % (11,4 - 14,6) | 13,6 % (11,7 - 15,5) | 100 % |
-| ››› | 11-14 ans | 4,3 % (3,5 - 5,2) | 64,2 % (61,1 - 67,3) | 26,4 % (23,7 - 29,0) | 5,1 % (2,8 - 7,5) | 100 % |
-| ›› | 15-17 ans | 11,6 % (9,4 - 13,7) | 54,6 % (50,7 - 58,6) | 31,6 % (27,8 - 35,3) | 2,2 % (1,4 - 3,1) | 100 % |
-| ››› Dîner | 3-10 ans | 1,2 % (0,7 - 1,8) | 94,8 % (93,8 - 95,7) | 3,3 % (2,7 - 3,9) | 0,7 % (0,3 - 1,1) | 100 % |
-| ››› | 11-14 ans | 2,4 % (1,6 - 3,2) | 92,9 % (91,4 - 94,4) | 4,2 % (2,9 - 5,3) | 0,5 % (0,2 - 0,9) | 100 % |
-| ›› | 15-17 ans | 8,4 % (7,0 - 9,9) | 82,2 % (79,7 - 84,6) | 8,4 % (6,5 - 10,4) | 1,0 % (0,6 - 1,4) | 100 % |
+| Petit-déjeuner | 11-14 ans | 41,0 % (36,5 – 45,5) | 56,4 % (51,7 - 61,0) | 2,2 % (1,4 - 3,0) | 0,4 % (0,1 - 0,7) | 100 % |
+| Petit-déjeuner | 15-17 ans | 59,2 % (54,8 – 63,6) | 34,9 % (30,9 - 38,8) | 4,8 % (3,0 - 6,7) | 1,1 % (0,3 - 1,9) | 100 % |
+| Déjeuner | 3-10 ans | 1,2 % (0,7 - 1,7) | 72,2 % (69,9 - 74,5) | 13,0 % (11,4 - 14,6) | 13,6 % (11,7 - 15,5) | 100 % |
+| Déjeuner | 11-14 ans | 4,3 % (3,5 - 5,2) | 64,2 % (61,1 - 67,3) | 26,4 % (23,7 - 29,0) | 5,1 % (2,8 - 7,5) | 100 % |
+| Déjeuner | 15-17 ans | 11,6 % (9,4 - 13,7) | 54,6 % (50,7 - 58,6) | 31,6 % (27,8 - 35,3) | 2,2 % (1,4 - 3,1) | 100 % |
+| Dîner | 3-10 ans | 1,2 % (0,7 - 1,8) | 94,8 % (93,8 - 95,7) | 3,3 % (2,7 - 3,9) | 0,7 % (0,3 - 1,1) | 100 % |
+| Dîner | 11-14 ans | 2,4 % (1,6 - 3,2) | 92,9 % (91,4 - 94,4) | 4,2 % (2,9 - 5,3) | 0,5 % (0,2 - 0,9) | 100 % |
+| Dîner | 15-17 ans | 8,4 % (7,0 - 9,9) | 82,2 % (79,7 - 84,6) | 8,4 % (6,5 - 10,4) | 1,0 % (0,6 - 1,4) | 100 % |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -2084,11 +1462,11 @@ Comme chez les adultes, la compagnie au moment du repas dépend fortement du typ
 |  |  | Seul | En famille | Avec des amis | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Petit-déjeuner | Semaine | 32,6 % (29,9 - 35,2) | 64,4 % (61,6 - 67,2) | 1,7 % (1,1 - 2,3) | 1,3 % (0,8 - 1,9) | 100 % |
-| › | Week-end | 27,5 % (25,1 - 29,8) | 69,4 % (67,0 - 71,9) | 2,3 % (1,7 - 2,9) | 0,8 % (0,4 - 1,2) | 100 % |
-| ›› Déjeuner | Semaine | 4,6 % (3,8 - 5,3) | 57,1 % (54,8 - 59,4) | 26,1 % (24,1 - 28,1) | 12,2 % (10,5 - 13,9) | 100 % |
-| ›› | Week-end | 2,8 % (2,3 - 3,4) | 90,7 % (89,5 - 91,9) | 5,3 % (4,2 - 6,3) | 1,2 % (0,7 - 1,6) | 100 % |
-| ››› Dîner | Semaine | 3,1 % (2,6 - 3,7) | 93,1 % (92,2 - 94,0) | 3,2 % (2,5 - 3,8) | 0,6 % (0,4 - 0,9) | 100 % |
-| ›› | Week-end | 2,6 % (2,1 - 3,2) | 88,4 % (87,0 - 89,8) | 8,1 % (6,9 - 9,2) | 0,9 % (0,5 - 1,2) | 100 % |
+| Petit-déjeuner | Week-end | 27,5 % (25,1 - 29,8) | 69,4 % (67,0 - 71,9) | 2,3 % (1,7 - 2,9) | 0,8 % (0,4 - 1,2) | 100 % |
+| Déjeuner | Semaine | 4,6 % (3,8 - 5,3) | 57,1 % (54,8 - 59,4) | 26,1 % (24,1 - 28,1) | 12,2 % (10,5 - 13,9) | 100 % |
+| Déjeuner | Week-end | 2,8 % (2,3 - 3,4) | 90,7 % (89,5 - 91,9) | 5,3 % (4,2 - 6,3) | 1,2 % (0,7 - 1,6) | 100 % |
+| Dîner | Semaine | 3,1 % (2,6 - 3,7) | 93,1 % (92,2 - 94,0) | 3,2 % (2,5 - 3,8) | 0,6 % (0,4 - 0,9) | 100 % |
+| Dîner | Week-end | 2,6 % (2,1 - 3,2) | 88,4 % (87,0 - 89,8) | 8,1 % (6,9 - 9,2) | 0,9 % (0,5 - 1,2) | 100 % |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -2099,7 +1477,7 @@ Le modèle traditionnel français se caractérise par un rythme alimentaire sur 
 
 Le repas français est également un moment de convivialité et reste généralement associé à la famille. Cette convivialité demeure importante dans INCA 2 et si la famille n’est pas présente, le repas est partagé avec des amis ou des collègues.
 
-###### Par ailleurs, quelle que soit la classe d’âge, le lieu privilégié pour prendre ses repas reste le domicile.
+Par ailleurs, quelle que soit la classe d’âge, le lieu privilégié pour prendre ses repas reste le domicile.
 
 <!-- p. 49 -->
 
@@ -2117,72 +1495,36 @@ Certains aliments font partie de l’alimentation courante des adultes de 18-79 
 
 Des spécificités de consommations entre hommes et femmes sont observées. Tout d’abord, au niveau de la ration journalière, les femmes consomment 2 583 g/j d’aliments et de boissons et les hommes 2 923 g/j, avec des contributions différentes des groupes d’aliments. En effet, si les principaux aliments contribuant à la ration journalière chez les femmes et les hommes restent les eaux (respectivement 31 % et 26 %) et les cafés (9 % et 10 %), les boissons alcoolisées (9 %) et les BRSA (5 %) remplacent, chez les hommes, les autres boissons chaudes (7 %) consommées par les femmes (Figure 17). D’autre part, les préférences alimentaires divergent selon les sexes (Tableau 8). Les femmes sont plus nombreuses que les hommes à consommer des céréales pour petit-déjeuner, des produits sucrés (biscuits, pâtisseries et gâteaux, glaces et chocolat), des ultra-frais laitiers, des poissons, des fruits (crus, au sirop ou en compote), des boissons non alcoolisées (eaux, BRSA et boissons chaudes (autres que café)), des soupes et bouillons ainsi que des ADAP. Toutefois, à l’exception des ultra-frais laitiers, des boissons chaudes et des compotes et fruits cuits, ces taux de consommatrices supérieurs ne se traduisent pas par des consommations moyennes plus élevées que chez les hommes, voire même plus faibles en ce qui concerne les BRSA. À l’inverse, les hommes présentent des taux de consommateurs plus élevés pour les viandes, les charcuteries, les pommes de terre, les fruits secs et graines oléagineuses, les boissons alcoolisées et les cafés. Pour la majorité des groupes d’aliments, le niveau moyen de consommation est également supérieur chez les hommes, ce qui laisse supposer que les portions consommées sont de taille plus importante que chez les femmes.
 
-###### Figure 17. Composition moyenne (%) de la ration journalière selon le sexe, chez les adultes de 18-79 ans (n=1 918)
+<!-- figure id=p049-f01 pages=49 -->
+- **Titre** : Figure 17. Composition moyenne (%) de la ration journalière selon le sexe, chez les adultes de 18-79 ans (n=1 918)
 
-Hommes
+|  | Hommes | Femmes |
+| --- | --- | --- |
+| Eaux | 26 % | 31 % |
+| Café | 10 % | 9 % |
+| Boissons alcoolisées | 9 % | 3 % |
+| BRSA | 5 % | 5 % |
+| Fruits | 5 % | 6 % |
+| Pains et biscottes | 5 % | 3 % |
+| Légumes | 5 % | 5 % |
+| Lait | 3 % | 3 % |
+| Soupes et bouillons | 3 % | 3 % |
+| Plats composés | 3 % | 2 % |
+| Autres boissons chaudes | 3 % | 7 % |
+| Ultra-frais laitier | 2 % | 4 % |
+| Pommes de terre | 2 % |  |
+| Viande | 2 % |  |
+| Autres | 17 % | 19 % |
 
-Femmes
-
-Autres
-
-Eaux 26 % Eaux 31 %
-
-Plats composés
-
-Pommes de terre 2 %
-
-Ultra-frais laitier 2 %
-
-Boissons alcoolisées 3 %
-
-Autres boissons chaudes 3 %
-
-Lait 3 %
-
-Plats composés 3 %
-
-Soupes et bouillons 3 %
-
-Café 10 %
-
-Pains et biscottes 3 %
-
-Lait 3 % Soupes et bouillons 3 %
-
-Ultra-frais laitier 4 %
-
-Café 9 % Boissons alcoolisées 9 % Autres boissons chaudes 7 %
-
-Légumes 5 %
-
-BRSA 5 %
-
-Fruits 5 % BRSA 5 % Fruits 6 % Pains et biscottes
-
-Légumes
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (12) Pur jus de fruits, jus de fruits à base de concentré, nectars et sodas. (13) Crème fraîche, yaourts, fromages blancs et petits-suisses. (14) Germes de blé, polenta, flocons d’avoine. (15) Beurre de cacahuète, végétaline, graisses animales.
 
-[^17]: 17 % Autres
-
-[^19]: 19 % Viande
-
-[^2]: 2 %
-
-[^2]: 2 %
-
-[^5]: 5 %
-
-[^5]: 5 %
-
 <!-- p. 50 -->
 
-###### Tableau 8. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j)
-
 <!-- tableau id=p050-t108 pages=50-51 -->
-- **Titre** : selon le sexe des 43 groupes d’aliments chez les adultes de 18-79 ans (n=1 918)
+- **Titre** : Tableau 8. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j) selon le sexe des 43 groupes d’aliments chez les adultes de 18-79 ans (n=1 918)
 
 |  | Hommes › Taux de conso. | Hommes › Moy. | Hommes › ET | Hommes › Méd. | Femmes › Taux de conso. | Femmes › Moy. | Femmes › ET | Femmes › Méd. | Ensemble › Taux de conso. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,17 +1572,14 @@ Source : Afssa, Étude INCA 2, 2006-07.
 | Condiments et sauces | 91,6 % | 19,9 | 20,0 | 16,1 | 94,5 % ns | 18,9 ns | 13,7 | 16,8 | 93,2 % | 19,4 | 16,5 | 16,4 |
 | ADAP (2) | 9,0 % | 0,8 | 11,3 | 0,0 | 15,4 %** | 4,5 ns | 46,0 | 0,0 | 12,3 % | 2,8 | 36,3 | 0,0 |
 | TOTAL | / | 2 923 | 842 | 2 819 | / | 2 583*** | 730 | 2 531 | / | 2 745 | 795 | 2 672 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool. Au total, 55,1 % des adultes de 18-79 ans consomment des jus de fruits (purs ou à base de concentré), avec des quantités moyennes s’élevant à 59,1 g/j (ET=90,5, médiane=6,9). 44,1 % des adultes consomment d’autres boissons rafraîchissantes (nectars, boissons aux fruits, sodas et colas), avec une moyenne de consommation de 80,7 g/j (ET=187,5, médiane=0,0).
+- **Note** : (2) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences hommes/femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-
-(1)  Boissons rafraîchissantes sans alcool. Au total, 55,1 % des adultes de 18-79 ans consomment des jus de fruits (purs ou à base de concentré), avec des quantités moyennes s’élevant à 59,1 g/j (ET=90,5, médiane=6,9). 44,1 % des adultes consomment d’autres boissons rafraîchissantes (nectars, boissons aux fruits, sodas et colas), avec une moyenne de consommation de 80,7 g/j (ET=187,5, médiane=0,0).
-
-(2)  Aliments destinés à une alimentation particulière.
-
-Test des différences hommes/femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 52 -->
 
@@ -2248,97 +1587,31 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Au niveau des rations journalières, les jeunes adultes consomment en moyenne 2 544 g/j, les adultes de 35-54 ans 2 854 g/j et les plus âgés 2 781 g/j. Parmi les aliments qui contribuent le plus à cette ration, des variations selon l’âge sont observées (Figure 18). Ainsi, même si l’eau reste le principal contributeur, la place des autres boissons évolue : les boissons alcoolisées et le café remplacent progressivement l’eau et les BRSA quand l’âge augmente. Au niveau des aliments solides, les contributions des fruits, des légumes et du pain augmentent également avec l’âge.
 
-###### Figure 18. Composition moyenne (%) de la ration journalière selon l’âge, chez les adultes de 18-79 ans (n=1 918)
+<!-- figure id=p052-f01 pages=52 -->
+- **Titre** : Figure 18. Composition moyenne (%) de la ration journalière selon l’âge, chez les adultes de 18-79 ans (n=1 918)
 
-18-34 ans
+|  | 18-34 ans | 35-54 ans | 55-79 ans |
+| --- | --- | --- | --- |
+| Eaux | 31 % | 29 % | 26 % |
+| BRSA | 10 % | 4 % | 3 % |
+| Café | 7 % | 11 % | 9 % |
+| Légumes | 4 % | 5 % | 6 % |
+| Lait | 4 % | 3 % | 3 % |
+| Boissons alcoolisés | 4 % |  |  |
+| Boissons alcoolisées |  | 5 % | 7 % |
+| Autres boissons chaudes | 3 % | 5 % | 5 % |
+| Pain et biscottes | 3 % |  |  |
+| Pains et biscottes |  | 4 % | 5 % |
+| Plats composés | 3 % | 2 % | 2 % |
+| Ultra-frais laitier | 3 % | 3 % | 3 % |
+| Fruits | 3 % | 5 % | 7 % |
+| Soupes et bouillons |  | 2 % | 5 % |
+| Pommes de terre | 2 % | 2 % | 2 % |
+| Viande | 2 % |  |  |
+| Autres | 21 % | 20 % | 17 % |
 
-35-54 ans
-
-Autres
-
-21 % Autres
-
-Eaux 31 % Eaux 29 %
-
-20 %
-
-Pommes de terre
-
-Viande
-
-2 %
-
-2 %
-
-Soupes et bouillons 2 % Pommes de terre 2 %
-
-Plats composés 2 %
-
-Fruits 3 %
-
-Lait 3 %
-
-Ultra-frais laitier 3 % Ultra-frais laitier 3 %
-
-Pain et biscottes 3 % Plats composés 3 %
-
-BRSA 4 %
-
-Café 11 %
-
-BRSA 10 %
-
-Pains et biscottes 4 %
-
-Boissons alcoolisés 4 % Autres boissons chaudes 3 %
-
-Légumes 5 %
-
-Café 7 % Boissons alcoolisées 5 %
-
-Lait 4 % Légumes
-
-Fruits 5 %
-
-Autres boissons
-
-chaudes 5 %
-
-4 %
-
-55-79 ans
-
-Autres
-
-17 %
-
-Eaux 26 %
-
-Pommes de terre 2 %
-
-Plats composés 2 %
-
-Lait 3 %
-
-BRSA 3 %
-
-Ultra-frais laitier 3 %
-
-Café 9 %
-
-Soupes et bouillons 5 %
-
-Pains et biscottes 5 %
-
-Boissons alcoolisées 7 % Fruits 7 %
-
-Autres boissons
-
-chaudes 5 %
-
-Légumes 6 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Ainsi, indépendamment des spécificités de consommations selon le sexe, des habitudes alimentaires différentes apparaissent entre les jeunes adultes (18-34 ans) et les plus âgés (55-79 ans) (cf. annexe 3, tableau 1). Certains aliments sont caractéristiques des jeunes adultes : céréales pour petit-déjeuner, pâtes, riz, produits sucrés (viennoiseries, biscuits, chocolat), aliments de type « snacking » (pizzas, quiches, sandwichs) ou préparés (plats composés), BRSA mais aussi eaux chez les hommes. À l’inverse, d’autres sont davantage consommés par les plus âgés : fromages, œufs et dérivés, matières grasses (huiles, margarine), abats, poissons, légumes, fruits (crus ou en compote), boissons alcoolisées, café et soupes et bouillons.
 
@@ -2405,15 +1678,13 @@ Il en ressort que les niveaux de consommation de riz et blé dur, d’huiles, de
 | Condiments et sauces | 17,2 | 1,1 | 18,8 | 0,6 | 20,1 | 0,9 | 20,7 | 0,7 | * |
 | ADAP (2) | 3,0 | 2,5 | 2,6 | 1,4 | 0,4 | 1,9 | 4,1 | 1,5 | ns |
 | TOTAL | 2 543 | 53 | 2 763 | 29 | 2 683 | 41 | 2 870 | 33 | *** |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 54 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 55 -->
 
@@ -2474,15 +1745,13 @@ Les comparaisons Est-Ouest des consommations alimentaires soulignent également 
 | Condiments et sauces | 19,6 | 15,4 | 20,0 | 17,4 | ns | 21,2 | 15,8 | 18,5 | 16,8 | * |
 | ADAP (2) | 1,2 | 15,4 | 4,8 | 53,7 | ns | 3,9 | 50,0 | 2,0 | 23,8 | ns |
 | TOTAL | 2 776 | 745 | 2 761 | 778 | ns | 2 697 | 756 | 2 829 | 759 | ** |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 56 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 57 -->
 
@@ -2541,15 +1810,13 @@ Les consommations de certains groupes d’aliments sont fortement conditionnées
 | Condiments et sauces | 17,3 | 0,7 | 21,6 | 0,8 | 21,9 | 0,7 | 16,7 | 0,8 | *** |
 | ADAP (2) | 0,9 | 1,7 | 3,3 | 1,7 | 5,3 | 1,6 | 1,1 | 1,7 | ns |
 | TOTAL | 2 664 | 35 | 2 789 | 35 | 2 917 | 35 | 2 636 | 36 | *** |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 58 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 3.2.2.4 Répartition des consommations alimentaires selon les occasions de consommation
 
@@ -2612,13 +1879,12 @@ Les autres aliments sont plutôt consommés au moment du déjeuner et du dîner,
 | Condiments et sauces | 0,2 | 0,1 | 52,4 | 0,8 | 46,2 | 0,8 | 0,6 | 0,1 | 0,5 | 0,2 | 100 |
 | ADAP (2) | 40,6 | 2,5 | 24,9 | 1,9 | 19,3 | 2,3 | 8,0 | 1,0 | 7,2 | 1,3 | 100 |
 | TOTAL | 17,6 | 0,2 | 31,7 | 0,2 | 30,7 | 0,2 | 10,2 | 0,2 | 9,8 | 0,2 | 100 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 60 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 3.2.2.5 Répartition des consommations alimentaires selon le lieu de consommation
 
@@ -2657,11 +1923,10 @@ Les aliments préférentiellement consommés au domicile sont essentiellement le
 | Charcuterie | 20,5 | 0,8 | 79,5 | 0,8 | 100 | Condiments et sauces | 19,6 | 0,8 | 80,4 | 0,8 | 100 |
 | Poissons | 21,6 | 1,1 | 78,4 | 1,1 | 100 | ADAP (2) | 5,6 | 1,1 | 94,4 | 1,1 | 100 |
 | Crustacés et mollusques | 34,0 | 1,9 | 66,0 | 1,9 | 100 | TOTAL | 17,6 | 0,5 | 82,4 | 0,5 | 100 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 62 -->
 
@@ -2716,70 +1981,35 @@ Les aliments les plus couramment consommés (taux de consommateurs sur la semain
 
 D’un point de vue quantitatif, les garçons ont des consommations plus conséquentes que les filles : 1 863 g/j contre 1 650 g/j, respectivement. Cette supériorité des consommations concerne en particulier 20 groupes d’aliments ou boissons (Tableau 15) : des différences significatives ont été mises en évidence pour le pain, les céréales pour petit-déjeuner, les pâtes, les viennoiseries, les biscuits, tous les produits laitiers ainsi que la plupart des autres aliments d’origine animale, les autres graisses, les pommes de terre, les légumes secs, l’eau, les aliments salés de type snacking (pizzas, quiches, sandwichs, etc.), les entremets et crèmes dessert. En revanche, la hiérarchisation des aliments et boissons selon leur contribution aux consommations totales est globalement similaire chez les filles et les garçons (Figure 19).
 
-###### Figure 19. Composition moyenne (%) de la ration journalière selon le sexe, chez les enfants de 3-17 ans (n=1 444)
+<!-- figure id=p063-f01 pages=63 -->
+- **Titre** : Figure 19. Composition moyenne (%) de la ration journalière selon le sexe, chez les enfants de 3-17 ans (n=1 444)
 
-Garçons
+|  | Garçons | Filles |
+| --- | --- | --- |
+| Eaux | 28 % | 27 % |
+| BRSA | 11 % | 11 % |
+| Lait | 10 % | 10 % |
+| Ultra-frais laitier | 4 % | 4 % |
+| Légumes | 4 % | 5 % |
+| Fruits | 4 % | 4 % |
+| Pains et biscottes | 3 % | 3 % |
+| Plats composés | 3 % | 3 % |
+| Pommes de terre | 3 % | 3 % |
+| Pâtes | 3 % | 2 % |
+| Viande | 2 % | 2 % |
+| Soupes et bouillons | 2 % | 3 % |
+| Pâtisseries et gâteaux | 2 % | 2 % |
+| Autres | 21 % | 21 % |
 
-Filles
-
-Autres
-
-Eaux 28 % Eaux 27 %
-
-Viande 2 % Pâtisseries et gâteaux 2 %
-
-Pâtisseries et gâteaux 2 %
-
-Soupes et bouillons 2 %
-
-Pâtes 2 % Soupes et bouillons 3 %
-
-Viande 2 %
-
-Pâtes 3 %
-
-Pommes de terre 3 %
-
-Pommes de terre 3 %
-
-BRSA 11 % BRSA 11 %
-
-Pains et biscottes 3 %
-
-Plats composés 3 %
-
-Plats composés 3 %
-
-Pains et biscottes 3 %
-
-Ultra-frais laitier 4 %
-
-Fruits 4 %
-
-Lait 10 % Lait 10 %
-
-Légumes 4 % Fruits
-
-Légumes 5 %
-
-Ultra-frais laitier 4 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (16) Beurre de cacahuète, végétaline, graisses animales.
 
-[^21]: 21 % Autres
-
-[^21]: 21 %
-
-[^4]: 4 %
-
 <!-- p. 64 -->
 
-###### Tableau 15. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j)
-
 <!-- tableau id=p064-t108 pages=64-65 -->
-- **Titre** : selon le sexe des 43 groupes d’aliments chez les enfants de 3-17 ans (n=1 444)
+- **Titre** : Tableau 15. Taux de consommateurs (%), consommation moyenne (ET) et médiane (g/j) selon le sexe des 43 groupes d’aliments chez les enfants de 3-17 ans (n=1 444)
 
 |  | Garçons › Taux de conso. | Garçons › Moy. | Garçons › ET | Garçons › Méd. | Filles › Taux de conso. | Filles › Moy. | Filles › ET | Filles › Méd. | Ensemble › Taux de conso. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2827,19 +2057,15 @@ Source : Afssa, Étude INCA 2, 2006-07.
 | Condiments et sauces | 87,8 % | 13,3 | 14,2 | 10,4 | 89,3 % ns | 12,1 ns | 12,1 | 9,0 | 88,6 % | 12,7 | 13,2 | 9,7 |
 | ADAP (3) | 0,5 % | 0,4 | 8,6 | 0,0 | 2,5*** | 0,6 ns | 8,6 | 0,0 | 1,4 % | 0,5 | 8,6 | 0,0 |
 | TOTAL | 100 % | 1 863,0 | 566,7 | 1 805,8 | 100 % | 1 650,1*** | 487,9 | 1 578,3 | 100 % | 1 559,9 | 537,2 | 1 692,5 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool. Au total, 73,3 % des enfants de 3-17 ans consomment des jus de fruits (purs ou à base de concentré), avec des quantités moyennes s’élevant à 84 g/j (ET=100,5, médiane=51,4). 76,8% des enfants consomment d’autres boissons rafraîchissantes (nectars, boissons aux fruits, sodas et colas), avec une moyenne de consommation de 111,2 g/j (ET=155,5, médiane=57,1).
+- **Note** : (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant.
+- **Note** : (3) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences garçons/filles : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-
-(1)  Boissons rafraîchissantes sans alcool. Au total, 73,3 % des enfants de 3-17 ans consomment des jus de fruits (purs ou à base de concentré), avec des quantités moyennes s’élevant à 84 g/j (ET=100,5, médiane=51,4). 76,8% des enfants consomment d’autres boissons rafraîchissantes (nectars, boissons aux fruits, sodas et colas), avec une moyenne de consommation de 111,2 g/j (ET=155,5, médiane=57,1).
-
-(2)  Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant.
-
-(3)  Aliments destinés à une alimentation particulière.
-
-Test des différences garçons/filles : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 3.3.1.2 Consommations alimentaires selon l’âge
 
@@ -2849,105 +2075,35 @@ La Figure 20 illustre le fait que les contributions relatives du lait, de l’ul
 
 <!-- p. 66 -->
 
-###### Figure 20. Composition moyenne (%) de la ration journalière selon l’âge, chez les enfants de 3-17 ans (n=1 444)
+<!-- figure id=p066-f01 pages=66 -->
+- **Titre** : Figure 20. Composition moyenne (%) de la ration journalière selon l’âge, chez les enfants de 3-17 ans (n=1 444)
 
-3-10 ans
+|  | 3-10 ans | 11-14 ans | 15-17 ans |
+| --- | --- | --- | --- |
+| Eaux | 26 % | 29 % | 30 % |
+| Lait | 12 % | 9 % | 7 % |
+| BRSA | 10 % | 11 % | 12 % |
+| Ultra-frais laitier | 5 % | 3 % | 3 % |
+| Légumes | 5 % | 4 % | 4 % |
+| Fruits | 4 % | 4 % | 4 % |
+| Plats composés | 3 % | 4 % | 4 % |
+| Pommes de terre | 3 % | 3 % | 3 % |
+| Pain et biscottes | 3 % |  |  |
+| Pains et biscottes |  | 3 % | 4 % |
+| Soupes et bouillons | 2 % | 2 % | 2 % |
+| Pâtes | 2 % | 3 % | 3 % |
+| Pâtisseries et gâteaux | 2 % | 2 % |  |
+| Viande | 2 % | 2 % | 2 % |
+| Autres | 21 % | 21 % | 22 % |
 
-11-14 ans
-
-Autres
-
-Autres
-
-21 %
-
-21 %
-
-Eaux 26 % Eaux 29 %
-
-Viande
-
-Viande
-
-2 %
-
-2 %
-
-Pâtisseries et gâteaux 2 %
-
-Pâtisseries et gâteaux 2 %
-
-Pâtes 2 %
-
-Soupes et bouillons 2 %
-
-Pain et biscottes 3 % Soupes et bouillons 2 %
-
-Pâtes 3 %
-
-Pommes de terre 3 %
-
-Pommes de terre 3 %
-
-Lait 12 % BRSA 11 %
-
-Ultra-frais laitier 3 %
-
-Plats composés 3 %
-
-Pains et biscottes 3 %
-
-Fruits 4 %
-
-Plats composés 4 %
-
-BRSA 10 %
-
-Lait 9 %
-
-Légumes
-
-5 % Fruits
-
-Légumes 4 %
-
-Ultra-frais laitier 5 %
-
-4 %
-
-15-17 ans
-
-Autres
-
-22 %
-
-Eaux 30 %
-
-Soupes et bouillons 2 %
-
-Viande 2 %
-
-Pâtes 3 %
-
-Pommes de terre 3 %
-
-Plats composés 4 % Ultra-frais laitier 3 %
-
-BRSA 12 %
-
-Lait 7 % Fruits 4 %
-
-Pains et biscottes 4 %
-
-Légumes 4 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 3.3.2 Les variations de consommations des groupes d’aliments
 
 L’étude des variations des consommations en fonction du niveau d’éducation, des indicateurs géographiques, de la saison, du type de repas, du lieu de consommation, ou encore du type de jour (semaine/week-end) présente de nombreux traits communs avec ce qui a été précédemment décrit pour les adultes. Les six parties suivantes témoignent de ces variations pour 43 groupes d’aliments ou boissons (en prenant en compte les seuls consommateurs pour les trois dernières variables).
 
-#### 3.3.2.1 Variations des consommations alimentaires selon le niveau d’éducation du représentant
+#### 3.3.2.1 Variations des consommations alimentaires selon le niveau d’éducation du représentant de l’enfant
 
 Le représentant de l’enfant a répondu en partie au questionnaire posé en face-à-face lors de la deuxième visite. Dans 80,3 % des cas, cette personne de référence était la mère de l’enfant, dans 18,1 % des cas il s’agissait du père. Dans moins de 2 % des situations, il s’agissait d’un autre membre de la famille (beau-père ou belle-mère, frère ou sœur, grand-parent).
 
@@ -3006,15 +2162,13 @@ Le niveau d’éducation du représentant de l’enfant est associé positivemen
 | Condiments et sauces | 13,5 | 14,1 | 13,2 | 14,7 | 13,0 | 13,1 | 11,7 | 10,6 | ns |
 | ADAP (3) | 0,0 | 0,0 | 0,5 | 8,2 | 0,2 | 2,3 | 0,7 | 12,1 | ns |
 | TOTAL | 1 778,0 | 514,3 | 1 732,9 | 538,4 | 1 809,4 | 585,5 | 1 761,0 | 510,4 | ns |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 68 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 3.3.2.2 Variations des consommations alimentaires selon les grandes régions
 
@@ -3077,15 +2231,13 @@ Le gradient Nord-Sud rejoint celui précédemment décrit dans la population adu
 | Condiments et sauces | 12,5 | 13,1 | 13,3 | 12,9 | ns | 14,6 | 13,9 | 11,5 | 12,1 | ** |
 | ADAP (3) | 0,3 | 7,0 | 0,5 | 6,8 | ns | 0,5 | 6,7 | 0,3 | 7,1 | ns |
 | TOTAL | 1 715,6 | 479,6 | 1 830,1 | 571,1 | ** | 1 764,9 | 521,9 | 1 765,6 | 525,5 | ns |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 70 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 3.3.2.3 Variations saisonnières des consommations alimentaires
 
@@ -3140,15 +2292,13 @@ Une plus forte consommation de fruits et légumes, d’eau et de glaces est obse
 | Condiments et sauces | 12,8 | 11,3 | 13,9 | 14,9 | 12,3 | 13,9 | 11,8 | 13,6 | ns |
 | ADAP (3) | 0,8 | 9,9 | 0,2 | 2,3 | 0,3 | 5,0 | 0,6 | 11,5 | ns |
 | TOTAL | 1 762,8 | 469,8 | 1 767,9 | 577,2 | 1 769,1 | 594,6 | 1 739,8 | 550,8 | ns |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 71 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 72 -->
 
@@ -3162,7 +2312,9 @@ Le goûter des enfants comprend plus du tiers des viennoiseries, biscuits, pâti
 
 À noter que les boissons rafraîchissantes sans alcool sont réparties de façon relativement homogène sur le petit-déjeuner, les deux repas principaux et le goûter. Il en est de même du pain et de la panification sèche pour les trois repas principaux (petit-déjeuner, déjeuner et dîner).
 
-<!-- tableau id=p072-t372 pages=72 -->
+(17) Germes de blé, polenta, flocons d’avoine.
+
+<!-- tableau id=p072-t372 pages=72-73 -->
 - **Titre** : Tableau 19. Répartition (%) des consommations alimentaires des 43 groupes d’aliments selon le type de repas, chez les enfants de 3-17 ans
 
 |  | Petit-déjeuner › Moy. | Petit-déjeuner › ESM | Déjeuner › Moy. | Déjeuner › ESM | Dîner › Moy. | Dîner › ESM | Goûter › Moy. | Goûter › ESM | Autres encas › Moy. | Autres encas › ESM | Total |
@@ -3187,15 +2339,6 @@ Le goûter des enfants comprend plus du tiers des viennoiseries, biscuits, pâti
 | Volaille et gibier | 0,0 | 0,0 | 64,4 | 1,2 | 35,4 | 1,2 | 0,2 | 0,1 | 0,0 | 0,0 | 100 |
 | Abats | 0,0 | 0,0 | 57,4 | 5,4 | 41,8 | 5,4 | 0,0 | 0,0 | 0,8 | 0,8 | 100 |
 | Charcuterie | 0,5 | 0,1 | 45,1 | 1,1 | 51,8 | 1,2 | 1,8 | 0,3 | 0,8 | 0,3 | 100 |
-<!-- /tableau -->
-
-(17) Germes de blé, polenta, flocons d’avoine.
-
-<!-- p. 73 -->
-
-<!-- tableau id=p073-t082 pages=73 -->
-|  | Petit-déjeuner › Moy. | Petit-déjeuner › ESM | Déjeuner › Moy. | Déjeuner › ESM | Dîner › Moy. | Dîner › ESM | Goûter › Moy. | Goûter › ESM | Autres encas › Moy. | Autres encas › ESM | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poissons | 0,0 | 0,0 | 65,9 | 1,2 | 33,7 | 1,2 | 0,3 | 0,2 | 0,1 | 0,1 | 100 |
 | Crustacés et mollusques | 0,0 | 0,0 | 41,1 | 3,0 | 58,8 | 3,0 | 0,1 | 0,1 | 0,0 | 0,0 | 100 |
 | Légumes (hors pomme de terre) | 0,0 | 0,0 | 57,7 | 0,9 | 42,1 | 0,9 | 0,1 | 0,0 | 0,1 | 0,0 | 100 |
@@ -3220,11 +2363,12 @@ Le goûter des enfants comprend plus du tiers des viennoiseries, biscuits, pâti
 | Condiments et sauces | 0,0 | 0,0 | 53,3 | 1,0 | 46,1 | 1,0 | 0,4 | 0,1 | 0,1 | 0,1 | 100 |
 | ADAP (3) | 30,6 | 3,0 | 25,2 | 2,6 | 35,4 | 5,5 | 2,8 | 0,9 | 6,0 | 2,9 | 100 |
 | TOTAL | 18,2 | 0,2 | 33,4 | 0,2 | 32,3 | 0,2 | 11,7 | 0,2 | 4,5 | 0,2 | 100 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Source : Afssa, Étude INCA 2, 2006-07.
+<!-- p. 73 -->
 
 <!-- p. 74 -->
 
@@ -3259,11 +2403,10 @@ Des disparités de consommation sont également observées selon le lieu de cons
 | Charcuterie | 23,2 | 0,9 | 76,8 | 0,9 | 100 | Condiments et sauces | 23,4 | 1,1 | 76,6 | 1,1 | 100 |
 | Poissons | 31,0 | 1,4 | 69,0 | 1,4 | 100 | ADAP (3) | 30,9 | 4,7 | 69,1 | 4,7 | 100 |
 | Crustacés et mollusques | 26,3 | 2,9 | 73,7 | 2,9 | 100 | TOTAL | 21,5 | 0,5 | 78,5 | 0,5 | 100 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 75 -->
 
@@ -3298,11 +2441,10 @@ Certains aliments ou boissons sont relativement privilégiés le week-end (Table
 | Charcuterie | 68,2 | 1,1 | 31,8 | 1,1 | 100 | Condiments et sauces | 73,2 | 1,0 | 26,8 | 1,0 | 100 |
 | Poissons | 78,5 | 1,1 | 21,5 | 1,1 | 100 | ADAP (3) | 60,8 | 5,1 | 39,2 | 5,1 | 100 |
 | Crustacés et mollusques | 51,3 | 3,3 | 48,7 | 3,3 | 100 | TOTAL | 71,2 | 0,2 | 28,8 | 0,2 | 100 |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 76 -->
 
@@ -3348,13 +2490,11 @@ Des différences notables entre hommes et femmes existent. Elles s’expliquent 
 | Alcool (g/j) | 21,0 | 22,4 | 15,0 | 5,7*** | 8,1 | 1,9 | 13,0 | 17,3 | 5,8 |
 | Alcool (% AET) | 5,9 | 6,2 | 4,3 | 2,1*** | 2,9 | 0,7 | 3,9 | 4,9 | 2,0 |
 | Fibres (g/j) | 19,2 | 7,1 | 18,2 | 16,0*** | 5,2 | 15,3 | 17,5 | 6,2 | 16,7 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 78 -->
 
@@ -3390,11 +2530,10 @@ Les apports bruts en vitamines sont également supérieurs chez les hommes, à l
 | Sélénium (µg/j) | 58,8 | 18,6 | 56,4 | 47,7*** | 13,7 | 45,9 | 53,0 | 16,8 | 50,4 |
 | Sodium (mg/j) | 3 446,6 | 1 117,8 | 3 334,9 | 2 533,4*** | 781,6 | 2 414,8 | 2 967,9 | 1 036,6 | 2 860,9 |
 | Zinc (mg/j) | 12,4 | 3,6 | 11,8 | 9,1*** | 2,4 | 9,0 | 10,7 | 3,4 | 10,2 |
+
+- **Note** : Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 79 -->
 
@@ -3442,13 +2581,11 @@ Les individus ayant un niveau d’éducation équivalent au cycle primaire prés
 | Alcool (g/j) | 10,6 | 1,1 | 13,0 | 0,6 | 13,0 | 0,8 | 15,0 | 0,6 | ** |
 | Alcool (% AET) | 3,2 | 0,3 | 3,9 | 0,2 | 3,9 | 0,2 | 4,4 | 0,2 | ** |
 | Fibres (g/j) | 16,8 | 0,4 | 17,4 | 0,2 | 17,2 | 0,3 | 18,4 | 0,2 | ** |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 81 -->
 
@@ -3472,7 +2609,7 @@ Source : Afssa, Étude INCA 2, 2006-07.
 | Vitamine C (mg/j) | 78,4 | 3,5 | 90,8 | 1,9 | 93,5 | 2,7 | 100,9 | 2,2 | *** |
 | Vitamine D (µg/j) | 2,2 | 0,2 | 2,4 | 0,1 | 2,8 | 0,1 | 2,8 | 0,1 | ** |
 | Vitamine E (mg/j) | 10,6 | 0,4 | 11,4 | 0,2 | 11,8 | 0,3 | 11,9 | 0,2 | * |
-| › Minéraux |  |  |  |  |  |  |  |  |  |
+| Minéraux |  |  |  |  |  |  |  |  |  |
 | Calcium (mg/j) | 862,5 | 21,7 | 911,9 | 11,8 | 898,2 | 16,7 | 959,7 | 13,3 | *** |
 | Cuivre (mg/j) | 1,3 | 0,0 | 1,4 | 0,0 | 1,4 | 0,0 | 1,6 | 0,0 | *** |
 | Fer (mg/j) | 12,5 | 0,3 | 13,1 | 0,2 | 12,8 | 0,2 | 13,9 | 0,2 | * |
@@ -3484,11 +2621,10 @@ Source : Afssa, Étude INCA 2, 2006-07.
 | Sélénium (µg/j) | 51,4 | 1,1 | 52,6 | 0,6 | 53,0 | 0,8 | 54,9 | 0,7 | ** |
 | Sodium (mg/j) | 2 979,9 | 64,0 | 3 013,3 | 34,9 | 2 888,4 | 49,1 | 3 027,1 | 39,3 | ns |
 | Zinc (mg/j) | 10,6 | 0,2 | 10,9 | 0,1 | 10,5 | 0,2 | 10,8 | 0,1 | ns |
+
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 82 -->
 
@@ -3524,13 +2660,11 @@ Les habitudes de consommation différentes de matières grasses entre l’Est et
 | Alcool (g/j) | 13,4 | 17,6 | 13,2 | 16,7 | ns | 12,6 | 16,8 | 13,9 | 17,5 | ns |
 | Alcool (% AET) | 3,9 | 4,8 | 4,0 | 4,9 | ns | 3,7 | 4,7 | 4,1 | 5,0 | ns |
 | Fibres (g/j) | 17,5 | 6,3 | 17,6 | 5,9 | ns | 17,3 | 5,8 | 17,9 | 6,4 | ns |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 83 -->
 
@@ -3538,10 +2672,8 @@ Au niveau des vitamines et minéraux, les divergences dans les habitudes d’uti
 
 De la même manière, les habitudes alimentaires dans l’Ouest du pays (lait, ultra-frais, charcuterie, pommes de terre, légumes, abats) se reflètent par des apports plus importants en vitamines B5 et B12 ainsi qu’en fer. L’Ouest de la France montre également des apports plus élevés en sélénium, potassium et iode.
 
-###### Tableau 27. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
 <!-- tableau id=p083-t206 pages=83 -->
-- **Titre** : selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans
+- **Titre** : Tableau 27. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les adultes de 18-79 ans
 
 |  | Nord › Moy. | Nord › ET | Sud › Moy. | Sud › ET | Test | Est › Moy. | Est › ET | Ouest › Moy. | Ouest › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3570,11 +2702,10 @@ De la même manière, les habitudes alimentaires dans l’Ouest du pays (lait, u
 | Sélénium (µg/j) | 52,0 | 15,0 | 54,2 | 17,2 | * | 51,5 | 15,7 | 54,4 | 16,3 | ** |
 | Sodium (mg/j) | 2 967,5 | 989,8 | 3 047,5 | 1 036,1 | ns | 2 979,6 | 1 002,6 | 3 026,0 | 1 020,0 | ns |
 | Zinc (mg/j) | 10,6 | 3,2 | 10,8 | 3,4 | ns | 10,6 | 3,3 | 10,8 | 3,2 | ns |
+
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001)
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 84 -->
 
@@ -3582,10 +2713,8 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Les apports énergétiques totaux et sans alcool sont constants quelle que soit la saison (Tableau 28). C’est également le cas des apports bruts en lipides et en glucides. En revanche, les apports bruts et relatifs en protides et en alcool dépendent un peu plus de la saison. Les apports protidiques sont plus faibles en automne et les apports en alcool en hiver. Ce résultat provient des moindres consommations de viandes, poissons et œufs en automne et de boissons alcoolisées en hiver constatées précédemment. La part des acides gras saturés est plus élevée en hiver. Enfin, les apports en fibres sont plus élevés en été, en cohérence avec une plus forte consommation de fruits et légumes à cette période de l’année.
 
-###### Tableau 28. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires)
-
 <!-- tableau id=p084-t225 pages=84 -->
-- **Titre** : ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918)
+- **Titre** : Tableau 28. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918)
 
 |  | Hiver › Moy. | Hiver › ESM | Printemps › Moy. | Printemps › ESM | Été › Moy. | Été › ESM | Automne › Moy. | Automne › ESM | Testajusté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3610,22 +2739,18 @@ Les apports énergétiques totaux et sans alcool sont constants quelle que soit 
 | Alcool (g/j) | 11,3 | 0,7 | 13,8 | 0,7 | 13,9 | 0,7 | 14,4 | 0,7 | ** |
 | Alcool (% AET) | 3,3 | 0,2 | 4,1 | 0,2 | 4,0 | 0,2 | 4,4 | 0,2 | * |
 | Fibres (g/j) | 17,5 | 0,3 | 17,5 | 0,3 | 18,5 | 0,3 | 16,9 | 0,3 | * |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 85 -->
 
 Les apports en micronutriments et notamment en vitamines varient fortement avec la saison (Tableau 29). Ainsi, les apports en vitamines hydrosolubles (à l’exception de la vitamine B12) et en vitamine E sont plus importants en été et/ou au printemps que pendant l’hiver ou l’automne. Cette saisonnalité des apports vitaminiques rejoint celle observée pour les consommations de fruits et légumes. Pour la même raison, les apports en magnésium, en potassium et en sélénium sont également plus élevés en été et au printemps. Parallèlement, les apports en calcium suivent la saisonnalité des produits laitiers, avec des apports plus élevés en été ; et ceux en phosphore la saisonnalité des viandes, avec des apports plus faibles en automne.
 
-###### Tableau 29. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires)
-
 <!-- tableau id=p085-t208 pages=85 -->
-- **Titre** : ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918)
+- **Titre** : Tableau 29. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) ajustés sur le sexe (ESM) selon la saison, chez les adultes de 18-79 ans (n=1 918)
 
 |  | Hiver › Moy. | Hiver › ESM | Printemps › Moy. | Printemps › ESM | Été › Moy. | Été › ESM | Automne › Moy. | Automne › ESM | Testajusté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3642,7 +2767,7 @@ Les apports en micronutriments et notamment en vitamines varient fortement avec 
 | Vitamine C (mg/j) | 92,1 | 2,3 | 102,2 | 2,3 | 95,1 | 2,3 | 81,5 | 2,4 | *** |
 | Vitamine D (µg/j) | 2,4 | 0,1 | 2,6 | 0,1 | 2,7 | 0,1 | 2,7 | 0,1 | ns |
 | Vitamine E (mg/j) | 10,7 | 0,2 | 11,6 | 0,2 | 12,4 | 0,2 | 11,4 | 0,2 | ** |
-| › Minéraux |  |  |  |  |  |  |  |  |  |
+| Minéraux |  |  |  |  |  |  |  |  |  |
 | Calcium (mg/j) | 900,0 | 14,4 | 910,6 | 14,5 | 974,4 | 14,3 | 882,3 | 14,7 | ** |
 | Cuivre (mg/j) | 1,4 | 0,0 | 1,5 | 0,0 | 1,5 | 0,0 | 1,4 | 0,0 | ns |
 | Fer (mg/j) | 13,0 | 0,2 | 13,1 | 0,2 | 13,7 | 0,2 | 13,1 | 0,2 | ns |
@@ -3654,11 +2779,10 @@ Les apports en micronutriments et notamment en vitamines varient fortement avec 
 | Sélénium (µg/j) | 52,1 | 0,7 | 55,0 | 0,7 | 54,5 | 0,7 | 51,2 | 0,7 | ** |
 | Sodium (mg/j) | 3 018,6 | 42,5 | 2 885,6 | 42,8 | 3 021,6 | 42,4 | 3 034,3 | 43,5 | ns |
 | Zinc (mg/j) | 10,9 | 0,1 | 10,5 | 0,1 | 10,9 | 0,1 | 10,8 | 0,1 | ns |
+
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 86 -->
 
@@ -3683,11 +2807,10 @@ Chez les adultes, les apports énergétiques totaux se répartissent en moyenne 
 | Glucides simples | 26,6 | 0,3 | 27,7 | 0,2 | 28,4 | 0,2 | 10,0 | 0,2 | 7,3 | 0,2 | 100 |
 | Alcool | 2,0 | 0,3 | 39,7 | 0,9 | 42,3 | 0,9 | 9,9 | 0,5 | 6,1 | 0,5 | 100 |
 | Fibres | 14,7 | 0,2 | 40,9 | 0,3 | 36,5 | 0,2 | 4,8 | 0,1 | 3,1 | 0,1 | 100 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 87 -->
 
@@ -3744,19 +2867,19 @@ Les consommations hors-foyer représentent environ 19 % des apports énergétiqu
 | AGMI (3) | 82,6 | 0,4 | 17,4 | 0,4 | 100 | Glucides simples | 82,9 | 0,4 | 17,1 | 0,4 | 100 |
 | AGPI (4) | 82,8 | 0,5 | 17,2 | 0,5 | 100 | Alcool | 62,9 | 1,1 | 37,1 | 1,1 | 100 |
 | AGS (5) | 82,0 | 0,4 | 18,0 | 0,4 | 100 | Fibres | 81,4 | 0,5 | 18,6 | 0,5 | 100 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 Les apports en vitamines C, B2 et E ainsi qu’en calcium se font davantage à domicile (Tableau 33). Ces résultats correspondent aux consommations plus fréquentes de produits laitiers, de matières grasses et de fruits au domicile. À l’inverse, les apports en vitamines B3, B12 et D, principalement issus des produits carnés et des poissons, se font plutôt en dehors du foyer.
 
 <!-- tableau id=p088-t500 pages=88 -->
 - **Titre** : Tableau 33. Répartition (%) des apports quotidiens moyens en vitamines et minéraux des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les adultes de 18-79 ans (n=1 918)
 
-| Vitamines | À domicile › Moy. › Vitamines | À domicile › ESM › Vitamines | Hors-foyer › Moy. › Vitamines | Hors-foyer › ESM › Vitamines | Total › Vitamines | Minéraux | À domicile › Moy. › Minéraux | À domicile › ESM › Minéraux | Hors-foyer › Moy. › Minéraux | Hors-foyer › ESM › Minéraux | Total › Minéraux |
+|  | À domicile › Moy. | À domicile › ESM | Hors-foyer › Moy. | Hors-foyer › ESM | Total |  | À domicile › Moy. | À domicile › ESM | Hors-foyer › Moy. | Hors-foyer › ESM | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vitamines |  |  |  |  |  | Minéraux |  |  |  |  |  |
 | Bêta-carotène | 81,7 | 0,6 | 18,3 | 0,6 | 100 | Calcium | 83,6 | 0,4 | 16,4 | 0,4 | 100 |
 | Rétinol | 81,1 | 0,6 | 18,9 | 0,6 | 100 | Cuivre | 81,5 | 0,5 | 18,5 | 0,5 | 100 |
 | Vitamine B1 | 81,4 | 0,5 | 18,6 | 0,5 | 100 | Fer | 80,6 | 0,5 | 19,4 | 0,5 | 100 |
@@ -3790,19 +2913,19 @@ Les apports énergétiques totaux et ceux en lipides, protides et glucides sont 
 | AGMI (3) | 69,7 | 8,2 | 30,3 | 8,2 | 100 | Glucides simples | 70,3 | 7,8 | 29,7 | 7,8 | 100 |
 | AGPI (4) | 69,9 | 10,0 | 30,1 | 10,0 | 100 | Alcool | 53,5 | 33,7 | 46,5 | 33,7 | 100 |
 | AGS (5) | 68,9 | 8,2 | 31,1 | 8,2 | 100 | Fibres | 71,4 | 7,6 | 28,6 | 7,6 | 100 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 Concernant les apports de vitamines et minéraux, ils sont répartis de façon égale quel que soit le type de jour (semaine ou week-end) (Tableau 35).
 
 <!-- tableau id=p089-t472 pages=89 -->
 - **Titre** : Tableau 35. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les adultes de 18-79 ans (n=1 918)
 
-| Vitamines | Semaine › Moy. › Vitamines | Semaine › ESM › Vitamines | Week-end › Moy. › Vitamines | Week-end › ESM › Vitamines | Total › Vitamines | Minéraux | Semaine › Moy. › Minéraux | Semaine › ESM › Minéraux | Week-end › Moy. › Minéraux | Week-end › ESM › Minéraux | Total › Minéraux |
+|  | Semaine › Moy. | Semaine › ESM | Week-end › Moy. | Week-end › ESM | Total |  | Semaine › Moy. | Semaine › ESM | Week-end › Moy. | Week-end › ESM | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vitamines |  |  |  |  |  | Minéraux |  |  |  |  |  |
 | Bêta-carotène | 72,3 | 16,6 | 27,7 | 16,6 | 100 | Calcium | 71,6 | 7,5 | 28,4 | 7,5 | 100 |
 | Rétinol | 69,3 | 17,8 | 30,7 | 17,8 | 100 | Cuivre | 70,4 | 9,3 | 29,6 | 9,3 | 100 |
 | Vitamine B1 | 70,2 | 8,0 | 29,8 | 8,0 | 100 | Fer | 70,0 | 8,3 | 30,0 | 8,3 | 100 |
@@ -3873,13 +2996,11 @@ Les différences significatives observées entre les garçons et les filles (Tab
 | Alcool (g/j) | 0,3 | 2,6 | 0,0 | 0,2 ns | 1,4 | 0,0 | 0,3 | 2,0 | 0,0 |
 | Alcool (% AET) | 0,1 | 0,8 | 0,0 | 0,1 ns | 0,5 | 0,0 | 0,1 | 0,7 | 0,0 |
 | Fibres (g/j) | 13,2 | 4,7 | 12,5 | 12,0*** | 4,0 | 11,4 | 12,6 | 4,4 | 12,0 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 92 -->
 
@@ -3915,11 +3036,10 @@ Pour les mêmes raisons, les apports bruts en vitamines et minéraux des garçon
 | Sélénium (µg/j) | 41,3 | 14,0 | 39,3 | 35,2*** | 10,8 | 33,9 | 38,4 | 12,8 | 36,4 |
 | Sodium (mg/j) | 2 304,9 | 879,9 | 2 154,7 | 1 977,6*** | 677,2 | 1 901,5 | 2 146,4 | 796,5 | 2 034,2 |
 | Zinc (mg/j) | 9,0 | 3,0 | 8,6 | 7,6*** | 2,1 | 7,3 | 8,3 | 2,7 | 8,0 |
+
+- **Note** : Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences entre hommes et femmes : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 #### 4.2.1.2 Les apports nutritionnels selon l’âge
 
@@ -3931,14 +3051,12 @@ Les apports énergétiques totaux diffèrent nettement selon l’âge des enfant
 
 ### 4.2.2 Les variations des apports nutritionnels
 
-#### 4.2.2.1 Variations des apports nutritionnels selon le niveau d’éducation du représentant
+#### 4.2.2.1 Variations des apports nutritionnels selon le niveau d’éducation du représentant de l’enfant
 
 Les apports bruts en énergie et en macronutriments ne diffèrent pas sensiblement entre les niveaux d’éducation des représentants des enfants (Tableau 38). La contribution énergétique des glucides décroît avec la hausse du niveau d’éducation du représentant de l’enfant tandis que celle des lipides augmente. Par ailleurs, la répartition des glucides varie significativement avec le niveau d’éducation : la part de l’amidon dans les glucides totaux diminue quand le niveau d’éducation augmente au profit d’une part plus importante de glucides simples.
 
-###### Tableau 38. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires)
-
 <!-- tableau id=p093-t310 pages=93 -->
-- **Titre** : selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
+- **Titre** : Tableau 38. Apports quotidiens moyens en énergie et macronutriments (hors compléments alimentaires) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
 
 |  | Primaire › Moy. | Primaire › ET | Collège › Moy. | Collège › ET | Lycée › Moy. | Lycée › ET | Supérieur › Moy. | Supérieur › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3961,22 +3079,18 @@ Les apports bruts en énergie et en macronutriments ne diffèrent pas sensibleme
 | Glucides simples (g/j) | 102,6 | 45,7 | 96,6 | 35,0 | 97,7 | 32,9 | 100,7 | 31,1 | ns |
 | Glucides simples (% GT (8)) | 46,1 | 8,6 | 48,4 | 9,9 | 49,6 | 9,8 | 51,0 | 9,3 | *** |
 | Fibres (g/j) | 13,2 | 4,9 | 12,2 | 4,3 | 12,6 | 4,3 | 12,9 | 4,4 | ns |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 94 -->
 
 Pour les apports en vitamines, aucune différence significative n’est enregistrée avec le niveau d’éducation du représentant de l’enfant (Tableau 39) hormis pour le bêta-carotène, la vitamine B9 et la vitamine C : pour ces trois vitamines, les apports augmentent avec le niveau d’éducation, ce qui rejoint les observations sur la consommation de légumes ; concernant les minéraux, une association positive est observée avec le niveau d’éducation pour le calcium et l’iode ce qui rejoint les observations faites sur les niveaux de consommation des produits laitiers. On notera également une association négative entre les apports en sodium et le niveau d’éducation : les enfants issus des milieux de plus faible niveau d’éducation ont des apports plus élevés en sodium et cela décroît quand le niveau d’éducation augmente. C’est aussi le cas pour le zinc.
 
-###### Tableau 39. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires)
-
 <!-- tableau id=p094-t219 pages=94 -->
-- **Titre** : selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
+- **Titre** : Tableau 39. Apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 444)
 
 |  | Primaire › Moy. | Primaire › ET | Collège › Moy. | Collège › ET | Lycée › Moy. | Lycée › ET | Supérieur › Moy. | Supérieur › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,11 +3119,10 @@ Pour les apports en vitamines, aucune différence significative n’est enregist
 | Sélénium (µg/j) | 39,5 | 16,3 | 38,3 | 12,7 | 37,3 | 11,5 | 38,8 | 12,8 | ns |
 | Sodium (mg/j) | 2 259,9 | 833,0 | 2 209,4 | 840,8 | 2 151,8 | 782,9 | 2 046,3 | 730,2 | ** |
 | Zinc (mg/j) | 8,8 | 2,5 | 8,3 | 2,9 | 8,3 | 2,5 | 8,1 | 2,6 | * |
+
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon le niveau d’éducation : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 95 -->
 
@@ -4017,10 +3130,8 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Il n’y a pas de différence significative chez les enfants pour les apports énergétiques selon les deux gradients géographiques (Nord-Sud et Est-Ouest, tels que définis au § 2.4.3, Tableau 40). Cependant la contribution des différents macronutriments à l’apport énergétique diffère selon la région : l’alimentation est un peu plus glucidique (pâtisseries, gâteaux, chocolats.) au Nord qu’au Sud et par conséquent un peu moins lipidique et protidique. La répartition des lipides varie également chez les enfants selon le gradient Nord-Sud comme chez les adultes : la part des acides gras saturés est plus importante au Nord qu’au Sud et c’est l’inverse pour les acides gras mono et poly-insaturés. Les différences ne sont pas significatives entre l’Est et l’Ouest.
 
-###### Tableau 40. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires)
-
 <!-- tableau id=p095-t225 pages=95 -->
-- **Titre** : selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans
+- **Titre** : Tableau 40. Apports quotidiens moyens (ET) en énergie et macronutriments (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans
 
 |  | Nord › Moy. | Nord › ET | Sud › Moy. | Sud › ET | Test | Est › Moy. | Est › ET | Ouest › Moy. | Ouest › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4043,22 +3154,18 @@ Il n’y a pas de différence significative chez les enfants pour les apports é
 | Glucides simples (g/j) | 99,6 | 34,3 | 96,5 | 32,1 | ns | 97,1 | 33,4 | 99,2 | 33,3 | ns |
 | Glucides simples (% GT (8)) | 49,5 | 9,5 | 48,8 | 10,0 | ns | 49,2 | 9,6 | 49,2 | 9,8 | ns |
 | Fibres (g/j) | 12,2 | 4,4 | 12,9 | 4,2 | * | 12,4 | 4,2 | 12,6 | 4,3 | ns |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 96 -->
 
 Concernant les vitamines et les minéraux, aucune différence notable n’est observée chez les enfants entre l’Est et l’Ouest de la France. En revanche, hormis pour les vitamines B1, C, le magnésium, le manganèse, le potassium et le sodium, tous les apports en micronutriments sont plus élevés chez les enfants du Sud de la France ; certaines de ces différences sont significatives mais relativement faibles (vitamine B2, B5, B6, cuivre…) alors que d’autres sont plus prononcées (bêta-carotène, vitamines B9, E, sélénium.) (Tableau 41).
 
-###### Tableau 41. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
 <!-- tableau id=p096-t186 pages=96 -->
-- **Titre** : selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans
+- **Titre** : Tableau 41. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans
 
 |  | Nord › Moy. | Nord › ET | Sud › Moy. | Sud › ET | Test | Est › Moy. | Est › ET | Ouest › Moy. | Ouest › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4087,11 +3194,10 @@ Concernant les vitamines et les minéraux, aucune différence notable n’est ob
 | Sélénium (µg/j) | 36,7 | 11,6 | 40,4 | 13,5 | *** | 37,9 | 12,0 | 38,6 | 13,0 | ns |
 | Sodium (mg/j) | 2 133,9 | 762,1 | 2 218,2 | 848,5 | ns | 2 137,1 | 767,6 | 2 195,7 | 826,2 | ns |
 | Zinc (mg/j) | 8,0 | 2,4 | 8,6 | 2,9 | *** | 8,3 | 2,6 | 8,3 | 2,7 | ns |
+
+- **Note** : Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon la région : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 97 -->
 
@@ -4123,22 +3229,18 @@ Contrairement aux adultes, les enfants voient leurs apports énergétiques (tota
 | Glucides simples (g/j) | 102,6 | 34,1 | 96,7 | 34,4 | 99,7 | 35,1 | 95,4 | 33,5 | ns |
 | Glucides simples (% GT (8)) | 48,7 | 7,7 | 51,3 | 10,5 | 49,8 | 11,3 | 47,5 | 10,0 | *** |
 | Fibres (g/j) | 13,2 | 4,0 | 12,0 | 4,3 | 12,5 | 5,0 | 12,6 | 4,3 | ** |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 98 -->
 
 Pour la plupart des vitamines, peu de différences sont observées en fonction de la saison. Les apports en vitamine C sont plus importants en hiver et au printemps. En revanche, plusieurs minéraux tels que le zinc, le magnésium, le phosphore, le sodium et dans une moindre mesure le calcium et l’iode, ont des niveaux d’apports plus élevés en hiver, à rapprocher des consommations plus élevées de fromages et de pains notamment, à cette saison (Tableau 43).
 
-###### Tableau 43. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires)
-
 <!-- tableau id=p098-t186 pages=98 -->
-- **Titre** : selon la saison, chez les enfants de 3-17 ans (n=1 444)
+- **Titre** : Tableau 43. Apports quotidiens moyens (ET) en vitamines et minéraux (hors compléments alimentaires) selon la saison, chez les enfants de 3-17 ans (n=1 444)
 
 |  | Hiver › Moy. | Hiver › ET | Printemps › Moy. | Printemps › ET | Été › Moy. | Été › ET | Automne › Moy. | Automne › ET | Test |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4167,11 +3269,10 @@ Pour la plupart des vitamines, peu de différences sont observées en fonction d
 | Sélénium (µg/j) | 38,6 | 11,6 | 36,9 | 12,4 | 38,6 | 13,2 | 39,2 | 14,2 | ns |
 | Sodium (mg/j) | 2 241,3 | 712,6 | 2 005,1 | 784,4 | 2 075,0 | 865,1 | 2 265,2 | 837,8 | *** |
 | Zinc (mg/j) | 8,6 | 2,4 | 7,8 | 2,5 | 8,1 | 2,6 | 8,6 | 3,1 | *** |
+
+- **Note** : Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon la saison : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 99 -->
 
@@ -4197,11 +3298,10 @@ La répartition des macronutriments selon les différentes occasions de consomma
 | Amidon | 20,4 | 0,3 | 34,3 | 0,3 | 30,7 | 0,3 | 12,3 | 0,2 | 2,3 | 0,1 | 100 |
 | Glucides simples | 30,3 | 0,3 | 21,7 | 0,2 | 21,9 | 0,2 | 20,7 | 0,3 | 5,4 | 0,2 | 100 |
 | Fibres | 16,4 | 0,2 | 36,7 | 0,2 | 32,6 | 0,2 | 11,4 | 0,2 | 2,9 | 0,1 | 100 |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 100 -->
 
@@ -4258,19 +3358,19 @@ Chez les enfants, 21 % des apports énergétiques issus des trois repas principa
 | AGMI (3) | 81,2 | 0,4 | 18,8 | 0,4 | 100 | Glucides simples | 81,2 | 0,4 | 18,8 | 0,4 | 100 |
 | AGPI (4) | 81,1 | 0,5 | 18,9 | 0,5 | 100 | Fibres | 77,0 | 0,5 | 23,0 | 0,5 | 100 |
 | AGS (5) | 80,7 | 0,5 | 19,3 | 0,5 | 100 |  |  |  |  |  |  |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 Les apports en vitamines E, B2 et B5 et en calcium ont majoritairement lieu à domicile et ceux en béta-carotène, en vitamines B3 et D, en sélénium et en zinc à l’extérieur (Tableau 47). Cette répartition est cohérente avec celle des consommations alimentaires : lait et céréales de petit-déjeuner (calcium, vitamines B2 et B5) et huiles (vitamine E) au domicile, produits carnés (vitamine B3, sélénium et zinc) et poissons (vitamine D) à l’extérieur.
 
 <!-- tableau id=p101-t513 pages=101 -->
 - **Titre** : Tableau 47. Répartition (%) des apports quotidiens moyens en vitamines et minéraux des trois repas principaux (hors compléments alimentaires) selon le lieu de consommation (hors-foyer ou à domicile), chez les enfants de 3-17 ans (n=1 444)
 
-| Vitamines | À domicile › Moy. › Vitamines | À domicile › ESM › Vitamines | Hors-foyer › Moy. › Vitamines | Hors-foyer › ESM › Vitamines | Total › Vitamines | Minéraux | À domicile › Moy. › Minéraux | À domicile › ESM › Minéraux | Hors-foyer › Moy. › Minéraux | Hors-foyer › ESM › Minéraux | Total › Minéraux |
+|  | À domicile › Moy. | À domicile › ESM | Hors-foyer › Moy. | Hors-foyer › ESM | Total |  | À domicile › Moy. | À domicile › ESM | Hors-foyer › Moy. | Hors-foyer › ESM | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vitamines |  |  |  |  |  | Minéraux |  |  |  |  |  |
 | Bêta-carotène | 77,1 | 0,7 | 22,9 | 0,7 | 100 | Calcium | 82,5 | 0,4 | 17,5 | 0,4 | 100 |
 | Rétinol | 81,2 | 0,5 | 18,8 | 0,5 | 100 | Cuivre | 77,9 | 0,5 | 22,1 | 0,5 | 100 |
 | Vitamine B1 | 80,7 | 0,4 | 19,3 | 0,4 | 100 | Fer | 79,1 | 0,5 | 20,9 | 0,5 | 100 |
@@ -4306,17 +3406,17 @@ Même si des aliments et boissons sont privilégiés les jours de week-end cela 
 | AGMI (3) | 69,3 | 0,2 | 30,7 | 0,2 | 100 | Glucides simples | 70,5 | 0,2 | 29,5 | 0,2 | 100 |
 | AGPI (4) | 69,6 | 0,3 | 30,4 | 0,3 | 100 | Fibres | 71,7 | 0,2 | 28,3 | 0,2 | 100 |
 | AGS (5) | 69,6 | 0,2 | 30,4 | 0,2 | 100 |  |  |  |  |  |  |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Glucides disponibles (amidon + glucides simples + polyols).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- tableau id=p102-t453 pages=102 -->
 - **Titre** : Tableau 49. Répartition (%) des apports quotidiens moyens en vitamines et minéraux (hors compléments alimentaires) selon le type de jour (semaine ou week-end), chez les enfants de 3-17 ans (n=1 444)
 
-| Vitamines | Semaine Moy. › Vitamines | Semaine ESM › Vitamines | Week-end Moy. › Vitamines | Week-end ESM › Vitamines | Total › Vitamines | Minéraux | Semaine Moy. › Minéraux | Semaine ESM › Minéraux | Week-end Moy. › Minéraux | Week-end ESM › Minéraux | Total › Minéraux |
+|  | Semaine › Moy. | Semaine › ESM | Week-end › Moy. | Week-end › ESM | Total |  | Semaine › Moy. | Semaine › ESM | Week-end › Moy. | Week-end › ESM | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vitamines |  |  |  |  |  | Minéraux |  |  |  |  |  |
 | Bêta-carotène | 72,8 | 0,5 | 27,2 | 0,5 | 100 | Calcium | 71,6 | 0,2 | 28,4 | 0,2 | 100 |
 | Rétinol | 68,9 | 0,4 | 31,1 | 0,4 | 100 | Cuivre | 70,9 | 0,2 | 29,1 | 0,2 | 100 |
 | Vitamine B1 | 70,4 | 0,2 | 29,6 | 0,2 | 100 | Fer | 70,8 | 0,2 | 29,2 | 0,2 | 100 |
@@ -4367,58 +3467,43 @@ Les comparaisons portent sur 1 345 et 1 918 adultes de 18 à 79 ans normo-évalu
 
 La régularité des prises des différents repas sur la semaine et sur la journée paraît constante chez les adultes depuis INCA 1 (Figure 21).
 
-<!-- tableau id=p104-t574 pages=104 -->
+<!-- figure id=p104-f01 pages=104 -->
 - **Titre** : Figure 21. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 88 85 | 88 87 | 90 88 |  |
-|  |  |  | 72 70 |
-<!-- /tableau -->
+|  | INCA 1 | INCA 2 |
+| --- | --- | --- |
+| Petit-déjeuner | 88 | 85 |
+| Déjeuner | 88 | 87 |
+| Dîner | 90 | 88 |
+| 3 repas/jour | 72 | 70 |
 
-Petit-déjeuner Déjeuner Dîner 3 repas/jour
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
-
-[^100]: 100 % INCA 1 INCA 2
-
-[^80]: 80 %
-
-[^60]: 60 %
-
-[^40]: 40 %
-
-[^20]: 20 %
-
-[^0]: 0 %
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
+<!-- /figure -->
 
 <!-- p. 105 -->
 
 En revanche, les disparités par âge s’accentuent entre les deux études (Figure 22). Cela concerne principalement la prise systématique du petit-déjeuner qui devient plus rare chez les jeunes adultes (61 %) qu’elle ne l’était en 1999 (76 %). Cette évolution se répercute sur la prévalence de jeunes adultes qui prennent leurs trois repas principaux par jour (44 % contre 53 % en 1999). Ainsi, à l’effet âge lié au mode de vie particulier des jeunes adultes, semble s’ajouter un effet génération qui conduit à une déstructuration plus marquée du rythme alimentaire chez les plus jeunes. En revanche, chez les 55-79 ans, aucune différence n’est notée entre INCA 1 et INCA 2, cette tranche d’âge perpétuant le rythme alimentaire traditionnel français. Aux âges intermédiaires, il apparaît également une légère baisse de la prévalence d’individus prenant leurs trois repas par jour.
 
-###### Figure 22. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918)
+<!-- figure id=p105-f01 pages=105 -->
+- **Titre** : Figure 22. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les adultes dans INCA 1 (n=1 345) et INCA 2 (n=1 918)
 
-100 %
+|  |  | INCA 1 | INCA 2 |
+| --- | --- | --- | --- |
+| Petit-déjeuner | 18-34 ans | 76 | 61 |
+| Petit-déjeuner | 35-54 ans | 92 | 92 |
+| Petit-déjeuner | 55-79 ans | 96 | 96 |
+| Déjeuner | 18-34 ans | 77 | 73 |
+| Déjeuner | 35-54 ans | 90 | 87 |
+| Déjeuner | 55-79 ans | 98 | 97 |
+| Dîner | 18-34 ans | 87 | 83 |
+| Dîner | 35-54 ans | 91 | 89 |
+| Dîner | 55-79 ans | 92 | 91 |
+| 3 repas/jour | 18-34 ans | 53 | 44 |
+| 3 repas/jour | 35-54 ans | 78 | 74 |
+| 3 repas/jour | 55-79 ans | 87 | 86 |
 
-<!-- tableau id=p105-t234 pages=105 -->
-|  |
-| --- |
-| INCA 1 INCA 2 |
-| 90 96 96 98 89 86 44 92 92 92 97 76 87 83 87 87 78 74 91 53 61 77 73 91 |
-| 18-34 35-54 55-79 18-34 35-54 55-79 18-34 35-54 55-79 18-34 35-54 55-79 ans ans ans ans ans ans ans ans ans ans ans ans Petit-déjeuner Déjeuner Dîner 3 repas/jour |
-<!-- /tableau -->
-
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
+<!-- /figure -->
 
 ### 5.1.2 Les consommations des groupes d’aliments
 
@@ -4436,22 +3521,20 @@ En 2006-07, la consommation de féculents est relativement équivalente à celle
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Pain et panification sèche | Taux de consommateurs | \+ 0,3 % ns | \+ 2,4 % ** | \+ 1,4 % ** |
-| › | Quantité moyenne | – 11,2 % *** | – 7,1 % * | – 7,4 % ** |
-| ›› Pâtes et riz ou blé dur concassé | Taux de consommateurs | \+ 3,3 % * | \+ 1,5 % ns | \+ 2,3 % * |
-| ››› | Quantité moyenne | \+ 19,5 % *** | \+ 4,2 % ns | \+ 14,3 % *** |
-| ›››› Pommes de terre et apparentés | Taux de consommateurs | – 2,9 % * | – 1,7 % ns | – 2,1 % ns |
-| ››››› | Quantité moyenne | – 8,1 % * | – 8,4 % * | – 6,9 % ** |
-| ››››› Légumes secs | Taux de consommateurs | – 2,3 % ns | – 0,5 % ns | – 1,0 % ns |
-| ››››› | Quantité moyenne | – 5,2 % ns | – 2,6 % ns | – 2,4 % ns |
-| ››››› Groupe Féculents | Taux de consommateurs | – 0,1 % nd | – 0,2 % nd | – 0,1 % nd |
-| ›››› | Quantité moyenne | – 4,0 % * | – 4,8 % * | – 2,5 % ns |
+| Pain et panification sèche | Quantité moyenne | – 11,2 % *** | – 7,1 % * | – 7,4 % ** |
+| Pâtes et riz ou blé dur concassé | Taux de consommateurs | \+ 3,3 % * | \+ 1,5 % ns | \+ 2,3 % * |
+| Pâtes et riz ou blé dur concassé | Quantité moyenne | \+ 19,5 % *** | \+ 4,2 % ns | \+ 14,3 % *** |
+| Pommes de terre et apparentés | Taux de consommateurs | – 2,9 % * | – 1,7 % ns | – 2,1 % ns |
+| Pommes de terre et apparentés | Quantité moyenne | – 8,1 % * | – 8,4 % * | – 6,9 % ** |
+| Légumes secs | Taux de consommateurs | – 2,3 % ns | – 0,5 % ns | – 1,0 % ns |
+| Légumes secs | Quantité moyenne | – 5,2 % ns | – 2,6 % ns | – 2,4 % ns |
+| Groupe Féculents | Taux de consommateurs | – 0,1 % nd | – 0,2 % nd | – 0,1 % nd |
+| Groupe Féculents | Quantité moyenne | – 4,0 % * | – 4,8 % * | – 2,5 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 #### 5.1.2.2 Évolutions des consommations d’aliments sucrés depuis 1998-99
 
@@ -4465,22 +3548,20 @@ Si le taux de consommateurs d’aliments sucrés reste en 2006-07 identique à c
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Viennoiseries, pâtisseries et gâteaux, biscuits sucrés | Taux de consommateurs | – 2,0 % ns | \+ 1,6 % ns | – 0,4 % ns |
-| › | Quantité moyenne | – 16,2 % *** | – 10,2 % ** | – 13,0 % *** |
-| ›› Glaces et desserts glacés | Taux de consommateurs | – 5,6 % ns | \+ 17,8 % * | \+ 5,9 % ns |
-| ››› | Quantité moyenne | \+ 37,1 % * | \+ 26,5 % * | \+ 31,8 % ** |
-| ›››› Chocolat | Taux de consommateurs | \+ 42,2 % *** | \+ 41,7 % *** | \+ 40,2 % *** |
-| ›››› | Quantité moyenne | \+ 58,8 % ** | \+ 56,5 % *** | \+ 57,9 % *** |
-| ››››› Sucres et dérivés | Taux de consommateurs | – 7,6 % *** | – 4,5 % * | – 6,1 % *** |
-| ›››› | Quantité moyenne | – 26,8 % *** | – 22,3 % *** | – 24,1 % *** |
-| ››››› Groupe Aliments sucrés | Taux de consommateurs | – 1,1 % ns | – 0,2 % ns | – 0,7 % ns |
-| ›››› | Quantité moyenne | – 13,5 % *** | – 8,8 % ** | – 10,9 % *** |
+| Viennoiseries, pâtisseries et gâteaux, biscuits sucrés | Quantité moyenne | – 16,2 % *** | – 10,2 % ** | – 13,0 % *** |
+| Glaces et desserts glacés | Taux de consommateurs | – 5,6 % ns | \+ 17,8 % * | \+ 5,9 % ns |
+| Glaces et desserts glacés | Quantité moyenne | \+ 37,1 % * | \+ 26,5 % * | \+ 31,8 % ** |
+| Chocolat | Taux de consommateurs | \+ 42,2 % *** | \+ 41,7 % *** | \+ 40,2 % *** |
+| Chocolat | Quantité moyenne | \+ 58,8 % ** | \+ 56,5 % *** | \+ 57,9 % *** |
+| Sucres et dérivés | Taux de consommateurs | – 7,6 % *** | – 4,5 % * | – 6,1 % *** |
+| Sucres et dérivés | Quantité moyenne | – 26,8 % *** | – 22,3 % *** | – 24,1 % *** |
+| Groupe Aliments sucrés | Taux de consommateurs | – 1,1 % ns | – 0,2 % ns | – 0,7 % ns |
+| Groupe Aliments sucrés | Quantité moyenne | – 13,5 % *** | – 8,8 % ** | – 10,9 % *** |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 107 -->
 
@@ -4496,22 +3577,20 @@ Bien que les desserts lactés sucrés ne soient pas considérés comme des produ
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Lait | Taux de consommateurs | – 24,3 % *** | – 24,1 % *** | – 24,6 % *** |
-| › | Quantité moyenne | – 14,8 % * | – 31,4 % *** | – 24,4 % *** |
-| ›› Ultra-frais laitier | Taux de consommateurs | \+ 3,3 % ns | \+ 3,1 % ns | \+ 2,4 % ns |
-| ››› | Quantité moyenne | \+ 14,3 % ns | \+ 7,7 % ns | \+ 9,2 % ns |
-| ›››› Fromages | Taux de consommateurs | – 1,3 % ns | – 1,3 % ns | – 1,3 % ns |
-| ›››› | Quantité moyenne | – 14,8 % *** | – 18,1 % *** | – 14,6 % *** |
-| ››››› Groupe Produits laitiers | Taux de consommateurs | – 0,7 % ns | – 0,2 % ns | – 0,5 % ns |
-| ›››› | Quantité moyenne | – 6,1 % ns | – 16,1 % *** | – 11,8 % *** |
-| ››››› Entremets, crèmes desserts et laits gélifiés | Taux de consommateurs | \+ 3,4 % ns | \+ 11,2 % * | \+ 7,2 % ns |
-| ›››› | Quantité moyenne | – 0,6 % ns | \+ 16,9 % ns | \+ 8,3 % ns |
+| Lait | Quantité moyenne | – 14,8 % * | – 31,4 % *** | – 24,4 % *** |
+| Ultra-frais laitier | Taux de consommateurs | \+ 3,3 % ns | \+ 3,1 % ns | \+ 2,4 % ns |
+| Ultra-frais laitier | Quantité moyenne | \+ 14,3 % ns | \+ 7,7 % ns | \+ 9,2 % ns |
+| Fromages | Taux de consommateurs | – 1,3 % ns | – 1,3 % ns | – 1,3 % ns |
+| Fromages | Quantité moyenne | – 14,8 % *** | – 18,1 % *** | – 14,6 % *** |
+| Groupe Produits laitiers | Taux de consommateurs | – 0,7 % ns | – 0,2 % ns | – 0,5 % ns |
+| Groupe Produits laitiers | Quantité moyenne | – 6,1 % ns | – 16,1 % *** | – 11,8 % *** |
+| Entremets, crèmes desserts et laits gélifiés | Taux de consommateurs | \+ 3,4 % ns | \+ 11,2 % * | \+ 7,2 % ns |
+| Entremets, crèmes desserts et laits gélifiés | Quantité moyenne | – 0,6 % ns | \+ 16,9 % ns | \+ 8,3 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 108 -->
 
@@ -4525,26 +3604,24 @@ Les consommations moyennes de viandes, produits de la mer et œufs ont légèrem
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Œufs et dérivés | Taux de consommateurs | – 9,5 % * | \+ 1,4 % ns | – 4,1 % ns |
-| › | Quantité moyenne | – 25,3 % *** | – 7,6 % ns | – 16,5 % *** |
-| ›› Charcuterie | Taux de consommateurs | – 2,0 % ns | – 1,6 % ns | – 1,6 % ns |
-| ››› | Quantité moyenne | – 6,7 % ns | – 4,7 % ns | – 3,8 % ns |
-| ›››› Viande | Taux de consommateurs | – 2,6 % ns | – 3,0 % ns | – 2,6 % * |
-| ››››› | Quantité moyenne | – 7,5 % * | – 17,9 % *** | – 10,3 % *** |
-| ›››› Volaille et gibier | Taux de consommateurs | – 4,0 % ns | – 6,2 % * | – 5,0 % ** |
-| ››››› | Quantité moyenne | \+ 6,0 % ns | – 14,3 % ** | – 1,5 % ns |
-| ››››› Abats | Taux de consommateurs | – 4,4 % ns | – 1,7 % ns | – 2,9 % ns |
-| ››››› | Quantité moyenne | – 7,2 % ns | – 7,8 % ns | – 6,6 % ns |
-| ›››› Produits de la mer (poissons + crustacées et mollusques) | Taux de consommateurs | – 3,9 % ns | \+ 3,9 % ns | – 0,05 % ns |
-| ››››› | Quantité moyenne | – 6,6 % ns | \+ 5,5 % ns | – 0,5 % ns |
-| ››››› Groupes des Viandes, Poissons, Œufs | Taux de consommateurs | – 0,1 % ns | 0,0 % ns | – 0,05 % nd |
-| ›››› | Quantité moyenne | – 6,5 % *** | – 9,1 % *** | – 6,2 % *** |
+| Œufs et dérivés | Quantité moyenne | – 25,3 % *** | – 7,6 % ns | – 16,5 % *** |
+| Charcuterie | Taux de consommateurs | – 2,0 % ns | – 1,6 % ns | – 1,6 % ns |
+| Charcuterie | Quantité moyenne | – 6,7 % ns | – 4,7 % ns | – 3,8 % ns |
+| Viande | Taux de consommateurs | – 2,6 % ns | – 3,0 % ns | – 2,6 % * |
+| Viande | Quantité moyenne | – 7,5 % * | – 17,9 % *** | – 10,3 % *** |
+| Volaille et gibier | Taux de consommateurs | – 4,0 % ns | – 6,2 % * | – 5,0 % ** |
+| Volaille et gibier | Quantité moyenne | \+ 6,0 % ns | – 14,3 % ** | – 1,5 % ns |
+| Abats | Taux de consommateurs | – 4,4 % ns | – 1,7 % ns | – 2,9 % ns |
+| Abats | Quantité moyenne | – 7,2 % ns | – 7,8 % ns | – 6,6 % ns |
+| Produits de la mer (poissons + crustacées et mollusques) | Taux de consommateurs | – 3,9 % ns | \+ 3,9 % ns | – 0,05 % ns |
+| Produits de la mer (poissons + crustacées et mollusques) | Quantité moyenne | – 6,6 % ns | \+ 5,5 % ns | – 0,5 % ns |
+| Groupes des Viandes, Poissons, Œufs | Taux de consommateurs | – 0,1 % ns | 0,0 % ns | – 0,05 % nd |
+| Groupes des Viandes, Poissons, Œufs | Quantité moyenne | – 6,5 % *** | – 9,1 % *** | – 6,2 % *** |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 109 -->
 
@@ -4560,22 +3637,20 @@ Parallèlement, les femmes consomment plus de compotes et de fruits cuits qu’e
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Légumes (hors pomme de terre) | Taux de consommateurs | \+ 0,5 % ns | \+ 0,6 % ns | \+ 0,5 % ns |
-| › | Quantité moyenne | \+ 1,9 % ns | \+ 7,3 % * | \+ 4,6 % ns |
-| ›› Fruits | Taux de consommateurs | \+ 2,5 % ns | \+ 4,8 % * | \+ 3,3 % ns |
-| ››› | Quantité moyenne | \+ 10,9 % ** | \+ 21,6 % *** | \+ 16,3 % *** |
-| ›››› Groupe des Fruits et légumes | Taux de consommateurs | – 0,1 % ns | – 0,2 % ns | – 0,2 % ns |
-| ›››› | Quantité moyenne | \+ 6,3 % * | \+ 14,1 % *** | \+ 10,3 % *** |
-| ››››› Compotes et fruits cuits | Taux de consommateurs | – 0,4 % ns | \+ 32,3 % *** | \+ 16,3 % ** |
-| ››››› | Quantité moyenne | – 4,5 % ns | \+ 44,1 % ** | \+ 20,3 % * |
-| ›››› Fruits secs et graines oléagineuses | Taux de consommateurs | \+ 58,1 % *** | \+ 35,0 % *** | \+ 46,5 % *** |
-| ›››› | Quantité moyenne | \+ 28,3 % ns | \+ 13,1 % ns | \+ 22,1 % ns |
+| Légumes (hors pomme de terre) | Quantité moyenne | \+ 1,9 % ns | \+ 7,3 % * | \+ 4,6 % ns |
+| Fruits | Taux de consommateurs | \+ 2,5 % ns | \+ 4,8 % * | \+ 3,3 % ns |
+| Fruits | Quantité moyenne | \+ 10,9 % ** | \+ 21,6 % *** | \+ 16,3 % *** |
+| Groupe des Fruits et légumes | Taux de consommateurs | – 0,1 % ns | – 0,2 % ns | – 0,2 % ns |
+| Groupe des Fruits et légumes | Quantité moyenne | \+ 6,3 % * | \+ 14,1 % *** | \+ 10,3 % *** |
+| Compotes et fruits cuits | Taux de consommateurs | – 0,4 % ns | \+ 32,3 % *** | \+ 16,3 % ** |
+| Compotes et fruits cuits | Quantité moyenne | – 4,5 % ns | \+ 44,1 % ** | \+ 20,3 % * |
+| Fruits secs et graines oléagineuses | Taux de consommateurs | \+ 58,1 % *** | \+ 35,0 % *** | \+ 46,5 % *** |
+| Fruits secs et graines oléagineuses | Quantité moyenne | \+ 28,3 % ns | \+ 13,1 % ns | \+ 22,1 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 110 -->
 
@@ -4589,26 +3664,24 @@ Les consommations de plats composés n’ont guère évolué depuis 1999, à l�
 |  |  | Hommes | Femmes | Ensemble (1) |
 | --- | --- | --- | --- | --- |
 | Plats garnis à base de viandes | Taux de consommateurs | – 18,8 % *** | – 25,8 % *** | – 21,6 % *** |
-| › | Quantité moyenne | – 22,2 % ** | – 28,5 % *** | – 23,3 % *** |
-| ›› Plats à base de pâtes ou pommes de terre | Taux de consommateurs | \+ 25,3 % ** | \+ 13,0 % ns | \+ 18,8 % *** |
-| ››› | Quantité moyenne | – 2,2 % ns | \+ 3,1 % ns | \+ 1,7 % ns |
-| ›››› Beignets, crêpes et bouchées à la reine | Taux de consommateurs | \+ 27,0 % * | \+ 10,1 % ns | \+ 16,7 % * |
-| ››››› | Quantité moyenne | \+ 13,3 % ns | \+ 0,2 % ns | \+ 6,1 % ns |
-| ›››› Plats sans garniture | Taux de consommateurs | \+ 37,3 % * | \+ 95,1 % *** | \+ 65,1 % *** |
-| ››››› | Quantité moyenne | \+ 9,6 % ns | \+ 85,6 % *** | \+ 42,1 % ** |
-| ›››› Plats à base de légumes | Taux de consommateurs | \+ 51,7 % *** | \+ 66,2 % *** | \+ 59,0 % *** |
-| ››››› | Quantité moyenne | \+ 18,4 % ns | \+ 38,6 % * | \+ 28,9 % * |
-| ››››› Garnitures composées | Taux de consommateurs | – 18,5 % ns | – 19,5 % * | – 19,1 % ** |
-| ›››› | Quantité moyenne | \+ 18,4 % ns | – 0,6 % ns | \+ 10,8 % ns |
-| ››››› Groupe Plats composés | Taux de consommateurs | \+ 5,7 % * | \+ 3,9 % ns | \+ 4,8 % * |
-| ›››› | Quantité moyenne | – 8,4 % ns | – 5,3 % ns | – 5,6 % ns |
+| Plats garnis à base de viandes | Quantité moyenne | – 22,2 % ** | – 28,5 % *** | – 23,3 % *** |
+| Plats à base de pâtes ou pommes de terre | Taux de consommateurs | \+ 25,3 % ** | \+ 13,0 % ns | \+ 18,8 % *** |
+| Plats à base de pâtes ou pommes de terre | Quantité moyenne | – 2,2 % ns | \+ 3,1 % ns | \+ 1,7 % ns |
+| Beignets, crêpes et bouchées à la reine | Taux de consommateurs | \+ 27,0 % * | \+ 10,1 % ns | \+ 16,7 % * |
+| Beignets, crêpes et bouchées à la reine | Quantité moyenne | \+ 13,3 % ns | \+ 0,2 % ns | \+ 6,1 % ns |
+| Plats sans garniture | Taux de consommateurs | \+ 37,3 % * | \+ 95,1 % *** | \+ 65,1 % *** |
+| Plats sans garniture | Quantité moyenne | \+ 9,6 % ns | \+ 85,6 % *** | \+ 42,1 % ** |
+| Plats à base de légumes | Taux de consommateurs | \+ 51,7 % *** | \+ 66,2 % *** | \+ 59,0 % *** |
+| Plats à base de légumes | Quantité moyenne | \+ 18,4 % ns | \+ 38,6 % * | \+ 28,9 % * |
+| Garnitures composées | Taux de consommateurs | – 18,5 % ns | – 19,5 % * | – 19,1 % ** |
+| Garnitures composées | Quantité moyenne | \+ 18,4 % ns | – 0,6 % ns | \+ 10,8 % ns |
+| Groupe Plats composés | Taux de consommateurs | \+ 5,7 % * | \+ 3,9 % ns | \+ 4,8 % * |
+| Groupe Plats composés | Quantité moyenne | – 8,4 % ns | – 5,3 % ns | – 5,6 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1)  Suite aux pondérations appliquées et aux niveaux de base des taux de consommateurs et des quantités moyennes, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 111 -->
 
@@ -4622,23 +3695,21 @@ Les évolutions d’apports nutritionnels chez les adultes entre INCA 1 et INCA 
 |  | Hommes | Femmes | Ensemble (3) |
 | --- | --- | --- | --- |
 | Énergie totale (1) | – 0,4 % ns | \+ 0,3 % ns | \+ 1,3 % ns |
-| › Part de l’énergie (2) apportée par les protides | – 1,1 % ns | – 4,4 % *** | – 2,6 % *** |
-| ›› Part de l’énergie (2) apportée par les glucides | – 0,1 % ns | \+ 0,1 % ns | 0,0 % ns |
-| ››› Part de l’énergie (2) apportée par les lipides | \+ 0,6 % ns | \+ 1,9 % ** | \+ 1,1 % * |
-| ›››› Protides | – 1,3 % ns | – 3,5 % *** | – 0,9 % ns |
-| ›››› Glucides disponibles | – 0,4 % ns | \+ 0,6 % ns | \+ 1,3 % ns |
-| ›››› Amidon | – 6,8 % *** | – 7,2 % *** | – 5,3 % *** |
-| ››› Glucides simples | \+ 4,9 % * | \+ 5,8 % ** | \+ 5,9 % *** |
-| ›››› Fibres | – 2,5 % ns | \+ 6,7 % *** | \+ 2,7 % * |
-| ›››› Lipides | \+ 0,4 % ns | \+ 2,7 % * | \+ 2,6 % ** |
-| ››› Calcium | \+ 8,9 % *** | \+ 7,1 % *** | \+ 8,7 % *** |
+| Part de l’énergie (2) apportée par les protides | – 1,1 % ns | – 4,4 % *** | – 2,6 % *** |
+| Part de l’énergie (2) apportée par les glucides | – 0,1 % ns | \+ 0,1 % ns | 0,0 % ns |
+| Part de l’énergie (2) apportée par les lipides | \+ 0,6 % ns | \+ 1,9 % ** | \+ 1,1 % * |
+| Protides | – 1,3 % ns | – 3,5 % *** | – 0,9 % ns |
+| Glucides disponibles | – 0,4 % ns | \+ 0,6 % ns | \+ 1,3 % ns |
+| Amidon | – 6,8 % *** | – 7,2 % *** | – 5,3 % *** |
+| Glucides simples | \+ 4,9 % * | \+ 5,8 % ** | \+ 5,9 % *** |
+| Fibres | – 2,5 % ns | \+ 6,7 % *** | \+ 2,7 % * |
+| Lipides | \+ 0,4 % ns | \+ 2,7 % * | \+ 2,6 % ** |
+| Calcium | \+ 8,9 % *** | \+ 7,1 % *** | \+ 8,7 % *** |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
+- **Note** : (1) Inclus l’énergie apportée par l’alcool, les polyols et les acides organiques. (2) Énergie calculée à partir des apports en lipides, protides et glucides. (3) Suite aux pondérations appliquées et aux niveaux de base des apports moyens, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
-
-(1) Inclus l’énergie apportée par l’alcool, les polyols et les acides organiques. (2) Énergie calculée à partir des apports en lipides, protides et glucides. (3) Suite aux pondérations appliquées et aux niveaux de base des apports moyens, l’évolution moyenne pour l’ensemble diffère de la moyenne des évolutions hommes et femmes.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 Les apports en énergie, protides, glucides totaux et lipides sont stables par rapport à 1999 chez les hommes. Chez les femmes, les apports énergétiques sont stables mais les apports en protides ont baissé et ceux en lipides ont augmenté. Ainsi, la contribution énergétique des protides a diminué au profit de celle des lipides. Quel que soit le sexe, pour des apports constants en glucides, les apports en amidon ont baissé et ceux en glucides simples ont progressé. Les hommes et les femmes montrent par ailleurs des apports en calcium supérieurs à ceux observés dans l’étude INCA 1. Enfin, les apports en fibres ont fortement progressé chez les femmes.
 
@@ -4662,29 +3733,26 @@ Les comparaisons portent sur 1 128 et 1 444 enfants de 3 à 17 ans issus respect
 
 Si pour les 3-10 ans la régularité des repas principaux est identique entre 1998-99 et 2006-07, des évolutions sont observées chez les 11-14 ans et les 15-17 ans (Figure 23). Les adolescents de 15-17 ans montrent ainsi une irrégularité plus marquée aujourd’hui qu’en 1999, notamment pour la prise du petit-déjeuner (50 % contre 66 % en 1999 en prennent un tous les jours). En conséquence, la prévalence d’une prise quotidienne des trois repas principaux chute de façon importante dans cette tranche d’âge (34 % contre 51 % en 1999). À l’inverse, les enfants de 11-14 ans semblent être plus nombreux qu’en 1999 à prendre trois repas chaque jour.
 
-###### Figure 23. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans dans INCA 1 (n=1 128) et INCA 2 (n=1 444)
+<!-- figure id=p112-f01 pages=112 -->
+- **Titre** : Figure 23. Prévalence (% et borne supérieure de l’IC à 95 %) de prise systématique des repas au cours de la semaine d’étude selon l’âge, chez les enfants de 3-17 ans dans INCA 1 (n=1 128) et INCA 2 (n=1 444)
 
-100 %
-
-<!-- tableau id=p112-t327 pages=112 -->
-|  |  |  |  |
+|  |  | INCA 1 | INCA 2 |
 | --- | --- | --- | --- |
-|  |  |  | INCA 1 INCA 2 |
-| › 68 66 89 50 87 71 | 89 89 89 85 83 77 | 90 89 | 84 82 34 78 74 74 74 61 51 51 |
-| ›› 3-10 11-14 15-17 ans ans ans Petit-déjeuner | 3-10 11-14 15-17 ans ans ans Déjeuner | 3-10 ans | 11-14 15-17 3-10 11-14 15-17 ans ans ans ans ans Dîner 3 repas/jour |
-<!-- /tableau -->
+| Petit-déjeuner | 3-10 ans | 89 | 87 |
+| Petit-déjeuner | 11-14 ans | 68 | 71 |
+| Petit-déjeuner | 15-17 ans | 66 | 50 |
+| Déjeuner | 3-10 ans | 89 | 89 |
+| Déjeuner | 11-14 ans | 83 | 89 |
+| Déjeuner | 15-17 ans | 85 | 77 |
+| Dîner | 3-10 ans | 89 | 90 |
+| Dîner | 11-14 ans | 82 | 84 |
+| Dîner | 15-17 ans | 78 | 74 |
+| 3 repas/jour | 3-10 ans | 74 | 74 |
+| 3 repas/jour | 11-14 ans | 51 | 61 |
+| 3 repas/jour | 15-17 ans | 51 | 34 |
 
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 113 -->
 
@@ -4701,25 +3769,19 @@ Une stabilité globale caractérise l’évolution de la consommation de fécule
 <!-- tableau id=p113-t307 pages=113 -->
 - **Titre** : Tableau 57. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de féculents depuis INCA 1 (1998-99), chez les enfants de 3-17 ans
 
-|  | 3-14 ans | 15-17 ans |
-| --- | --- | --- |
-| Taux de consommateurs Quantité moyenne | 3,3 %** – 17,8 %*** | \+ 3,1 % ns + 2,8 % ns |
-| › Taux de consommateurs | 1,6 % ns | \+ 0,7 % ns |
-| ›› Quantité moyenne | 7,0 % ns | \+ 5,8 % ns |
-| ›› Taux de consommateurs Quantité moyenne | – 2,3 %** – 16,0 %*** | – 1,9 % ns – 11,13 % ns |
-| ›› Taux de consommateurs Quantité moyenne | \+ 8,6 % ns + 12,1 % ns | \+ 46,3 %* + 14,7 % ns |
-| ›› Taux de consommateurs Quantité moyenne | 0,0 % – 9,0 %*** | 0,0 % – 0,5 % ns |
+|  |  | 3-14 ans | 15-17 ans |
+| --- | --- | --- | --- |
+| Pain et panification sèche | Taux de consommateurs | 3,3 %** | \+ 3,1 % ns |
+| Pain et panification sèche | Quantité moyenne | – 17,8 %*** | \+ 2,8 % ns |
+| Pâtes et riz ou blé dur concassé | Taux de consommateurs | 1,6 % ns | \+ 0,7 % ns |
+| Pâtes et riz ou blé dur concassé | Quantité moyenne | 7,0 % ns | \+ 5,8 % ns |
+| Pommes de terre et apparentés | Taux de consommateurs | – 2,3 %** | – 1,9 % ns |
+| Pommes de terre et apparentés | Quantité moyenne | – 16,0 %*** | – 11,13 % ns |
+| Légumes secs | Taux de consommateurs | \+ 8,6 % ns | \+ 46,3 %* |
+| Légumes secs | Quantité moyenne | \+ 12,1 % ns | \+ 14,7 % ns |
+| Groupe Féculents | Taux de consommateurs | 0,0 % | 0,0 % |
+| Groupe Féculents | Quantité moyenne | – 9,0 %*** | – 0,5 % ns |
 <!-- /tableau -->
-
-###### Pain et panification sèche
-
-###### Pâtes et riz ou blé dur concassé
-
-###### Pommes de terre et apparentés
-
-###### Légumes secs
-
-###### Groupe Féculents
 
 ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001) ; nd (non déterminé).
 
@@ -4739,20 +3801,19 @@ L’évolution des consommations globales d’aliments sucrés est moins nette d
 |  |  | 3-14 ans | 15-17 ans |
 | --- | --- | --- | --- |
 | Viennoiseries, biscuits sucrés, barres, pâtisseries et gâteaux | Taux de consommateurs | – 0,1 % ns | \+ 1,8 % ns |
-| › | Quantité moyenne | – 19,3 %*** | – 8,8 % ns |
-| ›› Glaces et desserts glacés | Taux de consommateurs | \+ 8,0 % ns | – 4,6 % ns |
-| ››› | Quantité moyenne | \+ 20,7 %* | \+ 29,9 % ns |
-| ›››› Chocolat | Taux de consommateurs | \+ 12,7 %*** | \+ 27,5 %** |
-| ›››› | Quantité moyenne | \+ 2,8 % ns | \+ 53,8 %** |
-| ›››› Sucres et dérivés | Taux de consommateurs | – 10,0 %*** | \+ 11,1 % ns |
-| ›››› | Quantité moyenne | – 26,9 %*** | – 28,4 %* |
-| ›››› Groupe Aliments sucrés | Taux de consommateurs | – 0,4 % ns | \+ 0,7 % ns |
-| ››› | Quantité moyenne | – 15,1 %*** | – 3,0 % ns |
+| Viennoiseries, biscuits sucrés, barres, pâtisseries et gâteaux | Quantité moyenne | – 19,3 %*** | – 8,8 % ns |
+| Glaces et desserts glacés | Taux de consommateurs | \+ 8,0 % ns | – 4,6 % ns |
+| Glaces et desserts glacés | Quantité moyenne | \+ 20,7 %* | \+ 29,9 % ns |
+| Chocolat | Taux de consommateurs | \+ 12,7 %*** | \+ 27,5 %** |
+| Chocolat | Quantité moyenne | \+ 2,8 % ns | \+ 53,8 %** |
+| Sucres et dérivés | Taux de consommateurs | – 10,0 %*** | \+ 11,1 % ns |
+| Sucres et dérivés | Quantité moyenne | – 26,9 %*** | – 28,4 %* |
+| Groupe Aliments sucrés | Taux de consommateurs | – 0,4 % ns | \+ 0,7 % ns |
+| Groupe Aliments sucrés | Quantité moyenne | – 15,1 %*** | – 3,0 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 #### 5.2.2.3 Évolutions des consommations de produits laitiers depuis 1998-99
 
@@ -4766,20 +3827,19 @@ Les mêmes tendances sont retrouvées dans la population adolescente (15-17 ans)
 |  |  | 3-14 ans | 15-17 ans |
 | --- | --- | --- | --- |
 | Lait | Taux de consommateurs | – 9,7 %*** | – 1,6 % ns |
-| › | Quantité moyenne | – 14,9 %*** | – 1,7 % ns |
-| ›› Ultra-frais laitier | Taux de consommateurs | \+ 6,1 %*** | – 1,6 % ns |
-| ››› | Quantité moyenne | \+ 2,8 % ns | – 16,3 % ns |
-| ››› Fromages | Taux de consommateurs | \+ 0,1 % ns | \+ 2,9 % ns |
-| ››› | Quantité moyenne | – 13,9 %*** | – 24,3 %** |
-| ››› Groupe Produits laitiers | Taux de consommateurs | – 0,7 %* | – 0,2 % ns |
-| ››› | Quantité moyenne | – 10,5 %*** | – 8,3 % ns |
-| ›››› Entremets, crèmes desserts et laits gélifiés | Taux de consommateurs | \+ 7,2 %* | – 18,7 %* |
-| ››› | Quantité moyenne | – 4,4 % ns | – 19,2 % ns |
+| Lait | Quantité moyenne | – 14,9 %*** | – 1,7 % ns |
+| Ultra-frais laitier | Taux de consommateurs | \+ 6,1 %*** | – 1,6 % ns |
+| Ultra-frais laitier | Quantité moyenne | \+ 2,8 % ns | – 16,3 % ns |
+| Fromages | Taux de consommateurs | \+ 0,1 % ns | \+ 2,9 % ns |
+| Fromages | Quantité moyenne | – 13,9 %*** | – 24,3 %** |
+| Groupe Produits laitiers | Taux de consommateurs | – 0,7 %* | – 0,2 % ns |
+| Groupe Produits laitiers | Quantité moyenne | – 10,5 %*** | – 8,3 % ns |
+| Entremets, crèmes desserts et laits gélifiés | Taux de consommateurs | \+ 7,2 %* | – 18,7 %* |
+| Entremets, crèmes desserts et laits gélifiés | Quantité moyenne | – 4,4 % ns | – 19,2 % ns |
+
+- **Note** : ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif) ; * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 115 -->
 
@@ -4790,23 +3850,26 @@ La consommation de viandes, produits de la mer et œufs a diminué entre 1999 et
 <!-- tableau id=p115-t214 pages=115 -->
 - **Titre** : Tableau 60. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de viandes, produits de la mer et ovoproduits depuis INCA 1 (1999), chez les enfants de 3-17 ans
 
-| Œufs et dérivés › Charcuterie | Taux de consommateurs › Quantité moyenne › Taux de consommateurs › Quantité moyenne | 3-14 ans › – 4,9 % ns › – 8,3 % ns › – 1,2 % ns › – 7,7 %* | 15-17 ans › – 9,1 % ns › – 26,7 %** › \+ 0,3 % ns › \+ 7,7 % ns |
+|  |  | 3-14 ans | 15-17 ans |
 | --- | --- | --- | --- |
+| Œufs et dérivés | Taux de consommateurs | – 4,9 % ns | – 9,1 % ns |
+| Œufs et dérivés | Quantité moyenne | – 8,3 % ns | – 26,7 %** |
+| Charcuterie | Taux de consommateurs | – 1,2 % ns | \+ 0,3 % ns |
+| Charcuterie | Quantité moyenne | – 7,7 %* | \+ 7,7 % ns |
 | Viande | Taux de consommateurs | – 3,1 %** | – 12,1 %*** |
-| › | Quantité moyenne | – 18,9 %*** | – 19,7 %*** |
-| ›› Volaille et gibier | Taux de consommateurs | – 3,6 % ns | – 4,8 % ns |
-| ››› | Quantité moyenne | – 17,3 %*** | – 8,0 % ns |
-| ››› Abats | Taux de consommateurs | – 38,4 %*** | – 15,0 % ns |
-| ››› | Quantité moyenne | – 53,6 %*** | – 41,6 % ns |
-| ›››› Produits de la mer (poissons + crustacées et mollusques) | Taux de consommateurs | \+ 3,2 % ns | – 6,3 % ns |
-| ››› | Quantité moyenne | \+ 0,5 % ns | – 12,0 % ns |
-| ›››› Groupes des Viandes, Poissons, Œufs | Taux de consommateurs | 0,0 % | – 0,1 % ns |
-| ››› | Quantité moyenne | – 12,7 %*** | – 12,7 %** |
+| Viande | Quantité moyenne | – 18,9 %*** | – 19,7 %*** |
+| Volaille et gibier | Taux de consommateurs | – 3,6 % ns | – 4,8 % ns |
+| Volaille et gibier | Quantité moyenne | – 17,3 %*** | – 8,0 % ns |
+| Abats | Taux de consommateurs | – 38,4 %*** | – 15,0 % ns |
+| Abats | Quantité moyenne | – 53,6 %*** | – 41,6 % ns |
+| Produits de la mer (poissons + crustacées et mollusques) | Taux de consommateurs | \+ 3,2 % ns | – 6,3 % ns |
+| Produits de la mer (poissons + crustacées et mollusques) | Quantité moyenne | \+ 0,5 % ns | – 12,0 % ns |
+| Groupes des Viandes, Poissons, Œufs | Taux de consommateurs | 0,0 % | – 0,1 % ns |
+| Groupes des Viandes, Poissons, Œufs | Quantité moyenne | – 12,7 %*** | – 12,7 %** |
+
+- **Note** : ns (non significatif), * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif), * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 116 -->
 
@@ -4817,22 +3880,17 @@ La consommation de légumes est stable entre les deux études (Tableau 61). Il e
 <!-- tableau id=p116-t210 pages=116 -->
 - **Titre** : Tableau 61. Évolution des taux de consommateurs et des consommations quotidiennes moyennes de fruits et légumes, de compotes et fruits cuits et de fruits secs depuis INCA 1 (1999), chez les enfants de 3-17 ans
 
-|  | 3-14 ans | 15-17 ans |
-| --- | --- | --- |
-| Taux de consommateurs Quantité moyenne | – 1,4 % ns – 1,0 % ns | \+ 1,3 % ns – 5,8 % ns |
-| › Taux de consommateurs | \+ 3,2 % ns | \+ 0,8 % ns |
-| ›› Quantité moyenne | \+ 1,0 % ns | \+ 11,7 % ns |
-| ››› Taux de consommateurs Quantité moyenne | 0,0 % – 0,1 % ns | – 1,7 % ns + 1,5 % ns |
-| ›› Taux de consommateurs Quantité moyenne | \+ 37,9 %*** + 75,8 %*** | \+ 17,1 % ns + 16,6 % ns |
+|  |  | 3-14 ans | 15-17 ans |
+| --- | --- | --- | --- |
+| Légumes (hors pomme de terre) | Taux de consommateurs | – 1,4 % ns | \+ 1,3 % ns |
+| Légumes (hors pomme de terre) | Quantité moyenne | – 1,0 % ns | – 5,8 % ns |
+| Fruits | Taux de consommateurs | \+ 3,2 % ns | \+ 0,8 % ns |
+| Fruits | Quantité moyenne | \+ 1,0 % ns | \+ 11,7 % ns |
+| Groupe des Fruits et légumes | Taux de consommateurs | 0,0 % | – 1,7 % ns |
+| Groupe des Fruits et légumes | Quantité moyenne | – 0,1 % ns | \+ 1,5 % ns |
+| Compotes et fruits cuits | Taux de consommateurs | \+ 37,9 %*** | \+ 17,1 % ns |
+| Compotes et fruits cuits | Quantité moyenne | \+ 75,8 %*** | \+ 16,6 % ns |
 <!-- /tableau -->
-
-###### Légumes (hors pomme de terre)
-
-###### Fruits
-
-###### Groupe des Fruits et légumes
-
-###### Compotes et fruits cuits
 
 ns (non significatif), * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
 
@@ -4848,23 +3906,21 @@ Comme pour les adultes, les évolutions des apports nutritionnels entre INCA 1 e
 |  | 3-14 ans | 15-17 ans |
 | --- | --- | --- |
 | Énergie totale (1) | – 7,5 %*** | – 0,6 % ns |
-| › Part de l’énergie (2) apportée par les protides | – 0,7 % ns | – 5,6 % ** |
-| ›› Part de l’énergie (2) apportée par les glucides | – 1,1 %* | 4,3 % ** |
-| ››› Part de l’énergie (2) apportée par les lipides | 1,7 %** | – 2,5 % ns |
-| ›› Protides | – 7,9 %*** | – 4,5 % ns |
-| ››› Glucides disponibles | – 9,1 %*** | 2,9 % ns |
-| ›› Amidon | – 15,8 %*** | – 2,1 % ns |
-| ››› Glucides simples | – 6,9 %*** | 3,5 % ns |
-| ›› Fibres | – 8,0 %*** | – 0,6 % ns |
-| ›› Lipides | – 5,9 %*** | – 4 % ns |
-| ›› Calcium | – 0,8 % ns | 1,1 % ns |
+| Part de l’énergie (2) apportée par les protides | – 0,7 % ns | – 5,6 % ** |
+| Part de l’énergie (2) apportée par les glucides | – 1,1 %* | 4,3 % ** |
+| Part de l’énergie (2) apportée par les lipides | 1,7 %** | – 2,5 % ns |
+| Protides | – 7,9 %*** | – 4,5 % ns |
+| Glucides disponibles | – 9,1 %*** | 2,9 % ns |
+| Amidon | – 15,8 %*** | – 2,1 % ns |
+| Glucides simples | – 6,9 %*** | 3,5 % ns |
+| Fibres | – 8,0 %*** | – 0,6 % ns |
+| Lipides | – 5,9 %*** | – 4 % ns |
+| Calcium | – 0,8 % ns | 1,1 % ns |
+
+- **Note** : ns (non significatif), * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
+- **Note** : (1) Inclus l’énergie apportée par l’alcool, les polyols et les acides organiques. (2) Énergie calculée à partir des apports en lipides, protides et glucides.
+- **Source** : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 <!-- /tableau -->
-
-ns (non significatif), * (p<0,05) ; ** (p<0,01) ; *** (p<0,001).
-
-(1) Inclus l’énergie apportée par l’alcool, les polyols et les acides organiques. (2) Énergie calculée à partir des apports en lipides, protides et glucides.
-
-Source : Afssa, Études INCA 1 (1998-99) et INCA 2 (2006-07).
 
 <!-- p. 117 -->
 
@@ -4888,85 +3944,25 @@ Les évolutions observées en termes de consommation chez les adultes se réperc
 
 <!-- p. 118 -->
 
-###### Figure 24. Évolution des consommations apparentes pour différents groupes d’aliments de 1998 à 2005
+<!-- figure id=p118-f01 pages=118 -->
+- **Titre** : Figure 24. Évolution des consommations apparentes pour différents groupes d’aliments de 1998 à 2005
+- **Unité** : kg/an/habitant
 
-30 Produits de la mer Fromage Sucre et dérivés Pâtes et riz Compotes et fruits cuits
+|  |  |
+| --- | --- |
+| Produits de la mer | – 5 % |
+| Fromage | – 2 % |
+| Sucre et dérivés | – 12 % |
+| Pâtes et riz | \+ 16 % |
+| Compotes et fruits cuits | \+ 15 % |
+| Lait | – 19 % |
+| Viandes | – 9 % |
+| Pain et biscottes | – 7 % |
+| Fruits | \+ 10 % |
+| Légumes | \+ 2 % |
 
-25
-
-- 5 % kg/an/habitant
-
-20
-
-- 2 %
-
-15
-
-+ 16 %
-
-- 12 %
-
-10
-
-5
-
-+ 15 %
-
-0
-
-1998 1999
-
-2000 2001 2002 2003 2004 2005
-
-75 Lait Viandes Pain et biscottes Fruits
-
-70
-
-kg/an/habitant
-
-65
-
-+ 10 %
-
-60
-
-- 9 %
-
-- 7 % – 19 %
-
-55
-
-50
-
-45
-
-1998 1999
-
-2000 2001 2002 2003 2004 2005
-
-130 Légumes
-
-125
-
-+ 2 %
-
-kg/an/habitant
-
-120
-
-115
-
-110
-
-105
-
-100
-
-1998 1999
-
-2000 2001 2002 2003 2004 2005
-
-Source : INSEE, Comptabilité nationale.
+- **Source** : INSEE, Comptabilité nationale.
+<!-- /figure -->
 
 <!-- p. 119 -->
 
@@ -4981,21 +3977,18 @@ La prévalence du surpoids (obésité exclue) est plus importante dans la popula
 <!-- tableau id=p119-t322 pages=119 -->
 - **Titre** : Tableau 63. Prévalences du surpoids et de l’obésité (% et IC à 95 %) selon le sexe et l’âge, chez les adultes de 18-79 ans (n=2 594)
 
-| Âge (ans) | Hommes (n=1 082) | Hommes (n=1 082) | Hommes (n=1 082) | Femmes (n=1 512) | Femmes (n=1 512) | Femmes (n=1 512) | Ensemble | Ensemble | Ensemble |
+| Âge (ans) | Hommes (n=1 082) › Surpoids (obésité exclue) | Hommes (n=1 082) › Obésité | Hommes (n=1 082) › Surpoids (obésité incluse) | Femmes (n=1 512) › Surpoids (obésité exclue) | Femmes (n=1 512) › Obésité | Femmes (n=1 512) › Surpoids (obésité incluse) | Ensemble › Surpoids (obésité exclue) | Ensemble › Obésité | Ensemble › Surpoids (obésité incluse) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) |
-| › 18-34 | 23,2 (17,8-28,6) | 6,1 (3,5-8,7) | 29,3 (23,6-35,1) | 15,3 (11,7-18,8) | 5,3 (2,2-8,4) | 20,5 (15,8-25,2) | 19,1 (15,5-22,6) | 5,7 (3,6-7,7) | 24,7 (20,7-28,8) |
-| ›› 35-54 | 40,6 (36,0-45,3) | 11,7 (8,3-15,0) | 52,3 (47,4-57,2) | 24,5 (20,7-28,3) | 13,2 (9,6-16,8) | 37,7 (33,3-42,0) | 31,8 (28,8-34,8) | 12,5 (10,0-15,0) | 44,3 (40,8-47,8) |
-| ››› 55-79 | 50,5 (44,6-56,4) | 15,1 (11,2-18,9) | 65,6 (60,0-71,2) | 33,6 (28,9-38,3) | 17,8 (14,1-21,5) | 51,4 (46,6-56,2) | 42,8 (39,2-46,4) | 16,3 (13,6-19,0) | 59,1 (55,6-62,5) |
-| ›››› Global | 38,9 (35,8-42,1) | 11,2 (9,3-13,1) | 50,2 (47,2-53,1) | 24,2 (22,1-26,3) (a) | 12,0 (9,9-14,1) (b) | 36,2 (33,6-38,9) (c) | 31,4 (29,5-33,3) | 11,6 (10,2-13,1) | 43,1 (41,1-45,0) |
-| ››› Test âge | *** | ** | *** | *** | *** | *** | *** | *** | *** |
+| 18-34 | 23,2 (17,8-28,6) | 6,1 (3,5-8,7) | 29,3 (23,6-35,1) | 15,3 (11,7-18,8) | 5,3 (2,2-8,4) | 20,5 (15,8-25,2) | 19,1 (15,5-22,6) | 5,7 (3,6-7,7) | 24,7 (20,7-28,8) |
+| 35-54 | 40,6 (36,0-45,3) | 11,7 (8,3-15,0) | 52,3 (47,4-57,2) | 24,5 (20,7-28,3) | 13,2 (9,6-16,8) | 37,7 (33,3-42,0) | 31,8 (28,8-34,8) | 12,5 (10,0-15,0) | 44,3 (40,8-47,8) |
+| 55-79 | 50,5 (44,6-56,4) | 15,1 (11,2-18,9) | 65,6 (60,0-71,2) | 33,6 (28,9-38,3) | 17,8 (14,1-21,5) | 51,4 (46,6-56,2) | 42,8 (39,2-46,4) | 16,3 (13,6-19,0) | 59,1 (55,6-62,5) |
+| Global | 38,9 (35,8-42,1) | 11,2 (9,3-13,1) | 50,2 (47,2-53,1) | 24,2 (22,1-26,3) (a) | 12,0 (9,9-14,1) (b) | 36,2 (33,6-38,9) (c) | 31,4 (29,5-33,3) | 11,6 (10,2-13,1) | 43,1 (41,1-45,0) |
+| Test âge | *** | ** | *** | *** | *** | *** | *** | *** | *** |
+
+- **Note** : Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Note** : Tests des différences selon le sexe effectués sur l’ensemble de l’échantillon des adultes : (a) p<0,0001; (b) ns ; (c) p<0,0001.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Tests des différences selon le sexe effectués sur l’ensemble de l’échantillon des adultes : (a) p<0,0001; (b) ns ; (c) p<0,0001.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- tableau id=p119-t599 pages=119 -->
 - **Titre** : Tableau 64. Distribution de l’IMC selon le sexe et l’âge chez les adultes de 18-79 ans (n=2 594)
@@ -5007,13 +4000,11 @@ Source : Afssa, Étude INCA 2, 2006-07.
 | 55-79 | 26,6 | 4,0 | 26,3 | 26,0 | 4,6 | 25,3 | 26,3 | 4,3 | 25,7 |
 | Global | 25,4 | 4,1 | 25,0 | 24,3 (a) | 4,7 | 23,4 | 24,9 | 4,5 | 24,2 |
 | Test âge | ns |  |  | ns |  |  | *** |  |  |
+
+- **Note** : Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Note** : Test selon le sexe effectué sur l’ensemble de l’échantillon des adultes : (a) p<0,0001.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Test selon le sexe effectué sur l’ensemble de l’échantillon des adultes : (a) p<0,0001.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 120 -->
 
@@ -5026,14 +4017,13 @@ Les prévalences observées dans l’étude INCA 2 sont semblables à celles est
 
 | Enquêtes nationales | Année | Population | Surpoids (obésité exclue) (%) | Obésité (%) | Surpoids (obésité incluse) (%) |
 | --- | --- | --- | --- | --- | --- |
-|  | 1997 |  | 29,8 | 8,6 | 38,4 |
-|  | 2000 | Adultes âgés de 18 ans et plus | 30,6 | 10,1 | 40,7 |
-| ObEpi (1) |  |  |  |  |  |
-|  | 2003 | (31) | 31,5 | 11,9 | 43,4 |
-|  | 2006 |  | 30,6 | 13,1 | 43,7 |
+| ObEpi (1) | 1997 | Adultes âgés de 18 ans et plus (31) | 29,8 | 8,6 | 38,4 |
+| ObEpi (1) | 2000 | Adultes âgés de 18 ans et plus (31) | 30,6 | 10,1 | 40,7 |
+| ObEpi (1) | 2003 | Adultes âgés de 18 ans et plus (31) | 31,5 | 11,9 | 43,4 |
+| ObEpi (1) | 2006 | Adultes âgés de 18 ans et plus (31) | 30,6 | 13,1 | 43,7 |
 | Enquête santé INSEE (2) | 1980 | Adultes âgés de 18 ans et plus (32) |  | 6,1 |  |
-|  | 1991 |  |  | 6,5 |  |
-|  | 2003 |  | 29,5 | 10,7 | 40,2 |
+| Enquête santé INSEE (2) | 1991 | Adultes âgés de 18 ans et plus (32) |  | 6,5 |  |
+| Enquête santé INSEE (2) | 2003 | Adultes âgés de 18 ans et plus (32) | 29,5 | 10,7 | 40,2 |
 <!-- /tableau -->
 
 (1)  Depuis 1997, Roche, en collaboration avec l’Inserm, réalise en partenariat avec la TNS Healthcare SOFRES, une enquête épidémiologique triennale sur la prévalence du surpoids et de l’obésité auprès d’un échantillon représentatif de la population adulte française. Le poids et la taille ont été déclarés par les sujets (on leur demandait toutefois de se peser au préalable).
@@ -5046,72 +4036,33 @@ Le gradient géographique de l’obésité a été étudié selon la même méth
 
 <!-- p. 121 -->
 
-###### Figure 25. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans
+<!-- figure id=p121-f01 pages=121 -->
+- **Titre** : Figure 25. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue), chez les adultes de 18-79 ans
 
-18 % Est Ouest Nord Sud
+|  | Est | Ouest | Nord | Sud |
+| --- | --- | --- | --- | --- |
+| ns | 11 | 14 |  |  |
+| p<0,05 |  |  | 14 | 10 |
 
-<!-- tableau id=p121-t125 pages=121 -->
-|  |  |
-| --- | --- |
-| 14 | 14 |
-| › 11 | 10 |
-| › ns | p<0,05 |
-<!-- /tableau -->
-
-16 %
-
-14 %
-
-12 %
-
-10 %
-
-8 %
-
-6 %
-
-4 %
-
-2 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 6.1.4 Variation de la prévalence d’obésité selon le niveau d’éducation
 
 Dans l’étude INCA 2, la prévalence de l’obésité chez l’adulte est inversement associée au niveau d’éducation des individus, en particulier chez les femmes (19) (Figure 26). L’enquête Décennale Santé réalisée par l’INSEE en 2002-2003 montrait le même type de relation (32). L’étude Obépi, réalisée en 2006, décrivait également un gradient négatif avec le niveau socio-économique, mesuré à partir des revenus (31).
 
-###### Figure 26. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon le sexe et le niveau d’éducation, chez les adultes de 18-79 ans
+<!-- figure id=p121-f02 pages=121 -->
+- **Titre** : Figure 26. Prévalences (% et borne supérieure de l’IC à 95 %) de l’obésité selon le sexe et le niveau d’éducation, chez les adultes de 18-79 ans
 
-35 % Primaire Collège Lycée Supérieur
+|  | Primaire | Collège | Lycée | Supérieur |
+| --- | --- | --- | --- | --- |
+| Hommes<br>p<0,01 | 17 | 14 | 4 | 10 |
+| Femmes<br>p<0,0001 | 27 | 12 | 9 | 6 |
 
-<!-- tableau id=p121-t466 pages=121 -->
-|  |  |
-| --- | --- |
-|  | 27 |
-| 17 14 10 | 12 |
-| 4 | 9 6 |
-| p<0,01 Hommes | p<0,0001 Femmes |
-<!-- /tableau -->
-
-30 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (19) Les analyses multivariées tenant compte de l’âge aboutissent à des résultats similaires.
-
-[^25]: 25 %
-
-[^20]: 20 %
-
-[^15]: 15 %
-
-[^10]: 10 %
-
-[^5]: 5 %
-
-[^0]: 0 %
 
 <!-- p. 122 -->
 
@@ -5126,21 +4077,18 @@ Contrairement à l’adulte, nous n’avons pas exprimé l’IMC sous sa forme c
 <!-- tableau id=p122-t243 pages=122 -->
 - **Titre** : Tableau 66. Prévalences du surpoids et de l’obésité (% et IC à 95 %, définition IOTF) selon le sexe et l’âge, chez les enfants de 3-17 ans (n=1 446)
 
-| Âge (ans) | Garçons (n=685) | Garçons (n=685) | Garçons (n=685) | Filles (n=761) | Filles (n=761) | Filles (n=761) | Total (n=1 446) | Total (n=1 446) | Total (n=1 446) |
+| Âge (ans) | Garçons (n=685) › Surpoids (obésité exclue) | Garçons (n=685) › Obésité | Garçons (n=685) › Surpoids (obésité incluse) | Filles (n=761) › Surpoids (obésité exclue) | Filles (n=761) › Obésité | Filles (n=761) › Surpoids (obésité incluse) | Total (n=1 446) › Surpoids (obésité exclue) | Total (n=1 446) › Obésité | Total (n=1 446) › Surpoids (obésité incluse) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) | Surpoids (obésité exclue) | Obésité | Surpoids (obésité incluse) |
-| › 3-10 ans | 9,2 (5,5-12,8) | 2,7 (0,6-4,9) | 11,9 (7,9-15,9) | 13,2 (9,7-16,7) | 3,5 (1,0-6,0) | 16,7 (12,8-20,6) | 11,1 (8,6-13,5) | 3,1 (1,5-4,8) | 14,2 (11,4-16,9) |
-| ›› 11-14 ans | 13,3 (7,2-19,4) | 1,6 (0,0-3,3) | 15,0 (8,7-21,2) | 13,1 (8,7-17,6) | 2,4 (0,0-4,8) | 15,6 (10,8-20,4) | 13,2 (9,3-17,1) | 2,0 (0,6-3,5) | 15,3 (11,1-19,4) |
-| ››› 15-17 ans | 10,3 (5,3-15,3) | 3,9 (1,0-6,8) | 14,2 (8,5-19,9) | 7,8 (4,0-11,6) | 2,0 (0,0-4,1) | 9,8 (5,5-14,1) | 9,0 (5,9-12,1) | 2,9 (1,1-4,7) | 11,9 (8,4-15,5) |
-| ›››› Global | 10,4 (7,6-13,3) | 2,7 (1,4-4,0) | 13,1 (10,0-16,2) | 12,0 (9,7-14,3) (a) | 2,9 (1,4-4,4) (a) | 14,9 (12,3-17,5) (a) | 11,2 (9,4-13,0) | 2,8 (1,8-3,8) | 14,0 (12,0-16,0) |
-| ››››› Test (âge) | ns | ns | ns | ns | ns | ns | ns | ns | ns |
+| 3-10 ans | 9,2 (5,5-12,8) | 2,7 (0,6-4,9) | 11,9 (7,9-15,9) | 13,2 (9,7-16,7) | 3,5 (1,0-6,0) | 16,7 (12,8-20,6) | 11,1 (8,6-13,5) | 3,1 (1,5-4,8) | 14,2 (11,4-16,9) |
+| 11-14 ans | 13,3 (7,2-19,4) | 1,6 (0,0-3,3) | 15,0 (8,7-21,2) | 13,1 (8,7-17,6) | 2,4 (0,0-4,8) | 15,6 (10,8-20,4) | 13,2 (9,3-17,1) | 2,0 (0,6-3,5) | 15,3 (11,1-19,4) |
+| 15-17 ans | 10,3 (5,3-15,3) | 3,9 (1,0-6,8) | 14,2 (8,5-19,9) | 7,8 (4,0-11,6) | 2,0 (0,0-4,1) | 9,8 (5,5-14,1) | 9,0 (5,9-12,1) | 2,9 (1,1-4,7) | 11,9 (8,4-15,5) |
+| Global | 10,4 (7,6-13,3) | 2,7 (1,4-4,0) | 13,1 (10,0-16,2) | 12,0 (9,7-14,3) (a) | 2,9 (1,4-4,4) (a) | 14,9 (12,3-17,5) (a) | 11,2 (9,4-13,0) | 2,8 (1,8-3,8) | 14,0 (12,0-16,0) |
+| Test (âge) | ns | ns | ns | ns | ns | ns | ns | ns | ns |
+
+- **Note** : Tests des différences selon l’âge : ns (non significatif).
+- **Note** : Tests des différences selon le sexe effectués sur l’ensemble de l’échantillon des enfants : (a) ns.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Tests des différences selon l’âge : ns (non significatif).
-
-Tests des différences selon le sexe effectués sur l’ensemble de l’échantillon des enfants : (a) ns.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 La comparaison des prévalences du surpoids (obésité incluse) entre les études INCA 1 (1998-99) et INCA 2 suggère une stabilisation des taux depuis 8 ans chez les enfants âgés de 3 à 14 ans (34).
 
@@ -5163,8 +4111,8 @@ Dès lors, la prise de conscience par les autorités sanitaires que l’excès p
 | Étude nationale, protocole ECOG (2) | 2000 | 1 582 enfants de 7-9 ans (38) | 14,3 | 3,8 | 18,1 |
 | ObEpi (1) | 2000 | 6 084 enfants de 2-17 ans (37) | 10,9 | 2,4 | 13,3 |
 | Cycle triennal d’enquêtes en milieu scolaire (2) | 1999-2000 | 30 000 enfants de 5-6 ans (maternelle) (39) | 10,6 | 3,9 | 14,5 |
-|  | 2000-01 | 6 500 enfants de 14-15 ans (3e) (40) | 12,4 | 3,3 | 15,7 |
-|  | 2001-02 | 8 500 enfants de 10-11 ans (CM2) (41) | 16,0 | 4,0 | 20,0 |
+| Cycle triennal d’enquêtes en milieu scolaire (2) | 2000-01 | 6 500 enfants de 14-15 ans (3e) (40) | 12,4 | 3,3 | 15,7 |
+| Cycle triennal d’enquêtes en milieu scolaire (2) | 2001-02 | 8 500 enfants de 10-11 ans (CM2) (41) | 16,0 | 4,0 | 20,0 |
 <!-- /tableau -->
 
 (1) Le poids et la taille ont été déclarés par les sujets.
@@ -5185,33 +4133,15 @@ Le gradient inverse entre le surpoids des enfants et le statut socio-économique
 
 <!-- p. 124 -->
 
-###### Figure 27. Prévalences du surpoids (obésité incluse) (% et borne supérieure de l’IC à 95 %) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans
+<!-- figure id=p124-f01 pages=124 -->
+- **Titre** : Figure 27. Prévalences du surpoids (obésité incluse) (% et borne supérieure de l’IC à 95 %) selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans
 
-35 % Primaire Collège Lycée Supérieur
+|  | Primaire | Collège | Lycée | Supérieur |
+| --- | --- | --- | --- | --- |
+| p<0,05 | 25 | 15 | 12 | 12 |
 
-<!-- tableau id=p124-t122 pages=124 -->
-|  |  |  |
-| --- | --- | --- |
-| 25 |  |  |
-| › | 15 12 | 12 |
-| › | p<0,05 |  |
-<!-- /tableau -->
-
-30 %
-
-25 %
-
-20 %
-
-15 %
-
-10 %
-
-5 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 125 -->
 
@@ -5243,66 +4173,31 @@ Le pourcentage d’adultes atteignant un niveau d’activité physique « entra�
 
 <!-- p. 126 -->
 
-###### Figure 28. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue)
+<!-- figure id=p126-f01 pages=126 -->
+- **Titre** : Figure 28. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue)
 
-60 % Est Ouest Nord Sud
+|  | Est | Ouest | Nord | Sud |
+| --- | --- | --- | --- | --- |
+| ns | 48 | 45 |  |  |
+| p<0,01 |  |  | 42 | 51 |
 
-<!-- tableau id=p126-t136 pages=126 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 48 | 45 | 42 | 51 |
-<!-- /tableau -->
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-p<0,01 ns
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Les hommes dont la scolarité s’est arrêtée au collège sont plus nombreux à atteindre un niveau d’activité physique « entraînant des bénéfices pour la santé » (Figure 29). Chez les femmes, le taux le plus bas a été observé chez celles dont la scolarité s’est arrêtée en primaire (23).
 
-###### Figure 29. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe et le niveau d’éducation
+<!-- figure id=p126-f02 pages=126 -->
+- **Titre** : Figure 29. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe et le niveau d’éducation
 
-70 % Primaire Collège Lycée Supérieur
+|  | Primaire | Collège | Lycée | Supérieur |
+| --- | --- | --- | --- | --- |
+| Hommes<br>p<0,001 | 43 | 57 | 47 | 40 |
+| Femmes<br>p<0,05 | 31 | 45 | 43 | 41 |
 
-<!-- tableau id=p126-t461 pages=126 -->
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| 43 | 57 | 47 |  | 45 43 |  |
-|  |  | 40 | 31 |  | 41 |
-<!-- /tableau -->
-
-60 %
-
-50 %
-
-p<0,001 Hommes
-
-p<0,05 Femmes
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (23) Les analyses multivariées tenant compte de l’âge aboutissent à des résultats similaires.
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
 
 <!-- p. 127 -->
 
@@ -5316,29 +4211,26 @@ En moyenne, les femmes passent autant de temps devant la télévision (24) que l
 |  | Âge (ans) | Hommes › n | Hommes › Moy. | Hommes › ET | Hommes › Méd. | Femmes › n | Femmes › Moy. | Femmes › ET | Femmes › Méd. | Total › n | Total › Moy. | Total › ET | Total › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée passée devant la télévision(1), min/j | 18-34 | 272 | 147,4 | 117,7 | 137,1 | 415 | 148,4 | 104,0 | 120,0 | 687 | 148,0 | 109,6 | 124,3 |
-| › | 35-54 | 453 | 130,9 | 94,5 | 120,0 | 679 | 133,9 | 87,1 | 120,0 | 1 132 | 132,6 | 90,1 | 120,0 |
-| › | 55-79 | 359 | 174,0 | 128,6 | 162,9 | 437 | 171,7 | 106,2 | 150,0 | 796 | 173,0 | 116,7 | 158,6 |
-| › | Global | 1 084 | 151,1 | 114,3 | 137,1 | 1 531 | 149,2(b) | 98,5 | 120,0 | 2 615 | 150,1 | 105,3 | 128,6 |
-| › | Test (âge) |  | * |  |  |  | * |  |  |  | *** |  |  |
-| › Durée consacrée à l’ordinateur(2), min/j | 18-34 | 273 | 113,3 | 139,1 | 85,7 | 414 | 70,3 | 99,4 | 30,0 | 687 | 90,7 | 119,0 | 60,0 |
-| › | 35-54 | 453 | 69,0 | 99,9 | 30,0 | 679 | 52,9 | 86,0 | 8,6 | 1 132 | 60,2 | 92,1 | 15,0 |
-| › | 55-79 | 359 | 39,7 | 87,1 | 0,0 | 438 | 21,9 | 56,6 | 0,0 | 797 | 31,5 | 72,5 | 0,0 |
-| › | Global | 1 085 | 71,8 | 112,1 | 30,0 | 1 531 | 49,4(a) | 84,7 | 0,0 | 2 616 | 60,3 | 97,6 | 11,4 |
-| › | Test (âge) |  | *** |  |  |  | *** |  |  |  | *** |  |  |
-| › Durée totale passée devant un écran(3), min/j | 18-34 | 272 | 260,4 | 188,3 | 231,4 | 414 | 218,1 | 144,0 | 180,0 | 686 | 238,2 | 164,4 | 210,0 |
-| › | 35-54 | 452 | 200,0 | 141,8 | 171,4 | 676 | 186,7 | 119,3 | 154,3 | 1 128 | 192,7 | 128,9 | 162,9 |
-| › | 55-79 | 359 | 213,7 | 149,3 | 184,3 | 437 | 193,7 | 117,0 | 180,0 | 796 | 204,5 | 132,9 | 180,0 |
-| › | Global | 1 083 | 222,8 | 159,3 | 188,6 | 1 527 | 198,5(a) | 126,4 | 171,4 | 2 610 | 210,3 | 141,5 | 180,0 |
-| › | Test (âge) |  | * |  |  |  | * |  |  |  | *** |  |  |
+| Durée passée devant la télévision(1), min/j | 35-54 | 453 | 130,9 | 94,5 | 120,0 | 679 | 133,9 | 87,1 | 120,0 | 1 132 | 132,6 | 90,1 | 120,0 |
+| Durée passée devant la télévision(1), min/j | 55-79 | 359 | 174,0 | 128,6 | 162,9 | 437 | 171,7 | 106,2 | 150,0 | 796 | 173,0 | 116,7 | 158,6 |
+| Durée passée devant la télévision(1), min/j | Global | 1 084 | 151,1 | 114,3 | 137,1 | 1 531 | 149,2(b) | 98,5 | 120,0 | 2 615 | 150,1 | 105,3 | 128,6 |
+| Durée passée devant la télévision(1), min/j | Test (âge) |  | * |  |  |  | * |  |  |  | *** |  |  |
+| Durée consacrée à l’ordinateur(2), min/j | 18-34 | 273 | 113,3 | 139,1 | 85,7 | 414 | 70,3 | 99,4 | 30,0 | 687 | 90,7 | 119,0 | 60,0 |
+| Durée consacrée à l’ordinateur(2), min/j | 35-54 | 453 | 69,0 | 99,9 | 30,0 | 679 | 52,9 | 86,0 | 8,6 | 1 132 | 60,2 | 92,1 | 15,0 |
+| Durée consacrée à l’ordinateur(2), min/j | 55-79 | 359 | 39,7 | 87,1 | 0,0 | 438 | 21,9 | 56,6 | 0,0 | 797 | 31,5 | 72,5 | 0,0 |
+| Durée consacrée à l’ordinateur(2), min/j | Global | 1 085 | 71,8 | 112,1 | 30,0 | 1 531 | 49,4(a) | 84,7 | 0,0 | 2 616 | 60,3 | 97,6 | 11,4 |
+| Durée consacrée à l’ordinateur(2), min/j | Test (âge) |  | *** |  |  |  | *** |  |  |  | *** |  |  |
+| Durée totale passée devant un écran(3), min/j | 18-34 | 272 | 260,4 | 188,3 | 231,4 | 414 | 218,1 | 144,0 | 180,0 | 686 | 238,2 | 164,4 | 210,0 |
+| Durée totale passée devant un écran(3), min/j | 35-54 | 452 | 200,0 | 141,8 | 171,4 | 676 | 186,7 | 119,3 | 154,3 | 1 128 | 192,7 | 128,9 | 162,9 |
+| Durée totale passée devant un écran(3), min/j | 55-79 | 359 | 213,7 | 149,3 | 184,3 | 437 | 193,7 | 117,0 | 180,0 | 796 | 204,5 | 132,9 | 180,0 |
+| Durée totale passée devant un écran(3), min/j | Global | 1 083 | 222,8 | 159,3 | 188,6 | 1 527 | 198,5(a) | 126,4 | 171,4 | 2 610 | 210,3 | 141,5 | 180,0 |
+| Durée totale passée devant un écran(3), min/j | Test (âge) |  | * |  |  |  | * |  |  |  | *** |  |  |
+
+- **Note** : (1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
+- **Note** : Tests selon le sexe effectués sur l’ensemble de l’échantillon des adultes : (a) p<0,0001, (b) non significatif.
+- **Note** : Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
-
-Tests selon le sexe effectués sur l’ensemble de l’échantillon des adultes : (a) p<0,0001, (b) non significatif.
-
-Test des différences selon l’âge : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 (24) Télévision, cassette vidéo, ou DVD. (25) Ordinateur ou jeux vidéo, pendant les loisirs.
 
@@ -5346,63 +4238,31 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 La proportion d’adultes passant en moyenne deux heures ou plus par jour devant la télévision augmente dans la classe d’âge supérieure, où elle concerne 71,5 % des adultes de plus de 54 ans (p<0,0001) (Figure 30). Les hommes sont relativement plus nombreux à passer trois heures ou plus devant un écran que les femmes (56,8 % contre 48,9 %, respectivement) (p<0,001) (Figure 31). Toutefois, comme souligné dans la partie Méthodes, cette durée globale (somme des deux indices « télévision, DVD » et « ordinateur, jeux vidéo » recueillis indépendamment) est peut-être un peu surestimée : en effet, certains sujets ont pu passer du temps devant un ordinateur (ou jeux vidéo) tout en regardant la télévision et le comptabiliser deux fois.
 
-###### Figure 30. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe
+<!-- figure id=p128-f01 pages=128 -->
+- **Titre** : Figure 30. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe
 
-80 % Hommes
+|  | Hommes | Femmes |
+| --- | --- | --- |
+| 18 - 34 ans | 61 | 58 |
+| 35 - 54 ans | 55 | 54 |
+| 55 - 79 ans | 71 | 72 |
+| Global | 63 | 60 |
 
-Femmes
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-70 %
+<!-- figure id=p128-f02 pages=128 -->
+- **Titre** : Figure 31. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe
 
-60 %
+|  | Hommes | Femmes |
+| --- | --- | --- |
+| 18 - 34 ans | 65 | 52 |
+| 35 - 54 ans | 48 | 45 |
+| 55 - 79 ans | 59 | 52 |
+| Global | 57 | 49 |
 
-72 71
-
-50 %
-
-60 63
-
-58 61
-
-54 55
-
-40 %
-
-30 %
-
-18 - 34 ans 35 - 54 ans 55 - 79 ans Global
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 31. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18 à 79 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe
-
-80 % Hommes
-
-Femmes
-
-65
-
-52 59
-
-49 57
-
-52
-
-45 48
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^70]: 70 %
-
-[^60]: 60 %
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^18]: 18 - 34 ans 35 - 54 ans 55 - 79 ans Global
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 129 -->
 
@@ -5416,11 +4276,10 @@ Aucun des trois indices de sédentarité étudiés n’est associé significativ
 | Durée passée devant la télévision(3), min/j | 146,8 | 93,6 | 120,0 | 156,2 ns | 111,7 | 137,1 | 153,3 | 101,6 | 137,1 | 150,5 ns | 106,4 | 128,6 |
 | Durée consacrée à l’ordinateur(4), min/j | 56,9 | 88,4 | 10,0 | 54,9 ns | 91,2 | 5,0 | 56,4 | 90,3 | 6,4 | 54,9 ns | 89,5 | 8,6 |
 | Durée totale passée devant un écran(5), min/j | 203,5 | 128,2 | 180,0 | 211,1 ns | 141,7 | 180,0 | 209,7 | 134,0 | 180,0 | 205,3 ns | 137,7 | 180,0 |
+
+- **Note** : (1) Tests statistiques relatifs aux différences « Est-Ouest », ns (non significatif) ; (2) Tests statistiques relatifs aux différences « Nord-Sud », ns (non significatif) ; (3) Télévision, cassettes vidéo, ou DVD ; (4) ordinateur pendant le temps de loisir ou jeux vidéo ; (5) somme des deux précédents indices.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Tests statistiques relatifs aux différences « Est-Ouest », ns (non significatif) ; (2) Tests statistiques relatifs aux différences « Nord-Sud », ns (non significatif) ; (3) Télévision, cassettes vidéo, ou DVD ; (4) ordinateur pendant le temps de loisir ou jeux vidéo ; (5) somme des deux précédents indices.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 La durée passée devant la télévision est inversement associée au niveau d’éducation des sujets (Tableau 71). C’est exactement l’inverse qui est observé pour la durée passée devant un ordinateur pendant les loisirs : les adultes consacrent en effet d’autant plus de temps à cette activité qu’ils ont un niveau de diplôme plus élevé. Ces tendances inverses contribuent à l’absence de lien significatif entre la durée passée devant tout type d’écran (somme des deux précédents indices) et le niveau d’éducation.
 
@@ -5432,13 +4291,11 @@ La durée passée devant la télévision est inversement associée au niveau d�
 | Durée passée devant la télévision(1), min/j | 191,8 | 125,7 | 171,4 | 162,8 | 111,4 | 141,4 | 147,8 | 102,6 | 128,6 | 116,9 | 76,8 | 111,4 | *** |
 | Durée consacrée à l’ordinateur(2), min/j | 11,0 | 39,0 | 0,0 | 45,1 | 85,5 | 0,0 | 77,1 | 103,2 | 34,3 | 91,0 | 112,4 | 45,0 | *** |
 | Durée totale passée devant un écran(3), min/j | 202,8 | 135,1 | 180,0 | 207,8 | 141,7 | 180,0 | 224,6 | 149,7 | 197,1 | 207,8 | 138,3 | 180 | ns |
+
+- **Note** : (1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
-
-Test des différences selon le niveau d’éducation : ns (non significatif), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 130 -->
 
@@ -5448,36 +4305,18 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Moins de la moitié de la population adolescente atteint un niveau d’activité physique « entraînant des bénéfices pour la santé » (43,2 %), tel que défini par le score élevé de l’IPAQ (26) (Figure 32). Selon cette même définition, les garçons âgés de 15-17 ans sont bien plus nombreux (63,3 %) que les filles du même âge (24,4 %) à pratiquer une activité physique favorable à la santé. Par ailleurs, 11,6 % des garçons et 21,7 % des filles de 15-17 ans présentent un faible niveau d’activité physique (score bas de l’IPAQ).
 
-###### Figure 32. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe
+<!-- figure id=p130-f01 pages=130 -->
+- **Titre** : Figure 32. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon le sexe
 
-80 %
+|  |  |
+| --- | --- |
+| Garçons | 63 |
+| Filles | 24 |
+| Global | 43 |
 
-<!-- tableau id=p130-t248 pages=130 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 63 |  |  |  |
-|  |  |  | 43 |
-|  |  | 24 |  |
-| › Garçons | p<0,001 | Filles | Global |
-<!-- /tableau -->
-
-70 %
-
-60 %
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Note** : p<0,001
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Comme chez les adultes, le pourcentage d’adolescents de 15-17 ans atteignant un niveau d’activité physique « entraînant des bénéfices pour la santé » est associé à un gradient géographique Nord-Sud : ce taux est inférieur au Nord (Figure 33). Un gradient Est-Ouest a également été constaté dans cette classe d’âge, avec un pourcentage plus important à l’Est.
 
@@ -5485,34 +4324,16 @@ Comme chez les adultes, le pourcentage d’adolescents de 15-17 ans atteignant u
 
 <!-- p. 131 -->
 
-###### Figure 33. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue)
+<!-- figure id=p131-f01 pages=131 -->
+- **Titre** : Figure 33. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 15 à 17 ans pratiquant une activité physique favorable à la santé (questionnaire IPAQ) selon les gradients géographiques Est-Ouest et Nord-Sud (Île-de-France exclue)
 
-70 % Est Ouest Nord Sud
+|  | Est | Ouest | Nord | Sud |
+| --- | --- | --- | --- | --- |
+| p<0,01 | 51 | 34 |  |  |
+| p<0,05 |  |  | 35 | 50 |
 
-<!-- tableau id=p131-t132 pages=131 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 51 |  |  | 50 |
-|  | 34 | 35 |  |
-<!-- /tableau -->
-
-60 %
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-p<0,05 p<0,01
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 En revanche, chez l’adolescent, cet indicateur d’activité physique n’est pas associé au niveau d’éducation de son représentant.
 
@@ -5529,11 +4350,10 @@ D’après le Tableau 72, les garçons de 11 à 14 ans pratiquent plus fréquemm
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fréquence hebdomadaire d’activités physiques intenses, j/semaine | 2,5 | 2,0 | 2,0 | 1,6*** | 1,4 | 1,0 | 2,0 | 1,7 | 2,0 |
 | Fréquence hebdomadaire d’activités physiques modérées, j/semaine | 2,5 | 2,4 | 1,0 | 1,8* | 1,9 | 1,0 | 2,1 | 2,2 | 1,0 |
+
+- **Note** : Test des différences selon le sexe : * (p<0,05), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-Test des différences selon le sexe : * (p<0,05), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 132 -->
 
@@ -5541,115 +4361,50 @@ Les variables d’activité physique qui suivent concernent les 354 enfants (77,
 
 Le moyen de transport le plus couramment utilisé ne dépend pas du sexe (Figure 34). Au global, une large majorité des adolescents de 11-14 ans (68,7 %) se rend à l’école de manière motorisée (transport en commun ou voiture). Plus rares sont ceux qui utilisent le vélo ou la trottinette (4,3 %) ou qui y vont à pieds (26,7 %).
 
-###### Figure 34. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview)
+<!-- figure id=p132-f01 pages=132 -->
+- **Titre** : Figure 34. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview) selon le moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe
 
-###### selon le moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe
+|  | Transport en commun | Vélo, trotinette | À pied | Voiture |
+| --- | --- | --- | --- | --- |
+| Global | 39 | 4 | 27 | 30 |
+| Filles | 34 | 3 | 26 | 37 |
+| Garçons | 44 | 5 | 27 | 24 |
 
-Transport en commun Vélo, trotinette À pied Voiture
-
-39
-
-4 27 30
-
-Global
-
-34
-
-3
-
-26 37
-
-Filles
-
-ns
-
-Garçons
-
-44
-
-5
-
-27 24
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2 2006-07
+- **Note** : ns
+- **Source** : Afssa, Étude INCA 2 2006-07
+<!-- /figure -->
 
 Au cours de la semaine précédant l’interview, les garçons sont relativement plus nombreux que les filles à avoir participé à au moins trois cours d’éducation physique (12,8 % contre 3,7 %, respectivement) (Figure 35).
 
-###### Figure 35. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview)
+<!-- figure id=p132-f02 pages=132 -->
+- **Titre** : Figure 35. Répartition (%) des adolescents de 11 à 14 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la fréquence de cours d’éducation physique à l’école selon le sexe
 
-###### en fonction de la fréquence de cours d’éducation physique à l’école selon le sexe
+|  | Aucune fois | Une fois | Deux fois | Trois fois ou plus |
+| --- | --- | --- | --- | --- |
+| Global | 9 | 24 | 58 | 9 |
+| Filles | 8 | 27 | 61 | 4 |
+| Garçons | 10 | 23 | 54 | 13 |
 
-Aucune fois Une fois Deux fois Trois fois ou plus
-
-Global
-
-9
-
-24 58 9
-
-8
-
-27
-
-61 4
-
-Filles
-
-p<0,05
-
-Garçons
-
-10
-
-23
-
-54 13
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 20 % 40 % 60 % 80 % 100 %
+- **Note** : p<0,05
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 133 -->
 
 La durée effective des cours d’éducation physique ne diffère pas significativement selon le sexe : ces cours durent en moyenne plus d’une heure pour environ 60 % des adolescents de 11-14 ans (Figure 36).
 
-###### Figure 36. Répartition (%) des adolescents de 11 à 14 ans (ayant eu un cours d’éducation physique à l’école la semaine précédant l’interview) en fonction de la durée effective de cours selon le sexe
+<!-- figure id=p133-f01 pages=133 -->
+- **Titre** : Figure 36. Répartition (%) des adolescents de 11 à 14 ans (ayant eu un cours d’éducation physique à l’école la semaine précédant l’interview) en fonction de la durée effective de cours selon le sexe
 
-1 - 30  min.
+|  | 1 - 30 min. | 31 - 60 min. | 1h01 - 1h30 | 1h31 et plus |
+| --- | --- | --- | --- | --- |
+| Global | 9 | 32 | 32 | 27 |
+| Filles | 9 | 30 | 33 | 28 |
+| Garçons | 9 | 33 | 31 | 27 |
 
-9
-
-32 32 27
-
-31 - 60 min. 1h01 - 1h30
-
-Global
-
-1h31 et plus
-
-9
-
-30
-
-33 28
-
-Filles
-
-ns
-
-9
-
-33
-
-31 27
-
-Garçons
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Note** : ns
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 7.2.3 L’activité physique chez les enfants de 3-10 ans
 
@@ -5657,180 +4412,79 @@ Le questionnaire d’activité physique posé aux enfants de 3-10 ans ne permet 
 
 Les filles et les garçons de 3 à 10 ans pratiquent des jeux en plein air avec la même fréquence. Lorsque les enfants passent la journée complète à l’école, près de 50 % d’entre eux pratiquent des jeux de plein air systématiquement ces jours-là, contre moins du tiers qui n’en pratiquent jamais (Figure 37). Les jours avec seulement une demi-journée de classe ou les jours de repos, le tiers des enfants pratiquent systématiquement des jeux en plein air ces jours-là et 15 % des enfants ne les pratiquent pas. Environ la moitié des enfants jouent en plein air occasionnellement ce type de jours (Figure 38).
 
-<!-- tableau id=p133-t585 pages=133 -->
+<!-- figure id=p133-f02 pages=133 -->
 - **Titre** : Figure 37. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours entiers d’école selon le sexe
 
-|  |  |  |
-| --- | --- | --- |
-| 46 | 48 | 47 |
-| › 29 25 | 31 21 | 30 23 |
-| ›› Garçons | Filles | Global |
-<!-- /tableau -->
+|  | Aucun jour | Certains jour | Tous les jours |
+| --- | --- | --- | --- |
+| Garçons | 29 | 25 | 46 |
+| Filles | 31 | 21 | 48 |
+| Global | 30 | 23 | 47 |
 
-Aucun jour Certains jour Tous les jours
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^60]: 60 %
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 134 -->
 
-###### Figure 38. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours avec peu ou sans école selon le sexe
+<!-- figure id=p134-f01 pages=134 -->
+- **Titre** : Figure 38. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans (ayant été à l’école la semaine précédant l’interview) en fonction de la pratique de jeux en plein air les jours avec peu ou sans école selon le sexe
 
-70 %
-
-<!-- tableau id=p134-t133 pages=134 -->
-|  |  |  |  |
+|  | Aucun jour | Certains jour | Tous les jours |
 | --- | --- | --- | --- |
-| 52 |  | 50 | 51 |
-| › 34 |  | 33 | 34 |
-| › 14 | 34 | 17 | 15 |
-| › Garçons |  | Filles | Global |
-<!-- /tableau -->
+| Garçons | 14 | 52 | 34 |
+| Filles | 17 | 50 | 33 |
+| Global | 15 | 51 | 34 |
 
-Aucun jour Certains jour Tous les jours
-
-60 %
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La pratique d’activités physiques et sportives extra-scolaires (cours de sport ou entraînements) est plus fréquente chez les garçons que chez les filles : 25,1 % d’entre eux y participent au moins 2 fois par semaine, contre 17,5 % des filles (p=0,05) (Figure 39). 10,8 % [7,7-13,9] des enfants ont eu une compétition sportive la semaine précédant l’interview, sans différence significative entre filles et garçons.
 
-###### Figure 39. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du nombre de cours ou entraînements de sport extra-scolaires selon le sexe
+<!-- figure id=p134-f02 pages=134 -->
+- **Titre** : Figure 39. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du nombre de cours ou entraînements de sport extra-scolaires selon le sexe
 
-70 %
-
-<!-- tableau id=p134-t459 pages=134 -->
-|  |  |  |  |
+|  | Aucun jour | Certains jour | Tous les jours |
 | --- | --- | --- | --- |
-| 53 |  | 52 | 53 |
-| 25 22 |  | 31 | 26 22 |
-|  | 34 | 18 |  |
-| Garçons |  | Filles | Global |
-<!-- /tableau -->
+| Garçons | 53 | 22 | 25 |
+| Filles | 52 | 31 | 18 |
+| Global | 53 | 26 | 22 |
 
-Aucun jour Certains jour Tous les jours
-
-60 %
-
-50 %
-
-Source : Afssa, Étude INCA 2 2006-07
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2 2006-07
+<!-- /figure -->
 
 <!-- p. 135 -->
 
 Les moyens de transports passifs sont majoritairement employés pour se rendre à l’école : 58,2 % des enfants sont transportés en voiture ou en transport en commun. Comme leurs aînés, il n’y a pas de différence entre filles et garçons (Figure 40).
 
-###### Figure 40. Répartition (%) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe
+<!-- figure id=p135-f01 pages=135 -->
+- **Titre** : Figure 40. Répartition (%) des enfants de 3 à 10 ans scolarisés (et ayant été à l’école la semaine précédant l’interview) en fonction du moyen de transport le plus couramment utilisé pour aller à l’école selon le sexe
 
-Transport en commun
+|  | Transport en commun | Vélo, trotinette | À pied | Voiture | Autre |
+| --- | --- | --- | --- | --- | --- |
+| Global | 9 | 2 | 39 | 49 | 1 |
+| Filles | 8 | 1 | 41 | 50 |  |
+| Garçons | 10 | 4 | 37 | 49 |  |
 
-9 2
-
-39 49 1
-
-Global
-
-Voiture À pied Vélo, trotinette
-
-Autre
-
-8
-
-1
-
-41 50
-
-Filles
-
-ns
-
-Garçons
-
-10
-
-4
-
-37 49
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Note** : ns
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Une grande majorité des parents déclare que leur enfant pratique plutôt des jeux actifs (27) à la récréation (Figure 41) mais davantage lorsqu’il s’agit d’un garçon (89,8 %) que d’une fille (79,9 %) (p<0,01). Enfin, 83,1 % [79,2-86,9] des enfants se sont rendus à un cours d’éducation physique à l’école la semaine précédant l’enquête, sans différence significative entre filles et garçons.
 
-<!-- tableau id=p135-t506 pages=135 -->
+<!-- figure id=p135-f02 pages=135 -->
 - **Titre** : Figure 41. Répartition (% et borne supérieure de l’IC à 95 %) des enfants de 3 à 10 ans scolarisés en fonction du type de jeux entrepris à la récréation selon le sexe
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 90 |  | 80 | 85 |
-|  |  | 20 |  |
-| 10 | 34 |  | 15 |
-| Garçons | p<0,01 | Filles | Global |
-<!-- /tableau -->
+|  | Jeux actifs | Jeux sédentaires |
+| --- | --- | --- |
+| Garçons | 90 | 10 |
+| Filles | 80 | 20 |
+| Global | 85 | 15 |
 
-Jeux actifs Jeux sédentaires
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Note** : p<0,01
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (27)  « Courir, sauter, jouer au ballon, à l’élastique, à la corde à sauter », par opposition à des jeux plus calmes comme « Jouer aux billes, discuter avec des amis, échanger des images ou des cartes ». Cette question concerne l’ensemble des enfants scolarisés, soit 97,4 % de l’échantillon.
-
-[^100]: 100 %
-
-[^90]: 90 %
-
-[^80]: 80 %
-
-[^70]: 70 %
-
-[^60]: 60 %
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
 
 <!-- p. 136 -->
 
@@ -5843,36 +4497,27 @@ Sur l’ensemble des enfants âgés de 3 à 17 ans, seule la durée moyenne pass
 
 |  | Âge (ans) | Garçons › n | Garçons › Moy. | Garçons › ET | Garçons › Méd. | Filles › n | Filles › Moy. | Filles › ET | Filles › Méd. | Total › n | Total › Moy. | Total › ET | Total › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 3-10 ans | 278 | 102,5 | 118,8 | 77,1 | 296 | 108,6 | 100,5 | 90,0 | 574 | 105,4 | 109,7 | 90,0 |
-| Durée passée |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › devant la télévision(1), | 11-14 ans | 211 | 124,5 | 100,5 | 94,3 | 244 | 136,2 | 96,1 | 120,0 | 455 | 130,4 | 98,2 | 102,9 |
-| › | 15-17 ans | 198 | 137,8 | 85,6 | 120,0 | 226 | 122,9 | 81,9 | 111,4 | 424 | 130,1 | 83,8 | 111,4 |
-| › min/j |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Global | 687 | 114,9 | 105,5 | 90,0 | 766 | 119,2 (a) | 94,5 | 100,7 | 1 453 | 117,0 | 99,8 | 94,3 |
+| Durée passée devant la télévision(1), min/j | 3-10 ans | 278 | 102,5 | 118,8 | 77,1 | 296 | 108,6 | 100,5 | 90,0 | 574 | 105,4 | 109,7 | 90,0 |
+| Durée passée devant la télévision(1), min/j | 11-14 ans | 211 | 124,5 | 100,5 | 94,3 | 244 | 136,2 | 96,1 | 120,0 | 455 | 130,4 | 98,2 | 102,9 |
+| Durée passée devant la télévision(1), min/j | 15-17 ans | 198 | 137,8 | 85,6 | 120,0 | 226 | 122,9 | 81,9 | 111,4 | 424 | 130,1 | 83,8 | 111,4 |
+| Durée passée devant la télévision(1), min/j | Global | 687 | 114,9 | 105,5 | 90,0 | 766 | 119,2 (a) | 94,5 | 100,7 | 1 453 | 117,0 | 99,8 | 94,3 |
 | Test (âge) |  |  | *** |  |  |  | * |  |  |  | *** |  |  |
-| › | 3-10 ans | 278 | 33,2 | 52,3 | 17,9 | 296 | 19,4 | 40,6 | 0,0 | 574 | 26,7 | 47,3 | 12,9 |
-| Durée |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › consacrée à l’ordinateur(2), | 11-14 ans | 211 | 69,8 | 70,3 | 55,7 | 244 | 55,6 | 57,7 | 34,3 | 455 | 62,7 | 64,2 | 49,3 |
-| › | 15-17 ans | 198 | 101,4 | 70,1 | 77,1 | 226 | 98,8 | 82,1 | 72,9 | 424 | 100,1 | 76,6 | 77,1 |
-| › min/j |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Global | 687 | 55,7 | 69,5 | 38,6 | 766 | 46,6 (b) | 67,8 | 21,4 | 1 453 | 51,3 | 68,7 | 30,0 |
+| Durée consacrée à l’ordinateur(2), min/j | 3-10 ans | 278 | 33,2 | 52,3 | 17,9 | 296 | 19,4 | 40,6 | 0,0 | 574 | 26,7 | 47,3 | 12,9 |
+| Durée consacrée à l’ordinateur(2), min/j | 11-14 ans | 211 | 69,8 | 70,3 | 55,7 | 244 | 55,6 | 57,7 | 34,3 | 455 | 62,7 | 64,2 | 49,3 |
+| Durée consacrée à l’ordinateur(2), min/j | 15-17 ans | 198 | 101,4 | 70,1 | 77,1 | 226 | 98,8 | 82,1 | 72,9 | 424 | 100,1 | 76,6 | 77,1 |
+| Durée consacrée à l’ordinateur(2), min/j | Global | 687 | 55,7 | 69,5 | 38,6 | 766 | 46,6 (b) | 67,8 | 21,4 | 1 453 | 51,3 | 68,7 | 30,0 |
 | Test (âge) |  |  | *** |  |  |  | *** |  |  |  | *** |  |  |
-| › | 3-10 ans | 278 | 135,7 | 138,8 | 115,7 | 296 | 128,0 | 112,6 | 110,0 | 574 | 132,1 | 126,0 | 111,4 |
-| Durée totale |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › passée devant un écran(3), | 11-14 ans | 211 | 194,3 | 131,1 | 154,3 | 243 | 191,6 | 113,2 | 160,0 | 454 | 192,9 | 121,7 | 155,0 |
-| › | 15-17 ans | 198 | 239,2 | 118,0 | 214,3 | 226 | 221,7 | 121,3 | 201,4 | 424 | 230,2 | 119,9 | 205,7 |
-| › min/j |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Global | 687 | 170,6 | 137,6 | 137,1 | 765 | 165,7 (a) | 121,5 | 130,0 | 1 452 | 168,3 | 129,4 | 135,0 |
+| Durée totale passée devant un écran(3), min/j | 3-10 ans | 278 | 135,7 | 138,8 | 115,7 | 296 | 128,0 | 112,6 | 110,0 | 574 | 132,1 | 126,0 | 111,4 |
+| Durée totale passée devant un écran(3), min/j | 11-14 ans | 211 | 194,3 | 131,1 | 154,3 | 243 | 191,6 | 113,2 | 160,0 | 454 | 192,9 | 121,7 | 155,0 |
+| Durée totale passée devant un écran(3), min/j | 15-17 ans | 198 | 239,2 | 118,0 | 214,3 | 226 | 221,7 | 121,3 | 201,4 | 424 | 230,2 | 119,9 | 205,7 |
+| Durée totale passée devant un écran(3), min/j | Global | 687 | 170,6 | 137,6 | 137,1 | 765 | 165,7 (a) | 121,5 | 130,0 | 1 452 | 168,3 | 129,4 | 135,0 |
 | Test (âge) |  |  | *** |  |  |  | *** |  |  |  | *** |  |  |
+
+- **Note** : (1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
+- **Note** : Test des différences selon l’âge : ns (non significatif), * p<0,05, *** p<0,0001.
+- **Note** : Tests selon le sexe effectués sur l’ensemble de l’échantillon des enfants : (a) ns ; (b) p<0,05.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
-
-Test des différences selon l’âge : ns (non significatif), * p<0,05, *** p<0,0001.
-
-Tests selon le sexe effectués sur l’ensemble de l’échantillon des enfants : (a) ns ; (b) p<0,05.
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 (28) Ordinateur ou jeux vidéo, pendant les loisirs. (29) Télévision, cassette vidéo, ou DVD.
 
@@ -5880,71 +4525,33 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Dès lors, la proportion d’enfants passant, en moyenne, 2 h ou plus par jour devant la télévision, ou 3 h ou plus devant un écran augmente avec l’âge (Figures 42 et 43). À 15-17 ans, 54,0 % des garçons et 43,4 % des filles passent deux heures ou davantage devant un écran de télévision. 64,3 % des garçons et 55,7 % des filles passent trois heures ou plus devant un écran quel qu’il soit (30).
 
-###### Figure 42. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe
+<!-- figure id=p137-f01 pages=137 -->
+- **Titre** : Figure 42. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 2 heures ou plus en moyenne par jour devant la télévision selon l’âge et le sexe
 
-70 %
+|  | Garçons | Filles |
+| --- | --- | --- |
+| 3 - 10 ans | 33 | 37 |
+| 11 - 14 ans | 39 | 51 |
+| 15 - 17 ans | 54 | 43 |
+| Global | 39 | 42 |
 
-Garçons Filles
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-60 %
+<!-- figure id=p137-f02 pages=137 -->
+- **Titre** : Figure 43. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe
 
-50 %
+|  | Garçons | Filles |
+| --- | --- | --- |
+| 3 - 10 ans | 26 | 24 |
+| 11 - 14 ans | 46 | 46 |
+| 15 - 17 ans | 64 | 56 |
+| Global | 39 | 37 |
 
-40 %
-
-51 54
-
-43 39 42
-
-39
-
-30 %
-
-33 37
-
-34
-
-80 20 85
-
-20 %
-
-3 - 10 ans 11 - 14 ans 15 - 17 ans Global
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 43. Proportions (% et borne supérieure de l’IC à 95 %) d’enfants de 3 à 17 ans ayant passé 3 heures ou plus en moyenne par jour devant la télévision ou l’ordinateur selon l’âge et le sexe
-
-80 %
-
-Garçons Filles
-
-70 %
-
-60 %
-
-64 56
-
-46 46
-
-39 37
-
-26 24
-
-3 - 10 ans 11 - 14 ans 15 - 17 ans Global
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (30)  Rappelons que cette durée globale (somme des deux indices « télévision, cassette vidéo, DVD » et « ordinateur, jeux vidéo » recueillis indépendamment) est probablement un peu surestimée : en effet, nous ne pouvons pas exclure que certains sujets aient passé du temps devant un ordinateur (ou jeux vidéo) tout en regardant la télévision.
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
 
 <!-- p. 138 -->
 
@@ -5958,13 +4565,11 @@ La durée passée devant la télévision est en moyenne plus importante au Nord 
 | Durée passée devant la télévision (1), min/j | 113,7 | 91,2 | 94,3 | 117,5 ns | 103,5 | 94,3 | 122,3 | 106,7 | 102,9 | 107,4* | 85,1 | 90,0 |
 | Durée consacrée à l’ordinateur (2), min/j | 49,5 | 69,5 | 25,7 | 52,1 ns | 68,5 | 30,0 | 53,0 | 69,3 | 30,0 | 48,4 ns | 68,3 | 25,7 |
 | Durée totale passée devant un écran (3), min/j | 163,2 | 122,5 | 135,0 | 169,6 ns | 130,4 | 132,9 | 175,2 | 135,4 | 137,1 | 155,8* | 114,0 | 128,6 |
+
+- **Note** : (1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
+- **Note** : Tests selon les régions : ns (non significatif), * (p<0,05).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
-
-Tests selon les régions : ns (non significatif), * (p<0,05).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 Comme chez l’adulte, la durée passée devant la télévision est inversement corrélée au niveau d’éducation du représentant de l’enfant (Tableau 75). Le même type d’association est observé avec la variable « ordinateur ou jeux vidéo », ainsi qu’avec la variable globale « écran ».
 
@@ -5976,13 +4581,11 @@ Comme chez l’adulte, la durée passée devant la télévision est inversement 
 | Durée passée devant la télévision (1), min/j | 175,4 | 149,8 | 137,1 | 132,2 | 102,0 | 111,4 | 119,7 | 85,3 | 102,9 | 85,8 | 80,1 | 68,6 | *** |
 | Durée consacrée à l’ordinateur (2), min/j | 56,2 | 68,1 | 51,4 | 57,8 | 74,7 | 31,4 | 54,3 | 63,8 | 34,3 | 40,8 | 62,6 | 21,4 | *** |
 | Durée totale passée devant un écran (3), min/j | 231,4 | 162,4 | 205,7 | 190,0 | 132,0 | 155,0 | 174,1 | 117,1 | 145,7 | 126,6 | 112,0 | 105,0 | *** |
+
+- **Note** : (1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
+- **Note** : Test des différences selon le niveau d’éducation : ns (non significatif), *** (p<0,001)
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
-
-(1) Télévision, cassettes vidéo, ou DVD ; (2) Ordinateur pendant le temps de loisir ou jeux vidéo ; (3) Somme des deux précédents indices.
-
-Test des différences selon le niveau d’éducation : ns (non significatif), *** (p<0,001)
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 139 -->
 
@@ -6004,13 +4607,13 @@ Près de 20 % des adultes ont consommé au moins un complément alimentaire au c
 |  |  | Hommes | Femmes | Ensemble |
 | --- | --- | --- | --- | --- |
 | Sur 7 jours | 18-34 ans | 4,0 % (2,8 - 5,2) | 11,4 % (7,6 - 15,3) | 7,9 % (5,7 - 10,1) |
-| › | 35-54 ans | 6,1 % (3,1 - 9,1) | 15,6 % (12,4 - 18,7) | 11,3 % (9,0 - 13,6) |
-| ›› | 55-79 ans | 7,8 % (4,7 - 10,8) | 19,7 % (15,5 - 23,9) | 13,3 % (10,8 - 15,7) |
-| › | Total | 6,1 % (4,5 - 7,6) | 15,4 % (13,3 - 17,6) | 10,9 % (9,5 – 12,3) |
-| ›› Sur les 12 derniers mois | 18-34 ans | 16,7 % (11,4 – 22,0) | 26,4 % (20,9 – 31,9) | 21,8 % (17,8 – 25,7) |
-| ›› | 35-54 ans | 11,4 % (7,8 – 15,1) | 27,7 % (23,5 – 31,9) | 20,4 % (17,4 – 23,4) |
-| ›› | 55-79 ans | 10,2 % (6,7 - 13,7) | 24,8 % (20,3 - 29,3) | 16,9 % (14,1 - 19,8) |
-| › | Total | 12,6 % (10,1 – 15,0) | 26,5 % (23,8 – 29,2) | 19,7 % (17,7 - 21,8) |
+| Sur 7 jours | 35-54 ans | 6,1 % (3,1 - 9,1) | 15,6 % (12,4 - 18,7) | 11,3 % (9,0 - 13,6) |
+| Sur 7 jours | 55-79 ans | 7,8 % (4,7 - 10,8) | 19,7 % (15,5 - 23,9) | 13,3 % (10,8 - 15,7) |
+| Sur 7 jours | Total | 6,1 % (4,5 - 7,6) | 15,4 % (13,3 - 17,6) | 10,9 % (9,5 – 12,3) |
+| Sur les 12 derniers mois | 18-34 ans | 16,7 % (11,4 – 22,0) | 26,4 % (20,9 – 31,9) | 21,8 % (17,8 – 25,7) |
+| Sur les 12 derniers mois | 35-54 ans | 11,4 % (7,8 – 15,1) | 27,7 % (23,5 – 31,9) | 20,4 % (17,4 – 23,4) |
+| Sur les 12 derniers mois | 55-79 ans | 10,2 % (6,7 - 13,7) | 24,8 % (20,3 - 29,3) | 16,9 % (14,1 - 19,8) |
+| Sur les 12 derniers mois | Total | 12,6 % (10,1 – 15,0) | 26,5 % (23,8 – 29,2) | 19,7 % (17,7 - 21,8) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -6019,107 +4622,51 @@ Près de 20 % des adultes ont consommé au moins un complément alimentaire au c
 
 La consommation de compléments alimentaires au cours des 12 derniers mois augmente fortement avec le niveau d’éducation, et ce plus nettement chez les femmes (p<0,001) que chez les hommes (p=0,06)(Figure 44).
 
-###### Figure 44. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation et le sexe, chez les adultes de 18-79 ans (n=2 624)
+<!-- figure id=p140-f01 pages=140 -->
+- **Titre** : Figure 44. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation et le sexe, chez les adultes de 18-79 ans (n=2 624)
 
-45 % Primaire Collège Lycée Supérieur
+|  | Primaire | Collège | Lycée | Supérieur |
+| --- | --- | --- | --- | --- |
+| Hommes | 4 | 13 | 16 | 12 |
+| Femmes | 14 | 21 | 32 | 36 |
+| Global | 10 | 17 | 25 | 25 |
 
-<!-- tableau id=p140-t175 pages=140 -->
-|  |  |  |
-| --- | --- | --- |
-|  | 36 32 |  |
-|  | 21 | 25 25 |
-| 16 13 12 | 14 | 17 10 |
-| 4 |  |  |
-| Hommes | Femmes | Global |
-<!-- /tableau -->
-
-40 %
-
-35 %
-
-30 %
-
-25 %
-
-20 %
-
-15 %
-
-10 %
-
-5 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Chez les hommes, les prévalences de consommation de compléments alimentaires ne diffèrent pas entre le Nord et le Sud ni entre l’Est et l’Ouest. À l’inverse, des disparités sont observées chez les femmes : la consommation de compléments alimentaires tend à être plus fréquente dans le Sud (p=0,11) et l’Est (p=0,047) que dans le Nord et l’Ouest de la France (Île-de-France exclue) (Figure 45).
 
-###### Figure 45. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue) et le sexe, chez les adultes de 18-79 ans (n=2 271)
+<!-- figure id=p140-f02 pages=140 -->
+- **Titre** : Figure 45. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue) et le sexe, chez les adultes de 18-79 ans (n=2 271)
 
-40 % Hommes Femmes Ensemble
+|  |  | Hommes | Femmes | Ensemble |
+| --- | --- | --- | --- | --- |
+| Partage Nord / Sud | Nord | 11 | 25 | 18 |
+| Partage Nord / Sud | Sud | 14 | 30 | 22 |
+| Partage Est / Ouest | Est | 12 | 31 | 22 |
+| Partage Est / Ouest | Ouest | 13 | 24 | 18 |
 
-<!-- tableau id=p140-t497 pages=140 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | 30 | 31 |  |
-| 25 | 22 | 22 | 24 |
-| 18 11 | 14 | 12 | 18 13 |
-| Nord | Sud | Est | Ouest |
-<!-- /tableau -->
-
-Partage Nord / Sud Partage Est / Ouest
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^35]: 35 %
-
-[^30]: 30 %
-
-[^25]: 25 %
-
-[^20]: 20 %
-
-[^15]: 15 %
-
-[^10]: 10 %
-
-[^5]: 5 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 141 -->
 
 La majorité des consommateurs de compléments alimentaires n’a pris qu’un seul produit, que ce soit sur les 7 jours de l’étude (64,2 %) ou sur les 12 derniers mois (57,7 %) (Figure 46). Néanmoins, les femmes ont davantage tendance à consommer plusieurs produits que les hommes, notamment sur une année entière (p<0,001).
 
-###### Figure 46. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les adultes de 18-79 ans
+<!-- figure id=p141-f01 pages=141 -->
+- **Titre** : Figure 46. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les adultes de 18-79 ans
 
-100 %
+|  |  | Un seul CA | Plus d’un CA |
+| --- | --- | --- | --- |
+| Hommes | 7 jours (n=66) | 73 | 27 |
+| Hommes | 12 derniers mois (n=132) | 71 | 29 |
+| Femmes | 7 jours (n=258) | 61 | 39 |
+| Femmes | 12 derniers mois (n=427) | 52 | 48 |
+| Ensemble | 7 jours (n=324) | 64 | 36 |
+| Ensemble | 12 derniers mois (n=559) | 58 | 42 |
 
-Un seul CA Plus d’un CA
-
-<!-- tableau id=p141-t173 pages=141 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 27 | 29 | 39 | 36 | 42 |
-|  |  | 48 |  |  |
-| 73 | 71 | 61 52 | 64 | 58 |
-| 7 jours (n=66) | 12 derniers mois (n=132) | 7 jours 12 derniers (n=258) mois (n=427) | 7 jours (n=324) | 12 derniers mois (n=559) |
-<!-- /tableau -->
-
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Hommes Femmes Ensemble
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 8.1.2 La prévalence de consommation de compléments alimentaires chez les enfants
 
@@ -6131,13 +4678,13 @@ Près de 12 % des enfants de 3 à 17 ans ont consommé au moins un complément a
 |  |  | Garçons | Filles | Ensemble |
 | --- | --- | --- | --- | --- |
 | Sur 7 jours | 3-10 ans | 4,6 % (2,1 – 7,1) | 4,4 % (2,3 – 6,4) | 4,5 % (2,9 - 6,1) |
-| › | 11-14 ans | 3,1 % (0,9 – 5,2) | 3,5 % (1,2 – 5,7) | 3,3 % (1,7 - 4,8) |
-| ›› | 15-17 ans | 3,0 % (0,8 - 5,2) | 2,9 % (1,1 - 4,7) | 3,0 % (1,6 - 4,3) |
-| ›› | Total | 3,9 % (2,4 - 5,5) | 3,8 % (2,6 – 5,0) | 3,9 % (2,9 – 4,9) |
-| ››› Sur les 12 derniers mois | 3-10 ans | 10,5 % (6,9 - 14,1) | 12,2 % (8,4 - 15,9) | 11,3 % (8,6 - 13,9) |
-| ››› | 11-14 ans | 11,5 % (6,8 - 16,1) | 11,9 % (7,2 - 16,6) | 11,7 % (8,4 - 15,0) |
-| ››› | 15-17 ans | 13,1 % (8,6 - 17,6) | 10,5 % (6,0 - 14,9) | 11,8 % (8,5 - 15,0) |
-| › | Total | 11,2 % (8,6 – 13,9) | 11,7 % (9,2 – 14,3) | 11,5 % (9,6 – 13,3) |
+| Sur 7 jours | 11-14 ans | 3,1 % (0,9 – 5,2) | 3,5 % (1,2 – 5,7) | 3,3 % (1,7 - 4,8) |
+| Sur 7 jours | 15-17 ans | 3,0 % (0,8 - 5,2) | 2,9 % (1,1 - 4,7) | 3,0 % (1,6 - 4,3) |
+| Sur 7 jours | Total | 3,9 % (2,4 - 5,5) | 3,8 % (2,6 – 5,0) | 3,9 % (2,9 – 4,9) |
+| Sur les 12 derniers mois | 3-10 ans | 10,5 % (6,9 - 14,1) | 12,2 % (8,4 - 15,9) | 11,3 % (8,6 - 13,9) |
+| Sur les 12 derniers mois | 11-14 ans | 11,5 % (6,8 - 16,1) | 11,9 % (7,2 - 16,6) | 11,7 % (8,4 - 15,0) |
+| Sur les 12 derniers mois | 15-17 ans | 13,1 % (8,6 - 17,6) | 10,5 % (6,0 - 14,9) | 11,8 % (8,5 - 15,0) |
+| Sur les 12 derniers mois | Total | 11,2 % (8,6 – 13,9) | 11,7 % (9,2 – 14,3) | 11,5 % (9,6 – 13,3) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -6146,87 +4693,52 @@ Près de 12 % des enfants de 3 à 17 ans ont consommé au moins un complément a
 
 Comme chez les adultes, la prévalence de consommation de compléments alimentaires au cours des 12 derniers mois chez les enfants augmente avec le niveau d’éducation du représentant de l’enfant (p=0,02) (Figure 47).
 
-###### Figure 47. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 455)
+<!-- figure id=p142-f01 pages=142 -->
+- **Titre** : Figure 47. Prévalences (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires au cours des 12 derniers mois, selon le niveau d’éducation du représentant de l’enfant, chez les enfants de 3-17 ans (n=1 455)
 
-25 %
+|  |  |
+| --- | --- |
+| Primaire | 4 |
+| Collège | 10 |
+| Lycée | 10 |
+| Supérieur | 16 |
 
-<!-- tableau id=p142-t178 pages=142 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 10 |  | 10 | 16 |
-| 4 |  | 24 |  |  |
-| Primaire | Collège |  | Lycée | Supérieur |
-<!-- /tableau -->
-
-20 %
-
-15 %
-
-10 %
-
-5 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Chez les enfants, la comparaison géographique (Île-de-France exclue) des prévalences de consommation de compléments alimentaires sur 12 mois indique une consommation plus courante dans le Sud que dans le Nord de la France (p=0,05) mais aucun gradient Est/Ouest n’est constaté (p=0,49) (Figure 48).
 
-###### Figure 48. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans (n=1 207)
+<!-- figure id=p142-f02 pages=142 -->
+- **Titre** : Figure 48. Prévalences de consommation de compléments alimentaires au cours des 12 derniers mois, selon les gradients Nord-Sud et Est-Ouest (Île-de-France exclue), chez les enfants de 3-17 ans (n=1 207)
 
-20 %
+|  |  |  |
+| --- | --- | --- |
+| Partage Nord / Sud | Nord | 10 |
+| Partage Nord / Sud | Sud | 15 |
+| Partage Est / Ouest | Est | 13 |
+| Partage Est / Ouest | Ouest | 12 |
 
-<!-- tableau id=p142-t500 pages=142 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 10 | 15 | 13 | 12 |
-| › Nord | Sud | Est | Ouest |
-<!-- /tableau -->
-
-Partage Nord / Sud Partage Est / Ouest
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^15]: 15 %
-
-[^10]: 10 %
-
-[^5]: 5 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 143 -->
 
 Plus de 80 % des enfants consommateurs de compléments alimentaires ont consommé un seul produit, quelle que soit la durée d’observation (Figure 49).
 
-###### Figure 49. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les enfants de 3-17 ans
+<!-- figure id=p143-f01 pages=143 -->
+- **Titre** : Figure 49. Répartition (%) des consommateurs de compléments alimentaires sur les 7 jours de l’étude et sur les 12 derniers mois selon le nombre de produits consommés, chez les enfants de 3-17 ans
 
-100 %
+|  |  | Un seul CA | Plus d’un CA |
+| --- | --- | --- | --- |
+| Garçons | 7 jours (n=27) | 78 | 22 |
+| Garçons | 12 derniers mois (n=87) | 78 | 22 |
+| Filles | 7 jours (n=33) | 86 | 14 |
+| Filles | 12 derniers mois (n=96) | 84 | 16 |
+| Ensemble | 7 jours (n=60) | 82 | 18 |
+| Ensemble | 12 derniers mois (n=183) | 81 | 19 |
 
-<!-- tableau id=p143-t164 pages=143 -->
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| 22 | 22 | 14 | 16 | 18 | 19 |
-|  |  | 86 | 84 | 82 | 81 |
-| 78 | 78 |  |  |  |  |
-| › 7 jours (n=27) | 12 derniers mois (n=87) | 7 jours (n=33) | 12 derniers mois (n=96) | 7 jours (n=60) | 12 derniers mois (n=183) |
-<!-- /tableau -->
-
-Un seul CA Plus d’un CA
-
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Garçons Filles Ensemble
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ## 8.2 La composition et les types de compléments alimentaires
 
@@ -6240,21 +4752,19 @@ Plus d’un produit consommé sur quatre (26,7 % - IC95 % : 23,1-30,4) est compo
 
 <!-- p. 144 -->
 
-###### Figure 50. Composition des 505 compléments alimentaires différents consommés par les adultes de 18-79 ans
+<!-- figure id=p144-f01 pages=144 -->
+- **Titre** : Figure 50. Composition des 505 compléments alimentaires différents consommés par les adultes de 18-79 ans
 
-Autres 2 % Produit naturel exclusif ou combiné
+|  |  |
+| --- | --- |
+| Vitamines et/ou minéraux + autre | 36 % |
+| Vitamines et/ou minéraux exclusifs ou combinés | 27 % |
+| Plantes, herbes | 21 % |
+| Produit naturel exclusif ou combiné | 14 % |
+| Autres | 2 % |
 
-14 %
-
-Vitamines et/ou minéraux + autre 36 %
-
-Plantes, herbes
-
-21 %
-
-Vitamines et/ou minéraux exclusifs ou combinés 27 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 8.2.2 Chez les enfants
 
@@ -6262,25 +4772,19 @@ Chez les enfants, 36,7 % (IC95 % : 28,8 – 44,6) des compléments alimentaires 
 
 Plus de la moitié des produits consommés sont exclusivement à base de vitamines et minéraux (57,8 % - IC95 % : 49,3-66,3) ; 21,1 % (IC95 % : 14,5-27,7) contiennent également des vitamines/minéraux en mélange avec d’autres produits (Figure 51). Ainsi, 78,9 % des compléments alimentaires consommés par les enfants sont à base de vitamines et/ou minéraux. Par ailleurs, 11 % (IC95 % : 5,1-16,9) des compléments alimentaires contiennent exclusivement des plantes et 7,3 % (IC95 % : 3,3-11,4) sont des produits naturels hors plantes (levure de bière, gelée royale…).
 
-###### Figure 51. Composition des 109 compléments alimentaires différents consommés par les enfants de 3-17 ans
+<!-- figure id=p144-f02 pages=144 -->
+- **Titre** : Figure 51. Composition des 109 compléments alimentaires différents consommés par les enfants de 3-17 ans
 
-3 % Produit naturel exclusif ou combiné
+|  |  |
+| --- | --- |
+| Vitamines et/ou minéraux exclusifs ou combinés | 58 % |
+| Vitamines et/ou minéraux + autre | 21 % |
+| Plantes, herbes | 11 % |
+| Produit naturel exclusif ou combiné | 7 % |
+| Autres | 3 % |
 
-Autres
-
-Plantes, herbes
-
-Vitamines et/ou minéraux exclusifs ou combinés 58 %
-
-Vitamines et/ou minéraux + autre
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^7]: 7 %
-
-[^11]: 11 %
-
-[^21]: 21 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 145 -->
 
@@ -6294,67 +4798,25 @@ Les résultats présentés ci-après ne concernent que les personnes ayant décl
 
 Les adultes achètent des compléments alimentaires principalement suite à une prescription médicale ou à un conseil d’un personnel de santé (médecin, pharmacien, diététicien). En effet, les items « sur prescription médicale », « sur conseil d’un pharmacien », « sur conseil d’un médecin », « sur conseil d’un diététicien » regroupent 58 % des réponses chez les femmes et 47 % chez les hommes (Figure 52). La découverte spontanée du produit (en linéaire, sur Internet ou autre) par l’individu lui-même est également un important déclencheur d’achat. Viennent ensuite le conseil des proches (parents ou amis), notamment chez les hommes (21 %), et enfin les médias (11 % chez les femmes).
 
-###### Figure 52. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %) par les consommateurs de compléments alimentaires au cours des 12 derniers mois selon le sexe, chez les adultes de 18-79 ans (n=559)
+<!-- figure id=p145-f01 pages=145 -->
+- **Titre** : Figure 52. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %) par les consommateurs de compléments alimentaires au cours des 12 derniers mois selon le sexe, chez les adultes de 18-79 ans (n=559)
 
-21 38 32
+|  | Hommes | Femmes | Ensemble |
+| --- | --- | --- | --- |
+| Sur prescription médicale | 21 | 38 | 32 |
+| A découvert le produit et est incité à l’acheter | 18 | 13 | 15 |
+| Sur conseil d’un parent ou ami | 21 | 11 | 14 |
+| Sur conseil d’un pharmacien | 10 | 12 | 12 |
+| Sur conseil d’un médecin (ou ordonance précédente) | 13 | 7 | 9 |
+| En a entendu parler dans les médias | 4 | 6 | 5 |
+| A vu une publicité | 3 | 5 | 5 |
+| Sur un conseil reçu en magasin (hors pharmacie) | 4 | 2 | 3 |
+| Sur conseil d’un diététicien | 3 | 1 | 2 |
+| Autres circonstances | 1 | 2 | 1 |
+| Ne sait pas | 2 | 3 | 2 |
 
-Sur prescription
-
-médicale
-
-18 13 15
-
-A découvert le produit et est incité
-
-à l’acheter
-
-21 11 14
-
-Sur conseil d’un parent ou ami
-
-10 12 12
-
-Sur conseil d’un pharmacien
-
-13 7 9
-
-Sur conseil d’un médecin (ou ordonance précédente)
-
-4 6 5
-
-En a entendu parler
-
-dans les médias
-
-3 5 5
-
-A vu une publicité
-
-4 2 3
-
-Sur un conseil reçu en magasin (hors pharmacie)
-
-Hommes Femmes Ensemble
-
-3
-
-Sur conseil d’un diététicien
-
-2 1
-
-1
-
-Autres circonstances
-
-2 1
-
-2 3 2
-
-Ne sait pas
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 5 % 10 % 15 % 20 % 25 % 30 % 35 % 40 % 45 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 146 -->
 
@@ -6362,53 +4824,23 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Comme chez les adultes, la prescription ou le conseil d’un professionnel de santé détermine dans 70 % des cas l’acte d’achat de compléments alimentaires destinés aux enfants (Figure 53). Les autres motivations d’achat sont la découverte spontanée du produit (11 %) ou le conseil d’un proche (parent ou ami) (11 %). À l’inverse, les médias ont peu d’impact sur l’achat de compléments alimentaires pour les enfants (<1 %).
 
-###### Figure 53. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %)
+<!-- figure id=p146-f01 pages=146 -->
+- **Titre** : Figure 53. Première motivation d’achat déclarée (% et borne supérieure de l’IC à 95 %) chez les consommateurs de compléments alimentaires au cours des 12 derniers mois, chez les enfants de 3-17 ans (n=183)
 
-###### chez les consommateurs de compléments alimentaires au cours des 12 derniers mois, chez les enfants de 3-17 ans (n=183)
+|  |  |
+| --- | --- |
+| Sur prescription médicale | 39 |
+| Sur conseil d’un pharmacien | 18 |
+| Sur conseil d’un médecin (ou ordonnance précédente) | 13 |
+| A découvert le produit et est incité à l’acheter | 11 |
+| Sur conseil d’un parent ou ami | 11 |
+| Sur un conseil reçu en magasin (hors pharmacie) | 2 |
+| En a entendu parler dans les médias | 1 |
+| Autres circonstances | 4 |
+| Ne sait pas | 1 |
 
-Sur prescription
-
-39
-
-médicale
-
-Sur conseil d’un pharmacien
-
-18
-
-Sur conseil d’un médecin (ou ordonnance précédente)
-
-13
-
-A découvert le produit et est incité à l’acheter
-
-11
-
-Sur conseil d’un parent ou ami
-
-11
-
-Sur un conseil reçu en magasin (hors pharmacie)
-
-2
-
-En a entendu parler
-
-1
-
-dans les médias
-
-4
-
-Autres circonstances
-
-1
-
-Ne sait pas
-
-0 % 5 % 10 % 15 % 20 % 25 % 30 % 35 % 40 % 45 % 50 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 147 -->
 
@@ -6418,53 +4850,23 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Chez les adultes, plus d’un complément alimentaire sur deux consommés au cours de l’année précédant l’étude a été acheté en pharmacie, quel que soit le sexe (Figure 54). Viennent ensuite les magasins spécialisés (9,4 %) ou non (13,6 %) ainsi que les parapharmacies (10,6 %) pour les femmes et les magasins de sport pour les hommes (5,9 %). Les achats sur Internet sont en revanche très rares (<1 %).
 
-###### Figure 54. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les adultes de 18-79 ans au cours des 12 derniers mois (base : 1 019 CA)
+<!-- figure id=p147-f01 pages=147 -->
+- **Titre** : Figure 54. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les adultes de 18-79 ans au cours des 12 derniers mois (base : 1 019 CA)
 
-52 55 54
+|  | Hommes | Femmes | Ensemble |
+| --- | --- | --- | --- |
+| Pharmacie | 52 | 55 | 54 |
+| Magasin non spécialisé (supermarché) | 15 | 13 | 14 |
+| Magasin diététique | 13 | 8 | 9 |
+| Parapharmacie | 2 | 11 | 9 |
+| Par correspondance (sauf Internet) | 8 | 7 | 7 |
+| Magasin de sport | 6 | 0 | 2 |
+| Internet | 1 | 1 | 1 |
+| Ailleurs | 2 | 3 | 2 |
+| Ne sait pas | 1 | 2 | 2 |
 
-Pharmacie
-
-15 13 14
-
-Magasin non spécialisé (supermarché)
-
-13 8 9
-
-Magasin diététique
-
-2
-
-11 9
-
-Parapharmacie
-
-8 7 7
-
-Par correspondance
-
-(sauf Internet)
-
-6 0 2
-
-Magasin de sport
-
-1 1 1
-
-Hommes Femmes Ensemble
-
-Internet
-
-2 3 2
-
-Ailleurs
-
-1 2 2
-
-Ne sait pas
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 148 -->
 
@@ -6472,41 +4874,21 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Les compléments alimentaires consommés par les enfants au cours des 12 derniers mois ont été très majoritairement achetés en pharmacie (78,5 %) (Figure 55). Environ un complément alimentaire sur dix a également été acheté dans des magasins non spécialisés, les autres lieux d’achat étant plus anecdotiques (<5 %).
 
-###### Figure 55. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les enfants de 3-17 ans au cours des 12 derniers mois (base : 223 CA)
+<!-- figure id=p148-f01 pages=148 -->
+- **Titre** : Figure 55. Lieux d’achat (% et borne supérieure de l’IC à 95 %) des compléments alimentaires consommés par les enfants de 3-17 ans au cours des 12 derniers mois (base : 223 CA)
 
-78
+|  |  |
+| --- | --- |
+| Pharmacie | 78 |
+| Magasin non spécialisé | 10 |
+| Par correspondance (sauf Internet) | 4 |
+| Magasin diététique | 4 |
+| Parapharmacie | 2 |
+| Ailleurs | 1 |
+| Ne sait pas | 1 |
 
-Pharmacie
-
-Magasin non spécialisé
-
-10
-
-Par correspondance
-
-4
-
-(sauf Internet)
-
-Magasin diététique
-
-4
-
-2
-
-Parapharmacie
-
-1
-
-Ailleurs
-
-1
-
-Ne sait pas
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 149 -->
 
@@ -6516,79 +4898,26 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Chez les hommes comme chez les femmes, la consommation de compléments alimentaires est particulièrement motivée par un souci de maintien de la santé. Les trois attentes essentielles, qui regroupent 70 % des réponses, sont en effet « lutter contre la fatigue », « résoudre des problèmes de santé particuliers » et « rester en bonne santé ou lutter contre les maladies » (Figure 56). Les motivations plus directement liées à l’alimentation telles que « équilibrer son alimentation courante » ou « compléter des apports alimentaires insuffisants » sont en revanche très peu citées. Enfin, certaines attentes dépendent du sexe de l’individu : il s’agit des besoins liés à une activité sportive chez les hommes (10 %) et de la beauté (8 %) et des besoins liés à la grossesse (6 %) chez les femmes.
 
-###### Figure 56. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires, selon le sexe, chez les adultes de 18-79 ans en ayant consommé au moins un au cours des 12 derniers mois (n=559)
+<!-- figure id=p149-f01 pages=149 -->
+- **Titre** : Figure 56. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires, selon le sexe, chez les adultes de 18-79 ans en ayant consommé au moins un au cours des 12 derniers mois (n=559)
 
-38 30 33
+|  | Hommes | Femmes | Ensemble |
+| --- | --- | --- | --- |
+| Lutter contre la fatigue | 38 | 30 | 33 |
+| Résoudre des problèmes de santé particuliers | 18 | 22 | 21 |
+| Rester en bonne santé, lutter contre la maladie | 16 | 17 | 17 |
+| Augmenter, entretenir son capital beauté | 0 | 9 | 6 |
+| Combattre le stress | 6 | 3 | 4 |
+| Combler des besoins particuliers liés à la grossesse | 0 | 6 | 4 |
+| Combler des besoins particulier liés à une activité sportive | 10 | 1 | 3 |
+| Équilibrer son alimentation courante | 2 | 4 | 3 |
+| Résoudre des problèmes liés au travail, aux examens | 4 | 1 | 3 |
+| Compléter des apports alimentaires insuffisants (cause régime) | 3 | 2 | 2 |
+| Autre but | 3 | 3 | 3 |
+| Ne sait pas | 0 | 2 | 1 |
 
-Lutter contre
-
-la fatigue
-
-18 22 21
-
-Résoudre des problèmes
-
-de santé particuliers
-
-16 17 17
-
-Rester en bonne santé, lutter contre la maladie
-
-09 6
-
-Augmenter, entretenir
-
-son capital beauté
-
-6 3 4
-
-Combattre le stress
-
-Combler des besoins
-
-0 6 4
-
-particuliers liés à la grossesse
-
-Combler des besoins
-
-10 1 3
-
-particulier liés à une activité sportive
-
-24 3
-
-Équilibrer son alimentation courante
-
-4 1 3
-
-Hommes Femmes Ensemble
-
-Résoudre des problèmes liés au travail,
-
-aux examens
-
-Compléter des apports alimentaires insuffisants
-
-3
-
-2 2
-
-(cause régime)
-
-3 3
-
-Autre but
-
-3
-
-0 2 1
-
-Ne sait pas
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 5 % 10 % 15 % 20 % 25 % 30 % 35 % 40 % 45 % 50 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 150 -->
 
@@ -6596,59 +4925,24 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Chez les enfants, les trois attentes principales vis-à-vis de la consommation de compléments alimentaires sont identiques à celles observées chez les adultes à savoir : « lutter contre la fatigue », « rester en bonne santé ou lutter contre les maladies » et « résoudre des problèmes de santé particuliers » (Figure 57). En revanche, la recherche d’équilibre alimentaire est plus courante chez les enfants (9,3 %) que chez les adultes (3 %). Par ailleurs, chez les enfants, une part importante des attentes est classée dans « autres buts » (17 %), sans que ceux-ci ne soient précisés.
 
-###### Figure 57. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires chez les enfants de 3-17 ans en ayant consommé au moins un au cours des 12 derniers mois (n=183)
+<!-- figure id=p150-f01 pages=150 -->
+- **Titre** : Figure 57. Premier but (% et borne supérieure de l’IC à 95 %) de consommation de compléments alimentaires chez les enfants de 3-17 ans en ayant consommé au moins un au cours des 12 derniers mois (n=183)
 
-Lutter contre
+|  |  |
+| --- | --- |
+| Lutter contre la fatigue | 33 |
+| Rester en bonne santé, lutter contre la maladie | 19 |
+| Résoudre des problèmes de santé particuliers | 13 |
+| Équilibrer son alimentation courante | 9 |
+| Combler des besoins particulier liés à une activité sportive | 3 |
+| Augmenter, entretenir son capital beauté | 2 |
+| Résoudre des problèmes liés au travail, aux examens | 2 |
+| Compléter des apports alimentaires insuffisants (cause régime) | 1 |
+| Autre but | 17 |
+| Ne sait pas | 1 |
 
-33
-
-la fatigue
-
-Rester en bonne santé, lutter contre la maladie
-
-19
-
-Résoudre des problèmes
-
-13
-
-de santé particuliers
-
-Équilibrer son alimentation courante
-
-9
-
-Combler des besoins
-
-3
-
-particulier liés à une activité sportive
-
-Augmenter, entretenir
-
-2
-
-son capital beauté
-
-Résoudre des problèmes liés au travail,
-
-2
-
-aux examens Compléter des apports alimentaires insuffisants
-
-1
-
-(cause régime)
-
-17
-
-Autre but
-
-1 Ne sait pas
-
-0 % 5 % 10 % 15 % 20 % 25 % 30 % 35 % 40 % 45 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ### 8.3.4 Le mode de consommation des compléments alimentaires sur l’année et la saison de prédilection pour la consommation
 
@@ -6660,51 +4954,33 @@ En moyenne, la durée annuelle de consommation d’un complément alimentaire es
 
 <!-- p. 151 -->
 
-###### Figure 58. Fréquence (%) de consommation des compléments alimentaires par les adultes de 18-79 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 1 019 CA)
+<!-- figure id=p151-f01 pages=151 -->
+- **Titre** : Figure 58. Fréquence (%) de consommation des compléments alimentaires par les adultes de 18-79 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 1 019 CA)
 
-Ne sait pas 3 % Moins d’une fois
+|  |  |
+| --- | --- |
+| Cure | 63 % |
+| Tous les jours ou presque | 23 % |
+| Plus d’une fois par mois | 6 % |
+| Moins d’une fois par mois | 5 % |
+| Ne sait pas | 3 % |
 
-par mois
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-5 %
+<!-- figure id=p151-f02 pages=151 -->
+- **Titre** : Figure 59. Fréquence (%) de consommation des compléments alimentaires par les enfants de 3-17 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 223 CA)
 
-Plus d’une fois
+|  |  |
+| --- | --- |
+| Cure | 65 % |
+| Tous les jours ou presque | 12 % |
+| Plus d’une fois par mois | 8 % |
+| Moins d’une fois par mois | 14 % |
+| Ne sait pas | 1 % |
 
-par mois
-
-6 %
-
-Cure 63 % Tous les jours
-
-ou presque
-
-23 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 59. Fréquence (%) de consommation des compléments alimentaires par les enfants de 3-17 ans consommateurs de compléments alimentaires au cours des 12 derniers mois (base : 223 CA)
-
-Ne sait pas 1 %
-
-Moins d’une fois
-
-par mois
-
-14 %
-
-Plus d’une fois
-
-par mois
-
-8 %
-
-Cure 65 %
-
-Tous les jours ou presque
-
-12 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Environ la moitié des consommateurs de compléments alimentaires déclare les consommer durant une saison particulière (48,9 % pour les adultes et 54,5 % pour les enfants). Il s’agit majoritairement de l’hiver, notamment chez les enfants (70,2 % contre 53,7 % chez les adultes). L’automne (25 % chez les adultes et les enfants), ainsi que le printemps chez les adultes (29,9 %), sont également des saisons privilégiées pour la consommation de compléments alimentaires, contrairement à l’été (15,5 % chez les adultes et 6,5 % chez les enfants) et au printemps chez les enfants (12,4 %).
 
@@ -6722,25 +4998,21 @@ De plus en plus de produits alimentaires revendiquent un intérêt nutritionnel,
 
 Devant deux produits identiques dont un revendique clairement sur son étiquette un intérêt nutritionnel ou de santé, un peu moins de la moitié des ménages (45 %) déclare choisir parfois ce produit (Figure 60) (selon le produit ou selon la revendication avancée). 15 % des ménages font ce choix systématiquement ; plus d’un tiers n’y fait pas attention. Un nombre très restreint de ménages (2 %) choisit systématiquement, entre les deux produits identiques, celui qui ne revendique rien. Les allégations présentes sur l’étiquette de certains produits alimentaires peuvent donc avoir une réelle influence sur les comportements d’achat mais le consommateur réagit parfois différemment en fonction du type de produit ou selon le type de revendication mise en avant.
 
-###### Figure 60. Choix de produits (% des ménages) revendiquant un intérêt nutritionnel (32)
+<!-- figure id=p152-f01 pages=152 -->
+- **Titre** : Figure 60. Choix de produits (% des ménages) revendiquant un intérêt nutritionnel (32)
 
-Toujours celui qui revendique un intérêt 15 %
+|  |  |
+| --- | --- |
+| Toujours celui qui revendique un intérêt | 15 % |
+| Parfois celui qui revendique un intérêt | 45 % |
+| Toujours celui qui ne revendique rien | 2 % |
+| Peu importe, vous n’y prétez pas attention | 35 % |
+| NR | 3 % |
 
-NR 3 %
-
-Peu importe, vous n’y prétez pas attention
-
-Parfois celui qui revendique un intérêt 45 %
-
-Toujours celui qui ne revendique rien
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (32)  Libellé exact de la question posée : « lorsque vous avez à votre disposition deux produits identiques dont un revendique clairement sur son étiquetage un intérêt nutritionnel ou de santé, choisissez-vous préférentiellement… ? »
-
-[^35]: 35 %
-
-[^2]: 2 %
 
 <!-- p. 153 -->
 
@@ -6748,87 +5020,39 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Dans le cas précis d’aliments enrichis en vitamines, minéraux ou autres substances nutritives, une majorité d’adultes (Figure 61) comme d’enfants – ou leurs parents pour les plus jeunes – (environ 60 %) (Figure 62) déclare ne pas les choisir « préférentiellement ». 15 % des adultes et 5 % des enfants – ou leurs parents pour les plus jeunes- déclarent les éviter. Les femmes sont plus nombreuses que les hommes (19 % contre 10 %) à répondre consommer préférentiellement de tels produits (dès que possible ou en fonction des aliments ou des nutriments). Chez les enfants, les réponses affirmatives sont plus fréquentes (22 %) que chez les adultes (15 %).
 
-###### Figure 61. Consommation (% et borne supérieure de l’IC à 95 %) d’aliments enrichis selon le sexe, chez les adultes de 18-79 ans (33)
+<!-- figure id=p153-f01 pages=153 -->
+- **Titre** : Figure 61. Consommation (% et borne supérieure de l’IC à 95 %) d’aliments enrichis selon le sexe, chez les adultes de 18-79 ans (33)
 
-4 7
+|  | Femmes | Hommes | Ensemble |
+| --- | --- | --- | --- |
+| Oui, dès que c’est possible | 7 | 4 | 6 |
+| Oui, selon aliments ou nutriment ajoutés | 12 | 6 | 9 |
+| Non, pas préférentiellement | 61 | 59 | 60 |
+| Non, au contraire on les évite | 11 | 18 | 14 |
+| Ne sait pas | 7 | 11 | 9 |
+| Pas de réponse | 2 | 1 | 1 |
 
-Oui, dès que c’est possible
-
-6
-
-6 12
-
-Oui, selon aliments ou nutriment ajoutés
-
-9
-
-59 61
-
-Non, pas préférentiellement
-
-60
-
-18 11
-
-Non, au contraire
-
-on les évite
-
-14
-
-11 7
-
-Femmes Hommes Ensemble
-
-Ne sait pas
-
-9
-
-1 2
-
-Pas de réponse
-
-1
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (33)  Libellé exact de la question posée : « Consommez-vous (ou achetez-vous) préférentiellement des aliments enrichis en vitamines, minéraux ou autres substances nutritives ? »
 
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 %
-
 <!-- p. 154 -->
 
-###### Figure 62. Consommation ou achat (% et borne supérieure de l’IC à 95 %) d’aliments enrichis chez les enfants de 3-17 ans
+<!-- figure id=p154-f01 pages=154 -->
+- **Titre** : Figure 62. Consommation ou achat (% et borne supérieure de l’IC à 95 %) d’aliments enrichis chez les enfants de 3-17 ans
 
-Oui, dès que c’est possible
+|  |  |
+| --- | --- |
+| Oui, dès que c’est possible | 11 |
+| Oui, selon aliments ou nutriment ajoutés | 11 |
+| Non, pas préférentiellement | 60 |
+| Non, au contraire on les évite | 5 |
+| Ne sait pas | 11 |
+| Pas de réponse | 2 |
 
-11
-
-Oui, selon aliments ou nutriment ajoutés
-
-11
-
-Non, pas préférentiellement
-
-60
-
-Non, au contraire
-
-5
-
-on les évite
-
-11
-
-Ne sait pas
-
-2
-
-Pas de réponse
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ## 9.2 Les attitudes et opinions vis-à-vis de l’alimentation
 
@@ -6838,135 +5062,54 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 Trente pour cent des adultes déclarent s’intéresser beaucoup à l’alimentation (Figure 63) et trois quarts disent s’y intéresser au moins un peu. Cet intérêt dépend clairement du sexe (p<0,001), les femmes déclarant s’y intéresser davantage que les hommes. Au total, 83 % de femmes déclarent un intérêt manifeste pour l’alimentation, contre 65 % d’hommes. Il faut néanmoins rappeler qu’il s’agit là de déclarations faites par des individus participant à une étude alimentaire, ce qui est probablement source de biais.
 
-###### Figure 63. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adultes de 18-79 ans (34)
+<!-- figure id=p154-f02 pages=154 -->
+- **Titre** : Figure 63. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adultes de 18-79 ans (34)
 
-Beaucoup Un peu Pas vraiment Pas du tout Ne sait pas
+|  | Beaucoup | Un peu | Pas vraiment | Pas du tout | Ne sait pas |
+| --- | --- | --- | --- | --- | --- |
+| Ensemble | 30 | 45 | 17 | 7 | 1 |
+| Hommes | 22 | 43 | 23 | 10 | 2 |
+| Femmes | 38 | 46 | 11 | 3 | 2 |
 
-30
-
-45
-
-17
-
-7
-
-Ensemble
-
-2 2 1
-
-22
-
-43
-
-23
-
-10
-
-Hommes
-
-38
-
-46
-
-11
-
-Femmes
-
-3
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (34) Libellé exact de la question posée : « Est-ce que vous vous intéressez à l’alimentation ? ».
-
-[^0]: 0 % 20 % 40 % 60 % 80 % 100 %
 
 <!-- p. 155 -->
 
 Le degré d’intérêt pour l’alimentation varie également en fonction de l’âge (p<0,001). Il est plus prononcé après 34 ans (Figure 64) : plus d’un tiers des plus de 34 ans disent s’y intéresser beaucoup contre 20 % des 18-34 ans.
 
-###### Figure 64. Degré d’intérêt pour l’alimentation (%) selon l’âge, chez les adultes de 18-79 ans
+<!-- figure id=p155-f01 pages=155 -->
+- **Titre** : Figure 64. Degré d’intérêt pour l’alimentation (%) selon l’âge, chez les adultes de 18-79 ans
 
-Beaucoup Un peu Pas vraiment Pas du tout Ne sait pas
+|  | Beaucoup | Un peu | Pas vraiment | Pas du tout | Ne sait pas |
+| --- | --- | --- | --- | --- | --- |
+| 18 - 34 ans | 20 | 50 | 20 | 8 | 2 |
+| 35 - 54 ans | 36 | 40 | 17 | 5 | 2 |
+| 55 - 79 ans | 32 | 45 | 14 | 8 | 1 |
 
-18 - 34 ans
-
-20 50 20 8
-
-2
-
-36 40 17 5
-
-35 - 54 ans
-
-2
-
-32 45 14 8
-
-55 - 79 ans
-
-1
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Chez les adultes intéressés (un peu ou beaucoup) par l’alimentation, c’est la dimension « plaisir » qui retient le plus l’attention (85 %), suivie par les répercussions que l’alimentation peut avoir sur la santé (79 %) et la cuisine (78 %) (Figure 65). La connaissance des régimes amaigrissants et de la fabrication des aliments suscitent un moindre intérêt (respectivement 42 et 49 %). Néanmoins, les femmes expriment un intérêt plus fréquent que les hommes (p<0,001) pour la connaissance des régimes amaigrissants, la connaissance de l’alimentation dans le but d’être en forme et la pratique de la cuisine.
 
 <!-- p. 156 -->
 
-###### Figure 65. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999) (35)
+<!-- figure id=p156-f01 pages=156 -->
+- **Titre** : Figure 65. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999) (35)
 
-30 52
+|  | Femmes | Hommes | Ensemble |
+| --- | --- | --- | --- |
+| Connaître les régimes pour maigrir ou ne pas prendre de poids | 52 | 30 | 42 |
+| Savoir comment on fabrique les aliments | 48 | 50 | 49 |
+| Goûter des plats originaux, nouveaux ou exotiques | 64 | 64 | 64 |
+| Faire à manger soi-même | 84 | 69 | 78 |
+| Savoir ce qu’il faut manger pour être en forme | 84 | 72 | 79 |
+| Manger pour se faire plaisir | 85 | 85 | 85 |
 
-Connaître les régimes pour maigrir ou ne pas
-
-prendre de poids
-
-42
-
-50 48
-
-Femmes Hommes Ensemble
-
-Savoir comment
-
-on fabrique les aliments
-
-49
-
-64 64
-
-Goûter des plats originaux, nouveaux
-
-ou exotiques
-
-64
-
-69 84
-
-Faire à manger
-
-soi-même
-
-78
-
-72 84
-
-Savoir ce qu'il
-
-faut manger pour être en forme
-
-79
-
-85 85
-
-Manger pour se faire plaisir
-
-85
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 % 100 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (35) Libellé exact de la question posée : « Qu’est-ce qui vous intéresse dans l’alimentation ? » (réponse oui/non pour chaque motif cité).
 
@@ -6974,187 +5117,73 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 L’intérêt affiché pour « faire à manger soi-même » ne varie pas selon l’âge. En revanche, les autres motifs d’intérêt pour l’alimentation sont liés significativement à l’âge (Figure 66). Ainsi, l’attrait pour des plats nouveaux exotiques ou originaux diminue sensiblement avec l’âge (p<0,001). Les motifs « lien entre aliments et santé », « connaissance des régimes », et « alimentation plaisir » sont également fonctions décroissantes de l’âge (p<0,001). Seul l’intérêt pour les processus de fabrication des aliments augmente avec l’âge.
 
-###### Figure 66. Proportions d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999)
+<!-- figure id=p157-f01 pages=157 -->
+- **Titre** : Figure 66. Proportions d’adultes de 18-79 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adultes intéressés (un peu ou beaucoup) par l’alimentation (n=1999)
 
-100 % Manger pour se faire plaisir
+|  | 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
+| --- | --- | --- | --- |
+| Manger pour se faire plaisir | 89 % | 89 % | 77 % |
+| Savoir ce qu’il faut manger pour être en forme | 81 % | 81 % | 76 % |
+| Goûter des plats originaux, nouveaux ou exotiques | 75 % | 69 % | 49 % |
+| Savoir comment on fabrique les aliments | 39 % | 52 % | 53% |
+| Connaître les régimes pour maigrir ou ne pas prendre de poids | 44 % | 44 % | 39 % |
 
-<!-- tableau id=p157-t199 pages=157 -->
-|  |  |  |
-| --- | --- | --- |
-| 89 % | 89 % |  |
-| 81 % |  | 77 % |
-| 75 % | 81 % | 76 % |
-|  | 69 % |  |
-| › | 52 % | 53% 49 % |
-| › 44 % |  |  |
-| 39 % | 44 % | 39 % |
-<!-- /tableau -->
-
-Savoir ce qu’il faut manger pour être en forme
-
-90 %
-
-80 %
-
-Goûter des plats originaux, nouveaux ou exotiques
-
-70 %
-
-60 %
-
-Savoir comment on fabrique les aliments
-
-50 %
-
-Connaître les régimes pour maigrir ou ne pas prendre de poids
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-18 - 34 ans 35 - 54 ans 55 - 79 ans
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 #### 9.2.1.2 Chez les adolescents de 11-17 ans
 
 Une majorité des adolescents de 11 à 17 ans (environ 60 %) déclare s’intéresser (un peu ou beaucoup) à l’alimentation (Figure 67). Les adolescents sont toutefois nettement moins nombreux (13 %) que les adultes (30 %) à se montrer très intéressés par l’alimentation. La différence selon le sexe observée chez les adultes est également perceptible chez les adolescents (p<0,05) : 65 % des filles de 11 à 17 ans se déclarent au moins un peu intéressées par l’alimentation contre 53 % des garçons du même âge. En revanche, aucune différence n’est observée entre les 11-14 ans et les 15-17 ans.
 
-###### Figure 67. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adolescents de 11-17 ans
+<!-- figure id=p157-f02 pages=157 -->
+- **Titre** : Figure 67. Degré d’intérêt pour l’alimentation (%) selon le sexe, chez les adolescents de 11-17 ans
 
-Beaucoup Un peu Pas vraiment Pas du tout Ne sait pas
+|  | Beaucoup | Un peu | Pas vraiment | Pas du tout | Ne sait pas |
+| --- | --- | --- | --- | --- | --- |
+| Ensemble | 13 | 46 | 26 | 11 | 4 |
+| Garçons | 13 | 40 | 30 | 12 | 5 |
+| Filles | 14 | 51 | 22 | 11 | 2 |
 
-13 46 26 11 4
-
-Ensemble
-
-13 40 30 12 5
-
-Garçons
-
-Filles
-
-14 51 22 11
-
-2
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 20 % 40 % 60 % 80 % 100 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 158 -->
 
 Les principaux motifs d’intérêt pour l’alimentation renvoient d’une part au plaisir gustatif (« manger pour se faire plaisir ») et à l’attrait pour la nouveauté (« goûter des plats originaux, nouveaux ou exotiques ») et d’autre part à un souci de bonne santé (« savoir ce qu’il faut manger pour être en forme ») (Figure 68). Exceptés la connaissance des processus de fabrication des aliments et le plaisir gustatif, les filles sont plus nombreuses que les garçons à évoquer les autres motifs d’intérêts pour l’alimentation.
 
-###### Figure 68. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510)
+<!-- figure id=p158-f01 pages=158 -->
+- **Titre** : Figure 68. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon le sexe - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510)
 
-27 25
+|  | Filles | Garçons | Ensemble |
+| --- | --- | --- | --- |
+| Savoir comment on fabrique les aliments | 25 | 27 | 26 |
+| Connaître les régimes pour maigrir ou ne prendre de poids | 46 | 21 | 35 |
+| Faire à manger soi-même | 68 | 53 | 61 |
+| Goûter des plats originaux, nouveaux ou exotiques | 73 | 59 | 67 |
+| Savoir ce qu’il faut manger pour être en forme | 78 | 65 | 72 |
+| Manger pour se faire plaisir | 73 | 76 | 75 |
 
-Savoir comment
-
-on fabrique les aliments
-
-26
-
-Filles Garçons Ensemble
-
-21 46
-
-Connaître les régimes pour maigrir ou ne prendre de poids
-
-35
-
-53 68
-
-Faire à manger
-
-soi-même
-
-61
-
-59 73
-
-Goûter des plats originaux, nouveaux
-
-67
-
-ou exotiques
-
-65 78
-
-Savoir ce qu’il faut manger
-
-72
-
-pour être en forme
-
-76 73
-
-Manger pour se faire plaisir
-
-75
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 159 -->
 
 Les adolescents de 15-17 ans témoignent d’un intérêt plus marqué pour la connaissance des régimes alimentaires (p<0,001) que les plus jeunes et les trois quarts d’entre eux (p<0,001) sont désireux de faire la cuisine eux-mêmes (Figure 69). C’est l’inverse (p<0,05) pour les processus de fabrication des aliments : les plus jeunes semblent davantage intéressés.
 
-###### Figure 69. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510)
+<!-- figure id=p159-f01 pages=159 -->
+- **Titre** : Figure 69. Proportions (% et borne supérieure de l’IC à 95 %) d’adolescents de 11-17 ans citant les différents motifs d’intérêt pour l’alimentation selon l’âge - Base : adolescents de 11-17 ans intéressés (un peu ou beaucoup) par l’alimentation (n=510)
 
-22
+|  | 15 - 17 ans | 11 - 14 ans |
+| --- | --- | --- |
+| Savoir comment on fabrique les aliments | 22 | 29 |
+| Connaître les régimes pour maigrir ou ne prendre de poids | 46 | 26 |
+| Faire à manger soi-même | 74 | 52 |
+| Goûter des plats originaux, nouveaux ou exotiques | 73 | 62 |
+| Savoir ce qu’il faut manger pour être en forme | 74 | 71 |
+| Manger pour se faire plaisir | 81 | 70 |
 
-Savoir comment
-
-on fabrique les aliments
-
-29
-
-15 - 17 ans 11 - 14 ans
-
-Connaître les régimes
-
-46
-
-pour maigrir ou ne prendre de poids
-
-26
-
-52 74
-
-Faire à manger
-
-soi-même
-
-73
-
-Goûter des plats originaux, nouveaux
-
-62
-
-ou exotiques
-
-Savoir ce qu’il faut manger
-
-71 74
-
-pour être en forme
-
-70 81
-
-Manger pour se faire plaisir
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 160 -->
 
@@ -7164,71 +5193,30 @@ Le choix des produits alimentaires peut être guidé par des critères économiq
 
 Les trois critères les plus mis en avant (par cumul des 3 réponses possibles) sont le prix (60 %), l’habitude de consommation du produit (45 %) et le goût (38 %) (Figure 70). Viennent ensuite l’origine du produit (32 %), le label (28 %) et la marque (22 %). Les informations inscrites sur l’emballage et la facilité de préparation sont des critères de choix pour respectivement 13 % et 11 % des ménages. Enfin, les critères de choix les moins cités sont le caractère nouveau d’un produit, la publicité, le mode de production ou encore les contrôles sanitaires. L’aspect économique demeure donc prépondérant dans les choix alimentaires, de même que les habitudes d’achat.
 
-###### Figure 70. Principaux critères de choix des produits alimentaires (cumul des 3 réponses possibles, % des ménages) (36)
+<!-- figure id=p160-f01 pages=160 -->
+- **Titre** : Figure 70. Principaux critères de choix des produits alimentaires (cumul des 3 réponses possibles, % des ménages) (36)
 
-60
+|  |  |
+| --- | --- |
+| Prix | 60 |
+| Habitude | 45 |
+| Goût | 38 |
+| Origine ou provenance | 32 |
+| Signes de qualité | 28 |
+| Marque | 22 |
+| Informations marquées sur emballage ou étiquette | 13 |
+| Facilité de préparation | 11 |
+| Apparence et présentation | 11 |
+| Composition nutritionnelle | 10 |
+| Marquage de contrôle sanitaire | 8 |
+| Mode de production | 6 |
+| Publicité | 3 |
+| Fait que le produit soit nouveau | 2 |
 
-Prix
-
-45
-
-Habitude
-
-Goût
-
-38
-
-32
-
-Origine ou provenance
-
-28
-
-Signes de qualité
-
-22
-
-Marque
-
-Informations marquées sur
-
-13
-
-emballage ou étiquette
-
-11
-
-Facilité de préparation
-
-11
-
-Apparence et présentation
-
-10
-
-Composition nutritionnelle
-
-8
-
-Marquage de contrôle sanitaire
-
-6
-
-Mode de production
-
-3
-
-Publicité
-
-2
-
-Fait que le produit soit nouveau
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (36) Libellé exact de la question posée : « En général, vous choisissez les produits alimentaires surtout en fonction de… »
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 %
 
 <!-- p. 161 -->
 
@@ -7240,138 +5228,58 @@ Les médias (radio, télé, presse écrite) arrivent en tête des sources privil
 
 Des différences significatives existent selon le sexe pour l’ensemble des sources d’informations privilégiées sauf pour la famille et les enseignants-professeurs. En effet, les femmes citent plus fréquemment (73 % contre 53 % chez les hommes) les journaux et magazines comme principale source d’information, ce qui met cette source d’information en première place chez elles devant les émissions de télé ou de radio et les amis. Une majorité d’entre elles (55 %) cite également les livres (à la 4e place) contre 36 % des hommes. Pour les hommes, la première source d’information est la famille, puis les médias (télé, radio et presse écrite).
 
-###### Figure 71. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adultes de 18-79 ans (37)
+<!-- figure id=p161-f01 pages=161 -->
+- **Titre** : Figure 71. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adultes de 18-79 ans (37)
 
-68 59 64
+|  | Femmes | Hommes | Ensemble |
+| --- | --- | --- | --- |
+| Émissions télé ou radio | 68 | 59 | 64 |
+| Journaux, magazines | 73 | 53 | 63 |
+| Famille | 55 | 60 | 57 |
+| Amis | 61 | 51 | 56 |
+| Livres | 55 | 36 | 46 |
+| Publicité | 46 | 40 | 43 |
+| Médecins ou diététiciens | 44 | 36 | 40 |
+| Internet | 27 | 20 | 24 |
+| Personnels de pharmacie, parapharmacie ou magasins de produits diététiques | 17 | 7 | 12 |
+| Enseignants, professeurs | 10 | 8 | 9 |
 
-Émissions télé
-
-ou radio
-
-73 53 63
-
-Journaux, magazines
-
-55 60 57
-
-Famille
-
-61 51 56
-
-Amis
-
-55 36 46
-
-Livres
-
-46 40 43
-
-Publicité
-
-44 36 40
-
-Médecins ou diététiciens
-
-Femmes Hommes Ensemble
-
-27 20 24
-
-Internet
-
-17 7 12
-
-Personnels de pharmacie, parapharmacie ou magasins
-
-de produits diététiques
-
-10 8 9
-
-Enseignants, professeurs
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (37)  Libellé exact de la question posée : « En matière d’alimentation, vous arrive-t-il d’obtenir de l’information à partir des sources suivantes ? » (réponse oui/non pour chaque type de source)
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 %
 
 <!-- p. 162 -->
 
 Les personnes de 55-79 ans ont moins souvent recours à la presse écrite ou à des amis pour s’informer sur l’alimentation. L’obtention de l’information via la famille, la télé ou radio, la publicité, internet et les enseignants est fonction décroissante de l’âge (Figure 72). Les informations provenant des professionnels de santé (médecins, diététiciens, personnels de pharmacie, etc.) et par la lecture des livres sont davantage évoquées par les adultes de 35-54 ans (Figure 73).
 
-###### Figure 72. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans [1]
+<!-- figure id=p162-f01 pages=162 -->
+- **Titre** : Figure 72. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans [1]
 
-80 %
+|  | 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
+| --- | --- | --- | --- |
+| Émissions télé ou radio | 72 | 68 | 54 |
+| Famille | 72 | 56 | 44 |
+| Journaux, magazines | 67 | 68 | 54 |
+| Amis | 61 | 61 | 45 |
+| Publicité | 58 | 44 | 28 |
+| Internet | 35 | 28 | 8 |
+| Enseignants, professeurs | 19 | 8 | 1 |
 
-Émissions télé ou radio
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-<!-- tableau id=p162-t206 pages=162 -->
-|  |  |  |
-| --- | --- | --- |
-| 72 72 | 68 68 |  |
-| 67 61 | 61 |  |
-| 58 | 56 | 54 54 |
-| + | 44 | 45 44 |
-| 35 |  |  |
-| › 19 | 28 | 28 |
-| + | 8 | 8 1 |
-| 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
-<!-- /tableau -->
+<!-- figure id=p162-f02 pages=162 -->
+- **Titre** : Figure 73. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans [2]
 
-Famille Journaux, magazines
+|  | 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
+| --- | --- | --- | --- |
+| Livres | 44 | 53 | 40 |
+| Médecins, diététiciens | 32 | 43 | 43 |
+| Personnels de pharmacie, parapharmacie ou magasins de produits diététiques | 10 | 14 | 11 |
 
-70 %
-
-60 %
-
-Internet Publicité Amis
-
-50 %
-
-Enseignants, professeurs
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 73. Sources d’information (%) sur l’alimentation et la nutrition selon l’âge, chez les adultes de 18-79 ans [2]
-
-60 % Livres
-
-<!-- tableau id=p162-t482 pages=162 -->
-|  |  |  |
-| --- | --- | --- |
-|  | 53 |  |
-| 44 | 43 | 43 40 |
-| 32 |  |  |
-| › 10 | 14 | 11 |
-| 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
-<!-- /tableau -->
-
-Médecins, diététiciens
-
-Personnels de pharmacie, parapharmacie ou magasins de produits diététiques
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 163 -->
 
@@ -7381,107 +5289,45 @@ Les premières sources d’information des adolescents en matière d’alimentat
 
 Les différences sont significatives selon le sexe pour la publicité, les emballages et les journaux et magazines, sources d’informations davantage citées par les filles. Des différences sont également très nettes entre les 11-14 ans et les 15-17 ans, certains canaux d’informations comme les journaux et magazines, les amis et internet étant davantage utilisés par les 15-17 ans (Figure 75).
 
-###### Figure 74. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adolescents de 11-17 ans
+<!-- figure id=p163-f01 pages=163 -->
+- **Titre** : Figure 74. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon le sexe, chez les adolescents de 11-17 ans
 
-77 83 80
+|  | Filles | Garçons | Ensemble |
+| --- | --- | --- | --- |
+| Les parents | 77 | 83 | 80 |
+| Enseignants, professeurs | 56 | 51 | 59 |
+| Publicité | 60 | 53 | 56 |
+| Émissions télé ou radio | 56 | 50 | 53 |
+| Les emballages des produits | 52 | 44 | 48 |
+| Médecins ou diététiciens | 44 | 37 | 41 |
+| Journaux, magazines | 46 | 27 | 36 |
+| Livres | 25 | 24 | 25 |
+| Copains, copines | 27 | 22 | 25 |
+| Internet | 18 | 12 | 15 |
 
-Les parents
-
-56 51 59
-
-Enseignants, professeurs
-
-60 53 56
-
-Publicité
-
-56 50 53
-
-Émissions télé ou radio
-
-52 44 48
-
-Les emballages
-
-des produits
-
-44 37 41
-
-Médecins ou diététiciens
-
-46 27 36
-
-Journaux, magazines
-
-25 24 25
-
-Livres
-
-Filles Garçons Ensemble
-
-27 22 25
-
-Copains, copines
-
-18 12 15
-
-Internet
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 164 -->
 
-###### Figure 75. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon l’âge, chez les adolescents de 11-17 ans
+<!-- figure id=p164-f01 pages=164 -->
+- **Titre** : Figure 75. Sources d’information (% et borne supérieure de l’IC à 95 %) sur l’alimentation et la nutrition selon l’âge, chez les adolescents de 11-17 ans
 
-78 81
+|  | 15 - 17 ans | 11 - 14 ans |
+| --- | --- | --- |
+| Les parents | 78 | 81 |
+| Enseignants, professeurs | 53 | 63 |
+| Publicité | 63 | 51 |
+| Émissions télé ou radio | 59 | 48 |
+| Les emballages des produits | 51 | 45 |
+| Médecins ou diététiciens | 42 | 40 |
+| Journaux, magazines | 48 | 27 |
+| Livres | 22 | 27 |
+| Copains, copines | 33 | 18 |
+| Internet | 21 | 11 |
 
-Les parents
-
-53 63
-
-Enseignants, professeurs
-
-63 51
-
-Publicité
-
-59 48
-
-Émissions télé ou radio
-
-51 45
-
-Les emballages
-
-des produits
-
-42 40
-
-Médecins ou diététiciens
-
-48 27
-
-Journaux, magazines
-
-22 27
-
-Livres
-
-15 - 17 ans 11 - 14 ans
-
-33 18
-
-Copains, copines
-
-21 11
-
-Internet
-
-0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 165 -->
 
@@ -7493,101 +5339,53 @@ Plus de 80 % des adultes déclarent lire les étiquettes des aliments qu’ils a
 
 La lecture des étiquettes est plus fréquente chez les 55-79 ans (p<0,001, Figure 77).
 
-###### Figure 76. Fréquence (%) de lecture des étiquettes des aliments achetés selon le sexe, chez les adultes de 18-79 ans (38)
+<!-- figure id=p165-f01 pages=165 -->
+- **Titre** : Figure 76. Fréquence (%) de lecture des étiquettes des aliments achetés selon le sexe, chez les adultes de 18-79 ans (38)
 
-100 %
+|  | Ensemble | Hommes | Femmes |
+| --- | --- | --- | --- |
+| Ne sait pas | 2 | 2 | 1 |
+| Jamais | 16 | 21 | 11 |
+| Rarement | 29 | 30 | 29 |
+| Souvent | 38 | 35 | 41 |
+| Toujours | 15 | 12 | 18 |
 
-<!-- tableau id=p165-t262 pages=165 -->
-|  |  |  |
-| --- | --- | --- |
-| 2 16 | 2 21 | 1 18,8 11 |
-| › 29 | 30 | 29 |
-| › |  | 41 |
-| 38 | 35 |  |
-| › 15 | 12 | 18 |
-| Ensemble | Hommes | Femmes |
-<!-- /tableau -->
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-Ne sait pas Jamais Rarement Souvent Toujours
-
-80 %
-
-60 %
-
-40 %
-
-20 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-<!-- tableau id=p165-t522 pages=165 -->
+<!-- figure id=p165-f02 pages=165 -->
 - **Titre** : Figure 77. Fréquence (%) de lecture des étiquettes des aliments achetés selon l’âge, chez les adultes de 18-79 ans
 
-|  |  |  |
-| --- | --- | --- |
-| 1 22 | 1 12 | 2 18,8 13 |
-|  | 32 | 21 |
-| 35 |  | 44 |
-| 32 | 39 |  |
-| 10 | 16 | 20 8,2 |
-| 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
-<!-- /tableau -->
+|  | 18 - 34 ans | 35 - 54 ans | 55 - 79 ans |
+| --- | --- | --- | --- |
+| Ne sait pas | 1 | 1 | 2 |
+| Jamais | 22 | 12 | 13 |
+| Rarement | 35 | 32 | 21 |
+| Souvent | 32 | 39 | 44 |
+| Toujours | 10 | 16 | 20 |
 
-Ne sait pas Jamais Rarement Souvent Toujours
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 (38) Libellé exact de la question posée : « Lisez-vous les étiquettes des aliments que vous achetez ? »
-
-[^100]: 100 %
-
-[^80]: 80 %
-
-[^60]: 60 %
-
-[^40]: 40 %
-
-[^20]: 20 %
-
-[^0]: 0 %
 
 <!-- p. 166 -->
 
 Les informations les plus fréquemment lues sur les étiquettes des produits (que cela influence l’achat ou pas) sont en premier lieu la liste des ingrédients, puis les messages nutritionnels, le contenu nutritionnel du produit et les messages décrivant les effets bénéfiques pour la santé revendiqués par le produit (Figure 78). Les informations relatives aux portions sont un peu moins souvent lues. Aucune différence entre les hommes et les femmes n’est observée.
 
-###### Figure 78. Informations lues sur l’étiquette (% et borne supérieure de l’IC à 95 %) selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes (39)
+<!-- figure id=p166-f01 pages=166 -->
+- **Titre** : Figure 78. Informations lues sur l’étiquette (% et borne supérieure de l’IC à 95 %) selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes (39)
 
-71 70 71
+|  | Femmes | Hommes | Ensemble |
+| --- | --- | --- | --- |
+| Informations relatives aux portions | 71 | 70 | 71 |
+| Contenu nutritionnel du produit | 83 | 76 | 79 |
+| Messages décrivant les effets bénéfiques pour la santé de l’aliment ou d’un nutriment | 81 | 80 | 81 |
+| Messages nutritionnels revendiqués par le produit | 86 | 84 | 85 |
+| Liste des ingrédients dans le produit | 86 | 86 | 86 |
 
-Informations
-
-Femmes Hommes Ensemble
-
-relatives aux portions
-
-83 76 79
-
-Contenu nutritionnel du produit
-
-81 80 81
-
-Messages décrivant les effets bénéfiques pour la santé de l’aliment
-
-ou d’un nutriment
-
-86 84 85
-
-Messages nutritionnels revendiqués par le produit
-
-86 86 86
-
-Liste des ingrédients
-
-dans le produit
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Dans plus de 7 cas sur 10, la lecture de la liste des ingrédients sur l’étiquette influence l’achat du produit, aussi bien chez les hommes que chez les femmes (Figure 80). En revanche, la lecture des autres parties de l’étiquette influence systématiquement davantage les femmes que les hommes dans leurs achats. Deux tiers des femmes se disent influencées dans leur achat suite à la lecture du contenu nutritionnel du produit, contre seulement 48 % des hommes (p<0,001). De même, la lecture des allégations présentes sur un produit a davantage d’influence sur les femmes (54 %) que sur les hommes (46 %, p<0,001). Les informations relatives aux portions sont les moins lues et influencent le moins le consommateur dans l’achat (35 %, Figure 79).
 
@@ -7595,105 +5393,35 @@ L’influence de la lecture des ingrédients (p<0,001) tout comme celle du conte
 
 (39) Libellé exact de la question posée : « Lorsque vous consultez les étiquettes des aliments, quelle(s) partie(s) lisez-vous ? »
 
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 % 100 %
-
 <!-- p. 167 -->
 
-###### Figure 79. Influence (%) des informations lues sur l’étiquette selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes
+<!-- figure id=p167-f01 pages=167 -->
+- **Titre** : Figure 79. Influence (%) des informations lues sur l’étiquette selon le sexe, chez les adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes
 
-Informations relatives
+|  | Partie lue et influence toujours achat | Partie lue et influence parfois achat | Partie lue et influence jamais achat | Partie non lue | Non réponse |
+| --- | --- | --- | --- | --- | --- |
+| Informations relatives aux portions | 9 | 26 | 35 | 27 | 3 |
+| Messages décrivant les effets bénéfiques pour la santé de l’aliment ou d’un nutriment | 9 | 41 | 31 | 17 | 2 |
+| Messages nutritionnels revendiqués par le produit | 15 | 43 | 27 | 13 | 2 |
+| Contenu nutritionnel du produit | 16 | 42 | 22 | 18 | 2 |
+| Liste des ingédients dans le produit | 22 | 51 | 14 | 12 | 1 |
 
-9 26 35 27
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
-3
+<!-- figure id=p167-f02 pages=167 -->
+- **Titre** : Figure 80. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes et influencés dans leur achat (parfois ou toujours) par cette lecture, selon le sexe
 
-aux portions
+|  | Femmes | Hommes |
+| --- | --- | --- |
+| Informations relatives aux portions | 38 | 33 |
+| Messages décrivant les effets bénéfiques pour la santé de l’aliment ou d’un nutriment | 54 | 46 |
+| Messages nutritionnels revendiqués par le produit | 62 | 54 |
+| Contenu nutritionnel du produit | 65 | 48 |
+| Liste des ingédients dans le produit | 74 | 70 |
 
-Messages décrivant les effets bénéfiques pour la santé de l'aliment
-
-9 41 31 17
-
-2
-
-ou d'un nutriment
-
-Messages nutritionnels revendiqués par le produit
-
-15 43 27 13
-
-2
-
-16 42 22 18
-
-Contenu nutritionnel
-
-2
-
-du produit
-
-Liste des ingédients
-
-22 51 14 12
-
-dans le produit
-
-1
-
-0 % 20 % 40 % 60 % 80 % 100 %
-
-Partie lue et influence toujours achat Partie lue et influence parfois achat
-
-Partie lue et influence jamais achat Partie non lue
-
-Non réponse
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-###### Figure 80. Proportions (% et borne supérieure de l’IC à 95 %) d’adultes de 18-79 ans lisant rarement, souvent ou toujours les étiquettes et influencés dans leur achat (parfois ou toujours) par cette lecture, selon le sexe
-
-38
-
-Informations relatives
-
-aux portions
-
-33
-
-Femmes Hommes
-
-Messages décrivant les effets bénéfiques pour la santé de l'aliment
-
-54
-
-46
-
-ou d'un nutriment
-
-62
-
-Messages nutritionnels revendiqués par le produit
-
-54
-
-65
-
-Contenu nutritionnel
-
-du produit
-
-48
-
-74
-
-Liste des ingédients
-
-dans le produit
-
-70
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^0]: 0 % 10 % 20 % 30 % 40 % 50 % 60 % 70 % 80 % 90 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 168 -->
 
@@ -7701,23 +5429,19 @@ Source : Afssa, Étude INCA 2, 2006-07.
 
 La lecture des étiquettes des produits consommés n’est pas une habitude chez les adolescents (Figure 81) contrairement à ce qui a été observé chez les adultes : seuls 20 % d’entre eux disent le faire toujours ou souvent ; 35 % ne le font jamais et 42 % rarement. Il n’y a pas de différences sur ce point entre les garçons et filles ni en fonction de l’âge.
 
-###### Figure 81. Fréquence (%) de lecture des étiquettes des aliments consommés, chez les adolescents de 11-17 ans (40)
+<!-- figure id=p168-f01 pages=168 -->
+- **Titre** : Figure 81. Fréquence (%) de lecture des étiquettes des aliments consommés, chez les adolescents de 11-17 ans (40)
 
-Ne sait pas
+|  |  |
+| --- | --- |
+| Toujours | 6 % |
+| Souvent | 14 % |
+| Rarement | 42 % |
+| Jamais | 35 % |
+| Ne sait pas | 3 % |
 
-Toujours 6 %
-
-3 %
-
-Souvent 14 %
-
-Jamais
-
-35 %
-
-Rarement 42 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 ## 9.3 Les risques liés aux comportements des consommateurs
 
@@ -7747,45 +5471,29 @@ Avant d’étudier le respect des recommandations portant sur la température de
 
 Parmi l’ensemble des ménages, 15 % ont déclaré qu’ils ne savaient pas quelle devrait être la température moyenne d’un réfrigérateur et 7,7 % des ménages n’ont pas répondu. Parmi les ménages ignorant la température moyenne se trouve une plus grande proportion de ménages dont le chef est âgé de 55-79 ans.
 
-###### Figure 82. Température moyenne estimée à laquelle devrait être un réfrigérateur (% et borne supérieure de l’IC à 95 %)
+<!-- figure id=p169-f01 pages=169 -->
+- **Titre** : Figure 82. Température moyenne estimée à laquelle devrait être un réfrigérateur (% et borne supérieure de l’IC à 95 %)
 
-45 %
+| Températures (°C) |  |
+| --- | --- |
+| 1 | 2,0 |
+| 2 | 6,2 |
+| 3 | 13,8 |
+| 4 | 36,2 |
+| 5 | 18,9 |
+| 6 | 13,2 |
+| 7 | 3,9 |
+| 8 | 2,8 |
+| 9 | 0,5 |
+| 10 | 1,6 |
+| 11 | 0,2 |
+| 12 | 0,3 |
+| 13 | 0,1 |
+| 14 | 0,1 |
+| 15 ou plus | 0,3 |
 
-36,2
-
-40 %
-
-35 %
-
-30 %
-
-25 %
-
-18,9
-
-20 %
-
-13,8
-
-13,2
-
-15 %
-
-10 %
-
-6,2
-
-3,9 2,8 0,5 1,6 0,2 0,3 0,1 0,1 0,3
-
-5 %
-
-2,0
-
-0 %
-
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 ou plus Températures (°C)
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Une échelle de température était proposée, allant de « moins de 0 °C » jusqu’à « 15 °C ou plus ». Parmi les ménages ayant indiqué une valeur, la température de 4 °C est celle qui est citée le plus souvent (36,2 % des réponses) (Figure 82), quels que soient la tranche d’âge et le niveau d’études du chef de famille.
 
@@ -7804,11 +5512,10 @@ La présence de thermomètre est davantage déclarée par les ménages les plus 
 <!-- tableau id=p170-t200 pages=170 -->
 - **Titre** : Tableau 78. Équipement en thermomètre (% et IC à 95 %) du réfrigérateur selon la tranche d’âge et le niveau d’études du chef de famille
 
-|  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
+|  | 18-34 ans › P<0,0001 | 35-54 ans › P<0,0001 | 55-79 ans › P<0,0001 | Primaire › P=ns | Collège › P=ns | Lycée › P=ns | Supérieur › P=ns | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | P<0,0001 |  |  | P=ns |  |  |  |  |
-| › N’a pas de thermomètre | 71,3 (67,0-75,6) | 72,3 (70,1-74,4) | 62,3 (58,8-65,9) | 69,7 (63,9-75,4) | 65,5 (62,6-68,5) | 70,8 (66,2-75,4) | 68,9 (66,1-71,8) | 68,1 (66,3-69,9) |
-| ›› A un thermomètre | 28,7 (24,4-33,0) | 27,7 (25,6-29,9) | 37,7 (34,1-41,2) | 30,3 (24,6-36,1) | 34,5 (31,5-37,4) | 29,2 (24,6-33,8) | 31,1 (28,2-33,9) | 31,9 (30,1-33,7) |
+| N’a pas de thermomètre | 71,3 (67,0-75,6) | 72,3 (70,1-74,4) | 62,3 (58,8-65,9) | 69,7 (63,9-75,4) | 65,5 (62,6-68,5) | 70,8 (66,2-75,4) | 68,9 (66,1-71,8) | 68,1 (66,3-69,9) |
+| A un thermomètre | 28,7 (24,4-33,0) | 27,7 (25,6-29,9) | 37,7 (34,1-41,2) | 30,3 (24,6-36,1) | 34,5 (31,5-37,4) | 29,2 (24,6-33,8) | 31,1 (28,2-33,9) | 31,9 (30,1-33,7) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -7819,82 +5526,31 @@ Il a été demandé aux ménages disposant d’un thermomètre de vérifier la t
 
 Comme pour la température moyenne estimée d’un réfrigérateur, la température mesurée le plus fréquemment dans les réfrigérateurs est de 4 °C, quels que soient la classe d’âge (Figure 83) et le niveau d’études du chef de ménage (Figure 84).
 
-###### Figure 83. Température du réfrigérateur mesurée par l’enquêté selon la classe d’âge du chef de famille (% et borne supérieure de l’IC à 95 %)
+<!-- figure id=p170-f01 pages=170 -->
+- **Titre** : Figure 83. Température du réfrigérateur mesurée par l’enquêté selon la classe d’âge du chef de famille (% et borne supérieure de l’IC à 95 %)
 
-40 %
-
-<!-- tableau id=p170-t468 pages=170 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  | 18 - 34 ans |  |
-|  |  |  |  |  |  |  |  |  |  | 35 - 54 ans |  |
-|  |  |  |  |  |  |  |  |  |  | 55 - 79 ans |  |
-| 1 | 2 | 3 | 4 | 5 | 6 7 Températures (°C) | 8 | 9 | 10 | 11 | 12 | 13 |
-<!-- /tableau -->
-
-35 %
-
-30 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
-[^25]: 25 %
-
-[^20]: 20 %
-
-[^15]: 15 %
-
-[^10]: 10 %
-
-[^5]: 5 %
-
-[^0]: 0 %
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 <!-- p. 171 -->
 
-###### Figure 84. Température du réfrigérateur mesurée par l’enquêté selon le niveau d’études du chef de famille (% et borne supérieure de l’IC à 95 %)
+<!-- figure id=p171-f01 pages=171 -->
+- **Titre** : Figure 84. Température du réfrigérateur mesurée par l’enquêté selon le niveau d’études du chef de famille (% et borne supérieure de l’IC à 95 %)
 
-40 %
-
-<!-- tableau id=p171-t124 pages=171 -->
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  | Primaire Collège |
-|  |  |  |  |  |  |  |  |  | Lycée Supérieur |
-| 1 | 2 | 3 | 4 | 5 6 7 Températures (°C) | 8 | 9 | 10 | 11 | 12 13 |
-<!-- /tableau -->
-
-35 %
-
-30 %
-
-25 %
-
-20 %
-
-15 %
-
-10 %
-
-5 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 En revanche, les températures mesurées les plus élevées sont davantage rencontrées chez les ménages dont le chef de famille appartient à la classe d’âge la plus élevée et a fait le moins d’études. À l’inverse, les températures mesurées les plus faibles sont davantage constatées chez les ménages dont le chef de famille est plus jeune (Tableau 79).
 
-###### Tableau 79. Respect des préconisations concernant la température du réfrigérateur (% et IC à 95 %)
-
 <!-- tableau id=p171-t437 pages=171 -->
-- **Titre** : selon la tranche d’âge et le niveau d’études du chef de famille
+- **Titre** : Tableau 79. Respect des préconisations concernant la température du réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille
 
 |  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | P<0,0001 |  |  | P=ns |  |  |  |  |
-| › Température mesurée inférieure ou égale à 4 °C | 71,9 (62,7–81,2) | 53,2 (48,2–58,2) | 47,7 (40,9–54,5) | 48,5 (36,8–60,1) | 56,0 (50,1–61,9) | 46,3 (36,6–56,1) | 54,2 (46,2–62,2) | 53,4 (49,2–57,6) |
-| ›› | P<0,05 |  |  | P<0,0001 |  |  |  |  |
-| ›› Température supérieure à 8 °C | 1,2 (0,0 - 2,5) | 4,4 (2,0- 6,9) | 6,1 (3,4–8,8 ) | 14,5 (6,9–22,2 ) | 4,4 (2,1–6,7 ) | 2,0 (0,6–3,4 ) | 2,1 (0,5–3,7 ) | 4,8 (3,2–6,5) |
+|  | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| Température mesurée inférieure ou égale à 4 °C | 71,9 (62,7–81,2) | 53,2 (48,2–58,2) | 47,7 (40,9–54,5) | 48,5 (36,8–60,1) | 56,0 (50,1–61,9) | 46,3 (36,6–56,1) | 54,2 (46,2–62,2) | 53,4 (49,2–57,6) |
+|  | P<0,05 | P<0,05 | P<0,05 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Température supérieure à 8 °C | 1,2 (0,0 - 2,5) | 4,4 (2,0- 6,9) | 6,1 (3,4–8,8 ) | 14,5 (6,9–22,2 ) | 4,4 (2,1–6,7 ) | 2,0 (0,6–3,4 ) | 2,1 (0,5–3,7 ) | 4,8 (3,2–6,5) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -7903,33 +5559,11 @@ Le différentiel de température (température mesurée – température estimé
 
 <!-- p. 172 -->
 
-###### Figure 85. Différence entre la température mesurée et la température estimée du réfrigérateur (% et borne supérieure de l’IC à 95 %) selon la classe d’âge du chef de famille
+<!-- figure id=p172-f01 pages=172 -->
+- **Titre** : Figure 85. Différence entre la température mesurée et la température estimée du réfrigérateur (% et borne supérieure de l’IC à 95 %) selon la classe d’âge du chef de famille
 
-70 %
-
-<!-- tableau id=p172-t124 pages=172 -->
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  | 18 - 34 ans |
-|  |  |  |  |  |  |  |  |  |  | 35 - 54 ans 55 - 79 ans |
-| - 7 | - 6 | - 5 | - 4 | - 3 | - 2 | - 1 0 1 Températures (°C) | 2 | 3 | 4 | 5 6 7 |
-<!-- /tableau -->
-
-60 %
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 Ce résultat peut sembler contradictoire avec l’augmentation, avec l’âge, du niveau d’équipement en thermomètre constaté précédemment. La tranche d’âge la plus élevée est la mieux équipée en thermomètre, mais c’est aussi celle où la différence entre la température estimée et la température mesurée est la plus forte. Ce résultat pourrait être expliqué par la possession, par les ménages les plus âgés, d’appareils anciens (donc ne disposant pas de thermomètre intégré) ayant nécessité l’achat d’un thermomètre, mais qui n’est pas utilisé dans la pratique pour ajuster le thermostat du réfrigérateur afin d’obtenir la température souhaitée.
 
@@ -7947,17 +5581,14 @@ Le rangement « pragmatique » diminue avec l’âge, au profit de modes de rang
 
 <!-- p. 173 -->
 
-###### Tableau 80. Habitudes de rangement des aliments crus dans le réfrigérateur (% et IC à 95 %)
-
 <!-- tableau id=p173-t108 pages=173 -->
-- **Titre** : selon la tranche d’âge et le niveau d’études du chef de famille
+- **Titre** : Tableau 80. Habitudes de rangement des aliments crus dans le réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille
 
-|  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
+|  | 18-34 ans › P<0,0001 | 35-54 ans › P<0,0001 | 55-79 ans › P<0,0001 | Primaire › P<0,01 | Collège › P<0,01 | Lycée › P<0,01 | Supérieur › P<0,01 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | P<0,0001 |  |  | P<0,01 |  |  |  |  |
-| › Plutôt au-dessus des aliments cuits | 13,6 (10,5–16,7) | 17,7 (15,9–19,5) | 21,0 (18,0–24,0) | 18,9 (13,8–24,0) | 20,6 (18,1–23,2) | 18,0 (13,9–22,0) | 14,4 (12,4–16,5) | 18,3 (16,9-19,7) |
-| ›› Plutôt au-dessous des aliments cuits | 26,1 (21,6–30,6) | 37,7 (35,2–40,2) | 43,7 (40,0–47,4) | 37,0 (31,2–42,9) | 38,4 (35,6–41,2) | 43,6 (37,7–49,5) | 35,5 (32,3–38,7) | 38,1 (36,1-40,1) |
-| ›› Là où il y a de la place | 60,3 (55,5–65,1) | 44,7 (42,0–47,2) | 35,3 (31,7–38,9) | 44,0 (38,0–50,0) | 41,0 (38,2–43,8) | 38,4 (33,3–43,5) | 50,0 (46,9–53,3) | 43,6 (41,7 - 45,5) |
+| Plutôt au-dessus des aliments cuits | 13,6 (10,5–16,7) | 17,7 (15,9–19,5) | 21,0 (18,0–24,0) | 18,9 (13,8–24,0) | 20,6 (18,1–23,2) | 18,0 (13,9–22,0) | 14,4 (12,4–16,5) | 18,3 (16,9-19,7) |
+| Plutôt au-dessous des aliments cuits | 26,1 (21,6–30,6) | 37,7 (35,2–40,2) | 43,7 (40,0–47,4) | 37,0 (31,2–42,9) | 38,4 (35,6–41,2) | 43,6 (37,7–49,5) | 35,5 (32,3–38,7) | 38,1 (36,1-40,1) |
+| Là où il y a de la place | 60,3 (55,5–65,1) | 44,7 (42,0–47,2) | 35,3 (31,7–38,9) | 44,0 (38,0–50,0) | 41,0 (38,2–43,8) | 38,4 (33,3–43,5) | 50,0 (46,9–53,3) | 43,6 (41,7 - 45,5) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -7974,17 +5605,14 @@ La protection systématique des restes est plus souvent déclarée par les ména
 
 À l’inverse, un défaut de protection des aliments entamés et des restes est déclaré par 10,4 % des foyers les plus jeunes. Ce défaut de protection diminue également avec le niveau d’étude du chef de famille, pour ne concerner que 5,5 % des foyers dont le chef de famille a fait des études supérieures (Tableau 81).
 
-###### Tableau 81. Habitudes de protection des aliments entamés et des restes dans le réfrigérateur (% et IC à 95 %)
-
 <!-- tableau id=p173-t506 pages=173 -->
-- **Titre** : selon la tranche d’âge et le niveau d’études du chef de famille
+- **Titre** : Tableau 81. Habitudes de protection des aliments entamés et des restes dans le réfrigérateur (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille
 
-|  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
+|  | 18-34 ans › P<0,0001 | 35-54 ans › P<0,0001 | 55-79 ans › P<0,0001 | Primaire › P=0,0001 | Collège › P=0,0001 | Lycée › P=0,0001 | Supérieur › P=0,0001 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | P<0,0001 |  |  | P=0,0001 |  |  |  |  |
-| › Toujours | 59,0 (54,1–63,9) | 64,1 (61,7–66,7) | 74,7 (71,4–78,0) | 73,7 (68,3–79,1) | 66,7 (63,7–69,7) | 69,8 (65,0–74,6) | 64,3 (61,1–67,4) | 67,6 (65,5–69,7) |
-| ›› Souvent | 30,6 (26,1–35,1) | 28,5 (26,2–30,8) | 18,9 (16,0–21,9) | 17,6 (13,1–22,0) | 24,6 (21,8–27,4) | 24,4 (20,2–28,6) | 30,2 (27,2–33,2) | 24,9 (23,1–26,8) |
-| ›› Rarement-jamais | 10,4 (7,3–13,5) | 7,4 (5,9–8,8) | 6,3 (4,5–8,2) | 8,7 (5,1–12,3) | 8,7 (6,8–10,7) | 5,8 (3,1–8,4) | 5,5 (4,3–6,8) | 7,5 (6,3–8,6) |
+| Toujours | 59,0 (54,1–63,9) | 64,1 (61,7–66,7) | 74,7 (71,4–78,0) | 73,7 (68,3–79,1) | 66,7 (63,7–69,7) | 69,8 (65,0–74,6) | 64,3 (61,1–67,4) | 67,6 (65,5–69,7) |
+| Souvent | 30,6 (26,1–35,1) | 28,5 (26,2–30,8) | 18,9 (16,0–21,9) | 17,6 (13,1–22,0) | 24,6 (21,8–27,4) | 24,4 (20,2–28,6) | 30,2 (27,2–33,2) | 24,9 (23,1–26,8) |
+| Rarement-jamais | 10,4 (7,3–13,5) | 7,4 (5,9–8,8) | 6,3 (4,5–8,2) | 8,7 (5,1–12,3) | 8,7 (6,8–10,7) | 5,8 (3,1–8,4) | 5,5 (4,3–6,8) | 7,5 (6,3–8,6) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8011,37 +5639,11 @@ La possibilité de consommation après l’expiration de la LC concerne au moins
 
 L’absence d’attention à la LC (elle n’est pas regardée) ne concerne qu’un faible nombre de ménages (moins de 5 %) et un nombre limité de produits, essentiellement pour les œufs, les fromages et les crèmes desserts (Figure 86).
 
-<!-- tableau id=p174-t516 pages=174 -->
+<!-- figure id=p174-f01 pages=174 -->
 - **Titre** : Figure 86. Délai maximum de consommation de certains aliments pré-emballés (%)
 
-|  |  |
-| --- | --- |
-| œufs | jambon saumon fromage plats yaourts lait frais crème viande plats fumé cuisinés dessert cuisinés sous vide |
-
 - **Source** : Afssa, Étude INCA 2, 2006-07.
-<!-- /tableau -->
-
-[^100]: 100 % Pas de réponse N’en achète jamais Ne regarde pas la date limite 1 semaine ou plus après date limite 4 à 6 jours après date limite 1 à 3 jours après date limite Le jour de la date limite Avant date limite
-
-[^90]: 90 %
-
-[^80]: 80 %
-
-[^70]: 70 %
-
-[^60]: 60 %
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
+<!-- /figure -->
 
 <!-- p. 175 -->
 
@@ -8051,33 +5653,31 @@ La possibilité de consommation après LC des plats cuisinés, des yaourts et de
 
 Pour l’ensemble des denrées citées, la possibilité de consommation après LC augmente de manière progressive avec le niveau d’études du chef de famille (Tableau 82).
 
-###### Tableau 82. Consommation après la limite de consommation (LC) de certains aliments (% et IC à 95 %)
-
 <!-- tableau id=p175-t247 pages=175 -->
-- **Titre** : selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs)
+- **Titre** : Tableau 82. Consommation après la limite de consommation (LC) de certains aliments (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs)
 
-| Consommation après LC | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur Ensemble |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Œufs |  | P<0,01 |  |  | P=ns |  | 19,5 (17,9–21,0) |
-| › | 15,3 (11,3–19,3) | 18,0 (16,0–20,0) | 23,1 (20,2–25,9) | 19,5 (14,4–24,5) | 19,4 (16,9–21,9) | 18,7 (14,5–22,8) | 20,3 (17,5–23,1) |
-| ›› Jambon sous plastique |  | P=ns |  |  | P<0,05 |  | 13,6 (12,3–15,0) |
-| › | 15,3 (11,1–19,6) | 13,3 (11,5–15,2) | 13, 1 (10,6–15,6) | 10,0 (5,7–14,3) | 12,7 (10,5–14,9) | 11,3 (7,7–14,9) | 17,1 (14,1–20,0) |
-| ›› Saumon fumé |  | P=ns |  |  | P<0,01 |  | 8,1 (6,9–9,2) |
-| › | 8,6 (5,2–12,0) | 7,4 (5,9–8,9) | 8,7 (6,7–10,6) | 5,1 (2,2–8,0) | 6,8 (5,1–8,5) | 7,8 (4,7–10,9) | 11,1 (8,8–13,4) |
-| ›› Fromage pré-emballé |  | P=ns |  |  | P<0,0001 |  | 34,9 (32,8–37,0) |
-| › | 37,7 (32,2–43,2) | 32,9 (30,4–35,4) | 35,8 (32,2–39,4) | 23,3 (17,1–29,4) | 33,7 (30,5–36,8) | 33,4 (28,3–38,5) | 43,7 (40,2–47,2) |
-| ›› Plats cuisinés |  | P<0,01 |  |  | P<0,01 |  | 9,3 (8,0–10,7) |
-| › | 14,0 (10,1–17,9) | 9,5 (7,9–11,1) | 6,6 (4,1–9,0) | 3,4 (1,0–5,8) | 9,6 (7,3–11,8) | 8,3 (4,8–11,9) | 11,7 (9,3–14,1) |
-| ›› Yaourts |  | P<0,0001 |  |  | P<0,0001 |  | 45,1 (43,1–47,2) |
-| › | 52,3 (47,3–57,3) | 48,0 (45,4–50,6) | 39,2 (35,6–42,8) | 30,3 (24,4–36,1) | 42,8 (39,6–46,0) | 47,5 (41,8–53,2) | 55,2 (51,9–58,6) |
-| ›› Lait frais |  | P=ns |  |  | P=ns |  | 8,3 (6,9–9,7) |
-| › | 7,8 (4,7–10,8) | 8,2 (6,4–10,0) | 8,8 (6,5–11,2) | 6,0 (2,2–9,7) | 8,6 (6,5–10,7) | 7,1 (3,6–10,7) | 9,4 (7,1–11,7) |
-| ›› Crèmes dessert |  | P<0,0001 |  |  | P<0,0001 |  | 28,7 (26,8–30,6) |
-| › | 37,0 (32,0–42,0) | 30,0 (27,5–32,4) | 23,2 (19,6–26,8) | 18,6 (13,6–23,6) | 26,7 (23,8–29,6) | 29,1 (24,3–34,0) | 36,6 (33,1–40,2) |
-| ›› Viande pré-emballée |  | P=ns |  |  | P=ns |  | 4,9 (3,9–5,8) |
-| › | 6,5 (3,8–9,1) | 4,6 (3,4–5,8) | 4,4 (2,8–6,0) | 2,4 (0,6–4,3) | 4,6 (3,2–6,1) | 5,3 (2,7–7,8) | 5,9 (4,3–7,4) |
-| ›› Plats cuisinés sous vide |  | P=ns |  |  | P=ns |  | 10,8 (9,4–12,3) |
-| › | 12,9 (8,8–16,9) | 9,4 (7,8–11,1) | 11,6 (8,4–14,7) | 7,0 (3,0–11,1) | 9,5 (7,2–11,8) | 12,8 (8,6–17,0) | 13,2 (10,1–16,3) |
+| Consommation après LC | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Œufs | P<0,01 | P<0,01 | P<0,01 | P=ns | P=ns | P=ns | P=ns | 19,5 (17,9–21,0) |
+| Œufs | 15,3 (11,3–19,3) | 18,0 (16,0–20,0) | 23,1 (20,2–25,9) | 19,5 (14,4–24,5) | 19,4 (16,9–21,9) | 18,7 (14,5–22,8) | 20,3 (17,5–23,1) | 19,5 (17,9–21,0) |
+| Jambon sous plastique | P=ns | P=ns | P=ns | P<0,05 | P<0,05 | P<0,05 | P<0,05 | 13,6 (12,3–15,0) |
+| Jambon sous plastique | 15,3 (11,1–19,6) | 13,3 (11,5–15,2) | 13, 1 (10,6–15,6) | 10,0 (5,7–14,3) | 12,7 (10,5–14,9) | 11,3 (7,7–14,9) | 17,1 (14,1–20,0) | 13,6 (12,3–15,0) |
+| Saumon fumé | P=ns | P=ns | P=ns | P<0,01 | P<0,01 | P<0,01 | P<0,01 | 8,1 (6,9–9,2) |
+| Saumon fumé | 8,6 (5,2–12,0) | 7,4 (5,9–8,9) | 8,7 (6,7–10,6) | 5,1 (2,2–8,0) | 6,8 (5,1–8,5) | 7,8 (4,7–10,9) | 11,1 (8,8–13,4) | 8,1 (6,9–9,2) |
+| Fromage pré- emballé | P=ns | P=ns | P=ns | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | 34,9 (32,8–37,0) |
+| Fromage pré- emballé | 37,7 (32,2–43,2) | 32,9 (30,4–35,4) | 35,8 (32,2–39,4) | 23,3 (17,1–29,4) | 33,7 (30,5–36,8) | 33,4 (28,3–38,5) | 43,7 (40,2–47,2) | 34,9 (32,8–37,0) |
+| Plats cuisinés | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | 9,3 (8,0–10,7) |
+| Plats cuisinés | 14,0 (10,1–17,9) | 9,5 (7,9–11,1) | 6,6 (4,1–9,0) | 3,4 (1,0–5,8) | 9,6 (7,3–11,8) | 8,3 (4,8–11,9) | 11,7 (9,3–14,1) | 9,3 (8,0–10,7) |
+| Yaourts | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | 45,1 (43,1–47,2) |
+| Yaourts | 52,3 (47,3–57,3) | 48,0 (45,4–50,6) | 39,2 (35,6–42,8) | 30,3 (24,4–36,1) | 42,8 (39,6–46,0) | 47,5 (41,8–53,2) | 55,2 (51,9–58,6) | 45,1 (43,1–47,2) |
+| Lait frais | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | 8,3 (6,9–9,7) |
+| Lait frais | 7,8 (4,7–10,8) | 8,2 (6,4–10,0) | 8,8 (6,5–11,2) | 6,0 (2,2–9,7) | 8,6 (6,5–10,7) | 7,1 (3,6–10,7) | 9,4 (7,1–11,7) | 8,3 (6,9–9,7) |
+| Crèmes dessert | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | 28,7 (26,8–30,6) |
+| Crèmes dessert | 37,0 (32,0–42,0) | 30,0 (27,5–32,4) | 23,2 (19,6–26,8) | 18,6 (13,6–23,6) | 26,7 (23,8–29,6) | 29,1 (24,3–34,0) | 36,6 (33,1–40,2) | 28,7 (26,8–30,6) |
+| Viande pré- emballée | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | 4,9 (3,9–5,8) |
+| Viande pré- emballée | 6,5 (3,8–9,1) | 4,6 (3,4–5,8) | 4,4 (2,8–6,0) | 2,4 (0,6–4,3) | 4,6 (3,2–6,1) | 5,3 (2,7–7,8) | 5,9 (4,3–7,4) | 4,9 (3,9–5,8) |
+| Plats cuisinés sous vide | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | 10,8 (9,4–12,3) |
+| Plats cuisinés sous vide | 12,9 (8,8–16,9) | 9,4 (7,8–11,1) | 11,6 (8,4–14,7) | 7,0 (3,0–11,1) | 9,5 (7,2–11,8) | 12,8 (8,6–17,0) | 13,2 (10,1–16,3) | 10,8 (9,4–12,3) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8096,39 +5696,13 @@ Quel que soit l’aliment (hormis pour le fromage à la coupe), la consommation 
 
 La possibilité de consommation entre quatre et sept jours après achat des entrées froides, du jambon et des autres charcuteries est déclarée par 15 à 30 % des ménages qui en consomment, ce qui est préoccupant, en raison des risques accrus de multiplication microbienne pendant la conservation prolongée et de l’absence de traitement assainissant avant consommation.
 
-###### Figure 87. Délai maximum de conservation après achat de certains aliments non pré-emballés (%)
+<!-- figure id=p176-f01 pages=176 -->
+- **Titre** : Figure 87. Délai maximum de conservation après achat de certains aliments non pré-emballés (%)
 
-100 % Pas de réponse N’en achète pas Ne sait pas Plus d’une semaine 4 - 7 jours 2 - 3  jours 1 jour
-
-<!-- tableau id=p176-t450 pages=176 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| jambon | autre plats cuisinés charcuterie à réchauffer | entrées froides | fromage | viande |
-<!-- /tableau -->
-
-90 %
-
-80 %
-
-70 %
-
-Source : Afssa, Étude INCA 2 (2006-07)
+- **Source** : Afssa, Étude INCA 2 (2006-07)
+<!-- /figure -->
 
 La consommation prolongée des denrées non pré-emballées diminue avec l’âge du chef de famille, quelle que soit la denrée. À l’inverse, elle augmente avec le niveau d’études du chef de famille pour le jambon et les autres charcuteries « à la coupe », le fromage « à la coupe » et la viande.
-
-[^60]: 60 %
-
-[^50]: 50 %
-
-[^40]: 40 %
-
-[^30]: 30 %
-
-[^20]: 20 %
-
-[^10]: 10 %
-
-[^0]: 0 %
 
 <!-- p. 177 -->
 
@@ -8137,18 +5711,18 @@ La consommation prolongée des denrées non pré-emballées diminue avec l’âg
 
 |  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Jambon à la coupe | P<0,0001 |  |  | P<0,0001 |  |  |  |  |
-| › | 25,9 (19,7–32,0) | 13,3 (11,4–15,3) | 10,0 (8,0–12,0) | 7,5 (4,2–10,8) | 11,7 (9,4–13,9) | 14,0 (10,6–17,3) | 20,3 (16,8–23,8) | 13,6 (12,0–15,2) |
-| ›› Autre charcuterie | P<0,0001 |  |  | P<0,0001 |  |  |  |  |
-| ›› | 38,3 (31,9–44,6) | 26,7 (24,3–29,2) | 18,1 (15,0–21,2) | 16,6 (11,2–22,0) | 23,6 (20,7–26,6) | 21,5 (16,8–26,2) | 33,7 (29,8–37,6) | 24,9 (22,8–27,0) |
-| ››› Plat cuisiné à réchauffer | P=ns |  |  | P=ns |  |  |  |  |
-| ›› | 11,4 (6,7–16,1) | 7,9 (5,9–9,8) | 6,5 (4,1–8,9) | 7,6 (3,2–12,0) | 7,6 (4,9 - 10,2) | 6,6 (3,1–10,1) | 9,7 (7,0–12,4) | 8,0 (6,4–9,6) |
-| ››› Entrées froides | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ›› | 30,0 (23,9–36,2) | 18,4 (16,5–20,3) | 13,1 (10,4–15,7) | 13,8 (9,0–18,6) | 19,3 (16,5–22,0) | 19,9 (14,9–25,0) | 18,8 (15,6–22,1) | 18,6 (16,9–20,3) |
-| ››› Fromage | P=ns |  |  | P<0,0001 |  |  |  |  |
-| ›› | 78,8 (74,5–83,2) | 76,6 (74,5–79,0) | 73,5 (70,2–76,8) | 65,8 (59,5–71,9) | 72,0 (69,1–75,0) | 75,3 (70,3–80,3) | 84,8 (82,5–87,1) | 75,5 (73,5–77,4) |
-| ››› Viande | P<0,0001 |  |  | P<0,01 |  |  |  |  |
-| ›› | 14,2 (10,4–18,1) | 7,4 (5,8–9,1) | 5,1 (3,8–6,6) | 4,2 (2,0–6,5) | 6,7 (4,9–8,4) | 6,5 (3,8–9,2) | 10,7 (8,4–13,0) | 7,6 (6,4–8,8) |
+| Jambon à la coupe | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Jambon à la coupe | 25,9 (19,7–32,0) | 13,3 (11,4–15,3) | 10,0 (8,0–12,0) | 7,5 (4,2–10,8) | 11,7 (9,4–13,9) | 14,0 (10,6–17,3) | 20,3 (16,8–23,8) | 13,6 (12,0–15,2) |
+| Autre charcuterie | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Autre charcuterie | 38,3 (31,9–44,6) | 26,7 (24,3–29,2) | 18,1 (15,0–21,2) | 16,6 (11,2–22,0) | 23,6 (20,7–26,6) | 21,5 (16,8–26,2) | 33,7 (29,8–37,6) | 24,9 (22,8–27,0) |
+| Plat cuisiné à réchauffer | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns |  |
+| Plat cuisiné à réchauffer | 11,4 (6,7–16,1) | 7,9 (5,9–9,8) | 6,5 (4,1–8,9) | 7,6 (3,2–12,0) | 7,6 (4,9 - 10,2) | 6,6 (3,1–10,1) | 9,7 (7,0–12,4) | 8,0 (6,4–9,6) |
+| Entrées froides | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| Entrées froides | 30,0 (23,9–36,2) | 18,4 (16,5–20,3) | 13,1 (10,4–15,7) | 13,8 (9,0–18,6) | 19,3 (16,5–22,0) | 19,9 (14,9–25,0) | 18,8 (15,6–22,1) | 18,6 (16,9–20,3) |
+| Fromage | P=ns | P=ns | P=ns | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Fromage | 78,8 (74,5–83,2) | 76,6 (74,5–79,0) | 73,5 (70,2–76,8) | 65,8 (59,5–71,9) | 72,0 (69,1–75,0) | 75,3 (70,3–80,3) | 84,8 (82,5–87,1) | 75,5 (73,5–77,4) |
+| Viande | P<0,0001 | P<0,0001 | P<0,0001 | P<0,01 | P<0,01 | P<0,01 | P<0,01 |  |
+| Viande | 14,2 (10,4–18,1) | 7,4 (5,8–9,1) | 5,1 (3,8–6,6) | 4,2 (2,0–6,5) | 6,7 (4,9–8,4) | 6,5 (3,8–9,2) | 10,7 (8,4–13,0) | 7,6 (6,4–8,8) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8172,26 +5746,26 @@ Une tendance à l’augmentation du nombre de services en fonction du niveau d�
 
 |  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rillettes en pot | P<0,0001 |  |  | P=ns |  |  |  |  |
+| Rillettes en pot | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
 | › En un seul repas | 6,1 (3,2–9,0) | 3,6 (2,3–4,9) | 4,1 (2,2–6,1) | 6,8 (2,4–11,1) | 4,2 (2,7–5,9) | 2,6 (1,1–4,3) | 3,8 (2,1–5,5) | 4,2 (3,2–5,2) |
-| ›› En 2 repas | 12,4 (8,4–16,4) | 22,9 (19,9–25,9) | 29,5 (25,1–33,9) | 26,5 (19,5–33,4) | 24,2 (21,1–27,4) | 24,9 (19,2–30,6) | 21,6 (17,7–25,6) | 23,8 (21,5–26,1) |
-| ›› En plus de 2 repas | 81,4 (76,8–86,1) | 73,5 (70,3–76,7) | 66,4 (61,9–70,9) | 66,8 (59,2–74,3) | 71,5 (68,0–74,9) | 72,4 (66,7–78,1) | 74,6 (70,1–79,0) | 72,0 (69,5–74,5) |
-| ››› Pâté pré-emballé | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ››› En un seul repas | 4,4 (2,3–6,5) | 7,4 (5,7–9,1) | 9,3 (6,2–12,5) | 9,6 (4,2–15,0) | 7,9 (6,0–10,0) | 4,8 (2,4–7,3) | 6,9 (4,6–9,2) | 7,4 (6,0–8,8) |
-| ››› En 2 repas | 21,0 (16,8–25,2) | 36,8 (33,7–39,9) | 38,0 (33,2–42,8) | 31,4 (23,1–39,6) | 36,2 (32,6–39,9) | 34,9 (28,4–41,3) | 31,9 (26,9–35,2) | 33,8 (31,4–36,3) |
-| ›› En plus de 2 repas | 74,6 (70,1–79,0) | 55,8 (52,5–59,1) | 52,7 (47,9–57,5) | 59,1 (50,6–67,5) | 55,8 (52,3–59,4) | 60,3 (53,8–66,8) | 62,0 (57,7–66,4) | 58,8 (56,2–61,3) |
-| ››› Jambon pré-emballé | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ››› En un seul repas | 10,9 (7,7–14,2) | 24,0 (21,6–26,5) | 22,6 (19,1–26,0) | 21,0 (15,3–26,6) | 23,2 (20,4–26,0) | 20,0 (15,0–25,0) | 19,1 (16,1–22,0) | 21,2 (19,3–23,1) |
-| ››› En 2 repas | 44,2 (38,5– 50,0) | 46,1 (43,8 - 48,5) | 49,1 (44,6–53,6) | 47,0 (40,0–54,0) | 47,0 (44,0 - 50,1) | 44,4 (38,4–50,3) | 48,5 (45,0–52,0) | 46,8 (44,5–49,2) |
-| ›› En plus de 2 repas | 44,8 (39,1–50,5) | 29,8 (27,4–32,3) | 28,3 (24,5–32,1) | 32,0 (25,6–38,5) | 29,8 (26,6–33,0) | 35,7 (30,1–41,2) | 32,5 (28,8–36,2) | 32,0 (29,7- 34,2) |
-| ››› Saumon fumé | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ››› En un seul repas | 35,4 (30,0–40,8) | 48,4 (45,7–51,0) | 40,3 (36,1–44,4) | 40,0 (32,5–47,4) | 42,7 (39,0–46,4) | 44,1 (37,8–50,3) | 44,0 (40,7–47,3) | 43,2 (40,8–45,5) |
-| ››› En 2 repas | 37,1 (31,5–42,6) | 36,0 (33,6–38,4) | 42,5 (38,4–46,6) | 41,4 (34,0–48,7) | 38,5 (34,9–42,0) | 36,2 (30,6–41,8) | 39,6 (35,9–43,3) | 38,7 (36,4–40,9) |
-| ›› En plus de 2 repas | 27,5 (22,1–33,0) | 15,7 (13,6–17,7) | 17,2 (14,3–20,1) | 18,7 (13,3–24,1) | 18,9 (15,9–21,9) | 19,7 (15,0–24,4) | 16,4 (13,5–19,3) | 18,2 (16,2–20,1) |
-| ››› Saucisses en sachet | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ››› En un seul repas | 19,9 (15,3–24,5) | 36,2 (33,3–39,1) | 34,5 (29,9–39,1) | 30,1 (23,0–37,1) | 31,7 (28,1–35,4) | 27,4 (22,2–32,6) | 36,3 (32,1–40,5) | 32,5 (30,2–34,9) |
-| ››› En 2 repas | 31,6 (26,0–37,2) | 32,2 (29,7–34,7) | 38,9 (33,8–44,0) | 38,8 (29,9–47,6) | 34,8 (30,9–38,6) | 31,7 (26,2–37,1) | 34,5 (30,3–38,6) | 34,4 (31,9–36,8) |
-| ›› En plus de 2 repas | 48,5 (42,2–54,8) | 31,6 (28,9–34,3) | 26,6 (22,2–31,0) | 31,2 (23,8–38,6) | 33,5 (29,7–37,3) | 40,9 (34,5–47,3) | 29,2 (24,8–33,7) | 33,1 (30,5–35,6) |
+| › En 2 repas | 12,4 (8,4–16,4) | 22,9 (19,9–25,9) | 29,5 (25,1–33,9) | 26,5 (19,5–33,4) | 24,2 (21,1–27,4) | 24,9 (19,2–30,6) | 21,6 (17,7–25,6) | 23,8 (21,5–26,1) |
+| › En plus de 2 repas | 81,4 (76,8–86,1) | 73,5 (70,3–76,7) | 66,4 (61,9–70,9) | 66,8 (59,2–74,3) | 71,5 (68,0–74,9) | 72,4 (66,7–78,1) | 74,6 (70,1–79,0) | 72,0 (69,5–74,5) |
+| Pâté pré-emballé | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › En un seul repas | 4,4 (2,3–6,5) | 7,4 (5,7–9,1) | 9,3 (6,2–12,5) | 9,6 (4,2–15,0) | 7,9 (6,0–10,0) | 4,8 (2,4–7,3) | 6,9 (4,6–9,2) | 7,4 (6,0–8,8) |
+| › En 2 repas | 21,0 (16,8–25,2) | 36,8 (33,7–39,9) | 38,0 (33,2–42,8) | 31,4 (23,1–39,6) | 36,2 (32,6–39,9) | 34,9 (28,4–41,3) | 31,9 (26,9–35,2) | 33,8 (31,4–36,3) |
+| › En plus de 2 repas | 74,6 (70,1–79,0) | 55,8 (52,5–59,1) | 52,7 (47,9–57,5) | 59,1 (50,6–67,5) | 55,8 (52,3–59,4) | 60,3 (53,8–66,8) | 62,0 (57,7–66,4) | 58,8 (56,2–61,3) |
+| Jambon pré-emballé | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › En un seul repas | 10,9 (7,7–14,2) | 24,0 (21,6–26,5) | 22,6 (19,1–26,0) | 21,0 (15,3–26,6) | 23,2 (20,4–26,0) | 20,0 (15,0–25,0) | 19,1 (16,1–22,0) | 21,2 (19,3–23,1) |
+| › En 2 repas | 44,2 (38,5– 50,0) | 46,1 (43,8 - 48,5) | 49,1 (44,6–53,6) | 47,0 (40,0–54,0) | 47,0 (44,0 - 50,1) | 44,4 (38,4–50,3) | 48,5 (45,0–52,0) | 46,8 (44,5–49,2) |
+| › En plus de 2 repas | 44,8 (39,1–50,5) | 29,8 (27,4–32,3) | 28,3 (24,5–32,1) | 32,0 (25,6–38,5) | 29,8 (26,6–33,0) | 35,7 (30,1–41,2) | 32,5 (28,8–36,2) | 32,0 (29,7- 34,2) |
+| Saumon fumé | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › En un seul repas | 35,4 (30,0–40,8) | 48,4 (45,7–51,0) | 40,3 (36,1–44,4) | 40,0 (32,5–47,4) | 42,7 (39,0–46,4) | 44,1 (37,8–50,3) | 44,0 (40,7–47,3) | 43,2 (40,8–45,5) |
+| › En 2 repas | 37,1 (31,5–42,6) | 36,0 (33,6–38,4) | 42,5 (38,4–46,6) | 41,4 (34,0–48,7) | 38,5 (34,9–42,0) | 36,2 (30,6–41,8) | 39,6 (35,9–43,3) | 38,7 (36,4–40,9) |
+| › En plus de 2 repas | 27,5 (22,1–33,0) | 15,7 (13,6–17,7) | 17,2 (14,3–20,1) | 18,7 (13,3–24,1) | 18,9 (15,9–21,9) | 19,7 (15,0–24,4) | 16,4 (13,5–19,3) | 18,2 (16,2–20,1) |
+| Saucisses en sachet | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › En un seul repas | 19,9 (15,3–24,5) | 36,2 (33,3–39,1) | 34,5 (29,9–39,1) | 30,1 (23,0–37,1) | 31,7 (28,1–35,4) | 27,4 (22,2–32,6) | 36,3 (32,1–40,5) | 32,5 (30,2–34,9) |
+| › En 2 repas | 31,6 (26,0–37,2) | 32,2 (29,7–34,7) | 38,9 (33,8–44,0) | 38,8 (29,9–47,6) | 34,8 (30,9–38,6) | 31,7 (26,2–37,1) | 34,5 (30,3–38,6) | 34,4 (31,9–36,8) |
+| › En plus de 2 repas | 48,5 (42,2–54,8) | 31,6 (28,9–34,3) | 26,6 (22,2–31,0) | 31,2 (23,8–38,6) | 33,5 (29,7–37,3) | 40,9 (34,5–47,3) | 29,2 (24,8–33,7) | 33,1 (30,5–35,6) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8211,11 +5785,10 @@ Parmi les ménages qui déclarent consommer les plats « maison » de manière d
 <!-- tableau id=p179-t305 pages=179 -->
 - **Titre** : Tableau 85. Consommation différée des plats de fabrication « maison » (% et IC à 95 %) selon la tranche d’âge et le niveau d’études du chef de famille (seuls consommateurs)
 
-|  | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
+|  | 18-34 ans › p = ns | 35-54 ans › p = ns | 55-79 ans › p = ns | Primaire › p = ns | Collège › P<0,0001 | Lycée › P<0,0001 | Supérieur › P<0,0001 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | p = ns |  |  |  | P<0,0001 |  |  |  |
-| › Au plus tard le lendemain | 55,6 (50,7–60,5) | 58,5 (55,9–61,1) | 57,8 (54,3–61,4) | 71,1 (65,0–77,2) | 63,9 (60,7–67,1) | 57,7 (52,1–63,2) | 41,8 (38,0–45,6) | 57,8 (55,5–60,1) |
-| ›› Deux jours et plus après préparation | 44,4 (39,5–49,3) | 41,5 (38,9–44,1) | 42,2 (38,6–45,7) | 28,9 (22,8–35,0) | 36,1 (32,9–39,3) | 42,3 (36,8–47,9) | 58,2 (54,4–62,0) | 42,2 (39,9–44,5) |
+| Au plus tard le lendemain | 55,6 (50,7–60,5) | 58,5 (55,9–61,1) | 57,8 (54,3–61,4) | 71,1 (65,0–77,2) | 63,9 (60,7–67,1) | 57,7 (52,1–63,2) | 41,8 (38,0–45,6) | 57,8 (55,5–60,1) |
+| Deux jours et plus après préparation | 44,4 (39,5–49,3) | 41,5 (38,9–44,1) | 42,2 (38,6–45,7) | 28,9 (22,8–35,0) | 36,1 (32,9–39,3) | 42,3 (36,8–47,9) | 58,2 (54,4–62,0) | 42,2 (39,9–44,5) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8236,37 +5809,11 @@ Les consommations de viande de porc et de volaille crues restent plus limitées,
 
 <!-- p. 180 -->
 
-###### Figure 88. Consommation de denrées en absence de cuisson (%) chez les adultes de 18-79 ans (n= 2 617)
+<!-- figure id=p180-f01 pages=180 -->
+- **Titre** : Figure 88. Consommation de denrées en absence de cuisson (%) chez les adultes de 18-79 ans (n= 2 617)
 
-100 % Pas de réponse Ne sait pas Jamais consommé cru ou cuit Jamais consommé cru < 1 fois par mois 1 à 3 fois/mois 1 plusieurs fois/semaine
-
-<!-- tableau id=p180-t114 pages=180 -->
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| lardons | saucisses | viande de bœuf | viande de cheval | viande de porc | viande de volaille | poisson œufs ou préparations |
-<!-- /tableau -->
-
-90 %
-
-80 %
-
-70 %
-
-60 %
-
-50 %
-
-40 %
-
-30 %
-
-20 %
-
-10 %
-
-0 %
-
-Source : Afssa, Étude INCA 2, 2006-07.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /figure -->
 
 La consommation des aliments sans cuisson reste hétérogène au sein de la population, comme le montrent les résultats détaillés dans le tableau 85.
 
@@ -8287,22 +5834,22 @@ La consommation d’œufs crus ou de préparations en contenant (mousses au choc
 
 | Aliments consommés crus | Hommes | Femmes | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lardons N= 382 | P=0,05 |  | P<0,01 |  |  | P<0,01 |  |  |  |  |
-| › | 15,9 (13,6–18,3) | 12,8 (10,9–14,8) | 16,5 (13,6–19,5) | 15,6 (13,3–17,9) | 10,7 (8,2–13,2) | 9,9 (5,2–12,9) | 14,9 (12,6–17,2) | 18,5 (14,4–22,5) | 12,9 (10,3–15,6) | 14,3 (12,8–15,8) |
-| ›› Saucisses N= 453 | P<0,05 |  | P<0,0001 |  |  | P<0,0001 |  |  |  |  |
-| ›› | 18,9 (16,0–21,7) | 15,3 (13,2–17,4) | 23,7 (20,0–27,4) | 19,0 (16,1–21,9) | 8,4 (6,0–10,8) | 9,4 (5,8–13,0) | 20,6 (17,5–23,6) | 21,6 (17,1–26,1) | 12,6 (9,7–15,6) | 17,0 (15,2–18,9) |
-| ››› Viande de bœuf N= 629 | P<0,0001 |  | P<0,0001 |  |  | P<0,0001 |  |  |  |  |
-| ›› | 28,1 (24,9–31,2) | 19,7 (17,4–22,0) | 26,3 (22,4–30,1) | 26,8 (23,9–29,6) | 17,8 (14,9–20,8) | 10,9 (7,3–14,6) | 21,6 (18,8–24,4) | 20,2 (16,3–24,2) | 34,8 (31,1–38,5) | 23,8 (21,8–25,8) |
-| ››› Viande de cheval N= 246 | P<0,0001 |  | P=ns |  |  | P=ns |  |  |  |  |
-| ›› | 12,3 (10,2–14,3) | 6,1 (4,9–7,4) | 10,3 (7,7–13,0) | 8,4 (6,7–10,1) | 8,8 (6,9–10,7) | 5,9 (3,0–8,7) | 10,3 (8,2–12,4) | 8,7 (5,7–11,7) | 9,3 (7,1–11,5) | 9,1 (7,8–10,4) |
-| ››› Viande de porc N= 95 | P=ns |  | P<0,01 |  |  | P=ns |  |  |  |  |
-| ›› | 4,2 (2,7–5,6) | 2,6 (1,6–3,6) | 5,7 (3,6–7,7) | 2,7 (1,6–3,7) | 1,9 (0,9–2,9) | 1,3 (0,2–2,4) | 3,4 (2,0–4,9) | 4,3 (2,4–6,2) | 3,5 (2,0–5,0) | 3,3 (2,5–4,2) |
-| ››› Viande de volaille N= 63 | P=ns |  | P<0,0001 |  |  | P=ns |  |  |  |  |
-| ›› | 2,6 (1,5–3,6) | 1,7 (1,0–2,4) | 5,0 (3,2–6,9) | 1,2 (0,6–1,9) | 0,4 (0,1–0,8) | 0,4 (0,0–1,0) | 2,4 (1,3–3,5) | 3,0 (1,2–4,8) | 1,9 (0,8–3,0) | 2,1 (1,5–2,8) |
-| ››› Poisson (sushi…) N= 391 | P=ns |  | P<0,0001 |  |  | P<0,0001 |  |  |  |  |
-| ›› | 15,4 (13,1–17,6) | 14,0 (12,1–15,9) | 20,2 (16,4–24,0) | 14,7 (12,7–16,7) | 9,3 (7,5–11,2) | 3,6 (1,7–5,4) | 9,1 (7,5–10,8) | 16,3 (12,3–20,3) | 25,9 (22,7–29,0) | 14,7 (13,1–16,2) |
-| ››› Œufs N= 1 700 | P<0,05 |  | P<0,0001 |  |  | P<0,001 |  |  |  |  |
-| ›› | 62,4 (58,9–65,8) | 66,9 (64,2–69,6) | 70,4 (66,2–74,7) | 65,9 (63,0–68,8) | 57,8 (53,8–61,7) | 54,6 (48,8–60,5) | 64,4 (61,1–67,7) | 66,6 (61,6–71,7) | 68,1 (64,8– 71,4) | 64,7 (62,5–66,9) |
+| Lardons N= 382 | P=0,05 | P=0,05 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 | P<0,01 |  |
+| Lardons N= 382 | 15,9 (13,6–18,3) | 12,8 (10,9–14,8) | 16,5 (13,6–19,5) | 15,6 (13,3–17,9) | 10,7 (8,2–13,2) | 9,9 (5,2–12,9) | 14,9 (12,6–17,2) | 18,5 (14,4–22,5) | 12,9 (10,3–15,6) | 14,3 (12,8–15,8) |
+| Saucisses N= 453 | P<0,05 | P<0,05 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Saucisses N= 453 | 18,9 (16,0–21,7) | 15,3 (13,2–17,4) | 23,7 (20,0–27,4) | 19,0 (16,1–21,9) | 8,4 (6,0–10,8) | 9,4 (5,8–13,0) | 20,6 (17,5–23,6) | 21,6 (17,1–26,1) | 12,6 (9,7–15,6) | 17,0 (15,2–18,9) |
+| Viande de bœuf N= 629 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Viande de bœuf N= 629 | 28,1 (24,9–31,2) | 19,7 (17,4–22,0) | 26,3 (22,4–30,1) | 26,8 (23,9–29,6) | 17,8 (14,9–20,8) | 10,9 (7,3–14,6) | 21,6 (18,8–24,4) | 20,2 (16,3–24,2) | 34,8 (31,1–38,5) | 23,8 (21,8–25,8) |
+| Viande de cheval N= 246 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns |  |
+| Viande de cheval N= 246 | 12,3 (10,2–14,3) | 6,1 (4,9–7,4) | 10,3 (7,7–13,0) | 8,4 (6,7–10,1) | 8,8 (6,9–10,7) | 5,9 (3,0–8,7) | 10,3 (8,2–12,4) | 8,7 (5,7–11,7) | 9,3 (7,1–11,5) | 9,1 (7,8–10,4) |
+| Viande de porc N= 95 | P=ns | P=ns | P<0,01 | P<0,01 | P<0,01 | P=ns | P=ns | P=ns | P=ns |  |
+| Viande de porc N= 95 | 4,2 (2,7–5,6) | 2,6 (1,6–3,6) | 5,7 (3,6–7,7) | 2,7 (1,6–3,7) | 1,9 (0,9–2,9) | 1,3 (0,2–2,4) | 3,4 (2,0–4,9) | 4,3 (2,4–6,2) | 3,5 (2,0–5,0) | 3,3 (2,5–4,2) |
+| Viande de volaille N= 63 | P=ns | P=ns | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| Viande de volaille N= 63 | 2,6 (1,5–3,6) | 1,7 (1,0–2,4) | 5,0 (3,2–6,9) | 1,2 (0,6–1,9) | 0,4 (0,1–0,8) | 0,4 (0,0–1,0) | 2,4 (1,3–3,5) | 3,0 (1,2–4,8) | 1,9 (0,8–3,0) | 2,1 (1,5–2,8) |
+| Poisson (sushi…) N= 391 | P=ns | P=ns | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| Poisson (sushi…) N= 391 | 15,4 (13,1–17,6) | 14,0 (12,1–15,9) | 20,2 (16,4–24,0) | 14,7 (12,7–16,7) | 9,3 (7,5–11,2) | 3,6 (1,7–5,4) | 9,1 (7,5–10,8) | 16,3 (12,3–20,3) | 25,9 (22,7–29,0) | 14,7 (13,1–16,2) |
+| Œufs N= 1 700 | P<0,05 | P<0,05 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,001 | P<0,001 | P<0,001 | P<0,001 |  |
+| Œufs N= 1 700 | 62,4 (58,9–65,8) | 66,9 (64,2–69,6) | 70,4 (66,2–74,7) | 65,9 (63,0–68,8) | 57,8 (53,8–61,7) | 54,6 (48,8–60,5) | 64,4 (61,1–67,7) | 66,6 (61,6–71,7) | 68,1 (64,8– 71,4) | 64,7 (62,5–66,9) |
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
@@ -8335,29 +5882,13 @@ La viande d’agneau (gigot et côtes) est habituellement consommée « à point
 
 Le foie de veau (ou de génisse) est consommé « bien cuit » par près d’un individu sur deux, et « à point » par plus d’un tiers. Des habitudes de cuisson comparables sont rapportées pour la viande de veau, avec plus de la moitié des individus déclarant une cuisson de niveau « bien cuit » et 40 % déclarant une cuisson « à point ». La viande et les saucisses, sont consommées avec une cuisson de niveau « bien cuit » par 60 % des adultes et « à point » par 20 %. La viande de volaille est consommée « bien cuite » ou « à point » par 90 % des adultes. Les autres niveaux de cuisson sont peu cités (moins de 10 %) pour le foie, les viandes de porc et de volaille (Figure 89). Ces produits animaux peuvent être considérés comme consommés bien cuits.
 
-###### Figure 89. Degré de cuisson habituel des viandes (%) par les adultes de 18-79 ans (seuls consommateurs)
-
-100 % Très cuit Bien cuit À point Saignant Bleu
-
-<!-- tableau id=p182-t479 pages=182 -->
-|  |
-| --- |
-| steack bœuf roti de foie viande viande saucisses viande agneau côtes volaille haché (steack, bœuf (veau, de veau de porc de porc de cheval (gigot, d’agneau de bœuf entrecôte, génisse) épaule) côte) |
+<!-- figure id=p182-f01 pages=182 -->
+- **Titre** : Figure 89. Degré de cuisson habituel des viandes (%) par les adultes de 18-79 ans (seuls consommateurs)
 
 - **Source** : Afssa, Étude INCA 2, 2006-07.
-<!-- /tableau -->
+<!-- /figure -->
 
 Lorsque les niveaux de cuisson sont analysés selon les caractéristiques socio-démographiques, il peut être noté que les femmes déclarent un niveau de cuisson globalement plus élevé que les hommes (annexe 9, tableau 2). Ceci est particulièrement marqué pour les viandes de bœuf et d’agneau. Les tranches d’âge les plus jeunes sont, pour ces deux viandes également, celles pour lesquelles les niveaux de cuisson « bien cuit » et « très cuit » sont le plus cités (annexe 9, tableau 2).
-
-[^80]: 80 %
-
-[^60]: 60 %
-
-[^40]: 40 %
-
-[^20]: 20 %
-
-[^0]: 0 %
 
 <!-- p. 183 -->
 
@@ -8383,7 +5914,7 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \1.  Agence française de sécurité sanitaire des aliments. Rapport Sel : évaluation et recommandations. Maisons-Alfort : Afssa ; 2002.
 
-###### 2. Agence française de sécurité sanitaire des aliments. Acides gras de la famille Oméga 3 et système cardiovasculaire : intérêt nutritionnel et allégations. Maisons-Alfort : Afssa ; 2003.
+\2. Agence française de sécurité sanitaire des aliments. Acides gras de la famille Oméga 3 et système cardiovasculaire : intérêt nutritionnel et allégations. Maisons-Alfort : Afssa ; 2003.
 
 \3.  Agence française de sécurité sanitaire des aliments. Rapport Glucides et santé - État des lieux, évaluation et recommandations. Maisons-Alfort : Afssa ; 2004.
 
@@ -8399,7 +5930,7 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \9.  Menard C, Heraud F, Volatier JL, Leblanc JC. Assessment of dietary exposure of nitrate and nitrite in France. Food Addit Contam 2008 ; 25(8):971-88.
 
-###### 10. Volatier JL, Biltoft-Jensen A, De Henauw S, Gibney MJ, Huybrechts I, McCarthy SN, et al. A new reference method for the validation of the nutrient profiling schemes using dietary surveys. Eur J Nutr 2007 ; 46(Suppl 2) :29-36.
+\10. Volatier JL, Biltoft-Jensen A, De Henauw S, Gibney MJ, Huybrechts I, McCarthy SN, et al. A new reference method for the validation of the nutrient profiling schemes using dietary surveys. Eur J Nutr 2007 ; 46(Suppl 2) :29-36.
 
 \11.  Lioret S, Touvier M, Lafay L, Volatier JL, Maire B. Dietary and physical activity patterns in French children are related to overweight and socioeconomic status. J Nutr 2008 ; 138(1):101-7.
 
@@ -8407,15 +5938,15 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \13.  Lafay L, Volatier JL, Martin A. La restauration scolaire dans l’enquête INCA - Les repas servis en restauration scolaire : apports nutritionnels, alimentaires et impact sur la nutrition des enfants. Cahiers de Nutrition et de Diététique 2002 ; 37(6):395-404.
 
-###### 14. Lafay L, Mennen L, Six M, Calamassi-Tran G, Hercberg S, Volatier JL, et al. Étude de validation d’un carnet de consommation alimentaire de 7 jours pour l’enquête INCA 2 - ENNS. In : INSEE, editor. Journées de Méthodologie Statistique ; 2002 ; 1-24.
+\14. Lafay L, Mennen L, Six M, Calamassi-Tran G, Hercberg S, Volatier JL, et al. Étude de validation d’un carnet de consommation alimentaire de 7 jours pour l’enquête INCA 2 - ENNS. In : INSEE, editor. Journées de Méthodologie Statistique ; 2002 ; 1-24.
 
-###### 15. Lafay L, Touvier M, Lioret S, Blineau V, Dufour A, Christine M, et al. French Individual National Food Consumption Survey 2 (2005-2006) : Results of a Pilot study. In : International Conference on Dietary Assessment Methods 2006 ; Copenhague, Danemark ; 2006.
+\15. Lafay L, Touvier M, Lioret S, Blineau V, Dufour A, Christine M, et al. French Individual National Food Consumption Survey 2 (2005-2006) : Results of a Pilot study. In : International Conference on Dietary Assessment Methods 2006 ; Copenhague, Danemark ; 2006.
 
-###### 16. Le Moullec N, Deheeger M, Preziosi P, Monteiro P, Valeix P, Rolland-Cachera MF, et al. Validation du manuel-photos utilisé pour l’enquête alimentaire de l’étude SU.VI.MAX. Cahiers de nutrition et de diététique 1996 ; 31(3):158-164.
+\16. Le Moullec N, Deheeger M, Preziosi P, Monteiro P, Valeix P, Rolland-Cachera MF, et al. Validation du manuel-photos utilisé pour l’enquête alimentaire de l’étude SU.VI.MAX. Cahiers de nutrition et de diététique 1996 ; 31(3):158-164.
 
-###### 17. Craig CL, Marshall AL, Sjostrom M, Bauman AE, Booth ML, Ainsworth BE, et al. International physical activity questionnaire : 12-country reliability and validity. Med Sci Sports Exerc 2003 ; 35:1381-95.
+\17. Craig CL, Marshall AL, Sjostrom M, Bauman AE, Booth ML, Ainsworth BE, et al. International physical activity questionnaire : 12-country reliability and validity. Med Sci Sports Exerc 2003 ; 35:1381-95.
 
-###### 18. Sjöström M, Oja P, Hagströmer M, Smith BJ, Bauman A. Health-enhancing physical activity across European Union countries : the Eurobarometer study. Journal of Public Health 2006 ; 14:291-300.
+\18. Sjöström M, Oja P, Hagströmer M, Smith BJ, Bauman A. Health-enhancing physical activity across European Union countries : the Eurobarometer study. Journal of Public Health 2006 ; 14:291-300.
 
 \19. IPAQ. International Physical Activity Questionnaire [en ligne] http://www.ipaq.ki.se ; 2005.
 
@@ -8423,7 +5954,7 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \20. Tudor-Locke C, Bassett DR, Jr. How many steps/day are enough? Preliminary pedometer indices for public health. Sports Med 2004 ; 34(1):1-8.
 
-###### 21. Grunbaum JA, Kann L, Kinchen SA, Williams B, Ross JG, Lowry R, et al. Youth risk behavior surveillance--United States, 2001. MMWR Surveill Summ 2002 ; 51(4):1-62.
+\21. Grunbaum JA, Kann L, Kinchen SA, Williams B, Ross JG, Lowry R, et al. Youth risk behavior surveillance--United States, 2001. MMWR Surveill Summ 2002 ; 51(4):1-62.
 
 \22.  WHO World Health Organization. Obesity : preventing and managing the global epidemic. Geneva : WHO/ NUT/NCD/98.1 ; 1997 3-5 June 1997. Report of a WHO Consultation on Obesity.
 
@@ -8431,7 +5962,7 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \24. SUVIMAX. Su.Vi.Max. Table de composition des aliments. Paris : Economica ; 2006.
 
-###### 25. Goldberg GR, Black AE, Jebb SA, Cole TJ, Murgatroyd PR, Coward WA, et al. Critical evaluation of energy intake data using fundamental principles of energy physiology : 1. Derivation of cut-off limits to identify under-recording. Eur J Clin Nutr 1991 ; 45(12):569-81.
+\25. Goldberg GR, Black AE, Jebb SA, Cole TJ, Murgatroyd PR, Coward WA, et al. Critical evaluation of energy intake data using fundamental principles of energy physiology : 1. Derivation of cut-off limits to identify under-recording. Eur J Clin Nutr 1991 ; 45(12):569-81.
 
 \26. Schofield WN. Predicting basal metabolic rate, new standards and review of previous work. Hum Nutr Clin Nutr 1985 ; 39(supp 1) :5-41.
 
@@ -8449,15 +5980,15 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 
 \33.  Expert A. Corpulence et consommation médicale. CNAMTS, Direction des statistiques et des études, Point STAT 2005 ; n°42.
 
-###### 34. Lioret S, Touvier M, Dubuisson C, Dufour A, Calamassi-Tran G, Lafay L, et al. Trends in child overweight rates and energy intake in France from 1999 to 2007 and socio-economic status. Obesity (Silver Spring) in press.
+\34. Lioret S, Touvier M, Dubuisson C, Dufour A, Calamassi-Tran G, Lafay L, et al. Trends in child overweight rates and energy intake in France from 1999 to 2007 and socio-economic status. Obesity (Silver Spring) in press.
 
 \35.  INSERM. Expertise collective INSERM. Obésité : dépistage et prévention chez l’enfant. Paris : INSERM ; 2000.
 
-###### 36. Rolland-Cachera MF, Cole TJ, Sempe M, Tichet J, Rossignol C, Charraud A. Body Mass Index variations : centiles from birth to 87 years. Eur J Clin Nutr 1991 ; 45(1):13-21.
+\36. Rolland-Cachera MF, Cole TJ, Sempe M, Tichet J, Rossignol C, Charraud A. Body Mass Index variations : centiles from birth to 87 years. Eur J Clin Nutr 1991 ; 45(1):13-21.
 
 \37. Charles MA. Child obesity in France and the world. Soins Pediatr Pueric 2007 ; 239:16-9.
 
-###### 38. Rolland-Cachera MF, Castetbon K, Arnault N, Bellisle F, Romano MC, Lehingue Y, et al. Body mass index in 7-9-y-old French children : frequency of obesity, overweight and thinness. Int J Obes Relat Metab Disord 2002 ; 26(12):1610-6.
+\38. Rolland-Cachera MF, Castetbon K, Arnault N, Bellisle F, Romano MC, Lehingue Y, et al. Body mass index in 7-9-y-old French children : frequency of obesity, overweight and thinness. Int J Obes Relat Metab Disord 2002 ; 26(12):1610-6.
 
 \39. Labeyrie C, Niel X. L‘état de santé des enfants de 5-6 ans dans les régions. Les disparités régionales appréhendées au travers des bilans de santé scolaire. DREES 2003 ; Études et Résultats, n°250.
 
@@ -8479,127 +6010,126 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 | Code | Groupe | Code sous-groupe | Sous-groupe |
 | --- | --- | --- | --- |
 | 1 | Pain et panification sèche | 1 | pain |
-| + |  | 2 | biscottes et panification sèche |
-| + |  | 3 | autres produits de panification |
+| 1 | Pain et panification sèche | 2 | biscottes et panification sèche |
+| 1 | Pain et panification sèche | 3 | autres produits de panification |
 | 2 | Céréales pour petit-déjeuner | 1 | céréales sucrées, glacées ou au miel |
-| + |  | 2 | céréales chocolatées |
-| + |  | 3 | céréales aux fruits frais ou secs |
-| + |  | 4 | autres céréales pour petit-déjeuner |
+| 2 | Céréales pour petit-déjeuner | 2 | céréales chocolatées |
+| 2 | Céréales pour petit-déjeuner | 3 | céréales aux fruits frais ou secs |
+| 2 | Céréales pour petit-déjeuner | 4 | autres céréales pour petit-déjeuner |
 | 3 | Pâtes | 1 | pâtes alimentaires |
-| + |  | 2 | pâtes pour pâtisserie prêtes à l’emploi |
+| 3 | Pâtes | 2 | pâtes pour pâtisserie prêtes à l’emploi |
 | 4 | Riz et blé dur ou concassé | 1 | blé |
-| + |  | 2 | riz |
+| 4 | Riz et blé dur ou concassé | 2 | riz |
 | 5 | Autres céréales | - |  |
 | 6 | Viennoiseries | - |  |
 | 7 | Biscuits sucrés, salés et barres | 1 | biscuits sucrés |
-| + |  | 2 | biscuits salés pour apéritif |
-| + |  | 3 | barres céréalières |
+| 7 | Biscuits sucrés, salés et barres | 2 | biscuits salés pour apéritif |
+| 7 | Biscuits sucrés, salés et barres | 3 | barres céréalières |
 | 8 | Pâtisseries et gâteaux | 1 | gâteaux |
-| + |  | 2 | pâtisseries et tartes |
-| + |  | 3 | beignets, crêpes et gaufres |
+| 8 | Pâtisseries et gâteaux | 2 | pâtisseries et tartes |
+| 8 | Pâtisseries et gâteaux | 3 | beignets, crêpes et gaufres |
 | 9 | Lait | 1 | lait en bouteille ou en brique |
-| + |  | 2 | lait aromatisé |
-| + |  | 3 | lait concentré ou en poudre |
-| + |  | 4 | autre lait |
+| 9 | Lait | 2 | lait aromatisé |
+| 9 | Lait | 3 | lait concentré ou en poudre |
+| 9 | Lait | 4 | autre lait |
 | 10 | Ultra-frais laitier | 1 | crème fraîche |
-| + |  | 2 | yaourts et assimilés |
-| + |  | 3 | fromage blanc et petits suisses |
+| 10 | Ultra-frais laitier | 2 | yaourts et assimilés |
+| 10 | Ultra-frais laitier | 3 | fromage blanc et petits suisses |
 | 11 | Fromages | 1 | fromages affinés |
-| + |  | 2 | fromages fondus |
-| + |  | 3 | fromages frais non affinés |
-| + |  | 4 | autres fromages ou fromage sans précision |
+| 11 | Fromages | 2 | fromages fondus |
+| 11 | Fromages | 3 | fromages frais non affinés |
+| 11 | Fromages | 4 | autres fromages ou fromage sans précision |
 | 12 | Œufs et dérivés | - |  |
 | 13 | Beurre | - |  |
 | 14 | Huile | - |  |
 | 15 | Margarine | - |  |
 | 16 | Autres graisses | - |  |
 | 17 | Viande | 1 | agneau |
-| + |  | 2 | bœuf en pièces ou haché |
-| + |  | 3 | porc |
-| + |  | 4 | veau |
-|  |  | 5 | autre viande |
+| 17 | Viande | 2 | bœuf en pièces ou haché |
+| 17 | Viande | 3 | porc |
+| 17 | Viande | 4 | veau |
+| 17 | Viande | 5 | autre viande |
 | 18 | Volaille et gibier | 1 | volailles et lapins |
-| + |  | 2 | gibier |
+| 18 | Volaille et gibier | 2 | gibier |
 | 19 | Abats | - |  |
 | 20 | Charcuterie | 1 | jambons et charcuteries en pièces |
-| + |  | 2 | saucisses, saucissons, andouilles et boudins |
-| + |  | 3 | pâtés, terrines, rillettes et foie gras |
-| + |  | 4 | autre charcuterie ou charcuterie sans précision |
+| 20 | Charcuterie | 2 | saucisses, saucissons, andouilles et boudins |
+| 20 | Charcuterie | 3 | pâtés, terrines, rillettes et foie gras |
+| 20 | Charcuterie | 4 | autre charcuterie ou charcuterie sans précision |
 | 21 | Poissons | 1 | poissons de mer |
-| + |  | 2 | poissons d’eau douce |
-| + |  | 3 | produits dérivés des poissons |
-| + |  | 4 | autres poissons ou poissons sans précision |
+| 21 | Poissons | 2 | poissons d’eau douce |
+| 21 | Poissons | 3 | produits dérivés des poissons |
+| 21 | Poissons | 4 | autres poissons ou poissons sans précision |
 | 22 | Crustacés et mollusques | 1 | mollusques et coquillages |
-| + |  | 2 | crustacés |
-| + |  | 3 | autres fruits de mer ou fruits de mer sans précision |
+| 22 | Crustacés et mollusques | 2 | crustacés |
+| 22 | Crustacés et mollusques | 3 | autres fruits de mer ou fruits de mer sans précision |
 | 23 | Légumes (hors pommes de terre) | 1 | légumes racines, tubercules ou bulbes |
-| + |  | 2 | légumes feuilles |
-| + |  | 3 | légumes fruits |
-| + |  | 4 | légumes tiges |
-|  |  | 5 | choux |
-|  |  | 6 | champignons |
-|  |  | 7 | haricots verts et petits pois (légumes potagers) |
-|  |  | 8 | mélanges de légumes, légumes préparés et autres légumes |
+| 23 | Légumes (hors pommes de terre) | 2 | légumes feuilles |
+| 23 | Légumes (hors pommes de terre) | 3 | légumes fruits |
+| 23 | Légumes (hors pommes de terre) | 4 | légumes tiges |
+| 23 | Légumes (hors pommes de terre) | 5 | choux |
+| 23 | Légumes (hors pommes de terre) | 6 | champignons |
+| 23 | Légumes (hors pommes de terre) | 7 | haricots verts et petits pois (légumes potagers) |
+| 23 | Légumes (hors pommes de terre) | 8 | mélanges de légumes, légumes préparés et autres légumes |
 | 24 | Pommes de terre et apparentés | - |  |
 | 25 | Légumes secs | 1 | légumes secs |
-| + |  | 2 | légumes secs préparés |
+| 25 | Légumes secs | 2 | légumes secs préparés |
 | 26 | Fruits | - |  |
 | 27 | Fruits secs et graines oléagineuses | 1 | fruits secs et châtaignes |
-| + |  | 2 | oléagineux et graines |
-| + |  | 3 | mélanges |
+| 27 | Fruits secs et graines oléagineuses | 2 | oléagineux et graines |
+| 27 | Fruits secs et graines oléagineuses | 3 | mélanges |
 | 28 | Glaces et desserts glacés | 1 | glaces |
-| + |  | 2 | desserts glacés |
-| + |  | 3 | sorbets |
+| 28 | Glaces et desserts glacés | 2 | desserts glacés |
+| 28 | Glaces et desserts glacés | 3 | sorbets |
 | 29 | Chocolat | 1 | chocolat en tablettes |
-| + |  | 2 | barres chocolatées |
-| + |  | 3 | pâte chocolatée à tartiner |
+| 29 | Chocolat | 2 | barres chocolatées |
+| 29 | Chocolat | 3 | pâte chocolatée à tartiner |
 | 30 | Sucres et dérivés | 1 | sucre et assimilés |
-| + |  | 2 | confiserie |
-| + |  | 3 | confiture et miel |
+| 30 | Sucres et dérivés | 2 | confiserie |
+| 30 | Sucres et dérivés | 3 | confiture et miel |
 | 31 | Eaux | 1 | eau minérale plate |
-| + |  | 2 | eau minérale gazeuse |
-| + |  | 3 | eau du robinet |
-| + |  | 4 | eau de source |
-|  |  | 5 | autre eau |
+| 31 | Eaux | 2 | eau minérale gazeuse |
+| 31 | Eaux | 3 | eau du robinet |
+| 31 | Eaux | 4 | eau de source |
+| 31 | Eaux | 5 | autre eau |
 | 32 | Boissons fraîches sans alcool | 1 | jus de fruits (purs et à base de concentré) |
-| + |  | 2 | nectars |
-| + |  | 3 | boissons aux fruits |
-| + |  | 4 | sodas et colas |
-|  |  | 5 | autres boissons fraîches |
+| 32 | Boissons fraîches sans alcool | 2 | nectars |
+| 32 | Boissons fraîches sans alcool | 3 | boissons aux fruits |
+| 32 | Boissons fraîches sans alcool | 4 | sodas et colas |
+| 32 | Boissons fraîches sans alcool | 5 | autres boissons fraîches |
 | 33 | Boissons alcoolisées | 1 | vin |
-| + |  | 2 | bière |
-| + |  | 3 | cidre |
-| + |  | 4 | spiritueux et vins cuits |
-|  |  | 5 | cocktails et mélanges |
+| 33 | Boissons alcoolisées | 2 | bière |
+| 33 | Boissons alcoolisées | 3 | cidre |
+| 33 | Boissons alcoolisées | 4 | spiritueux et vins cuits |
+| 33 | Boissons alcoolisées | 5 | cocktails et mélanges |
 | 34 | Café | - |  |
 | 35 | Autres boissons chaudes | 1 | cacao, poudres et boissons cacaotées |
-| + |  | 2 | chicorée et poudre maltée |
-| + |  | 3 | thé et infusions |
+| 35 | Autres boissons chaudes | 2 | chicorée et poudre maltée |
+| 35 | Autres boissons chaudes | 3 | thé et infusions |
 | 36 | Pizzas, quiches et pâtisseries salées | 1 | pizzas |
-| + |  | 2 | quiches et tartes salées |
-| + |  | 3 | feuilletés et friands |
+| 36 | Pizzas, quiches et pâtisseries salées | 2 | quiches et tartes salées |
+| 36 | Pizzas, quiches et pâtisseries salées | 3 | feuilletés et friands |
 | 37 | Sandwichs, casse-croûte | 1 | sandwichs baguette |
-| + |  | 2 | hamburgers et hot-dog |
-| + |  | 3 | autres sandwichs |
+| 37 | Sandwichs, casse-croûte | 2 | hamburgers et hot-dog |
+| 37 | Sandwichs, casse-croûte | 3 | autres sandwichs |
 | 38 | Soupes et bouillons | 1 | potages et soupes |
-| + |  | 2 | bouillons |
+| 38 | Soupes et bouillons | 2 | bouillons |
 | 39 | Plats composés | 1 | plats garnis à base de viande |
-| + |  | 2 | plats à base de pâtes ou de pommes de terre |
-| + |  | 3 | beignets, crêpes et bouchées à la reine |
-| + |  | 4 | plats sans garniture |
-|  |  | 5 | plats à base de fromage |
-|  |  | 6 | plats à base de légumes |
-|  |  | 7 | garnitures composées |
-|  | Entremets, crèmes desserts | 1 | crème dessert et lait gélifié |
-| 41 |  |  |  |
-| › | et laits gélifiés | 2 | entremets |
-| › 42 | Compotes et fruits cuits | 1 | compotes |
-| + |  | 2 | fruits au sirop |
-| › 43 | Condiments et sauces | 1 | sauces |
-| + |  | 2 | herbes aromatiques |
-| + |  | 3 | sel et épices |
-| + |  | 4 | condiments d’accompagnement |
-|  |  | 5 | condiments d’assaisonnement |
+| 39 | Plats composés | 2 | plats à base de pâtes ou de pommes de terre |
+| 39 | Plats composés | 3 | beignets, crêpes et bouchées à la reine |
+| 39 | Plats composés | 4 | plats sans garniture |
+| 39 | Plats composés | 5 | plats à base de fromage |
+| 39 | Plats composés | 6 | plats à base de légumes |
+| 39 | Plats composés | 7 | garnitures composées |
+| 41 | Entremets, crèmes desserts et laits gélifiés | 1 | crème dessert et lait gélifié |
+| 41 | Entremets, crèmes desserts et laits gélifiés | 2 | entremets |
+| 42 | Compotes et fruits cuits | 1 | compotes |
+| 42 | Compotes et fruits cuits | 2 | fruits au sirop |
+| 43 | Condiments et sauces | 1 | sauces |
+| 43 | Condiments et sauces | 2 | herbes aromatiques |
+| 43 | Condiments et sauces | 3 | sel et épices |
+| 43 | Condiments et sauces | 4 | condiments d’accompagnement |
+| 43 | Condiments et sauces | 5 | condiments d’assaisonnement |
 | 44 | Aliments destinés à une alimentation particulière | - |  |
 <!-- /tableau -->
 
@@ -8618,14 +6148,14 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 | Sexe |  |  |
 | Hommes | 21 555 587 | 48,6 % |
 | Femmes | 22 812 954 | 51,4 % |
-| + | 44 368 541 | 100,0 % |
+|  | 44 368 541 | 100,0 % |
 | Tranches d’âge |  |  |
 | 18-24 ans | 5 511 889 | 12,4 % |
 | 25-34 ans | 7 970 292 | 18,0 % |
 | 35-49 ans | 12 868 405 | 29,0 % |
 | 50-64 ans | 10 930 344 | 24,6 % |
 | 65-79 ans | 7 087 612 | 16,0 % |
-| + | 44 368 541 | 100,0 % |
+|  | 44 368 541 | 100,0 % |
 | Régions |  |  |
 | 0-Nord-Ouest | 6 694 980 | 15,1 % |
 | 1-Est | 4 053 961 | 9,1 % |
@@ -8635,31 +6165,31 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 | 5-Est | 5 123 414 | 11,5 % |
 | 6-Sud-Ouest | 4 454 330 | 10,0 % |
 | 7-Sud-Est | 5 022 371 | 11,3 % |
-| + | 44 368 541 | 100,0 % |
+|  | 44 368 541 | 100,0 % |
 | Taille d’agglomération |  |  |
 | Rural | 11 391 889 | 25,7 % |
 | 2000-19 999 habitants | 7 541 814 | 17,0 % |
 | 20 000 - 99 999 habitants | 5 750 909 | 13,0 % |
 | Plus de 100 000 habitants | 12 650 732 | 28,5 % |
 | Agglomération parisienne | 7 033 197 | 15,9 % |
-| + | 44 368 541 | 100,0 % |
+|  | 44 368 541 | 100,0 % |
 | Nombre de personnes du ménage |  |  |
-| › 1 | 6 321 824 | 14,2 % |
-| › 2 | 14 978 259 | 33,8 % |
-| › 3 | 9 052 030 | 20,4 % |
-| › 4 | 8 900 919 | 20,1 % |
-| › 5 et + | 5 115 511 | 11,5 % |
-| + | 44 368 541 | 100,0 % |
-| › PCS de la personne de référence du ménage |  |  |
-| › Agriculteurs | 914 926 | 2,1 % |
-| › Artisans, commerçants et chefs d’entreprise | 2 464 339 | 5,6 % |
-| › Cadres | 5 412 999 | 12,2 % |
-| › Prof. Intermédiaires | 6 721 459 | 15,1 % |
-| › Employés | 4 757 180 | 10,7 % |
-| › Ouvriers | 9 526 815 | 21,5 % |
-| › Anciens actifs | 13 149 366 | 29,6 % |
-| › Autres inactifs | 1 412 322 | 3,2 % |
-| + | 44 359 406 | 100,0 % |
+| 1 | 6 321 824 | 14,2 % |
+| 2 | 14 978 259 | 33,8 % |
+| 3 | 9 052 030 | 20,4 % |
+| 4 | 8 900 919 | 20,1 % |
+| 5 et + | 5 115 511 | 11,5 % |
+|  | 44 368 541 | 100,0 % |
+| PCS de la personne de référence du ménage |  |  |
+| Agriculteurs | 914 926 | 2,1 % |
+| Artisans, commerçants et chefs d’entreprise | 2 464 339 | 5,6 % |
+| Cadres | 5 412 999 | 12,2 % |
+| Prof. Intermédiaires | 6 721 459 | 15,1 % |
+| Employés | 4 757 180 | 10,7 % |
+| Ouvriers | 9 526 815 | 21,5 % |
+| Anciens actifs | 13 149 366 | 29,6 % |
+| Autres inactifs | 1 412 322 | 3,2 % |
+|  | 44 359 406 | 100,0 % |
 <!-- /tableau -->
 
 <!-- p. 190 -->
@@ -8673,12 +6203,12 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 | Sexe |  |  |
 | Hommes | 5 773 713 | 51,5 % |
 | Femmes | 5 446 939 | 48,5 % |
-| + | 11 220 652 | 100,0 % |
+|  | 11 220 652 | 100,0 % |
 | Tranches d’âge |  |  |
 | 3-10 ans | 5 975 541 | 53,2 % |
 | 11-14 ans | 2 912 152 | 26,0 % |
 | 15-17 ans | 2 332 959 | 20,8 % |
-| + | 11 220 652 | 100,0 % |
+|  | 11 220 652 | 100,0 % |
 | Régions |  |  |
 | 0-Nord-Ouest | 1 780 023 | 15,9 % |
 | 1-Est | 964 970 | 8,6 % |
@@ -8688,31 +6218,31 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 | 5-Est | 1 347 282 | 12,0 % |
 | 6-Sud-Ouest | 1 063 566 | 9,5 % |
 | 7-Sud-Est | 1 153 282 | 10,3 % |
-| + | 11 220 652 | 100,0 % |
+|  | 11 220 652 | 100,0 % |
 | Taille d’agglomération |  |  |
 | Rural | 3 113 271 | 27,7 % |
 | 2000 - 19 999 habitants | 1 885 438 | 16,8 % |
 | 20 000 - 99 999 habitants | 1 423 000 | 12,7 % |
 | Plus de 100 000 habitants | 3 023 450 | 26,9 % |
 | Agglomération parisienne | 1 775 493 | 15,8 % |
-| + | 11 220 652 | 100,0 % |
+|  | 11 220 652 | 100,0 % |
 | Nombre de personnes du ménage |  |  |
-| › 1 | 2 405 | 0,0 % |
-| › 2 | 445 555 | 4,0 % |
-| › 3 | 1 883 353 | 16,8 % |
-| › 4 | 4 856 502 | 43,3 % |
-| › 5 et plus | 4 032 837 | 35,9 % |
-| + | 11 220 652 | 100,0 % |
-| › PCS de la personne de référence du ménage |  |  |
-| › Agriculteurs | 281 226 | 2,5 % |
-| › Artisans, commerçants et chefs d’entreprise | 840 790 | 7,5 % |
-| › Cadres | 1 902 719 | 17,0 % |
-| › Prof. Intermédiaires | 2 208 331 | 19,7 % |
-| › Employés | 1 537 660 | 13,7 % |
-| › Ouvriers | 3 599 838 | 32,1 % |
-| › Anciens actifs | 652 820 | 5,8 % |
-| › Autres inactifs | 195 570 | 1,7 % |
-| + | 11 218 952 | 100,0 % |
+| 1 | 2 405 | 0,0 % |
+| 2 | 445 555 | 4,0 % |
+| 3 | 1 883 353 | 16,8 % |
+| 4 | 4 856 502 | 43,3 % |
+| 5 et plus | 4 032 837 | 35,9 % |
+|  | 11 220 652 | 100,0 % |
+| PCS de la personne de référence du ménage |  |  |
+| Agriculteurs | 281 226 | 2,5 % |
+| Artisans, commerçants et chefs d’entreprise | 840 790 | 7,5 % |
+| Cadres | 1 902 719 | 17,0 % |
+| Prof. Intermédiaires | 2 208 331 | 19,7 % |
+| Employés | 1 537 660 | 13,7 % |
+| Ouvriers | 3 599 838 | 32,1 % |
+| Anciens actifs | 652 820 | 5,8 % |
+| Autres inactifs | 195 570 | 1,7 % |
+|  | 11 218 952 | 100,0 % |
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -8725,190 +6255,188 @@ L’étude INCA 2 s’insère donc pleinement dans le dispositif de surveillance
 |  | Classe d’âge (ans) | Hommes › Taux de conso. | Hommes › Moy. | Hommes › ET | Hommes › Méd. | Femmes › Taux de conso. | Femmes › Moy. | Femmes › ET | Femmes › Méd. | Ensemble › Taux de conso. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche | 18-34 | 97,6 % | 104,1 | 89,0 | 88,3 | 98,6 % | 70,3 | 54,9 | 57,1 | 98,2 % | 83,8 | 70,0 | 69,3 |
-| › | 35-54 | 99,4 % | 149,7 | 81,3 | 137,9 | 98,9 % | 89,8 | 52,1 | 76,0 | 99,1 % | 117,0 | 71,0 | 103,6 |
-| › | 55-79 | 98,3 % | 163,5 | 113,2 | 147,1 | 98,2 % | 101,7 | 56,3 | 90,7 | 98,3 % | 136,1 | 92,7 | 118,6 |
-| › | Test âge | ns | *** |  |  | ns | *** |  |  | ns | *** |  |  |
-| ›› Céréales pour petit-déjeuner | 18-34 | 22,4 % | 6,7 | 20,7 | 0,0 | 36,1 % | 7,9 | 16,9 | 0,0 | 30,6 % | 7,4 | 18,2 | 0,0 |
-| ›› | 35-54 | 11,7 % | 3,5 | 13,6 | 0,0 | 17,4 % | 4,7 | 12,4 | 0,0 | 14,8 % | 4,1 | 12,9 | 0,0 |
-| ›› | 55-79 | 7,7 % | 4,1 | 22,8 | 0,0 | 9,8 % | 3,2 | 12,3 | 0,0 | 8,6 % | 3,7 | 17,9 | 0,0 |
-| › | Test âge | *** | ns |  |  | *** | ** |  |  | *** | ** |  |  |
-| ›› Pâtes | 18-34 | 84,3 % | 64,7 | 72,8 | 57,1 | 82,6 % | 39,2 | 37,7 | 31,4 | 83,3 % | 49,3 | 53,4 | 35,7 |
-| ›› | 35-54 | 77,8 % | 47,5 | 48,2 | 42,9 | 75,5 % | 28,5 | 25,0 | 28,6 | 76,6 % | 37,1 | 37,2 | 28,6 |
-| ›› | 55-79 | 76,3 % | 35,8 | 40,5 | 28,6 | 70,9 % | 22,8 | 20,9 | 14,3 | 73,9 % | 30,1 | 32,2 | 28,6 |
-| › | Test âge | ns | *** |  |  | ** | *** |  |  | ** | *** |  |  |
-| ›› Riz et blé dur ou concassé | 18-34 | 72,0 % | 33,9 | 44,2 | 27,1 | 69,4 % | 21,7 | 26,0 | 14,3 | 70,4 % | 26,5 | 33,5 | 21,4 |
-| ›› | 35-54 | 68,6 % | 32,9 | 43,7 | 21,4 | 69,3 % | 24,1 | 27,8 | 14,3 | 69,0 % | 28,1 | 35,3 | 21,4 |
-| ›› | 55-79 | 53,3 % | 22,1 | 40,1 | 12,9 | 57,4 % | 16,7 | 22,8 | 14,3 | 55,1 % | 19,7 | 32,1 | 14,3 |
-| › | Test âge | *** | ** |  |  | * | * |  |  | *** | ** |  |  |
-| ›› Autres céréales | 18-34 | 2,6 % | 0,3 | 2,7 | 0,0 | 2,3 % | 0,7 | 6,2 | 0,0 | 2,4 % | 0,6 | 5,3 | 0,0 |
-| ›› | 35-54 | 3,3 % | 0,7 | 4,4 | 0,0 | 4,4 % | 0,8 | 4,2 | 0,0 | 3,9 % | 0,7 | 4,3 | 0,0 |
-| ›› | 55-79 | 1,8 % | 0,3 | 3,8 | 0,0 | 1,5 % | 0,4 | 4,0 | 0,0 | 1,7 % | 0,3 | 3,9 | 0,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Viennoiseries | 18-34 | 56,1 % | 20,6 | 33,1 | 7,9 | 61,2 % | 14,3 | 20,3 | 7,9 | 59,2 % | 16,8 | 25,3 | 7,9 |
-| ›› | 35-54 | 50,4 % | 13,6 | 21,0 | 2,1 | 49,7 % | 11,5 | 16,0 | 0,0 | 50,0 % | 12,4 | 18,2 | 2,0 |
-| ›› | 55-79 | 32,3 % | 8,6 | 21,7 | 0,0 | 32,7 % | 6,0 | 12,5 | 0,0 | 32,5 % | 7,4 | 17,4 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Biscuits sucrés, salés et barres | 18-34 | 62,7 % | 15,3 | 35,1 | 4,3 | 74,0 % | 14,5 | 17,8 | 8,3 | 69,5 % | 14,8 | 24,8 | 5,9 |
-| ›› | 35-54 | 57,8 % | 8,8 | 15,5 | 2,9 | 61,3 % | 8,1 | 12,9 | 2,9 | 59,7 % | 8,4 | 14,0 | 2,9 |
-| ›› | 55-79 | 43,7 % | 5,7 | 20,9 | 0,0 | 46,8 % | 4,7 | 11,1 | 0,0 | 45,1 % | 5,3 | 16,4 | 0,0 |
-| › | Test âge | ** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Pâtisseries et gâteaux | 18-34 | 81,1 % | 42,2 | 48,2 | 35,7 | 82,2 % | 35,6 | 34,8 | 27,1 | 81,8 % | 38,2 | 39,7 | 30,0 |
-| ›› | 35-54 | 74,1 % | 41,8 | 42,9 | 29,3 | 81,4 % | 38,6 | 32,4 | 32,9 | 78,1 % | 40,0 | 37,0 | 32,1 |
-| ›› | 55-79 | 64,9 % | 32,0 | 43,1 | 22,1 | 75,8 % | 37,1 | 39,8 | 25,7 | 69,7 % | 34,2 | 41,4 | 25,4 |
-| › | Test âge | ** | * |  |  | ns | ns |  |  | ** | ns |  |  |
-| ›› Lait | 18-34 | 54,7 % | 115,8 | 179,6 | 35,7 | 63,9 % | 94,5 | 125,5 | 35,7 | 60,3 % | 103,0 | 145,5 | 35,7 |
-| ›› | 35-54 | 47,6 % | 93,9 | 202,5 | 0,0 | 46,6 % | 77,9 | 111,9 | 0,0 | 47,0 % | 85,2 | 155,0 | 0,0 |
-| ›› | 55-79 | 44,5 % | 72,8 | 136,4 | 0,0 | 47,0 % | 74,3 | 111,0 | 0,0 | 45,6 % | 73,5 | 123,3 | 0,0 |
-| › | Test âge | ns | ** |  |  | *** | ns |  |  | *** | *** |  |  |
-| ›› Ultra-frais laitier | 18-34 | 80,2 % | 78,2 | 109,2 | 50,0 | 86,8 % | 70,5 | 68,2 | 53,6 | 84,2 % | 73,5 | 83,7 | 53,6 |
-| ›› | 35-54 | 79,6 % | 80,3 | 88,8 | 67,9 | 92,8 % | 104,1 | 75,4 | 89,3 | 86,8 % | 93,3 | 81,8 | 75,7 |
-| ›› | 55-79 | 72,6 % | 64,7 | 91,8 | 36,4 | 85,5 % | 91,0 | 65,4 | 87,1 | 78,3 % | 76,4 | 79,7 | 61,4 |
-| › | Test âge | ns | ns |  |  | ns | ** |  |  | * | ns |  |  |
-| ›› Fromages | 18-34 | 87,3 % | 32,8 | 39,7 | 23,1 | 87,7 % | 24,9 | 25,7 | 21,4 | 87,5 % | 28,1 | 31,1 | 21,5 |
-| ›› | 35-54 | 91,6 % | 38,3 | 28,8 | 32,6 | 91,7 % | 27,2 | 19,9 | 21,7 | 91,7 % | 32,2 | 24,4 | 26,0 |
-| ›› | 55-79 | 96,5 % | 47,6 | 38,5 | 40,0 | 94,2 % | 27,5 | 19,1 | 24,3 | 95,5 % | 38,7 | 31,4 | 32,6 |
-| › | Test âge | *** | *** |  |  | * | ns |  |  | *** | *** |  |  |
-| ›› Œufs et dérivés | 18-34 | 46,1 % | 14,5 | 25,5 | 0,0 | 54,5 % | 12,6 | 18,5 | 4,3 | 51,2 % | 13,3 | 21,0 | 3,7 |
-| ›› | 35-54 | 59,9 % | 15,0 | 17,0 | 7,5 | 69,4 % | 14,9 | 14,2 | 10,9 | 65,1 % | 14,9 | 15,4 | 8,6 |
-| ›› | 55-79 | 72,2 % | 18,1 | 18,5 | 17,1 | 72,0 % | 15,8 | 15,4 | 14,3 | 72,1 % | 17,1 | 16,9 | 14,9 |
-| › | Test âge | *** | ns |  |  | *** | ns |  |  | *** | ** |  |  |
-| ›› Beurre | 18-34 | 78,5 % | 9,3 | 11,6 | 6,7 | 79,0 % | 8,8 | 9,7 | 6,3 | 78,8 % | 9,0 | 10,4 | 6,4 |
-| ›› | 35-54 | 82,9 % | 12,2 | 13,7 | 7,9 | 84,8 % | 10,3 | 8,9 | 8,0 | 83,9 % | 11,1 | 11,1 | 7,9 |
-| ›› | 55-79 | 82,7 % | 13,2 | 14,7 | 10,3 | 80,5 % | 11,4 | 10,5 | 9,3 | 81,7 % | 12,4 | 12,6 | 10,0 |
-| › | Test âge | ns | ** |  |  | ns | *** |  |  | ns | *** |  |  |
-| ›› Huile | 18-34 | 70,5 % | 7,1 | 11,2 | 2,9 | 85,9 % | 9,3 | 8,8 | 7,0 | 79,8 % | 8,4 | 9,7 | 5,7 |
-| ›› | 35-54 | 82,8 % | 10,0 | 9,6 | 7,3 | 86,3 % | 10,8 | 8,5 | 8,9 | 84,7 % | 10,4 | 9,0 | 8,6 |
-| ›› | 55-79 | 86,3 % | 12,8 | 13,4 | 10,0 | 90,7 % | 12,3 | 9,7 | 10,3 | 88,3 % | 12,6 | 11,5 | 10,0 |
-| › | Test âge | *** | *** |  |  | ns | ** |  |  | *** | *** |  |  |
-| ›› Margarine | 18-34 | 27,4 % | 2,2 | 5,2 | 0,0 | 33,4 % | 2,3 | 4,5 | 0,0 | 31,0 % | 2,2 | 4,8 | 0,0 |
-| ›› | 35-54 | 35,7 % | 4,0 | 7,9 | 0,0 | 44,0 % | 4,0 | 6,2 | 0,0 | 40,2 % | 4,0 | 6,9 | 0,0 |
-| ›› | 55-79 | 48,1 % | 6,7 | 11,5 | 0,0 | 49,0 % | 6,3 | 9,2 | 0,0 | 48,5 % | 6,5 | 10,4 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Autres graisses | 18-34 | 1,9 % | 0,1 | 1,2 | 0,0 | 0,8 % | 0,0 | 0,2 | 0,0 | 1,2 % | 0,1 | 0,7 | 0,0 |
-| ›› | 35-54 | 2,1 % | 0,1 | 0,8 | 0,0 | 3,0 % | 0,1 | 1,0 | 0,0 | 2,6 % | 0,1 | 0,9 | 0,0 |
-| ›› | 55-79 | 4,2 % | 0,2 | 1,8 | 0,0 | 4,3 % | 0,2 | 0,9 | 0,0 | 4,2 % | 0,2 | 1,4 | 0,0 |
-| › | Test âge | ns | ns |  |  | ** | * |  |  | ** | * |  |  |
-| ›› Viande | 18-34 | 90,1 % | 67,6 | 56,8 | 61,1 | 90,4 % | 38,5 | 27,4 | 32,6 | 90,3 % | 50,1 | 42,2 | 42,6 |
-| ›› | 35-54 | 92,9 % | 63,7 | 45,2 | 54,3 | 91,1 % | 40,4 | 26,8 | 35,7 | 91,9 % | 51,0 | 37,0 | 42,9 |
-| ›› | 55-79 | 96,5 % | 55,8 | 41,0 | 49,3 | 89,5 % | 38,2 | 25,6 | 34,3 | 93,4 % | 48,0 | 34,7 | 41,4 |
-| › | Test âge | * | * |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Volaille et gibier | 18-34 | 74,8 % | 40,1 | 49,4 | 28,6 | 75,0 % | 23,3 | 23,6 | 18,6 | 74,9 % | 29,9 | 35,2 | 20,6 |
-| ›› | 35-54 | 78,2 % | 41,4 | 44,5 | 28,8 | 76,2 % | 27,2 | 26,9 | 18,6 | 77,1 % | 33,6 | 35,6 | 21,6 |
-| ›› | 55-79 | 75,8 % | 36,7 | 39,1 | 30,0 | 72,9 % | 24,8 | 27,7 | 18,0 | 74,5 % | 31,5 | 34,0 | 21,5 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Abats | 18-34 | 12,5 % | 1,9 | 7,2 | 0,0 | 9,0 % | 1,4 | 4,8 | 0,0 | 10,4 % | 1,6 | 5,7 | 0,0 |
-| ›› | 35-54 | 13,1 % | 2,6 | 7,6 | 0,0 | 16,3 % | 2,9 | 6,7 | 0,0 | 14,9 % | 2,8 | 7,1 | 0,0 |
-| ›› | 55-79 | 21,1 % | 4,5 | 11,7 | 0,0 | 21,5 % | 3,5 | 7,2 | 0,0 | 21,3 % | 4,1 | 9,5 | 0,0 |
-| › | Test âge | * | ** |  |  | ** | ** |  |  | *** | *** |  |  |
-| ›› Charcuterie | 18-34 | 88,7 % | 40,5 | 39,9 | 32,6 | 86,0 % | 25,7 | 21,9 | 21,4 | 87,0 % | 31,6 | 29,9 | 27,0 |
-| ›› | 35-54 | 94,2 % | 43,0 | 34,0 | 36,2 | 92,6 % | 29,3 | 20,2 | 23,9 | 93,3 % | 35,5 | 27,3 | 29,2 |
-| ›› | 55-79 | 94,9 % | 41,6 | 36,0 | 34,5 | 88,2 % | 27,1 | 20,4 | 22,4 | 91,9 % | 35,2 | 29,6 | 29,0 |
-| › | Test âge | * | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Poissons | 18-34 | 65,0 % | 19,7 | 27,1 | 15,0 | 71,1 % | 20,0 | 19,7 | 16,0 | 68,6 % | 19,8 | 22,3 | 16,0 |
-| ›› | 35-54 | 74,2 % | 24,5 | 24,1 | 20,4 | 82,6 % | 27,5 | 22,5 | 22,3 | 78,8 % | 26,1 | 23,2 | 21,4 |
-| ›› | 55-79 | 84,7 % | 32,0 | 30,5 | 25,8 | 91,8 % | 31,9 | 22,9 | 27,1 | 87,9 % | 31,9 | 26,7 | 27,1 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Crustacés et mollusques | 18-34 | 24,5 % | 2,5 | 7,7 | 0,0 | 32,1 % | 3,8 | 9,8 | 0,0 | 29,1 % | 3,3 | 9,2 | 0,0 |
-| ›› | 35-54 | 33,6 % | 5,2 | 10,5 | 0,0 | 36,4 % | 4,9 | 8,2 | 0,0 | 35,1 % | 5,0 | 9,2 | 0,0 |
-| ›› | 55-79 | 33,6 % | 4,8 | 10,4 | 0,0 | 37,2 % | 4,6 | 8,7 | 0,0 | 35,2 % | 4,7 | 9,5 | 0,0 |
-| › | Test âge | ns | * |  |  | ns | ns |  |  | ns | * |  |  |
-| ›› Légumes (hors pommes de terre) | 18-34 | 96,3 % | 100,9 | 88,7 | 84,3 | 98,6 % | 109,3 | 80,4 | 90,2 | 97,7 % | 106,0 | 83,2 | 88,6 |
-| ›› | 35-54 | 98,5 % | 135,5 | 86,2 | 121,9 | 99,7 % | 146,0 | 73,8 | 133,4 | 99,2 % | 141,2 | 79,1 | 127,5 |
-| ›› | 55-79 | 99,5 % | 160,7 | 98,8 | 151,4 | 99,3 % | 164,1 | 75,8 | 155,4 | 99,4 % | 162,2 | 87,1 | 152,9 |
-| › | Test âge | * | *** |  |  | ns | *** |  |  | * | *** |  |  |
-| ›› Pommes de terre et apparentés | 18-34 | 91,5 % | 65,7 | 55,0 | 61,8 | 92,8 % | 51,7 | 43,5 | 42,9 | 92,3 % | 57,3 | 48,1 | 49,3 |
-| ›› | 35-54 | 93,2 % | 65,2 | 47,8 | 57,1 | 87,7 % | 49,5 | 37,5 | 42,9 | 90,2 % | 56,6 | 42,5 | 46,4 |
-| ›› | 55-79 | 91,6 % | 69,3 | 65,8 | 57,1 | 87,1 % | 50,0 | 41,3 | 42,9 | 89,6 % | 60,8 | 54,9 | 50,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Légumes secs | 18-34 | 26,0 % | 8,7 | 23,8 | 0,0 | 22,9 % | 5,8 | 13,9 | 0,0 | 24,1 % | 6,9 | 17,8 | 0,0 |
-| ›› | 35-54 | 29,0 % | 11,5 | 25,0 | 0,0 | 29,4 % | 8,7 | 15,8 | 0,0 | 29,2 % | 10,0 | 20,0 | 0,0 |
-| ›› | 55-79 | 37,0 % | 13,0 | 23,8 | 0,0 | 31,0 % | 9,2 | 17,0 | 0,0 | 34,3 % | 11,3 | 20,5 | 0,0 |
-| › | Test âge | * | ns |  |  | ns | ns |  |  | ** | * |  |  |
-| ›› Fruits | 18-34 | 68,3 % | 70,5 | 105,9 | 47,4 | 80,8 % | 74,8 | 74,3 | 56,6 | 75,8 % | 73,1 | 85,7 | 48,0 |
-| ›› | 35-54 | 83,4 % | 141,4 | 167,7 | 106,5 | 93,3 % | 155,4 | 121,0 | 121,7 | 88,8 % | 149,0 | 141,8 | 113,1 |
-| ›› | 55-79 | 91,1 % | 189,9 | 167,3 | 170,5 | 96,5 % | 196,3 | 134,9 | 169,1 | 93,5 % | 192,8 | 150,6 | 170,1 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Fruits secs et graines oléagineuses | 18-34 | 25,1 % | 1,9 | 5,4 | 0,0 | 19,3 % | 1,0 | 3,5 | 0,0 | 21,7 % | 1,4 | 4,3 | 0,0 |
-| ›› | 35-54 | 42,8 % | 3,6 | 7,2 | 0,0 | 34,3 % | 3,0 | 6,1 | 0,0 | 38,1 % | 3,3 | 6,6 | 0,0 |
-| ›› | 55-79 | 33,0 % | 3,4 | 9,4 | 0,0 | 29,5 % | 2,8 | 6,5 | 0,0 | 31,4 % | 3,1 | 8,0 | 0,0 |
-| › | Test âge | ns | ns |  |  | ** | *** |  |  | ** | *** |  |  |
-| ›› Glaces et desserts glacés | 18-34 | 24,3 % | 8,6 | 23,2 | 0,0 | 39,6 % | 9,9 | 18,0 | 0,0 | 33,5 % | 9,4 | 19,9 | 0,0 |
-| ›› | 35-54 | 31,5 % | 10,4 | 25,9 | 0,0 | 40,0 % | 9,2 | 15,5 | 0,0 | 36,2 % | 9,8 | 20,3 | 0,0 |
-| ›› | 55-79 | 28,5 % | 8,5 | 21,2 | 0,0 | 27,4 % | 5,2 | 10,7 | 0,0 | 28,0 % | 7,1 | 16,5 | 0,0 |
-| › | Test âge | ns | ns |  |  | ** | ** |  |  | ns | ns |  |  |
-| ›› Chocolat | 18-34 | 63,2 % | 13,2 | 24,8 | 5,0 | 61,7 % | 7,9 | 11,7 | 3,7 | 62,3 % | 10,0 | 17,3 | 4,3 |
-| ›› | 35-54 | 44,6 % | 5,5 | 13,1 | 0,0 | 53,6 % | 5,0 | 8,1 | 0,9 | 49,5 % | 5,2 | 10,4 | 0,0 |
-| ›› | 55-79 | 33,2 % | 2,9 | 9,2 | 0,0 | 40,4 % | 2,9 | 7,5 | 0,0 | 36,4 % | 2,9 | 8,3 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Sucres et dérivés | 18-34 | 80,9 % | 15,1 | 23,8 | 7,1 | 84,8 % | 15,6 | 17,5 | 10,0 | 83,2 % | 15,4 | 19,7 | 9,1 |
-| ›› | 35-54 | 90,5 % | 24,0 | 21,1 | 19,3 | 88,5 % | 19,9 | 19,0 | 15,0 | 89,4 % | 21,7 | 20,0 | 17,4 |
-| ›› | 55-79 | 83,0 % | 25,2 | 28,9 | 19,4 | 82,3 % | 20,9 | 19,0 | 15,7 | 82,7 % | 23,3 | 24,2 | 17,9 |
-| › | Test âge | ns | *** |  |  | ns | ** |  |  | ns | *** |  |  |
-| ›› Eaux | 18-34 | 97,7 % | 806,1 | 736,5 | 678,6 | 97,8 % | 785,7 | 566,8 | 678,6 | 97,7 % | 793,8 | 626,0 | 678,6 |
-| ›› | 35-54 | 93,7 % | 820,5 | 564,2 | 735,7 | 97,1 % | 852,1 | 543,8 | 724,3 | 95,6 % | 837,7 | 551,9 | 735,7 |
-| ›› | 55-79 | 92,2 % | 703,0 | 617,2 | 592,9 | 97,1 % | 772,7 | 497,8 | 685,7 | 94,4 % | 733,9 | 556,8 | 621,4 |
-| › | Test âge | * | * |  |  | ns | ns |  |  | * | ns |  |  |
-| ›› BRSA (1) | 18-34 | 93,3 % | 353,4 | 387,2 | 272,9 | 89,7 % | 200,9 | 266,4 | 135,4 | 91,1 % | 261,5 | 320,4 | 165,7 |
-| ›› | 35-54 | 68,5 % | 119,2 | 160,1 | 57,1 | 73,6 % | 111,3 | 157,1 | 52,9 | 71,3 % | 114,9 | 158,3 | 54,9 |
-| ›› | 55-79 | 54,5 % | 87,2 | 157,3 | 5,1 | 62,1 % | 59,6 | 78,6 | 17,1 | 57,8 % | 75,0 | 122,1 | 11,4 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Boissons alcoolisées | 18-34 | 62,3 % | 154,1 | 268,6 | 50,0 | 48,9 % | 46,1 | 93,2 | 0,0 | 54,2 % | 89,0 | 179,8 | 11,4 |
-| ›› | 35-54 | 84,7 % | 253,4 | 249,5 | 195,7 | 63,5 % | 65,4 | 91,4 | 17,1 | 73,1 % | 150,7 | 193,7 | 65,7 |
-| ›› | 55-79 | 91,0 % | 311,4 | 322,9 | 247,1 | 70,5 % | 77,9 | 95,8 | 43,9 | 81,9 % | 208,0 | 259,1 | 122,9 |
-| › | Test âge | *** | *** |  |  | *** | ** |  |  | *** | *** |  |  |
-| ›› Café | 18-34 | 64,1 % | 150,9 | 262,4 | 35,7 | 62,8 % | 186,8 | 315,7 | 57,3 | 63,3 % | 172,5 | 299,8 | 45,7 |
-| ›› | 35-54 | 92,7 % | 372,2 | 295,3 | 317,1 | 80,7 % | 261,6 | 249,5 | 202,9 | 86,2 % | 311,8 | 273,5 | 252,9 |
-| ›› | 55-79 | 88,4 % | 269,9 | 261,5 | 255,0 | 83,4 % | 231,1 | 275,4 | 152,9 | 86,2 % | 252,7 | 269,6 | 230,0 |
-| › | Test âge | *** | ** |  |  | *** | ns |  |  | *** | ** |  |  |
-| ›› Autres boissons chaudes | 18-34 | 59,6 % | 48,6 | 113,3 | 6,9 | 64,9 % | 113,0 | 185,4 | 25,0 | 62,8 % | 87,4 | 168,8 | 10,0 |
-| ›› | 35-54 | 50,5 % | 75,4 | 168,1 | 0,9 | 65,7 % | 208,3 | 288,1 | 35,7 | 58,8 % | 148,0 | 254,2 | 8,0 |
-| ›› | 55-79 | 49,6 % | 87,9 | 188,5 | 0,0 | 68,4 % | 209,4 | 287,5 | 54,3 | 57,9 % | 141,8 | 254,3 | 6,0 |
-| › | Test âge | ns | ** |  |  | ns | *** |  |  | ns | *** |  |  |
-| ›› Pizzas, quiches et pâtisseries salées | 18-34 | 65,1 % | 50,5 | 75,2 | 35,7 | 64,2 % | 27,0 | 29,5 | 22,1 | 64,5 % | 36,3 | 50,6 | 24,3 |
-| ›› | 35-54 | 58,4 % | 31,4 | 37,7 | 15,7 | 53,2 % | 17,2 | 20,9 | 10,0 | 55,6 % | 23,7 | 29,6 | 11,4 |
-| ›› | 55-79 | 37,6 % | 13,9 | 25,3 | 0,0 | 39,1 % | 11,5 | 18,0 | 0,0 | 38,2 % | 12,8 | 21,7 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Sandwichs, casse-croûte | 18-34 | 67,1 % | 50,7 | 68,5 | 42,9 | 55,6 % | 22,3 | 35,1 | 14,3 | 60,2 % | 33,6 | 50,6 | 18,6 |
-| ›› | 35-54 | 45,1 % | 23,3 | 40,9 | 0,0 | 33,8 % | 9,6 | 16,3 | 0,0 | 38,9 % | 15,8 | 29,5 | 0,0 |
-| ›› | 55-79 | 17,4 % | 4,5 | 15,9 | 0,0 | 17,7 % | 4,2 | 11,4 | 0,0 | 17,6 % | 4,4 | 13,6 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Soupes et bouillons | 18-34 | 31,7 % | 39,3 | 85,4 | 0,0 | 47,2 % | 53,5 | 95,3 | 0,0 | 41,1 % | 47,9 | 92,4 | 0,0 |
-| ›› | 35-54 | 45,2 % | 66,7 | 106,9 | 0,0 | 50,1 % | 66,0 | 92,0 | 1,7 | 47,8 % | 66,4 | 98,2 | 0,0 |
-| ›› | 55-79 | 61,9 % | 128,6 | 175,0 | 85,7 | 70,2 % | 143,1 | 141,6 | 114,3 | 65,5 % | 135,0 | 157,9 | 92,9 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Plats composés | 18-34 | 93,0 % | 98,2 | 107,6 | 74,3 | 85,5 % | 61,3 | 56,4 | 50,0 | 88,5 % | 76,0 | 79,1 | 60,0 |
-| ›› | 35-54 | 86,3 % | 83,0 | 71,7 | 65,7 | 85,3 % | 60,9 | 48,0 | 45,0 | 85,8 % | 70,9 | 59,5 | 55,7 |
-| ›› | 55-79 | 83,3 % | 69,7 | 75,4 | 57,1 | 77,5 % | 52,3 | 52,0 | 37,1 | 80,7 % | 62,0 | 64,4 | 46,4 |
-| › | Test âge | * | ** |  |  | ns | ns |  |  | *** | ** |  |  |
-| ›› Entremets, crèmes desserts et laits gélifiés | 18-34 | 58,3 % | 31,3 | 53,7 | 14,3 | 55,8 % | 21,4 | 32,0 | 14,3 | 56,8 % | 25,3 | 40,6 | 14,3 |
-| ›› | 35-54 | 54,4 % | 30,0 | 43,8 | 14,3 | 56,8 % | 24,0 | 29,2 | 14,3 | 55,7 % | 26,7 | 35,9 | 14,3 |
-| ›› | 55-79 | 41,2 % | 19,8 | 38,7 | 0,0 | 49,8 % | 28,1 | 51,0 | 0,0 | 45,0 % | 23,5 | 45,9 | 0,0 |
-| › | Test âge | ** | * |  |  | ns | ns |  |  | *** | ns |  |  |
-| ›› Compotes et fruits cuits | 18-34 | 19,2 % | 7,1 | 23,6 | 0,0 | 32,1 % | 8,4 | 17,4 | 0,0 | 27,0 % | 7,9 | 19,6 | 0,0 |
-| ›› | 35-54 | 28,5 % | 9,3 | 19,6 | 0,0 | 39,9 % | 16,7 | 26,9 | 0,0 | 34,7 % | 13,3 | 24,5 | 0,0 |
-| ›› | 55-79 | 27,4 % | 11,2 | 25,9 | 0,0 | 45,5 % | 24,8 | 51,2 | 0,0 | 35,4 % | 17,2 | 42,0 | 0,0 |
-| › | Test âge | ns | * |  |  | *** | *** |  |  | ** | *** |  |  |
-| ›› Condiments et sauces | 18-34 | 91,8 % | 21,4 | 27,4 | 18,1 | 94,9 % | 19,2 | 15,9 | 16,4 | 93,7 % | 20,1 | 20,3 | 17,2 |
-| ›› | 35-54 | 91,3 % | 19,1 | 16,8 | 15,1 | 95,7 % | 19,4 | 12,7 | 18,0 | 93,7 % | 19,3 | 14,5 | 16,0 |
-| ›› | 55-79 | 91,8 % | 19,9 | 19,1 | 16,0 | 92,8 % | 17,8 | 12,8 | 16,4 | 92,2 % | 19,0 | 16,1 | 16,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› ADAP (2) | 18-34 | 5,3 % | 3,1 | 25,7 | 0,0 | 10,3 % | 0,4 | 4,0 | 0,0 | 8,3 % | 1,5 | 15,0 | 0,0 |
-| ›› | 35-54 | 6,7 % | 0,2 | 2,8 | 0,0 | 15,9 % | 7,3 | 62,3 | 0,0 | 11,7 % | 4,1 | 48,3 | 0,0 |
-| ›› | 55-79 | 12,8 % | 0,2 | 1,4 | 0,0 | 19,7 % | 5,0 | 37,6 | 0,0 | 15,9 % | 2,3 | 27,7 | 0,0 |
-| › | Test âge | * | ns |  |  | ** | ns |  |  | *** | ns |  |  |
-| › TOTAL | 18-34 | / | 2 819 | 999 | 2 685 | / | 2 362 | 762 | 2 315 | / | 2 544 | 878 | 2 453 |
-| ›› | 35-54 | / | 3 033 | 747 | 2 973 | / | 2 704 | 715 | 2 681 | / | 2 854 | 743 | 2 792 |
-| ›› | 55-79 | / | 2 884 | 851 | 2 763 | / | 2 651 | 680 | 2 604 | / | 2 781 | 772 | 2 694 |
-| › | Test âge |  | ns |  |  |  | *** |  |  |  | *** |  |  |
+| Pain et panification sèche | 35-54 | 99,4 % | 149,7 | 81,3 | 137,9 | 98,9 % | 89,8 | 52,1 | 76,0 | 99,1 % | 117,0 | 71,0 | 103,6 |
+| Pain et panification sèche | 55-79 | 98,3 % | 163,5 | 113,2 | 147,1 | 98,2 % | 101,7 | 56,3 | 90,7 | 98,3 % | 136,1 | 92,7 | 118,6 |
+| Pain et panification sèche | Test âge | ns | *** |  |  | ns | *** |  |  | ns | *** |  |  |
+| Céréales pour petit-déjeuner | 18-34 | 22,4 % | 6,7 | 20,7 | 0,0 | 36,1 % | 7,9 | 16,9 | 0,0 | 30,6 % | 7,4 | 18,2 | 0,0 |
+| Céréales pour petit-déjeuner | 35-54 | 11,7 % | 3,5 | 13,6 | 0,0 | 17,4 % | 4,7 | 12,4 | 0,0 | 14,8 % | 4,1 | 12,9 | 0,0 |
+| Céréales pour petit-déjeuner | 55-79 | 7,7 % | 4,1 | 22,8 | 0,0 | 9,8 % | 3,2 | 12,3 | 0,0 | 8,6 % | 3,7 | 17,9 | 0,0 |
+| Céréales pour petit-déjeuner | Test âge | *** | ns |  |  | *** | ** |  |  | *** | ** |  |  |
+| Pâtes | 18-34 | 84,3 % | 64,7 | 72,8 | 57,1 | 82,6 % | 39,2 | 37,7 | 31,4 | 83,3 % | 49,3 | 53,4 | 35,7 |
+| Pâtes | 35-54 | 77,8 % | 47,5 | 48,2 | 42,9 | 75,5 % | 28,5 | 25,0 | 28,6 | 76,6 % | 37,1 | 37,2 | 28,6 |
+| Pâtes | 55-79 | 76,3 % | 35,8 | 40,5 | 28,6 | 70,9 % | 22,8 | 20,9 | 14,3 | 73,9 % | 30,1 | 32,2 | 28,6 |
+| Pâtes | Test âge | ns | *** |  |  | ** | *** |  |  | ** | *** |  |  |
+| Riz et blé dur ou concassé | 18-34 | 72,0 % | 33,9 | 44,2 | 27,1 | 69,4 % | 21,7 | 26,0 | 14,3 | 70,4 % | 26,5 | 33,5 | 21,4 |
+| Riz et blé dur ou concassé | 35-54 | 68,6 % | 32,9 | 43,7 | 21,4 | 69,3 % | 24,1 | 27,8 | 14,3 | 69,0 % | 28,1 | 35,3 | 21,4 |
+| Riz et blé dur ou concassé | 55-79 | 53,3 % | 22,1 | 40,1 | 12,9 | 57,4 % | 16,7 | 22,8 | 14,3 | 55,1 % | 19,7 | 32,1 | 14,3 |
+| Riz et blé dur ou concassé | Test âge | *** | ** |  |  | * | * |  |  | *** | ** |  |  |
+| Autres céréales | 18-34 | 2,6 % | 0,3 | 2,7 | 0,0 | 2,3 % | 0,7 | 6,2 | 0,0 | 2,4 % | 0,6 | 5,3 | 0,0 |
+| Autres céréales | 35-54 | 3,3 % | 0,7 | 4,4 | 0,0 | 4,4 % | 0,8 | 4,2 | 0,0 | 3,9 % | 0,7 | 4,3 | 0,0 |
+| Autres céréales | 55-79 | 1,8 % | 0,3 | 3,8 | 0,0 | 1,5 % | 0,4 | 4,0 | 0,0 | 1,7 % | 0,3 | 3,9 | 0,0 |
+| Autres céréales | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Viennoiseries | 18-34 | 56,1 % | 20,6 | 33,1 | 7,9 | 61,2 % | 14,3 | 20,3 | 7,9 | 59,2 % | 16,8 | 25,3 | 7,9 |
+| Viennoiseries | 35-54 | 50,4 % | 13,6 | 21,0 | 2,1 | 49,7 % | 11,5 | 16,0 | 0,0 | 50,0 % | 12,4 | 18,2 | 2,0 |
+| Viennoiseries | 55-79 | 32,3 % | 8,6 | 21,7 | 0,0 | 32,7 % | 6,0 | 12,5 | 0,0 | 32,5 % | 7,4 | 17,4 | 0,0 |
+| Viennoiseries | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Biscuits sucrés, salés et barres | 18-34 | 62,7 % | 15,3 | 35,1 | 4,3 | 74,0 % | 14,5 | 17,8 | 8,3 | 69,5 % | 14,8 | 24,8 | 5,9 |
+| Biscuits sucrés, salés et barres | 35-54 | 57,8 % | 8,8 | 15,5 | 2,9 | 61,3 % | 8,1 | 12,9 | 2,9 | 59,7 % | 8,4 | 14,0 | 2,9 |
+| Biscuits sucrés, salés et barres | 55-79 | 43,7 % | 5,7 | 20,9 | 0,0 | 46,8 % | 4,7 | 11,1 | 0,0 | 45,1 % | 5,3 | 16,4 | 0,0 |
+| Biscuits sucrés, salés et barres | Test âge | ** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Pâtisseries et gâteaux | 18-34 | 81,1 % | 42,2 | 48,2 | 35,7 | 82,2 % | 35,6 | 34,8 | 27,1 | 81,8 % | 38,2 | 39,7 | 30,0 |
+| Pâtisseries et gâteaux | 35-54 | 74,1 % | 41,8 | 42,9 | 29,3 | 81,4 % | 38,6 | 32,4 | 32,9 | 78,1 % | 40,0 | 37,0 | 32,1 |
+| Pâtisseries et gâteaux | 55-79 | 64,9 % | 32,0 | 43,1 | 22,1 | 75,8 % | 37,1 | 39,8 | 25,7 | 69,7 % | 34,2 | 41,4 | 25,4 |
+| Pâtisseries et gâteaux | Test âge | ** | * |  |  | ns | ns |  |  | ** | ns |  |  |
+| Lait | 18-34 | 54,7 % | 115,8 | 179,6 | 35,7 | 63,9 % | 94,5 | 125,5 | 35,7 | 60,3 % | 103,0 | 145,5 | 35,7 |
+| Lait | 35-54 | 47,6 % | 93,9 | 202,5 | 0,0 | 46,6 % | 77,9 | 111,9 | 0,0 | 47,0 % | 85,2 | 155,0 | 0,0 |
+| Lait | 55-79 | 44,5 % | 72,8 | 136,4 | 0,0 | 47,0 % | 74,3 | 111,0 | 0,0 | 45,6 % | 73,5 | 123,3 | 0,0 |
+| Lait | Test âge | ns | ** |  |  | *** | ns |  |  | *** | *** |  |  |
+| Ultra-frais laitier | 18-34 | 80,2 % | 78,2 | 109,2 | 50,0 | 86,8 % | 70,5 | 68,2 | 53,6 | 84,2 % | 73,5 | 83,7 | 53,6 |
+| Ultra-frais laitier | 35-54 | 79,6 % | 80,3 | 88,8 | 67,9 | 92,8 % | 104,1 | 75,4 | 89,3 | 86,8 % | 93,3 | 81,8 | 75,7 |
+| Ultra-frais laitier | 55-79 | 72,6 % | 64,7 | 91,8 | 36,4 | 85,5 % | 91,0 | 65,4 | 87,1 | 78,3 % | 76,4 | 79,7 | 61,4 |
+| Ultra-frais laitier | Test âge | ns | ns |  |  | ns | ** |  |  | * | ns |  |  |
+| Fromages | 18-34 | 87,3 % | 32,8 | 39,7 | 23,1 | 87,7 % | 24,9 | 25,7 | 21,4 | 87,5 % | 28,1 | 31,1 | 21,5 |
+| Fromages | 35-54 | 91,6 % | 38,3 | 28,8 | 32,6 | 91,7 % | 27,2 | 19,9 | 21,7 | 91,7 % | 32,2 | 24,4 | 26,0 |
+| Fromages | 55-79 | 96,5 % | 47,6 | 38,5 | 40,0 | 94,2 % | 27,5 | 19,1 | 24,3 | 95,5 % | 38,7 | 31,4 | 32,6 |
+| Fromages | Test âge | *** | *** |  |  | * | ns |  |  | *** | *** |  |  |
+| Œufs et dérivés | 18-34 | 46,1 % | 14,5 | 25,5 | 0,0 | 54,5 % | 12,6 | 18,5 | 4,3 | 51,2 % | 13,3 | 21,0 | 3,7 |
+| Œufs et dérivés | 35-54 | 59,9 % | 15,0 | 17,0 | 7,5 | 69,4 % | 14,9 | 14,2 | 10,9 | 65,1 % | 14,9 | 15,4 | 8,6 |
+| Œufs et dérivés | 55-79 | 72,2 % | 18,1 | 18,5 | 17,1 | 72,0 % | 15,8 | 15,4 | 14,3 | 72,1 % | 17,1 | 16,9 | 14,9 |
+| Œufs et dérivés | Test âge | *** | ns |  |  | *** | ns |  |  | *** | ** |  |  |
+| Beurre | 18-34 | 78,5 % | 9,3 | 11,6 | 6,7 | 79,0 % | 8,8 | 9,7 | 6,3 | 78,8 % | 9,0 | 10,4 | 6,4 |
+| Beurre | 35-54 | 82,9 % | 12,2 | 13,7 | 7,9 | 84,8 % | 10,3 | 8,9 | 8,0 | 83,9 % | 11,1 | 11,1 | 7,9 |
+| Beurre | 55-79 | 82,7 % | 13,2 | 14,7 | 10,3 | 80,5 % | 11,4 | 10,5 | 9,3 | 81,7 % | 12,4 | 12,6 | 10,0 |
+| Beurre | Test âge | ns | ** |  |  | ns | *** |  |  | ns | *** |  |  |
+| Huile | 18-34 | 70,5 % | 7,1 | 11,2 | 2,9 | 85,9 % | 9,3 | 8,8 | 7,0 | 79,8 % | 8,4 | 9,7 | 5,7 |
+| Huile | 35-54 | 82,8 % | 10,0 | 9,6 | 7,3 | 86,3 % | 10,8 | 8,5 | 8,9 | 84,7 % | 10,4 | 9,0 | 8,6 |
+| Huile | 55-79 | 86,3 % | 12,8 | 13,4 | 10,0 | 90,7 % | 12,3 | 9,7 | 10,3 | 88,3 % | 12,6 | 11,5 | 10,0 |
+| Huile | Test âge | *** | *** |  |  | ns | ** |  |  | *** | *** |  |  |
+| Margarine | 18-34 | 27,4 % | 2,2 | 5,2 | 0,0 | 33,4 % | 2,3 | 4,5 | 0,0 | 31,0 % | 2,2 | 4,8 | 0,0 |
+| Margarine | 35-54 | 35,7 % | 4,0 | 7,9 | 0,0 | 44,0 % | 4,0 | 6,2 | 0,0 | 40,2 % | 4,0 | 6,9 | 0,0 |
+| Margarine | 55-79 | 48,1 % | 6,7 | 11,5 | 0,0 | 49,0 % | 6,3 | 9,2 | 0,0 | 48,5 % | 6,5 | 10,4 | 0,0 |
+| Margarine | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Autres graisses | 18-34 | 1,9 % | 0,1 | 1,2 | 0,0 | 0,8 % | 0,0 | 0,2 | 0,0 | 1,2 % | 0,1 | 0,7 | 0,0 |
+| Autres graisses | 35-54 | 2,1 % | 0,1 | 0,8 | 0,0 | 3,0 % | 0,1 | 1,0 | 0,0 | 2,6 % | 0,1 | 0,9 | 0,0 |
+| Autres graisses | 55-79 | 4,2 % | 0,2 | 1,8 | 0,0 | 4,3 % | 0,2 | 0,9 | 0,0 | 4,2 % | 0,2 | 1,4 | 0,0 |
+| Autres graisses | Test âge | ns | ns |  |  | ** | * |  |  | ** | * |  |  |
+| Viande | 18-34 | 90,1 % | 67,6 | 56,8 | 61,1 | 90,4 % | 38,5 | 27,4 | 32,6 | 90,3 % | 50,1 | 42,2 | 42,6 |
+| Viande | 35-54 | 92,9 % | 63,7 | 45,2 | 54,3 | 91,1 % | 40,4 | 26,8 | 35,7 | 91,9 % | 51,0 | 37,0 | 42,9 |
+| Viande | 55-79 | 96,5 % | 55,8 | 41,0 | 49,3 | 89,5 % | 38,2 | 25,6 | 34,3 | 93,4 % | 48,0 | 34,7 | 41,4 |
+| Viande | Test âge | * | * |  |  | ns | ns |  |  | ns | ns |  |  |
+| Volaille et gibier | 18-34 | 74,8 % | 40,1 | 49,4 | 28,6 | 75,0 % | 23,3 | 23,6 | 18,6 | 74,9 % | 29,9 | 35,2 | 20,6 |
+| Volaille et gibier | 35-54 | 78,2 % | 41,4 | 44,5 | 28,8 | 76,2 % | 27,2 | 26,9 | 18,6 | 77,1 % | 33,6 | 35,6 | 21,6 |
+| Volaille et gibier | 55-79 | 75,8 % | 36,7 | 39,1 | 30,0 | 72,9 % | 24,8 | 27,7 | 18,0 | 74,5 % | 31,5 | 34,0 | 21,5 |
+| Volaille et gibier | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Abats | 18-34 | 12,5 % | 1,9 | 7,2 | 0,0 | 9,0 % | 1,4 | 4,8 | 0,0 | 10,4 % | 1,6 | 5,7 | 0,0 |
+| Abats | 35-54 | 13,1 % | 2,6 | 7,6 | 0,0 | 16,3 % | 2,9 | 6,7 | 0,0 | 14,9 % | 2,8 | 7,1 | 0,0 |
+| Abats | 55-79 | 21,1 % | 4,5 | 11,7 | 0,0 | 21,5 % | 3,5 | 7,2 | 0,0 | 21,3 % | 4,1 | 9,5 | 0,0 |
+| Abats | Test âge | * | ** |  |  | ** | ** |  |  | *** | *** |  |  |
+| Charcuterie | 18-34 | 88,7 % | 40,5 | 39,9 | 32,6 | 86,0 % | 25,7 | 21,9 | 21,4 | 87,0 % | 31,6 | 29,9 | 27,0 |
+| Charcuterie | 35-54 | 94,2 % | 43,0 | 34,0 | 36,2 | 92,6 % | 29,3 | 20,2 | 23,9 | 93,3 % | 35,5 | 27,3 | 29,2 |
+| Charcuterie | 55-79 | 94,9 % | 41,6 | 36,0 | 34,5 | 88,2 % | 27,1 | 20,4 | 22,4 | 91,9 % | 35,2 | 29,6 | 29,0 |
+| Charcuterie | Test âge | * | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Poissons | 18-34 | 65,0 % | 19,7 | 27,1 | 15,0 | 71,1 % | 20,0 | 19,7 | 16,0 | 68,6 % | 19,8 | 22,3 | 16,0 |
+| Poissons | 35-54 | 74,2 % | 24,5 | 24,1 | 20,4 | 82,6 % | 27,5 | 22,5 | 22,3 | 78,8 % | 26,1 | 23,2 | 21,4 |
+| Poissons | 55-79 | 84,7 % | 32,0 | 30,5 | 25,8 | 91,8 % | 31,9 | 22,9 | 27,1 | 87,9 % | 31,9 | 26,7 | 27,1 |
+| Poissons | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Crustacés et mollusques | 18-34 | 24,5 % | 2,5 | 7,7 | 0,0 | 32,1 % | 3,8 | 9,8 | 0,0 | 29,1 % | 3,3 | 9,2 | 0,0 |
+| Crustacés et mollusques | 35-54 | 33,6 % | 5,2 | 10,5 | 0,0 | 36,4 % | 4,9 | 8,2 | 0,0 | 35,1 % | 5,0 | 9,2 | 0,0 |
+| Crustacés et mollusques | 55-79 | 33,6 % | 4,8 | 10,4 | 0,0 | 37,2 % | 4,6 | 8,7 | 0,0 | 35,2 % | 4,7 | 9,5 | 0,0 |
+| Crustacés et mollusques | Test âge | ns | * |  |  | ns | ns |  |  | ns | * |  |  |
+| Légumes (hors pommes de terre) | 18-34 | 96,3 % | 100,9 | 88,7 | 84,3 | 98,6 % | 109,3 | 80,4 | 90,2 | 97,7 % | 106,0 | 83,2 | 88,6 |
+| Légumes (hors pommes de terre) | 35-54 | 98,5 % | 135,5 | 86,2 | 121,9 | 99,7 % | 146,0 | 73,8 | 133,4 | 99,2 % | 141,2 | 79,1 | 127,5 |
+| Légumes (hors pommes de terre) | 55-79 | 99,5 % | 160,7 | 98,8 | 151,4 | 99,3 % | 164,1 | 75,8 | 155,4 | 99,4 % | 162,2 | 87,1 | 152,9 |
+| Légumes (hors pommes de terre) | Test âge | * | *** |  |  | ns | *** |  |  | * | *** |  |  |
+| Pommes de terre et apparentés | 18-34 | 91,5 % | 65,7 | 55,0 | 61,8 | 92,8 % | 51,7 | 43,5 | 42,9 | 92,3 % | 57,3 | 48,1 | 49,3 |
+| Pommes de terre et apparentés | 35-54 | 93,2 % | 65,2 | 47,8 | 57,1 | 87,7 % | 49,5 | 37,5 | 42,9 | 90,2 % | 56,6 | 42,5 | 46,4 |
+| Pommes de terre et apparentés | 55-79 | 91,6 % | 69,3 | 65,8 | 57,1 | 87,1 % | 50,0 | 41,3 | 42,9 | 89,6 % | 60,8 | 54,9 | 50,0 |
+| Pommes de terre et apparentés | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Légumes secs | 18-34 | 26,0 % | 8,7 | 23,8 | 0,0 | 22,9 % | 5,8 | 13,9 | 0,0 | 24,1 % | 6,9 | 17,8 | 0,0 |
+| Légumes secs | 35-54 | 29,0 % | 11,5 | 25,0 | 0,0 | 29,4 % | 8,7 | 15,8 | 0,0 | 29,2 % | 10,0 | 20,0 | 0,0 |
+| Légumes secs | 55-79 | 37,0 % | 13,0 | 23,8 | 0,0 | 31,0 % | 9,2 | 17,0 | 0,0 | 34,3 % | 11,3 | 20,5 | 0,0 |
+| Légumes secs | Test âge | * | ns |  |  | ns | ns |  |  | ** | * |  |  |
+| Fruits | 18-34 | 68,3 % | 70,5 | 105,9 | 47,4 | 80,8 % | 74,8 | 74,3 | 56,6 | 75,8 % | 73,1 | 85,7 | 48,0 |
+| Fruits | 35-54 | 83,4 % | 141,4 | 167,7 | 106,5 | 93,3 % | 155,4 | 121,0 | 121,7 | 88,8 % | 149,0 | 141,8 | 113,1 |
+| Fruits | 55-79 | 91,1 % | 189,9 | 167,3 | 170,5 | 96,5 % | 196,3 | 134,9 | 169,1 | 93,5 % | 192,8 | 150,6 | 170,1 |
+| Fruits | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Fruits secs et graines oléagineuses | 18-34 | 25,1 % | 1,9 | 5,4 | 0,0 | 19,3 % | 1,0 | 3,5 | 0,0 | 21,7 % | 1,4 | 4,3 | 0,0 |
+| Fruits secs et graines oléagineuses | 35-54 | 42,8 % | 3,6 | 7,2 | 0,0 | 34,3 % | 3,0 | 6,1 | 0,0 | 38,1 % | 3,3 | 6,6 | 0,0 |
+| Fruits secs et graines oléagineuses | 55-79 | 33,0 % | 3,4 | 9,4 | 0,0 | 29,5 % | 2,8 | 6,5 | 0,0 | 31,4 % | 3,1 | 8,0 | 0,0 |
+| Fruits secs et graines oléagineuses | Test âge | ns | ns |  |  | ** | *** |  |  | ** | *** |  |  |
+| Glaces et desserts glacés | 18-34 | 24,3 % | 8,6 | 23,2 | 0,0 | 39,6 % | 9,9 | 18,0 | 0,0 | 33,5 % | 9,4 | 19,9 | 0,0 |
+| Glaces et desserts glacés | 35-54 | 31,5 % | 10,4 | 25,9 | 0,0 | 40,0 % | 9,2 | 15,5 | 0,0 | 36,2 % | 9,8 | 20,3 | 0,0 |
+| Glaces et desserts glacés | 55-79 | 28,5 % | 8,5 | 21,2 | 0,0 | 27,4 % | 5,2 | 10,7 | 0,0 | 28,0 % | 7,1 | 16,5 | 0,0 |
+| Glaces et desserts glacés | Test âge | ns | ns |  |  | ** | ** |  |  | ns | ns |  |  |
+| Chocolat | 18-34 | 63,2 % | 13,2 | 24,8 | 5,0 | 61,7 % | 7,9 | 11,7 | 3,7 | 62,3 % | 10,0 | 17,3 | 4,3 |
+| Chocolat | 35-54 | 44,6 % | 5,5 | 13,1 | 0,0 | 53,6 % | 5,0 | 8,1 | 0,9 | 49,5 % | 5,2 | 10,4 | 0,0 |
+| Chocolat | 55-79 | 33,2 % | 2,9 | 9,2 | 0,0 | 40,4 % | 2,9 | 7,5 | 0,0 | 36,4 % | 2,9 | 8,3 | 0,0 |
+| Chocolat | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Sucres et dérivés | 18-34 | 80,9 % | 15,1 | 23,8 | 7,1 | 84,8 % | 15,6 | 17,5 | 10,0 | 83,2 % | 15,4 | 19,7 | 9,1 |
+| Sucres et dérivés | 35-54 | 90,5 % | 24,0 | 21,1 | 19,3 | 88,5 % | 19,9 | 19,0 | 15,0 | 89,4 % | 21,7 | 20,0 | 17,4 |
+| Sucres et dérivés | 55-79 | 83,0 % | 25,2 | 28,9 | 19,4 | 82,3 % | 20,9 | 19,0 | 15,7 | 82,7 % | 23,3 | 24,2 | 17,9 |
+| Sucres et dérivés | Test âge | ns | *** |  |  | ns | ** |  |  | ns | *** |  |  |
+| Eaux | 18-34 | 97,7 % | 806,1 | 736,5 | 678,6 | 97,8 % | 785,7 | 566,8 | 678,6 | 97,7 % | 793,8 | 626,0 | 678,6 |
+| Eaux | 35-54 | 93,7 % | 820,5 | 564,2 | 735,7 | 97,1 % | 852,1 | 543,8 | 724,3 | 95,6 % | 837,7 | 551,9 | 735,7 |
+| Eaux | 55-79 | 92,2 % | 703,0 | 617,2 | 592,9 | 97,1 % | 772,7 | 497,8 | 685,7 | 94,4 % | 733,9 | 556,8 | 621,4 |
+| Eaux | Test âge | * | * |  |  | ns | ns |  |  | * | ns |  |  |
+| BRSA (1) | 18-34 | 93,3 % | 353,4 | 387,2 | 272,9 | 89,7 % | 200,9 | 266,4 | 135,4 | 91,1 % | 261,5 | 320,4 | 165,7 |
+| BRSA (1) | 35-54 | 68,5 % | 119,2 | 160,1 | 57,1 | 73,6 % | 111,3 | 157,1 | 52,9 | 71,3 % | 114,9 | 158,3 | 54,9 |
+| BRSA (1) | 55-79 | 54,5 % | 87,2 | 157,3 | 5,1 | 62,1 % | 59,6 | 78,6 | 17,1 | 57,8 % | 75,0 | 122,1 | 11,4 |
+| BRSA (1) | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Boissons alcoolisées | 18-34 | 62,3 % | 154,1 | 268,6 | 50,0 | 48,9 % | 46,1 | 93,2 | 0,0 | 54,2 % | 89,0 | 179,8 | 11,4 |
+| Boissons alcoolisées | 35-54 | 84,7 % | 253,4 | 249,5 | 195,7 | 63,5 % | 65,4 | 91,4 | 17,1 | 73,1 % | 150,7 | 193,7 | 65,7 |
+| Boissons alcoolisées | 55-79 | 91,0 % | 311,4 | 322,9 | 247,1 | 70,5 % | 77,9 | 95,8 | 43,9 | 81,9 % | 208,0 | 259,1 | 122,9 |
+| Boissons alcoolisées | Test âge | *** | *** |  |  | *** | ** |  |  | *** | *** |  |  |
+| Café | 18-34 | 64,1 % | 150,9 | 262,4 | 35,7 | 62,8 % | 186,8 | 315,7 | 57,3 | 63,3 % | 172,5 | 299,8 | 45,7 |
+| Café | 35-54 | 92,7 % | 372,2 | 295,3 | 317,1 | 80,7 % | 261,6 | 249,5 | 202,9 | 86,2 % | 311,8 | 273,5 | 252,9 |
+| Café | 55-79 | 88,4 % | 269,9 | 261,5 | 255,0 | 83,4 % | 231,1 | 275,4 | 152,9 | 86,2 % | 252,7 | 269,6 | 230,0 |
+| Café | Test âge | *** | ** |  |  | *** | ns |  |  | *** | ** |  |  |
+| Autres boissons chaudes | 18-34 | 59,6 % | 48,6 | 113,3 | 6,9 | 64,9 % | 113,0 | 185,4 | 25,0 | 62,8 % | 87,4 | 168,8 | 10,0 |
+| Autres boissons chaudes | 35-54 | 50,5 % | 75,4 | 168,1 | 0,9 | 65,7 % | 208,3 | 288,1 | 35,7 | 58,8 % | 148,0 | 254,2 | 8,0 |
+| Autres boissons chaudes | 55-79 | 49,6 % | 87,9 | 188,5 | 0,0 | 68,4 % | 209,4 | 287,5 | 54,3 | 57,9 % | 141,8 | 254,3 | 6,0 |
+| Autres boissons chaudes | Test âge | ns | ** |  |  | ns | *** |  |  | ns | *** |  |  |
+| Pizzas, quiches et pâtisseries salées | 18-34 | 65,1 % | 50,5 | 75,2 | 35,7 | 64,2 % | 27,0 | 29,5 | 22,1 | 64,5 % | 36,3 | 50,6 | 24,3 |
+| Pizzas, quiches et pâtisseries salées | 35-54 | 58,4 % | 31,4 | 37,7 | 15,7 | 53,2 % | 17,2 | 20,9 | 10,0 | 55,6 % | 23,7 | 29,6 | 11,4 |
+| Pizzas, quiches et pâtisseries salées | 55-79 | 37,6 % | 13,9 | 25,3 | 0,0 | 39,1 % | 11,5 | 18,0 | 0,0 | 38,2 % | 12,8 | 21,7 | 0,0 |
+| Pizzas, quiches et pâtisseries salées | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Sandwichs, casse-croûte | 18-34 | 67,1 % | 50,7 | 68,5 | 42,9 | 55,6 % | 22,3 | 35,1 | 14,3 | 60,2 % | 33,6 | 50,6 | 18,6 |
+| Sandwichs, casse-croûte | 35-54 | 45,1 % | 23,3 | 40,9 | 0,0 | 33,8 % | 9,6 | 16,3 | 0,0 | 38,9 % | 15,8 | 29,5 | 0,0 |
+| Sandwichs, casse-croûte | 55-79 | 17,4 % | 4,5 | 15,9 | 0,0 | 17,7 % | 4,2 | 11,4 | 0,0 | 17,6 % | 4,4 | 13,6 | 0,0 |
+| Sandwichs, casse-croûte | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Soupes et bouillons | 18-34 | 31,7 % | 39,3 | 85,4 | 0,0 | 47,2 % | 53,5 | 95,3 | 0,0 | 41,1 % | 47,9 | 92,4 | 0,0 |
+| Soupes et bouillons | 35-54 | 45,2 % | 66,7 | 106,9 | 0,0 | 50,1 % | 66,0 | 92,0 | 1,7 | 47,8 % | 66,4 | 98,2 | 0,0 |
+| Soupes et bouillons | 55-79 | 61,9 % | 128,6 | 175,0 | 85,7 | 70,2 % | 143,1 | 141,6 | 114,3 | 65,5 % | 135,0 | 157,9 | 92,9 |
+| Soupes et bouillons | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Plats composés | 18-34 | 93,0 % | 98,2 | 107,6 | 74,3 | 85,5 % | 61,3 | 56,4 | 50,0 | 88,5 % | 76,0 | 79,1 | 60,0 |
+| Plats composés | 35-54 | 86,3 % | 83,0 | 71,7 | 65,7 | 85,3 % | 60,9 | 48,0 | 45,0 | 85,8 % | 70,9 | 59,5 | 55,7 |
+| Plats composés | 55-79 | 83,3 % | 69,7 | 75,4 | 57,1 | 77,5 % | 52,3 | 52,0 | 37,1 | 80,7 % | 62,0 | 64,4 | 46,4 |
+| Plats composés | Test âge | * | ** |  |  | ns | ns |  |  | *** | ** |  |  |
+| Entremets, crèmes desserts et laits gélifiés | 18-34 | 58,3 % | 31,3 | 53,7 | 14,3 | 55,8 % | 21,4 | 32,0 | 14,3 | 56,8 % | 25,3 | 40,6 | 14,3 |
+| Entremets, crèmes desserts et laits gélifiés | 35-54 | 54,4 % | 30,0 | 43,8 | 14,3 | 56,8 % | 24,0 | 29,2 | 14,3 | 55,7 % | 26,7 | 35,9 | 14,3 |
+| Entremets, crèmes desserts et laits gélifiés | 55-79 | 41,2 % | 19,8 | 38,7 | 0,0 | 49,8 % | 28,1 | 51,0 | 0,0 | 45,0 % | 23,5 | 45,9 | 0,0 |
+| Entremets, crèmes desserts et laits gélifiés | Test âge | ** | * |  |  | ns | ns |  |  | *** | ns |  |  |
+| Compotes et fruits cuits | 18-34 | 19,2 % | 7,1 | 23,6 | 0,0 | 32,1 % | 8,4 | 17,4 | 0,0 | 27,0 % | 7,9 | 19,6 | 0,0 |
+| Compotes et fruits cuits | 35-54 | 28,5 % | 9,3 | 19,6 | 0,0 | 39,9 % | 16,7 | 26,9 | 0,0 | 34,7 % | 13,3 | 24,5 | 0,0 |
+| Compotes et fruits cuits | 55-79 | 27,4 % | 11,2 | 25,9 | 0,0 | 45,5 % | 24,8 | 51,2 | 0,0 | 35,4 % | 17,2 | 42,0 | 0,0 |
+| Compotes et fruits cuits | Test âge | ns | * |  |  | *** | *** |  |  | ** | *** |  |  |
+| Condiments et sauces | 18-34 | 91,8 % | 21,4 | 27,4 | 18,1 | 94,9 % | 19,2 | 15,9 | 16,4 | 93,7 % | 20,1 | 20,3 | 17,2 |
+| Condiments et sauces | 35-54 | 91,3 % | 19,1 | 16,8 | 15,1 | 95,7 % | 19,4 | 12,7 | 18,0 | 93,7 % | 19,3 | 14,5 | 16,0 |
+| Condiments et sauces | 55-79 | 91,8 % | 19,9 | 19,1 | 16,0 | 92,8 % | 17,8 | 12,8 | 16,4 | 92,2 % | 19,0 | 16,1 | 16,0 |
+| Condiments et sauces | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| ADAP (2) | 18-34 | 5,3 % | 3,1 | 25,7 | 0,0 | 10,3 % | 0,4 | 4,0 | 0,0 | 8,3 % | 1,5 | 15,0 | 0,0 |
+| ADAP (2) | 35-54 | 6,7 % | 0,2 | 2,8 | 0,0 | 15,9 % | 7,3 | 62,3 | 0,0 | 11,7 % | 4,1 | 48,3 | 0,0 |
+| ADAP (2) | 55-79 | 12,8 % | 0,2 | 1,4 | 0,0 | 19,7 % | 5,0 | 37,6 | 0,0 | 15,9 % | 2,3 | 27,7 | 0,0 |
+| ADAP (2) | Test âge | * | ns |  |  | ** | ns |  |  | *** | ns |  |  |
+| TOTAL | 18-34 | / | 2 819 | 999 | 2 685 | / | 2 362 | 762 | 2 315 | / | 2 544 | 878 | 2 453 |
+| TOTAL | 35-54 | / | 3 033 | 747 | 2 973 | / | 2 704 | 715 | 2 681 | / | 2 854 | 743 | 2 792 |
+| TOTAL | 55-79 | / | 2 884 | 851 | 2 763 | / | 2 651 | 680 | 2 604 | / | 2 781 | 772 | 2 694 |
+| TOTAL | Test âge |  | ns |  |  |  | *** |  |  |  | *** |  |  |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 195 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Aliments destinés à une alimentation particulière.
-
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 196 -->
 
@@ -8920,191 +6448,189 @@ Source : Afssa, Étude INCA 2, 2006-07.
 |  | Classe d’âge (ans) | Garçons › Taux de conso. | Garçons › Moy. | Garçons › ET | Garçons › Méd. | Filles › Taux de conso. | Filles › Moy. | Filles › ET | Filles › Méd. | Ensemble › Taux de conso. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pain et panification sèche | 3-10 | 96,2 % | 47,6 | 50,1 | 38,0 | 95,3 % | 38,8 | 35,3 | 30,3 | 95,8 % | 43,5 | 43,4 | 34,9 |
-| › | 11-14 | 94,0 % | 70,8 | 48,8 | 62,9 | 95,0 % | 58,7 | 39,8 | 47,9 | 94,5 % | 64,8 | 44,5 | 57,1 |
-| › | 15-17 | 93,0 % | 81,3 | 60,0 | 58,6 | 96,1 % | 71,0 | 63,1 | 55,7 | 94,6 % | 76,0 | 61,7 | 57,9 |
-| › | Test âge | ns | *** |  |  | ns | *** |  |  | ns | *** |  |  |
-| ›› Céréales pour petit-déjeuner | 3-10 | 63,8 % | 15,0 | 24,2 | 8,6 | 65,2 % | 11,4 | 16,3 | 6,4 | 64,4 % | 13,3 | 20,6 | 7,1 |
-| ›› | 11-14 | 58,4 % | 20,0 | 25,0 | 8,6 | 55,9 % | 12,8 | 16,9 | 4,3 | 57,2 % | 16,4 | 21,3 | 6,4 |
-| ›› | 15-17 | 51,9 % | 14,3 | 16,8 | 4,3 | 55,8 % | 13,3 | 18,6 | 6,4 | 53,9 % | 13,8 | 17,8 | 6,4 |
-| › | Test âge | * | ns |  |  | ns | ns |  |  | ** | ns |  |  |
-| ›› Pâtes | 3-10 | 89,8 % | 36,4 | 34,7 | 28,6 | 91,4 % | 34,4 | 34,1 | 28,6 | 90,5 % | 35,4 | 34,4 | 28,6 |
-| ›› | 11-14 | 92,1 % | 56,1 | 45,4 | 42,9 | 83,6 % | 44,1 | 37,8 | 30,0 | 87,9 % | 50,1 | 41,8 | 35,7 |
-| ›› | 15-17 | 87,1 % | 58,6 | 47,9 | 42,9 | 85,3 % | 39,6 | 30,4 | 28,6 | 86,2 % | 48,8 | 40,3 | 35,7 |
-| › | Test âge | ns | *** |  |  | * | ns |  |  | ns | *** |  |  |
-| ›› Riz et blé dur ou concassé | 3-10 | 73,2 % | 21,0 | 27,2 | 14,3 | 72,2 % | 19,0 | 22,4 | 14,3 | 72,7 % | 20,1 | 24,8 | 14,3 |
-| ›› | 11-14 | 71,4 % | 28,9 | 30,4 | 21,4 | 76,9 % | 27,2 | 31,7 | 21,4 | 74,1 % | 28,1 | 31,1 | 21,4 |
-| ›› | 15-17 | 60,0 % | 26,2 | 28,2 | 14,3 | 71,6 % | 22,4 | 20,3 | 14,3 | 66,0 % | 24,2 | 24,4 | 14,3 |
-| › | Test âge | * | * |  |  | ns | ns |  |  | ns | ** |  |  |
-| ›› Autres céréales | 3-10 | 1,8 % | 0,2 | 2,0 | 0,0 | 3,1 % | 0,5 | 4,4 | 0,0 | 2,4 % | 0,3 | 3,5 | 0,0 |
-| ›› | 11-14 | 4,0 % | 0,2 | 0,9 | 0,0 | 3,7 % | 0,4 | 2,0 | 0,0 | 3,9 % | 0,3 | 1,6 | 0,0 |
-| ›› | 15-17 | 4,2 % | 0,7 | 3,5 | 0,0 | 2,6 % | 0,2 | 1,1 | 0,0 | 3,4 % | 0,4 | 2,5 | 0,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Viennoiseries | 3-10 | 73,6 % | 18,7 | 27,7 | 11,4 | 68,4 % | 14,4 | 21,0 | 8,6 | 71,2 % | 16,7 | 24,6 | 10,0 |
-| ›› | 11-14 | 65,8 % | 22,8 | 25,7 | 14,6 | 60,5 % | 15,4 | 17,8 | 7,9 | 63,2 % | 19,1 | 22,1 | 9,6 |
-| ›› | 15-17 | 65,6 % | 25,2 | 27,2 | 14,3 | 57,6 % | 13,0 | 13,6 | 7,9 | 61,5 % | 19,0 | 21,7 | 9,2 |
-| › | Test âge | ns | * |  |  | ns | ns |  |  | * | ns |  |  |
-| ›› Biscuits sucrés, salés et barres | 3-10 | 90,5 % | 18,6 | 23,2 | 14,9 | 85,6 % | 16,9 | 20,8 | 10,9 | 88,2 % | 17,8 | 22,0 | 13,0 |
-| ›› | 11-14 | 75,5 % | 17,7 | 31,4 | 8,0 | 76,1 % | 12,8 | 13,5 | 8,6 | 75,8 % | 15,2 | 23,6 | 8,6 |
-| ›› | 15-17 | 67,0 % | 15,3 | 21,9 | 7,7 | 68,3 % | 13,1 | 14,6 | 6,4 | 67,7 % | 14,2 | 18,4 | 7,1 |
-| › | Test âge | *** | ns |  |  | *** | * |  |  | *** | * |  |  |
-| ›› Pâtisseries et gâteaux | 3-10 | 85,7 % | 35,5 | 43,6 | 25,7 | 87,2 % | 34,8 | 32,9 | 28,6 | 86,4 % | 35,1 | 38,4 | 27,1 |
-| ›› | 11-14 | 86,7 % | 43,2 | 38,3 | 34,3 | 80,5 % | 44,1 | 36,9 | 35,7 | 83,6 % | 43,7 | 37,5 | 34,3 |
-| ›› | 15-17 | 78,3 % | 36,7 | 36,8 | 22,9 | 78,2 % | 34,4 | 27,9 | 29,3 | 78,2 % | 35,5 | 32,4 | 25,7 |
-| › | Test âge | ns | ns |  |  | * | ns |  |  | ** | ns |  |  |
-| ›› Lait | 3-10 | 83,9 % | 205,6 | 205,6 | 212,9 | 86,4 % | 186,3 | 149,9 | 200,0 | 85,0 % | 196,6 | 179,2 | 200,0 |
-| ›› | 11-14 | 78,5 % | 182,2 | 145,6 | 185,7 | 82,0 % | 149,7 | 119,1 | 118,6 | 80,2 % | 166,0 | 132,8 | 151,4 |
-| ›› | 15-17 | 77,5 % | 168,2 | 133,3 | 164,3 | 71,7 % | 116,4 | 111,7 | 70,0 | 74,5 % | 141,6 | 124,1 | 107,1 |
-| › | Test âge | ns | * |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Ultra-frais laitier | 3-10 | 97,7 % | 95,1 | 84,9 | 79,3 | 93,6 % | 78,5 | 67,3 | 67,1 | 95,8 % | 87,3 | 76,9 | 74,3 |
-| ›› | 11-14 | 91,6 % | 69,0 | 61,8 | 57,9 | 87,1 % | 59,6 | 51,4 | 46,4 | 89,3 % | 64,3 | 56,6 | 53,6 |
-| ›› | 15-17 | 77,7 % | 61,1 | 52,3 | 51,8 | 81,4 % | 61,9 | 55,0 | 37,9 | 79,6 % | 61,5 | 53,7 | 46,4 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Fromages | 3-10 | 85,9 % | 18,6 | 21,3 | 14,5 | 87,8 % | 18,4 | 17,8 | 16,3 | 86,8 % | 18,5 | 19,5 | 15,5 |
-| ›› | 11-14 | 87,3 % | 23,4 | 20,0 | 19,0 | 87,0 % | 16,7 | 14,5 | 12,5 | 87,2 % | 20,1 | 17,6 | 15,3 |
-| ›› | 15-17 | 80,1 % | 19,1 | 19,1 | 11,3 | 81,2 % | 16,8 | 13,9 | 12,9 | 80,7 % | 17,9 | 16,5 | 12,9 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | * | ns |  |  |
-| ›› Œufs et dérivés | 3-10 | 59,5 % | 11,4 | 19,1 | 7,5 | 56,5 % | 9,4 | 12,7 | 7,1 | 58,1 % | 10,4 | 16,1 | 7,5 |
-| ›› | 11-14 | 54,8 % | 11,1 | 13,2 | 7,1 | 51,3 % | 9,3 | 11,1 | 3,7 | 53,1 % | 10,2 | 12,2 | 4,3 |
-| ›› | 15-17 | 53,5 % | 12,6 | 14,9 | 4,3 | 52,1 % | 9,0 | 10,0 | 4,3 | 52,8 % | 10,7 | 12,6 | 4,3 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Beurre | 3-10 | 85,6 % | 7,9 | 8,3 | 7,0 | 89,7 % | 7,9 | 8,1 | 6,4 | 87,5 % | 7,9 | 8,2 | 6,7 |
-| ›› | 11-14 | 86,9 % | 7,9 | 6,5 | 6,6 | 81,7 % | 7,8 | 7,3 | 5,9 | 84,3 % | 7,8 | 6,9 | 6,0 |
-| ›› | 15-17 | 78,9 % | 7,1 | 6,7 | 4,6 | 86,8 % | 6,8 | 5,4 | 5,0 | 83,0 % | 6,9 | 6,1 | 4,6 |
-| › | Test âge | ns | ns |  |  | * | ns |  |  | ns | ns |  |  |
-| ›› Huile | 3-10 | 78,8 % | 7,2 | 10,0 | 5,1 | 80,2 % | 6,7 | 7,7 | 4,6 | 79,5 % | 7,0 | 8,9 | 4,9 |
-| ›› | 11-14 | 78,5 % | 7,1 | 6,6 | 5,1 | 72,9 % | 6,1 | 6,3 | 4,0 | 75,7 % | 6,6 | 6,4 | 4,6 |
-| ›› | 15-17 | 75,3 % | 7,2 | 7,1 | 4,3 | 70,1 % | 6,4 | 5,7 | 4,9 | 72,6 % | 6,8 | 6,4 | 4,6 |
-| › | Test âge | ns | ns |  |  | * | ns |  |  | ns | ns |  |  |
-| ›› Margarine | 3-10 | 34,4 % | 2,4 | 5,6 | 0,0 | 43,7 % | 2,9 | 5,8 | 0,0 | 38,7 % | 2,6 | 5,7 | 0,0 |
-| ›› | 11-14 | 39,1 % | 2,6 | 4,2 | 0,0 | 38,2 % | 2,1 | 3,5 | 0,0 | 38,7 % | 2,3 | 3,9 | 0,0 |
-| ›› | 15-17 | 29,5 % | 2,5 | 4,9 | 0,0 | 28,4 % | 1,7 | 3,1 | 0,0 | 29,0 % | 2,1 | 4,1 | 0,0 |
-| › | Test âge | ns | ns |  |  | * | ** |  |  | * | ns |  |  |
-| ›› Autres graisses | 3-10 | 4,4 % | 0,1 | 1,0 | 0,0 | 0,0 % | 0,0 | 0,0 | 0,0 | 2,4 % | 0,1 | 0,7 | 0,0 |
-| ›› | 11-14 | 6,2 % | 0,2 | 0,8 | 0,0 | 1,7 % | 0,1 | 0,9 | 0,0 | 4,0 % | 0,1 | 0,9 | 0,0 |
-| ›› | 15-17 | 0,6 % | 0,0 | 0,1 | 0,0 | 1,0 % | 0,0 | 0,5 | 0,0 | 0,8 % | 0,0 | 0,3 | 0,0 |
-| › | Test âge | ns | ns |  |  | nd | nd |  |  | ns | ns |  |  |
-| ›› Viande | 3-10 | 92,1 % | 34,0 | 30,3 | 31,4 | 93,2 % | 33,2 | 25,0 | 29,7 | 92,6 % | 33,7 | 27,6 | 30,0 |
-| ›› | 11-14 | 93,4 % | 46,1 | 31,2 | 41,4 | 92,7 % | 38,1 | 23,6 | 33,6 | 93,0 % | 42,1 | 27,6 | 36,9 |
-| ›› | 15-17 | 90,5 % | 54,8 | 34,2 | 47,6 | 82,8 % | 34,9 | 23,8 | 30,0 | 86,5 % | 44,6 | 30,3 | 37,1 |
-| › | Test âge | ns | *** |  |  | * | ns |  |  | * | *** |  |  |
-| ›› Volaille et gibier | 3-10 | 79,6 % | 18,9 | 21,4 | 16,2 | 74,6 % | 14,6 | 15,0 | 11,6 | 77,3 % | 16,9 | 18,5 | 13,5 |
-| ›› | 11-14 | 78,4 % | 25,3 | 25,9 | 18,0 | 74,3 % | 20,4 | 26,5 | 11,5 | 76,3 % | 22,9 | 26,3 | 16,0 |
-| ›› | 15-17 | 69,0 % | 31,6 | 31,6 | 19,5 | 74,5 % | 19,4 | 17,4 | 15,3 | 71,8 % | 25,3 | 25,6 | 18,0 |
-| › | Test âge | * | *** |  |  | ns | ** |  |  | ns | *** |  |  |
-| ›› Abats | 3-10 | 6,2 % | 0,6 | 3,1 | 0,0 | 5,9 % | 0,6 | 2,8 | 0,0 | 6,1 % | 0,6 | 3,0 | 0,0 |
-| ›› | 11-14 | 9,7 % | 1,2 | 4,0 | 0,0 | 8,2 % | 1,0 | 3,7 | 0,0 | 8,9 % | 1,1 | 3,8 | 0,0 |
-| ›› | 15-17 | 10,1 % | 2,0 | 5,9 | 0,0 | 7,1 % | 0,7 | 2,4 | 0,0 | 8,6 % | 1,3 | 4,5 | 0,0 |
-| › | Test âge | ns | ** |  |  | ns | ns |  |  | ns | ** |  |  |
-| ›› Charcuterie | 3-10 | 89,7 % | 24,5 | 24,4 | 20,7 | 90,9 % | 21,3 | 18,0 | 19,4 | 90,3 % | 23,0 | 21,4 | 20,0 |
-| ›› | 11-14 | 92,9 % | 30,7 | 23,1 | 27,5 | 89,8 % | 25,4 | 20,2 | 20,2 | 91,4 % | 28,0 | 21,7 | 22,2 |
-| ›› | 15-17 | 87,1 % | 34,3 | 28,5 | 23,9 | 86,2 % | 19,3 | 15,0 | 14,3 | 86,6 % | 26,6 | 23,2 | 18,4 |
-| › | Test âge | ns | *** |  |  | ns | ns |  |  | ns | ** |  |  |
-| ›› Poissons | 3-10 | 86,1 % | 18,8 | 19,0 | 15,7 | 81,1 % | 18,0 | 18,6 | 14,3 | 83,7 % | 18,4 | 18,8 | 15,4 |
-| ›› | 11-14 | 80,9 % | 21,4 | 19,5 | 14,3 | 71,2 % | 16,2 | 14,4 | 13,6 | 76,1 % | 18,8 | 17,1 | 14,3 |
-| ›› | 15-17 | 65,8 % | 18,0 | 18,3 | 12,9 | 71,7 % | 16,6 | 14,8 | 13,6 | 68,9 % | 17,3 | 16,5 | 13,6 |
-| › | Test âge | *** | ns |  |  | * | ns |  |  | *** | ns |  |  |
-| ›› Crustacés et mollusques | 3-10 | 15,8 % | 0,9 | 3,0 | 0,0 | 19,7 % | 1,3 | 4,7 | 0,0 | 17,6 % | 1,1 | 4,0 | 0,0 |
-| ›› | 11-14 | 17,8 % | 2,2 | 7,3 | 0,0 | 18,9 % | 1,6 | 3,8 | 0,0 | 18,3 % | 1,9 | 5,7 | 0,0 |
-| ›› | 15-17 | 18,8 % | 2,4 | 7,5 | 0,0 | 17,0 % | 1,2 | 3,3 | 0,0 | 17,9 % | 1,8 | 5,7 | 0,0 |
-| › | Test âge | ns | ** |  |  | ns | ns |  |  | ns | * |  |  |
-| ›› Légumes (hors pommes de terre) | 3-10 | 95,5 % | 73,4 | 62,6 | 67,2 | 95,8 % | 74,3 | 57,3 | 67,1 | 95,6 % | 73,8 | 59,9 | 67,1 |
-| ›› | 11-14 | 97,8 % | 84,5 | 54,5 | 77,0 | 98,2 % | 80,6 | 59,5 | 67,9 | 98,0 % | 82,6 | 57,2 | 71,4 |
-| ›› | 15-17 | 94,5 % | 85,6 | 52,2 | 77,7 | 95,1 % | 81,8 | 49,6 | 71,4 | 94,8 % | 83,6 | 50,8 | 75,0 |
-| › | Test âge | ns | * |  |  | ns | ns |  |  | ns | ** |  |  |
-| ›› Pommes de terre et apparentés | 3-10 | 94,6 % | 46,5 | 40,6 | 39,3 | 96,1 % | 45,7 | 35,9 | 39,3 | 95,3 % | 46,1 | 38,2 | 39,3 |
-| ›› | 11-14 | 94,7 % | 63,9 | 42,1 | 57,1 | 93,9 % | 52,6 | 31,9 | 50,0 | 94,3 % | 58,3 | 37,3 | 53,6 |
-| ›› | 15-17 | 95,1 % | 65,1 | 42,1 | 57,1 | 92,9 % | 55,2 | 40,9 | 42,9 | 93,9 % | 60,0 | 41,6 | 50,0 |
-| › | Test âge | ns | *** |  |  | ns | ns |  |  | ns | *** |  |  |
-| ›› Légumes secs | 3-10 | 36,4 % | 8,9 | 20,1 | 0,0 | 29,9 % | 5,6 | 12,1 | 0,0 | 33,4 % | 7,3 | 16,5 | 0,0 |
-| ›› | 11-14 | 34,3 % | 9,6 | 15,8 | 0,0 | 23,3 % | 6,0 | 12,5 | 0,0 | 28,8 % | 7,8 | 14,2 | 0,0 |
-| ›› | 15-17 | 31,8 % | 12,8 | 21,6 | 0,0 | 34,7 % | 7,3 | 10,7 | 0,0 | 33,3 % | 10,0 | 16,9 | 0,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Fruits | 3-10 | 88,2 % | 63,3 | 71,5 | 49,6 | 87,2 % | 71,1 | 67,3 | 58,2 | 87,7 % | 66,9 | 69,4 | 55,0 |
-| ›› | 11-14 | 79,3 % | 70,4 | 63,8 | 57,9 | 81,4 % | 69,0 | 63,0 | 52,3 | 80,3 % | 69,7 | 63,3 | 56,4 |
-| ›› | 15-17 | 71,9 % | 64,8 | 61,3 | 47,1 | 81,7 % | 77,7 | 85,0 | 49,5 | 76,9 % | 71,4 | 74,9 | 47,1 |
-| › | Test âge | *** | ns |  |  | ns | ns |  |  | *** | ns |  |  |
-| ›› Fruits secs et graines oléagineuses | 3-10 | 17,1 % | 0,8 | 3,0 | 0,0 | 17,6 % | 0,6 | 2,8 | 0,0 | 17,3 % | 0,7 | 2,9 | 0,0 |
-| ›› | 11-14 | 25,7 % | 1,6 | 4,3 | 0,0 | 18,3 % | 0,9 | 3,4 | 0,0 | 22,0 % | 1,3 | 3,9 | 0,0 |
-| ›› | 15-17 | 15,2 % | 0,7 | 2,0 | 0,0 | 25,6 % | 2,8 | 8,3 | 0,0 | 20,6 % | 1,8 | 6,3 | 0,0 |
-| › | Test âge | * | ns |  |  | ns | ns |  |  | ns | ns |  |  |
-| ›› Glaces et desserts glacés | 3-10 | 46,5 % | 10,8 | 19,6 | 0,0 | 40,8 % | 10,1 | 20,8 | 0,0 | 43,9 % | 10,5 | 20,2 | 0,0 |
-| ›› | 11-14 | 40,5 % | 11,3 | 16,7 | 0,0 | 44,7 % | 13,2 | 21,2 | 0,0 | 42,6 % | 12,3 | 19,2 | 0,0 |
-| ›› | 15-17 | 30,8 % | 10,5 | 19,2 | 0,0 | 35,1 % | 7,8 | 11,5 | 0,0 | 33,0 % | 9,1 | 15,6 | 0,0 |
-| › | Test âge | ** | ns |  |  | ns | ns |  |  | ** | ns |  |  |
-| ›› Chocolat | 3-10 | 83,7 % | 10,4 | 13,7 | 7,1 | 81,8 % | 9,8 | 14,5 | 5,7 | 82,8 % | 10,2 | 14,1 | 6,4 |
-| ›› | 11-14 | 76,7 % | 14,4 | 19,2 | 7,1 | 79,3 % | 12,1 | 12,3 | 7,6 | 78,0 % | 13,2 | 15,9 | 7,6 |
-| ›› | 15-17 | 66,8 % | 14,8 | 16,7 | 8,2 | 77,1 % | 13,4 | 13,5 | 7,1 | 72,1 % | 14,1 | 15,1 | 7,1 |
-| › | Test âge | *** | ** |  |  | ns | ns |  |  | ** | ** |  |  |
-| ›› Sucres et dérivés | 3-10 | 83,7 % | 9,4 | 13,0 | 6,4 | 85,8 % | 9,1 | 11,2 | 5,7 | 84,7 % | 9,2 | 12,1 | 6,1 |
-| ›› | 11-14 | 82,2 % | 11,0 | 13,1 | 7,1 | 75,6 % | 9,8 | 16,4 | 4,3 | 78,9 % | 10,4 | 15,0 | 5,7 |
-| ›› | 15-17 | 78,2 % | 10,7 | 12,8 | 6,4 | 77,3 % | 7,6 | 7,8 | 4,4 | 77,7 % | 9,1 | 10,5 | 5,4 |
-| › | Test âge | ns | ns |  |  | ** | ns |  |  | * | ns |  |  |
-| ›› Eaux | 3-10 | 99,1 % | 447,5 | 326,6 | 394,3 | 98,1 % | 393,2 | 258,2 | 360,0 | 98,6 % | 422,2 | 294,7 | 377,1 |
-| ›› | 11-14 | 97,3 % | 578,7 | 343,4 | 492,9 | 98,2 % | 495,8 | 289,9 | 441,4 | 97,8 % | 537,4 | 317,8 | 462,9 |
-| ›› | 15-17 | 96,6 % | 634,8 | 410,4 | 521,4 | 93,0 % | 523,7 | 367,4 | 445,7 | 94,8 % | 577,8 | 390,6 | 485,7 |
-| › | Test âge | ns | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› BRSA (1) | 3-10 | 90,5 % | 171,3 | 207,6 | 139,3 | 93,0 % | 167,4 | 167,4 | 124,3 | 91,7 % | 169,5 | 187,8 | 131,4 |
-| ›› | 11-14 | 94,6 % | 230,7 | 189,5 | 170,0 | 89,5 % | 199,0 | 178,1 | 152,3 | 92,1 % | 214,9 | 183,9 | 160,0 |
-| ›› | 15-17 | 89,8 % | 260,6 | 193,0 | 227,1 | 90,9 % | 213,8 | 184,9 | 168,6 | 90,4 % | 236,5 | 189,6 | 175,7 |
-| › | Test âge | ns | *** |  |  | ns | * |  |  | ns | *** |  |  |
-| ›› Boissons alcoolisées (2) | 3-10 | 2,6 % | 0,6 | 7,3 | 0,0 | 5,2 % | 0,4 | 3,3 | 0,0 | 3,8 % | 0,5 | 5,6 | 0,0 |
-| ›› | 11-14 | 8,1 % | 3,4 | 17,4 | 0,0 | 7,0 % | 2,6 | 14,1 | 0,0 | 7,6 % | 3,0 | 15,7 | 0,0 |
-| ›› | 15-17 | 21,0 % | 17,2 | 48,8 | 0,0 | 16,1 % | 7,2 | 23,4 | 0,0 | 18,5 % | 12,0 | 37,7 | 0,0 |
-| › | Test âge | *** | *** |  |  | ** | *** |  |  | *** | *** |  |  |
-| ›› Café | 3-10 | 3,1 % | 5,8 | 50,8 | 0,0 | 3,1 % | 2,2 | 18,9 | 0,0 | 3,1 % | 4,1 | 37,9 | 0,0 |
-| ›› | 11-14 | 6,9 % | 9,5 | 43,8 | 0,0 | 4,9 % | 5,5 | 33,3 | 0,0 | 5,9 % | 7,5 | 38,5 | 0,0 |
-| ›› | 15-17 | 29,3 % | 31,5 | 67,1 | 0,0 | 20,2 % | 20,6 | 48,7 | 0,0 | 24,6 % | 25,9 | 58,2 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Autres boissons chaudes | 3-10 | 57,3 % | 19,1 | 66,6 | 2,9 | 70,7 % | 17,3 | 40,1 | 4,3 | 63,6 % | 18,2 | 54,5 | 4,0 |
-| ›› | 11-14 | 53,7 % | 20,2 | 50,6 | 1,7 | 55,8 % | 32,3 | 60,3 | 1,7 | 54,8 % | 26,2 | 56,2 | 1,7 |
-| ›› | 15-17 | 52,1 % | 28,3 | 52,0 | 1,0 | 48,5 % | 38,4 | 82,7 | 0,0 | 50,3 % | 33,5 | 70,1 | 0,3 |
-| › | Test âge | ns | ns |  |  | *** | *** |  |  | *** | ** |  |  |
-| ›› Pizzas, quiches et pâtisseries salées | 3-10 | 64,0 % | 16,8 | 25,2 | 11,4 | 57,6 % | 12,1 | 17,9 | 5,7 | 61,0 % | 14,6 | 21,9 | 11,4 |
-| ›› | 11-14 | 67,5 % | 26,2 | 33,0 | 15,7 | 69,1 % | 23,5 | 21,5 | 21,4 | 68,3 % | 24,8 | 27,4 | 17,9 |
-| ›› | 15-17 | 75,0 % | 36,8 | 34,6 | 24,3 | 64,3 % | 20,6 | 24,2 | 14,3 | 69,5 % | 28,5 | 30,3 | 17,9 |
-| › | Test âge | * | *** |  |  | ns | *** |  |  | * | *** |  |  |
-| ›› Sandwichs, casse-croûte | 3-10 | 36,1 % | 8,7 | 18,5 | 0,0 | 37,7 % | 8,4 | 18,5 | 0,0 | 36,8 % | 8,6 | 18,5 | 0,0 |
-| ›› | 11-14 | 42,1 % | 15,4 | 25,0 | 0,0 | 43,5 % | 12,9 | 18,9 | 0,0 | 42,8 % | 14,2 | 21,9 | 0,0 |
-| ›› | 15-17 | 60,7 % | 34,4 | 37,1 | 22,1 | 56,9 % | 21,0 | 21,8 | 14,3 | 58,8 % | 27,5 | 30,5 | 14,6 |
-| › | Test âge | *** | *** |  |  | ** | *** |  |  | *** | *** |  |  |
-| ›› Soupes et bouillons | 3-10 | 46,8 % | 38,7 | 73,2 | 0,0 | 51,2 % | 40,5 | 66,3 | 14,3 | 48,8 % | 39,5 | 69,7 | 0,0 |
-| ›› | 11-14 | 44,9 % | 50,2 | 73,8 | 0,0 | 43,2 % | 41,9 | 62,8 | 0,0 | 44,1 % | 46,0 | 68,2 | 0,0 |
-| ›› | 15-17 | 35,2 % | 29,6 | 49,1 | 0,0 | 42,1 % | 46,9 | 65,2 | 0,0 | 38,8 % | 38,5 | 58,6 | 0,0 |
-| › | Test âge | ns | ns |  |  | ns | ns |  |  | * | ns |  |  |
-| ›› Plats composés | 3-10 | 91,8 % | 49,8 | 49,3 | 42,9 | 91,8 % | 50,0 | 42,5 | 41,4 | 91,8 % | 49,9 | 45,8 | 41,6 |
-| ›› | 11-14 | 87,5 % | 66,9 | 58,7 | 47,1 | 91,4 % | 66,4 | 52,9 | 51,0 | 89,4 % | 66,6 | 55,6 | 50,0 |
-| ›› | 15-17 | 92,7 % | 79,9 | 52,1 | 78,6 | 90,8 % | 60,3 | 43,1 | 48,0 | 91,8 % | 69,8 | 48,2 | 60,0 |
-| › | Test âge | ns | *** |  |  | ns | * |  |  | ns | *** |  |  |
-| ›› Entremets, crèmes desserts et laits gélifiés | 3-10 | 71,3 % | 34,6 | 45,3 | 22,9 | 67,8 % | 27,2 | 34,5 | 14,3 | 69,7 % | 31,2 | 40,3 | 17,9 |
-| ›› | 11-14 | 66,1 % | 35,1 | 37,7 | 17,9 | 60,0 % | 25,8 | 34,1 | 0,0 | 63,1 % | 30,4 | 36,0 | 17,9 |
-| ›› | 15-17 | 58,9 % | 29,6 | 37,3 | 16,4 | 50,9 % | 21,2 | 27,7 | 0,0 | 54,8 % | 25,3 | 32,7 | 14,3 |
-| › | Test âge | * | ns |  |  | ** | ns |  |  | *** | ns |  |  |
-| ›› Compotes et fruits cuits | 3-10 | 53,5 % | 21,9 | 41,4 | 12,9 | 63,9 % | 22,3 | 32,2 | 8,1 | 58,3 % | 22,1 | 36,9 | 14,3 |
-| ›› | 11-14 | 32,9 % | 11,4 | 20,6 | 0,0 | 39,1 % | 13,1 | 20,9 | 10,0 | 36,0 % | 12,2 | 20,8 | 0,0 |
-| ›› | 15-17 | 25,1 % | 7,4 | 14,9 | 0,0 | 32,1 % | 10,3 | 17,9 | 10,1 | 28,7 % | 8,9 | 16,6 | 0,0 |
-| › | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
-| ›› Condiments et sauces | 3-10 | 88,0 % | 11,7 | 15,4 | 10,0 | 89,6 % | 10,7 | 12,1 | 0,0 | 88,7 % | 11,3 | 13,8 | 9,0 |
-| ›› | 11-14 | 89,4 % | 14,4 | 12,7 | 10,7 | 89,3 % | 13,5 | 11,8 | 0,0 | 89,3 % | 14,0 | 12,2 | 10,4 |
-| ›› | 15-17 | 85,4 % | 16,2 | 13,7 | 12,5 | 88,8 % | 13,4 | 12,3 | 0,0 | 87,1 % | 14,8 | 13,0 | 10,9 |
-| › | Test âge | ns | ** |  |  | ns | * |  |  | ns | ** |  |  |
-| ›› | 3-10 | 0,6 % | 0,7 | 13,6 | 0,0 | 3,1 % | 1,1 | 13,9 | 0,0 | 1,8 % | 0,9 | 13,7 | 0,0 |
-| ›› | 11-14 | 0,0 % | 0,0 | 0,0 | 0,0 | 1,6 % | 0,0 | 0,1 | 0,0 | 0,8 % | 0,0 | 0,1 | 0,0 |
+| Pain et panification sèche | 11-14 | 94,0 % | 70,8 | 48,8 | 62,9 | 95,0 % | 58,7 | 39,8 | 47,9 | 94,5 % | 64,8 | 44,5 | 57,1 |
+| Pain et panification sèche | 15-17 | 93,0 % | 81,3 | 60,0 | 58,6 | 96,1 % | 71,0 | 63,1 | 55,7 | 94,6 % | 76,0 | 61,7 | 57,9 |
+| Pain et panification sèche | Test âge | ns | *** |  |  | ns | *** |  |  | ns | *** |  |  |
+| Céréales pour petit-déjeuner | 3-10 | 63,8 % | 15,0 | 24,2 | 8,6 | 65,2 % | 11,4 | 16,3 | 6,4 | 64,4 % | 13,3 | 20,6 | 7,1 |
+| Céréales pour petit-déjeuner | 11-14 | 58,4 % | 20,0 | 25,0 | 8,6 | 55,9 % | 12,8 | 16,9 | 4,3 | 57,2 % | 16,4 | 21,3 | 6,4 |
+| Céréales pour petit-déjeuner | 15-17 | 51,9 % | 14,3 | 16,8 | 4,3 | 55,8 % | 13,3 | 18,6 | 6,4 | 53,9 % | 13,8 | 17,8 | 6,4 |
+| Céréales pour petit-déjeuner | Test âge | * | ns |  |  | ns | ns |  |  | ** | ns |  |  |
+| Pâtes | 3-10 | 89,8 % | 36,4 | 34,7 | 28,6 | 91,4 % | 34,4 | 34,1 | 28,6 | 90,5 % | 35,4 | 34,4 | 28,6 |
+| Pâtes | 11-14 | 92,1 % | 56,1 | 45,4 | 42,9 | 83,6 % | 44,1 | 37,8 | 30,0 | 87,9 % | 50,1 | 41,8 | 35,7 |
+| Pâtes | 15-17 | 87,1 % | 58,6 | 47,9 | 42,9 | 85,3 % | 39,6 | 30,4 | 28,6 | 86,2 % | 48,8 | 40,3 | 35,7 |
+| Pâtes | Test âge | ns | *** |  |  | * | ns |  |  | ns | *** |  |  |
+| Riz et blé dur ou concassé | 3-10 | 73,2 % | 21,0 | 27,2 | 14,3 | 72,2 % | 19,0 | 22,4 | 14,3 | 72,7 % | 20,1 | 24,8 | 14,3 |
+| Riz et blé dur ou concassé | 11-14 | 71,4 % | 28,9 | 30,4 | 21,4 | 76,9 % | 27,2 | 31,7 | 21,4 | 74,1 % | 28,1 | 31,1 | 21,4 |
+| Riz et blé dur ou concassé | 15-17 | 60,0 % | 26,2 | 28,2 | 14,3 | 71,6 % | 22,4 | 20,3 | 14,3 | 66,0 % | 24,2 | 24,4 | 14,3 |
+| Riz et blé dur ou concassé | Test âge | * | * |  |  | ns | ns |  |  | ns | ** |  |  |
+| Autres céréales | 3-10 | 1,8 % | 0,2 | 2,0 | 0,0 | 3,1 % | 0,5 | 4,4 | 0,0 | 2,4 % | 0,3 | 3,5 | 0,0 |
+| Autres céréales | 11-14 | 4,0 % | 0,2 | 0,9 | 0,0 | 3,7 % | 0,4 | 2,0 | 0,0 | 3,9 % | 0,3 | 1,6 | 0,0 |
+| Autres céréales | 15-17 | 4,2 % | 0,7 | 3,5 | 0,0 | 2,6 % | 0,2 | 1,1 | 0,0 | 3,4 % | 0,4 | 2,5 | 0,0 |
+| Autres céréales | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Viennoiseries | 3-10 | 73,6 % | 18,7 | 27,7 | 11,4 | 68,4 % | 14,4 | 21,0 | 8,6 | 71,2 % | 16,7 | 24,6 | 10,0 |
+| Viennoiseries | 11-14 | 65,8 % | 22,8 | 25,7 | 14,6 | 60,5 % | 15,4 | 17,8 | 7,9 | 63,2 % | 19,1 | 22,1 | 9,6 |
+| Viennoiseries | 15-17 | 65,6 % | 25,2 | 27,2 | 14,3 | 57,6 % | 13,0 | 13,6 | 7,9 | 61,5 % | 19,0 | 21,7 | 9,2 |
+| Viennoiseries | Test âge | ns | * |  |  | ns | ns |  |  | * | ns |  |  |
+| Biscuits sucrés, salés et barres | 3-10 | 90,5 % | 18,6 | 23,2 | 14,9 | 85,6 % | 16,9 | 20,8 | 10,9 | 88,2 % | 17,8 | 22,0 | 13,0 |
+| Biscuits sucrés, salés et barres | 11-14 | 75,5 % | 17,7 | 31,4 | 8,0 | 76,1 % | 12,8 | 13,5 | 8,6 | 75,8 % | 15,2 | 23,6 | 8,6 |
+| Biscuits sucrés, salés et barres | 15-17 | 67,0 % | 15,3 | 21,9 | 7,7 | 68,3 % | 13,1 | 14,6 | 6,4 | 67,7 % | 14,2 | 18,4 | 7,1 |
+| Biscuits sucrés, salés et barres | Test âge | *** | ns |  |  | *** | * |  |  | *** | * |  |  |
+| Pâtisseries et gâteaux | 3-10 | 85,7 % | 35,5 | 43,6 | 25,7 | 87,2 % | 34,8 | 32,9 | 28,6 | 86,4 % | 35,1 | 38,4 | 27,1 |
+| Pâtisseries et gâteaux | 11-14 | 86,7 % | 43,2 | 38,3 | 34,3 | 80,5 % | 44,1 | 36,9 | 35,7 | 83,6 % | 43,7 | 37,5 | 34,3 |
+| Pâtisseries et gâteaux | 15-17 | 78,3 % | 36,7 | 36,8 | 22,9 | 78,2 % | 34,4 | 27,9 | 29,3 | 78,2 % | 35,5 | 32,4 | 25,7 |
+| Pâtisseries et gâteaux | Test âge | ns | ns |  |  | * | ns |  |  | ** | ns |  |  |
+| Lait | 3-10 | 83,9 % | 205,6 | 205,6 | 212,9 | 86,4 % | 186,3 | 149,9 | 200,0 | 85,0 % | 196,6 | 179,2 | 200,0 |
+| Lait | 11-14 | 78,5 % | 182,2 | 145,6 | 185,7 | 82,0 % | 149,7 | 119,1 | 118,6 | 80,2 % | 166,0 | 132,8 | 151,4 |
+| Lait | 15-17 | 77,5 % | 168,2 | 133,3 | 164,3 | 71,7 % | 116,4 | 111,7 | 70,0 | 74,5 % | 141,6 | 124,1 | 107,1 |
+| Lait | Test âge | ns | * |  |  | *** | *** |  |  | *** | *** |  |  |
+| Ultra-frais laitier | 3-10 | 97,7 % | 95,1 | 84,9 | 79,3 | 93,6 % | 78,5 | 67,3 | 67,1 | 95,8 % | 87,3 | 76,9 | 74,3 |
+| Ultra-frais laitier | 11-14 | 91,6 % | 69,0 | 61,8 | 57,9 | 87,1 % | 59,6 | 51,4 | 46,4 | 89,3 % | 64,3 | 56,6 | 53,6 |
+| Ultra-frais laitier | 15-17 | 77,7 % | 61,1 | 52,3 | 51,8 | 81,4 % | 61,9 | 55,0 | 37,9 | 79,6 % | 61,5 | 53,7 | 46,4 |
+| Ultra-frais laitier | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Fromages | 3-10 | 85,9 % | 18,6 | 21,3 | 14,5 | 87,8 % | 18,4 | 17,8 | 16,3 | 86,8 % | 18,5 | 19,5 | 15,5 |
+| Fromages | 11-14 | 87,3 % | 23,4 | 20,0 | 19,0 | 87,0 % | 16,7 | 14,5 | 12,5 | 87,2 % | 20,1 | 17,6 | 15,3 |
+| Fromages | 15-17 | 80,1 % | 19,1 | 19,1 | 11,3 | 81,2 % | 16,8 | 13,9 | 12,9 | 80,7 % | 17,9 | 16,5 | 12,9 |
+| Fromages | Test âge | ns | ns |  |  | ns | ns |  |  | * | ns |  |  |
+| Œufs et dérivés | 3-10 | 59,5 % | 11,4 | 19,1 | 7,5 | 56,5 % | 9,4 | 12,7 | 7,1 | 58,1 % | 10,4 | 16,1 | 7,5 |
+| Œufs et dérivés | 11-14 | 54,8 % | 11,1 | 13,2 | 7,1 | 51,3 % | 9,3 | 11,1 | 3,7 | 53,1 % | 10,2 | 12,2 | 4,3 |
+| Œufs et dérivés | 15-17 | 53,5 % | 12,6 | 14,9 | 4,3 | 52,1 % | 9,0 | 10,0 | 4,3 | 52,8 % | 10,7 | 12,6 | 4,3 |
+| Œufs et dérivés | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Beurre | 3-10 | 85,6 % | 7,9 | 8,3 | 7,0 | 89,7 % | 7,9 | 8,1 | 6,4 | 87,5 % | 7,9 | 8,2 | 6,7 |
+| Beurre | 11-14 | 86,9 % | 7,9 | 6,5 | 6,6 | 81,7 % | 7,8 | 7,3 | 5,9 | 84,3 % | 7,8 | 6,9 | 6,0 |
+| Beurre | 15-17 | 78,9 % | 7,1 | 6,7 | 4,6 | 86,8 % | 6,8 | 5,4 | 5,0 | 83,0 % | 6,9 | 6,1 | 4,6 |
+| Beurre | Test âge | ns | ns |  |  | * | ns |  |  | ns | ns |  |  |
+| Huile | 3-10 | 78,8 % | 7,2 | 10,0 | 5,1 | 80,2 % | 6,7 | 7,7 | 4,6 | 79,5 % | 7,0 | 8,9 | 4,9 |
+| Huile | 11-14 | 78,5 % | 7,1 | 6,6 | 5,1 | 72,9 % | 6,1 | 6,3 | 4,0 | 75,7 % | 6,6 | 6,4 | 4,6 |
+| Huile | 15-17 | 75,3 % | 7,2 | 7,1 | 4,3 | 70,1 % | 6,4 | 5,7 | 4,9 | 72,6 % | 6,8 | 6,4 | 4,6 |
+| Huile | Test âge | ns | ns |  |  | * | ns |  |  | ns | ns |  |  |
+| Margarine | 3-10 | 34,4 % | 2,4 | 5,6 | 0,0 | 43,7 % | 2,9 | 5,8 | 0,0 | 38,7 % | 2,6 | 5,7 | 0,0 |
+| Margarine | 11-14 | 39,1 % | 2,6 | 4,2 | 0,0 | 38,2 % | 2,1 | 3,5 | 0,0 | 38,7 % | 2,3 | 3,9 | 0,0 |
+| Margarine | 15-17 | 29,5 % | 2,5 | 4,9 | 0,0 | 28,4 % | 1,7 | 3,1 | 0,0 | 29,0 % | 2,1 | 4,1 | 0,0 |
+| Margarine | Test âge | ns | ns |  |  | * | ** |  |  | * | ns |  |  |
+| Autres graisses | 3-10 | 4,4 % | 0,1 | 1,0 | 0,0 | 0,0 % | 0,0 | 0,0 | 0,0 | 2,4 % | 0,1 | 0,7 | 0,0 |
+| Autres graisses | 11-14 | 6,2 % | 0,2 | 0,8 | 0,0 | 1,7 % | 0,1 | 0,9 | 0,0 | 4,0 % | 0,1 | 0,9 | 0,0 |
+| Autres graisses | 15-17 | 0,6 % | 0,0 | 0,1 | 0,0 | 1,0 % | 0,0 | 0,5 | 0,0 | 0,8 % | 0,0 | 0,3 | 0,0 |
+| Autres graisses | Test âge | ns | ns |  |  | nd | nd |  |  | ns | ns |  |  |
+| Viande | 3-10 | 92,1 % | 34,0 | 30,3 | 31,4 | 93,2 % | 33,2 | 25,0 | 29,7 | 92,6 % | 33,7 | 27,6 | 30,0 |
+| Viande | 11-14 | 93,4 % | 46,1 | 31,2 | 41,4 | 92,7 % | 38,1 | 23,6 | 33,6 | 93,0 % | 42,1 | 27,6 | 36,9 |
+| Viande | 15-17 | 90,5 % | 54,8 | 34,2 | 47,6 | 82,8 % | 34,9 | 23,8 | 30,0 | 86,5 % | 44,6 | 30,3 | 37,1 |
+| Viande | Test âge | ns | *** |  |  | * | ns |  |  | * | *** |  |  |
+| Volaille et gibier | 3-10 | 79,6 % | 18,9 | 21,4 | 16,2 | 74,6 % | 14,6 | 15,0 | 11,6 | 77,3 % | 16,9 | 18,5 | 13,5 |
+| Volaille et gibier | 11-14 | 78,4 % | 25,3 | 25,9 | 18,0 | 74,3 % | 20,4 | 26,5 | 11,5 | 76,3 % | 22,9 | 26,3 | 16,0 |
+| Volaille et gibier | 15-17 | 69,0 % | 31,6 | 31,6 | 19,5 | 74,5 % | 19,4 | 17,4 | 15,3 | 71,8 % | 25,3 | 25,6 | 18,0 |
+| Volaille et gibier | Test âge | * | *** |  |  | ns | ** |  |  | ns | *** |  |  |
+| Abats | 3-10 | 6,2 % | 0,6 | 3,1 | 0,0 | 5,9 % | 0,6 | 2,8 | 0,0 | 6,1 % | 0,6 | 3,0 | 0,0 |
+| Abats | 11-14 | 9,7 % | 1,2 | 4,0 | 0,0 | 8,2 % | 1,0 | 3,7 | 0,0 | 8,9 % | 1,1 | 3,8 | 0,0 |
+| Abats | 15-17 | 10,1 % | 2,0 | 5,9 | 0,0 | 7,1 % | 0,7 | 2,4 | 0,0 | 8,6 % | 1,3 | 4,5 | 0,0 |
+| Abats | Test âge | ns | ** |  |  | ns | ns |  |  | ns | ** |  |  |
+| Charcuterie | 3-10 | 89,7 % | 24,5 | 24,4 | 20,7 | 90,9 % | 21,3 | 18,0 | 19,4 | 90,3 % | 23,0 | 21,4 | 20,0 |
+| Charcuterie | 11-14 | 92,9 % | 30,7 | 23,1 | 27,5 | 89,8 % | 25,4 | 20,2 | 20,2 | 91,4 % | 28,0 | 21,7 | 22,2 |
+| Charcuterie | 15-17 | 87,1 % | 34,3 | 28,5 | 23,9 | 86,2 % | 19,3 | 15,0 | 14,3 | 86,6 % | 26,6 | 23,2 | 18,4 |
+| Charcuterie | Test âge | ns | *** |  |  | ns | ns |  |  | ns | ** |  |  |
+| Poissons | 3-10 | 86,1 % | 18,8 | 19,0 | 15,7 | 81,1 % | 18,0 | 18,6 | 14,3 | 83,7 % | 18,4 | 18,8 | 15,4 |
+| Poissons | 11-14 | 80,9 % | 21,4 | 19,5 | 14,3 | 71,2 % | 16,2 | 14,4 | 13,6 | 76,1 % | 18,8 | 17,1 | 14,3 |
+| Poissons | 15-17 | 65,8 % | 18,0 | 18,3 | 12,9 | 71,7 % | 16,6 | 14,8 | 13,6 | 68,9 % | 17,3 | 16,5 | 13,6 |
+| Poissons | Test âge | *** | ns |  |  | * | ns |  |  | *** | ns |  |  |
+| Crustacés et mollusques | 3-10 | 15,8 % | 0,9 | 3,0 | 0,0 | 19,7 % | 1,3 | 4,7 | 0,0 | 17,6 % | 1,1 | 4,0 | 0,0 |
+| Crustacés et mollusques | 11-14 | 17,8 % | 2,2 | 7,3 | 0,0 | 18,9 % | 1,6 | 3,8 | 0,0 | 18,3 % | 1,9 | 5,7 | 0,0 |
+| Crustacés et mollusques | 15-17 | 18,8 % | 2,4 | 7,5 | 0,0 | 17,0 % | 1,2 | 3,3 | 0,0 | 17,9 % | 1,8 | 5,7 | 0,0 |
+| Crustacés et mollusques | Test âge | ns | ** |  |  | ns | ns |  |  | ns | * |  |  |
+| Légumes (hors pommes de terre) | 3-10 | 95,5 % | 73,4 | 62,6 | 67,2 | 95,8 % | 74,3 | 57,3 | 67,1 | 95,6 % | 73,8 | 59,9 | 67,1 |
+| Légumes (hors pommes de terre) | 11-14 | 97,8 % | 84,5 | 54,5 | 77,0 | 98,2 % | 80,6 | 59,5 | 67,9 | 98,0 % | 82,6 | 57,2 | 71,4 |
+| Légumes (hors pommes de terre) | 15-17 | 94,5 % | 85,6 | 52,2 | 77,7 | 95,1 % | 81,8 | 49,6 | 71,4 | 94,8 % | 83,6 | 50,8 | 75,0 |
+| Légumes (hors pommes de terre) | Test âge | ns | * |  |  | ns | ns |  |  | ns | ** |  |  |
+| Pommes de terre et apparentés | 3-10 | 94,6 % | 46,5 | 40,6 | 39,3 | 96,1 % | 45,7 | 35,9 | 39,3 | 95,3 % | 46,1 | 38,2 | 39,3 |
+| Pommes de terre et apparentés | 11-14 | 94,7 % | 63,9 | 42,1 | 57,1 | 93,9 % | 52,6 | 31,9 | 50,0 | 94,3 % | 58,3 | 37,3 | 53,6 |
+| Pommes de terre et apparentés | 15-17 | 95,1 % | 65,1 | 42,1 | 57,1 | 92,9 % | 55,2 | 40,9 | 42,9 | 93,9 % | 60,0 | 41,6 | 50,0 |
+| Pommes de terre et apparentés | Test âge | ns | *** |  |  | ns | ns |  |  | ns | *** |  |  |
+| Légumes secs | 3-10 | 36,4 % | 8,9 | 20,1 | 0,0 | 29,9 % | 5,6 | 12,1 | 0,0 | 33,4 % | 7,3 | 16,5 | 0,0 |
+| Légumes secs | 11-14 | 34,3 % | 9,6 | 15,8 | 0,0 | 23,3 % | 6,0 | 12,5 | 0,0 | 28,8 % | 7,8 | 14,2 | 0,0 |
+| Légumes secs | 15-17 | 31,8 % | 12,8 | 21,6 | 0,0 | 34,7 % | 7,3 | 10,7 | 0,0 | 33,3 % | 10,0 | 16,9 | 0,0 |
+| Légumes secs | Test âge | ns | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Fruits | 3-10 | 88,2 % | 63,3 | 71,5 | 49,6 | 87,2 % | 71,1 | 67,3 | 58,2 | 87,7 % | 66,9 | 69,4 | 55,0 |
+| Fruits | 11-14 | 79,3 % | 70,4 | 63,8 | 57,9 | 81,4 % | 69,0 | 63,0 | 52,3 | 80,3 % | 69,7 | 63,3 | 56,4 |
+| Fruits | 15-17 | 71,9 % | 64,8 | 61,3 | 47,1 | 81,7 % | 77,7 | 85,0 | 49,5 | 76,9 % | 71,4 | 74,9 | 47,1 |
+| Fruits | Test âge | *** | ns |  |  | ns | ns |  |  | *** | ns |  |  |
+| Fruits secs et graines oléagineuses | 3-10 | 17,1 % | 0,8 | 3,0 | 0,0 | 17,6 % | 0,6 | 2,8 | 0,0 | 17,3 % | 0,7 | 2,9 | 0,0 |
+| Fruits secs et graines oléagineuses | 11-14 | 25,7 % | 1,6 | 4,3 | 0,0 | 18,3 % | 0,9 | 3,4 | 0,0 | 22,0 % | 1,3 | 3,9 | 0,0 |
+| Fruits secs et graines oléagineuses | 15-17 | 15,2 % | 0,7 | 2,0 | 0,0 | 25,6 % | 2,8 | 8,3 | 0,0 | 20,6 % | 1,8 | 6,3 | 0,0 |
+| Fruits secs et graines oléagineuses | Test âge | * | ns |  |  | ns | ns |  |  | ns | ns |  |  |
+| Glaces et desserts glacés | 3-10 | 46,5 % | 10,8 | 19,6 | 0,0 | 40,8 % | 10,1 | 20,8 | 0,0 | 43,9 % | 10,5 | 20,2 | 0,0 |
+| Glaces et desserts glacés | 11-14 | 40,5 % | 11,3 | 16,7 | 0,0 | 44,7 % | 13,2 | 21,2 | 0,0 | 42,6 % | 12,3 | 19,2 | 0,0 |
+| Glaces et desserts glacés | 15-17 | 30,8 % | 10,5 | 19,2 | 0,0 | 35,1 % | 7,8 | 11,5 | 0,0 | 33,0 % | 9,1 | 15,6 | 0,0 |
+| Glaces et desserts glacés | Test âge | ** | ns |  |  | ns | ns |  |  | ** | ns |  |  |
+| Chocolat | 3-10 | 83,7 % | 10,4 | 13,7 | 7,1 | 81,8 % | 9,8 | 14,5 | 5,7 | 82,8 % | 10,2 | 14,1 | 6,4 |
+| Chocolat | 11-14 | 76,7 % | 14,4 | 19,2 | 7,1 | 79,3 % | 12,1 | 12,3 | 7,6 | 78,0 % | 13,2 | 15,9 | 7,6 |
+| Chocolat | 15-17 | 66,8 % | 14,8 | 16,7 | 8,2 | 77,1 % | 13,4 | 13,5 | 7,1 | 72,1 % | 14,1 | 15,1 | 7,1 |
+| Chocolat | Test âge | *** | ** |  |  | ns | ns |  |  | ** | ** |  |  |
+| Sucres et dérivés | 3-10 | 83,7 % | 9,4 | 13,0 | 6,4 | 85,8 % | 9,1 | 11,2 | 5,7 | 84,7 % | 9,2 | 12,1 | 6,1 |
+| Sucres et dérivés | 11-14 | 82,2 % | 11,0 | 13,1 | 7,1 | 75,6 % | 9,8 | 16,4 | 4,3 | 78,9 % | 10,4 | 15,0 | 5,7 |
+| Sucres et dérivés | 15-17 | 78,2 % | 10,7 | 12,8 | 6,4 | 77,3 % | 7,6 | 7,8 | 4,4 | 77,7 % | 9,1 | 10,5 | 5,4 |
+| Sucres et dérivés | Test âge | ns | ns |  |  | ** | ns |  |  | * | ns |  |  |
+| Eaux | 3-10 | 99,1 % | 447,5 | 326,6 | 394,3 | 98,1 % | 393,2 | 258,2 | 360,0 | 98,6 % | 422,2 | 294,7 | 377,1 |
+| Eaux | 11-14 | 97,3 % | 578,7 | 343,4 | 492,9 | 98,2 % | 495,8 | 289,9 | 441,4 | 97,8 % | 537,4 | 317,8 | 462,9 |
+| Eaux | 15-17 | 96,6 % | 634,8 | 410,4 | 521,4 | 93,0 % | 523,7 | 367,4 | 445,7 | 94,8 % | 577,8 | 390,6 | 485,7 |
+| Eaux | Test âge | ns | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| BRSA (1) | 3-10 | 90,5 % | 171,3 | 207,6 | 139,3 | 93,0 % | 167,4 | 167,4 | 124,3 | 91,7 % | 169,5 | 187,8 | 131,4 |
+| BRSA (1) | 11-14 | 94,6 % | 230,7 | 189,5 | 170,0 | 89,5 % | 199,0 | 178,1 | 152,3 | 92,1 % | 214,9 | 183,9 | 160,0 |
+| BRSA (1) | 15-17 | 89,8 % | 260,6 | 193,0 | 227,1 | 90,9 % | 213,8 | 184,9 | 168,6 | 90,4 % | 236,5 | 189,6 | 175,7 |
+| BRSA (1) | Test âge | ns | *** |  |  | ns | * |  |  | ns | *** |  |  |
+| Boissons alcoolisées (2) | 3-10 | 2,6 % | 0,6 | 7,3 | 0,0 | 5,2 % | 0,4 | 3,3 | 0,0 | 3,8 % | 0,5 | 5,6 | 0,0 |
+| Boissons alcoolisées (2) | 11-14 | 8,1 % | 3,4 | 17,4 | 0,0 | 7,0 % | 2,6 | 14,1 | 0,0 | 7,6 % | 3,0 | 15,7 | 0,0 |
+| Boissons alcoolisées (2) | 15-17 | 21,0 % | 17,2 | 48,8 | 0,0 | 16,1 % | 7,2 | 23,4 | 0,0 | 18,5 % | 12,0 | 37,7 | 0,0 |
+| Boissons alcoolisées (2) | Test âge | *** | *** |  |  | ** | *** |  |  | *** | *** |  |  |
+| Café | 3-10 | 3,1 % | 5,8 | 50,8 | 0,0 | 3,1 % | 2,2 | 18,9 | 0,0 | 3,1 % | 4,1 | 37,9 | 0,0 |
+| Café | 11-14 | 6,9 % | 9,5 | 43,8 | 0,0 | 4,9 % | 5,5 | 33,3 | 0,0 | 5,9 % | 7,5 | 38,5 | 0,0 |
+| Café | 15-17 | 29,3 % | 31,5 | 67,1 | 0,0 | 20,2 % | 20,6 | 48,7 | 0,0 | 24,6 % | 25,9 | 58,2 | 0,0 |
+| Café | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Autres boissons chaudes | 3-10 | 57,3 % | 19,1 | 66,6 | 2,9 | 70,7 % | 17,3 | 40,1 | 4,3 | 63,6 % | 18,2 | 54,5 | 4,0 |
+| Autres boissons chaudes | 11-14 | 53,7 % | 20,2 | 50,6 | 1,7 | 55,8 % | 32,3 | 60,3 | 1,7 | 54,8 % | 26,2 | 56,2 | 1,7 |
+| Autres boissons chaudes | 15-17 | 52,1 % | 28,3 | 52,0 | 1,0 | 48,5 % | 38,4 | 82,7 | 0,0 | 50,3 % | 33,5 | 70,1 | 0,3 |
+| Autres boissons chaudes | Test âge | ns | ns |  |  | *** | *** |  |  | *** | ** |  |  |
+| Pizzas, quiches et pâtisseries salées | 3-10 | 64,0 % | 16,8 | 25,2 | 11,4 | 57,6 % | 12,1 | 17,9 | 5,7 | 61,0 % | 14,6 | 21,9 | 11,4 |
+| Pizzas, quiches et pâtisseries salées | 11-14 | 67,5 % | 26,2 | 33,0 | 15,7 | 69,1 % | 23,5 | 21,5 | 21,4 | 68,3 % | 24,8 | 27,4 | 17,9 |
+| Pizzas, quiches et pâtisseries salées | 15-17 | 75,0 % | 36,8 | 34,6 | 24,3 | 64,3 % | 20,6 | 24,2 | 14,3 | 69,5 % | 28,5 | 30,3 | 17,9 |
+| Pizzas, quiches et pâtisseries salées | Test âge | * | *** |  |  | ns | *** |  |  | * | *** |  |  |
+| Sandwichs, casse-croûte | 3-10 | 36,1 % | 8,7 | 18,5 | 0,0 | 37,7 % | 8,4 | 18,5 | 0,0 | 36,8 % | 8,6 | 18,5 | 0,0 |
+| Sandwichs, casse-croûte | 11-14 | 42,1 % | 15,4 | 25,0 | 0,0 | 43,5 % | 12,9 | 18,9 | 0,0 | 42,8 % | 14,2 | 21,9 | 0,0 |
+| Sandwichs, casse-croûte | 15-17 | 60,7 % | 34,4 | 37,1 | 22,1 | 56,9 % | 21,0 | 21,8 | 14,3 | 58,8 % | 27,5 | 30,5 | 14,6 |
+| Sandwichs, casse-croûte | Test âge | *** | *** |  |  | ** | *** |  |  | *** | *** |  |  |
+| Soupes et bouillons | 3-10 | 46,8 % | 38,7 | 73,2 | 0,0 | 51,2 % | 40,5 | 66,3 | 14,3 | 48,8 % | 39,5 | 69,7 | 0,0 |
+| Soupes et bouillons | 11-14 | 44,9 % | 50,2 | 73,8 | 0,0 | 43,2 % | 41,9 | 62,8 | 0,0 | 44,1 % | 46,0 | 68,2 | 0,0 |
+| Soupes et bouillons | 15-17 | 35,2 % | 29,6 | 49,1 | 0,0 | 42,1 % | 46,9 | 65,2 | 0,0 | 38,8 % | 38,5 | 58,6 | 0,0 |
+| Soupes et bouillons | Test âge | ns | ns |  |  | ns | ns |  |  | * | ns |  |  |
+| Plats composés | 3-10 | 91,8 % | 49,8 | 49,3 | 42,9 | 91,8 % | 50,0 | 42,5 | 41,4 | 91,8 % | 49,9 | 45,8 | 41,6 |
+| Plats composés | 11-14 | 87,5 % | 66,9 | 58,7 | 47,1 | 91,4 % | 66,4 | 52,9 | 51,0 | 89,4 % | 66,6 | 55,6 | 50,0 |
+| Plats composés | 15-17 | 92,7 % | 79,9 | 52,1 | 78,6 | 90,8 % | 60,3 | 43,1 | 48,0 | 91,8 % | 69,8 | 48,2 | 60,0 |
+| Plats composés | Test âge | ns | *** |  |  | ns | * |  |  | ns | *** |  |  |
+| Entremets, crèmes desserts et laits gélifiés | 3-10 | 71,3 % | 34,6 | 45,3 | 22,9 | 67,8 % | 27,2 | 34,5 | 14,3 | 69,7 % | 31,2 | 40,3 | 17,9 |
+| Entremets, crèmes desserts et laits gélifiés | 11-14 | 66,1 % | 35,1 | 37,7 | 17,9 | 60,0 % | 25,8 | 34,1 | 0,0 | 63,1 % | 30,4 | 36,0 | 17,9 |
+| Entremets, crèmes desserts et laits gélifiés | 15-17 | 58,9 % | 29,6 | 37,3 | 16,4 | 50,9 % | 21,2 | 27,7 | 0,0 | 54,8 % | 25,3 | 32,7 | 14,3 |
+| Entremets, crèmes desserts et laits gélifiés | Test âge | * | ns |  |  | ** | ns |  |  | *** | ns |  |  |
+| Compotes et fruits cuits | 3-10 | 53,5 % | 21,9 | 41,4 | 12,9 | 63,9 % | 22,3 | 32,2 | 8,1 | 58,3 % | 22,1 | 36,9 | 14,3 |
+| Compotes et fruits cuits | 11-14 | 32,9 % | 11,4 | 20,6 | 0,0 | 39,1 % | 13,1 | 20,9 | 10,0 | 36,0 % | 12,2 | 20,8 | 0,0 |
+| Compotes et fruits cuits | 15-17 | 25,1 % | 7,4 | 14,9 | 0,0 | 32,1 % | 10,3 | 17,9 | 10,1 | 28,7 % | 8,9 | 16,6 | 0,0 |
+| Compotes et fruits cuits | Test âge | *** | *** |  |  | *** | *** |  |  | *** | *** |  |  |
+| Condiments et sauces | 3-10 | 88,0 % | 11,7 | 15,4 | 10,0 | 89,6 % | 10,7 | 12,1 | 0,0 | 88,7 % | 11,3 | 13,8 | 9,0 |
+| Condiments et sauces | 11-14 | 89,4 % | 14,4 | 12,7 | 10,7 | 89,3 % | 13,5 | 11,8 | 0,0 | 89,3 % | 14,0 | 12,2 | 10,4 |
+| Condiments et sauces | 15-17 | 85,4 % | 16,2 | 13,7 | 12,5 | 88,8 % | 13,4 | 12,3 | 0,0 | 87,1 % | 14,8 | 13,0 | 10,9 |
+| Condiments et sauces | Test âge | ns | ** |  |  | ns | * |  |  | ns | ** |  |  |
+| Condiments et sauces | 3-10 | 0,6 % | 0,7 | 13,6 | 0,0 | 3,1 % | 1,1 | 13,9 | 0,0 | 1,8 % | 0,9 | 13,7 | 0,0 |
+| Condiments et sauces | 11-14 | 0,0 % | 0,0 | 0,0 | 0,0 | 1,6 % | 0,0 | 0,1 | 0,0 | 0,8 % | 0,0 | 0,1 | 0,0 |
 | ADAP (3) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | 15-17 | 0,5 % | 0,0 | 0,2 | 0,0 | 2,2 % | 0,0 | 0,2 | 0,0 | 1,4 % | 0,0 | 0,2 | 0,0 |
-| › | Test âge | nd | ns |  |  | nd | ns |  |  | nd | * |  |  |
-| › TOTAL | 3-10 | / | 1 690 | 540 | 1 640 | / | 1 549 | 416 | 1 513 | / | 1 624 | 487 | 1 578 |
-| ›› | 11-14 | / | 2 019 | 474 | 2 019 | / | 1 746 | 441 | 1 737 | / | 1 883 | 473 | 1 816 |
-| ›› | 15-17 | / | 2 150 | 565 | 2 089 | / | 1 769 | 581 | 1 647 | / | 1 955 | 595 | 1 852 |
-| › | Test âge |  | *** |  |  |  | *** |  |  |  | *** |  |  |
+| ADAP (3) | 15-17 | 0,5 % | 0,0 | 0,2 | 0,0 | 2,2 % | 0,0 | 0,2 | 0,0 | 1,4 % | 0,0 | 0,2 | 0,0 |
+| ADAP (3) | Test âge | nd | ns |  |  | nd | ns |  |  | nd | * |  |  |
+| TOTAL | 3-10 | / | 1 690 | 540 | 1 640 | / | 1 549 | 416 | 1 513 | / | 1 624 | 487 | 1 578 |
+| TOTAL | 11-14 | / | 2 019 | 474 | 2 019 | / | 1 746 | 441 | 1 737 | / | 1 883 | 473 | 1 816 |
+| TOTAL | 15-17 | / | 2 150 | 565 | 2 089 | / | 1 769 | 581 | 1 647 | / | 1 955 | 595 | 1 852 |
+| TOTAL | Test âge |  | *** |  |  |  | *** |  |  |  | *** |  |  |
+
+- **Note** : (1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001), nd (non déterminé).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 200 -->
-
-(1) Boissons rafraîchissantes sans alcool ; (2) Boissons alcoolisées : certaines consommations correspondent à des ingrédients de recettes contenant de l’alcool (sauces au vin, plats composés…) décomposées par le participant ; (3) Aliments destinés à une alimentation particulière.
-
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001), nd (non déterminé).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 201 -->
 
@@ -9116,98 +6642,96 @@ Source : Afssa, Étude INCA 2, 2006-07.
 |  | Classe d’âge (ans) | Hommes › Moy. | Hommes › ET | Hommes › Méd. | Femmes › Moy. | Femmes › ET | Femmes › Méd. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AESA (1) (kcal/j) | 18-34 | 2 496,4 | 694,8 | 2 412,3 | 1 812,8 | 444,0 | 1 797,4 | 2 084,6 | 646,3 | 2 044,7 |
-| › | 35-54 | 2 393,1 | 510,9 | 2 298,7 | 1 838,0 | 409,9 | 1 813,3 | 2 089,9 | 520,1 | 2 059,4 |
-| › | 55-79 | 2 232,0 | 569,4 | 2 168,1 | 1 768,9 | 396,3 | 1 711,3 | 2 026,8 | 538,0 | 1 971,2 |
-| › | Test âge | *** |  |  | ns |  |  | ns |  |  |
-| ›› AET (2) (kcal/j) | 18-34 | 2 590,3 | 743,7 | 2 519,8 | 1 846,1 | 455,8 | 1 808,4 | 2 142,0 | 686,6 | 2 072,3 |
-| ›› | 35-54 | 2 543,6 | 522,5 | 2 449,8 | 1 885,7 | 420,4 | 1 864,7 | 2 184,3 | 554,0 | 2 159,4 |
-| ›› | 55-79 | 2 414,9 | 587,7 | 2 369,0 | 1 823,6 | 407,6 | 1 765,2 | 2 152,9 | 582,4 | 2 088,8 |
-| › | Test âge | ** |  |  | ns |  |  | ns |  |  |
-| ›› Lipides (g/j) | 18-34 | 103,7 | 30,3 | 103,5 | 80,0 | 23,0 | 78,6 | 89,4 | 28,4 | 87,3 |
-| ›› | 35-54 | 102,2 | 25,9 | 98,6 | 80,4 | 20,9 | 78,8 | 90,3 | 25,1 | 87,8 |
-| ›› | 55-79 | 96,3 | 28,4 | 91,7 | 78,0 | 19,6 | 76,9 | 88,2 | 25,8 | 84,9 |
-| › | Test âge | ** |  |  | ns |  |  | ns |  |  |
-| ›› Lipides (% AESA) | 18-34 | 37,5 | 5,9 | 37,8 | 39,7 | 5,8 | 39,9 | 38,9 | 5,9 | 39,0 |
-| ›› | 35-54 | 38,5 | 5,3 | 38,1 | 39,2 | 4,7 | 39,4 | 38,9 | 5,0 | 38,9 |
-| ›› | 55-79 | 39,0 | 7,0 | 39,5 | 39,8 | 5,6 | 39,7 | 39,4 | 6,3 | 39,6 |
-| › | Test âge | * |  |  | ns |  |  | ns |  |  |
-| ›› AGMI (3) (g/j) | 18-34 | 37,2 | 12,3 | 36,2 | 28,7 | 9,0 | 28,5 | 32,0 | 11,1 | 31,1 |
-| ›› | 35-54 | 36,5 | 9,7 | 34,8 | 28,6 | 8,2 | 27,8 | 32,2 | 9,5 | 31,2 |
-| ›› | 55-79 | 34,3 | 11,5 | 32,9 | 28,5 | 8,5 | 28,2 | 31,7 | 10,4 | 30,1 |
-| › | Test âge | ** |  |  | ns |  |  | ns |  |  |
-| ›› AGMI (% AGT (6)) | 18-34 | 39,3 | 5,3 | 38,4 | 39,1 | 4,9 | 38,4 | 39,2 | 5,0 | 38,4 |
-| ›› | 35-54 | 39,3 | 4,4 | 38,9 | 38,9 | 4,7 | 37,6 | 39,1 | 4,6 | 38,2 |
-| ›› | 55-79 | 38,9 | 5,8 | 38,1 | 39,6 | 5,4 | 38,8 | 39,2 | 5,6 | 38,4 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› AGPI (4) (g/j) | 18-34 | 13,5 | 5,6 | 13,0 | 11,8 | 5,0 | 10,9 | 12,5 | 5,3 | 11,8 |
-| ›› | 35-54 | 14,5 | 5,4 | 13,2 | 12,5 | 5,0 | 11,5 | 13,5 | 5,2 | 12,6 |
-| ›› | 55-79 | 15,1 | 7,4 | 13,5 | 12,5 | 4,9 | 11,7 | 13,9 | 6,3 | 12,8 |
-| › | Test âge | ** |  |  | ns |  |  | *** |  |  |
-| ›› AGPI (% AGT (6)) | 18-34 | 14,3 | 4,4 | 14,1 | 16,1 | 4,8 | 15,1 | 15,4 | 4,8 | 14,6 |
-| ›› | 35-54 | 15,8 | 5,1 | 14,8 | 17,0 | 4,8 | 15,6 | 16,5 | 4,9 | 15,3 |
-| ›› | 55-79 | 17,2 | 6,7 | 15,7 | 17,5 | 5,3 | 16,1 | 17,3 | 6,0 | 15,8 |
-| › | Test âge | *** |  |  | * |  |  | *** |  |  |
-| ›› AGS (5) (g/j) | 18-34 | 43,8 | 14,8 | 43,2 | 32,9 | 10,7 | 32,1 | 37,3 | 13,5 | 35,7 |
-| ›› | 35-54 | 42,2 | 13,9 | 41,0 | 32,6 | 9,7 | 31,6 | 37,0 | 12,4 | 35,1 |
-| ›› | 55-79 | 38,9 | 14,1 | 36,6 | 30,7 | 9,3 | 30,5 | 35,3 | 12,5 | 33,2 |
-| › | Test âge | *** |  |  | * |  |  | * |  |  |
-| ›› AGS (% AGT (6)) | 18-34 | 46,4 | 6,6 | 46,2 | 44,8 | 5,7 | 45,1 | 45,5 | 6,1 | 45,5 |
-| ›› | 35-54 | 44,9 | 6,2 | 45,1 | 44,1 | 5,5 | 44,3 | 44,5 | 5,8 | 44,7 |
-| ›› | 55-79 | 44,0 | 7,4 | 44,6 | 42,9 | 6,7 | 43,3 | 43,5 | 7,1 | 44,1 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› Protides (g/j) | 18-34 | 104,0 | 32,0 | 101,9 | 71,3 | 17,9 | 71,0 | 84,3 | 29,0 | 80,5 |
-| ›› | 35-54 | 101,6 | 23,6 | 98,2 | 76,5 | 17,9 | 75,2 | 87,9 | 23,4 | 86,6 |
-| ›› | 55-79 | 96,5 | 24,7 | 95,0 | 74,4 | 15,4 | 74,1 | 86,7 | 23,2 | 84,7 |
-| › | Test âge | ** |  |  | * |  |  | ns |  |  |
-| ›› Protides (% AESA) | 18-34 | 16,8 | 3,0 | 16,8 | 15,9 | 2,5 | 15,9 | 16,3 | 2,8 | 16,1 |
-| ›› | 35-54 | 17,1 | 2,6 | 17,1 | 16,9 | 2,8 | 16,6 | 17,0 | 2,7 | 16,8 |
-| ›› | 55-79 | 17,5 | 3,1 | 17,1 | 17,2 | 2,8 | 16,7 | 17,3 | 3,0 | 17,0 |
-| › | Test âge | ns |  |  | *** |  |  | *** |  |  |
-| ›› Glucides disponibles (7) (g/j) | 18-34 | 286,8 | 99,1 | 276,2 | 201,9 | 60,3 | 195,9 | 235,7 | 87,2 | 226,4 |
-| ›› | 35-54 | 266,8 | 70,9 | 253,9 | 202,2 | 53,7 | 202,1 | 231,5 | 68,0 | 225,6 |
-| ›› | 55-79 | 244,7 | 86,4 | 236,1 | 192,3 | 56,8 | 190,3 | 221,5 | 76,7 | 214,2 |
-| › | Test âge | *** |  |  | ns |  |  | * |  |  |
-| ›› Glucides (7) (% AESA) | 18-34 | 45,7 | 6,8 | 45,7 | 44,4 | 6,3 | 44,8 | 44,9 | 6,5 | 45,0 |
-| ›› | 35-54 | 44,4 | 6,2 | 44,9 | 43,9 | 5,4 | 43,8 | 44,1 | 5,8 | 44,4 |
-| ›› | 55-79 | 43,5 | 8,0 | 43,5 | 43,0 | 6,2 | 43,7 | 43,3 | 7,1 | 43,7 |
-| › | Test âge | ** |  |  | ns |  |  | ** |  |  |
-| ›› Amidon (g/j) | 18-34 | 156,0 | 57,3 | 149,1 | 107,2 | 36,8 | 102,1 | 126,6 | 51,3 | 120,3 |
-| ›› | 35-54 | 158,0 | 49,6 | 148,8 | 106,0 | 33,9 | 101,9 | 129,6 | 47,4 | 123,8 |
-| ›› | 55-79 | 148,1 | 65,6 | 135,3 | 101,9 | 36,7 | 97,8 | 127,6 | 57,1 | 119,3 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› Amidon (% GT (8)) | 18-34 | 57,2 | 12,6 | 56,9 | 54,8 | 10,2 | 54,0 | 55,7 | 11,1 | 54,9 |
-| ›› | 35-54 | 61,2 | 11,6 | 61,1 | 53,7 | 9,6 | 53,8 | 57,1 | 11,0 | 56,6 |
-| ›› | 55-79 | 61,9 | 12,8 | 62,1 | 53,9 | 10,3 | 53,6 | 58,3 | 12,2 | 58,1 |
-| › | Test âge | ** |  |  | ns |  |  | ** |  |  |
-| ›› Glucides simples (g/j) | 18-34 | 120,9 | 61,0 | 117,7 | 89,3 | 36,4 | 84,9 | 101,9 | 48,7 | 94,1 |
-| ›› | 35-54 | 101,3 | 41,8 | 98,6 | 91,7 | 31,5 | 87,7 | 96,1 | 36,2 | 92,6 |
-| ›› | 55-79 | 90,7 | 43,5 | 85,9 | 86,3 | 30,6 | 84,1 | 88,7 | 37,1 | 84,6 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Glucides simples (% GT (8)) | 18-34 | 42,8 | 12,6 | 43,1 | 45,2 | 10,2 | 46,0 | 44,3 | 11,1 | 45,1 |
-| ›› | 35-54 | 38,8 | 11,6 | 38,9 | 46,3 | 9,6 | 46,2 | 42,9 | 11,0 | 43,4 |
-| ›› | 55-79 | 38,1 | 12,8 | 37,9 | 46,1 | 10,3 | 46,4 | 41,7 | 12,2 | 41,9 |
-| › | Test âge | ** |  |  | ns |  |  | ** |  |  |
-| ›› Alcool (g/j) | 18-34 | 12,7 | 20,8 | 5,5 | 4,1 | 7,7 | 0,2 | 7,6 | 14,2 | 1,2 |
-| ›› | 35-54 | 20,9 | 20,6 | 16,0 | 6,0 | 8,1 | 2,1 | 12,7 | 16,0 | 5,9 |
-| ›› | 55-79 | 25,4 | 23,6 | 21,8 | 6,9 | 8,4 | 4,2 | 17,2 | 19,6 | 10,3 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Alcool (% AET) | 18-34 | 3,2 | 5,1 | 1,2 | 1,5 | 2,6 | 0,1 | 2,2 | 3,7 | 0,4 |
-| ›› | 35-54 | 5,7 | 5,6 | 4,3 | 2,1 | 2,8 | 0,8 | 3,7 | 4,4 | 2,0 |
-| ›› | 55-79 | 7,4 | 6,8 | 6,0 | 2,6 | 3,1 | 1,5 | 5,3 | 5,7 | 3,6 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› Fibres (g/j) | 18-34 | 17,4 | 5,9 | 16,7 | 13,5 | 4,3 | 13,1 | 15,1 | 5,3 | 14,7 |
-| ›› | 35-54 | 19,3 | 7,1 | 17,8 | 16,5 | 5,2 | 15,9 | 17,8 | 6,2 | 16,7 |
-| ›› | 55-79 | 20,1 | 7,4 | 19,1 | 17,8 | 5,1 | 17,2 | 19,0 | 6,3 | 18,3 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| AESA (1) (kcal/j) | 35-54 | 2 393,1 | 510,9 | 2 298,7 | 1 838,0 | 409,9 | 1 813,3 | 2 089,9 | 520,1 | 2 059,4 |
+| AESA (1) (kcal/j) | 55-79 | 2 232,0 | 569,4 | 2 168,1 | 1 768,9 | 396,3 | 1 711,3 | 2 026,8 | 538,0 | 1 971,2 |
+| AESA (1) (kcal/j) | Test âge | *** |  |  | ns |  |  | ns |  |  |
+| AET (2) (kcal/j) | 18-34 | 2 590,3 | 743,7 | 2 519,8 | 1 846,1 | 455,8 | 1 808,4 | 2 142,0 | 686,6 | 2 072,3 |
+| AET (2) (kcal/j) | 35-54 | 2 543,6 | 522,5 | 2 449,8 | 1 885,7 | 420,4 | 1 864,7 | 2 184,3 | 554,0 | 2 159,4 |
+| AET (2) (kcal/j) | 55-79 | 2 414,9 | 587,7 | 2 369,0 | 1 823,6 | 407,6 | 1 765,2 | 2 152,9 | 582,4 | 2 088,8 |
+| AET (2) (kcal/j) | Test âge | ** |  |  | ns |  |  | ns |  |  |
+| Lipides (g/j) | 18-34 | 103,7 | 30,3 | 103,5 | 80,0 | 23,0 | 78,6 | 89,4 | 28,4 | 87,3 |
+| Lipides (g/j) | 35-54 | 102,2 | 25,9 | 98,6 | 80,4 | 20,9 | 78,8 | 90,3 | 25,1 | 87,8 |
+| Lipides (g/j) | 55-79 | 96,3 | 28,4 | 91,7 | 78,0 | 19,6 | 76,9 | 88,2 | 25,8 | 84,9 |
+| Lipides (g/j) | Test âge | ** |  |  | ns |  |  | ns |  |  |
+| Lipides (% AESA) | 18-34 | 37,5 | 5,9 | 37,8 | 39,7 | 5,8 | 39,9 | 38,9 | 5,9 | 39,0 |
+| Lipides (% AESA) | 35-54 | 38,5 | 5,3 | 38,1 | 39,2 | 4,7 | 39,4 | 38,9 | 5,0 | 38,9 |
+| Lipides (% AESA) | 55-79 | 39,0 | 7,0 | 39,5 | 39,8 | 5,6 | 39,7 | 39,4 | 6,3 | 39,6 |
+| Lipides (% AESA) | Test âge | * |  |  | ns |  |  | ns |  |  |
+| AGMI (3) (g/j) | 18-34 | 37,2 | 12,3 | 36,2 | 28,7 | 9,0 | 28,5 | 32,0 | 11,1 | 31,1 |
+| AGMI (3) (g/j) | 35-54 | 36,5 | 9,7 | 34,8 | 28,6 | 8,2 | 27,8 | 32,2 | 9,5 | 31,2 |
+| AGMI (3) (g/j) | 55-79 | 34,3 | 11,5 | 32,9 | 28,5 | 8,5 | 28,2 | 31,7 | 10,4 | 30,1 |
+| AGMI (3) (g/j) | Test âge | ** |  |  | ns |  |  | ns |  |  |
+| AGMI (% AGT (6)) | 18-34 | 39,3 | 5,3 | 38,4 | 39,1 | 4,9 | 38,4 | 39,2 | 5,0 | 38,4 |
+| AGMI (% AGT (6)) | 35-54 | 39,3 | 4,4 | 38,9 | 38,9 | 4,7 | 37,6 | 39,1 | 4,6 | 38,2 |
+| AGMI (% AGT (6)) | 55-79 | 38,9 | 5,8 | 38,1 | 39,6 | 5,4 | 38,8 | 39,2 | 5,6 | 38,4 |
+| AGMI (% AGT (6)) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| AGPI (4) (g/j) | 18-34 | 13,5 | 5,6 | 13,0 | 11,8 | 5,0 | 10,9 | 12,5 | 5,3 | 11,8 |
+| AGPI (4) (g/j) | 35-54 | 14,5 | 5,4 | 13,2 | 12,5 | 5,0 | 11,5 | 13,5 | 5,2 | 12,6 |
+| AGPI (4) (g/j) | 55-79 | 15,1 | 7,4 | 13,5 | 12,5 | 4,9 | 11,7 | 13,9 | 6,3 | 12,8 |
+| AGPI (4) (g/j) | Test âge | ** |  |  | ns |  |  | *** |  |  |
+| AGPI (% AGT (6)) | 18-34 | 14,3 | 4,4 | 14,1 | 16,1 | 4,8 | 15,1 | 15,4 | 4,8 | 14,6 |
+| AGPI (% AGT (6)) | 35-54 | 15,8 | 5,1 | 14,8 | 17,0 | 4,8 | 15,6 | 16,5 | 4,9 | 15,3 |
+| AGPI (% AGT (6)) | 55-79 | 17,2 | 6,7 | 15,7 | 17,5 | 5,3 | 16,1 | 17,3 | 6,0 | 15,8 |
+| AGPI (% AGT (6)) | Test âge | *** |  |  | * |  |  | *** |  |  |
+| AGS (5) (g/j) | 18-34 | 43,8 | 14,8 | 43,2 | 32,9 | 10,7 | 32,1 | 37,3 | 13,5 | 35,7 |
+| AGS (5) (g/j) | 35-54 | 42,2 | 13,9 | 41,0 | 32,6 | 9,7 | 31,6 | 37,0 | 12,4 | 35,1 |
+| AGS (5) (g/j) | 55-79 | 38,9 | 14,1 | 36,6 | 30,7 | 9,3 | 30,5 | 35,3 | 12,5 | 33,2 |
+| AGS (5) (g/j) | Test âge | *** |  |  | * |  |  | * |  |  |
+| AGS (% AGT (6)) | 18-34 | 46,4 | 6,6 | 46,2 | 44,8 | 5,7 | 45,1 | 45,5 | 6,1 | 45,5 |
+| AGS (% AGT (6)) | 35-54 | 44,9 | 6,2 | 45,1 | 44,1 | 5,5 | 44,3 | 44,5 | 5,8 | 44,7 |
+| AGS (% AGT (6)) | 55-79 | 44,0 | 7,4 | 44,6 | 42,9 | 6,7 | 43,3 | 43,5 | 7,1 | 44,1 |
+| AGS (% AGT (6)) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| Protides (g/j) | 18-34 | 104,0 | 32,0 | 101,9 | 71,3 | 17,9 | 71,0 | 84,3 | 29,0 | 80,5 |
+| Protides (g/j) | 35-54 | 101,6 | 23,6 | 98,2 | 76,5 | 17,9 | 75,2 | 87,9 | 23,4 | 86,6 |
+| Protides (g/j) | 55-79 | 96,5 | 24,7 | 95,0 | 74,4 | 15,4 | 74,1 | 86,7 | 23,2 | 84,7 |
+| Protides (g/j) | Test âge | ** |  |  | * |  |  | ns |  |  |
+| Protides (% AESA) | 18-34 | 16,8 | 3,0 | 16,8 | 15,9 | 2,5 | 15,9 | 16,3 | 2,8 | 16,1 |
+| Protides (% AESA) | 35-54 | 17,1 | 2,6 | 17,1 | 16,9 | 2,8 | 16,6 | 17,0 | 2,7 | 16,8 |
+| Protides (% AESA) | 55-79 | 17,5 | 3,1 | 17,1 | 17,2 | 2,8 | 16,7 | 17,3 | 3,0 | 17,0 |
+| Protides (% AESA) | Test âge | ns |  |  | *** |  |  | *** |  |  |
+| Glucides disponibles (7) (g/j) | 18-34 | 286,8 | 99,1 | 276,2 | 201,9 | 60,3 | 195,9 | 235,7 | 87,2 | 226,4 |
+| Glucides disponibles (7) (g/j) | 35-54 | 266,8 | 70,9 | 253,9 | 202,2 | 53,7 | 202,1 | 231,5 | 68,0 | 225,6 |
+| Glucides disponibles (7) (g/j) | 55-79 | 244,7 | 86,4 | 236,1 | 192,3 | 56,8 | 190,3 | 221,5 | 76,7 | 214,2 |
+| Glucides disponibles (7) (g/j) | Test âge | *** |  |  | ns |  |  | * |  |  |
+| Glucides (7) (% AESA) | 18-34 | 45,7 | 6,8 | 45,7 | 44,4 | 6,3 | 44,8 | 44,9 | 6,5 | 45,0 |
+| Glucides (7) (% AESA) | 35-54 | 44,4 | 6,2 | 44,9 | 43,9 | 5,4 | 43,8 | 44,1 | 5,8 | 44,4 |
+| Glucides (7) (% AESA) | 55-79 | 43,5 | 8,0 | 43,5 | 43,0 | 6,2 | 43,7 | 43,3 | 7,1 | 43,7 |
+| Glucides (7) (% AESA) | Test âge | ** |  |  | ns |  |  | ** |  |  |
+| Amidon (g/j) | 18-34 | 156,0 | 57,3 | 149,1 | 107,2 | 36,8 | 102,1 | 126,6 | 51,3 | 120,3 |
+| Amidon (g/j) | 35-54 | 158,0 | 49,6 | 148,8 | 106,0 | 33,9 | 101,9 | 129,6 | 47,4 | 123,8 |
+| Amidon (g/j) | 55-79 | 148,1 | 65,6 | 135,3 | 101,9 | 36,7 | 97,8 | 127,6 | 57,1 | 119,3 |
+| Amidon (g/j) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| Amidon (% GT (8)) | 18-34 | 57,2 | 12,6 | 56,9 | 54,8 | 10,2 | 54,0 | 55,7 | 11,1 | 54,9 |
+| Amidon (% GT (8)) | 35-54 | 61,2 | 11,6 | 61,1 | 53,7 | 9,6 | 53,8 | 57,1 | 11,0 | 56,6 |
+| Amidon (% GT (8)) | 55-79 | 61,9 | 12,8 | 62,1 | 53,9 | 10,3 | 53,6 | 58,3 | 12,2 | 58,1 |
+| Amidon (% GT (8)) | Test âge | ** |  |  | ns |  |  | ** |  |  |
+| Glucides simples (g/j) | 18-34 | 120,9 | 61,0 | 117,7 | 89,3 | 36,4 | 84,9 | 101,9 | 48,7 | 94,1 |
+| Glucides simples (g/j) | 35-54 | 101,3 | 41,8 | 98,6 | 91,7 | 31,5 | 87,7 | 96,1 | 36,2 | 92,6 |
+| Glucides simples (g/j) | 55-79 | 90,7 | 43,5 | 85,9 | 86,3 | 30,6 | 84,1 | 88,7 | 37,1 | 84,6 |
+| Glucides simples (g/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Glucides simples (% GT (8)) | 18-34 | 42,8 | 12,6 | 43,1 | 45,2 | 10,2 | 46,0 | 44,3 | 11,1 | 45,1 |
+| Glucides simples (% GT (8)) | 35-54 | 38,8 | 11,6 | 38,9 | 46,3 | 9,6 | 46,2 | 42,9 | 11,0 | 43,4 |
+| Glucides simples (% GT (8)) | 55-79 | 38,1 | 12,8 | 37,9 | 46,1 | 10,3 | 46,4 | 41,7 | 12,2 | 41,9 |
+| Glucides simples (% GT (8)) | Test âge | ** |  |  | ns |  |  | ** |  |  |
+| Alcool (g/j) | 18-34 | 12,7 | 20,8 | 5,5 | 4,1 | 7,7 | 0,2 | 7,6 | 14,2 | 1,2 |
+| Alcool (g/j) | 35-54 | 20,9 | 20,6 | 16,0 | 6,0 | 8,1 | 2,1 | 12,7 | 16,0 | 5,9 |
+| Alcool (g/j) | 55-79 | 25,4 | 23,6 | 21,8 | 6,9 | 8,4 | 4,2 | 17,2 | 19,6 | 10,3 |
+| Alcool (g/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Alcool (% AET) | 18-34 | 3,2 | 5,1 | 1,2 | 1,5 | 2,6 | 0,1 | 2,2 | 3,7 | 0,4 |
+| Alcool (% AET) | 35-54 | 5,7 | 5,6 | 4,3 | 2,1 | 2,8 | 0,8 | 3,7 | 4,4 | 2,0 |
+| Alcool (% AET) | 55-79 | 7,4 | 6,8 | 6,0 | 2,6 | 3,1 | 1,5 | 5,3 | 5,7 | 3,6 |
+| Alcool (% AET) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| Fibres (g/j) | 18-34 | 17,4 | 5,9 | 16,7 | 13,5 | 4,3 | 13,1 | 15,1 | 5,3 | 14,7 |
+| Fibres (g/j) | 35-54 | 19,3 | 7,1 | 17,8 | 16,5 | 5,2 | 15,9 | 17,8 | 6,2 | 16,7 |
+| Fibres (g/j) | 55-79 | 20,1 | 7,4 | 19,1 | 17,8 | 5,1 | 17,2 | 19,0 | 6,3 | 18,3 |
+| Fibres (g/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 202 -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 203 -->
 
@@ -9217,106 +6741,105 @@ Source : Afssa, Étude INCA 2, 2006-07.
 |  | Classe d’âge (ans) | Hommes › Moy. | Hommes › ET | Hommes › Méd. | Femmes › Moy. | Femmes › ET | Femmes › Méd. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vitamines |  |  |  |  |  |  |  |  |  |  |
-| › Bêta-carotène (µg/j) | 18-34 | 2 578,8 | 2 167,5 | 2 157,6 | 2 607,6 | 1 922,2 | 2 060,1 | 2 596,2 | 2 002,4 | 2 105,2 |
-| ›› | 35-54 | 3 132,0 | 1 891,2 | 2 698,5 | 3 445,3 | 1 900,5 | 3 272,4 | 3 303,1 | 1 901,1 | 3 015,1 |
-| ›› | 55-79 | 3 828,3 | 2 733,9 | 3 309,9 | 4 030,5 | 2 039,4 | 3 526,6 | 3 917,9 | 2 385,5 | 3 455,2 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Rétinol (µg/j) | 18-34 | 634,2 | 698,8 | 485,8 | 494,1 | 459,3 | 356,2 | 549,8 | 552,4 | 377,6 |
-| ›› | 35-54 | 757,3 | 761,2 | 504,9 | 632,0 | 628,8 | 385,4 | 688,9 | 687,2 | 439,0 |
-| ›› | 55-79 | 884,2 | 1 163,2 | 512,4 | 759,2 | 868,3 | 383,4 | 828,8 | 1 016,3 | 471,4 |
-| › | Test âge | ** |  |  | *** |  |  | *** |  |  |
-| ›› Vitamine B1 (mg/j) | 18-34 | 1,5 | 0,5 | 1,4 | 1,1 | 0,4 | 1,0 | 1,3 | 0,5 | 1,2 |
-| ›› | 35-54 | 1,4 | 0,4 | 1,3 | 1,1 | 0,3 | 1,1 | 1,2 | 0,4 | 1,2 |
-| ›› | 55-79 | 1,3 | 0,4 | 1,2 | 1,1 | 0,4 | 1,0 | 1,2 | 0,5 | 1,1 |
-| › | Test âge | *** |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B2 (mg/j) | 18-34 | 2,0 | 0,8 | 2,0 | 1,6 | 0,6 | 1,6 | 1,8 | 0,7 | 1,7 |
-| ›› | 35-54 | 2,1 | 0,6 | 2,0 | 1,8 | 0,5 | 1,7 | 1,9 | 0,6 | 1,9 |
-| ›› | 55-79 | 2,0 | 0,6 | 1,9 | 1,7 | 0,5 | 1,6 | 1,9 | 0,6 | 1,8 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B3 (mg/j) | 18-34 | 21,9 | 8,4 | 21,9 | 15,9 | 5,5 | 15,1 | 18,3 | 7,3 | 16,9 |
-| ›› | 35-54 | 22,2 | 6,8 | 21,2 | 16,6 | 4,8 | 15,9 | 19,1 | 6,3 | 18,1 |
-| ›› | 55-79 | 20,3 | 6,3 | 19,9 | 16,5 | 6,8 | 15,3 | 18,6 | 6,8 | 18,0 |
-| › | Test âge | ** |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B5 (mg/j) | 18-34 | 6,0 | 2,1 | 5,8 | 4,7 | 1,4 | 4,6 | 5,2 | 1,8 | 5,0 |
-| ›› | 35-54 | 6,6 | 1,9 | 6,3 | 5,3 | 1,4 | 5,2 | 5,9 | 1,7 | 5,6 |
-| ›› | 55-79 | 6,2 | 1,8 | 6,0 | 5,1 | 1,3 | 4,9 | 5,7 | 1,7 | 5,6 |
-| › | Test âge | * |  |  | *** |  |  | *** |  |  |
-| ›› Vitamine B6 (mg/j) | 18-34 | 1,9 | 0,7 | 1,9 | 1,5 | 0,6 | 1,4 | 1,7 | 0,7 | 1,6 |
-| ›› | 35-54 | 1,9 | 0,6 | 1,8 | 1,6 | 0,5 | 1,5 | 1,7 | 0,5 | 1,7 |
-| ›› | 55-79 | 1,9 | 0,7 | 1,8 | 1,6 | 0,5 | 1,5 | 1,8 | 0,6 | 1,7 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B9 (µg/j) | 18-34 | 287,9 | 107,4 | 277,3 | 241,7 | 87,6 | 230,9 | 260,0 | 97,4 | 251,4 |
-| ›› | 35-54 | 300,0 | 90,2 | 289,0 | 273,8 | 81,8 | 265,2 | 285,7 | 86,0 | 272,0 |
-| ›› | 55-79 | 322,8 | 109,4 | 307,6 | 287,6 | 90,1 | 278,6 | 307,2 | 101,0 | 297,7 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Vitamine B12 (µg/j) | 18-34 | 6,1 | 3,9 | 5,5 | 4,6 | 2,9 | 3,8 | 5,2 | 3,4 | 4,4 |
-| ›› | 35-54 | 6,3 | 3,7 | 5,4 | 5,2 | 3,7 | 4,2 | 5,7 | 3,7 | 4,7 |
-| ›› | 55-79 | 7,0 | 6,0 | 5,2 | 5,6 | 4,2 | 4,2 | 6,3 | 5,1 | 4,8 |
-| › | Test âge | ns |  |  | * |  |  | *** |  |  |
-| ›› Vitamine C (mg/j) | 18-34 | 90,3 | 66,7 | 75,3 | 82,1 | 45,7 | 73,4 | 85,4 | 53,5 | 74,3 |
-| ›› | 35-54 | 86,2 | 44,4 | 77,6 | 96,6 | 46,5 | 89,0 | 91,9 | 45,9 | 83,4 |
-| ›› | 55-79 | 96,1 | 60,1 | 86,9 | 103,6 | 52,0 | 91,7 | 99,4 | 56,0 | 89,8 |
-| › | Test âge | ns |  |  | *** |  |  | ** |  |  |
-| ›› Vitamine D (µg/j) | 18-34 | 2,4 | 1,3 | 2,1 | 2,2 | 1,5 | 1,7 | 2,3 | 1,4 | 1,9 |
-| ›› | 35-54 | 2,7 | 2,3 | 2,3 | 2,4 | 1,3 | 2,0 | 2,5 | 1,8 | 2,2 |
-| ›› | 55-79 | 3,0 | 2,7 | 2,4 | 2,8 | 3,7 | 2,0 | 2,9 | 3,3 | 2,3 |
-| › | Test âge | ** |  |  | * |  |  | *** |  |  |
-| ›› Vitamine E (mg/j) | 18-34 | 10,9 | 5,1 | 10,3 | 10,4 | 4,4 | 9,9 | 10,6 | 4,6 | 10,0 |
-| ›› | 35-54 | 11,4 | 4,6 | 10,6 | 11,3 | 4,7 | 10,2 | 11,3 | 4,6 | 10,4 |
-| ›› | 55-79 | 12,9 | 7,5 | 11,3 | 11,7 | 4,9 | 10,9 | 12,3 | 6,3 | 11,1 |
-| › | Test âge | ** |  |  | * |  |  | *** |  |  |
+| Bêta-carotène (µg/j) | 18-34 | 2 578,8 | 2 167,5 | 2 157,6 | 2 607,6 | 1 922,2 | 2 060,1 | 2 596,2 | 2 002,4 | 2 105,2 |
+| Bêta-carotène (µg/j) | 35-54 | 3 132,0 | 1 891,2 | 2 698,5 | 3 445,3 | 1 900,5 | 3 272,4 | 3 303,1 | 1 901,1 | 3 015,1 |
+| Bêta-carotène (µg/j) | 55-79 | 3 828,3 | 2 733,9 | 3 309,9 | 4 030,5 | 2 039,4 | 3 526,6 | 3 917,9 | 2 385,5 | 3 455,2 |
+| Bêta-carotène (µg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Rétinol (µg/j) | 18-34 | 634,2 | 698,8 | 485,8 | 494,1 | 459,3 | 356,2 | 549,8 | 552,4 | 377,6 |
+| Rétinol (µg/j) | 35-54 | 757,3 | 761,2 | 504,9 | 632,0 | 628,8 | 385,4 | 688,9 | 687,2 | 439,0 |
+| Rétinol (µg/j) | 55-79 | 884,2 | 1 163,2 | 512,4 | 759,2 | 868,3 | 383,4 | 828,8 | 1 016,3 | 471,4 |
+| Rétinol (µg/j) | Test âge | ** |  |  | *** |  |  | *** |  |  |
+| Vitamine B1 (mg/j) | 18-34 | 1,5 | 0,5 | 1,4 | 1,1 | 0,4 | 1,0 | 1,3 | 0,5 | 1,2 |
+| Vitamine B1 (mg/j) | 35-54 | 1,4 | 0,4 | 1,3 | 1,1 | 0,3 | 1,1 | 1,2 | 0,4 | 1,2 |
+| Vitamine B1 (mg/j) | 55-79 | 1,3 | 0,4 | 1,2 | 1,1 | 0,4 | 1,0 | 1,2 | 0,5 | 1,1 |
+| Vitamine B1 (mg/j) | Test âge | *** |  |  | ns |  |  | ns |  |  |
+| Vitamine B2 (mg/j) | 18-34 | 2,0 | 0,8 | 2,0 | 1,6 | 0,6 | 1,6 | 1,8 | 0,7 | 1,7 |
+| Vitamine B2 (mg/j) | 35-54 | 2,1 | 0,6 | 2,0 | 1,8 | 0,5 | 1,7 | 1,9 | 0,6 | 1,9 |
+| Vitamine B2 (mg/j) | 55-79 | 2,0 | 0,6 | 1,9 | 1,7 | 0,5 | 1,6 | 1,9 | 0,6 | 1,8 |
+| Vitamine B2 (mg/j) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| Vitamine B3 (mg/j) | 18-34 | 21,9 | 8,4 | 21,9 | 15,9 | 5,5 | 15,1 | 18,3 | 7,3 | 16,9 |
+| Vitamine B3 (mg/j) | 35-54 | 22,2 | 6,8 | 21,2 | 16,6 | 4,8 | 15,9 | 19,1 | 6,3 | 18,1 |
+| Vitamine B3 (mg/j) | 55-79 | 20,3 | 6,3 | 19,9 | 16,5 | 6,8 | 15,3 | 18,6 | 6,8 | 18,0 |
+| Vitamine B3 (mg/j) | Test âge | ** |  |  | ns |  |  | ns |  |  |
+| Vitamine B5 (mg/j) | 18-34 | 6,0 | 2,1 | 5,8 | 4,7 | 1,4 | 4,6 | 5,2 | 1,8 | 5,0 |
+| Vitamine B5 (mg/j) | 35-54 | 6,6 | 1,9 | 6,3 | 5,3 | 1,4 | 5,2 | 5,9 | 1,7 | 5,6 |
+| Vitamine B5 (mg/j) | 55-79 | 6,2 | 1,8 | 6,0 | 5,1 | 1,3 | 4,9 | 5,7 | 1,7 | 5,6 |
+| Vitamine B5 (mg/j) | Test âge | * |  |  | *** |  |  | *** |  |  |
+| Vitamine B6 (mg/j) | 18-34 | 1,9 | 0,7 | 1,9 | 1,5 | 0,6 | 1,4 | 1,7 | 0,7 | 1,6 |
+| Vitamine B6 (mg/j) | 35-54 | 1,9 | 0,6 | 1,8 | 1,6 | 0,5 | 1,5 | 1,7 | 0,5 | 1,7 |
+| Vitamine B6 (mg/j) | 55-79 | 1,9 | 0,7 | 1,8 | 1,6 | 0,5 | 1,5 | 1,8 | 0,6 | 1,7 |
+| Vitamine B6 (mg/j) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| Vitamine B9 (µg/j) | 18-34 | 287,9 | 107,4 | 277,3 | 241,7 | 87,6 | 230,9 | 260,0 | 97,4 | 251,4 |
+| Vitamine B9 (µg/j) | 35-54 | 300,0 | 90,2 | 289,0 | 273,8 | 81,8 | 265,2 | 285,7 | 86,0 | 272,0 |
+| Vitamine B9 (µg/j) | 55-79 | 322,8 | 109,4 | 307,6 | 287,6 | 90,1 | 278,6 | 307,2 | 101,0 | 297,7 |
+| Vitamine B9 (µg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Vitamine B12 (µg/j) | 18-34 | 6,1 | 3,9 | 5,5 | 4,6 | 2,9 | 3,8 | 5,2 | 3,4 | 4,4 |
+| Vitamine B12 (µg/j) | 35-54 | 6,3 | 3,7 | 5,4 | 5,2 | 3,7 | 4,2 | 5,7 | 3,7 | 4,7 |
+| Vitamine B12 (µg/j) | 55-79 | 7,0 | 6,0 | 5,2 | 5,6 | 4,2 | 4,2 | 6,3 | 5,1 | 4,8 |
+| Vitamine B12 (µg/j) | Test âge | ns |  |  | * |  |  | *** |  |  |
+| Vitamine C (mg/j) | 18-34 | 90,3 | 66,7 | 75,3 | 82,1 | 45,7 | 73,4 | 85,4 | 53,5 | 74,3 |
+| Vitamine C (mg/j) | 35-54 | 86,2 | 44,4 | 77,6 | 96,6 | 46,5 | 89,0 | 91,9 | 45,9 | 83,4 |
+| Vitamine C (mg/j) | 55-79 | 96,1 | 60,1 | 86,9 | 103,6 | 52,0 | 91,7 | 99,4 | 56,0 | 89,8 |
+| Vitamine C (mg/j) | Test âge | ns |  |  | *** |  |  | ** |  |  |
+| Vitamine D (µg/j) | 18-34 | 2,4 | 1,3 | 2,1 | 2,2 | 1,5 | 1,7 | 2,3 | 1,4 | 1,9 |
+| Vitamine D (µg/j) | 35-54 | 2,7 | 2,3 | 2,3 | 2,4 | 1,3 | 2,0 | 2,5 | 1,8 | 2,2 |
+| Vitamine D (µg/j) | 55-79 | 3,0 | 2,7 | 2,4 | 2,8 | 3,7 | 2,0 | 2,9 | 3,3 | 2,3 |
+| Vitamine D (µg/j) | Test âge | ** |  |  | * |  |  | *** |  |  |
+| Vitamine E (mg/j) | 18-34 | 10,9 | 5,1 | 10,3 | 10,4 | 4,4 | 9,9 | 10,6 | 4,6 | 10,0 |
+| Vitamine E (mg/j) | 35-54 | 11,4 | 4,6 | 10,6 | 11,3 | 4,7 | 10,2 | 11,3 | 4,6 | 10,4 |
+| Vitamine E (mg/j) | 55-79 | 12,9 | 7,5 | 11,3 | 11,7 | 4,9 | 10,9 | 12,3 | 6,3 | 11,1 |
+| Vitamine E (mg/j) | Test âge | ** |  |  | * |  |  | *** |  |  |
 | Minéraux |  |  |  |  |  |  |  |  |  |  |
-| › Calcium (mg/j) | 18-34 | 1 021,9 | 413,4 | 954,3 | 802,2 | 278,1 | 766,0 | 889,6 | 347,3 | 850,1 |
-| ›› | 35-54 | 998,0 | 344,6 | 959,9 | 880,0 | 270,6 | 874,0 | 933,5 | 307,3 | 915,5 |
-| ›› | 55-79 | 952,6 | 376,8 | 893,0 | 861,4 | 268,0 | 825,4 | 912,2 | 325,9 | 861,0 |
-| › | Test âge | ns |  |  | ** |  |  | ns |  |  |
-| ›› Cuivre (mg/j) | 18-34 | 1,5 | 0,7 | 1,4 | 1,1 | 0,4 | 1,1 | 1,3 | 0,6 | 1,2 |
-| ›› | 35-54 | 1,6 | 0,7 | 1,4 | 1,4 | 0,6 | 1,2 | 1,5 | 0,6 | 1,3 |
-| ›› | 55-79 | 1,6 | 0,9 | 1,4 | 1,4 | 0,7 | 1,2 | 1,5 | 0,8 | 1,4 |
-| › | Test âge | ns |  |  | *** |  |  | *** |  |  |
-| ›› Fer (mg/j) | 18-34 | 15,0 | 6,2 | 14,0 | 10,9 | 3,9 | 10,4 | 12,5 | 5,2 | 12,0 |
-| ›› | 35-54 | 14,8 | 4,7 | 13,8 | 11,8 | 3,6 | 11,3 | 13,2 | 4,3 | 12,5 |
-| ›› | 55-79 | 15,1 | 6,1 | 14,3 | 11,7 | 4,0 | 10,8 | 13,6 | 5,4 | 13,0 |
-| › | Test âge | ns |  |  | ns |  |  | * |  |  |
-| ›› Iode (µg/j) | 18-34 | 136,5 | 58,7 | 127,0 | 107,8 | 37,0 | 104,7 | 119,2 | 47,5 | 111,9 |
-| ›› | 35-54 | 138,9 | 45,5 | 132,4 | 119,3 | 41,1 | 113,1 | 128,2 | 43,9 | 119,4 |
-| ›› | 55-79 | 132,7 | 55,4 | 123,2 | 122,5 | 47,1 | 110,4 | 128,2 | 51,3 | 118,1 |
-| › | Test âge | ns |  |  | *** |  |  | ** |  |  |
-| ›› Magnésium (mg/j) | 18-34 | 311,2 | 96,1 | 300,5 | 236,9 | 60,9 | 228,4 | 266,4 | 83,7 | 256,3 |
-| ›› | 35-54 | 343,2 | 101,1 | 324,7 | 271,5 | 70,8 | 259,3 | 304,0 | 90,5 | 290,4 |
-| ›› | 55-79 | 316,4 | 92,2 | 298,8 | 273,7 | 107,1 | 260,4 | 297,5 | 102,7 | 282,3 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Manganèse (mg/j) | 18-34 | 2,8 | 1,1 | 2,7 | 2,4 | 0,9 | 2,2 | 2,5 | 1,0 | 2,4 |
-| ›› | 35-54 | 3,2 | 1,1 | 3,0 | 2,9 | 1,2 | 2,6 | 3,1 | 1,2 | 2,8 |
-| ›› | 55-79 | 3,2 | 1,3 | 3,0 | 2,9 | 1,1 | 2,6 | 3,1 | 1,2 | 2,8 |
-| › | Test âge | ** |  |  | *** |  |  | *** |  |  |
-| ›› Phosphore (mg/j) | 18-34 | 1 507,7 | 444,8 | 1 466,3 | 1 079,0 | 280,4 | 1 043,3 | 1 249,5 | 409,4 | 1 227,3 |
-| ›› | 35-54 | 1 462,5 | 322,4 | 1 406,4 | 1 150,6 | 284,8 | 1 131,1 | 1 292,1 | 332,9 | 1 272,7 |
-| ›› | 55-79 | 1 374,9 | 366,3 | 1 336,1 | 1 103,9 | 241,4 | 1 062,6 | 1 254,8 | 335,0 | 1 228,5 |
-| › | Test âge | ** |  |  | * |  |  | ns |  |  |
-| ›› Potassium (mg/j) | 18-34 | 3 119,3 | 981,2 | 3 029,9 | 2 371,8 | 599,0 | 2 360,5 | 2 669,0 | 840,7 | 2 633,8 |
-| ›› | 35-54 | 3 348,3 | 796,8 | 3 214,1 | 2 770,4 | 661,4 | 2 719,5 | 3 032,7 | 766,2 | 2 932,2 |
-| ›› | 55-79 | 3 324,3 | 855,6 | 3 223,3 | 2 880,8 | 723,8 | 2 832,9 | 3 127,8 | 818,6 | 3 060,1 |
-| › | Test âge | * |  |  | *** |  |  | *** |  |  |
-| ›› Sélénium (µg/j) | 18-34 | 58,3 | 20,9 | 57,7 | 44,1 | 13,5 | 42,3 | 49,8 | 17,9 | 47,4 |
-| ›› | 35-54 | 59,5 | 16,7 | 56,4 | 48,8 | 13,9 | 46,2 | 53,7 | 15,9 | 50,6 |
-| ›› | 55-79 | 58,5 | 19,5 | 55,3 | 49,9 | 12,9 | 48,1 | 54,7 | 16,8 | 52,3 |
-| › | Test âge | ns |  |  | *** |  |  | *** |  |  |
-| ›› Sodium (mg/j) | 18-34 | 3 356,8 | 1 192,0 | 3 306,5 | 2 542,2 | 893,4 | 2 389,1 | 2 866,2 | 1 086,3 | 2 699,0 |
-| ›› | 35-54 | 3 498,0 | 966,3 | 3 431,7 | 2 500,2 | 707,6 | 2 414,3 | 2 953,0 | 940,9 | 2 892,9 |
-| ›› | 55-79 | 3 451,0 | 1 232,4 | 3 298,8 | 2 566,7 | 779,5 | 2 508,5 | 3 059,2 | 1 108,8 | 2 943,5 |
-| › | Test âge | ns |  |  | ns |  |  | * |  |  |
-| ›› Zinc (mg/j) | 18-34 | 13,0 | 4,5 | 12,3 | 8,8 | 2,6 | 8,4 | 10,5 | 4,0 | 9,9 |
-| ›› | 35-54 | 12,7 | 3,3 | 12,3 | 9,4 | 2,5 | 9,4 | 10,9 | 3,2 | 10,6 |
-| ›› | 55-79 | 11,9 | 3,4 | 11,3 | 9,1 | 2,2 | 9,0 | 10,6 | 3,2 | 10,2 |
-| › | Test âge | ** |  |  | * |  |  | ns |  |  |
+| Calcium (mg/j) | 18-34 | 1 021,9 | 413,4 | 954,3 | 802,2 | 278,1 | 766,0 | 889,6 | 347,3 | 850,1 |
+| Calcium (mg/j) | 35-54 | 998,0 | 344,6 | 959,9 | 880,0 | 270,6 | 874,0 | 933,5 | 307,3 | 915,5 |
+| Calcium (mg/j) | 55-79 | 952,6 | 376,8 | 893,0 | 861,4 | 268,0 | 825,4 | 912,2 | 325,9 | 861,0 |
+| Calcium (mg/j) | Test âge | ns |  |  | ** |  |  | ns |  |  |
+| Cuivre (mg/j) | 18-34 | 1,5 | 0,7 | 1,4 | 1,1 | 0,4 | 1,1 | 1,3 | 0,6 | 1,2 |
+| Cuivre (mg/j) | 35-54 | 1,6 | 0,7 | 1,4 | 1,4 | 0,6 | 1,2 | 1,5 | 0,6 | 1,3 |
+| Cuivre (mg/j) | 55-79 | 1,6 | 0,9 | 1,4 | 1,4 | 0,7 | 1,2 | 1,5 | 0,8 | 1,4 |
+| Cuivre (mg/j) | Test âge | ns |  |  | *** |  |  | *** |  |  |
+| Fer (mg/j) | 18-34 | 15,0 | 6,2 | 14,0 | 10,9 | 3,9 | 10,4 | 12,5 | 5,2 | 12,0 |
+| Fer (mg/j) | 35-54 | 14,8 | 4,7 | 13,8 | 11,8 | 3,6 | 11,3 | 13,2 | 4,3 | 12,5 |
+| Fer (mg/j) | 55-79 | 15,1 | 6,1 | 14,3 | 11,7 | 4,0 | 10,8 | 13,6 | 5,4 | 13,0 |
+| Fer (mg/j) | Test âge | ns |  |  | ns |  |  | * |  |  |
+| Iode (µg/j) | 18-34 | 136,5 | 58,7 | 127,0 | 107,8 | 37,0 | 104,7 | 119,2 | 47,5 | 111,9 |
+| Iode (µg/j) | 35-54 | 138,9 | 45,5 | 132,4 | 119,3 | 41,1 | 113,1 | 128,2 | 43,9 | 119,4 |
+| Iode (µg/j) | 55-79 | 132,7 | 55,4 | 123,2 | 122,5 | 47,1 | 110,4 | 128,2 | 51,3 | 118,1 |
+| Iode (µg/j) | Test âge | ns |  |  | *** |  |  | ** |  |  |
+| Magnésium (mg/j) | 18-34 | 311,2 | 96,1 | 300,5 | 236,9 | 60,9 | 228,4 | 266,4 | 83,7 | 256,3 |
+| Magnésium (mg/j) | 35-54 | 343,2 | 101,1 | 324,7 | 271,5 | 70,8 | 259,3 | 304,0 | 90,5 | 290,4 |
+| Magnésium (mg/j) | 55-79 | 316,4 | 92,2 | 298,8 | 273,7 | 107,1 | 260,4 | 297,5 | 102,7 | 282,3 |
+| Magnésium (mg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Manganèse (mg/j) | 18-34 | 2,8 | 1,1 | 2,7 | 2,4 | 0,9 | 2,2 | 2,5 | 1,0 | 2,4 |
+| Manganèse (mg/j) | 35-54 | 3,2 | 1,1 | 3,0 | 2,9 | 1,2 | 2,6 | 3,1 | 1,2 | 2,8 |
+| Manganèse (mg/j) | 55-79 | 3,2 | 1,3 | 3,0 | 2,9 | 1,1 | 2,6 | 3,1 | 1,2 | 2,8 |
+| Manganèse (mg/j) | Test âge | ** |  |  | *** |  |  | *** |  |  |
+| Phosphore (mg/j) | 18-34 | 1 507,7 | 444,8 | 1 466,3 | 1 079,0 | 280,4 | 1 043,3 | 1 249,5 | 409,4 | 1 227,3 |
+| Phosphore (mg/j) | 35-54 | 1 462,5 | 322,4 | 1 406,4 | 1 150,6 | 284,8 | 1 131,1 | 1 292,1 | 332,9 | 1 272,7 |
+| Phosphore (mg/j) | 55-79 | 1 374,9 | 366,3 | 1 336,1 | 1 103,9 | 241,4 | 1 062,6 | 1 254,8 | 335,0 | 1 228,5 |
+| Phosphore (mg/j) | Test âge | ** |  |  | * |  |  | ns |  |  |
+| Potassium (mg/j) | 18-34 | 3 119,3 | 981,2 | 3 029,9 | 2 371,8 | 599,0 | 2 360,5 | 2 669,0 | 840,7 | 2 633,8 |
+| Potassium (mg/j) | 35-54 | 3 348,3 | 796,8 | 3 214,1 | 2 770,4 | 661,4 | 2 719,5 | 3 032,7 | 766,2 | 2 932,2 |
+| Potassium (mg/j) | 55-79 | 3 324,3 | 855,6 | 3 223,3 | 2 880,8 | 723,8 | 2 832,9 | 3 127,8 | 818,6 | 3 060,1 |
+| Potassium (mg/j) | Test âge | * |  |  | *** |  |  | *** |  |  |
+| Sélénium (µg/j) | 18-34 | 58,3 | 20,9 | 57,7 | 44,1 | 13,5 | 42,3 | 49,8 | 17,9 | 47,4 |
+| Sélénium (µg/j) | 35-54 | 59,5 | 16,7 | 56,4 | 48,8 | 13,9 | 46,2 | 53,7 | 15,9 | 50,6 |
+| Sélénium (µg/j) | 55-79 | 58,5 | 19,5 | 55,3 | 49,9 | 12,9 | 48,1 | 54,7 | 16,8 | 52,3 |
+| Sélénium (µg/j) | Test âge | ns |  |  | *** |  |  | *** |  |  |
+| Sodium (mg/j) | 18-34 | 3 356,8 | 1 192,0 | 3 306,5 | 2 542,2 | 893,4 | 2 389,1 | 2 866,2 | 1 086,3 | 2 699,0 |
+| Sodium (mg/j) | 35-54 | 3 498,0 | 966,3 | 3 431,7 | 2 500,2 | 707,6 | 2 414,3 | 2 953,0 | 940,9 | 2 892,9 |
+| Sodium (mg/j) | 55-79 | 3 451,0 | 1 232,4 | 3 298,8 | 2 566,7 | 779,5 | 2 508,5 | 3 059,2 | 1 108,8 | 2 943,5 |
+| Sodium (mg/j) | Test âge | ns |  |  | ns |  |  | * |  |  |
+| Zinc (mg/j) | 18-34 | 13,0 | 4,5 | 12,3 | 8,8 | 2,6 | 8,4 | 10,5 | 4,0 | 9,9 |
+| Zinc (mg/j) | 35-54 | 12,7 | 3,3 | 12,3 | 9,4 | 2,5 | 9,4 | 10,9 | 3,2 | 10,6 |
+| Zinc (mg/j) | 55-79 | 11,9 | 3,4 | 11,3 | 9,1 | 2,2 | 9,0 | 10,6 | 3,2 | 10,2 |
+| Zinc (mg/j) | Test âge | ** |  |  | * |  |  | ns |  |  |
+
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 204 -->
-
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 205 -->
 
@@ -9328,98 +6851,96 @@ Source : Afssa, Étude INCA 2, 2006-07.
 |  | Classe d’âge (ans) | Garçons › Moy. | Garçons › ET | Garçons › Méd. | Filles › Moy. | Filles › ET | Filles › Méd. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AESA (1) (kcal/j) | 3-10 | 1 735,8 | 519,0 | 1 723,7 | 1 560,9 | 383,0 | 1 510,4 | 1 654,4 | 464,8 | 1 634,0 |
-| › | 11-14 | 2 053,0 | 410,7 | 2 015,3 | 1 743,8 | 400,8 | 1 747,7 | 1 898,8 | 428,8 | 1 877,9 |
-| › | 15-17 | 2 152,4 | 565,5 | 2 067,8 | 1 677,3 | 413,7 | 1 654,8 | 1 908,3 | 529,7 | 1 786,8 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› AET (2) (kcal/j) | 3-10 | 1 740,4 | 519,8 | 1 729,0 | 1 565,4 | 384,3 | 1 514,0 | 1 658,9 | 465,8 | 1 638,5 |
-| ›› | 11-14 | 2 058,6 | 411,5 | 2 018,7 | 1 748,8 | 401,8 | 1 752,9 | 1 904,1 | 429,7 | 1 887,9 |
-| ›› | 15-17 | 2 166,2 | 569,7 | 2 068,8 | 1 687,5 | 416,9 | 1 657,8 | 1 920,3 | 533,7 | 1 793,9 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› Lipides (g/j) | 3-10 | 74,2 | 24,9 | 74,5 | 67,3 | 19,4 | 64,6 | 71,0 | 22,6 | 68,9 |
-| ›› | 11-14 | 84,8 | 20,7 | 83,9 | 72,8 | 18,6 | 73,8 | 78,8 | 20,3 | 78,8 |
-| ›› | 15-17 | 89,8 | 25,1 | 89,4 | 68,2 | 15,6 | 67,6 | 78,7 | 22,5 | 75,2 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Lipides (% AESA) | 3-10 | 38,5 | 5,4 | 38,8 | 38,7 | 5,2 | 38,9 | 38,6 | 5,3 | 38,8 |
-| ›› | 11-14 | 37,0 | 4,4 | 37,2 | 37,7 | 4,4 | 37,8 | 37,3 | 4,4 | 37,2 |
-| ›› | 15-17 | 37,7 | 4,5 | 38,3 | 37,1 | 4,7 | 37,3 | 37,4 | 4,6 | 37,6 |
-| › | Test âge | ns |  |  | ** |  |  | *** |  |  |
-| ›› AGMI (3) (g/j) | 3-10 | 26,1 | 9,9 | 25,6 | 23,6 | 7,8 | 22,3 | 24,9 | 9,0 | 24,0 |
-| ›› | 11-14 | 30,3 | 8,7 | 28,0 | 25,7 | 7,3 | 24,9 | 28,0 | 8,2 | 26,6 |
-| ›› | 15-17 | 32,2 | 9,2 | 31,2 | 23,8 | 5,8 | 23,4 | 27,9 | 8,4 | 26,5 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› AGMI (% AGT (6)) | 3-10 | 38,2 | 4,9 | 38,0 | 38,1 | 4,5 | 37,4 | 38,2 | 4,7 | 37,8 |
-| ›› | 11-14 | 38,8 | 3,7 | 37,9 | 38,6 | 4,2 | 38,0 | 38,7 | 4,0 | 38,0 |
-| ›› | 15-17 | 39,5 | 3,6 | 38,8 | 38,3 | 3,8 | 37,4 | 38,9 | 3,7 | 38,1 |
-| › | Test âge | ** |  |  | ns |  |  | ** |  |  |
-| ›› AGPI (4) (g/j) | 3-10 | 9,9 | 5,6 | 8,9 | 9,0 | 4,3 | 8,2 | 9,5 | 5,0 | 8,6 |
-| ›› | 11-14 | 11,1 | 3,7 | 10,8 | 9,9 | 3,9 | 8,8 | 10,5 | 3,9 | 9,8 |
-| ›› | 15-17 | 12,5 | 4,8 | 11,5 | 10,1 | 4,2 | 8,7 | 11,3 | 4,6 | 10,3 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› AGPI (% AGT (6)) | 3-10 | 14,5 | 6,0 | 13,3 | 14,4 | 4,8 | 13,6 | 14,5 | 5,4 | 13,4 |
-| ›› | 11-14 | 14,3 | 3,5 | 13,5 | 14,7 | 3,8 | 13,8 | 14,5 | 3,7 | 13,8 |
-| ›› | 15-17 | 15,4 | 4,2 | 14,1 | 16,0 | 4,5 | 14,2 | 15,7 | 4,4 | 14,2 |
-| › | Test âge | ns |  |  | ns |  |  | * |  |  |
-| ›› AGS (5) (g/j) | 3-10 | 32,2 | 11,6 | 32,0 | 29,2 | 8,8 | 28,0 | 30,8 | 10,4 | 30,3 |
-| ›› | 11-14 | 36,4 | 9,4 | 35,8 | 31,1 | 8,8 | 30,8 | 33,8 | 9,4 | 33,6 |
-| ›› | 15-17 | 37,0 | 11,8 | 36,1 | 28,4 | 7,0 | 27,3 | 32,6 | 10,2 | 30,3 |
-| › | Test âge | *** |  |  | ns |  |  | ** |  |  |
-| ›› AGS (% AGT (6)) | 3-10 | 47,2 | 6,6 | 47,7 | 47,5 | 5,8 | 47,4 | 47,4 | 6,2 | 47,6 |
-| ›› | 11-14 | 46,9 | 4,3 | 47,1 | 46,7 | 5,2 | 46,9 | 46,8 | 4,8 | 47,0 |
-| ›› | 15-17 | 45,1 | 4,7 | 45,8 | 45,6 | 5,2 | 46,3 | 45,4 | 4,9 | 45,8 |
-| › | Test âge | ** |  |  | * |  |  | *** |  |  |
-| ›› Protides (g/j) | 3-10 | 65,6 | 20,5 | 63,8 | 59,0 | 15,4 | 57,3 | 62,5 | 18,4 | 61,0 |
-| ›› | 11-14 | 80,0 | 16,7 | 78,3 | 66,2 | 15,9 | 65,3 | 73,1 | 17,4 | 72,6 |
-| ›› | 15-17 | 86,9 | 23,4 | 81,9 | 63,1 | 17,1 | 60,5 | 74,6 | 22,6 | 69,3 |
-| › | Test âge | *** |  |  | * |  |  | *** |  |  |
-| ›› Protides (% AESA) | 3-10 | 15,3 | 2,8 | 15,1 | 15,2 | 2,5 | 15,2 | 15,3 | 2,6 | 15,1 |
-| ›› | 11-14 | 15,7 | 2,3 | 15,4 | 15,4 | 2,2 | 15,0 | 15,5 | 2,2 | 15,3 |
-| ›› | 15-17 | 16,3 | 2,3 | 15,8 | 15,2 | 2,1 | 15,5 | 15,8 | 2,3 | 15,7 |
-| › | Test âge | *** |  |  | ns |  |  | * |  |  |
-| ›› Glucides disponibles (7) (g/j) | 3-10 | 201,3 | 67,2 | 196,5 | 179,9 | 49,9 | 173,3 | 191,3 | 60,2 | 186,0 |
-| ›› | 11-14 | 242,5 | 55,2 | 242,1 | 205,9 | 57,1 | 202,9 | 224,2 | 58,6 | 218,1 |
-| ›› | 15-17 | 249,2 | 77,2 | 239,9 | 202,7 | 64,3 | 194,4 | 225,3 | 73,3 | 215,0 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› Glucides (7) (% AESA) | 3-10 | 46,3 | 6,1 | 46,1 | 46,1 | 5,8 | 46,1 | 46,2 | 5,9 | 46,1 |
-| ›› | 11-14 | 47,2 | 4,8 | 47,1 | 47,0 | 5,3 | 47,3 | 47,1 | 5,0 | 47,1 |
-| ›› | 15-17 | 46,0 | 5,4 | 45,6 | 47,6 | 5,1 | 47,7 | 46,8 | 5,3 | 46,5 |
-| › | Test âge | ns |  |  | ** |  |  | ns |  |  |
-| ›› Amidon (g/j) | 3-10 | 94,2 | 40,4 | 91,2 | 81,5 | 29,5 | 79,1 | 88,3 | 35,9 | 84,9 |
-| ›› | 11-14 | 127,0 | 34,8 | 120,5 | 105,9 | 31,3 | 102,4 | 116,5 | 34,3 | 111,8 |
-| ›› | 15-17 | 137,2 | 44,5 | 123,0 | 109,0 | 40,6 | 101,2 | 122,7 | 44,1 | 112,2 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Amidon (% GT (8)) | 3-10 | 47,6 | 9,9 | 47,6 | 46,4 | 9,5 | 46,7 | 47,1 | 9,7 | 47,1 |
-| ›› | 11-14 | 53,8 | 7,7 | 53,4 | 53,5 | 8,8 | 53,7 | 53,7 | 8,3 | 53,4 |
-| ›› | 15-17 | 57,2 | 9,0 | 56,9 | 55,1 | 7,7 | 55,2 | 56,1 | 8,3 | 55,7 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Glucides simples (g/j) | 3-10 | 102,0 | 35,9 | 103,6 | 93,2 | 29,0 | 90,5 | 97,9 | 32,9 | 96,1 |
-| ›› | 11-14 | 109,1 | 30,2 | 105,3 | 93,8 | 31,2 | 94,6 | 101,5 | 31,5 | 101,2 |
-| ›› | 15-17 | 105,6 | 42,7 | 102,2 | 88,5 | 33,2 | 83,1 | 96,8 | 38,6 | 88,3 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› Glucides simples (% GT (8)) | 3-10 | 52,4 | 9,9 | 52,4 | 53,6 | 9,5 | 53,3 | 52,9 | 9,7 | 52,9 |
-| ›› | 11-14 | 46,2 | 7,7 | 46,6 | 46,5 | 8,8 | 46,3 | 46,3 | 8,3 | 46,6 |
-| ›› | 15-17 | 42,8 | 9,0 | 43,1 | 44,9 | 7,7 | 44,8 | 43,9 | 8,3 | 44,3 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Alcool (g/j) | 3-10 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 |
-| ›› | 11-14 | 0,1 | 0,5 | 0,0 | 0,2 | 1,0 | 0,0 | 0,2 | 0,8 | 0,0 |
-| ›› | 15-17 | 1,4 | 4,6 | 0,0 | 0,7 | 2,3 | 0,0 | 1,0 | 3,6 | 0,0 |
-| › | Test âge |  |  |  |  |  |  | *** |  |  |
-| ›› Alcool (% AET) | 3-10 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 |
-| ›› | 11-14 | 0,0 | 0,2 | 0,0 | 0,1 | 0,3 | 0,0 | 0,1 | 0,2 | 0,0 |
-| ›› | 15-17 | 0,5 | 1,5 | 0,0 | 0,3 | 0,8 | 0,0 | 0,4 | 1,2 | 0,0 |
-| › | Test âge |  |  |  |  |  |  | *** |  |  |
-| ›› Fibres (g/j) | 3-10 | 11,8 | 4,6 | 11,3 | 11,0 | 3,6 | 10,5 | 11,4 | 4,1 | 10,9 |
-| ›› | 11-14 | 14,8 | 4,0 | 14,1 | 12,7 | 3,3 | 12,5 | 13,7 | 3,8 | 13,2 |
-| ›› | 15-17 | 15,2 | 4,5 | 14,7 | 13,3 | 4,7 | 12,6 | 14,2 | 4,7 | 13,4 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| AESA (1) (kcal/j) | 11-14 | 2 053,0 | 410,7 | 2 015,3 | 1 743,8 | 400,8 | 1 747,7 | 1 898,8 | 428,8 | 1 877,9 |
+| AESA (1) (kcal/j) | 15-17 | 2 152,4 | 565,5 | 2 067,8 | 1 677,3 | 413,7 | 1 654,8 | 1 908,3 | 529,7 | 1 786,8 |
+| AESA (1) (kcal/j) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| AET (2) (kcal/j) | 3-10 | 1 740,4 | 519,8 | 1 729,0 | 1 565,4 | 384,3 | 1 514,0 | 1 658,9 | 465,8 | 1 638,5 |
+| AET (2) (kcal/j) | 11-14 | 2 058,6 | 411,5 | 2 018,7 | 1 748,8 | 401,8 | 1 752,9 | 1 904,1 | 429,7 | 1 887,9 |
+| AET (2) (kcal/j) | 15-17 | 2 166,2 | 569,7 | 2 068,8 | 1 687,5 | 416,9 | 1 657,8 | 1 920,3 | 533,7 | 1 793,9 |
+| AET (2) (kcal/j) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| Lipides (g/j) | 3-10 | 74,2 | 24,9 | 74,5 | 67,3 | 19,4 | 64,6 | 71,0 | 22,6 | 68,9 |
+| Lipides (g/j) | 11-14 | 84,8 | 20,7 | 83,9 | 72,8 | 18,6 | 73,8 | 78,8 | 20,3 | 78,8 |
+| Lipides (g/j) | 15-17 | 89,8 | 25,1 | 89,4 | 68,2 | 15,6 | 67,6 | 78,7 | 22,5 | 75,2 |
+| Lipides (g/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Lipides (% AESA) | 3-10 | 38,5 | 5,4 | 38,8 | 38,7 | 5,2 | 38,9 | 38,6 | 5,3 | 38,8 |
+| Lipides (% AESA) | 11-14 | 37,0 | 4,4 | 37,2 | 37,7 | 4,4 | 37,8 | 37,3 | 4,4 | 37,2 |
+| Lipides (% AESA) | 15-17 | 37,7 | 4,5 | 38,3 | 37,1 | 4,7 | 37,3 | 37,4 | 4,6 | 37,6 |
+| Lipides (% AESA) | Test âge | ns |  |  | ** |  |  | *** |  |  |
+| AGMI (3) (g/j) | 3-10 | 26,1 | 9,9 | 25,6 | 23,6 | 7,8 | 22,3 | 24,9 | 9,0 | 24,0 |
+| AGMI (3) (g/j) | 11-14 | 30,3 | 8,7 | 28,0 | 25,7 | 7,3 | 24,9 | 28,0 | 8,2 | 26,6 |
+| AGMI (3) (g/j) | 15-17 | 32,2 | 9,2 | 31,2 | 23,8 | 5,8 | 23,4 | 27,9 | 8,4 | 26,5 |
+| AGMI (3) (g/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| AGMI (% AGT (6)) | 3-10 | 38,2 | 4,9 | 38,0 | 38,1 | 4,5 | 37,4 | 38,2 | 4,7 | 37,8 |
+| AGMI (% AGT (6)) | 11-14 | 38,8 | 3,7 | 37,9 | 38,6 | 4,2 | 38,0 | 38,7 | 4,0 | 38,0 |
+| AGMI (% AGT (6)) | 15-17 | 39,5 | 3,6 | 38,8 | 38,3 | 3,8 | 37,4 | 38,9 | 3,7 | 38,1 |
+| AGMI (% AGT (6)) | Test âge | ** |  |  | ns |  |  | ** |  |  |
+| AGPI (4) (g/j) | 3-10 | 9,9 | 5,6 | 8,9 | 9,0 | 4,3 | 8,2 | 9,5 | 5,0 | 8,6 |
+| AGPI (4) (g/j) | 11-14 | 11,1 | 3,7 | 10,8 | 9,9 | 3,9 | 8,8 | 10,5 | 3,9 | 9,8 |
+| AGPI (4) (g/j) | 15-17 | 12,5 | 4,8 | 11,5 | 10,1 | 4,2 | 8,7 | 11,3 | 4,6 | 10,3 |
+| AGPI (4) (g/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| AGPI (% AGT (6)) | 3-10 | 14,5 | 6,0 | 13,3 | 14,4 | 4,8 | 13,6 | 14,5 | 5,4 | 13,4 |
+| AGPI (% AGT (6)) | 11-14 | 14,3 | 3,5 | 13,5 | 14,7 | 3,8 | 13,8 | 14,5 | 3,7 | 13,8 |
+| AGPI (% AGT (6)) | 15-17 | 15,4 | 4,2 | 14,1 | 16,0 | 4,5 | 14,2 | 15,7 | 4,4 | 14,2 |
+| AGPI (% AGT (6)) | Test âge | ns |  |  | ns |  |  | * |  |  |
+| AGS (5) (g/j) | 3-10 | 32,2 | 11,6 | 32,0 | 29,2 | 8,8 | 28,0 | 30,8 | 10,4 | 30,3 |
+| AGS (5) (g/j) | 11-14 | 36,4 | 9,4 | 35,8 | 31,1 | 8,8 | 30,8 | 33,8 | 9,4 | 33,6 |
+| AGS (5) (g/j) | 15-17 | 37,0 | 11,8 | 36,1 | 28,4 | 7,0 | 27,3 | 32,6 | 10,2 | 30,3 |
+| AGS (5) (g/j) | Test âge | *** |  |  | ns |  |  | ** |  |  |
+| AGS (% AGT (6)) | 3-10 | 47,2 | 6,6 | 47,7 | 47,5 | 5,8 | 47,4 | 47,4 | 6,2 | 47,6 |
+| AGS (% AGT (6)) | 11-14 | 46,9 | 4,3 | 47,1 | 46,7 | 5,2 | 46,9 | 46,8 | 4,8 | 47,0 |
+| AGS (% AGT (6)) | 15-17 | 45,1 | 4,7 | 45,8 | 45,6 | 5,2 | 46,3 | 45,4 | 4,9 | 45,8 |
+| AGS (% AGT (6)) | Test âge | ** |  |  | * |  |  | *** |  |  |
+| Protides (g/j) | 3-10 | 65,6 | 20,5 | 63,8 | 59,0 | 15,4 | 57,3 | 62,5 | 18,4 | 61,0 |
+| Protides (g/j) | 11-14 | 80,0 | 16,7 | 78,3 | 66,2 | 15,9 | 65,3 | 73,1 | 17,4 | 72,6 |
+| Protides (g/j) | 15-17 | 86,9 | 23,4 | 81,9 | 63,1 | 17,1 | 60,5 | 74,6 | 22,6 | 69,3 |
+| Protides (g/j) | Test âge | *** |  |  | * |  |  | *** |  |  |
+| Protides (% AESA) | 3-10 | 15,3 | 2,8 | 15,1 | 15,2 | 2,5 | 15,2 | 15,3 | 2,6 | 15,1 |
+| Protides (% AESA) | 11-14 | 15,7 | 2,3 | 15,4 | 15,4 | 2,2 | 15,0 | 15,5 | 2,2 | 15,3 |
+| Protides (% AESA) | 15-17 | 16,3 | 2,3 | 15,8 | 15,2 | 2,1 | 15,5 | 15,8 | 2,3 | 15,7 |
+| Protides (% AESA) | Test âge | *** |  |  | ns |  |  | * |  |  |
+| Glucides disponibles (7) (g/j) | 3-10 | 201,3 | 67,2 | 196,5 | 179,9 | 49,9 | 173,3 | 191,3 | 60,2 | 186,0 |
+| Glucides disponibles (7) (g/j) | 11-14 | 242,5 | 55,2 | 242,1 | 205,9 | 57,1 | 202,9 | 224,2 | 58,6 | 218,1 |
+| Glucides disponibles (7) (g/j) | 15-17 | 249,2 | 77,2 | 239,9 | 202,7 | 64,3 | 194,4 | 225,3 | 73,3 | 215,0 |
+| Glucides disponibles (7) (g/j) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| Glucides (7) (% AESA) | 3-10 | 46,3 | 6,1 | 46,1 | 46,1 | 5,8 | 46,1 | 46,2 | 5,9 | 46,1 |
+| Glucides (7) (% AESA) | 11-14 | 47,2 | 4,8 | 47,1 | 47,0 | 5,3 | 47,3 | 47,1 | 5,0 | 47,1 |
+| Glucides (7) (% AESA) | 15-17 | 46,0 | 5,4 | 45,6 | 47,6 | 5,1 | 47,7 | 46,8 | 5,3 | 46,5 |
+| Glucides (7) (% AESA) | Test âge | ns |  |  | ** |  |  | ns |  |  |
+| Amidon (g/j) | 3-10 | 94,2 | 40,4 | 91,2 | 81,5 | 29,5 | 79,1 | 88,3 | 35,9 | 84,9 |
+| Amidon (g/j) | 11-14 | 127,0 | 34,8 | 120,5 | 105,9 | 31,3 | 102,4 | 116,5 | 34,3 | 111,8 |
+| Amidon (g/j) | 15-17 | 137,2 | 44,5 | 123,0 | 109,0 | 40,6 | 101,2 | 122,7 | 44,1 | 112,2 |
+| Amidon (g/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Amidon (% GT (8)) | 3-10 | 47,6 | 9,9 | 47,6 | 46,4 | 9,5 | 46,7 | 47,1 | 9,7 | 47,1 |
+| Amidon (% GT (8)) | 11-14 | 53,8 | 7,7 | 53,4 | 53,5 | 8,8 | 53,7 | 53,7 | 8,3 | 53,4 |
+| Amidon (% GT (8)) | 15-17 | 57,2 | 9,0 | 56,9 | 55,1 | 7,7 | 55,2 | 56,1 | 8,3 | 55,7 |
+| Amidon (% GT (8)) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Glucides simples (g/j) | 3-10 | 102,0 | 35,9 | 103,6 | 93,2 | 29,0 | 90,5 | 97,9 | 32,9 | 96,1 |
+| Glucides simples (g/j) | 11-14 | 109,1 | 30,2 | 105,3 | 93,8 | 31,2 | 94,6 | 101,5 | 31,5 | 101,2 |
+| Glucides simples (g/j) | 15-17 | 105,6 | 42,7 | 102,2 | 88,5 | 33,2 | 83,1 | 96,8 | 38,6 | 88,3 |
+| Glucides simples (g/j) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| Glucides simples (% GT (8)) | 3-10 | 52,4 | 9,9 | 52,4 | 53,6 | 9,5 | 53,3 | 52,9 | 9,7 | 52,9 |
+| Glucides simples (% GT (8)) | 11-14 | 46,2 | 7,7 | 46,6 | 46,5 | 8,8 | 46,3 | 46,3 | 8,3 | 46,6 |
+| Glucides simples (% GT (8)) | 15-17 | 42,8 | 9,0 | 43,1 | 44,9 | 7,7 | 44,8 | 43,9 | 8,3 | 44,3 |
+| Glucides simples (% GT (8)) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Alcool (g/j) | 3-10 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 |
+| Alcool (g/j) | 11-14 | 0,1 | 0,5 | 0,0 | 0,2 | 1,0 | 0,0 | 0,2 | 0,8 | 0,0 |
+| Alcool (g/j) | 15-17 | 1,4 | 4,6 | 0,0 | 0,7 | 2,3 | 0,0 | 1,0 | 3,6 | 0,0 |
+| Alcool (g/j) | Test âge |  |  |  |  |  |  | *** |  |  |
+| Alcool (% AET) | 3-10 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 |
+| Alcool (% AET) | 11-14 | 0,0 | 0,2 | 0,0 | 0,1 | 0,3 | 0,0 | 0,1 | 0,2 | 0,0 |
+| Alcool (% AET) | 15-17 | 0,5 | 1,5 | 0,0 | 0,3 | 0,8 | 0,0 | 0,4 | 1,2 | 0,0 |
+| Alcool (% AET) | Test âge |  |  |  |  |  |  | *** |  |  |
+| Fibres (g/j) | 3-10 | 11,8 | 4,6 | 11,3 | 11,0 | 3,6 | 10,5 | 11,4 | 4,1 | 10,9 |
+| Fibres (g/j) | 11-14 | 14,8 | 4,0 | 14,1 | 12,7 | 3,3 | 12,5 | 13,7 | 3,8 | 13,2 |
+| Fibres (g/j) | 15-17 | 15,2 | 4,5 | 14,7 | 13,3 | 4,7 | 12,6 | 14,2 | 4,7 | 13,4 |
+| Fibres (g/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+
+- **Note** : (1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 206 -->
-
-(1) Apport énergétique sans alcool ; (2) Apport énergétique total ; (3) Acides gras mono-insaturés ; (4) Acides gras poly-insaturés ; (5) Acides gras saturés ; (6) Acides gras totaux (AGS+AGMI+AGPI) ; (7) Glucides disponibles (amidon + glucides simples + polyols) ; (8) Glucides totaux (amidon+glucides simples).
-
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
 
 <!-- p. 207 -->
 
@@ -9429,661 +6950,595 @@ Source : Afssa, Étude INCA 2, 2006-07.
 |  | Classes d’âge (ans) | Garçons › Moy. | Garçons › ET | Garçons › Méd. | Filles › Moy. | Filles › ET | Filles › Méd. | Ensemble › Moy. | Ensemble › ET | Ensemble › Méd. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vitamines |  |  |  |  |  |  |  |  |  |  |
-| › Bêta-carotène (µg/j) | 3-10 | 1 935,9 | 1 568,9 | 1 631,8 | 1 973,3 | 1 374,6 | 1 721,8 | 1 953,3 | 1 470,7 | 1 683,2 |
-| ›› | 11-14 | 2 417,7 | 1 710,0 | 2 146,4 | 2 082,7 | 1 192,2 | 1 811,7 | 2 250,6 | 1 462,1 | 1 972,1 |
-| ›› | 15-17 | 2 257,5 | 1 355,9 | 1 966,4 | 2 090,7 | 1 292,5 | 1 787,4 | 2 171,8 | 1 322,9 | 1 828,5 |
-| › | Test âge | ** |  |  | ns |  |  | ** |  |  |
-| ›› Rétinol (µg/j) | 3-10 | 452,6 | 523,5 | 336,3 | 397,7 | 399,9 | 317,2 | 427,1 | 464,6 | 326,4 |
-| ›› | 11-14 | 501,0 | 412,9 | 396,3 | 437,8 | 380,3 | 316,0 | 469,5 | 396,4 | 350,4 |
-| ›› | 15-17 | 591,8 | 624,9 | 364,5 | 331,9 | 222,3 | 266,8 | 458,3 | 470,1 | 306,4 |
-| › | Test âge | * |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B1 (mg/j) | 3-10 | 1,1 | 0,4 | 1,0 | 1,0 | 0,4 | 0,9 | 1,0 | 0,4 | 1,0 |
-| ›› | 11-14 | 1,3 | 0,4 | 1,3 | 1,1 | 0,3 | 1,1 | 1,2 | 0,4 | 1,2 |
-| ›› | 15-17 | 1,3 | 0,4 | 1,3 | 1,1 | 0,4 | 1,0 | 1,2 | 0,4 | 1,1 |
-| › | Test âge | *** |  |  | * |  |  | *** |  |  |
-| ›› Vitamine B2 (mg/j) | 3-10 | 1,7 | 0,6 | 1,6 | 1,5 | 0,5 | 1,4 | 1,6 | 0,6 | 1,5 |
-| ›› | 11-14 | 1,8 | 0,5 | 1,8 | 1,5 | 0,5 | 1,5 | 1,7 | 0,5 | 1,6 |
-| ›› | 15-17 | 1,8 | 0,6 | 1,7 | 1,4 | 0,5 | 1,4 | 1,6 | 0,6 | 1,6 |
-| › | Test âge | ** |  |  | ns |  |  | ns |  |  |
-| ›› Vitamine B3 (mg/j) | 3-10 | 13,7 | 5,6 | 13,1 | 12,2 | 4,2 | 11,5 | 13,0 | 5,0 | 12,3 |
-| ›› | 11-14 | 17,7 | 5,1 | 17,1 | 14,6 | 4,5 | 14,2 | 16,1 | 5,0 | 16,0 |
-| ›› | 15-17 | 18,9 | 5,5 | 17,7 | 14,2 | 4,7 | 13,2 | 16,5 | 5,5 | 14,8 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Vitamine B5 (mg/j) | 3-10 | 4,7 | 1,7 | 4,6 | 4,2 | 1,2 | 3,9 | 4,5 | 1,5 | 4,3 |
-| ›› | 11-14 | 5,5 | 1,6 | 5,2 | 4,5 | 1,3 | 4,5 | 5,0 | 1,5 | 4,8 |
-| ›› | 15-17 | 5,5 | 1,6 | 5,2 | 4,3 | 1,4 | 4,0 | 4,9 | 1,6 | 4,4 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Vitamine B6 (mg/j) | 3-10 | 1,4 | 0,6 | 1,4 | 1,3 | 0,4 | 1,2 | 1,4 | 0,5 | 1,3 |
-| ›› | 11-14 | 1,8 | 0,5 | 1,7 | 1,5 | 0,5 | 1,4 | 1,6 | 0,5 | 1,6 |
-| ›› | 15-17 | 1,8 | 0,5 | 1,7 | 1,4 | 0,6 | 1,3 | 1,6 | 0,6 | 1,4 |
-| › | Test âge | *** |  |  | * |  |  | *** |  |  |
-| ›› Vitamine B9 (µg/j) | 3-10 | 220,9 | 89,3 | 215,3 | 205,2 | 73,2 | 200,8 | 213,6 | 81,9 | 206,7 |
-| ›› | 11-14 | 268,4 | 80,9 | 266,3 | 219,9 | 61,2 | 216,4 | 244,2 | 74,3 | 239,5 |
-| ›› | 15-17 | 257,3 | 79,2 | 236,2 | 225,5 | 77,7 | 212,5 | 241,0 | 79,5 | 221,1 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Vitamine B12 (µg/j) | 3-10 | 3,8 | 2,4 | 3,4 | 3,4 | 2,0 | 3,0 | 3,6 | 2,2 | 3,1 |
-| ›› | 11-14 | 4,6 | 2,1 | 4,1 | 3,9 | 2,1 | 3,5 | 4,2 | 2,1 | 3,7 |
-| ›› | 15-17 | 5,3 | 3,0 | 4,6 | 3,3 | 1,6 | 2,9 | 4,3 | 2,5 | 3,6 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Vitamine C (mg/j) | 3-10 | 69,7 | 45,5 | 63,5 | 72,8 | 42,4 | 63,7 | 71,1 | 43,9 | 63,5 |
-| ›› | 11-14 | 90,1 | 44,0 | 82,2 | 78,5 | 37,3 | 72,4 | 84,3 | 40,9 | 80,1 |
-| ›› | 15-17 | 77,2 | 34,8 | 70,9 | 91,0 | 48,0 | 84,6 | 84,3 | 42,7 | 73,9 |
-| › | Test âge | ** |  |  | ** |  |  | *** |  |  |
-| ›› Vitamine D (µg/j) | 3-10 | 1,8 | 1,1 | 1,7 | 1,7 | 1,1 | 1,4 | 1,8 | 1,1 | 1,6 |
-| ›› | 11-14 | 2,2 | 1,2 | 1,9 | 1,8 | 1,0 | 1,6 | 2,0 | 1,1 | 1,7 |
-| ›› | 15-17 | 2,2 | 1,5 | 1,8 | 1,7 | 0,8 | 1,4 | 1,9 | 1,2 | 1,6 |
-| › | Test âge | * |  |  | ns |  |  | * |  |  |
-| ›› Vitamine E (mg/j) | 3-10 | 9,1 | 5,2 | 8,4 | 8,5 | 4,0 | 7,7 | 8,8 | 4,6 | 8,0 |
-| ›› | 11-14 | 10,1 | 3,7 | 9,5 | 9,0 | 3,4 | 8,4 | 9,5 | 3,6 | 9,0 |
-| ›› | 15-17 | 10,7 | 4,5 | 9,9 | 9,0 | 3,6 | 8,1 | 9,8 | 4,1 | 8,9 |
-| › | Test âge | * |  |  | ns |  |  | * |  |  |
+| Bêta-carotène (µg/j) | 3-10 | 1 935,9 | 1 568,9 | 1 631,8 | 1 973,3 | 1 374,6 | 1 721,8 | 1 953,3 | 1 470,7 | 1 683,2 |
+| Bêta-carotène (µg/j) | 11-14 | 2 417,7 | 1 710,0 | 2 146,4 | 2 082,7 | 1 192,2 | 1 811,7 | 2 250,6 | 1 462,1 | 1 972,1 |
+| Bêta-carotène (µg/j) | 15-17 | 2 257,5 | 1 355,9 | 1 966,4 | 2 090,7 | 1 292,5 | 1 787,4 | 2 171,8 | 1 322,9 | 1 828,5 |
+| Bêta-carotène (µg/j) | Test âge | ** |  |  | ns |  |  | ** |  |  |
+| Rétinol (µg/j) | 3-10 | 452,6 | 523,5 | 336,3 | 397,7 | 399,9 | 317,2 | 427,1 | 464,6 | 326,4 |
+| Rétinol (µg/j) | 11-14 | 501,0 | 412,9 | 396,3 | 437,8 | 380,3 | 316,0 | 469,5 | 396,4 | 350,4 |
+| Rétinol (µg/j) | 15-17 | 591,8 | 624,9 | 364,5 | 331,9 | 222,3 | 266,8 | 458,3 | 470,1 | 306,4 |
+| Rétinol (µg/j) | Test âge | * |  |  | ns |  |  | ns |  |  |
+| Vitamine B1 (mg/j) | 3-10 | 1,1 | 0,4 | 1,0 | 1,0 | 0,4 | 0,9 | 1,0 | 0,4 | 1,0 |
+| Vitamine B1 (mg/j) | 11-14 | 1,3 | 0,4 | 1,3 | 1,1 | 0,3 | 1,1 | 1,2 | 0,4 | 1,2 |
+| Vitamine B1 (mg/j) | 15-17 | 1,3 | 0,4 | 1,3 | 1,1 | 0,4 | 1,0 | 1,2 | 0,4 | 1,1 |
+| Vitamine B1 (mg/j) | Test âge | *** |  |  | * |  |  | *** |  |  |
+| Vitamine B2 (mg/j) | 3-10 | 1,7 | 0,6 | 1,6 | 1,5 | 0,5 | 1,4 | 1,6 | 0,6 | 1,5 |
+| Vitamine B2 (mg/j) | 11-14 | 1,8 | 0,5 | 1,8 | 1,5 | 0,5 | 1,5 | 1,7 | 0,5 | 1,6 |
+| Vitamine B2 (mg/j) | 15-17 | 1,8 | 0,6 | 1,7 | 1,4 | 0,5 | 1,4 | 1,6 | 0,6 | 1,6 |
+| Vitamine B2 (mg/j) | Test âge | ** |  |  | ns |  |  | ns |  |  |
+| Vitamine B3 (mg/j) | 3-10 | 13,7 | 5,6 | 13,1 | 12,2 | 4,2 | 11,5 | 13,0 | 5,0 | 12,3 |
+| Vitamine B3 (mg/j) | 11-14 | 17,7 | 5,1 | 17,1 | 14,6 | 4,5 | 14,2 | 16,1 | 5,0 | 16,0 |
+| Vitamine B3 (mg/j) | 15-17 | 18,9 | 5,5 | 17,7 | 14,2 | 4,7 | 13,2 | 16,5 | 5,5 | 14,8 |
+| Vitamine B3 (mg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Vitamine B5 (mg/j) | 3-10 | 4,7 | 1,7 | 4,6 | 4,2 | 1,2 | 3,9 | 4,5 | 1,5 | 4,3 |
+| Vitamine B5 (mg/j) | 11-14 | 5,5 | 1,6 | 5,2 | 4,5 | 1,3 | 4,5 | 5,0 | 1,5 | 4,8 |
+| Vitamine B5 (mg/j) | 15-17 | 5,5 | 1,6 | 5,2 | 4,3 | 1,4 | 4,0 | 4,9 | 1,6 | 4,4 |
+| Vitamine B5 (mg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Vitamine B6 (mg/j) | 3-10 | 1,4 | 0,6 | 1,4 | 1,3 | 0,4 | 1,2 | 1,4 | 0,5 | 1,3 |
+| Vitamine B6 (mg/j) | 11-14 | 1,8 | 0,5 | 1,7 | 1,5 | 0,5 | 1,4 | 1,6 | 0,5 | 1,6 |
+| Vitamine B6 (mg/j) | 15-17 | 1,8 | 0,5 | 1,7 | 1,4 | 0,6 | 1,3 | 1,6 | 0,6 | 1,4 |
+| Vitamine B6 (mg/j) | Test âge | *** |  |  | * |  |  | *** |  |  |
+| Vitamine B9 (µg/j) | 3-10 | 220,9 | 89,3 | 215,3 | 205,2 | 73,2 | 200,8 | 213,6 | 81,9 | 206,7 |
+| Vitamine B9 (µg/j) | 11-14 | 268,4 | 80,9 | 266,3 | 219,9 | 61,2 | 216,4 | 244,2 | 74,3 | 239,5 |
+| Vitamine B9 (µg/j) | 15-17 | 257,3 | 79,2 | 236,2 | 225,5 | 77,7 | 212,5 | 241,0 | 79,5 | 221,1 |
+| Vitamine B9 (µg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Vitamine B12 (µg/j) | 3-10 | 3,8 | 2,4 | 3,4 | 3,4 | 2,0 | 3,0 | 3,6 | 2,2 | 3,1 |
+| Vitamine B12 (µg/j) | 11-14 | 4,6 | 2,1 | 4,1 | 3,9 | 2,1 | 3,5 | 4,2 | 2,1 | 3,7 |
+| Vitamine B12 (µg/j) | 15-17 | 5,3 | 3,0 | 4,6 | 3,3 | 1,6 | 2,9 | 4,3 | 2,5 | 3,6 |
+| Vitamine B12 (µg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Vitamine C (mg/j) | 3-10 | 69,7 | 45,5 | 63,5 | 72,8 | 42,4 | 63,7 | 71,1 | 43,9 | 63,5 |
+| Vitamine C (mg/j) | 11-14 | 90,1 | 44,0 | 82,2 | 78,5 | 37,3 | 72,4 | 84,3 | 40,9 | 80,1 |
+| Vitamine C (mg/j) | 15-17 | 77,2 | 34,8 | 70,9 | 91,0 | 48,0 | 84,6 | 84,3 | 42,7 | 73,9 |
+| Vitamine C (mg/j) | Test âge | ** |  |  | ** |  |  | *** |  |  |
+| Vitamine D (µg/j) | 3-10 | 1,8 | 1,1 | 1,7 | 1,7 | 1,1 | 1,4 | 1,8 | 1,1 | 1,6 |
+| Vitamine D (µg/j) | 11-14 | 2,2 | 1,2 | 1,9 | 1,8 | 1,0 | 1,6 | 2,0 | 1,1 | 1,7 |
+| Vitamine D (µg/j) | 15-17 | 2,2 | 1,5 | 1,8 | 1,7 | 0,8 | 1,4 | 1,9 | 1,2 | 1,6 |
+| Vitamine D (µg/j) | Test âge | * |  |  | ns |  |  | * |  |  |
+| Vitamine E (mg/j) | 3-10 | 9,1 | 5,2 | 8,4 | 8,5 | 4,0 | 7,7 | 8,8 | 4,6 | 8,0 |
+| Vitamine E (mg/j) | 11-14 | 10,1 | 3,7 | 9,5 | 9,0 | 3,4 | 8,4 | 9,5 | 3,6 | 9,0 |
+| Vitamine E (mg/j) | 15-17 | 10,7 | 4,5 | 9,9 | 9,0 | 3,6 | 8,1 | 9,8 | 4,1 | 8,9 |
+| Vitamine E (mg/j) | Test âge | * |  |  | ns |  |  | * |  |  |
 | Minéraux |  |  |  |  |  |  |  |  |  |  |
-| › Calcium (mg/j) | 3-10 | 849,7 | 316,0 | 847,2 | 752,4 | 235,4 | 743,8 | 804,4 | 282,8 | 805,5 |
-| ›› | 11-14 | 901,8 | 260,8 | 878,2 | 760,5 | 223,6 | 776,9 | 831,3 | 249,7 | 840,7 |
-| ›› | 15-17 | 870,5 | 278,9 | 849,2 | 697,8 | 229,4 | 682,2 | 781,8 | 263,8 | 751,3 |
-| › | Test âge | ns |  |  | ns |  |  | ns |  |  |
-| ›› Cuivre (mg/j) | 3-10 | 1,0 | 0,5 | 0,9 | 0,9 | 0,3 | 0,8 | 0,9 | 0,4 | 0,9 |
-| ›› | 11-14 | 1,2 | 0,5 | 1,1 | 1,0 | 0,3 | 1,0 | 1,1 | 0,4 | 1,0 |
-| ›› | 15-17 | 1,2 | 0,5 | 1,1 | 1,0 | 0,3 | 0,9 | 1,1 | 0,4 | 1,0 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Fer (mg/j) | 3-10 | 9,9 | 4,1 | 9,3 | 9,0 | 3,0 | 8,4 | 9,5 | 3,6 | 8,9 |
-| ›› | 11-14 | 11,7 | 3,2 | 11,3 | 10,3 | 3,2 | 9,8 | 11,0 | 3,3 | 10,6 |
-| ›› | 15-17 | 12,7 | 4,0 | 12,0 | 9,8 | 3,3 | 9,0 | 11,2 | 3,8 | 10,5 |
-| › | Test âge | *** |  |  | * |  |  | *** |  |  |
-| ›› Iode (µg/j) | 3-10 | 109,3 | 39,2 | 107,2 | 98,0 | 31,3 | 96,9 | 104,1 | 35,9 | 103,6 |
-| ›› | 11-14 | 118,9 | 37,9 | 117,7 | 98,7 | 35,0 | 93,3 | 108,8 | 37,5 | 106,3 |
-| ›› | 15-17 | 118,0 | 44,0 | 114,7 | 93,8 | 33,5 | 87,0 | 105,6 | 40,0 | 96,1 |
-| › | Test âge | * |  |  | ns |  |  | ns |  |  |
-| ›› Magnésium (mg/j) | 3-10 | 202,9 | 61,4 | 198,5 | 188,7 | 45,9 | 181,9 | 196,3 | 54,5 | 190,5 |
-| ›› | 11-14 | 245,4 | 53,3 | 238,3 | 208,5 | 50,5 | 205,9 | 227,0 | 54,4 | 223,3 |
-| ›› | 15-17 | 250,0 | 66,6 | 242,2 | 206,4 | 57,9 | 190,8 | 227,6 | 64,7 | 215,9 |
-| › | Test âge | *** |  |  | ** |  |  | *** |  |  |
-| ›› Manganèse (mg/j) | 3-10 | 1,8 | 0,7 | 1,8 | 1,7 | 0,7 | 1,6 | 1,8 | 0,7 | 1,7 |
-| ›› | 11-14 | 2,3 | 0,7 | 2,1 | 2,0 | 0,6 | 1,9 | 2,1 | 0,7 | 2,0 |
-| ›› | 15-17 | 2,4 | 0,8 | 2,2 | 2,0 | 0,7 | 2,0 | 2,2 | 0,8 | 2,0 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Phosphore (mg/j) | 3-10 | 1 053,4 | 314,8 | 1 039,7 | 957,4 | 236,5 | 927,6 | 1 008,7 | 282,5 | 988,5 |
-| ›› | 11-14 | 1 238,7 | 251,0 | 1 227,0 | 1 020,3 | 249,9 | 1 029,5 | 1 129,8 | 269,2 | 1 136,1 |
-| ›› | 15-17 | 1 270,5 | 334,1 | 1 254,6 | 977,0 | 255,1 | 922,8 | 1 119,7 | 319,5 | 1 059,1 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Potassium (mg/j) | 3-10 | 2 211,4 | 684,0 | 2 176,0 | 2 059,5 | 525,1 | 2 023,7 | 2 140,7 | 613,1 | 2 091,5 |
-| ›› | 11-14 | 2 588,2 | 591,7 | 2 584,6 | 2 221,1 | 495,5 | 2 236,4 | 2 405,2 | 566,9 | 2 391,9 |
-| ›› | 15-17 | 2 612,7 | 680,4 | 2 480,8 | 2 211,5 | 717,5 | 2 040,7 | 2 406,5 | 719,7 | 2 284,5 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
-| ›› Sélénium (µg/j) | 3-10 | 36,6 | 12,4 | 34,7 | 32,9 | 10,3 | 32,0 | 34,9 | 11,5 | 33,5 |
-| ›› | 11-14 | 46,5 | 11,2 | 45,6 | 38,4 | 10,8 | 37,8 | 42,5 | 11,6 | 42,5 |
-| ›› | 15-17 | 47,9 | 15,0 | 44,2 | 36,7 | 10,6 | 34,4 | 42,1 | 13,7 | 38,9 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Sodium (mg/j) | 3-10 | 2 043,1 | 893,1 | 1 932,0 | 1 802,2 | 605,9 | 1 719,5 | 1 930,9 | 770,8 | 1 819,6 |
-| ›› | 11-14 | 2 507,0 | 656,7 | 2 384,6 | 2 164,6 | 673,1 | 2 073,4 | 2 336,3 | 682,9 | 2 253,6 |
-| ›› | 15-17 | 2 782,3 | 871,7 | 2 641,4 | 2 159,3 | 697,8 | 2 141,3 | 2 462,2 | 826,3 | 2 380,8 |
-| › | Test âge | *** |  |  | *** |  |  | *** |  |  |
-| ›› Zinc (mg/j) | 3-10 | 8,0 | 2,8 | 7,7 | 7,3 | 2,1 | 7,0 | 7,7 | 2,5 | 7,4 |
-| ›› | 11-14 | 9,7 | 2,2 | 9,5 | 8,1 | 2,0 | 7,9 | 8,9 | 2,2 | 8,7 |
-| ›› | 15-17 | 10,8 | 3,3 | 10,3 | 7,7 | 2,1 | 7,3 | 9,2 | 3,0 | 8,5 |
-| › | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Calcium (mg/j) | 3-10 | 849,7 | 316,0 | 847,2 | 752,4 | 235,4 | 743,8 | 804,4 | 282,8 | 805,5 |
+| Calcium (mg/j) | 11-14 | 901,8 | 260,8 | 878,2 | 760,5 | 223,6 | 776,9 | 831,3 | 249,7 | 840,7 |
+| Calcium (mg/j) | 15-17 | 870,5 | 278,9 | 849,2 | 697,8 | 229,4 | 682,2 | 781,8 | 263,8 | 751,3 |
+| Calcium (mg/j) | Test âge | ns |  |  | ns |  |  | ns |  |  |
+| Cuivre (mg/j) | 3-10 | 1,0 | 0,5 | 0,9 | 0,9 | 0,3 | 0,8 | 0,9 | 0,4 | 0,9 |
+| Cuivre (mg/j) | 11-14 | 1,2 | 0,5 | 1,1 | 1,0 | 0,3 | 1,0 | 1,1 | 0,4 | 1,0 |
+| Cuivre (mg/j) | 15-17 | 1,2 | 0,5 | 1,1 | 1,0 | 0,3 | 0,9 | 1,1 | 0,4 | 1,0 |
+| Cuivre (mg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Fer (mg/j) | 3-10 | 9,9 | 4,1 | 9,3 | 9,0 | 3,0 | 8,4 | 9,5 | 3,6 | 8,9 |
+| Fer (mg/j) | 11-14 | 11,7 | 3,2 | 11,3 | 10,3 | 3,2 | 9,8 | 11,0 | 3,3 | 10,6 |
+| Fer (mg/j) | 15-17 | 12,7 | 4,0 | 12,0 | 9,8 | 3,3 | 9,0 | 11,2 | 3,8 | 10,5 |
+| Fer (mg/j) | Test âge | *** |  |  | * |  |  | *** |  |  |
+| Iode (µg/j) | 3-10 | 109,3 | 39,2 | 107,2 | 98,0 | 31,3 | 96,9 | 104,1 | 35,9 | 103,6 |
+| Iode (µg/j) | 11-14 | 118,9 | 37,9 | 117,7 | 98,7 | 35,0 | 93,3 | 108,8 | 37,5 | 106,3 |
+| Iode (µg/j) | 15-17 | 118,0 | 44,0 | 114,7 | 93,8 | 33,5 | 87,0 | 105,6 | 40,0 | 96,1 |
+| Iode (µg/j) | Test âge | * |  |  | ns |  |  | ns |  |  |
+| Magnésium (mg/j) | 3-10 | 202,9 | 61,4 | 198,5 | 188,7 | 45,9 | 181,9 | 196,3 | 54,5 | 190,5 |
+| Magnésium (mg/j) | 11-14 | 245,4 | 53,3 | 238,3 | 208,5 | 50,5 | 205,9 | 227,0 | 54,4 | 223,3 |
+| Magnésium (mg/j) | 15-17 | 250,0 | 66,6 | 242,2 | 206,4 | 57,9 | 190,8 | 227,6 | 64,7 | 215,9 |
+| Magnésium (mg/j) | Test âge | *** |  |  | ** |  |  | *** |  |  |
+| Manganèse (mg/j) | 3-10 | 1,8 | 0,7 | 1,8 | 1,7 | 0,7 | 1,6 | 1,8 | 0,7 | 1,7 |
+| Manganèse (mg/j) | 11-14 | 2,3 | 0,7 | 2,1 | 2,0 | 0,6 | 1,9 | 2,1 | 0,7 | 2,0 |
+| Manganèse (mg/j) | 15-17 | 2,4 | 0,8 | 2,2 | 2,0 | 0,7 | 2,0 | 2,2 | 0,8 | 2,0 |
+| Manganèse (mg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Phosphore (mg/j) | 3-10 | 1 053,4 | 314,8 | 1 039,7 | 957,4 | 236,5 | 927,6 | 1 008,7 | 282,5 | 988,5 |
+| Phosphore (mg/j) | 11-14 | 1 238,7 | 251,0 | 1 227,0 | 1 020,3 | 249,9 | 1 029,5 | 1 129,8 | 269,2 | 1 136,1 |
+| Phosphore (mg/j) | 15-17 | 1 270,5 | 334,1 | 1 254,6 | 977,0 | 255,1 | 922,8 | 1 119,7 | 319,5 | 1 059,1 |
+| Phosphore (mg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Potassium (mg/j) | 3-10 | 2 211,4 | 684,0 | 2 176,0 | 2 059,5 | 525,1 | 2 023,7 | 2 140,7 | 613,1 | 2 091,5 |
+| Potassium (mg/j) | 11-14 | 2 588,2 | 591,7 | 2 584,6 | 2 221,1 | 495,5 | 2 236,4 | 2 405,2 | 566,9 | 2 391,9 |
+| Potassium (mg/j) | 15-17 | 2 612,7 | 680,4 | 2 480,8 | 2 211,5 | 717,5 | 2 040,7 | 2 406,5 | 719,7 | 2 284,5 |
+| Potassium (mg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+| Sélénium (µg/j) | 3-10 | 36,6 | 12,4 | 34,7 | 32,9 | 10,3 | 32,0 | 34,9 | 11,5 | 33,5 |
+| Sélénium (µg/j) | 11-14 | 46,5 | 11,2 | 45,6 | 38,4 | 10,8 | 37,8 | 42,5 | 11,6 | 42,5 |
+| Sélénium (µg/j) | 15-17 | 47,9 | 15,0 | 44,2 | 36,7 | 10,6 | 34,4 | 42,1 | 13,7 | 38,9 |
+| Sélénium (µg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Sodium (mg/j) | 3-10 | 2 043,1 | 893,1 | 1 932,0 | 1 802,2 | 605,9 | 1 719,5 | 1 930,9 | 770,8 | 1 819,6 |
+| Sodium (mg/j) | 11-14 | 2 507,0 | 656,7 | 2 384,6 | 2 164,6 | 673,1 | 2 073,4 | 2 336,3 | 682,9 | 2 253,6 |
+| Sodium (mg/j) | 15-17 | 2 782,3 | 871,7 | 2 641,4 | 2 159,3 | 697,8 | 2 141,3 | 2 462,2 | 826,3 | 2 380,8 |
+| Sodium (mg/j) | Test âge | *** |  |  | *** |  |  | *** |  |  |
+| Zinc (mg/j) | 3-10 | 8,0 | 2,8 | 7,7 | 7,3 | 2,1 | 7,0 | 7,7 | 2,5 | 7,4 |
+| Zinc (mg/j) | 11-14 | 9,7 | 2,2 | 9,5 | 8,1 | 2,0 | 7,9 | 8,9 | 2,2 | 8,7 |
+| Zinc (mg/j) | 15-17 | 10,8 | 3,3 | 10,3 | 7,7 | 2,1 | 7,3 | 9,2 | 3,0 | 8,5 |
+| Zinc (mg/j) | Test âge | *** |  |  | ns |  |  | *** |  |  |
+
+- **Note** : Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
 <!-- p. 208 -->
 
-Test des différences par âge selon le sexe : ns (non significatif), * (p<0,05), ** (p<0,01), *** (p<0,001).
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
 <!-- p. 209 -->
-
-<!-- tableau id=p209-t082 pages=209 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fibres | % | 20,8 | 1,7 | 3,5 | 0,9 | 0,2 | 1,5 | 1,6 | 4,0 | 0,0 | 0,6 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 |
-|  | g/j | 3,6 | 0,3 | 0,6 | 0,2 | 0,0 | 0,3 | 0,3 | 0,7 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › Alcool | % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › | g/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › Glucides simples | % | 3,1 | 1,3 | 0,2 | 0,0 | 0,0 | 0,8 | 2,5 | 8,1 | 4,3 | 7,0 | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,4 | 0,1 | 0,0 |
-| › | g/j | 2,9 | 1,2 | 0,2 | 0,0 | 0,0 | 0,8 | 2,4 | 7,7 | 4,1 | 6,6 | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,1 | 0,0 |
-| › Amidon | % | 47,9 | 1,7 | 6,7 | 5,4 | 0,1 | 3,8 | 2,8 | 5,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,4 | 0,1 |
-| › | g/j | 61,3 | 2,2 | 8,6 | 6,9 | 0,2 | 4,9 | 3,6 | 7,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | 0,6 | 0,1 |
-| › Glucides (5) | % | 28,1 | 1,5 | 3,8 | 3,0 | 0,1 | 2,5 | 2,6 | 7,3 | 1,8 | 2,9 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,3 | 0,1 |
-| › | g/j | 64,4 | 3,5 | 8,8 | 6,9 | 0,2 | 5,7 | 6,0 | 16,7 | 4,1 | 6,7 | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,5 | 0,8 | 0,2 |
-| › Protides | % | 11,4 | 0,5 | 1,8 | 0,8 | 0,0 | 1,0 | 0,7 | 2,4 | 3,9 | 4,2 | 8,6 | 2,0 | 0,1 | 0,0 | 0,0 | 0,0 | 14,6 | 9,5 | 0,9 | 7,3 | 6,0 | 0,9 |
-| › | g/j | 9,9 | 0,5 | 1,5 | 0,7 | 0,0 | 0,9 | 0,6 | 2,1 | 3,3 | 3,7 | 7,4 | 1,8 | 0,1 | 0,0 | 0,0 | 0,0 | 12,6 | 8,2 | 0,7 | 6,3 | 5,2 | 0,8 |
-| › AGS (4) | % | 1,1 | 0,5 | 0,2 | 0,1 | 0,0 | 3,1 | 2,4 | 9,0 | 2,3 | 3,9 | 15,5 | 1,6 | 15,6 | 3,9 | 2,2 | 0,1 | 5,6 | 2,2 | 0,2 | 7,3 | 1,0 | 0,1 |
-| › | g/j | 0,4 | 0,2 | 0,1 | 0,0 | 0,0 | 1,1 | 0,9 | 3,3 | 0,9 | 1,4 | 5,6 | 0,6 | 5,7 | 1,4 | 0,8 | 0,1 | 2,0 | 0,8 | 0,1 | 2,7 | 0,4 | 0,0 |
-| › AGPI (3) | % | 4,3 | 0,4 | 0,8 | 0,2 | 0,1 | 1,4 | 1,5 | 4,0 | 0,3 | 0,5 | 2,1 | 2,4 | 2,4 | 21,5 | 6,6 | 0,1 | 2,9 | 4,5 | 0,2 | 5,8 | 4,4 | 0,2 |
-| › | g/j | 0,6 | 0,1 | 0,1 | 0,0 | 0,0 | 0,2 | 0,2 | 0,5 | 0,0 | 0,1 | 0,3 | 0,3 | 0,3 | 2,9 | 0,9 | 0,0 | 0,4 | 0,6 | 0,0 | 0,8 | 0,6 | 0,0 |
-| › AGMI (2) | % | 1,1 | 0,3 | 0,2 | 0,1 | 0,0 | 1,9 | 2,0 | 5,4 | 1,3 | 2,0 | 7,1 | 2,4 | 6,9 | 19,2 | 2,6 | 0,2 | 7,1 | 3,5 | 0,2 | 9,6 | 1,9 | 0,1 |
-| › | g/j | 0,4 | 0,1 | 0,1 | 0,0 | 0,0 | 0,6 | 0,6 | 1,7 | 0,4 | 0,6 | 2,3 | 0,8 | 2,2 | 6,1 | 0,8 | 0,1 | 2,3 | 1,1 | 0,1 | 3,1 | 0,6 | 0,0 |
-| › Lipides | % | 2,4 | 0,4 | 0,3 | 0,1 | 0,0 | 2,5 | 2,0 | 6,7 | 1,6 | 2,6 | 9,8 | 2,2 | 9,4 | 11,9 | 2,9 | 0,1 | 5,8 | 3,2 | 0,2 | 7,7 | 2,0 | 0,1 |
-| › | g/j | 2,2 | 0,3 | 0,3 | 0,1 | 0,0 | 2,2 | 1,8 | 6,0 | 1,4 | 2,3 | 8,8 | 1,9 | 8,4 | 10,6 | 2,6 | 0,1 | 5,1 | 2,8 | 0,2 | 6,9 | 1,8 | 0,1 |
-| › AET (1) | % | 14,7 | 0,9 | 2,0 | 1,4 | 0,1 | 2,1 | 2,0 | 6,0 | 2,0 | 2,9 | 5,1 | 1,2 | 3,5 | 4,4 | 1,1 | 0,1 | 4,5 | 2,7 | 0,2 | 4,1 | 1,8 | 0,2 |
-|  | Kcal/j | 317,3 | 18,7 | 43,6 | 31,3 | 1,3 | 46,3 | 42,7 | 129,3 | 42,5 | 63,6 | 109,9 | 25,0 | 76,7 | 95,8 | 23,7 | 1,1 | 97,2 | 58,2 | 5,0 | 89,0 | 39,9 | 4,8 |
-|  |  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques |
-<!-- /tableau -->
-
-###### Tableau 1. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en énergie et en macronutriments, chez les adultes de 18-79 ans (n=1 918)
 
 ## Annexe 7 : Contributions moyennes des groupes d’aliments aux apports en nutriments chez les adultes
 
-<!-- p. 210 -->
+<!-- tableau id=p209-t082 pages=209-210 -->
+- **Titre** : Tableau 1. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en énergie et en macronutriments, chez les adultes de 18-79 ans (n=1 918)
 
-<!-- tableau id=p210-t082 pages=210 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fibres | % | 18,6 | 6,5 | 3,2 | 15,7 | 1,1 | 0,3 | 1,2 | 0,7 | 0,0 | 0,8 | 0,0 | 0,2 | 1,1 | 2,4 | 1,8 | 2,5 | 5,2 | 0,7 | 1,1 | 1,3 | 0,2 | 100 |
-|  | g/j | 3,3 | 1,1 | 0,6 | 2,8 | 0,2 | 0,1 | 0,2 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,4 | 0,3 | 0,4 | 0,9 | 0,1 | 0,2 | 0,2 | 0,0 | 17,5 |
-| › Alcool | % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 99,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 100 |
-| › | g/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 12,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 13,0 |
-| › Glucides simples | % | 4,1 | 0,5 | 0,1 | 15,9 | 0,5 | 2,3 | 3,1 | 15,9 | 0,0 | 13,3 | 1,8 | 0,6 | 1,8 | 0,7 | 0,3 | 1,8 | 1,4 | 4,2 | 2,7 | 0,6 | 0,2 | 100 |
-| › | g/j | 3,9 | 0,5 | 0,1 | 15,1 | 0,5 | 2,1 | 3,0 | 15,1 | 0,0 | 12,6 | 1,7 | 0,6 | 1,7 | 0,7 | 0,3 | 1,7 | 1,4 | 4,0 | 2,6 | 0,6 | 0,2 | 95,0 |
-| › Amidon | % | 1,0 | 8,7 | 1,0 | 0,4 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 3,3 | 2,9 | 1,7 | 4,3 | 0,9 | 0,0 | 0,3 | 0,0 | 100 |
-| › | g/j | 1,3 | 11,1 | 1,3 | 0,5 | 0,2 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 4,3 | 3,7 | 2,2 | 5,5 | 1,2 | 0,0 | 0,4 | 0,0 | 128,1 |
-| › Glucides (5) | % | 2,3 | 5,1 | 0,6 | 6,8 | 0,3 | 1,0 | 1,4 | 6,6 | 0,0 | 5,6 | 1,3 | 0,2 | 0,8 | 2,4 | 1,8 | 1,7 | 3,4 | 2,3 | 1,2 | 0,5 | 0,1 | 100 |
-| › | g/j | 5,2 | 11,7 | 1,4 | 15,6 | 0,7 | 2,4 | 3,2 | 15,2 | 0,0 | 12,8 | 2,9 | 0,6 | 1,9 | 5,4 | 4,2 | 3,9 | 7,7 | 5,2 | 2,7 | 1,0 | 0,3 | 229,0 |
-| › Protides | % | 2,4 | 1,5 | 0,8 | 1,1 | 0,4 | 0,3 | 0,4 | 0,1 | 0,0 | 0,6 | 0,3 | 0,8 | 0,5 | 2,6 | 2,6 | 1,1 | 6,0 | 1,2 | 0,0 | 0,3 | 0,2 | 100 |
-| › | g/j | 2,1 | 1,3 | 0,7 | 0,9 | 0,3 | 0,3 | 0,4 | 0,1 | 0,0 | 0,5 | 0,3 | 0,7 | 0,5 | 2,3 | 2,2 | 1,0 | 5,2 | 1,1 | 0,0 | 0,3 | 0,2 | 86,5 |
-| › AGS (4) | % | 0,6 | 1,7 | 0,0 | 0,1 | 0,3 | 1,7 | 2,2 | 0,1 | 0,0 | 0,1 | 0,0 | 0,3 | 0,3 | 2,9 | 2,6 | 0,6 | 4,4 | 2,1 | 0,0 | 1,9 | 0,0 | 100 |
-| › | g/j | 0,2 | 0,6 | 0,0 | 0,0 | 0,1 | 0,6 | 0,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 1,1 | 1,0 | 0,2 | 1,6 | 0,8 | 0,0 | 0,7 | 0,1 | 36,4 |
-| › AGPI (3) | % | 2,6 | 1,4 | 0,2 | 0,8 | 2,4 | 0,3 | 1,0 | 0,2 | 0,0 | 0,3 | 0,0 | 0,1 | 0,0 | 2,0 | 2,0 | 1,2 | 5,8 | 0,6 | 0,1 | 12,3 | 0,2 | 100 |
-| › | g/j | 0,3 | 0,2 | 0,0 | 0,1 | 0,3 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,3 | 0,2 | 0,8 | 0,1 | 0,0 | 1,6 | 0,0 | 13,4 |
-| › AGMI (2) | % | 1,6 | 1,5 | 0,0 | 0,1 | 1,0 | 0,6 | 2,2 | 0,1 | 0,0 | 0,1 | 0,0 | 0,3 | 0,2 | 3,4 | 2,3 | 0,7 | 5,8 | 1,1 | 0,0 | 4,0 | 0,0 | 100 |
-| › | g/j | 0,5 | 0,5 | 0,0 | 0,0 | 0,3 | 0,2 | 0,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 1,1 | 0,7 | 0,2 | 1,9 | 0,3 | 0,0 | 1,3 | 0,0 | 32,0 |
-| › Lipides | % | 1,4 | 2,1 | 0,1 | 0,4 | 0,9 | 1,0 | 1,9 | 0,1 | 0,0 | 0,2 | 0,0 | 0,3 | 0,2 | 3,0 | 2,3 | 0,8 | 5,3 | 1,6 | 0,0 | 4,2 | 0,1 | 100 |
-| › | g/j | 1,3 | 1,9 | 0,1 | 0,4 | 0,8 | 0,9 | 1,7 | 0,1 | 0,0 | 0,2 | 0,0 | 0,2 | 0,2 | 2,7 | 2,1 | 0,7 | 4,8 | 1,4 | 0,0 | 3,7 | 0,1 | 89,3 |
-| › AET (1) | % Kcal/j | 1,9 41,0 | 3,2 69,0 | 0,4 8,9 | 3,3 71,5 | 0,5 11,0 | 0,9 18,7 | 1,4 29,5 | 2,9 61,8 | 0,0 0,0 | 2,6 56,2 | 4,8 102,9 | 0,3 7,1 | 0,5 11,1 | 2,5 54,7 | 2,1 44,4 | 1,2 26,0 | 4,4 94,7 | 1,7 37,7 | 0,5 11,2 | 1,8 39,0 | 0,1 2,7 | 100 2 161,6 |
-|  |  | Légumes (hors pommes de terre) | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
+|  | AET (1) › Kcal/j | AET (1) › % | Lipides › g/j | Lipides › % | AGMI (2) › g/j | AGMI (2) › % | AGPI (3) › g/j | AGPI (3) › % | AGS (4) › g/j | AGS (4) › % | Protides › g/j | Protides › % | Glucides (5) › g/j | Glucides (5) › % | Amidon › g/j | Amidon › % | Glucides simples › g/j | Glucides simples › % | Alcool › g/j | Alcool › % | Fibres › g/j | Fibres › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pain et panification sèche | 317,3 | 14,7 | 2,2 | 2,4 | 0,4 | 1,1 | 0,6 | 4,3 | 0,4 | 1,1 | 9,9 | 11,4 | 64,4 | 28,1 | 61,3 | 47,9 | 2,9 | 3,1 | 0,0 | 0,0 | 3,6 | 20,8 |
+| Céréales pour petit-déjeuner | 18,7 | 0,9 | 0,3 | 0,4 | 0,1 | 0,3 | 0,1 | 0,4 | 0,2 | 0,5 | 0,5 | 0,5 | 3,5 | 1,5 | 2,2 | 1,7 | 1,2 | 1,3 | 0,0 | 0,0 | 0,3 | 1,7 |
+| Pâtes | 43,6 | 2,0 | 0,3 | 0,3 | 0,1 | 0,2 | 0,1 | 0,8 | 0,1 | 0,2 | 1,5 | 1,8 | 8,8 | 3,8 | 8,6 | 6,7 | 0,2 | 0,2 | 0,0 | 0,0 | 0,6 | 3,5 |
+| Riz et blé dur ou concassé | 31,3 | 1,4 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,7 | 0,8 | 6,9 | 3,0 | 6,9 | 5,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,9 |
+| Autres céréales | 1,3 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Viennoiseries | 46,3 | 2,1 | 2,2 | 2,5 | 0,6 | 1,9 | 0,2 | 1,4 | 1,1 | 3,1 | 0,9 | 1,0 | 5,7 | 2,5 | 4,9 | 3,8 | 0,8 | 0,8 | 0,0 | 0,0 | 0,3 | 1,5 |
+| Biscuits sucrés, salés et barres | 42,7 | 2,0 | 1,8 | 2,0 | 0,6 | 2,0 | 0,2 | 1,5 | 0,9 | 2,4 | 0,6 | 0,7 | 6,0 | 2,6 | 3,6 | 2,8 | 2,4 | 2,5 | 0,0 | 0,0 | 0,3 | 1,6 |
+| Pâtisseries et gâteaux | 129,3 | 6,0 | 6,0 | 6,7 | 1,7 | 5,4 | 0,5 | 4,0 | 3,3 | 9,0 | 2,1 | 2,4 | 16,7 | 7,3 | 7,2 | 5,6 | 7,7 | 8,1 | 0,0 | 0,0 | 0,7 | 4,0 |
+| Lait | 42,5 | 2,0 | 1,4 | 1,6 | 0,4 | 1,3 | 0,0 | 0,3 | 0,9 | 2,3 | 3,3 | 3,9 | 4,1 | 1,8 | 0,0 | 0,0 | 4,1 | 4,3 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Ultra-frais laitier | 63,6 | 2,9 | 2,3 | 2,6 | 0,6 | 2,0 | 0,1 | 0,5 | 1,4 | 3,9 | 3,7 | 4,2 | 6,7 | 2,9 | 0,0 | 0,0 | 6,6 | 7,0 | 0,0 | 0,0 | 0,1 | 0,6 |
+| Fromages | 109,9 | 5,1 | 8,8 | 9,8 | 2,3 | 7,1 | 0,3 | 2,1 | 5,6 | 15,5 | 7,4 | 8,6 | 0,2 | 0,1 | 0,0 | 0,0 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Œufs et dérivés | 25,0 | 1,2 | 1,9 | 2,2 | 0,8 | 2,4 | 0,3 | 2,4 | 0,6 | 1,6 | 1,8 | 2,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Beurre | 76,7 | 3,5 | 8,4 | 9,4 | 2,2 | 6,9 | 0,3 | 2,4 | 5,7 | 15,6 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Huile | 95,8 | 4,4 | 10,6 | 11,9 | 6,1 | 19,2 | 2,9 | 21,5 | 1,4 | 3,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Margarine | 23,7 | 1,1 | 2,6 | 2,9 | 0,8 | 2,6 | 0,9 | 6,6 | 0,8 | 2,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres graisses | 1,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,2 | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Viande | 97,2 | 4,5 | 5,1 | 5,8 | 2,3 | 7,1 | 0,4 | 2,9 | 2,0 | 5,6 | 12,6 | 14,6 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Volaille et gibier | 58,2 | 2,7 | 2,8 | 3,2 | 1,1 | 3,5 | 0,6 | 4,5 | 0,8 | 2,2 | 8,2 | 9,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Abats | 5,0 | 0,2 | 0,2 | 0,2 | 0,1 | 0,2 | 0,0 | 0,2 | 0,1 | 0,2 | 0,7 | 0,9 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Charcuterie | 89,0 | 4,1 | 6,9 | 7,7 | 3,1 | 9,6 | 0,8 | 5,8 | 2,7 | 7,3 | 6,3 | 7,3 | 0,5 | 0,2 | 0,2 | 0,1 | 0,3 | 0,4 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Poissons | 39,9 | 1,8 | 1,8 | 2,0 | 0,6 | 1,9 | 0,6 | 4,4 | 0,4 | 1,0 | 5,2 | 6,0 | 0,8 | 0,3 | 0,6 | 0,4 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Crustacés et mollusques | 4,8 | 0,2 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,8 | 0,9 | 0,2 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Légumes (hors pommes de terre) | 41,0 | 1,9 | 1,3 | 1,4 | 0,5 | 1,6 | 0,3 | 2,6 | 0,2 | 0,6 | 2,1 | 2,4 | 5,2 | 2,3 | 1,3 | 1,0 | 3,9 | 4,1 | 0,0 | 0,0 | 3,3 | 18,6 |
+| Pommes de terre et apparentés | 69,0 | 3,2 | 1,9 | 2,1 | 0,5 | 1,5 | 0,2 | 1,4 | 0,6 | 1,7 | 1,3 | 1,5 | 11,7 | 5,1 | 11,1 | 8,7 | 0,5 | 0,5 | 0,0 | 0,0 | 1,1 | 6,5 |
+| Légumes secs | 8,9 | 0,4 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,7 | 0,8 | 1,4 | 0,6 | 1,3 | 1,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,6 | 3,2 |
+| Fruits | 71,5 | 3,3 | 0,4 | 0,4 | 0,0 | 0,1 | 0,1 | 0,8 | 0,0 | 0,1 | 0,9 | 1,1 | 15,6 | 6,8 | 0,5 | 0,4 | 15,1 | 15,9 | 0,0 | 0,0 | 2,8 | 15,7 |
+| Fruits secs et graines oléagineuses | 11,0 | 0,5 | 0,8 | 0,9 | 0,3 | 1,0 | 0,3 | 2,4 | 0,1 | 0,3 | 0,3 | 0,4 | 0,7 | 0,3 | 0,2 | 0,1 | 0,5 | 0,5 | 0,0 | 0,0 | 0,2 | 1,1 |
+| Glaces et desserts glacés | 18,7 | 0,9 | 0,9 | 1,0 | 0,2 | 0,6 | 0,0 | 0,3 | 0,6 | 1,7 | 0,3 | 0,3 | 2,4 | 1,0 | 0,2 | 0,2 | 2,1 | 2,3 | 0,0 | 0,0 | 0,1 | 0,3 |
+| Chocolat | 29,5 | 1,4 | 1,7 | 1,9 | 0,7 | 2,2 | 0,1 | 1,0 | 0,8 | 2,2 | 0,4 | 0,4 | 3,2 | 1,4 | 0,1 | 0,1 | 3,0 | 3,1 | 0,0 | 0,0 | 0,2 | 1,2 |
+| Sucres et dérivés | 61,8 | 2,9 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,1 | 0,1 | 15,2 | 6,6 | 0,0 | 0,0 | 15,1 | 15,9 | 0,0 | 0,0 | 0,1 | 0,7 |
+| Eaux | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Boissons fraîches sans alcool | 56,2 | 2,6 | 0,2 | 0,2 | 0,0 | 0,1 | 0,0 | 0,3 | 0,0 | 0,1 | 0,5 | 0,6 | 12,8 | 5,6 | 0,0 | 0,0 | 12,6 | 13,3 | 0,0 | 0,1 | 0,1 | 0,8 |
+| Boissons alcoolisées | 102,9 | 4,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,3 | 2,9 | 1,3 | 0,0 | 0,0 | 1,7 | 1,8 | 12,9 | 99,7 | 0,0 | 0,0 |
+| Café | 7,1 | 0,3 | 0,2 | 0,3 | 0,1 | 0,3 | 0,0 | 0,1 | 0,1 | 0,3 | 0,7 | 0,8 | 0,6 | 0,2 | 0,0 | 0,0 | 0,6 | 0,6 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Autres boissons chaudes | 11,1 | 0,5 | 0,2 | 0,2 | 0,1 | 0,2 | 0,0 | 0,0 | 0,1 | 0,3 | 0,5 | 0,5 | 1,9 | 0,8 | 0,1 | 0,1 | 1,7 | 1,8 | 0,0 | 0,0 | 0,2 | 1,1 |
+| Pizzas, quiches et pâtisseries salées | 54,7 | 2,5 | 2,7 | 3,0 | 1,1 | 3,4 | 0,3 | 2,0 | 1,1 | 2,9 | 2,3 | 2,6 | 5,4 | 2,4 | 4,3 | 3,3 | 0,7 | 0,7 | 0,0 | 0,0 | 0,4 | 2,4 |
+| Sandwichs, casse-croûte | 44,4 | 2,1 | 2,1 | 2,3 | 0,7 | 2,3 | 0,3 | 2,0 | 1,0 | 2,6 | 2,2 | 2,6 | 4,2 | 1,8 | 3,7 | 2,9 | 0,3 | 0,3 | 0,0 | 0,0 | 0,3 | 1,8 |
+| Soupes et bouillons | 26,0 | 1,2 | 0,7 | 0,8 | 0,2 | 0,7 | 0,2 | 1,2 | 0,2 | 0,6 | 1,0 | 1,1 | 3,9 | 1,7 | 2,2 | 1,7 | 1,7 | 1,8 | 0,0 | 0,0 | 0,4 | 2,5 |
+| Plats composés | 94,7 | 4,4 | 4,8 | 5,3 | 1,9 | 5,8 | 0,8 | 5,8 | 1,6 | 4,4 | 5,2 | 6,0 | 7,7 | 3,4 | 5,5 | 4,3 | 1,4 | 1,4 | 0,0 | 0,1 | 0,9 | 5,2 |
+| Entremets, crèmes desserts et laits gélifiés | 37,7 | 1,7 | 1,4 | 1,6 | 0,3 | 1,1 | 0,1 | 0,6 | 0,8 | 2,1 | 1,1 | 1,2 | 5,2 | 2,3 | 1,2 | 0,9 | 4,0 | 4,2 | 0,0 | 0,0 | 0,1 | 0,7 |
+| Compotes et fruits cuits | 11,2 | 0,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 2,7 | 1,2 | 0,0 | 0,0 | 2,6 | 2,7 | 0,0 | 0,0 | 0,2 | 1,1 |
+| Condiments et sauces | 39,0 | 1,8 | 3,7 | 4,2 | 1,3 | 4,0 | 1,6 | 12,3 | 0,7 | 1,9 | 0,3 | 0,3 | 1,0 | 0,5 | 0,4 | 0,3 | 0,6 | 0,6 | 0,0 | 0,1 | 0,2 | 1,3 |
+| ADAP | 2,7 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,2 | 0,2 | 0,3 | 0,1 | 0,0 | 0,0 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,2 |
+| TOTAL | 2 161,6 | 100 | 89,3 | 100 | 32,0 | 100 | 13,4 | 100 | 36,4 | 100 | 86,5 | 100 | 229,0 | 100 | 128,1 | 100 | 95,0 | 100 | 13,0 | 100 | 17,5 | 100 |
+
+- **Note** : (1) Apport énergétique total ; (2) Acides gras mono-insaturés ; (3) Acides gras poly-insaturés ; (4) Acides gras saturés ; (5) Glucides disponibles (amidon + glucides simples + polyols).
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
-(1) Apport énergétique total ; (2) Acides gras mono-insaturés ; (3) Acides gras poly-insaturés ; (4) Acides gras saturés ; (5) Glucides disponibles (amidon + glucides simples + polyols).
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
+<!-- p. 210 -->
 
 <!-- p. 211 -->
 
-<!-- tableau id=p211-t082 pages=211 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 4,3 | 1,2 | 0,3 | 0,0 | 0,1 | 0,7 | 1,8 | 4,5 | 1,0 | 0,7 | 1,5 | 1,7 | 1,8 |  | 8,2 | 0,0 | 1,6 | 1,1 | 0,1 | 1,0 | 3,6 | 0,7 | 6,8 |
-| Vitamine E mg/j | 0,5 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,5 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | 3,0 26,0 | 1,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,1 | 0,4 | 0,1 | 0,8 |
-| % | 0,4 | 0,1 | 0,1 | 0,0 | 0,0 | 2,3 | 0,5 | 4,3 | 0,9 | 3,7 | 8,2 | 9,9 | 4,3 | 0,0 | 0,0 | 0,0 | 0,4 | 2,3 | 0,5 | 3,6 | 38,3 | 1,6 | 1,5 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | 0,3 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 1,0 | 0,0 | 0,0 |
-| % | 0,0 | 1,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,8 | 1,3 | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,8 | 0,4 | 1,4 | 0,1 | 0,1 | 22,1 |
-| mg/j | 0,0 | 1,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,7 | 1,2 | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,7 | 0,4 | 1,3 | 0,1 | 0,1 | 20,5 |
-| % | 0,5 | 0,8 | 0,1 | 0,0 | 0,0 | 0,3 | 0,2 | 1,3 | 4,2 | 2,7 | 7,0 | 3,0 | 0,0 | 0,0 | 0,0 | 0,0 | 15,9 | 5,0 | 20,1 | 3,8 | 14,4 | 4,3 | 0,0 |
-| µg/j | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 | 0,2 | 0,4 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,9 | 0,3 | 1,2 | 0,2 | 0,8 | 0,3 | 0,0 |
-| % | 10,4 | 3,4 | 0,6 | 0,5 | 0,1 | 1,4 | 1,1 | 2,6 | 1,0 | 5,2 | 5,9 | 3,0 | 0,1 | 0,0 | 0,0 | 0,0 | 2,0 | 0,8 | 2,1 | 1,9 | 1,2 | 0,3 | 20,1 |
-| µg/j | 29,9 | 9,7 | 1,6 | 1,4 | 0,2 | 4,1 | 3,2 | 7,4 | 2,7 | 15,0 | 16,9 | 8,5 | 0,2 | 0,0 | 0,0 | 0,0 | 5,8 | 2,4 | 6,0 | 5,4 | 3,3 | 0,7 | 57,7 |
-| % | 5,3 | 5,2 | 0,5 | 0,9 | 0,1 | 1,2 | 1,4 | 1,7 | 1,4 | 2,8 | 2,8 | 1,1 | 0,0 | 0,0 | 0,0 | 0,0 | 10,4 | 8,1 | 0,8 | 5,5 | 4,7 | 0,3 | 8,3 |
-| Vitamine B1 Vitamine B2 Vitamine B3 Vitamine B5 Vitamine B6 Vitamine B9 Vitamine B12 Vitamine C Vitamine D mg/j | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 |
-| % | 7,0 | 3,2 | 0,5 | 1,3 | 0,0 | 1,1 | 0,7 | 2,3 | 6,0 | 5,7 | 2,9 | 3,7 | 0,2 | 0,0 | 0,0 | 0,0 | 5,4 | 6,3 | 2,2 | 5,1 | 2,1 | 0,4 | 5,7 |
-| mg/j | 0,4 | 0,2 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,3 | 0,3 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,4 | 0,1 | 0,3 | 0,1 | 0,0 | 0,3 |
-| % | 7,2 | 4,0 | 0,8 | 1,0 | 0,0 | 1,0 | 1,1 | 1,2 | 0,5 | 0,7 | 1,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 13,5 | 14,7 | 1,3 | 8,9 | 6,4 | 0,4 | 4,5 |
-| mg/j | 1,4 | 0,8 | 0,2 | 0,2 | 0,0 | 0,2 | 0,2 | 0,2 | 0,1 | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2,5 | 2,7 | 0,3 | 1,7 | 1,2 | 0,1 | 0,8 |
-| % | 4,3 | 3,6 | 0,3 | 0,2 | 0,0 | 1,0 | 0,9 | 2,3 | 8,8 | 8,8 | 8,4 | 3,3 | 0,1 | 0,0 | 0,0 | 0,0 | 6,8 | 3,6 | 3,1 | 5,2 | 1,5 | 0,4 | 4,7 |
-| mg/j | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,2 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 |
-| % | 9,2 | 5,1 | 1,0 | 0,7 | 0,1 | 2,1 | 1,9 | 3,3 | 3,9 | 3,0 | 1,2 | 0,9 | 0,1 | 0,0 | 0,0 | 0,0 | 9,0 | 2,6 | 0,5 | 11,4 | 1,9 | 0,1 | 7,6 |
-| mg/j | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 |
-| % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,0 | 0,1 | 5,7 | 2,5 | 3,0 | 9,7 | 3,6 | 10,1 | 0,0 | 2,5 | 0,0 | 0,1 | 0,4 | 28,8 | 20,4 | 1,9 | 0,2 | 0,0 |
-| Rétinol µg/j | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 7,4 | 0,5 | 40,2 | 17,6 | 21,3 | 68,2 | 25,3 | 70,6 | 0,0 | 17,7 | 0,0 | 0,8 | 2,6 | 0,0 202,2 | 143,4 | 13,6 | 1,6 | 0,3 |
-| % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,9 | 0,3 | 0,4 | 0,9 | 0,2 | 0,9 | 0,0 | 0,7 | 0,0 | 0,1 | 0,0 |  | 0,3 | 0,0 | 0,0 |  |
-| Bêta-carotène µg/j | 0,6 | 0,0 | 0,1 | 0,0 | 0,6 | 10,0 | 1,4 | 30,6 | 8,3 | 13,5 | 30,2 | 5,5 | 30,4 | 0,0 | 24,0 | 0,0 | 3,9 | 0,5 | 0,0 | 11,0 | 1,1 | 0,0 | 2 011,4 60,3 |
-|  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques | Légumes (hors pommes de terre) |
-<!-- /tableau -->
+<!-- tableau id=p211-t082 pages=211-212 -->
+- **Titre** : Tableau 2. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en vitamines, chez les adultes de 18-79 ans (n=1 918)
 
-###### Tableau 2. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en vitamines, chez les adultes de 18-79 ans (n=1 918)
+|  | Bêta-carotène › µg/j | Bêta-carotène › % | Rétinol › µg/j | Rétinol › % | Vitamine B1 › mg/j | Vitamine B1 › % | Vitamine B2 › mg/j | Vitamine B2 › % | Vitamine B3 › mg/j | Vitamine B3 › % | Vitamine B5 › mg/j | Vitamine B5 › % | Vitamine B6 › mg/j | Vitamine B6 › % | Vitamine B9 › µg/j | Vitamine B9 › % | Vitamine B12 › µg/j | Vitamine B12 › % | Vitamine C › mg/j | Vitamine C › % | Vitamine D › µg/j | Vitamine D › % | Vitamine E › mg/j | Vitamine E › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pain et panification sèche | 0,6 | 0,0 | 0,0 | 0,0 | 0,1 | 9,2 | 0,1 | 4,3 | 1,4 | 7,2 | 0,4 | 7,0 | 0,1 | 5,3 | 29,9 | 10,4 | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | 0,4 | 0,5 | 4,3 |
+| Céréales pour petit-déjeuner | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 5,1 | 0,1 | 3,6 | 0,8 | 4,0 | 0,2 | 3,2 | 0,1 | 5,2 | 9,7 | 3,4 | 0,1 | 0,8 | 1,7 | 1,8 | 0,0 | 0,1 | 0,1 | 1,2 |
+| Pâtes | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 1,0 | 0,0 | 0,3 | 0,2 | 0,8 | 0,0 | 0,5 | 0,0 | 0,5 | 1,6 | 0,6 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,3 |
+| Riz et blé dur ou concassé | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | 0,2 | 0,2 | 1,0 | 0,1 | 1,3 | 0,0 | 0,9 | 1,4 | 0,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres céréales | 0,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Viennoiseries | 10,0 | 0,3 | 7,4 | 1,0 | 0,0 | 2,1 | 0,0 | 1,0 | 0,2 | 1,0 | 0,1 | 1,1 | 0,0 | 1,2 | 4,1 | 1,4 | 0,0 | 0,3 | 0,0 | 0,0 | 0,1 | 2,3 | 0,1 | 0,7 |
+| Biscuits sucrés, salés et barres | 1,4 | 0,0 | 0,5 | 0,1 | 0,0 | 1,9 | 0,0 | 0,9 | 0,2 | 1,1 | 0,0 | 0,7 | 0,0 | 1,4 | 3,2 | 1,1 | 0,0 | 0,2 | 0,3 | 0,3 | 0,0 | 0,5 | 0,2 | 1,8 |
+| Pâtisseries et gâteaux | 30,6 | 0,9 | 40,2 | 5,7 | 0,0 | 3,3 | 0,0 | 2,3 | 0,2 | 1,2 | 0,1 | 2,3 | 0,0 | 1,7 | 7,4 | 2,6 | 0,1 | 1,3 | 0,7 | 0,8 | 0,1 | 4,3 | 0,5 | 4,5 |
+| Lait | 8,3 | 0,3 | 17,6 | 2,5 | 0,1 | 3,9 | 0,2 | 8,8 | 0,1 | 0,5 | 0,3 | 6,0 | 0,0 | 1,4 | 2,7 | 1,0 | 0,3 | 4,2 | 1,2 | 1,3 | 0,0 | 0,9 | 0,1 | 1,0 |
+| Ultra-frais laitier | 13,5 | 0,4 | 21,3 | 3,0 | 0,0 | 3,0 | 0,2 | 8,8 | 0,1 | 0,7 | 0,3 | 5,7 | 0,1 | 2,8 | 15,0 | 5,2 | 0,2 | 2,7 | 0,4 | 0,4 | 0,1 | 3,7 | 0,1 | 0,7 |
+| Fromages | 30,2 | 0,9 | 68,2 | 9,7 | 0,0 | 1,2 | 0,2 | 8,4 | 0,2 | 1,1 | 0,2 | 2,9 | 0,1 | 2,8 | 16,9 | 5,9 | 0,4 | 7,0 | 0,0 | 0,0 | 0,2 | 8,2 | 0,2 | 1,5 |
+| Œufs et dérivés | 5,5 | 0,2 | 25,3 | 3,6 | 0,0 | 0,9 | 0,1 | 3,3 | 0,0 | 0,1 | 0,2 | 3,7 | 0,0 | 1,1 | 8,5 | 3,0 | 0,2 | 3,0 | 0,0 | 0,0 | 0,3 | 9,9 | 0,2 | 1,7 |
+| Beurre | 30,4 | 0,9 | 70,6 | 10,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 4,3 | 0,2 | 1,8 |
+| Huile | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | 26,0 |
+| Margarine | 24,0 | 0,7 | 17,7 | 2,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,0 | 8,2 |
+| Autres graisses | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Viande | 3,9 | 0,1 | 0,8 | 0,1 | 0,1 | 9,0 | 0,1 | 6,8 | 2,5 | 13,5 | 0,3 | 5,4 | 0,2 | 10,4 | 5,8 | 2,0 | 0,9 | 15,9 | 0,2 | 0,2 | 0,0 | 0,4 | 0,2 | 1,6 |
+| Volaille et gibier | 0,5 | 0,0 | 2,6 | 0,4 | 0,0 | 2,6 | 0,1 | 3,6 | 2,7 | 14,7 | 0,4 | 6,3 | 0,1 | 8,1 | 2,4 | 0,8 | 0,3 | 5,0 | 0,7 | 0,8 | 0,1 | 2,3 | 0,1 | 1,1 |
+| Abats | 0,0 | 0,0 | 202,2 | 28,8 | 0,0 | 0,5 | 0,1 | 3,1 | 0,3 | 1,3 | 0,1 | 2,2 | 0,0 | 0,8 | 6,0 | 2,1 | 1,2 | 20,1 | 0,4 | 0,4 | 0,0 | 0,5 | 0,0 | 0,1 |
+| Charcuterie | 11,0 | 0,3 | 143,4 | 20,4 | 0,1 | 11,4 | 0,1 | 5,2 | 1,7 | 8,9 | 0,3 | 5,1 | 0,1 | 5,5 | 5,4 | 1,9 | 0,2 | 3,8 | 1,3 | 1,4 | 0,1 | 3,6 | 0,1 | 1,0 |
+| Poissons | 1,1 | 0,0 | 13,6 | 1,9 | 0,0 | 1,9 | 0,0 | 1,5 | 1,2 | 6,4 | 0,1 | 2,1 | 0,1 | 4,7 | 3,3 | 1,2 | 0,8 | 14,4 | 0,1 | 0,1 | 1,0 | 38,3 | 0,4 | 3,6 |
+| Crustacés et mollusques | 0,0 | 0,0 | 1,6 | 0,2 | 0,0 | 0,1 | 0,0 | 0,4 | 0,1 | 0,4 | 0,0 | 0,4 | 0,0 | 0,3 | 0,7 | 0,3 | 0,3 | 4,3 | 0,1 | 0,1 | 0,0 | 1,6 | 0,1 | 0,7 |
+| Légumes (hors pommes de terre) | 2 011,4 | 60,3 | 0,3 | 0,0 | 0,1 | 7,6 | 0,1 | 4,7 | 0,8 | 4,5 | 0,3 | 5,7 | 0,1 | 8,3 | 57,7 | 20,1 | 0,0 | 0,0 | 20,5 | 22,1 | 0,0 | 1,5 | 0,8 | 6,8 |
+| Pommes de terre et apparentés | 34,6 | 1,0 | 2,0 | 0,3 | 0,1 | 5,2 | 0,0 | 1,1 | 0,9 | 5,0 | 0,3 | 4,9 | 0,1 | 7,7 | 9,8 | 3,4 | 0,0 | 0,1 | 7,3 | 7,8 | 0,0 | 0,1 | 0,2 | 1,3 |
+| Légumes secs | 0,8 | 0,0 | 0,5 | 0,1 | 0,0 | 0,7 | 0,0 | 0,2 | 0,1 | 0,2 | 0,0 | 0,5 | 0,0 | 0,6 | 5,1 | 1,8 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Fruits | 205,3 | 6,2 | 0,0 | 0,0 | 0,1 | 4,1 | 0,1 | 2,5 | 0,5 | 2,8 | 0,2 | 3,6 | 0,1 | 8,1 | 26,9 | 9,4 | 0,0 | 0,0 | 24,9 | 26,8 | 0,0 | 0,0 | 0,7 | 5,8 |
+| Fruits secs et graines oléagineuses | 5,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | 0,2 | 0,1 | 0,6 | 0,0 | 0,4 | 0,0 | 0,5 | 2,0 | 0,7 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,2 | 1,7 |
+| Glaces et desserts glacés | 1,2 | 0,0 | 4,1 | 0,6 | 0,0 | 0,3 | 0,0 | 0,9 | 0,0 | 0,1 | 0,1 | 1,1 | 0,0 | 0,3 | 0,6 | 0,2 | 0,0 | 0,5 | 0,1 | 0,2 | 0,0 | 0,4 | 0,1 | 0,7 |
+| Chocolat | 1,2 | 0,0 | 1,3 | 0,2 | 0,0 | 0,3 | 0,0 | 0,8 | 0,0 | 0,2 | 0,0 | 0,4 | 0,0 | 0,3 | 0,9 | 0,3 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,7 | 0,2 | 1,7 |
+| Sucres et dérivés | 5,7 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,4 | 0,8 | 0,3 | 0,0 | 0,0 | 1,5 | 1,6 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Eaux | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Boissons fraîches sans alcool | 95,4 | 2,9 | 0,0 | 0,0 | 0,1 | 3,7 | 0,0 | 1,4 | 0,3 | 1,4 | 0,1 | 2,2 | 0,0 | 2,4 | 13,6 | 4,8 | 0,0 | 0,0 | 20,4 | 22,0 | 0,0 | 0,2 | 0,1 | 1,1 |
+| Boissons alcoolisées | 0,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | 1,7 | 0,3 | 1,7 | 0,1 | 1,7 | 0,0 | 2,6 | 3,2 | 1,1 | 0,0 | 0,5 | 0,7 | 0,8 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Café | 0,9 | 0,0 | 2,0 | 0,3 | 0,0 | 2,9 | 0,2 | 10,4 | 1,1 | 5,6 | 0,6 | 10,4 | 0,0 | 0,3 | 2,7 | 0,9 | 0,0 | 0,7 | 0,3 | 0,3 | 0,0 | 0,2 | 0,0 | 0,0 |
+| Autres boissons chaudes | 2,7 | 0,1 | 1,6 | 0,2 | 0,0 | 1,2 | 0,0 | 1,4 | 0,2 | 1,3 | 0,1 | 1,1 | 0,0 | 0,7 | 3,9 | 1,4 | 0,0 | 0,4 | 0,2 | 0,2 | 0,0 | 0,0 | 0,1 | 0,6 |
+| Pizzas, quiches et pâtisseries salées | 20,0 | 0,6 | 12,9 | 1,8 | 0,0 | 2,9 | 0,0 | 1,9 | 0,3 | 1,5 | 0,1 | 1,3 | 0,0 | 1,8 | 6,1 | 2,1 | 0,4 | 7,0 | 0,6 | 0,6 | 0,2 | 6,1 | 0,2 | 2,1 |
+| Sandwichs, casse-croûte | 13,0 | 0,4 | 17,2 | 2,5 | 0,0 | 2,6 | 0,0 | 1,5 | 0,4 | 2,2 | 0,1 | 1,1 | 0,0 | 1,0 | 2,6 | 0,9 | 0,1 | 1,3 | 0,3 | 0,3 | 0,0 | 1,3 | 0,1 | 1,2 |
+| Soupes et bouillons | 508,5 | 15,2 | 2,0 | 0,3 | 0,0 | 1,7 | 0,0 | 1,3 | 0,3 | 1,7 | 0,1 | 2,3 | 0,1 | 3,2 | 7,4 | 2,6 | 0,0 | 0,6 | 2,5 | 2,7 | 0,0 | 0,2 | 0,2 | 1,5 |
+| Plats composés | 202,6 | 6,1 | 11,9 | 1,7 | 0,1 | 5,1 | 0,1 | 3,7 | 1,1 | 5,8 | 0,2 | 4,2 | 0,1 | 5,5 | 10,0 | 3,5 | 0,2 | 4,2 | 3,4 | 3,7 | 0,1 | 4,2 | 0,6 | 4,8 |
+| Entremets, crèmes desserts et laits gélifiés | 4,7 | 0,1 | 8,8 | 1,3 | 0,0 | 0,7 | 0,0 | 2,2 | 0,1 | 0,3 | 0,1 | 1,8 | 0,0 | 0,7 | 4,8 | 1,7 | 0,0 | 0,6 | 0,0 | 0,1 | 0,0 | 1,5 | 0,1 | 0,7 |
+| Compotes et fruits cuits | 6,5 | 0,2 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,5 | 0,4 | 0,1 | 0,0 | 0,0 | 1,6 | 1,7 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Condiments et sauces | 42,6 | 1,3 | 1,6 | 0,2 | 0,0 | 0,7 | 0,0 | 0,8 | 0,1 | 0,4 | 0,0 | 0,4 | 0,0 | 0,6 | 2,2 | 0,8 | 0,0 | 0,2 | 1,2 | 1,3 | 0,0 | 1,0 | 0,9 | 7,4 |
+| ADAP | 0,1 | 0,0 | 2,8 | 0,4 | 0,0 | 0,7 | 0,0 | 0,4 | 0,1 | 0,4 | 0,0 | 0,3 | 0,0 | 0,4 | 1,1 | 0,4 | 0,0 | 0,2 | 0,2 | 0,2 | 0,0 | 1,4 | 0,0 | 0,3 |
+| TOTAL | 3 334,9 | 100 | 702,0 | 100 | 1,2 | 100 | 1,9 | 100 | 18,7 | 100 | 5,6 | 100 | 1,7 | 100 | 286,6 | 100 | 5,8 | 100 | 92,9 | 100 | 2,6 | 100 | 11,5 | 100 |
+
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /tableau -->
 
 <!-- p. 212 -->
 
-<!-- tableau id=p212-t082 pages=212 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 1,3 | 0,2 | 5,8 | 1,7 | 0,7 | 1,7 | 0,2 | 0,0 | 1,1 | 0,0 | 0,0 | 0,6 | 2,1 | 1,2 | 1,5 | 4,8 | 0,7 | 0,1 | 7,4 | 0,3 | 100 |
-| Vitamine E mg/j | 0,2 | 0,0 | 0,7 | 0,2 | 0,1 | 0,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,2 | 0,1 | 0,2 | 0,6 | 0,1 | 0,0 | 0,9 | 0,0 | 11,5 |
-| % | 0,1 | 0,0 | 0,0 | 0,0 | 0,4 | 0,7 | 0,0 | 0,0 | 0,2 | 0,0 | 0,2 | 0,0 | 6,1 | 1,3 | 0,2 | 4,2 | 1,5 | 0,0 | 1,0 | 1,4 | 100 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 2,6 |
-| % | 7,8 | 0,1 |  | 0,1 | 0,2 | 0,0 | 1,6 | 0,0 | 22,0 | 0,8 | 0,3 | 0,2 | 0,6 | 0,3 | 2,7 | 3,7 | 0,1 | 1,7 | 1,3 | 0,2 | 100 |
-| mg/j | 7,3 | 0,1 | 24,9 26,8 | 0,1 | 0,1 | 0,0 | 1,5 | 0,0 | 20,4 | 0,7 | 0,3 | 0,2 | 0,6 | 0,3 | 2,5 | 3,4 | 0,0 | 1,6 | 1,2 | 0,2 | 92,9 |
-| % | 0,1 | 0,0 | 0,0 | 0,0 | 0,5 | 0,3 | 0,0 | 0,0 | 0,0 | 0,5 | 0,7 | 0,4 | 7,0 | 1,3 | 0,6 | 4,2 | 0,6 | 0,0 | 0,2 | 0,2 | 100 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 5,8 |
-| % | 3,4 | 1,8 | 9,4 | 0,7 | 0,2 | 0,3 | 0,3 | 0,0 | 4,8 | 1,1 | 0,9 | 1,4 | 2,1 | 0,9 | 2,6 | 3,5 | 1,7 | 0,1 | 0,8 | 0,4 | 100 |
-| µg/j | 9,8 | 5,1 | 26,9 | 2,0 | 0,6 | 0,9 | 0,8 | 0,0 | 13,6 | 3,2 | 2,7 | 3,9 | 6,1 | 2,6 | 7,4 | 10,0 | 4,8 | 0,4 | 2,2 | 1,1 | 100 286,6 |
-| % | 7,7 | 0,6 | 8,1 | 0,5 | 0,3 | 0,3 | 0,4 | 0,0 | 2,4 | 2,6 | 0,3 | 0,7 | 1,8 | 1,0 | 3,2 | 5,5 | 0,7 | 0,5 | 0,6 | 0,4 |  |
-| Vitamine B1 Vitamine B2 Vitamine B3 Vitamine B5 Vitamine B6 Vitamine B9 Vitamine B12 Vitamine C Vitamine D mg/j | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,7 |
-| % | 4,9 | 0,5 | 3,6 | 0,4 | 1,1 | 0,4 | 0,2 | 0,0 | 2,2 | 1,7 | 10,4 | 1,1 | 1,3 | 1,1 | 2,3 | 4,2 | 1,8 | 0,2 | 0,4 | 0,3 | 100 |
-| mg/j | 0,3 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,6 | 0,1 | 0,1 | 0,1 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 5,6 |
-| % | 5,0 | 0,2 | 2,8 | 0,6 | 0,1 | 0,2 | 0,1 | 0,0 | 1,4 | 1,7 | 5,6 | 1,3 | 1,5 | 2,2 | 1,7 | 5,8 | 0,3 | 0,1 | 0,4 | 0,4 | 100 |
-| mg/j | 0,9 | 0,1 | 0,5 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,3 | 1,1 | 0,2 | 0,3 | 0,4 | 0,3 | 1,1 | 0,1 | 0,0 | 0,1 | 0,1 | 18,7 |
-| % | 1,1 | 0,2 | 2,5 | 0,2 | 0,9 | 0,8 | 0,2 | 0,0 | 1,4 | 1,7 | 10,4 | 1,4 | 1,9 | 1,5 | 1,3 | 3,7 | 2,2 | 0,1 | 0,8 | 0,4 | 100 |
-| mg/j | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,9 |
-| % | 5,2 | 0,7 | 4,1 | 0,7 | 0,3 | 0,3 | 0,0 | 0,0 | 3,7 | 0,5 | 2,9 | 1,2 | 2,9 | 2,6 | 1,7 | 5,1 | 0,7 | 0,2 | 0,7 | 0,7 | 100 |
-| mg/j | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,2 |
-| % | 0,3 | 0,1 | 0,0 | 0,0 | 0,6 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,2 | 1,8 | 2,5 | 0,3 | 1,7 | 1,3 | 0,0 | 0,2 | 0,4 | 100 |
-| Rétinol µg/j | 2,0 | 0,5 | 0,0 | 0,0 | 4,1 | 1,3 | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | 1,6 | 12,9 | 17,2 | 2,0 | 11,9 | 8,8 | 0,0 | 1,6 | 2,8 | 100 702,0 |
-| % | 1,0 | 0,0 | 6,2 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 | 2,9 | 0,0 | 0,0 | 0,1 | 0,6 | 0,4 | 15,2 | 6,1 | 0,1 | 0,2 | 1,3 | 0,0 |  |
-| Bêta-carotène µg/j | 34,6 | 0,8 | 205,3 | 5,1 | 1,2 | 1,2 | 5,7 | 0,0 | 95,4 | 0,7 | 0,9 | 2,7 | 20,0 | 13,0 | 508,5 | 202,6 | 4,7 | 6,5 | 42,6 | 0,1 | 3 334,9 |
-|  | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
-<!-- /tableau -->
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
 <!-- p. 213 -->
 
-<!-- tableau id=p213-t083 pages=213 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 9,0 | 0,6 | 2,1 | 0,8 | 0,1 | 0,8 | 0,7 | 1,8 | 4,0 | 3,4 | 11,0 | 1,5 | 0,1 | 0,0 | 0,0 | 0,0 | 19,5 | 5,2 | 1,4 | 6,0 | 1,6 | 1,7 | 3,5 |
-| Zinc mg/j | 1,0 | 0,1 | 0,2 | 0,1 | 0,0 | 0,1 | 0,1 | 0,2 | 0,4 | 0,4 | 1,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 2,1 | 0,6 | 0,2 | 0,6 | 0,2 | 0,2 | 0,4 |
-| › % | 26,1 | 0,7 | 0,0 | 0,1 | 0,0 | 1,9 | 1,2 | 2,7 | 1,4 | 1,4 | 6,9 | 0,9 | 0,6 | 0,0 | 0,2 | 0,0 | 1,6 | 1,2 | 0,2 | 11,3 | 3,0 | 0,8 | 3,5 |
-| Sodium mg/j | 774,4 | 21,9 | 1,2 | 2,2 | 0,7 | 56,0 | 36,1 | 78,8 | 42,3 | 41,5 | 205,6 | 25,9 | 18,2 | 0,0 | 4,9 | 0,1 | 47,3 | 35,4 | 5,1 | 335,6 | 89,0 | 23,0 | 103,8 |
-| % | 8,3 | 1,2 | 1,5 | 0,5 | 0,0 | 1,5 | 0,5 | 3,3 | 1,6 | 2,6 | 4,1 | 3,7 | 0,3 | 0,7 | 0,1 | 0,0 | 8,7 | 12,3 | 1,6 | 6,5 | 12,0 | 1,3 | 1,9 |
-| Sélénium µg/j | 4,4 | 0,7 | 0,8 | 0,3 | 0,0 | 0,8 | 0,3 | 1,7 | 0,9 | 1,4 | 2,2 | 2,0 | 0,2 | 0,4 | 0,0 | 0,0 | 4,6 | 6,5 | 0,9 | 3,5 | 6,3 | 0,7 | 1,0 |
-| › % | 5,1 | 0,5 | 0,6 | 0,4 | 0,0 | 0,6 | 0,8 | 2,3 | 4,8 | 4,6 | 1,3 | 0,7 | 0,1 | 0,0 | 0,0 | 0,0 | 6,2 | 3,5 | 0,3 | 3,8 | 2,6 | 0,4 | 10,6 |
-| Potassium mg/j | 152,3 | 14,4 | 18,7 | 11,2 | 1,0 | 17,1 | 24,4 | 69,1 | 143,5 | 135,2 | 38,3 | 19,8 | 1,8 | 0,0 | 0,8 | 0,1 | 183,5 | 102,7 | 8,1 | 111,8 | 78,2 | 11,4 | 315,6 |
-| % | 9,2 | 0,7 | 1,6 | 1,0 | 0,1 | 1,0 | 1,0 | 3,1 | 6,0 | 6,2 | 10,6 | 2,1 | 0,2 | 0,0 | 0,2 | 0,0 | 9,3 | 6,1 | 0,7 | 5,3 | 4,3 | 0,8 | 3,6 |
-| Phosphore mg/j | 117,1 | 9,5 | 19,7 | 12,6 | 1,0 | 12,5 | 12,4 | 38,7 | 75,4 | 79,0 | 133,9 | 27,1 | 2,7 | 0,1 | 2,1 | 0,0 | 118,4 | 77,0 | 9,1 | 66,9 | 54,4 | 10,2 | 46,1 |
-| % | 0,71 24,4 | 3,3 | 3,6 | 2,7 | 0,4 | 1,8 | 1,9 | 3,4 | 0,0 | 0,7 | 0,4 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | 0,2 | 0,2 | 0,6 | 0,4 | 0,3 | 8,3 |
-| mg/j |  | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 |
-| Magnésium Manganèse % | 9,6 | 1,0 | 2,6 | 0,8 | 0,1 | 0,9 | 1,3 | 2,5 | 3,4 | 3,3 | 2,9 | 0,6 | 0,1 | 0,1 | 0,0 | 0,0 | 4,7 | 3,0 | 0,2 | 2,3 | 2,6 | 0,8 | 7,7 |
-| mg/j | 28,1 | 2,8 | 7,7 | 2,4 | 0,4 | 2,6 | 3,6 | 7,4 | 10,0 | 9,6 | 8,3 | 1,7 | 0,4 | 0,3 | 0,1 | 0,0 | 13,7 | 8,8 | 0,5 | 6,6 | 7,5 | 2,5 | 22,3 |
-| › % | 7,0 | 0,4 | 0,3 | 0,9 | 0,0 | 0,7 | 0,8 | 2,6 | 7,7 | 11,0 | 7,0 | 5,5 | 0,2 | 0,1 | 0,0 | 0,0 | 2,3 | 1,3 | 0,2 | 3,0 | 9,9 | 3,4 | 1,6 |
-| Iode µg/j | 8,8 | 0,4 | 0,4 | 1,1 | 0,0 | 0,9 | 1,0 | 3,3 | 9,7 | 13,9 | 8,8 | 7,0 | 0,2 | 0,1 | 0,1 | 0,0 | 2,9 | 1,7 | 0,3 | 3,8 | 12,5 | 4,3 | 2,0 |
-| % | 9,7 | 3,3 | 1,5 | 0,5 | 0,1 | 1,3 | 1,8 | 3,0 | 0,9 | 1,0 | 0,8 | 2,0 | 0,1 | 0,2 | 0,0 | 0,0 | 8,6 | 3,9 | 1,6 | 6,3 | 1,8 | 1,2 | 8,7 |
-| Fer mg/j | 1,3 | 0,4 | 0,2 | 0,1 | 0,0 | 0,2 | 0,2 | 0,4 | 0,1 | 0,1 | 0,1 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 1,1 | 0,5 | 0,2 | 0,8 | 0,2 | 0,2 | 1,1 |
-| % | 14,1 | 2,8 | 4,2 | 1,7 | 0,0 | 1,2 | 1,4 | 2,7 | 0,2 | 1,0 | 2,4 | 0,6 | 0,0 | 0,0 | 0,0 | 0,0 | 2,8 | 2,1 | 7,4 | 3,0 | 1,2 | 1,8 | 7,8 |
-| Cuivre mg/j | 0,2 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 |
-| › % | 5,5 | 0,8 | 0,3 | 0,3 | 0,0 | 0,6 | 0,9 | 2,0 | 11,0 | 11,3 |  | 1,3 | 0,2 | 0,0 | 0,1 | 0,0 | 0,8 | 0,5 | 0,0 | 0,6 | 1,1 | 0,4 | 5,2 |
-| Calcium mg/j | 50,0 | 7,4 | 3,0 | 2,9 | 0,1 | 5,3 | 7,8 | 18,7 | 100,9 | 103,6 | 186,4 20,4 | 11,8 | 1,8 | 0,1 | 0,6 | 0,0 | 7,0 | 4,2 | 0,3 | 5,7 | 9,8 | 3,9 | 47,8 |
-|  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques | Légumes (hors pommes de terre) |
-<!-- /tableau -->
+<!-- tableau id=p213-t083 pages=213-214 -->
+- **Titre** : Tableau 3. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en minéraux, chez les adultes de 18-79 ans (n=1 918)
 
-###### Tableau 3. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en minéraux, chez les adultes de 18-79 ans (n=1 918)
+|  | Calcium › mg/j | Calcium › % | Cuivre › mg/j | Cuivre › % | Fer › mg/j | Fer › % | Iode › µg/j | Iode › % | Magnésium › mg/j | Magnésium › % | Manganèse › mg/j | Manganèse › % | Phosphore › mg/j | Phosphore › % | Potassium › mg/j | Potassium › % | Sélénium › µg/j | Sélénium › % | Sodium › mg/j | Sodium › % | Zinc › mg/j | Zinc › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pain et panification sèche | 50,0 | 5,5 | 0,2 | 14,1 | 1,3 | 9,7 | 8,8 | 7,0 | 28,1 | 9,6 | 0,71 | 24,4 | 117,1 | 9,2 | 152,3 | 5,1 | 4,4 | 8,3 | 774,4 | 26,1 | 1,0 | 9,0 |
+| Céréales pour petit-déjeuner | 7,4 | 0,8 | 0,0 | 2,8 | 0,4 | 3,3 | 0,4 | 0,4 | 2,8 | 1,0 | 0,1 | 3,3 | 9,5 | 0,7 | 14,4 | 0,5 | 0,7 | 1,2 | 21,9 | 0,7 | 0,1 | 0,6 |
+| Pâtes | 3,0 | 0,3 | 0,1 | 4,2 | 0,2 | 1,5 | 0,4 | 0,3 | 7,7 | 2,6 | 0,1 | 3,6 | 19,7 | 1,6 | 18,7 | 0,6 | 0,8 | 1,5 | 1,2 | 0,0 | 0,2 | 2,1 |
+| Riz et blé dur ou concassé | 2,9 | 0,3 | 0,0 | 1,7 | 0,1 | 0,5 | 1,1 | 0,9 | 2,4 | 0,8 | 0,1 | 2,7 | 12,6 | 1,0 | 11,2 | 0,4 | 0,3 | 0,5 | 2,2 | 0,1 | 0,1 | 0,8 |
+| Autres céréales | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,4 | 0,1 | 0,0 | 0,4 | 1,0 | 0,1 | 1,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | 0,0 | 0,1 |
+| Viennoiseries | 5,3 | 0,6 | 0,0 | 1,2 | 0,2 | 1,3 | 0,9 | 0,7 | 2,6 | 0,9 | 0,1 | 1,8 | 12,5 | 1,0 | 17,1 | 0,6 | 0,8 | 1,5 | 56,0 | 1,9 | 0,1 | 0,8 |
+| Biscuits sucrés, salés et barres | 7,8 | 0,9 | 0,0 | 1,4 | 0,2 | 1,8 | 1,0 | 0,8 | 3,6 | 1,3 | 0,1 | 1,9 | 12,4 | 1,0 | 24,4 | 0,8 | 0,3 | 0,5 | 36,1 | 1,2 | 0,1 | 0,7 |
+| Pâtisseries et gâteaux | 18,7 | 2,0 | 0,0 | 2,7 | 0,4 | 3,0 | 3,3 | 2,6 | 7,4 | 2,5 | 0,1 | 3,4 | 38,7 | 3,1 | 69,1 | 2,3 | 1,7 | 3,3 | 78,8 | 2,7 | 0,2 | 1,8 |
+| Lait | 100,9 | 11,0 | 0,0 | 0,2 | 0,1 | 0,9 | 9,7 | 7,7 | 10,0 | 3,4 | 0,0 | 0,0 | 75,4 | 6,0 | 143,5 | 4,8 | 0,9 | 1,6 | 42,3 | 1,4 | 0,4 | 4,0 |
+| Ultra-frais laitier | 103,6 | 11,3 | 0,0 | 1,0 | 0,1 | 1,0 | 13,9 | 11,0 | 9,6 | 3,3 | 0,0 | 0,7 | 79,0 | 6,2 | 135,2 | 4,6 | 1,4 | 2,6 | 41,5 | 1,4 | 0,4 | 3,4 |
+| Fromages | 186,4 | 20,4 | 0,0 | 2,4 | 0,1 | 0,8 | 8,8 | 7,0 | 8,3 | 2,9 | 0,0 | 0,4 | 133,9 | 10,6 | 38,3 | 1,3 | 2,2 | 4,1 | 205,6 | 6,9 | 1,2 | 11,0 |
+| Œufs et dérivés | 11,8 | 1,3 | 0,0 | 0,6 | 0,3 | 2,0 | 7,0 | 5,5 | 1,7 | 0,6 | 0,0 | 0,2 | 27,1 | 2,1 | 19,8 | 0,7 | 2,0 | 3,7 | 25,9 | 0,9 | 0,2 | 1,5 |
+| Beurre | 1,8 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,4 | 0,1 | 0,0 | 0,0 | 2,7 | 0,2 | 1,8 | 0,1 | 0,2 | 0,3 | 18,2 | 0,6 | 0,0 | 0,1 |
+| Huile | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | 0,1 | 0,3 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,4 | 0,7 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Margarine | 0,6 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 2,1 | 0,2 | 0,8 | 0,0 | 0,0 | 0,1 | 4,9 | 0,2 | 0,0 | 0,0 |
+| Autres graisses | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 |
+| Viande | 7,0 | 0,8 | 0,0 | 2,8 | 1,1 | 8,6 | 2,9 | 2,3 | 13,7 | 4,7 | 0,0 | 0,4 | 118,4 | 9,3 | 183,5 | 6,2 | 4,6 | 8,7 | 47,3 | 1,6 | 2,1 | 19,5 |
+| Volaille et gibier | 4,2 | 0,5 | 0,0 | 2,1 | 0,5 | 3,9 | 1,7 | 1,3 | 8,8 | 3,0 | 0,0 | 0,2 | 77,0 | 6,1 | 102,7 | 3,5 | 6,5 | 12,3 | 35,4 | 1,2 | 0,6 | 5,2 |
+| Abats | 0,3 | 0,0 | 0,1 | 7,4 | 0,2 | 1,6 | 0,3 | 0,2 | 0,5 | 0,2 | 0,0 | 0,2 | 9,1 | 0,7 | 8,1 | 0,3 | 0,9 | 1,6 | 5,1 | 0,2 | 0,2 | 1,4 |
+| Charcuterie | 5,7 | 0,6 | 0,0 | 3,0 | 0,8 | 6,3 | 3,8 | 3,0 | 6,6 | 2,3 | 0,0 | 0,6 | 66,9 | 5,3 | 111,8 | 3,8 | 3,5 | 6,5 | 335,6 | 11,3 | 0,6 | 6,0 |
+| Poissons | 9,8 | 1,1 | 0,0 | 1,2 | 0,2 | 1,8 | 12,5 | 9,9 | 7,5 | 2,6 | 0,0 | 0,4 | 54,4 | 4,3 | 78,2 | 2,6 | 6,3 | 12,0 | 89,0 | 3,0 | 0,2 | 1,6 |
+| Crustacés et mollusques | 3,9 | 0,4 | 0,0 | 1,8 | 0,2 | 1,2 | 4,3 | 3,4 | 2,5 | 0,8 | 0,0 | 0,3 | 10,2 | 0,8 | 11,4 | 0,4 | 0,7 | 1,3 | 23,0 | 0,8 | 0,2 | 1,7 |
+| Légumes (hors pommes de terre) | 47,8 | 5,2 | 0,1 | 7,8 | 1,1 | 8,7 | 2,0 | 1,6 | 22,3 | 7,7 | 0,2 | 8,3 | 46,1 | 3,6 | 315,6 | 10,6 | 1,0 | 1,9 | 103,8 | 3,5 | 0,4 | 3,5 |
+| Pommes de terre et apparentés | 8,9 | 1,0 | 0,1 | 5,5 | 0,4 | 2,6 | 3,6 | 2,9 | 11,5 | 4,0 | 0,1 | 3,0 | 38,1 | 3,0 | 242,1 | 8,2 | 0,4 | 0,7 | 22,4 | 0,8 | 0,2 | 1,9 |
+| Légumes secs | 3,4 | 0,4 | 0,0 | 1,3 | 0,2 | 1,8 | 0,3 | 0,3 | 2,6 | 0,9 | 0,0 | 1,4 | 10,5 | 0,8 | 28,5 | 1,0 | 0,2 | 0,4 | 16,4 | 0,6 | 0,1 | 0,8 |
+| Fruits | 13,6 | 1,5 | 0,1 | 6,1 | 0,4 | 2,8 | 1,2 | 1,0 | 15,6 | 5,4 | 0,3 | 8,5 | 23,2 | 1,8 | 271,5 | 9,1 | 0,4 | 0,7 | 2,6 | 0,1 | 0,2 | 1,5 |
+| Fruits secs et graines oléagineuses | 2,3 | 0,2 | 0,0 | 1,4 | 0,1 | 0,6 | 0,1 | 0,1 | 2,9 | 1,0 | 0,0 | 1,1 | 6,8 | 0,5 | 18,6 | 0,6 | 0,1 | 0,2 | 2,6 | 0,1 | 0,0 | 0,5 |
+| Glaces et desserts glacés | 8,5 | 0,9 | 0,0 | 0,7 | 0,2 | 1,9 | 1,5 | 1,2 | 2,0 | 0,7 | 0,0 | 0,3 | 8,1 | 0,6 | 15,5 | 0,5 | 0,1 | 0,2 | 4,9 | 0,2 | 0,0 | 0,3 |
+| Chocolat | 7,5 | 0,8 | 0,0 | 1,9 | 0,3 | 2,5 | 0,8 | 0,6 | 3,8 | 1,3 | 0,1 | 1,6 | 9,8 | 0,8 | 19,6 | 0,7 | 0,2 | 0,3 | 5,0 | 0,2 | 0,1 | 0,6 |
+| Sucres et dérivés | 3,4 | 0,4 | 0,0 | 0,9 | 0,1 | 0,8 | 0,2 | 0,2 | 1,4 | 0,5 | 0,0 | 0,5 | 2,3 | 0,2 | 14,2 | 0,5 | 0,1 | 0,2 | 3,1 | 0,1 | 0,0 | 0,1 |
+| Eaux | 94,4 | 10,3 | 0,0 | 2,4 | 0,0 | 0,1 | 4,2 | 3,4 | 17,4 | 6,0 | 0,0 | 0,9 | 0,0 | 0,0 | 4,3 | 0,1 | 3,5 | 6,6 | 28,2 | 1,0 | 0,0 | 0,2 |
+| Boissons fraîches sans alcool | 10,4 | 1,1 | 0,0 | 1,9 | 0,1 | 0,9 | 1,2 | 0,9 | 8,1 | 2,8 | 0,1 | 1,8 | 16,8 | 1,3 | 109,1 | 3,7 | 0,7 | 1,3 | 6,9 | 0,2 | 0,0 | 0,4 |
+| Boissons alcoolisées | 9,4 | 1,0 | 0,0 | 2,3 | 0,9 | 6,7 | 1,8 | 1,4 | 11,0 | 3,8 | 0,1 | 3,5 | 21,0 | 1,7 | 118,7 | 4,0 | 0,4 | 0,7 | 4,7 | 0,2 | 0,1 | 1,2 |
+| Café | 27,0 | 3,0 | 0,0 | 1,8 | 0,5 | 3,7 | 2,7 | 2,1 | 27,4 | 9,4 | 0,1 | 2,6 | 15,6 | 1,2 | 165,9 | 5,6 | 0,4 | 0,7 | 13,3 | 0,4 | 0,2 | 1,6 |
+| Autres boissons chaudes | 16,7 | 1,8 | 0,0 | 3,0 | 0,2 | 1,8 | 1,7 | 1,4 | 5,3 | 1,8 | 0,3 | 9,6 | 11,3 | 0,9 | 61,6 | 2,1 | 0,2 | 0,3 | 7,6 | 0,3 | 0,2 | 1,5 |
+| Pizzas, quiches et pâtisseries salées | 31,2 | 3,4 | 0,0 | 0,9 | 0,2 | 1,5 | 3,2 | 2,6 | 4,4 | 1,5 | 0,0 | 1,4 | 35,7 | 2,8 | 43,1 | 1,5 | 1,1 | 2,1 | 120,6 | 4,1 | 0,2 | 2,1 |
+| Sandwichs, casse-croûte | 15,1 | 1,7 | 0,0 | 1,0 | 0,3 | 2,0 | 1,6 | 1,2 | 3,8 | 1,3 | 0,1 | 1,6 | 23,7 | 1,9 | 33,1 | 1,1 | 0,9 | 1,7 | 86,9 | 2,9 | 0,3 | 2,6 |
+| Soupes et bouillons | 16,9 | 1,8 | 0,0 | 2,9 | 0,3 | 2,6 | 6,8 | 5,4 | 7,2 | 2,5 | 0,1 | 2,2 | 15,5 | 1,2 | 126,0 | 4,2 | 1,7 | 3,2 | 173,2 | 5,8 | 0,1 | 1,2 |
+| Plats composés | 27,9 | 3,1 | 0,1 | 4,1 | 0,7 | 5,5 | 4,7 | 3,7 | 11,3 | 3,9 | 0,1 | 3,6 | 66,8 | 5,3 | 138,6 | 4,7 | 2,2 | 4,2 | 247,0 | 8,3 | 0,7 | 6,6 |
+| Entremets, crèmes desserts et laits gélifiés | 26,1 | 2,9 | 0,0 | 1,6 | 0,2 | 1,6 | 5,1 | 4,1 | 3,2 | 1,1 | 0,0 | 0,8 | 23,9 | 1,9 | 42,0 | 1,4 | 0,5 | 1,0 | 14,4 | 0,5 | 0,1 | 1,2 |
+| Compotes et fruits cuits | 0,9 | 0,1 | 0,0 | 0,3 | 0,1 | 0,3 | 0,0 | 0,0 | 0,8 | 0,3 | 0,0 | 0,7 | 1,5 | 0,1 | 18,6 | 0,6 | 0,0 | 0,1 | 0,4 | 0,0 | 0,0 | 0,1 |
+| Condiments et sauces | 7,6 | 0,8 | 0,0 | 1,1 | 0,2 | 1,7 | 1,6 | 1,2 | 3,6 | 1,2 | 0,1 | 1,8 | 6,2 | 0,5 | 33,4 | 1,1 | 0,4 | 0,7 | 255,7 | 8,6 | 0,1 | 0,5 |
+| ADAP | 3,8 | 0,4 | 0,0 | 0,4 | 0,1 | 0,4 | 0,6 | 0,4 | 0,8 | 0,3 | 0,0 | 0,2 | 4,4 | 0,3 | 6,1 | 0,2 | 0,2 | 0,4 | 3,3 | 0,1 | 0,0 | 0,4 |
+| TOTAL | 914,1 | 100 | 1,5 | 100 | 13,1 | 100 | 125,8 | 100 | 291,6 | 100 | 2,9 | 100 | 1 267,3 | 100 | 2 969,4 | 100 | 53,0 | 100 | 2 967,9 | 100 | 10,7 | 100 |
+
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /tableau -->
 
 <!-- p. 214 -->
 
-<!-- tableau id=p214-t083 pages=214 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 1,9 | 0,8 | 1,5 | 0,5 | 0,3 | 0,6 | 0,1 | 0,2 | 0,4 | 1,2 | 1,6 | 1,5 | 2,1 | 2,6 | 1,2 | 6,6 | 1,2 | 0,1 | 0,5 | 0,4 | 100 |
-| Zinc mg/j | 0,2 | 0,1 | 0,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,2 | 0,3 | 0,1 | 0,7 | 0,1 | 0,0 | 0,1 | 0,0 | 10,7 |
-| › % | 0,8 | 0,6 | 0,1 | 0,1 | 0,2 | 0,2 | 0,1 | 1,0 | 0,2 | 0,2 | 0,4 | 0,3 | 4,1 | 2,9 | 5,8 | 8,3 | 0,5 | 0,0 | 8,6 | 0,1 | 100 |
-| Sodium mg/j | 22,4 | 16,4 | 2,6 | 2,6 | 4,9 | 5,0 | 3,1 | 28,2 | 6,9 | 4,7 | 13,3 | 7,6 | 120,6 | 86,9 | 173,2 | 247,0 | 14,4 | 0,4 | 255,7 | 3,3 | 100 2 967,9 |
-| % | 0,7 | 0,4 | 0,7 | 0,2 | 0,2 | 0,3 | 0,2 | 6,6 | 1,3 | 0,7 | 0,7 | 0,3 | 2,1 | 1,7 | 3,2 | 4,2 | 1,0 | 0,1 | 0,7 | 0,4 |  |
-| Sélénium µg/j | 0,4 | 0,2 | 0,4 | 0,1 | 0,1 | 0,2 | 0,1 | 3,5 | 0,7 | 0,4 | 0,4 | 0,2 | 1,1 | 0,9 | 1,7 | 2,2 | 0,5 | 0,0 | 0,4 | 0,2 | 53,0 |
-| › % | 8,2 | 1,0 | 9,1 | 0,6 | 0,5 | 0,7 | 0,5 | 0,1 | 3,7 | 4,0 | 5,6 | 2,1 | 1,5 | 1,1 | 4,2 | 4,7 | 1,4 | 0,6 | 1,1 | 0,2 | 100 |
-| Potassium mg/j | 242,1 | 28,5 | 271,5 | 18,6 | 15,5 | 19,6 | 14,2 | 4,3 | 109,1 | 118,7 | 165,9 | 61,6 | 43,1 | 33,1 | 126,0 | 138,6 | 42,0 | 18,6 | 33,4 | 6,1 | 2 969,4 |
-| % | 3,0 | 0,8 | 1,8 | 0,5 | 0,6 | 0,8 | 0,2 | 0,0 | 1,3 | 1,7 | 1,2 | 0,9 | 2,8 | 1,9 | 1,2 | 5,3 | 1,9 | 0,1 | 0,5 | 0,3 | 100 |
-| Phosphore mg/j | 38,1 | 10,5 | 23,2 | 6,8 | 8,1 | 9,8 | 2,3 | 0,0 | 16,8 | 21,0 | 15,6 | 11,3 | 35,7 | 23,7 | 15,5 | 66,8 | 23,9 | 1,5 | 6,2 | 4,4 | 100 1 267,3 |
-| % | 3,0 | 1,4 | 8,5 | 1,1 | 0,3 | 1,6 | 0,5 | 0,9 | 1,8 | 3,5 | 2,6 | 9,6 | 1,4 | 1,6 | 2,2 | 3,6 | 0,8 | 0,7 | 1,8 | 0,2 |  |
-| mg/j | 0,1 | 0,0 | 0,3 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,3 | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 2,9 |
-| Magnésium Manganèse % | 4,0 | 0,9 | 5,4 | 1,0 | 0,7 | 1,3 | 0,5 | 6,0 | 2,8 | 3,8 | 9,4 | 1,8 | 1,5 | 1,3 | 2,5 | 3,9 | 1,1 | 0,3 | 1,2 | 0,3 | 100 |
-| mg/j | 11,5 | 2,6 | 15,6 | 2,9 | 2,0 | 3,8 | 1,4 | 17,4 | 8,1 | 11,0 | 27,4 | 5,3 | 4,4 | 3,8 | 7,2 | 11,3 | 3,2 | 0,8 | 3,6 | 0,8 | 291,6 |
-| › % | 2,9 | 0,3 | 1,0 | 0,1 | 1,2 | 0,6 | 0,2 | 3,4 | 0,9 | 1,4 | 2,1 | 1,4 | 2,6 | 1,2 | 5,4 | 3,7 | 4,1 | 0,0 | 1,2 | 0,4 | 100 |
-| Iode µg/j | 3,6 | 0,3 | 1,2 | 0,1 | 1,5 | 0,8 | 0,2 | 4,2 | 1,2 | 1,8 | 2,7 | 1,7 | 3,2 | 1,6 | 6,8 | 4,7 | 5,1 | 0,0 | 1,6 | 0,6 | 125,8 |
-| › % | 2,6 | 1,8 | 2,8 | 0,6 | 1,9 | 2,5 | 0,8 | 0,1 | 0,9 | 6,7 | 3,7 | 1,8 | 1,5 | 2,0 | 2,6 | 5,5 | 1,6 | 0,3 | 1,7 | 0,4 | 100 |
-| Fer mg/j | 0,4 | 0,2 | 0,4 | 0,1 | 0,2 | 0,3 | 0,1 | 0,0 | 0,1 | 0,9 | 0,5 | 0,2 | 0,2 | 0,3 | 0,3 | 0,7 | 0,2 | 0,1 | 0,2 | 0,1 | 13,1 |
-| % | 5,5 | 1,3 | 6,1 | 1,4 | 0,7 | 1,9 | 0,9 | 2,4 | 1,9 | 2,3 | 1,8 | 3,0 | 0,9 | 1,0 | 2,9 | 4,1 | 1,6 | 0,3 | 1,1 | 0,4 | 100 |
-| Cuivre mg/j | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,5 |
-| % | 1,0 | 0,4 | 1,5 | 0,2 | 0,9 | 0,8 | 0,4 | 10,3 | 1,1 | 1,0 | 3,0 | 1,8 | 3,4 | 1,7 | 1,8 | 3,1 | 2,9 | 0,1 | 0,8 | 0,4 | 100 |
-| Calcium mg/j | 8,9 | 3,4 | 13,6 | 2,3 | 8,5 | 7,5 | 3,4 | 94,4 | 10,4 | 9,4 | 27,0 | 16,7 | 31,2 | 15,1 | 16,9 | 27,9 | 26,1 | 0,9 | 7,6 | 3,8 | 914,1 |
-|  | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
-<!-- /tableau -->
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
 <!-- p. 215 -->
-
-<!-- tableau id=p215-t082 pages=215 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 13,5 | 4,4 | 5,3 | 1,3 | 0,2 | 2,8 | 4,0 | 5,4 | 0,1 | 0,5 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,3 | 0,0 |
-| Fibres g/j | 1,7 | 0,6 | 0,7 | 0,2 | 0,0 | 0,4 | 0,5 | 0,7 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › % | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| Alcool g/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › % | 1,6 | 4,1 | 0,2 | 0,0 | 0,0 | 1,2 | 5,0 | 8,2 | 8,5 | 7,9 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 |
-| Glucides simples g/j | 1,6 | 4,1 | 0,2 | 0,0 | 0,0 | 1,2 | 4,9 | 8,1 | 8,4 | 7,8 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 |
-| % | 28,9 | 6,8 | 9,4 | 6,3 | 0,1 | 7,3 | 5,7 | 7,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,8 | 0,0 |
-| Amidon g/j | 29,6 | 7 | 9,6 | 6,4 | 0,1 | 7,5 | 5,9 | 7,4 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,9 | 0,0 |
-| % | 15,1 | 5,3 | 4,7 | 3,1 | 0,1 | 4,2 | 5,3 | 8,6 | 4,1 | 3,8 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,5 | 0,0 |
-| Glucides (5) g/j | 31,3 | 11,1 | 9,8 | 6,5 | 0,1 | 8,7 | 10,9 | 17,8 | 8,4 | 7,8 | 0,3 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,4 | 1,1 | 0,1 |
-| % | 7,0 | 1,6 | 2,5 | 1,0 | 0,0 | 2,0 | 1,6 | 3,3 | 10,1 | 4,9 | 5,9 | 1,8 | 0,1 | 0,0 | 0,0 | 0,0 | 13,9 | 7,7 | 0,3 | 6,5 | 4,7 | 0,4 |
-| Protide g/j | 4,7 | 1,1 | 1,7 | 0,7 | 0,0 | 1,4 | 1,1 | 2,2 | 6,9 | 3,3 | 4,0 | 1,2 | 0,1 | 0,0 | 0,0 | 0,0 | 9,4 | 5,2 | 0,2 | 4,4 | 3,2 | 0,3 |
-| % | 0,7 | 1,0 | 0,2 | 0,1 | 0,0 | 5,0 | 5,1 | 10,8 | 5,7 | 4,4 | 9,9 | 1,2 | 12,9 | 2,8 | 1,5 | 0,1 | 5,6 | 1,4 | 0,1 | 6,3 | 0,8 | 0,0 |
-| AGS (4) g/j | 0,2 | 0,3 | 0,1 | 0,0 | 0,0 | 1,6 | 1,6 | 3,4 | 1,8 | 1,4 | 3,2 | 0,4 | 4,1 | 0,9 | 0,5 | 0,0 | 1,8 | 0,5 | 0 | 2 | 0,3 | 0,0 |
-| % | 2,7 | 1,1 | 1,1 | 0,2 | 0,2 | 2,8 | 3,1 | 5,5 | 0,9 | 0,6 | 1,7 | 2,1 | 2,2 | 20,1 | 4,9 | 0,1 | 2,8 | 3,4 | 0,1 | 5,7 | 4,7 | 0,1 |
-| AGPI (3) g/j | 0,3 | 0,1 | 0,1 | 0,0 | 0,0 | 0,3 | 0,3 | 0,6 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | 2,0 | 0,5 | 0,0 | 0,3 | 0,3 | 0,0 | 0,6 | 0,5 | 0,0 |
-| % | 0,8 | 0,9 | 0,2 | 0,1 | 0,1 | 3,5 | 4,3 | 6,8 | 3,5 | 2,4 | 5,0 | 2,0 | 6,1 | 14,3 | 1,8 | 0,1 | 7,6 | 2,4 | 0,1 | 8,9 | 1,7 | 0,0 |
-| AGMI (2) g/j | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,9 | 1,1 | 1,8 | 0,9 | 0,6 | 1,3 | 0,5 | 1,6 | 3,8 | 0,5 | 0,0 | 2,0 | 0,6 | 0,0 | 2,3 | 0,5 | 0,0 |
-| % | 1,5 | 1,0 | 0,4 | 0,1 | 0,1 | 4,3 | 4,4 | 8,3 | 4,1 | 3,0 | 6,7 | 1,8 | 8,1 | 9,2 | 2,0 | 0,1 | 5,9 | 2,2 | 0,1 | 7,0 | 1,8 | 0,0 |
-| Lipide g/j | 1,1 | 0,7 | 0,3 | 0,1 | 0,1 | 3,2 | 3,3 | 6,2 | 3,0 | 2,3 | 5,0 | 1,3 | 6,1 | 6,8 | 1,5 | 0,1 | 4,4 | 1,6 | 0,1 | 5,2 | 1,3 | 0,0 |
-| % | 8,7 | 3,1 | 2,7 | 1,7 | 0,1 | 3,9 | 4,4 | 7,7 | 5,0 | 3,7 | 3,5 | 1,0 | 3,1 | 3,5 | 0,8 | 0,0 | 4,4 | 2,0 | 0,1 | 3,7 | 1,6 | 0,1 |
-| AET (1) Kcal/j | 155,0 | 55,1 | 48,4 | 29,5 | 1,1 | 69,3 | 77,4 | 136,0 | 88,4 | 66,0 | 62,0 | 17,0 | 55,1 | 61,5 | 13,7 | 0,6 | 77,9 | 35,3 | 1,5 | 66,4 | 29,0 | 1,6 |
-|  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques |
-<!-- /tableau -->
-
-###### Tableau 1. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en énergie et macronutriments, chez les enfants de 3-17 ans (n=1 444)
 
 ## Annexe 8 : Contributions moyennes des groupes d’aliments aux apports en nutriments chez les enfants
 
-<!-- p. 216 -->
+<!-- tableau id=p215-t082 pages=215-216 -->
+- **Titre** : Tableau 1. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en énergie et macronutriments, chez les enfants de 3-17 ans (n=1 444)
 
-<!-- tableau id=p216-t082 pages=216 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | AET (1) › Kcal/j | AET (1) › % | Lipide › g/j | Lipide › % | AGMI (2) › g/j | AGMI (2) › % | AGPI (3) › g/j | AGPI (3) › % | AGS (4) › g/j | AGS (4) › % | Protide › g/j | Protide › % | Glucides (5) › g/j | Glucides (5) › % | Amidon › g/j | Amidon › % | Glucides simples › g/j | Glucides simples › % | Alcool › g/j | Alcool › % | Fibres › g/j | Fibres › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 14,9 | 7,9 | 3,6 | 9,8 | 0,6 | 0,7 | 3,2 | 0,5 | 0,0 | 1,4 | 0,0 | 0,0 | 2,7 | 3,0 | 2,1 | 1,8 | 5,4 | 0,9 | 2,1 | 1,2 | 0,0 | 100 |
-| Fibres g/j | 1,9 | 1,0 | 0,5 | 1,2 | 0,1 | 0,1 | 0,4 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,3 | 0,4 | 0,3 | 0,2 | 0,7 | 0,1 | 0,3 | 0,1 | 0,0 | 12,6 |
-| › % | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 2,9 | 90,7 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 1,9 | 0,0 | 0,0 | 1,4 | 0,0 | 100 |
-| Alcool g/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 |
-| › % | 2,3 | 0,5 | 0,1 | 7,4 | 0,2 | 2,7 | 6,5 | 7,0 | 0,0 | 19,1 | 0,2 | 0,1 | 4,2 | 0,7 | 0,2 | 0,9 | 1,2 | 5,3 | 3,4 | 0,6 | 0,0 | 100 |
-| Glucides simples g/j | 2,3 | 0,5 | 0,1 | 7,3 | 0,2 | 2,7 | 6,4 | 6,9 | 0,0 | 18,8 | 0,2 | 0,1 | 4,2 | 0,7 | 0,2 | 0,9 | 1,2 | 5,2 | 3,3 | 0,6 | 0,0 | 98,6 |
-| % | 1,0 | 9,9 | 1,0 | 0,4 | 0,1 | 0,3 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 3,6 | 3,0 | 1,0 | 5,1 | 1,0 | 0,0 | 0,3 | 0,0 | 100 |
-| Amidon g/j | 1,0 | 10,1 | 1,1 | 0,4 | 0,1 | 0,3 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 3,7 | 3,1 | 1,1 | 5,3 | 1,1 | 0,0 | 0,3 | 0,0 | 103 |
-| % | 1,6 | 5,2 | 0,6 | 3,7 | 0,2 | 1,4 | 3,3 | 3,4 | 0,0 | 9,2 | 0,1 | 0,0 | 2,2 | 2,3 | 1,7 | 0,9 | 3,7 | 3,1 | 1,7 | 0,5 | 0,0 | 100 |
-| Glucides (5) g/j | 3,4 | 10,7 | 1,1 | 7,7 | 0,3 | 2,9 | 6,7 | 7,0 | 0,0 | 19,1 | 0,2 | 0,1 | 4,5 | 4,8 | 3,5 | 1,9 | 7,6 | 6,4 | 3,4 | 1,0 | 0,1 | 207 |
-| % | 1,8 | 1,8 | 0,8 | 0,7 | 0,2 | 0,5 | 1,0 | 0,1 | 0,0 | 0,9 | 0,0 | 0,1 | 1,0 | 2,9 | 2,8 | 0,7 | 7,0 | 1,8 | 0,1 | 0,3 | 0,0 | 100 |
-| Protide g/j | 1,2 | 1,2 | 0,6 | 0,5 | 0,1 | 0,3 | 0,7 | 0,1 | 0,0 | 0,6 | 0,0 | 0,1 | 0,7 | 2,0 | 1,9 | 0,5 | 4,7 | 1,3 | 0,1 | 0,2 | 0,0 | 67,8 |
-| % | 0,3 | 2,0 | 0,0 | 0,1 | 0,1 | 2,4 | 4,1 | 0,3 | 0,0 | 0,0 | 0,0 | 0,1 | 0,7 | 2,9 | 2,5 | 0,4 | 4,5 | 2,6 | 0,0 | 1,3 | 0,0 | 100 |
-| AGS (4) g/j | 0,1 | 0,6 | 0,0 | 0,0 | 0,0 | 0,8 | 1,3 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,9 | 0,8 | 0,1 | 1,4 | 0,8 | 0,0 | 0,4 | 0,0 | 32 |
-| % | 1,9 | 2,1 | 0,3 | 0,5 | 1,0 | 0,5 | 3,8 | 0,2 | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | 2,3 | 2,0 | 0,8 | 6,8 | 0,6 | 0,1 | 10,1 | 0,0 | 100 |
-| AGPI (3) g/j | 0,2 | 0,2 | 0,0 | 0,1 | 0,1 | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,2 | 0,1 | 0,7 | 0,1 | 0,0 | 1,0 | 0,0 | 10,1 |
-| % | 0,8 | 2,2 | 0,0 | 0,0 | 0,4 | 0,9 | 6,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | 3,6 | 2,3 | 0,4 | 6,2 | 1,3 | 0,0 | 2,4 | 0,0 | 100 |
-| AGMI (2) g/j | 0,2 | 0,6 | 0,0 | 0,0 | 0,1 | 0,2 | 1,6 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,9 | 0,6 | 0,1 | 1,6 | 0,4 | 0,0 | 0,6 | 0,0 | 26,3 |
-| % | 0,9 | 2,8 | 0,1 | 0,2 | 0,4 | 1,5 | 4,6 | 0,2 | 0,0 | 0,3 | 0,0 | 0,0 | 0,5 | 3,1 | 2,3 | 0,5 | 5,7 | 2,0 | 0,0 | 2,9 | 0,0 | 100 |
-| Lipide g/j | 0,6 | 2,1 | 0,1 | 0,2 | 0,3 | 1,1 | 3,4 | 0,2 | 0,0 | 0,2 | 0,0 | 0,0 | 0,3 | 2,3 | 1,7 | 0,4 | 4,2 | 1,5 | 0,0 | 2,1 | 0,0 | 74,6 |
-| % | 1,4 | 3,7 | 0,4 | 2,0 | 0,2 | 1,3 | 3,4 | 1,7 | 0,0 | 4,6 | 0,2 | 0,1 | 1,3 | 2,7 | 2,1 | 0,7 | 4,9 | 2,5 | 0,8 | 1,4 | 0,0 | 100 |
-| AET (1) Kcal/j | 24,3 | 66,6 | 7,3 | 35,3 | 4,1 | 23,3 | 60,8 | 29,9 | 0,0 | 82,5 | 2,7 | 1,0 | 23,6 | 47,8 | 37,0 | 12,8 | 87,4 | 44,1 | 14,3 | 24,0 | 0,4 | 1 777 |
-|  | Légumes (hors pommes de terre) | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
+| Pain et panification sèche | 155,0 | 8,7 | 1,1 | 1,5 | 0,2 | 0,8 | 0,3 | 2,7 | 0,2 | 0,7 | 4,7 | 7,0 | 31,3 | 15,1 | 29,6 | 28,9 | 1,6 | 1,6 | 0,0 | 1,4 | 1,7 | 13,5 |
+| Céréales pour petit-déjeuner | 55,1 | 3,1 | 0,7 | 1,0 | 0,2 | 0,9 | 0,1 | 1,1 | 0,3 | 1,0 | 1,1 | 1,6 | 11,1 | 5,3 | 7 | 6,8 | 4,1 | 4,1 | 0,0 | 0,0 | 0,6 | 4,4 |
+| Pâtes | 48,4 | 2,7 | 0,3 | 0,4 | 0,0 | 0,2 | 0,1 | 1,1 | 0,1 | 0,2 | 1,7 | 2,5 | 9,8 | 4,7 | 9,6 | 9,4 | 0,2 | 0,2 | 0,0 | 0,0 | 0,7 | 5,3 |
+| Riz et blé dur ou concassé | 29,5 | 1,7 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,7 | 1,0 | 6,5 | 3,1 | 6,4 | 6,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 1,3 |
+| Autres céréales | 1,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Viennoiseries | 69,3 | 3,9 | 3,2 | 4,3 | 0,9 | 3,5 | 0,3 | 2,8 | 1,6 | 5,0 | 1,4 | 2,0 | 8,7 | 4,2 | 7,5 | 7,3 | 1,2 | 1,2 | 0,0 | 0,0 | 0,4 | 2,8 |
+| Biscuits sucrés, salés et barres | 77,4 | 4,4 | 3,3 | 4,4 | 1,1 | 4,3 | 0,3 | 3,1 | 1,6 | 5,1 | 1,1 | 1,6 | 10,9 | 5,3 | 5,9 | 5,7 | 4,9 | 5,0 | 0,0 | 0,0 | 0,5 | 4,0 |
+| Pâtisseries et gâteaux | 136,0 | 7,7 | 6,2 | 8,3 | 1,8 | 6,8 | 0,6 | 5,5 | 3,4 | 10,8 | 2,2 | 3,3 | 17,8 | 8,6 | 7,4 | 7,2 | 8,1 | 8,2 | 0,0 | 1,1 | 0,7 | 5,4 |
+| Lait | 88,4 | 5,0 | 3,0 | 4,1 | 0,9 | 3,5 | 0,1 | 0,9 | 1,8 | 5,7 | 6,9 | 10,1 | 8,4 | 4,1 | 0,0 | 0,0 | 8,4 | 8,5 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Ultra-frais laitier | 66,0 | 3,7 | 2,3 | 3,0 | 0,6 | 2,4 | 0,1 | 0,6 | 1,4 | 4,4 | 3,3 | 4,9 | 7,8 | 3,8 | 0,0 | 0,0 | 7,8 | 7,9 | 0,0 | 0,0 | 0,1 | 0,5 |
+| Fromages | 62,0 | 3,5 | 5,0 | 6,7 | 1,3 | 5,0 | 0,2 | 1,7 | 3,2 | 9,9 | 4,0 | 5,9 | 0,3 | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Œufs et dérivés | 17,0 | 1,0 | 1,3 | 1,8 | 0,5 | 2,0 | 0,2 | 2,1 | 0,4 | 1,2 | 1,2 | 1,8 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Beurre | 55,1 | 3,1 | 6,1 | 8,1 | 1,6 | 6,1 | 0,2 | 2,2 | 4,1 | 12,9 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Huile | 61,5 | 3,5 | 6,8 | 9,2 | 3,8 | 14,3 | 2,0 | 20,1 | 0,9 | 2,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Margarine | 13,7 | 0,8 | 1,5 | 2,0 | 0,5 | 1,8 | 0,5 | 4,9 | 0,5 | 1,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres graisses | 0,6 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Viande | 77,9 | 4,4 | 4,4 | 5,9 | 2,0 | 7,6 | 0,3 | 2,8 | 1,8 | 5,6 | 9,4 | 13,9 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 |
+| Volaille et gibier | 35,3 | 2,0 | 1,6 | 2,2 | 0,6 | 2,4 | 0,3 | 3,4 | 0,5 | 1,4 | 5,2 | 7,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Abats | 1,5 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0 | 0,1 | 0,2 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Charcuterie | 66,4 | 3,7 | 5,2 | 7,0 | 2,3 | 8,9 | 0,6 | 5,7 | 2 | 6,3 | 4,4 | 6,5 | 0,4 | 0,2 | 0,1 | 0,1 | 0,3 | 0,3 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Poissons | 29,0 | 1,6 | 1,3 | 1,8 | 0,5 | 1,7 | 0,5 | 4,7 | 0,3 | 0,8 | 3,2 | 4,7 | 1,1 | 0,5 | 0,9 | 0,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 |
+| Crustacés et mollusques | 1,6 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,4 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Légumes (hors pommes de terre) | 24,3 | 1,4 | 0,6 | 0,9 | 0,2 | 0,8 | 0,2 | 1,9 | 0,1 | 0,3 | 1,2 | 1,8 | 3,4 | 1,6 | 1,0 | 1,0 | 2,3 | 2,3 | 0,0 | 0,2 | 1,9 | 14,9 |
+| Pommes de terre et apparentés | 66,6 | 3,7 | 2,1 | 2,8 | 0,6 | 2,2 | 0,2 | 2,1 | 0,6 | 2,0 | 1,2 | 1,8 | 10,7 | 5,2 | 10,1 | 9,9 | 0,5 | 0,5 | 0,0 | 0,0 | 1,0 | 7,9 |
+| Légumes secs | 7,3 | 0,4 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | 0,6 | 0,8 | 1,1 | 0,6 | 1,1 | 1,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,5 | 3,6 |
+| Fruits | 35,3 | 2,0 | 0,2 | 0,2 | 0,0 | 0,0 | 0,1 | 0,5 | 0,0 | 0,1 | 0,5 | 0,7 | 7,7 | 3,7 | 0,4 | 0,4 | 7,3 | 7,4 | 0,0 | 0,0 | 1,2 | 9,8 |
+| Fruits secs et graines oléagineuses | 4,1 | 0,2 | 0,3 | 0,4 | 0,1 | 0,4 | 0,1 | 1,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,3 | 0,2 | 0,1 | 0,1 | 0,2 | 0,2 | 0,0 | 0,0 | 0,1 | 0,6 |
+| Glaces et desserts glacés | 23,3 | 1,3 | 1,1 | 1,5 | 0,2 | 0,9 | 0,0 | 0,5 | 0,8 | 2,4 | 0,3 | 0,5 | 2,9 | 1,4 | 0,3 | 0,3 | 2,7 | 2,7 | 0,0 | 0,3 | 0,1 | 0,7 |
+| Chocolat | 60,8 | 3,4 | 3,4 | 4,6 | 1,6 | 6,1 | 0,4 | 3,8 | 1,3 | 4,1 | 0,7 | 1,0 | 6,7 | 3,3 | 0,2 | 0,2 | 6,4 | 6,5 | 0,0 | 0,0 | 0,4 | 3,2 |
+| Sucres et dérivés | 29,9 | 1,7 | 0,2 | 0,2 | 0,1 | 0,2 | 0,0 | 0,2 | 0,1 | 0,3 | 0,1 | 0,1 | 7,0 | 3,4 | 0,0 | 0,0 | 6,9 | 7,0 | 0,0 | 0,0 | 0,1 | 0,5 |
+| Eaux | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Boissons fraîches sans alcool | 82,5 | 4,6 | 0,2 | 0,3 | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | 0,6 | 0,9 | 19,1 | 9,2 | 0,0 | 0,0 | 18,8 | 19,1 | 0,0 | 2,9 | 0,2 | 1,4 |
+| Boissons alcoolisées | 2,7 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,0 | 0,2 | 0,2 | 0,3 | 90,7 | 0,0 | 0,0 |
+| Café | 1,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres boissons chaudes | 23,6 | 1,3 | 0,3 | 0,5 | 0,1 | 0,4 | 0,0 | 0,0 | 0,2 | 0,7 | 0,7 | 1,0 | 4,5 | 2,2 | 0,3 | 0,3 | 4,2 | 4,2 | 0,0 | 0,0 | 0,3 | 2,7 |
+| Pizzas, quiches et pâtisseries salées | 47,8 | 2,7 | 2,3 | 3,1 | 0,9 | 3,6 | 0,2 | 2,3 | 0,9 | 2,9 | 2,0 | 2,9 | 4,8 | 2,3 | 3,7 | 3,6 | 0,7 | 0,7 | 0,0 | 0,0 | 0,4 | 3,0 |
+| Sandwichs, casse-croûte | 37,0 | 2,1 | 1,7 | 2,3 | 0,6 | 2,3 | 0,2 | 2,0 | 0,8 | 2,5 | 1,9 | 2,8 | 3,5 | 1,7 | 3,1 | 3,0 | 0,2 | 0,2 | 0,0 | 0,1 | 0,3 | 2,1 |
+| Soupes et bouillons | 12,8 | 0,7 | 0,4 | 0,5 | 0,1 | 0,4 | 0,1 | 0,8 | 0,1 | 0,4 | 0,5 | 0,7 | 1,9 | 0,9 | 1,1 | 1,0 | 0,9 | 0,9 | 0,0 | 0,0 | 0,2 | 1,8 |
+| Plats composés | 87,4 | 4,9 | 4,2 | 5,7 | 1,6 | 6,2 | 0,7 | 6,8 | 1,4 | 4,5 | 4,7 | 7,0 | 7,6 | 3,7 | 5,3 | 5,1 | 1,2 | 1,2 | 0,0 | 1,9 | 0,7 | 5,4 |
+| Entremets, crèmes desserts et laits gélifiés | 44,1 | 2,5 | 1,5 | 2,0 | 0,4 | 1,3 | 0,1 | 0,6 | 0,8 | 2,6 | 1,3 | 1,8 | 6,4 | 3,1 | 1,1 | 1,0 | 5,2 | 5,3 | 0,0 | 0,0 | 0,1 | 0,9 |
+| Compotes et fruits cuits | 14,3 | 0,8 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,1 | 3,4 | 1,7 | 0,0 | 0,0 | 3,3 | 3,4 | 0,0 | 0,0 | 0,3 | 2,1 |
+| Condiments et sauces | 24,0 | 1,4 | 2,1 | 2,9 | 0,6 | 2,4 | 1,0 | 10,1 | 0,4 | 1,3 | 0,2 | 0,3 | 1,0 | 0,5 | 0,3 | 0,3 | 0,6 | 0,6 | 0,0 | 1,4 | 0,1 | 1,2 |
+| ADAP | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| TOTAL | 1 777 | 100 | 74,6 | 100 | 26,3 | 100 | 10,1 | 100 | 32 | 100 | 67,8 | 100 | 207 | 100 | 103 | 100 | 98,6 | 100 | 0,3 | 100 | 12,6 | 100 |
+
+- **Note** : (1) Apport énergétique total ; (2) Acides gras mono-insaturés ; (3) Acides gras poly-insaturés ; (4) Acides gras saturés ; (5) Glucides disponibles (amidon + glucides simples + polyols).
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
 <!-- /tableau -->
 
-(1) Apport énergétique total ; (2) Acides gras mono-insaturés ; (3) Acides gras poly-insaturés ; (4) Acides gras saturés ; (5) Glucides disponibles (amidon + glucides simples + polyols).
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
+<!-- p. 216 -->
 
 <!-- p. 217 -->
 
-<!-- tableau id=p217-t085 pages=217 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 2,4 | 2,4 | 0,4 | 0,0 | 0,0 | 1,2 | 3,7 | 6,8 | 3,0 | 0,8 | 1,1 | 1,4 | 1,6 | 22,9 | 5,6 | 0,0 | 1,3 | 0,8 | 0,0 | 1,0 | 4,2 | 0,3 | 4,8 |
-| mg/j | 0,2 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 | 0,6 | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 2,1 | 0,5 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,4 | 0,0 | 0,4 |
-| % | 0,3 | 0,2 | 0,1 | 0,0 | 0,0 | 4,1 | 1,4 | 6,3 | 2,3 | 6,9 | 7,4 | 9,4 | 4,4 | 0,0 | 0,0 | 0,0 | 0,6 | 1,7 | 0,2 | 2,9 | 31,2 | 0,5 | 1,0 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,6 | 0,0 | 0,0 |
-| % | 0,0 | 5,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,7 | 3,0 | 0,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,7 | 0,1 | 1,2 | 0,0 | 0,0 | 13,9 |
-| mg/j | 0,0 | 4,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | 0,6 | 2,3 | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,5 | 0,1 | 0,9 | 0,0 | 0,0 | 10,8 |
-| % | 0,2 | 3,2 | 0,1 | 0,0 | 0,0 | 0,6 | 0,5 | 2,0 | 12,3 | 3,6 | 5,8 | 3,0 | 0,0 | 0,0 | 0,0 | 0,0 | 18,9 | 3,8 | 8,6 | 4,3 | 11,3 | 1,8 | 0,0 |
-| µg/j | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,5 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,1 | 0,3 | 0,2 | 0,4 | 0,1 | 0,0 |
-| % | 6,4 | 11,3 | 0,8 | 0,7 | 0,0 | 2,6 | 2,3 | 3,9 | 2,2 | 6,2 | 3,6 | 2,7 | 0,1 | 0,0 | 0,0 | 0,0 | 2,0 | 0,6 | 1,0 | 1,8 | 1,3 | 0,1 | 14,0 |
-| Vitamine B1 Vitamine B2 Vitamine B3 Vitamine B5 Vitamine B6 Vitamine B9 Vitamine B12 Vitamine C Vitamine D Vitamine E µg/j | 14,6 | 25,6 | 1,7 | 1,5 | 0,1 | 6 | 5,3 | 8,9 | 5,1 | 14,1 | 8,2 | 6,0 | 0,2 | 0,0 | 0,0 | 0,0 | 4,5 | 1,5 | 2,3 | 4,2 | 2,9 | 0,3 | 31,9 |
-| % | 2,7 | 16,9 | 0,6 | 1,0 | 0,0 | 2,2 | 2,0 | 1,8 | 3,2 | 2,8 | 1,6 | 0,9 | 0,0 | 0,0 | 0,0 | 0,0 | 9,3 | 6,2 | 0,3 | 4,6 | 3,2 | 0,1 | 5,6 |
-| mg/j | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 |
-| % | 3,8 | 14,0 | 0,6 | 1,4 | 0,0 | 2,0 | 1,5 | 3,2 | 14,2 | 5,8 | 1,9 | 3,0 | 0,1 | 0,0 | 0,0 | 0,0 | 4,7 | 4,6 | 0,8 | 4,0 | 1,5 | 0,1 | 3,8 |
-| mg/j | 0,2 | 0,7 | 0,0 | 0,1 | 0,0 | 0,1 | 0,1 | 0,2 | 0,7 | 0,3 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,2 | 0,0 | 0,2 | 0,1 | 0,0 | 0,2 |
-| % | 4,2 | 15,1 | 1,1 | 1,3 | 0,0 | 2,0 | 1,9 | 1,7 | 1,3 | 0,8 | 0,7 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 12,5 | 12,7 | 0,5 | 8,1 | 4,7 | 0,2 | 3,3 |
-| mg/j | 0,6 | 2,2 | 0,2 | 0,2 | 0,0 | 0,3 | 0,3 | 0,2 | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,8 | 1,8 | 0,1 | 1,2 | 0,7 | 0,0 | 0,5 |
-| % | 2,4 | 12,0 | 0,3 | 0,2 | 0,0 | 1,7 | 1,4 | 3,3 |  | 9,2 | 5,3 | 2,6 | 0,1 | 0,0 | 0,0 | 0,0 | 5,9 | 2,2 | 1,1 | 4,1 | 1,0 | 0,1 | 3,0 |
-| mg/j | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 20,6 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 |
-| % | 5,0 | 15,7 | 1,2 | 0,7 | 0,0 | 3,6 | 2,5 | 3,6 | 8,7 | 2,6 | 0,8 | 0,6 | 0,0 | 0,0 | 0,0 | 0,0 | 6,8 | 1,6 | 0,2 | 9,0 | 1,4 | 0,0 | 4,5 |
-| mg/j | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 |
-| % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | 0,2 | 8,3 | 8,5 | 4,6 | 8,9 | 3,9 | 11,5 | 0,0 | 2,4 | 0,0 | 0,1 | 0,3 | 15,2 | 19,1 | 1,7 | 0,1 | 0,0 |
-| Rétinol µg/j | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 8,8 | 1,0 | 37,1 | 37,7 | 20,6 | 39,4 | 17,3 | 51,0 | 0,0 | 10,7 | 0,0 | 0,5 | 1,2 | 67,5 | 84,8 | 7,4 | 0,5 | 0,2 |
-| % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,1 | 1,5 | 0,9 | 0,7 | 0,9 | 0,2 | 1,1 | 0,0 | 0,6 | 0,0 | 0,2 | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | 59,3 |
-| Bêta-carotène µg/j | 0,2 | 0,0 | 0,1 | 0,0 | 0,4 | 13,9 | 2,5 | 31,2 | 17,9 | 14,0 | 18,3 | 3,5 | 21,9 | 0,0 | 13,1 | 0,0 | 3,4 | 0,3 | 0,0 | 11,0 | 0,4 | 0,0 | 1 230,0 |
-|  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques | Légumes (hors pommes de terre) |
-<!-- /tableau -->
+<!-- tableau id=p217-t085 pages=217-218 -->
+- **Titre** : Tableau 2. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en vitamines, chez les enfants de 3-17 ans (n=1 444)
 
-###### Tableau 2. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en vitamines, chez les enfants de 3-17 ans (n=1 444)
+|  | Bêta-carotène › µg/j | Bêta-carotène › % | Rétinol › µg/j | Rétinol › % | Vitamine B1 › mg/j | Vitamine B1 › % | Vitamine B2 › mg/j | Vitamine B2 › % | Vitamine B3 › mg/j | Vitamine B3 › % | Vitamine B5 › mg/j | Vitamine B5 › % | Vitamine B6 › mg/j | Vitamine B6 › % | Vitamine B9 › µg/j | Vitamine B9 › % | Vitamine B12 › µg/j | Vitamine B12 › % | Vitamine C › mg/j | Vitamine C › % | Vitamine D › µg/j | Vitamine D › % | Vitamine E › mg/j | Vitamine E › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pain et panification sèche | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 5,0 | 0,0 | 2,4 | 0,6 | 4,2 | 0,2 | 3,8 | 0,0 | 2,7 | 14,6 | 6,4 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,3 | 0,2 | 2,4 |
+| Céréales pour petit-déjeuner | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 15,7 | 0,2 | 12,0 | 2,2 | 15,1 | 0,7 | 14,0 | 0,3 | 16,9 | 25,6 | 11,3 | 0,1 | 3,2 | 4,2 | 5,5 | 0,0 | 0,2 | 0,2 | 2,4 |
+| Pâtes | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 1,2 | 0,0 | 0,3 | 0,2 | 1,1 | 0,0 | 0,6 | 0,0 | 0,6 | 1,7 | 0,8 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,4 |
+| Riz et blé dur ou concassé | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | 0,2 | 0,2 | 1,3 | 0,1 | 1,4 | 0,0 | 1,0 | 1,5 | 0,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres céréales | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Viennoiseries | 13,9 | 0,7 | 8,8 | 2,0 | 0,0 | 3,6 | 0,0 | 1,7 | 0,3 | 2,0 | 0,1 | 2,0 | 0,0 | 2,2 | 6 | 2,6 | 0,0 | 0,6 | 0,0 | 0,0 | 0,1 | 4,1 | 0,1 | 1,2 |
+| Biscuits sucrés, salés et barres | 2,5 | 0,1 | 1,0 | 0,2 | 0,0 | 2,5 | 0,0 | 1,4 | 0,3 | 1,9 | 0,1 | 1,5 | 0,0 | 2,0 | 5,3 | 2,3 | 0,0 | 0,5 | 0,4 | 0,5 | 0,0 | 1,4 | 0,3 | 3,7 |
+| Pâtisseries et gâteaux | 31,2 | 1,5 | 37,1 | 8,3 | 0,0 | 3,6 | 0,1 | 3,3 | 0,2 | 1,7 | 0,2 | 3,2 | 0,0 | 1,8 | 8,9 | 3,9 | 0,1 | 2,0 | 0,6 | 0,7 | 0,1 | 6,3 | 0,6 | 6,8 |
+| Lait | 17,9 | 0,9 | 37,7 | 8,5 | 0,1 | 8,7 | 0,3 | 20,6 | 0,2 | 1,3 | 0,7 | 14,2 | 0,0 | 3,2 | 5,1 | 2,2 | 0,5 | 12,3 | 2,3 | 3,0 | 0,0 | 2,3 | 0,3 | 3,0 |
+| Ultra-frais laitier | 14,0 | 0,7 | 20,6 | 4,6 | 0,0 | 2,6 | 0,1 | 9,2 | 0,1 | 0,8 | 0,3 | 5,8 | 0,0 | 2,8 | 14,1 | 6,2 | 0,1 | 3,6 | 0,4 | 0,5 | 0,1 | 6,9 | 0,1 | 0,8 |
+| Fromages | 18,3 | 0,9 | 39,4 | 8,9 | 0,0 | 0,8 | 0,1 | 5,3 | 0,1 | 0,7 | 0,1 | 1,9 | 0,0 | 1,6 | 8,2 | 3,6 | 0,2 | 5,8 | 0,0 | 0,0 | 0,1 | 7,4 | 0,1 | 1,1 |
+| Œufs et dérivés | 3,5 | 0,2 | 17,3 | 3,9 | 0,0 | 0,6 | 0,0 | 2,6 | 0,0 | 0,1 | 0,1 | 3,0 | 0,0 | 0,9 | 6,0 | 2,7 | 0,1 | 3,0 | 0,0 | 0,0 | 0,2 | 9,4 | 0,1 | 1,4 |
+| Beurre | 21,9 | 1,1 | 51,0 | 11,5 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 4,4 | 0,1 | 1,6 |
+| Huile | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2,1 | 22,9 |
+| Margarine | 13,1 | 0,6 | 10,7 | 2,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 5,6 |
+| Autres graisses | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Viande | 3,4 | 0,2 | 0,5 | 0,1 | 0,1 | 6,8 | 0,1 | 5,9 | 1,8 | 12,5 | 0,2 | 4,7 | 0,1 | 9,3 | 4,5 | 2,0 | 0,7 | 18,9 | 0,1 | 0,2 | 0,0 | 0,6 | 0,1 | 1,3 |
+| Volaille et gibier | 0,3 | 0,0 | 1,2 | 0,3 | 0,0 | 1,6 | 0,0 | 2,2 | 1,8 | 12,7 | 0,2 | 4,6 | 0,1 | 6,2 | 1,5 | 0,6 | 0,1 | 3,8 | 0,5 | 0,7 | 0,0 | 1,7 | 0,1 | 0,8 |
+| Abats | 0,0 | 0,0 | 67,5 | 15,2 | 0,0 | 0,2 | 0,0 | 1,1 | 0,1 | 0,5 | 0,0 | 0,8 | 0,0 | 0,3 | 2,3 | 1,0 | 0,3 | 8,6 | 0,1 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 |
+| Charcuterie | 11,0 | 0,5 | 84,8 | 19,1 | 0,1 | 9,0 | 0,1 | 4,1 | 1,2 | 8,1 | 0,2 | 4,0 | 0,1 | 4,6 | 4,2 | 1,8 | 0,2 | 4,3 | 0,9 | 1,2 | 0,1 | 2,9 | 0,1 | 1,0 |
+| Poissons | 0,4 | 0,0 | 7,4 | 1,7 | 0,0 | 1,4 | 0,0 | 1,0 | 0,7 | 4,7 | 0,1 | 1,5 | 0,0 | 3,2 | 2,9 | 1,3 | 0,4 | 11,3 | 0,0 | 0,0 | 0,6 | 31,2 | 0,4 | 4,2 |
+| Crustacés et mollusques | 0,0 | 0,0 | 0,5 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,1 | 0,3 | 0,1 | 0,1 | 1,8 | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | 0,3 |
+| Légumes (hors pommes de terre) | 1 230,0 | 59,3 | 0,2 | 0,0 | 0,1 | 4,5 | 0,0 | 3,0 | 0,5 | 3,3 | 0,2 | 3,8 | 0,1 | 5,6 | 31,9 | 14,0 | 0,0 | 0,0 | 10,8 | 13,9 | 0,0 | 1,0 | 0,4 | 4,8 |
+| Pommes de terre et apparentés | 12,7 | 0,6 | 2,0 | 0,5 | 0,1 | 4,9 | 0,0 | 1,3 | 0,9 | 5,9 | 0,2 | 5,1 | 0,1 | 7,5 | 9,2 | 4,1 | 0,0 | 0,3 | 6,8 | 8,9 | 0,0 | 0,1 | 0,2 | 1,9 |
+| Légumes secs | 0,7 | 0,0 | 0,5 | 0,1 | 0,0 | 0,7 | 0,0 | 0,2 | 0,0 | 0,3 | 0,0 | 0,5 | 0,0 | 0,6 | 3,9 | 1,7 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Fruits | 93,3 | 4,5 | 0,0 | 0,0 | 0,0 | 2,2 | 0,0 | 1,5 | 0,3 | 1,8 | 0,1 | 2,2 | 0,1 | 5,7 | 14,4 | 6,4 | 0,0 | 0,0 | 13,4 | 17,3 | 0,0 | 0,0 | 0,3 | 3,2 |
+| Fruits secs et graines oléagineuses | 1,5 | 0,1 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,1 | 0,0 | 0,3 | 0,0 | 0,2 | 0,0 | 0,2 | 0,8 | 0,4 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,6 |
+| Glaces et desserts glacés | 1,5 | 0,1 | 5,2 | 1,2 | 0,0 | 0,5 | 0,0 | 1,3 | 0,0 | 0,2 | 0,1 | 1,8 | 0,0 | 0,4 | 0,8 | 0,4 | 0,0 | 0,9 | 0,2 | 0,2 | 0,0 | 0,5 | 0,1 | 1,0 |
+| Chocolat | 1,2 | 0,1 | 1,9 | 0,4 | 0,0 | 0,6 | 0,0 | 2,0 | 0,1 | 0,9 | 0,0 | 1,0 | 0,0 | 0,7 | 1,7 | 0,8 | 0,0 | 0,9 | 0,0 | 0,0 | 0,0 | 0,6 | 0,5 | 5,9 |
+| Sucres et dérivés | 1,9 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,2 | 0,3 | 0,1 | 0,0 | 0,0 | 0,5 | 0,7 | 0,0 | 0,0 | 0,0 | 0,2 |
+| Eaux | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Boissons fraîches sans alcool | 116 | 5,6 | 0,0 | 0,0 | 0,1 | 5,9 | 0,0 | 2,3 | 0,4 | 2,6 | 0,2 | 3,7 | 0,1 | 4,2 | 19,5 | 8,6 | 0,0 | 0,0 | 28,3 | 36,6 | 0,0 | 0,4 | 0,2 | 2,0 |
+| Boissons alcoolisées | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Café | 0,2 | 0,0 | 0,4 | 0,1 | 0,0 | 0,2 | 0,0 | 0,6 | 0,0 | 0,2 | 0,0 | 0,5 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres boissons chaudes | 1,2 | 0,1 | 2,4 | 0,5 | 0,0 | 2,5 | 0,0 | 1,6 | 0,2 | 1,5 | 0,1 | 1,8 | 0,0 | 2,1 | 3,8 | 1,7 | 0,1 | 1,3 | 0,4 | 0,6 | 0,0 | 0,1 | 0,2 | 1,7 |
+| Pizzas, quiches et pâtisseries salées | 17,1 | 0,8 | 11,6 | 2,6 | 0,0 | 2,9 | 0,0 | 2,0 | 0,2 | 1,7 | 0,1 | 1,5 | 0,0 | 1,9 | 5,2 | 2,3 | 0,3 | 8,1 | 0,5 | 0,7 | 0,1 | 6,6 | 0,2 | 2,2 |
+| Sandwichs, casse-croûte | 11,0 | 0,5 | 12,0 | 2,7 | 0,0 | 2,6 | 0,0 | 1,5 | 0,4 | 2,5 | 0,0 | 0,9 | 0,0 | 0,9 | 2,1 | 0,9 | 0,1 | 1,6 | 0,2 | 0,2 | 0,0 | 1,6 | 0,1 | 1,1 |
+| Soupes et bouillons | 248,9 | 12,0 | 1,1 | 0,2 | 0,0 | 0,9 | 0,0 | 0,8 | 0,2 | 1,1 | 0,1 | 1,4 | 0,0 | 2,4 | 3,6 | 1,6 | 0,0 | 0,4 | 1,5 | 1,9 | 0,0 | 0,1 | 0,1 | 1,0 |
+| Plats composés | 137,7 | 6,6 | 11,3 | 2,5 | 0,1 | 4,9 | 0,1 | 3,8 | 1,1 | 7,4 | 0,2 | 4,6 | 0,1 | 5,8 | 8,4 | 3,7 | 0,2 | 5,0 | 2,0 | 2,6 | 0,1 | 5,4 | 0,6 | 6,0 |
+| Entremets, crèmes desserts et laits gélifiés | 4,6 | 0,2 | 9,2 | 2,1 | 0,0 | 0,9 | 0,1 | 3,3 | 0,1 | 0,5 | 0,1 | 2,7 | 0,0 | 1,0 | 6,1 | 2,7 | 0,0 | 0,9 | 0,1 | 0,1 | 0,0 | 2,1 | 0,1 | 0,7 |
+| Compotes et fruits cuits | 9,4 | 0,5 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,2 | 0,0 | 0,2 | 0,0 | 0,3 | 0,0 | 0,8 | 0,5 | 0,2 | 0,0 | 0,0 | 1,9 | 2,4 | 0,0 | 0,0 | 0,0 | 0,3 |
+| Condiments et sauces | 31,1 | 1,5 | 1,1 | 0,2 | 0,0 | 1,0 | 0,0 | 0,7 | 0,1 | 0,5 | 0,0 | 0,4 | 0,0 | 0,6 | 1,5 | 0,7 | 0,0 | 0,2 | 0,7 | 0,9 | 0,0 | 1,2 | 0,6 | 6,0 |
+| ADAP | 3,3 | 0,2 | 0,2 | 0,0 | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,2 | 0,0 | 0,1 |
+| TOTAL | 2 076,0 | 100 | 444,5 | 100 | 1,1 | 100 | 1,6 | 100 | 14,5 | 100 | 4,7 | 100 | 1,5 | 100 | 227,2 | 100 | 3,9 | 100 | 77,3 | 100 | 1,9 | 100 | 9,2 | 100 |
+
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /tableau -->
 
 <!-- p. 218 -->
 
-<!-- tableau id=p218-t085 pages=218 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 1,9 | 0,2 | 3,2 | 0,6 | 1,0 | 5,9 | 0,2 | 0,0 | 2,0 | 0,0 | 0,0 | 1,7 | 2,2 | 1,1 | 1,0 | 6,0 | 0,7 | 0,3 | 6,0 | 0,1 | 100 |
-| mg/j | 0,2 | 0,0 | 0,3 | 0,1 | 0,1 | 0,5 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,2 | 0,2 | 0,1 | 0,1 | 0,6 | 0,1 | 0,0 | 0,6 | 0,0 | 9,2 |
-| % | 0,1 | 0,0 | 0,0 | 0,0 | 0,5 | 0,6 | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | 0,1 | 6,6 | 1,6 | 0,1 | 5,4 | 2,1 | 0,0 | 1,2 | 0,2 | 100 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,9 |
-| % | 8,9 | 0,1 | 17,3 | 0,1 | 0,2 | 0,0 | 0,7 | 0,0 | 36,6 | 0,1 | 0,1 | 0,6 | 0,7 | 0,2 | 1,9 | 2,6 | 0,1 | 2,4 | 0,9 | 0,1 | 100 |
-| mg/j | 6,8 | 0,1 | 13,4 | 0,1 | 0,2 | 0,0 | 0,5 | 0,0 | 28,3 | 0,1 | 0,1 | 0,4 | 0,5 | 0,2 | 1,5 | 2,0 | 0,1 | 1,9 | 0,7 | 0,0 | 77,3 |
-| % | 0,3 | 0,0 | 0,0 | 0,0 | 0,9 | 0,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 1,3 | 8,1 | 1,6 | 0,4 | 5,0 | 0,9 | 0,0 | 0,2 | 0,0 | 100 |
-| µg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 3,9 |
-| % | 4,1 | 1,7 | 6,4 | 0,4 | 0,4 | 0,8 | 0,1 | 0,0 | 8,6 | 0,0 | 0,1 | 1,7 | 2,3 | 0,9 | 1,6 | 3,7 | 2,7 | 0,2 | 0,7 | 0,1 | 100 |
-| Vitamine B1 Vitamine B2 Vitamine B3 Vitamine B5 Vitamine B6 Vitamine B9 Vitamine B12 Vitamine C Vitamine D Vitamine E µg/j | 9,2 | 3,9 | 14,4 | 0,8 | 0,8 | 1,7 | 0,3 | 0,0 | 19,5 | 0,1 | 0,2 | 3,8 | 5,2 | 2,1 | 3,6 | 8,4 | 6,1 | 0,5 | 1,5 | 0,2 | 227,2 |
-| › % | 7,5 | 0,6 | 5,7 | 0,2 | 0,4 | 0,7 | 0,2 | 0,0 | 4,2 | 0,1 | 0,0 | 2,1 | 1,9 | 0,9 | 2,4 | 5,8 | 1,0 | 0,8 | 0,6 | 0,1 | 100 |
-| › mg/j | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,5 |
-| › % | 5,1 | 0,5 | 2,2 | 0,2 | 1,8 | 1,0 | 0,2 | 0,0 | 3,7 | 0,0 | 0,5 | 1,8 | 1,5 | 0,9 | 1,4 | 4,6 | 2,7 | 0,3 | 0,4 | 0,1 | 100 |
-| › mg/j | 0,2 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 4,7 |
-| › % | 5,9 | 0,3 | 1,8 | 0,3 | 0,2 | 0,9 | 0,1 | 0,0 | 2,6 | 0,1 | 0,2 | 1,5 | 1,7 | 2,5 | 1,1 | 7,4 | 0,5 | 0,2 | 0,5 | 0,0 | 100 |
-| › mg/j | 0,9 | 0,0 | 0,3 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | 0,2 | 0,2 | 0,4 | 0,2 | 1,1 | 0,1 | 0,0 | 0,1 | 0,0 | 14,5 |
-| › % | 1,3 | 0,2 | 1,5 | 0,1 | 1,3 | 2,0 | 0,1 | 0,0 | 2,3 | 0,0 | 0,6 | 1,6 | 2,0 | 1,5 | 0,8 | 3,8 | 3,3 | 0,2 | 0,7 | 0,1 | 100 |
-| › mg/j | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 1,6 |
-| › % | 4,9 | 0,7 | 2,2 | 0,3 | 0,5 | 0,6 | 0,0 | 0,0 | 5,9 | 0,0 | 0,2 | 2,5 | 2,9 | 2,6 | 0,9 | 4,9 | 0,9 | 0,2 | 1,0 | 0,2 | 100 |
-| › mg/j | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,1 |
-| › % | 0,5 | 0,1 | 0,0 | 0,0 | 1,2 | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,5 | 2,6 | 2,7 | 0,2 | 2,5 | 2,1 | 0,0 | 0,2 | 0,0 | 100 |
-| Rétinol µg/j | 2,0 | 0,5 | 0,0 | 0,0 | 5,2 | 1,9 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | 2,4 | 11,6 | 12,0 | 1,1 | 11,3 | 9,2 | 0,0 | 1,1 | 0,2 | 444,5 |
-| % | 0,6 | 0,0 | 4,5 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 5,6 | 0,0 | 0,0 | 0,1 | 0,8 | 0,5 | 12,0 | 6,6 | 0,2 | 0,5 | 1,5 | 0,2 | 100 |
-| Bêta-carotène µg/j | 12,7 | 0,7 | 93,3 | 1,5 | 1,5 | 1,2 | 1,9 | 0,0 | 116 | 0,1 | 0,2 | 1,2 | 17,1 | 11,0 | 248,9 | 137,7 | 4,6 | 9,4 | 31,1 | 3,3 | 2 076,0 |
-|  | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
-<!-- /tableau -->
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
 <!-- p. 219 -->
 
-<!-- tableau id=p219-t062 pages=219 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 5,5 | 1,6 | 3,0 | 1,0 | 0,1 | 1,7 | 1,6 | 2,6 | 10,6 | 3,9 | 8,2 | 1,3 | 0,1 | 0,0 | 0,0 | 0,0 | 20,1 | 4,0 | 0,5 | 5,5 | 1,2 | 0,5 | 2,7 |
-| Zinc mg/j | 0,5 | 0,1 | 0,3 | 0,1 | 0,0 | 0,1 | 0,1 | 0,2 | 0,9 | 0,3 | 0,7 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 1,7 | 0,3 | 0,0 | 0,5 | 0,1 | 0,0 | 0,2 |
-| › % | 17,4 | 2,9 | 0,1 | 0,1 | 0,1 | 3,9 | 2,6 | 4,4 | 4,0 | 1,7 | 5,2 | 0,8 | 0,6 | 0,0 | 0,1 | 0,0 | 1,8 | 1,0 | 0,1 | 10,9 | 2,9 | 0,4 | 3,2 |
-| Sodium mg/j | 373,3 | 62,0 | 1,1 | 2,5 | 1,3 | 83,8 | 56,1 | 93,5 | 86,6 | 35,9 | 111,1 | 17,8 | 13,9 | 0,0 | 2,9 | 0,2 | 37,7 | 20,9 | 1,2 | 234,6 | 63,3 | 8,0 | 68,5 |
-| % | 5,5 | 3,0 | 1,8 | 0,6 | 0,0 | 3,9 | 1,1 | 5,5 | 4,4 | 3,2 | 3,2 | 3,5 | 0,3 | 0,7 | 0,1 | 0,0 | 9,0 | 11,0 | 0,4 | 6,1 | 9,7 | 0,5 | 1,4 |
-| Sélénium µg/j | 2,1 | 1,1 | 0,7 | 0,2 | 0,0 | 1,5 | 0,4 | 2,1 | 1,7 | 1,2 | 1,2 | 1,3 | 0,1 | 0,3 | 0,0 | 0,0 | 3,4 | 4,2 | 0,2 | 2,3 | 3,7 | 0,2 | 0,5 |
-| › % | 3,2 | 1,5 | 0,9 | 0,5 | 0,0 | 1,2 | 1,8 | 3,0 | 12,8 | 5,2 | 0,9 | 0,6 | 0,1 | 0,0 | 0,0 | 0,0 | 6,2 | 2,9 | 0,1 | 3,7 | 2,2 | 0,1 | 7,7 |
-| Potassium mg/j | 72,7 | 34,7 | 20,7 | 11,0 | 0,6 | 26,3 | 40,9 | 69,0 | 290,7 | 118,8 | 21,5 | 13,4 | 1,3 | 0,0 | 0,5 | 0,3 | 139,7 | 66,7 | 2,4 | 83,1 | 48,9 | 3,1 | 173,3 |
-| % | 5,2 | 1,8 | 2,0 | 1,2 | 0,1 | 1,8 | 2,1 | 4,4 | 14,3 | 6,7 | 7,4 | 1,7 | 0,2 | 0,0 | 0,1 | 0,0 | 8,6 | 4,8 | 0,2 | 4,8 | 3,2 | 0,3 | 2,4 |
-| Phosphore mg/j | 55,0 | 19,2 | 21,6 | 12,3 | 0,6 | 19,3 | 22,3 | 46,8 | 152,1 | 71,1 | 78,8 | 18,4 | 1,9 | 0,0 | 1,2 | 0,1 | 91,1 | 51,1 | 2,6 | 51,3 | 33,9 | 3,2 | 26,0 |
-| % | 16,7 | 6,2 | 5,7 | 3,7 | 0,2 | 4,1 | 4,8 | 5,3 | 0,1 | 1,0 | 0,4 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,2 | 0,1 | 0,6 | 0,5 | 0,1 | 7,1 |
-| mg/j | 0,3 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 |
-| Magnésium Manganèse % | 6,1 | 2,9 | 4,0 | 1,1 | 0,1 | 1,9 | 3,0 | 3,8 | 9,7 | 4,0 | 2,2 | 0,6 | 0,1 | 0,1 | 0,0 | 0,0 | 5,1 | 2,7 | 0,1 | 2,2 | 2,3 | 0,3 | 6,2 |
-| mg/j | 12,9 | 6,1 | 8,5 | 2,2 | 0,3 | 4,1 | 6,3 | 8,0 | 20,3 | 8,5 | 4,6 | 1,2 | 0,3 | 0,2 | 0,1 | 0,1 | 10,7 | 5,8 | 0,2 | 4,7 | 4,9 | 0,7 | 13,0 |
-| % | 3,6 | 1,3 | 0,4 | 0,9 | 0,0 | 1,4 | 1,8 | 3,4 | 18,0 | 11,4 | 4,4 | 4,5 | 0,1 | 0,1 | 0,0 | 0,0 | 2,1 | 1,0 | 0,1 | 3,0 | 8,3 | 1,5 | 1,0 |
-| Iode µg/j | 3,8 | 1,3 | 0,5 | 1,0 | 0,0 | 1,5 | 1,9 | 3,6 | 19,0 | 12,0 | 4,6 | 4,8 | 0,1 | 0,1 | 0,0 | 0,0 | 2,2 | 1,0 | 0,1 | 3,2 | 8,7 | 1,5 | 1,1 |
-| % | 5,1 | 11,2 | 2,1 | 0,6 | 0,1 | 2,5 | 4,2 | 4,5 | 2,7 | 1,3 | 0,6 | 1,8 | 0,1 | 0,1 | 0,0 | 0,0 | 8,8 | 2,7 | 0,7 | 4,3 | 1,4 | 0,5 | 6,6 |
-| Fer mg/j | 0,5 | 1,1 | 0,2 | 0,1 | 0,0 | 0,3 | 0,4 | 0,5 | 0,3 | 0,1 | 0,1 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,9 | 0,3 | 0,1 | 0,4 | 0,1 | 0,1 | 0,7 |
-| % Cuivre mg/j | 8,7 | 4,1 | 6,6 | 2,3 | 0,0 | 2,8 | 4,0 | 4,3 | 0,8 | 1,4 | 2,7 | 0,6 | 0,0 | 0,0 | 0,0 | 0,0 | 3,1 | 1,6 | 2,9 | 2,8 | 0,9 | 0,7 | 6,2 |
-| + | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 |
-| % | 3,1 | 4,4 | 0,4 | 0,4 | 0,0 | 1,0 | 2,1 | 2,6 | 25,3 | 11,2 | 12,4 | 1,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,7 | 0,3 | 0,0 | 0,5 | 0,6 | 0,2 | 3,4 |
-| Calcium mg/j | 25,0 | 35,6 | 3,2 | 2,8 | 0,0 | 7,9 | 16,9 | 21,2 | 203,9 | 90,5 | 100,4 | 8,1 | 1,3 | 0,1 | 0,4 | 0,0 | 5,5 | 2,6 | 0,1 | 4,0 | 4,9 | 1,2 | 27,1 |
-|  | Pain et panification sèche | Céréales pour petit-déjeuner | Pâtes | Riz et blé dur ou concassé | Autres céréales | Viennoiseries | Biscuits sucrés, salés et barres | Pâtisseries et gâteaux | Lait | Ultra-frais laitier | Fromages | Œufs et dérivés | Beurre | Huile | Margarine | Autres graisses | Viande | Volaille et gibier | Abats | Charcuterie | Poissons | Crustacés et mollusques | Légumes (hors pommes de terre) |
-<!-- /tableau -->
+<!-- tableau id=p219-t062 pages=219-220 -->
+- **Titre** : Tableau 3. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en minéraux, chez les enfants de 3-17 ans (n=1 444)
 
-###### Tableau 3. Contributions moyennes des groupes d’aliments (en quantité et en %) aux apports en minéraux, chez les enfants de 3-17 ans (n=1 444)
+|  | Calcium › mg/j | Calcium › % | Cuivre › mg/j | Cuivre › % | Fer › mg/j | Fer › % | Iode › µg/j | Iode › % | Magnésium › mg/j | Magnésium › % | Manganèse › mg/j | Manganèse › % | Phosphore › mg/j | Phosphore › % | Potassium › mg/j | Potassium › % | Sélénium › µg/j | Sélénium › % | Sodium › mg/j | Sodium › % | Zinc › mg/j | Zinc › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pain et panification sèche | 25,0 | 3,1 | 0,1 | 8,7 | 0,5 | 5,1 | 3,8 | 3,6 | 12,9 | 6,1 | 0,3 | 16,7 | 55,0 | 5,2 | 72,7 | 3,2 | 2,1 | 5,5 | 373,3 | 17,4 | 0,5 | 5,5 |
+| Céréales pour petit-déjeuner | 35,6 | 4,4 | 0,0 | 4,1 | 1,1 | 11,2 | 1,3 | 1,3 | 6,1 | 2,9 | 0,1 | 6,2 | 19,2 | 1,8 | 34,7 | 1,5 | 1,1 | 3,0 | 62,0 | 2,9 | 0,1 | 1,6 |
+| Pâtes | 3,2 | 0,4 | 0,1 | 6,6 | 0,2 | 2,1 | 0,5 | 0,4 | 8,5 | 4,0 | 0,1 | 5,7 | 21,6 | 2,0 | 20,7 | 0,9 | 0,7 | 1,8 | 1,1 | 0,1 | 0,3 | 3,0 |
+| Riz et blé dur ou concassé | 2,8 | 0,4 | 0,0 | 2,3 | 0,1 | 0,6 | 1,0 | 0,9 | 2,2 | 1,1 | 0,1 | 3,7 | 12,3 | 1,2 | 11,0 | 0,5 | 0,2 | 0,6 | 2,5 | 0,1 | 0,1 | 1,0 |
+| Autres céréales | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,1 | 0,0 | 0,2 | 0,6 | 0,1 | 0,6 | 0,0 | 0,0 | 0,0 | 1,3 | 0,1 | 0,0 | 0,1 |
+| Viennoiseries | 7,9 | 1,0 | 0,0 | 2,8 | 0,3 | 2,5 | 1,5 | 1,4 | 4,1 | 1,9 | 0,1 | 4,1 | 19,3 | 1,8 | 26,3 | 1,2 | 1,5 | 3,9 | 83,8 | 3,9 | 0,1 | 1,7 |
+| Biscuits sucrés, salés et barres | 16,9 | 2,1 | 0,0 | 4,0 | 0,4 | 4,2 | 1,9 | 1,8 | 6,3 | 3,0 | 0,1 | 4,8 | 22,3 | 2,1 | 40,9 | 1,8 | 0,4 | 1,1 | 56,1 | 2,6 | 0,1 | 1,6 |
+| Pâtisseries et gâteaux | 21,2 | 2,6 | 0,0 | 4,3 | 0,5 | 4,5 | 3,6 | 3,4 | 8,0 | 3,8 | 0,1 | 5,3 | 46,8 | 4,4 | 69,0 | 3,0 | 2,1 | 5,5 | 93,5 | 4,4 | 0,2 | 2,6 |
+| Lait | 203,9 | 25,3 | 0,0 | 0,8 | 0,3 | 2,7 | 19,0 | 18,0 | 20,3 | 9,7 | 0,0 | 0,1 | 152,1 | 14,3 | 290,7 | 12,8 | 1,7 | 4,4 | 86,6 | 4,0 | 0,9 | 10,6 |
+| Ultra-frais laitier | 90,5 | 11,2 | 0,0 | 1,4 | 0,1 | 1,3 | 12,0 | 11,4 | 8,5 | 4,0 | 0,0 | 1,0 | 71,1 | 6,7 | 118,8 | 5,2 | 1,2 | 3,2 | 35,9 | 1,7 | 0,3 | 3,9 |
+| Fromages | 100,4 | 12,4 | 0,0 | 2,7 | 0,1 | 0,6 | 4,6 | 4,4 | 4,6 | 2,2 | 0,0 | 0,4 | 78,8 | 7,4 | 21,5 | 0,9 | 1,2 | 3,2 | 111,1 | 5,2 | 0,7 | 8,2 |
+| Œufs et dérivés | 8,1 | 1,0 | 0,0 | 0,6 | 0,2 | 1,8 | 4,8 | 4,5 | 1,2 | 0,6 | 0,0 | 0,2 | 18,4 | 1,7 | 13,4 | 0,6 | 1,3 | 3,5 | 17,8 | 0,8 | 0,1 | 1,3 |
+| Beurre | 1,3 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,3 | 0,1 | 0,0 | 0,0 | 1,9 | 0,2 | 1,3 | 0,1 | 0,1 | 0,3 | 13,9 | 0,6 | 0,0 | 0,1 |
+| Huile | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,2 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,7 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Margarine | 0,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 1,2 | 0,1 | 0,5 | 0,0 | 0,0 | 0,1 | 2,9 | 0,1 | 0,0 | 0,0 |
+| Autres graisses | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 |
+| Viande | 5,5 | 0,7 | 0,0 | 3,1 | 0,9 | 8,8 | 2,2 | 2,1 | 10,7 | 5,1 | 0,0 | 0,7 | 91,1 | 8,6 | 139,7 | 6,2 | 3,4 | 9,0 | 37,7 | 1,8 | 1,7 | 20,1 |
+| Volaille et gibier | 2,6 | 0,3 | 0,0 | 1,6 | 0,3 | 2,7 | 1,0 | 1,0 | 5,8 | 2,7 | 0,0 | 0,2 | 51,1 | 4,8 | 66,7 | 2,9 | 4,2 | 11,0 | 20,9 | 1,0 | 0,3 | 4,0 |
+| Abats | 0,1 | 0,0 | 0,0 | 2,9 | 0,1 | 0,7 | 0,1 | 0,1 | 0,2 | 0,1 | 0,0 | 0,1 | 2,6 | 0,2 | 2,4 | 0,1 | 0,2 | 0,4 | 1,2 | 0,1 | 0,0 | 0,5 |
+| Charcuterie | 4,0 | 0,5 | 0,0 | 2,8 | 0,4 | 4,3 | 3,2 | 3,0 | 4,7 | 2,2 | 0,0 | 0,6 | 51,3 | 4,8 | 83,1 | 3,7 | 2,3 | 6,1 | 234,6 | 10,9 | 0,5 | 5,5 |
+| Poissons | 4,9 | 0,6 | 0,0 | 0,9 | 0,1 | 1,4 | 8,7 | 8,3 | 4,9 | 2,3 | 0,0 | 0,5 | 33,9 | 3,2 | 48,9 | 2,2 | 3,7 | 9,7 | 63,3 | 2,9 | 0,1 | 1,2 |
+| Crustacés et mollusques | 1,2 | 0,2 | 0,0 | 0,7 | 0,1 | 0,5 | 1,5 | 1,5 | 0,7 | 0,3 | 0,0 | 0,1 | 3,2 | 0,3 | 3,1 | 0,1 | 0,2 | 0,5 | 8,0 | 0,4 | 0,0 | 0,5 |
+| Légumes (hors pommes de terre) | 27,1 | 3,4 | 0,1 | 6,2 | 0,7 | 6,6 | 1,1 | 1,0 | 13,0 | 6,2 | 0,1 | 7,1 | 26,0 | 2,4 | 173,3 | 7,7 | 0,5 | 1,4 | 68,5 | 3,2 | 0,2 | 2,7 |
+| Pommes de terre et apparentés | 9,3 | 1,2 | 0,1 | 6,9 | 0,3 | 3,3 | 3,8 | 3,6 | 10,5 | 5,0 | 0,1 | 4,3 | 36,3 | 3,4 | 218,6 | 9,7 | 0,3 | 0,9 | 29,9 | 1,4 | 0,2 | 2,3 |
+| Légumes secs | 2,7 | 0,3 | 0,0 | 1,5 | 0,2 | 1,9 | 0,3 | 0,2 | 2,1 | 1,0 | 0,0 | 1,7 | 8,5 | 0,8 | 22,8 | 1,0 | 0,2 | 0,5 | 14,7 | 0,7 | 0,1 | 0,8 |
+| Fruits | 6,5 | 0,8 | 0,0 | 4,4 | 0,2 | 1,8 | 0,7 | 0,6 | 8,4 | 4,0 | 0,2 | 8,2 | 11,2 | 1,1 | 139,8 | 6,2 | 0,2 | 0,5 | 1,3 | 0,1 | 0,1 | 1,1 |
+| Fruits secs et graines oléagineuses | 0,6 | 0,1 | 0,0 | 0,7 | 0,0 | 0,3 | 0,0 | 0,0 | 1,1 | 0,5 | 0,0 | 0,6 | 2,5 | 0,2 | 7,4 | 0,3 | 0,1 | 0,1 | 1,2 | 0,1 | 0,0 | 0,2 |
+| Glaces et desserts glacés | 10,4 | 1,3 | 0,0 | 1,0 | 0,3 | 3,3 | 1,8 | 1,7 | 2,4 | 1,1 | 0,0 | 0,5 | 10,0 | 0,9 | 18,7 | 0,8 | 0,1 | 0,3 | 5,6 | 0,3 | 0,0 | 0,6 |
+| Chocolat | 14,9 | 1,8 | 0,1 | 5,4 | 0,4 | 3,9 | 1,6 | 1,5 | 6,7 | 3,2 | 0,1 | 6,1 | 19,9 | 1,9 | 42,7 | 1,9 | 0,3 | 0,9 | 9,9 | 0,5 | 0,1 | 1,4 |
+| Sucres et dérivés | 1,6 | 0,2 | 0,0 | 0,8 | 0,1 | 0,6 | 0,2 | 0,2 | 0,8 | 0,4 | 0,0 | 0,4 | 1,7 | 0,2 | 6,9 | 0,3 | 0,1 | 0,2 | 2,2 | 0,1 | 0,0 | 0,1 |
+| Eaux | 47,1 | 5,8 | 0,0 | 2,5 | 0,0 | 0,1 | 3,1 | 2,9 | 8,1 | 3,8 | 0,0 | 0,5 | 0,0 | 0,0 | 2,4 | 0,1 | 2,1 | 5,6 | 13,2 | 0,6 | 0,0 | 0,1 |
+| Boissons fraîches sans alcool | 14,9 | 1,9 | 0,0 | 3,6 | 0,2 | 1,7 | 1,5 | 1,4 | 11,1 | 5,3 | 0,1 | 3,9 | 21,1 | 2,0 | 153,4 | 6,8 | 0,8 | 2,2 | 8,9 | 0,4 | 0,1 | 0,7 |
+| Boissons alcoolisées | 0,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | 0,1 | 0,4 | 0,0 | 1,8 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 |
+| Café | 2,9 | 0,4 | 0,0 | 0,1 | 0,0 | 0,2 | 0,3 | 0,3 | 0,9 | 0,4 | 0,0 | 0,1 | 1,9 | 0,2 | 8,0 | 0,4 | 0,0 | 0,1 | 1,2 | 0,1 | 0,0 | 0,1 |
+| Autres boissons chaudes | 16,8 | 2,1 | 0,0 | 2,0 | 0,5 | 5,0 | 1,5 | 1,4 | 7,0 | 3,3 | 0,0 | 2,2 | 18,3 | 1,7 | 53,3 | 2,4 | 0,1 | 0,2 | 9,7 | 0,5 | 0,1 | 1,3 |
+| Pizzas, quiches et pâtisseries salées | 28,4 | 3,5 | 0,0 | 1,1 | 0,2 | 1,7 | 2,7 | 2,5 | 3,9 | 1,9 | 0,0 | 1,8 | 31,8 | 3,0 | 38,3 | 1,7 | 1,0 | 2,6 | 110,2 | 5,1 | 0,2 | 2,5 |
+| Sandwichs, casse-croûte | 13,7 | 1,7 | 0,0 | 1,2 | 0,2 | 2,2 | 1,4 | 1,3 | 3,2 | 1,5 | 0,0 | 1,9 | 19,8 | 1,9 | 28,0 | 1,2 | 0,7 | 1,9 | 72,3 | 3,4 | 0,2 | 2,9 |
+| Soupes et bouillons | 7,9 | 1,0 | 0,0 | 2,0 | 0,2 | 1,6 | 3,5 | 3,3 | 3,5 | 1,7 | 0,0 | 1,6 | 7,3 | 0,7 | 60,2 | 2,7 | 0,8 | 2,0 | 83,2 | 3,9 | 0,1 | 0,7 |
+| Plats composés | 25,8 | 3,2 | 0,0 | 4,9 | 0,6 | 5,8 | 3,9 | 3,7 | 9,9 | 4,7 | 0,1 | 4,7 | 58,7 | 5,5 | 113,2 | 5,0 | 1,9 | 4,9 | 225,7 | 10,5 | 0,6 | 6,9 |
+| Entremets, crèmes desserts et laits gélifiés | 34,4 | 4,3 | 0,0 | 2,9 | 0,3 | 2,7 | 6,2 | 5,9 | 4,1 | 1,9 | 0,0 | 1,3 | 27,9 | 2,6 | 56,5 | 2,5 | 0,5 | 1,3 | 17,1 | 0,8 | 0,2 | 2,0 |
+| Compotes et fruits cuits | 1,2 | 0,1 | 0,0 | 0,6 | 0,1 | 0,6 | 0,0 | 0,0 | 1,0 | 0,5 | 0,0 | 1,4 | 1,9 | 0,2 | 23,9 | 1,1 | 0,1 | 0,1 | 0,4 | 0,0 | 0,0 | 0,1 |
+| Condiments et sauces | 4,3 | 0,5 | 0,0 | 1,3 | 0,1 | 1,3 | 1,1 | 1,1 | 2,3 | 1,1 | 0,0 | 1,1 | 3,8 | 0,4 | 28,2 | 1,2 | 0,2 | 0,6 | 163,2 | 7,6 | 0,0 | 0,4 |
+| ADAP | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,2 | 0,0 | 0,8 | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 |
+| TOTAL | 806,6 | 100 | 1,0 | 100 | 10,2 | 100 | 105,6 | 100 | 210,7 | 100 | 2,0 | 100 | 1 063,1 | 100 | 2 264,4 | 100 | 38,4 | 100 | 2 146,4 | 100 | 8,3 | 100 |
+
+- **Note** : Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
+- **Source** : Afssa, Étude INCA 2, 2006-07.
+<!-- /tableau -->
 
 <!-- p. 220 -->
 
-<!-- tableau id=p220-t062 pages=220 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 2,3 | 0,8 | 1,1 | 0,2 | 0,6 | 1,4 | 0,1 | 0,1 | 0,7 | 0,0 | 0,1 | 1,3 | 2,5 | 2,9 | 0,7 | 6,9 | 2,0 | 0,1 | 0,4 | 0,0 | 100 |
-| Zinc mg/j | 0,2 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,1 | 0,6 | 0,2 | 0,0 | 0,0 | 0,0 | 8,3 |
-| › % | 1,4 | 0,7 | 0,1 | 0,1 | 0,3 | 0,5 | 0,1 | 0,6 | 0,4 | 0,0 | 0,1 | 0,5 | 5,1 | 3,4 | 3,9 | 10,5 | 0,8 | 0,0 | 7,6 | 0,0 | 100 |
-| Sodium mg/j | 29,9 | 14,7 | 1,3 | 1,2 | 5,6 | 9,9 | 2,2 | 13,2 | 8,9 | 0,1 | 1,2 | 9,7 | 110,2 | 72,3 | 83,2 | 225,7 | 17,1 | 0,4 | 163,2 | 0,4 | 100 2 146,4 |
-| % | 0,9 | 0,5 | 0,5 | 0,1 | 0,3 | 0,9 | 0,2 | 5,6 | 2,2 | 0,0 | 0,1 | 0,2 | 2,6 | 1,9 | 2,0 | 4,9 | 1,3 | 0,1 | 0,6 | 0,0 |  |
-| Sélénium µg/j | 0,3 | 0,2 | 0,2 | 0,1 | 0,1 | 0,3 | 0,1 | 2,1 | 0,8 | 0,0 | 0,0 | 0,1 | 1,0 | 0,7 | 0,8 | 1,9 | 0,5 | 0,1 | 0,2 | 0,0 | 38,4 |
-| › % | 9,7 | 1,0 | 6,2 | 0,3 | 0,8 | 1,9 | 0,3 | 0,1 | 6,8 | 0,1 | 0,4 | 2,4 | 1,7 | 1,2 | 2,7 | 5,0 | 2,5 | 1,1 | 1,2 | 0,0 | 100 |
-| Potassium mg/j | 218,6 | 22,8 | 139,8 | 7,4 | 18,7 | 42,7 | 6,9 | 2,4 | 153,4 | 1,8 | 8,0 | 53,3 | 38,3 | 28,0 | 60,2 | 113,2 | 56,5 | 23,9 | 28,2 | 0,8 | 100 2 264,4 |
-| % | 3,4 | 0,8 | 1,1 | 0,2 | 0,9 | 1,9 | 0,2 | 0,0 | 2,0 | 0,0 | 0,2 | 1,7 | 3,0 | 1,9 | 0,7 | 5,5 | 2,6 | 0,2 | 0,4 | 0,0 |  |
-| Phosphore mg/j | 36,3 | 8,5 | 11,2 | 2,5 | 10,0 | 19,9 | 1,7 | 0,0 | 21,1 | 0,4 | 1,9 | 18,3 | 31,8 | 19,8 | 7,3 | 58,7 | 27,9 | 1,9 | 3,8 | 0,2 | 100 1 063,1 |
-| % | 4,3 | 1,7 | 8,2 | 0,6 | 0,5 | 6,1 | 0,4 | 0,5 | 3,9 | 0,1 | 0,1 | 2,2 | 1,8 | 1,9 | 1,6 | 4,7 | 1,3 | 1,4 | 1,1 | 0,0 |  |
-| mg/j | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 |
-| Magnésium Manganèse % | 5,0 | 1,0 | 4,0 | 0,5 | 1,1 | 3,2 | 0,4 | 3,8 | 5,3 | 0,1 | 0,4 | 3,3 | 1,9 | 1,5 | 1,7 | 4,7 | 1,9 | 0,5 | 1,1 | 0,0 | 100 |
-| mg/j | 10,5 | 2,1 | 8,4 | 1,1 | 2,4 | 6,7 | 0,8 | 8,1 | 11,1 | 0,2 | 0,9 | 7,0 | 3,9 | 3,2 | 3,5 | 9,9 | 4,1 | 1,0 | 2,3 | 0,1 | 210,7 |
-| › % | 3,6 | 0,2 | 0,6 | 0,0 | 1,7 | 1,5 | 0,2 | 2,9 | 1,4 | 0,0 | 0,3 | 1,4 | 2,5 | 1,3 | 3,3 | 3,7 | 5,9 | 0,0 | 1,1 | 0,1 | 100 |
-| Iode µg/j | 3,8 | 0,3 | 0,7 | 0,0 | 1,8 | 1,6 | 0,2 | 3,1 | 1,5 | 0,0 | 0,3 | 1,5 | 2,7 | 1,4 | 3,5 | 3,9 | 6,2 | 0,0 | 1,1 | 0,1 | 105,6 |
-| % | 3,3 | 1,9 | 1,8 | 0,3 | 3,3 | 3,9 | 0,6 | 0,1 | 1,7 | 0,1 | 0,2 | 5,0 | 1,7 | 2,2 | 1,6 | 5,8 | 2,7 | 0,6 | 1,3 | 0,0 | 100 |
-| Fer mg/j | 0,3 | 0,2 | 0,2 | 0,0 | 0,3 | 0,4 | 0,1 | 0,0 | 0,2 | 0,0 | 0,0 | 0,5 | 0,2 | 0,2 | 0,2 | 0,6 | 0,3 | 0,1 | 0,1 | 0,0 | 10,2 |
-| % Cuivre mg/j | 6,9 | 1,5 | 4,4 | 0,7 | 1,0 | 5,4 | 0,8 | 2,5 | 3,6 | 0,1 | 0,1 | 2,0 | 1,1 | 1,2 | 2,0 | 4,9 | 2,9 | 0,6 | 1,3 | 0,0 | 100 |
-| + | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,0 |
-| % | 1,2 | 0,3 | 0,8 | 0,1 | 1,3 | 1,8 | 0,2 | 5,8 | 1,9 | 0,0 | 0,4 | 2,1 | 3,5 | 1,7 | 1,0 | 3,2 | 4,3 | 0,1 | 0,5 | 0,0 | 100 |
-| Calcium mg/j | 9,3 | 2,7 | 6,5 | 0,6 | 10,4 | 14,9 | 1,6 | 47,1 | 14,9 | 0,2 | 2,9 | 16,8 | 28,4 | 13,7 | 7,9 | 25,8 | 34,4 | 1,2 | 4,3 | 0,2 | 806,6 |
-|  | Pommes de terre et apparentés | Légumes secs | Fruits | Fruits secs et graines oléagineuses | Glaces et desserts glacés | Chocolat | Sucres et dérivés | Eaux | Boissons fraîches sans alcool | Boissons alcoolisées | Café | Autres boissons chaudes | Pizzas, quiches et pâtisseries salées | Sandwichs, casse-croûte | Soupes et bouillons | Plats composés | Entremets, crèmes desserts et laits gélifiés | Compotes et fruits cuits | Condiments et sauces | ADAP | TOTAL |
-<!-- /tableau -->
-
-Gras : premier groupe d’aliments vecteur des apports pour le nutriment - Groupe d’aliments contribuant à au moins 5 % des apports.
-
-Source : Afssa, Étude INCA 2, 2006-07.
-
 <!-- p. 221 -->
-
-<!-- tableau id=p221-t082 pages=221 -->
-| Global |  | (6,4–12,4) 9,4 | (25,1–36,5) 30,8 | (53,6–66,0) 59,8 |  | (4,3–10,4) 7,4 | (20,8–30,9) 25,9 | (61,5–72,1) 66,8 |  | (4,8–8,7) 6,8 | (14,9–20,3) 17,6 | (72,5–78,8) 75,6 |  | (4,4–11,3) 7,8 | (16,4–29,0) 22,7 | (62,5–76,4) 69,4 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Supérieur | P=ns | (1,7–7,5) 4,6 | (18,0–35,4) 26,7 | (58,5–78,9) 68,7 | P<0,05 | (0,7–5,0) 2,8 | (6,5–28,9) 17,7 | (68,5–90,5) 79,5 | P<0,0001 | (0,5–4,0) 2,3 | (16,6–26,3) 21,5 | (71,2–81,3) 76,3 | P=ns | (0,5–2,3) 1,4 | (9,3–35,2) 22,2 | (63,5–89,2) 76,3 |
-| › Lycée |  | (4,2–20,0) 12,1 | (18,4–42,2) 30,3 | (44,7–70,4) 57,5 |  | (1,5–11,0) 6,2 | (24,2–42,6) 33,4 | (49,5–71,3) 60,4 |  | (6,6–12,9) 9,8 | (6,9–22,2) 14,5 | (67,9 - 83,5) 75,7 |  | (2,1–17,8) 9,9 | (4,0–32,6) 18,3 | (56,6–87,0) 71,8 |
-| ›› Collège |  | (5,9–14,4) 10,2 | (28,3–46,2) 37,3 | (43,3–61,8) 52,5 |  | (4,2–15,6) 9,9 | (20,1–35,1) 27,6 | (54,2–70,7) 62,4 |  | (6,4–16,6) 11,5 | (12,2–21,0) 16,6 | (65,6–78,3) 71,9 |  | (5,0–18,8) 11,9 | (15,8–33,3) 24,6 | (54,6–72,4) 63,5 |
-| ››› Primaire |  | (0,0–26,9) 12,7 | (3,2–28,5) 15,8 | (53,8–89,2) 71,5 |  | (0,0–13,7) 6,7 | (1,5–26,0) 13,8 | (65,7–93,2) 79,5 |  | (0,4–5,9) 3,2 | (0,0–11,8) 5,1 | (84,4–99,0) 91,7 |  | (0,0–15,3) 5,2 | (3,5–41,7) 22,6 | (51,3–93,1) 72,2 |
-| ›››› 55-79 ans | P=ns | (2,8–17,6) 10,2 | (13,8–35,7) 24,7 | (52,6–77,6) 65,1 | P=ns | (0,0–19,1) 8,2 | (10,7–31,6) 21,1 | (57,7–83,6) 70,6 | P=ns | (3,5–13,4) 8,4 | (12,3–23,2) 17,8 | (66,8–80,8) 73,8 | P=ns | (3,1–16,8) 10,0 | (13,7–37,8) 25,8 | (51,2–77,4) 64,3 |
-| ››››› 35-54 ans |  | (4,2–10,2) 7,2 | (21,6–38,1) 29,8 | (54,4–71,5) 63,0 |  | (3,2–9,2) 6,2 | (15,0–29,1) 22,1 | (64,5–78,8) 71,7 |  | (3,5–8,0) 5,8 | (13,0–20,2) 16,6 | (73,0–82,1) 77,6 |  | (1,4–14,7) 8,0 | (10,1–26,2) 18,2 | (63,5–84,1) 73,8 |
-| ›››››› 18-34 ans |  | (5,8–16,9) 11,4 | (26,6–45,5) 36,0 | (42,3–62,9) 52,6 |  | (3,5–12,8) 8,1 | (22,1–40,6) 31,3 | (51,7–69,3) 60,5 |  | (3,1–10,5) 6,8 | (12,5–25,0) 18,8 | (67,7–81,2) 74,4 |  | (0,9–10,6) 5,8 | (12,3–36,9) 24,6 | (56,7–82,6) 69,6 |
-| ››››››› Femmes | P<0,05 | (4,6–11,4) 8,0 | (19,0–32,1) 25,6 | (58,9–73,9) 66,4 | P=ns | (2,2–7,7) 4,9 | (20,2–32,6) 26,4 | (62,3–75,0) 68,6 | P=ns | (4,3–10,0) 7,1 | (9,9–18,3) 14,1 | (74,0–83,6) 78,8 | P=ns | (0,0–10,8) 5,3 | (12,8–33,8) 23,3 | (60,7–81,9) 71,3 |
-| ›››››››› Hommes |  | (6,3–14,8) 10,6 | (27,2–43,4) 35,3 | (45,6–62,8) 54,2 |  | (4,8–14,1) 9,4 | (16,9–33,9) 25,4 | (56,4–74,0) 65,2 |  | (3,8–9,2) 6,5 | (16,1–24,4) 20,2 | (68,5–78,5) 73,3 |  | (4,5–13,8) 9,2 | (14,7–30,1) 22,4 | (59,9–77,0) 68,4 |
-| ››››››››› | Lardons crus (N= 382) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Saucisses crues (N= 453) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Viande de bœuf crue (N= 629) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Viande de cheval crue (N= 246) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois |
-<!-- /tableau -->
-
-###### Tableau 1. Fréquence de consommation (% et IC à 95 %) de denrées en l’absence de cuisson chez les adultes de 18 à 79 ans en fonction du sexe, de la classe d’âge et du niveau
 
 ## Annexe 9 : Consommation de denrées crues et degré de cuisson des viandes
 
-###### d’études de la personne interrogée (seuls consommateurs)
+<!-- tableau id=p221-t082 pages=221-222 -->
+- **Titre** : Tableau 1. Fréquence de consommation (% et IC à 95 %) de denrées en l’absence de cuisson chez les adultes de 18 à 79 ans en fonction du sexe, de la classe d’âge et du niveau d’études de la personne interrogée (seuls consommateurs)
 
-<!-- p. 222 -->
-
-<!-- tableau id=p222-t082 pages=222 -->
-| Global |  | (7,9–25,5) 16,7 | (23,9–44,6) 34,2 | (36,3–61,8) 49,0 |  | (8,4–29,1) 18,8 | (16,6–44,2) 30,4 | (39,1–62,5) 50,8 |  | (4,1–7,6) 5,9 | (14,9–22,2) 18,5 | (71,9–79,2) 75,5 |  | (5,7–8,6) 7,2 | (24,8–29,9) 27,3 | (62,6–68,3) 65,5 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Supérieur | P=ns | (1,6–20,0) 10,8 | (15,1–59,4) 37,3 | (30,9–73,0) 51,9 | P=nd | (0,0–19,4) 7,3 | (3,4–56,4) 29,9 | (34,5–91,1) 62,8 | P=0,08 | (3,6–5,9) 4,7 | (16,5–27,4 ) 22,0 | (67,7–78,8) 73,3 | P<0,01 | (2,4–5,7) 4,1 | (20,3–29,1) 24,7 | (66,7–75,8) 71,3 |
-| › Lycée |  | (5,7–51,6) 28,7 | (16,6–51,3) 33,9 | (15,2–59,7) 37,4 |  | (0,0–20,9) 10,0 | (18,1–56,1) 37,1 | (31,0–74,8) 52,9 |  | (0,6–8,9) 4,8 | (7,0–17,5) 12,3 | (76,6–89,4) 83,0 |  | (4,6–12,4) 8,5 | (22,6–33,1) 27,8 | (57,4–70,0) 63,7 |
-| ›› Collège |  | (0,0–20,4) 9,8 | (13,2–51,1) 32,2 | (38,2–77,8) 58,0 |  | (7,9–50,3) 29,1 | (5,8–50,7) 28,3 | (30,1–55,2) 42,7 |  | (4,8–11,3) 8,1 | (9,2–25,9) 17,6 | (65,9–82,8) 74,4 |  | (7,3–12,2) 9,8 | (25,4–33,7) 29,5 | (56,1–65,4) 60,7 |
-| ››› Primaire |  | (5,2–85,4) 45,3 | (0,0–74,4) 33,6 | (0,0–49,7) 21,0 |  | (0,0 - 100) 56,2 | (0,0–0,0) 0,0 | (0,0 - 100) 43,8 |  | (0,0–35,2) 16,8 | (0,0–33,7) 14,5 | (44,4–93,1) 68,8 |  | (1,8–6,7) 4,2 | (19,3–33,6) 26,5 | (62,1–76,5) 69,3 |
-| ›››› 55-79 ans | P<0,05 | (5,2–53,2) 29,2 | (18,6–74,6) 46,6 | (1,4–47,0) 24,2 | P=nd | (3,6 - 100) 60,0 | (0,0–96,4) 40,0 | (0,0–0,0) 0,0 | P=ns | (0,5–6,2) 3,4 | (7,3–25,6) 16,5 | (71,0–89,3) 80,1 | P=ns | (2,8–7,1) 4,9 | (24,1–33,2) 28,7 | (61,4–71,4) 66,4 |
-| ››››› 35-54 ans |  | (0,0–8,6) 3,6 | (24,1–61,4) 42,8 | (35,2–72,1) 53,7 |  | (2,4–24,7) 13,5 | (0,0–7,4) 2,4 | (71,5–96,7) 84,1 |  | (5,0–9,6) 7,3 | (16,0–25,4) 20,7 | (66,7–77,2) 72,0 |  | (4,9–8,9) 6,9 | (23,3–30,4) 26,8 | (62,4–70,0) 66,2 |
-| ›››››› 18-34 ans |  | (5,1–35,0) 20,0 | (11,6–38,1) 24,8 | (37,0–73,2) 55,1 |  | (3,9–29,2) 16,5 | (20,4–55,6) 38,0 | (31,3–59,6) 45,5 |  | (3,2–8,6) 5,9 | (10,9–24,3) 17,6 | (69,3–83,7) 76,5 |  | (6,1–12,7) 9,4 | (22,6–31,2) 26,9 | (58,8–68,7) 63,7 |
-| ››››››› Femmes | P=ns | (3,7–33,8) 19,3 | (13,6–48,3) 31,0 | (29,2–70,3) 49,8 | P=ns | (17,6–41,7) 29,6 | (2,9–32,5) 17,6 | (40,1–65,2) 52,6 | P=ns | (5,2–10,3) 7,7 | (13,4–24,1) 18,8 | (68,3–78,7) 73,5 | P=0,01 | (4,7–7,9) 6,3 | (21,0–28,1) 24,6 | (65,5–72,8) 69,2 |
-| ›››››››› Hommes |  | (3,4–26,7) 15,0 | (24,1–48,6) 36,4 | (32,3–64,9) 48,6 |  | (0,0–25,5) 11,0 | (17,5–61,5) 39,5 | (31,0–68,1) 49,5 |  | (2,3–6,0) 4,2 | (13,2-23,5) 18,3 | (72,1–82,9) 77,5 |  | (5,8–10,6) 8,2 | (26,7-34,4) 30,6 | (57,0–65,4) 61,2 |
-| ››››››››› | Viande de porc crue (N= 95) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Viande de volaille crue (N= 63) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Poisson cru (sushi…) (N= 391) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois | Œufs crus (n= 1 700) | Plusieurs fois/semaine | 1 à 3 fois/mois | <1 fois/mois |
+|  | Hommes | Femmes | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Global |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lardons crus (N= 382) | P<0,05 | P<0,05 | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns |  |
+| › Plusieurs fois/semaine | 10,6 (6,3–14,8) | 8,0 (4,6–11,4) | 11,4 (5,8–16,9) | 7,2 (4,2–10,2) | 10,2 (2,8–17,6) | 12,7 (0,0–26,9) | 10,2 (5,9–14,4) | 12,1 (4,2–20,0) | 4,6 (1,7–7,5) | 9,4 (6,4–12,4) |
+| › 1 à 3 fois/mois | 35,3 (27,2–43,4) | 25,6 (19,0–32,1) | 36,0 (26,6–45,5) | 29,8 (21,6–38,1) | 24,7 (13,8–35,7) | 15,8 (3,2–28,5) | 37,3 (28,3–46,2) | 30,3 (18,4–42,2) | 26,7 (18,0–35,4) | 30,8 (25,1–36,5) |
+| › <1 fois/mois | 54,2 (45,6–62,8) | 66,4 (58,9–73,9) | 52,6 (42,3–62,9) | 63,0 (54,4–71,5) | 65,1 (52,6–77,6) | 71,5 (53,8–89,2) | 52,5 (43,3–61,8) | 57,5 (44,7–70,4) | 68,7 (58,5–78,9) | 59,8 (53,6–66,0) |
+| Saucisses crues (N= 453) | P=ns | P=ns | P=ns | P=ns | P=ns | P<0,05 | P<0,05 | P<0,05 | P<0,05 |  |
+| › Plusieurs fois/semaine | 9,4 (4,8–14,1) | 4,9 (2,2–7,7) | 8,1 (3,5–12,8) | 6,2 (3,2–9,2) | 8,2 (0,0–19,1) | 6,7 (0,0–13,7) | 9,9 (4,2–15,6) | 6,2 (1,5–11,0) | 2,8 (0,7–5,0) | 7,4 (4,3–10,4) |
+| › 1 à 3 fois/mois | 25,4 (16,9–33,9) | 26,4 (20,2–32,6) | 31,3 (22,1–40,6) | 22,1 (15,0–29,1) | 21,1 (10,7–31,6) | 13,8 (1,5–26,0) | 27,6 (20,1–35,1) | 33,4 (24,2–42,6) | 17,7 (6,5–28,9) | 25,9 (20,8–30,9) |
+| › <1 fois/mois | 65,2 (56,4–74,0) | 68,6 (62,3–75,0) | 60,5 (51,7–69,3) | 71,7 (64,5–78,8) | 70,6 (57,7–83,6) | 79,5 (65,7–93,2) | 62,4 (54,2–70,7) | 60,4 (49,5–71,3) | 79,5 (68,5–90,5) | 66,8 (61,5–72,1) |
+| Viande de bœuf crue (N= 629) | P=ns | P=ns | P=ns | P=ns | P=ns | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  |
+| › Plusieurs fois/semaine | 6,5 (3,8–9,2) | 7,1 (4,3–10,0) | 6,8 (3,1–10,5) | 5,8 (3,5–8,0) | 8,4 (3,5–13,4) | 3,2 (0,4–5,9) | 11,5 (6,4–16,6) | 9,8 (6,6–12,9) | 2,3 (0,5–4,0) | 6,8 (4,8–8,7) |
+| › 1 à 3 fois/mois | 20,2 (16,1–24,4) | 14,1 (9,9–18,3) | 18,8 (12,5–25,0) | 16,6 (13,0–20,2) | 17,8 (12,3–23,2) | 5,1 (0,0–11,8) | 16,6 (12,2–21,0) | 14,5 (6,9–22,2) | 21,5 (16,6–26,3) | 17,6 (14,9–20,3) |
+| › <1 fois/mois | 73,3 (68,5–78,5) | 78,8 (74,0–83,6) | 74,4 (67,7–81,2) | 77,6 (73,0–82,1) | 73,8 (66,8–80,8) | 91,7 (84,4–99,0) | 71,9 (65,6–78,3) | 75,7 (67,9 - 83,5) | 76,3 (71,2–81,3) | 75,6 (72,5–78,8) |
+| Viande de cheval crue (N= 246) | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns | P=ns |  |
+| › Plusieurs fois/semaine | 9,2 (4,5–13,8) | 5,3 (0,0–10,8) | 5,8 (0,9–10,6) | 8,0 (1,4–14,7) | 10,0 (3,1–16,8) | 5,2 (0,0–15,3) | 11,9 (5,0–18,8) | 9,9 (2,1–17,8) | 1,4 (0,5–2,3) | 7,8 (4,4–11,3) |
+| › 1 à 3 fois/mois | 22,4 (14,7–30,1) | 23,3 (12,8–33,8) | 24,6 (12,3–36,9) | 18,2 (10,1–26,2) | 25,8 (13,7–37,8) | 22,6 (3,5–41,7) | 24,6 (15,8–33,3) | 18,3 (4,0–32,6) | 22,2 (9,3–35,2) | 22,7 (16,4–29,0) |
+| › <1 fois/mois | 68,4 (59,9–77,0) | 71,3 (60,7–81,9) | 69,6 (56,7–82,6) | 73,8 (63,5–84,1) | 64,3 (51,2–77,4) | 72,2 (51,3–93,1) | 63,5 (54,6–72,4) | 71,8 (56,6–87,0) | 76,3 (63,5–89,2) | 69,4 (62,5–76,4) |
+| Viande de porc crue (N= 95) | P=ns | P=ns | P<0,05 | P<0,05 | P<0,05 | P=ns | P=ns | P=ns | P=ns |  |
+| › Plusieurs fois/semaine | 15,0 (3,4–26,7) | 19,3 (3,7–33,8) | 20,0 (5,1–35,0) | 3,6 (0,0–8,6) | 29,2 (5,2–53,2) | 45,3 (5,2–85,4) | 9,8 (0,0–20,4) | 28,7 (5,7–51,6) | 10,8 (1,6–20,0) | 16,7 (7,9–25,5) |
+| › 1 à 3 fois/mois | 36,4 (24,1–48,6) | 31,0 (13,6–48,3) | 24,8 (11,6–38,1) | 42,8 (24,1–61,4) | 46,6 (18,6–74,6) | 33,6 (0,0–74,4) | 32,2 (13,2–51,1) | 33,9 (16,6–51,3) | 37,3 (15,1–59,4) | 34,2 (23,9–44,6) |
+| › <1 fois/mois | 48,6 (32,3–64,9) | 49,8 (29,2–70,3) | 55,1 (37,0–73,2) | 53,7 (35,2–72,1) | 24,2 (1,4–47,0) | 21,0 (0,0–49,7) | 58,0 (38,2–77,8) | 37,4 (15,2–59,7) | 51,9 (30,9–73,0) | 49,0 (36,3–61,8) |
+| Viande de volaille crue (N= 63) | P=ns | P=ns | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd |  |
+| › Plusieurs fois/semaine | 11,0 (0,0–25,5) | 29,6 (17,6–41,7) | 16,5 (3,9–29,2) | 13,5 (2,4–24,7) | 60,0 (3,6 - 100) | 56,2 (0,0 - 100) | 29,1 (7,9–50,3) | 10,0 (0,0–20,9) | 7,3 (0,0–19,4) | 18,8 (8,4–29,1) |
+| › 1 à 3 fois/mois | 39,5 (17,5–61,5) | 17,6 (2,9–32,5) | 38,0 (20,4–55,6) | 2,4 (0,0–7,4) | 40,0 (0,0–96,4) | 0,0 (0,0–0,0) | 28,3 (5,8–50,7) | 37,1 (18,1–56,1) | 29,9 (3,4–56,4) | 30,4 (16,6–44,2) |
+| › <1 fois/mois | 49,5 (31,0–68,1) | 52,6 (40,1–65,2) | 45,5 (31,3–59,6) | 84,1 (71,5–96,7) | 0,0 (0,0–0,0) | 43,8 (0,0 - 100) | 42,7 (30,1–55,2) | 52,9 (31,0–74,8) | 62,8 (34,5–91,1) | 50,8 (39,1–62,5) |
+| Poisson cru (sushi…) (N= 391) | P=ns | P=ns | P=ns | P=ns | P=ns | P=0,08 | P=0,08 | P=0,08 | P=0,08 |  |
+| › Plusieurs fois/semaine | 4,2 (2,3–6,0) | 7,7 (5,2–10,3) | 5,9 (3,2–8,6) | 7,3 (5,0–9,6) | 3,4 (0,5–6,2) | 16,8 (0,0–35,2) | 8,1 (4,8–11,3) | 4,8 (0,6–8,9) | 4,7 (3,6–5,9) | 5,9 (4,1–7,6) |
+| › 1 à 3 fois/mois | 18,3 (13,2-23,5) | 18,8 (13,4–24,1) | 17,6 (10,9–24,3) | 20,7 (16,0–25,4) | 16,5 (7,3–25,6) | 14,5 (0,0–33,7) | 17,6 (9,2–25,9) | 12,3 (7,0–17,5) | 22,0 (16,5–27,4 ) | 18,5 (14,9–22,2) |
+| › <1 fois/mois | 77,5 (72,1–82,9) | 73,5 (68,3–78,7) | 76,5 (69,3–83,7) | 72,0 (66,7–77,2) | 80,1 (71,0–89,3) | 68,8 (44,4–93,1) | 74,4 (65,9–82,8) | 83,0 (76,6–89,4) | 73,3 (67,7–78,8) | 75,5 (71,9–79,2) |
+| › Œufs crus (n= 1 700) | P=0,01 | P=0,01 | P=ns | P=ns | P=ns | P<0,01 | P<0,01 | P<0,01 | P<0,01 |  |
+| › Plusieurs fois/semaine | 8,2 (5,8–10,6) | 6,3 (4,7–7,9) | 9,4 (6,1–12,7) | 6,9 (4,9–8,9) | 4,9 (2,8–7,1) | 4,2 (1,8–6,7) | 9,8 (7,3–12,2) | 8,5 (4,6–12,4) | 4,1 (2,4–5,7) | 7,2 (5,7–8,6) |
+| › 1 à 3 fois/mois | 30,6 (26,7-34,4) | 24,6 (21,0–28,1) | 26,9 (22,6–31,2) | 26,8 (23,3–30,4) | 28,7 (24,1–33,2) | 26,5 (19,3–33,6) | 29,5 (25,4–33,7) | 27,8 (22,6–33,1) | 24,7 (20,3–29,1) | 27,3 (24,8–29,9) |
+| › <1 fois/mois | 61,2 (57,0–65,4) | 69,2 (65,5–72,8) | 63,7 (58,8–68,7) | 66,2 (62,4–70,0) | 66,4 (61,4–71,4) | 69,3 (62,1–76,5) | 60,7 (56,1–65,4) | 63,7 (57,4–70,0) | 71,3 (66,7–75,8) | 65,5 (62,6–68,3) |
 
 - **Source** : Afssa, Étude INCA 2 (2006-07).
 <!-- /tableau -->
 
+<!-- p. 222 -->
+
 <!-- p. 223 -->
 
-<!-- tableau id=p223-t082 pages=223 -->
-| Global |  | (5,7–8,0) 6,9 | (29,0–33,3) 31,1 | (32,1–36,4) 34,3 | (20,5–24,3) 22,4 | (4,2–6,4) 5,3 |  | (7,2–9,6) 8,4 | (35,1–39,7) 37,4 | (30,7–34,8) 32,8 | (15,6–19,5) 17,6 | (3,0–4,9) 3,9 |  | (3,2–5,1) 4,2 | (41,8–47,0) 44,4 | (28,5–33,1) 30,8 | (15,6–19,3) 17,4 | (2,4–4,1) 3,2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Supérieur | P=ns | (5,2–9,3) 7,3 | (26,6–33,2) 29,9 | (30,3–37,8) 34,1 | (20,0–25,7) 22,9 | (3,6–8,2) 5,9 | P=ns | (7,3–11,5) 9,4 | (32,6–39,7) 36,1 | (28,8–35,9) 32,3 | (14,9–20,4) 17,7 | (2,6–6,4) 4,5 | P=ns | (3,6–7,0) 5,3 | (40,4–48,2) 44,3 | (26,0–32,5) 29,3 | (14, 5–19,9) 17,2 | (1,9–6,0) 4,0 |
-| › Lycée |  | (2,9–7,6) 5,2 | (25,7–35,9) 30,8 | (25,9–36,9) 31,4 | (20,9–30,9) 25,9 | (4,4–8,8) 6,6 |  | (3,5–8,2) 5,9 | (30,7–41,3) 36,0 | (29,0–40,5) 34,7 | (13,7–22,9) 18,3 | (2,9–7,4) 5,1 |  | (0,8–3,3) 2,0 | (40,9–51,4) 46,2 | (26,7–36,2) 31,5 | (12,0–20,4) 16,2 | (2,2–6,1) 4,1 |
-| ›› Collège |  | (6,0–10,3) 8,1 | (29,0–36,5) 32,7 | (30,7–37,4) 34,0 | (17,5–23,7) 20,6 | (3,1–5,8) 4,5 |  | (7,8–12,0) 9,9 | (35,0–41,7) 38,3 | (28,4–34,3) 31,3 | (13,7–19,5) 16,6 | (2,5–5,2) 3,8 |  | (3,3–6,5) 4,9 | (40,4–47,7) 44,1 | (26,8–33,9) 30,3 | (14,9–21,0) 17,9 | (1,7–3,9) 2,8 |
-| ››› Primaire |  | (2,1–6,7) 4,4 | (23,6 - 35,6) 29,6 | (33,9–47,5) 40,7 | (16,0–26,4) 21,2 | (0,0–8,2) 4,0 |  | (2,9–8,2) 5,5 | (33,5–45,6) 39,5 | (28,8–40,3) 34,5 | (13,9–24,3) 19,1 | (0,2–2,4) 1,3 |  | (0,5–5,2) 2,8 | (36,9–48,6) 42,7 | (28,2–40,6) 34,4 | (14,5–22,7) 18,6 | (0,3–2,6) 1,5 |
-| ›››› 55-79 ans | P<0,0001 | (4,3–8,7) 6,5 | (23,1–30,7) 26,9 | (39,2–48,1) 43,6 | (16,4–23,1) 19,7 | (1,9–4,6) 3,2 | P<0,0001 | (6,0–10,2) 8,1 | (33,7–41,4) 37,6 | (36,1–43,5) 39,8 | (10,2–15,5) 12,9 | (0,7–2,5) 1,6 | P<0,0001 | (2,1–5,2) 3,7 | (39,5–47,7) 43,6 | (33,7–41,5) 37,6 | (10,8–16,2) 13,5 | (0,7–2,6) 1,7 |
-| ››››› 35-54 ans |  | (5,5–8,9) 7,2 | (30,4–37,1) 33,8 | (30,6–36,8) 33,7 | (18,1–23,2) 20,6 | (3,2–6,1) 4,7 |  | (8,0–11,8) 9,9 | (35,3–42,2) 38,7 | (28,1–33,7) 30,9 | (13,9–19,0) 16,5 | (2,7–5,2) 3,9 |  | (3,8–6,9) 5,4 | (42,2–49,2) 45,7 | (24,0–30,4) 27,2 | (15,8–21,2) 18,5 | (2,0–4,4) 3,2 |
-| ›››››› 18-34 ans |  | (4,6–8,9) 6,8 | (27,6–35,6) 31,6 | (23,2–30,8) 27,0 | (22,9–30,9) 26,9 | (5,2–10,2) 7,7 |  | (4,5–8,9) 6,7 | (31,1–39,8) 35,4 | (23,8–31,8) 27,8 | (19,7–27,7) 23,7 | (4,2–8,4) 6,3 |  | (1,8–4,6) 3,2 | (38,4–48,6) 43,5 | (23,9–32,3) 28,1 | (16,4–24,2) 20,3 | (3,0–6,7) 4,9 |
-| ››››››› Femmes | P<0,0001 | (3,6–6,1) 4,8 | (27,9–34,1) 31,0 | (30,1–35,3) 32,7 | (21,9–27,3) 24,6 | (4,9–8,9) 6,9 | P<0,001 | (5,5–8,3) 6,9 | (32,6–39,1) 35,9 | (29,3–34,8) 32,1 | (17,2–22,9) 20,1 | (3,5–6,7) 5,1 | P<0,05 | (2,5–4,7) 3,6 | (40,1–46,9) 43,5 | (27,4–33,0) 30,2 | (15,9–21,1) 18,5 | (2,7–5,7) 4,2 |
-| ›››››››› Hommes |  | (6,9–11,0) 9,0 | (28,2–34,5) 31,2 | (32,4–39,5) 36,0 | (17,6–22,8) 20,2 | (2,7–4,5) 3,6 |  | (8,0–11,8) 9,9 | (35,9–42,0) 38,9 | (30,5–36,4) 33,5 | (12,6–17,3) 15,0 | (1,8–3,6) 2,7 |  | (3,4–6,1) 4,8 | (41,9–48,6) 45,3 | (28,1–34,8) 31,4 | (13,8–18,9) 16,3 | (1,4–3,0) 2,2 |
-| ››››››››› | Steak haché de bœuf (N= 2 355) | Bleu | Saignant | À point | Bien cuit | Très cuit | Bœuf (steak, entrecôte, côte) (N= 2 512) | Bleu | Saignant | À point | Bien cuit | Très cuit | Rôti de bœuf (N= 2 466) | Bleu | Saignant | À point | Bien cuit | Très cuit |
-<!-- /tableau -->
+<!-- tableau id=p223-t082 pages=223-226 -->
+- **Titre** : Tableau 2. Degré de cuisson habituel des viandes déclaré par les adultes de 18 à 79 ans en fonction du sexe, de la tranche d’âge et du niveau d’études de la personne interrogée (seuls consommateurs) (% et IC à 95 %)
 
-###### Tableau 2. Degré de cuisson habituel des viandes déclaré par les adultes de 18 à 79 ans en fonction du sexe, de la tranche d’âge et du niveau d’études de la personne
-
-###### interrogée (seuls consommateurs) (% et IC à 95 %)
-
-<!-- p. 224 -->
-
-<!-- tableau id=p224-t082 pages=224 -->
 |  | Hommes | Femmes | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Global |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Steak haché de bœuf (N= 2 355) | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › Bleu | 9,0 (6,9–11,0) | 4,8 (3,6–6,1) | 6,8 (4,6–8,9) | 7,2 (5,5–8,9) | 6,5 (4,3–8,7) | 4,4 (2,1–6,7) | 8,1 (6,0–10,3) | 5,2 (2,9–7,6) | 7,3 (5,2–9,3) | 6,9 (5,7–8,0) |
+| › Saignant | 31,2 (28,2–34,5) | 31,0 (27,9–34,1) | 31,6 (27,6–35,6) | 33,8 (30,4–37,1) | 26,9 (23,1–30,7) | 29,6 (23,6 - 35,6) | 32,7 (29,0–36,5) | 30,8 (25,7–35,9) | 29,9 (26,6–33,2) | 31,1 (29,0–33,3) |
+| › À point | 36,0 (32,4–39,5) | 32,7 (30,1–35,3) | 27,0 (23,2–30,8) | 33,7 (30,6–36,8) | 43,6 (39,2–48,1) | 40,7 (33,9–47,5) | 34,0 (30,7–37,4) | 31,4 (25,9–36,9) | 34,1 (30,3–37,8) | 34,3 (32,1–36,4) |
+| › Bien cuit | 20,2 (17,6–22,8) | 24,6 (21,9–27,3) | 26,9 (22,9–30,9) | 20,6 (18,1–23,2) | 19,7 (16,4–23,1) | 21,2 (16,0–26,4) | 20,6 (17,5–23,7) | 25,9 (20,9–30,9) | 22,9 (20,0–25,7) | 22,4 (20,5–24,3) |
+| › Très cuit | 3,6 (2,7–4,5) | 6,9 (4,9–8,9) | 7,7 (5,2–10,2) | 4,7 (3,2–6,1) | 3,2 (1,9–4,6) | 4,0 (0,0–8,2) | 4,5 (3,1–5,8) | 6,6 (4,4–8,8) | 5,9 (3,6–8,2) | 5,3 (4,2–6,4) |
+| Bœuf (steak, entrecôte, côte) (N= 2 512) | P<0,001 | P<0,001 | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › Bleu | 9,9 (8,0–11,8) | 6,9 (5,5–8,3) | 6,7 (4,5–8,9) | 9,9 (8,0–11,8) | 8,1 (6,0–10,2) | 5,5 (2,9–8,2) | 9,9 (7,8–12,0) | 5,9 (3,5–8,2) | 9,4 (7,3–11,5) | 8,4 (7,2–9,6) |
+| › Saignant | 38,9 (35,9–42,0) | 35,9 (32,6–39,1) | 35,4 (31,1–39,8) | 38,7 (35,3–42,2) | 37,6 (33,7–41,4) | 39,5 (33,5–45,6) | 38,3 (35,0–41,7) | 36,0 (30,7–41,3) | 36,1 (32,6–39,7) | 37,4 (35,1–39,7) |
+| › À point | 33,5 (30,5–36,4) | 32,1 (29,3–34,8) | 27,8 (23,8–31,8) | 30,9 (28,1–33,7) | 39,8 (36,1–43,5) | 34,5 (28,8–40,3) | 31,3 (28,4–34,3) | 34,7 (29,0–40,5) | 32,3 (28,8–35,9) | 32,8 (30,7–34,8) |
+| › Bien cuit | 15,0 (12,6–17,3) | 20,1 (17,2–22,9) | 23,7 (19,7–27,7) | 16,5 (13,9–19,0) | 12,9 (10,2–15,5) | 19,1 (13,9–24,3) | 16,6 (13,7–19,5) | 18,3 (13,7–22,9) | 17,7 (14,9–20,4) | 17,6 (15,6–19,5) |
+| › Très cuit | 2,7 (1,8–3,6) | 5,1 (3,5–6,7) | 6,3 (4,2–8,4) | 3,9 (2,7–5,2) | 1,6 (0,7–2,5) | 1,3 (0,2–2,4) | 3,8 (2,5–5,2) | 5,1 (2,9–7,4) | 4,5 (2,6–6,4) | 3,9 (3,0–4,9) |
+| Rôti de bœuf (N= 2 466) | P<0,05 | P<0,05 | P<0,0001 | P<0,0001 | P<0,0001 | P=ns | P=ns | P=ns | P=ns |  |
+| › Bleu | 4,8 (3,4–6,1) | 3,6 (2,5–4,7) | 3,2 (1,8–4,6) | 5,4 (3,8–6,9) | 3,7 (2,1–5,2) | 2,8 (0,5–5,2) | 4,9 (3,3–6,5) | 2,0 (0,8–3,3) | 5,3 (3,6–7,0) | 4,2 (3,2–5,1) |
+| › Saignant | 45,3 (41,9–48,6) | 43,5 (40,1–46,9) | 43,5 (38,4–48,6) | 45,7 (42,2–49,2) | 43,6 (39,5–47,7) | 42,7 (36,9–48,6) | 44,1 (40,4–47,7) | 46,2 (40,9–51,4) | 44,3 (40,4–48,2) | 44,4 (41,8–47,0) |
+| › À point | 31,4 (28,1–34,8) | 30,2 (27,4–33,0) | 28,1 (23,9–32,3) | 27,2 (24,0–30,4) | 37,6 (33,7–41,5) | 34,4 (28,2–40,6) | 30,3 (26,8–33,9) | 31,5 (26,7–36,2) | 29,3 (26,0–32,5) | 30,8 (28,5–33,1) |
+| › Bien cuit | 16,3 (13,8–18,9) | 18,5 (15,9–21,1) | 20,3 (16,4–24,2) | 18,5 (15,8–21,2) | 13,5 (10,8–16,2) | 18,6 (14,5–22,7) | 17,9 (14,9–21,0) | 16,2 (12,0–20,4) | 17,2 (14, 5–19,9) | 17,4 (15,6–19,3) |
+| › Très cuit | 2,2 (1,4–3,0) | 4,2 (2,7–5,7) | 4,9 (3,0–6,7) | 3,2 (2,0–4,4) | 1,7 (0,7–2,6) | 1,5 (0,3–2,6) | 2,8 (1,7–3,9) | 4,1 (2,2–6,1) | 4,0 (1,9–6,0) | 3,2 (2,4–4,1) |
 | Foie (veau, génisse) (N= 1 577) | P<0,0001 | P<0,0001 | P<0,001 | P<0,001 | P<0,001 | P=nd | P=nd | P=nd | P=nd |  |
-| Bleu | 0,8 (0,2–1,3) | 0,2 (0,0–0,5) | 0,2 (0,0–0,6) | 0,4 (0,3–0,6) | 0,7 (0,0–1,5) | 0,2 (0,0–0,7) | 0,8 (0,0–1,5) | 0,0 (0,0–0,0) | 0,5 (0,1–0,9) | 0,5 (0,2–0,8 ) |
-| Saignant | 8,9 (6,3–11,6) | 3,2 (2,0–4,5) | 8,6 (4,9–12,3) | 6,2 (4,3–8,2) | 4,1 (2,6–5,6) | 3,9 (1,1–6,8) | 4,6 (3,0–6,3) | 5,8 (1,8–9,8) | 9,2 (6,0–12,4) | 6,0 (4,5–7,5 ) |
-| À point | 41,4 (37,1–45,8) | 35,0 (31,7–38,2) | 36,8 (30,7–42,9) | 33,9 (30,1–37,8) | 43,7 (39,0–48,4) | 41,6 (34,3–48,9) | 36,3 (31,8–40,9) | 36,9 (30,6–43,2) | 39,6 (34,8–44,4) | 38,1 (35,1–41,2) |
-| Bien cuit | 42,0 (37,8–46,2) | 53,1 (49,5–56,6) | 44,4 (37,4–51,3) | 52,2 (48,2–56,3) | 44,7 (40,1–49,3) | 48,7 (41,4–55,9) | 51,6 (46,9–56,3) | 46,5 (40,3–52,7) | 42,5 (37,2–47,7) | 47,7 (44,7–50,6) |
-| Très cuit | 6,9 (4,5–9,2) | 8,5 (6,7–10,3) | 10,0 (7,0–12,9) | 7,2 (5,1–9,3) | 6,8 (4,1–9,6) | 5,6 (2,1–9,0) | 6,7 (4,3–9,1) | 10,8 (7,0–14,6) | 8,2 (6,1–10,3) | 7,7 (6,2–9,2) |
-| Viande de veau (N= 2 421) | P<0,0001 | P<0,0001 | P=0,0001 | P=0,0001 | P=0,0001 | P=nd | P=nd | P=nd | P=nd |  |
-| Bleu | 0,1 (0,0–0,3) | 0,1 (0,0–0,2) | 0,1 (0,0–0,3) | 0,1 (0,0–0,3) | 0,1 (0,0–0,3) | 0,2 (0,0–0,5) | 0,2 (0,0–0,4) | 0,1 (0,0–0,3) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) |
-| Saignant | 5,0 (3,6–6,3) | 1,6 (1,1–2,2) | 5,5 (3,5–7,6) | 2,8 (1,8–3,9) | 1,6 (0,8–2,3) | 0,8 (0,0–1,7) | 3,4 (2,1–4,6) | 3,6 (1,3–5,9) | 3,9 (2,6–5,3) | 3,2 (2,5–3,9) |
-| À point | 45,5 (42,2–48,8) | 32,7 (30,1–35,3) | 39,9 (35,3–44,4) | 36,4 (33,2–39,5) | 41,0 (36,8–45,1) | 36,1 (29,7–42,5) | 36,6 (33,7–39,5) | 38,2 (33,1–43,4) | 43,5 (39,8–47,3) | 38,9 (36,8–41,0) |
-| Bien cuit | 45,5 (42,2–48,8) | 60,3 (57,5–63,0) | 49,1 (44,4–53,7) | 55,0 (51,8–58,3) | 54,6 (36,8–45,1) | 58,9 (52,4–65,4) | 55,9 (52,6–59,1) | 53,0 (47,7–58,3) | 47,0 (42,8–51,1) | 53,1 (50,9–55,3) |
-| Très cuit | 4,0 (2,6–5,3) | 5,3 (4,0–6,6) | 5,4 (3,7–7,2) | 5,6 (4,1–7,2) | 2,8 (1,5–4,1) | 4,0 (1,3–6,7) | 4,0 (2,5–5,5) | 5,0 (2,9–7,2) | 5,6 (4,2–7,0) | 4,7 (3,7–5,6) |
-| Viande de porc (N= 2 384) | P=nd | P=nd | P<0,0001 | P<0,0001 | P<0,0001 | P=nd | P=nd | P=nd | P=nd |  |
-| Bleu | 0,4 (0,0–0,8) | 0,0 (0,0–0,0) | 0,4 (0,0–1,1) | 0,1 (0,0–0,4) | 0,1 (0,0–0,2) | 0,2 (0,0–0,5) | 0,4 (0,0–1,0) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,2 (0,0–0,4) |
-| Saignant | 2,3 (1,2–3,5) | 0,7 (0,2–1,1) | 3,2 (1,3–5,0) | 1,2 (0,3–2,0) | 0,4 (0,1–0,7) | 1,7 (0,0–3,3) | 1,3 (0,4–2,2) | 2,5 (0,5–4,6) | 1,0 (0,0–1,9) | 1,5 (0,9–2,1) |
-| À point | 24,1 (21,5–26,8) | 16,0 (13,7–18,3) | 28,6 (24,9–32,3) | 16,2 (13,9–18,5) | 17,1 (14,0–20,2) | 16,8 (11,2–22,2) | 16,7 (14,1–19,2) | 21,5 (16,7–26,3) | 24,9 (21,6–28,1) | 20,0 (18,2–21,9) |
-| Bien cuit | 60,7 (57,3–64,1) | 63,1 (60,5–65,8) | 55,3 (51,0–59,7) | 65,1 (62,0–68,1) | 64,0 (60,4–67,7) | 66,7 (60,6 - 72,8) | 64,8 (61,6–68,0) | 60,9 (55,5–66,3) | 56,7 (52,7–60,7) | 61,9 (59,7–64,2) |
-| Très cuit | 12,4 (10,2–14,6) | 20,2 (17,8–22,6) | 12,6 (9,8–15,3) | 17,4 (14,9–20,0) | 18,4 (15,4–21,4) | 14,8 (10,5–19,1) | 16,8 (14,1–19,5) | 15,1 (11,9–18,2) | 17,4 (14,4–20,5) | 16,4 (14,7–18,0) |
-<!-- /tableau -->
-
-<!-- p. 225 -->
-
-<!-- tableau id=p225-t082 pages=225 -->
-|  | Hommes | Femmes | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Global |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Saucisses de porc (N= 2 145) | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd |  |
-| Bleu | 0,0 (0,0–0,1) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,0 (0,0–0,1) |
-| Saignant | 1,6 (0,7–2,6) | 0,3 (0,2–0,5) | 2,2 (0,7–3,7) | 0,8 (0,2–1,3) | 0,2 (0,0–0,5) | 1,0 (0,0–2,0) | 1,4 (0,4–2,3) | 0,4 (0,0–1,0) | 0,9 (0,0–1,8) | 1,0 (0,4–1,5) |
-| À point | 21,5 (18,6–24,4) | 12,0 (9,9–14,1) | 22,5 (18,5–26,5) | 14,2 (11,8–16,7) | 15,1 (11,7–18,6) | 13,9 (8,2–19,7) | 17,1 (14,2–20,0) | 16,3 (11,6–21,0) | 18,0 (14,9–21,1) | 16,8 (15,0–18,6) |
-| Bien cuit | 63,7 (60,2–67,1) | 68,1 (65,1–71,1) | 62,6 (58,3–66,9) | 66,6 (63,5–69,7) | 67,7 (63,4–72,1) | 69,8 (63,0–76,5) | 66,0 (62,4–69,6) | 69,0 (63,5–74,5) | 61,8 (58,3–65,4) | 65,9 (63,5–68,2) |
-| Très cuit | 12,1 (10,9–15,4) | 19,6 (17,1–22,0) | 12,7 (9,9–15,5) | 18,4 (15,8–20,9) | 16,9 (14,1–19,8) | 15,3 (10,9–19,7) | 15,5 (12,8–18,2) | 14,2 (11,0–17,5) | 19,3 (16,1–22,6) | 16,3 (14,5–18,1) |
-| Viande de cheval (N= 926) | P=ns | P=ns | P=ns | P=ns | P=ns | P<0,05 | P<0,05 | P<0,05 | P<0,05 |  |
-| Bleu | 10,6 (7,5–13,8) | 5,6 (3,5 - 7,7) | 9,1 (5,5–12,7) | 8,2 (5,6–10,9) | 7,7 (4,0–11,3) | 3,0 (0,4–5,6 ) | 10,9 (7,1–14,7) | 6,1 (2,9–9,4) | 8,8 (4,6–13,0) | 8,3 (6,4–10,2) |
-| Saignant | 34,2 (29,6–38,8) | 38,3 (32,7–44,0) | 35,2 (28,5–41,9) | 36,7 (31,1–42,3) | 36,3 (30,7–41,9) | 41,5 (33,0–50,0) | 34,6 (29,8–39,4) | 32,2 (24,2–40,3) | 38,8 (31,4–46,1) | 36,1 (32,7–39,4) |
-| À point | 31,2 (26,3–36,0) | 30,5 (25,6–35,3) | 25,5 (19,0–32,0) | 31,0 (25,3–36,6) | 36,3 (30,7–41,9) | 32,2 (23,4–40,9) | 32,4 (27,5–37,4) | 25,0 (16,5–33,5) | 32,5 (25,3–39,8) | 30,9 (27,2–34,5) |
-| Bien cuit | 20,5 (16,0–25,0) | 22,3 (17,6–27,0) | 25,9 (19,3–32,4) | 21,6 (17,3–25,9) | 16,4 (11,5–21,2) | 21,4 (14,2–28,7) | 19,7 (15,2–24,1) | 29,1 (20,2–38,0) | 17,6 (12,6- 22,5) | 21,3 (18,0–24,7) |
-| Très cuit | 3,5 (1,8–5,1) | 3,3 (1,8–4,7) | 4,3 (1,9–6,7) | 2,5 (1,0–4,0) | 3,4 (1,2–5,6) | 1,9 (0,0–4,2) | 2,4 (0,7–4,1) | 7,5 (3,7–11,3) | 2,2 (0,8–3,8) | 3,4 (2,2–4,5) |
+| › Bleu | 0,8 (0,2–1,3) | 0,2 (0,0–0,5) | 0,2 (0,0–0,6) | 0,4 (0,3–0,6) | 0,7 (0,0–1,5) | 0,2 (0,0–0,7) | 0,8 (0,0–1,5) | 0,0 (0,0–0,0) | 0,5 (0,1–0,9) | 0,5 (0,2–0,8 ) |
+| › Saignant | 8,9 (6,3–11,6) | 3,2 (2,0–4,5) | 8,6 (4,9–12,3) | 6,2 (4,3–8,2) | 4,1 (2,6–5,6) | 3,9 (1,1–6,8) | 4,6 (3,0–6,3) | 5,8 (1,8–9,8) | 9,2 (6,0–12,4) | 6,0 (4,5–7,5 ) |
+| › À point | 41,4 (37,1–45,8) | 35,0 (31,7–38,2) | 36,8 (30,7–42,9) | 33,9 (30,1–37,8) | 43,7 (39,0–48,4) | 41,6 (34,3–48,9) | 36,3 (31,8–40,9) | 36,9 (30,6–43,2) | 39,6 (34,8–44,4) | 38,1 (35,1–41,2) |
+| › Bien cuit | 42,0 (37,8–46,2) | 53,1 (49,5–56,6) | 44,4 (37,4–51,3) | 52,2 (48,2–56,3) | 44,7 (40,1–49,3) | 48,7 (41,4–55,9) | 51,6 (46,9–56,3) | 46,5 (40,3–52,7) | 42,5 (37,2–47,7) | 47,7 (44,7–50,6) |
+| › Très cuit | 6,9 (4,5–9,2) | 8,5 (6,7–10,3) | 10,0 (7,0–12,9) | 7,2 (5,1–9,3) | 6,8 (4,1–9,6) | 5,6 (2,1–9,0) | 6,7 (4,3–9,1) | 10,8 (7,0–14,6) | 8,2 (6,1–10,3) | 7,7 (6,2–9,2) |
+| Viande de veau (N= 2 421) | P<0,0001 | P<0,0001 | P=0,0001 | P=0,0001 | P=0,0001 |  | P=nd | P=nd | P=nd |  |
+| › Bleu | 0,1 (0,0–0,3) | 0,1 (0,0–0,2) | 0,1 (0,0–0,3) | 0,1 (0,0–0,3) | 0,1 (0,0–0,3) | 0,2 (0,0–0,5) | 0,2 (0,0–0,4) | 0,1 (0,0–0,3) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) |
+| › Saignant | 5,0 (3,6–6,3) | 1,6 (1,1–2,2) | 5,5 (3,5–7,6) | 2,8 (1,8–3,9) | 1,6 (0,8–2,3) | 0,8 (0,0–1,7) | 3,4 (2,1–4,6) | 3,6 (1,3–5,9) | 3,9 (2,6–5,3) | 3,2 (2,5–3,9) |
+| › À point | 45,5 (42,2–48,8) | 32,7 (30,1–35,3) | 39,9 (35,3–44,4) | 36,4 (33,2–39,5) | 41,0 (36,8–45,1) | 36,1 (29,7–42,5) | 36,6 (33,7–39,5) | 38,2 (33,1–43,4) | 43,5 (39,8–47,3) | 38,9 (36,8–41,0) |
+| › Bien cuit | 45,5 (42,2–48,8) | 60,3 (57,5–63,0) | 49,1 (44,4–53,7) | 55,0 (51,8–58,3) | 54,6 (36,8–45,1) | 58,9 (52,4–65,4) | 55,9 (52,6–59,1) | 53,0 (47,7–58,3) | 47,0 (42,8–51,1) | 53,1 (50,9–55,3) |
+| › Très cuit | 4,0 (2,6–5,3) | 5,3 (4,0–6,6) | 5,4 (3,7–7,2) | 5,6 (4,1–7,2) | 2,8 (1,5–4,1) | 4,0 (1,3–6,7) | 4,0 (2,5–5,5) | 5,0 (2,9–7,2) | 5,6 (4,2–7,0) | 4,7 (3,7–5,6) |
+| Viande de porc (N= 2 384) | P=nd | P=nd | P<0,0001 | P<0,0001 | P<0,0001 |  | P=nd | P=nd | P=nd |  |
+| › Bleu | 0,4 (0,0–0,8) | 0,0 (0,0–0,0) | 0,4 (0,0–1,1) | 0,1 (0,0–0,4) | 0,1 (0,0–0,2) | 0,2 (0,0–0,5) | 0,4 (0,0–1,0) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,2 (0,0–0,4) |
+| › Saignant | 2,3 (1,2–3,5) | 0,7 (0,2–1,1) | 3,2 (1,3–5,0) | 1,2 (0,3–2,0) | 0,4 (0,1–0,7) | 1,7 (0,0–3,3) | 1,3 (0,4–2,2) | 2,5 (0,5–4,6) | 1,0 (0,0–1,9) | 1,5 (0,9–2,1) |
+| › À point | 24,1 (21,5–26,8) | 16,0 (13,7–18,3) | 28,6 (24,9–32,3) | 16,2 (13,9–18,5) | 17,1 (14,0–20,2) | 16,8 (11,2–22,2) | 16,7 (14,1–19,2) | 21,5 (16,7–26,3) | 24,9 (21,6–28,1) | 20,0 (18,2–21,9) |
+| › Bien cuit | 60,7 (57,3–64,1) | 63,1 (60,5–65,8) | 55,3 (51,0–59,7) | 65,1 (62,0–68,1) | 64,0 (60,4–67,7) | 66,7 (60,6 - 72,8) | 64,8 (61,6–68,0) | 60,9 (55,5–66,3) | 56,7 (52,7–60,7) | 61,9 (59,7–64,2) |
+| › Très cuit | 12,4 (10,2–14,6) | 20,2 (17,8–22,6) | 12,6 (9,8–15,3) | 17,4 (14,9–20,0) | 18,4 (15,4–21,4) | 14,8 (10,5–19,1) | 16,8 (14,1–19,5) | 15,1 (11,9–18,2) | 17,4 (14,4–20,5) | 16,4 (14,7–18,0) |
+| Saucisses de porc (N= 2 145) | P=nd | P=nd | P=nd | P=nd | P=nd |  | P=nd | P=nd | P=nd |  |
+| › Bleu | 0,0 (0,0–0,1) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,0 (0,0–0,1) |
+| › Saignant | 1,6 (0,7–2,6) | 0,3 (0,2–0,5) | 2,2 (0,7–3,7) | 0,8 (0,2–1,3) | 0,2 (0,0–0,5) | 1,0 (0,0–2,0) | 1,4 (0,4–2,3) | 0,4 (0,0–1,0) | 0,9 (0,0–1,8) | 1,0 (0,4–1,5) |
+| › À point | 21,5 (18,6–24,4) | 12,0 (9,9–14,1) | 22,5 (18,5–26,5) | 14,2 (11,8–16,7) | 15,1 (11,7–18,6) | 13,9 (8,2–19,7) | 17,1 (14,2–20,0) | 16,3 (11,6–21,0) | 18,0 (14,9–21,1) | 16,8 (15,0–18,6) |
+| › Bien cuit | 63,7 (60,2–67,1) | 68,1 (65,1–71,1) | 62,6 (58,3–66,9) | 66,6 (63,5–69,7) | 67,7 (63,4–72,1) | 69,8 (63,0–76,5) | 66,0 (62,4–69,6) | 69,0 (63,5–74,5) | 61,8 (58,3–65,4) | 65,9 (63,5–68,2) |
+| › Très cuit | 12,1 (10,9–15,4) | 19,6 (17,1–22,0) | 12,7 (9,9–15,5) | 18,4 (15,8–20,9) | 16,9 (14,1–19,8) | 15,3 (10,9–19,7) | 15,5 (12,8–18,2) | 14,2 (11,0–17,5) | 19,3 (16,1–22,6) | 16,3 (14,5–18,1) |
+| Viande de cheval (N= 926) | P=ns | P=ns | P=ns | P=ns | P=ns |  | P<0,05 | P<0,05 | P<0,05 |  |
+| › Bleu | 10,6 (7,5–13,8) | 5,6 (3,5 - 7,7) | 9,1 (5,5–12,7) | 8,2 (5,6–10,9) | 7,7 (4,0–11,3) | 3,0 (0,4–5,6 ) | 10,9 (7,1–14,7) | 6,1 (2,9–9,4) | 8,8 (4,6–13,0) | 8,3 (6,4–10,2) |
+| › Saignant | 34,2 (29,6–38,8) | 38,3 (32,7–44,0) | 35,2 (28,5–41,9) | 36,7 (31,1–42,3) | 36,3 (30,7–41,9) | 41,5 (33,0–50,0) | 34,6 (29,8–39,4) | 32,2 (24,2–40,3) | 38,8 (31,4–46,1) | 36,1 (32,7–39,4) |
+| › À point | 31,2 (26,3–36,0) | 30,5 (25,6–35,3) | 25,5 (19,0–32,0) | 31,0 (25,3–36,6) | 36,3 (30,7–41,9) | 32,2 (23,4–40,9) | 32,4 (27,5–37,4) | 25,0 (16,5–33,5) | 32,5 (25,3–39,8) | 30,9 (27,2–34,5) |
+| › Bien cuit | 20,5 (16,0–25,0) | 22,3 (17,6–27,0) | 25,9 (19,3–32,4) | 21,6 (17,3–25,9) | 16,4 (11,5–21,2) | 21,4 (14,2–28,7) | 19,7 (15,2–24,1) | 29,1 (20,2–38,0) | 17,6 (12,6- 22,5) | 21,3 (18,0–24,7) |
+| › Très cuit | 3,5 (1,8–5,1) | 3,3 (1,8–4,7) | 4,3 (1,9–6,7) | 2,5 (1,0–4,0) | 3,4 (1,2–5,6) | 1,9 (0,0–4,2) | 2,4 (0,7–4,1) | 7,5 (3,7–11,3) | 2,2 (0,8–3,8) | 3,4 (2,2–4,5) |
 | Agneau (gigot, épaule) (N= 2 164) | P<0,001 | P<0,001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,001 | P<0,001 | P<0,001 | P<0,001 |  |
-| Bleu | 0,8 (0,1–1,5) | 0,2 (0,0–0,4) | 0,2 (0,0–0,5) | 0,1 (0,0–0,2) | 1,2 (0,1–2,3) | 0,3 (0,0–0,9) | 1,0 (0,1–2,0) | 0,1 (0,0–0,3) | 0,2 (0,0–0,4) | 0,5 (0,1–0,8) |
-| Saignant | 21,5 (18,7–24,3) | 16,0 (13,7–18,3) | 17,2 (13,3–21,1) | 18,7 (16,0–21,4) | 20,2 (17,1–23,3) | 22,4 (16,5–28,2) | 16,1 (13,4–18,8) | 15,8 (11,9–19,7) | 22,7 (19,4–26,0) | 18,8 (16,9–20,6) |
-| À point | 45,2 (41,9–48,5) | 44,9 (42,0–47,7) | 38,7 (34,2–43,2) | 44,2 (40,5–47,9) | 51,4 (47,5–55,4) | 42,4 (35,6–49,3) | 43,8 (40,2–47,3) | 45,8 (40,6–51,1) | 47,2 (43,6–50,8) | 45,0 (42,9–47,2) |
-| Bien cuit | 27,5 (24,2–30,9) | 34,5 (31,4–37,7) | 39,0 (34,1–43,9) | 31,1 (27,7–34,5) | 23,9 (20,5–27,4) | 29,4 (23,9–34,9) | 35,1 (31,7–38,4) | 31,9 (26,3–37,5) | 25,7 (22,5–29,0) | 30,1 (28,7–33,1) |
-| Très cuit | 5,0 (3,8–6,3) | 4,4 (3,3–5,4) | 4,9 (3,3–6,5) | 5,9 (4,4–7,4) | 3,2 (1,9–4,6) | 5,5 (2,7–8,2) | 4,0 (2,6–5,5) | 6,4 (3,9–8,8) | 4,1 (2,8–5,5) | 4,7 (3,8–5,6) |
+| › Bleu | 0,8 (0,1–1,5) | 0,2 (0,0–0,4) | 0,2 (0,0–0,5) | 0,1 (0,0–0,2) | 1,2 (0,1–2,3) | 0,3 (0,0–0,9) | 1,0 (0,1–2,0) | 0,1 (0,0–0,3) | 0,2 (0,0–0,4) | 0,5 (0,1–0,8) |
+| › Saignant | 21,5 (18,7–24,3) | 16,0 (13,7–18,3) | 17,2 (13,3–21,1) | 18,7 (16,0–21,4) | 20,2 (17,1–23,3) | 22,4 (16,5–28,2) | 16,1 (13,4–18,8) | 15,8 (11,9–19,7) | 22,7 (19,4–26,0) | 18,8 (16,9–20,6) |
+| › À point | 45,2 (41,9–48,5) | 44,9 (42,0–47,7) | 38,7 (34,2–43,2) | 44,2 (40,5–47,9) | 51,4 (47,5–55,4) | 42,4 (35,6–49,3) | 43,8 (40,2–47,3) | 45,8 (40,6–51,1) | 47,2 (43,6–50,8) | 45,0 (42,9–47,2) |
+| › Bien cuit | 27,5 (24,2–30,9) | 34,5 (31,4–37,7) | 39,0 (34,1–43,9) | 31,1 (27,7–34,5) | 23,9 (20,5–27,4) | 29,4 (23,9–34,9) | 35,1 (31,7–38,4) | 31,9 (26,3–37,5) | 25,7 (22,5–29,0) | 30,1 (28,7–33,1) |
+| › Très cuit | 5,0 (3,8–6,3) | 4,4 (3,3–5,4) | 4,9 (3,3–6,5) | 5,9 (4,4–7,4) | 3,2 (1,9–4,6) | 5,5 (2,7–8,2) | 4,0 (2,6–5,5) | 6,4 (3,9–8,8) | 4,1 (2,8–5,5) | 4,7 (3,8–5,6) |
+| Côtes d’agneau (N= 2 110) | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 |  | P<0,01 | P<0,01 | P<0,01 |  |
+| › Bleu | 1,1 (0,2–2,0) | 0,3 (0,0–0,5) | 0,3 (0,0–0,6) | 0,3 (0,0–0,7) | 1,5 (0,3–2,8) | 0,3 (0,0–0,9) | 1,2 (0,1–2,2) | 0,2 (0,0–0,6) | 0,5 (0,0–1,2) | 0,7 (0,2–1,2) |
+| › Saignant | 16,2 (13,6–18,8) | 9,2 (7,5–11,0) | 14,5 (11,1–17,9) | 11,8 (9,7–13,9) | 12,3 (9,9–14,8) | 13,0 (8,6–17,4) | 11,5 (9,1–13,8) | 10,1 (6,7–13,5) | 16,0 (13,2–18,9) | 12,8 (11,1–14,4) |
+| › À point | 42,6 (39,4–45,8) | 42,7 (39,5–45,8) | 33,8 (29,6–37,9) | 43,3 (39,6–46,9) | 49,4 (45,0–53,7) | 42,7 (35,3–50,1) | 41,3 (37,8–44,8) | 42,8 (37,8–47,8) | 44,1 (40,3–47,9) | 42,6 (40,5–44,8) |
+| › Bien cuit | 34,3 (30,9–37,7) | 41,5 (38,1–44,9) | 44,1 (39,0–49,3) | 37,7 (34,0–41,3) | 32,8 (28,9–36,7) | 39,5 (33,2–45,8) | 41,0 (37,3–44,7) | 36,7 (30,9–42,4) | 33,9 (29,9–38,0) | 37,8 (35,4–40,3) |
+| › Très cuit | 5,8 (4,5–7,1) | 6,4 (5,0–7,7) | 7,3 (5,1–9,6) | 7,0 (5,4–8,6) | 4,0 ( 2,6 - 5,4) | 4,4 (2,4–6,4) | 5,1 (3,5–6,6) | 10,2 (7,0–13,3) | 5,4 (3,8–7,0) | 6,1 (5,1–7,1) |
+| Volaille (N= 2 528) | P=nd | P=nd | P=nd | P=nd | P=nd |  | P=nd | P=nd | P=nd |  |
+| › Bleu | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,1 (0,0–0,4) | 0,0 (0,0–0,0) | 0,0 (0,0–0,1) |
+| › Saignant | 0,8 (0,2–1,3) | 0,5 (0,2–0,8) | 1,4 (0,5–2,3) | 0,2 (0,0–0,5) | 0,3 (0,0–0,6) | 0,8 (0,0–1,7) | 0,4 (0,1–0,8) | 0,3 (0,0–0,7) | 1,0 (0,1–1,9) | 0,6 (0,3–0,9) |
+| › À point | 30,4 (27,8–33,1) | 23,6 (21,1–26,1) | 30,8 (26,9–34,7) | 23,9 (21,3–26,6) | 26,9 (23,3–30,4) | 23,6 (18,2–29,1) | 25,0 (22,0–27,9) | 27,4 (22,6–32,2) | 30,7 (27,5–33,8) | 27,0 (25,1–28,8) |
+| › Bien cuit | 62,6 (59,5–65,6) | 67,7 (64,9–70,4) | 60,5 (56,4–64,6) | 67,9 (65,0–70,9) | 66,4 (62,8–70,0) | 68,8 (63,3–74,2) | 68,4 (64,8–72,0) | 64,5 (59,1–69,9) | 59,9 (56,5–63,3) | 65,2 (63,2–67,2) |
+| › Très cuit | 6,1 (4,8–7,5) | 8,2 (6,7–9,8) | 7,2 (5,3–9,2) | 7,9 (6,1–9,7) | 6,4 (4,6–8,2) | 6,8 (4,2–9,4) | 6,2 (4,4–8,0) | 7,7 (5,2–10,2) | 8,5 (6,6–10,4) | 7,3 (9,1–8,3) |
+
+- **Source** : Afssa, Étude INCA 2 (2006-07).
 <!-- /tableau -->
 
 <!-- p. 226 -->
 
-<!-- tableau id=p226-t082 pages=226 -->
-|  | Hommes | Femmes | 18-34 ans | 35-54 ans | 55-79 ans | Primaire | Collège | Lycée | Supérieur | Global |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Côtes d’agneau (N= 2 110) | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,0001 | P<0,01 | P<0,01 | P<0,01 | P<0,01 |  |
-| Bleu | 1,1 (0,2–2,0) | 0,3 (0,0–0,5) | 0,3 (0,0–0,6) | 0,3 (0,0–0,7) | 1,5 (0,3–2,8) | 0,3 (0,0–0,9) | 1,2 (0,1–2,2) | 0,2 (0,0–0,6) | 0,5 (0,0–1,2) | 0,7 (0,2–1,2) |
-| Saignant | 16,2 (13,6–18,8) | 9,2 (7,5–11,0) | 14,5 (11,1–17,9) | 11,8 (9,7–13,9) | 12,3 (9,9–14,8) | 13,0 (8,6–17,4) | 11,5 (9,1–13,8) | 10,1 (6,7–13,5) | 16,0 (13,2–18,9) | 12,8 (11,1–14,4) |
-| À point | 42,6 (39,4–45,8) | 42,7 (39,5–45,8) | 33,8 (29,6–37,9) | 43,3 (39,6–46,9) | 49,4 (45,0–53,7) | 42,7 (35,3–50,1) | 41,3 (37,8–44,8) | 42,8 (37,8–47,8) | 44,1 (40,3–47,9) | 42,6 (40,5–44,8) |
-| Bien cuit | 34,3 (30,9–37,7) | 41,5 (38,1–44,9) | 44,1 (39,0–49,3) | 37,7 (34,0–41,3) | 32,8 (28,9–36,7) | 39,5 (33,2–45,8) | 41,0 (37,3–44,7) | 36,7 (30,9–42,4) | 33,9 (29,9–38,0) | 37,8 (35,4–40,3) |
-| Très cuit | 5,8 (4,5–7,1) | 6,4 (5,0–7,7) | 7,3 (5,1–9,6) | 7,0 (5,4–8,6) | 4,0 ( 2,6 - 5,4) | 4,4 (2,4–6,4) | 5,1 (3,5–6,6) | 10,2 (7,0–13,3) | 5,4 (3,8–7,0) | 6,1 (5,1–7,1) |
-| Volaille (N= 2 528) | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd | P=nd |  |
-| Bleu | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,1 (0,0–0,2) | 0,0 (0,0–0,0) | 0,0 (0,0–0,0) | 0,1 (0,0–0,2) | 0,1 (0,0–0,4) | 0,0 (0,0–0,0) | 0,0 (0,0–0,1) |
-| Saignant | 0,8 (0,2–1,3) | 0,5 (0,2–0,8) | 1,4 (0,5–2,3) | 0,2 (0,0–0,5) | 0,3 (0,0–0,6) | 0,8 (0,0–1,7) | 0,4 (0,1–0,8) | 0,3 (0,0–0,7) | 1,0 (0,1–1,9) | 0,6 (0,3–0,9) |
-| À point | 30,4 (27,8–33,1) | 23,6 (21,1–26,1) | 30,8 (26,9–34,7) | 23,9 (21,3–26,6) | 26,9 (23,3–30,4) | 23,6 (18,2–29,1) | 25,0 (22,0–27,9) | 27,4 (22,6–32,2) | 30,7 (27,5–33,8) | 27,0 (25,1–28,8) |
-| Bien cuit | 62,6 (59,5–65,6) | 67,7 (64,9–70,4) | 60,5 (56,4–64,6) | 67,9 (65,0–70,9) | 66,4 (62,8–70,0) | 68,8 (63,3–74,2) | 68,4 (64,8–72,0) | 64,5 (59,1–69,9) | 59,9 (56,5–63,3) | 65,2 (63,2–67,2) |
-| Très cuit | 6,1 (4,8–7,5) | 8,2 (6,7–9,8) | 7,2 (5,3–9,2) | 7,9 (6,1–9,7) | 6,4 (4,6–8,2) | 6,8 (4,2–9,4) | 6,2 (4,4–8,0) | 7,7 (5,2–10,2) | 8,5 (6,6–10,4) | 7,3 (9,1–8,3) |
-
-- **Source** : Afssa, Étude INCA 2 (2006-07).
-<!-- /tableau -->
-
 <!-- p. 227 -->
 
-###### Création et mise en page : Parimage
+Création et mise en page : Parimage
 
-###### Impression : Bialec, Nancy (France)
+Impression : Bialec, Nancy (France)
 
-###### ISBN : .………… 5 000 exemplaires
+ISBN : .………… 5 000 exemplaires
 
-###### Photo de couverture : Pixland
+Photo de couverture : Pixland
 
 <!-- p. 228 -->
 

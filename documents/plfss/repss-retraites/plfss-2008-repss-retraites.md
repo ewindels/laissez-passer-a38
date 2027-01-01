@@ -23,11 +23,7 @@ errata: []
 
 <!-- p. 1 -->
 
-# PROGRAMME DE QUALITÉ
-
-# ET D’EFFICIENCE
-
-# « RETRAITES »
+# PROGRAMME DE QUALITÉ ET D’EFFICIENCE « RETRAITES »
 
 <!-- p. 3 -->
 
@@ -37,7 +33,7 @@ La démographie française fait face à deux évolutions majeures : un allongeme
 
 Les objectifs quantifiés du programme « retraites », qui représente à lui seul près de 42 % des dépenses des régimes de base de Sécurité sociale, sont au nombre de cinq.
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités
+### Objectif n°1 : assurer un niveau de vie adapté aux retraités
 
 L’un des axes majeurs de la méthode ouverte de coordination (MOC) poursuivie au niveau européen consiste à garantir à tous un revenu adéquat à la retraite. Le soin de veiller au niveau de vie des retraités passe en premier lieu par le haut niveau de pension de l’ordre de 80 % de leurs revenus totaux que le système de retraites par répartition permet d’atteindre et que la réforme du 21 août 2003 réaffirme. Le haut niveau de retraite, de l’ordre en moyenne de deux tiers du revenu d’activité à l’horizon 2020, constitue la référence choisie par le Gouvernement lors de la réforme de 2003. Le taux de remplacement aujourd’hui constaté est compatible avec cette cible.
 
@@ -45,7 +41,7 @@ Cette orientation globale se double d’une attention particulière portée aux 
 
 La réforme a également conduit à assurer à tous les retraités un égal traitement quant à l’évolution de leur pension et à en garantir le pouvoir d’achat dans la durée par des mécanismes d’indexation adaptés (indicateur n°1-3). Enfin, la réduction des écarts de pension entre hommes et femmes (indicateur n°1-4), est également recherchée.
 
-#### Objectif n°2 : offrir une plus grande liberté de choix quant à l’âge de départ en retraite
+### Objectif n°2 : offrir une plus grande liberté de choix quant à l’âge de départ en retraite
 
 L’un des axes structurants de la réforme du 21 août 2003 consiste à offrir une plus grande liberté de choix aux assurés quant à l’âge de leur départ en retraite. Pour ce faire, de nouveaux dispositifs ont été instaurés et d’autres ont été réaménagés par le législateur. Ainsi, la mesure de retraite anticipée qui permet désormais – sous certaines conditions – aux assurés handicapés ou à carrière longue de partir en retraite dès 55 ou 56 ans bénéficie à plus de 100 000 personnes par an pour le seul régime général (indicateur n°2-3), ce qui représente une part substantielle des liquidations. La diminution graduelle de la pénalisation financière (décote) appliquée aux assurés du régime général et des régimes alignés ne justifiant pas d’une durée d’activité suffisante pour prétendre à une retraite à taux plein et la mise en place concomitante d’un bonus (surcote) pour ceux prolongeant leur activité au-delà de cette durée contribuent également à favoriser le libre choix de départ (indicateurs n°2-4, 2-5 et 2-6). Au premier semestre 2007, 6,4 % des personnes prenant leur retraite au régime général ont ainsi liquidé leur pension avec décote et 7 % avec surcote.
 
@@ -55,7 +51,7 @@ Il est probable que la possibilité de racheter des trimestres au titre des ann�
 
 La mise en place du droit à l’information améliorera la gestion par les futurs retraités de leur échéance de départ en retraite. À compter du 4e trimestre de 2007, le GIP Info retraite diffusera périodiquement à un public de plus en plus large – en commençant par les actifs les plus âgés – des relevés individuels de situation (RIS, indicateur n°2-1) qui permettront aux assurés de connaître et de vérifier leur durée d’assurance tous régimes confondus et des estimations indicatives globales de pension (EIG, indicateur n°2-2). Ces informations aideront les assurés à mieux anticiper le montant global de leurs futures pensions en fonction de leur âge de départ. La montée en charge de ce dispositif novateur est prévue sur plusieurs années, de manière à aboutir à une diffusion de l’information la plus large possible. L’objectif poursuivi est que, dès 2011, 90 % des assurés des classes d’âge concernées par le droit à l’information puissent disposer d’un RIS ou d’une EIG.
 
-#### Objectif n°3 : garantir la solidarité entre retraités
+### Objectif n°3 : garantir la solidarité entre retraités
 
 Garantir la solidarité entre retraités constitue depuis l’origine un axe fort de notre système de retraite par répartition. Cette solidarité s’exprime de diverses manières.
 
@@ -65,7 +61,7 @@ La solidarité intra-générationnelle consiste également à relever le montant
 
 Enfin, la solidarité entre retraités doit aussi s’exercer à l’intention de celles et ceux qui ont perdu leur conjoint. C’est pourquoi, la réforme de 2003 a également conduit à revoir les règles d’attribution des pensions de réversion afin de les rendre plus justes et d’en ouvrir le bénéfice aux personnes âgées de moins de 55 ans.
 
-#### Objectif n°4 : accroître l’emploi des salariés âgés
+### Objectif n°4 : accroître l’emploi des salariés âgés
 
 Accroître l’emploi des salariés âgés contribue à favoriser la croissance économique et remédier aux problèmes de financement du système de protection sociale. Aussi, les pouvoirs publics cherchent-ils, depuis plusieurs années, comme l’a rappelé le gouvernement suite au dernier rapport du Conseil d’orientation des retraites, à faire participer davantage les seniors à l’activité.
 
@@ -77,7 +73,7 @@ Deux séries de facteurs expliquent la faible proportion de personnes qui sont e
 
 Si la réforme de 2003 a maintenu l’âge légal de départ à 60 ans et ouvert la possibilité aux personnes ayant commencé à travailler jeunes de partir en retraite avant cet âge, elle s’est aussi donné pour objectif de faire remonter, à terme, l’âge effectif de départ (indicateur n°4-3). Les conditions d’accès aux dispositifs de préretraite ont été durcies, avec un repli presque des trois-quarts du nombre d’entrées entre 2003 et 2006, de 47 000 à 13 000.
 
-#### Objectif n°5 : garantir la viabilité financière des régimes de retraite
+### Objectif n°5 : garantir la viabilité financière des régimes de retraite
 
 Les politiques précédentes ne peuvent être menées que dans la mesure où la viabilité financière de la branche est elle-même assurée. C’est pourquoi, il importe de suivre avec attention dans le cadre du PLFSS le solde financier de la CNAV et, plus généralement, celui de l’ensemble des régimes de retraite (indicateur n°5-1, pour les régimes de base). Ainsi, après une dégradation en 2004 et 2005 en raison notamment de la montée en charge de la mesure de « retraite anticipée » pour les travailleurs à carrières longues, le déficit de la CNAV se stabilise à 1,9 Md€ en 2006 (soit un ratio des recettes sur les dépenses de 97,9 %) du fait de l’amélioration des recettes. Toutefois, la dégradation du taux d’adéquation des dépenses avec les recettes s’accentue dès 2007 sous l’effet du départ en retraite des générations nombreuses du baby-boom. Tous régimes de retraite de base confondus, la tendance générale est similaire, mais les soldes apparaissent globalement moins dégradés : le ratio des recettes sur les dépenses atteint 99,4 % en 2006. Excepté la CNAV, l’équilibre apparent des différents régimes de retraite de base – présenté en données de cadrage – s’explique par les différents mécanismes d’équilibrage financier en vigueur, au premier rang desquels ceux relatifs à la compensation démographique.
 
@@ -93,79 +89,69 @@ Groupement d’Intérêt Public Info Retraite (GIP Info Retraite) ;
 
 <!-- p. 6 -->
 
-## LISTE DES INDICATEURS DE CADRAGE
+## LISTE DES INDICATEURS DE CADRAGE DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « RETRAITES»
 
-## DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « RETRAITES»
-
-<!-- sommaire -->
-- Producteurs Partie I - Données de cadrage Page techniques 1 - Pyramide des âges de la population DSS — p. 12
-- 2 - Espérances de vie à 60 ans, par genre DSS — p. 14
-- 3 - Part des dépenses de retraite dans le produit intérieur brut DREES — p. 16
-- 4 - Effectif total des retraités (tous régimes) DREES — p. 18
-- 5 - Nombre de nouveaux retraités de droit direct : * Nouveaux retraités tous régimes ; DREES — p. 20
-- * Nouveaux retraités du régime général. — p. 22
-- 6 - Effectif total et flux des nouveaux pensionnés de réversion DSS / CNAV — p. 24
-- 7 - Répartition des âges de départ en retraite. DREES — p. 26
-- 8 - Nombre de cotisants à des régimes de retraite (par régime) DSS — p. 28
-- 9 - Ratio de dépendance démographique de la CNAV (effectifs cotisants / retraités) DSS / CNAV — p. 30
-- 10 - Pension moyenne…: *…de l'ensemble des retraités; DREES — p. 32
-- *…par génération à différents âges mesurée sur l'ensemble des retraités. — p. 34
-- 11 - Évolution et répartition des dépenses de prestations retraite par régime DSS — p. 36
-- 12 - Structure de financement des principaux régimes de retraite : * Taux d'adéquation des cotisations avec les prestations des principaux régimes de — p. 38
-- base ; DSS * Effets de l'intégration des recettes fiscales affectées ; — p. 40
-- * Effets de l'intégration des transferts de compensation ; — p. 41
-- * Effets de l'intégration des autres transferts et des mécanismes d'équilibrage. — p. 42
-<!-- /sommaire -->
+<!-- tableau id=p006-t195 pages=6 -->
+| Partie I - Données de cadrage | Producteurs techniques | Page |
+| --- | --- | --- |
+| 1 - Pyramide des âges de la population | DSS | 12 |
+| 2 - Espérances de vie à 60 ans, par genre | DSS | 14 |
+| 3 - Part des dépenses de retraite dans le produit intérieur brut | DREES | 16 |
+| 4 - Effectif total des retraités (tous régimes) | DREES | 18 |
+| 5 - Nombre de nouveaux retraités de droit direct :<br>* Nouveaux retraités tous régimes ;<br>* Nouveaux retraités du régime général. | DREES | 20<br>22 |
+| 6 - Effectif total et flux des nouveaux pensionnés de réversion | DSS / CNAV | 24 |
+| 7 - Répartition des âges de départ en retraite. | DREES | 26 |
+| 8 - Nombre de cotisants à des régimes de retraite (par régime) | DSS | 28 |
+| 9 - Ratio de dépendance démographique de la CNAV (effectifs cotisants / retraités) | DSS / CNAV | 30 |
+| 10 - Pension moyenne…:<br>* …de l'ensemble des retraités;<br>* …par génération à différents âges mesurée sur l'ensemble des retraités. | DREES | 32<br>34 |
+| 11 - Évolution et répartition des dépenses de prestations retraite par régime | DSS | 36 |
+| 12 - Structure de financement des principaux régimes de retraite :<br>* Taux d'adéquation des cotisations avec les prestations des principaux régimes de base ;<br>* Effets de l'intégration des recettes fiscales affectées ;<br>* Effets de l'intégration des transferts de compensation ;<br>* Effets de l'intégration des autres transferts et des mécanismes d'équilibrage. | DSS | 38<br>40<br>41<br>42 |
+<!-- /tableau -->
 
 <!-- p. 7 -->
 
-## LISTE DES OBJECTIFS ET INDICATEURS
+## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « RETRAITES»
 
-## DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « RETRAITES»
-
-<!-- sommaire -->
-    - Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectifs Indicateurs principal Taux de remplacement 1-1 - Comparaison entre ressources des retraités et des actifs : * pension médiane des retraités * Au moins 2/3 — p. 44
-      - DREES DSS rapportée au revenu d’activité à l'horizon médian des actifs ; 2020 * Niveau de vie des retraités * Pas de — p. 46
-  - 1 - Assurer un rapporté à celui des actifs. dégradation niveau de vie DSS (sur adapté aux 1-2 - Taux de remplacement net 85% en 2008 hypothèses DSS — p. 48
-    - retraités pour une carrière entière au SMIC COR) Niveaux de pension Garantie du 1-3 - Evolution des prix et pouvoir DSS DSS — p. 50
-      - revalorisation des pensions d'achat 1-4 - Ecart de niveau de pension Réduction des DREES DSS — p. 52
-  - entre hommes et femmes écarts Droit à l'information 2-1 - Proportion des relevés 2 - Offrir une individuels de situation envoyés aux plus grande 90% en 2011 DSS GIP Info Retraite — p. 54
-- assurés des générations ciblées liberté de choix par le droit à l'information quant à l'âge de 2-2 - Proportion des estimations départ en individuelles globales de pension retraite envoyées aux assurés des 90% en 2011 DSS GIP Info Retraite — p. 55
-<!-- /sommaire -->
-
-générations ciblées par le droit à l'information
-
-<!-- p. 8 -->
-
-<!-- sommaire -->
-    - Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectifs Indicateurs principal Développement du libre choix A définir lors 2-3 - Nombre de retraites anticipées Régimes de du rendez-CNAV — p. 56
-      - "longues carrières" retraite vous de 2008 2-4 - Part des pensions attribuées A définir lors Régimes de avec surcote et gain moyen procuré du rendez-DSS / CNAV — p. 58
-  - retraite par la surcote vous de 2008 2 - Offrir une A définir lors 2-5 - Part des pensions attribuées Régimes de plus grande du rendez-DSS / CNAV — p. 60
-- avec décote retraite liberté de choix vous de 2008 quant à l'âge de 2-6 - Durée moyenne tous régimes départ en A définir lors validée lors du départ en retraite Régimes de retraite du rendez-CNAV — p. 62
-      - par les affiliés de la CNAV, par retraite vous de 2008 genre 2-7 - Nombre de bénéficiaires de la Régimes de Accroissement DSS / CNAV — p. 64
-      - mesure de retraite progressive retraite 2-8 - Nombre de rachats de Liberté de DSS / CNAV CNAV — p. 66
-      - trimestres pour la retraite choix PPPréserver les personnes âgées de la pauvreté 3-1 - Nombre et proportion de bénéficiaires du minimum vieillesse Réduction DSS / DREES DSS — p. 68
-- parmi les plus de 60 ans 3-2 - Proportion de personnes 3 - Garantir la âgées de 60 ans et plus ayant un solidarité entre Réduction DREES DSS — p. 70
-    - niveau de vie inférieur au seuil de retraités pauvreté Assurer des solidarités au sein des régimes 3-3 - Part des nouvelles pensions Effectivité du du régime général portées au CNAV DSS — p. 72
-<!-- /sommaire -->
-
-filet de sécurité minimum contributif
+<!-- tableau id=p007-t187 pages=7-9 -->
+| Partie II - Objectifs / résultats › Objectifs | Partie II - Objectifs / résultats › Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal | Page |
+| --- | --- | --- | --- | --- | --- |
+| 1 - Assurer un niveau de vie adapté aux retraités | Taux de remplacement |  |  |  |  |
+| 1 - Assurer un niveau de vie adapté aux retraités | 1-1 - Comparaison entre ressources des retraités et des actifs :<br>* pension médiane des retraités rapportée au revenu d’activité médian des actifs ;<br>* Niveau de vie des retraités rapporté à celui des actifs. | * Au moins 2/3 à l'horizon 2020<br>* Pas de dégradation | DREES | DSS | 44<br>46 |
+| 1 - Assurer un niveau de vie adapté aux retraités | 1-2 - Taux de remplacement net pour une carrière entière au SMIC | 85% en 2008 | DSS (sur hypothèses COR) | DSS | 48 |
+| 1 - Assurer un niveau de vie adapté aux retraités | Niveaux de pension |  |  |  |  |
+| 1 - Assurer un niveau de vie adapté aux retraités | 1-3 - Evolution des prix et revalorisation des pensions | Garantie du pouvoir d'achat | DSS | DSS | 50 |
+| 1 - Assurer un niveau de vie adapté aux retraités | 1-4 - Ecart de niveau de pension entre hommes et femmes | Réduction des écarts | DREES | DSS | 52 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | Droit à l'information |  |  |  |  |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-1 - Proportion des relevés individuels de situation envoyés aux assurés des générations ciblées par le droit à l'information | 90% en 2011 | DSS | GIP Info Retraite | 54 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-2 - Proportion des estimations individuelles globales de pension envoyées aux assurés des générations ciblées par le droit à l'information | 90% en 2011 | DSS | GIP Info Retraite | 55 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | Développement du libre choix |  |  |  |  |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-3 - Nombre de retraites anticipées "longues carrières" | A définir lors du rendez-vous de 2008 | CNAV | Régimes de retraite | 56 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-4 - Part des pensions attribuées avec surcote et gain moyen procuré par la surcote | A définir lors du rendez-vous de 2008 | DSS / CNAV | Régimes de retraite | 58 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-5 - Part des pensions attribuées avec décote | A définir lors du rendez-vous de 2008 | DSS / CNAV | Régimes de retraite | 60 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-6 - Durée moyenne tous régimes validée lors du départ en retraite par les affiliés de la CNAV, par genre | A définir lors du rendez-vous de 2008 | CNAV | Régimes de retraite | 62 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-7 - Nombre de bénéficiaires de la mesure de retraite progressive | Accroissement | DSS / CNAV | Régimes de retraite | 64 |
+| 2 - Offrir une plus grande liberté de choix quant à l'âge de départ en retraite | 2-8 - Nombre de rachats de trimestres pour la retraite | Liberté de choix | DSS / CNAV | CNAV | 66 |
+| 3 - Garantir la solidarité entre retraités | Préserver les personnes âgées de la pauvreté |  |  |  |  |
+| 3 - Garantir la solidarité entre retraités | 3-1 - Nombre et proportion de bénéficiaires du minimum vieillesse parmi les plus de 60 ans | Réduction | DSS / DREES | DSS | 68 |
+| 3 - Garantir la solidarité entre retraités | 3-2 - Proportion de personnes âgées de 60 ans et plus ayant un niveau de vie inférieur au seuil de pauvreté | Réduction | DREES | DSS | 70 |
+| 3 - Garantir la solidarité entre retraités | Assurer des solidarités au sein des régimes |  |  |  |  |
+| 3 - Garantir la solidarité entre retraités | 3-3 - Part des nouvelles pensions du régime général portées au minimum contributif | Effectivité du filet de sécurité | CNAV | DSS | 72 |
+| 4 - Accroître l'emploi des salariés âgés | Situation des seniors au regard de l'emploi |  |  |  |  |
+| 4 - Accroître l'emploi des salariés âgés | 4-1 - Taux d'emploi des 55 / 64 ans :<br>* taux d'emploi des 55 / 59 ans ;<br>* taux d'emploi des 60 / 64 ans. | 50% en 2010 | DSS / DARES | DGEFP | 74 |
+| 4 - Accroître l'emploi des salariés âgés | 4-2 - Âge effectif moyen à la cessation d'activité | Accroissement | DSS / DARES | DGEFP | 76 |
+| 4 - Accroître l'emploi des salariés âgés | 4-3 - Âge effectif au départ à la retraite des affiliés CNAV, par genre | Accroissement | CNAV | CNAV | 78 |
+| 4 - Accroître l'emploi des salariés âgés | 4-4 - Sous réserve de faisabilité: Taux de personnes en emploi lors du départ en retraite. | Accroissement | DSS / DARES | DGEFP | 80 |
+| 4 - Accroître l'emploi des salariés âgés | Dispositifs de cessation d'activité |  |  |  |  |
+| 4 - Accroître l'emploi des salariés âgés | 4-5 - Nombre de bénéficiaires des mesures publiques de préretraite | Réduction | DSS / DARES | DGEFP | 82 |
+| 4 - Accroître l'emploi des salariés âgés | 4-6 - Nombre de chômeurs indemnisés de plus de 55 ans et de personnes dispensées de recherche d'emploi | Réduction | DSS / DARES | DGEFP | 84 |
+| 5 - Garantir la viabilité financière des régimes de retraite | Soutenabilité financière |  |  |  |  |
+| 5 - Garantir la viabilité financière des régimes de retraite | 5-1 - Taux d'adéquation des dépenses avec les recettes... :<br>* … de la CNAV ;<br>* … de l'ensemble des régimes de retraite de base de Sécurité sociale. | Redressement | DSS | DSS | 86 |
+| 5 - Garantir la viabilité financière des régimes de retraite | Mécanismes d'ajustement financier |  |  |  |  |
+| 5 - Garantir la viabilité financière des régimes de retraite | 5-2 - Ratio de durée d'activité sur durée moyenne de retraite | Stabilité au niveau de 2003 (1,79) | DSS | DSS | 88 |
+| 5 - Garantir la viabilité financière des régimes de retraite | 5-3 - Somme des réserves accumulées par le Fonds de réserve pour les retraites et taux de rendement des actifs du Fonds | Accroissement | DSS | FRR | 90 |
+<!-- /tableau -->
 
 <!-- p. 9 -->
-
-<!-- sommaire -->
-    - Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectifs Indicateurs principal Situation des seniors au regard de l'emploi 4-1 - Taux d'emploi des 55 / 64 ans : 50% en 2010 DSS / DARES DGEFP — p. 74
-      - * taux d'emploi des 55 / 59 ans ; * taux d'emploi des 60 / 64 ans. 4-2 - Âge effectif moyen à la Accroissement DSS / DARES DGEFP — p. 76
-      - cessation d'activité 4-3 - Âge effectif au départ à la retraite des affiliés CNAV, par Accroissement CNAV CNAV — p. 78
-  - 4 - Accroître genre l'emploi des 4-4 - Sous réserve de faisabilité: salariés âgés Taux de personnes en emploi lors Accroissement DSS / DARES DGEFP — p. 80
-      - du départ en retraite. Dispositifs de cessation d'activité 4-5 - Nombre de bénéficiaires des Réduction DSS / DARES DGEFP — p. 82
-      - mesures publiques de préretraite 4-6 - Nombre de chômeurs indemnisés de plus de 55 ans et de Réduction DSS / DARES DGEFP — p. 84
-      - personnes dispensées de recherche d'emploi Soutenabilité financière 5-1 - Taux d'adéquation des dépenses avec les recettes... : * … de la CNAV ; Redressement DSS DSS — p. 86
-- * … de l'ensemble des régimes de 5 - Garantir la retraite de base de Sécurité sociale. viabilité financière des Mécanismes d'ajustement financier régimes de Stabilité au retraite 5-2 - Ratio de durée d'activité sur niveau de DSS DSS — p. 88
-      - durée moyenne de retraite 2003 (1,79) 5-3 - Somme des réserves accumulées par le Fonds de Accroissement DSS FRR — p. 90
-<!-- /sommaire -->
-
-réserve pour les retraites et taux de rendement des actifs du Fonds
 
 <!-- p. 11 -->
 
@@ -175,11 +161,17 @@ réserve pour les retraites et taux de rendement des actifs du Fonds
 
 <!-- p. 12 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°1 : Pyramide des âges de la population
 
-Indicateur n°1 : Pyramide des âges de la population
+<!-- figure id=p012-f01 pages=12 -->
+- **Unité** : effectif (en milliers)
 
-Sources : Statistiques de l’état civil et enquête « Villes », INSEE.
+- **Note** : 1 Déficit des naissances dû à la guerre de 1914-1918 (classes creuses)
+- **Note** : 2 Déficit des naissances dû à la guerre de 1939-1945
+- **Note** : 3 Baby-boom
+- **Note** : 4 Fin du Baby-boom
+- **Source** : Statistiques de l’état civil et enquête « Villes », INSEE.
+<!-- /figure -->
 
 Avec 830 900 naissances (+2,9 %) et 531 100 décès (-1,3 %) enregistrés en 2006 en France métropolitaine et dans les départements d’outre-mer, l’accroissement naturel atteint pratiquement 300 000 personnes, soit un niveau inégalé depuis plus de trente ans, souligne l’INSEE. À cet excédent naturel s’ajoute un solde migratoire estimé à 93 600 personnes en 2006, en très légère hausse par rapport à 2005 (+2 000 personnes). Cela porte l’accroissement total de la population à 393 400 personnes en 2006. Compte tenu des résultats des trois premières enquêtes de recensement en continu de 2004 à 2006, l’INSEE estime à 63,4 millions la population résidant en France au 1er janvier 2007, dont 61,5 millions en métropole.  Pour sa population, la France se place ainsi au deuxième rang de l’Union européenne, derrière l’Allemagne (82,4 millions) et devant le Royaume-Uni (60,4 millions) et l’Italie (58,8 millions).
 
@@ -197,7 +189,7 @@ Les comparaisons européennes menées par l’INSEE sur la base des statistiques
 
 En dépit de ces tendances favorables, le vieillissement de la population se poursuit en France. Si la part des personnes âgées de 20 à 64 ans n’évolue pratiquement pas depuis une dizaine d’année (58,8% du total, soit 37,2 millions en 2006) la proportion de personnes âgées croît et celle des jeunes se réduit. Ainsi, au 1er janvier 2007, 16,2% des habitants (soit près de 10,3 millions de personnes) ont 65 ans ou plus, ce qui représente 1,1 point de plus que dix ans plus tôt. À l’inverse, avec 15,8 millions de personnes, la part des jeunes de moins de vingt ans est passée sur la même période de 26,3 % à 25,0 %.
 
-##### Précisions méthodologiques sur l’indicateur n°1 :
+### Précisions méthodologiques sur l’indicateur n°1 :
 
 -Les données et analyses présentées ont été reprises de l’INSEE première n°1118, Bilan démographique 2006, publié en janvier 2007. Les informations portant sur des comparaisons européennes proviennent d’Eurostat.
 
@@ -211,27 +203,13 @@ En dépit de ces tendances favorables, le vieillissement de la population se pou
 
 <!-- p. 14 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°2 : Espérance de vie à 60 ans, par genre.
 
-Indicateur n°2 : Espérance de vie à 60 ans, par genre.
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Espérances de vie à 60 ans, en années (données non lissées)
 
-### Espérances de vie à 60 ans, en années
-
-(données non lissées)
-
-17 18 19 20 21 22 23 24 25 26 27
-
-<!-- tableau id=p014-t173 pages=14 -->
-|  |
-| --- |
-| Femmes |
-| Total |
-| Hommes |
-<!-- /tableau -->
-
-1986 1991 1996 2001 2006
-
-Source : INSEE, bilan démographique 2005 et données provisoires 2006.
+- **Source** : INSEE, bilan démographique 2005 et données provisoires 2006.
+<!-- /figure -->
 
 Selon des données encore provisoires, l’espérance de vie à 60 ans continuerait de progresser en 2006 et atteindrait respectivement 21,7 ans pour les hommes (+0,2 an par rapport à 2005) et 26,6 ans pour les femmes (+0,3 an). Cette évolution fait suite à une année 2005 marquée par une légère érosion de l’espérance de vie à 60 ans (-0,2 an pour les femmes, stagnation pour les hommes) après les gains exceptionnels enregistrés en 2004 (+0,9 an pour les femmes, + 0,7 an pour les hommes), supérieurs à ceux attendus. D’après l’INED, les gains de 2004 s’expliqueraient davantage par l’absence d’épidémie de grippe cette année-là et par une diminution de la mortalité des personnes âgées liée à une meilleure prévention que par le contrecoup de la canicule de l’été 2003 qui aurait entraîné des décès « anticipés » en 2003.
 
@@ -243,7 +221,7 @@ La notion d’espérance de vie à 60 ans, tous genres confondus (courbe en vert
 
 <!-- p. 15 -->
 
-##### Précisions méthodologiques sur l’indicateur n°2 :
+### Précisions méthodologiques sur l’indicateur n°2 :
 
 -Les données présentées proviennent du bilan démographique dressé chaque année par l’INSEE sur le champ de la France métropolitaine. Pour plus de détails, se reporter aux analyses présentées dans le rapport du Ministre en charge des affaires sociales sur la situation démographique, publié chaque année à l’occasion de la discussion du projet de loi de Finances (et dans la revue Population de l’INED).
 
@@ -255,29 +233,13 @@ La notion d’espérance de vie à 60 ans, tous genres confondus (courbe en vert
 
 <!-- p. 16 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°3 : Part des dépenses de retraite dans le produit intérieur brut
 
-Indicateur n°3 : Part des dépenses de retraite dans le produit intérieur brut
+<!-- figure id=p016-f01 pages=16 -->
+- **Titre** : Part des dépenses de retraite dans le PIB
 
-Part des dépenses de retraite dans le PIB
-
-14%
-
-12%
-
-10%
-
-8%
-
-6%
-
-4%
-
-2%
-
-0%
-
-2000 2001 2002 2003 2004 2005 2006 Prestations de vieillesse et de survie Prestations de vieillesse Pensions de base Source : DREES, comptes de la protection sociale.
+- **Source** : DREES, comptes de la protection sociale.
+<!-- /figure -->
 
 La part des dépenses de retraite dans le produit intérieur brut retrace le prélèvement que le financement des retraites exerce sur la richesse nationale. Son évolution au cours du temps renseigne sur la viabilité à long terme du système des retraites.
 
@@ -285,45 +247,26 @@ En 2006, le PIB de la France s’élève à 1 792 Md€ et les dépenses de pres
 
 De 2000 à 2003, la part des prestations de retraite dans le PIB est restée quasiment stable, autour de XX%. L’augmentation du nombre de départs en retraite enregistrés en 2004 étant étalée au long de l’année, on n’observe pas de hausse significative de la part des prestations de retraite dans le PIB. Celle-ci commence toutefois à s’élever depuis 2005 (12,1 %) et cette tendance devrait se poursuivre dans les prochaines années, au fur et à mesure du départ à la retraite des générations nombreuses du baby-boom.
 
-Dépenses 2004 de protection sociale liées au risque vieillesse-survie pour une sélection de pays de l’UE
+<!-- figure id=p016-f02 pages=16 -->
+- **Titre** : Dépenses 2004 de protection sociale liées au risque vieillesse-survie pour une sélection de pays de l’UE
+- **Unité** : En % du PIB
 
-En % du PIB
+|  | En % du PIB |
+| --- | --- |
+| Irlande | 4,0 |
+| Espagne | 8,7 |
+| Royaume-Uni | 11,7 |
+| Pays-Bas | 11,9 |
+| Union européenne à 25 | 12,5 |
+| Allemagne | 12,8 |
+| Belgique | 12,9 |
+| Suède | 13,2 |
+| France | 13,6 |
+| Autriche | 14,0 |
+| Italie | 16,0 |
 
-0 2 4 6 8 10 12 14 16 18
-
-<!-- tableau id=p016-t589 pages=16 -->
-|  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  | 16,0 |
-|  |  |  |  | 12,5 | 12,8 | 12,9 | 13,2 | 13,6 | 14,0 |  |
-|  |  | 11,7 | 11,9 |  |  |  |  |  |  |  |
-|  | 8,7 |  |  |  |  |  |  |  |  |  |
-| 4,0 |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
-
-Espagne
-
-Allemagne
-
-Belgique
-
-Suède
-
-Autriche
-
-Italie
-
-Irlande
-
-Royaume-Uni
-
-Union européenne à 25
-
-Pays-Bas
-
-France
-
-Source : Eurostat
+- **Source** : Eurostat
+<!-- /figure -->
 
 <!-- p. 17 -->
 
@@ -331,7 +274,7 @@ Sur un champ un peu plus large que celui présenté ci-dessus (voir précisions 
 
 La comparaison menée par Eurostat montre que la France apparaissait en 2004 comme le troisième pays au sein de l’Union à 25 pour la dépense rapportée au PIB au titre du risque « vieillesse-survie », plus élevée de 1,1 point que la moyenne de ces pays. Il est à noter toutefois que cette part est fortement influencée par la structure démographique respective des pays de l’Union (en particulier par la part des personnes en âge d’être à la retraite dans la population totale, ce qui contribue à expliquer les positions extrêmes occupées par l’Italie et par l’Irlande) ainsi que par les spécificités (nature et niveau des droits ouverts etc) et le degré de maturité des régimes de retraite.
 
-##### Précisions méthodologiques sur l’indicateur n°3 :
+### Précisions méthodologiques sur l’indicateur n°3 :
 
 La masse totale des dépenses de retraite est déterminée à l’aide des comptes de la protection sociale élaborés annuellement par la DREES. Le premier graphique présente trois séries composites ainsi agrégées : - la série « pensions de base » comprend l’ensemble des pensions de retraite et les avantages complémentaires (majorations de pensions pour enfants etc) servis par les régimes de retraite de base ainsi que les prestations servies au titre des allocations supplémentaires (principalement, les allocations constitutives du minimum vieillesse) ; - la série « prestations de vieillesse »  comprend, en sus des éléments précédents, les pensions servies par les régimes complémentaires de salariés (y compris les avantages complémentaires de ces régimes) ainsi que les sommes versées par les mutuelles de retraite, les institutions de retraites supplémentaire et les institutions de prévoyance. - la série « prestations de vieillesse et de survie » inclut en outre les pensions de réversion, à l’exclusion des pensions d’ayant droits en matière d’accidents du travail et d’invalidité, des capitaux décès et de l’assurance veuvage.
 
@@ -345,42 +288,13 @@ Les dernières données de comparaison internationale publiées par Eurostat en 
 
 <!-- p. 18 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°4 : Effectif total des retraités (tous régimes)
 
-Indicateur n°4 : Effectif total des retraités (tous régimes)
+<!-- figure id=p018-f01 pages=18 -->
+- **Titre** : Evolution du nombre de retraités de droit direct au 31 décembre dans l’ensemble des régimes (base et complémentaire), de 2003 à 2005
 
-Evolution du nombre de retraités de droit direct au 31 décembre dans l’ensemble des régimes
-
-(base et complémentaire), de 2003 à 2005
-
-16 000 000
-
-Retraités - hommes
-
-<!-- tableau id=p018-t198 pages=18 -->
-|  |  |  |
-| --- | --- | --- |
-|  |  | Retraités - femmes Ensemble des retraités |
-| 2003 | 2004 | 2005 |
-<!-- /tableau -->
-
-14 000 000
-
-12 000 000
-
-10 000 000
-
-8 000 000
-
-6 000 000
-
-4 000 000
-
-2 000 000
-
-0
-
-Source : données DREES – 2007.
+- **Source** : données DREES – 2007.
+<!-- /figure -->
 
 Fin 2005, le nombre global de retraités de droit direct de l’ensemble des caisses obligatoires de Sécurité sociale françaises est de 13,5 millions (6,7 millions d’hommes et 6,8 millions de femmes). Il a augmenté de 2,9 % par rapport à fin 2004, soit un peu moins rapidement que l’année précédente (+ 3,5 %), mais cependant à un rythme soutenu en raison notamment du développement depuis le 1er janvier 2004 de la retraite anticipée pour longues carrières, qui concerne en partie les premières générations du baby boom.
 
@@ -388,40 +302,21 @@ L’évolution du nombre de retraités peut différer de celui du nombre de pens
 
 En moyenne, les retraités perçoivent, selon la DREES, 1,38 pension au titre d’un avantage de base. La part des « poly-pensionnés » est moins importante parmi les femmes que parmi les hommes. Cet écart s’explique notamment par les différences de durée de carrière : les femmes sont nettement moins nombreuses que les hommes à avoir pu faire valider une carrière complète. Or, plus la durée de carrière est réduite, et plus la probabilité de changer de statut, et donc de régime d’affiliation, est faible. On note toutefois que la part des femmes ayant effectué une carrière complète augmente continuellement au fil des générations (ainsi, parallèlement, que la proportion de femmes « poly-pensionnées »). A contrario, la part des « poly-pensionnés » chez les hommes tend à diminuer pour les générations les plus récentes (du fait notamment de la diminution, dans ces générations, des exploitants agricoles, lesquels sont plus souvent « poly-pensionnés » que les salariés du régime général). Par ailleurs, la proportion d’hommes ayant effectué des carrières complètes diminue parmi les plus jeunes retraités.
 
-Il est à noter que la proportion moyenne de retraités ayant une retraite complémentaire est de 73% (80% chez les hommes et 66% chez les femmes) fin 2005. Ce pourcentage s’explique notamment par le fait que certains régimes sont basés sur un système unique (SNCF, RATP), alors que d’autres (régimes général et alignés, et récemment la Fonction publique) sont constitués autour de deux niveaux : un régime de base et un régime complémentaire ou additionnel. S’agissant spécifiquement du régime additionnel de la Fonction publique (RAFP), son caractère très récent empêche d’observer son poids sur le stock actuel des retraités. Evolution du nombre de retraités de droit direct au 31 décembre à la CNAV (régime de base), de 2003 à 2005
+Il est à noter que la proportion moyenne de retraités ayant une retraite complémentaire est de 73% (80% chez les hommes et 66% chez les femmes) fin 2005. Ce pourcentage s’explique notamment par le fait que certains régimes sont basés sur un système unique (SNCF, RATP), alors que d’autres (régimes général et alignés, et récemment la Fonction publique) sont constitués autour de deux niveaux : un régime de base et un régime complémentaire ou additionnel. S’agissant spécifiquement du régime additionnel de la Fonction publique (RAFP), son caractère très récent empêche d’observer son poids sur le stock actuel des retraités.
 
 <!-- p. 19 -->
 
-12 000 000
+<!-- figure id=p019-f01 pages=19 -->
+- **Titre** : Evolution du nombre de retraités de droit direct au 31 décembre à la CNAV (régime de base), de 2003 à 2005
 
-Retraités - hommes
-
-<!-- tableau id=p019-t128 pages=19 -->
-|  |  |  |
-| --- | --- | --- |
-|  |  | Retraités - femmes Ensemble des retraités |
-| 2003 | 2004 | 2005 |
-<!-- /tableau -->
-
-10 000 000
-
-8 000 000
-
-6 000 000
-
-4 000 000
-
-2 000 000
-
-0
-
-Source : données CNAV – Recueils statistiques 2003, 2004 et 2005.
+- **Source** : données CNAV – Recueils statistiques 2003, 2004 et 2005.
+<!-- /figure -->
 
 10,2 millions de retraités bénéficient de droits directs contributifs à la CNAV fin 2005. Ainsi, 78% des retraités (tous régimes de base confondus) bénéficient d’une pension de base du régime général (en tant que monopensionnés ou bien polypensionnés).
 
 Entre 2004 et 2005, l’effectif des retraités de la CNAV a augmenté de 2,9%, c’est-à-dire selon la même tendance que l’effectif global de retraités, tous régimes. La répartition hommes / femmes est identique à celle observée en tous régimes (51% de femmes).
 
-##### Précisions méthodologiques sur l’indicateur n°4 :
+### Précisions méthodologiques sur l’indicateur n°4 :
 
 Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse (au titre d’un avantage contributif). Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), ou percevant une prestation de droit direct non contributive (AVTS, …).
 
@@ -435,47 +330,20 @@ Les données concernant le régime général sont extraites des Recueils statist
 
 <!-- p. 20 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°5 : Nombre de nouveaux retraités de droit direct
 
-Indicateur n°5 : Nombre de nouveaux retraités de droit direct
+### 1er sous-indicateur : nouveaux retraités tous régimes
 
-1er sous-indicateur : nouveaux retraités tous régimes
+<!-- figure id=p020-f01 pages=20 -->
+- **Titre** : Evolution du flux des attributions de droit direct tous régimes, de 2003 à 2005
 
-Evolution du flux des attributions de droit direct tous régimes, de 2003 à 2005
-
-800 000
-
-<!-- tableau id=p020-t199 pages=20 -->
-|  |  |  |
-| --- | --- | --- |
-| Hommes Femmes |  |  |
-| Ensemble |  |  |
-| › 2003 | 2004 | 2005 |
-<!-- /tableau -->
-
-700 000
-
-600 000
-
-500 000
-
-400 000
-
-300 000
-
-200 000
-
-100 000
-
-0
-
-Source : DREES, Enquête annuelle auprès des caisses de retraite, EIR 2004.
-
-Champ : Liquidants d’une pension de droit direct dans un régime de base au cours de l’année n, survivant au 31 décembre.
+- **Champ** : Liquidants d’une pension de droit direct dans un régime de base au cours de l’année n, survivant au 31 décembre.
+- **Source** : DREES, Enquête annuelle auprès des caisses de retraite, EIR 2004.
+<!-- /figure -->
 
 En 2005, 714 000 personnes ont liquidé un premier droit à la retraite, dont 55 % d’hommes. Cet effectif est en baisse de 3 % par rapport à 2004 et fait suite à une hausse de 20 % de 2003 à 2004. Ces variations découlent notamment de la mise en place des départs anticipés pour carrière longue, dont l’introduction a amené 110 000 départs supplémentaires en 2004. La forte augmentation des attributions observée en 2004 s’explique également par des retards d’attributions exceptionnels des pensions du régime général en 2003 qui se sont reportés sur 2004 (voir infra – 2ème sous-indicateur)
 
-##### Précisions méthodologiques sur l’indicateur n°5, 1er sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°5, 1er sous-indicateur :
 
 L’enquête annuelle réalisée par la DREES auprès des caisses de retraites repose sur des données recueillies auprès de onze régimes de base et cinq complémentaires. Cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles au 4ème trimestre de l’année n + 1 et reflètent l’état de connaissance de la population étudiée qu’ont les régimes au moment de leur interrogation.
 
@@ -487,41 +355,13 @@ Ces estimations du nombre de nouveaux pensionnés portent sur les bénéficiaire
 
 <!-- p. 22 -->
 
-### Programme « retraites » - Données de cadrage
+### 2ème sous-indicateur : nouveaux retraités du régime général
 
-Indicateur n°5 : Nombre de nouveaux retraités de droit direct
+<!-- figure id=p022-f01 pages=22 -->
+- **Titre** : Evolution du flux des attributions de droit direct à la CNAV, de 2003 à 2006
 
-2ème sous-indicateur : nouveaux retraités du régime général
-
-Evolution du flux des attributions de droit direct à la CNAV, de 2003 à 2006
-
-800 000
-
-<!-- tableau id=p022-t203 pages=22 -->
-|  |  |
-| --- | --- |
-| Retraites anticipées - hommes Retraites anticipées - femmes Ensemble des retraites anticipées Hommes hors retraites anticipées |  |
-| Femmes hors retraites anticipées Ensemble hors retraites anticipées |  |
-| › 2003 2004 | 2005 |
-<!-- /tableau -->
-
-700 000
-
-600 000
-
-500 000
-
-400 000
-
-300 000
-
-200 000
-
-100 000
-
-0
-
-Source : données CNAV – Recueils statistiques 2003, 2004 et 2005 – circulaires pour 2006.
+- **Source** : données CNAV – Recueils statistiques 2003, 2004 et 2005 – circulaires pour 2006.
+<!-- /figure -->
 
 Les personnes qui liquident une pension à la CNAV représentent plus de 90 % des personnes qui partent à la retraite chaque année (parmi les cotisants actuels, la part du régime général atteint même 97 %). Parmi ces liquidants, une partie ne dispose que de faibles droits au titre du régime général, l’essentiel de leur retraite étant alors constitué de droits acquis en dehors de la CNAV.
 
@@ -539,7 +379,7 @@ Entre 2005 et 2006, les flux progressent à nouveau, avec 690 000 attributions (
 
 Au total, les flux de liquidants du régime général ont augmenté de 7 % en moyenne entre 2003 et 2006, hors mesure de retraite anticipée (+13,1 %, y compris retraite anticipée).
 
-##### Précisions méthodologiques sur l’indicateur n°5, 2ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°5, 2ème sous-indicateur :
 
 Seules les attributions de pensions de droit direct ont été recensées ici (cf. indicateur I-5).  Ces pensions concernent à ce stade uniquement le régime général. Les données utilisées sont issues des Recueils statistiques de la CNAV, pour les années 2003, 2004 et 2005. Il s’agit des flux annuels d’attributions observés en métropole et dans les DOM.
 
@@ -549,60 +389,12 @@ L’estimation des valeurs corrigées de la mesure retraite anticipée a été r
 
 <!-- p. 24 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°6 : Effectif total et flux des nouveaux pensionnés de réversion
 
-Indicateur n°6 : Effectif total et flux des nouveaux pensionnés de réversion
-
-2 500 000 Effectif total de bénéficiaires (d.)
-
-200 000
-
-<!-- tableau id=p024-t179 pages=24 -->
-|  |
-| --- |
-| Nombre de nouveaux bénéficiaires (g.) |
-| dont âgés de moins de 55 ans (g.) |
-<!-- /tableau -->
-
-180 000
-
-2 450 000
-
-160 000
-
-2 400 000
-
-140 000
-
-2 350 000
-
-120 000
-
-100 000
-
-2 300 000
-
-80 000
-
-2 250 000
-
-60 000
-
-2 200 000
-
-40 000
-
-2 150 000
-
-20 000
-
-0
-
-2001 2002 2003 2004 2005 2006 2 100 000
-
-Champ : métropole.
-
-Source : CNAV.
+<!-- figure id=p024-f01 pages=24 -->
+- **Champ** : métropole.
+- **Source** : CNAV.
+<!-- /figure -->
 
 La loi de 2003 portant réforme des retraites a modifié les règles relatives aux pensions de réversion servies par le régime général, les régimes alignés et ceux des exploitants agricoles et des professions libérales. Les conditions relatives à la durée du mariage, au non remariage et les règles de cumul ont été supprimées ; les ressources prises en compte ont été modifiées ; enfin, le droit à la réversion est progressivement étendu aux conjoints survivants âgés de moins de 55 ans.
 
@@ -612,7 +404,7 @@ Les effectifs de bénéficiaires d’une pension de réversion à fin 2006 s’�
 
 <!-- p. 25 -->
 
-##### Précisions méthodologiques sur l’indicateur n°6 :
+### Précisions méthodologiques sur l’indicateur n°6 :
 
 Les données présentées ici portent sur le seul régime général ; à terme, l’indicateur sera étendu à un plus grand nombre de régimes.
 
@@ -622,63 +414,18 @@ L’effectif total de bénéficiaires correspond au nombre de pensions de réver
 
 <!-- p. 26 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°7 : Répartition des âges de départ en retraite
 
-Indicateur n°7 : Répartition des âges de départ en retraite
+<!-- figure id=p026-f01 pages=26 -->
+- **Titre** : Hommes
+<!-- /figure -->
 
-Hommes
+<!-- figure id=p026-f02 pages=26 -->
+- **Titre** : Femmes
 
-Femmes
-
-80%
-
-80%
-
-<!-- tableau id=p026-t189 pages=26 -->
-|  |
-| --- |
-| Génération 1930 |
-| Génération 1934 |
-| Génération 1938 |
-<!-- /tableau -->
-
-70%
-
-70%
-
-60%
-
-60%
-
-50%
-
-50%
-
-40%
-
-40%
-
-30%
-
-30%
-
-20%
-
-20%
-
-10%
-
-10%
-
-0%
-
-0%
-
-< 60 ans 60 ans 61-64 ans 65-66 ans
-
-< 60 ans 60 ans 61-64 ans 65-66 ans
-
-Champ : assurés nés en métropole. Source : DREES, EIR 1997, 2001 et 2004.
+- **Champ** : assurés nés en métropole.
+- **Source** : DREES, EIR 1997, 2001 et 2004.
+<!-- /figure -->
 
 L’âge de départ en retraite peut évoluer pour différentes raisons : évolution de l’âge légal de départ et de la durée légale d’assurance, impact de mesures nouvelles (décote surcote, départs anticipés etc.), situation sur le marché du travail (chômage, dispositifs de cessation anticipée d’activité etc.), état de santé de l’assuré. Pour observer sa distribution, il est nécessaire de considérer des générations relativement anciennes afin de tenir compte des départs aux âges élevés et, en particulier, à 65 ans.
 
@@ -694,7 +441,7 @@ Les départs à 65 ans ne concernent en revanche pratiquement que des femmes. En
 
 Enfin, il est à noter que le fait de considérer des générations relativement anciennes ne permet pas de tenir compte du dispositif de retraite anticipée, en vigueur depuis le 1er janvier 2004. Toutes choses égales par ailleurs, il conduirait à accroître la part des liquidations avant 60 ans, notamment s’agissant des hommes ; l’âge moyen de départ s’en trouverait abaissé.
 
-##### Précisions méthodologiques sur l’indicateur n°7 :
+### Précisions méthodologiques sur l’indicateur n°7 :
 
 Les données présentées ici sont de source DREES (échantillon inter-régimes des retraités 1997, 2001 et 2004). Elles ne couvrent que les assurés nés en métropole par souci de comparabilité, les EIR antérieurs à 2004 ne portant que sur ce champ. Toutefois, il est à noter que la distribution des âges de liquidation de l’ensemble des assurés résidant en France diffère très peu de celle observée sur les seuls assurés nés en métropole pour la génération 1938.
 
@@ -702,11 +449,9 @@ Lorsque l’assuré a cotisé à plusieurs régimes de retraite pendant sa carri
 
 <!-- p. 28 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°8 : Nombre de cotisants à des régimes de retraite, par régime.
 
 <!-- tableau id=p028-t148 pages=28 -->
-- **Titre** : Indicateur n°8 : Nombre de cotisants à des régimes de retraite, par régime.
-
 | COTISANTS (au 1er juillet, en milliers) | 1992 | 1996 | 2000 | 2004 | 2005 | 2006p | 2007p | évolution annuelle 1992/2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime général | 14 057 | 13 983 | 15 414 | 16 536 | 16 638 | 16 764 | 16 966 | 1,3% |
@@ -740,7 +485,7 @@ Les évolutions des effectifs de cotisants sont également assez contrastées pa
 
 <!-- p. 29 -->
 
-##### Précisions méthodologiques sur l’indicateur n°8 :
+### Précisions méthodologiques sur l’indicateur n°8 :
 
 La notion d’actif cotisant sous-jacente au tableau ci-contre est dérivée de celle définie à l’article D134-4 du code de la Sécurité sociale qui précise que :
 
@@ -756,71 +501,13 @@ Les effectifs de fonctionnaires civils et militaires sont présentés ici sépar
 
 <!-- p. 30 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°9 : Ratio de dépendance démographique de la CNAV (au 1er juillet de chaque année)
 
-Indicateur n°9 : Ratio de dépendance démographique de la CNAV (au 1er juillet de chaque année)
+<!-- figure id=p030-f01 pages=30 -->
+- **Unité** : Effectifs CNAV en millions
 
-18
-
-1,80
-
-<!-- tableau id=p030-t161 pages=30 -->
-|  |
-| --- |
-| Actifs cotisants (éch. de gauche) |
-| Retraités (éch. de gauche) |
-| Ratio démographique (éch. de droite) |
-<!-- /tableau -->
-
-17
-
-1,75
-
-16
-
-Effectifs CNAV en millions
-
-1,70
-
-15
-
-1,65
-
-14
-
-1,60
-
-13
-
-12
-
-1,55
-
-11
-
-1,50
-
-10
-
-1,45
-
-9
-
-1,40
-
-8
-
-1,35
-
-7
-
-6
-
-1,30
-
-1992 1994 1996 1998 2000 2002 2004 2006
-
-Source : CNAV pour la période 1992-2006 ; estimations DSS pour 2007
+- **Source** : CNAV pour la période 1992-2006 ; estimations DSS pour 2007
+<!-- /figure -->
 
 Le ratio de dépendance démographique de la CNAV rapporte l’effectif des cotisants du régime à celui des retraités. Sur longue période, ce ratio a connu une baisse continue depuis le milieu des années 1960 : après un point haut de 4,29 en 1965, il a ensuite décru de 3,80 en 1970 à 2,68 en 1980, puis jusqu’à 1,88 en 1990. Ce phénomène s’explique par la montée en charge du régime de retraite par répartition, marquée par une progression bien plus soutenue des effectifs retraités que cotisants.
 
@@ -836,7 +523,7 @@ Les analyses menées par la CNAV permettent d’appréhender l’importance du r
 
 La CNAV précise également qu’en ne considérant que la population de la France âgée de 60 ans et plus (12 773 284), la part des personnes bénéficiant d’un droit personnel au régime général (9 916 029) atteint 77,63% (87,23% pour les hommes et 70,46% pour les femmes). La part représentée par la CNAV est encore plus élevée (83,13%, dont 87,54% pour les hommes et 79,83% pour les femmes) si l’on restreint l’analyse à l’ensemble des retraités (titulaires d’un droit direct ou d’un droit dérivé) âgés de 60 ans et plus (10 617 981).
 
-##### Précisions méthodologiques sur l’indicateur n°9 :
+### Précisions méthodologiques sur l’indicateur n°9 :
 
 L’indicateur présenté cette année porte sur le champ CNAV. Conformément à la méthodologie de la CNAV, les notions et les données retenues pour la période 1992-2004 sont les suivantes :
 
@@ -848,11 +535,9 @@ Les valeurs 2006 et 2007 du ratio sont des estimations fondées sur les effectif
 
 <!-- p. 32 -->
 
-### Programme « retraites » - Données de cadrage
+## Indicateur n°10 : Pension moyenne…
 
-#### Indicateur n°10 : Pension moyenne…
-
-1er sous-indicateur : …de l’ensemble des retraités
+### 1er sous-indicateur : …de l’ensemble des retraités
 
 <!-- tableau id=p032-t199 pages=32 -->
 - **Titre** : Les évolutions des pensions moyennes brutes en euros courants sont présentées au tableau ci-dessous :
@@ -868,7 +553,7 @@ Les valeurs 2006 et 2007 du ratio sont des estimations fondées sur les effectif
 
 La pension moyenne totale augmente très légèrement sur la période : + 3,8 % en euros courants de 2003 à 2005, pour atteindre 1 044 € en 2005. Toutefois, en valeur corrigée de l’évolution annuelle des prix à la consommation (hors tabac), le montant moyen servi aux retraités est resté stable entre 2003 et 2005. Cette évolution reflète pour une part l’indexation des pensions sur les prix, conformément aux engagements pris dans le cadre de la réforme des retraites, et pour une autre part des effets d’ordres législatif, socio-économique ou démographique, tels que les modifications des règles de calcul des pensions (notamment en raison de la montée en charge de la réforme de 1993 sur la période considérée), les évolutions dans les droits à retraite validés par les personnes partant en retraite (développement du travail féminin, fluctuations du taux de chômage…) ou encore les modifications du rythme de renouvellement des générations (impacts du baby-boom et de l’allongement de l’espérance de vie aux âges élevés).
 
-##### Précisions méthodologiques sur l’indicateur n°10 - 1er sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°10 - 1er sous-indicateur :
 
 L’évaluation du montant moyen de la pension de droit direct reçu par les retraités a été réalisée par la DREES. Ce montant a été obtenu en divisant le total des versements de droit direct par le nombre global de retraités estimés (voir indicateur I-4). Ces résultats, qui ne portent que sur la partie des pensions versée par les régimes interrogés dans le cadre de l’enquête annuelle de la DREES – dont le taux de couverture des versements et des pensions varie de 94 % à 98 % – ont été corrigés en conséquence.
 
@@ -880,89 +565,31 @@ Le nombre de retraités employé pour le calcul de la pension moyenne a été es
 
 <!-- p. 34 -->
 
-### Programme « retraites » - Données de cadrage
+### 2ème sous-indicateur : …par génération à différents âges mesurée sur l'ensemble des retraités
 
-#### Indicateur n°10 : Pension moyenne…
+Montants mensuels moyens des pensions liquidées, pour trois générations données, à deux âges : 66 ans et 60 ans (en € 2004)
 
-2ème sous-indicateur : …par génération à différents âges mesurée sur l'ensemble des retraités
+<!-- figure id=p034-f01 pages=34 -->
+- **Titre** : Pension moyenne des retraités de droit direct à l’âge de 66 ans
+- **Unité** : Montant moyen mensuel, en € 2004
 
-Montants mensuels moyens des pensions liquidées, pour trois générations données,
+|  | Génération 1930 | Génération 1934 | Génération 1938 |
+| --- | --- | --- | --- |
+| Hommes | 1 575 | 1 623 | 1 662 |
+| Femmes | 736 | 809 | 857 |
+<!-- /figure -->
 
-à deux âges : 66 ans et 60 ans (en € 2004)
+<!-- figure id=p034-f02 pages=34 -->
+- **Titre** : Pension moyenne des retraités de droit direct à l’âge de 60 ans
+- **Unité** : Montant moyen mensuel, en € 2004
 
-Pension moyenne des retraités de droit direct à l’âge de 66 ans Pension moyenne des retraités de droit direct à l’âge de 60 ans
+|  | Génération 1936 | Génération 1940 | Génération 1944 |
+| --- | --- | --- | --- |
+| Hommes | 1 446 | 1 580 | 1 520 |
+| Femmes | 922 | 1 056 | 1 117 |
 
-1 800
-
-1 800
-
-<!-- tableau id=p034-t240 pages=34 -->
-|  |  |  |
-| --- | --- | --- |
-| 1 575 | 1 623 | 1 662 |
-| › 736 | 809 | 857 |
-| ›› Génération 1930 | Génération 1934 | Génération 1938 |
-<!-- /tableau -->
-
-<!-- tableau id=p034-t240-x332 pages=34 -->
-|  |  |  |
-| --- | --- | --- |
-|  | 1 580 | 1 520 |
-| 1 446 |  |  |
-|  |  | 1 117 |
-| 922 | 1 056 |  |
-| Génération 1936 | Génération 1940 | Génération 1944 |
-<!-- /tableau -->
-
-Montant moyen mensuel, en € 2004
-
-Montant moyen mensuel, en € 2004
-
-1 600
-
-1 600
-
-1 400
-
-1 400
-
-1 200
-
-1 200
-
-1 000
-
-Hommes
-
-1 000
-
-Hommes
-
-800
-
-Femmes
-
-800
-
-Femmes
-
-600
-
-600
-
-400
-
-400
-
-200
-
-200
-
--
-
--
-
-Source : DREES, EIR 1997, 2001 et 2004.
+- **Source** : DREES, EIR 1997, 2001 et 2004.
+<!-- /figure -->
 
 La pension moyenne de droit direct (avantage principal de droit direct et bonification pour enfant) des retraités de la génération 1938 nés en métropole et âgés de 66 ans s’élevait à 1 662 € en moyenne pour les hommes et à 857 € pour les femmes. Le niveau de retraite a augmenté entre les générations 1930 et 1938 à cet âge (+5,5% pour les hommes et +16,4% pour les femmes).
 
@@ -974,7 +601,7 @@ La pension moyenne de l’ensemble des retraités résidant en France (1 611 €
 
 <!-- p. 35 -->
 
-##### Précisions méthodologiques sur l’indicateur n°10 - 2ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°10 - 2ème sous-indicateur :
 
 L’indicateur de pension moyenne permet de comparer, à âge donné, la situation des retraités de différentes générations de retraités. Deux âges sont retenus : l’âge de 66 ans, qui permet de décrire la situation moyenne de la génération lorsque celle-ci est complète ; l’âge de 60 ans, qui permet de décrire la situation de générations plus jeunes, mais la pension moyenne de ces générations peut être amenée à évoluer au fur et à mesure des liquidations de retraite (jusqu’à l’âge de 65 ans en général), qui peuvent in fine modifier les écarts entre générations.
 
@@ -984,9 +611,7 @@ Seule la pension de droit de direct (incluant avantage principal contributif, to
 
 <!-- p. 36 -->
 
-### Programme « retraites » - Données de cadrage
-
-Indicateur n°11 : Évolution et répartition des dépenses de prestations retraite par régime.
+## Indicateur n°11 : Évolution et répartition des dépenses de prestations retraite par régime.
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : Les prestations « retraite » et « veuvage » des principaux régimes de base figurent ci-après :
@@ -1020,39 +645,20 @@ Indicateur n°11 : Évolution et répartition des dépenses de prestations retra
 - **Source** : DSS Répartition des prestations de retraites entre les différents régimes de base en 2006
 <!-- /tableau -->
 
-Régimes spéciaux
+<!-- figure id=p036-f01 pages=36 -->
+- **Titre** : Répartition des prestations de retraites entre les différents régimes de base en 2006
 
-(hors Fonction
+|  | % |
+| --- | --- |
+| Régime général | 48% |
+| Régimes agricoles | 9% |
+| Fonctionnaires et ouvriers de l'Etat | 25% |
+| Collectivités locales | 6% |
+| Régimes de non salariés non agricoles | 4% |
+| Régimes spéciaux (hors Fonction publique) | 8% |
 
-Régimes de non
-
-publique)
-
-salariés non
-
-8%
-
-agricoles
-
-4%
-
-Collectivités locales
-
-6%
-
-Régime général
-
-48%
-
-Fonctionnaires et ouvriers de l'Etat
-
-25%
-
-Régimes agricoles
-
-9%
-
-Source: DSS.
+- **Source** : DSS.
+<!-- /figure -->
 
 <!-- p. 37 -->
 
@@ -1070,7 +676,7 @@ Les prestations versées par le régime des mines décroissent sur la période c
 
 Les non salariés non agricoles : les prestations versées sont relativement dynamiques, notamment celles de l’ORGANIC et la CANCAVA sous l’effet conjugué de le mesure de retraite anticipée et de l’arrivée à l’âge de la retraite des générations du baby-boom. En outre, la CNAVPL, qui n’est pas arrivée à maturité, connaît une montée en charge de ses prestations.
 
-##### Précisions méthodologiques sur l’indicateur n°11 :
+### Précisions méthodologiques sur l’indicateur n°11 :
 
 Les données sont issues des comptes 2004 à 2006 des branches retraites des régimes de base. Les comptes détaillés de ces régimes figurent dans le rapport de la CCSS de septembre 2007.
 
@@ -1078,30 +684,28 @@ Les prestations du régime général comprennent les pensions prises en charge p
 
 <!-- p. 38 -->
 
-### Programme « retraites » - Données de cadrage
-
-Indicateur n°12 : Structure de financement des principaux régimes de retraite
+## Indicateur n°12 : Structure de financement des principaux régimes de retraite
 
 L’indicateur retenu vise à apprécier la structure de financement des principaux régimes de retraites. Il se décline en quatre sous-indicateurs « emboîtés » qui mettent en évidence les caractéristiques du financement des principaux régimes de base et leurs évolutions récentes.
 
-1er sous-indicateur : taux d’adéquation des cotisations avec les prestations des principaux régimes de base.
+### 1er sous-indicateur : taux d’adéquation des cotisations avec les prestations des principaux régimes de base.
 
 L’indicateur rapproche, sur la période 2004 à 2006, le total des cotisations du total des prestations supportées par chacun des régimes.
 
-En millions d'euros
-
 <!-- tableau id=p038-t279 pages=38 -->
+- **Unité** : En millions d'euros
+
 |  |  | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | ORGANIC | CANCAVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | Cotisations | 70 057 | 2 413 | 1 014 | 5 916 | 11 888 | 63 | 3 061 | 1 709 | 144 | 1 489 | 1 417 | 1 065 |
-|  | Prestations | 67 871 | 4 845 | 8 394 | 33 866 | 9 007 | 1 918 | 3 131 | 4 537 | 1 055 | 3 167 | 2 320 | 661 |
-|  | Ratio | 103,2% | 49,8% | 12,1% | 17,5% | 132,0% | 3,3% | 97,7% | 37,7% | 13,7% | 47,0% | 61,1% | 161,1% |
+| 2004 | Prestations | 67 871 | 4 845 | 8 394 | 33 866 | 9 007 | 1 918 | 3 131 | 4 537 | 1 055 | 3 167 | 2 320 | 661 |
+| 2004 | Ratio | 103,2% | 49,8% | 12,1% | 17,5% | 132,0% | 3,3% | 97,7% | 37,7% | 13,7% | 47,0% | 61,1% | 161,1% |
 | 2005 | Cotisations | 72 570 | 2 431 | 1 142 | 6 114 | 12 529 | 57 | 2 140 | 1 749 | 149 | 1 556 | 1 496 | 1 122 |
-|  | Prestations | 73 210 | 5 033 | 8 480 | 35 419 | 9 608 | 1 895 | 3 157 | 4 628 | 1 072 | 3 274 | 2 474 | 701 |
-|  | Ratio | 99,1% | 48,3% | 13,5% | 17,3% | 130,4% | 3,0% | 67,8% | 37,8% | 13,9% | 47,5% | 60,5% | 160,1% |
+| 2005 | Prestations | 73 210 | 5 033 | 8 480 | 35 419 | 9 608 | 1 895 | 3 157 | 4 628 | 1 072 | 3 274 | 2 474 | 701 |
+| 2005 | Ratio | 99,1% | 48,3% | 13,5% | 17,3% | 130,4% | 3,0% | 67,8% | 37,8% | 13,9% | 47,5% | 60,5% | 160,1% |
 | 2006 | Cotisations | 70 938 | 2 298 | 1 066 | 5 990 | 13 072 | 53 | 2 270 | 1 823 | 147 | 1 699 | 1 745 | 1 282 |
-|  | Prestations | 77 397 | 5 173 | 8 557 | 37 305 | 10 318 | 1 884 | 3 250 | 4 738 | 1 079 | 3 413 | 2 730 | 743 |
-|  | Ratio | 91,7% | 44,4% | 12,5% | 16,1% | 126,7% | 2,8% | 69,8% | 38,5% | 13,6% | 49,8% | 63,9% | 172,5% |
+| 2006 | Prestations | 77 397 | 5 173 | 8 557 | 37 305 | 10 318 | 1 884 | 3 250 | 4 738 | 1 079 | 3 413 | 2 730 | 743 |
+| 2006 | Ratio | 91,7% | 44,4% | 12,5% | 16,1% | 126,7% | 2,8% | 69,8% | 38,5% | 13,6% | 49,8% | 63,9% | 172,5% |
 
 - **Source** : CCSS septembre 2007
 <!-- /tableau -->
@@ -1118,7 +722,7 @@ Il convient d’indiquer que les ratios du régime des fonctionnaires de l’Eta
 
 <!-- p. 39 -->
 
-##### Précisions méthodologiques sur l’indicateur n°12 - 1er sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°12 - 1er sous-indicateur :
 
 Principe général de l’indicateur : l’indicateur est fondé sur les comptes 2004 à 2006 des branches retraite des régimes relevant de la loi de financement de la Sécurité sociale (soit l’ensemble des principaux régimes, hors régimes complémentaires) dont le nombre de bénéficiaires excède les 100 000. Les prestations vieillesse versées par ces régimes représentent en 2005 près de 98 % des prestations servies par l’ensemble des régimes de base.
 
@@ -1134,28 +738,24 @@ Sigles employés : SA désigne les salariés agricoles et EA les exploitants agr
 
 <!-- p. 40 -->
 
-### Programme « retraites » - Données de cadrage
-
-Indicateur n°12 : Structure de financement des principaux régimes de retraite
-
-2ème sous-indicateur : effets de l'intégration des recettes fiscales affectées
+### 2ème sous-indicateur : effets de l'intégration des recettes fiscales affectées
 
 Les rapports recettes sur dépenses réalisés pour chacun des régimes figurent ci-dessous :
 
-En millions d'euros
-
 <!-- tableau id=p040-t195 pages=40 -->
+- **Unité** : En millions d'euros
+
 |  |  | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | ORGANIC | CANCAVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | Produits | 70 334 | 2 413 | 2 635 | 5 916 | 11 888 | 65 | 3 061 | 1 709 | 144 | 1 489 | 1 417 | 1 065 |
-|  | Charges | 67 871 | 4 845 | 8 394 | 33 866 | 9 007 | 1 918 | 3 131 | 4 537 | 1 055 | 3 167 | 2 320 | 661 |
-|  | Ratio | 103,6% | 49,8% | 31,4% | 17,5% | 132,0% | 3,4% | 97,7% | 37,7% | 13,7% | 47,0% | 61,1% | 161,1% |
+| 2004 | Charges | 67 871 | 4 845 | 8 394 | 33 866 | 9 007 | 1 918 | 3 131 | 4 537 | 1 055 | 3 167 | 2 320 | 661 |
+| 2004 | Ratio | 103,6% | 49,8% | 31,4% | 17,5% | 132,0% | 3,4% | 97,7% | 37,7% | 13,7% | 47,0% | 61,1% | 161,1% |
 | 2005 | Produits | 73 433 | 2 499 | 3 488 | 6 114 | 12 529 | 59 | 3 151 | 1 749 | 149 | 1 556 | 1 496 | 1 122 |
-|  | Charges | 73 210 | 5 033 | 8 480 | 35 419 | 9 608 | 1 895 | 3 157 | 4 628 | 1 072 | 3 274 | 2 474 | 701 |
-|  | Ratio | 100,3% | 49,6% | 41,1% | 17,3% | 130,4% | 3,1% | 99,8% | 37,8% | 13,9% | 47,5% | 60,5% | 160,1% |
+| 2005 | Charges | 73 210 | 5 033 | 8 480 | 35 419 | 9 608 | 1 895 | 3 157 | 4 628 | 1 072 | 3 274 | 2 474 | 701 |
+| 2005 | Ratio | 100,3% | 49,6% | 41,1% | 17,3% | 130,4% | 3,1% | 99,8% | 37,8% | 13,9% | 47,5% | 60,5% | 160,1% |
 | 2006 | Produits | 77 082 | 2 575 | 3 571 | 5 990 | 13 072 | 57 | 3 267 | 1 823 | 147 | 1 699 | 1 745 | 1 282 |
-|  | Charges | 77 397 | 5 173 | 8 557 | 37 305 | 10 318 | 1 884 | 3 250 | 4 738 | 1 079 | 3 413 | 2 730 | 743 |
-|  | Ratio | 99,6% | 49,8% | 41,7% | 16,1% | 126,7% | 3,0% | 100,5% | 38,5% | 13,6% | 49,8% | 63,9% | 172,5% |
+| 2006 | Charges | 77 397 | 5 173 | 8 557 | 37 305 | 10 318 | 1 884 | 3 250 | 4 738 | 1 079 | 3 413 | 2 730 | 743 |
+| 2006 | Ratio | 99,6% | 49,8% | 41,7% | 16,1% | 126,7% | 3,0% | 100,5% | 38,5% | 13,6% | 49,8% | 63,9% | 172,5% |
 
 - **Source** : CCSS septembre 2007
 <!-- /tableau -->
@@ -1164,7 +764,7 @@ Cinq des régimes retenus bénéficient d’une affectation de recettes fiscales
 
 L’intégration du panier de recettes fiscales, qui représente en 2006 plus de 60% du total des ITAF dont bénéficient les régimes concernés, modifie principalement les ratios de la CNAV et des salariés agricoles. La prise en compte de ces recettes permet de revenir à des ratios comparables à ceux qui prévalaient avant la modification du mode de financement des exonérations générales. En outre, d’autres recettes affectées (principalement la CTA et les taxes tabacs), représentant près de 40% du total des ITAF, bénéficient essentiellement aux exploitants agricoles et plus faiblement au régime général. Au total, l’intégration des ITAF améliore les ratios de ces cinq régimes, en particulier ceux des IEG et de la CNAV qui se rapprochent de l’équilibre.
 
-##### Précisions méthodologiques sur l’indicateur n°12- 2ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°12- 2ème sous-indicateur :
 
 Construction du 2ème sous-indicateur : les impôts et taxes affectés (ITAF) sont intégrés aux recettes retenues pour l’élaboration du premier indicateur. Ces impôts n’intègrent pas ici la contribution sociale de solidarité de sociétés (C3S) destinée à combler les déficits des régimes des non salariés non agricoles et s’apparentant à un mécanisme d’équilibrage (traité au niveau du sous-indicateur n°4).
 
@@ -1172,28 +772,24 @@ Les méthodes sont les mêmes que celles appliquées au niveau du premier sous-i
 
 <!-- p. 41 -->
 
-### Programme « retraites » - Données de cadrage
-
-Indicateur n°12 : Structure de financement des principaux régimes de retraite
-
-3ème sous-indicateur : effets de l’intégration des transferts de compensation.
+### 3ème sous-indicateur : effets de l’intégration des transferts de compensation.
 
 Les rapports recettes sur dépenses réalisés pour chacun des régimes figurent ci-dessous :
 
-En millions d'euros
-
 <!-- tableau id=p041-t194 pages=41 -->
+- **Unité** : En millions d'euros
+
 |  |  | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | ORGANIC | CANCAVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | Produits | 70 338 | 4 603 | 6 912 | 6 050 | 11 888 | 1 370 | 3 061 | 2 106 | 442 | 2 432 | 1 863 | 1 065 |
-|  | Charges | 72 927 | 4 845 | 8 429 | 35 674 | 11 864 | 1 920 | 3 267 | 4 538 | 1 058 | 3 204 | 2 320 | 1 000 |
-|  | Ratio | 96,4% | 95,0% | 82,0% | 17,0% | 100,2% | 71,4% | 93,7% | 46,4% | 41,8% | 75,9% | 80,3% | 106,5% |
+| 2004 | Charges | 72 927 | 4 845 | 8 429 | 35 674 | 11 864 | 1 920 | 3 267 | 4 538 | 1 058 | 3 204 | 2 320 | 1 000 |
+| 2004 | Ratio | 96,4% | 95,0% | 82,0% | 17,0% | 100,2% | 71,4% | 93,7% | 46,4% | 41,8% | 75,9% | 80,3% | 106,5% |
 | 2005 | Produits | 73 493 | 4 712 | 7 773 | 6 130 | 12 529 | 1 263 | 3 168 | 2 086 | 431 | 2 450 | 1 987 | 1 122 |
-|  | Charges | 78 310 | 5 033 | 8 480 | 37 080 | 12 209 | 1 895 | 3 297 | 4 631 | 1 073 | 3 319 | 2 474 | 1 104 |
-|  | Ratio | 93,8% | 93,6% | 91,7% | 16,5% | 102,6% | 66,6% | 96,1% | 45,0% | 40,2% | 73,8% | 80,3% | 101,7% |
+| 2005 | Charges | 78 310 | 5 033 | 8 480 | 37 080 | 12 209 | 1 895 | 3 297 | 4 631 | 1 073 | 3 319 | 2 474 | 1 104 |
+| 2005 | Ratio | 93,8% | 93,6% | 91,7% | 16,5% | 102,6% | 66,6% | 96,1% | 45,0% | 40,2% | 73,8% | 80,3% | 101,7% |
 | 2006 | Produits | 77 211 | 4 789 | 7 794 | 6 021 | 13 072 | 1 130 | 3 285 | 2 120 | 414 | 2 565 | 2 155 | 1 282 |
-|  | Charges | 82 230 | 5 173 | 8 644 | 38 956 | 12 768 | 1 885 | 3 384 | 4 738 | 1 080 | 3 436 | 2 790 | 1 164 |
-|  | Ratio | 93,9% | 92,6% | 90,2% | 15,5% | 102,4% | 60,0% | 97,1% | 44,7% | 38,4% | 74,6% | 77,2% | 110,2% |
+| 2006 | Charges | 82 230 | 5 173 | 8 644 | 38 956 | 12 768 | 1 885 | 3 384 | 4 738 | 1 080 | 3 436 | 2 790 | 1 164 |
+| 2006 | Ratio | 93,9% | 92,6% | 90,2% | 15,5% | 102,4% | 60,0% | 97,1% | 44,7% | 38,4% | 74,6% | 77,2% | 110,2% |
 
 - **Source** : CCSS septembre 2007
 <!-- /tableau -->
@@ -1202,7 +798,7 @@ Les transferts de compensation reposent sur le principe de la solidarité financ
 
 Les produits et charges de compensation ne permettent pas d’équilibrer complètement les régimes. En 2006, après compensation, seules la CNRACL et la CNAVPL sont proches de l’équilibre ; la CNAV, les IEG et les régimes des salariés et exploitants agricoles présentent un ratio proche de 90%, le reste des régimes constitue un groupe assez hétérogène bien en deçà de l’équilibre.
 
-##### Précisions méthodologiques sur l’indicateur n°12 - 3ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°12 - 3ème sous-indicateur :
 
 Construction du 3ème sous-indicateur : les produits et charges retenus pour élaborer le deuxième sous-indicateur sont augmentés des transferts de compensations.
 
@@ -1210,35 +806,31 @@ Deux types de transferts sont intégrés : les charges et produits de compensati
 
 <!-- p. 42 -->
 
-### Programme « retraites » - Données de cadrage
-
-Indicateur n°12 : Structure de financement des principaux régimes de retraite
-
-4ème sous-indicateur : effets de l'intégration des autres transferts et des mécanismes d'équilibrage
+### 4ème sous-indicateur : effets de l'intégration des autres transferts et des mécanismes d'équilibrage
 
 Les rapports recettes sur dépenses réalisés pour chacun des régimes figurent ci-dessous :
 
-En millions d'euros
-
 <!-- tableau id=p042-t194 pages=42 -->
+- **Unité** : En millions d'euros
+
 |  |  | CNAV | SA | EA | Fonct | CNRACL | CANSSM | IEG | SNCF | ENIM | ORGANIC | CANCAVA | CNAVPL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | Produits | 74 729 | 4 937 | 7 791 | 35 710 | 11 888 | 2 024 | 3 281 | 4 545 | 1 066 | 3 210 | 2 467 | 1 066 |
-|  | Charges | 74 754 | 4 940 | 8 579 | 35 674 | 11 865 | 1 946 | 3 268 | 4 539 | 1 060 | 3 237 | 2 342 | 1 005 |
-|  | Ratio | 100,0% | 100,1% | 90,8% | 100,1% | 100,2% | 104,0% | 100,4% | 100% | 101% | 99% | 105% | 106,1% |
+| 2004 | Charges | 74 754 | 4 940 | 8 579 | 35 674 | 11 865 | 1 946 | 3 268 | 4 539 | 1 060 | 3 237 | 2 342 | 1 005 |
+| 2004 | Ratio | 100,0% | 100,1% | 90,8% | 100,1% | 100,2% | 104,0% | 100,4% | 100% | 101% | 99% | 105% | 106,1% |
 | 2005 | Produits | 78 168 | 5 123 | 8 656 | 37 034 | 12 530 | 1 867 | 6 192 | 4 638 | 1 078 | 3 336 | 2 618 | 1 124 |
-|  | Charges | 80 273 | 5 128 | 8 621 | 37 080 | 12 210 | 1 923 | 6 017 | 4 632 | 1 074 | 3 351 | 2 495 | 1 109 |
-|  | Ratio | 97,4% | 100,1% | 100,4% | 99,9% | 102,6% | 97,1% | 102,9% | 100% | 100% | 100% | 105% | 101,4% |
+| 2005 | Charges | 80 273 | 5 128 | 8 621 | 37 080 | 12 210 | 1 923 | 6 017 | 4 632 | 1 074 | 3 351 | 2 495 | 1 109 |
+| 2005 | Ratio | 97,4% | 100,1% | 100,4% | 99,9% | 102,6% | 97,1% | 102,9% | 100% | 100% | 100% | 105% | 101,4% |
 | 2006 | Produits | 81 891 | 5 273 | 8 885 | 38 954 | 13 072 | 1 838 | 5 590 | 4 757 | 1 050 | 3 527 | 2 958 | 1 284 |
-|  | Charges | 84 360 | 5 268 | 8 775 | 38 956 | 12 768 | 1 913 | 5 426 | 4 640 | 1 081 | 3 466 | 2 809 | 1 169 |
-|  | Ratio | 97,1% | 99,9% | 101,3% | 100,0% | 102,4% | 96,1% | 103,0% | 102,5% | 97,1% | 101,8% | 105,3% | 109,9% |
+| 2006 | Charges | 84 360 | 5 268 | 8 775 | 38 956 | 12 768 | 1 913 | 5 426 | 4 640 | 1 081 | 3 466 | 2 809 | 1 169 |
+| 2006 | Ratio | 97,1% | 99,9% | 101,3% | 100,0% | 102,4% | 96,1% | 103,0% | 102,5% | 97,1% | 101,8% | 105,3% | 109,9% |
 
 - **Source** : CCSS septembre 2007
 <!-- /tableau -->
 
 En 2006, la majorité des régimes sont équilibrés qu’ils bénéficient ou non de mécanismes d’équilibrage. Parmi ceux qui n’en bénéficient pas, le régime général présente le ratio le plus dégradé. Les régimes jouissant de transferts d’équilibrage sont tous proches de l’équilibre. En partant de situations très diverses, les régimes se rapprochent de l’équilibre grâce à divers mécanismes dont les plus importants sont les transferts de compensation.
 
-##### Précisions méthodologiques sur l’indicateur n°12 - 4ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°12 - 4ème sous-indicateur :
 
 Construction du 4ème sous-indicateur : les produits et charges retenus pour élaborer le troisième sous-indicateur sont augmentés des transferts entre régimes (autres que la compensation spécifique et généralisée) et des mécanismes d’équilibrage financier.
 
@@ -1256,13 +848,13 @@ Les soldes présentés ici diffèrent des soldes comptables dans la mesure où i
 
 <!-- p. 44 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
+## Objectif n°1 : assurer un niveau de vie adapté aux retraités.
 
-Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs
+### Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs
 
 Finalité : le système de retraite remplit une fonction de remplacement des revenus d’activité par les pensions à l’issue de la période de vie active. Dans l’exposé des motifs de la loi portant réforme des retraites, le Gouvernement proposait que la référence choisie pour ce niveau soit de l’ordre des deux tiers des revenus d’activité à l’horizon 2020. Pour suivre cet objectif, il est important de comparer d’une part les pensions perçues en moyenne par les retraités avec les revenus d’activité des personnes d’âge actif, d’autre part le niveau de vie moyen des retraités avec celui des personnes occupant un emploi.
 
-1er sous-indicateur : pension médiane des retraités rapportée au revenu d’activité médian des actifs
+#### 1er sous-indicateur : pension médiane des retraités rapportée au revenu d’activité médian des actifs
 
 Résultats : le tableau suivant donne l’évolution depuis 2002 du ratio rapportant les pensions perçues par les retraités âgés de 65 à 74 ans (droits directs et droits dérivés, de base et complémentaires) aux revenus d’activité perçus par les actifs âgés de 50 à 59 ans.
 
@@ -1292,11 +884,7 @@ Compte tenu de sa source, cet indicateur est fourni avec retard : les données r
 
 <!-- p. 46 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
-
-Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs :
-
-2ème sous-indicateur : niveau de vie des retraités rapporté à celui des actifs
+#### 2ème sous-indicateur : niveau de vie des retraités rapporté à celui des actifs
 
 Finalité : tel que présenté au premier sous-indicateur, le rapprochement au niveau global des seuls revenus d’activité et de pension ne suffit pas à une bonne appréhension des niveaux de vie des actifs et des retraités. En particulier, il ne prend pas en compte la taille des ménages, sachant que celles des ménages de retraités est plus réduite en moyenne que celle des ménages d’actifs. Par ailleurs, il néglige les autres ressources des ménages, notamment les revenus du capital. Le présent sous-indicateur permet de mieux appréhender ces éléments : il approche le revenu disponible par unité de consommation et élargit le spectre des revenus pris en compte aux revenus du capital repérables à partir des sources fiscales.
 
@@ -1336,9 +924,7 @@ Pour l’analyse du périmètre des revenus susceptibles d’être pris en compt
 
 <!-- p. 48 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
-
-Indicateur n°1-2 : Taux de remplacement net pour une carrière entière au SMIC
+### Indicateur n°1-2 : Taux de remplacement net pour une carrière entière au SMIC
 
 Finalité : aux termes de l’article 4 de la loi du 21 août 2003, les salariés les plus modestes bénéficient d’une garantie supplémentaire au travers d’un objectif de pension portant à la fois sur les régimes de base et complémentaires. Celui-ci se traduit à l’horizon 2008 par un taux de remplacement net de 85 % pour un salarié ayant travaillé à temps complet et justifiant d’une carrière complète entièrement cotisée au SMIC. Pour atteindre cet objectif, deux hausses de 3 % du minimum contributif ont été réalisées les 1er janvier 2004 et 2006, en sus de l’augmentation annuelle des pensions, et une troisième est programmée pour le 1er janvier 2008.
 
@@ -1347,9 +933,9 @@ Résultats : les évolutions du taux de remplacement net sont calculées pour un
 <!-- tableau id=p048-t311 pages=48 -->
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008(p) | Objectif 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Exonération de CSG | 84,0 % | 85,7 % | 86,1 % | 88,3 % | 88,3 % | 89,2 % |  |
-| › CSG à taux réduit | 80,4 % | 82,1 % | 82,4 % | 84,5 % | 84,5 % | 85,3 % | 85 % |
-| › CSG à taux plein | 78,1 % | 79,7 % | 79,7 % | 81,8 % | 81,7 % | 82,6 % |  |
+| Exonération de CSG | 84,0 % | 85,7 % | 86,1 % | 88,3 % | 88,3 % | 89,2 % | 85 % |
+| CSG à taux réduit | 80,4 % | 82,1 % | 82,4 % | 84,5 % | 84,5 % | 85,3 % | 85 % |
+| CSG à taux plein | 78,1 % | 79,7 % | 79,7 % | 81,8 % | 81,7 % | 82,6 % | 85 % |
 
 - **Source** : DSS, sous les hypothèses du COR.
 <!-- /tableau -->
@@ -1378,9 +964,7 @@ Précisions méthodologiques : tous les montants sous-jacents sont en euros cour
 
 <!-- p. 50 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
-
-Indicateur n°1-3 : Evolution des prix et revalorisation des pensions.
+### Indicateur n°1-3 : Evolution des prix et revalorisation des pensions.
 
 Finalité : le document élaboré à l’issue des travaux du groupe réunissant le Gouvernement et les partenaires sociaux le 11 avril 2003 fixait, parmi les objectifs de la réforme, de « viser un haut niveau de retraite » et de « veiller à maintenir le haut niveau de retraite en valeur réelle », notamment par les mécanismes d’indexation. Pour approcher ces engagements, le présent indicateur met en rapport l’évolution des prix et la revalorisation des pensions des principaux régimes de base et complémentaires.
 
@@ -1416,9 +1000,7 @@ Précisions méthodologiques : l’indicateur retenu permet d’approcher l’é
 
 <!-- p. 52 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux retraités.
-
-Indicateur n°1-4 : Écart de niveau de pension entre hommes et femmes
+### Indicateur n°1-4 : Écart de niveau de pension entre hommes et femmes
 
 Finalité : l’étude des niveaux de pension par genre permet d’affiner l’analyse de la pension moyenne. Les écarts de pension entre hommes et femmes font partie des sujets évoqués avec les partenaires sociaux au sein du Conseil d’orientation des retraites.
 
@@ -1454,9 +1036,9 @@ Il est à noter que les montants présentés ici sont sensiblement inférieurs p
 
 <!-- p. 54 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite .
+## Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
 
-Indicateur n°2-1 : proportion des relevés individuels de situation (RIS) envoyés aux assurés des générations ciblées par le droit à l’information.
+### Indicateur n°2-1 : proportion des relevés individuels de situation (RIS) envoyés aux assurés des générations ciblées par le droit à l’information.
 
 Finalité : l’information sur la retraite est actuellement tardive et, surtout, éclatée entre les régimes (de base, complémentaires, des non salariés, publics, spéciaux…) dont ont relevé les assurés. L’article 10 de la loi du 21 août 2003 a pour objet de remédier à cette insuffisance. Il prévoit une modernisation du système d’information des régimes de retraite et institue un véritable droit à l’information des assurés en créant notamment l’obligation pour les régimes de transmettre périodiquement aux assurés sociaux un relevé de leur situation individuelle.
 
@@ -1480,9 +1062,7 @@ Précisions méthodologiques : le fait de retenir un indicateur sous forme de pr
 
 <!-- p. 55 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-2 : Proportion des estimations indicatives globales de pension (EIG) envoyées aux assurés des générations ciblées par le droit à l’information.
+### Indicateur n°2-2 : Proportion des estimations indicatives globales de pension (EIG) envoyées aux assurés des générations ciblées par le droit à l’information.
 
 Finalité : outre le relevé individuel de situation suivi par l’indicateur précédent, l’article 10 de la loi du 21 août 2003 prévoit également une obligation pour les régimes de transmettre aux assurés sociaux une estimation globale de leur pension plus tôt qu’actuellement (à la CNAVTS et dans la Fonction publique, la pré-liquidation de la pension est réalisée actuellement pour les assurés âgés de 58 ans).
 
@@ -1506,9 +1086,7 @@ Précisions méthodologiques : de même que pour l’indicateur n°2-1, le fait 
 
 <!-- p. 56 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-3 : nombre de retraites anticipées « longues carrières ».
+### Indicateur n°2-3 : nombre de retraites anticipées « longues carrières ».
 
 Finalité : l’article 23 de la loi du 21 août 2003 a ouvert la possibilité d’un départ à la retraite avant 60 ans pour les assurés du régime général et des régimes alignés qui ont commencé à travailler jeunes et accompli une carrière longue. En permettant aux personnes justifiant avant 60 ans d’une durée d’activité supérieure à celle requise pour bénéficier d’une retraite à taux plein, la loi améliore considérablement la situation de personnes potentiellement fragiles ou modestes. L’indicateur retenu vise à suivre la montée en charge de ce dispositif.
 
@@ -1518,8 +1096,8 @@ Précisions sur l’éligibilité à la retraite anticipée : le décret du 30 o
 | Âge de liquidation | Début d'activité | Durée validée | Durée cotisée |
 | --- | --- | --- | --- |
 | À partir de 56 ans | Avant la fin de l'année civile des 16 ans | 42 ans | 42 ans |
-| › À partir de 58 ans |  |  | 41 ans |
-| ›› À partir de 59 ans | Avant la fin de l'année civile des 17 ans |  | 40 ans |
+| À partir de 58 ans | Avant la fin de l'année civile des 16 ans | 42 ans | 41 ans |
+| À partir de 59 ans | Avant la fin de l'année civile des 17 ans | 42 ans | 40 ans |
 <!-- /tableau -->
 
 Alors que la durée validée correspond à la durée d’assurance totale, tous régimes confondus, la durée cotisée correspond à la seule durée ayant donné lieu à cotisation à la charge des assurés. Les périodes de service national sont considérées comme de la durée cotisée dans la limite de 4 trimestres, ainsi que les périodes de maladie (ou de maternité), dans la limite de 4 trimestres également. L’assuré est réputé avoir débuté son activité avant 16 ans s’il justifie d’une durée d’assurance d’au moins 5 trimestres avant la fin de l’année civile de son 16ème anniversaire. Pour les assurés nés au cours du 4ème trimestre qui ne réuniraient pas les conditions précédentes, la condition est supposée satisfaite s'ils justifient de 4 trimestres validés au cours de l’année civile de leur 16 ans.
@@ -1551,9 +1129,7 @@ Précisions méthodologiques : champ CNAV. L’extension de l’indicateur aux r
 
 <!-- p. 58 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-4 : Part des pensions attribuées avec surcote et gain moyen procuré par la surcote.
+### Indicateur n°2-4 : Part des pensions attribuées avec surcote et gain moyen procuré par la surcote.
 
 Finalité : l’introduction d’une surcote de 3 % par an à partir du 1er janvier 2004 par la loi du 21 août 2003 permet d’assurer une plus grande liberté de choix aux assurés tout en les incitant à prolonger leur vie active : l’assuré peut travailler plus longtemps pour obtenir des revenus de remplacement plus importants. Ainsi, les assurés justifiant d’une durée cotisée à compter de 2004 après leur 60e anniversaire et au-delà de la durée requise pour obtenir une pension à taux plein (160 trimestres tous régimes), bénéficient d’une majoration de pension. Les trimestres au-delà de 160 acquis avant le 1er janvier 2004 ou avant 60 ans n’ouvrent pas droit à la surcote.
 
@@ -1562,10 +1138,9 @@ Finalité : l’introduction d’une surcote de 3 % par an à partir du 1er janv
 
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 S1 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Part des pensions liquidées avec surcote |  | 1,58% | 5,4% | 5,7% | 7,0% | A définir lors du rendez-vous de 2008 |
-| › Gain moyen mensuel | Sans objet | 14,3 € | 20,8 € | 24,6€ | n.d. |  |
-| ›› dont pensions non ramenées au |  |  |  |  |  |  |
-| › minimum contributif |  | 17,3 € | 26,3 € | 32,1€ | n.d. |  |
+| Part des pensions liquidées avec surcote | Sans objet | 1,58% | 5,4% | 5,7% | 7,0% | A définir lors du rendez-vous de 2008 |
+| Gain moyen mensuel | Sans objet | 14,3 € | 20,8 € | 24,6€ | n.d. | A définir lors du rendez-vous de 2008 |
+| › dont pensions non ramenées au minimum contributif | Sans objet | 17,3 € | 26,3 € | 32,1€ | n.d. | A définir lors du rendez-vous de 2008 |
 
 - **Source** : CNAV
 <!-- /tableau -->
@@ -1580,9 +1155,7 @@ Précisions méthodologiques : les données sont issues des statistiques de la C
 
 <!-- p. 60 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats » Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-5 : Part des pensions attribuées avec décote
+### Indicateur n°2-5 : Part des pensions attribuées avec décote
 
 Finalité : la réforme des retraites de 2003 instaure une diminution du coefficient de minoration ou « décote », applicable au taux de liquidation de la pension lorsque l’assuré est âgé de moins de 65 ans et ne justifie pas de la durée d’assurance requise pour bénéficier du taux plein. L’indicateur proposé cherche à examiner l’influence de cette mesure sur le comportement des assurés.
 
@@ -1601,12 +1174,12 @@ Cette baisse conduit à une augmentation du taux minimum de la pension qui passe
 
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 S1 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Part des pensions liquidées avec décote | 7,9% | 6,5 % | 6,9 % | 6,8% | 6,4% |  |
-| › Part des pensions attribuées au taux plein | 92,1% | 93,5% | 93,1% | 93,2% | 93,6% | A définir lors du rendez-vous de 2008 |
-| › dont substituées à une pension d’invalidité | 6,3% | 5,4% | 5,8% | 6,3% | 6,2% |  |
-| › dont attribuées au titre de l’inaptitude | 12,2% | 9,3% | 9,6% | 9,9% | 9,5% |  |
-| › dont autres pensions à taux plein avant 65 ans | 49,1% | 58,3% | 57,3% | 59,4% | 61,0% |  |
-| › dont pensions attribuées à 65 ans ou plus | 24,5% | 20,5% | 20,4% | 17,6% | 16,9% |  |
+| Part des pensions liquidées avec décote | 7,9% | 6,5 % | 6,9 % | 6,8% | 6,4% | A définir lors du rendez-vous de 2008 |
+| Part des pensions attribuées au taux plein | 92,1% | 93,5% | 93,1% | 93,2% | 93,6% | A définir lors du rendez-vous de 2008 |
+| › dont substituées à une pension d’invalidité | 6,3% | 5,4% | 5,8% | 6,3% | 6,2% | A définir lors du rendez-vous de 2008 |
+| › dont attribuées au titre de l’inaptitude | 12,2% | 9,3% | 9,6% | 9,9% | 9,5% | A définir lors du rendez-vous de 2008 |
+| › dont autres pensions à taux plein avant 65 ans | 49,1% | 58,3% | 57,3% | 59,4% | 61,0% | A définir lors du rendez-vous de 2008 |
+| › dont pensions attribuées à 65 ans ou plus | 24,5% | 20,5% | 20,4% | 17,6% | 16,9% | A définir lors du rendez-vous de 2008 |
 
 - **Lecture** : 6,3% des pensions attribuées en 2003 sont substituées à des pensions d’invalidité, 12,2% sont attribuées au titre de l’inaptitude, 49,1% sont des pensions, autres que les précédentes, attribuées au taux plein avant 65 ans autres que les précédentes, et 24,3% sont attribuées automatiquement au taux plein à des assurés âgés de 65 ans ou plus. Au total, 92,1% des pensions ont été attribuées au taux plein. Source : CNAV.
 <!-- /tableau -->
@@ -1623,9 +1196,7 @@ Précisions méthodologiques : champ CNAV – métropole. Pour les années 2003 
 
 <!-- p. 62 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-6 : Durée moyenne tous régimes validée lors du départ en retraite par les affiliés de la CNAV, par genre.
+### Indicateur n°2-6 : Durée moyenne tous régimes validée lors du départ en retraite par les affiliés de la CNAV, par genre.
 
 Finalité : la  durée de la carrière tous régimes est un élément essentiel du calcul de la pension de retraite car elle détermine le taux de liquidation de la pension. Le suivi de cet indicateur permet d’apprécier l’évolution des durées de carrière lors du départ à la retraite en relation avec l’allongement progressif de la durée requise pour bénéficier d’une retraite au taux plein instauré par la réforme des retraites de 2003.
 
@@ -1661,9 +1232,7 @@ Précisions méthodologiques : champ CNAV – métropole et DOM. Il s’agit de 
 
 <!-- p. 64 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-7 : nombre de bénéficiaires de la mesure de retraite progressive.
+### Indicateur n°2-7 : nombre de bénéficiaires de la mesure de retraite progressive.
 
 Finalité : afin d’encourager le maintien ou la réinsertion des salariés âgés sur le marché du travail, le plan pour l’emploi des seniors revoit le dispositif de retraite progressive : les conditions d’entrée sont assouplies et les droits à retraite définitifs améliorés.
 
@@ -1687,9 +1256,7 @@ Précisions méthodologiques : source CNAV.
 
 <!-- p. 66 -->
 
-#### Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite.
-
-Indicateur n°2-8 : Nombre de rachats de trimestres pour la retraite
+### Indicateur n°2-8 : Nombre de rachats de trimestres pour la retraite
 
 Finalité : parmi les modalités nouvelles introduites par la loi portant réforme des retraites, le dispositif de versement pour la retraite donne aux assurés la possibilité de racheter, dans la limite de 12 trimestres, leurs années d’études supérieures ou leurs années incomplètes (validées par moins de 4 trimestres). Il s’inscrit ainsi pleinement dans la volonté des pouvoirs publics de donner davantage de souplesse et de liberté de choix aux assurés dans leur décision de départ en retraite. L’indicateur retenu vise à suivre le nombre de rachats effectués au régime général.
 
@@ -1727,22 +1294,21 @@ Précisions méthodologiques : données de source CNAV. Le barème appliqué lor
 
 <!-- p. 68 -->
 
-#### Objectif n°3 : garantir la solidarité entre retraités
+## Objectif n°3 : garantir la solidarité entre retraités
 
-Indicateur n°3-1 : nombre et proportion de bénéficiaires du minimum vieillesse, parmi les plus de 60 ans.
+### Indicateur n°3-1 : nombre et proportion de bénéficiaires du minimum vieillesse, parmi les plus de 60 ans.
 
 Finalité : l’indicateur choisi permet de dénombrer le nombre d’hommes et de femmes ayant atteint ou dépassé l’âge légal de la retraite et qui, ne bénéficiant pas de droits à pension suffisants (droits propres ou pensions de réversion) et disposant de très faibles ressources, voient leur revenus complétés par l’allocation supplémentaire du minimum vieillesse. Afin de ne pas fausser la comparaison de cet indicateur d’une année à l’autre du simple fait des évolutions démographiques, le nombre de bénéficiaires de cette allocation non contributive est également présenté rapporté à la population totale des personnes âgées de 60 ans ou plus telle qu’estimée par l’INSEE.
 
 Résultats : les évolutions observées du nombre de titulaires de l’allocation supplémentaire du minimum vieillesse, dont le montant maximal est de 599,5 € par mois en 2005 pour une personne seule et de 1 075,45 € par mois pour un couple, sont les suivantes :
 
 <!-- tableau id=p068-t311 pages=68 -->
-| Année › Montant mensuel du minimum | 2003 › 577,92 / | 2004 › 587,75 / | 2005 › 599,50 / | 2006 › 610,29 / | 2007* › 621,27 / | Objectif |
+| Année | 2003 | 2004 | 2005 | 2006 | 2007* | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| vieillesse (personne seule/ménage) | 1036,74 | 1054,36 | 1075,45 | 1094,81 | 1114,51 |  |
-| Nombre d’hommes (proportion des 60 ans et plus) | 243 000 (4,0%) | 244 000 (4,0%) | 247 000 (3,9%) | n.d. |  |  |
-| Nombre de femmes (proportion des 60 ans et plus) | 391 000 (4,8%) | 378 000 (4,6%) | 362 000 (4,3%) |  |  |  |
-|  |  |  |  |  |  | Réduction |
-| Nombre total (proportion des 60 ans et plus) | 634 000 (4,5%) | 622 000 (4,3%) | 609 000 (4,1%) |  |  |  |
+| Montant mensuel du minimum vieillesse (personne seule/ménage) | 577,92 / 1036,74 | 587,75 / 1054,36 | 599,50 / 1075,45 | 610,29 / 1094,81 | 621,27 / 1114,51 |  |
+| Nombre d’hommes (proportion des 60 ans et plus) | 243 000 (4,0%) | 244 000 (4,0%) | 247 000 (3,9%) | n.d. | n.d. | Réduction |
+| Nombre de femmes (proportion des 60 ans et plus) | 391 000 (4,8%) | 378 000 (4,6%) | 362 000 (4,3%) | n.d. | n.d. | Réduction |
+| Nombre total (proportion des 60 ans et plus) | 634 000 (4,5%) | 622 000 (4,3%) | 609 000 (4,1%) | n.d. | n.d. | Réduction |
 
 - **Source** : calculs DSS d’après données DREES pour les effectifs ; Dictionnaire permanent d’action sociale pour les montants.
 <!-- /tableau -->
@@ -1769,9 +1335,7 @@ Précisions méthodologiques : source DREES L’allocation supplémentaire du mi
 
 <!-- p. 70 -->
 
-#### Objectif n°3 : garantir la solidarité entre retraités
-
-Indicateur n°3-2 :  Proportion de personnes âgées de 60 ans et plus ayant un niveau de vie inférieur au seuil de pauvreté
+### Indicateur n°3-2 : Proportion de personnes âgées de 60 ans et plus ayant un niveau de vie inférieur au seuil de pauvreté
 
 Finalité : outre son rôle de remplacement des revenus d’activité, le système de retraite prévoit une diversité de dispositions, contributives comme non contributives, qui garantissent un revenu minimal aux personnes âgées. Pour mesurer l’efficacité de ces mécanismes de solidarité, il est important de suivre la proportion de personnes âgées de 60 ans et plus dont le niveau de vie est inférieur au seuil de pauvreté et de le comparer au taux de pauvreté de l’ensemble de la population.
 
@@ -1781,7 +1345,7 @@ Résultats : le tableau suivant donne l’évolution ratio de la proportion d’
 |  | 2002 | 2003 | 2004 | 2005 | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Personnes âgées de 60 ans et plus | 10,10% | 8,90% | 8,40% | 8,90% | Réduction |
-| › Ensemble de la population | 12,00% | 12,00% | 11,70% | 12,10% |  |
+| Ensemble de la population | 12,00% | 12,00% | 11,70% | 12,10% |  |
 
 - **Source** : Insee – Direction générale des impôts, enquête sur les revenus fiscaux. Champ : individus vivant dans des ménages dont le revenu est non nul et dont la personne de référence n’est pas étudiant.
 <!-- /tableau -->
@@ -1796,9 +1360,7 @@ Les revenus d’activité et les pensions sont évalués nets des prélèvements
 
 <!-- p. 72 -->
 
-#### Objectif n°3 : garantir la solidarité entre retraités
-
-Indicateur n°3-3 : Part des nouvelles pensions du régime général portées au minimum contributif
+### Indicateur n°3-3 : Part des nouvelles pensions du régime général portées au minimum contributif
 
 Finalité : le minimum contributif constitue un puissant mécanisme de solidarité intra-générationnelle. Il relève le montant de la retraite servie aux assurés du secteur privé qui remplissent les conditions pour bénéficier d’une pension au taux plein mais dont les salaires reportés au compte sont faibles. L’indicateur retenu mesure la proportion des pensions nouvellement liquidées qui bénéficient de ce « filet de sécurité » dont le dispositif a été renforcé par la loi du 21 août 2003.
 
@@ -1837,11 +1399,9 @@ Précisions méthodologiques : champ CNAV uniquement - métropole et DOM. En pro
 
 <!-- p. 74 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
+## Objectif n°4 : accroître l’emploi des salariés âgés.
 
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-1 : taux d’emploi des 55-64 ans.
+### Indicateur n°4-1 : taux d’emploi des 55-64 ans.
 
 Finalité : l’objectif d’un taux d’emploi atteignant 50% des personnes âgées de 55 à 64 ans à l’horizon 2010 a été défini en mars 2001 lors du Conseil européen de Stockholm. Le suivi de cet indicateur s’inscrit dans le droit fil de la stratégie européenne pour l’emploi (SEE), définie en mars 2000 lors du Conseil européen de Lisbonne, qui vise à permettre à l’Union de regagner les conditions du plein emploi et de renforcer sa cohésion d’ici 2010.
 
@@ -1873,11 +1433,7 @@ Précisions méthodologiques : données de source Eurostat. L’indicateur prés
 
 <!-- p. 76 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
-
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-2 : âge effectif moyen à la cessation d’activité
+### Indicateur n°4-2 : âge effectif moyen à la cessation d’activité
 
 Finalité : le Conseil européen de Barcelone (2002) conclut « [qu’il] faudrait chercher d’ici 2010 à augmenter progressivement d’environ cinq ans l’âge moyen effectif auquel cesse, dans l’Union européenne, l’activité professionnelle » ; celui-ci était d’environ 60 ans en 2001. Cet objectif se mesure au moyen de l’indicateur structurel qu’est l’âge moyen de sortie du marché du travail.
 
@@ -1904,12 +1460,8 @@ Résultats : l’âge moyen de sortie du marché du travail évolue comme suit :
 | Femmes | 58,8 | 58,6 | 59,2 | n.d. | Accroissement |
 | Ensemble | 58,7 | 58,6 | 58,9 | n.d. |  |
 
-- **Lecture** : l’âge moyen de sortie du marché du travail était de 58,9 ans pour les
+- **Lecture** : l’âge moyen de sortie du marché du travail était de 58,9 ans pour les personnes qui l’ont quitté entre 2000 et 2005 (58,5 ans pour les hommes, 59,2 ans pour les femmes).
 <!-- /tableau -->
-
-personnes qui l’ont quitté entre 2000 et 2005 (58,5 ans pour les hommes,
-
-59,2 ans pour les femmes).
 
 Les deux sources font apparaître des tendances divergentes sur le passé récent. Selon la méthode d’Eurostat, l’âge moyen de cessation d’activité enregistre une baisse entre 2003 et 2005 aussi bien pour les hommes que pour les femmes. Selon celle adoptée par l’OCDE, il semble s’être stabilisé pour les hommes et être remonté pour les femmes. Il est à ce stade délicat de savoir laquelle des deux méthodes fournit des estimations plus proches de la réalité.
 
@@ -1925,11 +1477,7 @@ Précisions méthodologiques  : données de source Eurostat et OCDE.
 
 <!-- p. 78 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
-
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-3 : âge effectif au départ à la retraite des affiliés de la CNAV, par genre.
+### Indicateur n°4-3 : âge effectif au départ à la retraite des affiliés de la CNAV, par genre.
 
 Finalité : la loi du 21 août 2003 fixe, à partir de 2008, un mécanisme d’augmentation de la durée d’assurance donnant droit à une pension complète, qui vise à partager les gains d’espérance de vie à 60 ans entre temps en activité et temps à la retraite (cf. objectif n°2, indicateur n°4). Le suivi de cet indicateur vise à apprécier dans quelle mesure la réforme de 2003 contribue à une réelle augmentation de l’âge effectif de départ.
 
@@ -1981,19 +1529,11 @@ Précisions méthodologiques : source CNAV. L’âge pris en compte est celui à
 
 <!-- p. 80 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
-
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-4 : Sous réserve de faisabilité : Taux de personnes en emploi lors du départ en retraite
+### Indicateur n°4-4 : Sous réserve de faisabilité : Taux de personnes en emploi lors du départ en retraite
 
 <!-- p. 82 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
-
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-5 : nombre de bénéficiaires des mesures publiques de préretraite.
+### Indicateur n°4-5 : nombre de bénéficiaires des mesures publiques de préretraite.
 
 Finalité : afin de favoriser le maintien des salariés les plus âgés sur le marché du travail, les conditions d’accès aux dispositifs de préretraite ont été durcies avec la réforme des retraites et le plan national d’action pour l’emploi de 2002. Cinq dispositifs publics de préretraite permettent à certains salariés du secteur privé de sortir du marché du travail avant l’âge de la retraite. À ces mesures s’ajoutent des préretraites d’entreprise, pour lesquelles aucun suivi statistique n’est effectué.
 
@@ -2001,7 +1541,7 @@ Précisions sur les différents dispositifs publics de préretraite : − L’al
 
 salariés handicapés ou ayant exercé des métiers pénibles de bénéficier d’une cessation totale ou partielle d’activité à partir de 55 ans. La loi du 21 août 2003 recentre le dispositif sur les métiers à très forte pénibilité en prévoyant la suppression de l’exonération de cotisations sociales des entreprises dans les autres cas. Ce recentrage est effectif depuis le début de l’année 2005.
 
-##### Résultats :
+Résultats :
 
 <!-- tableau id=p082-t646 pages=82 -->
 - **Titre** : Effectifs de bénéficiaires en fin d'année
@@ -2045,11 +1585,7 @@ Précisions méthodologiques : source DARES, d’après données brutes arrondie
 
 <!-- p. 84 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats »
-
-#### Objectif n°4 : accroître l’emploi des salariés âgés.
-
-Indicateur n°4-6 : nombre de chômeurs indemnisés de plus de 55 ans et de personnes dispensées de recherche d’emploi.
+### Indicateur n°4-6 : nombre de chômeurs indemnisés de plus de 55 ans et de personnes dispensées de recherche d’emploi.
 
 Finalité : l’indicateur proposé suit le nombre de chômeurs indemnisés âgés de plus de 55 ans, et parmi eux, ceux qui bénéficient d’une dispense de recherche d’emploi.
 
@@ -2081,11 +1617,13 @@ Précisions méthodologiques : source fichier national des Assedic ; champ Franc
 
 <!-- p. 86 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats » Objectif n°5 : garantir la viabilité financière des régimes de retraite.
+## Objectif n°5 : garantir la viabilité financière des régimes de retraite.
 
-Indicateur n°5-1 : taux d’adéquation des dépenses avec les recettes…
+### Indicateur n°5-1 : taux d’adéquation des dépenses avec les recettes…
 
-1er sous-indicateur : …de la CNAV. 2ème sous-indicateur : …de l’ensemble des régimes de retraite de base.
+#### 1er sous-indicateur : …de la CNAV.
+
+#### 2ème sous-indicateur : …de l’ensemble des régimes de retraite de base.
 
 Finalité : le premier sous-indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la protection sociale examinées dans les différents programmes de qualité et d’efficience. Il vise à apprécier l’équilibre financier du régime général de la branche vieillesse. Afin de mieux apprécier la soutenabilité financière de l’ensemble du système de retraites et en raison de la coexistence d’un grand nombre de régimes, un second sous-indicateur similaire, mais portant sur l’ensemble des régimes de retraite de base, est également présenté.
 
@@ -2137,9 +1675,7 @@ Précisions méthodologiques : milliards d’euros courants. Les charges et prod
 
 <!-- p. 88 -->
 
-#### Programme « retraites » - Partie II « Objectifs / Résultats » Objectif n°5 : garantir la viabilité financière des régimes de retraite.
-
-Indicateur n°5-2 : ratio de durée d’activité sur durée moyenne de retraite
+### Indicateur n°5-2 : ratio de durée d’activité sur durée moyenne de retraite
 
 Finalité : le principe d’un allongement de la durée d’assurance exigible pour bénéficier d’une retraite à taux plein, qui vise à partager les gains d’espérance de vie entre durées d’activité et de retraite, constitue le pilier de la réforme de 2003. La procédure d’allongement progressif de la durée d’activé se justifie par des critères d’équité entre générations. En effet, alors que les jeunes générations seront conduites à travailler plus longtemps, elles bénéficieront néanmoins d’une durée de retraite en moyenne supérieure à celle de leurs aînés. Le présent indicateur vise donc à suivre le ratio qui déclenche l’allongement de la durée d’assurance applicable aux affiliés de l’ensemble des régimes pour bénéficier d’une retraite au taux plein.
 
@@ -2150,12 +1686,11 @@ Avant cette date, la valeur du ratio diminue de manière tendancielle comme suit
 <!-- tableau id=p088-t412 pages=88 -->
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | Objectif 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Durée d'assurance avant allongement | 40 | 40 | 40 | 40 | 40 | 40 | Sans objet |  |  |  | Stabilité au niveau |
-| Espérance de vie à 60 ans publiée en n-5 | 22,39 | 22,46 | 22,59 | 22,72 | 22,84 | 23,03 | 23,21 | 23,28 | 23,52 | 23,74 |  |
-| Ratio tendanciel durée d'activité / durée de retraite | 1,79 | 1,78 | 1,77 | 1,76 | 1,75 | 1,74 | 1,72 | 1,72 | 1,70 | 1,68 |  |
-|  |  |  |  |  |  |  |  |  |  |  | de 2003 |
-| Allongement (en trimestres, par rapport à n-1) |  |  | Pas d'allongement avant 2009 |  |  |  | 1 | 1 | 1 | 1 |  |
-| Durée d'assurance taux plein | 40 | 40 | 40 | 40 | 40 | 40 | 40,25 | 40,5 | 40,75 | 41 |  |
+| Durée d'assurance avant allongement | 40 | 40 | 40 | 40 | 40 | 40 | Sans objet | Sans objet | Sans objet | Sans objet | Stabilité au niveau de 2003 |
+| Espérance de vie à 60 ans publiée en n-5 | 22,39 | 22,46 | 22,59 | 22,72 | 22,84 | 23,03 | 23,21 | 23,28 | 23,52 | 23,74 | Stabilité au niveau de 2003 |
+| Ratio tendanciel durée d'activité / durée de retraite | 1,79 | 1,78 | 1,77 | 1,76 | 1,75 | 1,74 | 1,72 | 1,72 | 1,70 | 1,68 | Stabilité au niveau de 2003 |
+| Allongement (en trimestres, par rapport à n-1) | Pas d'allongement avant 2009 | Pas d'allongement avant 2009 | Pas d'allongement avant 2009 | Pas d'allongement avant 2009 | Pas d'allongement avant 2009 | Pas d'allongement avant 2009 | 1 | 1 | 1 | 1 | Stabilité au niveau de 2003 |
+| Durée d'assurance taux plein | 40 | 40 | 40 | 40 | 40 | 40 | 40,25 | 40,5 | 40,75 | 41 | Stabilité au niveau de 2003 |
 | Nouveau ratio après allongement | 1,79 | 1,78 | 1,77 | 1,76 | 1,75 | 1,74 | 1,75 | 1,78 | 1,79 | 1,80 | 1,79 |
 
 - **Source** : calculs DSS, d’après données INSEE.
@@ -2179,9 +1714,7 @@ Précisions méthodologiques : données de source INSEE, La situation démograph
 
 <!-- p. 90 -->
 
-#### Objectif n°5 : garantir la viabilité financière des régimes de retraite.
-
-Indicateur n°5-3 : somme des réserves accumulées par le Fonds de réserve pour les retraites et taux de rendement des actifs du Fonds.
+### Indicateur n°5-3 : somme des réserves accumulées par le Fonds de réserve pour les retraites et taux de rendement des actifs du Fonds.
 
 Finalité : le Fonds de réserve pour les retraites (FRR), créé par la loi de financement de la Sécurité sociale pour 1999, a pour vocation d’accumuler et de faire fructifier des réserves jusqu’en 2020 qui seront à partir de cette date utilisées à des fins de lissage de l’évolution des taux de cotisation des régimes de retraite de base qui se seront réformés. Sont éligibles au FRR la CNAV, le régime des salariés agricoles, l’ORGANIC et la CANCAVA.
 
