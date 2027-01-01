@@ -1784,6 +1784,8 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2011 sont
 
 3
 
+4
+
 <!-- tableau id=p061-t474 pages=61 -->
 | Désignation des budgets annexes | Dépenses (en euros) | Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) |
 | --- | --- | --- | --- | --- |
