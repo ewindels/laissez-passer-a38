@@ -812,7 +812,7 @@ L’impact environnemental de la mission « Cohésion des territoires » est tr�
 
 S’agissant des dépenses fiscales, 1,1Md€ ont un impact défavorable à l’environnement, principalement en raison de l’artificialisation générée par une partie du logement neuf. Pour les dispositifs comme le « Pinel » et le « prêt à taux zéro » (PTZ), une quotepart a été appliquée afin d’identifier une part « artificialisante », traduisant l’impact défavorable des constructions neuves sur l’artificialisation des sols. Pour ces constructions neuves « artificialisantes », une cotation défavorable est également retenue sur l’axe atténuation climat afin de prendre en compte non seulement les émissions liées aux nouvelles constructions et celles induites par la localisation de ces constructions, mais aussi celles liées à l’artificialisation elle-même. Pour chaque dispositif, à raison des types d’opérations financées (neuf/ancien, collectif/individuel), un pourcentage différent de part « artificialisante » est retenu (par exemple, la part artificialisante est de 35% pour le PTZ sur la base des travaux CGDD/DHUP). Le solde est neutralisé. Ces quoteparts pourront être actualisées lors des prochains « budgets verts ».
 
-###### 1,6 Md€ des dépenses fiscales, ont également été cotées positivement (réductions et crédits d’impôts en faveur de la réhabilitation de logement ancien notamment dans le cadre de travaux d’amélioration thermique et d’isolation).
+1,6 Md€ des dépenses fiscales, ont également été cotées positivement (réductions et crédits d’impôts en faveur de la réhabilitation de logement ancien notamment dans le cadre de travaux d’amélioration thermique et d’isolation).
 
 <!-- p. 36 -->
 
@@ -981,7 +981,7 @@ Dépenses fiscales : 4,20 Md€
 | Sans impact | 15 % |
 <!-- /figure -->
 
-###### La mission « Écologie, développement et mobilité durables » porte la majeure partie des dépenses relatives à l’environnement et au climat. Les crédits prévus sur cette mission (y compris CAS et budget annexe rattachés) représentent 27,6 Md€ en 2021.
+La mission « Écologie, développement et mobilité durables » porte la majeure partie des dépenses relatives à l’environnement et au climat. Les crédits prévus sur cette mission (y compris CAS et budget annexe rattachés) représentent 27,6 Md€ en 2021.
 
 Les dépenses favorables à la transition écologique sont majoritaires au sein de la mission et s’élèvent à 18,2 Md€ en PLF 2021 : elles sont majoritairement constituées des dépenses en faveur des énergies renouvelables à hauteur de 6,9 Md€, des taxes affectées aux agences de l’eau à hauteur de 2,2 Md€ en 2021, des dépenses pour l’accompagnement de la transition écologique (en particulier, la prime de rénovation énergétique) pour 1,5 Md€ en PLF 2021 et des dépenses de personnel et de fonctionnement du ministère dédiés aux politiques écologiques à hauteur de 1,0 Md€. Concernant en particulier la prime à la conversion, ce dispositif a été coté comme favorable sur les axes climat et pollution, tout comme le bonus automobile qui apparaît sur la même action. Cette notation retranscrit les impacts environnementaux favorables liés au remplacement des véhicules par de nouveaux plus vertueux. L’application d’une cotation favorable sur l’axe climat et défavorable sur l’axe déchets, au regard de l’accélération des ventes de voitures qui pourrait être induite par la prime à la conversion et de l’impact carbone de la fabrication accélérée des véhicules, n’a pas été retenue.
 
@@ -1257,7 +1257,7 @@ Sur les autres programmes, les crédits déployés dans le cadre des concours d�
 
 <!-- p. 56 -->
 
-###### financent des appels à projets à l’image du programme « Cultiver et protéger autrement » dont l’objectif est de développer des solutions agronomiques permettant de na pas recourir aux pesticides.
+financent des appels à projets à l’image du programme « Cultiver et protéger autrement » dont l’objectif est de développer des solutions agronomiques permettant de na pas recourir aux pesticides.
 
 Outre les fonds rattachés au troisième programme d’investissement d’avenir, de nouveaux projets pourront être financés dans le cadre du PIA 4 qui sera lancé en 2021. Doté d’une enveloppe de 20 Md€ sur cinq ans, ce dispositif permettra de financer par exemple des projets d’investissement dans l’hydrogène décarbonée, la décarbonation de l’industrie agro-alimentaire ou encore des solutions permettant de limiter l’étalement urbain. Les crédits de la mission « Investissements d’avenir » ouverts au titre du PIA 4 ne peuvent cependant pas faire l’objet d’une cotation à ce stade, les projets lauréats n’ayant pas encore été désignés et la maquette budgétaire des programmes 424 « financement des investissements stratégiques » et 425 « financement structurel des écosystèmes d’innovation » ne permettant pas de distinguer les montants alloués à ces différents projets en PLF 2021.
 
@@ -1420,7 +1420,7 @@ Ces crédits permettent de financer des projets de recherche diversifiés au sei
 
 <!-- p. 62 -->
 
-###### favorables à l’environnement. Les autres crédits du programme 150 ont été neutralisés, en cohérence notamment avec la convention de neutralisation des dépenses de masse salariale.
+favorables à l’environnement. Les autres crédits du programme 150 ont été neutralisés, en cohérence notamment avec la convention de neutralisation des dépenses de masse salariale.
 
 Au sein de la mission, les dépenses liées aux programmes de lanceurs spatiaux ont été comptabilisées comme ayant une incidence négative sur l’environnement. Les dépenses au titre du soutien aux activités nucléaires du CEA sont pour leur part retenues comme ayant une incidence à la fois favorable sur l’axe climat et défavorable sur l’axe gestion des déchets. Les charges nucléaires de long terme des installations du CEA visant à prévoir le démantèlement sont cotées favorables sur l’axe « gestion des déchets ».
 
@@ -1679,11 +1679,11 @@ Les crédits de l’action « Infrastructures et mobilité vertes » (1,3 Md€)
 
 <!-- p. 73 -->
 
-###### (0,4 Md€). Contrairement à la cotation du plan de relance à 100 Md€ (v. encadré dédié « la cotation du plan de relance »), aucune quotepart n’a été appliquée sur la cotation de ce programme au vu du caractère minoritaire des dépenses dites « mixtes », en l’occurrence le projet de tunnel Lyon-Turin.
+(0,4 Md€). Contrairement à la cotation du plan de relance à 100 Md€ (v. encadré dédié « la cotation du plan de relance »), aucune quotepart n’a été appliquée sur la cotation de ce programme au vu du caractère minoritaire des dépenses dites « mixtes », en l’occurrence le projet de tunnel Lyon-Turin.
 
 Toutes les actions qui structurent les deux autres programmes budgétaires de la mission (« Cohésion » et « Compétitivité ») sont considérées comme ayant un impact globalement et majoritairement neutre. Certaines dépenses, au vu de leur part minoritaire au sein des crédits ouverts sur les différentes actions en PLF 2021, ne font pas l’objet d’une quotepart alors qu’elles sont considérées comme ayant un impact positif sur l’environnement à l’échelle du plan de relance de 100 Md€ (v. focus supra dédié à la cotation du plan de relance). Il s’agit par exemple des dépenses de rénovation des bâtiments financées sur l’action « culture » et de relocalisation en faveur de la sécurisation des approvisionnements critiques à l’instar du recyclage chimique des matières plastiques.
 
-###### Les cotations de certaines actions sont susceptibles d’être ajustées dans les documents qui rendront compte de l’exécution du budget 2021, sur la base des projets effectivement financés.
+Les cotations de certaines actions sont susceptibles d’être ajustées dans les documents qui rendront compte de l’exécution du budget 2021, sur la base des projets effectivement financés.
 
 <!-- tableau id=p073-t335 pages=73 -->
 - **Titre** : Détail des classifications environnementales

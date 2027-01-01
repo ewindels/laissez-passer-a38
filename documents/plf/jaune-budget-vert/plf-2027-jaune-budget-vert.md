@@ -1284,11 +1284,11 @@ P185 : Diplomatie culturelle et d'influence
 | Neutres | 99 % |
 <!-- /figure -->
 
-###### La quasi-totalité des crédits de la mission « Administration générale et territoriale de l’État » n’ont pas d’impact significatif sur le climat. En effet, la majorité des actions correspondent à des dépenses régaliennes, cotées neutres par convention.
+La quasi-totalité des crédits de la mission « Administration générale et territoriale de l’État » n’ont pas d’impact significatif sur le climat. En effet, la majorité des actions correspondent à des dépenses régaliennes, cotées neutres par convention.
 
 Une part de la mission se voit néanmoins attribuer une quote-part défavorable. Ainsi, les dépenses de fonctionnement, d’investissement et de personnels liées à l’organisation des élections au sein du programme 232 sont composées de crédits dédiés à la propagande électorale, à hauteur de 50 % en loi de finances initiale pour 2026 et de 63,7 % en projet de loi de finances pour 2027 (correspondant respectivement à 111,3 M€ en LFI 2026 et 321,6 M€ en PLF 2027, les montants variant en fonction du calendrier électoral).
 
-###### Cette part est cotée défavorablement sur l’objectif de gestion des déchets du fait de l’utilisation massive et non optimisée de papier. La livraison à domicile de la propagande électorale a également un impact environnemental défavorable en termes d’émission de gaz à effets de serre et de polluants atmosphériques.
+Cette part est cotée défavorablement sur l’objectif de gestion des déchets du fait de l’utilisation massive et non optimisée de papier. La livraison à domicile de la propagande électorale a également un impact environnemental défavorable en termes d’émission de gaz à effets de serre et de polluants atmosphériques.
 
 <!-- p. 58 -->
 
@@ -1347,9 +1347,9 @@ P185 : Diplomatie culturelle et d'influence
 | Neutres | 99 % |
 <!-- /figure -->
 
-###### Au sein de la mission « Agriculture et alimentation », les crédits budgétaires, taxes affectées et dépenses fiscales ayant un impact favorable ou mixte sur l’environnement s’élèvent à 1,22 Md€ en PLF pour 2027.
+Au sein de la mission « Agriculture et alimentation », les crédits budgétaires, taxes affectées et dépenses fiscales ayant un impact favorable ou mixte sur l’environnement s’élèvent à 1,22 Md€ en PLF pour 2027.
 
-###### Les crédits de paiements favorables du programme 149 s’élèvent à 249 M€ dans le PLF 2027. Ils recouvrent principalement les dépenses en faveur de la gestion équilibrée et durable des territoires (167 M€) et de la planification écologique (69 M€).
+Les crédits de paiements favorables du programme 149 s’élèvent à 249 M€ dans le PLF 2027. Ils recouvrent principalement les dépenses en faveur de la gestion équilibrée et durable des territoires (167 M€) et de la planification écologique (69 M€).
 
 Les premières permettent de financer les dispositifs de soutien aux acteurs de la transition agricole, notamment les mesures agro-environnementales et climatiques qui rémunèrent les surcoûts liés à la mise en œuvre de pratiques respectueuses de l’environnement et le soutien à l’agriculture biologique qui nécessite un cofinancement national. S’agissant de la planification écologique, le niveau d’autorisations d’engagements est constant par rapport à la LFI 2026 (41 M€) afin de financer le Pacte en faveur de la haie, le Plan protéines et le Fonds de souveraineté. Ce fonds porte le « Plan Agriculture Méditerranée », l’adaptation et le renouvellement des vergers ainsi que des projets d’avenir agricoles au sens de la loi d’urgence agricole du 18 août 2026.
 
@@ -1357,7 +1357,7 @@ Les premières permettent de financer les dispositifs de soutien aux acteurs de 
 
 Les indemnités compensatoires de handicaps naturels qui sont également financées par ce programme (379 M€) font l’objet d’une cotation globale mixte en raison de l’impact défavorable sur l’axe « Atténuation » des émissions de méthane associées à l’élevage, même extensif.
 
-###### Les actions en faveur de la gestion durable de la forêt sont transférées vers le nouveau programme « Forêt » au sein de la mission « Écologie, développement et mobilité durables ».
+Les actions en faveur de la gestion durable de la forêt sont transférées vers le nouveau programme « Forêt » au sein de la mission « Écologie, développement et mobilité durables ».
 
 En outre, plusieurs actions budgétaires et dépenses financées par taxes affectées au sein du programme 206 sont considérées comme favorables à l’environnement, notamment celle assurant que les conditions de production des végétaux garantissent la protection de l’environnement (33 M€ en PLF 2027) ou bien le financement de l'ANSES (l'Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail) pour 70 M€ de crédits budgétaires et 32 M€ de taxes affectées.
 
@@ -1470,7 +1470,7 @@ P185 : Diplomatie culturelle et d'influence
 | Neutres | 99 % |
 <!-- /figure -->
 
-###### Au sein de la mission « Aide publique au développement », les dépenses favorables à l’environnement s’élèvent à 1,2 Md€, soit un peu plus de 37 % des crédits de paiement inscrits au projet de loi de finances pour 2027 pour cette mission.
+Au sein de la mission « Aide publique au développement », les dépenses favorables à l’environnement s’élèvent à 1,2 Md€, soit un peu plus de 37 % des crédits de paiement inscrits au projet de loi de finances pour 2027 pour cette mission.
 
 <!-- p. 65 -->
 
@@ -1549,7 +1549,7 @@ P135 : Urbanisme, territoires et amélioration de l'habitat ; P147 : Politique d
 | Non cotés | 1 % |
 <!-- /figure -->
 
-###### Une large partie de l’impact environnemental de la mission « Cohésion des territoires » est neutre, en raison notamment du poids des crédits budgétaires finançant les aides personnelles au logement, l’hébergement d’urgence et la politique de la ville.
+Une large partie de l’impact environnemental de la mission « Cohésion des territoires » est neutre, en raison notamment du poids des crédits budgétaires finançant les aides personnelles au logement, l’hébergement d’urgence et la politique de la ville.
 
 <!-- p. 68 -->
 
@@ -1661,7 +1661,7 @@ P612 : Navigation aérienne ; P613 : Soutien aux prestations de l'aviation civil
 | Non cotés | 5 % |
 <!-- /figure -->
 
-###### La majorité des crédits de la mission « Contrôle et exploitation aériens » est cotée neutre, car ces crédits concernent les ressources humaines, la politique immobilière, les systèmes d’information, ou encore des opérations de surveillance.
+La majorité des crédits de la mission « Contrôle et exploitation aériens » est cotée neutre, car ces crédits concernent les ressources humaines, la politique immobilière, les systèmes d’information, ou encore des opérations de surveillance.
 
 Cependant l’action « Exploitation et innovation de la Navigation aérienne » (612-02) (475 M€ en PLF 2027) a été cotée défavorablement sur les axes « Atténuation climat » et « Pollutions » car elle finance les dépenses de fonctionnement des services nécessaires au maintien et au développement du transport aérien en métropole et en Outre-Mer, qui engendre des émissions de gaz à effet de serre et de polluants atmosphériques.
 
@@ -1757,7 +1757,7 @@ Dépenses fiscales : 0,00 Md€
 
 ###### Programmes de la mission
 
-###### P775 : Développement et transfert en agriculture ; P776 : Recherche appliquée et innovation en agriculture
+P775 : Développement et transfert en agriculture ; P776 : Recherche appliquée et innovation en agriculture
 
 <!-- figure id=p077-f01 pages=77 -->
 - **Titre** : Synthèse des classifications environnementales
@@ -1839,7 +1839,7 @@ La mission « Écologie, développement et mobilité durables » porte la majeur
 
 <!-- p. 80 -->
 
-###### mobilités durables, aux énergies bas-carbone et à la protection de la biodiversité.
+mobilités durables, aux énergies bas-carbone et à la protection de la biodiversité.
 
 Dans le secteur des transports, les dépenses financées par taxes affectées à l’Agence de financement des infrastructures de transport de France (AFITF), cotées favorables, concourent à la régénération et la modernisation des lignes ferroviaires, fluviales ainsi qu’aux transports collectifs et aux mobilités actives. Ces dépenses atteignent 1,4 Md€ en PLF 2027, représentant 47 % du budget de l’opérateur11.
 
@@ -1847,7 +1847,7 @@ Elles se rajoutent aux crédits budgétaires favorables du programme 203, finan�
 
 Les dépenses vertes associées au soutien à la production d’électricité renouvelable en métropole s’établissent à 7,3 Md€, témoignant de la poursuite du développement des filières renouvelables (éolien, photovoltaïque, biogaz, biomasse) et de la hausse des prix de gros de l’énergie. En effet, le dispositif consiste entre autres à garantir un certain prix d’achat de l’électricité produite et à faire financer par l’État le surcoût par rapport aux prix de gros de l’électricité ; les décaissements de l’État dépendent donc de l’évolution des prix de marché.
 
-###### Les soutiens à la cogénération et au biométhane sont également cotés favorablement avec 1,9 Md€ prévus en PLF 2027.
+Les soutiens à la cogénération et au biométhane sont également cotés favorablement avec 1,9 Md€ prévus en PLF 2027.
 
 En outre, les moyens alloués à l’ADEME (1,1 Md€ de CP) continuent à soutenir notamment la production de chaleur renouvelable et le développement de nouveaux réseaux de chaleur. L’efficience du fonds chaleur est renforcée en 2027 par le recours à des dispositifs non subventionnels et par le recentrage du dispositif vers les communes où le besoin est le plus prégnant, permettant ainsi de soutenir davantage de chaleur renouvelable par euro public.
 
@@ -1863,7 +1863,7 @@ Cette année, la création d’un nouveau programme entièrement dédié à la f
 
 <!-- p. 81 -->
 
-###### rehaussés à près de 70 M€ d’autorisations d’engagement pour assurer la reconstitution des peuplements forestiers dans un contexte de forte vulnérabilité aux effets du changement climatique.
+rehaussés à près de 70 M€ d’autorisations d’engagement pour assurer la reconstitution des peuplements forestiers dans un contexte de forte vulnérabilité aux effets du changement climatique.
 
 Enfin, certaines dépenses de personnel du ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, sont considérées comme favorables à l’environnement : il s’agit notamment des dépenses portées par le programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables », pour un montant de 1,1 Md€ en PLF 2027.
 
@@ -1873,7 +1873,7 @@ Concernant les dépenses fiscales, les tarifs particuliers d’accise pour les b
 
 Certaines dépenses de la mission ont un impact uniquement défavorable à l’environnement (3 Md€ en PLF 2027). C’est notamment le cas des dépenses en faveur du transport aérien financées par le programme 203 (149 M€ en PLF 2027), cotées défavorablement sur les axes « Atténuation climat » et « Pollutions » en ce qu’elles favorisent le développement du transport aérien et les émissions associées.
 
-###### Aussi, 217 M€ des recettes issues des taxes affectées à l’AFITF sont cotées défavorablement dans la mesure où elles financent des aménagements et développements routiers.
+Aussi, 217 M€ des recettes issues des taxes affectées à l’AFITF sont cotées défavorablement dans la mesure où elles financent des aménagements et développements routiers.
 
 Enfin, les principales dépenses fiscales défavorables à l’environnement ont trait au tarif réduit d’accise en faveur du transport routier de marchandises (1,3 Md€), au tarif réduit des gazoles non routiers autres que celui utilisé pour les usages agricoles (0,4 Md€), et au tarif réduit pour les gaz naturels utilisés dans les installations grandes consommatrices d’énergie (0,5 Md€ en PLF 2027).
 
@@ -2250,7 +2250,7 @@ P114 : Appels en garantie de l'État (crédits évaluatifs) ; P145 : Épargne ; 
 | Non cotés | 2 % |
 <!-- /figure -->
 
-###### L’impact sur l’environnement des dépenses rattachées à la mission « Engagements financiers de l’État » est très majoritairement neutre.
+L’impact sur l’environnement des dépenses rattachées à la mission « Engagements financiers de l’État » est très majoritairement neutre.
 
 <!-- p. 101 -->
 
@@ -2350,15 +2350,15 @@ P230 : Vie de l'élève
 | Non cotés | 1 % |
 <!-- /figure -->
 
-###### La quasi-totalité des crédits de cette mission a été cotée neutre car la majorité des crédits relatifs à l’éducation sont considérés comme n’ayant pas d’impact significatif direct sur l’environnement (ex. crédits finançant les bourses scolaires ou autres crédits pédagogiques).
+La quasi-totalité des crédits de cette mission a été cotée neutre car la majorité des crédits relatifs à l’éducation sont considérés comme n’ayant pas d’impact significatif direct sur l’environnement (ex. crédits finançant les bourses scolaires ou autres crédits pédagogiques).
 
-###### Certaines cotations favorables ou défavorables ont tout de même été appliquées dans le secteur des mobilités et du numérique au sein du programme 214.
+Certaines cotations favorables ou défavorables ont tout de même été appliquées dans le secteur des mobilités et du numérique au sein du programme 214.
 
 <!-- p. 106 -->
 
 C’est notamment le cas des crédits couvrant les subventions de l’État allouées aux familles en vue de la prise en charge partielle des transports scolaires de 18 872 élèves en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna (action 214-10) (3,3 M€). Cette mesure de soutien des politiques éducatives fait l’objet d’une cotation différenciée à l’aide de quotes-parts suivant les différents modes de transport qu’elle finance (terrestre, aérien). Les cotations usuelles pour ces moyens de transport ont été reprises. Concernant les transports maritimes, cette ligne de dépense est désormais non cotée en raison de l’incertitude de ce à quoi se substituerait ce mode de transport scolaire.
 
-###### Dans le domaine du numérique, 93 M€ ont été cotés favorablement car ces crédits permettent d’améliorer la gestion des données des administrations et de diminuer l’impact environnemental de leurs systèmes d’informations et applicatifs.
+Dans le domaine du numérique, 93 M€ ont été cotés favorablement car ces crédits permettent d’améliorer la gestion des données des administrations et de diminuer l’impact environnemental de leurs systèmes d’informations et applicatifs.
 
 <!-- tableau id=p106-t286 pages=106 -->
 - **Titre** : Détail des classifications environnementales
@@ -2410,7 +2410,7 @@ P793 : Électrification rurale ; P794 : Opérations de maîtrise de la demande d
 | Neutres | 9 % |
 <!-- /figure -->
 
-###### La quasi-totalité des crédits du compte d’affectation spéciale relatif au financement des aides aux collectivités pour l’électrification rurale (CAS Facé) a été cotée favorablement, pour un total de 328 M€.
+La quasi-totalité des crédits du compte d’affectation spéciale relatif au financement des aides aux collectivités pour l’électrification rurale (CAS Facé) a été cotée favorablement, pour un total de 328 M€.
 
 Au sein du programme 793 « Électrification rurale », 325 M€ de crédits de paiement ont été cotés favorablement sur l’axe « Adaptation climat » : les travaux de renforcement et de sécurisation des réseaux contribuent indirectement à rendre ces derniers plus résilients face aux conséquences du changement climatique (intempéries, inondations etc.).
 
@@ -2456,7 +2456,7 @@ Dépenses fiscales : 0,00 Md€
 
 ###### Programme de la mission
 
-###### P723 : Opérations immobilières et entretien des bâtiments de l'État
+P723 : Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- figure id=p109-f01 pages=109 -->
 - **Titre** : Synthèse des classifications environnementales
@@ -2479,7 +2479,7 @@ Une partie des dépenses de la mission « Gestion du patrimoine immobilier de l�
 
 Pour les « Opérations structurantes et cessions » (action 723-11), l’axe « Biodiversité » est également coté favorablement par cohérence avec la circulaire du 8 février 2023 relative à la doctrine d’occupation des immeubles tertiaires de l’État qui impose un ratio unique d’optimisation immobilière de 16 m² par résident avec l’objectif de libérer des surfaces et ainsi d’éviter la construction de nouveaux bâtiments.
 
-###### La cotation neutre sur l’axe « Déchets » a été retenue au regard de l’équilibre entre la production de déchets pour les travaux, et les améliorations permises par ces travaux sur le bâti (consommation d’énergie, utilisation de matériaux plus écologiques).
+La cotation neutre sur l’axe « Déchets » a été retenue au regard de l’équilibre entre la production de déchets pour les travaux, et les améliorations permises par ces travaux sur le bâti (consommation d’énergie, utilisation de matériaux plus écologiques).
 
 La labellisation d'un projet immobilier de travaux structurants financé sur le programme 723 implique spécifiquement la prise en compte d’enjeux liés à la transition écologique parmi les critères essentiels de sa validation. Les travaux de gros entretien sont par ailleurs également réalisés dans une optique de conditionnement à des pratiques plus écologiques : la direction de l'immobilier de l'État oriente les porteurs de projets vers l'utilisation de solutions économes en consommation d'énergie ou de recours à des matériaux durables.
 
@@ -2532,7 +2532,7 @@ P425 : Financement structurel des écosystèmes d'innovation
 | Non cotés | 20 % |
 <!-- /figure -->
 
-###### En 2027, les crédits de la mission « Investir pour la France de 2030 » financent à hauteur de 1,4 Md€ des projets cotés comme favorables à l’environnement et la transition écologique au titre du PIA 3 et de France 2030 (intégrant désormais le PIA 4).
+En 2027, les crédits de la mission « Investir pour la France de 2030 » financent à hauteur de 1,4 Md€ des projets cotés comme favorables à l’environnement et la transition écologique au titre du PIA 3 et de France 2030 (intégrant désormais le PIA 4).
 
 S’agissant du PIA 3, ont été cotés comme ayant un impact favorable sur l’environnement : sur le programme 421, une partie des programmes prioritaires de recherche (7,5 M€, après application d’une quote-part de 25 % à l’enveloppe totale de 30 M€ en PLF 2027), et sur le programme 422, les fonds de l’action « Démonstrateurs et territoires d’innovation de grande ambition » piloté par l’ADEME (dont le total est de 15 M€ de CP en PLF 2027). Ce volet finance des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique.
 
@@ -2542,7 +2542,7 @@ S’agissant de France 2030, incluant le PIA 4, la cotation des crédits pour le
 
 Pour le PLF 2027, le programme 424 comporte 1,3 Md€ de dépenses cotées favorablement, avec deux types d’actions : un soutien au développement d’offre de solutions de décarbonation, qui va de la recherche dirigée jusqu’à l’industrialisation, dans des domaines divers (nucléaire, énergies renouvelables, hydrogène, batteries, avion bas carbone, villes durables et bâtiments innovants, matériaux biosourcés et recyclage, alimentation durable et favorable à la santé), ainsi que le déploiement de solutions plus matures pour la décarbonation de l’industrie.
 
-###### Quant au programme 425, il comporte 60 M€ de dépenses cotées favorablement, qui correspondent à un soutien plus structurel des start-ups greentech au travers de deux types d’instruments : les subventions ou les fonds propres.
+Quant au programme 425, il comporte 60 M€ de dépenses cotées favorablement, qui correspondent à un soutien plus structurel des start-ups greentech au travers de deux types d’instruments : les subventions ou les fonds propres.
 
 Les autres crédits budgétaires prévus au titre du PIA 3, du PIA 4 et de France 2030 sont considérés neutres ou non cotés en vertu de la méthodologie du budget vert (ex : appels à projets non cotés liés aux stratégies d’accélération dans le domaine du numérique : intelligence artificielle, cybersécurité, quantique, ou encore 5G).
 
@@ -2597,7 +2597,7 @@ Dépenses fiscales : 0,62 Md€
 
 ###### Programmes de la mission
 
-###### P180 : Presse et médias ; P334 : Livre et industries culturelles
+P180 : Presse et médias ; P334 : Livre et industries culturelles
 
 <!-- figure id=p114-f01 pages=114 -->
 - **Titre** : Synthèse des classifications environnementales
@@ -2622,7 +2622,7 @@ Dépenses fiscales : 0,62 Md€
 | Non cotés | 2 % |
 <!-- /figure -->
 
-###### Les crédits rattachés à la mission « Médias, livre et industries culturelles » sont très majoritairement cotés neutres, exception faite de certaines aides à la presse qui représentent un total de 113 M€ en PLF 2027.
+Les crédits rattachés à la mission « Médias, livre et industries culturelles » sont très majoritairement cotés neutres, exception faite de certaines aides à la presse qui représentent un total de 113 M€ en PLF 2027.
 
 Au sein du programme 180 « Presse et Médias », les aides à la presse recouvrent à la fois des aides à la modernisation (31 M€), des aides au pluralisme (23 M€) et des aides à la diffusion (122 M€), la cotation de ces dernières dépendant du type de transport, décarboné ou thermique, utilisé.
 
@@ -2630,7 +2630,7 @@ Au sein du programme 180 « Presse et Médias », les aides à la presse recouvr
 
 Les aides à la modernisation sont non cotées car elles concernent principalement la transition au numérique, la monétisation de l’information ou l’intelligence artificielle. Elles forment un soutien au développement du numérique dont l’impact environnemental comparé à celui de la presse imprimée n’est pas encore consensuel et sont donc non-cotées.
 
-###### Les aides au pluralisme restent cotées neutres.
+Les aides au pluralisme restent cotées neutres.
 
 En ce qui concerne les aides à la diffusion, la Poste précise que 32 % des kilomètres parcourus sont faits avec des véhicules bas carbone biogaz ou électrique, ou à vélo en 2024. Une quote-part favorable de 32 % a donc été attribuée à l’aide au transport postal de la presse (soit 19 M€ considérés favorables en PLF 2027). Le reste de ces aides à la diffusion (94 M€, hors exonérations de charges patronales pour les salariés des sociétés de portage de presse) est coté défavorablement car elles représentent des aides directes à l’acheminement des exemplaires papiers au domicile des abonnés, par voie postale ou par portage ainsi que la distribution d’exemplaires aux marchands de journaux. En l’absence de données agrégées relatives à l’électrification des flottes des réseaux de portage malgré les efforts de décarbonation soutenus notamment par l’aide temporaire aux réseaux de portage en 2023 et 2024, et en l’absence de conditionnalités écologiques particulières portant sur les flottes de véhicules utilisés, l’aide à l’exemplaire pour les titres de presse portés subventionne le transport et la livraison par camion/camionnette, qui est source d’émissions de CO2 et de polluants atmosphériques (NOx, PM) du fait de leur motorisation diesel et demeure donc cotée défavorablement sur les axes « Atténuation climat » et « Pollutions ».
 
@@ -2696,7 +2696,7 @@ Nation
 | Neutres | 100 % |
 <!-- /figure -->
 
-###### La quasi-totalité des crédits de la mission « Monde combattant, mémoire et liens avec la Nation » n'ont pas d'impact significatif sur l'environnement.
+La quasi-totalité des crédits de la mission « Monde combattant, mémoire et liens avec la Nation » n'ont pas d'impact significatif sur l'environnement.
 
 Une part de la mission se voit néanmoins attribuer une cotation favorable en ce qu'elle favorise l'utilisation du transport ferroviaire. Il s'agit de la prise en charge par l'État des réductions sur les tarifs du réseau ferroviaire accordées aux personnes invalides (1,6 M€ en PLF 2027). Cette dépense est cotée favorablement sur les axes « Atténuation » et « Pollutions » car elle soutient le moyen de transport le plus décarboné et le moins émetteur de polluants atmosphériques.
 
@@ -2728,7 +2728,7 @@ Dépenses fiscales : 5,06 Md€
 
 ###### Programmes de la mission
 
-###### P123 : Conditions de vie outre-mer ; P138 : Emploi outre-mer
+P123 : Conditions de vie outre-mer ; P138 : Emploi outre-mer
 
 <!-- figure id=p119-f01 pages=119 -->
 - **Titre** : Synthèse des classifications environnementales
@@ -2855,7 +2855,7 @@ P172 : Recherches scientifiques et technologiques pluridisciplinaires ; P190 : R
 | Non cotés | 12 % |
 <!-- /figure -->
 
-###### Au sein de la mission « Recherche et enseignement supérieur », les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 5,6 Md€ en PLF 2027.
+Au sein de la mission « Recherche et enseignement supérieur », les dépenses ayant un impact favorable sur les objectifs environnementaux représentent 5,6 Md€ en PLF 2027.
 
 <!-- p. 124 -->
 
@@ -2942,7 +2942,7 @@ P119 : Concours financiers aux collectivités territoriales et à leurs groupeme
 | Non cotés | 78 % |
 <!-- /figure -->
 
-###### Au sein de la mission « Relations avec les collectivités territoriales », la grande majorité des actions, porteuses de dotations, sont « non cotées » en raison de la liberté d’emploi de ces crédits par les collectivités.
+Au sein de la mission « Relations avec les collectivités territoriales », la grande majorité des actions, porteuses de dotations, sont « non cotées » en raison de la liberté d’emploi de ces crédits par les collectivités.
 
 S’agissant des projets relatifs à la transition écologique, les subventions permettent de financer des projets en lien avec les mobilités (création de pistes cyclables, aménagement de voies vertes…), la rénovation énergétique des bâtiments publics ou encore le cadre de vie (aménagement de parcs et d’espaces verts, végétalisation des centres urbains, etc.). Les objectifs environnementaux visés étant multiples et différents selon les projets, une cotation favorable sur tous les axes est retenue par convention.
 
@@ -3120,7 +3120,7 @@ P137 : Égalité entre les femmes et les hommes ; P157 : Handicap et dépendance
 | Neutres | 100 % |
 <!-- /figure -->
 
-###### Les crédits rattachés à la mission « Solidarité, insertion et égalité des chances » ont très majoritairement un impact neutre sur l’environnement.
+Les crédits rattachés à la mission « Solidarité, insertion et égalité des chances » ont très majoritairement un impact neutre sur l’environnement.
 
 Certaines dépenses fiscales ayant un objectif social soutiennent indirectement l’achat de véhicules majoritairement thermiques, et sont donc cotées défavorablement du point de vue des axes « Atténuation » et « Pollutions », ainsi que sur l’axe « Déchets ». C’est le cas de celles accessibles à des personnes en situation de handicap, rattachées au programme 157 ; ou de celles dédiées aux familles nombreuses, rattachées au programme 304 (3 M€).
 
@@ -3132,7 +3132,7 @@ Par ailleurs, des actions sont conduites en faveur de l’environnement et du d�
 
 Dans le cadre des achats, des clauses environnementales sont systématiquement prévues et pour les marchés le classement des candidats tient compte de critères environnementaux et comportent des clauses rappelant les obligations de se conformer aux prescriptions légale ou réglementaire relative à la protection de l’environnement.
 
-###### Enfin certaines contractualisations locales conclues dans le cadre du pacte des solidarités valorisent la prise en compte d’enjeux écologiques dans les projets proposés.
+Enfin certaines contractualisations locales conclues dans le cadre du pacte des solidarités valorisent la prise en compte d’enjeux écologiques dans les projets proposés.
 
 <!-- tableau id=p134-t389 pages=134 -->
 - **Titre** : Détail des classifications environnementales
