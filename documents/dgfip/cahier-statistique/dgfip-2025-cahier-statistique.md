@@ -175,7 +175,7 @@ errata: []
 
 <!-- p. 11 -->
 
-### La dématérialisation du paiement des impôts
+## La dématérialisation du paiement des impôts
 
 <!-- tableau id=p011-t117 pages=11 -->
 | Impôt des particuliers | 2023 | 2024 | 2025 |
@@ -225,7 +225,7 @@ errata: []
 
 <!-- p. 13 -->
 
-### Les services financiers
+## Les services financiers
 
 <!-- tableau id=p013-t117 pages=13 -->
 | Les dépôts de fonds au Trésor | 2023 | 2024 | 2025 |
@@ -286,7 +286,7 @@ errata: []
 
 <!-- p. 15 -->
 
-### La publicité foncière et l’enregistrement
+## La publicité foncière et l’enregistrement
 
 <!-- tableau id=p015-t117 pages=15 -->
 | Publicité foncière | 2023 | 2024 | 2025 |
@@ -335,7 +335,7 @@ errata: []
 
 <!-- p. 17 -->
 
-### Le cadastre
+## Le cadastre
 
 <!-- tableau id=p017-t116 pages=17 -->
 | Situation au 1 er janvier | 2023 | 2024 | 2025 |
@@ -366,7 +366,7 @@ errata: []
 
 # Les missions de la DGFiP, en chiffres
 
-### Les recettes publiques encaissées par la DGFiP (1)
+## Les recettes publiques encaissées par la DGFiP (1)
 
 <!-- tableau id=p018-t258 pages=18 -->
 | Impôt sur le revenu | 2023 | 2024 | 2025 |
@@ -531,7 +531,7 @@ errata: []
 
 <!-- p. 25 -->
 
-### Les remboursements et dégrèvements effectués par la DGFiP (en millions d’euros)
+## Les remboursements et dégrèvements effectués par la DGFiP (en millions d’euros)
 
 <!-- tableau id=p025-t136 pages=25 -->
 | Impôts d’État | 2023 | 2024 | 2025 |
@@ -553,7 +553,7 @@ errata: []
 
 <!-- p. 26 -->
 
-### Les actions de recouvrement (en nombre)
+## Les actions de recouvrement (en nombre)
 
 <!-- tableau id=p026-t117 pages=26 -->
 | Impôts des particuliers | 2023 | 2024 | 2025 |
@@ -588,7 +588,7 @@ errata: []
 
 <!-- p. 27 -->
 
-### Le contrôle fiscal
+## Le contrôle fiscal
 
 <!-- tableau id=p027-t117 pages=27 -->
 | Montant de l'impôt éludé et des sanctions (en millions d’euros) (1) | 2023 | 2024 | 2025 |
@@ -657,7 +657,7 @@ errata: []
 
 <!-- p. 30 -->
 
-### Le contentieux
+## Le contentieux
 
 <!-- tableau id=p030-t117 pages=30 -->
 | Phase administrative | 2023 | 2024 | 2025 |
@@ -756,7 +756,7 @@ errata: []
 
 <!-- p. 33 -->
 
-### Les dépenses du budget de l’État
+## Les dépenses du budget de l’État
 
 <!-- tableau id=p033-t117 pages=33 -->
 | Ventilation des dépenses | 2023 | 2024 | 2025 |
@@ -775,7 +775,7 @@ errata: []
 
 <!-- p. 34 -->
 
-### Le recouvrement de la Direction des créances spéciales du Trésor
+## Le recouvrement de la Direction des créances spéciales du Trésor
 
 <!-- tableau id=p034-t117 pages=34 -->
 | Sanctions recouvrées (en millions d’euros) | 2023 | 2024 | 2025 |
@@ -841,7 +841,7 @@ errata: []
 
 <!-- p. 36 -->
 
-### Les dépenses du secteur public local (1)
+## Les dépenses du secteur public local (1)
 
 <!-- tableau id=p036-t115 pages=36 -->
 | Dépenses réelles totales (en millions d’euros) | 2023 (2) | 2024 (2) | 2025 (3) |
@@ -859,7 +859,7 @@ errata: []
 | Total | 80 607 | 85 251 | 87 013 |
 <!-- /tableau -->
 
-### Les dépenses du secteur public hospitalier (7)
+## Les dépenses du secteur public hospitalier (7)
 
 <!-- tableau id=p036-t485 pages=36 -->
 | Dépenses réelles totales (en millions d’euros) | 2023 | 2024 | 2025 (3) |
@@ -875,7 +875,7 @@ errata: []
 
 <!-- p. 37 -->
 
-### Les aides de l’État versées aux entreprises
+## Les aides de l’État versées aux entreprises
 
 <!-- tableau id=p037-t143 pages=37 -->
 - **Titre** : Les demandes (1)(2)
@@ -1024,7 +1024,7 @@ errata: []
 | Mayotte Chido 2 (2025 - en cours) | 5 885 € |
 <!-- /tableau -->
 
-#### Le délai global de paiement
+### Le délai global de paiement
 
 <!-- tableau id=p041-t354 pages=41 -->
 - **Titre** : Le délai global de paiement moyen par dispositif en jours
@@ -1050,7 +1050,7 @@ errata: []
 
 <!-- p. 42 -->
 
-### Les pensions de l’État – Compte d’affectation spéciale pensions
+## Les pensions de l’État – Compte d’affectation spéciale pensions
 
 <!-- tableau id=p042-t117 pages=42 -->
 | Dépenses (en millions d’euros) | 2023 | 2024 | 2025 |
@@ -1064,7 +1064,7 @@ errata: []
 
 <!-- p. 43 -->
 
-### Le domaine
+## Le domaine
 
 <!-- tableau id=p043-t116 pages=43 -->
 | Domaine immobilier de l'État | 2023 | 2024 | 2025 |
@@ -1090,7 +1090,7 @@ errata: []
 
 <!-- p. 44 -->
 
-### Les actions internationales
+## Les actions internationales
 
 <!-- tableau id=p044-t117 pages=44 -->
 |  | 2023 | 2024 | 2025 |
@@ -1116,7 +1116,7 @@ errata: []
 
 # Un réseau et des moyens
 
-### Le budget de la DGFiP
+## Le budget de la DGFiP
 
 <!-- tableau id=p045-t209 pages=45 -->
 | Dépenses budgétaires (crédits de paiements, en millions d’euros) | 2023 | 2024 | 2025 |
@@ -1135,7 +1135,7 @@ errata: []
 
 <!-- p. 46 -->
 
-### Les effectifs
+## Les effectifs
 
 <!-- tableau id=p046-t115 pages=46 -->
 | Effectifs (1) par quotité de temps de travail (2) | A | B | C | Total |
@@ -1173,7 +1173,7 @@ errata: []
 | % des catégories | 24,7 % | 29,1 % | 46,2 % | 100,0 % |
 <!-- /tableau -->
 
-### La formation
+## La formation
 
 <!-- tableau id=p047-t308 pages=47 -->
 | Nombre de bénéficiaires (2) | 2023 | Part (%) (3) | 2024 | Part (%) (3) | 2025 | Part (%) (3) |
@@ -1187,7 +1187,7 @@ errata: []
 
 <!-- p. 48 -->
 
-### Les concours et examens
+## Les concours et examens
 
 <!-- tableau id=p048-t117 pages=48 -->
 | Catégorie A | Inscrits | Présents | Admis sur listes principales |
@@ -1240,7 +1240,7 @@ errata: []
 
 <!-- p. 50 -->
 
-### Indicateurs de performance du COM (1) 2023-2027
+## Indicateurs de performance du COM (1) 2023-2027
 
 <!-- tableau id=p050-t117 pages=50 -->
 | Objectifs et indicateurs associés du dispositif de performance | 2023 | 2024 | 2025 |
@@ -1304,8 +1304,8 @@ errata: []
 | › 4.1.2 Évolution des consommations d’énergie (électricité et gaz) [SPIB-27] (2) | -6,00 % | -13,00 % | -15,68 % |
 | Indicateur 4.2 : Promouvoir l’égalité femmes-hommes |  |  |  |
 | › 4.2.1 Part des femmes primo-nommées dans les emplois de direction [RH-22] (2) | 41,00 % | 44,00 % | 40,40 % |
-<!-- /tableau -->
 
-Source : Rapport annuel de performance 2025 du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
+- **Source** : Rapport annuel de performance 2025 du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
+<!-- /tableau -->
 
 1 Données actualisées. 2 Nouveauté au PAP 2025.
