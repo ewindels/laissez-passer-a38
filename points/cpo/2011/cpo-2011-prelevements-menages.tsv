@@ -1,2 +1,47 @@
 lieu	position	valeur	facteur	tags
-p192	s’établit à [13,9 Md€]	13900000000	1000000000	dispositif:quotient-familial exercice:2009 grandeur:cout impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation unite:euro
+*	*			statut:realisation
+p192	s’établit à [13,9 Md€]	13900000000	1000000000	dispositif:quotient-familial exercice:2009 grandeur:cout impot:impot-sur-le-revenu serie:par-annee-de-revenus unite:euro
+p286-t204	*			grandeur:redevables impot:impot-de-solidarite-sur-la-fortune
+p286-t204	*:1			exercice:2000
+p286-t204	*:2			exercice:2001
+p286-t204	*:3			exercice:2002
+p286-t204	*:4			exercice:2003
+p286-t204	*:5			exercice:2004
+p286-t204	*:6			exercice:2005
+p286-t204	*:7			exercice:2006
+p286-t204	*:8			exercice:2007
+p286-t204	*:9			exercice:2008
+p286-t204	*:10			exercice:2009
+p286-t204	0:*			unite:foyer-fiscal
+p286-t204	1:*			calcul:part population:foyers-imposes unite:pourcentage
+p286-t204	2:*			calcul:part population:foyers-non-imposes unite:pourcentage
+p286-t204	0:1	243975		
+p286-t204	0:2	268242		
+p286-t204	0:3	281434		
+p286-t204	0:4	296795		
+p286-t204	0:5	333493		
+p286-t204	0:6	394518		
+p286-t204	0:7	456856		
+p286-t204	0:8	527866		
+p286-t204	0:9	565966		
+p286-t204	0:10	559727		
+p286-t204	1:1	99.54		
+p286-t204	1:2	99.52		
+p286-t204	1:3	99.48		
+p286-t204	1:4	99.42		
+p286-t204	1:5	99.53		
+p286-t204	1:6	99.52		
+p286-t204	1:7	99.5		
+p286-t204	1:8	99.53		
+p286-t204	1:9	94.59		
+p286-t204	1:10	92.62		
+p286-t204	2:1	0.46		
+p286-t204	2:2	0.48		
+p286-t204	2:3	0.52		
+p286-t204	2:4	0.58		
+p286-t204	2:5	0.47		
+p286-t204	2:6	0.48		
+p286-t204	2:7	0.5		
+p286-t204	2:8	0.47		
+p286-t204	2:9	5.41		
+p286-t204	2:10	7.38		

@@ -6851,10 +6851,8 @@ De 244 000 en 2000, le nombre de redevables de l’ISF est passé à près de 56
 
 <!-- p. 286 -->
 
-###### Tableau n° 36 : Évolution du nombre de redevables, d’imposables et
-
 <!-- tableau id=p286-t204 pages=286 -->
-- **Titre** : de non-imposables à l’ISF depuis 2000
+- **Titre** : Tableau n° 36 : Évolution du nombre de redevables, d’imposables et de non-imposables à l’ISF depuis 2000
 
 | Années | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

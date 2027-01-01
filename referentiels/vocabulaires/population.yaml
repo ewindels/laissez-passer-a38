@@ -20,6 +20,15 @@ valeurs:
     nom: Patients en ALD
   patients-sans-ald:
     nom: Patients sans ALD
+  foyers-imposes:
+    nom: Foyers imposés
+    alias:
+    - Redevables imposables
+  foyers-non-imposes:
+    nom: Foyers non imposés
+    alias:
+    - Redevables non imposables
+    - Redevables non-imposables
   foyers-eligibles:
     nom: Foyers éligibles à la prestation
   foyers-eligibles-durables:

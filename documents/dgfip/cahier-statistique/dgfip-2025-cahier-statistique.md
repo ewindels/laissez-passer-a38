@@ -24,9 +24,7 @@ errata: []
 
 ## Les Finances publiques, une administration qui compte
 
-## STATISTIQUES2025
-
-## CAHIER
+## CAHIER STATISTIQUES 2025
 
 <!-- p. 5 -->
 
@@ -64,9 +62,7 @@ errata: []
 
 <!-- p. 7 -->
 
-# Les Finances publiques,
-
-# au services des usagers
+# Les Finances publiques, au services des usagers
 
 <!-- tableau id=p007-t199 pages=7 -->
 | L’accueil des usagers particuliers et professionnels (en millions) | 2023 | 2024 | 2025 |
@@ -76,14 +72,14 @@ errata: []
 | › Campagne des avis | 3,7 | 3,4 | 3,5 |
 | Nombre d'appels reçus sur les plateformes |  |  |  |
 | › Numéro d’assistance aux usagers | 13,5 | 10,6 | 11,6 |
-| › Service des retraites de l’État (pensionnés et agents de l’État en activité) | 0,9 ( 1 ) | 0,8 | 0,9 |
+| › Service des retraites de l’État (pensionnés et agents de l’État en activité) | 0,9 (1) | 0,8 | 0,9 |
 | Nombre de contacts par messageries |  |  |  |
-| › Courriels reçus sur les balf ( 2 ) dans les services des impôts des particuliers | 3,6 | 3,0 | 2,8 |
+| › Courriels reçus sur les balf (2) dans les services des impôts des particuliers | 3,6 | 3,0 | 2,8 |
 | › Courriels reçus sur les balf (2) dans les services des impôts des entreprises | 5,2 | 4,1 | 3,5 |
 | › Courriels reçus dans le service des retraites de l’État | 0,3 | 0,3 | 0,3 |
 | › Messagerie sécurisée sur impots.gouv.fr | 19,0 | 17,1 | 16,9 |
-| › dont messagerie sécurisée des particuliers | 16,9 | 14,6 | 11,8 |
-| › dont messagerie sécurisée des professionnels | 2,1 | 2,4 | 5,1 |
+| ›› dont messagerie sécurisée des particuliers | 16,9 | 14,6 | 11,8 |
+| ›› dont messagerie sécurisée des professionnels | 2,1 | 2,4 | 5,1 |
 | TOTAL | 48,7 | 41,6 | 41,8 |
 <!-- /tableau -->
 
@@ -99,19 +95,19 @@ errata: []
 | Site impots.gouv.fr - Particuliers |  |  |  |
 | › Visites sur le site (espace public) dans l’année | 357,7 | 331,7 | 323,3 |
 | › Nombre total d'espaces Finances publiques créés | 42,6 | 44,2 | 45,9 |
-| › Nombre de connexions à impots.gouv.fr via FranceConnect | 16,8 ( 1 ) | 26,4 | 34,0 |
+| › Nombre de connexions à impots.gouv.fr via FranceConnect | 16,8 (1) | 26,4 | 34,0 |
 | › Simulations du calcul de l'impôt sur le revenu (espace public) | 12,7 | 16,3 | 10,9 |
-| › Accès à l'espace Finances publiques sur le site impots.gouv.fr | 271,0 | 224,7 ( 2 ) | 305,0 |
-| › Déclarations des revenus en ligne (espace Finances publiques et EDI IR) ( 3 ) | 29,6 | 30,2 | 31,2 |
+| › Accès à l'espace Finances publiques sur le site impots.gouv.fr | 271,0 | 224,7 (2) | 305,0 |
+| › Déclarations des revenus en ligne (espace Finances publiques et EDI IR) (3) | 29,6 | 30,2 | 31,2 |
 | › Déclarants des revenus en ligne (espace Finances publiques et EDI IR) (3) | 24,5 | 25,2 | 25,8 |
 | › Déclarations taxées en automatique | 10,8 | 10,6 | 10,7 |
 | › Déclarations des revenus corrigées en ligne après réception des avis (espace Finances publiques) en nombre | 0,6 | 0,6 | 0,6 |
-| › Adhésions totales au paiement dématérialisé des impôts (espace Finances publiques) ( 4 ) | 2,7 | 2,8 | 2,8 |
-| › Paiements en ligne (espace public ( 5 ) et espace Finances publiques) | 11,4 | 11,5 | 11,1 |
+| › Adhésions totales au paiement dématérialisé des impôts (espace Finances publiques) (4) | 2,7 | 2,8 | 2,8 |
+| › Paiements en ligne (espace public (5) et espace Finances publiques) | 11,4 | 11,5 | 11,1 |
 | › Nombre d'actions sur le service de gestion du prélèvement à la source | 6,6 | 6,5 | 6,7 |
 | › dont nombre d'actions faites en ligne par les usagers | 6,0 | 6,0 | 6,2 |
 | › dont nombre d'actions faites par les agents pour le compte des usagers | 0,6 | 0,5 | 0,5 |
-| › Usagers ayant opté pour la dématérialisation totale (déclaration des revenus et avis d'impôt) | 14,7 | 16,5 ( 6 ) | 20,0 |
+| › Usagers ayant opté pour la dématérialisation totale (déclaration des revenus et avis d'impôt) | 14,7 | 16,5 (6) | 20,0 |
 | › Requêtes effectuées sur le service « Rechercher des transactions immobilières » | 2,9 | 2,4 | 2,3 |
 <!-- /tableau -->
 
@@ -124,13 +120,13 @@ errata: []
 | --- | --- | --- | --- |
 | Application mobile impots.gouv |  |  |  |
 | › Nombre de téléchargements de l'application impots.gouv dans l’année | 3,1 | 3,7 | 4,6 |
-| › Déclarants des revenus sur l’application mobile impots.gouv ( 1 ) | - | 0,5 | 0,8 |
-| › Déclarations des revenus sur l’application mobile impots.gouv (1)( 2 ) | - | 0,6 | 1,0 |
+| › Déclarants des revenus sur l’application mobile impots.gouv (1) | - | 0,5 | 0,8 |
+| › Déclarations des revenus sur l’application mobile impots.gouv (1)(2) | - | 0,6 | 1,0 |
 | › Paiements (en nombre) | 1,6 | 1,6 | 1,6 |
 | Site impots.gouv.fr - Professionnels |  |  |  |
 | › Nombre total d'espaces professionnels créés | 6,9 | 7,6 | 8,4 |
 | › Accès à l'espace sécurisé des professionnels | 59,2 | 58,5 | 66,1 |
-| › Site portailpro.gouv.fr – Professionnels (en milliers) ( 3 ) |  |  |  |
+| Site portailpro.gouv.fr – Professionnels (en milliers) (3) |  |  |  |
 | › Nombre d'espaces professionnels créés | 857,0 | 1054,0 | 1300,0 |
 | › Accès à l'espace sécurisé des professionnels | 671,0 | 829,0 | 865,0 |
 | Site collectivites-locales.gouv.fr |  |  |  |
@@ -154,24 +150,24 @@ errata: []
 <!-- tableau id=p010-t056 pages=10 -->
 |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
-| Ventes en ligne de timbres fiscaux électroniques ( 1 ) |  |  |  |
-| Achats de timbres fiscaux électroniques (nombre de timbres) | 7,5 | 6,6 | 6,2 |
-| Achats de timbres fiscaux électroniques (montant total des timbres) | 481 | 430 | 417 |
-| Taux des formalités payables par timbre électronique | 100 % | 100 % | 100 % |
+| Ventes en ligne de timbres fiscaux électroniques (1) |  |  |  |
+| › Achats de timbres fiscaux électroniques (nombre de timbres) | 7,5 | 6,6 | 6,2 |
+| › Achats de timbres fiscaux électroniques (montant total des timbres) | 481 | 430 | 417 |
+| › Taux des formalités payables par timbre électronique | 100 % | 100 % | 100 % |
 | Site cadastre.gouv.fr |  |  |  |
 | › Visites cumulées sur le site | 27,2 | 27,7 | 27,8 |
 | Site encheres-domaines.gouv.fr |  |  |  |
-| › Visites sur le site | 4,2 ( 2 ) | 4,5 | 5,6 |
+| › Visites sur le site | 4,2 (2) | 4,5 | 5,6 |
 | Site dons.encheres-domaine.gouv.fr |  |  |  |
 | › Visites sur le site (en milliers) | 101,2 (2) | 153,1 | 187,8 |
-| › Site recherchesuccessionsvacantes.impots.gouv.fr ( 3 ) |  |  |  |
+| Site recherchesuccessionsvacantes.impots.gouv.fr (3) |  |  |  |
 | › Visites sur le site (en milliers) | 131,2 | 124,1 | 155,0 |
 | Site retraitesdeletat.gouv.fr |  |  |  |
-| › Visites cumulées sur le site (en milliers) ( 4 ) | 368,3 ( 5 ) | 446,8 ( 5) | 4530,8 ( 6 ) |
+| › Visites cumulées sur le site (en milliers) (4) | 368,3 (5) | 446,8 (5) | 4530,8 (6) |
 | Site ensap.gouv.fr |  |  |  |
-| › Nombre de comptes créés (en milliers) (4) | 351,5 ( 5) | 343,3 ( 5 ) | 341,6 |
-| › Nombre total de comptes | 4,0 | 4,4 ( 5) | 4,7 |
-| › Site rejoindrelesfinancespubliques.gouv.fr ( 7 ) |  |  |  |
+| › Nombre de comptes créés (en milliers) (4) | 351,5 (5) | 343,3 (5) | 341,6 |
+| › Nombre total de comptes | 4,0 | 4,4 (5) | 4,7 |
+| Site rejoindrelesfinancespubliques.gouv.fr (7) |  |  |  |
 | › Visites sur le site (en millions) | 1,2 | 3,0 | 2,7 |
 <!-- /tableau -->
 
@@ -184,8 +180,8 @@ errata: []
 <!-- tableau id=p011-t117 pages=11 -->
 | Impôt des particuliers | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
-| Taux de paiement dématérialisé (hors impôt sur le revenu du fait de la mise en œuvre du prélèvement à la source ( 1 ) ) |  |  |  |
-| › Taxe d'habitation ( 2 ) |  |  |  |
+| Taux de paiement dématérialisé (hors impôt sur le revenu du fait de la mise en œuvre du prélèvement à la source (1) ) |  |  |  |
+| › Taxe d'habitation (2) |  |  |  |
 | › Mensualisation | 13,1 % | 14,7 % | 17,8 % |
 | › Prélèvement à l'échéance | 19,7 % | 24,9 % | 30,4 % |
 | › Paiement sur Internet | 22,5 % | 25,6 % | 27,0 % |
@@ -195,7 +191,7 @@ errata: []
 | › Prélèvement à l'échéance | 30,1 % | 30,7 % | 26,6 % |
 | Paiement sur Internet | 24,7 % | 24,9 % | 25,6 % |
 | TOTAL | 89,7 % | 91,2 % | 89,2 % |
-| Impôts locaux ( 3 ) | 2023 | 2024 | 2025 |
+| Impôts locaux (3) | 2023 | 2024 | 2025 |
 | Mensualisation | 32,6 % | 33,4 % | 35,4 % |
 | Prélèvement à l'échéance | 29,0 % | 30,1 % | 26,9 % |
 | Paiement sur Internet | 24,4 % | 25,0 % | 25,7 % |
@@ -236,7 +232,7 @@ errata: []
 | --- | --- | --- | --- |
 | Nombre de comptes |  |  |  |
 | › État | 6 574 | 6 547 | 6 774 |
-| › Établissements publics ( 1 ) | 15 687 | 16 088 | 16 501 |
+| › Établissements publics (1) | 15 687 | 16 088 | 16 501 |
 | › Secteur public local | 53 504 | 55 463 | 56 329 |
 | › Autres (Chambres de commerce et d'industrie...) | 1 478 | 1 348 | 1 122 |
 | › Opérateurs « dépenses d'avenir » | 92 | 89 | 88 |
@@ -259,7 +255,7 @@ errata: []
 <!-- p. 14 -->
 
 <!-- tableau id=p014-t066 pages=14 -->
-| Activité de prestataire de services pour la caisse des 2023 dépôts | Activité de prestataire de services pour la caisse des 2023 dépôts | 2024 | 2025 |
+| Activité de prestataire de services pour la caisse des dépôts | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Nombre de comptes |  |  |  |
 | › Professions juridiques (notaires…) | 24 876 | 25 180 | 22 373 |
@@ -299,13 +295,13 @@ errata: []
 | › Ventes | 1 488 604 | 1 313 726 | 1 435 387 |
 | › Inscriptions | 712 651 | 603 649 | 670 804 |
 | › Radiations, mentions et saisies | 544 632 | 426 837 | 366 773 |
-| › Autres ( 1 ) | 1 122 793 | 1 079 667 | 1 091 043 |
+| › Autres (1) | 1 122 793 | 1 079 667 | 1 091 043 |
 | TOTAL | 3 868 680 | 3 423 879 | 3 564 007 |
 | Demandes de renseignements et de copies |  |  |  |
 | › Demandes de renseignements déposées dans les services | 1 336 967 | 566 439 | 538 911 |
-| › Demandes de renseignements déposées via ANF ( 2 ) | 5 143 106 | 5 552 408 | 5 863 036 |
+| › Demandes de renseignements déposées via ANF (2) | 5 143 106 | 5 552 408 | 5 863 036 |
 | › Demandes de copies de fiches et documents | 749 863 | 678 541 | 397 563 |
-| › Demandes de copies de documents déposées ANF ACTES ( 3 ) | - | - | 384 569 |
+| › Demandes de copies de documents déposées ANF ACTES (3) | - | - | 384 569 |
 | TOTAL | 7 229 936 | 6 797 388 | 7 184 079 |
 | Travaux particuliers |  |  |  |
 | › Procès-verbaux de remembrement | 4 233 | 3 842 | 5 147 |
@@ -313,7 +309,7 @@ errata: []
 | › Ordonnances d’expropriation | 2 176 | 3 288 | 2 007 |
 | TOTAL | 37 636 | 36 204 | 25 616 |
 | TOTAL GÉNÉRAL | 11 136 252 | 10 257 471 | 10 773 702 |
-| dont formalités télé@ctées ( 4 ) | 4 440 465 | 3 259 968 | 2 841 967 |
+| dont formalités télé@ctées (4) | 4 440 465 | 3 259 968 | 2 841 967 |
 <!-- /tableau -->
 
 1 Attestations après décès, donations-partages, attestations rectificatives, etc. 2 Déploiement de l’accès des notaires au fichier immobilier (ANF) d’octobre 2021 à juillet 2023. 3 Déploiement d’ANF ACTES à partir de juillet 2025. 4 Hors demandes de renseignements déposées via ANF.
@@ -321,7 +317,7 @@ errata: []
 <!-- p. 16 -->
 
 <!-- tableau id=p016-t065 pages=16 -->
-| Enregistrement ( 1 ) | 2023 | 2024 | 2025 |
+| Enregistrement (1) | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Déclarations de succession | 1 091 718 | 1 134 828 | 1 107 129 |
 | Déclarations de dons papier | 191 201 | 159 782 | 154 510 |
@@ -345,7 +341,7 @@ errata: []
 | Situation au 1 er janvier | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Comptes de propriétaires | 39 367 209 | 39 650 879 | 39 872 495 |
-| Locaux ( 1 ) | 75 812 478 | 76 552 773 | 77 354 533 |
+| Locaux (1) | 75 812 478 | 76 552 773 | 77 354 533 |
 | Parcelles non subdivisées et subdivisions fiscales | 106 877 190 | 107 222 320 | 107 489 592 |
 | Articles du répertoire informatisé des voies et lieux-dits | 7 594 173 | 7 594 173 | 7 745 687 |
 | Travaux effectués | 2023 | 2024 | 2025 |
@@ -368,29 +364,25 @@ errata: []
 
 <!-- p. 18 -->
 
-# Les missions de la DGFiP,
+# Les missions de la DGFiP, en chiffres
 
-# en chiffres
-
-(1)
-
-### Les recettes publiques encaissées par la DGFiP
+### Les recettes publiques encaissées par la DGFiP (1)
 
 <!-- tableau id=p018-t258 pages=18 -->
 | Impôt sur le revenu | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Nombre de foyers fiscaux | 40 748 793 | 41 213 279 | 41 635 259 |
-| dont nombre de foyers fiscaux imposés ( 2 ) | 17 842 909 | 18 120 872 | 19 040 297 |
+| dont nombre de foyers fiscaux imposés (2) | 17 842 909 | 18 120 872 | 19 040 297 |
 | dont nombre de foyers fiscaux non imposés (2) | 18 663 602 | 18 575 009 | 18 022 943 |
-| dont nombre de foyers fiscaux ayant bénéficié d’une restitution ( 3 ) | 4 242 282 | 4 517 398 | 4 572 019 |
+| dont nombre de foyers fiscaux ayant bénéficié d’une restitution (3) | 4 242 282 | 4 517 398 | 4 572 019 |
 | Recettes au profit de l'État (en million d’euros) | 112 076 | 114 451 | 119 533 |
-| Contribution différentielle exceptionnelle sur les hauts revenus (CDHR) ( 4 ) | - | - | 369 |
+| Contribution différentielle exceptionnelle sur les hauts revenus (CDHR) (4) | - | - | 369 |
 | Impôt sur la fortune immobilière | 2023 | 2024 | 2025 |
 | Nombre de déclarations | 175 983 | 186 094 | 193 626 |
 | Recettes au profit de l'État (en millions d’euros) | 2 354 | 2 739 | 2 771 |
 | Taxe d’habitation et taxes annexes | 2023 | 2024 | 2025 |
 | Nombre d’avis d’imposition | 3 941 908 | 3 454 921 | 2 839 544 |
-| Recettes perçues par les collectivités territoriales (en millions d’euros) ( 5 ) | 4 036 | 4 121 | 3 340 |
+| Recettes perçues par les collectivités territoriales (en millions d’euros) (5) | 4 036 | 4 121 | 3 340 |
 <!-- /tableau -->
 
 1 Recettes brutes avant remboursements et dégrèvements. 2 Les données correspondent aux seules impositions primitives. 3 Il s’agit des foyers fiscaux dont le montant d’impôt, calculé à partir des éléments d’assiette, est négatif (indépendamment des acomptes éventuellement versés). 4 Somme des acomptes recouvrés fin 2025. 5 Dans le cadre de la réforme de la taxe d’habitation (TH), le montant résiduel de la TH sur les résidences principales est budgétisé. Le produit de la TH sur les résidences secondaires reste affecté aux collectivités. Les recettes correspondent aux émissions garanties aux collectivités. L’inflexion à la baisse en 2025 est le produit de la fiabilisation des situations dans le cadre du déploiement de l’application Gérer Mes Biens immobiliers (GMBI).
@@ -401,7 +393,7 @@ errata: []
 | Taxes foncières et taxes annexes | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Nombre d’avis d’imposition | 33 625 610 | 33 748 934 | 33 758 795 |
-| Recettes perçues par les collectivités territoriales (en millions d’euros) ( 1 ) | 50 685 | 53 480 | 54 859 |
+| Recettes perçues par les collectivités territoriales (en millions d’euros) (1) | 50 685 | 53 480 | 54 859 |
 | TVA | 2023 | 2024 | 2025 |
 | Nombre d’entreprises imposables | 8 569 325 | 9 199 364 | 9 586 502 |
 | dont régime réel normal | 1 662 253 | 1 705 619 | 1 752 235 |
@@ -409,15 +401,15 @@ errata: []
 | dont régimes micro BIC et spécial BNC | 3 720 268 | 4 202 529 | 4 489 047 |
 | dont simplifié agricole | 425 491 | 423 072 | 418 812 |
 | Recettes au profit de l'État (en millions d’euros) | 172 800 | 175 306 | 175 248 |
-| Recettes au profit d'organismes divers (en millions d’euros) ( 2 ) | 61 057 | 61 848 | 60 928 |
+| Recettes au profit d'organismes divers (en millions d’euros) (2) | 61 057 | 61 848 | 60 928 |
 | Recettes au profit des collectivités territoriales (en millions d’euros) | 52 107 | 52 079 | 52 753 |
 | TOTAL des recettes de TVA (en millions d’euros) | 285 964 | 289 233 | 288 929 |
-| dont TVA encaissée en France via le guichet TVA E-Commerce (en millions d’euros) ( 3 ) | 4 317 | 5 292 | 6 093 |
+| dont TVA encaissée en France via le guichet TVA E-Commerce (en millions d’euros) (3) | 4 317 | 5 292 | 6 093 |
 | Impôt sur les sociétés et assimilés | 2023 | 2024 | 2025 |
 | Nombre d’entreprises imposables | 3 255 712 | 3 429 949 | 3 585 549 |
-| Recettes au profit de l'État (en millions d’euros) ( 4 ) | 84 432 | 85 232 | 86 373 |
-| Contribution exceptionnelle sur les bénéfices des grandes entreprises ( 5 ) | - | - | 7 520 |
-| CVAE et taxes annexes ( 6 ) (en millions d’euros) | 2023 | 2024 | 2025 |
+| Recettes au profit de l'État (en millions d’euros) (4) | 84 432 | 85 232 | 86 373 |
+| Contribution exceptionnelle sur les bénéfices des grandes entreprises (5) | - | - | 7 520 |
+| CVAE et taxes annexes (6) (en millions d’euros) | 2023 | 2024 | 2025 |
 | Recettes au profit de l'État et autres entités | 5 767 | 4 265 | 4 024 |
 | Recettes perçues par les collectivités territoriales | 336 | 354 | 360 |
 | TOTAL | 6 103 | 4 619 | 4 384 |
@@ -450,7 +442,7 @@ errata: []
 <!-- p. 21 -->
 
 <!-- tableau id=p021-t066 pages=21 -->
-| Enregistrement et publicité foncière 2023 (en millions d’euros) | Enregistrement et publicité foncière 2023 (en millions d’euros) | 2024 | 2025 |
+| Enregistrement et publicité foncière (en millions d’euros) | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Mutations à titre onéreux | 783 | 695 | 682 |
 | Contribution de sécurité immobilière | 783 | 692 | 745 |
@@ -458,19 +450,19 @@ errata: []
 | Taxe de publicité foncière |  |  |  |
 | › Taxe départementale de publicité foncière | 12 429 | 10 813 | 13 129 |
 | › Recettes au profit de l'État | 615 | 590 | 597 |
-| › Mutations à titre gratuit : donations | 4 294 | 4 947 | 5 056 |
-| › Mutations à titre gratuit : successions | 16 622 | 15 966 | 16 129 |
-| › Autres recettes et pénalités | 693 | 868 | 783 |
+| Mutations à titre gratuit : donations | 4 294 | 4 947 | 5 056 |
+| Mutations à titre gratuit : successions | 16 622 | 15 966 | 16 129 |
+| Autres recettes et pénalités | 693 | 868 | 783 |
 | TOTAL | 40 107 | 37 983 | 41 082 |
-| Taxe spéciale sur les conventions d’assurance 2023 (en millions d’euros) |  | 2024 | 2025 |
+| Taxe spéciale sur les conventions d’assurance (en millions d’euros) | 2023 | 2024 | 2025 |
 | Recettes au profit de l'État | 284 | 298 | 319 |
 | Recettes perçues par les collectivités territoriales | 9 248 | 9 860 | 10 577 |
-| (1) Recettes au profit d’organisme divers | 1 167 | 1 231 | 1 311 |
+| Recettes au profit d’organisme divers (1) | 1 167 | 1 231 | 1 311 |
 | TOTAL | 10 699 | 11 389 | 12 207 |
-| Accises sur l’électricité, les gaz naturels et les 2023 charbons (en millions d’euros) (2) |  | 2024 | 2025 |
+| Accises sur l’électricité, les gaz naturels et les charbons (en millions d’euros) (2) | 2023 | 2024 | 2025 |
 | Recettes au profit de l'État | 2 416 | 4 403 | 9 081 |
 | Recettes perçues par les collectivités territoriales | - | 2 407 | 2 361 |
-| (3) Recettes au profit d’organisme divers | - | - | 389 |
+| Recettes au profit d’organisme divers (3) | - | - | 389 |
 | TOTAL | 2 416 | 6 810 | 11 831 |
 <!-- /tableau -->
 
@@ -481,14 +473,14 @@ errata: []
 <!-- tableau id=p022-t067 pages=22 -->
 | Accises sur les tabacs et les alcools (en millions d’euros) (1) | 2023 (2) | 2024 | 2025 (3) |
 | --- | --- | --- | --- |
-| Accises sur les tabacs | 14 214 | (4) 13 669 | 13 074 |
-| Accises sur les alcools | 4 211 | (5) 4 141 | 4 088 |
+| Accises sur les tabacs | 14 214 | 13 669 (4) | 13 074 |
+| Accises sur les alcools | 4 211 | 4 141 (5) | 4 088 |
 | Accises sur les tabacs et les alcools perçues par les collectivités territoriales | - | - | 222 |
 | Accises sur les tabacs au profit de l’État | - | - | 109 |
-| TOTAL | 18 425 | (6) 17 810 | 17 493 |
+| TOTAL | 18 425 | 17 810 (6) | 17 493 |
 | Prélèvement de solidarité et contributions sociales (en millions d’euros) | 2023 | 2024 | 2025 |
 | Prélèvement de solidarité | 14 176 | 14 991 | 15 772 |
-| (7) Contributions sociales | 18 173 | 19 303 | 19 819 |
+| Contributions sociales (7) | 18 173 | 19 303 | 19 819 |
 | TOTAL | 32 349 | 34 294 | 35 591 |
 <!-- /tableau -->
 
@@ -504,7 +496,7 @@ errata: []
 | Taxe sur les services numériques | 680 | 785 | 901 |
 | Taxe générale sur les activités polluantes | 1 073 | 1 141 | 1 202 |
 | Taxe sur les transactions financières | 1 077 | 1 332 | 2 526 |
-| Timbre unique ( 1 ) | 490 | 389 | 363 |
+| Timbre unique (1) | 490 | 389 | 363 |
 | Prélèvements divers sur les jeux et paris | 1 206 | 1 321 | 1 349 |
 | Prélèvement sur les sommes versées par les organismes d’assurances et assimilés à raison des contrats d’assurances en cas de décès | 407 | 457 | 503 |
 | Autres recettes au profit de l’État | 3 994 | 4 606 | 4 697 |
@@ -512,9 +504,9 @@ errata: []
 | Taxes sur les transports pour le compte de la collectivité territoriale de Corse | 36 | 36 | 37 |
 | Autres recettes recouvrées au profit des collectivités territoriales | 95 | 85 | 98 |
 | Taxe sur les salaires | 16 778 | 17 414 | 17 855 |
-| Taxes sur l’affectation des véhicules à des fins économiques ( 2 ) | 688 | 635 | 1 009 |
+| Taxes sur l’affectation des véhicules à des fins économiques (2) | 688 | 635 | 1 009 |
 | Contribution versée par les gestionnaires des réseaux publics de distribution d’électricité | 378 | 378 | 252 |
-| Autres recettes au profit d'organismes divers ( 3 ) | 2 627 | 3 842 | 4 434 |
+| Autres recettes au profit d'organismes divers (3) | 2 627 | 3 842 | 4 434 |
 | TOTAL | 36 118 | 38 727 | 42 555 |
 <!-- /tableau -->
 
@@ -523,15 +515,15 @@ errata: []
 <!-- p. 24 -->
 
 <!-- tableau id=p024-t065 pages=24 -->
-| Recettes non fiscales ( 1 ) (en millions d’euros) | 2023 | 2024 | 2025 |
+| Recettes non fiscales (1) (en millions d’euros) | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Recettes au profit de l'État | 25 139 | 23 212 | 23 992 |
-| Recettes recouvrées au profit des collectivités territoriales ( 2 ) | 70 964 | 78 454 | 82 235 |
+| Recettes recouvrées au profit des collectivités territoriales (2) | 70 964 | 78 454 | 82 235 |
 | TOTAL | 96 103 | 101 666 | 106 227 |
 | Total général des recettes encaissées par la DGFiP (en millions d’euros) | 2023 | 2024 | 2025 |
 | Recettes au profit de l'État | 461 100 | 467 002 | 490 240 |
 | Recettes perçues par les collectivités territoriales | 218 009 | 230 027 | 238 994 |
-| Recettes au profit d'organismes divers ( 3 ) | 119 293 | 122 461 | 123 159 |
+| Recettes au profit d'organismes divers (3) | 119 293 | 122 461 | 123 159 |
 | TOTAL | 798 402 | 819 490 | 852 393 |
 <!-- /tableau -->
 
@@ -552,7 +544,7 @@ errata: []
 | Impôts locaux | 2023 | 2024 | 2025 |
 | Contribution économique territoriale | 1 892 | 1 100 | 1 263 |
 | Taxes foncières | 2 069 | 2 111 | 1 895 |
-| Taxe d'habitation ( 1 ) | 696 | 1 255 | 754 |
+| Taxe d'habitation (1) | 696 | 1 255 | 754 |
 | Autres | 467 | 490 | 608 |
 | TOTAL | 5 124 | 4 956 | 4 520 |
 <!-- /tableau -->
@@ -561,9 +553,7 @@ errata: []
 
 <!-- p. 26 -->
 
-### (en nombre)
-
-### Les actions de recouvrement
+### Les actions de recouvrement (en nombre)
 
 <!-- tableau id=p026-t117 pages=26 -->
 | Impôts des particuliers | 2023 | 2024 | 2025 |
@@ -601,7 +591,7 @@ errata: []
 ### Le contrôle fiscal
 
 <!-- tableau id=p027-t117 pages=27 -->
-| Montant de l'impôt éludé et des sanctions (en millions d’euros) ( 1 ) | 2023 | 2024 | 2025 |
+| Montant de l'impôt éludé et des sanctions (en millions d’euros) (1) | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Droits et pénalités dont le recouvrement a été demandé | 15 189 | 16 673 | 17 135 |
 | dont droits nets | 12 630 | 14 038 | 14 302 |
@@ -614,13 +604,13 @@ errata: []
 | › Droits d’enregistrement | 2 981 | 3 565 | 3 513 |
 | › Impôt sur la fortune immobilière (IFI) | 301 | 312 | 302 |
 | › Impôts locaux | 473 | 485 | 410 |
-| › Impôts divers ( 2 ) | 1 372 | 1 187 | 1 569 |
+| › Impôts divers (2) | 1 372 | 1 187 | 1 569 |
 | Rendement budgétaire du contrôle fiscal | 2023 | 2024 | 2025 |
-| Montant des encaissements ( 3 ) suite à contrôle fiscal (en milliards d’euros) | 10,6 | 11,4 | 11,4 |
-| Montant des encaissements sur amendes CJIP ( 4 ) (en millions d’euros) | 0,0 | 0,05 | 0,00 |
+| Montant des encaissements (3) suite à contrôle fiscal (en milliards d’euros) | 10,6 | 11,4 | 11,4 |
+| Montant des encaissements sur amendes CJIP (4) (en millions d’euros) | 0,0 | 0,05 | 0,00 |
 | Procédures avec acceptation du contribuable | 2023 | 2024 | 2025 |
 | Nombre de dossiers ayant fait l’objet d’une régularisation en cours de contrôle (CFE/CSP) | 59 578 | 66 167 | 69 933 |
-| Nombre de transactions avant mise en recouvrement conclues ( 5 ) | 4 911 | 5 539 | 6 017 |
+| Nombre de transactions avant mise en recouvrement conclues (5) | 4 911 | 5 539 | 6 017 |
 <!-- /tableau -->
 
 1 Chiffres arrondis au million le plus proche. 2 Dont la contribution sociale généralisée (CSG), la contribution pour le remboursement de la dette sociale (CRDS), et les taxes annexes sur le chiffre d'affaires. 3 Montants encaissés au titre des contrôles fiscaux de l'année et des années antérieures, ainsi que de la relance des déclarations de succession et d'impôt sur la fortune immobilière. 4 Convention judiciaire d'intérêt public. 5 Dont en 2024 : 1 859 transactions en CSP, 3 442 transactions en CFE et 238 règlements d’ensemble.
@@ -630,7 +620,7 @@ errata: []
 <!-- tableau id=p028-t067 pages=28 -->
 | Contrôle des fraudes les plus graves | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
-| Montant des droits et des pénalités des opérations sur place répressives ( 1 ) (en millions d’euros) | 4 153 | 4 424 | 5 216 |
+| Montant des droits et des pénalités des opérations sur place répressives (1) (en millions d’euros) | 4 153 | 4 424 | 5 216 |
 | Part des opérations répressives par rapport au total du contrôle sur place | 31,1% | 33,3% | 34,4% |
 | Nombre de perquisitions fiscales | 165 | 146 | 181 |
 | Action pénale | 2023 | 2024 | 2025 |
@@ -641,7 +631,7 @@ errata: []
 | dont plaintes pour escroquerie | 135 | 136 | 82 |
 | Nombre de procédures d'opposition à fonction | 15 | 17 | 5 |
 | Nombre de CJIP relatives à la fraude fiscale | 0 | 1 | 0 |
-| Nombre de CRPC ( 2 ) relatives à la fraude fiscale | 57 | 72 | 64 |
+| Nombre de CRPC (2) relatives à la fraude fiscale | 57 | 72 | 64 |
 <!-- /tableau -->
 
 1 Application des pénalités de 40 % ou plus, défaillance comprise. 2 Comparution sur reconnaissance préalable de culpabilité.
@@ -717,7 +707,7 @@ errata: []
 | › Contribution à l'audiovisuel public | 14 517 | 2 373 | 305 |
 | › Bouclier fiscal | 7 | 1 | 2 |
 | › Prélèvement à la source | 17 145 | 17 181 | 14 546 |
-| TOTAL (c) ( 1 ) | 2 545 985 | 2 802 442 | 2 305 924 |
+| TOTAL (c) (1) | 2 545 985 | 2 802 442 | 2 305 924 |
 | Demandes gracieuses |  |  |  |
 | › Impôt sur le revenu | 39 792 | 37 553 | 38 139 |
 | › Taxes foncières | 32 577 | 30 224 | 31 271 |
@@ -754,7 +744,7 @@ errata: []
 | › Cour de cassation | 78 | 46 | 52 |
 | TOTAL (g) | 878 | 771 | 770 |
 | TOTAL GÉNÉRAL (f) + (g) | 12 110 | 12 590 | 13 280 |
-| Procédures amiables ( 1 ) | 2023 ( 2 ) | 2024 (2) | 2025 |
+| Procédures amiables (1) | 2023 (2) | 2024 (2) | 2025 |
 | Ouvertures | 397 | 423 | 379 |
 | Clôtures | 490 | 435 | 506 |
 | Stock en fin d'année | 980 | 973 | 836 |
@@ -819,7 +809,7 @@ errata: []
 <!-- p. 35 -->
 
 <!-- tableau id=p035-t067 pages=35 -->
-| 2023 | 2023 | 2024 | 2025 |
+|  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Agence Nationale des Jeux |  |  |  |
 | › Montant pris en charge principal | 0 | 0 | 1 |
@@ -833,7 +823,7 @@ errata: []
 | Agence de régulation des Communications Électroniques, des Postes et de la distribution de la Presse |  |  |  |
 | › Montant pris en charge principal | 26,3 | 0 | 0 |
 | › Reste à recouvrer au 31/12/2025 | 0 | 0 | 0 |
-| Redevances et taxes recouvrées 2023 (en milliers d’euros) |  | 2024 | 2025 |
+| Redevances et taxes recouvrées (en milliers d’euros) | 2023 | 2024 | 2025 |
 | Agence de régulation des Communications Électroniques, des Postes et de la distribution de la Presse |  |  |  |
 | › Montant pris en charge principal | 4,4 | 4,5 | 48,2 |
 | › Reste à recouvrer au 31/12/2025 | 0,3 | 0,4 | 0,7 |
@@ -851,16 +841,14 @@ errata: []
 
 <!-- p. 36 -->
 
-(1)
-
-### Les dépenses du secteur public local
+### Les dépenses du secteur public local (1)
 
 <!-- tableau id=p036-t115 pages=36 -->
-| Dépenses réelles totales (en millions d’euros) | 2023 ( 2 ) | 2024 (2) | 2025 ( 3 ) |
+| Dépenses réelles totales (en millions d’euros) | 2023 (2) | 2024 (2) | 2025 (3) |
 | --- | --- | --- | --- |
-| Régions ( 4 ) | 40 398 | 42 157 | 41 642 |
-| Départements ( 5 ) | 82 089 | 84 122 | 83 905 |
-| Communes ( 6 ) | 114 247 | 120 100 | 123 234 |
+| Régions (4) | 40 398 | 42 157 | 41 642 |
+| Départements (5) | 82 089 | 84 122 | 83 905 |
+| Communes (6) | 114 247 | 120 100 | 123 234 |
 | Groupements à fiscalité propre (GFP) | 43 476 | 46 516 | 48 171 |
 | Total | 280 210 | 292 894 | 296 952 |
 | Dépenses d'investissement (en millions d’euros) | 2023 (2) | 2024 (2) | 2025 (3) |
@@ -871,9 +859,7 @@ errata: []
 | Total | 80 607 | 85 251 | 87 013 |
 <!-- /tableau -->
 
-### Les dépenses du secteur public hospitalier
-
-(7)
+### Les dépenses du secteur public hospitalier (7)
 
 <!-- tableau id=p036-t485 pages=36 -->
 | Dépenses réelles totales (en millions d’euros) | 2023 | 2024 | 2025 (3) |
@@ -898,7 +884,7 @@ errata: []
 | --- | --- | --- |
 | Dispositifs |  |  |
 | › Aide Guichet Energie (2022 – 2023) | 80 207 |  |
-| › Mayotte crise hydrique ( 3 ) (2023) | 1 610 |  |
+| › Mayotte crise hydrique (3) (2023) | 1 610 |  |
 | › Aide Énergie (2024) | 587 |  |
 | › Mayotte crise sociale (2024) | 1 061 |  |
 | › Inondations Nord-Pas-de-Calais (2024) | 175 |  |
@@ -930,7 +916,7 @@ errata: []
 | --- | --- | --- |
 | Dispositifs |  |  |
 | Aide Guichet Energie (2022 – 2023) | 2 122 906 128 € |  |
-| › Mayotte crise hydrique ( 1 ) (2023) | 12 904 576 € |  |
+| › Mayotte crise hydrique (1) (2023) | 12 904 576 € |  |
 | › Aide Energie (2024) | 4 343 780 € |  |
 | › Mayotte crise sociale (2024) | 1 132 700 € |  |
 | › Inondation Nord-Pas-de-Calais (2024) | 473 302 € |  |
@@ -940,7 +926,7 @@ errata: []
 | › Martinique crise sociale (2025 - en cours) | 1 993 005 € |  |
 | Mayotte Chido 2 (2025 - en cours) | 523 765 € |  |
 | TOTAL | 2 216 537 197 € |  |
-| Les demandes rejetées ( 2 ) |  |  |
+| Les demandes rejetées (2) |  |  |
 | Dispositifs | Nombre de demandes | Taux |
 | › Aide Guichet Energie (2022 – 2023) | 28 153 | 35 % |
 | › Mayotte crise hydrique (1) (2023) | 1 248 | 78 % |
@@ -956,28 +942,26 @@ errata: []
 
 <!-- p. 39 -->
 
-(1)
-
 <!-- tableau id=p039-t076 pages=39 -->
-- **Titre** : Les principales causes de rejet
+- **Titre** : Les principales causes de rejet (1)
 
 | Dispositifs | Motifs de rejet | Taux |
 | --- | --- | --- |
 | Aide Guichet Energie (2022 – 2023) | Calcul des coûts énergétiques erroné | 35 % |
-| › | Pièces justificatives incomplètes ou erronées | 33 % |
-| ›› | Dépôt hors délai | 8 % |
-| ››› Aide Energie (2024) | Attestation d'octroi conditionnelle non déposée ou non recevable | 37 % |
-| ››› | Entreprise n'appartenant pas à la catégorie des ETI | 31 % |
-| ›› | Calcul des coûts énergétiques erroné | 13 % |
-| ››› Inondations Nord-Pas-de-Calais (2024) | Perte de chiffre d'affaires insuffisante | 47 % |
-| ››› | IBAN n'appartenant pas à l'entreprise | 21 % |
-| ›› | Localisation hors zone classée en catastrophe naturelle | 19 % |
-| ››› Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | Perte de chiffre d'affaires insuffisante | 28 % |
-| ›› | Défaillance fiscale | 12 % |
-| ›› | Défaillance sociale | 11 % |
-| ››› Mayotte Chido 2 (2025 - en cours) | Perte de chiffre d'affaires insuffisante | 52 % |
-| ››› | Erreur de guichet | 29 % |
-| › | Défaillance déclarative fiscale | 22 % |
+| Aide Guichet Energie (2022 – 2023) | Pièces justificatives incomplètes ou erronées | 33 % |
+| Aide Guichet Energie (2022 – 2023) | Dépôt hors délai | 8 % |
+| Aide Energie (2024) | Attestation d'octroi conditionnelle non déposée ou non recevable | 37 % |
+| Aide Energie (2024) | Entreprise n'appartenant pas à la catégorie des ETI | 31 % |
+| Aide Energie (2024) | Calcul des coûts énergétiques erroné | 13 % |
+| Inondations Nord-Pas-de-Calais (2024) | Perte de chiffre d'affaires insuffisante | 47 % |
+| Inondations Nord-Pas-de-Calais (2024) | IBAN n'appartenant pas à l'entreprise | 21 % |
+| Inondations Nord-Pas-de-Calais (2024) | Localisation hors zone classée en catastrophe naturelle | 19 % |
+| Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | Perte de chiffre d'affaires insuffisante | 28 % |
+| Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | Défaillance fiscale | 12 % |
+| Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | Défaillance sociale | 11 % |
+| Mayotte Chido 2 (2025 - en cours) | Perte de chiffre d'affaires insuffisante | 52 % |
+| Mayotte Chido 2 (2025 - en cours) | Erreur de guichet | 29 % |
+| Mayotte Chido 2 (2025 - en cours) | Défaillance déclarative fiscale | 22 % |
 <!-- /tableau -->
 
 1 Ne figure sur le tableau que les dispositifs instruits hors E-contacts, car l'application ne permet pas le requêtage sur les motifs de rejet. Par ailleurs, une demande peut avoir plusieurs causes de rejet.
@@ -987,10 +971,10 @@ errata: []
 <!-- tableau id=p040-t092 pages=40 -->
 - **Titre** : Les entreprises
 
-| Les entreprises ayant déposé ( 1 ) › Dispositifs | Nombre d’entreprises | Catégorie ( 2 ) |
+| Les entreprises ayant déposé (1) › Dispositifs | Nombre d’entreprises | Catégorie (2) |
 | --- | --- | --- |
 | Aide Guichet Energie (2022 – 2023) | 17 354 | PME/ETI/GE |
-| Mayotte crise hydrique ( 3 ) (2023) | 891 | PME/ETI/GE |
+| Mayotte crise hydrique (3) (2023) | 891 | PME/ETI/GE |
 | Aide Energie (2024) | 400 | ETI |
 | Mayotte crise sociale (2024) | 934 | PME/ETI/GE |
 | Inondations Nord-Pas-de-Calais (2024) | 166 | PME |
@@ -1029,21 +1013,23 @@ errata: []
 | Dispositifs | Montant moyen versé |
 | --- | --- |
 | Aide Guichet Energie (2022 – 2023) | 143 556 € |
-| › Mayotte crise hydrique ( 1 ) (2023) | 35 648 € |
-| ›› Aide Energie (2024) | 47 215 € |
-| ›› Mayotte crise sociale (2024) | 2 350 € |
-| ›› Inondation Nord-Pas-de-Calais (2024) | 5 318 € |
-| ›› Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | 6 203 € |
-| ›› Aide gazole non routier pour le BTP (2025) | 1 485 € |
-| ›› Mayotte Chido 1 (2025) | 4 996 € |
-| ›› Martinique crise sociale (2025 - en cours) | 3 885 € |
-| › Mayotte Chido 2 (2025 - en cours) | 5 885 € |
+| Mayotte crise hydrique (1) (2023) | 35 648 € |
+| Aide Energie (2024) | 47 215 € |
+| Mayotte crise sociale (2024) | 2 350 € |
+| Inondation Nord-Pas-de-Calais (2024) | 5 318 € |
+| Fonds de soutien pour les entreprises de Nouvelle-Calédonie (2024) | 6 203 € |
+| Aide gazole non routier pour le BTP (2025) | 1 485 € |
+| Mayotte Chido 1 (2025) | 4 996 € |
+| Martinique crise sociale (2025 - en cours) | 3 885 € |
+| Mayotte Chido 2 (2025 - en cours) | 5 885 € |
 <!-- /tableau -->
 
-<!-- tableau id=p041-t354 pages=41 -->
-- **Titre** : Le délai global de paiement
+#### Le délai global de paiement
 
-| Le délai global de paiement moyen par dispositif en jours › Dispositifs | DGP moyen en jours |
+<!-- tableau id=p041-t354 pages=41 -->
+- **Titre** : Le délai global de paiement moyen par dispositif en jours
+
+| Dispositifs | DGP moyen en jours |
 | --- | --- |
 | Aide Guichet Energie (2022 – 2023) | 49 |
 | Mayotte crise hydrique** (2023) | 3 |
@@ -1069,12 +1055,10 @@ errata: []
 <!-- tableau id=p042-t117 pages=42 -->
 | Dépenses (en millions d’euros) | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
-| Pensions civiles et militaires de retraite et allocations |  |  |  |
-| temporaires d'invalidité | 60 938 | 64 451 | 65 971 |
+| Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 60 938 | 64 451 | 65 971 |
 | Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 363 | 1 351 | 1 261 |
 | Recettes (en millions d’euros) | 2023 | 2024 | 2025 |
-| Pensions civiles et militaires de retraite et allocations |  |  |  |
-| temporaires d'invalidité | 59 780 | 61 227 | 63 952 |
+| Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 59 780 | 61 227 | 63 952 |
 | Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 352 | 1 349 | 1 262 |
 <!-- /tableau -->
 
@@ -1109,13 +1093,13 @@ errata: []
 ### Les actions internationales
 
 <!-- tableau id=p044-t117 pages=44 -->
-| 2023 | 2023 | 2024 | 2025 |
+|  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Nombre de missions | 202 | 204 | 314 |
 | Nombre d’experts mobilisés | 293 | 380 | 500 |
 | Nombre de jours d'expertise mobilisée | 1 020 | 896 | 1 155 |
 | dont jours d'expertise DGFiP sur des programmes de coopération bilatéraux et autres bailleurs | 782 | 570 | 486 |
-| dont jours d'expertise DGFIP pour des travaux internationaux (OCDE ( 1 ) , IOTA ( 2 ) , CIAT ( 3 ) , CREDAF ( 4 ) , AIST ( 5 ) , TADEUS ( 6 ) FISCALIS ( 7 ) ) | 238 | 326 | 669 |
+| dont jours d'expertise DGFIP pour des travaux internationaux (OCDE (1) , IOTA (2) , CIAT (3) , CREDAF (4) , AIST (5) , TADEUS (6) FISCALIS (7) ) | 238 | 326 | 669 |
 | Nombre de séminaires organisés | 8 | 4 | 11 |
 | Nombre de délégations accueillies | 31 | 29 | 35 |
 | Nombre de visiteurs accueillis | 353 | 282 | 239 |
@@ -1154,23 +1138,23 @@ errata: []
 ### Les effectifs
 
 <!-- tableau id=p046-t115 pages=46 -->
-| Effectifs ( 1 ) par quotité de temps de travail ( 2 ) | A | B | C | Total |
+| Effectifs (1) par quotité de temps de travail (2) | A | B | C | Total |
 | --- | --- | --- | --- | --- |
 | Agents à temps plein | 93,52 % | 85,73 % | 82,80 % | 87,82 % |
 | Agents à temps partiel | 6,48 % | 14,27 % | 17,20 % | 12,18 % |
-| › Effectifs (1) par catégorie | A | B | C | Total |
-| › Moins de 30 ans | 1 746 | 1 510 | 1 867 | 5,78 % des effectifs |
+| Effectifs (1) par catégorie | A | B | C | Total |
+| Moins de 30 ans | 1 746 | 1 510 | 1 867 | 5,78 % des effectifs |
 | › Hommes | 880 | 846 | 760 | 2 486 |
 | › Femmes | 866 | 664 | 1 107 | 2 637 |
-| › de 30 à 50 ans | 12 746 | 14 461 | 10 230 | 42,23 % des effectifs |
+| de 30 à 50 ans | 12 746 | 14 461 | 10 230 | 42,23 % des effectifs |
 | › Hommes | 6 122 | 6 249 | 3 568 | 15 939 |
 | › Femmes | 6 624 | 8 212 | 6 662 | 21 498 |
-| › Plus de 50 ans | 16 863 | 21 255 | 7 981 | 52 % des effectifs |
-| ›› Hommes | 8 298 | 8 727 | 3 218 | 20 243 |
-| ›› Femmes | 8 565 | 12 528 | 4 763 | 25 856 |
+| Plus de 50 ans | 16 863 | 21 255 | 7 981 | 52 % des effectifs |
+| › Hommes | 8 298 | 8 727 | 3 218 | 20 243 |
+| › Femmes | 8 565 | 12 528 | 4 763 | 25 856 |
 | TOTAL | 31 355 | 37 226 | 20 078 | 88 659 |
-| Hommes | 15 300 | 15 822 | 7 546 | 38 668 |
-| Femmes | 16 055 | 21 404 | 12 532 | 49 991 |
+| › Hommes | 15 300 | 15 822 | 7 546 | 38 668 |
+| › Femmes | 16 055 | 21 404 | 12 532 | 49 991 |
 | % de femmes | 51,2% | 57,5% | 62,4% | 56,4% |
 | % des catégories | 35,4% | 42,0% | 22,6% | 100,0% |
 <!-- /tableau -->
@@ -1180,7 +1164,7 @@ errata: []
 <!-- p. 47 -->
 
 <!-- tableau id=p047-t065 pages=47 -->
-| Effectifs contractuels ( 1 ) par catégorie | A | B | C | Total |
+| Effectifs contractuels (1) par catégorie | A | B | C | Total |
 | --- | --- | --- | --- | --- |
 | TOTAL | 1 459 | 1 721 | 2 730 | 5 910 |
 | Hommes | 841 | 528 | 642 | 2 011 |
@@ -1192,7 +1176,7 @@ errata: []
 ### La formation
 
 <!-- tableau id=p047-t308 pages=47 -->
-| Nombre de bénéficiaires ( 2 ) | 2023 | Part (%) ( 3 ) | 2024 | Part (%) (3) | 2025 | Part (%) (3) |
+| Nombre de bénéficiaires (2) | 2023 | Part (%) (3) | 2024 | Part (%) (3) | 2025 | Part (%) (3) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Formation initiale | 9 420 | 10,0 % | 10 523 | 11,2 % | 10 939 | 11,6 % |
 | Formation continue | 80 498 | 85,8 % | 69 744 | 74,4 % | 81 688 | 86,4 % |
@@ -1220,9 +1204,7 @@ errata: []
 <!-- /tableau -->
 
 <!-- tableau id=p048-t445 pages=48 -->
-- **Titre** : Catégorie B
-
-|  |  |  |  |
+| Catégorie B | Inscrits | Présents | Admis sur listes principales |
 | --- | --- | --- | --- |
 | Concours de contrôleur principal | 3 500 | 2 647 | 328 |
 | Concours de contrôleur 1ère classe | 4 142 | 3 325 | 250 |
@@ -1247,10 +1229,8 @@ errata: []
 | TOTAL | 492 | 192 | 57 |
 | Catégorie C |  |  |  |
 | › Concours d'agent administratif externe affectation nationale | 13 828 | 6 342 | 790 |
-| › Concours d'agent administratif externe | 916 | 368 | 50 |
-| › Haut-de-Seine |  |  |  |
-| › Concours d'agent administratif externe | 192 | 69 | 10 |
-| › Savoie |  |  |  |
+| › Concours d'agent administratif externe Haut-de-Seine | 916 | 368 | 50 |
+| › Concours d'agent administratif externe Savoie | 192 | 69 | 10 |
 | › Concours d'agent administratif interne affectation nationale | 891 | 448 | 201 |
 | › Examen professionnel d'agent technique principal 2ème classe | 10 | 5 | 5 |
 | › Examen professionnel d'agent administratif principal 2ème classe | 25 | 7 | 7 |
@@ -1260,9 +1240,7 @@ errata: []
 
 <!-- p. 50 -->
 
-### (1) 2023-2027
-
-### Indicateurs de performance du COM
+### Indicateurs de performance du COM (1) 2023-2027
 
 <!-- tableau id=p050-t117 pages=50 -->
 | Objectifs et indicateurs associés du dispositif de performance | 2023 | 2024 | 2025 |
@@ -1278,7 +1256,7 @@ errata: []
 | › 1.2.1 Nombre de centres de gestion financière mis en place [CE-14] | 30 | 42 | 46 |
 | › 1.2.2 Nombre de SFACT dans le secteur public local et hospitalier [CL-33] | 22 | 24 | 29 |
 | Indicateur 1.3 : Délais de production de la doctrine fiscale opposable à l'administration |  |  |  |
-| › 1.3.1 Pourcentage des textes réglementaires publiés dans le délai de 6 mois après l’entrée en vigueur du texte auxquels ils se rapportent [DLF-03] | 77,00 % ( 2 ) | 78,00 % | 80,95 % |
+| › 1.3.1 Pourcentage des textes réglementaires publiés dans le délai de 6 mois après l’entrée en vigueur du texte auxquels ils se rapportent [DLF-03] | 77,00 % (2) | 78,00 % | 80,95 % |
 | 1.3.2 Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué [DLF-02] | 73,70 % | 81,55 % | 81,01 % |
 <!-- /tableau -->
 
@@ -1287,16 +1265,16 @@ errata: []
 <!-- p. 51 -->
 
 <!-- tableau id=p051-t067 pages=51 -->
-| 2023 | 2023 | 2024 | 2025 |
+|  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | OBJECTIF 2 : Renforcer la qualité de service au profit des usagers et des partenaires |  |  |  |
 | Indicateur 2.1 : Proximité de l'administration, relation de confiance, rapidité |  |  |  |
 | › 2.1.1 Part des contrôles se concluant par acceptation du contribuable [CF-56] | 42,46 % | 44,56 % | 50,86 % |
-| ›› 2.1.2 Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général) [JF-10] | 93,89 % | 94,73 % | 93,59 % |
+| › 2.1.2 Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général) [JF-10] | 93,89 % | 94,73 % | 93,59 % |
 | › 2.1.3 Taux de respect du délai d'un mois pour la réponse aux demandes d'évaluation réglementaire adressées aux services du Domaine [FD-13] | 92,69 % | 94,55 % | 96,01 % |
 | Indicateur 2.2 : Taux de satisfaction des usagers |  |  |  |
 | › 2.2.1 Taux de satisfaction des entreprises bénéficiant d'un partenariat fiscal [JF-11] | 88,10 % | 96,00 % | 92,00 % |
-| ›› 2.2.2 Indice de satisfaction des collectivités territoriales et des établissements de santé concernant les prestations des CDL [CL-29 CDL] | 90,60 % | 92,10 % ( 1 ) | 92,90 % |
+| › 2.2.2 Indice de satisfaction des collectivités territoriales et des établissements de santé concernant les prestations des CDL [CL-29 CDL] | 90,60 % | 92,10 % (1) | 92,90 % |
 | › 2.2.3 Indicateur de qualité de service [IQS] | 80,43 % | 84,30 % | 85,56 % |
 | Indicateur 2.3 : Dématérialisation |  |  |  |
 | › 2.3.1 Réduction de la durée d’indisponibilité des applications informatiques usagers (par rapport à 2022) [SI-25] | - | -30,04 % | -40,19 % |
@@ -1305,7 +1283,7 @@ errata: []
 | › 2.4.1 Indicateur de pilotage comptable (IPC) [CL-08 IPC] | 81,17/100 | 83,68/100 | 86,37/100 |
 | Indicateur 2.5 : Délai de paiement des dépenses publiques |  |  |  |
 | › 2.5.1 Taux de paiement en plus de 30 jours de l’ensemble des dépenses de l’Etat [CE-17] (1) | 10,50 % | 9,77 % | 11,68 % |
-| › 2.5.2 Pourcentage des mandats payés au-delà du délai global de paiement (mandats des collectivités locales) [CL-35-SPL] ( 2 ) | 28,53 % | 26,28 % | 25,56 % |
+| › 2.5.2 Pourcentage des mandats payés au-delà du délai global de paiement (mandats des collectivités locales) [CL-35-SPL] (2) | 28,53 % | 26,28 % | 25,56 % |
 <!-- /tableau -->
 
 1 Taux actualisé. 2 Nouveauté au PAP 2025.
@@ -1317,17 +1295,17 @@ errata: []
 | --- | --- | --- | --- |
 | OBJECTIF 3 : Maîtriser les coûts de gestion de la DGFiP au profit d’une efficience accrue |  |  |  |
 | Indicateur 3.1 : Taux d'intervention et d'évolution de la productivité |  |  |  |
-| › 3.1.1 Taux d'intervention sur l'impôt [SPIB-01] | 0,68 % ( 1 ) | 0,54 % | 0,53 % |
+| › 3.1.1 Taux d'intervention sur l'impôt [SPIB-01] | 0,68 % (1) | 0,54 % | 0,53 % |
 | › 3.1.2 Taux d'intervention sur la dépense publique [SPIB-17] | 0,09 % | 0,09 % | 0,09 % |
 | › 3.1.3 Taux annuel d'évolution de la productivité globale [SPIB-04] | 6,05 % (1) | 1,62 % | 2,95 % |
 | OBJECTIF 4 : Être exemplaire en matière de responsabilité sociale et environnementale |  |  |  |
-| Indicateur 4.1 : Réduire l’impact des déplacements professionnels ( 2 ) |  |  |  |
+| Indicateur 4.1 : Réduire l’impact des déplacements professionnels (2) |  |  |  |
 | › 4.1.1 Part du parc automobile composé de véhicules électriques [SPIB-24] | 25,00 % | 48,00 % | 54,00 % |
 | › 4.1.2 Évolution des consommations d’énergie (électricité et gaz) [SPIB-27] (2) | -6,00 % | -13,00 % | -15,68 % |
 | Indicateur 4.2 : Promouvoir l’égalité femmes-hommes |  |  |  |
 | › 4.2.1 Part des femmes primo-nommées dans les emplois de direction [RH-22] (2) | 41,00 % | 44,00 % | 40,40 % |
 <!-- /tableau -->
 
-##### Source : Rapport annuel de performance 2025 du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
+Source : Rapport annuel de performance 2025 du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
 
 1 Données actualisées. 2 Nouveauté au PAP 2025.
