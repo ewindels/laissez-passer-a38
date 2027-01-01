@@ -16,7 +16,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 66
+    imprime: "1er janvier 2009"
+    correct: "1er juillet 2009"
+    motif: "l'encadré 10 de la même page date la baisse du 1er juillet 2009, et la loi citée en note 127 est du 22 juillet 2009"
 ---
 
 <!-- p. 1 -->

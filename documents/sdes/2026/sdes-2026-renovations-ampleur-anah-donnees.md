@@ -26,6 +26,21 @@ errata:
     imprime: "3 200 dans le cadre de Loc’Avantages"
     correct: "3 100 dans le cadre de Loc’Avantages"
     motif: "le tableau donne 3 130 logements en 2024, que l'infographie du SDES arrondit à 3 100"
+  - feuille: "Graphique 7"
+    tableau: p008-t005
+    cellule: ["2020", "Subventions de l'Anah par logement (€) › Rénovation par geste"]
+    imprime: "8 685"
+    motif: "incohérent avec le montant de la même rangée : 0,4537 Md€ à 8 685 € par logement ne font que 52 200 logements, alors que l'Anah a engagé 141 144 dossiers MaPrimeRénov’ en 2020 (Cour des comptes, note d'exécution budgétaire 2020 « Cohésion des territoires »), soit environ 3 200 € ; valeur juste inconnue"
+  - feuille: "Graphique 7"
+    tableau: p008-t005
+    cellule: ["2020", "Subventions de l'Anah par logement (€) › Rénovation d'ampleur"]
+    imprime: "8 154"
+    motif: "incohérent avec le graphique 1 : 0,4439 Md€ pour 51 905 logements font 8 552 € ; le même calcul redonne exactement les valeurs de 2022 à 2024 ; cellule fausse inconnue (montant, nombre ou moyenne)"
+  - feuille: "Graphique 7"
+    tableau: p008-t005
+    cellule: ["2021", "Subventions de l'Anah par logement (€) › Rénovation d'ampleur"]
+    imprime: "12 392"
+    motif: "incohérent avec le graphique 1 : 0,5866 Md€ pour 58 023 logements font 10 110 € ; le même calcul redonne exactement les valeurs de 2022 à 2024 ; cellule fausse inconnue (montant, nombre ou moyenne)"
 ---
 
 # Sommaire
