@@ -2297,9 +2297,9 @@ II. – Le résultat comptable de l’exercice 2021 est affecté au bilan à la 
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
-<!-- tableau id=p079-t103 pages=79 -->
-- **Titre** : 4
+4
 
+<!-- tableau id=p079-t103 pages=79 -->
 | En millions € | 31/12/2021 › Brut | 31/12/2021 › Amortissements Dépréciations | 31/12/2021 › Net |
 | --- | --- | --- | --- |
 | ACTIF IMMOBILISÉ |  |  |  |
@@ -2313,7 +2313,7 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 | ›› Redevables | 113 385 | 36 354 | 77 031 |
 | ›› Clients | 3 194 | 634 | 2 560 |
 | ›› Autres créances | 28 501 | 220 | 28 281 |
-| Charges constatées d'avance | 8 969 | 0 | 8 969 |
+| › Charges constatées d'avance | 8 969 | 0 | 8 969 |
 | Total actif circulant (hors trésorerie) | 193 256 | 46 476 | 146 781 |
 | TRÉSORERIE |  |  |  |
 | › Fonds bancaires et fonds en caisse | 119 269 | 0 | 119 269 |
@@ -2331,8 +2331,8 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 | DETTES NON FINANCIÈRES (hors tresorerie) |  |  |  |
 | › Dettes de fonctionnement |  |  | 7 352 |
 | › Dettes d'intervention |  |  | 12 854 |
-| Produits constatés d'avance |  |  | 126 158 |
-| Autres dettes non financières |  |  | 151 291 |
+| › Produits constatés d'avance |  |  | 126 158 |
+| › Autres dettes non financières |  |  | 151 291 |
 | Total dettes non financières |  |  | 297 656 |
 | PROVISIONS POUR RISQUES ET CHARGES |  |  |  |
 | › Provisions pour risques |  |  | 30 445 |
@@ -2385,8 +2385,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Vie politique, cultuelle et associative | 370 874 333,37 |  | 3 670 549,52 |
 | › - Conduite et pilotage des politiques de l'intérieur | 1 707 498 653,52 |  | 4 928 246,00 |
 | Agriculture, alimentation, forêt et affaires rurales | 3 582 575 920,59 |  | 62 670 699,39 |
-| › - Compétitivité et durabilité de l'agriculture, |  |  |  |
-| › de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 365 678 333,27 |  | 15 453 525,10 |
+| › - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 365 678 333,27 |  | 15 453 525,10 |
 | › - Sécurité et qualité sanitaires de l'alimentation | 612 050 762,77 |  | 28 274 161,15 |
 | › - Conduite et pilotage des politiques de l'agriculture | 604 846 824,55 |  | 18 943 013,14 |
 | Aide publique au développement | 5 620 134 746,03 |  | 76 583 998,26 |
@@ -2396,8 +2395,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | Anciens combattants, mémoire et liens avec la Nation | 2 097 752 089,05 |  | 1 634 022,66 |
 | › - Liens entre la Nation et son armée | 38 953 578,39 |  | 1 420 092,41 |
 | › - Reconnaissance et réparation en faveur du monde combattant | 1 971 493 108,08 |  | 14 175,83 |
-| › - Indemnisation des victimes des |  |  |  |
-| › persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 87 305 402,58 |  | 199 754,42 |
+| › - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 87 305 402,58 |  | 199 754,42 |
 | Cohésion des territoires | 17 621 577 535,54 |  | 165 508 746,49 |
 | › -Hébergement, parcours vers le logement et insertion des personnes vulnérables | 2 876 597 469,11 |  | 69 047,89 |
 | › - Aide à l'accès au logement | 12 438 300 000,00 |  |  |
@@ -2435,17 +2433,14 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Prévention des risques | 1 088 016 757,92 |  | 119 284 949,49 |
 | › - Énergie, climat et après-mines | 2 782 388 230,21 |  | 273 125 988,39 |
 | › - Service public de l'énergie | 9 149 375 430,00 |  |  |
-| › - Conduite et pilotage des politiques de |  |  |  |
-| › l'écologie, du développement et de la mobilité durables | 2 827 399 860,64 |  | 49 692 501,20 |
+| › - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 2 827 399 860,64 |  | 49 692 501,20 |
 | › - Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 688 788 738,66 |  | 311 261,34 |
 | Économie | 3 055 164 603,09 |  | 24 309 868,58 |
 | › - Développement des entreprises et régulations | 1 189 513 155,14 |  | 17 730 538,86 |
 | › - Plan "France Très haut débit" |  |  |  |
 | › - Statistiques et études économiques | 422 761 753,39 |  | 4 716 159,57 |
 | › - Stratégies économiques | 442 889 694,56 |  | 1 863 170,15 |
-| › - Financement des opérations |  |  |  |
-| › patrimoniales envisagées en 2021 sur le compte d’affectation spéciale | 1 000 000 000,00 |  |  |
-| › «Participations financières de l’État» |  |  |  |
+| › - Financement des opérations patrimoniales envisagées en 2021 sur le compte d’affectation spéciale «Participations financières de l’État» | 1 000 000 000,00 |  |  |
 | Engagements financiers de l'État | 38 111 959 149,38 | 272 406 828,58 | 601 517 032,20 |
 | › - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 37 807 406 828,58 | 272 406 828,58 |  |
 | › - Appels en garantie de l'État (crédits évaluatifs) | 297 648 644,08 |  | 469 987 031,92 |
@@ -2491,17 +2486,17 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Compétitivité | 5 234 747 363,75 |  | 9 562,43 |
 | › - Cohésion | 15 946 179 538,48 |  | 0,52 |
 | Plan d'urgence face à la crise sanitaire | 34 326 074 353,22 |  | 3 922,78 |
-| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 606 573 070,76 |  | 0,24 |
-| - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 785 287 360,70 |  | 3 921,30 |
-| - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
-| - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
-| - Matériels sanitaires pour faire face à la crise de la Covid-19 | 262 391 943,42 |  | 0,58 |
+| › - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 606 573 070,76 |  | 0,24 |
+| › - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 785 287 360,70 |  | 3 921,30 |
+| › - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
+| › - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
+| › - Matériels sanitaires pour faire face à la crise de la Covid-19 | 262 391 943,42 |  | 0,58 |
 | Pouvoirs publics | 993 954 491,00 |  |  |
 | › - Présidence de la République | 105 300 000,00 |  |  |
 | › - Assemblée nationale | 517 890 000,00 |  |  |
 | › - Sénat | 323 584 600,00 |  |  |
 | › - La Chaîne parlementaire | 34 289 162,00 |  |  |
-| - Indemnités des représentants français au Parlement européen |  |  |  |
+| › - Indemnités des représentants français au Parlement européen |  |  |  |
 | › - Conseil constitutionnel | 12 019 229,00 |  |  |
 | › - Haute Cour |  |  |  |
 | › - Cour de justice de la République | 871 500,00 |  |  |
@@ -2510,11 +2505,10 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Vie étudiante | 3 043 578 528,05 |  | 29 603 090,70 |
 | › - Recherches scientifiques et technologiques pluridisciplinaires | 7 206 552 460,85 |  | 4 265 351,96 |
 | › - Recherche spatiale | 1 614 704 409,00 |  | 1,00 |
-| › - Recherche dans les domaines de |  |  |  |
-| › l'énergie, du développement et de la mobilité durables | 2 675 893 404,47 |  | 1 001 992,53 |
+| › - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 2 675 893 404,47 |  | 1 001 992,53 |
 | › - Recherche et enseignement supérieur en matière économique et industrielle | 331 888 889,95 |  | 227 304 360,65 |
 | › - Recherche duale (civile et militaire) |  |  |  |
-| - Enseignement supérieur et recherche agricoles | 350 385 757,84 |  | 5 757 695,16 |
+| › - Enseignement supérieur et recherche agricoles | 350 385 757,84 |  | 5 757 695,16 |
 | Régimes sociaux et de retraite | 6 107 488 154,85 |  | 266 005,15 |
 | › - Régimes sociaux et de retraite des transports terrestres | 4 168 116 500,00 |  |  |
 | › - Régimes de retraite et de sécurité sociale des marins | 809 570 163,00 |  |  |
@@ -2551,8 +2545,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Fonction publique | 226 066 043,79 |  | 1 650 828,10 |
 | Travail et emploi | 20 195 502 703,77 |  | 916 796 875,77 |
 | › - Accès et retour à l'emploi | 6 967 172 045,91 |  | 744 826 700,09 |
-| › - Accompagnement des mutations |  |  |  |
-| › économiques et développement de l'emploi | 12 410 711 297,48 |  | 166 686 638,43 |
+| › - Accompagnement des mutations économiques et développement de l'emploi | 12 410 711 297,48 |  | 166 686 638,43 |
 | › - Amélioration de la qualité de l'emploi et des relations du travail | 150 231 423,70 |  | 1 116 507,30 |
 | › - Conception, gestion et évaluation des politiques de l'emploi et du travail | 667 387 936,68 |  | 4 167 029,95 |
 | TOTAL | 608 373 127 008,88 | 600 247 168,94 | 6 378 105 255,54 |
@@ -2564,9 +2557,9 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2021 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
-<!-- tableau id=p086-t141 pages=86 -->
-- **Titre** : 3
+3
 
+<!-- tableau id=p086-t141 pages=86-90 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- |
 | Action extérieure de l'État | 2 864 247 526,89 |  | 30 614 892,06 |
@@ -2578,8 +2571,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Vie politique, cultuelle et associative | 366 075 370,87 |  | 664 748,13 |
 | › - Conduite et pilotage des politiques de l'intérieur | 1 514 003 499,59 |  | 708 818,37 |
 | Agriculture, alimentation, forêt et affaires rurales | 3 600 327 432,16 |  | 53 466 460,57 |
-| › - Compétitivité et durabilité de l'agriculture, |  |  |  |
-| › de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 383 095 330,11 |  | 77 134,04 |
+| › - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 2 383 095 330,11 |  | 77 134,04 |
 | › - Sécurité et qualité sanitaires de l'alimentation | 608 264 012,46 |  | 33 032 761,64 |
 | › - Conduite et pilotage des politiques de l'agriculture | 608 968 089,59 |  | 20 356 564,89 |
 | Aide publique au développement | 5 567 818 487,86 |  | 17 119 726,43 |
@@ -2589,8 +2581,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | Anciens combattants, mémoire et liens avec la Nation | 2 101 286 537,69 |  | 1 587 404,02 |
 | › - Liens entre la Nation et son armée | 38 823 068,84 |  | 1 374 001,96 |
 | › - Reconnaissance et réparation en faveur du monde combattant | 1 975 197 616,24 |  | 13 874,67 |
-| › - Indemnisation des victimes des |  |  |  |
-| › persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 87 265 852,61 |  | 199 527,39 |
+| › - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 87 265 852,61 |  | 199 527,39 |
 | Cohésion des territoires | 17 150 779 523,44 |  | 17 216 075,12 |
 | › -Hébergement, parcours vers le logement et insertion des personnes vulnérables | 2 897 851 607,58 |  | 0,42 |
 | › - Aide à l'accès au logement | 12 437 407 088,40 |  | 371 781,60 |
@@ -2603,15 +2594,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Conseil économique, social et environnemental | 44 729 882,39 |  | 56 663,00 |
 | › - Cour des comptes et autres juridictions financières | 218 315 342,23 |  | 3 214 758,29 |
 | › - Haut Conseil des finances publiques | 535 153,31 |  | 247 815,69 |
-<!-- /tableau -->
-
-4
-
-<!-- p. 87 -->
-
-<!-- tableau id=p087-t089 pages=87-90 -->
-| Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
-| --- | --- | --- | --- |
 | Crédits non répartis |  |  | 137 135 183,00 |
 | › - Provision relative aux rémunérations publiques |  |  | 13 135 183,00 |
 | › - Dépenses accidentelles et imprévisibles |  |  | 124 000 000,00 |
@@ -2637,17 +2619,14 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Prévention des risques | 923 594 646,05 |  | 1 120 311,46 |
 | › - Énergie, climat et après-mines | 2 731 914 797,89 |  | 0,71 |
 | › - Service public de l'énergie | 9 149 375 430,00 |  |  |
-| › - Conduite et pilotage des politiques de |  |  |  |
-| › l'écologie, du développement et de la mobilité durables | 2 872 202 579,92 |  | 24 189 953,25 |
+| › - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 2 872 202 579,92 |  | 24 189 953,25 |
 | › - Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) | 688 788 738,66 |  | 311 261,34 |
 | Économie | 3 500 907 344,38 |  | 140 627 808,34 |
 | › - Développement des entreprises et régulations | 1 208 304 411,60 |  | 14 066 043,40 |
 | › - Plan "France Très haut débit" | 435 500 000,00 |  | 123 229 422,00 |
 | › - Statistiques et études économiques | 417 844 446,64 |  | 1 930 765,37 |
 | › - Stratégies économiques | 439 258 486,14 |  | 1 401 577,57 |
-| › - Financement des opérations |  |  |  |
-| › patrimoniales envisagées en 2021 sur le compte d’affectation spéciale | 1 000 000 000,00 |  |  |
-| › «Participations financières de l’État» |  |  |  |
+| › - Financement des opérations patrimoniales envisagées en 2021 sur le compte d’affectation spéciale «Participations financières de l’État» | 1 000 000 000,00 |  |  |
 | Engagements financiers de l'État | 38 423 565 569,79 | 272 406 828,58 | 470 034 816,79 |
 | › - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 37 807 406 828,58 | 272 406 828,58 |  |
 | › - Appels en garantie de l'État (crédits évaluatifs) | 297 648 644,08 |  | 469 987 031,92 |
@@ -2693,11 +2672,11 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Compétitivité | 2 943 380 661,41 |  | 0,59 |
 | › - Cohésion | 12 095 641 226,72 |  | 0,28 |
 | Plan d'urgence face à la crise sanitaire | 34 352 366 355,52 |  | 1,48 |
-| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 601 087 108,95 |  | 0,05 |
-| - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 771 843 521,70 |  | 0,30 |
-| - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
-| - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
-| - Matériels sanitaires pour faire face à la crise de la Covid-19 | 307 613 746,53 |  | 0,47 |
+| › - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 601 087 108,95 |  | 0,05 |
+| › - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 771 843 521,70 |  | 0,30 |
+| › - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
+| › - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
+| › - Matériels sanitaires pour faire face à la crise de la Covid-19 | 307 613 746,53 |  | 0,47 |
 | Pouvoirs publics | 993 954 491,00 |  |  |
 | › - Présidence de la République | 105 300 000,00 |  |  |
 | › - Assemblée nationale | 517 890 000,00 |  |  |
@@ -2712,8 +2691,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Vie étudiante | 3 040 721 723,80 |  | 34 339 819,78 |
 | › - Recherches scientifiques et technologiques pluridisciplinaires | 7 066 787 265,19 |  | 0,62 |
 | › - Recherche spatiale | 1 614 704 409,00 |  | 1,00 |
-| › - Recherche dans les domaines de |  |  |  |
-| › l'énergie, du développement et de la mobilité durables | 2 013 554 488,31 |  | 0,69 |
+| › - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 2 013 554 488,31 |  | 0,69 |
 | › - Recherche et enseignement supérieur en matière économique et industrielle | 688 345 305,84 |  | 6 442 418,76 |
 | › - Recherche duale (civile et militaire) |  |  |  |
 | › - Enseignement supérieur et recherche agricoles | 352 217 599,10 |  | 4 450 346,90 |
@@ -2753,12 +2731,15 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Fonction publique | 216 381 900,60 |  | 2 888 335,19 |
 | Travail et emploi | 17 681 418 616,31 |  | 60 335 846,24 |
 | › - Accès et retour à l'emploi | 6 878 671 151,81 |  | 32 000 001,19 |
-| › - Accompagnement des mutations |  |  |  |
-| › économiques et développement de l'emploi | 10 058 539 368,62 |  | 23 016 819,29 |
+| › - Accompagnement des mutations économiques et développement de l'emploi | 10 058 539 368,62 |  | 23 016 819,29 |
 | › - Amélioration de la qualité de l'emploi et des relations du travail | 83 829 575,75 |  | 3 021 380,25 |
 | › - Conception, gestion et évaluation des politiques de l'emploi et du travail | 660 378 520,13 |  | 2 297 645,51 |
 | TOTAL | 557 118 853 490,79 | 600 553 466,39 | 2 394 191 110,66 |
 <!-- /tableau -->
+
+4
+
+<!-- p. 87 -->
 
 <!-- p. 90 -->
 
@@ -2796,19 +2777,19 @@ I. Le montant des autorisations d’engagement consommées sur les budgets annex
 
 1
 
+2
+
 <!-- tableau id=p092-t218 pages=92 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 2 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) |  |
-|  |  |  | Ouvertures d'autorisations d'engagement complémentaires | Annulations d'autorisations d'engagement non engagées et non reportées |
-| › | Contrôle et exploitation aériens | 2 230 756 021,97 | 0,00 | 11 925 553,70 |
-|  | - Soutien aux prestations de l'aviation civile | 1 584 873 699,78 |  | 11 429 225,46 |
-|  | - Navigation aérienne | 600 896 235,84 |  | 125 481,69 |
-|  | - Transports aériens, surveillance et certification | 44 986 086,35 |  | 370 846,55 |
-| › | Publications officielles et information administrative | 135 548 273,83 | 0,00 | 14 091 038,34 |
-|  | - Édition et diffusion | 37 000 348,48 |  | 7 694 207,65 |
-|  | - Pilotage et ressources humaines | 98 547 925,35 |  | 6 396 830,69 |
-|  | Total des budgets annexes | 2 366 304 295,80 | 0,00 | 26 016 592,04 |
+| Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non engagées et non reportées |
+| --- | --- | --- | --- |
+| Contrôle et exploitation aériens | 2 230 756 021,97 | 0,00 | 11 925 553,70 |
+| › - Soutien aux prestations de l'aviation civile | 1 584 873 699,78 |  | 11 429 225,46 |
+| › - Navigation aérienne | 600 896 235,84 |  | 125 481,69 |
+| › - Transports aériens, surveillance et certification | 44 986 086,35 |  | 370 846,55 |
+| Publications officielles et information administrative | 135 548 273,83 | 0,00 | 14 091 038,34 |
+| › - Édition et diffusion | 37 000 348,48 |  | 7 694 207,65 |
+| › - Pilotage et ressources humaines | 98 547 925,35 |  | 6 396 830,69 |
+| Total des budgets annexes | 2 366 304 295,80 | 0,00 | 26 016 592,04 |
 <!-- /tableau -->
 
 II. Les résultats relatifs aux budgets annexes au titre de l’année 2021 sont arrêtés par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits ouverts sont modifiés comme indiqué dans ce tableau.
@@ -2850,46 +2831,45 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |
-| Contrôle de la circulation et du stationnement routiers | 1 244 560 798,12 |  | 30 112 892,23 |
-| › - Structures et dispositifs de sécurité routière | 347 361 248,94 |  | 20 890,41 |
-| › - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000,00 |  |  |
-| › - Contribution à l'équipement des collectivités |  |  |  |
-| › territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 412 053 457,58 |  | 0,42 |
-| › - Désendettement de l'État | 458 946 091,60 |  | 30 092 001,40 |
-| Développement agricole et rural | 126 400 574,42 |  | 2 655 975,58 |
-| › - Développement et transfert en agriculture | 58 656 006,78 |  | 1 576 375,22 |
-| › - Recherche appliquée et innovation en agriculture | 67 744 567,64 |  | 1 079 600,36 |
-| Financement des aides aux collectivités pour l'électrification rurale | 335 630 192,62 |  | 7 738 049,38 |
-| › - Électrification rurale | 335 028 924,43 |  | 7 566 521,57 |
-| › - Opérations de maîtrise de la demande d'électricité, de |  |  |  |
-| › production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 601 268,19 |  | 171 527,81 |
-| Gestion du patrimoine immobilier de l'État | 337 372 794,86 |  | 8 179 966,61 |
-| › - Contributions des cessions immobilières au désendettement de l'État |  |  |  |
-| - Opérations immobilières et entretien des bâtiments de l'État | 337 372 794,86 |  | 8 179 966,61 |
-| Participation de la France au désendettement de la Grèce |  |  |  |
-| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs |  |  |  |
-| - Rétrocessions de trop-perçus à la Banque de France |  |  |  |
+| › Contrôle de la circulation et du stationnement routiers | 1 244 560 798,12 |  | 30 112 892,23 |
+| ›› - Structures et dispositifs de sécurité routière | 347 361 248,94 |  | 20 890,41 |
+| ›› - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000,00 |  |  |
+| ›› - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 412 053 457,58 |  | 0,42 |
+| ›› - Désendettement de l'État | 458 946 091,60 |  | 30 092 001,40 |
+| › Développement agricole et rural | 126 400 574,42 |  | 2 655 975,58 |
+| ›› - Développement et transfert en agriculture | 58 656 006,78 |  | 1 576 375,22 |
+| ›› - Recherche appliquée et innovation en agriculture | 67 744 567,64 |  | 1 079 600,36 |
+| › Financement des aides aux collectivités pour l'électrification rurale | 335 630 192,62 |  | 7 738 049,38 |
+| ›› - Électrification rurale | 335 028 924,43 |  | 7 566 521,57 |
+| ›› - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 601 268,19 |  | 171 527,81 |
+| › Gestion du patrimoine immobilier de l'État | 337 372 794,86 |  | 8 179 966,61 |
+| ›› - Contributions des cessions immobilières au désendettement de l'État |  |  |  |
+| ›› - Opérations immobilières et entretien des bâtiments de l'État | 337 372 794,86 |  | 8 179 966,61 |
+| › Participation de la France au désendettement de la |  |  |  |
+| › Grèce |  |  |  |
+| ›› - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs |  |  |  |
+| ›› - Rétrocessions de trop-perçus à la Banque de France |  |  |  |
 | › Participations financières de l'État | 5 535 534 308,09 |  | 4 454 650 834,91 |
 | ›› - Opérations en capital intéressant les participations financières de l'État | 5 535 534 308,09 |  | 4 454 650 834,91 |
-| - Désendettement de l'État et d'établissements publics de l'État |  |  |  |
+| ›› - Désendettement de l'État et d'établissements publics de l'État |  |  |  |
 | › Pensions | 60 393 617 063,33 |  | 2,67 |
 | ›› - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 933 098 925,37 |  | 0,63 |
 | ›› - Ouvriers des établissements industriels de l'État | 1 922 337 500,05 |  | 0,95 |
 | ›› - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 538 180 637,91 |  | 1,09 |
 | Total des comptes d'affectation spéciale | 67 973 115 731,44 |  | 4 503 337 721,38 |
 | Comptes de concours financiers |  |  |  |
-| Accords monétaires internationaux |  |  |  |
-| › - Relations avec l'Union monétaire ouest-africaine |  |  |  |
-| - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |
-| - Relations avec l'Union des Comores |  |  |  |
+| › Accords monétaires internationaux |  |  |  |
+| ›› - Relations avec l'Union monétaire ouest-africaine |  |  |  |
+| ›› - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |
+| ›› - Relations avec l'Union des Comores |  |  |  |
 | › Avances à divers services de l'État ou organismes gérant des services publics | 11 028 095 365,62 |  | 494 843 325,38 |
-| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  | 232 104 000,00 |
-| - Avances à des organismes distincts de l'État et gérant des services publics | 162 363 458,00 |  |  |
-| - Avances à des services de l'État | 1 100 575 233,00 |  | 160 000 000,00 |
-| - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |
-| - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  | 48 891,00 |
-| - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |
-| - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  | 102 690 434,38 |
+| ›› - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  | 232 104 000,00 |
+| ›› - Avances à des organismes distincts de l'État et gérant des services publics | 162 363 458,00 |  |  |
+| ›› - Avances à des services de l'État | 1 100 575 233,00 |  | 160 000 000,00 |
+| ›› - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |
+| ›› - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  | 48 891,00 |
+| ›› - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |
+| ›› - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  | 102 690 434,38 |
 | › Avances à l'audiovisuel public | 3 719 020 269,00 |  |  |
 | ›› - France Télévisions | 2 421 053 594,00 |  |  |
 | ›› - ARTE France | 279 047 063,00 |  |  |
@@ -2898,22 +2878,22 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 | ›› - Institut national de l'audiovisuel | 89 738 042,00 |  |  |
 | ›› - TV5 Monde | 77 749 150,00 |  |  |
 | › Avances aux collectivités territoriales | 107 824 589 474,07 |  | 2 790 551 337,93 |
-| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  | 6 000 000,00 |
-| - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 656,07 |  | 2 462 607 155,93 |
-| - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 | -296 944 182,00 |  | 321 944 182,00 |
+| ›› - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  | 6 000 000,00 |
+| ›› - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 656,07 |  | 2 462 607 155,93 |
+| ›› - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 | -296 944 182,00 |  | 321 944 182,00 |
 | › Prêts à des États étrangers | 756 904 275,65 |  | 797 840 250,35 |
 | ›› - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 756 904 275,65 |  | 243 095 724,35 |
-| - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  | 554 744 526,00 |
-| - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |
-| - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |
+| ›› - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  | 554 744 526,00 |
+| ›› - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |
+| ›› - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |
 | › Prêts et avances à des particuliers ou à des organismes privés | 734 480 948,00 |  | 3 350 000,00 |
 | ›› - Prêts et avances pour le logement des agents de l'État |  |  | 50 000,00 |
 | ›› - Prêts pour le développement économique et social | 411 108 448,00 |  | 3 300 000,00 |
 | ›› - Prêts et avances pour le développement du commerce avec l'Iran |  |  |  |
 | ›› - Soutien à la filière nickel en Nouvelle Calédonie | 200 000 000,00 |  |  |
 | ›› - Prêts octroyés dans le cadre des programmes d'investissements d'avenir |  |  |  |
-| - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  |  |  |
-| - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 | 123 372 500,00 |  |  |
+| ›› - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  |  |  |
+| ›› - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 | 123 372 500,00 |  |  |
 | Total des comptes de concours financiers | 124 063 090 332,34 |  | 4 086 584 913,66 |
 <!-- /tableau -->
 
@@ -2931,46 +2911,44 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |  |
-| Contrôle de la circulation et du stationnement routiers | 1 232 940 433,78 | 1 382 252 179,32 |  | 30 092 003,22 |
-| › - Structures et dispositifs de sécurité routière | 334 012 736,09 |  |  | 0,91 |
-| › - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000,00 |  |  |  |
-| › - Contribution à l'équipement des collectivités |  |  |  |  |
-| › territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 413 781 606,09 |  |  | 0,91 |
-| › - Désendettement de l'État | 458 946 091,60 |  |  | 30 092 001,40 |
-| Développement agricole et rural | 113 716 634,37 | 138 362 273,61 |  | 0,63 |
-| › - Développement et transfert en agriculture | 57 898 075,95 |  |  | 0,05 |
-| › - Recherche appliquée et innovation en agriculture | 55 818 558,42 |  |  | 0,58 |
-| Financement des aides aux collectivités pour l'électrification rurale | 344 751 870,27 | 376 933 775,95 |  | 0,73 |
-| › - Électrification rurale | 342 205 608,60 |  |  | 0,40 |
-| › - Opérations de maîtrise de la demande d'électricité, de |  |  |  |  |
-| › production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2 546 261,67 |  |  | 0,33 |
-| Gestion du patrimoine immobilier de l'État | 426 922 815,81 | 333 011 368,48 |  | 0,22 |
-| › - Contributions des cessions immobilières au désendettement de l'État |  |  |  |  |
-| - Opérations immobilières et entretien des bâtiments de l'État | 426 922 815,81 |  |  | 0,22 |
-| Participation de la France au désendettement de la Grèce | 209 300 000,00 | 132 770 000,00 |  |  |
-| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs | 209 300 000,00 |  |  |  |
-| - Rétrocessions de trop-perçus à la Banque de France |  |  |  |  |
-| Participations financières de l'État | 5 535 534 308,09 | 4 766 549 165,90 |  | 4 454 650 834,91 |
-| › - Opérations en capital intéressant les participations financières de l'État | 5 535 534 308,09 |  |  | 4 454 650 834,91 |
-| - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |
-| Pensions | 60 393 617 063,33 | 60 763 940 948,28 |  | 2,67 |
-| › - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 933 098 925,37 |  |  | 0,63 |
-| › - Ouvriers des établissements industriels de l'État | 1 922 337 500,05 |  |  | 0,95 |
-| › - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 538 180 637,91 |  |  | 1,09 |
+| › Contrôle de la circulation et du stationnement routiers | 1 232 940 433,78 | 1 382 252 179,32 |  | 30 092 003,22 |
+| ›› - Structures et dispositifs de sécurité routière | 334 012 736,09 |  |  | 0,91 |
+| ›› - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000,00 |  |  |  |
+| ›› - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 413 781 606,09 |  |  | 0,91 |
+| ›› - Désendettement de l'État | 458 946 091,60 |  |  | 30 092 001,40 |
+| › Développement agricole et rural | 113 716 634,37 | 138 362 273,61 |  | 0,63 |
+| ›› - Développement et transfert en agriculture | 57 898 075,95 |  |  | 0,05 |
+| ›› - Recherche appliquée et innovation en agriculture | 55 818 558,42 |  |  | 0,58 |
+| › Financement des aides aux collectivités pour l'électrification rurale | 344 751 870,27 | 376 933 775,95 |  | 0,73 |
+| ›› - Électrification rurale | 342 205 608,60 |  |  | 0,40 |
+| ›› - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2 546 261,67 |  |  | 0,33 |
+| › Gestion du patrimoine immobilier de l'État | 426 922 815,81 | 333 011 368,48 |  | 0,22 |
+| ›› - Contributions des cessions immobilières au désendettement de l'État |  |  |  |  |
+| ›› - Opérations immobilières et entretien des bâtiments de l'État | 426 922 815,81 |  |  | 0,22 |
+| › Participation de la France au désendettement de la Grèce | 209 300 000,00 | 132 770 000,00 |  |  |
+| ›› - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs | 209 300 000,00 |  |  |  |
+| ›› - Rétrocessions de trop-perçus à la Banque de France |  |  |  |  |
+| › Participations financières de l'État | 5 535 534 308,09 | 4 766 549 165,90 |  | 4 454 650 834,91 |
+| ›› - Opérations en capital intéressant les participations financières de l'État | 5 535 534 308,09 |  |  | 4 454 650 834,91 |
+| ›› - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |
+| › Pensions | 60 393 617 063,33 | 60 763 940 948,28 |  | 2,67 |
+| ›› - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 933 098 925,37 |  |  | 0,63 |
+| ›› - Ouvriers des établissements industriels de l'État | 1 922 337 500,05 |  |  | 0,95 |
+| ›› - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 538 180 637,91 |  |  | 1,09 |
 | Total des comptes d'affectation spéciale | 68 256 783 125,65 | 67 893 819 711,54 |  | 4 484 742 842,38 |
 | Comptes de concours financiers |  |  |  |  |
-| Accords monétaires internationaux |  |  |  |  |
-| › - Relations avec l'Union monétaire ouest-africaine |  |  |  |  |
-| - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |  |
-| - Relations avec l'Union des Comores |  |  |  |  |
+| › Accords monétaires internationaux |  |  |  |  |
+| ›› - Relations avec l'Union monétaire ouest-africaine |  |  |  |  |
+| ›› - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |  |
+| ›› - Relations avec l'Union des Comores |  |  |  |  |
 | › Avances à divers services de l'État ou organismes gérant des services publics | 10 971 327 365,62 | 8 384 054 265,48 |  | 494 843 325,38 |
-| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  |  | 232 104 000,00 |
-| - Avances à des organismes distincts de l'État et gérant des services publics | 105 595 458,00 |  |  |  |
-| - Avances à des services de l'État | 1 100 575 233,00 |  |  | 160 000 000,00 |
-| - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  |  | 48 891,00 |
-| - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |  |
-| - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  |  | 102 690 434,38 |
+| ›› - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  |  | 232 104 000,00 |
+| ›› - Avances à des organismes distincts de l'État et gérant des services publics | 105 595 458,00 |  |  |  |
+| ›› - Avances à des services de l'État | 1 100 575 233,00 |  |  | 160 000 000,00 |
+| ›› - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
+| ›› - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  |  | 48 891,00 |
+| ›› - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |  |
+| ›› - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  |  | 102 690 434,38 |
 | › Avances à l'audiovisuel public | 3 719 020 269,00 | 3 719 079 295,27 |  |  |
 | ›› - France Télévisions | 2 421 053 594,00 |  |  |  |
 | ›› - ARTE France | 279 047 063,00 |  |  |  |
@@ -2979,14 +2957,14 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | ›› - Institut national de l'audiovisuel | 89 738 042,00 |  |  |  |
 | ›› - TV5 Monde | 77 749 150,00 |  |  |  |
 | › Avances aux collectivités territoriales | 107 824 589 554,07 | 110 241 630 281,29 |  | 2 790 551 257,93 |
-| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  | 6 000 000,00 |
-| - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 736,07 |  |  | 2 462 607 075,93 |
-| - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de la Covid-19 | -296 944 182,00 |  |  | 321 944 182,00 |
+| ›› - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  | 6 000 000,00 |
+| ›› - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 736,07 |  |  | 2 462 607 075,93 |
+| ›› - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de la Covid-19 | -296 944 182,00 |  |  | 321 944 182,00 |
 | › Prêts à des États étrangers | 430 045 395,02 | 1 686 559 718,00 |  | 844 257 280,98 |
-| › - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 205 045 395,02 |  |  | 256 512 754,98 |
-| - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  | 554 744 526,00 |
-| - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 225 000 000,00 |  |  | 33 000 000,00 |
-| - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |  |
+| ›› - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 205 045 395,02 |  |  | 256 512 754,98 |
+| ›› - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  | 554 744 526,00 |
+| ›› - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 225 000 000,00 |  |  | 33 000 000,00 |
+| ›› - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |  |
 | › Prêts et avances à des particuliers ou à des organismes privés | 996 124 150,57 | 557 587 282,82 |  | 44 006 797,43 |
 | ›› - Prêts et avances pour le logement des agents de l'Etat |  |  |  | 50 000,00 |
 | ›› - Prêts pour le développement économique et social | 350 708 448,00 |  |  |  |
@@ -3006,21 +2984,21 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
 | --- | --- | --- | --- |
 | Comptes de commerce |  |  |  |
-| - Approvisionnement de l'État et des forces armées en produits pétroliers, biens et services complémentaires | 654 073 735,22 | 651 866 191,98 |  |
-| - Cantine et travail des détenus dans le cadre pénitentiaire | 183 582 795,08 | 200 740 088,15 |  |
-| - Couverture des risques financiers de l'État | 2 368 804 162,77 | 2 368 804 162,77 |  |
-| - Exploitations industrielles des ateliers aéronautiques de l'État | 721 526 354,00 | 705 124 786,64 |  |
-| - Gestion de la dette et de la trésorerie de l'État | 40 180 525 886,77 | 40 206 268 711,66 |  |
-| - Lancement de certains matériels de guerre et matériels assimilés | 2 722 364,50 | 5 750 937,07 |  |
-| - Opérations commerciales des domaines | 46 707 636,42 | 90 298 007,68 |  |
-| - Régie industrielle des établissements pénitentiaires | 26 916 234,72 | 30 324 040,17 |  |
-| - Renouvellement des concessions hydroélectriques |  |  |  |
-| - Soutien financier au commerce extérieur | 510 911 015,61 | 844 059 850,79 |  |
+| › - Approvisionnement de l'État et des forces armées en produits pétroliers, biens et services complémentaires | 654 073 735,22 | 651 866 191,98 |  |
+| › - Cantine et travail des détenus dans le cadre pénitentiaire | 183 582 795,08 | 200 740 088,15 |  |
+| › - Couverture des risques financiers de l'État | 2 368 804 162,77 | 2 368 804 162,77 |  |
+| › - Exploitations industrielles des ateliers aéronautiques de l'État | 721 526 354,00 | 705 124 786,64 |  |
+| › - Gestion de la dette et de la trésorerie de l'État | 40 180 525 886,77 | 40 206 268 711,66 |  |
+| › - Lancement de certains matériels de guerre et matériels assimilés | 2 722 364,50 | 5 750 937,07 |  |
+| › - Opérations commerciales des domaines | 46 707 636,42 | 90 298 007,68 |  |
+| › - Régie industrielle des établissements pénitentiaires | 26 916 234,72 | 30 324 040,17 |  |
+| › - Renouvellement des concessions hydroélectriques |  |  |  |
+| › - Soutien financier au commerce extérieur | 510 911 015,61 | 844 059 850,79 |  |
 | Total des comptes de commerce | 44 695 770 185,09 | 45 103 236 776,91 | 0,00 |
 | Comptes d'opérations monétaires |  |  |  |
-| - Emission des monnaies métalliques | 127 231 717,00 | 234 828 446,33 |  |
-| - Opérations avec le Fonds monétaire international | 1 557 796 350,15 | 2 959 427 780,04 | 17 251 606 727,66 |
-| - Pertes et bénéfices de change | 29 044 185,84 | 14 963 382,56 |  |
+| › - Emission des monnaies métalliques | 127 231 717,00 | 234 828 446,33 |  |
+| › - Opérations avec le Fonds monétaire international | 1 557 796 350,15 | 2 959 427 780,04 | 17 251 606 727,66 |
+| › - Pertes et bénéfices de change | 29 044 185,84 | 14 963 382,56 |  |
 | Total des comptes d'opérations monétaires | 1 714 072 252,99 | 3 209 219 608,93 | 17 251 606 727,66 |
 <!-- /tableau -->
 
@@ -3036,35 +3014,35 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 202
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2021 (en euros) › Débiteurs | Soldes au 31 décembre 2021 (en euros) › Créditeurs |
 | --- | --- | --- |
 | Comptes d'affectation spéciale |  | 14 331 017 545,28 |
-| Contrôle de la circulation et du stationnement routiers |  | 966 482 926,73 |
-| Développement agricole et rural |  | 117 847 278,07 |
-| Financement des aides aux collectivités pour l'électrification rurale |  | 446 409 419,16 |
-| Gestion du patrimoine immobilier de l'État |  | 691 138 571,89 |
-| Participation de la France au désendettement de la Grèce |  | 932 570 000,00 |
-| Participations financières de l'État |  | 1 686 094 009,81 |
-| Pensions |  | 9 490 475 339,62 |
+| › Contrôle de la circulation et du stationnement routiers |  | 966 482 926,73 |
+| › Développement agricole et rural |  | 117 847 278,07 |
+| › Financement des aides aux collectivités pour l'électrification rurale |  | 446 409 419,16 |
+| › Gestion du patrimoine immobilier de l'État |  | 691 138 571,89 |
+| › Participation de la France au désendettement de la Grèce |  | 932 570 000,00 |
+| › Participations financières de l'État |  | 1 686 094 009,81 |
+| › Pensions |  | 9 490 475 339,62 |
 | Comptes de concours financiers | 27 068 121 547,49 | 809 492 202,04 |
-| Accords monétaires internationaux |  |  |
-| Avances à divers services de l'État ou organismes gérant des services publics | 6 207 312 290,81 |  |
-| Avances à l'audiovisuel public |  | 3 890 002,32 |
-| Avances aux collectivités territoriales |  | 805 602 199,72 |
-| Prêts à des États étrangers | 17 552 264 110,84 |  |
-| Prêts et avances à des particuliers ou à des organismes privés | 3 308 545 145,84 |  |
+| › Accords monétaires internationaux |  |  |
+| › Avances à divers services de l'État ou organismes gérant des services publics | 6 207 312 290,81 |  |
+| › Avances à l'audiovisuel public |  | 3 890 002,32 |
+| › Avances aux collectivités territoriales |  | 805 602 199,72 |
+| › Prêts à des États étrangers | 17 552 264 110,84 |  |
+| › Prêts et avances à des particuliers ou à des organismes privés | 3 308 545 145,84 |  |
 | Comptes de commerce | 9 805 325,49 | 8 529 066 155,82 |
-| Approvisionnement de l'État et des forces armées en produits pétroliers, biens et services complémentaires | 2 092 340,74 |  |
-| Cantine et travail des détenus dans le cadre pénitentiaire | 4 478 823,76 |  |
-| Couverture des risques financiers de l'État | 0,02 |  |
-| Exploitations industrielles des ateliers aéronautiques de l'État |  | 62 647 336,01 |
-| Gestion de la dette et de la trésorerie de l'État |  | 4 024 717 648,67 |
-| Lancement de certains matériels de guerre et matériels assimilés |  | 112 894 314,56 |
-| Opérations commerciales des domaines |  | 116 590 371,26 |
-| Régie industrielle des établissements pénitentiaires |  | 39 376 104,96 |
-| Renouvellement des concessions hydroélectriques | 3 234 160,97 |  |
-| Soutien financier au commerce extérieur |  | 4 172 840 380,36 |
+| › Approvisionnement de l'État et des forces armées en produits pétroliers, biens et services complémentaires | 2 092 340,74 |  |
+| › Cantine et travail des détenus dans le cadre pénitentiaire | 4 478 823,76 |  |
+| › Couverture des risques financiers de l'État | 0,02 |  |
+| › Exploitations industrielles des ateliers aéronautiques de l'État |  | 62 647 336,01 |
+| › Gestion de la dette et de la trésorerie de l'État |  | 4 024 717 648,67 |
+| › Lancement de certains matériels de guerre et matériels assimilés |  | 112 894 314,56 |
+| › Opérations commerciales des domaines |  | 116 590 371,26 |
+| › Régie industrielle des établissements pénitentiaires |  | 39 376 104,96 |
+| › Renouvellement des concessions hydroélectriques | 3 234 160,97 |  |
+| › Soutien financier au commerce extérieur |  | 4 172 840 380,36 |
 | Comptes d'opérations monétaires | 17 265 687 530,94 | 107 596 729,33 |
-| Émission des monnaies métalliques |  | 107 596 729,33 |
-| Opérations avec le Fonds monétaire international | 17 251 606 727,66 |  |
-| Pertes et bénéfices de change | 14 080 803,28 |  |
+| › Émission des monnaies métalliques |  | 107 596 729,33 |
+| › Opérations avec le Fonds monétaire international | 17 251 606 727,66 |  |
+| › Pertes et bénéfices de change | 14 080 803,28 |  |
 | Total des comptes spéciaux | 44 343 614 403,92 | 23 777 172 632,47 |
 <!-- /tableau -->
 
