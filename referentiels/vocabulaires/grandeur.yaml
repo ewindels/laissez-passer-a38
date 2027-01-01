@@ -724,6 +724,10 @@ valeurs:
     nom: "Taux de majoration"
   objectif-de-logements-sociaux:
     nom: "Objectif de production de logements sociaux"
+  logements-sortis-de-passoire-energetique:
+    nom: "Logements sortis du statut de passoire énergétique"
+    # classés F ou G avant les travaux, et plus après, selon l'audit qui les précède ; `performance-energetique` dit la
+    # classe atteinte. L'indicateur du plan de relance, lui, compte les bonus accordés (`indicateur`)
   logements-sociaux-realises:
     nom: "Logements sociaux réalisés"
   depenses-deductibles:

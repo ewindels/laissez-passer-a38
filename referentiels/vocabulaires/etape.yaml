@@ -42,3 +42,7 @@ valeurs:
     nom: "Budget rectificatif n° 1 d'un opérateur"
     implique:
       statut: prevision
+  budget-rectificatif-2:
+    nom: "Budget rectificatif n° 2 d'un opérateur"
+    implique:
+      statut: prevision

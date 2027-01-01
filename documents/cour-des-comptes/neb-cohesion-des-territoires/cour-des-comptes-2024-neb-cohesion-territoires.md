@@ -15,7 +15,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 95
+    imprime: "500 000 logements pour des rénovations d’ampleur et 200 000 rénovations par geste"
+    correct: "200 000 logements pour des rénovations d’ampleur et 500 000 rénovations par geste"
+    motif: "le budget initial de l'Anah pour 2024 compte 200 000 rénovations d'ampleur et 500 000 par geste (tableau n° 13 de l'analyse de l'exécution 2024, p. 63, et texte p. 62) : les deux nombres sont intervertis"
 ---
 
 <!-- p. 1 -->

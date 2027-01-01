@@ -517,6 +517,10 @@ valeurs:
   maprimerenov-par-geste:
     nom: "MaPrimeRénov' par geste"
     # le volet que l'Anah appelle « MaPrimeRénov' » tout court jusqu'en 2023, forfait rénovation globale compris
+  maprimerenov-ampleur:
+    nom: "MaPrimeRénov' Ampleur"
+    # les rénovations d'ampleur hors copropriétés et hors Loc'Avantages : Parcours accompagné depuis 2024 ; avant,
+    # Sérénité (ménages modestes et très modestes) et forfait rénovation globale (intermédiaires et supérieurs)
   maprimerenov-renovations-d-ampleur:
     nom: "MaPrimeRénov', rénovations d'ampleur"
     # ou « rénovations globales » : Sérénité, Copropriété, Parcours accompagné et forfait rénovation globale
@@ -530,6 +534,8 @@ valeurs:
   maprimerenov-renovation-globale:
     nom: "MaPrimeRénov', forfait rénovation globale"
     # ménages intermédiaires et supérieurs
+  aides-de-l-anah-hors-renovation-energetique:
+    nom: "Aides de l'Anah hors rénovation énergétique"
   loc-avantages-avec-travaux:
     nom: "Loc'Avantages avec travaux"
   certificats-d-economies-d-energie:
