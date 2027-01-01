@@ -22,6 +22,10 @@ errata:
     imprime: "10,96"
     correct: "95,00"
     motif: "recopie de la consommation : 95,00 + 0 + 0 = 95,00, et le taux de 12 % le suppose"
+  - page: 77
+    imprime: "(contre 500 000 en 2024) et 250 000 rénovations par geste (contre 200 000 en 2024)"
+    correct: "(contre 200 000 en 2024) et 250 000 rénovations par geste (contre 500 000 en 2024)"
+    motif: "le budget initial de l'Anah pour 2024 compte 200 000 rénovations d'ampleur et 500 000 par geste (tableau n° 13 de l'analyse de l'exécution 2024, p. 63, et texte p. 62) : les deux nombres sont intervertis"
 ---
 
 <!-- p. 1 -->

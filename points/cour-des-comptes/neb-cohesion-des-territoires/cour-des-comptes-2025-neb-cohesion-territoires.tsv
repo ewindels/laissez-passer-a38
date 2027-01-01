@@ -1,0 +1,47 @@
+lieu	position	valeur	facteur	tags
+p077-t374	*			avancement:engage exercice:2025
+p077-t374	*:1			etape:budget-initial grandeur:montant unite:euro
+p077-t374	*:2			etape:budget-initial grandeur:beneficiaires unite:logement
+p077-t374	*:3			etape:budget-rectificatif-1 grandeur:montant unite:euro
+p077-t374	*:4			etape:budget-rectificatif-1 grandeur:beneficiaires unite:logement
+p077-t374	0:*			administration:agence-nationale-de-l-habitat poste:intervention
+p077-t374	1:*			dispositif:maprimerenov
+p077-t374	2:*			dispositif:aides-de-l-anah-hors-renovation-energetique
+p077-t374	3:*			dispositif:maprimerenov-renovations-d-ampleur
+p077-t374	4:*			dispositif:maprimerenov-parcours-accompagne revenu:menages-modestes-et-tres-modestes
+p077-t374	5:*			dispositif:maprimerenov-parcours-accompagne revenu:menages-intermediaires-et-superieurs
+p077-t374	6:*			dispositif:maprimerenov-copropriete
+p077-t374	7:*			dispositif:maprimerenov-par-geste
+p077-t374	8:*			dispositif:maprimerenov-par-geste
+p077-t374	0:1	4424000000	1000000	
+p077-t374	0:3	4428000000	1000000	
+p077-t374	1:1	3574000000	1000000	
+p077-t374	1:2	350000		
+p077-t374	1:3	3579000000	1000000	
+p077-t374	1:4	302385		
+p077-t374	2:1	850000000	1000000	
+p077-t374	2:3	850000000	1000000	
+p077-t374	3:1	2666000000	1000000	
+p077-t374	3:2	100000		
+p077-t374	3:3	2866000000	1000000	
+p077-t374	3:4	102385		
+p077-t374	4:1	1911000000	1000000	
+p077-t374	4:2	45000		
+p077-t374	4:3	2111000000	1000000	
+p077-t374	4:4	47385		
+p077-t374	5:1	315000000	1000000	
+p077-t374	5:2	15000		
+p077-t374	5:3	315000000	1000000	
+p077-t374	5:4	15000		
+p077-t374	6:1	440000000	1000000	
+p077-t374	6:2	40000		
+p077-t374	6:3	440000000	1000000	
+p077-t374	6:4	40000		
+p077-t374	7:1	800000000	1000000	
+p077-t374	7:2	250000		
+p077-t374	7:3	600000000	1000000	
+p077-t374	7:4	200000		
+p077-t374	8:1	800000000	1000000	
+p077-t374	8:2	250000		
+p077-t374	8:3	600000000	1000000	
+p077-t374	8:4	200000		

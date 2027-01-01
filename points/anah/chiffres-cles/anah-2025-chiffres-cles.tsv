@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
 *	*			statut:realisation
+p001	dont 120 306 rénovations d’ampleur (soit [39 %])	39		avancement:engage calcul:part dispositif:maprimerenov-renovations-d-ampleur exercice:2025 grandeur:beneficiaires
 p003-t141	*			avancement:engage exercice:2025
 p003-t141	*:2			statut-d-occupation:proprietaire-occupant
 p003-t141	*:3			statut-d-occupation:proprietaire-bailleur

@@ -142,13 +142,10 @@ Tableau Complémentaire 1 : les étiquettes de DPE des logements avant et aprè
 - **Note** : des aides versées par l’Anah au périmètre identique ou similaire ont pu changer de nom au cours du temps. Dans ce graphique :
 <!-- /tableau -->
 
-\- MPR Ampleur – modestes recouvre MaPrimeRénov’ ampleur pour les ménages modestes en 2024 et MaPrimeRénov’ Sérénité entre 2020 et 2023.
-
-\- MPR Ampleur – aisés recouvre MaPrimeRénov’ ampleur pour les ménages plus aisés en 2024, et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023.
-
-\- MaPrimeRénov’ Copropriété recouvre MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020.
-
-\- Loc’Avantages recouvre Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
+- MPR Ampleur – modestes recouvre MaPrimeRénov’ ampleur pour les ménages modestes en 2024 et MaPrimeRénov’ Sérénité entre 2020 et 2023.
+- MPR Ampleur – aisés recouvre MaPrimeRénov’ ampleur pour les ménages plus aisés en 2024, et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023.
+- MaPrimeRénov’ Copropriété recouvre MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020.
+- Loc’Avantages recouvre Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
 
 Lecture : en 2022, 51,7 % des logements bénéficiant d’une rénovation d’ampleur aidée avaient sollicité MaPrimeRénov’ pour une rénovation d’ampleur pour les ménages modestes. 9,9 % de ces 51,7 % de logements affichaient un DPE A ou B après rénovation, 18,2 % d’entre eux un DPE après rénovation au moins trois étiquettes inférieures à celui avant rénovation, et 4,1 % un DPE après rénovation au moins quatre étiquettes inférieures à celui avant rénovation.
 
@@ -219,11 +216,9 @@ Tableau Complémentaire 3 : économies conventionnelles moyennes d’énergie et
 - **Note** : des aides versées par l’Anah au périmètre identique ou similaire ont pu changer de nom au cours du temps. Dans ce tableau :
 <!-- /tableau -->
 
-\- MPR Ampleur recouvre MaPrimeRénov’ ampleur en 2024, MaPrimeRénov’ Sérénité entre 2020 et 2023 et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023 ;
-
-\- MaPrimeRénov’ Copropriété recouvre MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020 ;
-
-\- Loc’Avantages recouvre Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
+- MPR Ampleur recouvre MaPrimeRénov’ ampleur en 2024, MaPrimeRénov’ Sérénité entre 2020 et 2023 et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023 ;
+- MaPrimeRénov’ Copropriété recouvre MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020 ;
+- Loc’Avantages recouvre Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
 
 Lecture : en 2022, 20 291 logements bénéficiant de MPR Ampleur ont quitté le statut de passoire énergétique. La subvention moyenne par logement au titre de MPR Ampleur s'est élevée à 15 388,6 €.
 
@@ -245,11 +240,9 @@ Sources : Anah, calculs SDES.
 - **Note** : ce tableau concerne les aides à la rénovation d'ampleur des logements financées par l'Anah :
 <!-- /tableau -->
 
-\- MaPrimeRénov’ Ampleur en 2024, MaPrimeRénov’ Sérénité entre 2020 et 2023 et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023 ;
-
-\- MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020 ;
-
-\- Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
+- MaPrimeRénov’ Ampleur en 2024, MaPrimeRénov’ Sérénité entre 2020 et 2023 et le forfait rénovation globale de MaPrimeRénov’ par geste entre 2021 et 2023 ;
+- MaPrimeRénov’ Copropriété entre 2021 et 2024 et Habiter Mieux Copropriété en 2020 ;
+- Loc’Avantages entre 2022 et 2024 et Louer Abordable entre 2020 et 2021.
 
 Lecture : en 2022, 26 063 logements bénéficiant d'une rénovation d'ampleur aidée par l'Anah ont quitté le statut de passoire énergétique, dont 18 235 (soit 70 %) pour une étiquette de DPE D ou inférieure.
 
