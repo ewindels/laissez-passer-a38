@@ -1,0 +1,76 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			edition:2026 publication:rapport serie:par-annee-de-revenus statut:realisation
+p001-t001	*:3			grandeur:declarations unite:nombre
+p001-t001	*:4			grandeur:montant-declare unite:euro
+p001-t001	0:*			dispositif:prelevement-forfaitaire-liberatoire-sur-les-dividendes exercice:2008
+p001-t001	1:*			dispositif:prelevement-forfaitaire-liberatoire-sur-les-dividendes exercice:2009
+p001-t001	2:*			dispositif:prelevement-forfaitaire-liberatoire-sur-les-dividendes exercice:2010
+p001-t001	3:*			dispositif:prelevement-forfaitaire-liberatoire-sur-les-dividendes exercice:2011
+p001-t001	4:*			dispositif:prelevement-forfaitaire-liberatoire-sur-les-dividendes exercice:2012
+p001-t001	5:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2006
+p001-t001	6:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2007
+p001-t001	7:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2008
+p001-t001	8:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2009
+p001-t001	9:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2010
+p001-t001	10:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2011
+p001-t001	11:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2012
+p001-t001	12:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2013
+p001-t001	13:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2014
+p001-t001	14:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2015
+p001-t001	15:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2016
+p001-t001	16:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2017
+p001-t001	17:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2018
+p001-t001	18:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2019
+p001-t001	19:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2020
+p001-t001	20:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2021
+p001-t001	21:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2022
+p001-t001	22:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2023
+p001-t001	23:*			dispositif:dividendes-ouvrant-droit-a-abattement exercice:2024
+p001-t001	0:3	48206		
+p001-t001	0:4	5519790335		
+p001-t001	1:3	63234		
+p001-t001	1:4	5526113723		
+p001-t001	2:3	81056		
+p001-t001	2:4	7327172266		
+p001-t001	3:3	116544		
+p001-t001	3:4	9778869577		
+p001-t001	4:3	115037		
+p001-t001	4:4	8008043958		
+p001-t001	5:3	5012021		
+p001-t001	5:4	15218817621		
+p001-t001	6:3	5343058		
+p001-t001	6:4	16507477189		
+p001-t001	7:3	9816268		
+p001-t001	7:4	13714740286		
+p001-t001	8:3	9708746		
+p001-t001	8:4	11873122349		
+p001-t001	9:3	9855353		
+p001-t001	9:4	12148876181		
+p001-t001	10:3	10044807		
+p001-t001	10:4	12842542899		
+p001-t001	11:3	10137594		
+p001-t001	11:4	14150371549		
+p001-t001	12:3	10062782		
+p001-t001	12:4	13124358248		
+p001-t001	13:3	9801078		
+p001-t001	13:4	13748967626		
+p001-t001	14:3	8854688		
+p001-t001	14:4	13631073719		
+p001-t001	15:3	8595028		
+p001-t001	15:4	14316570999		
+p001-t001	16:3	8715941		
+p001-t001	16:4	14280583879		
+p001-t001	17:3	8829106		
+p001-t001	17:4	23273962753		
+p001-t001	18:3	8926359		
+p001-t001	18:4	24202570951		
+p001-t001	19:3	8146101		
+p001-t001	19:4	23615952365		
+p001-t001	20:3	8587628		
+p001-t001	20:4	33559344428		
+p001-t001	21:3	8803154		
+p001-t001	21:4	36711568944		
+p001-t001	22:3	10189388		
+p001-t001	22:4	38396706216		
+p001-t001	23:3	11501138		
+p001-t001	23:4	50135523805		
