@@ -1445,11 +1445,11 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 2 261 255 | 27 021 389 | 12 809 398 | 17 269 283 |  | 59 361 325 |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2023 | 19 322 541 | 32 009 241 | 7 000 000 |  |  | 58 331 782 | 58 331 782 |
 | + | Consommation 2023 | 16 106 970 | 48 000 052 | 0 | 1 095 000 |  | 65 202 022 |  |
-| Total des AE prévues en LFI 281 088 848 322 988 169 159 897 661 50 098 783 0 |  |  |  |  |  |  | 814 073 461 | 850 452 479 |
+| Total des AE prévues en LFI |  | 281 088 848 | 322 988 169 | 159 897 661 | 50 098 783 | 0 | 814 073 461 | 850 452 479 |
 | Ouvertures / annulations +2 568 537 +56 115 638 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+58 684 175 |  |
 | Ouvertures / annulations +2 670 169 -20 333 285 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -17 663 116 |  |
 | Total des AE ouvertes 286 327 554 568 766 966 (hors titre 2) |  |  |  |  |  |  | 855 094 520 |  |
-| Total des AE consommées 258 867 008 391 753 720 32 525 116 57 112 639 0 |  |  |  |  |  |  | 740 258 482 |  |
+| Total des AE consommées |  | 258 867 008 | 391 753 720 | 32 525 116 | 57 112 639 | 0 | 740 258 482 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p039-t606 pages=39-40 lignes="Prévision LFI 2023|Consommation 2023" -->
@@ -1473,11 +1473,11 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 2 261 255 | 31 175 255 | 15 199 454 | 16 769 494 |  | 65 405 458 |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2023 | 19 322 541 | 30 221 241 | 3 250 000 |  |  | 52 793 782 | 52 793 782 |
 | + | Consommation 2023 | 16 106 970 | 45 897 533 | 271 239 | 630 000 |  | 62 905 742 |  |
-| Total des CP prévus en LFI 281 088 848 338 956 671 131 271 597 50 120 163 0 |  |  |  |  |  |  | 801 437 279 | 837 816 297 |
+| Total des CP prévus en LFI |  | 281 088 848 | 338 956 671 | 131 271 597 | 50 120 163 | 0 | 801 437 279 | 837 816 297 |
 | Ouvertures / annulations +2 568 537 +56 115 638 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+58 684 175 |  |
 | Ouvertures / annulations +2 670 169 +45 647 103 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+48 317 272 |  |
 | Total des CP ouverts 286 327 554 622 111 172 (hors titre 2) |  |  |  |  |  |  | 908 438 726 |  |
-| Total des CP consommés 258 867 008 413 670 643 43 281 894 55 750 219 0 |  |  |  |  |  |  | 771 569 764 |  |
+| Total des CP consommés |  | 258 867 008 | 413 670 643 | 43 281 894 | 55 750 219 | 0 | 771 569 764 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1505,8 +1505,8 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2022 | 1 946 587 | 30 278 508 | 15 586 873 | 17 382 947 |  |  | 65 194 914 |
 | 16 – Coordination de la politique numérique | Prévision LFI 2022 | 16 733 840 | 27 886 572 |  |  |  | 44 620 412 | 44 920 412 |
 | + | Consommation 2022 | 16 177 527 | 39 160 233 | 1 958 | 121 000 |  |  | 55 460 717 |
-| Total des AE prévues en LFI 249 807 925 277 286 225 131 896 991 47 750 549 2 449 089 |  |  |  |  |  |  | 709 190 779 | 731 152 248 |
-| Total des AE consommées 238 542 932 342 565 554 29 173 779 59 285 839 2 870 939 |  |  |  |  |  |  |  | 672 439 043 |
+| Total des AE prévues en LFI |  | 249 807 925 | 277 286 225 | 131 896 991 | 47 750 549 | 2 449 089 | 709 190 779 | 731 152 248 |
+| Total des AE consommées |  | 238 542 932 | 342 565 554 | 29 173 779 | 59 285 839 | 2 870 939 |  | 672 439 043 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1532,8 +1532,8 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2022 | 1 946 587 | 21 338 561 | 8 249 820 | 17 089 159 |  |  | 48 624 126 |
 | 16 – Coordination de la politique numérique | Prévision LFI 2022 | 16 733 840 | 28 310 572 |  |  |  | 45 044 412 | 45 344 412 |
 | + | Consommation 2022 | 16 177 527 | 29 940 507 | 706 879 | 242 022 |  |  | 47 066 935 |
-| Total des CP prévus en LFI 249 807 925 299 132 819 140 963 792 47 524 442 2 449 089 |  |  |  |  |  |  | 739 878 067 | 761 839 536 |
-| Total des CP consommés 238 542 932 353 398 624 30 146 063 58 938 068 2 870 939 |  |  |  |  |  |  |  | 683 896 626 |
+| Total des CP prévus en LFI |  | 249 807 925 | 299 132 819 | 140 963 792 | 47 524 442 | 2 449 089 | 739 878 067 | 761 839 536 |
+| Total des CP consommés |  | 238 542 932 | 353 398 624 | 30 146 063 | 58 938 068 | 2 870 939 |  | 683 896 626 |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t526 pages=41-42 -->
@@ -4780,11 +4780,11 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 | + | Consommation 2023 | 2 659 840 | 225 667 |  |  | 2 885 507 |  |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
 | + | Consommation 2023 | 395 559 | 52 241 |  |  | 447 800 |  |
-| Total des AE prévues en LFI 59 361 237 17 974 005 1 040 000 48 912 709 |  |  |  |  |  | 127 287 951 | 127 287 951 |
+| Total des AE prévues en LFI |  | 59 361 237 | 17 974 005 | 1 040 000 | 48 912 709 | 127 287 951 | 127 287 951 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -2 107 962 (hors titre 2) |  |  | -2 107 962 |  |
 | Total des AE ouvertes 59 361 237 65 818 752 (hors titre 2) |  |  |  |  |  | 125 179 989 |  |
-| Total des AE consommées 57 233 713 17 420 893 56 916 47 921 587 |  |  |  |  |  | 122 633 109 |  |
+| Total des AE consommées |  | 57 233 713 | 17 420 893 | 56 916 | 47 921 587 | 122 633 109 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p129-t598 pages=129-130 lignes="Prévision LFI 2023|Consommation 2023" -->
@@ -4808,11 +4808,11 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 | + | Consommation 2023 | 2 659 840 | 239 078 |  |  | 2 898 918 |  |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
 | + | Consommation 2023 | 395 559 | 48 496 |  |  | 444 055 |  |
-| Total des CP prévus en LFI 59 361 237 18 396 145 1 040 000 48 912 709 |  |  |  |  |  | 127 710 091 | 127 710 091 |
+| Total des CP prévus en LFI |  | 59 361 237 | 18 396 145 | 1 040 000 | 48 912 709 | 127 710 091 | 127 710 091 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -1 865 028 (hors titre 2) |  |  | -1 865 028 |  |
 | Total des CP ouverts 59 361 237 66 483 826 (hors titre 2) |  |  |  |  |  | 125 845 063 |  |
-| Total des CP consommés 57 233 713 17 686 646 106 401 47 921 587 |  |  |  |  |  | 122 948 347 |  |
+| Total des CP consommés |  | 57 233 713 | 17 686 646 | 106 401 | 47 921 587 | 122 948 347 |  |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4840,8 +4840,8 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 | + | Consommation 2022 | 2 347 707 | 330 774 |  |  |  | 2 678 482 |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2022 | 492 128 | 109 664 |  |  | 601 792 | 601 792 |
 | + | Consommation 2022 | 541 659 | 38 856 |  |  |  | 580 515 |
-| Total des AE prévues en LFI 53 761 644 15 832 430 820 000 46 640 622 |  |  |  |  |  | 117 054 696 | 117 054 696 |
-| Total des AE consommées 52 758 791 15 808 742 0 46 424 572 |  |  |  |  |  |  | 114 992 104 |
+| Total des AE prévues en LFI |  | 53 761 644 | 15 832 430 | 820 000 | 46 640 622 | 117 054 696 | 117 054 696 |
+| Total des AE consommées |  | 52 758 791 | 15 808 742 | 0 | 46 424 572 |  | 114 992 104 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -4867,8 +4867,8 @@ Le sous-indicateur 2 est stable par rapport à la réalisation 2022. Le regroupe
 | + | Consommation 2022 | 2 347 707 | 308 342 |  |  |  | 2 656 049 |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2022 | 492 128 | 109 664 |  |  | 601 792 | 601 792 |
 | + | Consommation 2022 | 541 659 | 38 856 |  |  |  | 580 515 |
-| Total des CP prévus en LFI 53 761 644 16 292 240 820 000 46 640 622 |  |  |  |  |  | 117 514 506 | 117 514 506 |
-| Total des CP consommés 52 758 791 16 262 075 46 145 46 424 572 |  |  |  |  |  |  | 115 491 583 |
+| Total des CP prévus en LFI |  | 53 761 644 | 16 292 240 | 820 000 | 46 640 622 | 117 514 506 | 117 514 506 |
+| Total des CP consommés |  | 52 758 791 | 16 262 075 | 46 145 | 46 424 572 |  | 115 491 583 |
 <!-- /tableau -->
 
 <!-- tableau id=p131-t468 pages=131 -->
