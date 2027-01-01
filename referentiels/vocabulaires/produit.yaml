@@ -27,6 +27,26 @@ valeurs:
     nom: Voitures particulières neuves
   voitures-particulieres-d-occasion:
     nom: Voitures particulières d'occasion
+  voitures-particulieres-neuves-electriques:
+    nom: Voitures particulières neuves électriques
+  voitures-particulieres-neuves-hybrides-rechargeables:
+    nom: Voitures particulières neuves hybrides rechargeables
+  vehicules-electriques:
+    nom: Véhicules électriques
+    # voitures particulières et véhicules utilitaires légers
+  vehicules-hybrides-rechargeables:
+    nom: Véhicules hybrides rechargeables
+  vehicules-hybrides-non-rechargeables:
+    nom: Véhicules hybrides non rechargeables
+  vehicules-utilitaires-legers:
+    nom: Véhicules utilitaires légers
+    # camionnettes
+  deux-ou-trois-roues-et-quadricycles-electriques:
+    nom: Deux ou trois roues et quadricycles électriques
+  velos-a-assistance-electrique:
+    nom: Vélos à assistance électrique
+  vehicules-hors-velos-a-assistance-electrique:
+    nom: Véhicules, hors vélos à assistance électrique
   livres:
     nom: "Livres"
   cinema:

@@ -2625,6 +2625,12 @@ p415-t365	*			budget:budget-general dispositif:cheque-energie-campagne-annuelle 
 p415-t365	1:1	71800000	1000000	poste:exercice-precedent
 p415-t365	1:2	587900000	1000000	poste:exercice-courant
 p415-t365	1:3	659700000	1000000	poste:intervention
+p417	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p417	[6 000] pour des véhicules utilitaires légers	6000		exercice:2020 produit:vehicules-utilitaires-legers
+p417	[8 000] pour des véhicules à deux ou trois roues	8000		exercice:2020 produit:deux-ou-trois-roues-et-quadricycles-electriques
+p417	dont [103 000] pour des voitures particulières, 6	103000		exercice:2020 produit:voitures-particulieres
+p417	le nombre de bonus attribués s’élève à [117 000], dont	117000		exercice:2020
+p417	rapport aux [61 000] bonus attribués en 2019	61000		exercice:2019
 p451-t262	*			budget:budget-general exercice:2020 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p451-t262	*:2			titre:t3
 p451-t262	*:3			titre:t6

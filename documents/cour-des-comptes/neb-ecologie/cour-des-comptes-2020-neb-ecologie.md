@@ -1134,16 +1134,23 @@ Cependant, une sous-consommation est constatée du fait du retard pris par l’A
 <!-- /tableau -->
 
 <!-- tableau id=p056-t314 pages=56 -->
-| Bonus | Prévu 2020* | Réalisé 2020 | Variation | Réalisé 2019 | Réalisé 2019 |  | Variation › 2020/19 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Personne morale |  |  |  | Montant (M€) | 314,0 | \+ 92 % |  |
-| Montant (M€) | 197,5 | 205,7 | \+4% |  |  |  |  |
-| Nombre bénéficiaires | 57 500 | 41 689 | -27% |  |  |  |  |
-| Personne privée |  |  |  | Nombre bénéficiai res | 64 229 | \+ 74 % |  |
-| Montant (M€) | 197,5 | 398,6 | \+102% |  |  |  |  |
-| Nombre bénéficiaires | 57 500 | 70 080 | \+22% |  |  |  |  |
+| Bonus | Prévu 2020* | Réalisé 2020 | Variation |
+| --- | --- | --- | --- |
+| Personne morale |  |  |  |
+| › Montant (M€) | 197,5 | 205,7 | \+4% |
+| › Nombre bénéficiaires | 57 500 | 41 689 | -27% |
+| Personne privée |  |  |  |
+| › Montant (M€) | 197,5 | 398,6 | \+102% |
+| › Nombre bénéficiaires | 57 500 | 70 080 | \+22% |
 
 - **Source** : DGEC * en loi de finances initiales. La troisième loi de finances rectificatives a revu ces montants à la hausse comme précisé par ailleurs. NB : 26 % des véhicules acquis sont électriques ou hybrides rechargeables.
+<!-- /tableau -->
+
+<!-- tableau id=p056-t315 pages=56 -->
+| Bonus | Réalisé 2019 | Variation 2020/19 |
+| --- | --- | --- |
+| Montant (M€) | 314,0 | \+ 92 % |
+| Nombre bénéficiaires | 64 229 | \+ 74 % |
 <!-- /tableau -->
 
 La prévision de dépenses sur ce dispositif est confrontée à la difficulté d’anticiper les évolutions du marché automobile et les réactions des consommateurs. Hors mesure liée à la crise, les montants collectés au titre du malus et les dépenses au titre des aides paraissent cependant encore assez proches.

@@ -101,6 +101,7 @@ p021-t264	5:2	152278868
 p021-t264	5:3	152278868		
 p021-t264	5:5	150127720		
 p021-t264	5:6	150127720		
+p024	[24 216] bonus ont été versés à des personnes physiques	24216		dispositif:bonus-ecologique exercice:2019 grandeur:beneficiaires population:personnes-physiques produit:vehicules-electriques statut:realisation unite:vehicule
 p029-t262	*			budget:comptes-speciaux exercice:2019 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p798 unite:euro
 p029-t262	*:1			titre:t6
 p029-t262	2:*			etape:lfi
@@ -134,3 +135,4 @@ p032-t264	5:2	176000000
 p032-t264	5:3	176000000		
 p032-t264	5:5	176000000		
 p032-t264	5:6	176000000		
+p034	[26 841] bonus ont été versés à des personnes morales	26841		dispositif:bonus-ecologique exercice:2019 grandeur:beneficiaires population:personnes-morales produit:vehicules-electriques statut:realisation unite:vehicule

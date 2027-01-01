@@ -30,12 +30,17 @@ p012-t243	3:4	900298
 p017	*			exercice:2014 produit:voitures-particulieres-neuves statut:realisation unite:vehicule
 p017	neuves vendues, [306 367] étaient soumises	306367		grandeur:redevables impot:malus-automobile
 p017	sur les [1 765 855] voitures particulières neuves vendues, 306 367	1765855		grandeur:immatriculations
+p017	voitures particulières neuves vendues, [155 836] entraient dans le champ du bonus	155836		dispositif:bonus-ecologique grandeur:population-eligible
 p017-t308	*			edition:2014 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales mission:aides-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p791 unite:pourcentage
 p017-t308	0:2	16.4		exercice:2012 publication:plr statut:realisation
 p017-t308	0:3	16.6		exercice:2013 publication:plr statut:realisation
 p017-t308	0:4	16.9		exercice:2014 publication:plf statut:prevision
 p017-t308	0:6	17.3		exercice:2014 publication:plr statut:realisation
 p017-t308	0:7	10.6		exercice:2015 publication:plf statut:objectif
+p017-t569	*			edition:2014 indicateur:part-des-vehicules-beneficiaires-du-bonus-dans-les-ventes-totales mission:aides-a-l-acquisition-de-vehicules-propres point-de-vue:citoyen programme:p791 publication:plr statut:realisation unite:pourcentage
+p017-t569	0:2	23.5		exercice:2012
+p017-t569	0:3	31.3		exercice:2013
+p017-t569	0:6	8.8		exercice:2014
 p019-t255	*			budget:comptes-speciaux exercice:2014 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
 p019-t255	*:1			titre:t6
 p019-t255	2:*			etape:lfi

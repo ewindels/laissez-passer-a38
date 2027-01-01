@@ -77,6 +77,10 @@ p020-t224	5:2	204451946
 p020-t224	5:3	204451946		
 p020-t224	5:5	204451946		
 p020-t224	5:6	204451946		
+p022	*			dispositif:bonus-ecologique exercice:2015 grandeur:dossiers statut:realisation unite:nombre
+p022	37 461 et [3 326] dossiers traités	3326		produit:vehicules-hybrides-rechargeables
+p022	confirmée en 2015 : [18 286] dossiers ont été traités	18286		produit:vehicules-electriques
+p022	respectivement [37 461] et 3 326 dossiers	37461		produit:vehicules-hybrides-non-rechargeables
 p026-t255	*			budget:comptes-speciaux exercice:2015 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
 p026-t255	*:1			titre:t6
 p026-t255	2:*			etape:lfi

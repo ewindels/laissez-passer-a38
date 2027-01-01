@@ -85,6 +85,9 @@ p021-t224	5:2	207448198
 p021-t224	5:3	207448198		
 p021-t224	5:5	207448198		
 p021-t224	5:6	207448198		
+p023	*			dispositif:bonus-ecologique exercice:2016 grandeur:dossiers statut:realisation unite:nombre
+p023	[27 131] dossiers ont été traités	27131		produit:vehicules-electriques
+p023	[3 921] dossiers traités	3921		produit:vehicules-hybrides-rechargeables
 p027-t255	*			budget:comptes-speciaux exercice:2016 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
 p027-t255	*:1			titre:t6
 p027-t255	2:*			etape:lfi

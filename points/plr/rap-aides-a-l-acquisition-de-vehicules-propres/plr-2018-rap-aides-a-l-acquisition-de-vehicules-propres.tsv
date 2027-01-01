@@ -89,6 +89,7 @@ p021-t224	5:2	183577066
 p021-t224	5:3	183577066		
 p021-t224	5:5	185818093		
 p021-t224	5:6	185818093		
+p024	[39 398] bonus ont été versés par l’Agence	39398		dispositif:bonus-ecologique exercice:2018 grandeur:beneficiaires produit:vehicules-electriques statut:realisation unite:vehicule
 p028-t255	*			budget:comptes-speciaux exercice:2018 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
 p028-t255	*:1			titre:t6
 p028-t255	2:*			etape:lfi

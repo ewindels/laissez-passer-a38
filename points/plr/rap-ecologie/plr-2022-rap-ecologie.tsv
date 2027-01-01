@@ -2858,6 +2858,9 @@ p449-t222	1:4	867600000	1000000	dispositif:cheque-energie-exceptionnel poste:exe
 p449-t222	1:5	51900000	1000000	dispositif:cheque-fioul poste:intervention
 p449-t222	1:6	50000000	1000000	dispositif:cheque-bois poste:intervention
 p449-t222	1:7	1841900000	1000000	dispositif:cheque-energie poste:intervention
+p451	*			dispositif:bonus-ecologique grandeur:beneficiaires statut:realisation unite:vehicule
+p451	le nombre de bonus attribués s’élève à [326 000] dont	326000		exercice:2022
+p451	rapport aux [270 000] bonus attribués en 2021	270000		exercice:2021
 p490-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:ecologie-developpement-et-mobilite-durables unite:euro
 p490-t263	*:2			titre:t3
 p490-t263	*:3			titre:t6
