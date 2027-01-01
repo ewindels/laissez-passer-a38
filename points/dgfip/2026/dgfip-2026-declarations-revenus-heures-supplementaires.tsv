@@ -1,7 +1,7 @@
 lieu	position	valeur	facteur	tags
-p001-t001	*			edition:2026 publication:rapport statut:realisation
-p001-t001	*:3			grandeur:declarations-par-annee-de-revenus unite:nombre
-p001-t001	*:4			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p001-t001	*			edition:2026 publication:rapport serie:par-annee-de-revenus statut:realisation
+p001-t001	*:3			grandeur:declarations unite:nombre
+p001-t001	*:4			grandeur:montant-declare unite:euro
 p001-t001	0:*			depense-fiscale:120136 exercice:2007 population:declarant-1
 p001-t001	1:*			depense-fiscale:120136 exercice:2008 population:declarant-1
 p001-t001	2:*			depense-fiscale:120136 exercice:2009 population:declarant-1

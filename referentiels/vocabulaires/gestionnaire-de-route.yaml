@@ -1,6 +1,7 @@
 cle: gestionnaire-de-route
 sens: "le gestionnaire de la route sur laquelle porte la valeur"
 absent: "tous les gestionnaires"
+frontieres: "Gestionnaire de la voirie (DIR, SCA, départements, métropoles, communes) ; la catégorie administrative de la route va dans `categorie-de-route`, le milieu dans `reseau-routier`, la géométrie dans `chaussee`."
 valeurs:
   directions-interdepartementales-des-routes:
     nom: "Directions interdépartementales des routes"

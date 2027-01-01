@@ -1,6 +1,6 @@
 lieu	position	valeur	facteur	tags
 *	*			unite:euro
-p045	*			dispositif:quotient-conjugal exercice:2023 grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu methode:microsimulation statut:realisation
+p045	*			dispositif:quotient-conjugal exercice:2023 grandeur:cout impot:impot-sur-le-revenu methode:microsimulation serie:par-annee-de-revenus statut:realisation
 p045	entre [10,6 Md€] et	10600000000	1000000000	scenario:estimation-basse
 p045	et [13,5 Md€]51	13500000000	1000000000	scenario:estimation-haute
 p072	*			dispositif:prime-de-partage-de-la-valeur edition:2024 grandeur:recettes-supplementaires-en-cas-de-suppression publication:rapport statut:prevision

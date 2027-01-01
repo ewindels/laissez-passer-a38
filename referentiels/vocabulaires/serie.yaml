@@ -1,7 +1,7 @@
 cle: serie
-sens: la génération d'une série statistique, quand la source en publie deux pour la même année
-absent: la série en cours
-frontieres: "Version ou génération d'une même série statistique (avant rupture, semi-définitive, CVS) ; la méthode d'estimation va dans `methode` et les hypothèses alternatives dans `scenario`."
+sens: la génération, le rattachement temporel ou la correction statistique d'une série, quand la source en publie une variante
+absent: la série en cours, brute et par année budgétaire/civile
+frontieres: "Version/base d'une série (avant rupture, semi-définitive, bases des comptes nationaux), correction statistique (CVS, variations climatiques) ou rattachement fiscal (`par-annee-de-revenus`) ; la méthode d'estimation (microsimulation, enquête…) va dans `methode` et les hypothèses alternatives dans `scenario`."
 # À une rupture de série, la source donne la même année selon l'ancienne méthode puis selon la nouvelle.
 valeurs:
   avant-rupture:
@@ -12,6 +12,13 @@ valeurs:
     nom: "Corrigée des variations saisonnières"
   corrigee-des-variations-climatiques:
     nom: "Corrigée des variations climatiques (météo)"
+  comptes-nationaux-base-2000:
+    nom: "Comptes nationaux, base 2000"
+  comptes-nationaux-base-2005:
+    nom: "Comptes nationaux, base 2005"
+  par-annee-de-revenus:
+    nom: "Par année de revenus (avis d'imposition)"
+    # `exercice` est l'année des revenus (émis surtout l'année suivante), et non l'année budgétaire d'encaissement
   tables-pour-les-saio:
     nom: "Tables pour les SAIO"
     # les affectés tels que le ministère les transmet aux services académiques, avant le recalcul de la Cour

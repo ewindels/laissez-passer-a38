@@ -1914,8 +1914,8 @@ p058-t748	1:8	3
 p058-t748	1:9	1		
 p058-t748	1:10	126		
 p059-t418	*			calcul:part exercice:2024 grandeur:accidents-corporels statut:realisation territoire:france-metropolitaine
-p059-t418	*:1			categorie-de-route:route-nationale-a-chaussees-separees reseau-routier:hors-agglomeration-hors-autoroute
-p059-t418	*:2			categorie-de-route:route-nationale-a-chaussee-unique reseau-routier:hors-agglomeration-hors-autoroute
+p059-t418	*:1			categorie-de-route:route-nationale chaussee:chaussees-separees reseau-routier:hors-agglomeration-hors-autoroute
+p059-t418	*:2			categorie-de-route:route-nationale chaussee:chaussee-simple reseau-routier:hors-agglomeration-hors-autoroute
 p059-t418	*:3			categorie-de-route:route-nationale reseau-routier:agglomerations-de-5000-habitants-ou-moins
 p059-t418	*:4			categorie-de-route:route-nationale reseau-routier:agglomerations-de-plus-de-5000-habitants
 p059-t418	*:5			reseau-routier:autoroute
@@ -2604,28 +2604,28 @@ p070-t175	*:2			moment:de-nuit
 p070-t175	1:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:guadeloupe
 p070-t175	2:*			reseau-routier:traversees-de-petite-agglomeration territoire:guadeloupe
 p070-t175	3:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:guadeloupe
-p070-t175	4:*			reseau-routier:routes-bidirectionnelles territoire:guadeloupe
+p070-t175	4:*			chaussee:routes-bidirectionnelles territoire:guadeloupe
 p070-t175	6:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:martinique
 p070-t175	7:*			reseau-routier:traversees-de-petite-agglomeration territoire:martinique
 p070-t175	8:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:martinique
-p070-t175	9:*			reseau-routier:routes-bidirectionnelles territoire:martinique
+p070-t175	9:*			chaussee:routes-bidirectionnelles territoire:martinique
 p070-t175	11:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:guyane
 p070-t175	12:*			reseau-routier:traversees-de-petite-agglomeration territoire:guyane
 p070-t175	13:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:guyane
-p070-t175	14:*			reseau-routier:routes-bidirectionnelles territoire:guyane
+p070-t175	14:*			chaussee:routes-bidirectionnelles territoire:guyane
 p070-t175	16:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:la-reunion
 p070-t175	17:*			reseau-routier:traversees-de-petite-agglomeration territoire:la-reunion
 p070-t175	18:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:la-reunion
-p070-t175	19:*			reseau-routier:routes-bidirectionnelles territoire:la-reunion
-p070-t175	20:*			reseau-routier:routes-a-2-x-2-voies territoire:la-reunion
+p070-t175	19:*			chaussee:routes-bidirectionnelles territoire:la-reunion
+p070-t175	20:*			chaussee:routes-a-2-x-2-voies territoire:la-reunion
 p070-t175	22:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:mayotte
 p070-t175	23:*			reseau-routier:traversees-de-petite-agglomeration territoire:mayotte
 p070-t175	24:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:mayotte
-p070-t175	25:*			reseau-routier:routes-bidirectionnelles territoire:mayotte
+p070-t175	25:*			chaussee:routes-bidirectionnelles territoire:mayotte
 p070-t175	27:*			reseau-routier:arteres-en-centre-ville-d-agglomeration territoire:polynesie-francaise
 p070-t175	28:*			reseau-routier:traversees-de-petite-agglomeration territoire:polynesie-francaise
 p070-t175	29:*			reseau-routier:entrees-et-sorties-d-agglomeration territoire:polynesie-francaise
-p070-t175	30:*			reseau-routier:routes-bidirectionnelles territoire:polynesie-francaise
+p070-t175	30:*			chaussee:routes-bidirectionnelles territoire:polynesie-francaise
 p070-t175	1:1	23		
 p070-t175	1:2	28		
 p070-t175	2:1	66		
@@ -4277,7 +4277,7 @@ p125-t096	*:4			grandeur:vitesse-maximale-autorisee mode-de-deplacement:poids-lo
 p125-t096	*:5			grandeur:vitesse mode-de-deplacement:poids-lourd moment:de-jour
 p125-t096	*:6			grandeur:vitesse mode-de-deplacement:poids-lourd moment:de-nuit
 p125-t096	0:*			reseau-routier:autoroutes-de-liaison
-p125-t096	1:*			reseau-routier:routes-a-2-ou-3-voies-hors-agglomeration
+p125-t096	1:*			chaussee:routes-a-2-ou-3-voies reseau-routier:hors-agglomeration-hors-autoroute
 p125-t096	2:*			reseau-routier:arteres-en-centre-ville-d-agglomeration-moyenne
 p125-t096	0:1	130		
 p125-t096	0:2	114		
@@ -4302,7 +4302,7 @@ p125-t292	*:2			age:adultes mode-de-deplacement:vehicule-de-tourisme usager:occu
 p125-t292	*:3			age:enfants mode-de-deplacement:vehicule-de-tourisme usager:occupants-a-l-arriere
 p125-t292	*:4			mode-de-deplacement:vehicule-utilitaire usager:occupants-a-l-avant
 p125-t292	0:*			reseau-routier:autoroutes-de-liaison
-p125-t292	1:*			reseau-routier:routes-a-2-ou-3-voies-hors-agglomeration
+p125-t292	1:*			chaussee:routes-a-2-ou-3-voies reseau-routier:hors-agglomeration-hors-autoroute
 p125-t292	2:*			reseau-routier:grandes-agglomerations
 p125-t292	0:1	98.6		
 p125-t292	0:2	91.6		
@@ -4317,14 +4317,14 @@ p125-t292	2:4	90.3
 p125-t466	*			exercice:2024 grandeur:taux-de-port-du-casque statut:realisation territoire:france-metropolitaine unite:pourcentage
 p125-t466	*:1			mode-de-deplacement:deux-roues-motorise
 p125-t466	1:*			reseau-routier:grandes-agglomerations
-p125-t466	0:1	95.9		reseau-routier:routes-a-2-ou-3-voies-hors-agglomeration
+p125-t466	0:1	95.9		chaussee:routes-a-2-ou-3-voies reseau-routier:hors-agglomeration-hors-autoroute
 p125-t466	1:1	100		
 p125-t466	1:2	46.3		mode-de-deplacement:velo
 p125-t564	*			exercice:2024 grandeur:taux-d-usage-du-telephone-au-volant statut:realisation territoire:france-metropolitaine unite:pourcentage usager:conducteurs
 p125-t564	*:2			mode-de-deplacement:vehicule-de-tourisme
 p125-t564	*:3			mode-de-deplacement:vehicule-utilitaire
 p125-t564	*:4			mode-de-deplacement:poids-lourd
-p125-t564	0:*			reseau-routier:routes-a-2-ou-3-voies-hors-agglomeration
+p125-t564	0:*			chaussee:routes-a-2-ou-3-voies reseau-routier:hors-agglomeration-hors-autoroute
 p125-t564	1:*			reseau-routier:grandes-agglomerations
 p125-t564	0:2	8.3		
 p125-t564	0:3	16.4		

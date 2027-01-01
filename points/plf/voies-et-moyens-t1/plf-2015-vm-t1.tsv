@@ -155,9 +155,9 @@ p021-t198	1:1	72518664000	1000
 p021-t198	1:2	77147000000	1000	
 p021-t198	1:3	75298000000	1000	
 p021-t198	1:8	75808000000	1000	
-p026-t146	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu statut:realisation
-p026-t146	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p026-t146	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p026-t146	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p026-t146	*:2			grandeur:beneficiaires unite:foyer-fiscal
+p026-t146	*:3			grandeur:cout unite:euro
 p026-t146	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
 p026-t146	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
 p026-t146	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
@@ -190,9 +190,9 @@ p026-t146	9:2	777307
 p026-t146	9:3	3421000000	1000000	
 p026-t146	10:2	7773070		
 p026-t146	10:3	12229000000	1000000	
-p026-t364	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu statut:realisation
-p026-t364	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p026-t364	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p026-t364	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p026-t364	*:1			grandeur:beneficiaires unite:foyer-fiscal
+p026-t364	*:2			grandeur:cout unite:euro
 p026-t364	0:*			composition-familiale:un-enfant
 p026-t364	1:*			composition-familiale:deux-enfants
 p026-t364	2:*			composition-familiale:trois-enfants

@@ -1,4 +1,4 @@
 lieu	position	valeur	facteur	tags
-p004-t139	*			exercice:2024 grandeur:impot-emis-par-annee-de-revenus impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation
+p004-t139	*			exercice:2024 grandeur:impot-emis impot:contribution-exceptionnelle-sur-les-hauts-revenus serie:par-annee-de-revenus statut:realisation
 p004-t139	13:6	1980000000	1000000000	unite:euro
-p004-t139	13:8	40.1		calcul:evolution unite:pourcentage
+p004-t139	13:8	40.1		calcul:evolution
