@@ -139,3 +139,10 @@ valeurs:
   non-consommateurs:
     nom: "Non-consommateurs"
     # ne consomment aucun contenu culturel ou sportif dématérialisé
+  hopitaux-publics:
+    nom: "Hôpitaux publics"
+    alias:
+    - Établissements publics de santé
+  cliniques-privees:
+    nom: "Cliniques privées"
+    # établissements de santé privés à but lucratif

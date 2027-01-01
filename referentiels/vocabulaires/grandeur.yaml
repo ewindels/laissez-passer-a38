@@ -810,3 +810,11 @@ valeurs:
     nom: "Dividendes reçus"
     # comptes nationaux (opération D421, avec `methode:comptabilite-nationale`) : y compris les dividendes non soumis à
     # l'impôt (PEA) ; les dividendes déclarés à l'impôt sur le revenu sont dans `montant-declare`, avec leur `dispositif`
+  resultat-net:
+    nom: "Résultat net"
+    # les produits moins les charges d'un compte de résultat ; négatif, c'est un déficit. Pour les hôpitaux publics
+    # (`population:hopitaux-publics`), tous budgets confondus (principal et annexes), pas le seul budget principal
+  resultat-net-rapporte-aux-recettes:
+    nom: "Résultat net rapporté aux recettes"
+    alias:
+    - Rentabilité
