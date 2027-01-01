@@ -1835,7 +1835,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Plan "France Très haut débit" | 74 965 668,00 |  |  |
 | › - Statistiques et études économiques | 466 225 221,79 |  | 8 837 000,76 |
 | › - Stratégies économiques | 686 068 078,43 |  | 3 377 514,57 |
-| › - Financement des opérations patrimoniales envisagées en 2024 sur le |  |  |  |
+| › - Financement des opérations patrimoniales envisagées en 2024 sur le compte d’affectation spéciale «Participations financières de l’État» |  |  |  |
 | Engagements financiers de l'État | 52 112 652 838,16 | 1 130 417,58 | 803 483 174,42 |
 | › - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 49 267 565 888,52 |  | 770 434 111,48 |
 | › - Appels en garantie de l'État (crédits évaluatifs) | 1 921 545 085,85 |  | 21 032 315,15 |

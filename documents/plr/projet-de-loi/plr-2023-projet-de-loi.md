@@ -1422,7 +1422,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Plan "France Très haut débit" | 72 554 176,91 |  | 0,09 |
 | › - Statistiques et études économiques | 456 559 258,41 |  | 5 179 984,53 |
 | › - Stratégies économiques | 709 152 670,41 |  | 7 382 787,09 |
-| › - Financement des opérations patrimoniales envisagées en 2023 sur le |  |  |  |
+| › - Financement des opérations patrimoniales envisagées en 2023 sur le compte d’affectation spéciale «Participations financières de l’État» |  |  |  |
 | Engagements financiers de l'État | 55 611 986 821,39 |  | 1 249 930 685,61 |
 | › - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 53 874 275 880,23 |  | 779 724 119,77 |
 | › - Appels en garantie de l'État (crédits évaluatifs) | 1 664 873 529,50 |  | 426 979 238,50 |

@@ -1949,7 +1949,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2007 sont
 | › 611- Formation aéronautique | 67 869 936,91 |  | 0,00 | 92 611,33 |
 | Publications officielles et information administrative | 217 703 014,82 | 217 703 014,82 | 44 986 140,59 | 24 211 236,77 |
 | › 621- Accès au droit, publications officielles et annonces légales | 180 704 105,82 | 180 704 105,82 | 44 986 140,59 | 13 395 370,77 |
-| › 622- Édition publique et information administrative | 36 998 909,00 |  | 0,00 | 10 815 866,00 |
+| › 622- Édition publique et information administrative | 36 998 909,00 | *36 998 909,00 | 0,00 | 10 815 866,00 |
 | TOTAL | 1 911 473 438,13 | 1 911 473 438,13 | 44 986 140,59 | 53 220 869,74 |
 
 - **Note** : * Y compris un prélèvement sur le fond de roulement de 18 970 942,71 euros.
