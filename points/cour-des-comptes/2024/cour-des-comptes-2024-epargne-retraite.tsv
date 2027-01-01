@@ -38,20 +38,20 @@ p065-t422	3:2	42.3		age:50-59
 p065-t422	4:2	46.4		age:60-69
 p065-t422	5:2	48.2		age:70-et-plus
 p065-t422	6:2	40.5		
-p072	En 2022, [837 815] foyers déduisent	837815		dispositif:plan-d-epargne-retraite exercice:2022 grandeur:beneficiaires-par-annee-de-revenus population:hors-independants unite:foyer-fiscal
-p078-t222	*			exercice:2020 grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p072	En 2022, [837 815] foyers déduisent	837815		categorie-sociale:hors-travailleurs-independants dispositif:plan-d-epargne-retraite exercice:2022 grandeur:beneficiaires serie:par-annee-de-revenus unite:foyer-fiscal
+p078-t222	*			exercice:2020 grandeur:beneficiaires serie:par-annee-de-revenus unite:foyer-fiscal
 p078-t222	0:1	1653457		dispositif:epargne-retraite
-p078-t222	0:2	417603		dispositif:plan-d-epargne-retraite population:hors-independants
-p078-t222	0:3	755353		dispositif:perp-et-assimiles population:hors-independants
-p078-t222	0:4	43595		dispositif:plan-d-epargne-retraite population:independants
+p078-t222	0:2	417603		categorie-sociale:hors-travailleurs-independants dispositif:plan-d-epargne-retraite
+p078-t222	0:3	755353		categorie-sociale:hors-travailleurs-independants dispositif:perp-et-assimiles
+p078-t222	0:4	43595		categorie-sociale:travailleurs-independants dispositif:plan-d-epargne-retraite
 p078-t222	0:5	625609		dispositif:regimes-obligatoires-d-entreprise
-p080	sur [1,5] million foyers fiscaux	1500000	1000000	dispositif:epargne-retraite-individuelle exercice:2021 grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p130-t402	*			exercice:2022 population:hors-independants
+p080	sur [1,5] million foyers fiscaux	1500000	1000000	dispositif:epargne-retraite-individuelle exercice:2021 grandeur:beneficiaires serie:par-annee-de-revenus unite:foyer-fiscal
+p130-t402	*			categorie-sociale:hors-travailleurs-independants exercice:2022 serie:par-annee-de-revenus
 p130-t402	*:1			dispositif:plan-d-epargne-retraite
 p130-t402	*:2			dispositif:perp-et-assimiles
 p130-t402	*:3			dispositif:epargne-retraite-individuelle
-p130-t402	2:*			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p130-t402	4:*			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p130-t402	2:*			grandeur:beneficiaires unite:foyer-fiscal
+p130-t402	4:*			grandeur:montant-declare unite:euro
 p130-t402	2:1	837815		
 p130-t402	2:2	527320		
 p130-t402	2:3	1365135		

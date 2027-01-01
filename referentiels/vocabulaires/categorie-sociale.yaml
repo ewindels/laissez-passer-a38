@@ -73,3 +73,8 @@ valeurs:
     nom: Aides-soignants et assimilés
   policiers-militaires-et-pompiers:
     nom: Policiers, militaires et pompiers
+  travailleurs-independants:
+    nom: Travailleurs indépendants
+    alias: ["Indépendants"]
+  hors-travailleurs-independants:
+    nom: Hors travailleurs indépendants

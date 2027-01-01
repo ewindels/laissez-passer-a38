@@ -34,7 +34,3 @@ valeurs:
     nom: "Voie communale"
   autre-voie:
     nom: "Autre voie"
-  route-nationale-a-chaussees-separees:
-    nom: "Route nationale à chaussées séparées"
-  route-nationale-a-chaussee-unique:
-    nom: "Route nationale à chaussée unique"

@@ -234,7 +234,7 @@ def detecter_quasi_doublons(data):
 
 
 COLLISIONS_LEGITIMES = frozenset({"plf", "plfss"})
-MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-)")
+MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-|-par-annee-de-revenus$)")
 
 
 def detecter_alertes_anti_derive(data):

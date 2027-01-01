@@ -165,9 +165,9 @@ p019-t186	3:1	4214323000	1000
 p019-t186	3:2	4518000000	1000	
 p019-t186	3:3	4502000000	1000	
 p019-t186	3:8	4330000000	1000	
-p023-t268	*			dispositif:quotient-familial exercice:2013 impot:impot-sur-le-revenu statut:realisation
-p023-t268	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p023-t268	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p023-t268	*			dispositif:quotient-familial exercice:2013 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p023-t268	*:2			grandeur:beneficiaires unite:foyer-fiscal
+p023-t268	*:3			grandeur:cout unite:euro
 p023-t268	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
 p023-t268	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
 p023-t268	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
@@ -200,9 +200,9 @@ p023-t268	9:2	705556
 p023-t268	9:3	2379000000	1000000	
 p023-t268	10:2	7055560		
 p023-t268	10:3	11571000000	1000000	
-p023-t536	*			dispositif:quotient-familial exercice:2013 impot:impot-sur-le-revenu statut:realisation
-p023-t536	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p023-t536	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p023-t536	*			dispositif:quotient-familial exercice:2013 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p023-t536	*:1			grandeur:beneficiaires unite:foyer-fiscal
+p023-t536	*:2			grandeur:cout unite:euro
 p023-t536	0:*			composition-familiale:un-enfant
 p023-t536	1:*			composition-familiale:deux-enfants
 p023-t536	2:*			composition-familiale:trois-enfants

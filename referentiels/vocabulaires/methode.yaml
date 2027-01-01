@@ -1,7 +1,7 @@
 cle: methode
 sens: la méthode d'élaboration de la valeur, quand ce n'est pas une observation directe
 absent: observation directe (comptabilité, exécution budgétaire, données déclaratives ou administratives)
-frontieres: "Comment le chiffre est élaboré (microsimulation, enquête, comptabilité nationale, correction climatique) ; les hypothèses/variantes de prévision vont dans `scenario` et les générations de série dans `serie`."
+frontieres: "Comment le chiffre est élaboré (microsimulation, enquête, comptabilité nationale, DPAE/DSN…) ; les bases de séries, corrections CVS/climatiques et séries par année de revenus vont dans `serie`, les hypothèses/variantes dans `scenario`."
 # Clé orthogonale à `statut` (qui reste purement temporel : prevision, realisation, objectif).
 # Permet à un consommateur de savoir sans ouvrir le document qu'un chiffre repose sur un modèle ou un
 # contrefactuel, et que des écarts de périmètre entre sources sont attendus.
@@ -30,18 +30,11 @@ valeurs:
     # valeur de marché ; l'assurance-vie y couvre tous les droits des ménages sur les provisions des assureurs et des fonds
     # de pension, épargne retraite comprise. Sans ce tag, un encours d'assurance-vie est celui que déclarent les assureurs
     # (provisions mathématiques et participation aux bénéfices), plus bas
-  correction-des-variations-climatiques:
-    nom: Correction des variations climatiques
-    # ce qu'auraient été les émissions ou la consommation avec un climat moyen
   declarations-prealables-a-l-embauche:
     nom: "Reprises d'emploi repérées par les déclarations préalables à l'embauche (DPAE)"
     # l'embauche déclarée, même sans suite ; niveaux non comparables à ceux de la DSN
   declarations-sociales-nominatives:
     nom: "Reprises d'emploi repérées par les déclarations sociales nominatives (DSN)"
     # le contrat qui a eu lieu
-  comptes-nationaux-base-2000:
-    nom: "Comptes nationaux, base 2000"
-  comptes-nationaux-base-2005:
-    nom: "Comptes nationaux, base 2005"
   extrapolation-a-partir-du-regime-general:
     nom: "Extrapolation du régime général à tous les régimes"

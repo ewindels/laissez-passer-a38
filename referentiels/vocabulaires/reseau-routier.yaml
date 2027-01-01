@@ -29,14 +29,8 @@ valeurs:
     nom: "Traversées de petite agglomération"
   entrees-et-sorties-d-agglomeration:
     nom: "Entrées et sorties d'agglomération"
-  routes-bidirectionnelles:
-    nom: "Routes bidirectionnelles"
-  routes-a-2-x-2-voies:
-    nom: "Routes à 2 x 2 voies"
   autoroutes-de-liaison:
     nom: "Autoroutes de liaison"
-  routes-a-2-ou-3-voies-hors-agglomeration:
-    nom: "Routes à 2 ou 3 voies hors agglomération"
   agglomerations-de-5000-habitants-ou-moins:
     nom: "Agglomérations de 5000 habitants ou moins"
   agglomerations-de-plus-de-5000-habitants:

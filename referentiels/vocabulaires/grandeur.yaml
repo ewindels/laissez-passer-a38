@@ -34,16 +34,10 @@ valeurs:
   cout:
     nom: Coût
     # le produit auquel on renonce : une exonération de cotisations, une dépense fiscale
-  cout-par-annee-de-revenus:
-    nom: Coût d'une dépense fiscale, par année de revenus
-    # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
-  beneficiaires-par-annee-de-revenus:
-    nom: Bénéficiaires d'un avantage fiscal, par année de revenus
-    # `exercice` est l'année des revenus, comme pour `cout-par-annee-de-revenus` ; l'impôt est émis l'année suivante
-  impot-emis-par-annee-de-revenus:
-    nom: Impôt émis, par année de revenus
-    # ce que disent les avis d'imposition : `exercice` est l'année des revenus. L'impôt est émis surtout l'année
-    # suivante, et n'est pas l'encaissement d'une année budgétaire (grandeur `recette`)
+    # (combiner avec `serie:par-annee-de-revenus` lorsque `exercice` est l'année des revenus)
+  impot-emis:
+    nom: Impôt émis
+    # ce que disent les avis d'imposition (avec `serie:par-annee-de-revenus`), et non l'encaissement budgétaire (`recette`)
   cout-pedagogique:
     nom: Coût pédagogique
     # le prix des formations, quel que soit le payeur
@@ -667,13 +661,13 @@ valeurs:
     nom: "Adhérents"
     # les adhérents d'un contrat au 31 décembre, d'après l'enquête de la Drees auprès des organismes ; ils comptent
     # autant de fois qu'ils ont de contrats
-  declarations-par-annee-de-revenus:
-    nom: "Déclarations où la case est renseignée, par année de revenus"
+  declarations:
+    nom: "Déclarations où la case est renseignée"
     # le nombre de déclarations de revenus (n° 2042) qui remplissent une case, pas un nombre de foyers bénéficiaires :
-    # les cases du déclarant 1 et du déclarant 2 d'un même foyer ne s'additionnent pas. `exercice` est l'année des revenus
-  montant-declare-par-annee-de-revenus:
-    nom: "Montant déclaré, par année de revenus"
-    # la somme des montants écrits dans une case de la déclaration de revenus, avant plafonnement
+    # les cases du déclarant 1 et du déclarant 2 d'un même foyer ne s'additionnent pas (avec `serie:par-annee-de-revenus`)
+  montant-declare:
+    nom: "Montant déclaré"
+    # la somme des montants écrits dans une case de la déclaration de revenus, avant plafonnement (avec `serie:par-annee-de-revenus`)
   indice-des-heures-supplementaires-par-salarie:
     nom: "Indice du nombre moyen d'heures supplémentaires par salarié (base 100 au 1er trimestre 2013)"
     # Dares, données corrigées des variations saisonnières ; tous les salariés à temps complet aux heures, qu'ils en fassent ou non

@@ -1,13 +1,13 @@
 lieu	position	valeur	facteur	tags
 p084-t293	*			calcul:part edition:2012 grandeur:depense publication:plfss repartition:financeur soin:consommation-de-soins-et-de-biens-medicaux statut:realisation
-p084-t293	*:1			exercice:2000 methode:comptes-nationaux-base-2000
-p084-t293	*:2			exercice:2005 methode:comptes-nationaux-base-2000
-p084-t293	*:3			exercice:2005 methode:comptes-nationaux-base-2005
-p084-t293	*:4			exercice:2006 methode:comptes-nationaux-base-2005
-p084-t293	*:5			exercice:2007 methode:comptes-nationaux-base-2005
-p084-t293	*:6			exercice:2008 methode:comptes-nationaux-base-2005
-p084-t293	*:7			exercice:2009 methode:comptes-nationaux-base-2005
-p084-t293	*:8			exercice:2010 methode:comptes-nationaux-base-2005
+p084-t293	*:1			exercice:2000 serie:comptes-nationaux-base-2000
+p084-t293	*:2			exercice:2005 serie:comptes-nationaux-base-2000
+p084-t293	*:3			exercice:2005 serie:comptes-nationaux-base-2005
+p084-t293	*:4			exercice:2006 serie:comptes-nationaux-base-2005
+p084-t293	*:5			exercice:2007 serie:comptes-nationaux-base-2005
+p084-t293	*:6			exercice:2008 serie:comptes-nationaux-base-2005
+p084-t293	*:7			exercice:2009 serie:comptes-nationaux-base-2005
+p084-t293	*:8			exercice:2010 serie:comptes-nationaux-base-2005
 p084-t293	1:*			financeur:regimes-obligatoires-d-assurance-maladie
 p084-t293	2:*			financeur:etat-collectivites-locales-et-cmu-c
 p084-t293	3:*			financeur:ensemble-des-administrations-publiques

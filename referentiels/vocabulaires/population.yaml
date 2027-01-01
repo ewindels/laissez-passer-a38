@@ -73,10 +73,6 @@ valeurs:
     nom: "Déclarant 2 (conjoint)"
   personnes-a-charge:
     nom: "Personnes à charge du foyer fiscal"
-  independants:
-    nom: "Indépendants"
-  hors-independants:
-    nom: "Hors indépendants"
   premiere-personne-a-charge:
     nom: "Première personne à charge du foyer fiscal"
   deuxieme-personne-a-charge:

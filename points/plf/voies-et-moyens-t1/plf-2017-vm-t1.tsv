@@ -165,9 +165,9 @@ p021-t186	3:1	4607973000	1000
 p021-t186	3:2	4330000000	1000	
 p021-t186	3:3	4934000000	1000	
 p021-t186	3:8	4976000000	1000	
-p024-t586	*			dispositif:quotient-familial exercice:2014 impot:impot-sur-le-revenu statut:realisation
-p024-t586	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p024-t586	*:3			grandeur:cout-par-annee-de-revenus unite:euro
+p024-t586	*			dispositif:quotient-familial exercice:2014 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p024-t586	*:2			grandeur:beneficiaires unite:foyer-fiscal
+p024-t586	*:3			grandeur:cout unite:euro
 p024-t586	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
 p024-t586	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
 p024-t586	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
@@ -200,9 +200,9 @@ p024-t586	9:2	702281
 p024-t586	9:3	2426000000	1000000	
 p024-t586	10:2	7022965		
 p024-t586	10:3	12065000000	1000000	
-p025-t151	*			dispositif:quotient-familial exercice:2014 impot:impot-sur-le-revenu statut:realisation
-p025-t151	*:1			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
-p025-t151	*:2			grandeur:cout-par-annee-de-revenus unite:euro
+p025-t151	*			dispositif:quotient-familial exercice:2014 impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation
+p025-t151	*:1			grandeur:beneficiaires unite:foyer-fiscal
+p025-t151	*:2			grandeur:cout unite:euro
 p025-t151	0:*			composition-familiale:un-enfant
 p025-t151	1:*			composition-familiale:deux-enfants
 p025-t151	2:*			composition-familiale:trois-enfants

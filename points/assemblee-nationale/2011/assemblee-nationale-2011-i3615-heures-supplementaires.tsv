@@ -6,7 +6,7 @@ p058-t107	*:2			exercice:2008
 p058-t107	*:3			exercice:2009
 p058-t107	0:*			grandeur:beneficiaires unite:salarie
 p058-t107	2:*			grandeur:assiette-exoneree unite:euro
-p058-t107	3:*			grandeur:cout-par-annee-de-revenus unite:euro
+p058-t107	3:*			grandeur:cout serie:par-annee-de-revenus unite:euro
 p058-t107	0:1	4453000	1000000	
 p058-t107	0:2	9477000	1000000	
 p058-t107	0:3	9258000	1000000	

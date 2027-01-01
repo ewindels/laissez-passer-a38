@@ -25,3 +25,9 @@ valeurs:
     nom: "Voie à affectation variable"
   indeterminee:
     nom: "Indéterminée"
+  routes-bidirectionnelles:
+    nom: "Routes bidirectionnelles"
+  routes-a-2-x-2-voies:
+    nom: "Routes à 2 x 2 voies"
+  routes-a-2-ou-3-voies:
+    nom: "Routes à 2 ou 3 voies"

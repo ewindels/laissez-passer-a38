@@ -208,7 +208,7 @@ p003-t052	35:6	12.4
 p004-t004	*			dispositif:revalorisation-du-smic exercice:2024 mois:novembre
 p004-t004	*:1			grandeur:beneficiaires unite:salarie
 p004-t004	*:2			grandeur:part-de-beneficiaires-parmi-les-salaries unite:pourcentage
-p004-t004	*:3			calcul:part grandeur:beneficiaires sexe:femmes
+p004-t004	*:3			calcul:part grandeur:beneficiaires repartition:sexe sexe:femmes
 p004-t004	*:4			grandeur:part-de-beneficiaires-parmi-les-salaries temps-de-travail:temps-complet unite:pourcentage
 p004-t004	*:5			grandeur:part-de-beneficiaires-parmi-les-salaries temps-de-travail:temps-partiel unite:pourcentage
 p004-t004	0:*			taille-d-entreprise:0-a-9-salaries
@@ -291,12 +291,12 @@ p004-t004	12:5	24.5
 p005-t004	*			dispositif:revalorisation-du-smic exercice:2024
 p005-t004	*:1			grandeur:beneficiaires mois:janvier unite:salarie
 p005-t004	*:2			grandeur:part-de-beneficiaires-parmi-les-salaries mois:janvier unite:pourcentage
-p005-t004	*:3			calcul:part grandeur:beneficiaires mois:janvier sexe:femmes
+p005-t004	*:3			calcul:part grandeur:beneficiaires mois:janvier repartition:sexe sexe:femmes
 p005-t004	*:4			grandeur:part-de-beneficiaires-parmi-les-salaries mois:janvier temps-de-travail:temps-complet unite:pourcentage
 p005-t004	*:5			grandeur:part-de-beneficiaires-parmi-les-salaries mois:janvier temps-de-travail:temps-partiel unite:pourcentage
 p005-t004	*:6			grandeur:beneficiaires mois:novembre unite:salarie
 p005-t004	*:7			grandeur:part-de-beneficiaires-parmi-les-salaries mois:novembre unite:pourcentage
-p005-t004	*:8			calcul:part grandeur:beneficiaires mois:novembre sexe:femmes
+p005-t004	*:8			calcul:part grandeur:beneficiaires mois:novembre repartition:sexe sexe:femmes
 p005-t004	*:9			grandeur:part-de-beneficiaires-parmi-les-salaries mois:novembre temps-de-travail:temps-complet unite:pourcentage
 p005-t004	*:10			grandeur:part-de-beneficiaires-parmi-les-salaries mois:novembre temps-de-travail:temps-partiel unite:pourcentage
 p005-t004	0:*			taille-d-entreprise:0-a-9-salaries

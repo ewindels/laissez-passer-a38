@@ -15,7 +15,7 @@ import yaml
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-)")
+MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-|-par-annee-de-revenus$)")
 CHAMPS_CLE = {
     "cle", "sens", "absent", "frontieres", "valeurs", "ouvert", "forme",
     "regles", "rattachement-avec", "exclusif-avec", "avec",

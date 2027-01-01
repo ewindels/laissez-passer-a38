@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-p050-t135	*			grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu statut:realisation unite:euro
+p050-t135	*			grandeur:cout impot:impot-sur-le-revenu serie:par-annee-de-revenus statut:realisation unite:euro
 p050-t135	*:1			exercice:2008
 p050-t135	*:2			exercice:2009
 p050-t135	0:*			dispositif:quotient-conjugal
