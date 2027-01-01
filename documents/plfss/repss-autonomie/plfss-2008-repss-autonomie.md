@@ -27,7 +27,7 @@ errata: []
 
 <!-- p. 3 -->
 
-### PRÉSENTATION STRATÉGIQUE DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
+## PRÉSENTATION STRATÉGIQUE DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
 
 En 2006, le montant des dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées s'est élevé à 41,1 Md€. Ces dépenses sont financées par des acteurs de nature très diverse : l'État, les organismes publics comme la Sécurité sociale et la Caisse nationale de solidarité pour l’autonomie (CNSA), les départements. Par ailleurs, le monde associatif joue un rôle important dans la gestion de ce secteur.
 
@@ -47,11 +47,11 @@ Les réflexions en cours sur la création d’une cinquième branche illustrent 
 
 <!-- p. 4 -->
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux personnes invalides
+### Objectif n°1 : assurer un niveau de vie adapté aux personnes invalides
 
 Les prestations d’invalidité répondent à l’approche classique de la protection sociale. Il s'agit d’assurer les travailleurs contre le risque de perte ou de diminution des revenus. Un filet de protection est prévu pour les personnes qui voient la réalisation de ce risque survenir alors même que leur période de cotisation et leurs rémunérations perçues sont trop réduites pour ouvrir des droits à une pension suffisante. La Sécurité sociale intervient dans ce cas à travers l'allocation du fonds de solidarité d’invalidité, allocation différentielle proche du minimum vieillesse (indicateur n°1-1).
 
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
+### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
 
 Face au besoin d'autonomie, un des principaux enjeux consiste à permettre aux personnes de demeurer, dans la mesure du possible et de leurs souhaits, à domicile. Si cet objectif ne peut pas être rempli, une prise en charge au sein de structures d'accueil doit être possible. Traditionnellement axées sur cette dernière approche qui permet de répondre aux besoins les plus lourds, les politiques actuelles visent une diversification de l’offre par un accroissement de la part des services dans la prise en charge (indicateur n°2-2).
 
@@ -61,13 +61,13 @@ A travers la nouvelle Prestation de compensation du handicap (PCH), la prise en 
 
 Les enfants handicapés peuvent bénéficier à l'heure actuelle d'un seul volet de la PCH. Ils bénéficient en effet d'une prestation qui leur est spécifiquement dédiée, l'Allocation d'éducation de l'enfant handicapé (indicateur n°2-4). Outre un soutien financier, cette allocation permet aux parents de concilier leur vie professionnelle avec la prise en charge de leur enfant handicapé.
 
-#### Objectif n°3 : répondre au besoin d’autonomie des personnes âgées
+### Objectif n°3 : répondre au besoin d’autonomie des personnes âgées
 
 L’offre en établissements et services médico-sociaux pour personnes âgées apparaît répartie de façon plus homogène sur le territoire qu’en ce qui concerne les personnes handicapées, même si des écarts notables demeurent (indicateur  n°3-1). Une certaine complémentarité peut toutefois exister avec les prestations des infirmières libérales, les taux d’équipement apparaissant les plus faibles là où les densités d’infirmières sont les plus fortes, comme illustré par les cartes présentées.
 
 La préoccupation du maintien à domicile constitue, comme pour les personnes handicapées, un axe important des politiques menées. Cette priorité est suivie à travers la progression de la part des services dans l’offre totale, qui atteint 14 % en 2006 (indicateur     n°3-2).
 
-#### Objectif n°4 : garantir la viabilité financière de la CNSA
+### Objectif n°4 : garantir la viabilité financière de la CNSA
 
 La viabilité financière de la CNSA est assurée par la pluralité de ses sources de financement. La Caisse perçoit en effet une contribution des régimes d’assurance maladie au titre du médico-social (ONDAM), 0,1 point de contribution sociale généralisée (CSG) et l’intégralité de la nouvelle contribution de solidarité autonomie (CSA).
 
@@ -91,100 +91,70 @@ Sécurité sociale (DSS).
 
 <!-- p. 6 -->
 
-### LISTE DES INDICATEURS DE CADRAGE
+## LISTE DES INDICATEURS DE CADRAGE DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
 
-### DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE
-
-### « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
-
-<!-- sommaire -->
-- Producteurs Partie I - Données de cadrage Page techniques 1 - Evaluation de la population concernée par un handicap: * Nombre de personnes handicapées au sens de l'enquête Handicap-Incapacité — p. 10
-- DSS / DREES Dépendance (HID); * Effectifs de bénéficiaires des différents types d'aides. — p. 12
-- 2 - Nombre de personnes percevant une pension d'invalidité et dépenses d'invalidité DSS — p. 14
-- par régime. DSS / DREES / 3 - Evolution du nombre de personnes âgées dépendantes bénéficiaires de l'APA. — p. 20
-- DGAS 4 - Dépenses de protection sociale liées à la compensation de la perte d'autonomie DSS / DREES / — p. 24
-- des personnes âgées et handicapées et répartition par financeur. DGAS 5 - Offre d'équipements et de services en faveur des adultes et enfants handicapés. DREES / CNSA — p. 26
-- 6 - Offre d'équipements et de services en faveur des personnes âgées. DREES / CNSA — p. 28
-<!-- /sommaire -->
+<!-- tableau id=p006-t259 pages=6 -->
+| Partie I - Données de cadrage | Producteurs techniques | Page |
+| --- | --- | --- |
+| 1 - Evaluation de la population concernée par un handicap:<br>* Nombre de personnes handicapées au sens de l'enquête Handicap-Incapacité Dépendance (HID);<br>* Effectifs de bénéficiaires des différents types d'aides. | DSS / DREES | 10<br>12 |
+| 2 - Nombre de personnes percevant une pension d'invalidité et dépenses d'invalidité par régime. | DSS | 14 |
+| 3 - Evolution du nombre de personnes âgées dépendantes bénéficiaires de l'APA. | DSS / DREES / DGAS | 20 |
+| 4 - Dépenses de protection sociale liées à la compensation de la perte d'autonomie des personnes âgées et handicapées et répartition par financeur. | DSS / DREES / DGAS | 24 |
+| 5 - Offre d'équipements et de services en faveur des adultes et enfants handicapés. | DREES / CNSA | 26 |
+| 6 - Offre d'équipements et de services en faveur des personnes âgées. | DREES / CNSA | 28 |
+<!-- /tableau -->
 
 <!-- p. 7 -->
 
-### LISTE DES OBJECTIFS ET INDICATEURS
+## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
 
-### DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE
-
-### « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
-
-<!-- sommaire -->
-- Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectif Indicateurs principal 1 - Assurer un niveau de vie 1-1 - Nombre et proportion de titulaires de pensions adapté aux d'invalidité bénéficiant de l'allocation du Fonds spécial Diminution DSS DSS — p. 32
-- personnes d'invalidité (FSI). invalides 2-1 - Ecarts d'équipement inter-régionaux et inter-Réduction des départementaux en établissements et services médico-CNSA CNSA — p. 34
-- écarts sociaux pour adultes et enfants handicapés. 2-2 - Mode de prise en charge des personnes handicapées : *Augmentation CNSA / 2 - Répondre * Part des services dans les structures médico-sociales de la part des DREES CNSA — p. 36
-- au besoin pour personnes handicapées; services d'autonomie * Indicateur cible à définir. *A définir CNSA — p. 38
-- des personnes handicapées 2-3 - Suivi de la prestation de compensation du handicap (PCH) : *Montée en CNSA — p. 40
-  - CNSA * Nombre de décisions de PCH rendues; charge * Nombre de recours contentieux concernant la PCH. *Limitation DREES — p. 42
-  - 2-4 - Nombre de bénéficiaires de l'allocation Adéquation d'éducation de l'enfant handicapé (AEEH), par DSS CNAF — p. 44
-<!-- /sommaire -->
-
-aux besoins complément.
+<!-- tableau id=p008-t115 pages=7-8 -->
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal | Page |
+| --- | --- | --- | --- | --- | --- |
+| 1 - Assurer un niveau de vie adapté aux personnes invalides | 1-1 - Nombre et proportion de titulaires de pensions d'invalidité bénéficiant de l'allocation du Fonds spécial d'invalidité (FSI). | Diminution | DSS | DSS | 32 |
+| 2 - Répondre au besoin d'autonomie des personnes handicapées | 2-1 - Ecarts d'équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour adultes et enfants handicapés. | Réduction des écarts | CNSA | CNSA | 34 |
+| 2 - Répondre au besoin d'autonomie des personnes handicapées | 2-2 - Mode de prise en charge des personnes handicapées :<br>* Part des services dans les structures médico-sociales pour personnes handicapées;<br>* Indicateur cible à définir. | * Augmentation de la part des services<br>* A définir | CNSA / DREES<br>CNSA | CNSA | 36<br>38 |
+| 2 - Répondre au besoin d'autonomie des personnes handicapées | 2-3 - Suivi de la prestation de compensation du handicap (PCH) :<br>* Nombre de décisions de PCH rendues;<br>* Nombre de recours contentieux concernant la PCH. | * Montée en charge<br>* Limitation | CNSA<br>DREES | CNSA | 40<br>42 |
+| 2 - Répondre au besoin d'autonomie des personnes handicapées | 2-4 - Nombre de bénéficiaires de l'allocation d'éducation de l'enfant handicapé (AEEH), par complément. | Adéquation aux besoins | DSS | CNAF | 44 |
+| 3 - Répondre au besoin d'autonomie des personnes âgées | 3-1 - Ecarts d'équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour personnes âgées. | Réduction des écarts | CNSA | CNSA | 46 |
+| 3 - Répondre au besoin d'autonomie des personnes âgées | 3-2 - Part des services dans les structures médico-sociales pour personnes âgées. | Augmentation de la part des services | CNSA / DREES | CNSA | 47 |
+| 4 - Garantir la viabilité financière de la CNSA | 4-1 - Taux d'adéquation des recettes et des dépenses de la Caisse nationale de solidarité pour l'autonomie (CNSA) relatives au financement des établissements ou services sociaux et médico-sociaux. | Equilibre financier | CNSA | DSS | 48 |
+| 4 - Garantir la viabilité financière de la CNSA | 4-2 - Part des dépenses d'APA et de PCH financées par la CNSA. | Stabilité (pour la PCH, une fois la montée en charge achevée) | CNSA | DGAS | 50 |
+<!-- /tableau -->
 
 <!-- p. 8 -->
 
-<!-- tableau id=p008-t115 pages=8 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal | Page |
-| --- | --- | --- | --- | --- | --- |
-| 3 - Répondre au besoin d'autonomie des personnes âgées | 3-1 - Ecarts d'équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour personnes âgées. | Réduction des écarts | CNSA | CNSA | 46 |
-| › | 3-2 - Part des services dans les structures médico-sociales pour personnes âgées. | Augmentation de la part des services | CNSA / DREES | CNSA | 47 |
-| › 4 - Garantir la viabilité financière de la CNSA | 4-1 - Taux d'adéquation des recettes et des dépenses de la Caisse nationale de solidarité pour l'autonomie (CNSA) relatives au financement des établissements ou services sociaux et médico-sociaux. | Equilibre financier | CNSA | DSS | 48 |
-| › | 4-2 - Part des dépenses d'APA et de PCH financées par la CNSA. | Stabilité (pour la PCH, une fois la montée en charge achevée) | CNSA | DGAS | 50 |
-<!-- /tableau -->
-
 <!-- p. 9 -->
 
-## PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA
+# PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
 
-# CNSA »
-
-## PARTIE I DONNÉES DE CADRAGE
+# PARTIE I DONNÉES DE CADRAGE
 
 <!-- p. 10 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+## Indicateur n°1 : Evaluation de la population concernée par un handicap
 
-Indicateur n°1 : Evaluation de la population concernée par un handicap
+### 1er sous-indicateur : Nombre de personnes handicapées au sens de l’enquête Handicap-Incapacité Dépendance (HID)
 
-1er sous-indicateur : Nombre de personnes handicapées au sens de l’enquête Handicap-Incapacité Dépendance (HID)
+<!-- figure id=p010-f01 pages=10 -->
+- **Titre** : Sept populations handicapées identifiées à partir de l’enquête Handicap-Incapacité-Dépendance
 
-Sept populations handicapées identifiées à partir de l’enquête Handicap-Incapacité-Dépendance
+|  | Effectifs | % |
+| --- | --- | --- |
+| Incapacités | 9 400 000 | 21,2% |
+| Limitations > 6 mois | 4 575 000 | 10,4% |
+| Invalidité reconnue | 3 375 000 | 7,6% |
+| Population des plus de 16 ans (au moins une incapacité, une limitation déclarées ou une invalidité reconnue) | 11 725 000 | 26,40% |
+| 1 |  | 11,9% |
+| 2 |  | 1,8% |
+| 3 |  | 2,7% |
+| 4 |  | 5,1% |
+| 5 |  | 2,7% |
+| 6 |  | 1,5% |
+| 7 |  | 0,7% |
 
-2 1,8%
-
-Limitations > 6 mois
-
-7 0,7%
-
-3 2,7%
-
-4 575 000 10,4%
-
-Invalidité reconnue
-
-4 5,1%
-
-5 2,7%
-
-3 375 000 7,6%
-
-6 1,5%
-
-1 11,9%
-
-<!-- tableau id=p010-t394 pages=10 -->
-- **Titre** : Incapacités 9 400 000 21,2%
-
-|  |
-| --- |
-| Population des plus de 16 ans (au moins une incapacité, une limitation déclarées ou une invalidité reconnue) 11 725 000 26,40% |
-<!-- /tableau -->
+- **Source** : Revue des Affaires Sociales, n°1-2 (2003) – Chiffres arrondis
+<!-- /figure -->
 
 <!-- tableau id=p010-t492 pages=10 -->
 - **Titre** : Source : Revue des Affaires Sociales, n°1-2 (2003) – Chiffres arrondis
@@ -211,7 +181,7 @@ D’après l’enquête HID, on observe que plus d’une personne sur quatre (26
 
 Par ailleurs, environ 2 250 000 personnes âgées dépendantes, déclaraient au moment de l’enquête HID, à la fin des années quatre-vingt-dix, une ou plusieurs incapacité(s) et une restriction de leurs activités, sans toutefois que ces incapacités fassent à l’époque l’objet d’une reconnaissance administrative.  Depuis, la création de l’Allocation Personnalisée d’Autonomie (APA) en 2002 a sans doute amélioré la situation de ces personnes.
 
-##### Précisions méthodologiques sur l’indicateur n°1 - 1er sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°1 - 1er sous-indicateur :
 
 L’enquête Handicap-Incapacité-Dépendance (HID) a été réalisée par l’INSEE en 1998 et 2000 pour la population résidant en institution médico-sociale, et en 1999 et 2001 pour la population résidant à domicile. L’enquête déclarative, réalisée auprès d’un échantillon représentatif de la population française, a permis une meilleure connaissance des caractéristiques de la population de France métropolitaine en termes de déficiences et d’incapacités. Une nouvelle interrogation de la population à domicile est prévue pour le deuxième trimestre 2008.
 
@@ -221,45 +191,15 @@ Pour plus de détails, se reporter à Ville I., Ravaud J.-F. et Letourmy A., « 
 
 <!-- p. 12 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+### 2ème sous-indicateur : Effectifs de bénéficiaires des différents types d’aides
 
-Indicateur n°1 :  Evaluation de la population concernée par un handicap
+<!-- figure id=p012-f01 pages=12 -->
+- **Titre** : Effectifs de bénéficiaires de différents types d’aides en faveur des personnes handicapées, en 2005
+- **Unité** : Effectifs
 
-2ème sous-indicateur : Effectifs de bénéficiaires des différents types d’aides
-
-Effectifs de bénéficiaires de différents types d’aides en faveur des personnes handicapées, en 2005
-
-Effectifs
-
-1 000 000
-
-<!-- tableau id=p012-t220 pages=12 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Allocation pour adultes handicapés (AAH) | Allocation compensatrice pour tierce personne (ACTP)* | Pensionnés d'invalidité | Allocation d'éducation de l'enfant handicapé (AEEH) |
-<!-- /tableau -->
-
-900 000
-
-800 000
-
-700 000
-
-600 000
-
-500 000
-
-400 000
-
-300 000
-
-200 000
-
-100 000
-
--
-
-Source : données DREES – février 2007 * Les dernières données disponibles pour l’ACTP correspondent à l’année 2004.
+- **Note** : * Les dernières données disponibles pour l’ACTP correspondent à l’année 2004.
+- **Source** : données DREES – février 2007
+<!-- /figure -->
 
 Les prestations destinées aux personnes handicapées se distinguent à la fois par l’objectif qu’elles visent à remplir, par la manière dont elles sont servies et par la population qu’elles ciblent. Au sein de la population adulte, les prestations d’invalidité (hors AT/MP dont le champ fait l’objet d’un programme spécifique), ou subsidiaire (Allocation aux Adultes Handicapés - AAH ) sont les plus importantes en termes de bénéficiaires (respectivement 907 500 et 801 000 en 2005). Ces deux catégories de prestations constituent les principales prestations en espèces servies aux adultes. Elles visent à compenser une perte de ressources. Elles sont cumulables dans un nombre peu fréquent de cas (environ 48 000 bénéficiaires d’une pension d’invalidité de faible montant bénéficient également de l’AAH). L’Allocation Compensatrice pour Tierce Personnes (ACTP) ou la majoration pour tierce personne (adossée aux pensions d’invalidité) viennent en complément de ces prestations en cas de besoin de l’aide d’une tierce personne.
 
@@ -269,7 +209,7 @@ La Prestation de Compensation du Handicap (PCH), créée par la loi du 11 févri
 
 <!-- p. 13 -->
 
-##### Précisions méthodologiques sur l’indicateur n°1 - 2ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°1 - 2ème sous-indicateur :
 
 Pour plus de détails sur les données relatives aux bénéficiaires des différents types d’aides destinées aux personnes handicapées se reporter à la publication de la DREES : « Le compte social du handicap de 2000 à 2005 », Etudes et résultats, n°554, février 2007.
 
@@ -277,31 +217,23 @@ Il est à noter que le champ de cet indicateur concerne uniquement les personnes
 
 <!-- p. 14 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+## Indicateur n°2 : Nombre de personnes percevant une pension d’invalidité et dépenses d’invalidité par régime
 
-Indicateur n°2 : Nombre de personnes percevant une pension d’invalidité et dépenses d’invalidité par régime
+### 1er sous-indicateur : Nombre de personnes percevant une pension d’invalidité
 
-1er sous-indicateur : Nombre de personnes percevant une pension d’invalidité
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Nombre de pensionnés d’invalidité en 2005, par régime
 
-Nombre de pensionnés d’invalidité en 2005, par régime
+|  | % |
+| --- | --- |
+| Régime Général | 55% |
+| MSA | 4% |
+| Fonctionnaires Etat | 40% |
+| Autres* | 1% |
 
-Autres*
-
-1%
-
-Fonctionnaires
-
-Etat 40%
-
-Régime Général
-
-55%
-
-MSA
-
-4%
-
-Source : CNAMTS et CCSS septembre 2006 * La liste des régimes pris en compte est détaillée en précisions méthodologiques
+- **Note** : * La liste des régimes pris en compte est détaillée en précisions méthodologiques
+- **Source** : CNAMTS et CCSS septembre 2006
+<!-- /figure -->
 
 En 2005, on dénombre plus d’un million de pensionnés d’invalidité, tous régimes confondus. Le régime général compte à lui seul plus de 550 000 invalides, et représente 55% de l’effectif total. Au sein de ce régime, on distingue trois principales catégories de pensions en fonction du degré d’invalidité de la personne (cf. définition de ces différentes catégories en précisions méthodologiques). La 1ère catégorie, correspondant aux personnes les plus valides, constitue 26% de l’ensemble des invalides en 2005. Les 2ème et 3ème catégories comptent pour respectivement 69% et 3% du total des invalides. Enfin, les autres catégories représentent 2% de l’ensemble des pensions du régime général en 2005.
 
@@ -309,29 +241,11 @@ Parmi les autres régimes, la fonction publique (Etat, FSPOEIE et CNRACL) repré
 
 <!-- p. 15 -->
 
-Evolution des effectifs de bénéficiaires de pensions d’invalidité, sur la période 2000-2005
+<!-- figure id=p015-f01 pages=15 -->
+- **Titre** : Evolution des effectifs de bénéficiaires de pensions d’invalidité, sur la période 2000-2005
 
-1050000
-
-950000
-
-850000
-
-750000
-
-650000
-
-550000
-
-450000
-
-350000
-
-2000 2001 2002 2003 2004 2005
-
-Tous régimes CNAM Fonctionnaires
-
-Source : CNAMTS et CCSS septembre 2006.
+- **Source** : CNAMTS et CCSS septembre 2006.
+<!-- /figure -->
 
 Les effectifs de bénéficiaires de pensions d’invalidité, tous régimes confondus, ont progressé de 2,9% par an, en moyenne, sur la période 2000-2005. Le nombre de pensionnés du régime général a augmenté plus rapidement que celui des autres régimes (+4,1% par an en moyenne pour le champ CNAMTS). A contrario, les effectifs de la fonction publique (Etat, FSPOEIE et CNRACL) ont progressé plus lentement que l’ensemble des régimes (+1,7 % par an en moyenne, sur la période 2000-2005).
 
@@ -339,7 +253,7 @@ La dynamique des effectifs de pensionnés a été étudiée au sein du régime g
 
 <!-- p. 16 -->
 
-##### Précisions méthodologiques sur l’indicateur n°2 - 1er sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°2 - 1er sous-indicateur :
 
 Les effectifs présentés sont identiques à ceux des rapports de la Commission des comptes de la Sécurité sociale (CCSS) pour les régimes spéciaux et la MSA, et issus de la CNAMTS pour le régime général. Ils ont été dénombrés : - en approximation annuelle pour le régime général (estimations réalisées par la DSS, à partir des données annuelles au 31 décembre) ; - au 1er juillet de chaque année pour les autres régimes (données issues des régimes).
 
@@ -351,31 +265,20 @@ Les invalides dépendant du Fonds spécial des pensions des ouvriers des établi
 
 <!-- p. 18 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+### 2ème sous-indicateur : Dépenses d’invalidité par régime
 
-Indicateur n°2 :  Nombre de personnes percevant une pension d’invalidité et dépenses d’invalidité par régime
+<!-- figure id=p018-f01 pages=18 -->
+- **Titre** : Dépenses d’invalidité (M€) en 2005, par régime
 
-2ème  sous-indicateur : Dépenses d’invalidité par régime
+|  | M€ |
+| --- | --- |
+| Régime Général | 4 072 |
+| MSA | 257 |
+| Fonctionnaires Etat | 4 374 |
+| Autres* | 69 |
 
-Dépenses d’invalidité (M€) en 2005, par régime
-
-Autres*
-
-69
-
-Régime Général
-
-Fonctionnaires
-
-4 072
-
-Etat 4 374
-
-MSA
-
-257
-
-Source : CNAMTS et CCSS septembre 2006.
+- **Source** : CNAMTS et CCSS septembre 2006.
+<!-- /figure -->
 
 En 2005, les dépenses totales d’invalidité tous régimes, branches maladie et vieillesse confondues, s’élèvent à 8,8 Md€. Les dépenses du régime général représentent 46,4% du total, contre 49,9% pour les régimes de la fonction publique et 3,7% pour l’ensemble des autres régimes (MSA et autres régimes spéciaux).
 
@@ -383,35 +286,17 @@ En rapportant le montant total des dépenses de chaque régime constaté pour 20
 
 <!-- p. 19 -->
 
-Evolution des dépenses d’invalidité, sur la période 2000-2005, en € courants
+<!-- figure id=p019-f01 pages=19 -->
+- **Titre** : Evolution des dépenses d’invalidité, sur la période 2000-2005, en € courants
 
-9500
-
-8500
-
-7500
-
-6500
-
-5500
-
-4500
-
-3500
-
-2500
-
-2000 2001 2002 2003 2004 2005
-
-Tous régimes CNAM Fonctionnaires
-
-Source : CNAMTS et CCSS septembre 2006.
+- **Source** : CNAMTS et CCSS septembre 2006.
+<!-- /figure -->
 
 Les dépenses d’invalidité, tous régimes confondus, ont progressé de 5,5 % par an, en moyenne, sur la période 2000-2005. Les dépenses du régime général ont augmenté un peu plus rapidement que celles des autres régimes (+6,8 % par an en moyenne pour le champ CNAMTS). A contrario, les dépenses d’invalidité de la fonction publique (Etat, FSPOEIE et CNRACL) ont progressé plus lentement que l’ensemble des régimes (+4,5 % par an en moyenne, sur la période 2000-2005).
 
 Pour le régime général, les principaux facteurs d’évolution des dépenses, hors revalorisation annuelle des pensions, ont été identifiés : pour les 2/3, cette évolution est imputable à la croissance des effectifs, pour 10 % à la progression des salaires et pour environ 2 % à la déformation de la structure des pensions d’invalidité par catégorie.
 
-##### Précisions méthodologiques sur l’indicateur n°2 - 2ème sous-indicateur :
+### Précisions méthodologiques sur l’indicateur n°2 - 2ème sous-indicateur :
 
 Les montants sont identiques à ceux présentés dans les rapports de la Commission des Comptes de la Sécurité Sociale (CCSS). Ils sont exprimés en droits constatés et en millions d’euros courants. Ces montants concernent les dépenses d’invalidité : pensions et allocations supplémentaires (qui fait toutefois l’objet d’un indicateur spécifique, voir infra indicateur II-1) sont ici agrégées.
 
@@ -419,9 +304,7 @@ Sources : rapports de la CCSS, notamment juin 2006 pour l’analyse de la dynami
 
 <!-- p. 20 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
-
-Indicateur n°3 : Evolution du nombre de personnes âgées dépendantes bénéficiaires de l’APA
+## Indicateur n°3 : Evolution du nombre de personnes âgées dépendantes bénéficiaires de l’APA
 
 L’allocation personnalisée d’autonomie (APA), entrée en vigueur le 1er janvier 2002, s’adresse aux personnes âgées de plus de 60 ans dont le niveau de dépendance, évalué à partir de la grille AGGIR en Groupes Iso-Ressources (GIR), se situe entre 1 et 4 sur une échelle allant jusqu’à 6, du plus au moins dépendant (cf. les précisions méthodologiques pour plus de détails).
 
@@ -429,121 +312,47 @@ Au total, 1 008 000 personnes âgées dépendantes ont bénéficié de l’APA e
 
 En effet, la montée en charge de l’APA en établissement a été, au début de la mise en place de la prestation, plus rapide que celle à domicile. Ceci pourrait s’expliquer par une volonté de prendre en charge le plus rapidement, au début de la mise en place de la prestation, les personnes les plus dépendantes qui nécessitent d’être hébergées en institution. Par ailleurs, la montée en charge des soins à domicile a pu être retardée par la nécessité de développer les emplois répondant à ce type de prestation et de mettre en place des formations adaptées aux besoins. Après la période de montée en charge, la croissance du nombre de bénéficiaires de l’APA à domicile est maintenant la plus dynamique.
 
-Evolution du nombre de bénéficiaires de l’APA à domicile entre 2002 et fin 2006, par GIR
+<!-- figure id=p020-f01 pages=20 -->
+- **Titre** : Evolution du nombre de bénéficiaires de l’APA à domicile entre 2002 et fin 2006, par GIR
 
-400 000
-
-350 000
-
-300 000
-
-250 000
-
-200 000
-
-150 000
-
--
-
-janv-02
-
-mai-02
-
-sept-02
-
-janv-03
-
-mai-03
-
-sept-03
-
-janv-04
-
-mai-04
-
-sept-04
-
-janv-05
-
-mai-05
-
-sept-05
-
-janv-06
-
-mai-06
-
-sept-06
-
-GIR 1 GIR 2 GIR 3 GIR 4
-
-Source : données DREES – 2006
+- **Source** : données DREES – 2006
+<!-- /figure -->
 
 On dénombre 602 000 bénéficiaires de l’APA à domicile fin 2006. Ceux-ci sont majoritairement en GIR 4 (56% en 2006) et très peu nombreux en GIR 1 (3%). La prédominance des personnes en GIR 4, c’est-à-dire des personnes « modérément dépendantes », tient au fait que le maintien à domicile semble particulièrement adapté pour cette catégorie de bénéficiaires, qui peuvent le cas échéant bénéficier du soutien d’aidants familiaux.
 
 Au cours de la période qui a suivi la phase initiale de montée en charge de l’APA, c’est-à-dire après 2004, l’évolution moyenne des bénéficiaires en GIR 4 est de 11 % par an, soit presque le double de l’évolution des bénéficiaires des GIR 1 à 3 (6 % par an en moyenne sur la période 2004-2006).
 
-[^100]: 100 000
-
-[^50]: 50 000
-
 <!-- p. 21 -->
 
-Evolution du nombre de bénéficiaires de l’APA en établissement entre 2002 et fin 2006, par GIR
+<!-- figure id=p021-f01 pages=21 -->
+- **Titre** : Evolution du nombre de bénéficiaires de l’APA en établissement entre 2002 et fin 2006, par GIR
 
--20 000 40 000 60 000 80 000 100 000 120 000 140 000 160 000 180 000 200 000
-
-janv-02
-
-mai-02
-
-sept-02
-
-janv-03
-
-mai-03
-
-sept-03
-
-janv-04
-
-mai-04
-
-sept-04
-
-janv-05
-
-mai-05
-
-sept-05
-
-janv-06
-
-mai-06
-
-sept-06
-
-GIR 1 GIR 2 GIR 3 GIR 4
-
-Source : données DREES – 2006
+- **Source** : données DREES – 2006
+<!-- /figure -->
 
 Au 31 décembre 2006, l’APA est versée à 406 000 personnes de 60 ans ou plus résidant en établissement. Les bénéficiaires de l’APA en établissement sont, pour leur part, majoritairement en GIR 2 (40 % en 2002, 43 % en 2006) et peu nombreux en GIR 1 et 3 (16 % en 2006 pour chaque catégorie de GIR). Les personnes en GIR 2 sont, par la gravité de leur état, plus fréquemment hébergées en établissement qu’à domicile. En effet, ces personnes dépendantes, qui peuvent notamment souffrir de la maladie d’Alzheimer, nécessitent le plus souvent une prise en charge continue et une surveillance permanente. Toutefois, certaines personnes vivant en établissement sont moins dépendantes : en effet, 25 % d’entre eux relèvent du GIR 4. S’agissant des GIR 1, leur effectif global – plus faible que pour les autres GIR – explique leur moindre représentation en établissement (comme à domicile).
 
 Le nombre de bénéficiaires en GIR 2 en établissement a augmenté de 8 % par an en moyenne depuis 2004. Les autres catégories de bénéficiaires ont évolué moins rapidement, en moyenne annuelle, de +4 % (GIR 4), +5 % (GIR 3) et +3 % (GIR 1) sur la période 2004-2006.
 
-Nombre de bénéficiaires de l’APA pour 1 000 personnes âgées de 75 ans ou plus, au 31.12.2005
+<!-- figure id=p021-f02 pages=21 -->
+- **Titre** : Nombre de bénéficiaires de l’APA pour 1 000 personnes âgées de 75 ans ou plus, au 31.12.2005
 
-Nombre de bénéficiaires de l'APA pour 1 000 personnes âgées de 75 ans
+| Nombre de bénéficiaires de l'APA pour 1 000 personnes âgées de 75 ans | Nombre de départements |
+| --- | --- |
+| 227 à 372 | (21) |
+| 203 à 227 | (17) |
+| 188 à 203 | (17) |
+| 172 à 188 | (20) |
+| 109 à 172 | (21) |
 
-Note de lecture : les chiffres entre parenthèses correspondent au nombre de départements concernés
-
-[^227]: 227 à 372 (21) 203 à 227 (17) 188 à 203 (17) 172 à 188 (20) 109 à 172 (21)
+- **Lecture** : les chiffres entre parenthèses correspondent au nombre de départements concernés
+<!-- /figure -->
 
 <!-- p. 22 -->
 
 Le nombre total de bénéficiaires de l’APA a été rapporté, pour chaque département, à la population des personnes de 75 ans ou plus. Il en ressort que le taux de bénéficiaires de l’APA est plus élevé dans certains départements (centre de la France, sud-ouest, Corse, Bretagne, Nord, …) que dans d’autres (Ile-de-France …). Cette hétérogénéité dans la répartition des bénéficiaires de l’APA peut s’expliquer par différents facteurs : niveau des ressources individuelles (l’APA n’est pas soumise à condition de ressources, toutefois, une participation financière pouvant aller jusqu’à 90 % du plan d’aide reste à la charge des bénéficiaires lorsque leurs ressources sont supérieures à un plafond), hétérogénéité de l’état de santé, plus ou moins grand isolement.
 
-##### Précisions méthodologiques sur l’indicateur n°3 :
+### Précisions méthodologiques sur l’indicateur n°3 :
 
 La grille AGGIR (Autonomie Gérontologique Groupe Iso-Ressources) évalue la dépendance des personnes âgées en termes de niveau de demande de soins requis (appelé Groupe Iso-Ressource (GIR)). Elle s'appuie sur le constat des activités ou gestes de la vie quotidienne que la personne est en mesure ou non d'effectuer. La grille comporte 10 items ou « variables discriminantes » (la cohérence, l'orientation, la toilette, l'habillage, l'alimentation, l'élimination urinaire et fécale, les transferts, les déplacements à l'intérieur et à l'extérieur du logement et la communication à distance). Un algorithme classe, à partir des combinaisons de réponse, les personnes âgées en six niveaux de perte d'autonomie, des plus aux moins dépendants : - Le GIR 1 comprend les personnes confinées au lit ou au fauteuil ayant perdu leur autonomie mentale, corporelle, locomotrice et sociale, nécessitant une présence continue d'intervenants. - Le GIR 2 est composé de deux sous-groupes : d'une part, les personnes confinées au lit ou au fauteuil dont les fonctions mentales ne sont pas totalement altérées et qui nécessitent une prise en charge pour la plupart des activités de la vie courante ; d'autre part, celles dont les fonctions mentales sont altérées mais qui conservent leurs capacités motrices. - Le GIR 3 regroupe les personnes ayant conservé leur autonomie mentale et, partiellement, leur autonomie locomotrice, mais qui nécessitent plusieurs fois par jour des aides pour leur autonomie corporelle. - Le GIR 4 comprend les personnes qui ne peuvent pas se lever seules mais qui, une fois debout, peuvent se déplacer à l'intérieur du logement. Elles doivent être aidées pour la toilette et l'habillage. - Le GIR 5 est composé des personnes qui sont capables de s'alimenter, s'habiller et se déplacer seules. Elles peuvent nécessiter une aide ponctuelle pour la toilette, la préparation des repas et le ménage. - Le GIR 6 regroupe les personnes qui n'ont pas perdu leur autonomie pour les actes discriminants de la vie quotidienne. Seules les personnes en GIR 1 à 4 sont éligibles à l’APA. Les personnes en GIR 5 et 6 peuvent bénéficier de l’action sociale des caisses d’assurance vieillesse.
 
@@ -555,60 +364,57 @@ Pour la détermination de la carte, le nombre de bénéficiaires de l’APA a é
 
 <!-- p. 24 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+## Indicateur n°4 : Dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées et répartition par financeur
 
 <!-- tableau id=p024-t134 pages=24 -->
-- **Titre** : Indicateur n°4 : Dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées et répartition par financeur
-
 |  | Montants 2006 (millions €) | % |
 | --- | --- | --- |
 | État | 7 918,2 | 19,3 |
 | › Programme Handicap et dépendance | 7 918,2 | 19,3 |
-| › Évaluation et orientation personnalisée des personnes handicapées (dont contribution au fonctionnement des MDPH, etc) | 31,2 |  |
-| › Incitation à l’activité professionnelle (dont GRTH, ESAT , etc) | 2 153,6 |  |
-| › Ressources d’existence (dont AAH, FSI, etc) | 5 529,2 |  |
-| › Compensation des conséquences du handicap |  |  |
-| (dont instituts nationaux, fonds de compensation aux MDPH, FIAH, etc) | 157,4 |  |
-| › Personnes âgées | 40,5 |  |
-| › Pilotage du programme | 6,3 |  |
-| Hors programme Handicap et dépendance |  |  |
-| › Pensions militaires d'invalidité | NC |  |
-| › Prog. Vie de l'élève-action élèves handicapés | NC |  |
-| › GRTH (ateliers protégés) | NC |  |
-| › CNSA | 3 024,2 | 7,3 |
-| ›› Dépenses en faveur des personnes handicapées | 867,4 | 2,1 |
+| ›› Évaluation et orientation personnalisée des personnes handicapées (dont contribution au fonctionnement des MDPH, etc) | 31,2 |  |
+| ›› Incitation à l’activité professionnelle (dont GRTH, ESAT , etc) | 2 153,6 |  |
+| ›› Ressources d’existence (dont AAH, FSI, etc) | 5 529,2 |  |
+| ›› Compensation des conséquences du handicap (dont instituts nationaux, fonds de compensation aux MDPH, FIAH, etc) | 157,4 |  |
+| ›› Personnes âgées | 40,5 |  |
+| ›› Pilotage du programme | 6,3 |  |
+| › Hors programme Handicap et dépendance |  |  |
+| ›› Pensions militaires d'invalidité | NC |  |
+| ›› Prog. Vie de l'élève-action élèves handicapés | NC |  |
+| ›› GRTH (ateliers protégés) | NC |  |
+| CNSA | 3 024,2 | 7,3 |
+| › Dépenses en faveur des personnes handicapées | 867,4 | 2,1 |
 | ›› Etablissements et services | 151,4 |  |
 | ›› PCH + MDPH (transfert aux départements) | 543,3 |  |
 | ›› Majoration AEEH | 16,3 |  |
 | ›› Plan d’aide à la modernisation des établissements | 150,0 |  |
 | ›› Autres actions | 6,4 |  |
-| ›› Dépenses en faveur des personnes âgées | 2 156,8 | 5,2 |
+| › Dépenses en faveur des personnes âgées | 2 156,8 | 5,2 |
 | ›› Etablissements et services | 323,1 |  |
 | ›› APA (transfert aux départements) | 1 436,6 |  |
 | ›› Plan d’aide à la modernisation des établissements | 349,6 |  |
 | ›› Animations, prévention et études | 2,4 |  |
 | ›› Dépenses modernisation, professionnalisation et formation | 45,1 |  |
-| › AGEFIPH | 380,6 | 0,9 |
-| › Sécurité sociale | 21 371,8 | 51,9 |
-| ›› Assurance maladie | 20 225,8 | 49,2 |
+| AGEFIPH | 380,6 | 0,9 |
+| Sécurité sociale | 21 371,8 | 51,9 |
+| › Assurance maladie | 20 225,8 | 49,2 |
 | ›› ONDAM personnes handicapées | 6 607,0 |  |
 | ›› ONDAM personnes âgées | 4 369,0 |  |
 | ›› USLD | 1 342,8 |  |
 | ›› Pensions invalidité | 7 627,0 |  |
 | ›› Action sociale | 280,0 |  |
-| ›› Assurance vieillesse (Action sociale pers. âgées) | 538,0 | 1,3 |
-| ›› CNAF (AEEH et allocation de présence parentale) | 608,0 | 1,5 |
-| › Départements (dépenses nettes des transferts CNSA) | 8 453,0 | 20,5 |
-| ›› Personnes handicapées | 3 542,9 | 8,6 |
+| › Assurance vieillesse (Action sociale pers. âgées) | 538,0 | 1,3 |
+| › CNAF (AEEH et allocation de présence parentale) | 608,0 | 1,5 |
+| Départements (dépenses nettes des transferts CNSA) | 8 453,0 | 20,5 |
+| › Personnes handicapées | 3 542,9 | 8,6 |
 | ›› Frais d’hébergement en établissement | 3 223,5 |  |
 | ›› ACTP + PCH | 862,7 |  |
 | ›› Transfert CNSA | - 543,3 |  |
-| ›› Personnes âgées | 4 910,1 | 11,9 |
+| › Personnes âgées | 4 910,1 | 11,9 |
 | ›› APA (domicile + établissements) | 4 315,3 |  |
 | ›› Aide sociale à l'hébergement | 1 967,9 |  |
 | ›› Aide ménagère | 63,5 |  |
 | ›› Transfert CNSA | -1 436,6 |  |
-| › Dépenses publiques totales | 41 147,8 |  |
+| Dépenses publiques totales | 41 147,8 |  |
 
 - **Source** : DSS, DGAS sur données DREES, DGAS, DGCP et AGEFIPH - chiffres arrondis
 <!-- /tableau -->
@@ -625,7 +431,7 @@ La Caisse nationale de solidarité pour l’autonomie (CNSA), établissement pub
 
 Par ailleurs, l’Association de gestion du Fonds pour l’insertion professionnelle des personnes handicapées (AGEFIPH) intervient pour promouvoir l’insertion professionnelle des personnes handicapées.
 
-##### Précisions méthodologiques sur l’indicateur n°4 :
+### Précisions méthodologiques sur l’indicateur n°4 :
 
 Les sommes allouées à la protection sociale des personnes handicapées et âgées dépendantes qui apparaissent dans le tableau ci-dessus sont extraites des documents comptables des différents organismes concernés.
 
@@ -635,19 +441,13 @@ Les sigles utilisés dans le tableau non explicités aux indicateurs précédent
 
 <!-- p. 26 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+## Indicateur n°5 : Offres d’équipements et de services en faveur des adultes et enfants handicapés
 
-Indicateur n°5 : Offres d’équipements et de services en faveur des adultes et enfants handicapés
+<!-- figure id=p026-f01 pages=26 -->
+- **Titre** : Nombre de lits et places installés
 
-Nombre de lits et places installés
-
-0 20 000 40 000 60 000 80 000 100 000 120 000 140 000 160 000
-
-2004 2005 2006
-
-Enfants handicapés Adultes handicapés
-
-Source : données FINESS
+- **Source** : données FINESS
+<!-- /figure -->
 
 Le nombre de lits et places installés pour les personnes handicapées est d’environ 43 000 pour les adultes en 2006 et 136 800 lits et places pour les enfants. Les taux moyens de progression observés sur la période 2004-2006 sont respectivement de 6,7 % et 1,5 %. En 2006, le nombre de lits et places pour adultes a augmenté de façon très dynamique (plus de 10 %), sous l’impulsion de deux phénomènes :
 
@@ -655,33 +455,40 @@ Le nombre de lits et places installés pour les personnes handicapées est d’e
 
 - des autorisations de places nouvelles, et surtout des installations, qui se font de manière plus rapide que par le passé.
 
-Taux d’équipement en établissements et services médico-sociaux
+<!-- figure id=p026-f02 pages=26 -->
+- **Titre** : Taux d’équipement en établissements et services médico-sociaux pour enfants handicapés en 2006, par département
 
-pour enfants handicapés en 2006, par département
+| Taux d'équipement pour 1000 enfants handicapés en 2006 | Nombre de départements |
+| --- | --- |
+| 10,9 à 22,2 | (23) |
+| 9,5 à 10,9 | (23) |
+| 8 à 9,5 | (25) |
+| 4,8 à 8 | (25) |
 
-Taux d'équipement pour 1000 enfants handicapés en 2006
-
-10,9 à 22,2  (23) 9,5 à 10,9  (23) 8 à 9,5  (25) 4,8 à 8  (25)
-
-Note de lecture : les chiffres entre parenthèses correspondent au nombre de départements concernés
+- **Lecture** : les chiffres entre parenthèses correspondent au nombre de départements concernés
+<!-- /figure -->
 
 <!-- p. 27 -->
 
-Taux d’équipement en établissements et services médico-sociaux
+<!-- figure id=p027-f01 pages=27 -->
+- **Titre** : Taux d’équipement en établissements et services médico-sociaux pour adultes handicapés en 2006, par département
 
-pour adultes handicapés en 2006, par département
+| Taux d'équipement pour 1000 adultes handicapés en 2006 | Nombre de départements |
+| --- | --- |
+| 1,6 à 12,8 | (32) |
+| 1,3 à 1,6 | (13) |
+| 1,1 à 1,3 | (17) |
+| 0,4 à 1,1 | (34) |
 
-Taux d'équipement pour1000 adultes handicapés en 2006
-
-1,6 à 12,8  (32) 1,3 à 1,6  (13) 1,1 à 1,3  (17) 0,4 à 1,1  (34)
-
-Source : données FINESS – données sur l’ensemble de l’année 2006. Note de lecture : les chiffres entre parenthèses correspondent au nombre de départements concernés
+- **Lecture** : les chiffres entre parenthèses correspondent au nombre de départements concernés
+- **Source** : données FINESS – données sur l’ensemble de l’année 2006.
+<!-- /figure -->
 
 Qu’il s’agisse des enfants ou des adultes handicapés, on observe une situation géographique très contrastée avec des taux d’équipement qui varient de façon importante selon les départements. Le taux d’équipement en établissements et services pour enfants handicapés varie de 4,9 pour 1000 à 22,1 pour 1000 selon les départements. Certaines régions (PACA, l’Ile-de-France …) semblent particulièrement peu équipées.
 
 S’agissant des adultes handicapés, le taux d’équipement varie de façon encore plus importante : de 0,4 pour 1000 à 12,8 pour 1000. La région PACA, la Corse, le Poitou-Charentes, l’Ile de France ou encore le Nord sont très peu équipés.
 
-##### Précisions méthodologiques sur l’indicateur n°5 :
+### Précisions méthodologiques sur l’indicateur n°5 :
 
 Les lits ou places pris en compte concernent les structures suivantes : - enfants handicapés : établissements pour déficients mentaux, établissements pour polyhandicapés, établissements pour troubles du comportement, établissements pour handicapés moteurs, établissements pour déficients sensoriels, services d’éducation spéciale et de soins à domicile (SESSAD) ; - adultes handicapés : maisons d’accueil spécialisées (MAS), foyers d’accueil médicalisés (FAM), établissements et services de réinsertion professionnelle, services de soins à domicile (SSIAD) et services d’accompagnement médico-social pour adultes handicapés mentaux (SAMSAH).
 
@@ -689,53 +496,49 @@ Les taux d’équipement départementaux sont calculés en rapportant le nombre 
 
 <!-- p. 28 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Données de cadrage
+## Indicateur n°6 : Offres d’équipements et de services en faveur des personnes âgées
 
-Indicateur n°6 :  Offres d’équipements et de services en faveur des personnes âgées
+<!-- figure id=p028-f01 pages=28 -->
+- **Titre** : Nombre de lits et places installés
 
-Nombre de lits et places installés
-
-800 000
-
-600 000
-
-400 000
-
-200 000
-
-0
-
-2004 2005 2006
-
-Personnes âgées
-
-Source : données FINESS
+- **Source** : données FINESS
+<!-- /figure -->
 
 Le nombre de lits et places pour personnes âgées a augmenté de 40 000 entre 2004 et 2006, soit un taux de progression moyen annuel de 2,9 %, permettant d’atteindre 644 400 lits et places installés fin 2006. Cette évolution n’équivaut toutefois pas à des créations pures ; en effet, il peut dans certains cas s’agir de transformation de lits (de logements-foyers en lits d’établissements d’hébergement pour personnes âgées dépendantes -EHPAD-, par exemple). On note toutefois qu’en 2006, un effort tout particulier a été fait dans le cadre du plan Vieillissement et Solidarité avec la création de 12 500 places nouvelles se décomposant en : 5 000 places en EHPAD, 4 250 places de SSIAD, 2 125 places d’accueil de jour et 1 125 places d’hébergement temporaire.  Le nombre de places effectivement installées au cours de l’année 2006 a été un peu supérieur à 10 000, le solde étant lié à des transformations de lits (ex : des places de logements foyers se médicalisant pour devenir des lits en EHPAD).
 
-Taux d’équipement en établissements et services médico-sociaux pour personnes âgées de 75 ans et plus en 2006, par département
+<!-- figure id=p028-f02 pages=28 -->
+- **Titre** : Taux d’équipement en établissements et services médico-sociaux pour personnes âgées de 75 ans et plus en 2006, par département
 
-Taux d'équipement pour 1000 personnes âgées en 2006
+| Taux d'équipement pour 1000 personnes âgées en 2006 | Nombre de départements |
+| --- | --- |
+| 160 à 236 | (23) |
+| 143 à 160 | (25) |
+| 127 à 143 | (24) |
+| 52 à 127 | (24) |
 
-Source : données FINESS – données sur l’ensemble de l’année 2006 Note de lecture : les chiffres entre parenthèses correspondent aux nombres de départements concernés
-
-[^160]: 160 à 236 (23) 143 à 160 (25) 127 à 143 (24) 52 à 127 (24)
+- **Lecture** : les chiffres entre parenthèses correspondent aux nombres de départements concernés
+- **Source** : données FINESS – données sur l’ensemble de l’année 2006
+<!-- /figure -->
 
 <!-- p. 29 -->
 
-Nombre d’actes infirmiers de soins pour les 75 ans et plus,  par habitant, en 2006, par département
+<!-- figure id=p029-f01 pages=29 -->
+- **Titre** : Nombre d’actes infirmiers de soins pour les 75 ans et plus, par habitant, en 2006, par département
 
-Nombre d’actes AIS pour les 75 ans et +
+| Nombre d’actes AIS pour les 75 ans et + par habitant de 75 ans et + | Nombre de départements |
+| --- | --- |
+| 19,5 à 97,1 | (24) |
+| 10,1 à 19,5 | (24) |
+| 4,9 à 10,1 | (24) |
+| 0,3 à 4,9 | (24) |
 
-par habitant de 75 ans et +
-
-19,5 à 97,1  (24) 10,1 à 19,5  (24) 4,9 à 10,1  (24) 0,3 à 4,9  (24)
-
-Source : données SNIIR-AM – données sur l’ensemble de l’année 2006. Note de lecture : les chiffres entre parenthèses correspondent aux nombres de départements concernés
+- **Lecture** : les chiffres entre parenthèses correspondent aux nombres de départements concernés
+- **Source** : données SNIIR-AM – données sur l’ensemble de l’année 2006.
+<!-- /figure -->
 
 L’activité des infirmiers libéraux intervenant au domicile des personnes âgées dépendantes constitue un élément de l’offre de soins ayant une incidence directe en matière de politique médico-sociale. Le nombre d’actes cotés « AIS » (actes infirmiers de soins) effectués auprès des personnes de 75 ans et plus est un indicateur pris en compte par la CNSA puisqu’il constitue l’une des données utilisées pour répartir les enveloppes de mesures nouvelles dans le secteur des personnes âgées.  La mise en parallèle des deux cartes montre que les forts taux d’équipement observés sur certains départements sont concomitants d’une faible proportion d’AIS par habitant (c’est le cas de beaucoup de départements autour de l’Ile de France). A contrario, il semble que les départements à fort volume d’AIS (PACA, Corse, Gironde) se caractérisent par un taux d’équipement très bas.
 
-##### Précisions méthodologiques sur l’indicateur n°6 :
+### Précisions méthodologiques sur l’indicateur n°6 :
 
 Les lits ou places pris en compte concernent les structures suivantes : maisons de retraite (médicalisées ou non médicalisées), logements-foyers (médicalisés uniquement), unités de soins de longue durée, services de soins à domicile (SSIAD), accueil de jour et hébergement temporaire. Ce nombre de lits inclut ceux en établissements d’hébergement pour personnes âgées dépendantes (EHPAD) et ceux en sections de cure médicale.
 
@@ -745,19 +548,15 @@ La densité des Actes Infirmiers de Soins (AIS) pour l’ensemble de l’année 
 
 <!-- p. 31 -->
 
-## PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA
+# PROGRAMME DE QUALITÉ ET D’EFFICIENCE « INVALIDITÉ ET DISPOSITIFS GÉRÉS PAR LA CNSA »
 
-# CNSA »
-
-## PARTIE II « OBJECTIFS / RÉSULTATS »
+# PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 32 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
+## Objectif n°1 : assurer un niveau de vie adapté aux personnes invalides
 
-#### Objectif n°1 : assurer un niveau de vie adapté aux personnes invalides
-
-Indicateur n°1.1 : Nombre et proportion de titulaires de pensions d’invalidité bénéficiant de l’allocation du Fonds spécial d’invalidité (FSI)
+### Indicateur n°1.1 : Nombre et proportion de titulaires de pensions d’invalidité bénéficiant de l’allocation du Fonds spécial d’invalidité (FSI)
 
 Finalité : l’indicateur a pour objet de mesurer la part relative des bénéficiaires de pensions d’invalidité dont le montant est faible et qui bénéficient, en complément de leur pension, d’une aide financière de l’Etat au titre du filet de sécurité que constitue l’allocation du FSI.
 
@@ -799,11 +598,9 @@ La pension d’invalidité n’est pas un droit définitif, mais peut être réd
 
 <!-- p. 34 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
+## Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
 
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.1 : Ecarts d’équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour enfants et adultes handicapés
+### Indicateur n°2.1 : Ecarts d’équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour enfants et adultes handicapés
 
 Finalité : cet indicateur contribue à mesurer la réduction des disparités d’équipement en matière d’établissements et services accueillant des personnes handicapées.
 
@@ -842,13 +639,9 @@ La source des données utilisées, STATISS, fait référence à un mémento réa
 
 <!-- p. 36 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
+### Indicateur n°2.2 : Mode de prise en charge des personnes handicapées
 
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.2 : Mode de prise en charge des personnes handicapées
-
-1er sous-indicateur : Part des services dans les structures médico-sociales pour personnes handicapées
+#### 1er sous-indicateur : Part des services dans les structures médico-sociales pour personnes handicapées
 
 Finalité : cet indicateur vise à mesurer la diversification des prises en charge, en repérant la part des places dédiées à l’accompagnement des personnes handicapées par des services exerçant au domicile ou, plus largement, en milieu ouvert, y compris en matière d’intégration scolaire ou d’insertion professionnelle.
 
@@ -884,25 +677,15 @@ Précisions méthodologiques : les structures accueillant des enfants et adultes
 
 <!-- p. 38 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
-
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.2 : Mode de prise en charge des personnes handicapées
-
-2ème sous-indicateur : Indicateur cible à définir
+#### 2ème sous-indicateur : Indicateur cible à définir
 
 Cet indicateur pourrait évaluer le pourcentage de personnes sans aucune solution d’orientation suite à leur demande. La faisabilité et la méthodologie de cet indicateur restent à expertiser.
 
 <!-- p. 40 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
+### Indicateur n°2.3 : Suivi de la prestation de compensation du handicap (PCH)
 
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.3 : Suivi de la prestation de compensation du handicap (PCH)
-
-1er sous-indicateur : Nombre de décisions de PCH rendues
+#### 1er sous-indicateur : Nombre de décisions de PCH rendues
 
 Finalité : cet indicateur vise à mesurer l’activité des maisons départementales des personnes handicapées (MDPH) dans le cadre de la montée en charge de la prestation de compensation du handicap (PCH). Partant de l’ensemble des demandes de prestation, sont étudiées successivement le nombre de décisions rendues, la proportion de décisions de refus de PCH et la composition des attributions de la prestation, par volet de la prestation.
 
@@ -911,10 +694,9 @@ Finalité : cet indicateur vise à mesurer l’activité des maisons départemen
 
 |  | 2006 | 1er trim. 2007 | Objectif |
 | --- | --- | --- | --- |
-| Nombre total de demandes de PCH* | 70 800 | 21 100 |  |
-|  |  |  | Montée en |
-| Nombre total de décisions rendues de PCH* | 23 500 | 14 600 | charge |
-| - dont part des décisions consistant en un refus de PCH | - | 31,8 % |  |
+| Nombre total de demandes de PCH* | 70 800 | 21 100 | Montée en charge |
+| Nombre total de décisions rendues de PCH* | 23 500 | 14 600 | Montée en charge |
+| › - dont part des décisions consistant en un refus de PCH | - | 31,8 % | Montée en charge |
 
 - **Source** : CNSA – chiffres arrondis * Valeurs extrapolées à la population française à partir des résultats de l’enquête adressée mensuellement aux MDPH.
 <!-- /tableau -->
@@ -933,10 +715,10 @@ Précisions sur la PCH : la prestation de compensation du handicap possède la p
 |  | Répartition par composantes des PCH attribuées | Répartition des montants allouées par composantes |
 | --- | --- | --- |
 | Aides humaines | 49,2 % | 46,9 % |
-| › Aides techniques | 21,7 % | 14,9 % |
-| › Aménagement du logement et du véhicule* | 15,8 % | 36,3 % |
-| › Charges spécifiques exceptionnelles | 12,8 % | 1,9 % |
-| › Aides animalières* | 0,4 % | 0,0 % |
+| Aides techniques | 21,7 % | 14,9 % |
+| Aménagement du logement et du véhicule* | 15,8 % | 36,3 % |
+| Charges spécifiques exceptionnelles | 12,8 % | 1,9 % |
+| Aides animalières* | 0,4 % | 0,0 % |
 <!-- /tableau -->
 
 Source CNSA – Données du 1er trimestre 2007 *Les aides liées à l’aménagement du logement et du véhicule contiennent également les surcoûts dus aux frais de transport. Les aides animalières concernent principalement les chiens guides d’aveugle.
@@ -951,13 +733,7 @@ Précisions méthodologiques : les résultats d’activité sont déclaratifs et
 
 <!-- p. 42 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
-
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.3 : Suivi de la prestation de compensation du handicap (PCH)
-
-2ème sous-indicateur : Nombre de recours contentieux concernant la PCH
+#### 2ème sous-indicateur : Nombre de recours contentieux concernant la PCH
 
 Finalité : en repérant le nombre de recours contentieux formés à l’encontre des décisions des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) concernant la prestation de compensation, l’enjeu est ici de mesurer globalement les écarts entre les décisions prises et les demandes des intéressés pour cette nouvelle prestation, qui peuvent conduire à des contestations importantes pour lesquelles  le traitement amiable des litiges ou le recours gracieux ne sont  pas suffisants.
 
@@ -975,11 +751,7 @@ Précisions méthodologiques : l’indicateur est obtenu par enquête. Il sera r
 
 <!-- p. 44 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs / résultats »
-
-#### Objectif n°2 : répondre au besoin d’autonomie des personnes handicapées
-
-Indicateur n°2.4 : Nombre de bénéficiaires de l’allocation d’éducation de l’enfant handicapé (AEEH), par complément
+### Indicateur n°2.4 : Nombre de bénéficiaires de l’allocation d’éducation de l’enfant handicapé (AEEH), par complément
 
 Finalité : le suivi du nombre de bénéficiaires de l’allocation d’éducation de l’enfant handicapé (AEEH) a vocation à renseigner à la fois sur l’évolution de la prévalence du handicap chez l’enfant et sur le niveau de la réponse apportée par la collectivité aux familles qui ont un enfant handicapé.
 
@@ -989,12 +761,12 @@ Précisions sur l’AEEH : l’allocation d’éducation de l’enfant handicap�
 |  | Réforme de 2002 › Allocation d'éducation* | Réforme de 2005 › Ajout d'une majoration personne isolée | Montant mensuel au 01/01/2007 › AEEH | Montant mensuel au 01/01/2007 › Majoration personne isolée |
 | --- | --- | --- | --- | --- |
 | Allocation de base | 32% BMAF | - | 119,72 € | - |
-| › Complément 1 | 24% BMAF | - | 89,79 € | - |
-| ›› Complément 2 | 65% BMAF | 13% BMAF | 243,18 € | 48,64 € |
-| ››› Complément 3 | 92% BMAF | 18% BMAF | 344,19 € | 67,34 € |
-| ››› Complément 4 | 143% BMAF | 57% BMAF | 533,38 € | 213,25 € |
-| ››› Complément 5 | 182% BMAF | 73% BMAF | 681,68 € | 273,11 € |
-| ››› Complément 6 | MTP1 | 107% BMAF | 999,83 € | 400,31 € |
+| Complément 1 | 24% BMAF | - | 89,79 € | - |
+| Complément 2 | 65% BMAF | 13% BMAF | 243,18 € | 48,64 € |
+| Complément 3 | 92% BMAF | 18% BMAF | 344,19 € | 67,34 € |
+| Complément 4 | 143% BMAF | 57% BMAF | 533,38 € | 213,25 € |
+| Complément 5 | 182% BMAF | 73% BMAF | 681,68 € | 273,11 € |
+| Complément 6 | MTP1 | 107% BMAF | 999,83 € | 400,31 € |
 
 - **Lecture** : Un parent élevant seul son enfant handicapé qui bénéficie d’un complément de type 4 percevra 119,72+533,38+213,25=866,35€ mensuels.
 - **Source** : Données CNAF (barème au 01.01.2007) 1 Majoration pour tierce personne. * AES jusqu’en 2005, AEEH depuis cette date ; la BMAF est la base mensuelle de calcul des allocations familiales qui sert à fixer le montant des prestations familiales.
@@ -1005,23 +777,21 @@ Résultats : le nombre total d’enfants bénéficiaires de l’AEEH est présen
 <!-- tableau id=p044-t550 pages=44 -->
 |  | 2002 | 2003 | 2004 | 2005 | 2006 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Allocation de base | 60 250 | 65 650 | 70 050 | 75 270 | 84 900 |  |
-| Allocation avec complément, législation 2002 |  |  |  |  |  |  |
-| Complément 1 | 2 700 | 5 700 | 6 500 | 6 900 | 7 025 |  |
-| Complément 2 | 5 950 | 15 400 | 19 950 | 23 200 | 26 810 |  |
-| Complément 3 | 4 700 | 10 300 | 12 100 | 13 540 | 15 150 |  |
-| Complément 4 | 4 450 | 9 150 | 10 500 | 12 170 | 14 000 |  |
-| Complément 5 | 600 | 1 200 | 1 450 | 1 700 | 1 950 |  |
-|  |  |  |  |  |  | Adéquation |
-| Complément 6 | 2 400 | 4 000 | 4 200 | 4 510 | 4 900 |  |
-|  |  |  |  |  |  | aux besoins |
-| Allocation avec complément, ancienne législation |  |  |  |  |  |  |
-| Complément 1 | 15 100 | 4 100 | 600 | 80 | 25 |  |
-| Complément 2 | 14 500 | 3 500 | 600 |  |  |  |
-| Complément 3 | 2 150 | 350 | 50 |  |  |  |
-| Total enfants | 112 900 | 119 400 | 126 000 | 137 400 | 154 750 |  |
-| % évolution annuelle | -3% | 6% | 6% | 9% | 13% |  |
-| Total familles | 109 000 | 114 400 | 120 800 | 131 550 | 147 350 |  |
+| Allocation de base | 60 250 | 65 650 | 70 050 | 75 270 | 84 900 | Adéquation aux besoins |
+| Allocation avec complément, législation 2002 |  |  |  |  |  | Adéquation aux besoins |
+| › Complément 1 | 2 700 | 5 700 | 6 500 | 6 900 | 7 025 | Adéquation aux besoins |
+| › Complément 2 | 5 950 | 15 400 | 19 950 | 23 200 | 26 810 | Adéquation aux besoins |
+| › Complément 3 | 4 700 | 10 300 | 12 100 | 13 540 | 15 150 | Adéquation aux besoins |
+| › Complément 4 | 4 450 | 9 150 | 10 500 | 12 170 | 14 000 | Adéquation aux besoins |
+| › Complément 5 | 600 | 1 200 | 1 450 | 1 700 | 1 950 | Adéquation aux besoins |
+| › Complément 6 | 2 400 | 4 000 | 4 200 | 4 510 | 4 900 | Adéquation aux besoins |
+| Allocation avec complément, ancienne législation |  |  |  |  |  | Adéquation aux besoins |
+| › Complément 1 | 15 100 | 4 100 | 600 | 80 | 25 | Adéquation aux besoins |
+| › Complément 2 | 14 500 | 3 500 | 600 | 80 | 25 | Adéquation aux besoins |
+| › Complément 3 | 2 150 | 350 | 50 | 80 | 25 | Adéquation aux besoins |
+| Total enfants | 112 900 | 119 400 | 126 000 | 137 400 | 154 750 | Adéquation aux besoins |
+| % évolution annuelle | -3% | 6% | 6% | 9% | 13% | Adéquation aux besoins |
+| Total familles | 109 000 | 114 400 | 120 800 | 131 550 | 147 350 | Adéquation aux besoins |
 
 - **Source** : Données CNAF (données au 31 décembre, chiffres arrondis), 2007.
 <!-- /tableau -->
@@ -1046,11 +816,9 @@ Pour plus de détails, notamment sur les conditions d’attribution des complém
 
 <!-- p. 46 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs/Résultats »
+## Objectif n°3 : répondre au besoin d’autonomie des personnes âgées
 
-#### Objectif n°3 : répondre au besoin d’autonomie des personnes âgées
-
-Indicateur n°3.1 : Ecarts d’équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour personnes âgées
+### Indicateur n°3.1 : Ecarts d’équipement inter-régionaux et inter-départementaux en établissements et services médico-sociaux pour personnes âgées
 
 Finalité : cet indicateur contribue à mesurer la réduction des disparités d’équipement en matière d’établissements et services accueillant des personnes âgées.
 
@@ -1081,11 +849,7 @@ Précisions méthodologiques : les taux d’équipements pour personnes âgées 
 
 <!-- p. 47 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs/Résultats »
-
-#### Objectif n°3 : répondre au besoin d’autonomie des personnes âgées
-
-Indicateur 3.2 : Part des services dans les structures médico-sociales pour personnes âgées
+### Indicateur 3.2 : Part des services dans les structures médico-sociales pour personnes âgées
 
 Finalité : cet indicateur vise à mesurer la diversification des prises en charge, en repérant la part des places dédiées à l’accompagnement des personnes âgées par des services exerçant au domicile ou à des formules intermédiaires (accueil de jour ou hébergement temporaire).
 
@@ -1096,12 +860,11 @@ Résultats : la part des services (services de soins à domicile - SSIAD - et en
 <!-- tableau id=p047-t312 pages=47 -->
 |  | 2006 | Objectif |
 | --- | --- | --- |
-| Médiane des départements | 14,3 | Augmentation |
-| Médiane des régions | 14,2 |  |
-|  |  | de la part des |
-| Moyenne France entière | 14,6 | services |
-| Ecart inter-départemental | 34,9% |  |
-| Ecart inter-régional | 38,4% |  |
+| Médiane des départements | 14,3 | Augmentation de la part des services |
+| Médiane des régions | 14,2 | Augmentation de la part des services |
+| Moyenne France entière | 14,6 | Augmentation de la part des services |
+| Ecart inter-départemental | 34,9% | Augmentation de la part des services |
+| Ecart inter-régional | 38,4% | Augmentation de la part des services |
 
 - **Lecture** : Pour les personnes âgées, on compte en moyenne, sur la France entière, 14,6 % de places en services dans l’ensemble des places en établissements et services en 2006. La moitié des régions dispose d’au moins 14,2 % de places en services par rapport au total des places en établissements et services. Et rapporté à la moyenne, l’écart de la part des places en services entre les 25 % des régions les mieux dotées et les 25 % les moins bien dotées atteint 38,4 %.
 - **Source** : DREES pour données 2006
@@ -1119,11 +882,9 @@ Précisions méthodologiques : les structures accueillant des personnes âgées 
 
 <!-- p. 48 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs/Résultats »
+## Objectif n°4 : Garantir la viabilité financière de la CNSA
 
-#### Objectif n°4 : Garantir la viabilité financière de la CNSA
-
-Indicateur n°4.1 : Taux d’adéquation des recettes et des dépenses de la Caisse nationale de solidarité pour l’autonomie (CNSA) relatives au financement des établissements ou services sociaux et médico-sociaux.
+### Indicateur n°4.1 : Taux d’adéquation des recettes et des dépenses de la Caisse nationale de solidarité pour l’autonomie (CNSA) relatives au financement des établissements ou services sociaux et médico-sociaux.
 
 Finalité : cet indicateur vise à mesurer le taux d’adéquation des fonds alloués à la CNSA pour répondre au financement des établissements ou services sociaux et médico-sociaux. Il compare les recettes comptables de la CNSA obtenues à ce titre aux dépenses réalisées. En pratique, l’année 2006, s’inscrivant dans la période de montée en charge de ces dépenses, s’interprète comme un taux d’utilisation des fonds.
 
@@ -1169,11 +930,7 @@ L’année 2005 n’est pas présentée car il s’agit d’une année de transi
 
 <!-- p. 50 -->
 
-#### Programme « Invalidité et dispositifs gérés par la CNSA » - Partie II « Objectifs/Résultats »
-
-#### Objectif n°4 : Garantir la viabilité financière de la CNSA
-
-Indicateur n°4.2 :  Part des dépenses d’APA et de PCH financées par la CNSA
+### Indicateur n°4.2 : Part des dépenses d’APA et de PCH financées par la CNSA
 
 Finalité : cet indicateur vise à évaluer la part des dépenses relatives à l’allocation personnalisée d’autonomie (APA) et à la Prestation de Compensation du Handicap - PCH  financées par la Caisse Nationale de Solidarité pour l’Autonomie (CNSA), le restant étant à la charge des départements.
 

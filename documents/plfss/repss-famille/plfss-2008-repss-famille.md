@@ -23,11 +23,7 @@ errata: []
 
 <!-- p. 1 -->
 
-# PROGRAMME DE QUALITÉ
-
-# ET D’EFFICIENCE
-
-# « FAMILLE »
+# PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
 <!-- p. 3 -->
 
@@ -39,17 +35,17 @@ La politique familiale a considérablement évolué depuis 1945. L’objectif tr
 
 Les caisses d’allocation familiales interviennent, d’une part, directement auprès des familles en versant différentes prestations légales et, d’autre part, indirectement, en finançant des dispositifs d’action sociale, notamment en direction des gestionnaires de structures d’accueil des enfants.
 
-#### Objectif n°1 : contribuer à la compensation financière des charges de famille
+### Objectif n°1 : contribuer à la compensation financière des charges de famille
 
 La politique familiale a pour origine, et pour objectif « historique », de compenser une partie des charges financières induites par la présence d’enfant(s) au sein d’un ménage. Cette redistribution horizontale (entre les familles avec enfants et les familles sans enfant) est appréciée en comparant l’impact des prestations familiales sur le niveau de vie des ménages en fonction de leur configuration familiale (indicateur n°1-1). Après prestations, les situations financières des familles nombreuses et des familles monoparentales sont celles qui s’améliorent le plus. En raison de l’importance des prestations spécifiques liées aux jeunes enfants, cette amélioration s’avère d’autant plus marquée que l’un des enfants du foyer a moins de 6 ans.
 
-#### Objectif n°2 : aider les familles vulnérables
+### Objectif n°2 : aider les familles vulnérables
 
 En France, une part encore importante de la population vit en dessous du seuil de pauvreté : la pauvreté touche au total près de 7 millions de personnes dont 2 millions d’enfants (indicateur n°2-2). Face à cette situation, le Gouvernement a pris l’engagement de réduire d’au moins un tiers en cinq ans la pauvreté dans notre pays.
 
 La politique familiale est d’ores et déjà un vecteur important de réduction de la pauvreté et, plus généralement, des inégalités (indicateur n°2-1). Le versement de Certaines prestations sous conditions de ressources permet en effet de concentrer l’effort sur les populations qui en ont le plus besoin. Ainsi, les prestations familiales permettent de réduire fortement le taux de pauvreté des familles vulnérables et, en particulier, celui des familles monoparentales et celles de 3 enfants et plus (indicateur n°2-3). Parmi les prestations servies par la branche famille, les allocations logement (indicateur n°2-4) sont celles qui présentent le caractère de redistribution le plus marqué.
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle
+### Objectif n°3 : concilier vie familiale et vie professionnelle
 
 Favoriser la conciliation entre les vies professionnelle et familiale tout en assurant l’égalité entre hommes et femmes est la priorité actuelle du gouvernement. Cette politique vise à augmenter les taux d’activité féminins, conformément à la stratégie européenne de Lisbonne qui a pour objectif de faire de l’Union européenne la zone la plus compétitive à l’horizon 2010. Elle permet aux parents de se retirer temporairement de l’activité pour s’occuper de leurs jeunes enfants ou de rester en emploi grâce à des solutions de garde diversifiées et accessibles financièrement.
 
@@ -71,7 +67,7 @@ Cette politique a porté ses fruits, à plusieurs égards :
 
 -Enfin, le congé paternité connaît un succès certain : pour les trois principaux régimes, près de 364 000 pères y ont recouru en 2005 (indicateur n°3-7).
 
-#### Objectif n°4 : garantir la viabilité financière de la branche famille
+### Objectif n°4 : garantir la viabilité financière de la branche famille
 
 L’action de la branche famille s’inscrit dans un cadre budgétaire contraignant. Alors que la CNAF connaissait jusqu’en 2003 des excédents de recettes, ses déficits se sont creusés jusqu’en 2005 du fait de la montée en charge de la PAJE. Le déficit se réduit à environ 0,9 Md€ en 2006 puis à 0,5 Md€ en 2007 (indicateur n°4-1).
 
@@ -105,91 +101,53 @@ Sécurité sociale (DSS).
 
 <!-- p. 6 -->
 
-## LISTE DES INDICATEURS DE CADRAGE
+## LISTE DES INDICATEURS DE CADRAGE DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
-## DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
-
-<!-- sommaire -->
-- Producteurs Partie I - Données de cadrage Page techniques 1 - Nombre de naissances et indice conjoncturel de fécondité DSS — p. 12
-- 2 - Age moyen à la maternité et descendance finale DSS — p. 14
-- 3 - Nombre de familles en fonction de leur taille et nombre de familles monoparentales DSS / CNAF — p. 16
-- 4 - Evolution de la masse des prestations familiales et des prestations logement financées par la CNAF, en distinguant les prestations sous condition de ressources des prestations DSS / CNAF — p. 18
-- universelles 5 - Concentration des prestations familiales et des allocations logement en fonction du revenu DREES — p. 20
-- 6 - Evolution du nombre de places agréées auprès des assistants maternels pour 100 enfants DREES / CNAF — p. 22
-- de moins de trois ans, et taux d'exercice des assistants maternels. 7 - Evolutions du nombre de places agréées en établissements d’accueil de jeunes enfants (EAJE) pour 100 enfants de moins de trois ans et du nombre de places actives en équivalent DREES — p. 24
-- temps plein en EAJE pour 100 enfants de moins de trois ans 8 - Carte de France de la capacité théorique d'accueil par modes de garde payants hors du domicile (accueil collectif hors jardins d’enfants, crèches familiales, assistants maternels) – DREES — p. 28
-- places pour 100 enfants de moins de 3 ans. 9 - Coût des différents modes de garde pour les finances publiques... : * …au niveau microéconomique (sur cas-types) ; DSS/ CNAF — p. 30
-- * …au niveau macroéconomique CNAF — p. 34
-- 10 - Evolution du nombre de bénéficiaires et des montants versés au titre des trois principales allocations logement (allocation de logement social, allocation logement familial et aide DSS / CNAF — p. 36
-<!-- /sommaire -->
-
-personnalisée au logement)
+<!-- tableau id=p006-t209 pages=6 -->
+| Partie I - Données de cadrage | Producteurs techniques | Page |
+| --- | --- | --- |
+| 1 - Nombre de naissances et indice conjoncturel de fécondité | DSS | 12 |
+| 2 - Age moyen à la maternité et descendance finale | DSS | 14 |
+| 3 - Nombre de familles en fonction de leur taille et nombre de familles monoparentales | DSS / CNAF | 16 |
+| 4 - Evolution de la masse des prestations familiales et des prestations logement financées par la CNAF, en distinguant les prestations sous condition de ressources des prestations universelles | DSS / CNAF | 18 |
+| 5 - Concentration des prestations familiales et des allocations logement en fonction du revenu | DREES | 20 |
+| 6 - Evolution du nombre de places agréées auprès des assistants maternels pour 100 enfants de moins de trois ans, et taux d'exercice des assistants maternels. | DREES / CNAF | 22 |
+| 7 - Evolutions du nombre de places agréées en établissements d’accueil de jeunes enfants (EAJE) pour 100 enfants de moins de trois ans et du nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans | DREES | 24 |
+| 8 - Carte de France de la capacité théorique d'accueil par modes de garde payants hors du domicile (accueil collectif hors jardins d’enfants, crèches familiales, assistants maternels) – places pour 100 enfants de moins de 3 ans. | DREES | 28 |
+| 9 - Coût des différents modes de garde pour les finances publiques... :<br>* …au niveau microéconomique (sur cas-types) ;<br>* …au niveau macroéconomique | DSS/ CNAF<br>CNAF | 30<br>34 |
+| 10 - Evolution du nombre de bénéficiaires et des montants versés au titre des trois principales allocations logement (allocation de logement social, allocation logement familial et aide personnalisée au logement) | DSS / CNAF | 36 |
+<!-- /tableau -->
 
 <!-- p. 7 -->
 
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
-<!-- tableau id=p007-t194 pages=7 -->
-|  |
-| --- |
-| Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectif Indicateur principal |
-| Redistribution horizontale 1 - Contribuer à la compensation 1-1 - Niveau de vie des ménages avant et après financière des réduction des prestations familiales, aides au logement et charges de écarts de DREES DSS 40 minima sociaux, en fonction de la configuration famille niveau de vie familiale. |
+<!-- tableau id=p009-t137 pages=7-9 -->
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal | Page |
+| --- | --- | --- | --- | --- | --- |
+| 1 - Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |  |
+| 1 - Contribuer à la compensation financière des charges de famille | 1-1 - Niveau de vie des ménages avant et après prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale. | réduction des écarts de niveau de vie | DREES | DSS | 40 |
+| 2 - Aider les familles vulnérables | Redistribution verticale |  |  |  |  |
+| 2 - Aider les familles vulnérables | 2-1 - Impact redistributif des prestations familiales, des minima sociaux et des allocations logement pour des ménages de même composition familiale. | réduction des écarts de niveau de vie | DREES | DSS | 42 |
+| 2 - Aider les familles vulnérables | Action sur la pauvreté |  |  |  |  |
+| 2 - Aider les familles vulnérables | 2-2 - Nombre d'enfants de moins de 18 ans vivant dans des familles dont les ressources sont inférieures au seuil de pauvreté :<br>* ensemble des familles ;<br>* familles monoparentales. | réduction | DREES | DGAS | 44 |
+| 2 - Aider les familles vulnérables | 2-3 - Impact des prestations familiales sur le taux de pauvreté monétaire en fonction de la configuration familiale. | réduction | DREES | DGAS | 46 |
+| 2 - Aider les familles vulnérables | 2-4 - Taux d'effort médian des ménages titulaires d'une allocation logement, en fonction de la configuration familiale. | réduction significative du taux d'effort | CNAF | DSS | 48 |
+| 3 - Concilier vie familiale et vie professionnelle | Accès à l'offre de garde |  |  |  |  |
+| 3 - Concilier vie familiale et vie professionnelle | 3-1 - Indicateur sur l'offre en modes de garde, sous-indicateurs :<br>* Proportion d'enfants de moins de 3 ans et de 3 à 6 ans gardés "de manière formelle" ;<br>* Taux d'occupation des établissements d'accueil pour jeunes enfants. | 33% en 2010 (-3 ans)<br>90% en 2010 (3 à 6 ans)<br>-- | DSS / DREES / CNAF<br>CNAF | CNAF / DGAS | 50<br>52 |
+| 3 - Concilier vie familiale et vie professionnelle | 3-2 - Indicateur sur l'évolution de la dispersion territoriale des modes de garde :<br>* Densité moyenne de places agréées pour 100 enfants de moins de 3 ans dans les départements les mieux et les moins bien dotés;<br>* Indicateur à préciser sur la contribution de l'action sociale de la CNAF à la réduction des écarts locaux en nombres de places. | réduction de la dispersion<br>efficience du ciblage | DREES<br>CNAF | CNAF/ DGAS | 54<br>56 |
+| 3 - Concilier vie familiale et vie professionnelle | 3-3 - Taux d'effort et reste à charge des familles selon le mode de garde, le revenu et la configuration familiale (cas types). | renforcement de la liberté de choix | DSS / CNAF | CNAF | 58 |
+| 3 - Concilier vie familiale et vie professionnelle | Equilibre vie familiale-vie professionnelle, selon le genre |  |  |  |  |
+| 3 - Concilier vie familiale et vie professionnelle | 3-4 - Indicateur sur l'emploi des femmes ; sous-indicateurs :<br>* Taux d'emploi des femmes et des hommes âgés de 15 à 64 ans ;<br>* Taux d'emploi des femmes selon le nombre d'enfants à charge (0, 1, 2 , 3 et plus) et/ou lorsque le dernier enfant est âgé de moins de 3 ans ;<br>* Taux d'activité des femmes selon le nombre d'enfants à charge (0, 1, 2 , 3 et plus) et/ou lorsque le dernier enfant est âgé de moins de 3 ans. | augmentation (60% pour les femmes en 2010)<br>augmentation<br>augmentation | DSS | DGEFP | 60<br>62<br>64 |
+| 3 - Concilier vie familiale et vie professionnelle | 3-5 - Nombre de bénéficiaires d'aides à la conciliation de la vie familiale et de la vie professionnelle (CLCA et COLCA) et proportion de femmes parmi ces bénéficiaires. | libre choix | CNAF | CNAF | 66 |
+| 3 - Concilier vie familiale et vie professionnelle | 3-6 - Proportion de femmes en emploi après un CLCA ou un COLCA (si possible, en fonction de la durée du congé). | augmentation | DSS / CNAF | DGEFP | 68 |
+| 3 - Concilier vie familiale et vie professionnelle | 3-7 - Nombre de bénéficiaires et taux de recours au congé de paternité. | augmentation | DSS / DREES | CNAMTS | 70 |
+| 4 - Garantir la viabilité financière de la branche famille | Soutenabilité financière |  |  |  |  |
+| 4 - Garantir la viabilité financière de la branche famille | 4-1 - Taux d'adéquation des dépenses avec les recettes de la CNAF. | Equilibre | DSS | DSS | 72 |
+| 4 - Garantir la viabilité financière de la branche famille | 4-2 - Suivi des dépenses d’action sociale de la branche : taux de réalisation des dépenses de prestations de service par rapport aux prévisions budgétaires de la COG Etat-CNAF. | 100 % en 2008 | DSS | CNAF | 73 |
 <!-- /tableau -->
-
-Redistribution verticale
-
-2-1 - Impact redistributif des prestations familiales, des minima sociaux et des allocations logement pour des ménages de même composition familiale.
-
-réduction des écarts de niveau de vie
-
-DREES DSS 42
-
-Action sur la pauvreté
-
-2-2 - Nombre d'enfants de moins de 18 ans vivant dans des familles dont les ressources sont inférieures au seuil de pauvreté : * ensemble des familles ; * familles monoparentales.
-
-2 - Aider les familles vulnérables
-
-réduction DREES DGAS 44
-
-2-3 - Impact des prestations familiales sur le taux de pauvreté monétaire en fonction de la configuration familiale.
-
-réduction DREES DGAS 46
-
-réduction significative
-
-2-4 - Taux d'effort médian des ménages titulaires d'une allocation logement, en fonction de la configuration familiale.
-
-CNAF DSS 48
-
-du taux d'effort
-
-<!-- p. 8 -->
-
-<!-- sommaire -->
-  - Responsables Partie II - Objectifs / résultats administratifs Producteurs Cibles portant les Page techniques politiques à titre Objectif Indicateur principal Accès à l'offre de garde 3-1 - Indicateur sur l'offre en modes de garde, 33% en 2010 sous-indicateurs : DSS / DREES (-3 ans) * Proportion d'enfants de moins de 3 ans et de 3 à / CNAF — p. 50
-    - 90% en 2010 CNAF / DGAS 6 ans gardés "de manière formelle" ; (3 à 6 ans) * Taux d'occupation des établissements d'accueil CNAF — p. 52
-    - --pour jeunes enfants. 3-2 - Indicateur sur l'évolution de la dispersion territoriale des modes de garde : * Densité moyenne de places agréées pour 100 réduction de — p. 54
-    - enfants de moins de 3 ans dans les départements la dispersion DREES CNAF/ DGAS les mieux et les moins bien dotés; * Indicateur à préciser sur la contribution de efficience du CNAF — p. 56
-    - l'action sociale de la CNAF à la réduction des ciblage écarts locaux en nombres de places. 3-3 - Taux d'effort et reste à charge des familles renforcement selon le mode de garde, le revenu et la de la liberté DSS / CNAF CNAF — p. 58
-- configuration familiale (cas types). de choix 3 - Concilier vie Equilibre vie familiale-vie professionnelle, selon le genre familiale et vie professionnelle 3-4 - Indicateur sur l'emploi des femmes ; sous-indicateurs : augmentation * Taux d'emploi des femmes et des hommes âgés (60% pour les — p. 60
-    - de 15 à 64 ans ; femmes en * Taux d'emploi des femmes selon le nombre 2010) d'enfants à charge (0, 1, 2 , 3 et plus) et/ou DSS DGEFP — p. 62
-    - lorsque le dernier enfant est âgé de moins de 3 augmentation ans ; * Taux d'activité des femmes selon le nombre — p. 64
-    - d'enfants à charge (0, 1, 2 , 3 et plus) et/ou lorsque le dernier enfant est âgé de moins de 3 augmentation ans. 3-5 - Nombre de bénéficiaires d'aides à la conciliation de la vie familiale et de la vie libre choix CNAF CNAF — p. 66
-    - professionnelle (CLCA et COLCA) et proportion de femmes parmi ces bénéficiaires. 3-6 - Proportion de femmes en emploi après un CLCA ou un COLCA (si possible, en fonction de la augmentation DSS / CNAF DGEFP — p. 68
-    - durée du congé). 3-7 - Nombre de bénéficiaires et taux de recours augmentation DSS / DREES CNAMTS — p. 70
-<!-- /sommaire -->
-
-au congé de paternité.
 
 <!-- p. 9 -->
-
-<!-- tableau id=p009-t137 pages=9 -->
-| Partie II - Objectifs / résultats › Objectif › 4 - Garantir la viabilité financière de la branche famille | Partie II - Objectifs / résultats › Indicateur › Soutenabilité financière | Cibles › Soutenabilité financière | Producteurs techniques › Soutenabilité financière | Responsables administratifs portant les politiques à titre principal › Soutenabilité financière | Page › Soutenabilité financière |
-| --- | --- | --- | --- | --- | --- |
-|  | 4-1 - Taux d'adéquation des dépenses avec les recettes de la CNAF. | Equilibre | DSS | DSS | 72 |
-|  | 4-2 - Suivi des dépenses d’action sociale de la branche : taux de réalisation des dépenses de prestations de service par rapport aux prévisions budgétaires de la COG Etat-CNAF. | 100 % en 2008 | DSS | CNAF | 73 |
-<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -199,53 +157,13 @@ au congé de paternité.
 
 <!-- p. 12 -->
 
-### Programme « famille » - Données de cadrage
+## Indicateur n°1 : Nombre de naissances et indice conjoncturel de fécondité.
 
-Indicateur n°1 : Nombre de naissances et indice conjoncturel de fécondité.
+<!-- figure id=p012-f01 pages=12 -->
+- **Titre** : Nombre de naissances vivantes et indice conjoncturel de fécondité
 
-### Nombre de naissances vivantes et indice conjoncturel de fécondité
-
-840 000
-
-2,10
-
-830 000
-
-2,00
-
-820 000
-
-810 000
-
-1,90
-
-800 000
-
-790 000
-
-1,80
-
-780 000
-
-1,70
-
-770 000
-
-760 000
-
-1,60
-
-750 000
-
-740 000
-
-1,50
-
-1994 1996 1998 2000 2002 2004 2006
-
-Naissances vivantes Indice conjoncturel de fécondité (éch. de droite)
-
-Source : INSEE, France entière ; les données 2006 sont provisoires.
+- **Source** : INSEE, France entière ; les données 2006 sont provisoires.
+<!-- /figure -->
 
 Le nombre de naissances continue de progresser : en 2006, les naissances ont augmenté plus vite qu’en 2005 (+2,9 % après + 0,9 %) et s’établissent à 830 900 d’après l’INSEE, dont 796 800 en France métropolitaine. Comme le note l’INSEE, le nombre de naissances enregistré en 2006 est supérieur au pic observé en 2000 (808 200 naissances) et atteint même un niveau jamais observé depuis 1981.
 
@@ -257,7 +175,7 @@ Cependant, compte tenu de la déformation de la structure de la population par �
 
 <!-- p. 13 -->
 
-##### Précisions méthodologiques sur l’indicateur n°1 :
+### Précisions méthodologiques sur l’indicateur n°1 :
 
 Les données et la plupart des commentaires présentés pour illustrer l’indicateur n°1 proviennent du « Bilan démographique 2006 » (INSEE Première n°1118) publié par l’INSEE en janvier 2007.
 
@@ -273,49 +191,19 @@ L’indicateur conjoncturel de fécondité (ICF) est plus indiqué pour les comp
 
 <!-- p. 14 -->
 
-### Programme « famille » - Données de cadrage
+## Indicateur n°2 : Age moyen à la maternité et descendance finale.
 
 <!-- tableau id=p014-t148 pages=14 -->
-- **Titre** : Indicateur n°2 : Age moyen à la maternité et descendance finale.
-
 | Année | 1990 | 1992 | 1994 | 1996 | 1998 | 2000 | 2002 | 2004 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Age moyen | 28,3 | 28,5 | 28,5 | 29,1 | 29,3 | 29,4 | 29,5 | 29,6 | 29,8 |
 <!-- /tableau -->
 
-Descendance finale à chaque âge pour 100 femmes, par génération
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Descendance finale à chaque âge pour 100 femmes, par génération
 
-300
-
-250
-
-1936
-
-200
-
-1946
-
-1956
-
-150
-
-1966
-
-1971
-
-100
-
-1974
-
-1976
-
-50
-
-0
-
-20    22    24    26   28    30    32   35    40    50 ans  ans  ans  ans  ans  ans  ans  ans  ans  ans
-
-Sources du tableau et du graphique : INSEE ; données France Métropolitaine.
+- **Source** : Sources du tableau et du graphique : INSEE ; données France Métropolitaine.
+<!-- /figure -->
 
 Sur le graphique ci-dessus figure le nombre d’enfants nés à un âge donné pour 1 000 femmes des générations 1935 à 1975. Les courbes relatives aux générations 1935 à 1955 ont été représentées en gras, car ce sont les seules pour lesquelles la descendance finale est connue de manière définitive : les générations suivantes sont encore en âge d’avoir des enfants. Même si ce constat est à tempérer s’agissant de la descendance des générations nées après 1977 (non représentées sur le graphique car encore trop jeunes pour que l’on puisse inférer de manière fiable leur descendance finale) chaque génération née après-guerre a eu globalement moins d’enfants, à un âge donné, que celles qui l’ont précédée.
 
@@ -323,7 +211,7 @@ Comme le souligne l’INSEE, les naissances se font à un âge de plus en plus t
 
 <!-- p. 15 -->
 
-##### Précisions méthodologiques sur l’indicateur n°2 :
+### Précisions méthodologiques sur l’indicateur n°2 :
 
 Les données et la plupart des commentaires présentés pour illustrer l’indicateur n°1 proviennent du « Bilan démographique 2006 » (INSEE Première n°1118) publié par l’INSEE en janvier 2007.
 
@@ -333,11 +221,9 @@ Les taux de fécondité utilisés pour la construction de l’indicateur sont d�
 
 <!-- p. 16 -->
 
-### Programme « famille » - Données de cadrage
+## Indicateur n°3 : Nombre de familles en fonction de leur taille et nombre de familles monoparentales
 
 <!-- tableau id=p016-t149 pages=16 -->
-- **Titre** : Indicateur n°3 : Nombre de familles en fonction de leur taille et nombre de familles monoparentales
-
 | En millions de familles – enfants de moins de 18 ans | 1975 › effectif | 1975 › % du total | 1982 › effectif | 1982 › % du total | 1990 › effectif | 1990 › % du total | 1999 › effectif | 1999 › % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 enfant | 3,11 | 42,4% | 3,30 | 43,4% | 3,28 | 43,8% | 3,32 | 44,7% |
@@ -353,11 +239,13 @@ Entre 1975 et 1999, le nombre de familles comprenant au moins un enfant est rela
 
 Le nombre de familles monoparentales croît fortement (+22 % entre 1990 et 1999) et atteint 1,75 million en 1999. Comme le note la DREES, « les trois quarts des familles monoparentales se sont constituées à la suite d’une séparation après un mariage ou une union libre. 15 % des familles se sont fondées suite à une naissance par des femmes qui ne vivaient pas en couple. Enfin, le veuvage, en net recul, concerne 11 % des situations de monoparentalité ».
 
-Evolution du nombre de familles bénéficiaires de prestations familiales selon le nombre d’enfants
+<!-- figure id=p016-f01 pages=16 -->
+- **Titre** : Evolution du nombre de familles bénéficiaires de prestations familiales selon le nombre d’enfants (base 100 en 1990)
 
-(base 100 en 1990)
-
-Source : CNAF (T1PF 51311) ; champs : FNPF, tous régimes, métropole et DOM. Note : les ménages sans enfant percevant des prestations familiales sont principalement des femmes enceintes (API, prime de naissance versée au 7e mois de grossesse) ainsi que des bénéficiaires d’allocations logement, sans enfant mais avec des personnes âgées à charge, ou bien de jeunes couples mariés depuis moins de 5 ans.
+- **Champ** : champs : FNPF, tous régimes, métropole et DOM.
+- **Note** : les ménages sans enfant percevant des prestations familiales sont principalement des femmes enceintes (API, prime de naissance versée au 7e mois de grossesse) ainsi que des bénéficiaires d’allocations logement, sans enfant mais avec des personnes âgées à charge, ou bien de jeunes couples mariés depuis moins de 5 ans.
+- **Source** : CNAF (T1PF 51311) ;
+<!-- /figure -->
 
 En 2005, seules les familles de 1 ou 2 enfants sont plus nombreuses à bénéficier de prestations familiales qu’en 1990 (cf. graphique). Le nombre de familles bénéficiaires dans les autres configurations familiales régresse, en particulier les familles de 4 enfants et plus. Les évolutions retracées sur le graphique pour les familles de 1 et 2 enfants sont de plus forte ampleur que celles qui résultent des seuls effets démographiques généraux. Les données démographiques et celles sur les populations de bénéficiaires ne sont en effet pas directement comparables, dans la mesure où les données démographiques sont présentés pour des enfants de moins de 18 ans alors que les prestations familiales sont servies jusqu’à des âges variables selon les prestations (jusqu’au mois précédant les 3 ou 6 ans pour les prestations PAJE, jusqu’au mois précédant les 20 ans pour les allocations familiales,…). La limite d’âge pour le versement des prestations familiales a d’ailleurs évolué dans le temps depuis 1990 : elle est passée de 18 à 19 ans en 1998, de 19 à 20 ans en 1999, et de 20 à 21 ans en 2000 (uniquement pour le complément familial et les aides au logement). Par conséquent, la définition du nombre d’enfants à charge a également évoluée dans la période considérée.
 
@@ -367,7 +255,7 @@ Outre les effets liés à cette limite d’âge, les écarts proviennent des év
 
 Fin 2003, 1,51 million de familles monoparentales percevaient des prestations familiales, ce qui correspond à 2,5 millions d’enfants (de 0 à 19 ans).
 
-##### Précisions méthodologiques sur l’indicateur n°3 :
+### Précisions méthodologiques sur l’indicateur n°3 :
 
 Les données présentées pour illustrer l’évolution dans le temps de l’indicateur n° 3 sont issues des exploitations secondaires des recensements de la population. Elles sont accessibles sur les sites Internet de l’INSEE et l’INED. On ne dispose pas de données publiques plus récentes. Si, en janvier 2005, après la première enquête annuelle de recensement, l’INSEE a diffusé des premiers résultats, il publiera des résultats statistiques complets à l’issue d’un cycle d’enquêtes de 5 ans, en 2008.
 
@@ -381,9 +269,7 @@ Le champ du graphique correspond aux prestations du Fonds national des prestatio
 
 <!-- p. 18 -->
 
-### Programme « famille » - Données de cadrage
-
-Indicateur n°4 : Evolution de la masse des prestations familiales et des prestations logement financées par la CNAF, en distinguant les prestations sous condition de ressources des prestations universelles
+## Indicateur n°4 : Evolution de la masse des prestations familiales et des prestations logement financées par la CNAF, en distinguant les prestations sous condition de ressources des prestations universelles
 
 <!-- tableau id=p018-t163 pages=18 -->
 | En milliards d’euros courants | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
@@ -401,51 +287,41 @@ Le montant des prestations familiales s'est accru de 23,3 % entre 1999 et 2006. 
 
 En 2002 et 2003, la part des prestations universelles augmente notamment sous l’effet de la croissance des prestations au titre de l'AFEAMA et en dépit de l’augmentation des prestations logement (ALF en particulier) sous condition de ressources. Les baisses de la part des prestations universelles depuis 2004 correspondent à la montée en charge de la PAJE (en particulier de la prime de naissance ou d’adoption et de l’allocation de base, dont le plafond de ressources applicable a été très sensiblement relevé).
 
-Evolution de la structure des prestations
+<!-- figure id=p018-f01 pages=18 -->
+- **Titre** : Evolution de la structure des prestations
 
-70,0%
-
-<!-- tableau id=p018-t461 pages=18 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
-<!-- /tableau -->
-
-60,0%
-
-50,0%
-
-40,0%
-
-Prestation d'entretien+ARS prestations spécifiques jeune enfant
-
-Prestations logement
-
-30,0%
-
-20,0%
-
-10,0%
-
-0,0%
-
-Source : CCSS.
+- **Source** : CCSS.
+<!-- /figure -->
 
 La part des prestations dites d’entretien (cf. précisions méthodologiques) baisse de 11 points entre 1995 et 2006 et s’établit à 46,5 % à cette date (cf. graphique ci-dessus). La part des prestations spécifiques jeune enfant augmente symétriquement (+8,4 points) et atteint près de 30 % en 2006. Une part importante de cette croissance est réalisée en début de période et correspond à l’augmentation des montants versés au titre de l’AFEAMA et dans une moindre mesure de l’APE en 2001 et 2002. L’augmentation du plafond de versement de l’allocation de base, dans le cadre de la PAJE, se traduit par un élargissement du champ de cette prestation et par une augmentation en 2003 et en 2004, surtout de la part des prestations spécifiques jeune enfant. La part des prestations logement varie peu et s’établit en moyenne à 21 %. La croissance des prestations en faveur du logement en 2006 s’explique par le fait que les dépenses au titre de l’allocation logement à caractère familial (ALF) avaient progressé très modérément en 2005 en raison : - de la fin de la montée en charge d’un train de mesures d’économie mises en œuvre en 2004, - des charges 2004 artificiellement majorées par une revalorisation des barèmes au 1er juillet avec application rétroactive au 1er juillet 2003, - une revalorisation en 2005 des barèmes plus tardive qu’à l’accoutumée (au 1er octobre au lieu du 1er juillet).
 
 <!-- p. 19 -->
 
-##### Précisions méthodologiques sur l’indicateur n°4 :
+### Précisions méthodologiques sur l’indicateur n°4 :
 
 Les prestations financées par la branche famille, reprises dans l’indicateur n°4, sont les prestations légales (au sens de celles figurant dans les rapports de la Commission des comptes de la Sécurité sociale).
 
 <!-- tableau id=p019-t313 pages=19 -->
-| Universelles ou Sous conditions de modulées selon un ressources critère de revenu | Universelles ou Sous conditions de modulées selon un ressources critère de revenu | Universelles ou Sous conditions de modulées selon un ressources critère de revenu |
+|  | Universelles ou modulées selon un critère de revenu | Sous conditions de ressources |
 | --- | --- | --- |
-| Prestations d’entretien allocations familiales complément familial allocation de soutien familial allocation de présence parentale allocation de rentrée scolaire | X (sauf 1998) X X | X (en 1998) X X |
-| › Prestations spécifiques jeune enfant APJE courte APJE longue Allocation d’adoption APE AFEAMA AGED PAJE de base, naissance adoption PAJE CMG PAJE CLCA | X (jusqu’en 1996) X X X X X | X (depuis 1996) X X X |
-| Prestations en faveur du logement (ALF et X contribution CNAF au FNH et au FNAL) |  |  |
-| Allocation d’éducation spéciale (AES) X |  |  |
+| Prestations d’entretien |  |  |
+| › allocations familiales | X (sauf 1998) | X (en 1998) |
+| › complément familial |  | X |
+| › allocation de soutien familial | X |  |
+| › allocation de présence parentale | X |  |
+| › allocation de rentrée scolaire |  | X |
+| Prestations spécifiques jeune enfant |  |  |
+| › APJE courte | X (jusqu’en 1996) | X (depuis 1996) |
+| › APJE longue |  | X |
+| › Allocation d’adoption |  | X |
+| › APE | X |  |
+| › AFEAMA | X |  |
+| › AGED | X |  |
+| › PAJE de base, naissance adoption |  | X |
+| › PAJE CMG | X |  |
+| › PAJE CLCA | X |  |
+| Prestations en faveur du logement (ALF et contribution CNAF au FNH et au FNAL) |  | X |
+| Allocation d’éducation spéciale (AES) | X |  |
 <!-- /tableau -->
 
 PAJE : Prestation d’accueil du jeune enfant ; CLCA : Complément de libre choix d’activité CMG : Complément de libre choix du mode de garde ; APJE : Allocation pour jeune enfant AGED : Allocation de garde d’enfant à domicile ; AFEAMA : Aide à l’emploi d’une assistante maternelle agréée FNH : fonds national de l’habitat ; FNAL : fonds national d’aide au logement
@@ -456,9 +332,7 @@ Pour le calcul de la part des prestations universelles, les prestations modulée
 
 <!-- p. 20 -->
 
-### Programme « famille » - Données de cadrage
-
-Indicateur n°5 : Concentration des prestations familiales et des allocations logement en fonction du revenu
+## Indicateur n°5 : Concentration des prestations familiales et des allocations logement en fonction du revenu
 
 Les prestations familiales opèrent à la fois une redistribution verticale (entre familles en fonction de leur revenu) et horizontale (entre familles de configuration différente). Certaines prestations à la famille sont placées sous condition de ressources du ménage bénéficiaire. Les seuils de revenu et les montants versés varient selon la prestation et la composition familiale. L’encadré résume, pour les principales prestations, les conditions de ressources et les montants attribués, pour un couple avec un enfant âgé de moins de trois ans.
 
@@ -466,29 +340,63 @@ Dans le champ considéré, hors minima sociaux, ce sont les allocations logement
 
 Les prestations sans condition de ressources, qui effectuent une distribution horizontale, se traduisent dans les faits également par une redistribution entre niveaux de revenu (comme l’atteste la forme concave de la courbe « prestations familiales sans conditions de ressources »). Cela relève d’un effet de structure : les familles qui ont le plus d’enfants sont aussi celles dont les revenus sont en moyenne les plus bas.
 
-54% des aides au logement sont versées aux 10% des ménages les plus modestes
+<!-- figure id=p020-f01 pages=20 -->
+- **Titre** : Concentration de différentes prestations en fonction du niveau de vie primaire Législation 2005
 
-70% des prestations familiales sous conditions de ressources (hors API) sont versées aux 36% des ménages les plus modestes
-
-Source : Enquête Revenus fiscaux 2003 actualisée 2005, modèle de microsimulation INES, calculs DREES. Champ : ménages ordinaires vivant en métropole, dont la personne de référence est âgée de moins de 60 ans et n’est pas étudiante et dont le revenu déclaré au fisc est positif ou nul. Construction : Sur l’axe des abscisses, les ménages sont classés par ordre croissant de leur niveau de vie primaire (revenu initial moins prélèvements de la CSG et de la CRDS rapportés au nombre d’unité de consommation du ménage). Les unités de consommation (UC) sont un système de pondération attribuant un coefficient à chaque membre du ménage : 1 UC pour le premier adulte du ménage ; 0,5 UC pour les autres personnes de 14 ans ou plus ; 0,3 UC pour les enfants de moins de 14 ans. Note de lecture : 54 % des aides au logement sont versées aux 10 % des personnes dont le niveau de vie primaire est le plus faible.
+- **Champ** : ménages ordinaires vivant en métropole, dont la personne de référence est âgée de moins de 60 ans et n’est pas étudiante et dont le revenu déclaré au fisc est positif ou nul.
+- **Lecture** : 54 % des aides au logement sont versées aux 10 % des personnes dont le niveau de vie primaire est le plus faible.
+- **Note** : Construction : Sur l’axe des abscisses, les ménages sont classés par ordre croissant de leur niveau de vie primaire (revenu initial moins prélèvements de la CSG et de la CRDS rapportés au nombre d’unité de consommation du ménage). Les unités de consommation (UC) sont un système de pondération attribuant un coefficient à chaque membre du ménage : 1 UC pour le premier adulte du ménage ; 0,5 UC pour les autres personnes de 14 ans ou plus ; 0,3 UC pour les enfants de moins de 14 ans.
+- **Note** : 54% des aides au logement sont versées aux 10% des ménages les plus modestes
+- **Note** : 70% des prestations familiales sous conditions de ressources (hors API) sont versées aux 36% des ménages les plus modestes
+- **Source** : Enquête Revenus fiscaux 2003 actualisée 2005, modèle de microsimulation INES, calculs DREES.
+<!-- /figure -->
 
 <!-- p. 21 -->
 
-##### Précisions méthodologiques sur l’indicateur n°5 :
+<!-- encadre id=p021-e01 pages=21 -->
+Encadré : Tableau des principales prestations familiales – condition de ressources et montants
+
+La configuration familiale retenue est un couple avec deux revenus (ou bien un parent isolé) avec 1 enfant de moins de 3 ans. Les montants, nets de la CRDS, sont ceux applicables jusqu’au 31 décembre 2006. Les plafonds sont ceux en vigueur pour un an depuis le 1er juillet 2006. La base de ressources considérée pour les prestations familiales est le revenu net catégoriel, qui correspond, dans la majorité des cas, au revenu net imposable après les déductions fiscales de 10 et 20 % des salaires et pensions.
+
+<!-- tableau id=p021-t148 pages=21 -->
+| Prestations | Condition de ressources | Montants mensuels (en euros) |
+| --- | --- | --- |
+| Allocations familiales | Sans condition de ressources | 119,13 |
+| PAJE – Prime de naissance ou d’adoption | Ressources inférieures à 4,0 SMIC | 855,25 (1 710,49 en cas d’adoption) |
+| PAJE – Allocation de base | Ressources inférieures à 4,0 SMIC | 171,06 |
+| PAJE - Complément libre choix du mode de garde (si assistant maternel agréé ou garde à domicile) | Ressources : | Reste à la charge : 15 % minimum |
+| PAJE - Complément libre choix du mode de garde (si assistant maternel agréé ou garde à domicile) | Inférieures à 1,8 SMIC | 374,75 |
+| PAJE - Complément libre choix du mode de garde (si assistant maternel agréé ou garde à domicile) | Ne dépassant pas 4,0 SMIC | 267,69 |
+| PAJE - Complément libre choix du mode de garde (si assistant maternel agréé ou garde à domicile) | Supérieures à 4,0 SMIC | 160,60 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilité qui emploie des assistants maternels) | Ressources : | Reste à la charge : 15 % minimum |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilité qui emploie des assistants maternels) | Inférieures à 1,8 SMIC | 642,40 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilité qui emploie des assistants maternels) | Ne dépassant pas 4,0 SMIC | 535,33 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilité qui emploie des assistants maternels) | Supérieures à 4,0 SMIC | 428,28 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilitée qui emploie des gardes à domicile) | Ressources : | Reste à la charge : 15 % minimum |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilitée qui emploie des gardes à domicile) | Inférieures à 1,8 SMIC | 776,25 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilitée qui emploie des gardes à domicile) | Ne dépassant pas 4,0 SMIC | 669,16 |
+| PAJE - Complément libre choix du mode de garde (si association ou entreprise habilitée qui emploie des gardes à domicile) | Supérieures à 4,0 SMIC | 562,10 |
+| PAJE – Complément de libre choix d’activité | Sans condition de ressources | Temps de travail :<br>* Nul : 359,67 (si perception de l’allocation de base) ; 530,72 (sinon)<br>* Inférieur à 50 % : 232,52 (si perception de l’allocation de base) ; 403,56 (sinon)<br>* Compris entre 50 et 80 % 134,13 (si perception de l’allocation de base) ; 305,17 (sinon) |
+| Allocation de logement | Montant fonction de : ressources, situation familiale, nature du logement, lieu de résidence, loyer, nombre d’enfants ou personnes à charge | Montant fonction de : ressources, situation familiale, nature du logement, lieu de résidence, loyer, nombre d’enfants ou personnes à charge |
+<!-- /tableau -->
+
+Le complément familial est versé aux familles de plus de 3 enfants dont les revenus, pour les couples avec deux revenus ou bien pour les parents isolés, ne dépassent pas 3,9 SMIC. Le montant mensuel de cette prestation est de 155,05 euros.
+
+Le plafond de ressources pour l’allocation de rentrée scolaire est de 2,6 SMIC pour une famille de deux enfants. Le montant de l’allocation est de 268,0 euros.
+<!-- /encadre -->
+
+### Précisions méthodologiques sur l’indicateur n°5 :
 
 Les transferts monétaires dont peuvent bénéficier les ménages ont été estimés à l’aide du modèle de microsimulation INES, géré conjointement par la DREES et l’INSEE. Les barèmes de la législation 2005 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine. Le modèle INES est adossé aux enquêtes Revenus fiscaux (ERF) de l’INSEE et de la DGI qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales. Il s’agit ici de l’ERF 2003 actualisée pour l’année 2005. Parce qu’ils ont rarement des enfants à charge, les ménages dont la personne de référence a 60 ans ou plus ont été écartés de l’analyse. Celle-ci consiste à examiner comment se concentre le montant total des transferts monétaires versés au titre de la politique familiale sur les personnes selon leur niveau de vie.
 
 <!-- p. 22 -->
 
-### Programme « famille » - Données de cadrage
+## Indicateur n°6 : Évolution du nombre de places agréées auprès des assistants maternels pour 100 enfants de moins de trois ans et taux d’exercice des assistants maternels.
 
 <!-- tableau id=p022-t162 pages=22 -->
-- **Titre** : Indicateur n°6 : Évolution du nombre de places agréées auprès des assistants maternels pour 100 enfants de moins de trois ans et taux d’exercice des assistants maternels.
-
 | Chiffres au 31 décembre | 1990 | 2000 | 2003 | 2004 | 2005 | Évolution 2004/2005 (%) | Évolution annuelle moyenne 1990/2005 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre de places agréées auprès d'assistants | 132 | 585 800 | 651 700 | 660 500 | 689 200 | 4,3 | 11,6 |
-| maternels en exercice | 900 |  |  |  |  |  |  |
+| Nombre de places agréées auprès d'assistants maternels en exercice | 132 900 | 585 800 | 651 700 | 660 500 | 689 200 | 4,3 | 11,6 |
 | Assistants maternels en exercice | 71 300 | 232 200 | 246 100 | 252 200 | 263 000 | 2,5 | 9,1 |
 | Agréments | 132 000 | 338 100 | 352 900 | 365 900 | 374 600 | 2,4 | 7,2 |
 | Nombre moyen de places par agrément | 1,9 | 2,5 | 2,6 | 2,6 | 2,6 | 0,0 | 2,1 |
@@ -510,17 +418,22 @@ Le taux d’exercice des assistants maternels a fortement progressé, passant de
 
 <!-- p. 23 -->
 
-Nombre de places agréées auprès des assistants maternels pour 100 enfants de moins de trois ans - 2005
+<!-- figure id=p023-f01 pages=23 -->
+- **Titre** : Nombre de places agréées auprès des assistants maternels pour 100 enfants de moins de trois ans - 2005
 
-Places pour 100enfants demoins de 3ans
+| Places pour 100 enfants de moins de 3 ans | Nombre de départements |
+| --- | --- |
+| 5 - 22 | (22 départements) |
+| 22 - 34 | (24 départements) |
+| 34 - 44 | (26 départements) |
+| 44 - 76 | (24 départements) |
 
-5  - 22   (22départements) 22  - 34  (24départements) 34  - 44  (26départements) 44  - 76  (24départements)
-
-Source : DREES.
+- **Source** : DREES.
+<!-- /figure -->
 
 Le nombre de places auprès d’assistants maternels agréés représente les deux tiers environ du potentiel total d’accueil des jeunes enfants hors de leur domicile. Il varie selon les départements entre 5 et 76 places pour 100 enfants de moins de trois ans. Les trois quart des départements ont un potentiel de places inférieur à 44 pour 100 enfants de moins de trois ans (cf. carte ci-dessus).
 
-##### Précisions méthodologiques sur l’indicateur n°6 :
+### Précisions méthodologiques sur l’indicateur n°6 :
 
 L’enquête sur la Protection maternelle et infantile de la DREES recueille annuellement des informations auprès des conseils généraux sur l’activité des services de PMI, notamment sur le nombre de places d’accueil collectif et familial des enfants de moins de six ans.
 
@@ -532,9 +445,7 @@ Les données relatives aux agréments en cours de validité sont comptées au 31
 
 <!-- p. 24 -->
 
-### Programme « famille » - Données de cadrage
-
-Indicateur n°7 : Évolution du nombre de places agréées en établissements d’accueil de jeunes enfants (EAJE) pour 100 enfants de moins de trois ans et du nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans
+## Indicateur n°7 : Évolution du nombre de places agréées en établissements d’accueil de jeunes enfants (EAJE) pour 100 enfants de moins de trois ans et du nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans
 
 <!-- tableau id=p024-t186 pages=24 -->
 - **Titre** : 1er sous indicateur : Évolution du nombre de places agréées en EAJE pour 100 enfants de moins de trois ans
@@ -574,23 +485,20 @@ Les crèches familiales (services d’accueil familial) regroupent des assistant
 
 Les jardins d’enfants (établissements d’accueil régulier d’enfants de 3 à 6 ans), non inclus dans cet indicateur, sont conçus comme une alternative à l’école maternelle. Ils doivent assurer le développement des capacités physiques et mentales des enfants par des exercices et des jeux. Ils peuvent éventuellement recevoir des enfants dès l’âge de 2 ans. Ils comptent en 2005 environ 8 600 places.
 
-Répartition géographique du nombre de places en établissements collectifs (hors jardins d’enfants) et en
+<!-- figure id=p025-f01 pages=25 -->
+- **Titre** : Répartition géographique du nombre de places en établissements collectifs (hors jardins d’enfants) et en crèches familiales pour 100 enfants de moins de 3 ans en 2005 – France métropolitaine
 
-crèches familiales pour 100 enfants de moins de 3 ans en 2005 – France métropolitaine
+| Places pour 100 enfants de moins de 3 ans | Nombre de départements |
+| --- | --- |
+| 3 - 8 | (29 départements) |
+| 8 - 11 | (22 départements) |
+| 11 - 14 | (21 départements) |
+| 14 - 34 | (24 départements) |
 
-Places pour 100 enfants de moins de 3 ans
+- **Source** : DREES.
+<!-- /figure -->
 
-3 -  8  (29 départements)
-
-8 - 11  (22 départements)
-
-11 - 14 (21 départements)
-
-14 - 34 (24 départements)
-
-Source : DREES.
-
-##### Précisions méthodologiques de l’indicateur n°7 :
+### Précisions méthodologiques de l’indicateur n°7 :
 
 Identiques à celles de l’indicateur 6 en ce qui concerne l’enquête sur la Protection maternelle et infantile de la DREES. Les résultats présentés dans le cadre de cet indicateur regroupent les places en crèches collectives, haltes garderies et établissements multi-accueil. Ils excluent les jardins d’enfants (qui représentent environ 8 600 places).
 
@@ -598,35 +506,30 @@ La quasi-totalité des établissements d’accueil du jeune enfant bénéficie d
 
 <!-- p. 26 -->
 
-### Programme « famille » - Données de cadrage
-
-Indicateur n°7 : Évolution du nombre de places agréées en établissements d’accueil de jeunes enfants (EAJE) pour 100 enfants de moins de trois ans et du nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans
-
-2eme sous indicateur : nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans
+### 2eme sous indicateur : nombre de places actives en équivalent temps plein en EAJE pour 100 enfants de moins de trois ans
 
 L’indicateur sera produit par la CNAF pour le PLFSS 2009. Il portera sur des données relatives à 2007.
 
-##### Précisions méthodologiques de l’indicateur:
+### Précisions méthodologiques de l’indicateur:
 
 Les données seront issues d’une extraction de la base SIAS AFC.
 
 <!-- p. 28 -->
 
-### Programme
+## Indicateur n°8 : Carte de France de la capacité théorique d'accueil par mode de garde payant hors du domicile (accueil collectif hors jardins d’enfants, crèches familiales, assistants maternels) – places pour 100 enfants de moins de 3 ans
 
-### Programme « famille » - Données de cadrage
+<!-- figure id=p028-f01 pages=28 -->
+- **Titre** : Répartition géographique du nombre total de places (accueil collectif, crèches familiales, assistants maternels) pour 100 enfants de moins de 3 ans au 31 décembre 2005
 
-Indicateur n°8 : Carte de France de la capacité théorique d'accueil par mode de garde payant hors du domicile (accueil collectif hors jardins d’enfants, crèches familiales, assistants maternels) – places pour 100 enfants de moins de 3 ans
+| Places pour 100 enfants de moins de 3 ans | Nombre de départements |
+| --- | --- |
+| 19 - 36 | (23 départements) |
+| 36 - 44 | (23 départements) |
+| 44 - 54 | (26 départements) |
+| 54 - 81 | (24 départements) |
 
-Répartition géographique du nombre total de places (accueil collectif, crèches familiales, assistants
-
-maternels) pour 100 enfants de moins de 3 ans au 31 décembre 2005
-
-Places pour 100 enfants de moins de 3 ans
-
-19  -  36 (23 départements) 36  -  44 (23 départements) 44  -  54 (26 départements) 54  -  81 (24 départements)
-
-Source : DREES.
+- **Source** : DREES.
+<!-- /figure -->
 
 Les capacités d’accueil des jeunes enfants s’élèvent au 31 décembre 2005 à environ 999 500 places en France métropolitaine, regroupant accueil collectif, crèches familiales et assistants maternels. Il s’agit ici du potentiel de places correspondant aux agréments délivrés dans chaque département par les services du conseil général. Au 1er janvier 2005, le nombre d’enfants de moins de trois ans est d’environ 2 287 000.
 
@@ -646,43 +549,41 @@ Précisions méthodologiques :  identiques à celles de l’indicateur n°6.
 
 <!-- p. 30 -->
 
-### Programme « famille » - Données de cadrage
-
-### Indicateur n°9 : Coût des différents modes de garde pour les finances publiques…
+## Indicateur n°9 : Coût des différents modes de garde pour les finances publiques…
 
 ### 1er sous-indicateur : …au niveau microéconomique.
 
 <!-- tableau id=p030-t164 pages=30 -->
-|  |  | 2004 | 2005 | 2006 | 2007 |
-| --- | --- | --- | --- | --- | --- |
-|  | Coût total de la garde | 775 € | 819 € | 843 € | 863 € |
-| › | Etat | 0% | 1% | 5% | 5% |
-| › | 1 SMIC CNAF | 83% | 83% | 83% | 83% |
-| ›› Assistant maternel | Etat | 4% | 4% | 11% | 11% |
-| › | 3 SMIC CNAF | 70% | 71% | 70% | 70% |
-| ›› | Etat | 6% | 6% | 11% | 11% |
-| ›› | 6 SMIC CNAF | 57% | 58% | 58% | 58% |
-| › | Coût total de la garde | 2 013 € | 2 124 € | 2 196 € | 2 255 € |
-| ›› | Etat | 0% | 0% | 11% | 36% |
-| › | 1 SMIC CNAF | 37% | 35% | 34% | 34% |
-| ›› Garde à domicile | Etat | 5% | 5% | 16% | 36% |
-| ›› | 3 SMIC CNAF | 32% | 30% | 30% | 29% |
-| ›› | Etat | 27% | 26% | 36% | 36% |
-| ›› | 6 SMIC CNAF | 27% | 26% | 25% | 25% |
-| › | Coût total de la garde | 1 007 € | 1 062 € | 1 098 € | 1 128 € |
-| ›› | Etat | 0% | 0% | 11% | 30% |
-| ››› Garde à domicile | 1 SMIC CNAF | 58% | 57% | 51% | 51% |
-| ›› | Etat | 10% | 11% | 22% | 35% |
-| ››› partagée | 3 SMIC CNAF | 48% | 47% | 42% | 41% |
-| ›› | Etat | 31% | 31% | 39% | 39% |
-| ›› | 6 SMIC CNAF | 38% | 37% | 32% | 32% |
-| › | Coût total de la garde | 1 228 € | 1 296 € | 1 336 € | 1 372 € |
-| ›› | Etat | 0% | 2% | 4% | 4% |
-| › | CNAF et 1 SMIC collectivités locales | 93% | 93% | 93% | 93% |
-| ›› | Etat | 4% | 4% | 7% | 7% |
-| ›› EAJE | CNAF et 3 SMIC collectivités locales | 78% | 78% | 78% | 78% |
-| ›› | Etat | 4% | 4% | 7% | 7% |
-| › | CNAF et 6 SMIC collectivités locales | 67% | 68% | 69% | 69% |
+|  |  |  | 2004 | 2005 | 2006 | 2007 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Assistant maternel | Coût total de la garde | Coût total de la garde | 775 € | 819 € | 843 € | 863 € |
+| Assistant maternel | 1 SMIC | Etat | 0% | 1% | 5% | 5% |
+| Assistant maternel | 1 SMIC | CNAF | 83% | 83% | 83% | 83% |
+| Assistant maternel | 3 SMIC | Etat | 4% | 4% | 11% | 11% |
+| Assistant maternel | 3 SMIC | CNAF | 70% | 71% | 70% | 70% |
+| Assistant maternel | 6 SMIC | Etat | 6% | 6% | 11% | 11% |
+| Assistant maternel | 6 SMIC | CNAF | 57% | 58% | 58% | 58% |
+| Garde à domicile | Coût total de la garde | Coût total de la garde | 2 013 € | 2 124 € | 2 196 € | 2 255 € |
+| Garde à domicile | 1 SMIC | Etat | 0% | 0% | 11% | 36% |
+| Garde à domicile | 1 SMIC | CNAF | 37% | 35% | 34% | 34% |
+| Garde à domicile | 3 SMIC | Etat | 5% | 5% | 16% | 36% |
+| Garde à domicile | 3 SMIC | CNAF | 32% | 30% | 30% | 29% |
+| Garde à domicile | 6 SMIC | Etat | 27% | 26% | 36% | 36% |
+| Garde à domicile | 6 SMIC | CNAF | 27% | 26% | 25% | 25% |
+| Garde à domicile partagée | Coût total de la garde | Coût total de la garde | 1 007 € | 1 062 € | 1 098 € | 1 128 € |
+| Garde à domicile partagée | 1 SMIC | Etat | 0% | 0% | 11% | 30% |
+| Garde à domicile partagée | 1 SMIC | CNAF | 58% | 57% | 51% | 51% |
+| Garde à domicile partagée | 3 SMIC | Etat | 10% | 11% | 22% | 35% |
+| Garde à domicile partagée | 3 SMIC | CNAF | 48% | 47% | 42% | 41% |
+| Garde à domicile partagée | 6 SMIC | Etat | 31% | 31% | 39% | 39% |
+| Garde à domicile partagée | 6 SMIC | CNAF | 38% | 37% | 32% | 32% |
+| EAJE | Coût total de la garde | Coût total de la garde | 1 228 € | 1 296 € | 1 336 € | 1 372 € |
+| EAJE | 1 SMIC | Etat | 0% | 2% | 4% | 4% |
+| EAJE | 1 SMIC | CNAF et collectivités locales | 93% | 93% | 93% | 93% |
+| EAJE | 3 SMIC | Etat | 4% | 4% | 7% | 7% |
+| EAJE | 3 SMIC | CNAF et collectivités locales | 78% | 78% | 78% | 78% |
+| EAJE | 6 SMIC | Etat | 4% | 4% | 7% | 7% |
+| EAJE | 6 SMIC | CNAF et collectivités locales | 67% | 68% | 69% | 69% |
 
 - **Source** : Calculs CNAF-DSS Note de lecture : en 2007, pour une famille ayant 3 SMIC de revenu, le coût d’une garde à domicile (2 255 € mensuel) est financée à 36 % par l’Etat et à 34 % par la CNAF.
 <!-- /tableau -->
@@ -707,7 +608,7 @@ En termes de coûts totaux pour la collectivité, le coût d’une place en EAJE
 
 <!-- p. 32 -->
 
-##### Précisions méthodologiques sur le 1er sous-indicateur n°9 :
+### Précisions méthodologiques sur le 1er sous-indicateur n°9 :
 
 Les indicateurs sont construits pour une famille dont les deux membres travaillent et qui a un enfant de moins de trois ans né après le 1er janvier 2004, pour quatre modes de garde : assistant maternel, garde à domicile, garde à domicile partagée et établissement collectif (crèche collective). La garde à domicile consiste à employer une personne qui garde deux enfants de familles différentes, le coût pour une famille correspond alors à un emploi à mi-temps. Les cas types décrivent les dépenses occasionnées par la garde de l’enfant au 1er juillet de l’année considérée. Sont donc appliqués, pour l’année en cours, les montants de la PAJE et les plafonds en vigueur le 1er juillet. Le reste à charge correspondant à une garde utilisée l’année N inclut par anticipation l’avantage fiscal que le ménage obtient l’année N+1. Trois niveaux de revenu des parents sont retenus (1, 3 et 6 SMIC).
 
@@ -719,13 +620,9 @@ Les indicateurs sont calculés pour un assistant maternel rémunéré au salaire
 
 <!-- p. 34 -->
 
-### Programme « famille » - Données de cadrage
-
-### Indicateur n°9 : Coût des différents modes de garde pour les finances publiques…
+### 2ème sous-indicateur : …au niveau macroéconomique.
 
 <!-- tableau id=p034-t164 pages=34 -->
-- **Titre** : 2ème sous-indicateur : …au niveau macroéconomique.
-
 | Dépenses en 2005 | Montant en M€ |
 | --- | --- |
 | Prestations monétaires pour une garde individuelle | 2 701 |
@@ -747,7 +644,7 @@ Les dépenses relatives exclusivement à la garde d’enfants âgés de moins de
 
 Chaque type d’accueil est assuré principalement par un financeur public. La CNAF concentre ses efforts sur l’aide à la garde individuelle, notamment sur le recours à l’emploi d’assistants maternels (l’ensemble de ce poste représente 60 % de ses dépenses au titre des services d’accueil du jeune enfant). Le reste de sa participation est consacré au fonctionnement des établissements d’accueil collectif. Les collectivités locales financent en grande partie les établissements d’accueil collectif (83 % de ses dépenses), principalement à travers du fonctionnement. Elles participent également  mais dans une moindre mesure (17 %), au fonctionnement des écoles maternelles. L’Etat qui consacre la moitié de son financement à l’enseignement préscolaire principalement à travers la rémunération des enseignants. L’autre partie de ses dépenses correspond aux diverses aides liées aux réductions d’impôt et exonérations.
 
-##### Précisions méthodologiques sur le 2ème sous-indicateur n°9 :
+### Précisions méthodologiques sur le 2ème sous-indicateur n°9 :
 
 AFEAMA, CMG assistant maternel / AGED, CMG garde à domicile : application d’une clef de répartition estimée pour les 0-3 ans sur les données de dépenses des prestations est réalisée.
 
@@ -763,11 +660,9 @@ Pré-scolarisation  : au sein des foyers comprenant un enfant de moins de 3 ans,
 
 <!-- p. 36 -->
 
-### Programme « famille » - Données de cadrage
+## Indicateur n°10 : Évolution du nombre de bénéficiaires et des montants versés au titre des trois principales allocations logement (allocation de logement social, allocation de logement familial et aide personnalisée au logement).
 
-Indicateur n°10 : Évolution du nombre de bénéficiaires et des montants versés au titre des trois principales allocations logement (allocation de logement social, allocation de logement familial et aide personnalisée au logement).
-
-1er sous-indicateur : nombre de bénéficiaires
+### 1er sous-indicateur : nombre de bénéficiaires
 
 <!-- tableau id=p036-t212 pages=36 -->
 - **Titre** : Aide personnalisée au logement (APL)
@@ -801,7 +696,7 @@ La forte contraction du nombre de bénéficiaires d’une APL au titre de l’ac
 
 <!-- p. 37 -->
 
-2ème sous-indicateur : montants versés
+### 2ème sous-indicateur : montants versés
 
 <!-- tableau id=p037-t125 pages=37 -->
 - **Titre** : Aide personnalisée au logement (APL)
@@ -833,7 +728,7 @@ En dépit de la réduction de 3,3 % des effectifs de bénéficiaires, les dépen
 
 L’ensemble de ces aides représente en 2005 une dépense totale de 13,8 Md€. L’ALF est entièrement financée par la branche famille via le Fonds national des prestations familiales (FNPF), les autres allocations sont cofinancées, le montant  à la charge de la branche famille étant de 4,3 Md€.
 
-##### Précisions méthodologiques sur l’indicateur n°10 :
+### Précisions méthodologiques sur l’indicateur n°10 :
 
 Trois aides, accordées sous conditions de ressources, sont destinées à assurer une couverture partielle des frais de logement : - l'aide personnalisée au logement (APL), attribuée lorsque le logement répond à Certaines caractéristiques : s’il s’agit d’un logement locatif, il doit avoir fait l’objet d’une convention entre l’Etat et le bailleur ; s’il s’agit d’une opération d’accession à la propriété, celle-ci doit bénéficier d’un prêt aidé, conventionné, ou d’un prêt à l’accession sociale ; - l'allocation de logement à caractère familial (ALF), versée aux familles ayant un ou plusieurs enfants ou personnes à charge et aux jeunes couples mariés, ne pouvant ouvrir droit à l’APL ; - l'allocation de logement à caractère social (ALS), versée à toute personne disposant de faibles ressources et ne pouvant prétendre à l’une des deux autres prestations de logement.
 
@@ -847,24 +742,24 @@ Il existe une quatrième forme d’aide, l’allocation de logement temporaire (
 
 <!-- p. 40 -->
 
-#### Objectif n°1 : contribuer à la compensation financière des charges de famille.
+## Objectif n°1 : contribuer à la compensation financière des charges de famille.
 
-Indicateur n°1-1 : Niveau de vie des ménages avant et après prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale.
+### Indicateur n°1-1 : Niveau de vie des ménages avant et après prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale.
 
 Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la configuration familiale ainsi que l’importance de la compensation financière des coûts liés à la présence d’enfants dans le ménage induite par les prestations familiales, les minima sociaux et les aides au logement.
 
 <!-- tableau id=p040-t261 pages=40 -->
 - **Titre** : Résultats : les niveaux de vie après prestations familiales, minima sociaux et aide au logement varient comme suit :
 
-|  | Niveau de vie de référence | Impact des prestations familiales | Impact Supplémentaire des minima sociaux et des aides au logement | Niveau de vie final | Objectif |
-| --- | --- | --- | --- | --- | --- |
-| sans enfant | 100 (20 349) | \+ 0% | \+ 0,2% | 100,2 (20 390) |  |
-| › avec 1 enfant | 85,7 (17 443) | \+ 2,9% | \+ 0,1% | 88,3 (17 966) |  |
-| › Couples avec 2 enfants | 76,0 (15 472) | \+ 7,6% | \+ 0,2% | 81,9 (16 676) | Réduction |
-| › avec 3 enfants ou plus | 52,3 (10 641) | \+ 25,2% | \+ 1,6% | 66,5 (13 390) | des écarts de niveau |
-| › Célibataires sans enfant | 100 (15 005) | \+ 0% | \+ 1,4% | 101,4 (15 217) | de vie |
-| › Parent isolé avec 1 enfant | 73,6 (11 043) | \+ 7,5% | \+ 7,2% | 84,7 (12 716) |  |
-| › Parent isolé avec 2 enfants ou plus | 48,6 (7 287) | \+ 34,1% | \+ 15,1% | 74,8 (11 245) |  |
+|  |  | Niveau de vie de référence | Impact des prestations familiales | Impact Supplémentaire des minima sociaux et des aides au logement | Niveau de vie final | Objectif |
+| --- | --- | --- | --- | --- | --- | --- |
+| Couples | sans enfant | 100 (20 349) | \+ 0% | \+ 0,2% | 100,2 (20 390) | Réduction des écarts de niveau de vie |
+| Couples | avec 1 enfant | 85,7 (17 443) | \+ 2,9% | \+ 0,1% | 88,3 (17 966) | Réduction des écarts de niveau de vie |
+| Couples | avec 2 enfants | 76,0 (15 472) | \+ 7,6% | \+ 0,2% | 81,9 (16 676) | Réduction des écarts de niveau de vie |
+| Couples | avec 3 enfants ou plus | 52,3 (10 641) | \+ 25,2% | \+ 1,6% | 66,5 (13 390) | Réduction des écarts de niveau de vie |
+| Célibataires sans enfant | Célibataires sans enfant | 100 (15 005) | \+ 0% | \+ 1,4% | 101,4 (15 217) | Réduction des écarts de niveau de vie |
+| Parent isolé avec 1 enfant | Parent isolé avec 1 enfant | 73,6 (11 043) | \+ 7,5% | \+ 7,2% | 84,7 (12 716) | Réduction des écarts de niveau de vie |
+| Parent isolé avec 2 enfants ou plus | Parent isolé avec 2 enfants ou plus | 48,6 (7 287) | \+ 34,1% | \+ 15,1% | 74,8 (11 245) | Réduction des écarts de niveau de vie |
 
 - **Source** : DREES, enquête Revenus fiscaux 2003 actualisée 2005, modèle INES. Champ : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la
 <!-- /tableau -->
@@ -897,11 +792,9 @@ Par définition, les prestations familiales (voir indicateur n°4 de la partie I
 
 <!-- p. 42 -->
 
-#### Programme famille – Partie II « Objectifs / résultats »
+## Objectif n°2 : aider les familles vulnérables.
 
-#### Objectif n°2 : aider les familles vulnérables.
-
-Indicateur n°2-1 : Impact redistributif des prestations familiales, des minima sociaux et des allocations logement. pour des ménages de même composition familiale
+### Indicateur n°2-1 : Impact redistributif des prestations familiales, des minima sociaux et des allocations logement. pour des ménages de même composition familiale
 
 Finalité : Cet indicateur vise à mesurer l’impact des prestations familiales, des minima sociaux et des aides au logement sur les disparités de niveau de vie entre les ménages de même composition.
 
@@ -912,24 +805,23 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p042-t300 pages=42 -->
 |  |  |  | Rapport interquartile D9/D1 (2005) | Objectif |
 | --- | --- | --- | --- | --- |
-| Couples | Couples avec 1 enfant | Niveau de vie de référence | 3,4 |  |
-| › |  | Niveau de vie après PF (2) | 3,2 |  |
-| ›› |  | Niveau de vie après minima sociaux +AL | 3,0 |  |
-| ›› | Couples avec 2 enfants | Niveau de vie de référence | 3,7 |  |
-| ›› |  | Niveau de vie après PF | 3,1 |  |
-| › |  |  |  | Réduction |
-| ›› |  | Niveau de vie après minima sociaux +AL | 2,9 | des écarts |
-| ›› | Couples avec 3 enfants ou plus | Niveau de vie de référence | 6,1 | de niveau |
-| ›› |  | Niveau de vie après PF | 3,8 | de vie |
-| ›› |  | Niveau de vie après minima sociaux +AL | 3,2 |  |
-| ›› Parent isolé | Parent isolé avec 1 enfant | Niveau de vie de référence | 13,7 |  |
-| ›› |  | Niveau de vie après PF | 8,8 |  |
-| ›› |  | Niveau de vie après minima sociaux +AL | 2,7 |  |
+| Couples | Couples avec 1 enfant | Niveau de vie de référence | 3,4 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 1 enfant | Niveau de vie après PF (2) | 3,2 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 1 enfant | Niveau de vie après minima sociaux +AL | 3,0 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 2 enfants | Niveau de vie de référence | 3,7 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 2 enfants | Niveau de vie après PF | 3,1 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 2 enfants | Niveau de vie après minima sociaux +AL | 2,9 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 3 enfants ou plus | Niveau de vie de référence | 6,1 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 3 enfants ou plus | Niveau de vie après PF | 3,8 | Réduction des écarts de niveau de vie |
+| Couples | Couples avec 3 enfants ou plus | Niveau de vie après minima sociaux +AL | 3,2 | Réduction des écarts de niveau de vie |
+| Parent isolé | Parent isolé avec 1 enfant | Niveau de vie de référence | 13,7 | Réduction des écarts de niveau de vie |
+| Parent isolé | Parent isolé avec 1 enfant | Niveau de vie après PF | 8,8 | Réduction des écarts de niveau de vie |
+| Parent isolé | Parent isolé avec 1 enfant | Niveau de vie après minima sociaux +AL | 2,7 | Réduction des écarts de niveau de vie |
 
-- **Source** : DREES, enquête Revenus fiscaux 2003 actualisée 2005, modèle INES. Champ : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la
+- **Champ** : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans. Pour plus de détails, se reporter aux définitions de l’indicateur n°1.1.
+- **Lecture** : parmi les couples ayant deux enfants, les 10 % des ménages plus aisés (D9) ont un niveau de vie initial 3,7 fois plus important que les 10 % des ménages les plus modestes (D1). Après l’apport des prestations familiales, ce rapport devient égal à 3,1. Lorsque les prestations familiales, les minima sociaux et les aides au logement sont pris en compte, ce rapport s’établit à 2,9.
+- **Source** : DREES, enquête Revenus fiscaux 2003 actualisée 2005, modèle INES.
 <!-- /tableau -->
-
-personne de référence n’est pas étudiante et a moins de 60 ans. Pour plus de détails, se reporter aux définitions de l’indicateur n°1.1. Note de lecture : parmi les couples ayant deux enfants, les 10 % des ménages plus aisés (D9) ont un niveau de vie initial 3,7 fois plus important que les 10 % des ménages les plus modestes (D1). Après l’apport des prestations familiales, ce rapport devient égal à 3,1. Lorsque les prestations familiales, les minima sociaux et les aides au logement sont pris en compte, ce rapport s’établit à 2,9.
 
 Avant le bénéfice éventuel des aides, les inégalités entre les ménages ayant la même composition sont importantes. Celles-ci sont surtout présentes pour les familles nombreuses (couples ayant au moins trois enfants) et les familles monoparentales. Initialement, les 10 % des personnes les plus aisées (D9) parmi les couples avec trois enfants ou plus ont un niveau de vie 6,1 fois supérieur à celui des 10 % les plus modestes (D1) ; pour les parents isolés ayant un seul enfant ce rapport atteint 13,7. En intégrant les prestations familiales, ces écarts de niveaux de vie se réduisent. Ainsi, le rapport entre les niveaux de vie des 10 % plus aisées (D9) et des 10 % les plus modestes (D1) passe de 6,1 à 3,8 pour les familles nombreuses et de 13,7 à 8,8 pour les familles monoparentales avec un enfant à charge. En revanche pour les autres couples, on constate des écarts moins importants entre les niveaux de vie des populations les plus aisées et les plus modestes.
 
@@ -943,9 +835,7 @@ Précisions méthodologiques : les conventions méthodologiques retenues sont si
 
 <!-- p. 44 -->
 
-#### Objectif n°2 : aider les familles vulnérables
-
-Indicateur n°2-2 : Nombre d’enfants âgés de moins de 18 ans vivant dans des familles dont les ressources sont inférieures au seuil de pauvreté (ensemble des familles et familles monoparentales)
+### Indicateur n°2-2 : Nombre d’enfants âgés de moins de 18 ans vivant dans des familles dont les ressources sont inférieures au seuil de pauvreté (ensemble des familles et familles monoparentales)
 
 Finalité : le fait pour un enfant de débuter son existence par une période au cours de laquelle il risque d’être confronté à la pauvreté matérielle apparaît comme une injustice majeure, doublée de la probabilité d’un risque accru d’une situation défavorisée à l’âge adulte. Les prestations familiales et les aides au logement visent à diminuer ce risque de pauvreté enfantine grâce au soutien qu’elles procurent aux revenus des ménages modestes. C’est pourquoi il est utile de mesurer le niveau et l’évolution du taux de pauvreté parmi les enfants âgés de moins de 18 ans.
 
@@ -955,7 +845,7 @@ Finalité : le fait pour un enfant de débuter son existence par une période au
 |  | 2002 | 2003 | 2004 | 2005 | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Ensemble des enfants âgés de moins de 18 ans | 15,1% | 15,8% | 15,1% | 15,5% | réduction |
-| › dont vivant dans des familles monoparentales | 33,1% | 30,9% | 28,8% | 31,4% |  |
+| dont vivant dans des familles monoparentales | 33,1% | 30,9% | 28,8% | 31,4% | réduction |
 
 - **Source** : INSEE – Direction générale des impôts, enquête sur les revenus fiscaux. Champ : individus vivant
 <!-- /tableau -->
@@ -972,9 +862,7 @@ Les revenus d’activité et les pensions sont évalués nets des prélèvements
 
 <!-- p. 46 -->
 
-#### Objectif n°2 : aider les familles vulnérables.
-
-Indicateur n°2-3 : Impact des prestations familiales sur le taux de la pauvreté monétaire ; en fonction de la configuration familiale.
+### Indicateur n°2-3 : Impact des prestations familiales sur le taux de la pauvreté monétaire ; en fonction de la configuration familiale.
 
 Finalité : cet indicateur vise à mesurer l’impact des prestations familiales, des minima sociaux et des aides au logement sur le taux de pauvreté des ménages, dont la personne de référence a moins de 60 ans.
 
@@ -983,15 +871,15 @@ Finalité : cet indicateur vise à mesurer l’impact des prestations familiales
 
 |  | Taux « de référence » | après prestations familiales | après minima sociaux (1) | après aides au logement (2) | Objectif |
 | --- | --- | --- | --- | --- | --- |
-| Ensemble | 22% | 17% | 15% | 12% |  |
-| › Couples sans enfant | 8% | 8% | 7% | 6% |  |
-| ›› Célibataires sans enfant | 23% | 23% | 22% | 16% |  |
-| ›› Ensemble des familles (*) | 27% | 19% | 18% | 14% |  |
-| ›› Couples avec 1 enfant | 12% | 11% | 10% | 9% | Réduction |
-| ›› Couples avec 2 enfants | 18% | 12% | 11% | 9% |  |
-| ›› Couples avec 3 enfants ou plus | 46% | 25% | 24% | 19% |  |
-| ›› Parent isolé avec 1 enfant | 42% | 38% | 38% | 26% |  |
-| › Parent isolé avec 2 enfants ou plus | 66% | 50% | 50% | 37% |  |
+| Ensemble | 22% | 17% | 15% | 12% | Réduction |
+| Couples sans enfant | 8% | 8% | 7% | 6% | Réduction |
+| Célibataires sans enfant | 23% | 23% | 22% | 16% | Réduction |
+| Ensemble des familles (*) | 27% | 19% | 18% | 14% | Réduction |
+| Couples avec 1 enfant | 12% | 11% | 10% | 9% | Réduction |
+| Couples avec 2 enfants | 18% | 12% | 11% | 9% | Réduction |
+| Couples avec 3 enfants ou plus | 46% | 25% | 24% | 19% | Réduction |
+| Parent isolé avec 1 enfant | 42% | 38% | 38% | 26% | Réduction |
+| Parent isolé avec 2 enfants ou plus | 66% | 50% | 50% | 37% | Réduction |
 
 - **Lecture** : sur le champ de l’ensemble des familles, le taux de pauvreté correspondant au niveau de vie de référence est de 27%. Après prestations familiales, le taux de pauvreté baisse à 19%, puis à 18% après minima sociaux et à 14% après allocations logement.
 - **Source** : DREES, enquête Revenus fiscaux 2003 actualisée 2005, modèle INES. Champ : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Pour plus de détails sur le niveau de vie, se reporter aux définitions de l’indicateur n°1.1.
@@ -1015,11 +903,7 @@ Le champ de la politique familiale est entendu dans un sens assez large puisqu�
 
 <!-- p. 48 -->
 
-#### Programme famille – Partie II « Objectifs / résultats »
-
-#### Objectif n°2 : aider les familles vulnérables.
-
-Indicateur n°2-4 : Taux d’effort médian des ménages titulaires d’une allocation logement, en fonction de la configuration familiale.
+### Indicateur n°2-4 : Taux d’effort médian des ménages titulaires d’une allocation logement, en fonction de la configuration familiale.
 
 Finalité : évaluer dans quelle mesure les allocations logement compensent les écarts d’effort financier pour le logement créés par les différences de structures familiales.
 
@@ -1028,17 +912,17 @@ Résultats : le taux d’effort médian des ménages après prise en compte de l
 <!-- tableau id=p048-t237 pages=48 -->
 |  | taux d'effort net médian › 2003 | taux d'effort net médian › 2004 | taux d'effort net médian › 2005 | taux d'effort net médian › 2006 | Impact des AL sur le taux d’effort (2006) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Isolés (sans enfant) | 33,7% | 33,9% | 35,5% | 36,3% | -46% |  |
-| Familles monoparentales |  |  |  |  |  |  |
-| › avec 1 enfant | 22,1% | 22,8% | 23,2% | 24,2% | -58% |  |
-| › avec 2 enfants | 16,0% | 16,8% | 17,0% | 18,4% | -64% |  |
-| ›› avec 3 enfants ou plus | 5,4% | 5,8% | 6,2% | 7,5% | -81% | Réduction |
-| ›› Couples |  |  |  |  |  | significative du taux d’effort |
-| ›› sans enfant | 30,5% | 30,9% | 33,1% | 33,2% | -42% |  |
-| ›› avec 1 enfant | 24,5% | 24,5% | 24,5% | 25,2% | -49% |  |
-| ›› avec 2 enfants | 20,2% | 20,4% | 20,2% | 20,9% | -49% |  |
-| ›› avec 3 enfants ou plus | 12,2% | 12,4% | 12,2% | 12,9% | -59% |  |
-| Total | 22,7% | 23,0% | 23,7% | 24,6% | -54% |  |
+| Isolés (sans enfant) | 33,7% | 33,9% | 35,5% | 36,3% | -46% | Réduction significative du taux d’effort |
+| Familles monoparentales |  |  |  |  |  | Réduction significative du taux d’effort |
+| › avec 1 enfant | 22,1% | 22,8% | 23,2% | 24,2% | -58% | Réduction significative du taux d’effort |
+| › avec 2 enfants | 16,0% | 16,8% | 17,0% | 18,4% | -64% | Réduction significative du taux d’effort |
+| › avec 3 enfants ou plus | 5,4% | 5,8% | 6,2% | 7,5% | -81% | Réduction significative du taux d’effort |
+| Couples |  |  |  |  |  | Réduction significative du taux d’effort |
+| › sans enfant | 30,5% | 30,9% | 33,1% | 33,2% | -42% | Réduction significative du taux d’effort |
+| › avec 1 enfant | 24,5% | 24,5% | 24,5% | 25,2% | -49% | Réduction significative du taux d’effort |
+| › avec 2 enfants | 20,2% | 20,4% | 20,2% | 20,9% | -49% | Réduction significative du taux d’effort |
+| › avec 3 enfants ou plus | 12,2% | 12,4% | 12,2% | 12,9% | -59% | Réduction significative du taux d’effort |
+| Total | 22,7% | 23,0% | 23,7% | 24,6% | -54% | Réduction significative du taux d’effort |
 
 - **Source** : CNAF – FILEAS Champ : ménages percevant une allocation logement Définitions : le taux d’effort brut rapporte le montant du loyer et des charges aux revenus hors aides au logement. L’effort net (TEN) est appréhendé par le ratio entre le coût du logement, déduction faite des allocations logement, et les revenus. Note de lecture : en 2006, le taux d’effort net médian des personnes isolées est de 36,3 %. Avant prise en compte des allocations logement, le taux d’effort brut médian de cette catégorie de ménage est de 67 %. La prise en compte des allocations logement se traduit donc par une diminution de 46 % du taux d’effort médian, soit une diminution plus faible que celle constatée sur l’ensemble des ménages percevant une allocation logement (-54 %).
 <!-- /tableau -->
@@ -1071,11 +955,11 @@ Les revenus et les charges forfaitaires sont déterminés comme suit :
 
 <!-- p. 50 -->
 
-#### famille – Partie II « Objectifs / résultats » Programme famille – Partie II « Objectifs / résultats » Objectif n°3 : concilier vie familiale et vie professionnelle.
+## Objectif n°3 : concilier vie familiale et vie professionnelle.
 
-Indicateur n°3-1 : Indicateur sur l’offre en modes de garde.
+### Indicateur n°3-1 : Indicateur sur l’offre en modes de garde.
 
-1er sous-indicateur : proportion d'enfants de moins de 3 ans et de 3 à 6 ans gardés "de manière formelle"
+#### 1er sous-indicateur : proportion d'enfants de moins de 3 ans et de 3 à 6 ans gardés "de manière formelle"
 
 Finalité : l’indicateur cherche à mesurer l’offre en modes de garde « formelle » pour les enfants âgés de moins de six ans. L’un des objectifs européens de Lisbonne est de permettre à davantage de femmes de rejoindre le marché du travail. Afin de permettre cette conciliation entre vie familiale et vie professionnelle, un objectif en matière de garde d’enfants est proposé dans le chapitre emploi. Il est prévu de rendre les structures de garde disponibles pour au moins 90 % des enfants ayant de trois ans à l’âge de la scolarité obligatoire, et pour au moins un tiers des enfants de moins de trois ans.
 
@@ -1084,10 +968,8 @@ Finalité : l’indicateur cherche à mesurer l’offre en modes de garde « for
 
 |  |  | 2002 | 2003 | 2004 | 2005 | Objectif 2010 * |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nombre de places d'accueil pour 100 enfants | de moins de 3 ans (hors jardins d'enfants) | 40,8 | 40,7 | 42,1 | 43,7 |  |
-| › |  |  |  |  |  | 33 |
-| › | de 3 à 6 ans (y compris jardins d'enfants) | 100 | 100 | 100 | 100 |  |
-| › |  |  |  |  |  | 90 |
+| Nombre de places d'accueil pour 100 enfants | de moins de 3 ans (hors jardins d'enfants) | 40,8 | 40,7 | 42,1 | 43,7 | 33 |
+| Nombre de places d'accueil pour 100 enfants | de 3 à 6 ans (y compris jardins d'enfants) | 100 | 100 | 100 | 100 | 90 |
 
 - **Source** : DREES, France métropolitaine. * les objectifs européens incluent les jardins d’enfants parmi les modes de garde.
 <!-- /tableau -->
@@ -1108,21 +990,15 @@ Pour estimer le nombre de places auprès d’assistants maternels en exercice la
 
 <!-- p. 52 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-1 : Indicateur sur l’offre en modes de garde.
-
-2ème sous-indicateur : taux d’occupation des établissements d’accueil pour jeunes enfants ;
+#### 2ème sous-indicateur : taux d’occupation des établissements d’accueil pour jeunes enfants ;
 
 L’indicateur sera produit par la CNAF pour le PLFSS 2009.
 
 <!-- p. 54 -->
 
-#### Programme famille – Partie II « Objectifs / résultats » Objectif n°3 : concilier vie familiale et vie professionnelle.
+### Indicateur n°3-2 : Indicateur sur l’évolution de la dispersion territoriale des modes de garde ;
 
-Indicateur n°3-2 : Indicateur sur l’évolution de la dispersion territoriale des modes de garde ;
-
-1er sous-indicateur : densité moyenne de places agréées pour 100 enfants de moins de trois ans dans les départements les mieux et les moins bien dotés
+#### 1er sous-indicateur : densité moyenne de places agréées pour 100 enfants de moins de trois ans dans les départements les mieux et les moins bien dotés
 
 Finalité : cet indicateur permet de mesurer la dispersion de l’offre des places agréées d’accueil des enfants de moins de trois ans et de suivre son évolution.
 
@@ -1160,11 +1036,7 @@ Précisions méthodologiques : identiques à celles présentées à l’indicate
 
 <!-- p. 56 -->
 
-#### Programme famille – Partie II « Objectifs / résultats » Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-2 : Indicateur sur l’évolution de la dispersion territoriale des modes de garde ;
-
-2ème sous-indicateur : indicateur à préciser sur la contribution de l'action sociale de la CNAF à la réduction des écarts locaux en nombres de places.
+#### 2ème sous-indicateur : indicateur à préciser sur la contribution de l'action sociale de la CNAF à la réduction des écarts locaux en nombres de places.
 
 L’indicateur sera produit par la CNAF pour le PLFSS 2009. Il portera sur des données relatives à 2007.
 
@@ -1172,48 +1044,43 @@ Précisions méthodologiques : les données seront issues d’une extraction de 
 
 <!-- p. 58 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-3 : Taux d’effort et reste à charge des familles selon le mode de garde, le revenu et la configuration familiale (cas types).
+### Indicateur n°3-3 : Taux d’effort et reste à charge des familles selon le mode de garde, le revenu et la configuration familiale (cas types).
 
 Finalité : le taux d’effort et le reste à charge des familles reflètent le coût associé à la garde d’un enfant restant à la charge des parents une fois déduites les aides publiques. Ils décrivent le poids financier pour les familles de plusieurs modes de garde dans une optique de conciliation entre leurs vies professionnelle et familiale. Ces indicateurs permettent aussi de rendre compte de l’impact des récentes modifications de législation : l’entrée en vigueur de la prestation d’accueil du jeune enfant (PAJE) depuis 2004 et des modifications des aides accordées par l’Etat depuis 2005.
 
 <!-- tableau id=p058-t306 pages=58 -->
 - **Titre** : Résultats : les indicateurs de reste à charge et de taux d’effort sont les suivants pour une famille dont un seul enfant de moins de 3 ans est gardé :
 
-| garde effectuée en… | + | 2004 | 2005 | 2006 | 2007 | Objectif |
+| garde effectuée en… |  | 2004 | 2005 | 2006 | 2007 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 863€ en 2007) |  |  |  |  |  |  |
-| › 1 SMIC | taux d'effort | 12,3% | 11,9% | 9,1% | 9,0% |  |
-| ›› | reste à charge | 130 € | 131 € | 103 € | 106 € |  |
-| ›› 3 SMIC | taux d'effort | 7,1% | 7,0% | 5,1% | 5,1% |  |
-| ››› | reste à charge | 200 € | 208 € | 156 € | 161 € |  |
-| ›› 6 SMIC | taux d'effort | 5,4% | 5,3% | 4,5% | 4,5% |  |
-| ›› | reste à charge | 284 € | 297 € | 259 € | 268 € |  |
-| Garde à domicile partagée à 1,2 SMIC horaire (coût total mensuel : 1 128€ en 2007) |  |  |  |  |  |  |
-| › 1 SMIC | taux d'effort | 40,3% | 41,9% | 36,9% | 18,6% |  |
-| ›› | reste à charge | 424 € | 459 € | 421 € | 218 € |  |
-| ›› 3 SMIC | taux d'effort | 15,2% | 15,2% | 13,0% | 8,6% |  |
-| ››› | reste à charge | 428 € | 449 € | 401 € | 271 € |  |
-| ›› 6 SMIC | taux d'effort | 5,9% | 6,0% | 5,4% | 5,4% |  |
-| ››› |  |  |  |  |  | Renforcement |
-| ›› | reste à charge | 313 € | 333 € | 316 € | 325 € |  |
-| ›› |  |  |  |  |  | de la liberté de |
-| › Garde à domicile à 1,2 SMIC horaire (coût total mensuel : 2 255€ en 2007) |  |  |  |  |  |  |
-| › |  |  |  |  |  | choix |
-| ›› 1 SMIC | taux d'effort | 121,3% | 125,3% | 106,2% | 58,4% |  |
-| ››› | reste à charge | 1 277 € | 1 374 € | 1 210 € | 684 € |  |
-| ›› 3 SMIC | taux d'effort | 45,5% | 46,1% | 38,6% | 25,0% |  |
-| ››› | reste à charge | 1 281 € | 1 364 € | 1 191 € | 791 € |  |
-| ›› 6 SMIC | taux d'effort | 17,6% | 18,2% | 14,7% | 15,0% |  |
-| ›› | reste à charge | 931 € | 1 019 € | 858 € | 898 € |  |
-| Place en établissement collectif (coût total mensuel : 1 372 en 2007) |  |  |  |  |  |  |
-| › 1 SMIC | taux d'effort | 8,4% | 6,4% | 4,3% | 4,3% |  |
-| ›› | reste à charge | 89 € | 70 € | 49 € | 50 € |  |
-| ›› 3 SMIC | taux d'effort | 7,8% | 7,9% | 6,4% | 6,5% |  |
-| ››› | reste à charge | 218 € | 233 € | 197 € | 206 € |  |
-| ›› 6 SMIC | taux d'effort | 6,8% | 6,5% | 5,5% | 5,5% |  |
-| ›› | reste à charge | 357 € | 364 € | 323 € | 330 € |  |
+| Assistant maternel à 3,5 SMIC bruts horaires par jour (coût total mensuel : 863€ en 2007) |  |  |  |  |  | Renforcement de la liberté de choix |
+| › 1 SMIC | taux d'effort | 12,3% | 11,9% | 9,1% | 9,0% | Renforcement de la liberté de choix |
+| › 1 SMIC | reste à charge | 130 € | 131 € | 103 € | 106 € | Renforcement de la liberté de choix |
+| › 3 SMIC | taux d'effort | 7,1% | 7,0% | 5,1% | 5,1% | Renforcement de la liberté de choix |
+| › 3 SMIC | reste à charge | 200 € | 208 € | 156 € | 161 € | Renforcement de la liberté de choix |
+| › 6 SMIC | taux d'effort | 5,4% | 5,3% | 4,5% | 4,5% | Renforcement de la liberté de choix |
+| › 6 SMIC | reste à charge | 284 € | 297 € | 259 € | 268 € | Renforcement de la liberté de choix |
+| Garde à domicile partagée à 1,2 SMIC horaire (coût total mensuel : 1 128€ en 2007) |  |  |  |  |  | Renforcement de la liberté de choix |
+| › 1 SMIC | taux d'effort | 40,3% | 41,9% | 36,9% | 18,6% | Renforcement de la liberté de choix |
+| › 1 SMIC | reste à charge | 424 € | 459 € | 421 € | 218 € | Renforcement de la liberté de choix |
+| › 3 SMIC | taux d'effort | 15,2% | 15,2% | 13,0% | 8,6% | Renforcement de la liberté de choix |
+| › 3 SMIC | reste à charge | 428 € | 449 € | 401 € | 271 € | Renforcement de la liberté de choix |
+| › 6 SMIC | taux d'effort | 5,9% | 6,0% | 5,4% | 5,4% | Renforcement de la liberté de choix |
+| › 6 SMIC | reste à charge | 313 € | 333 € | 316 € | 325 € | Renforcement de la liberté de choix |
+| Garde à domicile à 1,2 SMIC horaire (coût total mensuel : 2 255€ en 2007) |  |  |  |  |  | Renforcement de la liberté de choix |
+| › 1 SMIC | taux d'effort | 121,3% | 125,3% | 106,2% | 58,4% | Renforcement de la liberté de choix |
+| › 1 SMIC | reste à charge | 1 277 € | 1 374 € | 1 210 € | 684 € | Renforcement de la liberté de choix |
+| › 3 SMIC | taux d'effort | 45,5% | 46,1% | 38,6% | 25,0% | Renforcement de la liberté de choix |
+| › 3 SMIC | reste à charge | 1 281 € | 1 364 € | 1 191 € | 791 € | Renforcement de la liberté de choix |
+| › 6 SMIC | taux d'effort | 17,6% | 18,2% | 14,7% | 15,0% | Renforcement de la liberté de choix |
+| › 6 SMIC | reste à charge | 931 € | 1 019 € | 858 € | 898 € | Renforcement de la liberté de choix |
+| Place en établissement collectif (coût total mensuel : 1 372 en 2007) |  |  |  |  |  | Renforcement de la liberté de choix |
+| › 1 SMIC | taux d'effort | 8,4% | 6,4% | 4,3% | 4,3% | Renforcement de la liberté de choix |
+| › 1 SMIC | reste à charge | 89 € | 70 € | 49 € | 50 € | Renforcement de la liberté de choix |
+| › 3 SMIC | taux d'effort | 7,8% | 7,9% | 6,4% | 6,5% | Renforcement de la liberté de choix |
+| › 3 SMIC | reste à charge | 218 € | 233 € | 197 € | 206 € | Renforcement de la liberté de choix |
+| › 6 SMIC | taux d'effort | 6,8% | 6,5% | 5,5% | 5,5% | Renforcement de la liberté de choix |
+| › 6 SMIC | reste à charge | 357 € | 364 € | 323 € | 330 € | Renforcement de la liberté de choix |
 
 - **Source** : Calculs CNAF-DSS
 <!-- /tableau -->
@@ -1225,12 +1092,13 @@ La mise en place de la PAJE en 2004, accompagnée des diverses réformes de la f
 Précisions sur l’évolution de la législation pour les divers modes de garde : d’importantes modifications de la législation fiscale applicable aux modes de garde ont récemment été introduites. En effet, l’utilisation d’un mode de garde à l’extérieur du domicile ouvrait droit initialement à 25 % de réduction d’impôt, par définition proportionnelle à l’impôt dû. Le passage d’une réduction d’impôt à un crédit d’impôt en 2006 (pour les gardes effectuées en 2005) permet aux familles les plus modestes de bénéficier d’une diminution du reste à charge, bénéfice qui a augmenté avec le passage du taux du crédit d’impôt à 50 % en 2007. La garde à domicile a connu également un changement en 2006 avec l’application d’un abattement de 15 % du salaire brut de l’employé dès lors que l’employeur cotise sur l’assiette réelle des rémunérations. A compter de 2007, les familles bi-actives qui utilisent le chèque emploi service universel (CESU) pour employer leur garde à domicile bénéficient d’un crédit d’impôt au même taux que la réduction d’impôt.
 
 <!-- tableau id=p059-t324 pages=59 -->
-| garde effectuée en… législation fiscale › Garde à l'extérieur du domicile | garde effectuée en… législation fiscale › type d'avantage fiscal | 2004 › 2005 › Réduction d'impôt | 2005 › 2006 › Crédit d'impôt | 2006 › 2007 › Crédit d'impôt | 2007 › 2008 › Crédit d'impôt |
+| garde effectuée en… / législation fiscale | garde effectuée en… / législation fiscale | 2004 › 2005 | 2005 › 2006 | 2006 › 2007 | 2007 › 2008 |
 | --- | --- | --- | --- | --- | --- |
-|  | taux accordé | 25% | 25% | 50% | 50% |
-| › Garde à domicile | type d'avantage fiscal | Réduction d'impôt | Réduction d'impôt | Réduction d'impôt | Réduction d'impôt ou Crédit d’impôt en cas d’utilisation du CESU (couple bi-actif) |
-| ›› | taux accordé | 50% | 50% | 50% | 50% |
-| ››› | Exonération |  |  | abattement de 15 points (15% du salaire brut) | abattement de 15 points (15% du salaire brut) |
+| Garde à l'extérieur du domicile | type d'avantage fiscal | Réduction d'impôt | Crédit d'impôt | Crédit d'impôt | Crédit d'impôt |
+| Garde à l'extérieur du domicile | taux accordé | 25% | 25% | 50% | 50% |
+| Garde à domicile | type d'avantage fiscal | Réduction d'impôt | Réduction d'impôt | Réduction d'impôt | Réduction d'impôt ou Crédit d’impôt en cas d’utilisation du CESU (couple bi-actif) |
+| Garde à domicile | taux accordé | 50% | 50% | 50% | 50% |
+| Garde à domicile | Exonération |  |  | abattement de 15 points (15% du salaire brut) | abattement de 15 points (15% du salaire brut) |
 <!-- /tableau -->
 
 Construction de l’indicateur : les indicateurs sont calculés pour une famille dont les deux membres travaillent et qui a un enfant de moins de trois ans né après le 1er janvier 2004, pour quatre modes de garde : assistant maternel, garde à domicile, garde à domicile partagée et établissement collectif (crèche collective). La garde à domicile partagée consiste à employer une personne qui garde deux enfants de familles différentes, le coût pour une famille correspond alors à un emploi à mi-temps. Les cas types décrivent les dépenses occasionnées par la garde de l’enfant au 1er juillet de l’année considérée. Sont donc appliqués, pour l’année en cours, les montants de la PAJE et les plafonds en vigueur le 1er juillet. Le reste à charge correspondant à une garde utilisée l’année N inclut par anticipation l’avantage fiscal que le ménage obtient l’année N+1. Trois niveaux de revenu des parents sont retenus (1, 3 et 6 SMIC).
@@ -1241,11 +1109,9 @@ Précisions méthodologiques : l’estimation suppose une garde d’enfant à te
 
 <!-- p. 60 -->
 
-#### Programme famille – Partie II « Objectifs / résultats » Objectif n°3 : concilier vie familiale et vie professionnelle.
+### Indicateur n°3-4 : Indicateur sur l'emploi des femmes
 
-Indicateur n°3-4 : Indicateur sur l'emploi des femmes
-
-1er sous-indicateur : taux d'emploi des femmes et des hommes âgés de 15 à 64 ans
+#### 1er sous-indicateur : taux d'emploi des femmes et des hommes âgés de 15 à 64 ans
 
 Finalité : le sous-indicateur s’inscrit dans l'objectif stratégique dit de Lisbonne, en référence au Conseil européen de mars 2000, visant une croissance économique soutenue, une amélioration quantitative et qualitative de l'emploi et un renforcement de la cohésion sociale d'ici 2010. Lors de ce Conseil, il a en particulier été considéré que le but général de ces mesures était d'augmenter le taux d'emploi global de l'Union européenne à 70% et, plus spécifiquement, le taux d'emploi des femmes à plus de 60% d'ici 2010.
 
@@ -1255,7 +1121,7 @@ Finalité : le sous-indicateur s’inscrit dans l'objectif stratégique dit de L
 | Année | 2003 | 2004 | 2005 | Objectif 2010 |
 | --- | --- | --- | --- | --- |
 | Femmes | 57,3% | 57,4% | 57,6% | 60 % |
-| › Hommes | 69,4% | 69,0% | 68,8% |  |
+| Hommes | 69,4% | 69,0% | 68,8% |  |
 | Total | 63,3% | 63,1% | 63,1% | 70% |
 
 - **Source** : EUROSTAT
@@ -1275,28 +1141,23 @@ Précisions méthodologiques : source Eurostat. L’enquête communautaire sur l
 
 <!-- p. 62 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-4 : Indicateur sur l'emploi des femmes
-
-2ème sous-indicateur : taux d'emploi des femmes selon le nombre d’enfants à charge (0, 1, 2, 3 et plus) et / ou lorsque le dernier enfant est âgé de moins de 3 ans
+#### 2ème sous-indicateur : taux d'emploi des femmes selon le nombre d’enfants à charge (0, 1, 2, 3 et plus) et / ou lorsque le dernier enfant est âgé de moins de 3 ans
 
 Finalité : ce sous-indicateur précise le sous-indicateur précédent en désagrégeant le taux d’emploi selon le nombre et l’âge des enfants à charge.
 
 <!-- tableau id=p062-t254 pages=62 -->
 - **Titre** : Résultats : les résultats du sous-indicateur sont disponibles jusqu’à l’année 2005.
 
-|  | 2003 › Femmes | 2003 › Hommes | 2004 › Femmes | 2004 › Hommes | 2005 › Femmes | 2005 › Hommes | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Sans enfant | 56,7% | 64,4% | 55,9% | 64,0% | 55,9% | 63,4% |  |
-| › Le plus jeune 1 enfant enfant est âgé 2 enfants de 0 à 2 ans 3 enfants ou plus | 68,6% | 89,2% | 67,3% | 88,0% | 67,9% | 88,5% |  |
-| › | 49,3% | 89,4% | 50,5% | 87,9% | 53,1% | 88,8% |  |
-| › | 27,7% | 81,6% | 30,8% | 80,8% | 30,0% | 80,2% |  |
-| ›› |  |  |  |  |  |  | Augmentation |
-| ›› Le plus jeune 1 enfant enfant est âgé 2 enfants de 3 à 5 ans 3 enfants ou plus | 69,9% | 83,1% | 68,7% | 82,5% | 67,5% | 83,8% |  |
-| ›› | 67,3% | 84,7% | 68,7% | 85,7% | 69,2% | 87,6% |  |
-| ›› | 50,4% | 80,2% | 48,2% | 81,8% | 51,9% | 81,7% |  |
-| Total | 57,3% | 69,4% | 57,4% | 69,0% | 57,6% | 68,8% |  |
+|  |  | 2003 › Femmes | 2003 › Hommes | 2004 › Femmes | 2004 › Hommes | 2005 › Femmes | 2005 › Hommes | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sans enfant | Sans enfant | 56,7% | 64,4% | 55,9% | 64,0% | 55,9% | 63,4% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 1 enfant | 68,6% | 89,2% | 67,3% | 88,0% | 67,9% | 88,5% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 2 enfants | 49,3% | 89,4% | 50,5% | 87,9% | 53,1% | 88,8% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 3 enfants ou plus | 27,7% | 81,6% | 30,8% | 80,8% | 30,0% | 80,2% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 1 enfant | 69,9% | 83,1% | 68,7% | 82,5% | 67,5% | 83,8% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 2 enfants | 67,3% | 84,7% | 68,7% | 85,7% | 69,2% | 87,6% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 3 enfants ou plus | 50,4% | 80,2% | 48,2% | 81,8% | 51,9% | 81,7% | Augmentation |
+| Total | Total | 57,3% | 69,4% | 57,4% | 69,0% | 57,6% | 68,8% | Augmentation |
 
 - **Source** : EUROSTAT
 <!-- /tableau -->
@@ -1327,28 +1188,23 @@ Précisions méthodologiques : identiques à celles du premier sous-indicateur.
 
 <!-- p. 64 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-4 : Indicateur sur l'emploi des femmes
-
-3ème  sous-indicateur : taux d'activité des femmes selon le nombre d’enfants à charge (0, 1, 2, 3 et plus) et / ou lorsque le dernier enfant est âgé de moins de 3 ans
+#### 3ème sous-indicateur : taux d'activité des femmes selon le nombre d’enfants à charge (0, 1, 2, 3 et plus) et / ou lorsque le dernier enfant est âgé de moins de 3 ans
 
 Finalité : ce troisième sous-indicateur a pour objectif d’analyser les effets du nombre et de l’âge des enfants à charge sur la conciliation entre la vie familiale et la vie professionnelle en étudiant l’écart entre taux d’activité et taux d’emploi.
 
 <!-- tableau id=p064-t274 pages=64 -->
 - **Titre** : Résultats: les résultats du sous-indicateur sont disponibles jusqu’en 2005
 
-|  | 2003 › Femmes | 2003 › Hommes | 2004 › Femmes | 2004 › Hommes | 2005 › Femmes | 2005 › Hommes | Objectif |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Sans enfant | 61,3% | 70,7% | 61,6% | 70,5% | 61,6% | 69,9% |  |
-| › Le plus jeune 1 enfant enfant est âgé 2 enfants de 0 à 2 ans 3 enfants ou plus | 77,9% | 94,9% | 76,7% | 94,7% | 77,5% | 95,2% |  |
-| › | 55,0% | 94,3% | 55,9% | 93,6% | 57,7% | 94,2% |  |
-| › | 33,3% | 89,7% | 33,8% | 88,7% | 33,9% | 89,4% |  |
-| ›› |  |  |  |  |  |  | Augmentation |
-| ›› Le plus jeune 1 enfant enfant est âgé 2 enfants de 3 à 5 ans 3 enfants ou plus | 79,5% | 88,7% | 78,8% | 89,0% | 78,8% | 90,1% |  |
-| ›› | 77,4% | 90,2% | 79,1% | 91,3% | 79,1% | 92,2% |  |
-| ›› | 61,4% | 88,6% | 61,0% | 88,0% | 61,6% | 87,6% |  |
-| Total | 63,5% | 75,5% | 64,0% | 75,3% | 64,1% | 69,5% |  |
+|  |  | 2003 › Femmes | 2003 › Hommes | 2004 › Femmes | 2004 › Hommes | 2005 › Femmes | 2005 › Hommes | Objectif |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sans enfant | Sans enfant | 61,3% | 70,7% | 61,6% | 70,5% | 61,6% | 69,9% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 1 enfant | 77,9% | 94,9% | 76,7% | 94,7% | 77,5% | 95,2% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 2 enfants | 55,0% | 94,3% | 55,9% | 93,6% | 57,7% | 94,2% | Augmentation |
+| Le plus jeune enfant est âgé de 0 à 2 ans | 3 enfants ou plus | 33,3% | 89,7% | 33,8% | 88,7% | 33,9% | 89,4% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 1 enfant | 79,5% | 88,7% | 78,8% | 89,0% | 78,8% | 90,1% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 2 enfants | 77,4% | 90,2% | 79,1% | 91,3% | 79,1% | 92,2% | Augmentation |
+| Le plus jeune enfant est âgé de 3 à 5 ans | 3 enfants ou plus | 61,4% | 88,6% | 61,0% | 88,0% | 61,6% | 87,6% | Augmentation |
+| Total | Total | 63,5% | 75,5% | 64,0% | 75,3% | 64,1% | 69,5% | Augmentation |
 
 - **Source** : EUROSTAT
 <!-- /tableau -->
@@ -1379,9 +1235,7 @@ Précisions méthodologiques : source EUROSTAT. Les estimations sont des moyenne
 
 <!-- p. 66 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-5 : Nombre de bénéficiaires d’aides à la conciliation de la vie familiale et de la vie professionnelle (COLCA et CLCA) et proportion de femmes parmi ces bénéficiaires
+### Indicateur n°3-5 : Nombre de bénéficiaires d’aides à la conciliation de la vie familiale et de la vie professionnelle (COLCA et CLCA) et proportion de femmes parmi ces bénéficiaires
 
 Finalité : l’indicateur mesure le nombre de personnes recourant aux dispositifs permettant d’aider financièrement les personnes qui souhaitent se retirer temporairement du marché du travail, éventuellement de manière partielle, pour s’occuper d’au moins un enfant en bas âge.
 
@@ -1416,9 +1270,9 @@ Le nombre de bénéficiaires du CLCA à temps partiel augmente davantage que cel
 |  | APE (montants 2006) | CLCA (montants 2007) |
 | --- | --- | --- |
 | Eligibilité | A partir du deuxième enfant | Dès le premier enfant |
-| › Condition d’activité antérieure | * au moins 2 ans dans les 5 ans précédant pour 2 enfants ; * au moins 2 ans dans les 10 ans précédant pour 3 enfants et plus | * au moins 8 trimestres dans les 2 ans précédant pour 1 enfant ; * au moins 8 trimestres dans les 4 ans précédant pour 2 enfants ; * au moins 8 trimestres dans les 5 ans précédant pour 3 enfants et plus |
-| ›› Montants mensuels 2006 | * 521,85 € si durée d’activité nulle * 345,06 € si durée d’activité inférieure à 50 % * 264,94 € si durée d’activité comprise entre 50 % et 80 % | Si l’allocation de base de la PAJE n’est pas perçue : * 530,72 € si durée d’activité nulle * 403,56 € si durée d’activité inférieure à 50 % * 305,17 € si durée d’activité comprise entre 50 % et 80 % Si l’allocation de base est perçue, le montant du CLCA versé est diminué de cette allocation (171,05 €) |
-| ›› Durée | Jusqu’aux 3 ans de l’enfant | * pendant 6 mois pour le 1er enfant * jusqu’aux 3 ans de l’enfant à partir de 2ème enfant |
+| Condition d’activité antérieure | * au moins 2 ans dans les 5 ans précédant pour 2 enfants ; * au moins 2 ans dans les 10 ans précédant pour 3 enfants et plus | * au moins 8 trimestres dans les 2 ans précédant pour 1 enfant ; * au moins 8 trimestres dans les 4 ans précédant pour 2 enfants ; * au moins 8 trimestres dans les 5 ans précédant pour 3 enfants et plus |
+| Montants mensuels 2006 | * 521,85 € si durée d’activité nulle * 345,06 € si durée d’activité inférieure à 50 % * 264,94 € si durée d’activité comprise entre 50 % et 80 % | Si l’allocation de base de la PAJE n’est pas perçue : * 530,72 € si durée d’activité nulle * 403,56 € si durée d’activité inférieure à 50 % * 305,17 € si durée d’activité comprise entre 50 % et 80 % Si l’allocation de base est perçue, le montant du CLCA versé est diminué de cette allocation (171,05 €) |
+| Durée | Jusqu’aux 3 ans de l’enfant | * pendant 6 mois pour le 1er enfant * jusqu’aux 3 ans de l’enfant à partir de 2ème enfant |
 <!-- /tableau -->
 
 A partir du 1er juillet 2006, les allocataires peuvent choisir entre le CLCA et le Complément optionnel du libre choix d’activité (COLCA) dont les montants sont plus élevés mais pour des durées plus courtes. D’une durée de 1 an, le COLCA est rémunéré 578 euros par mois pour les personnes ayant l’allocation de base de la prestation d’accueil du jeune enfant et 746 euros par mois pour ceux ne l’ayant pas. Le parent bénéficiaire doit justifier d’une activité professionnelle de 2 ans sur la période de 5 ans qui précède l’arrivée de l’enfant. Enfin, le parent doit cesser totalement son activité professionnelle.
@@ -1429,9 +1283,7 @@ Précisions méthodologiques : données issues du Fichier des Prestations Légal
 
 <!-- p. 68 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3.6 : Proportion de femmes en emploi après un CLCA ou un COLCA
+### Indicateur n°3.6 : Proportion de femmes en emploi après un CLCA ou un COLCA
 
 Finalité : Mesurer l’impact sur l’emploi des femmes du retrait du marché du travail, partiel ou total, qu’implique le recours à un CLCA ou à un COLCA.  Cet indicateur complète l’indicateur n° 6 relatif aux nombres de bénéficiaires de ces dispositifs d’aide à la conciliation entre vie familiale et vie professionnelle.
 
@@ -1453,9 +1305,7 @@ Précisions méthodologiques : l’étude de la DREES repose sur l’exploitatio
 
 <!-- p. 70 -->
 
-#### Objectif n°3 : concilier vie familiale et vie professionnelle.
-
-Indicateur n°3-7 : Nombre de bénéficiaires et taux de recours au congé de paternité.
+### Indicateur n°3-7 : Nombre de bénéficiaires et taux de recours au congé de paternité.
 
 Finalité : mis en place dans la perspective d’un partage plus égal des responsabilités entre hommes et femmes, le congé paternité compense en partie ou en totalité la perte financière liée à l’arrêt de l’activité professionnelle, pendant quelques jours, des pères de nouveau-nés ou d’enfants adoptés.
 
@@ -1495,9 +1345,9 @@ Des sources administratives ont été utilisées par la DREES pour redresser des
 
 <!-- p. 72 -->
 
-#### Objectif n°4 : garantir la viabilité financière de la branche famille.
+## Objectif n°4 : garantir la viabilité financière de la branche famille.
 
-Indicateur n°4-1 : Taux d’adéquation des dépenses avec les recettes de la CNAF.
+### Indicateur n°4-1 : Taux d’adéquation des dépenses avec les recettes de la CNAF.
 
 Finalité : l’indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la protection sociale examinées dans les différents programmes de qualité et d’efficience. Il vise à apprécier l’équilibre financier du régime général de la branche famille.
 
@@ -1522,9 +1372,7 @@ Précisions méthodologiques : champ CNAF, milliards d’euros courants. Les cha
 
 <!-- p. 73 -->
 
-#### Objectif n°4 : Garantir la viabilité financière de la branche famille.
-
-Indicateur n°4-2 :  Suivi des dépenses d’action sociale de la branche : taux de réalisation des dépenses de prestations de service par rapport aux prévisions budgétaires de la COG Etat-CNAF
+### Indicateur n°4-2 : Suivi des dépenses d’action sociale de la branche : taux de réalisation des dépenses de prestations de service par rapport aux prévisions budgétaires de la COG Etat-CNAF
 
 Finalité : la convention d’objectifs et de gestion (COG) signée par l’Etat et la Caisse nationale des allocations familiales arrête, pour la période 2005-2008, les prévisions de dépenses à la charge du fonds national d’action sociale (FNAS). Les prestations de service, qui représentent près de 70 % de la masse du FNAS, apportent une contribution déterminante à l’action sociale des collectivités locales et constituent, en particulier, un instrument de financement central pour les établissements d’accueil de jeunes enfants (EAJE) et les centres de loisirs sans hébergement (CLSH). La COG stipule que ces crédits doivent faire l’objet d’une évolution « ciblée et maîtrisée ». Dans cette perspective les modalités d’intervention contractuelles de l’Institution (contrats enfance et contrat temps libre) ont été réformées au cours du 1er semestre 2006. Le nouvel instrument contractuel créé à cette occasion (contrat enfance-jeunesse) a pour ambition d’accroître l’efficience des interventions de la branche en ciblant mieux l’effort sur les territoires prioritaires, en définissant des règles de financement plus incitatives et en perfectionnant le suivi et le pilotage de la dépense par la caisse nationale.
 
@@ -1534,8 +1382,8 @@ Finalité : la convention d’objectifs et de gestion (COG) signée par l’Etat
 | Année | 2003 | 2004 | 2005 | 2006(p) | Objectif 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Réalisation des dépenses de prestations de service | 1,6Md€ | 2,0Md€ | 2,5Md€ | 2,5Md€ |  |
-| › Prévisions budgétaires de la COG Etat-CNAF | 1,8Md€ | 2,0Md€ | 2,2Md€ | 2,4Md€ |  |
-| ›› Valeur | 89,4% | 100% | 111 ,3% | 101,2% | 100% |
+| Prévisions budgétaires de la COG Etat-CNAF | 1,8Md€ | 2,0Md€ | 2,2Md€ | 2,4Md€ |  |
+| Valeur | 89,4% | 100% | 111 ,3% | 101,2% | 100% |
 
 - **Source** : calculs DSS.
 <!-- /tableau -->
