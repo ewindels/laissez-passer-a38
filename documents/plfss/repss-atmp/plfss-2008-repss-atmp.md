@@ -552,7 +552,7 @@ Afin d’apprécier la distribution de la sinistralité en fonction de l’âge,
 - **Source** : CNAMTS (statistiques nationales AT-MP) –2007.
 <!-- /figure -->
 
-#### Accidents du travail :
+### Accidents du travail :
 
 Les accidents du travail avec arrêt de la classe d’âge des moins de 30 ans représentent 36,4 % de l’ensemble des AT en 2006. Rapportée à l’effectif des actifs occupés, la fréquence des AT chez les personnes âgées de moins de 30 ans est de 63,1 pour 1 000. Le poids important de cette classe d’âge peut s’expliquer par la part importante des activités intérimaires (secteur fortement « accidentogène ») dans cette classe d’âge.
 
@@ -560,7 +560,7 @@ Les accidents du travail avec arrêt de la classe d’âge des moins de 30 ans r
 
 La fréquence des accidents du travail avec arrêt décroît ensuite avec l’âge. A l’inverse, le nombre d’accidents du travail ayant entraîné une incapacité permanente (IP) ou un décès tend à augmenter en fonction de la classe d’âge jusqu’à 60 ans et plus.
 
-#### Accidents de trajet :
+### Accidents de trajet :
 
 Une part importante d’accidents de trajet avec arrêt concerne des personnes de moins de 30 ans (près de 43 % du total), ce qui se traduit par une fréquence d’accidents de trajet de 8,8 pour 1 000 actifs occupés. Cette part décroît ensuite rapidement entre 30 et 40 ans (réduite de plus de moitié par rapport à la classe des moins de 30 ans).
 
@@ -568,7 +568,7 @@ La fréquence des accidents de trajet avec incapacité permanente est très faib
 
 La fréquence des accidents de trajet mortels est extrêmement faible. Ces sinistres sont légèrement plus fréquents chez les actifs les plus jeunes (avec une fréquence bien inférieure toutefois à 0,1 pour 1 000). Ils diminuent ensuite avec l’âge jusqu’à 60 ans.
 
-#### Maladies professionnelles :
+### Maladies professionnelles :
 
 La fréquence des maladies professionnelles avec arrêt augmente très fortement avec l’âge, surtout après 60 ans, tout comme celle des maladies professionnelles ayant entraîné une incapacité permanente ou un décès. Cela peut s’expliquer par la longueur du délai de latence qui peut atteindre plusieurs dizaines d’années après l’exposition avant que la maladie ne se déclare. C’est le cas en particulier des maladies de l’amiante, qui représentent en 2006 plus de 27% du flux des maladies professionnelles avec incapacité permanente nouvellement indemnisées par la CNAMTS, voir indicateur n°7.
 
