@@ -21,8 +21,6 @@ errata: []
 ---
 
 <!-- tableau id=p001-t001 feuille=ipc-base-2015-restauration-et-ensemble plage=A1:E73 -->
-- **Titre** : ipc-base-2015-restauration-et-ensemble
-
 | IDBANK | TITLE_FR | TIME_PERIOD | OBS_VALUE | OBS_QUAL |
 | --- | --- | --- | --- | --- |
 | 001764363 | Indice annuel des prix à la consommation - Base 2015 - Ensemble des ménages - France - Ensemble - Séries arrêtées | 1990 | 67.4 | DEF |
