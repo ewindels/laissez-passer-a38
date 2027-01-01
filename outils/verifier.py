@@ -6,7 +6,8 @@
 
 Deux passes. Les documents nommés (ou changés depuis `--depuis`, ou tous avec `--tout`) sont lus en entier par
 `format.lire`. Les en-têtes de tout le corpus sont lus pour ce qu'un fichier seul ne dit pas : un `id` unique,
-une source lue une seule fois (`source.sha256`), des relations vers des documents qui existent, une série par dossier, une édition par série et par année.
+une source lue une seule fois (`source.sha256`), des relations vers des documents qui existent, une série par
+dossier, une édition par série et par année.
 Une modification du lecteur ou du vérificateur fait lire tout le corpus. Les vocabulaires des tags
 (`referentiels/vocabulaires/`) et la forme de l'état (`etat/`) sont toujours vérifiés (`outils/vocabulaires.py`,
 `outils/etat.py`). Code de sortie 1 s'il y a une erreur.
