@@ -456,7 +456,7 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
   un champ connu dans `<!-- tableau -->`, les définitions `[^n]:` en doublon sur une même page, et les sauts de
   niveau dans les titres `#`.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
-  un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
+  un `id` employé deux fois ; deux documents tirés de la même source (même `source.sha256`) ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
   éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.
 
 La CI ne dérive rien dans le dépôt. Les dérivations (valeurs, codes, totaux, rôles des rangées, noms des
