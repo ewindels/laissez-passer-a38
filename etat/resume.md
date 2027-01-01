@@ -4,12 +4,12 @@
 
 ## Points
 
-- 602271 points dans 1283 documents ; 443524 valeurs distinctes, dont 113211 imprimées plus d'une fois.
+- 602285 points dans 1283 documents ; 443530 valeurs distinctes, dont 113215 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-127757 anomalies dans 3666 documents : 127753 à examiner, 4 venant de la source (`errata` sans `correct`).
+127755 anomalies dans 3666 documents : 127751 à examiner, 4 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@
 | `rangee-coupee` | 995 | 0 | 515 |
 | `saut-niveau-titre` | 49970 | 0 | 3346 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
-| `somme-des-actions` | 8 | 0 | 4 |
+| `somme-des-actions` | 6 | 0 | 4 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
 | `tableau-texte-non-type` | 8113 | 0 | 1270 |
