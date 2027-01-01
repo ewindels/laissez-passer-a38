@@ -54,12 +54,18 @@ justes toutes les deux :
 cle: etape
 sens: l'étape du cycle budgétaire à laquelle la valeur est arrêtée
 absent: valeur hors cycle budgétaire        # ce que veut dire l'absence de la clé
+frontieres: ...                             # facultatif : règle de partage avec les clés proches
 valeurs:
   lfi:
     nom: Loi de finances initiale           # nom canonique
     alias: ['LFI']                          # facultatif : synonymes, anciens noms, sigles
     implique: {statut: prevision}           # facultatif : ce qui s'en déduit
 ```
+
+- **Consultation rapide (sans ouvrir les gros YAML)** :
+  - `python3 -m outils.vocabulaires --index` liste toutes les clés sur une ligne ;
+  - `python3 -m outils.vocabulaires --chercher <terme>` cherche dans tous les `id`, `nom` et `alias` et affiche les `frontieres` des clés trouvées ;
+  - `python3 -m outils.vocabulaires --cle <cle>` affiche la fiche complète (`sens`, `absent`, `frontieres`, invariants).
 
 - **Un total s'écrit par l'absence de la clé.** Un point sans `titre` vaut pour tous les titres, sans `action`
   pour tout le programme. Il n'y a pas de valeur `total`. `absent` le dit pour chaque clé.

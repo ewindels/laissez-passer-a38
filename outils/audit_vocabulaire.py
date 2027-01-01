@@ -233,6 +233,36 @@ def detecter_quasi_doublons(data):
     return out
 
 
+COLLISIONS_LEGITIMES = frozenset({"plf", "plfss"})
+MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-)")
+
+
+def detecter_alertes_anti_derive(data):
+    """Signale les écarts aux règles du README (grandeurs composées, collisions non justifiées, slugs longs)."""
+    vocs = data["vocs"]
+    grandeurs_suspectes = sorted(
+        vid for vid in (vocs.get("grandeur", {}).get("valeurs") or {})
+        if MOTIFS_GRANDEUR_BANNIS.search(vid)
+    )
+    collisions_a_verifier = {
+        vid: infos for vid, infos in detecter_collisions(data).items()
+        if vid not in COLLISIONS_LEGITIMES
+    }
+    cles_sans_frontieres = sorted(
+        c for c in (
+            "administration", "affectation", "financeur", "poste",
+            "population", "situation", "categorie-sociale", "revenu",
+            "reseau-routier", "chaussee", "grandeur", "calcul", "methode", "scenario", "serie",
+        )
+        if c in vocs and not vocs[c].get("frontieres")
+    )
+    return {
+        "grandeurs_motif_banni": grandeurs_suspectes,
+        "collisions_hors_liste_blanche": collisions_a_verifier,
+        "cles_sensibles_sans_frontieres": cles_sans_frontieres,
+    }
+
+
 def construire_rapport(racine=RACINE):
     data = collecter_usage(racine)
     cles = analyser_cles(data)
@@ -261,6 +291,7 @@ def construire_rapport(racine=RACINE):
             "points_sans_grandeur_ni_indicateur": data["sans_grandeur_ni_indicateur"],
             "exclusions_violees": dict(data["exclusions"]),
         },
+        "alertes_anti_derive": detecter_alertes_anti_derive(data),
     }
 
 
@@ -328,6 +359,11 @@ def afficher_texte(rapport, cle_cible=None):
     print(f"  Points sans `unite` (effectif)     : {h['points_sans_unite']}")
     print(f"  Points sans `grandeur`/`indicateur`: {h['points_sans_grandeur_ni_indicateur']}")
     print(f"  Exclusions attendues violées       : {h['exclusions_violees'] or 'aucune'}")
+    a = rapport["alertes_anti_derive"]
+    print("\n=== 6. Alertes anti-dérive ===")
+    print(f"  Grandeurs à motif banni            : {', '.join(a['grandeurs_motif_banni']) or 'aucune'}")
+    print(f"  Collisions hors liste blanche      : {len(a['collisions_hors_liste_blanche'])}")
+    print(f"  Clés sensibles sans `frontieres`   : {', '.join(a['cles_sensibles_sans_frontieres']) or 'aucune'}")
     return 0
 
 

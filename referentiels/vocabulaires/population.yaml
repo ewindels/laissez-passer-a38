@@ -1,6 +1,7 @@
 cle: population
 sens: le public cible que compte ou que concerne la valeur (éligibilité, recours, santé, statut juridique ou groupe de bénéficiaires), hors axes démographiques dédiés (`sexe`, `age`, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`) et hors modalités de parcours (`situation`)
 absent: toute la population concernée
+frontieres: "Répond à « qui est compté » (sous-population cible : éligibles, recourants, patients en ALD, nouveaux retraités…) ; les attributs démographiques vont dans leurs axes dédiés (`sexe`, `age`, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`) et les modalités de droit ou de parcours dans `situation`."
 valeurs:
   femmes-enceintes:
     nom: Femmes enceintes

@@ -1,6 +1,7 @@
 cle: administration
 sens: l'administration publique, ou l'organisme affectataire d'une taxe, qui reçoit la recette ou porte la dépense
 absent: toutes administrations (le produit total d'un impôt partagé)
+frontieres: "Qui porte le compte ou reçoit la taxe en comptabilité publique ; pour ventiler une dépense entre plusieurs payeurs (publics ou privés), utiliser `financeur` ; pour un emploi thématique d'une recette partagée, utiliser `affectation`."
 # Remplace part : la « part de l'État » d'un impôt est la recette de l'État.
 valeurs:
   etat:

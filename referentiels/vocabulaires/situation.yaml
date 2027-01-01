@@ -1,6 +1,7 @@
 cle: situation
 sens: la modalité du droit, du parcours ou du rapport à l'emploi des bénéficiaires (hors `composition-familiale`, `population`, `type-de-logement` et caractéristiques de `produit`)
 absent: toutes les situations
+frontieres: "Répond à « selon quelle règle ou modalité du dispositif/parcours » (cumul, accompagnement, attribution…) ; jamais d'attribut démographique (`age`, `sexe`, `composition-familiale`, `revenu`) ni de caractéristique du logement ou du produit."
 valeurs:
   majore:
     nom: Avec majoration pour isolement

@@ -96,6 +96,37 @@ class TestVocabulaires(unittest.TestCase):
         _, erreurs = lire({**NATURE, "valeurs": {"prevision": {"nom": "Prévision", "alias": [""]}}})
         self.assertIn("alias", " | ".join(erreurs["nature.yaml"]))
 
+    def test_frontieres(self):
+        _, erreurs = lire({**NATURE, "frontieres": "Statut temporel ; la méthode va dans methode."})
+        self.assertEqual(erreurs, {})
+        _, erreurs = lire({**NATURE, "frontieres": "   "})
+        self.assertIn("frontieres", " | ".join(erreurs["nature.yaml"]))
+
+    def test_cli_consultation(self):
+        vocs, erreurs = lire(
+            {**NATURE, "frontieres": "Prévision ou réalisation uniquement."},
+            {
+                **REFERENCE,
+                "valeurs": {
+                    "lfi": {
+                        "nom": "Loi de finances initiale",
+                        "alias": ["LFI"],
+                        "implique": {"nature": "prevision"},
+                    }
+                },
+            },
+        )
+        self.assertEqual(erreurs, {})
+        idx = vocabulaires.formater_index(vocs)
+        self.assertIn("nature", idx)
+        self.assertIn("reference", idx)
+        fiche = vocabulaires.formater_fiche_cle(vocs, "nature")
+        self.assertIn("frontieres : Prévision ou réalisation uniquement.", fiche)
+        res = vocabulaires.chercher(vocs, "LFI")
+        self.assertEqual(res[0][1:3], ("reference", "lfi"))
+        res_accents = vocabulaires.chercher(vocs, "realisation")
+        self.assertEqual(res_accents[0][1:3], ("nature", "realisation"))
+
 
 if __name__ == "__main__":
     unittest.main()

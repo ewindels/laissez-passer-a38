@@ -1,6 +1,7 @@
 cle: serie
 sens: la génération d'une série statistique, quand la source en publie deux pour la même année
 absent: la série en cours
+frontieres: "Version ou génération d'une même série statistique (avant rupture, semi-définitive, CVS) ; la méthode d'estimation va dans `methode` et les hypothèses alternatives dans `scenario`."
 # À une rupture de série, la source donne la même année selon l'ancienne méthode puis selon la nouvelle.
 valeurs:
   avant-rupture:

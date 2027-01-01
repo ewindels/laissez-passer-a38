@@ -1,6 +1,7 @@
 cle: scenario
 sens: l'hypothèse d'une prévision ou d'une reconstitution, quand la source en donne une autre que la valeur retenue
 absent: la prévision retenue par le texte, ou une valeur qui n'est pas une prévision
+frontieres: "Hypothèses, trajectoires alternatives et bornes (tendanciel, sans la réforme, estimation basse/haute) ; la méthode de calcul ou la source statistique va dans `methode`."
 valeurs:
   tendanciel:
     nom: Tendanciel (évolution spontanée, avant les mesures du texte)
