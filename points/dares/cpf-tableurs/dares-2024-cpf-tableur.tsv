@@ -35,8 +35,8 @@ p003-t002	10:*			mois:octobre
 p003-t002	11:*			mois:novembre
 p003-t002	12:*			mois:decembre
 p003-t002	13:*			mois:juin-a-decembre
-p003-t002	14:*			validation-du-dossier:avant-le-2-mai
-p003-t002	15:*			validation-du-dossier:a-partir-du-2-mai
+p003-t002	14:*			mois:janvier-au-1-mai
+p003-t002	15:*			mois:2-mai-a-decembre
 p003-t002	0:1	115344		
 p003-t002	0:2	124379		
 p003-t002	0:3	110416		
@@ -544,8 +544,8 @@ p007-t025	8:*			mois:septembre
 p007-t025	9:*			mois:octobre
 p007-t025	10:*			mois:novembre
 p007-t025	11:*			mois:decembre
-p007-t025	12:*			validation-du-dossier:avant-le-2-mai
-p007-t025	13:*			validation-du-dossier:a-partir-du-2-mai
+p007-t025	12:*			mois:janvier-au-1-mai
+p007-t025	13:*			mois:2-mai-a-decembre
 p007-t025	0:1	38006		
 p007-t025	0:2	77338		
 p007-t025	0:3	115344		
@@ -885,8 +885,8 @@ p007-t025	14:24	-6
 p008-t002	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p008-t002	*:1			calcul:part exercice:2023
 p008-t002	*:2			calcul:part exercice:2024
-p008-t002	*:3			calcul:evolution exercice:2024 validation-du-dossier:avant-le-2-mai
-p008-t002	*:4			calcul:evolution exercice:2024 validation-du-dossier:a-partir-du-2-mai
+p008-t002	*:3			calcul:evolution exercice:2024 mois:janvier-au-1-mai
+p008-t002	*:4			calcul:evolution exercice:2024 mois:2-mai-a-decembre
 p008-t002	*:5			calcul:evolution exercice:2024
 p008-t002	*:6			exercice:2024 unite:nombre
 p008-t002	0:*			formation:transports-manutention-magasinage
@@ -1040,23 +1040,23 @@ p008-t002	21:4	-18.9
 p008-t002	21:5	4.2		
 p008-t002	21:6	1387482		
 p009-t002	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
-p009-t002	*:1			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:2			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:1			calcul:part exercice:2023 mois:janvier-au-1-mai repartition:formation situation:inscrits-a-france-travail
+p009-t002	*:2			calcul:part exercice:2023 mois:2-mai-a-decembre repartition:formation situation:inscrits-a-france-travail
 p009-t002	*:3			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail
-p009-t002	*:4			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:5			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:4			calcul:part exercice:2023 mois:janvier-au-1-mai repartition:formation situation:non-inscrits-a-france-travail
+p009-t002	*:5			calcul:part exercice:2023 mois:2-mai-a-decembre repartition:formation situation:non-inscrits-a-france-travail
 p009-t002	*:6			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail
-p009-t002	*:7			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:8			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:7			calcul:part exercice:2024 mois:janvier-au-1-mai repartition:formation situation:inscrits-a-france-travail
+p009-t002	*:8			calcul:part exercice:2024 mois:2-mai-a-decembre repartition:formation situation:inscrits-a-france-travail
 p009-t002	*:9			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail
-p009-t002	*:10			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:11			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:10			calcul:part exercice:2024 mois:janvier-au-1-mai repartition:formation situation:non-inscrits-a-france-travail
+p009-t002	*:11			calcul:part exercice:2024 mois:2-mai-a-decembre repartition:formation situation:non-inscrits-a-france-travail
 p009-t002	*:12			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail
-p009-t002	*:13			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:14			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:13			calcul:evolution exercice:2024 mois:janvier-au-1-mai situation:inscrits-a-france-travail
+p009-t002	*:14			calcul:evolution exercice:2024 mois:2-mai-a-decembre situation:inscrits-a-france-travail
 p009-t002	*:15			calcul:evolution exercice:2024 situation:inscrits-a-france-travail
-p009-t002	*:16			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*:17			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:16			calcul:evolution exercice:2024 mois:janvier-au-1-mai situation:non-inscrits-a-france-travail
+p009-t002	*:17			calcul:evolution exercice:2024 mois:2-mai-a-decembre situation:non-inscrits-a-france-travail
 p009-t002	*:18			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail
 p009-t002	0:*			formation:transports-manutention-magasinage
 p009-t002	1:*			formation:permis-b
@@ -2542,12 +2542,12 @@ p015-t040	3:10	5
 p015-t040	3:11	71		
 p015-t040	3:12	1		
 p016-t002	*			dispositif:participation-forfaitaire-au-cpf exercice:2024 grandeur:part-des-entrees-avec-cofinancement unite:pourcentage
-p016-t002	0:1	0		situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p016-t002	0:2	0		situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p016-t002	0:3	0		validation-du-dossier:avant-le-2-mai
-p016-t002	0:4	4		situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p016-t002	0:5	97		situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p016-t002	0:6	59		validation-du-dossier:a-partir-du-2-mai
+p016-t002	0:1	0		mois:janvier-au-1-mai situation:inscrits-a-france-travail
+p016-t002	0:2	0		mois:janvier-au-1-mai situation:non-inscrits-a-france-travail
+p016-t002	0:3	0		mois:janvier-au-1-mai
+p016-t002	0:4	4		mois:2-mai-a-decembre situation:inscrits-a-france-travail
+p016-t002	0:5	97		mois:2-mai-a-decembre situation:non-inscrits-a-france-travail
+p016-t002	0:6	59		mois:2-mai-a-decembre
 p016-t002	0:7	2		situation:inscrits-a-france-travail
 p016-t002	0:8	41		situation:non-inscrits-a-france-travail
 p016-t002	0:9	27		

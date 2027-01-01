@@ -1,6 +1,7 @@
 cle: poste
 sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), du budget d'un organisme, des crédits d'un dispositif, ou d'un prix
 absent: tout le produit, tout le budget, tous les crédits ou tout le prix
+frontieres: "Ventilation interne d'un impôt (mode de recouvrement, assiette) d'un compte de résultat ou d'un prix (réseau, fourniture, taxes) ; ne pas y mettre un transfert vers une administration (`administration`) ni un payeur dans une dépense multi-financeurs (`financeur`)."
 # Ancien slug « composante », hors vocabulaire. Les transferts à une administration vont dans
 # administration, pas ici.
 valeurs:

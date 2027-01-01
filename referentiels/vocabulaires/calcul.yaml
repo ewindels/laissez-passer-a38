@@ -1,6 +1,7 @@
 cle: calcul
 sens: la transformation statistique appliquée à la grandeur
 absent: niveau (valeur brute, non transformée)
+frontieres: "Transformation mathématique générique (part, évolution, variation, moyenne, médiane, contribution) ; la quantité de base va dans `grandeur`, et avec `calcul:part` sur plusieurs axes, préciser `repartition`."
 valeurs:
   part:
     nom: Part (en %)

@@ -10,7 +10,7 @@ p168	*			grandeur:montant-verse unite:euro
 p168	en 2021, [5,3 Md€] en 2022 et en 2023)	5300000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur exercice:2022
 p168	les plus volatils ([1,9 Md€] en 2021	1900000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat exercice:2021
 p169	l’exemption de la prime de partage de la valeur ([1,1 Md€])	1100000000	1000000000	administration:securite-sociale dispositif:prime-de-partage-de-la-valeur exercice:2022 grandeur:cout unite:euro
-p431	*			dispositif:quotient-familial exercice:2020 grandeur:cout-par-annee-de-revenus impot:impot-sur-le-revenu unite:euro
+p431	*			dispositif:quotient-familial exercice:2020 grandeur:cout impot:impot-sur-le-revenu serie:par-annee-de-revenus unite:euro
 p431	(soit [2,65 Md€])	2650000000	1000000000	composition-familiale:trois-enfants-ou-plus
 p431	avantage moyen de [3 581 €]	3581		calcul:moyenne composition-familiale:trois-enfants-ou-plus
 p431	contre [1 989 €] en moyenne	1989		calcul:moyenne composition-familiale:deux-enfants

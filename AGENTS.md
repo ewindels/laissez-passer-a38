@@ -16,10 +16,16 @@ outils de vérification (`outils/`).
    `errata` (en-tête YAML), pas dans le corps Markdown.
 2. **Ne jamais écarter ni retirer un point parce qu'il provoque une anomalie** (`docs/points.md`, § 4).
 3. **Ne pas modifier `etat/` à la main** : le recalculer via `python3 -m outils.etat --depuis origin/main`.
-4. **Combiner avant de créer** : avant d'ajouter une valeur au vocabulaire (et plus encore une clé), suivre
-   l'ordre de `referentiels/vocabulaires/README.md` (utiliser `calcul`, `repartition`, les axes démographiques
+4. **Consulter puis combiner avant de créer** : avant d'ouvrir un gros YAML ou d'ajouter une valeur au vocabulaire
+   (et plus encore une clé), interroger le CLI léger pour éviter de saturer le contexte et prévenir les doublons :
+   ```bash
+   python3 -m outils.vocabulaires --index                   # toutes les clés en 1 ligne
+   python3 -m outils.vocabulaires --chercher <terme>        # chercher dans tous les ids, noms et alias
+   python3 -m outils.vocabulaires --cle <cle>               # sens, absent, frontieres et invariants
+   ```
+   Suivre l'ordre de `referentiels/vocabulaires/README.md` (utiliser `calcul`, `repartition`, les axes démographiques
    dédiés `sexe`/`age`/`diplome`/`categorie-sociale`/`composition-familiale`/`revenu`, `territoire`, `regime`,
-   `couverture`, etc., et ajouter un `alias` plutôt qu'un nouvel `id` en cas de synonyme).
+   etc., et ajouter un `alias` plutôt qu'un nouvel `id` en cas de synonyme).
 5. **Écrire les `.tsv` au format canonique factorisé** via `outils.points.ecrire` (lignes de portée `*`, tags
    triés par clé, pas de tags déduits par `implique`).
 

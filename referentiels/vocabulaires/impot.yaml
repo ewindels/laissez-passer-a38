@@ -1,6 +1,7 @@
 cle: impot
 sens: l'impôt ou la taxe
 absent: valeur ne portant pas sur un impôt particulier (ou total dans `categorie-recette`)
+frontieres: "Impôt ou taxe nominatif ; un total agrégé de recettes va dans `categorie-recette`, une ligne de l'état A dans `ligne-recette`, une niche fiscale dans `depense-fiscale`."
 # Id = slug du nom canonique. Motifs ancrés au début du libellé : « Retenues à la source […] et de
 # l'impôt sur le revenu » (ligne 1401) n'est pas l'impôt sur le revenu.
 valeurs:

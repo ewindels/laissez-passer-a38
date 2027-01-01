@@ -1,7 +1,7 @@
 lieu	position	valeur	facteur	tags
-p001-t001	*			edition:2026 publication:rapport statut:realisation
-p001-t001	*:3			grandeur:declarations-par-annee-de-revenus unite:nombre
-p001-t001	*:4			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p001-t001	*			edition:2026 publication:rapport serie:par-annee-de-revenus statut:realisation
+p001-t001	*:3			grandeur:declarations unite:nombre
+p001-t001	*:4			grandeur:montant-declare unite:euro
 p001-t001	0:*			dispositif:plan-d-epargne-retraite exercice:2019 population:declarant-1
 p001-t001	1:*			dispositif:plan-d-epargne-retraite exercice:2020 population:declarant-1
 p001-t001	2:*			dispositif:plan-d-epargne-retraite exercice:2021 population:declarant-1

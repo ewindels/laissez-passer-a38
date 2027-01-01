@@ -1,6 +1,7 @@
 cle: affectation
 sens: "l'emploi auquel est affectée une recette partagée entre plusieurs emplois"
 absent: "toute la recette, ou une recette qui n'est pas partagée"
+frontieres: "Emploi thématique d'une recette partagée ; l'organisme ou le budget public qui porte la recette va dans `administration` ou `budget`."
 # Dit à quel emploi est affectée une part d'une recette partagée. Ne jamais reprendre un slug nu de
 # `budget` ou d'`administration` (`administration` dit qui porte la recette ou la dépense).
 valeurs:

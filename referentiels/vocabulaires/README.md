@@ -54,12 +54,18 @@ justes toutes les deux :
 cle: etape
 sens: l'étape du cycle budgétaire à laquelle la valeur est arrêtée
 absent: valeur hors cycle budgétaire        # ce que veut dire l'absence de la clé
+frontieres: ...                             # facultatif : règle de partage avec les clés proches
 valeurs:
   lfi:
     nom: Loi de finances initiale           # nom canonique
     alias: ['LFI']                          # facultatif : synonymes, anciens noms, sigles
     implique: {statut: prevision}           # facultatif : ce qui s'en déduit
 ```
+
+- **Consultation rapide (sans ouvrir les gros YAML)** :
+  - `python3 -m outils.vocabulaires --index` liste toutes les clés sur une ligne ;
+  - `python3 -m outils.vocabulaires --chercher <terme>` cherche dans tous les `id`, `nom` et `alias` et affiche les `frontieres` des clés trouvées ;
+  - `python3 -m outils.vocabulaires --cle <cle>` affiche la fiche complète (`sens`, `absent`, `frontieres`, invariants).
 
 - **Un total s'écrit par l'absence de la clé.** Un point sans `titre` vaut pour tous les titres, sans `action`
   pour tout le programme. Il n'y a pas de valeur `total`. `absent` le dit pour chaque clé.
@@ -119,7 +125,7 @@ Pour tagger un point sans hésitation, répondre à ces 5 questions dans l'ordre
 5. **Quels axes de périmètre s'appliquent ?**
    - Utiliser en priorité les axes dédiés avant toute clé générique (`sexe`, `age` avec bornes canoniques
      `moins-de-N` et `N-et-plus` uniquement, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`,
-     `territoire`, `regime`, `couverture`, `temps-de-travail`, `employeur`, `taille-d-entreprise`,
+     `quantile` + `base-quantile`, `territoire`, `regime`, `temps-de-travail`, `employeur`, `taille-d-entreprise`,
      `usage-du-logement`, `type-de-logement`, `statut-d-occupation`, `performance-energetique`).
 
 ## Choisir ou ajouter un tag (anti-dérive)
@@ -136,9 +142,10 @@ Avant d'ajouter une valeur — et plus encore une clé — suivre cet ordre stri
    - `grandeur` vs `calcul` : `grandeur` porte la quantité de base (ou un ratio métier à dénominateur externe fixe
      comme `taux-de-recours`, `part-du-pib`) ; `calcul` porte les parts, évolutions, variations et moyennes.
    - `population` vs `situation` vs axes démographiques : `sexe`, `age`, `diplome` (y compris séries du bac),
-     `categorie-sociale` (PCS/métiers/statuts d'emploi, jamais de quantiles d'aide), `composition-familiale`,
-     `revenu` portent la démographie ; `population` porte le public cible (éligibilité, recours, santé, statut
-     juridique, quantiles de bénéficiaires) ; `situation` porte la modalité du droit ou du parcours (jamais les
+     `categorie-sociale` (PCS/métiers/statuts d'emploi, jamais de quantiles), `composition-familiale`,
+     `revenu` (tranches en euros ou plafonds Anah) et `quantile` + `base-quantile` (déciles, quintiles, centiles,
+     top/bottom X %) portent la démographie ; `population` porte le public cible (éligibilité, recours, santé,
+     C2S, AME, statut juridique) ; `situation` porte la modalité du droit ou du parcours (jamais les
      caractéristiques d'un logement ou d'un produit).
    - `usage-du-logement` vs `type-de-logement` vs `statut-d-occupation` : `usage-du-logement` dit l'usage
      (`residence-principale`, `residence-secondaire`, `logement-vacant`) ; `type-de-logement` dit la forme

@@ -1,6 +1,7 @@
 cle: categorie-sociale
 sens: la catégorie socioprofessionnelle (PCS), le métier ou le statut d'emploi des personnes (jamais de quantiles d'aide ou de revenu, qui vont dans `population` ou `revenu`)
 absent: toutes les catégories socioprofessionnelles
+frontieres: "PCS, métier ou statut d'emploi (cadres, ouvriers, fonctionnaires, médecins…) ; le secteur d'employeur va dans `employeur` et le régime de retraite dans `regime`."
 valeurs:
   agriculteurs-exploitants:
     nom: Agriculteurs exploitants
@@ -72,3 +73,8 @@ valeurs:
     nom: Aides-soignants et assimilés
   policiers-militaires-et-pompiers:
     nom: Policiers, militaires et pompiers
+  travailleurs-independants:
+    nom: Travailleurs indépendants
+    alias: ["Indépendants"]
+  hors-travailleurs-independants:
+    nom: Hors travailleurs indépendants

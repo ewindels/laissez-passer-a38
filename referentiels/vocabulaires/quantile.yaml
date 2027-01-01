@@ -1,0 +1,9 @@
+cle: quantile
+sens: le rang de quantile ou la tranche de distribution (décile, quintile, centile, top/bottom X %)
+absent: toute la distribution
+frontieres: "Déciles, quintiles, centiles et queues de distribution (`decile-N`, `quintile-N`, `centile-N`, `top-N-pour-cent`, `bottom-N-pour-cent`), toujours accompagnés de `base-quantile` ; les tranches en euros et catégories barémées (Anah) restent dans `revenu`."
+ouvert: true
+forme: "^(decile-([1-9]|10)|quintile-[1-5]|centile-([1-9][0-9]?|100)|top-([1-9][0-9]?)-pour-cent|bottom-([1-9][0-9]?)-pour-cent)$"
+avec:
+  base-quantile: null
+exclusif-avec: [revenu]

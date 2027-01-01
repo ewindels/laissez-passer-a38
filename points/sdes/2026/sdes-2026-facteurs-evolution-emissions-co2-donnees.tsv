@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-p001-t029	*			edition:2026 methode:correction-des-variations-climatiques publication:rapport statut:realisation territoire:france-metropolitaine unite:tonne-de-co2
+p001-t029	*			edition:2026 publication:rapport serie:corrigee-des-variations-climatiques statut:realisation territoire:france-metropolitaine unite:tonne-de-co2
 p001-t029	*:1			exercice:1990
 p001-t029	*:2			exercice:1991
 p001-t029	*:3			exercice:1992
