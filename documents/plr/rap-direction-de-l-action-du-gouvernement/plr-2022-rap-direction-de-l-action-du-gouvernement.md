@@ -1508,11 +1508,11 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 | + | Consommation 2022 | 1 946 587 | 21 338 561 | 8 249 820 | 17 089 159 |  | 48 624 126 |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2022 | 16 733 840 | 28 310 572 |  |  |  | 45 044 412 | 45 344 412 |
 | + | Consommation 2022 | 16 177 527 | 29 940 507 | 706 879 | 242 022 |  | 47 066 935 |  |
-| Total des CP prévus en LFI 249 807 925 299 132 819 140 963 792 47 524 442 2 449 089 |  |  |  |  |  |  | 739 878 067 | 761 839 536 |
+| Total des CP prévus en LFI |  | 249 807 925 | 299 132 819 | 140 963 792 | 47 524 442 | 2 449 089 | 739 878 067 | 761 839 536 |
 | Ouvertures / annulations +453 825 +48 606 487 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+49 060 312 |  |
 | Ouvertures / annulations +3 457 316 +31 395 418 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+34 852 734 |  |
 | Total des CP ouverts 253 719 066 570 072 047 (hors titre 2) |  |  |  |  |  |  | 823 791 113 |  |
-| Total des CP consommés 238 542 932 353 398 624 30 146 063 58 938 068 2 870 939 |  |  |  |  |  |  | 683 896 626 |  |
+| Total des CP consommés |  | 238 542 932 | 353 398 624 | 30 146 063 | 58 938 068 | 2 870 939 | 683 896 626 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1540,8 +1540,8 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 | + | Consommation 2021 | 1 790 316 | 15 220 285 | 3 277 328 | 13 746 709 |  |  | 34 034 638 |
 | 16 – Coordination de la politique numérique | Prévision LFI 2021 | 17 074 327 | 31 665 044 |  |  |  | 48 739 371 | 49 489 371 |
 | + | Consommation 2021 | 14 960 936 | 32 385 649 | -187 288 | 635 678 |  |  | 47 794 975 |
-| Total des AE prévues en LFI 236 548 927 287 023 697 148 039 738 46 721 305 2 549 089 |  |  |  |  |  |  | 720 882 756 | 742 332 756 |
-| Total des AE consommées 225 553 273 309 691 582 44 788 473 51 642 918 2 116 205 |  |  |  |  |  |  |  | 633 792 451 |
+| Total des AE prévues en LFI |  | 236 548 927 | 287 023 697 | 148 039 738 | 46 721 305 | 2 549 089 | 720 882 756 | 742 332 756 |
+| Total des AE consommées |  | 225 553 273 | 309 691 582 | 44 788 473 | 51 642 918 | 2 116 205 |  | 633 792 451 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1567,8 +1567,8 @@ Le délai de paiement de l’indemnisation dépend du temps que met la victime o
 | + | Consommation 2021 | 1 790 316 | 15 584 697 | 4 005 840 | 13 852 916 |  |  | 35 233 769 |
 | 16 – Coordination de la politique numérique | Prévision LFI 2021 | 17 074 327 | 28 503 044 |  |  |  | 45 577 371 | 46 327 371 |
 | + | Consommation 2021 | 14 960 936 | 67 270 766 | 147 522 | 183 983 |  |  | 82 563 208 |
-| Total des CP prévus en LFI 236 548 927 299 527 108 122 699 592 46 037 746 2 549 089 |  |  |  |  |  |  | 707 362 462 | 728 812 462 |
-| Total des CP consommés 225 553 273 369 026 949 25 133 809 51 944 628 2 116 205 |  |  |  |  |  |  |  | 673 774 864 |
+| Total des CP prévus en LFI |  | 236 548 927 | 299 527 108 | 122 699 592 | 46 037 746 | 2 549 089 | 707 362 462 | 728 812 462 |
+| Total des CP consommés |  | 225 553 273 | 369 026 949 | 25 133 809 | 51 944 628 | 2 116 205 |  | 673 774 864 |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t542 pages=41-42 -->
@@ -5197,11 +5197,11 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 | + | Consommation 2022 | 2 347 707 | 308 342 |  |  | 2 656 049 |  |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2022 | 492 128 | 109 664 |  |  | 601 792 | 601 792 |
 | + | Consommation 2022 | 541 659 | 38 856 |  |  | 580 515 |  |
-| Total des CP prévus en LFI 53 761 644 16 292 240 820 000 46 640 622 |  |  |  |  |  | 117 514 506 | 117 514 506 |
+| Total des CP prévus en LFI |  | 53 761 644 | 16 292 240 | 820 000 | 46 640 622 | 117 514 506 | 117 514 506 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations +10 700 -418 234 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -407 534 |  |
 | Total des CP ouverts 53 772 344 63 334 628 (hors titre 2) |  |  |  |  |  | 117 106 972 |  |
-| Total des CP consommés 52 758 791 16 262 075 46 145 46 424 572 |  |  |  |  |  | 115 491 583 |  |
+| Total des CP consommés |  | 52 758 791 | 16 262 075 | 46 145 | 46 424 572 | 115 491 583 |  |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -5229,8 +5229,8 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 | + | Consommation 2021 | 2 181 212 | 266 849 |  |  |  | 2 448 061 |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2021 | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
 | + | Consommation 2021 | 378 951 | 49 543 |  |  |  | 428 494 |
-| Total des AE prévues en LFI 50 779 259 15 464 543 225 240 37 495 829 |  |  |  |  |  | 103 964 871 | 103 964 871 |
-| Total des AE consommées 48 157 304 16 132 889 138 434 37 488 222 |  |  |  |  |  |  | 101 916 849 |
+| Total des AE prévues en LFI |  | 50 779 259 | 15 464 543 | 225 240 | 37 495 829 | 103 964 871 | 103 964 871 |
+| Total des AE consommées |  | 48 157 304 | 16 132 889 | 138 434 | 37 488 222 |  | 101 916 849 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -5256,8 +5256,8 @@ Pour 2022, la CNIL a dépassé l’objectif cible établi à 3,2 % pour atteind
 | + | Consommation 2021 | 2 181 212 | 265 698 |  |  |  | 2 446 910 |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2021 | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
 | + | Consommation 2021 | 378 951 | 49 543 |  |  |  | 428 494 |
-| Total des CP prévus en LFI 50 779 259 14 591 414 225 240 37 495 829 |  |  |  |  |  | 103 091 742 | 103 091 742 |
-| Total des CP consommés 48 157 304 15 091 663 46 145 37 488 222 |  |  |  |  |  |  | 100 783 333 |
+| Total des CP prévus en LFI |  | 50 779 259 | 14 591 414 | 225 240 | 37 495 829 | 103 091 742 | 103 091 742 |
+| Total des CP consommés |  | 48 157 304 | 15 091 663 | 46 145 | 37 488 222 |  | 100 783 333 |
 <!-- /tableau -->
 
 <!-- tableau id=p131-t503 pages=131 -->
@@ -6346,8 +6346,8 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Activités obligatoires et traditionnelles de la Présidence | Prévision LFI 2022 |  | 8 761 261 |  | 8 761 261 | 8 761 261 |
 | + | Consommation 2022 |  | 22 553 108 | 206 700 | 22 759 808 |  |
-| 02 – Manifestations correspondant à l'initiative propre de la |  |  | 10 582 247 |  | 10 582 247 | 10 932 247 |
-| Présidence |  |  | 31 241 213 | 1 743 017 | 32 984 230 |  |
+| 02 – Manifestations correspondant à l'initiative propre de la Présidence | Prévision LFI 2022 |  | 10 582 247 |  | 10 582 247 | 10 932 247 |
+| + | Consommation 2022 |  | 31 241 213 | 1 743 017 | 32 984 230 |  |
 | 03 – Fonctionnement du SGPFUE et « biens collectifs » | Prévision LFI 2022 | 2 294 323 | 1 763 120 |  | 4 057 443 | 4 057 443 |
 | + | Consommation 2022 | 1 951 645 | 6 852 362 |  | 8 804 007 |  |
 | Total des AE prévues en LFI |  | 2 294 323 | 21 106 628 | 0 | 23 400 951 | 23 750 951 |
@@ -6364,8 +6364,8 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Activités obligatoires et traditionnelles de la Présidence | Prévision LFI 2022 |  | 37 715 189 |  | 37 715 189 | 37 715 189 |
 | + | Consommation 2022 |  | 30 625 922 | 206 700 | 30 832 622 |  |
-| 02 – Manifestations correspondant à l'initiative propre de la |  |  | 48 479 913 |  | 48 479 913 | 48 829 913 |
-| Présidence |  |  | 41 755 906 | 2 263 017 | 44 018 924 |  |
+| 02 – Manifestations correspondant à l'initiative propre de la Présidence | Prévision LFI 2022 |  | 48 479 913 |  | 48 479 913 | 48 829 913 |
+| + | Consommation 2022 |  | 41 755 906 | 2 263 017 | 44 018 924 |  |
 | 03 – Fonctionnement du SGPFUE et « biens collectifs » | Prévision LFI 2022 | 2 294 323 | 14 071 081 |  | 16 365 404 | 16 365 404 |
 | + | Consommation 2022 | 1 951 645 | 13 772 049 |  | 15 723 694 |  |
 | Total des CP prévus en LFI |  | 2 294 323 | 100 266 183 | 0 | 102 560 506 | 102 910 506 |
@@ -6390,8 +6390,8 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 | + | Consommation 2021 | 14 112 535 | 4 124 861 |  | 18 237 396 |
 | 03 – Fonctionnement du SGPFUE et « biens collectifs » | Prévision LFI 2021 | 21 840 772 |  | 21 840 772 | 21 840 772 |
 | + | Consommation 2021 | 8 864 140 |  |  | 8 864 140 |
-| Total des AE prévues en LFI 125 964 751 0 |  |  |  | 125 964 751 | 125 964 751 |
-| Total des AE consommées 32 322 440 4 124 861 |  |  |  |  | 36 447 301 |
+| Total des AE prévues en LFI |  | 125 964 751 | 0 | 125 964 751 | 125 964 751 |
+| Total des AE consommées |  | 32 322 440 | 4 124 861 |  | 36 447 301 |
 <!-- /tableau -->
 
 <!-- tableau id=p166-t450 pages=166 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -6405,8 +6405,8 @@ Il est à noter que les coûts PFUE 2022 sont très inférieurs à ceux de la de
 | + | Consommation 2021 | 3 481 283 | 3 604 861 |  | 7 086 144 |
 | 03 – Fonctionnement du SGPFUE et « biens collectifs » | Prévision LFI 2021 | 9 532 811 |  | 9 532 811 | 9 532 811 |
 | + | Consommation 2021 | 1 297 866 |  |  | 1 297 866 |
-| Total des CP prévus en LFI 46 805 196 0 |  |  |  | 46 805 196 | 46 805 196 |
-| Total des CP consommés 6 105 897 3 604 861 |  |  |  |  | 9 710 758 |
+| Total des CP prévus en LFI |  | 46 805 196 | 0 | 46 805 196 | 46 805 196 |
+| Total des CP consommés |  | 6 105 897 | 3 604 861 |  | 9 710 758 |
 <!-- /tableau -->
 
 <!-- p. 167 -->

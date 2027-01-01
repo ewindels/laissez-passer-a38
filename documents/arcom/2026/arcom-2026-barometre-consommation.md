@@ -289,57 +289,20 @@ TAUX DE CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS AU COURS DES 12 
 
 - 2/3 des internautes consomment des contenus culturels et sportifs dématérialisés exclusivement de manière légale.
 
-3% 3% 4% 4% 4% 3% 3% 4% 3% 3% 2% 2% 2% 2% 2% 2% 2%
+<!-- figure id=p004-f01 pages=4 -->
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Uniquement de manière illégale | 3% | 3% | 2% | 2% | 2% | 2% | 2% | 2% | 2% |
+| Généralement de manière illégale même s’il peut m’arriver de le faire de manière légale |  | 3% | 3% | 4% | 4% | 4% | 3% | 3% | 4% |
+| Autant de manière légale qu’illégale | 24% | 7% | 7% | 9% | 7% | 7% | 7% | 7% | 9% |
+| Généralement de manière légale même s’il peut m’arriver de le faire de manière illégale |  | 13% | 14% | 12% | 11% | 11% | 12% | 12% | 11% |
+| Usage illicite | 27 % | 26 % | 26 % | 27 % | 24 % | 24 % | 24 % | 25 % | 25 % |
+| Uniquement de manière légale | 50% | 56% | 57% | 56% | 62% | 64% | 67% | 64% | 65% |
+| Non-consommateurs | 23% | 19% | 17% | 17% | 14% | 12% | 9% | 11% | 11% |
 
-Usage illicite 27 %
-
-7% 7% 9% 7% 7% 7% 7% 9%
-
-26 %
-
-24 %
-
-24 %
-
-25 %
-
-↘
-
-25 %
-
-Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
-
-26 %
-
-27 %
-
-24 %
-
-24%
-
-13% 14% 12% 11% 11% 12% 12% 11%
-
-50% 56% 57% 56% 62% 64% 67% 64% 65%
-
-↘
-
-↘
-
-23% 19% 17% 17% 14% 12% 9% 11% 11%
-
-2018 2019 2020 2021 2022 2023 2024 2025 2026
-
-- Uniquement de manière illégale
-
-- Généralement de manière légale même s’il peut m’arriver de le faire de manière illégale
-
-- Généralement de manière illégale même s’il peut m’arriver de le faire de manière légale
-
-- Uniquement de manière légale
-
-- Autant de manière légale qu’illégale
-
-- Non-consommateurs
+- **Champ** : Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
+- **Note** : Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez….
+<!-- /figure -->
 
 <!-- p. 5 -->
 

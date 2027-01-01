@@ -433,6 +433,11 @@ valeurs:
   audience-illicite:
     nom: "Audience illicite"
     # personnes qui consultent des sites et applications illicites
+  audience-licite:
+    nom: "Audience licite"
+    # personnes qui consultent des sites et applications licites de contenus culturels et sportifs
+  internautes:
+    nom: "Internautes"
   premiers-avertissements:
     nom: "Premiers avertissements"
   deuxiemes-avertissements:

@@ -18,7 +18,31 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 18
+    tableau: p018-t239
+    cellule: ["308 – Protection des droits et libertés", "Autorisations d'engagement › 2023"]
+    imprime: "132 728 398"
+    correct: "127 287 951"
+    motif: "le total compte deux fois l'action 06 ; la p. 155, le RAP 2023 et le PAP 2024 impriment 127 287 951"
+  - page: 18
+    tableau: p018-t239
+    cellule: ["308 – Protection des droits et libertés", "Crédits de paiement › 2023"]
+    imprime: "133 150 538"
+    correct: "127 710 091"
+    motif: "le total compte deux fois l'action 06 ; la p. 155, le RAP 2023 et le PAP 2024 impriment 127 710 091"
+  - page: 18
+    tableau: p018-t239
+    cellule: ["06 – Autres autorités indépendantes", "Autorisations d'engagement › 2023"]
+    imprime: "10 880 894"
+    correct: "5 440 447"
+    motif: "le montant est le double de la LFI 2023, 5 440 447 (p. 155 du même rapport, RAP 2023, PAP 2024)"
+  - page: 18
+    tableau: p018-t239
+    cellule: ["06 – Autres autorités indépendantes", "Crédits de paiement › 2023"]
+    imprime: "10 880 894"
+    correct: "5 440 447"
+    motif: "le montant est le double de la LFI 2023, 5 440 447 (p. 155 du même rapport, RAP 2023, PAP 2024)"
 ---
 
 <!-- p. 1 -->
@@ -1556,11 +1580,11 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2024 | 20 205 024 | 51 580 037 |  | 190 000 | 71 975 061 |  |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
 | + | Consommation 2024 | 3 226 858 | 43 170 015 |  |  | 46 396 873 |  |
-| Total des AE prévues en LFI 293 331 006 383 311 559 147 938 501 57 112 743 |  |  |  |  |  | 881 693 809 | 919 266 206 |
+| Total des AE prévues en LFI |  | 293 331 006 | 383 311 559 | 147 938 501 | 57 112 743 | 881 693 809 | 919 266 206 |
 | Ouvertures / annulations par FdC et AdP +1 564 906 +55 814 300 (hors titre 2) |  |  |  |  |  | \+57 379 206 |  |
 | Ouvertures / annulations -4 664 323 -10 103 124 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -14 767 447 |  |
 | Total des AE ouvertes 290 231 589 634 073 979 (hors titre 2) |  |  |  |  |  | 924 305 568 |  |
-| Total des AE consommées 284 096 804 457 212 578 28 267 775 72 770 963 |  |  |  |  |  | 842 348 120 |  |
+| Total des AE consommées |  | 284 096 804 | 457 212 578 | 28 267 775 | 72 770 963 | 842 348 120 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p046-t636 pages=46-47 lignes="Prévision LFI 2024|Consommation 2024" -->
@@ -1586,11 +1610,11 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2024 | 20 205 024 | 57 983 564 |  | 397 000 | 78 585 588 |  |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
 | + | Consommation 2024 | 3 226 858 | 43 079 685 |  |  | 46 306 543 |  |
-| Total des CP prévus en LFI 293 331 006 417 127 637 149 862 462 57 112 743 |  |  |  |  |  | 917 433 848 | 955 006 245 |
+| Total des CP prévus en LFI |  | 293 331 006 | 417 127 637 | 149 862 462 | 57 112 743 | 917 433 848 | 955 006 245 |
 | Ouvertures / annulations par FdC et AdP +1 564 906 +55 814 300 (hors titre 2) |  |  |  |  |  | \+57 379 206 |  |
 | Ouvertures / annulations -4 664 323 +22 484 618 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+17 820 295 |  |
 | Total des CP ouverts 290 231 589 702 401 760 (hors titre 2) |  |  |  |  |  | 992 633 349 |  |
-| Total des CP consommés 284 096 804 500 569 772 29 779 403 71 276 193 |  |  |  |  |  | 885 722 172 |  |
+| Total des CP consommés |  | 284 096 804 | 500 569 772 | 29 779 403 | 71 276 193 | 885 722 172 |  |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1620,8 +1644,8 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 16 106 970 | 48 000 052 | 0 | 1 095 000 |  |  | 65 202 022 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 281 088 848 322 988 169 159 897 661 50 098 783 0 |  |  |  |  |  |  | 814 073 461 | 850 452 479 |
-| Total des AE consommées 258 867 008 391 753 720 32 525 116 57 112 639 0 |  |  |  |  |  |  |  | 740 258 482 |
+| Total des AE prévues en LFI |  | 281 088 848 | 322 988 169 | 159 897 661 | 50 098 783 | 0 | 814 073 461 | 850 452 479 |
+| Total des AE consommées |  | 258 867 008 | 391 753 720 | 32 525 116 | 57 112 639 | 0 |  | 740 258 482 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1649,8 +1673,8 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 16 106 970 | 45 897 533 | 271 239 | 630 000 |  |  | 62 905 742 |
 | 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 281 088 848 338 956 671 131 271 597 50 120 163 0 |  |  |  |  |  |  | 801 437 279 | 837 816 297 |
-| Total des CP consommés 258 867 008 413 670 643 43 281 894 55 750 219 0 |  |  |  |  |  |  |  | 771 569 764 |
+| Total des CP prévus en LFI |  | 281 088 848 | 338 956 671 | 131 271 597 | 50 120 163 | 0 | 801 437 279 | 837 816 297 |
+| Total des CP consommés |  | 258 867 008 | 413 670 643 | 43 281 894 | 55 750 219 | 0 |  | 771 569 764 |
 <!-- /tableau -->
 
 <!-- tableau id=p048-t591 pages=48-49 -->
@@ -5476,11 +5500,11 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2024 | 2 848 545 | 445 430 |  |  | 3 293 974 |  |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
 | + | Consommation 2024 | 596 126 | 47 533 |  |  | 643 659 |  |
-| Total des AE prévues en LFI 63 729 867 24 357 734 340 000 51 024 100 |  |  |  |  |  | 139 451 701 | 139 451 701 |
+| Total des AE prévues en LFI |  | 63 729 867 | 24 357 734 | 340 000 | 51 024 100 | 139 451 701 | 139 451 701 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 269 530 -3 226 920 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -4 496 450 |  |
 | Total des AE ouvertes 62 460 337 72 494 914 (hors titre 2) |  |  |  |  |  | 134 955 251 |  |
-| Total des AE consommées 61 468 826 20 234 072 40 608 51 413 163 |  |  |  |  |  | 133 156 667 |  |
+| Total des AE consommées |  | 61 468 826 | 20 234 072 | 40 608 | 51 413 163 | 133 156 667 |  |
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -5512,11 +5536,11 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2024 | 2 848 545 | 407 582 |  |  | 3 256 126 |  |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
 | + | Consommation 2024 | 596 126 | 51 278 |  |  | 647 404 |  |
-| Total des CP prévus en LFI 63 729 867 20 308 899 340 000 51 024 100 |  |  |  |  |  | 135 402 866 | 135 402 866 |
+| Total des CP prévus en LFI |  | 63 729 867 | 20 308 899 | 340 000 | 51 024 100 | 135 402 866 | 135 402 866 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 269 530 -359 172 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -1 628 702 |  |
 | Total des CP ouverts 62 460 337 71 313 827 (hors titre 2) |  |  |  |  |  | 133 774 164 |  |
-| Total des CP consommés 61 468 826 18 094 439 0 51 413 163 |  |  |  |  |  | 130 976 427 |  |
+| Total des CP consommés |  | 61 468 826 | 18 094 439 | 0 | 51 413 163 | 130 976 427 |  |
 <!-- /tableau -->
 
 <!-- p. 155 -->
@@ -5550,44 +5574,39 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2023 | 2 659 840 | 225 667 |  |  |  | 2 885 507 |
 | 13 – Commission du secret de la Défense nationale | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
 | + | Consommation 2023 | 395 559 | 52 241 |  |  |  | 447 800 |
-| Total des AE prévues en LFI 59 361 237 17 974 005 1 040 000 48 912 709 |  |  |  |  |  | 127 287 951 | 127 287 951 |
-| Total des AE consommées 57 233 713 17 420 893 56 916 47 921 587 |  |  |  |  |  |  | 122 633 109 |
+| Total des AE prévues en LFI |  | 59 361 237 | 17 974 005 | 1 040 000 | 48 912 709 | 127 287 951 | 127 287 951 |
+| Total des AE consommées |  | 57 233 713 | 17 420 893 | 56 916 | 47 921 587 |  | 122 633 109 |
 <!-- /tableau -->
 
-<!-- tableau id=p155-t560 pages=155-156 -->
+<!-- tableau id=p155-t560 pages=155-156 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PrévisionLFI2023 |  |  |  |  |  |  |  |
-| Consommation 2023 |  |  |  |  |  |  |  |
-| 02 – Commission nationale de l'informatique et des libertés | 22 141 234 | 4 102 239 | 190 000 | 10 000 |  | 26 443 473 | 26 443 473 |
-| + | 22 094 644 | 3 937 729 | 75 925 | 6 950 |  |  | 26 115 248 |
-| 03 – Autorité de régulation de la communication audiovisuelle et |  |  |  | 48 832 709 |  | 48 832 709 | 48 832 709 |
-| + |  |  |  | 47 858 371 |  |  | 47 858 371 |
-| numérique |  |  |  |  |  |  |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 587 881 | 1 382 905 |  |  |  | 5 970 786 | 5 970 786 |
-| + | 4 067 643 | 1 215 644 |  |  |  |  | 5 283 287 |
-| 06 – Autres autorités indépendantes | 3 883 560 | 1 486 887 |  | 70 000 |  | 5 440 447 | 5 440 447 |
-| + | 2 920 043 | 1 127 484 |  | 56 000 |  |  | 4 103 527 |
-| › 06.01 – Commission d'accès aux documents administratifs | 1 582 253 | 293 585 |  |  |  | 1 875 838 | 1 875 838 |
-| + | 1 486 681 | 186 240 |  |  |  |  | 1 672 921 |
-| › 06.02 – Comité consultatif national d'éthique | 845 649 | 823 128 |  |  |  | 1 668 777 | 1 668 777 |
-| + | 602 846 | 550 018 |  |  |  |  | 1 152 864 |
-| › 06.03 – Commission nationale consultative des droits de l'homme | 1 455 658 | 370 174 |  | 70 000 |  | 1 895 832 | 1 895 832 |
-| + | 830 516 | 391 226 |  | 56 000 |  |  | 1 277 742 |
-| › PrévisionLFI2023 |  |  |  |  |  |  |  |
-| › Consommation 2023 |  |  |  |  |  |  |  |
-| 09 – Défenseur des droits | 19 097 856 | 8 259 906 |  |  |  | 27 357 762 | 27 357 762 |
-| + | 19 207 779 | 7 767 499 | 30 477 |  |  |  | 27 005 755 |
-| 10 – Haute autorité pour la transparence de la vie publique | 6 123 499 | 2 687 927 | 850 000 |  |  | 9 661 426 | 9 661 426 |
-| + | 5 888 205 | 3 350 716 |  | 266 |  |  | 9 239 187 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 830 331 | 404 587 |  |  |  | 3 234 918 | 3 234 918 |
-| + | 2 659 840 | 239 078 |  |  |  |  | 2 898 918 |
-| 13 – Commission du secret de la Défense nationale | 696 876 | 71 694 |  |  |  | 768 570 | 768 570 |
-| + | 395 559 | 48 496 |  |  |  |  | 444 055 |
-| Total des CP prévus en LFI | 59 361 237 | 18 396 145 | 1 040 000 | 48 912 709 |  | 127 710 091 | 127 710 091 |
-| Total des CP consommés 57 233 713 17 686 646 106 401 47 921 587 |  |  |  |  |  |  | 122 948 347 |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 26 443 473 |
+| + | Consommation 2023 | 22 094 644 | 3 937 729 | 75 925 | 6 950 |  | 26 115 248 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | Prévision LFI 2023 |  |  |  | 48 832 709 | 48 832 709 | 48 832 709 |
+| + | Consommation 2023 |  |  |  | 47 858 371 |  | 47 858 371 |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2023 | 4 587 881 | 1 382 905 |  |  | 5 970 786 | 5 970 786 |
+| + | Consommation 2023 | 4 067 643 | 1 215 644 |  |  |  | 5 283 287 |
+| 06 – Autres autorités indépendantes | Prévision LFI 2023 | 3 883 560 | 1 486 887 |  | 70 000 | 5 440 447 | 5 440 447 |
+| + | Consommation 2023 | 2 920 043 | 1 127 484 |  | 56 000 |  | 4 103 527 |
+| › 06.01 – Commission d'accès aux documents administratifs | Prévision LFI 2023 | 1 582 253 | 293 585 |  |  | 1 875 838 | 1 875 838 |
+| + | Consommation 2023 | 1 486 681 | 186 240 |  |  |  | 1 672 921 |
+| › 06.02 – Comité consultatif national d'éthique | Prévision LFI 2023 | 845 649 | 823 128 |  |  | 1 668 777 | 1 668 777 |
+| + | Consommation 2023 | 602 846 | 550 018 |  |  |  | 1 152 864 |
+| › 06.03 – Commission nationale consultative des droits de l'homme | Prévision LFI 2023 | 1 455 658 | 370 174 |  | 70 000 | 1 895 832 | 1 895 832 |
+| + | Consommation 2023 | 830 516 | 391 226 |  | 56 000 |  | 1 277 742 |
+| 09 – Défenseur des droits | Prévision LFI 2023 | 19 097 856 | 8 259 906 |  |  | 27 357 762 | 27 357 762 |
+| + | Consommation 2023 | 19 207 779 | 7 767 499 | 30 477 |  |  | 27 005 755 |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI 2023 | 6 123 499 | 2 687 927 | 850 000 |  | 9 661 426 | 9 661 426 |
+| + | Consommation 2023 | 5 888 205 | 3 350 716 |  | 266 |  | 9 239 187 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2023 | 2 830 331 | 404 587 |  |  | 3 234 918 | 3 234 918 |
+| + | Consommation 2023 | 2 659 840 | 239 078 |  |  |  | 2 898 918 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
+| + | Consommation 2023 | 395 559 | 48 496 |  |  |  | 444 055 |
+| Total des CP prévus en LFI |  | 59 361 237 | 18 396 145 | 1 040 000 | 48 912 709 | 127 710 091 | 127 710 091 |
+| Total des CP consommés |  | 57 233 713 | 17 686 646 | 106 401 | 47 921 587 |  | 122 948 347 |
 <!-- /tableau -->
 
 <!-- p. 156 -->

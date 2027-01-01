@@ -4,12 +4,12 @@
 
 ## Points
 
-- 597477 points dans 1281 documents ; 440630 valeurs distinctes, dont 111753 imprimées plus d'une fois.
+- 602285 points dans 1283 documents ; 443530 valeurs distinctes, dont 113215 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-127754 anomalies dans 3666 documents : 127751 à examiner, 3 venant de la source (`errata` sans `correct`).
+127755 anomalies dans 3666 documents : 127751 à examiner, 4 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@
 | `cascade-de-niveaux` | 496 | 0 | 267 |
 | `cellules-indiscernables` | 60 | 0 | 32 |
 | `chevron-seul` | 15997 | 0 | 2191 |
-| `contradiction` | 150 | 3 | 148 |
+| `contradiction` | 158 | 4 | 153 |
 | `couverture-en-titres` | 2687 | 0 | 2687 |
 | `donnee-en-tete` | 224 | 0 | 37 |
 | `en-tete-repete` | 25925 | 0 | 2403 |
@@ -26,14 +26,14 @@
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1155 | 0 | 549 |
 | `montant-illisible` | 674 | 0 | 200 |
-| `nombres-isoles` | 9560 | 0 | 1353 |
+| `nombres-isoles` | 9558 | 0 | 1353 |
 | `note-en-double-page` | 436 | 0 | 286 |
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
-| `plusieurs-montants` | 4973 | 0 | 1206 |
+| `plusieurs-montants` | 4965 | 0 | 1206 |
 | `rangee-coupee` | 995 | 0 | 515 |
 | `saut-niveau-titre` | 49970 | 0 | 3346 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
-| `somme-des-actions` | 4 | 0 | 3 |
+| `somme-des-actions` | 6 | 0 | 4 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
 | `tableau-texte-non-type` | 8113 | 0 | 1270 |
