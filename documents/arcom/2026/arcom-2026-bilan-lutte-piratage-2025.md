@@ -14,7 +14,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 5
+    tableau: p005-f01
+    cellule: ["Consommation illicite", "2018"]
+    imprime: "15,7"
+    motif: "la page 6 imprime 15,0 pour la même audience illicite de 2018 ; les sept autres années sont identiques"
 ---
 
 <!-- p. 1 -->
@@ -83,23 +88,21 @@ des mesures judiciaires)
 
 ##### Baisse constante de l’audience des services et applications illicites depuis 2021
 
-#### depuis 2021 - 34%
+\- 34% depuis 2021
 
-en 2025 - 4%
+\- 4% en 2025
 
-Population internaute 52,6 53,0 53,0 53,4 54,3 55,1 56,0 56,5
+<!-- figure id=p005-f01 pages=5 -->
+- **Unité** : Nombre d’internautes, en millions
 
-48,0 49,5 50,1 51,9 52,2 52,8 53,1 Consommation licite 54,2
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Population internaute | 52,6 | 53,0 | 53,0 | 53,4 | 54,3 | 55,1 | 56,0 | 56,5 |
+| Consommation licite | 48,0 | 49,5 | 50,1 | 51,9 | 52,2 | 52,8 | 53,1 | 54,2 |
+| Consommation illicite | 15,7 | 13,7 | 12,4 | 11,7 | 9,1 | 8,9 | 8,0 | 7,7 |
 
-- 34%
-
--4%
-
-15,7 13,7 12,4 11,7 9,1 8,9 8,0 Consommation illicite 7,7
-
-15,7 Nombre d’internautes, en millions
-
-2018 2019 2020 2021 2022 2023 2024 2025
+- **Source** : Arcom, retraitement données Médiamétrie NetRatings
+<!-- /figure -->
 
 <!-- p. 6 -->
 
@@ -111,63 +114,19 @@ Population internaute 52,6 53,0 53,0 53,4 54,3 55,1 56,0 56,5
 
 ###### Un usage contenu de l’IPTV en 2025
 
-Audience, en millions d’internautes
+<!-- figure id=p006-f01 pages=6 -->
+- **Unité** : Audience, en millions d’internautes
 
-Total illicite Streaming ou téléchargement Live streaming Pair à pair IPTV (applications et sites web)
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Audience en % des d’internautes illicites en 2025 | Evolution audience vs 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total illicite | 15,0 | 13,7 | 12,4 | 11,7 | 9,1 | 8,9 | 8,0 | 7,7 |  |  |
+| Streaming ou téléchargement | 13,1 | 11,9 | 10,5 | 9,4 | 7,4 | 6,9 | 6,2 | 6,0 | 79 % | - 3 % |
+| Live streaming | 2,3 | 2,1 | 1,7 | 2,3 | 1,3 | 1,3 | 0,9 | 0,9 | 12 % | + 1 % |
+| Pair à pair | 3,8 | 3,0 | 2,5 | 2,3 | 1,6 | 1,8 | 1,4 | 1,3 | 17 % | - 11 % |
+| IPTV (applications et sites web) | 0,2 | 0,4 | 0,5 | 0,7 | 0,8 | 1,0 | 1,0 | 0,9 | 12 % | - 9 % |
 
-15,0 13,7
-
-13,1
-
-12,4 11,7
-
-11,9
-
-Audience
-
-en % des d’internautes
-
-Evolution audience vs
-
-10,5
-
-illicites en
-
-2024
-
-9,4
-
-9,1 8,9 8,0 7,7
-
-2025
-
-Streaming ou téléchargement 79 % - 3 %
-
-7,4 6,9 6,2 6,0
-
-Live streaming 12 % + 1 %
-
-3,8 3,0 2,5 2,3 1,6 1,8 1,4 1,3
-
-Pair à pair 17 % - 11 %
-
-2,3 2,1 1,7
-
-2,3
-
-1,3 1,3
-
-IPTV 12 % - 9 %
-
-0,2 0,4 0,5
-
-1,0 0,9
-
-0,9 0,9
-
-0,7 0,8 1,0
-
-2018 2019 2020 2021 2022 2023 2024 2025
+- **Source** : Arcom, retraitement données Médiamétrie / NetRatings
+<!-- /figure -->
 
 <!-- p. 7 -->
 

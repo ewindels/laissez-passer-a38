@@ -1,10 +1,10 @@
 lieu	position	valeur	facteur	tags
-*	*			administration:arcom statut:realisation unite:euro
+*	*			administration:arcom unite:euro
 p007-t152	*			grandeur:depense-hors-amortissements-et-provisions
-p007-t152	*:1			exercice:2022
-p007-t152	*:2			exercice:2023
-p007-t152	*:3			exercice:2024
-p007-t152	*:4			exercice:2025
+p007-t152	*:1			exercice:2022 statut:realisation
+p007-t152	*:2			exercice:2023 statut:realisation
+p007-t152	*:3			exercice:2024 statut:realisation
+p007-t152	*:4			etape:budget-initial exercice:2025
 p007-t152	0:*			dispositif:autorisation-des-operateurs-audiovisuels
 p007-t152	1:*			dispositif:autorisation-des-operateurs-audiovisuels poste:personnel
 p007-t152	2:*			dispositif:protection-des-publics-et-du-pluralisme
@@ -60,10 +60,10 @@ p007-t152	10:2	47920000	1000000
 p007-t152	10:3	53130000	1000000	
 p007-t152	10:4	52570000	1000000	
 p031-t150	*			grandeur:depense-hors-amortissements-et-provisions
-p031-t150	*:1			exercice:2022
-p031-t150	*:2			exercice:2023
-p031-t150	*:3			exercice:2024
-p031-t150	*:4			exercice:2025
+p031-t150	*:1			exercice:2022 statut:realisation
+p031-t150	*:2			exercice:2023 statut:realisation
+p031-t150	*:3			exercice:2024 statut:realisation
+p031-t150	*:4			etape:budget-initial exercice:2025
 p031-t150	0:*			dispositif:autorisation-des-operateurs-audiovisuels
 p031-t150	1:*			dispositif:autorisation-des-operateurs-audiovisuels poste:personnel
 p031-t150	2:*			dispositif:protection-des-publics-et-du-pluralisme
@@ -118,6 +118,7 @@ p031-t150	10:1	48910000	1000000
 p031-t150	10:2	47920000	1000000	
 p031-t150	10:3	53130000	1000000	
 p031-t150	10:4	52570000	1000000	
+p036-t257	*			statut:realisation
 p036-t257	*:1			exercice:2022
 p036-t257	*:2			exercice:2023
 p036-t257	*:3			exercice:2024

@@ -114,3 +114,19 @@ valeurs:
   menages:
     nom: "Ménages"
     # pour un prix de l'énergie, les clients résidentiels
+  consommateurs-exclusivement-illicites:
+    nom: "Consommateurs exclusivement illicites"
+  consommateurs-majoritairement-illicites:
+    nom: "Consommateurs majoritairement illicites"
+  consommateurs-autant-licites-qu-illicites:
+    nom: "Consommateurs autant licites qu'illicites"
+  consommateurs-majoritairement-licites:
+    nom: "Consommateurs majoritairement licites"
+  consommateurs-illicites:
+    nom: "Consommateurs illicites"
+    # d'après leurs déclarations, au moins une partie de leurs contenus culturels et sportifs ; réunit les quatre modes qui comportent de l'illicite
+  consommateurs-exclusivement-licites:
+    nom: "Consommateurs exclusivement licites"
+  non-consommateurs:
+    nom: "Non-consommateurs"
+    # ne consomment aucun contenu culturel ou sportif dématérialisé
