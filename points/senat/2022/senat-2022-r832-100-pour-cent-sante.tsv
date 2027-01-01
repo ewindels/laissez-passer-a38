@@ -4,14 +4,14 @@ p054-t137	*:1			exercice:2019
 p054-t137	*:2			exercice:2020
 p054-t137	*:3			exercice:2021
 p054-t137	0:*			panier:100-pour-cent-sante
-p054-t137	1:*			couverture:beneficiaires-de-la-c2s panier:100-pour-cent-sante
-p054-t137	2:*			couverture:hors-c2s panier:100-pour-cent-sante
+p054-t137	1:*			panier:100-pour-cent-sante population:beneficiaires-de-la-c2s
+p054-t137	2:*			panier:100-pour-cent-sante population:hors-c2s
 p054-t137	3:*			panier:tarifs-maitrises
-p054-t137	4:*			couverture:beneficiaires-de-la-c2s panier:tarifs-maitrises
-p054-t137	5:*			couverture:hors-c2s panier:tarifs-maitrises
+p054-t137	4:*			panier:tarifs-maitrises population:beneficiaires-de-la-c2s
+p054-t137	5:*			panier:tarifs-maitrises population:hors-c2s
 p054-t137	6:*			panier:tarifs-libres
-p054-t137	7:*			couverture:beneficiaires-de-la-c2s panier:tarifs-libres
-p054-t137	8:*			couverture:hors-c2s panier:tarifs-libres
+p054-t137	7:*			panier:tarifs-libres population:beneficiaires-de-la-c2s
+p054-t137	8:*			panier:tarifs-libres population:hors-c2s
 p054-t137	0:1	31		
 p054-t137	0:2	52		
 p054-t137	0:3	55		
@@ -54,8 +54,8 @@ p056-t137	*			calcul:part grandeur:volume panier:100-pour-cent-sante soin:audiop
 p056-t137	*:1			exercice:2019
 p056-t137	*:2			exercice:2020
 p056-t137	*:3			exercice:2021
-p056-t137	1:*			age:adultes couverture:hors-c2s
-p056-t137	2:*			age:adultes couverture:beneficiaires-de-la-c2s
+p056-t137	1:*			age:adultes population:hors-c2s
+p056-t137	2:*			age:adultes population:beneficiaires-de-la-c2s
 p056-t137	3:*			age:enfants
 p056-t137	0:1	13		
 p056-t137	0:2	12		
@@ -75,12 +75,12 @@ p058-t138	*:3			exercice:2020
 p058-t138	*:4			exercice:2021
 p058-t138	1:*			age:moins-de-21
 p058-t138	2:*			age:21-et-plus
-p058-t138	3:*			couverture:beneficiaires-de-la-c2s
-p058-t138	4:*			age:moins-de-21 couverture:beneficiaires-de-la-c2s
-p058-t138	5:*			age:21-et-plus couverture:beneficiaires-de-la-c2s
-p058-t138	6:*			couverture:hors-c2s
-p058-t138	7:*			age:moins-de-21 couverture:hors-c2s
-p058-t138	8:*			age:21-et-plus couverture:hors-c2s
+p058-t138	3:*			population:beneficiaires-de-la-c2s
+p058-t138	4:*			age:moins-de-21 population:beneficiaires-de-la-c2s
+p058-t138	5:*			age:21-et-plus population:beneficiaires-de-la-c2s
+p058-t138	6:*			population:hors-c2s
+p058-t138	7:*			age:moins-de-21 population:hors-c2s
+p058-t138	8:*			age:21-et-plus population:hors-c2s
 p058-t138	0:1	444000	1000	
 p058-t138	0:2	447000	1000	
 p058-t138	0:3	448000	1000	
@@ -121,17 +121,17 @@ p060-t330	*			calcul:part grandeur:volume panier:100-pour-cent-sante statut:real
 p060-t330	*:1			exercice:2020
 p060-t330	*:2			exercice:2021
 p060-t330	0:*			soin:montures
-p060-t330	1:*			couverture:beneficiaires-de-la-c2s soin:montures
-p060-t330	2:*			couverture:hors-c2s soin:montures
+p060-t330	1:*			population:beneficiaires-de-la-c2s soin:montures
+p060-t330	2:*			population:hors-c2s soin:montures
 p060-t330	3:*			soin:verres
-p060-t330	4:*			couverture:beneficiaires-de-la-c2s soin:verres
-p060-t330	5:*			couverture:hors-c2s soin:verres
+p060-t330	4:*			population:beneficiaires-de-la-c2s soin:verres
+p060-t330	5:*			population:hors-c2s soin:verres
 p060-t330	6:*			soin:equipements-d-optique
-p060-t330	7:*			couverture:beneficiaires-de-la-c2s soin:equipements-d-optique
-p060-t330	8:*			couverture:hors-c2s soin:equipements-d-optique
+p060-t330	7:*			population:beneficiaires-de-la-c2s soin:equipements-d-optique
+p060-t330	8:*			population:hors-c2s soin:equipements-d-optique
 p060-t330	9:*			soin:equipements-d-optique-complets
-p060-t330	10:*			couverture:beneficiaires-de-la-c2s soin:equipements-d-optique-complets
-p060-t330	11:*			couverture:hors-c2s soin:equipements-d-optique-complets
+p060-t330	10:*			population:beneficiaires-de-la-c2s soin:equipements-d-optique-complets
+p060-t330	11:*			population:hors-c2s soin:equipements-d-optique-complets
 p060-t330	0:1	13		
 p060-t330	0:2	14		
 p060-t330	1:1	87		
@@ -172,11 +172,11 @@ p061-t231	0:11	35		exercice:2020 panier:tarifs-libres
 p061-t231	0:12	33		exercice:2020
 p066-t332	*			exercice:2021 grandeur:taux-de-tiers-payant-integral statut:realisation unite:pourcentage
 p066-t332	*:1			soin:audioprotheses
-p066-t332	*:2			couverture:hors-c2s soin:audioprotheses
+p066-t332	*:2			population:hors-c2s soin:audioprotheses
 p066-t332	*:3			soin:protheses-dentaires
-p066-t332	*:4			couverture:hors-c2s soin:protheses-dentaires
+p066-t332	*:4			population:hors-c2s soin:protheses-dentaires
 p066-t332	*:5			soin:optique-medicale
-p066-t332	*:6			couverture:hors-c2s soin:optique-medicale
+p066-t332	*:6			population:hors-c2s soin:optique-medicale
 p066-t332	0:*			panier:100-pour-cent-sante
 p066-t332	1:*			panier:tarifs-maitrises
 p066-t332	2:*			panier:tarifs-libres

@@ -168,16 +168,16 @@ p019-t186	3:8	4330000000	1000
 p023-t268	*			dispositif:quotient-familial exercice:2013 impot:impot-sur-le-revenu statut:realisation
 p023-t268	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
 p023-t268	*:3			grandeur:cout-par-annee-de-revenus unite:euro
-p023-t268	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
-p023-t268	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p023-t268	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
+p023-t268	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
+p023-t268	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
+p023-t268	3:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-4
+p023-t268	4:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-5
+p023-t268	5:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-6
+p023-t268	6:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-7
+p023-t268	7:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-8
+p023-t268	8:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-9
+p023-t268	9:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-10
 p023-t268	0:2	705556		
 p023-t268	0:3	484000000	1000000	
 p023-t268	1:2	705556		

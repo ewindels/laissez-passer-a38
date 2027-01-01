@@ -125,7 +125,7 @@ Pour tagger un point sans hésitation, répondre à ces 5 questions dans l'ordre
 5. **Quels axes de périmètre s'appliquent ?**
    - Utiliser en priorité les axes dédiés avant toute clé générique (`sexe`, `age` avec bornes canoniques
      `moins-de-N` et `N-et-plus` uniquement, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`,
-     `territoire`, `regime`, `couverture`, `temps-de-travail`, `employeur`, `taille-d-entreprise`,
+     `quantile` + `base-quantile`, `territoire`, `regime`, `temps-de-travail`, `employeur`, `taille-d-entreprise`,
      `usage-du-logement`, `type-de-logement`, `statut-d-occupation`, `performance-energetique`).
 
 ## Choisir ou ajouter un tag (anti-dérive)
@@ -142,9 +142,10 @@ Avant d'ajouter une valeur — et plus encore une clé — suivre cet ordre stri
    - `grandeur` vs `calcul` : `grandeur` porte la quantité de base (ou un ratio métier à dénominateur externe fixe
      comme `taux-de-recours`, `part-du-pib`) ; `calcul` porte les parts, évolutions, variations et moyennes.
    - `population` vs `situation` vs axes démographiques : `sexe`, `age`, `diplome` (y compris séries du bac),
-     `categorie-sociale` (PCS/métiers/statuts d'emploi, jamais de quantiles d'aide), `composition-familiale`,
-     `revenu` portent la démographie ; `population` porte le public cible (éligibilité, recours, santé, statut
-     juridique, quantiles de bénéficiaires) ; `situation` porte la modalité du droit ou du parcours (jamais les
+     `categorie-sociale` (PCS/métiers/statuts d'emploi, jamais de quantiles), `composition-familiale`,
+     `revenu` (tranches en euros ou plafonds Anah) et `quantile` + `base-quantile` (déciles, quintiles, centiles,
+     top/bottom X %) portent la démographie ; `population` porte le public cible (éligibilité, recours, santé,
+     C2S, AME, statut juridique) ; `situation` porte la modalité du droit ou du parcours (jamais les
      caractéristiques d'un logement ou d'un produit).
    - `usage-du-logement` vs `type-de-logement` vs `statut-d-occupation` : `usage-du-logement` dit l'usage
      (`residence-principale`, `residence-secondaire`, `logement-vacant`) ; `type-de-logement` dit la forme

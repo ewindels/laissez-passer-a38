@@ -831,6 +831,12 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                 f"ligne {n} : calcul:part ne se combine pas avec une grandeur déjà exprimée en part ou taux ({tags['grandeur']})"
             )
             continue
+        rep = tags.get("repartition")
+        if rep and rep not in vocs and rep not in ("ensemble", "categorie-de-formation"):
+            erreurs.append(
+                f"ligne {n} : repartition:{rep} doit désigner une clé du vocabulaire, 'ensemble' ou 'categorie-de-formation'"
+            )
+            continue
         hors = _rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}
         ratt = {a: tags[a] for a in sorted(hors)}

@@ -107,9 +107,9 @@ p029-t647	2:1	19.8
 p029-t647	2:2	14.9		
 p029-t647	3:1	48		
 p029-t647	3:2	47		
-p038-t149	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation unite:euro
-p038-t149	*:1			population:10-pour-cent-les-plus-aides
-p038-t149	*:2			population:20-pour-cent-les-plus-aides
+p038-t149	*			base-quantile:montant-d-aide categorie-sociale:medecins-liberaux exercice:2023 statut:realisation unite:euro
+p038-t149	*:1			quantile:top-10-pour-cent
+p038-t149	*:2			quantile:top-20-pour-cent
 p038-t149	0:*			dispositif:aides-demographiques-et-reductions-d-impot grandeur:depense
 p038-t149	1:*			dispositif:aides-demographiques-de-l-assurance-maladie grandeur:depense
 p038-t149	2:*			dispositif:contrat-d-aide-a-l-installation-des-medecins grandeur:depense
@@ -134,7 +134,7 @@ p038-t149	6:1	4400000	1000000
 p038-t149	6:2	11700000	1000000	
 p038-t149	7:1	2900000	1000000	
 p038-t149	7:2	5600000	1000000	
-p038-t520	*			exercice:2023 population:20-pour-cent-les-plus-aides statut:realisation
+p038-t520	*			base-quantile:montant-d-aide exercice:2023 quantile:top-20-pour-cent statut:realisation
 p038-t520	*:1			categorie-sociale:medecins-generalistes-liberaux
 p038-t520	*:2			categorie-sociale:medecins-non-generalistes
 p038-t520	*:3			calcul:part categorie-sociale:medecins-generalistes-liberaux

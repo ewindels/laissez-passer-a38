@@ -158,16 +158,16 @@ p021-t198	1:8	75808000000	1000
 p026-t146	*			dispositif:quotient-familial exercice:2012 impot:impot-sur-le-revenu statut:realisation
 p026-t146	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
 p026-t146	*:3			grandeur:cout-par-annee-de-revenus unite:euro
-p026-t146	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
-p026-t146	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p026-t146	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
+p026-t146	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
+p026-t146	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
+p026-t146	3:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-4
+p026-t146	4:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-5
+p026-t146	5:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-6
+p026-t146	6:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-7
+p026-t146	7:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-8
+p026-t146	8:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-9
+p026-t146	9:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-10
 p026-t146	0:2	777307		
 p026-t146	0:3	357000000	1000000	
 p026-t146	1:2	777307		

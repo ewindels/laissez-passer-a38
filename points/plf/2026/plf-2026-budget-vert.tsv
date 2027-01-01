@@ -54,11 +54,11 @@ p271-t133	*:6			calcul:part grandeur:montant
 p271-t133	*:7			calcul:moyenne grandeur:montant-des-travaux unite:euro
 p271-t133	*:8			calcul:moyenne grandeur:montant unite:euro
 p271-t133	*:9			grandeur:taux-de-subvention unite:pourcentage
-p271-t133	0:*			revenu:quintile-1-de-revenu-disponible-par-uc
-p271-t133	1:*			revenu:quintile-2-de-revenu-disponible-par-uc
-p271-t133	2:*			revenu:quintile-3-de-revenu-disponible-par-uc
-p271-t133	3:*			revenu:quintile-4-de-revenu-disponible-par-uc
-p271-t133	4:*			revenu:quintile-5-de-revenu-disponible-par-uc
+p271-t133	0:*			base-quantile:revenu-disponible-par-uc quantile:quintile-1
+p271-t133	1:*			base-quantile:revenu-disponible-par-uc quantile:quintile-2
+p271-t133	2:*			base-quantile:revenu-disponible-par-uc quantile:quintile-3
+p271-t133	3:*			base-quantile:revenu-disponible-par-uc quantile:quintile-4
+p271-t133	4:*			base-quantile:revenu-disponible-par-uc quantile:quintile-5
 p271-t133	0:1	32100		
 p271-t133	0:2	13.1		
 p271-t133	0:3	394400000	1000000	

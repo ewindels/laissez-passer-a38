@@ -102,6 +102,15 @@ class TestVocabulaires(unittest.TestCase):
         _, erreurs = lire({**NATURE, "frontieres": "   "})
         self.assertIn("frontieres", " | ".join(erreurs["nature.yaml"]))
 
+    def test_grandeur_motif_banni(self):
+        _, erreurs = lire({
+            "cle": "grandeur",
+            "sens": "quantité",
+            "absent": "indicateur",
+            "valeurs": {"taux-moyen": {"nom": "Taux moyen"}},
+        })
+        self.assertIn("motif banni", " | ".join(erreurs["grandeur.yaml"]))
+
     def test_cli_consultation(self):
         vocs, erreurs = lire(
             {**NATURE, "frontieres": "Prévision ou réalisation uniquement."},

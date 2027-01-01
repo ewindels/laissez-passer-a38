@@ -1,9 +1,0 @@
-cle: validation-du-dossier
-sens: la date de validation du dossier de formation, avant ou après l'entrée en vigueur de la participation forfaitaire (2 mai 2024)
-absent: tous les dossiers
-valeurs:
-  avant-le-2-mai:
-    nom: "Avant le 2 mai"
-    # de l'année exercice : les entrées de 2023 sont coupées au 2 mai 2023, pour comparer
-  a-partir-du-2-mai:
-    nom: "À partir du 2 mai"

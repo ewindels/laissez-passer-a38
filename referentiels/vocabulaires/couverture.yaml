@@ -1,8 +1,0 @@
-cle: couverture
-sens: la couverture complémentaire des patients
-absent: tous les patients
-valeurs:
-  beneficiaires-de-la-c2s:
-    nom: Bénéficiaires de la complémentaire santé solidaire
-  hors-c2s:
-    nom: Hors bénéficiaires de la complémentaire santé solidaire

@@ -1,7 +1,8 @@
 cle: revenu
 sens: la tranche de niveau de vie ou de revenu des personnes ou ménages
 absent: tous les niveaux de revenu
-frontieres: "Tranches de revenu, niveaux de vie ou catégories de barème (ménages modestes, très modestes…) ; ne pas recoder dans `population` ni `categorie-sociale`."
+frontieres: "Tranches de revenu en euros ou catégories de barème (plafonds Anah : ménages modestes, très modestes…) ; les déciles, quintiles et centiles vont dans `quantile` + `base-quantile`."
+exclusif-avec: [quantile]
 valeurs:
   mensuel-par-uc-jusqu-a-870-euros:
     nom: Revenu mensuel par UC jusqu'à 870 euros
@@ -25,33 +26,3 @@ valeurs:
     nom: Ménages modestes et très modestes (plafonds de l'Anah)
   menages-intermediaires-et-superieurs:
     nom: Ménages intermédiaires et supérieurs (plafonds de l'Anah)
-  quintile-1-de-revenu-disponible-par-uc:
-    nom: Quintile 1 de revenu disponible par unité de consommation
-  quintile-2-de-revenu-disponible-par-uc:
-    nom: Quintile 2 de revenu disponible par unité de consommation
-  quintile-3-de-revenu-disponible-par-uc:
-    nom: Quintile 3 de revenu disponible par unité de consommation
-  quintile-4-de-revenu-disponible-par-uc:
-    nom: Quintile 4 de revenu disponible par unité de consommation
-  quintile-5-de-revenu-disponible-par-uc:
-    nom: Quintile 5 de revenu disponible par unité de consommation
-  decile-1-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 1 de RFR des bénéficiaires du quotient familial
-  decile-2-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 2 de RFR des bénéficiaires du quotient familial
-  decile-3-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 3 de RFR des bénéficiaires du quotient familial
-  decile-4-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 4 de RFR des bénéficiaires du quotient familial
-  decile-5-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 5 de RFR des bénéficiaires du quotient familial
-  decile-6-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 6 de RFR des bénéficiaires du quotient familial
-  decile-7-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 7 de RFR des bénéficiaires du quotient familial
-  decile-8-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 8 de RFR des bénéficiaires du quotient familial
-  decile-9-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 9 de RFR des bénéficiaires du quotient familial
-  decile-10-de-rfr-des-beneficiaires-du-quotient-familial:
-    nom: Décile 10 de RFR des bénéficiaires du quotient familial

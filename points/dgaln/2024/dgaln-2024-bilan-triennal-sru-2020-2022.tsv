@@ -33,7 +33,7 @@ p003-t364	1:2	711
 p003-t364	2:1	280		
 p003-t364	2:2	341		
 p004	ce sont donc [337] communes	337		exercice:2024 grandeur:communes-carencees statut:realisation unite:nombre
-p005	*			grandeur:taux-de-majoration-moyen statut:realisation unite:pourcentage
+p005	*			calcul:moyenne grandeur:taux-de-majoration statut:realisation unite:pourcentage
 p005	contre [87 %] sur le bilan	87		periode:2017-2019
 p005	est de [127 %] en moyenne	127		periode:2020-2022
 p005-t542	*			periode:2020-2022 statut:realisation unite:nombre

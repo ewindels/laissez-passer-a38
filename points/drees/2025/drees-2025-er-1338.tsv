@@ -31,7 +31,7 @@ p005-t180	2:4	18000000000	1000000000
 p005-t180	2:5	18800000000	1000000000	
 p005-t180	2:6	19400000000	1000000000	
 p005-t180	2:7	20800000000	1000000000	
-p006-t392	*			calcul:variation couverture:hors-c2s grandeur:reste-a-charge periode:2018-2021 soin:postes-du-100-pour-cent-sante
+p006-t392	*			calcul:variation grandeur:reste-a-charge periode:2018-2021 population:hors-c2s soin:postes-du-100-pour-cent-sante
 p006-t392	0:1	8		age:0-9
 p006-t392	0:2	10		age:10-19
 p006-t392	0:3	8		age:20-29

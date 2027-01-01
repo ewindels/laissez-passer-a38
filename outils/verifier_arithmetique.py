@@ -37,9 +37,7 @@ UNITES_NON_ADDITIVES = frozenset({
 PARTITIONS_COMPLETES = {
     "sexe": frozenset({"femmes", "hommes"}),
     "temps-de-travail": frozenset({"temps-complet", "temps-partiel"}),
-    "couverture": frozenset({"beneficiaires-de-la-c2s", "hors-c2s"}),
     "modalite-pedagogique": frozenset({"presentiel", "mixte", "a-distance"}),
-    "validation-du-dossier": frozenset({"avant-le-2-mai", "a-partir-du-2-mai"}),
     "mois": frozenset({
         "janvier", "fevrier", "mars", "avril", "mai", "juin",
         "juillet", "aout", "septembre", "octobre", "novembre", "decembre",

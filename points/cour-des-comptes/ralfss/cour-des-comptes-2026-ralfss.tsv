@@ -3,7 +3,7 @@ p180-t197	*			dispositif:franchises-et-participations-forfaitaires statut:realis
 p180-t197	1:1	627000		grandeur:personnes-exemptees population:femmes-enceintes
 p180-t197	2:1	466000		grandeur:personnes-exemptees population:beneficiaires-de-l-aide-medicale-d-etat
 p180-t197	4:1	14007000		age:enfants grandeur:personnes-exemptees
-p180-t197	5:1	7440000		couverture:beneficiaires-de-la-c2s grandeur:personnes-exemptees
+p180-t197	5:1	7440000		grandeur:personnes-exemptees population:beneficiaires-de-la-c2s
 p180-t197	6:1	217000		grandeur:personnes-exemptees territoire:mayotte
 p180-t197	7:1	70000		grandeur:personnes-exemptees regime:regime-minier
 p180-t197	8:1	1400		grandeur:personnes-exemptees population:titulaires-d-une-pension-militaire-d-invalidite
