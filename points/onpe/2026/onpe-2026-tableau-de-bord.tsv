@@ -1,7 +1,7 @@
 lieu	position	valeur	facteur	tags
 *	*			edition:2026 publication:rapport statut:realisation
 p009	[3,5] millions de ménages sont en situation	3500000	1000000	exercice:2024 grandeur:menages-en-precarite-energetique methode:microsimulation territoire:france-metropolitaine unite:menage
-p009-f01	*			methode:microsimulation territoire:france-metropolitaine unite:pourcentage
+p009-f01	*			grandeur:taux-de-precarite-energetique methode:microsimulation territoire:france-metropolitaine unite:pourcentage
 p009-f01	*:1			exercice:2016
 p009-f01	*:2			exercice:2017
 p009-f01	*:3			exercice:2018
@@ -11,8 +11,7 @@ p009-f01	*:6			exercice:2021
 p009-f01	*:7			exercice:2022
 p009-f01	*:8			exercice:2023
 p009-f01	*:9			exercice:2024
-p009-f01	0:*			grandeur:taux-de-precarite-energetique-corrige-de-la-meteo
-p009-f01	1:*			grandeur:taux-de-precarite-energetique
+p009-f01	0:*			serie:corrigee-des-variations-climatiques
 p009-f01	0:1	11.1		
 p009-f01	0:2	11.3		
 p009-f01	0:3	12		

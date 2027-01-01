@@ -1,55 +1,6 @@
 cle: mois
-sens: le mois, ou la suite de mois, de l'année `exercice` sur lequel porte la valeur
+sens: le mois, ou la plage infra-annuelle, de l'année `exercice` sur lequel porte la valeur
 absent: toute l'année
-valeurs:
-  janvier:
-    nom: "Janvier"
-  fevrier:
-    nom: "Février"
-  mars:
-    nom: "Mars"
-  avril:
-    nom: "Avril"
-  mai:
-    nom: "Mai"
-  juin:
-    nom: "Juin"
-  juillet:
-    nom: "Juillet"
-  aout:
-    nom: "Août"
-  septembre:
-    nom: "Septembre"
-  octobre:
-    nom: "Octobre"
-  novembre:
-    nom: "Novembre"
-  decembre:
-    nom: "Décembre"
-  janvier-a-mai:
-    nom: "De janvier à mai"
-  janvier-a-juin:
-    nom: "De janvier à juin"
-    # une exécution « au 30 juin »
-  juin-a-decembre:
-    nom: "De juin à décembre"
-  janvier-a-mars:
-    nom: "De janvier à mars"
-  janvier-au-16-juin:
-    nom: "Du 1er janvier au 16 juin"
-  janvier-a-septembre:
-    nom: "De janvier à septembre"
-  juillet-a-decembre:
-    nom: "De juillet à décembre"
-  octobre-a-decembre:
-    nom: "D'octobre à décembre"
-  janvier-a-juillet:
-    nom: "De janvier à juillet"
-  avril-a-juin:
-    nom: "D'avril à juin"
-  avril-a-decembre:
-    nom: "D'avril à décembre"
-  juillet-a-septembre:
-    nom: "De juillet à septembre"
-  aout-a-decembre:
-    nom: "D'août à décembre"
+frontieres: "Mois unique (`janvier`..`decembre`), plage de mois (`janvier-a-juin`) ou plage bornée au jour (`janvier-au-1-mai`, `2-mai-a-decembre`)."
+ouvert: true
+forme: "^((janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(-a-(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)|-au-([1-9]|[12][0-9]|3[01])-(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre))?|([1-9]|[12][0-9]|3[01])-(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)-a-(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre))$"

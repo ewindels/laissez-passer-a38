@@ -594,8 +594,6 @@ valeurs:
     nom: Taux de précarité énergétique
     # la part des ménages qui sont parmi les 30 % les plus modestes et dont l'énergie du logement prend plus de 8 % du
     # revenu (TEE_3D), avant versement du chèque énergie. Recalculé en entier à chaque édition
-  taux-de-precarite-energetique-corrige-de-la-meteo:
-    nom: Taux de précarité énergétique corrigé de la météo
   menages-en-precarite-energetique:
     nom: Ménages en précarité énergétique
     # même définition que `taux-de-precarite-energetique`
@@ -681,8 +679,6 @@ valeurs:
     # Dares, données corrigées des variations saisonnières ; tous les salariés à temps complet aux heures, qu'ils en fassent ou non
   part-de-beneficiaires-parmi-les-salaries:
     nom: "Part de bénéficiaires parmi les salariés"
-  part-de-femmes-parmi-les-beneficiaires:
-    nom: "Part de femmes parmi les bénéficiaires"
   taux-de-revalorisation:
     nom: "Taux de revalorisation"
   credits-consacres:
@@ -725,8 +721,8 @@ valeurs:
     nom: "Communes que les préfets proposent de carencer"
   communes-dont-la-carence-est-recommandee:
     nom: "Communes dont la commission nationale SRU recommande la carence"
-  taux-de-majoration-moyen:
-    nom: "Taux de majoration moyen"
+  taux-de-majoration:
+    nom: "Taux de majoration"
   objectif-de-logements-sociaux:
     nom: "Objectif de production de logements sociaux"
   logements-sociaux-realises:

@@ -1,6 +1,7 @@
 cle: secteur
-sens: le secteur d'activité dont on mesure les émissions de gaz à effet de serre
+sens: le secteur d'activité économique auquel se rapporte la valeur
 absent: tous les secteurs
+frontieres: "Secteur d'activité économique (transports, industrie, agriculture, tertiaire, résidentiel…), utilisable aussi bien pour les émissions de GES que pour l'emploi, l'énergie ou la fiscalité."
 # Les secteurs du format Secten (Citepa) et ceux du bilan de l'énergie (SDES) ne se recouvrent pas : chacun garde son id.
 valeurs:
   transports:

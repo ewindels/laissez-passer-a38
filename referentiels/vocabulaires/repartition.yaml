@@ -1,36 +1,8 @@
 cle: repartition
 sens: l'axe (nom exact de la clé) sur lequel une part (`calcul:part`) somme à 100 %, quand plusieurs axes sont présents
 absent: part dans le total général (ou un seul axe ventilé)
+frontieres: "Nom exact de la clé du vocabulaire qui somme à 100 % (validé dynamiquement par `outils/points.py`), ou `ensemble` (colonne « Total = 100 % » partagée) ou `categorie-de-formation`."
+ouvert: true
+forme: "^[a-z0-9]+(-[a-z0-9]+)*$"
 avec:
   calcul: part
-# Utiliser le nom exact de la clé ventilée (`age`, `sexe`, `formation`, `territoire`…).
-# Deux exceptions documentées : `categorie-de-formation` (part dans la catégorie parente d'une formation
-# hiérarchique) et `ensemble` (colonne « Total = 100 % » partagée par plusieurs axes d'un même tableau).
-valeurs:
-  age:
-    nom: Répartition par classe d'âge
-  categorie-de-formation:
-    nom: Part dans la catégorie de formation immédiatement supérieure
-  categorie-sociale:
-    nom: Répartition par catégorie sociale
-  composition-familiale:
-    nom: Répartition par composition familiale
-  diplome:
-    nom: Répartition par niveau de diplôme
-  ensemble:
-    nom: Total (100 %) d'une répartition conditionnelle partagée entre plusieurs axes
-  financeur:
-    nom: Répartition par financeur
-    # la part de chaque financeur dans la dépense du panier
-  formation:
-    nom: Répartition par formation ou domaine de formation
-  modalite-pedagogique:
-    nom: Répartition par modalité pédagogique
-  mois:
-    nom: Répartition mensuelle (part du mois dans l'année)
-  sexe:
-    nom: Répartition par sexe
-  situation:
-    nom: Répartition par situation
-  territoire:
-    nom: Répartition par territoire

@@ -1,0 +1,13 @@
+cle: base-quantile
+sens: la grandeur et la population de référence sur lesquelles est calculé le `quantile`
+absent: pas de découpage par quantile
+frontieres: "Toujours utilisé avec `quantile` pour lever toute ambiguïté sur la distribution (revenu disponible par UC, RFR des bénéficiaires du QF, montant d'aide, salaire…)."
+avec:
+  quantile: null
+valeurs:
+  revenu-disponible-par-uc:
+    nom: Revenu disponible par unité de consommation (ensemble des ménages)
+  rfr-des-beneficiaires-du-quotient-familial:
+    nom: Revenu fiscal de référence (RFR) des bénéficiaires du quotient familial
+  montant-d-aide:
+    nom: Montant d'aide perçu par les bénéficiaires

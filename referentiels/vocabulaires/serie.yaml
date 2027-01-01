@@ -10,6 +10,8 @@ valeurs:
     nom: "Données semi-définitives, avant les données définitives"
   corrigee-des-variations-saisonnieres:
     nom: "Corrigée des variations saisonnières"
+  corrigee-des-variations-climatiques:
+    nom: "Corrigée des variations climatiques (météo)"
   tables-pour-les-saio:
     nom: "Tables pour les SAIO"
     # les affectés tels que le ministère les transmet aux services académiques, avant le recalcul de la Cour

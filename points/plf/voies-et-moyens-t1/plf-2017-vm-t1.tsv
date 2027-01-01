@@ -168,16 +168,16 @@ p021-t186	3:8	4976000000	1000
 p024-t586	*			dispositif:quotient-familial exercice:2014 impot:impot-sur-le-revenu statut:realisation
 p024-t586	*:2			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
 p024-t586	*:3			grandeur:cout-par-annee-de-revenus unite:euro
-p024-t586	0:*			revenu:decile-1-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	1:*			revenu:decile-2-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	2:*			revenu:decile-3-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	3:*			revenu:decile-4-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	4:*			revenu:decile-5-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	5:*			revenu:decile-6-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	6:*			revenu:decile-7-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	7:*			revenu:decile-8-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	8:*			revenu:decile-9-de-rfr-des-beneficiaires-du-quotient-familial
-p024-t586	9:*			revenu:decile-10-de-rfr-des-beneficiaires-du-quotient-familial
+p024-t586	0:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-1
+p024-t586	1:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-2
+p024-t586	2:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-3
+p024-t586	3:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-4
+p024-t586	4:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-5
+p024-t586	5:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-6
+p024-t586	6:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-7
+p024-t586	7:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-8
+p024-t586	8:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-9
+p024-t586	9:*			base-quantile:rfr-des-beneficiaires-du-quotient-familial quantile:decile-10
 p024-t586	0:2	702448		
 p024-t586	0:3	372000000	1000000	
 p024-t586	1:2	702162		

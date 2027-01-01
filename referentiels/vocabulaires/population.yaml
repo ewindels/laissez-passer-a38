@@ -9,6 +9,11 @@ valeurs:
       sexe: femmes
   beneficiaires-de-l-aide-medicale-d-etat:
     nom: Bénéficiaires de l'aide médicale d'État
+  beneficiaires-de-la-c2s:
+    nom: Bénéficiaires de la complémentaire santé solidaire (C2S)
+    alias: ["CMU-C", "ACS"]
+  hors-c2s:
+    nom: Hors bénéficiaires de la complémentaire santé solidaire (C2S)
   titulaires-d-une-pension-militaire-d-invalidite:
     nom: Titulaires d'une pension militaire d'invalidité
   patients-en-ald:
@@ -60,10 +65,6 @@ valeurs:
     nom: "Entreprises"
   etablissements:
     nom: "Établissements"
-  10-pour-cent-les-plus-aides:
-    nom: "Les 10 % les plus aidés"
-  20-pour-cent-les-plus-aides:
-    nom: "Les 20 % les plus aidés"
   nouveaux-retraites:
     nom: "Nouveaux retraités (pensions prenant effet dans l'année)"
   declarant-1:

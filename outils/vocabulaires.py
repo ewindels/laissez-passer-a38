@@ -15,6 +15,7 @@ import yaml
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+MOTIFS_GRANDEUR_BANNIS = re.compile(r"(^nombre-de-|-moyen$|-moyenne$|-moyen-|-moyenne-|-corrige-de-)")
 CHAMPS_CLE = {
     "cle", "sens", "absent", "frontieres", "valeurs", "ouvert", "forme",
     "regles", "rattachement-avec", "exclusif-avec", "avec",
@@ -70,6 +71,8 @@ def forme(nom, v):
         for vid, val in valeurs.items():
             if not ID.fullmatch(str(vid)):
                 es.append(f"{vid} : un id est en minuscules, chiffres et tirets")
+            if v.get("cle") == "grandeur" and MOTIFS_GRANDEUR_BANNIS.search(str(vid)):
+                es.append(f"{vid} : motif banni dans grandeur (utiliser calcul ou serie)")
             if (
                 not isinstance(val, dict)
                 or not isinstance(val.get("nom"), str)
