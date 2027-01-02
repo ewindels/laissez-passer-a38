@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 67
+    tableau: p067-t255
+    cellule: ["Total des AE prévues en LFI", "Titre 6 › Dépenses d’intervention"]
+    imprime: "59 275 742"
+    motif: "total incohérent : les actions 11 à 14 font 45 175 742 ; le même écart de 14 100 000 est dans le total hors FDC et ADP (79 275 742 au lieu de 65 175 742) ; une action paraît omise du tableau"
+  - page: 67
+    tableau: p067-t476
+    cellule: ["Total des CP prévus en LFI", "Titre 6 › Dépenses d’intervention"]
+    imprime: "59 401 375"
+    motif: "total incohérent : les actions 11 à 14 font 45 301 375 ; le même écart de 14 100 000 est dans le total hors FDC et ADP (79 401 375 au lieu de 65 301 375) ; une action paraît omise du tableau"
 ---
 
 <!-- p. 1 -->
