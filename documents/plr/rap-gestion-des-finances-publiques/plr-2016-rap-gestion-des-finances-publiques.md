@@ -423,7 +423,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 78 226 212 | 77 911 325 | 78 039 206 | 77 715 275 |
 | › 02 – Action sociale interministérielle | Prévision LFI y.c. FDC et ADP | 123 366 634 | 124 518 852 | 126 307 441 | 127 459 659 |
 | + | Consommation | 124 312 589 | 112 534 235 | 115 394 954 | 112 996 199 |
-| › 03 – Apprentissage(nouveau) |  |  | 30 000 000 |  | 30 000 000 |
+| › 03 – Apprentissage(nouveau) | Prévision LFI y.c. FDC et ADP |  | 30 000 000 |  | 30 000 000 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -8164,7 +8164,7 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 | + | Consommation 2016 | 113 737 | 72 498 685 | 365 448 | 4 933 455 | 77 911 325 |  |
 | 02 – Action sociale interministérielle | Prévision LFI 2016 |  | 114 624 488 | 6 522 832 | 2 178 450 | 123 325 770 | 124 518 852 |
 | + | Consommation 2016 |  | 107 005 289 | 3 549 527 | 1 979 419 | 112 534 235 |  |
-| 03 – Apprentissage (nouveau) |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 03 – Apprentissage (nouveau) | Prévision LFI 2016 | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | Total des AE prévues en LFI |  | 30 249 143 | 187 166 976 | 6 522 832 | 7 559 429 | 231 498 380 | 232 691 462 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 910 649 |  |  | \+2 910 649 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -30 037 608 | -3 801 985 |  |  | -33 839 593 |  |
@@ -8181,7 +8181,7 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 | + | Consommation 2016 | 113 737 | 72 325 281 | 372 802 | 4 903 455 | 77 715 275 |  |
 | 02 – Action sociale interministérielle | Prévision LFI 2016 |  | 115 510 197 | 8 577 930 | 2 178 450 | 126 266 577 | 127 459 659 |
 | + | Consommation 2016 |  | 107 583 801 | 3 359 229 | 2 053 169 | 112 996 199 |  |
-| 03 – Apprentissage (nouveau) |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 03 – Apprentissage (nouveau) | Prévision LFI 2016 | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | Total des CP prévus en LFI |  | 30 249 143 | 188 052 685 | 8 577 930 | 7 559 429 | 234 439 187 | 235 632 269 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 910 649 |  |  | \+2 910 649 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -30 037 608 | -9 246 951 |  |  | -39 284 559 |  |
@@ -8340,7 +8340,7 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 | + | Consommation | 113 737 | 77 797 588 | 77 911 325 | 113 737 | 77 601 538 | 77 715 275 |
 | 02 – Action sociale interministérielle | Prévision LFI |  | 123 325 770 | 124 518 852 |  | 126 266 577 | 127 459 659 |
 | + | Consommation |  | 112 534 235 | 112 534 235 |  | 112 996 199 | 112 996 199 |
-| 03 – Apprentissage(nouveau) |  | 30 000 000 | 0 | 30 000 000 | 30 000 000 | 0 | 30 000 000 |
+| 03 – Apprentissage(nouveau) | Prévision LFI | 30 000 000 | 0 | 30 000 000 | 30 000 000 | 0 | 30 000 000 |
 | Total des crédits prévus en LFI |  | 30 249 143 | 201 249 237 | 232 691 462 | 30 249 143 | 204 190 044 | 235 632 269 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -30 037 608 | -891 336 | -30 928 944 | -30 037 608 | -6 336 302 | -36 373 910 |
 | Total des crédits ouverts |  | 211 535 | 200 357 901 | 200 569 436 | 211 535 | 197 853 742 | 198 065 277 |

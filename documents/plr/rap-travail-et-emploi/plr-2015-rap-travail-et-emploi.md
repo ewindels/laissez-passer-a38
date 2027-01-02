@@ -5349,7 +5349,7 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 | 03 – Dialogue social et démocratie sociale | Prévision LFI 2015 | 9 133 858 |  | 36 281 500 | 45 415 358 | 45 415 358 |
 | + | Consommation 2015 | 2 105 856 | 334 124 | 35 714 652 | 38 154 632 |  |
 | 04 – Lutte contre le travail illégal |  |  |  |  |  |  |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  |  | 0 | 0 |  |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation 2015 |  |  | 0 | 0 |  |
 | Total des CP prévus en LFI |  | 29 496 591 |  | 52 141 500 | 81 638 091 | 81 638 091 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+2 088 714 |  |  | \+2 088 714 |  |

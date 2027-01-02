@@ -391,7 +391,7 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2012 |  | 187 500 000 | 187 500 000 | 187 500 000 |
 | + |  | Consommation 2012 |  | 260 200 000 |  | 260 200 000 |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés |  | 200 000 |  | 200 000 | 200 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2012 | 200 000 |  | 200 000 | 200 000 |
 | Total des AE prévues en LFI |  |  | 200 000 | 187 500 000 | 187 700 000 | 187 700 000 |
 | Total des AE consommées |  |  |  | 260 200 000 |  | 260 200 000 |
 <!-- /tableau -->
@@ -403,7 +403,7 @@ La régularité des trains Intercités de jour est en hausse en 2013 pour attein
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2012 |  | 187 500 000 | 187 500 000 | 187 500 000 |
 | + |  | Consommation 2012 |  | 225 200 000 |  | 225 200 000 |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés |  | 200 000 |  | 200 000 | 200 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2012 | 200 000 |  | 200 000 | 200 000 |
 | Total des CP prévus en LFI |  |  | 200 000 | 187 500 000 | 187 700 000 | 187 700 000 |
 | Total des CP consommés |  |  |  | 225 200 000 |  | 225 200 000 |
 <!-- /tableau -->
@@ -687,7 +687,7 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2013 |  | 107 300 000 | 107 300 000 | 107 300 000 |
 | + |  | Consommation 2013 |  | 107 600 000 | 107 600 000 |  |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  | 300 000 |  | 300 000 | 300 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2013 | 300 000 |  | 300 000 | 300 000 |
 | Total des AE prévues en LFI |  |  | 300 000 | 107 300 000 | 107 600 000 | 107 600 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  | 107 600 000 |  | 107 600 000 |  |
@@ -701,7 +701,7 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2013 |  | 107 300 000 | 107 300 000 | 107 300 000 |
 | + |  | Consommation 2013 |  | 107 600 000 | 107 600 000 |  |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  | 300 000 |  | 300 000 | 300 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2013 | 300 000 |  | 300 000 | 300 000 |
 | Total des CP prévus en LFI |  |  | 300 000 | 107 300 000 | 107 600 000 | 107 600 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  |  | 107 600 000 |  | 107 600 000 |  |
@@ -719,7 +719,7 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2012 |  | 92 000 000 | 92 000 000 | 92 000 000 |
 | + |  | Consommation 2012 |  | 99 800 000 |  | 99 800 000 |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  | 300 000 |  | 300 000 | 300 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2012 | 300 000 |  | 300 000 | 300 000 |
 | Total des AE prévues en LFI |  |  | 300 000 | 92 000 000 | 92 300 000 | 92 300 000 |
 | Total des AE consommées |  |  |  | 99 800 000 |  | 99 800 000 |
 <!-- /tableau -->
@@ -731,7 +731,7 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2012 |  | 92 000 000 | 92 000 000 | 92 000 000 |
 | + |  | Consommation 2012 |  | 99 800 000 |  | 99 800 000 |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  | 300 000 |  | 300 000 | 300 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2012 | 300 000 |  | 300 000 | 300 000 |
 | Total des CP prévus en LFI |  |  | 300 000 | 92 000 000 | 92 300 000 | 92 300 000 |
 | Total des CP consommés |  |  |  | 99 800 000 |  | 99 800 000 |
 <!-- /tableau -->
@@ -780,7 +780,7 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI |  | 107 300 000 | 107 300 000 |  | 107 300 000 | 107 300 000 |
 | + |  | Consommation |  | 107 600 000 | 107 600 000 |  | 107 600 000 | 107 600 000 |
-| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
+| 02 | Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
 | Total des crédits prévus en LFI |  |  |  | 107 600 000 | 107 600 000 |  | 107 600 000 | 107 600 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  |  | 107 600 000 | 107 600 000 |  | 107 600 000 | 107 600 000 |

@@ -84,7 +84,7 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 | + | Consommation | 8 022 500 | 8 034 650 | 8 022 500 | 8 034 650 |
 | 531 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 7 242 000 | 7 752 473 | 7 242 000 | 7 752 473 |
 | + | Consommation | 7 242 000 | 7 752 473 | 7 242 000 | 7 752 473 |
-| 532 Haute Cour de justice |  | 0 | 0 | 0 | 0 |
+| 532 Haute Cour de justice | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 886 680 | 874 443 | 886 680 | 874 443 |
 | + | Consommation | 746 680 | 784 443 | 694 004 | 708 529 |
 <!-- /tableau -->

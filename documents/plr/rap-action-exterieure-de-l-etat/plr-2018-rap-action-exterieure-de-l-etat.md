@@ -370,7 +370,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 180 098 |  | 75 069 |
 | › 01 – Préparation et organisation du Sommet du G7(nouveau) | Prévision LFI y.c. FDC et ADP |  | 9 430 000 |  | 9 430 000 |
 | + | Consommation |  | 150 338 |  | 75 069 |
-| › 02 – Organisation des réunions ministérielles(nouveau) |  |  | 4 750 000 |  | 2 350 000 |
+| › 02 – Organisation des réunions ministérielles(nouveau) | Prévision LFI y.c. FDC et ADP |  | 4 750 000 |  | 2 350 000 |
 | › 03 – Fonctionnement du Secrétariat général et communication(nouveau) | Prévision LFI y.c. FDC et ADP |  | 220 000 |  | 220 000 |
 | + | Consommation |  | 29 760 |  | 0 |
 <!-- /tableau -->
@@ -6155,8 +6155,8 @@ S’agissant de l’activité des services visas des postes consulaires, l'indic
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2018 | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
 | + | Consommation 2018 | 179 060 298 | 11 284 316 | 16 507 159 | 1 620 | 206 853 393 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  |  | 102 300 000 |  | 102 300 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2018 |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| + | Consommation 2018 |  |  | 102 300 000 |  | 102 300 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
 | + | Consommation 2018 | 53 485 543 | 162 101 |  |  | 53 647 644 |  |
 | Total des AE prévues en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
@@ -6173,8 +6173,8 @@ S’agissant de l’activité des services visas des postes consulaires, l'indic
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2018 | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
 | + | Consommation 2018 | 179 060 298 | 11 879 642 | 16 506 188 | 1 620 | 207 447 748 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  |  | 102 300 000 |  | 102 300 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2018 |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| + | Consommation 2018 |  |  | 102 300 000 |  | 102 300 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
 | + | Consommation 2018 | 53 485 543 | 162 101 |  |  | 53 647 644 |  |
 | Total des CP prévus en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
@@ -6195,8 +6195,8 @@ S’agissant de l’activité des services visas des postes consulaires, l'indic
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2017 | 179 139 298 | 26 549 878 | 18 429 010 | 224 118 186 | 224 368 186 |
 | + | Consommation 2017 | 181 314 075 | 21 573 546 | 15 581 685 |  | 218 469 306 |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
-| AEFE |  |  |  | 99 200 000 |  | 99 200 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2017 |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
+| + | Consommation 2017 |  |  | 99 200 000 |  | 99 200 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2017 | 53 129 716 |  |  | 53 129 716 | 53 329 716 |
 | + | Consommation 2017 | 53 663 628 | 191 197 |  |  | 53 854 825 |
 | Total des AE prévues en LFI |  | 232 269 014 | 26 549 878 | 128 459 510 | 387 278 402 | 387 728 402 |
@@ -6210,8 +6210,8 @@ S’agissant de l’activité des services visas des postes consulaires, l'indic
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2017 | 179 139 298 | 26 549 878 | 18 429 010 | 224 118 186 | 224 368 186 |
 | + | Consommation 2017 | 181 314 075 | 21 672 896 | 15 570 206 |  | 218 557 177 |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
-| AEFE |  |  |  | 99 200 000 |  | 99 200 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2017 |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
+| + | Consommation 2017 |  |  | 99 200 000 |  | 99 200 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2017 | 53 129 716 |  |  | 53 129 716 | 53 329 716 |
 | + | Consommation 2017 | 53 663 628 | 194 540 |  |  | 53 858 168 |
 | Total des CP prévus en LFI |  | 232 269 014 | 26 549 878 | 128 459 510 | 387 278 402 | 387 728 402 |

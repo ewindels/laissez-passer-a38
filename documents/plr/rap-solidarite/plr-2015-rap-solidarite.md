@@ -939,7 +939,7 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 | + | Consommation 2014 |  | 1 125 | 45 013 460 |  | 45 014 585 |
 | 15 – Qualification en travail social | Prévision LFI 2014 |  |  | 2 076 571 | 2 076 571 | 2 076 571 |
 | + | Consommation 2014 |  | 65 987 | 1 832 407 |  | 1 898 394 |
-| 16 – Protection juridique des majeurs |  |  | 3 033 102 | 235 685 028 | 238 718 130 | 238 718 130 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2014 |  | 3 033 102 | 235 685 028 | 238 718 130 | 238 718 130 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2014 |  |  | 10 526 358 | 10 526 358 | 10 526 358 |
 | + | Consommation 2014 |  | 3 789 412 | 244 568 521 |  | 248 357 933 |
 | Total des AE prévues en LFI |  | 0 | 3 208 102 | 881 656 411 | 884 864 513 | 884 864 513 |
@@ -961,7 +961,7 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 | + | Consommation 2014 |  | 1 125 | 32 773 597 |  | 32 774 722 |
 | 15 – Qualification en travail social | Prévision LFI 2014 |  |  | 2 076 571 | 2 076 571 | 2 076 571 |
 | + | Consommation 2014 |  | 65 386 | 1 821 491 |  | 1 886 877 |
-| 16 – Protection juridique des majeurs |  |  | 3 033 102 | 235 685 028 | 238 718 130 | 238 718 130 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2014 |  | 3 033 102 | 235 685 028 | 238 718 130 | 238 718 130 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2014 |  |  | 10 526 358 | 10 526 358 | 10 526 358 |
 | + | Consommation 2014 |  | 3 378 811 | 244 506 216 |  | 247 885 027 |
 | Total des CP prévus en LFI |  | 0 | 3 208 102 | 881 656 411 | 884 864 513 | 884 864 513 |
@@ -4476,7 +4476,7 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 | + | Consommation 2015 |  | 45 242 574 | 746 413 |  | 45 988 987 |  |
 | 12 – Affaires immobilières | Prévision LFI 2015 |  | 77 783 815 |  |  | 77 783 815 | 77 783 815 |
 | + | Consommation 2015 |  | 75 917 352 | -19 508 |  | 75 897 844 |  |
-| 13 – Certification des formations |  |  | 1 783 710 |  | 107 587 | 1 891 297 |  |
+| 13 – Certification des formations | Consommation 2015 |  | 1 783 710 |  | 107 587 | 1 891 297 |  |
 | 14 – Communication | Prévision LFI 2015 |  | 5 741 644 |  | 18 000 | 5 759 644 | 5 759 644 |
 | + | Consommation 2015 |  | 5 225 301 |  | 20 000 | 5 245 301 |  |
 | 15 – Affaires européennes et internationales | Prévision LFI 2015 |  | 3 546 876 |  | 2 885 000 | 6 431 876 | 6 431 876 |
@@ -4517,7 +4517,7 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 | + | Consommation 2015 |  | 51 944 699 | 696 371 |  | 52 641 070 |  |
 | 12 – Affaires immobilières | Prévision LFI 2015 |  | 73 682 128 |  |  | 73 682 128 | 73 682 128 |
 | + | Consommation 2015 |  | 81 323 907 | 0 |  | 81 323 907 |  |
-| 13 – Certification des formations |  |  | 1 810 305 |  | 107 587 | 1 917 892 |  |
+| 13 – Certification des formations | Consommation 2015 |  | 1 810 305 |  | 107 587 | 1 917 892 |  |
 | 14 – Communication | Prévision LFI 2015 |  | 5 741 644 |  | 18 000 | 5 759 644 | 5 759 644 |
 | + | Consommation 2015 |  | 5 027 308 |  | 20 000 | 5 047 308 |  |
 | 15 – Affaires européennes et internationales | Prévision LFI 2015 |  | 3 546 876 |  | 2 885 000 | 6 431 876 | 6 431 876 |
@@ -4793,7 +4793,7 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 | + | Consommation |  | 45 988 987 | 45 988 987 |  | 52 641 070 | 52 641 070 |
 | 12 – Affaires immobilières | Prévision LFI |  | 77 783 815 | 77 783 815 |  | 73 682 128 | 73 682 128 |
 | + | Consommation |  | 75 897 844 | 75 897 844 |  | 81 323 907 | 81 323 907 |
-| 13 – Certification des formations |  |  | 1 891 297 | 1 891 297 |  | 1 917 892 | 1 917 892 |
+| 13 – Certification des formations | Consommation |  | 1 891 297 | 1 891 297 |  | 1 917 892 | 1 917 892 |
 | 14 – Communication | Prévision LFI |  | 5 759 644 | 5 759 644 |  | 5 759 644 | 5 759 644 |
 | + | Consommation |  | 5 245 301 | 5 245 301 |  | 5 047 308 | 5 047 308 |
 | 15 – Affaires européennes et internationales | Prévision LFI |  | 6 431 876 | 6 431 876 |  | 6 431 876 | 6 431 876 |

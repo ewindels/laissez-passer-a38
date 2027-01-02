@@ -1499,7 +1499,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
 | + |  | Consommation 2011 | 1 772 589 589 |  | 1 772 589 589 |  |
-| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2011 | 0 |  | 0 | 0 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
 | + |  | Consommation 2011 | 1 252 181 | 16 397 | 1 268 578 |  |
 | 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |
@@ -1520,7 +1520,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
 | + |  | Consommation 2011 | 1 772 589 589 |  | 1 772 589 589 |  |
-| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2011 | 0 |  | 0 | 0 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
 | + |  | Consommation 2011 | 1 252 181 | 16 397 | 1 268 578 |  |
 | 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |
@@ -1545,7 +1545,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
-| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2010 | 17 440 000 |  | 17 440 000 | 17 440 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
 | + |  | Consommation 2010 | 724 160 | 15 975 |  | 740 135 |
 | 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
@@ -1563,7 +1563,7 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
-| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2010 | 17 440 000 |  | 17 440 000 | 17 440 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
 | + |  | Consommation 2010 | 724 160 | 15 975 |  | 740 135 |
 | 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
@@ -1820,7 +1820,7 @@ Malgré une baisse de près de 5 % du montant recouvré (503 k€ en 2011), le t
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 768 891 070 | 0 | 1 768 891 070 | 1 768 891 070 | 0 | 1 768 891 070 |
 | + |  | Consommation | 1 772 589 589 | 0 | 1 772 589 589 | 1 772 589 589 | 0 | 1 772 589 589 |
-| 02 | Cessations anticipées d’activité |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 02 | Cessations anticipées d’activité | Prévision LFI | 0 | 0 | 0 | 0 | 0 | 0 |
 | 03 | Autres dépenses spécifiques | Prévision LFI | 904 293 | 0 | 904 293 | 904 293 | 0 | 904 293 |
 | + |  | Consommation | 1 252 181 | 16 397 | 1 268 578 | 1 252 181 | 16 397 | 1 268 578 |
 | 04 | Gestion du régime | Prévision LFI |  | 8 030 000 | 8 030 000 |  | 8 030 000 | 8 030 000 |

@@ -558,12 +558,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 121 994 118 | 135 936 258 | 122 489 612 | 136 789 431 |
 | 02 – Agence nationale de la recherche | Prévision LFI y.c. FDC et ADP | 605 154 491 | 585 154 491 | 605 154 491 | 590 034 429 |
 | + | Consommation | 564 555 129 | 488 486 653 | 448 488 276 | 492 976 196 |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé(ancien) |  | 100 614 635 |  | 100 614 635 |  |
-| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies(ancien) |  | 540 330 |  | 540 330 |  |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur(ancien) |  | 80 138 849 |  | 85 770 000 |  |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies(ancien) |  | 138 410 631 |  | 138 410 631 |  |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement(ancien) |  | 33 462 296 |  | 33 462 296 |  |
-| 10 – Recherches scientifiques en sciences de l'homme et de la société(ancien) |  | 1 167 034 |  | 1 167 034 |  |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé(ancien) | Consommation | 100 614 635 |  | 100 614 635 |  |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies(ancien) | Consommation | 540 330 |  | 540 330 |  |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur(ancien) | Consommation | 80 138 849 |  | 85 770 000 |  |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies(ancien) | Consommation | 138 410 631 |  | 138 410 631 |  |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement(ancien) | Consommation | 33 462 296 |  | 33 462 296 |  |
+| 10 – Recherches scientifiques en sciences de l'homme et de la société(ancien) | Consommation | 1 167 034 |  | 1 167 034 |  |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI y.c. FDC et ADP | 62 420 918 | 62 943 298 | 62 420 918 | 62 943 298 |
 | + | Consommation | 61 716 313 | 56 680 323 | 60 169 451 | 54 658 839 |
 | 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI y.c. FDC et ADP | 153 472 088 | 149 123 057 | 153 472 088 | 149 123 057 |
@@ -7491,12 +7491,12 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 | + | Consommation 2014 | 21 709 267 | 93 000 956 | 7 283 895 |  | 121 994 118 |
 | 02 – Agence nationale de la recherche | Prévision LFI 2014 | 30 000 000 | 575 154 491 |  | 605 154 491 | 605 154 491 |
 | + | Consommation 2014 | 29 661 452 | 534 893 677 |  |  | 564 555 129 |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  | -92 | 100 614 727 |  |  | 100 614 635 |
-| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  | 540 330 |  |  | 540 330 |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur |  |  | 80 138 849 |  |  | 80 138 849 |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies |  |  | 138 410 631 |  |  | 138 410 631 |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement |  |  | 33 462 296 |  |  | 33 462 296 |
-| 10 – Recherches scientifiques en sciences de l'homme et de la société |  |  | 1 167 034 |  |  | 1 167 034 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Consommation 2014 | -92 | 100 614 727 |  |  | 100 614 635 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Consommation 2014 |  | 540 330 |  |  | 540 330 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Consommation 2014 |  | 80 138 849 |  |  | 80 138 849 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Consommation 2014 |  | 138 410 631 |  |  | 138 410 631 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Consommation 2014 |  | 33 462 296 |  |  | 33 462 296 |
+| 10 – Recherches scientifiques en sciences de l'homme et de la société | Consommation 2014 |  | 1 167 034 |  |  | 1 167 034 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2014 | 62 420 918 |  |  | 62 420 918 | 62 420 918 |
 | + | Consommation 2014 | 61 716 313 |  |  |  | 61 716 313 |
 | 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2014 | 153 472 088 |  |  | 153 472 088 | 153 472 088 |
@@ -7530,12 +7530,12 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 | + | Consommation 2014 | 21 594 617 | 94 313 130 | 6 581 865 |  | 122 489 612 |
 | 02 – Agence nationale de la recherche | Prévision LFI 2014 | 30 000 000 | 575 154 491 |  | 605 154 491 | 605 154 491 |
 | + | Consommation 2014 | 28 918 018 | 419 570 258 |  |  | 448 488 276 |
-| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé |  | -92 | 100 614 727 |  |  | 100 614 635 |
-| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies |  |  | 540 330 |  |  | 540 330 |
-| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur |  |  | 85 770 000 |  |  | 85 770 000 |
-| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies |  |  | 138 410 631 |  |  | 138 410 631 |
-| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement |  |  | 33 462 296 |  |  | 33 462 296 |
-| 10 – Recherches scientifiques en sciences de l'homme et de la société |  |  | 1 167 034 |  |  | 1 167 034 |
+| 05 – Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | Consommation 2014 | -92 | 100 614 727 |  |  | 100 614 635 |
+| 06 – Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | Consommation 2014 |  | 540 330 |  |  | 540 330 |
+| 07 – Recherches scientifiques et technologiques en physique, chimie et sciences pour l'ingénieur | Consommation 2014 |  | 85 770 000 |  |  | 85 770 000 |
+| 08 – Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | Consommation 2014 |  | 138 410 631 |  |  | 138 410 631 |
+| 09 – Recherches scientifiques et technologiques en sciences de la terre, de l'univers et de l'environnement | Consommation 2014 |  | 33 462 296 |  |  | 33 462 296 |
+| 10 – Recherches scientifiques en sciences de l'homme et de la société | Consommation 2014 |  | 1 167 034 |  |  | 1 167 034 |
 | 11 – Recherches interdisciplinaires et transversales | Prévision LFI 2014 | 62 420 918 |  |  | 62 420 918 | 62 420 918 |
 | + | Consommation 2014 | 60 169 451 |  |  |  | 60 169 451 |
 | 12 – Diffusion, valorisation et transfert des connaissances et des technologies | Prévision LFI 2014 | 153 472 088 |  |  | 153 472 088 | 153 472 088 |
@@ -13088,9 +13088,8 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2015 | 6 243 753 |  |  | 6 243 753 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2015 | 175 441 845 |  |  | 175 441 845 | 175 441 845 |
 | + | Consommation 2015 | 164 752 825 |  |  | 164 752 825 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2015 | 87 032 634 | 14 903 525 | 1 000 000 | 102 936 159 | 102 936 159 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2015 | 87 032 634 | 14 903 525 | 1 000 000 | 102 936 159 | 102 936 159 |
 | + | Consommation 2015 | 83 886 413 | 1 000 | 14 316 373 | 98 203 786 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2015 | 87 032 634 | 1 000 |  | 87 033 634 | 87 033 634 |
 | + | Consommation 2015 | 83 886 413 | 1 000 |  | 83 887 413 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2015 |  | 14 902 525 | 1 000 000 | 15 902 525 | 15 902 525 |
@@ -13100,13 +13099,13 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2015 | 1 570 180 |  |  | 1 570 180 | 1 570 180 |
 | + | Consommation 2015 | 1 503 370 |  |  | 1 503 370 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | -307 | 0 |  | -307 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 46 | -24 330 |  | -24 284 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | 5 463 | -83 638 |  | -78 175 |  |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  | 296 | -44 152 |  | -43 856 |  |
-| › 13.08 – Risque, santé, environnement |  | 98 | -20 496 |  | -20 398 |  |
-| › 13.09 – Biodiversité |  | -180 | -47 989 |  | -48 169 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -8 931 | 0 |  | -8 931 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2015 | -307 | 0 |  | -307 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Consommation 2015 | 46 | -24 330 |  | -24 284 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2015 | 5 463 | -83 638 |  | -78 175 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2015 | 296 | -44 152 |  | -43 856 |  |
+| › 13.08 – Risque, santé, environnement | Consommation 2015 | 98 | -20 496 |  | -20 398 |  |
+| › 13.09 – Biodiversité | Consommation 2015 | -180 | -47 989 |  | -48 169 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2015 | -8 931 | 0 |  | -8 931 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2015 |  | 59 793 448 | 20 444 416 | 80 237 864 | 350 237 864 |
 | + | Consommation 2015 |  | 68 169 287 | 250 308 800 | 318 478 087 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2015 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
@@ -13115,7 +13114,8 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2015 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2015 |  |  | 20 444 416 | 20 444 416 | 20 444 416 |
 | + | Consommation 2015 |  | 4 449 250 | 1 178 000 | 5 627 250 |  |
-| › 14.04 – Avions |  |  |  | 249 130 800 | 249 130 800 | 270 000 000 |
+| › 14.04 – Avions | Prévision LFI 2015 |  |  |  |  | 270 000 000 |
+| + | Consommation 2015 |  |  | 249 130 800 | 249 130 800 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2015 | 369 000 000 |  |  | 369 000 000 | 369 000 000 |
@@ -13150,16 +13150,14 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2015 | 6 243 753 |  |  | 6 243 753 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2015 | 175 441 845 |  |  | 175 441 845 | 175 441 845 |
 | + | Consommation 2015 | 164 752 825 |  |  | 164 752 825 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2015 | 87 032 634 | 14 903 525 | 1 000 000 | 102 936 159 | 102 936 159 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2015 | 87 032 634 | 14 903 525 | 1 000 000 | 102 936 159 | 102 936 159 |
 | + | Consommation 2015 | 83 886 413 | 1 000 | 14 316 373 | 98 203 786 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2015 | 87 032 634 | 1 000 |  | 87 033 634 | 87 033 634 |
 | + | Consommation 2015 | 83 886 413 | 1 000 |  | 83 887 413 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2015 |  | 14 902 525 | 1 000 000 | 15 902 525 | 15 902 525 |
 | + | Consommation 2015 |  |  | 14 316 373 | 14 316 373 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2015 | 2 768 075 | 6 802 105 |  | 9 570 180 | 9 570 180 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2015 | 2 768 075 | 6 802 105 |  | 9 570 180 | 9 570 180 |
 | + | Consommation 2015 | 3 227 748 | 6 157 696 |  | 9 385 444 |  |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2015 | 1 570 180 |  |  | 1 570 180 | 1 570 180 |
 | + | Consommation 2015 | 1 503 370 |  |  | 1 503 370 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
@@ -13185,7 +13183,8 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2015 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2015 |  |  | 20 444 416 | 20 444 416 | 20 444 416 |
 | + | Consommation 2015 |  | 2 200 000 | 6 225 708 | 8 425 708 |  |
-| › 14.04 – Avions |  |  |  | 275 317 627 | 275 317 627 | 270 000 000 |
+| › 14.04 – Avions | Prévision LFI 2015 |  |  |  |  | 270 000 000 |
+| + | Consommation 2015 |  |  | 275 317 627 | 275 317 627 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2015 | 369 000 000 |  |  | 369 000 000 | 369 000 000 |
@@ -13222,16 +13221,14 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2014 | 6 529 606 |  |  |  | 6 529 606 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2014 | 185 775 706 |  |  | 185 775 706 | 185 775 706 |
 | + | Consommation 2014 | 176 380 376 |  |  |  | 176 380 376 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 |  | 105 923 775 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  |  | 85 824 428 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 |  | 20 099 347 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 28 706 415 | 2 979 906 |  | 31 686 321 | 31 686 321 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2014 | 28 706 415 | 2 979 906 |  | 31 686 321 | 31 686 321 |
 | + | Consommation 2014 | -158 330 528 | 1 949 533 |  |  | -156 380 995 |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  |  | 1 526 839 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
@@ -13260,7 +13257,7 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2014 |  | 0 | 13 017 000 |  | 13 017 000 |
 | › 14.04 – Avions | Prévision LFI 2014 |  |  |  |  | 250 000 000 |
 | + | Consommation 2014 |  |  | 251 063 738 |  | 251 063 738 |
-| › 14.06 – Hélicoptères |  |  |  | 0 |  | 0 |
+| › 14.06 – Hélicoptères | Consommation 2014 |  |  | 0 |  | 0 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2014 | 309 000 000 |  |  | 309 000 000 | 309 000 000 |
 | + | Consommation 2014 | 309 000 000 |  |  |  | 309 000 000 |
 | Total des AE prévues en LFI |  | 1 272 287 639 | 85 343 191 | 23 088 336 | 1 380 719 166 | 1 630 719 166 |
@@ -13290,16 +13287,14 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2014 | 6 529 606 |  |  |  | 6 529 606 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2014 | 185 775 706 |  |  | 185 775 706 | 185 775 706 |
 | + | Consommation 2014 | 176 380 376 |  |  |  | 176 380 376 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 |  | 105 923 775 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  |  | 85 824 428 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 |  | 20 099 347 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 29 206 415 | 8 479 906 |  | 37 686 321 | 37 686 321 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2014 | 29 206 415 | 8 479 906 |  | 37 686 321 | 37 686 321 |
 | + | Consommation 2014 | -156 974 830 | 6 593 306 |  |  | -150 381 524 |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  |  | 1 526 839 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
@@ -13328,7 +13323,7 @@ Sur les 1 067 livrables produits par l'IRSN à destination des autorités et des
 | + | Consommation 2014 |  | 4 000 000 | 12 671 438 |  | 16 671 438 |
 | › 14.04 – Avions | Prévision LFI 2014 |  |  |  |  | 250 000 000 |
 | + | Consommation 2014 |  |  | 252 811 591 |  | 252 811 591 |
-| › 14.06 – Hélicoptères |  |  |  | 500 000 |  | 500 000 |
+| › 14.06 – Hélicoptères | Consommation 2014 |  |  | 500 000 |  | 500 000 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2014 | 309 000 000 |  |  | 309 000 000 | 309 000 000 |
 | + | Consommation 2014 | 309 000 000 |  |  |  | 309 000 000 |
 | Total des CP prévus en LFI |  | 1 272 787 639 | 94 843 191 | 23 088 336 | 1 390 719 166 | 1 640 719 166 |

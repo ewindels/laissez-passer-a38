@@ -4921,8 +4921,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2020 |  | 66 837 521 | 2 674 694 | 2 256 298 |  | 71 768 513 |
 | 12 – Affaires immobilières | Prévision LFI 2020 |  | 85 068 348 |  |  | 85 068 348 | 85 068 348 |
 | + | Consommation 2020 |  | 96 646 059 | 4 597 257 |  |  | 101 243 315 |
-| 14 – Communication 5 529 562 |  |  |  |  |  | 5 529 562 | 5 529 562 |
-| 6 085 242 |  |  |  |  |  |  | 6 085 242 |
+| 14 – Communication | Prévision LFI 2020 |  | 5 529 562 |  |  | 5 529 562 | 5 529 562 |
+|  | Consommation 2020 |  | 6 085 242 |  |  |  | 6 085 242 |
 | 15 – Affaires européennes et internationales | Prévision LFI 2020 |  | 1 272 328 |  | 3 408 465 | 4 680 793 | 4 680 793 |
 | + | Consommation 2020 |  | 66 663 |  | 2 740 000 |  | 2 806 663 |
 | 16 – Statistiques, études et recherche | Prévision LFI 2020 |  | 8 150 617 |  | 1 200 000 | 9 350 617 | 9 825 617 |
@@ -4939,8 +4939,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2020 | 126 697 114 |  |  |  |  | 126 697 114 |
 | 23 – Politique des ressources humaines | Prévision LFI 2020 |  | 25 703 168 |  |  | 25 703 168 | 25 703 168 |
 | + | Consommation 2020 | 3 627 | 22 292 411 |  | 106 205 |  | 22 402 243 |
-| Total des AE prévues en LFI 575 790 349 752 278 438 0 4 608 465 |  |  |  |  |  | 1 332 677 252 | 1 333 152 252 |
-| Total des AE consommées 578 463 877 790 615 513 7 521 571 6 471 888 |  |  |  |  |  |  | 1 383 072 850 |
+| Total des AE prévues en LFI |  | 575 790 349 | 752 278 438 | 0 | 4 608 465 | 1 332 677 252 | 1 333 152 252 |
+| Total des AE consommées |  | 578 463 877 | 790 615 513 | 7 521 571 | 6 471 888 |  | 1 383 072 850 |
 <!-- /tableau -->
 
 <!-- p. 150 -->

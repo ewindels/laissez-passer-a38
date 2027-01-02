@@ -1420,7 +1420,7 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 | + |  | Consommation 2008 | 6 121 893 | 696 674 |  |  | 6 818 567 |
 | 03 | Dotation générale de décentralisation | Prévision LFI 2008 |  |  | 198 504 084 | 198 504 084 | 198 504 084 |
 | + |  | Consommation 2008 |  |  | 200 073 842 |  | 200 073 842 |
-| 04 | Dotations Outre-Mer (nouveau) |  |  |  | 100 343 655 | 100 343 655 | 100 343 655 |
+| 04 | Dotations Outre-Mer (nouveau) | Prévision LFI 2008 |  |  | 100 343 655 | 100 343 655 | 100 343 655 |
 | Total des AE prévues en LFI |  |  | 1 400 295 | 875 000 | 439 935 709 | 442 211 004 | 442 346 004 |
 | Total des AE consommées |  |  | 6 117 151 | 696 674 | 337 880 434 |  | 344 694 259 |
 <!-- /tableau -->
@@ -1436,7 +1436,7 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 | + |  | Consommation 2008 | 5 785 886 | 1 003 102 |  |  | 6 788 988 |
 | 03 | Dotation générale de décentralisation | Prévision LFI 2008 |  |  | 198 504 084 | 198 504 084 | 198 504 084 |
 | + |  | Consommation 2008 |  |  | 197 656 311 |  | 197 656 311 |
-| 04 | Dotations Outre-Mer (nouveau) |  |  |  | 100 343 655 | 100 343 655 | 100 343 655 |
+| 04 | Dotations Outre-Mer (nouveau) | Prévision LFI 2008 |  |  | 100 343 655 | 100 343 655 | 100 343 655 |
 | Total des CP prévus en LFI |  |  | 1 460 295 | 395 000 | 431 785 709 | 433 641 004 | 433 776 004 |
 | Total des CP consommés |  |  | 5 785 886 | 1 003 102 | 361 970 146 |  | 368 759 134 |
 <!-- /tableau -->

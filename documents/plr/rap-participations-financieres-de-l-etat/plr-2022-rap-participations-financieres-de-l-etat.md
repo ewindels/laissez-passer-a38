@@ -801,15 +801,18 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts 14 161 200 000 assimilés 3 020 967 913 |  |  | 14 161 200 000 | 14 161 200 000 3 020 967 913 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 782 216 395 |  |  | 0 | 0 1 782 216 395 |
-| 04 – Autres investissements financiers de nature patrimoniale 260 000 000 732 350 000 |  |  | 260 000 000 | 260 000 000 732 350 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2021 | 14 161 200 000 | 14 161 200 000 | 14 161 200 000 |
+| + | Consommation 2021 | 3 020 967 913 |  | 3 020 967 913 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 782 216 395 |  | 1 782 216 395 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2021 | 260 000 000 | 260 000 000 | 260 000 000 |
+| + | Consommation 2021 | 732 350 000 |  | 732 350 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des AE prévues en LFI 14 421 200 000 |  |  | 14 421 200 000 | 14 421 200 000 |
-| Total des AE consommées 5 535 534 308 |  |  |  | 5 535 534 308 |
+| Total des AE prévues en LFI |  | 14 421 200 000 | 14 421 200 000 | 14 421 200 000 |
+| Total des AE consommées |  | 5 535 534 308 |  | 5 535 534 308 |
 <!-- /tableau -->
 
 <!-- tableau id=p029-t423 pages=29 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -817,15 +820,18 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts 14 161 200 000 assimilés 3 020 967 913 |  |  | 14 161 200 000 | 14 161 200 000 3 020 967 913 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 782 216 395 |  |  | 0 | 0 1 782 216 395 |
-| 04 – Autres investissements financiers de nature patrimoniale 260 000 000 732 350 000 |  |  | 260 000 000 | 260 000 000 732 350 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2021 | 14 161 200 000 | 14 161 200 000 | 14 161 200 000 |
+| + | Consommation 2021 | 3 020 967 913 |  | 3 020 967 913 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 | 1 782 216 395 |  | 1 782 216 395 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2021 | 260 000 000 | 260 000 000 | 260 000 000 |
+| + | Consommation 2021 | 732 350 000 |  | 732 350 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des CP prévus en LFI 14 421 200 000 |  |  | 14 421 200 000 | 14 421 200 000 |
-| Total des CP consommés 5 535 534 308 |  |  |  | 5 535 534 308 |
+| Total des CP prévus en LFI |  | 14 421 200 000 | 14 421 200 000 | 14 421 200 000 |
+| Total des CP consommés |  | 5 535 534 308 |  | 5 535 534 308 |
 <!-- /tableau -->
 
 <!-- p. 30 -->

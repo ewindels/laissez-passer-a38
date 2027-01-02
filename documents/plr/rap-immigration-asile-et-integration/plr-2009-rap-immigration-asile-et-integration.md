@@ -169,7 +169,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 80 000 | 13 200 | 80 000 | 13 200 |
 | › 14 Naturalisation et accès à la nationalité | Prévision LFI y.c. FDC et ADP | 1 473 000 | 1 800 000 | 1 473 000 | 1 800 000 |
 | + | Consommation | 1 865 152 | 1 900 000 | 1 865 142 | 1 881 348 |
-| › 15 Soutien du programme "intégration et accès à la nationalité" (ancien) |  | 0 |  | 0 |  |
+| › 15 Soutien du programme "intégration et accès à la nationalité" (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -2006,7 +2006,7 @@ Le parcours d'intégration peut s’achever, dans le cadre d’un choix individu
 | + |  | Consommation 2008 |  |  |  | 80 000 |  | 80 000 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2008 |  | 1 468 000 |  | 5 000 | 1 473 000 | 1 473 000 |
 | + |  | Consommation 2008 |  | 1 865 152 |  |  |  | 1 865 152 |
-| 15 | Soutien du programme "intégration et accès à la nationalité" |  | 0 |  |  |  | 0 | 0 |
+| 15 | Soutien du programme "intégration et accès à la nationalité" | Prévision LFI 2008 | 0 |  |  |  | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 0 | 54 983 800 |  | 124 340 569 | 179 324 369 | 186 789 369 |
 | Total des AE consommées |  |  |  | 11 403 632 | 400 000 | 114 501 537 |  | 126 305 169 |
 <!-- /tableau -->
@@ -2024,7 +2024,7 @@ Le parcours d'intégration peut s’achever, dans le cadre d’un choix individu
 | + |  | Consommation 2008 |  |  |  | 80 000 |  | 80 000 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2008 |  | 1 468 000 |  | 5 000 | 1 473 000 | 1 473 000 |
 | + |  | Consommation 2008 |  | 1 865 142 |  |  |  | 1 865 142 |
-| 15 | Soutien du programme "intégration et accès à la nationalité" |  | 0 |  |  |  | 0 | 0 |
+| 15 | Soutien du programme "intégration et accès à la nationalité" | Prévision LFI 2008 | 0 |  |  |  | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 0 | 54 983 800 |  | 124 340 569 | 179 324 369 | 186 789 369 |
 | Total des CP consommés |  |  |  | 11 403 622 | 400 000 | 114 477 635 |  | 126 281 257 |
 <!-- /tableau -->

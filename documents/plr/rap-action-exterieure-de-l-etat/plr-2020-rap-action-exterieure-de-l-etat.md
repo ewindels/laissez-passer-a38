@@ -7019,16 +7019,16 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
-| Français à l'étranger |  | 170 642 710 | 7 316 279 | 442 374 | 21 912 809 | 200 314 172 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
-| AEFE |  |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2020 | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
+| + | Consommation 2020 | 170 642 710 | 7 316 279 | 442 374 | 21 912 809 | 200 314 172 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2020 |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
+| + | Consommation 2020 |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2020 | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
 | + | Consommation 2020 | 57 177 634 | 177 036 |  |  | 57 354 670 |  |
 | Total des AE prévues en LFI |  | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
-| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  |  | \+1 948 048 |  |
-| Ouvertures / annulations hors FdC et AdP -7 613 376 +88 622 382 (hors titre 2) |  |  |  |  |  | \+81 009 006 |  |
-| Total des AE ouvertes 230 969 845 224 520 259 (hors titre 2) |  |  |  |  |  | 455 490 104 |  |
+| Ouvertures / annulations par FdC et AdP |  | \+1 745 548 | \+202 500 (hors titre 2) |  |  | \+1 948 048 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -7 613 376 | \+88 622 382 (hors titre 2) |  |  | \+81 009 006 |  |
+| Total des AE ouvertes |  | 230 969 845 | 224 520 259 (hors titre 2) |  |  | 455 490 104 |  |
 | Total des AE consommées |  | 227 820 344 | 7 495 856 | 442 374 | 162 710 409 | 398 468 983 |  |
 <!-- /tableau -->
 
@@ -7037,16 +7037,16 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
-| Français à l'étranger |  | 170 642 710 | 7 383 420 | 442 374 | 21 897 008 | 200 365 512 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
-| AEFE |  |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2020 | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
+| + | Consommation 2020 | 170 642 710 | 7 383 420 | 442 374 | 21 897 008 | 200 365 512 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2020 |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
+| + | Consommation 2020 |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2020 | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
 | + | Consommation 2020 | 57 177 634 | 149 547 |  |  | 57 327 181 |  |
 | Total des CP prévus en LFI |  | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
-| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  |  | \+1 948 048 |  |
-| Ouvertures / annulations hors FdC et AdP -7 613 376 +89 120 650 (hors titre 2) |  |  |  |  |  | \+81 507 274 |  |
-| Total des CP ouverts 230 969 845 225 018 527 (hors titre 2) |  |  |  |  |  | 455 988 372 |  |
+| Ouvertures / annulations par FdC et AdP |  | \+1 745 548 | \+202 500 (hors titre 2) |  |  | \+1 948 048 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -7 613 376 | \+89 120 650 (hors titre 2) |  |  | \+81 507 274 |  |
+| Total des CP ouverts |  | 230 969 845 | 225 018 527 (hors titre 2) |  |  | 455 988 372 |  |
 | Total des CP consommés |  | 227 820 344 | 7 535 508 | 442 374 | 162 694 608 | 398 492 834 |  |
 <!-- /tableau -->
 
@@ -7200,10 +7200,10 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 30 385 377 | 212 244 629 | 181 859 252 | 30 385 377 | 212 244 629 |
-| Français à l'étranger |  | 170 642 710 | 29 671 461 | 200 314 172 | 170 642 710 | 29 722 802 | 200 365 512 |
-| 02 – Accès des élèves français au réseau |  |  | 105 310 000 | 105 310 000 |  | 105 310 000 | 105 310 000 |
-| AEFE |  |  | 140 800 142 | 140 800 142 |  | 140 800 142 | 140 800 142 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 181 859 252 | 30 385 377 | 212 244 629 | 181 859 252 | 30 385 377 | 212 244 629 |
+| + | Consommation | 170 642 710 | 29 671 461 | 200 314 172 | 170 642 710 | 29 722 802 | 200 365 512 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI |  | 105 310 000 | 105 310 000 |  | 105 310 000 | 105 310 000 |
+| + | Consommation |  | 140 800 142 | 140 800 142 |  | 140 800 142 | 140 800 142 |
 | 03 – Instruction des demandes de visa | Prévision LFI | 54 978 421 |  | 55 303 421 | 54 978 421 |  | 55 303 421 |
 | + | Consommation | 57 177 634 | 177 036 | 57 354 670 | 57 177 634 | 149 547 | 57 327 181 |
 | Total des crédits prévus en LFI * |  | 236 837 673 | 135 695 377 | 372 533 050 | 236 837 673 | 135 695 377 | 372 533 050 |

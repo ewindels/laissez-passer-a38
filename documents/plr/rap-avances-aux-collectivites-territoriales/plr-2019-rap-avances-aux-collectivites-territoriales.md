@@ -198,10 +198,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p012-t249 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
 | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la |  | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
-| Nouvelle-Calédonie |  | 0 | 0 | 0 | 0 |
-| 01 – Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. |  | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
-| 2336-1 du code général des collectivités territoriales |  | 0 | 0 | 0 | 0 |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. 2336-1 du code général des collectivités territoriales | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 | 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI y.c. FdC et AdP | 107 058 428 936 | 110 604 910 447 | 107 058 428 936 | 110 604 910 447 |
 | + | Consommation | 103 928 999 431 | 106 753 933 324 | 103 929 798 422 | 106 753 209 843 |
 | 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI y.c. FdC et AdP | 99 232 819 164 | 102 727 800 351 | 99 232 819 164 | 102 727 800 351 |
@@ -221,8 +221,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
 | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la |  | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
-| › Nouvelle-Calédonie |  | 0 | 0 | 0 | 0 |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI y.c. FdC et AdP | 107 058 428 936 | 110 604 910 447 | 107 058 428 936 | 110 604 910 447 |

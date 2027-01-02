@@ -1578,21 +1578,27 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | + | Consommation 2020 |  | 76 290 | 76 290 |  |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2020 |  | 43 000 000 | 43 000 000 | 43 000 000 |
 | + | Consommation 2020 |  | 40 000 000 | 40 000 000 |  |
-| 03 – Financement des entreprises et industrie 1 200 000 7 116 308 |  |  |  | 1 200 000 7 116 308 | 1 200 000 |
-| 04 – Développement international de l'économie française 48 500 000 45 476 470 |  |  |  | 48 500 000 45 476 470 | 48 500 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2020 |  | 1 200 000 | 1 200 000 | 1 200 000 |
+| + | Consommation 2020 |  | 7 116 308 | 7 116 308 |  |
+| 04 – Développement international de l'économie française | Prévision LFI 2020 |  | 48 500 000 | 48 500 000 | 48 500 000 |
+| + | Consommation 2020 | 45 476 470 |  | 45 476 470 |  |
 | › 04.01 – Assurance-crédit | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |  |
-| › 04.02 – Assurance-prospection 41 500 000 41 515 260 |  |  |  | 41 500 000 41 515 260 | 41 500 000 |
-| › 04.03 – Garantie de change 1 000 000 |  |  |  | 1 000 000 0 | 1 000 000 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2020 |  | 41 500 000 | 41 500 000 | 41 500 000 |
+| + | Consommation 2020 | 41 515 260 |  | 41 515 260 |  |
+| › 04.03 – Garantie de change | Prévision LFI 2020 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2020 |  |  | 0 |  |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |  |
-| › 04.06 – Garantie du risque exportateur 6 000 000 3 961 210 |  |  |  | 6 000 000 3 961 210 | 6 000 000 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2020 |  | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation 2020 | 3 961 210 |  | 3 961 210 |  |
 | › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |  |
-| 05 – Autres garanties 500 000 |  |  |  | 500 000 0 | 500 000 |
-| Total des CP prévus en LFI 0 94 100 000 |  |  |  | 94 100 000 | 94 100 000 |
+| 05 – Autres garanties | Prévision LFI 2020 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2020 |  |  | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 94 100 000 | 94 100 000 | 94 100 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+22 163 000 (hors titre 2) |  | \+22 163 000 |  |
 | Total des CP ouverts |  | 116 263 000 (hors titre 2) |  | 116 263 000 |  |
@@ -1608,24 +1614,32 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement 900 000 |  |  |  | 900 000 | 900 000 0 |
-| 02 – Soutien au domaine social, logement, santé 53 000 000 47 000 000 |  |  |  | 53 000 000 | 53 000 000 47 000 000 |
-| 03 – Financement des entreprises et industrie 1 400 000 1 365 300 |  |  |  | 1 400 000 | 1 400 000 1 365 300 |
-| 04 – Développement international de l'économie française 69 500 000 28 373 755 |  |  |  | 69 500 000 | 69 500 000 28 373 755 |
+| 01 – Agriculture et environnement | Prévision LFI 2019 |  | 900 000 | 900 000 | 900 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2019 |  | 53 000 000 | 53 000 000 | 53 000 000 |
+| + | Consommation 2019 |  | 47 000 000 |  | 47 000 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| + | Consommation 2019 |  | 1 365 300 |  | 1 365 300 |
+| 04 – Développement international de l'économie française | Prévision LFI 2019 |  | 69 500 000 | 69 500 000 | 69 500 000 |
+| + | Consommation 2019 | 28 373 755 |  |  | 28 373 755 |
 | › 04.01 – Assurance-crédit | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| › 04.02 – Assurance-prospection 43 500 000 26 467 986 |  |  |  | 43 500 000 | 43 500 000 26 467 986 |
-| › 04.03 – Garantie de change 1 000 000 |  |  |  | 1 000 000 | 1 000 000 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2019 |  | 43 500 000 | 43 500 000 | 43 500 000 |
+| + | Consommation 2019 | 26 467 986 |  |  | 26 467 986 |
+| › 04.03 – Garantie de change | Prévision LFI 2019 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
 | › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| › 04.06 – Garantie du risque exportateur 25 000 000 1 905 769 |  |  |  | 25 000 000 | 25 000 000 1 905 769 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2019 |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| + | Consommation 2019 | 1 905 769 |  |  | 1 905 769 |
 | › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| 05 – Autres garanties 500 000 |  |  |  | 500 000 | 500 000 0 |
-| Total des AE prévues en LFI 0 125 300 000 |  |  |  | 125 300 000 | 125 300 000 |
-| Total des AE consommées 28 373 755 48 365 300 |  |  |  |  | 76 739 055 |
+| 05 – Autres garanties | Prévision LFI 2019 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 125 300 000 | 125 300 000 | 125 300 000 |
+| Total des AE consommées |  | 28 373 755 | 48 365 300 |  | 76 739 055 |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1635,24 +1649,32 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement 900 000 |  |  |  | 900 000 | 900 000 0 |
-| 02 – Soutien au domaine social, logement, santé 53 000 000 47 000 000 |  |  |  | 53 000 000 | 53 000 000 47 000 000 |
-| 03 – Financement des entreprises et industrie 1 400 000 1 365 300 |  |  |  | 1 400 000 | 1 400 000 1 365 300 |
-| 04 – Développement international de l'économie française 69 500 000 28 373 755 |  |  |  | 69 500 000 | 69 500 000 28 373 755 |
+| 01 – Agriculture et environnement | Prévision LFI 2019 |  | 900 000 | 900 000 | 900 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2019 |  | 53 000 000 | 53 000 000 | 53 000 000 |
+| + | Consommation 2019 |  | 47 000 000 |  | 47 000 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| + | Consommation 2019 |  | 1 365 300 |  | 1 365 300 |
+| 04 – Développement international de l'économie française | Prévision LFI 2019 |  | 69 500 000 | 69 500 000 | 69 500 000 |
+| + | Consommation 2019 | 28 373 755 |  |  | 28 373 755 |
 | › 04.01 – Assurance-crédit | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| › 04.02 – Assurance-prospection 43 500 000 26 467 986 |  |  |  | 43 500 000 | 43 500 000 26 467 986 |
-| › 04.03 – Garantie de change 1 000 000 |  |  |  | 1 000 000 | 1 000 000 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2019 |  | 43 500 000 | 43 500 000 | 43 500 000 |
+| + | Consommation 2019 | 26 467 986 |  |  | 26 467 986 |
+| › 04.03 – Garantie de change | Prévision LFI 2019 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
 | › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| › 04.06 – Garantie du risque exportateur 25 000 000 1 905 769 |  |  |  | 25 000 000 | 25 000 000 1 905 769 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2019 |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| + | Consommation 2019 | 1 905 769 |  |  | 1 905 769 |
 | › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| 05 – Autres garanties 500 000 |  |  |  | 500 000 | 500 000 0 |
-| Total des CP prévus en LFI 0 125 300 000 |  |  |  | 125 300 000 | 125 300 000 |
-| Total des CP consommés 28 373 755 48 365 300 |  |  |  |  | 76 739 055 |
+| 05 – Autres garanties | Prévision LFI 2019 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 125 300 000 | 125 300 000 | 125 300 000 |
+| Total des CP consommés |  | 28 373 755 | 48 365 300 |  | 76 739 055 |
 <!-- /tableau -->
 
 <!-- p. 52 -->

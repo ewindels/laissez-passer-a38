@@ -375,7 +375,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 77 911 325 | 81 725 399 | 77 715 275 | 80 638 101 |
 | 02 – Action sociale interministérielle | Prévision LFI y.c. FDC et ADP | 124 518 852 | 127 054 458 | 127 459 659 | 127 054 458 |
 | + | Consommation | 112 534 235 | 87 085 696 | 112 996 199 | 113 378 087 |
-| 03 – Apprentissage |  | 30 000 000 | 32 786 573 | 30 000 000 | 32 786 573 |
+| 03 – Apprentissage | Prévision LFI y.c. FDC et ADP | 30 000 000 | 32 786 573 | 30 000 000 | 32 786 573 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -7174,7 +7174,7 @@ Le ratio 2017 est supérieur à celui de la réalisation 2016 ainsi qu’à la p
 | + | Consommation 2017 | 225 525 | 75 938 003 | 65 949 | 5 495 922 | 81 725 399 |  |
 | 02 – Action sociale interministérielle | Prévision LFI 2017 | 0 | 113 815 387 | 8 194 498 | 2 216 573 | 124 226 458 | 127 054 458 |
 | + | Consommation 2017 |  | 83 194 666 | 2 441 287 | 1 449 743 | 87 085 696 |  |
-| 03 – Apprentissage |  | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
+| 03 – Apprentissage | Prévision LFI 2017 | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
 | Total des AE prévues en LFI |  | 32 986 573 | 190 466 904 | 8 194 498 | 8 495 056 | 240 143 031 | 242 971 031 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+3 952 639 |  |  | \+3 952 639 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -32 750 856 | -31 030 174 |  |  | -63 781 030 |  |
@@ -7191,7 +7191,7 @@ Le ratio 2017 est supérieur à celui de la réalisation 2016 ainsi qu’à la p
 | + | Consommation 2017 | 225 525 | 75 115 739 | 77 915 | 5 218 922 | 80 638 101 |  |
 | 02 – Action sociale interministérielle | Prévision LFI 2017 | 0 | 114 543 836 | 7 466 049 | 2 216 573 | 124 226 458 | 127 054 458 |
 | + | Consommation 2017 |  | 107 603 728 | 3 995 982 | 1 778 377 | 113 378 087 |  |
-| 03 – Apprentissage |  | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
+| 03 – Apprentissage | Prévision LFI 2017 | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
 | Total des CP prévus en LFI |  | 32 986 573 | 191 195 353 | 7 466 049 | 8 495 056 | 240 143 031 | 242 971 031 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+3 952 639 |  |  | \+3 952 639 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -32 750 856 | -15 181 881 |  |  | -47 932 737 |  |
@@ -7212,7 +7212,7 @@ Le ratio 2017 est supérieur à celui de la réalisation 2016 ainsi qu’à la p
 | + | Consommation 2016 | 113 737 | 72 498 685 | 365 448 | 4 933 455 |  | 77 911 325 |
 | 02 – Action sociale interministérielle | Prévision LFI 2016 |  | 114 624 488 | 6 522 832 | 2 178 450 | 123 325 770 | 124 518 852 |
 | + | Consommation 2016 |  | 107 005 289 | 3 549 527 | 1 979 419 |  | 112 534 235 |
-| 03 – Apprentissage |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 03 – Apprentissage | Prévision LFI 2016 | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | Total des AE prévues en LFI |  | 30 249 143 | 187 166 976 | 6 522 832 | 7 559 429 | 231 498 380 | 232 691 462 |
 | Total des AE consommées |  | 113 737 | 179 503 974 | 3 914 975 | 6 912 874 |  | 190 445 560 |
 <!-- /tableau -->
@@ -7226,7 +7226,7 @@ Le ratio 2017 est supérieur à celui de la réalisation 2016 ainsi qu’à la p
 | + | Consommation 2016 | 113 737 | 72 325 281 | 372 802 | 4 903 455 |  | 77 715 275 |
 | 02 – Action sociale interministérielle | Prévision LFI 2016 |  | 115 510 197 | 8 577 930 | 2 178 450 | 126 266 577 | 127 459 659 |
 | + | Consommation 2016 |  | 107 583 801 | 3 359 229 | 2 053 169 |  | 112 996 199 |
-| 03 – Apprentissage |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 03 – Apprentissage | Prévision LFI 2016 | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | Total des CP prévus en LFI |  | 30 249 143 | 188 052 685 | 8 577 930 | 7 559 429 | 234 439 187 | 235 632 269 |
 | Total des CP consommés |  | 113 737 | 179 909 082 | 3 732 031 | 6 956 624 |  | 190 711 474 |
 <!-- /tableau -->
@@ -7350,7 +7350,7 @@ Le ratio 2017 est supérieur à celui de la réalisation 2016 ainsi qu’à la p
 | + | Consommation | 225 525 | 81 499 874 | 81 725 399 | 225 525 | 80 412 576 | 80 638 101 |
 | 02 – Action sociale interministérielle | Prévision LFI | 0 | 124 226 458 | 127 054 458 | 0 | 124 226 458 | 127 054 458 |
 | + | Consommation |  | 87 085 696 | 87 085 696 |  | 113 378 087 | 113 378 087 |
-| 03 – Apprentissage |  | 32 786 573 | 0 | 32 786 573 | 32 786 573 | 0 | 32 786 573 |
+| 03 – Apprentissage | Prévision LFI | 32 786 573 | 0 | 32 786 573 | 32 786 573 | 0 | 32 786 573 |
 | Total des crédits prévus en LFI |  | 32 986 573 | 207 156 458 | 242 971 031 | 32 986 573 | 207 156 458 | 242 971 031 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -32 750 856 | -27 077 535 | -59 828 391 | -32 750 856 | -11 229 242 | -43 980 098 |
 | Total des crédits ouverts |  | 235 717 | 180 078 923 | 180 314 640 | 235 717 | 195 927 216 | 196 162 933 |

@@ -8226,14 +8226,18 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 126 639 |  |  |  | 423 716 957 | 423 716 957 409 167 294 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 72 513 7 806 225 |  |  |  | 8 292 350 | 8 292 350 7 878 739 |
-| 03 – Aide aux victimes 1 935 000 26 350 000 1 622 543 26 439 386 |  |  |  | 28 285 000 | 28 310 000 28 061 928 |
-| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  |  | 6 516 448 | 6 516 448 7 712 385 |
+| 01 – Aide juridictionnelle | Prévision LFI 2019 | 40 000 | 423 676 957 | 423 716 957 | 423 716 957 |
+| + | Consommation 2019 | 40 655 | 409 126 639 |  | 409 167 294 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2019 | 37 350 | 8 255 000 | 8 292 350 | 8 292 350 |
+| + | Consommation 2019 | 72 513 | 7 806 225 |  | 7 878 739 |
+| 03 – Aide aux victimes | Prévision LFI 2019 | 1 935 000 | 26 350 000 | 28 285 000 | 28 310 000 |
+| + | Consommation 2019 | 1 622 543 | 26 439 386 |  | 28 061 928 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2019 |  | 6 516 448 | 6 516 448 | 6 516 448 |
+| + | Consommation 2019 |  | 7 712 385 |  | 7 712 385 |
 | 05 – Indemnisation des avoués | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des AE prévues en LFI 2 012 350 464 798 405 |  |  |  | 466 810 755 | 466 835 755 |
-| Total des AE consommées 1 735 711 451 084 635 |  |  |  |  | 452 820 346 |
+| Total des AE prévues en LFI |  | 2 012 350 | 464 798 405 | 466 810 755 | 466 835 755 |
+| Total des AE consommées |  | 1 735 711 | 451 084 635 |  | 452 820 346 |
 <!-- /tableau -->
 
 <!-- tableau id=p223-t498 pages=223 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -8241,14 +8245,18 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 100 584 |  |  |  | 423 716 957 | 423 716 957 409 141 239 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 81 895 7 806 229 |  |  |  | 8 292 350 | 8 292 350 7 888 123 |
-| 03 – Aide aux victimes 1 935 000 26 350 000 1 673 785 26 439 386 |  |  |  | 28 285 000 | 28 310 000 28 113 171 |
-| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  |  | 6 516 448 | 6 516 448 7 712 385 |
+| 01 – Aide juridictionnelle | Prévision LFI 2019 | 40 000 | 423 676 957 | 423 716 957 | 423 716 957 |
+| + | Consommation 2019 | 40 655 | 409 100 584 |  | 409 141 239 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2019 | 37 350 | 8 255 000 | 8 292 350 | 8 292 350 |
+| + | Consommation 2019 | 81 895 | 7 806 229 |  | 7 888 123 |
+| 03 – Aide aux victimes | Prévision LFI 2019 | 1 935 000 | 26 350 000 | 28 285 000 | 28 310 000 |
+| + | Consommation 2019 | 1 673 785 | 26 439 386 |  | 28 113 171 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2019 |  | 6 516 448 | 6 516 448 | 6 516 448 |
+| + | Consommation 2019 |  | 7 712 385 |  | 7 712 385 |
 | 05 – Indemnisation des avoués | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des CP prévus en LFI 2 012 350 464 798 405 |  |  |  | 466 810 755 | 466 835 755 |
-| Total des CP consommés 1 796 334 451 058 584 |  |  |  |  | 452 854 918 |
+| Total des CP prévus en LFI |  | 2 012 350 | 464 798 405 | 466 810 755 | 466 835 755 |
+| Total des CP consommés |  | 1 796 334 | 451 058 584 |  | 452 854 918 |
 <!-- /tableau -->
 
 <!-- p. 224 -->

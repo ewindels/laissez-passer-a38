@@ -257,7 +257,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 24 949 376 | 20 766 746 | 24 325 405 | 20 684 799 |
 | › 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FDC et ADP | 27 101 336 | 27 075 166 | 27 101 336 | 27 075 166 |
 | + | Consommation | 26 430 046 | 26 455 988 | 26 430 046 | 26 455 988 |
-| › 14 – Ordre de la Libération |  | 1 332 499 |  | 1 332 499 |  |
+| › 14 – Ordre de la Libération | Prévision LFI y.c. FDC et ADP | 1 332 499 |  | 1 332 499 |  |
 | › 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI y.c. FDC et ADP | 28 677 602 | 30 547 429 | 28 677 602 | 30 547 429 |
 | + | Consommation | 31 881 946 | 29 168 506 | 31 016 822 | 30 789 753 |
 | › 16 – Modernisation de l'action publique | Prévision LFI y.c. FDC et ADP | 63 847 782 | 56 671 140 | 61 955 839 | 56 671 140 |
@@ -1337,7 +1337,7 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | + | Consommation 2017 | 14 060 842 | 6 207 210 |  | 4 681 324 |  |  | 24 949 376 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 |  | 26 430 046 |
-| 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
+| 14 – Ordre de la Libération | Prévision LFI 2017 |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 14 098 988 | 3 890 987 | 11 852 117 |  |  | 31 881 946 |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 39 117 533 |  | 245 000 |  | 59 347 782 | 63 847 782 |
@@ -1365,7 +1365,7 @@ Les efforts déjà engagés doivent se poursuivre pour atteindre l’obligation 
 | + | Consommation 2017 | 14 060 842 | 5 696 415 |  | 4 568 148 |  |  | 24 325 405 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 |  | 26 430 046 |
-| 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
+| 14 – Ordre de la Libération | Prévision LFI 2017 |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 12 907 224 | 3 668 590 | 12 401 154 |  |  | 31 016 822 |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 37 285 590 |  | 185 000 |  | 57 455 839 | 61 955 839 |
@@ -5009,8 +5009,8 @@ Le ratio est stable en 2018 grâce à l’effet des mesures engagées antérieur
 | + | Consommation | 101 599 | 6 502 | 108 101 | 101 599 | 111 683 | 213 282 |
 | 12 – Commission nationale de contrôle des techniques de renseignement(nouveau) | Prévision LFI | 2 526 034 | 372 121 | 2 898 155 | 2 526 034 | 372 121 | 2 898 155 |
 | + | Consommation | 2 062 269 | 329 479 | 2 391 748 | 2 062 269 | 326 441 | 2 388 710 |
-| 13 – Commission du secret de la |  | 498 938 | 73 176 | 572 114 | 498 938 | 73 176 | 572 114 |
-| Défense nationale(nouveau) |  | 202 404 | 48 195 | 250 599 | 202 404 | 48 195 | 250 599 |
+| 13 – Commission du secret de la Défense nationale (nouveau) | Prévision LFI | 498 938 | 73 176 | 572 114 | 498 938 | 73 176 | 572 114 |
+| + | Consommation | 202 404 | 48 195 | 250 599 | 202 404 | 48 195 | 250 599 |
 | Total des crédits prévus en LFI |  | 44 655 968 | 51 859 847 | 96 515 815 | 44 655 968 | 52 760 837 | 97 416 805 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -510 836 | \+6 011 888 | \+5 501 052 | -510 836 | \+535 784 | \+24 948 |
 | Total des crédits ouverts |  | 44 145 132 | 57 871 735 | 102 016 867 | 44 145 132 | 53 296 621 | 97 441 753 |

@@ -132,7 +132,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- |
 | 134 Développement des entreprises et des services (libellé modifié) | Prévision LFI y.c. FDC et ADP | 990 952 203 | 886 298 367 | 992 728 369 | 853 720 933 |
 | + | Consommation | 1 207 821 300 | 1 125 324 161 | 1 196 260 173 | 1 102 944 230 |
-| 01 Politique de l’énergie et des matières premières (ancien) |  | 0 |  | 0 |  |
+| 01 Politique de l’énergie et des matières premières (ancien) | Consommation | 0 |  | 0 |  |
 | 02 Développement des PME, du commerce, de l’artisanat et des professions libérales | Prévision LFI y.c. FDC et ADP | 279 476 878 | 157 366 346 | 281 633 904 | 139 668 960 |
 | + | Consommation | 254 821 608 | 236 502 921 | 259 013 405 | 237 429 893 |
 | 03 Environnement et compétitivité des entreprises industrielles | Prévision LFI y.c. FDC et ADP | 144 766 462 | 153 292 744 | 138 601 424 | 142 741 022 |
@@ -149,10 +149,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation |  | 15 047 584 |  | 15 047 584 |
 | 09 Développement industriel et métrologie (nouveau) | Prévision LFI y.c. FDC et ADP | 102 760 868 | 101 561 123 | 98 760 868 | 100 526 540 |
 | + | Consommation | 94 330 530 | 93 586 029 | 84 924 000 | 89 358 870 |
-| 10 Installations classées, énergie et contrôles techniques de sécurité (nouveau) |  | 129 088 917 | 128 516 719 | 129 023 958 | 128 516 719 |
+| 10 Installations classées, énergie et contrôles techniques de sécurité (nouveau) | Consommation | 129 088 917 | 128 516 719 | 129 023 958 | 128 516 719 |
 | 11 Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) (nouveau) | Prévision LFI y.c. FDC et ADP | 30 166 451 | 31 189 748 | 30 131 891 | 31 151 002 |
 | + | Consommation | 82 570 390 | 85 916 902 | 82 289 534 | 85 315 580 |
-| 12 Tourisme (ancien) |  |  | 0 |  | 0 |
+| 12 Tourisme (ancien) | Prévision LFI y.c. FDC et ADP |  | 0 |  | 0 |
 | 223 Tourisme | Prévision LFI y.c. FDC et ADP | 92 058 595 | 88 994 605 | 92 276 704 | 92 634 605 |
 | + | Consommation | 79 347 635 | 87 586 859 | 92 335 334 | 101 916 201 |
 | › 01 Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI y.c. FDC et ADP | 43 188 919 | 48 333 656 | 43 101 719 | 48 333 656 |
@@ -179,12 +179,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 20 818 805 | 21 459 993 | 20 766 897 | 21 775 208 |
 | › 09 Soutien | Prévision LFI y.c. FDC et ADP | 69 236 575 | 66 678 069 | 69 236 575 | 66 676 713 |
 | + | Consommation | 65 134 708 | 57 000 253 | 63 450 849 | 56 414 275 |
-| › 127 Contrôle et prévention des risques technologiques et développement industriel (programme supprimé) (ancien) |  | 340 548 754 |  | 329 893 043 |  |
-| › 01 Prévention des nuisances et des risques industriels (ancien) |  | 80 272 003 |  | 80 272 003 |  |
-| › 02 Contrôles techniques de sécurité et de métrologie (ancien) |  | 48 816 906 |  | 48 751 955 |  |
-| › 03 Contrôle de la sûreté nucléaire et de la radioprotection (ancien) |  | 34 558 924 |  | 33 655 550 |  |
-| › 04 Développement industriel (ancien) |  | 94 330 531 |  | 84 924 001 |  |
-| › 05 Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (ancien) |  | 82 570 390 |  | 82 289 534 |  |
+| › 127 Contrôle et prévention des risques technologiques et développement industriel (programme supprimé) (ancien) | Consommation | 340 548 754 |  | 329 893 043 |  |
+| › 01 Prévention des nuisances et des risques industriels (ancien) | Consommation | 80 272 003 |  | 80 272 003 |  |
+| › 02 Contrôles techniques de sécurité et de métrologie (ancien) | Consommation | 48 816 906 |  | 48 751 955 |  |
+| › 03 Contrôle de la sûreté nucléaire et de la radioprotection (ancien) | Consommation | 34 558 924 |  | 33 655 550 |  |
+| › 04 Développement industriel (ancien) | Consommation | 94 330 531 |  | 84 924 001 |  |
+| › 05 Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (ancien) | Consommation | 82 570 390 |  | 82 289 534 |  |
 
 03 Maîtrise et régulation des flux de marchandises (ancien)
 
@@ -222,7 +222,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 58 215 150 | 65 620 829 | 71 202 849 | 79 950 171 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 54 144 884 | 53 782 772 | 49 882 993 | 51 332 772 |
 | + | Consommation | 51 137 608 | 45 468 252 | 45 374 010 | 46 571 408 |
-| Titre 5. Dépenses d’investissement |  | 113 808 | 71 660 | 158 571 | 71 703 |
+| Titre 5. Dépenses d’investissement | Consommation | 113 808 | 71 660 | 158 571 | 71 703 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 15 220 118 | 12 686 733 | 19 700 118 | 18 776 733 |
 | + | Consommation | 6 963 734 | 20 080 917 | 25 670 268 | 33 307 060 |
 | 199 / Régulation économique (libellé modifié) | Prévision LFI y.c. FDC et ADP | 322 510 809 | 314 051 978 | 322 310 809 | 313 851 978 |
@@ -237,12 +237,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 3 103 814 | 1 057 910 | 4 234 415 | 1 971 038 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 8 333 903 | 8 388 775 | 8 333 903 | 8 388 775 |
 | + | Consommation | 7 655 824 | 9 446 387 | 8 325 836 | 10 095 416 |
-| 127 / Contrôle et prévention des risques technologiques et développement industriel (programme supprimé) (ancien) |  | 340 548 754 |  | 329 893 043 |  |
-| Titre 2. Dépenses de personnel |  | 220 556 627 |  | 220 556 627 |  |
-| Autres dépenses : |  | 119 992 127 |  | 109 336 416 |  |
-| Titre 3. Dépenses de fonctionnement |  | 51 386 219 |  | 50 493 662 |  |
-| Titre 5. Dépenses d’investissement |  | 2 351 369 |  | 2 157 310 |  |
-| Titre 6. Dépenses d’intervention |  | 66 254 539 |  | 56 685 444 |  |
+| 127 / Contrôle et prévention des risques technologiques et développement industriel (programme supprimé) (ancien) | Consommation | 340 548 754 |  | 329 893 043 |  |
+| Titre 2. Dépenses de personnel | Consommation | 220 556 627 |  | 220 556 627 |  |
+| Autres dépenses : | Consommation | 119 992 127 |  | 109 336 416 |  |
+| Titre 3. Dépenses de fonctionnement | Consommation | 51 386 219 |  | 50 493 662 |  |
+| Titre 5. Dépenses d’investissement | Consommation | 2 351 369 |  | 2 157 310 |  |
+| Titre 6. Dépenses d’intervention | Consommation | 66 254 539 |  | 56 685 444 |  |
 | Total des crédits prévus |  | 1 405 521 607 | 1 289 344 950 | 1 407 315 882 | 1 260 207 516 |
 | Total des crédits consommés |  | 1 947 961 117 | 1 508 539 768 | 1 937 439 547 | 1 508 057 346 |
 | Dont : |  |  |  |  |  |
@@ -1556,7 +1556,7 @@ Comme indiqué précédemment, l’évolution des modalités de gestion ne perme
 | + |  | Consommation | 15 047 584 | 0 | 15 047 584 | 15 047 584 | 0 | 15 047 584 |
 | 09 | Développement industriel et métrologie (nouveau) | Prévision LFI | 32 687 142 | 68 673 981 | 101 561 123 | 32 687 142 | 67 639 398 | 100 526 540 |
 | + |  | Consommation | 30 687 801 | 62 898 228 | 93 586 029 | 30 687 801 | 58 671 069 | 89 358 870 |
-| 10 | Installations classées, énergie et contrôles techniques de sécurité (nouveau) |  | 128 516 719 | 0 | 128 516 719 | 128 516 719 | 0 | 128 516 719 |
+| 10 | Installations classées, énergie et contrôles techniques de sécurité (nouveau) | Consommation | 128 516 719 | 0 | 128 516 719 | 128 516 719 | 0 | 128 516 719 |
 | 11 | Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) (nouveau) | Prévision LFI | 24 315 100 | 6 624 648 | 31 189 748 | 24 315 100 | 6 585 902 | 31 151 002 |
 | + |  | Consommation | 48 848 555 | 37 068 347 | 85 916 902 | 48 848 555 | 36 467 025 | 85 315 580 |
 | Total des crédits prévus en LFI |  |  | 189 859 060 | 695 443 307 | 886 298 367 | 189 859 060 | 662 865 873 | 853 720 933 |

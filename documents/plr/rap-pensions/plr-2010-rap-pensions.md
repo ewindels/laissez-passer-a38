@@ -1334,7 +1334,7 @@ La performance du programme met en évidence une progression positive des indica
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  | 1 736 261 332 |  |
-| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2010 | 17 440 000 |  | 17 440 000 | 17 440 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
 | + |  | Consommation 2010 | 724 160 | 15 975 | 740 135 |  |
 | 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
@@ -1355,7 +1355,7 @@ La performance du programme met en évidence une progression positive des indica
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
 | + |  | Consommation 2010 | 1 736 261 332 |  | 1 736 261 332 |  |
-| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2010 | 17 440 000 |  | 17 440 000 | 17 440 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
 | + |  | Consommation 2010 | 724 160 | 15 975 | 740 135 |  |
 | 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
@@ -1380,7 +1380,7 @@ La performance du programme met en évidence une progression positive des indica
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  |  | 1 721 968 413 |
-| 02 | Cessations anticipées d’activité |  | 31 280 000 |  | 31 280 000 | 31 280 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2009 | 31 280 000 |  | 31 280 000 | 31 280 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2009 | 800 000 | 30 000 | 830 000 | 830 000 |
 | + |  | Consommation 2009 | 968 397 | 13 785 |  | 982 182 |
 | 04 | Gestion du régime | Prévision LFI 2009 |  | 8 017 000 | 8 017 000 | 8 017 000 |
@@ -1398,7 +1398,7 @@ La performance du programme met en évidence une progression positive des indica
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  |  | 1 721 968 413 |
-| 02 | Cessations anticipées d’activité |  | 31 280 000 |  | 31 280 000 | 31 280 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2009 | 31 280 000 |  | 31 280 000 | 31 280 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2009 | 800 000 | 30 000 | 830 000 | 830 000 |
 | + |  | Consommation 2009 | 968 397 | 13 785 |  | 982 182 |
 | 04 | Gestion du régime | Prévision LFI 2009 |  | 8 017 000 | 8 017 000 | 8 017 000 |
@@ -1655,7 +1655,7 @@ Malgré une augmentation de plus de 3 % du montant recouvré, le taux de recouvr
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 725 240 000 | 0 | 1 725 240 000 | 1 725 240 000 | 0 | 1 725 240 000 |
 | + |  | Consommation | 1 736 261 332 | 0 | 1 736 261 332 | 1 736 261 332 | 0 | 1 736 261 332 |
-| 02 | Cessations anticipées d’activité |  | 17 440 000 | 0 | 17 440 000 | 17 440 000 | 0 | 17 440 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI | 17 440 000 | 0 | 17 440 000 | 17 440 000 | 0 | 17 440 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI | 1 490 000 | 20 000 | 1 510 000 | 1 490 000 | 20 000 | 1 510 000 |
 | + |  | Consommation | 724 160 | 15 975 | 740 135 | 724 160 | 15 975 | 740 135 |
 | 04 | Gestion du régime | Prévision LFI |  | 8 510 000 | 8 510 000 |  | 8 510 000 | 8 510 000 |

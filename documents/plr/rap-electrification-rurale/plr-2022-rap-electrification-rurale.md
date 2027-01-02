@@ -1051,17 +1051,22 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 -1 547 |  |  | 1 000 000 | 1 000 000 -1 547 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 570 983 |  |  | 3 000 000 | 3 000 000 570 983 |
-| 04 – Maîtrise de la demande d'énergie 500 000 31 832 |  |  | 500 000 | 500 000 31 832 |
+| 02 – Sites isolés | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 | -1 547 |  | -1 547 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2021 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2021 | 570 983 |  | 570 983 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2021 | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2021 | 31 832 |  | 31 832 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| 07 – Transition énergétique 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
-| 08 – Appel à projets innovants 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
-| Total des AE prévues en LFI 6 500 000 |  |  | 6 500 000 | 6 500 000 |
-| Total des AE consommées 601 268 |  |  |  | 601 268 |
+| 07 – Transition énergétique | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |
+| 08 – Appel à projets innovants | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des AE prévues en LFI |  | 6 500 000 | 6 500 000 | 6 500 000 |
+| Total des AE consommées |  | 601 268 |  | 601 268 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1071,16 +1076,21 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 427 361 |  |  | 1 000 000 | 1 000 000 427 361 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 2 025 598 |  |  | 3 000 000 | 3 000 000 2 025 598 |
-| 04 – Maîtrise de la demande d'énergie 500 000 93 303 |  |  | 500 000 | 500 000 93 303 |
+| 02 – Sites isolés | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 | 427 361 |  | 427 361 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2021 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2021 | 2 025 598 |  | 2 025 598 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2021 | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2021 | 93 303 |  | 93 303 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| 07 – Transition énergétique 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
-| 08 – Appel à projets innovants 1 000 000 |  |  | 1 000 000 | 1 000 000 0 |
-| Total des CP prévus en LFI 6 500 000 |  |  | 6 500 000 | 6 500 000 |
+| 07 – Transition énergétique | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |
+| 08 – Appel à projets innovants | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des CP prévus en LFI |  | 6 500 000 | 6 500 000 | 6 500 000 |
 | Total des CP consommés 2 546 262 |  |  |  | 2 546 262 |
 <!-- /tableau -->
 

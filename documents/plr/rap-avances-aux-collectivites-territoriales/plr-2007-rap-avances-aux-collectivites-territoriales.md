@@ -325,11 +325,9 @@ En 2007, aucune collectivité n'a fait de demande d'avance au titre du programme
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
-| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2006 | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2006 | 45 735 | 45 735 |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | Prévision LFI 2006 | 800 000 | 800 000 |
 | 03 | Avances de l’article 34 de la loi n° |  |  |  |
 |  | 53-1336 du 31 décembre 1953 |  |  |  |
 | + | (avances spéciales sur recettes budgétaires) |  |  |  |
@@ -343,11 +341,9 @@ En 2007, aucune collectivité n'a fait de demande d'avance au titre du programme
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
-| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2006 | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2006 | 45 735 | 45 735 |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | Prévision LFI 2006 | 800 000 | 800 000 |
 | 03 | Avances de l’article 34 de la loi n° |  |  |  |
 |  | 53-1336 du 31 décembre 1953 |  |  |  |
 | + | (avances spéciales sur recettes budgétaires) |  |  |  |

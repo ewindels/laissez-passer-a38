@@ -184,14 +184,14 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 | + | Consommation | 1 371 580 000 | 1 328 482 400 | 1 371 580 000 | 1 328 482 400 |
 | 02 Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 55 500 000 | 165 510 000 | 55 500 000 | 165 510 000 |
 | + | Consommation | 57 360 000 | 165 510 000 | 57 360 000 | 165 510 000 |
-| 03 Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 | 70 000 | 70 000 |
+| 03 Caisse des retraites de l’Imprimerie nationale | Prévision LFI y.c. FDC et ADP | 70 000 | 70 000 | 70 000 | 70 000 |
 | 04 Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI y.c. FDC et ADP | 4 300 000 | 3 900 000 | 4 300 000 | 3 900 000 |
 | + | Consommation | 3 567 055 | 3 300 000 | 3 567 055 | 3 300 000 |
 | 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 600 000 | 520 000 | 600 000 | 520 000 |
 | + | Consommation | 482 000 | 343 600 | 482 000 | 406 600 |
 | 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP | 250 000 000 |  | 250 000 000 |  |
 | + | Consommation | 376 353 133 |  | 376 353 133 |  |
-| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 14 570 000 | -8 022 069 | 14 570 000 | -8 022 069 |
+| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation | 14 570 000 | -8 022 069 | 14 570 000 | -8 022 069 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -1840,13 +1840,13 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 | + |  | Consommation |  | 1 328 482 400 | 1 328 482 400 |  | 1 328 482 400 | 1 328 482 400 |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 165 510 000 | 165 510 000 |  | 165 510 000 | 165 510 000 |
 | + |  | Consommation |  | 165 510 000 | 165 510 000 |  | 165 510 000 | 165 510 000 |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
 | 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI |  | 3 900 000 | 3 900 000 |  | 3 900 000 | 3 900 000 |
 | + |  | Consommation |  | 3 300 000 | 3 300 000 |  | 3 300 000 | 3 300 000 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 520 000 | 520 000 |  | 520 000 | 520 000 |
 | + |  | Consommation |  | 343 600 | 343 600 |  | 406 600 | 406 600 |
 | 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  |  |  |  |  |  |  |
-| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  | -8 022 069 | -8 022 069 |  | -8 022 069 | -8 022 069 |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation |  | -8 022 069 | -8 022 069 |  | -8 022 069 | -8 022 069 |
 | Total des crédits prévus en LFI |  |  |  | 1 518 927 830 | 1 518 927 830 |  | 1 518 927 830 | 1 518 927 830 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -29 250 899 | -29 250 899 | 0 | -29 250 899 | -29 250 899 |
 | Total des crédits ouverts |  |  | 0 | 1 489 676 931 | 1 489 676 931 | 0 | 1 489 676 931 | 1 489 676 931 |

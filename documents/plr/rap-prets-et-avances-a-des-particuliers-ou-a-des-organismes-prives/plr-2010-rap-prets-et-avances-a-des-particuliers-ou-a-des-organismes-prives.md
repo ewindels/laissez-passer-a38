@@ -307,7 +307,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2010 | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
 | + |  | Consommation 2010 | 38 393 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -324,7 +324,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2010 | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
 | + |  | Consommation 2010 | 40 857 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -345,7 +345,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2009 | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
 | + |  | Consommation 2009 | 47 341 | 47 341 |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2009 | 700 000 | 700 000 |
@@ -359,7 +359,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2009 | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
 | + |  | Consommation 2009 | 48 243 | 48 243 |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2009 | 700 000 | 700 000 |
@@ -492,7 +492,7 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 0 | 0 |  | 0 | 0 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
 | + |  | Consommation |  | 38 393 | 38 393 |  | 40 857 | 40 857 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |  |
@@ -1010,7 +1010,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Prêts aux constructeurs automobiles |  | 0 | 0 |
+| 01 | Prêts aux constructeurs automobiles | Prévision LFI 2010 | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2010 | 100 000 000 | 100 000 000 |
 | + |  | Consommation 2010 | 161 000 000 |  |
 | Total des AE prévues en LFI |  |  | 100 000 000 | 100 000 000 |
@@ -1025,7 +1025,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Prêts aux constructeurs automobiles |  | 0 | 0 |
+| 01 | Prêts aux constructeurs automobiles | Prévision LFI 2010 | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2010 | 100 000 000 | 100 000 000 |
 | + |  | Consommation 2010 | 3 000 000 |  |
 | Total des CP prévus en LFI |  |  | 100 000 000 | 100 000 000 |
@@ -1182,7 +1182,7 @@ En 2010, 4 prêts ont été engagés alors qu’aucun n’avait été accordé e
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts aux constructeurs automobiles |  |  | 0 | 0 |  | 0 | 0 |
+| 01 | Prêts aux constructeurs automobiles | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + |  | Consommation |  | 161 000 000 | 161 000 000 |  | 3 000 000 | 3 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |

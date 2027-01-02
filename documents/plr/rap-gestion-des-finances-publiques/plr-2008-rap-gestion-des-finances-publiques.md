@@ -177,10 +177,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 2 568 991 293 | 2 662 554 294 | 2 618 485 543 | 2 694 896 637 |
 | 221 Stratégie des finances publiques et modernisation de l’État (libellé modifié) | Prévision LFI y.c. FDC et ADP | 151 327 910 | 411 730 246 | 196 196 910 | 279 810 246 |
 | + | Consommation | 281 447 013 | 218 556 071 | 158 279 015 | 245 256 287 |
-| › 01 Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (ancien) |  | 0 |  | 0 |  |
+| › 01 Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen (ancien) | Consommation | 0 |  | 0 |  |
 | › 02 Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI y.c. FDC et ADP | 25 601 074 | 35 100 714 | 25 780 074 | 35 289 672 |
 | + | Consommation | 23 146 423 | 31 926 860 | 23 252 586 | 32 068 558 |
-| › 03 Elaboration de la législation fiscale (ancien) |  | 0 |  | 0 |  |
+| › 03 Elaboration de la législation fiscale (ancien) | Consommation | 0 |  | 0 |  |
 | › 04 Modernisation de l’Etat | Prévision LFI y.c. FDC et ADP | 68 722 981 | 64 979 367 | 64 182 981 | 65 473 899 |
 | + | Consommation | 59 569 211 | 76 577 037 | 60 117 033 | 82 698 667 |
 | › 05 Systèmes d’information financière de l’Etat | Prévision LFI y.c. FDC et ADP | 57 003 855 | 230 473 872 | 106 233 855 | 150 136 933 |

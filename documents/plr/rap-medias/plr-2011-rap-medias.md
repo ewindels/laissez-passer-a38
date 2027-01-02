@@ -250,8 +250,8 @@ Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du 
 | + | Consommation | 113 387 230 | 115 428 168 | 113 387 229 | 115 428 168 |
 | › 02 Aides à la presse | Prévision LFI y.c. FDC et ADP | 302 924 107 | 306 049 226 | 304 424 107 | 304 494 360 |
 | + | Consommation | 336 014 243 | 302 475 069 | 329 088 556 | 298 132 593 |
-| › 03 Livre et lecture (ancien) |  | 287 814 584 | 0 | 254 929 629 | 0 |
-| › 04 Industries culturelles (ancien) |  | 29 358 146 | 0 | 30 248 146 | 0 |
+| › 03 Livre et lecture (ancien) | Prévision LFI y.c. FDC et ADP | 287 814 584 | 0 | 254 929 629 | 0 |
+| › 04 Industries culturelles (ancien) | Prévision LFI y.c. FDC et ADP | 29 358 146 | 0 | 30 248 146 | 0 |
 | 334 Livre et industries culturelles (nouveau) | Prévision LFI y.c. FDC et ADP |  | 298 823 043 |  | 303 823 043 |
 | + | Consommation |  | 290 867 513 |  | 284 243 072 |
 | › 01 Livre et lecture (nouveau) | Prévision LFI y.c. FDC et ADP |  | 247 818 970 |  | 252 818 970 |
@@ -432,8 +432,8 @@ S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens 
 | + |  | Consommation 2010 | 113 387 230 |  |  |  |  | 113 387 230 |
 | 02 | Aides à la presse | Prévision LFI 2010 |  |  | 302 924 107 |  | 302 924 107 | 302 924 107 |
 | + |  | Consommation 2010 | -9 380 |  | 330 227 594 | 5 796 029 |  | 336 014 243 |
-| 03 | Livre et lecture |  | 217 917 540 | 40 400 000 | 29 497 044 |  | 287 814 584 | 287 814 584 |
-| 04 | Industries culturelles |  | 19 586 146 | 0 | 9 772 000 |  | 29 358 146 | 29 358 146 |
+| 03 | Livre et lecture | Prévision LFI 2010 | 217 917 540 | 40 400 000 | 29 497 044 |  | 287 814 584 | 287 814 584 |
+| 04 | Industries culturelles | Prévision LFI 2010 | 19 586 146 | 0 | 9 772 000 |  | 29 358 146 | 29 358 146 |
 | Total des AE prévues en LFI |  |  | 350 890 916 | 40 400 000 | 342 193 151 |  | 733 484 067 | 733 484 067 |
 | Total des AE consommées |  |  | 113 377 850 |  | 330 227 594 | 5 796 029 |  | 449 401 473 |
 <!-- /tableau -->
@@ -447,8 +447,8 @@ S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens 
 | + |  | Consommation 2010 | 113 387 229 |  |  |  |  | 113 387 229 |
 | 02 | Aides à la presse | Prévision LFI 2010 |  |  | 304 424 107 |  | 304 424 107 | 304 424 107 |
 | + |  | Consommation 2010 | 205 174 |  | 323 442 252 | 5 441 130 |  | 329 088 556 |
-| 03 | Livre et lecture |  | 219 632 585 | 5 000 000 | 30 297 044 |  | 254 929 629 | 254 929 629 |
-| 04 | Industries culturelles |  | 19 586 146 | 890 000 | 9 772 000 |  | 30 248 146 | 30 248 146 |
+| 03 | Livre et lecture | Prévision LFI 2010 | 219 632 585 | 5 000 000 | 30 297 044 |  | 254 929 629 | 254 929 629 |
+| 04 | Industries culturelles | Prévision LFI 2010 | 19 586 146 | 890 000 | 9 772 000 |  | 30 248 146 | 30 248 146 |
 | Total des CP prévus en LFI |  |  | 352 605 961 | 5 890 000 | 344 493 151 |  | 702 989 112 | 702 989 112 |
 | Total des CP consommés |  |  | 113 592 403 |  | 323 442 252 | 5 441 130 |  | 442 475 785 |
 <!-- /tableau -->

@@ -2912,18 +2912,24 @@ Le ratio comparant la production de logements dans les EPA et hors EPA est de 1,
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc 1 500 000 15 500 000 3 767 261 370 631 178 |  |  |  |  | 17 000 000 | 484 000 000 374 398 439 |
-| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
-| 03 – Lutte contre l'habitat indigne 2 750 000 12 750 000 3 249 380 5 725 395 |  |  |  |  | 15 500 000 | 15 500 000 8 974 775 |
-| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 32 214 590 88 383 738 |  |  |  |  | 227 550 000 | 227 550 000 120 598 328 |
-| 05 – Soutien 15 074 995 6 600 000 24 976 170 9 129 665 1 205 681 |  |  |  |  | 21 674 995 | 24 174 995 35 311 516 |
-| 07 – Urbanisme et aménagement 8 748 866 50 346 000 7 472 615 41 691 534 |  |  |  |  | 59 094 866 | 59 157 186 49 164 149 |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2020 | 1 500 000 |  | 15 500 000 | 17 000 000 | 484 000 000 |
+| + | Consommation 2020 | 3 767 261 |  | 370 631 178 |  | 374 398 439 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2020 | 4 050 000 |  |  | 4 050 000 | 4 050 000 |
+| + | Consommation 2020 | 4 146 845 |  |  |  | 4 146 845 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2020 | 2 750 000 |  | 12 750 000 | 15 500 000 | 15 500 000 |
+| + | Consommation 2020 | 3 249 380 |  | 5 725 395 |  | 8 974 775 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2020 | 44 300 000 |  | 183 250 000 | 227 550 000 | 227 550 000 |
+| + | Consommation 2020 | 32 214 590 |  | 88 383 738 |  | 120 598 328 |
+| 05 – Soutien | Prévision LFI 2020 | 15 074 995 | 6 600 000 |  | 21 674 995 | 24 174 995 |
+| + | Consommation 2020 | 24 976 170 | 9 129 665 | 1 205 681 |  | 35 311 516 |
+| 07 – Urbanisme et aménagement | Prévision LFI 2020 | 8 748 866 |  | 50 346 000 | 59 094 866 | 59 157 186 |
+| + | Consommation 2020 | 7 472 615 |  | 41 691 534 |  | 49 164 149 |
 | 09 – Crédits Relance Cohésion | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | 10 – Crédits Relance Écologie | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 76 423 861 6 600 000 261 846 000 |  |  |  |  | 344 869 861 | 814 432 181 |
-| Total des AE consommées 75 826 860 9 129 665 507 637 527 |  |  |  |  |  | 592 594 052 |
+| Total des AE prévues en LFI |  | 76 423 861 | 6 600 000 | 261 846 000 | 344 869 861 | 814 432 181 |
+| Total des AE consommées |  | 75 826 860 | 9 129 665 | 507 637 527 |  | 592 594 052 |
 <!-- /tableau -->
 
 <!-- tableau id=p097-t558 pages=97 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -2931,18 +2937,24 @@ Le ratio comparant la production de logements dans les EPA et hors EPA est de 1,
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc 1 500 000 12 500 000 4 273 682 280 968 789 |  |  |  |  | 14 000 000 | 481 000 000 285 242 470 |
-| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
-| 03 – Lutte contre l'habitat indigne 2 500 000 17 975 000 3 831 439 5 155 580 |  |  |  |  | 20 475 000 | 20 475 000 8 987 020 |
-| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 31 685 101 88 448 536 |  |  |  |  | 227 550 000 | 227 550 000 120 133 637 |
-| 05 – Soutien 16 050 000 5 825 000 23 385 212 7 962 050 1 572 191 |  |  |  |  | 21 875 000 | 24 375 000 32 919 453 |
-| 07 – Urbanisme et aménagement 8 398 861 50 121 000 7 856 406 50 821 245 |  |  |  |  | 58 519 861 | 58 582 181 58 677 651 |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2020 | 1 500 000 |  | 12 500 000 | 14 000 000 | 481 000 000 |
+| + | Consommation 2020 | 4 273 682 |  | 280 968 789 |  | 285 242 470 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2020 | 4 050 000 |  |  | 4 050 000 | 4 050 000 |
+| + | Consommation 2020 | 4 146 845 |  |  |  | 4 146 845 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2020 | 2 500 000 |  | 17 975 000 | 20 475 000 | 20 475 000 |
+| + | Consommation 2020 | 3 831 439 |  | 5 155 580 |  | 8 987 020 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2020 | 44 300 000 |  | 183 250 000 | 227 550 000 | 227 550 000 |
+| + | Consommation 2020 | 31 685 101 |  | 88 448 536 |  | 120 133 637 |
+| 05 – Soutien | Prévision LFI 2020 | 16 050 000 | 5 825 000 |  | 21 875 000 | 24 375 000 |
+| + | Consommation 2020 | 23 385 212 | 7 962 050 | 1 572 191 |  | 32 919 453 |
+| 07 – Urbanisme et aménagement | Prévision LFI 2020 | 8 398 861 |  | 50 121 000 | 58 519 861 | 58 582 181 |
+| + | Consommation 2020 | 7 856 406 |  | 50 821 245 |  | 58 677 651 |
 | 09 – Crédits Relance Cohésion | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | 10 – Crédits Relance Écologie | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 76 798 861 5 825 000 263 846 000 |  |  |  |  | 346 469 861 | 816 032 181 |
-| Total des CP consommés 75 178 684 7 962 050 426 966 342 |  |  |  |  |  | 510 107 077 |
+| Total des CP prévus en LFI |  | 76 798 861 | 5 825 000 | 263 846 000 | 346 469 861 | 816 032 181 |
+| Total des CP consommés |  | 75 178 684 | 7 962 050 | 426 966 342 |  | 510 107 077 |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -8281,16 +8293,22 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne 909 585 1 066 787 1 021 848 12 200 5 728 541 |  |  |  |  | 1 976 372 | 1 976 372 6 762 589 |
-| 04 – Programme exceptionnel d'investissements en faveur 180 000 16 588 407 de la Corse 45 761 271 |  |  |  |  | 16 768 407 | 36 768 407 45 761 271 |
-| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 493 424 1 466 781 31 770 2 814 648 |  |  |  |  | 4 988 424 | 4 988 424 4 313 199 |
-| 09 – Plan littoral 21 682 397 4 120 564 104 100 4 496 617 |  |  |  |  | 4 802 961 | 4 802 961 4 600 717 |
-| 10 – Fonds interministériel pour la transformation de la 100 000 16 688 087 Guyane 714 964 6 002 445 12 281 599 |  |  |  |  | 16 788 087 | 16 788 087 18 999 008 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de 59 768 la Loire 3 257 377 |  |  |  |  | 59 768 | 59 768 3 257 377 |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2020 | 909 585 |  | 1 066 787 | 1 976 372 | 1 976 372 |
+| + | Consommation 2020 | 1 021 848 | 12 200 | 5 728 541 |  | 6 762 589 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2020 | 180 000 |  | 16 588 407 | 16 768 407 | 36 768 407 |
+| + | Consommation 2020 |  |  | 45 761 271 |  | 45 761 271 |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2020 | 3 495 000 |  | 1 493 424 | 4 988 424 | 4 988 424 |
+| + | Consommation 2020 | 1 466 781 | 31 770 | 2 814 648 |  | 4 313 199 |
+| 09 – Plan littoral 21 | Prévision LFI 2020 | 682 397 |  | 4 120 564 | 4 802 961 | 4 802 961 |
+| + | Consommation 2020 | 104 100 |  | 4 496 617 |  | 4 600 717 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2020 | 100 000 |  | 16 688 087 | 16 788 087 | 16 788 087 |
+| + | Consommation 2020 | 714 964 | 6 002 445 | 12 281 599 |  | 18 999 008 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2020 |  |  | 59 768 | 59 768 | 59 768 |
+| + | Consommation 2020 |  |  | 3 257 377 |  | 3 257 377 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 5 366 982 0 40 017 037 |  |  |  |  | 45 384 019 | 65 384 019 |
-| Total des AE consommées 3 307 693 6 046 415 74 340 053 |  |  |  |  |  | 83 694 161 |
+| Total des AE prévues en LFI |  | 5 366 982 | 0 | 40 017 037 | 45 384 019 | 65 384 019 |
+| Total des AE consommées |  | 3 307 693 | 6 046 415 | 74 340 053 |  | 83 694 161 |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -8300,15 +8318,21 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne 1 052 312 722 987 1 145 708 12 200 5 265 301 |  |  |  |  | 1 775 299 | 1 775 299 6 423 209 |
-| 04 – Programme exceptionnel d'investissements en faveur 180 000 17 600 838 de la Corse 64 727 33 371 402 |  |  |  |  | 17 780 838 | 37 780 838 33 436 129 |
-| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 490 708 1 399 763 31 770 2 338 204 |  |  |  |  | 4 985 708 | 4 985 708 3 769 737 |
-| 09 – Plan littoral 21 590 000 3 851 668 136 640 2 927 856 |  |  |  |  | 4 441 668 | 4 441 668 3 064 496 |
-| 10 – Fonds interministériel pour la transformation de la 100 000 7 326 693 Guyane 71 071 490 963 6 108 112 |  |  |  |  | 7 426 693 | 7 426 693 6 670 146 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de 696 665 la Loire 667 712 |  |  |  |  | 696 665 | 696 665 667 712 |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2020 | 1 052 312 |  | 722 987 | 1 775 299 | 1 775 299 |
+| + | Consommation 2020 | 1 145 708 | 12 200 | 5 265 301 |  | 6 423 209 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2020 | 180 000 |  | 17 600 838 | 17 780 838 | 37 780 838 |
+| + | Consommation 2020 | 64 727 |  | 33 371 402 |  | 33 436 129 |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2020 | 3 495 000 |  | 1 490 708 | 4 985 708 | 4 985 708 |
+| + | Consommation 2020 | 1 399 763 | 31 770 | 2 338 204 |  | 3 769 737 |
+| 09 – Plan littoral 21 | Prévision LFI 2020 | 590 000 |  | 3 851 668 | 4 441 668 | 4 441 668 |
+| + | Consommation 2020 | 136 640 |  | 2 927 856 |  | 3 064 496 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2020 | 100 000 |  | 7 326 693 | 7 426 693 | 7 426 693 |
+| + | Consommation 2020 | 71 071 | 490 963 | 6 108 112 |  | 6 670 146 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2020 |  |  | 696 665 | 696 665 | 696 665 |
+| + | Consommation 2020 |  |  | 667 712 |  | 667 712 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 5 417 312 0 31 689 559 |  |  |  |  | 37 106 871 | 57 106 871 |
+| Total des CP prévus en LFI |  | 5 417 312 | 0 | 31 689 559 | 37 106 871 | 57 106 871 |
 | Total des CP consommés 2 817 910 534 933 50 678 587 |  |  |  |  |  | 54 031 430 |
 <!-- /tableau -->
 

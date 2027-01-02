@@ -473,7 +473,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 120 756 889 | 87 220 196 | 120 756 889 | 87 220 196 |
 | 06 – Médiateur de l'énergie | Prévision LFI y.c. FDC et ADP | 5 330 000 | 4 796 000 | 5 330 000 | 4 796 000 |
 | + | Consommation | 5 000 000 | 4 796 000 | 5 000 000 | 4 796 000 |
-| 07 – Fermeture de la centrale de Fessenheim(nouveau) |  |  | 0 |  | 0 |
+| 07 – Fermeture de la centrale de Fessenheim(nouveau) | Prévision LFI y.c. FDC et ADP |  | 0 |  | 0 |
 | 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | Prévision LFI y.c. FDC et ADP | 3 047 773 848 | 3 014 526 648 | 3 096 905 706 | 3 057 513 969 |
 | + | Consommation | 2 946 424 821 | 2 979 634 644 | 3 022 826 085 | 3 025 173 915 |
 | 01 – Stratégie, expertise et études en matière de développement durable(ancien) | Prévision LFI y.c. FDC et ADP | 19 726 479 |  | 19 726 479 |  |
@@ -15428,7 +15428,7 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 | + | Consommation 2018 |  | 87 220 196 | 87 220 196 |  |
 | 06 – Médiateur de l'énergie | Prévision LFI 2018 | 4 796 000 |  | 4 796 000 | 4 796 000 |
 | + | Consommation 2018 |  | 4 796 000 | 4 796 000 |  |
-| 07 – Fermeture de la centrale de Fessenheim(nouveau) |  |  | 0 | 0 | 0 |
+| 07 – Fermeture de la centrale de Fessenheim(nouveau) | Prévision LFI 2018 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  | 17 834 970 | 3 026 085 482 | 3 043 920 452 | 3 043 920 452 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+519 986 107 |  | \+519 986 107 |  |
@@ -15451,7 +15451,7 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 | + | Consommation 2018 |  | 87 220 196 | 87 220 196 |  |
 | 06 – Médiateur de l'énergie | Prévision LFI 2018 | 4 796 000 |  | 4 796 000 | 4 796 000 |
 | + | Consommation 2018 |  | 4 796 000 | 4 796 000 |  |
-| 07 – Fermeture de la centrale de Fessenheim(nouveau) |  |  | 0 | 0 | 0 |
+| 07 – Fermeture de la centrale de Fessenheim(nouveau) | Prévision LFI 2018 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  | 17 834 970 | 3 026 085 482 | 3 043 920 452 | 3 043 920 452 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -48 917 077 |  | -48 917 077 |  |

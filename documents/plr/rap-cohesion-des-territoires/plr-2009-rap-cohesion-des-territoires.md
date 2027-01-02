@@ -287,8 +287,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 29 879 199 | 28 621 495 | 30 126 595 | 28 571 762 |
 | › 04 Rapatriés | Prévision LFI y.c. FDC et ADP | 51 013 000 | 38 003 000 | 51 013 000 | 38 003 000 |
 | + | Consommation | 87 832 570 | 60 730 416 | 90 545 511 | 60 267 770 |
-| 202 Rénovation urbaine (ancien) |  | 0 |  | 0 |  |
-| › 03 Programme national de rénovation urbaine (ancien) |  | 0 |  | 0 |  |
+| 202 Rénovation urbaine (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| › 03 Programme national de rénovation urbaine (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | › 04 Grands projets de ville - opérations de renouvellement urbain (ancien) |  |  |  |  |  |
 | 147 Politique de la ville (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 141 019 317 | 769 572 570 | 1 020 019 317 | 794 572 570 |
 | + | Consommation | 1 126 033 465 | 767 322 951 | 852 945 440 | 788 398 418 |
@@ -336,7 +336,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 3 992 957 | 2 283 584 | 2 050 971 | 2 121 310 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 041 879 480 | 1 117 102 358 | 992 867 422 | 1 117 102 358 |
 | + | Consommation | 1 605 940 399 | 1 291 865 330 | 1 617 458 283 | 1 293 109 056 |
-| 202 / Rénovation urbaine (ancien) |  | 0 |  | 0 |  |
+| 202 / Rénovation urbaine (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | 147 / Politique de la ville (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 141 019 317 | 769 572 570 | 1 020 019 317 | 794 572 570 |
 | + | Consommation | 1 126 033 465 | 767 322 951 | 852 945 440 | 788 398 418 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 15 830 000 | 59 647 770 | 15 830 000 | 59 647 770 |
@@ -353,7 +353,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 267 491 299 | 769 351 478 | 943 093 849 | 648 699 937 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 24 369 019 | 23 604 719 | 23 283 449 | 23 606 448 |
 | + | Consommation | 27 119 009 | 27 722 521 | 22 014 894 | 19 761 839 |
-| Titre 5. Dépenses d’investissement |  | 2 278 | -28 959 | 182 260 | 52 110 |
+| Titre 5. Dépenses d’investissement | Consommation | 2 278 | -28 959 | 182 260 | 52 110 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 349 401 512 | 584 108 702 | 956 237 082 | 590 986 973 |
 | + | Consommation | 1 240 370 012 | 741 657 916 | 920 896 695 | 628 885 988 |
 | Total des crédits prévus |  | 8 707 345 004 | 7 627 376 296 | 8 143 082 946 | 7 659 256 296 |

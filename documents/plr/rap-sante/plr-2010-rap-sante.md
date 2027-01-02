@@ -208,7 +208,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 399 697 843 | -33 910 592 | 510 345 547 | -28 414 373 |
 | › 17 Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI y.c. FDC et ADP | 22 509 705 | 23 891 177 | 22 529 281 | 24 097 276 |
 | + | Consommation | 21 800 517 | 22 814 976 | 21 630 157 | 23 373 295 |
-| › 18 Politique territoriale de santé (nouveau) |  |  | 177 941 006 |  | 177 941 006 |
+| › 18 Politique territoriale de santé (nouveau) | Consommation |  | 177 941 006 |  | 177 941 006 |
 | 171 Offre de soins et qualité du système de soins | Prévision LFI y.c. FDC et ADP | 124 790 353 | 123 779 479 | 124 790 353 | 123 975 500 |
 | + | Consommation | 103 892 455 | 118 697 979 | 102 285 782 | 119 911 009 |
 | › 01 Niveau et qualité de l’offre de soins | Prévision LFI y.c. FDC et ADP | 90 965 083 | 110 777 479 | 90 965 083 | 110 973 500 |
@@ -217,7 +217,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 15 494 796 | 9 245 728 | 15 334 266 | 9 133 584 |
 | 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 540 000 000 | 585 005 000 | 540 000 000 | 585 005 000 |
 | + | Consommation | 917 301 271 | 682 940 252 | 918 513 554 | 681 384 802 |
-| › 01 Accès à la protection maladie complémentaire |  | 0 | 0 | 0 | 0 |
+| › 01 Accès à la protection maladie complémentaire | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | › 02 Aide médicale de l’Etat | Prévision LFI y.c. FDC et ADP | 490 000 000 | 535 000 000 | 490 000 000 | 535 000 000 |
 | + | Consommation | 869 801 271 | 635 435 252 | 871 013 554 | 633 879 802 |
 | › 03 Fonds d’indemnisation des victimes de l’amiante | Prévision LFI y.c. FDC et ADP | 50 000 000 | 50 005 000 | 50 000 000 | 50 005 000 |
@@ -1117,7 +1117,7 @@ Les missions de l’AFSSaPS s’inscrivent pleinement dans l’objectif de contr
 | + |  | Consommation |  | -33 910 592 | -33 910 592 |  | -28 414 373 | -28 414 373 |
 | 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI |  | 23 891 177 | 23 891 177 |  | 24 097 276 | 24 097 276 |
 | + |  | Consommation |  | 22 814 976 | 22 814 976 |  | 23 373 295 | 23 373 295 |
-| 18 | Politique territoriale de santé (nouveau) |  |  | 177 941 006 | 177 941 006 |  | 177 941 006 | 177 941 006 |
+| 18 | Politique territoriale de santé (nouveau) | Consommation |  | 177 941 006 | 177 941 006 |  | 177 941 006 | 177 941 006 |
 | Total des crédits prévus en LFI |  |  |  | 468 912 311 | 471 412 311 |  | 488 993 773 | 491 493 773 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -79 210 506 | -79 210 506 | 0 | -93 153 094 | -93 153 094 |
 | Total des crédits ouverts |  |  | 0 | 389 701 805 | 389 701 805 | 0 | 395 840 679 | 395 840 679 |
@@ -4539,7 +4539,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2010 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2010 |  | 535 000 000 | 535 000 000 | 535 000 000 |
 | + |  | Consommation 2010 | 212 619 | 635 222 633 | 635 435 252 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2010 |  | 50 005 000 | 50 005 000 | 50 005 000 |
@@ -4556,7 +4556,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2010 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2010 |  | 535 000 000 | 535 000 000 | 535 000 000 |
 | + |  | Consommation 2010 | 249 154 | 633 630 648 | 633 879 802 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2010 |  | 50 005 000 | 50 005 000 | 50 005 000 |
@@ -4577,7 +4577,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2009 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2009 |  | 490 000 000 | 490 000 000 | 490 000 000 |
 | + |  | Consommation 2009 | 407 776 | 869 393 495 |  | 869 801 271 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2009 |  | 50 000 000 | 50 000 000 | 50 000 000 |
@@ -4591,7 +4591,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2009 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2009 |  | 490 000 000 | 490 000 000 | 490 000 000 |
 | + |  | Consommation 2009 | 492 840 | 870 520 714 |  | 871 013 554 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2009 |  | 50 000 000 | 50 000 000 | 50 000 000 |
@@ -4916,7 +4916,7 @@ L’objectif 2010 pour les deux sous-indicateurs est dépassé. Ces résultats l
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 |  | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI |  | 535 000 000 | 535 000 000 |  | 535 000 000 | 535 000 000 |
 | + |  | Consommation |  | 635 435 252 | 635 435 252 |  | 633 879 802 | 633 879 802 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI |  | 50 005 000 | 50 005 000 |  | 50 005 000 | 50 005 000 |

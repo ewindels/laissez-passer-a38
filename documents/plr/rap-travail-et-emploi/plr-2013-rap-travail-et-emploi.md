@@ -5173,7 +5173,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 | 03 | Dialogue social et démocratie sociale | Prévision LFI 2013 | 4 416 757 |  | 2 530 000 | 6 946 757 | 6 946 757 |
 | + |  | Consommation 2013 | 278 059 | 179 894 | 2 818 961 | 3 276 914 |  |
 | 04 | Lutte contre le travail illégal |  |  |  |  |  |  |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  |  | 0 | 0 |  |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation 2013 |  |  | 0 | 0 |  |
 | Total des AE prévues en LFI |  |  | 61 135 757 |  | 17 433 900 | 78 569 657 | 78 569 657 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+11 312 |  |  | \+11 312 |  |

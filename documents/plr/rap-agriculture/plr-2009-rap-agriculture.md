@@ -195,9 +195,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 781 062 960 |  | 802 131 385 |  |
 | 01 Adaptation des filières à l’évolution des marchés (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 449 344 752 |  | 456 309 740 |  |
-| 02 Gestion des aléas de production (ancien) |  | 63 903 573 |  | 77 263 499 |  |
-| 03 Promotion à l’international des produits et du modèle agroalimentaire français (ancien) |  | 30 349 774 |  | 31 093 285 |  |
-| 04 Gestion des aides nationales et communautaires (ancien) |  | 237 464 861 |  | 237 464 861 |  |
+| 02 Gestion des aléas de production (ancien) | Consommation | 63 903 573 |  | 77 263 499 |  |
+| 03 Promotion à l’international des produits et du modèle agroalimentaire français (ancien) | Consommation | 30 349 774 |  | 31 093 285 |  |
+| 04 Gestion des aides nationales et communautaires (ancien) | Consommation | 237 464 861 |  | 237 464 861 |  |
 | 149 Forêt | Prévision LFI y.c. FDC et ADP | 307 706 034 | 293 211 981 | 320 456 032 | 310 639 443 |
 | + | Consommation | 291 828 205 | 460 462 138 | 305 037 167 | 397 192 530 |
 | 01 Développement économique de la filière forêt – bois | Prévision LFI y.c. FDC et ADP | 36 672 724 | 37 015 065 | 34 477 562 | 36 951 244 |
@@ -5158,7 +5158,7 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 | + |  | Consommation 2008 |  |  |  | 26 790 000 |  | 26 790 000 |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2008 | 243 398 195 | 17 439 333 | 1 800 000 |  | 262 637 528 | 262 709 528 |
 | + |  | Consommation 2008 | 241 509 710 | 16 924 706 | 1 491 170 | 309 672 |  | 260 235 258 |
-| 08 | Qualité de l’alimentation et offre alimentaire (nouveau) |  |  | 900 000 |  |  | 900 000 | 900 000 |
+| 08 | Qualité de l’alimentation et offre alimentaire (nouveau) | Prévision LFI 2008 |  | 900 000 |  |  | 900 000 | 900 000 |
 | Total des AE prévues en LFI |  |  | 243 398 195 | 177 442 959 | 2 040 000 | 66 630 516 | 489 511 670 | 518 040 821 |
 | Total des AE consommées |  |  | 241 509 710 | 203 431 294 | 10 788 825 | 148 042 591 |  | 603 772 420 |
 <!-- /tableau -->
@@ -5180,7 +5180,7 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 | + |  | Consommation 2008 |  |  |  | 77 390 200 |  | 77 390 200 |
 | 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2008 | 243 398 195 | 15 590 492 | 1 200 000 |  | 260 188 687 | 260 260 687 |
 | + |  | Consommation 2008 | 241 509 710 | 16 002 908 | 1 837 532 | 9 500 |  | 259 359 650 |
-| 08 | Qualité de l’alimentation et offre alimentaire (nouveau) |  |  | 900 000 |  |  | 900 000 | 900 000 |
+| 08 | Qualité de l’alimentation et offre alimentaire (nouveau) | Prévision LFI 2008 |  | 900 000 |  |  | 900 000 | 900 000 |
 | Total des CP prévus en LFI |  |  | 243 398 195 | 179 152 368 | 3 670 000 | 117 796 607 | 544 017 170 | 577 481 321 |
 | Total des CP consommés |  |  | 241 509 710 | 193 379 044 | 5 782 492 | 197 531 504 |  | 638 202 750 |
 <!-- /tableau -->

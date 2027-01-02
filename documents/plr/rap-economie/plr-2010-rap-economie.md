@@ -323,12 +323,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 118 163 071 | 109 965 580 | 127 074 097 | 109 712 665 |
 | › 03 Elaboration de la législation fiscale | Prévision LFI y.c. FDC et ADP | 13 962 128 | 14 267 881 | 13 962 128 | 14 267 881 |
 | + | Consommation | 13 302 368 | 13 574 232 | 13 302 368 | 13 574 232 |
-| 322 Croissance des petites et moyennes entreprises (nouveau) |  |  | 2 140 000 000 |  | 2 140 000 000 |
-| › 01 Financement des entreprises innovantes (nouveau) |  |  | 2 040 000 000 |  | 2 040 000 000 |
-| › 02 Financement de l’économie sociale et solidaire (nouveau) |  |  | 100 000 000 |  | 100 000 000 |
-| 323 Développement de l’économie numérique (nouveau) |  |  | 3 300 000 000 |  | 3 300 000 000 |
-| › 01 Développement des réseaux à très haut débit (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| › 02 Soutien aux usages, services et contenus numériques innovants (nouveau) |  |  | 2 300 000 000 |  | 2 300 000 000 |
+| 322 Croissance des petites et moyennes entreprises (nouveau) | Consommation |  | 2 140 000 000 |  | 2 140 000 000 |
+| › 01 Financement des entreprises innovantes (nouveau) | Consommation |  | 2 040 000 000 |  | 2 040 000 000 |
+| › 02 Financement de l’économie sociale et solidaire (nouveau) | Consommation |  | 100 000 000 |  | 100 000 000 |
+| 323 Développement de l’économie numérique (nouveau) | Consommation |  | 3 300 000 000 |  | 3 300 000 000 |
+| › 01 Développement des réseaux à très haut débit (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| › 02 Soutien aux usages, services et contenus numériques innovants (nouveau) | Consommation |  | 2 300 000 000 |  | 2 300 000 000 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -356,7 +356,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 65 552 251 | 57 366 791 | 65 700 424 | 56 250 634 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 37 550 448 | 37 617 395 | 38 950 448 | 37 577 573 |
 | + | Consommation | 36 194 849 | 35 615 245 | 37 770 535 | 36 142 621 |
-| › Titre 5. Dépenses d’investissement |  | 0 | 0 | 14 193 | 4 599 |
+| › Titre 5. Dépenses d’investissement | Consommation | 0 | 0 | 14 193 | 4 599 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 21 947 496 | 20 465 298 | 25 347 496 | 19 204 424 |
 | + | Consommation | 29 357 402 | 21 751 546 | 27 915 696 | 20 103 414 |
 | 220 / Statistiques et études économiques | Prévision LFI y.c. FDC et ADP | 437 394 338 | 439 340 249 | 434 119 978 | 435 215 980 |
@@ -383,15 +383,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 368 148 | 1 390 653 | 1 291 135 | 1 492 591 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 178 796 | 178 699 | 178 796 | 178 982 |
 | + | Consommation | 1 818 094 | 2 919 624 | 1 818 094 | 2 919 624 |
-| Titre 7. Dépenses d’opérations financières |  | 2 516 | 9 041 | 2 515 | 9 037 |
-| 322 / Croissance des petites et moyennes entreprises (nouveau) |  |  | 2 140 000 000 |  | 2 140 000 000 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 739 800 000 |  | 739 800 000 |
-| › Titre 6. Dépenses d’intervention |  |  | 253 100 000 |  | 253 100 000 |
-| › Titre 7. Dépenses d’opérations financières |  |  | 1 147 100 000 |  | 1 147 100 000 |
-| 323 / Développement de l’économie numérique (nouveau) |  |  | 3 300 000 000 |  | 3 300 000 000 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 1 200 625 000 |  | 1 200 625 000 |
-| › Titre 6. Dépenses d’intervention |  |  | 83 291 250 |  | 83 291 250 |
-| › Titre 7. Dépenses d’opérations financières |  |  | 2 016 083 750 |  | 2 016 083 750 |
+| Titre 7. Dépenses d’opérations financières | Consommation | 2 516 | 9 041 | 2 515 | 9 037 |
+| 322 / Croissance des petites et moyennes entreprises (nouveau) | Consommation |  | 2 140 000 000 |  | 2 140 000 000 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 739 800 000 |  | 739 800 000 |
+| › Titre 6. Dépenses d’intervention | Consommation |  | 253 100 000 |  | 253 100 000 |
+| › Titre 7. Dépenses d’opérations financières | Consommation |  | 1 147 100 000 |  | 1 147 100 000 |
+| 323 / Développement de l’économie numérique (nouveau) | Consommation |  | 3 300 000 000 |  | 3 300 000 000 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 1 200 625 000 |  | 1 200 625 000 |
+| › Titre 6. Dépenses d’intervention | Consommation |  | 83 291 250 |  | 83 291 250 |
+| › Titre 7. Dépenses d’opérations financières | Consommation |  | 2 016 083 750 |  | 2 016 083 750 |
 | Total des crédits prévus |  | 1 961 584 843 | 1 970 440 377 | 1 952 310 483 | 1 951 604 671 |
 | Total des crédits consommés |  | 2 157 928 339 | 7 398 153 519 | 2 163 659 334 | 7 413 349 210 |
 | Dont : |  |  |  |  |  |
@@ -405,7 +405,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 12 574 292 | 3 599 366 | 14 200 518 | 6 605 200 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 516 756 157 | 491 678 751 | 514 556 157 | 475 737 755 |
 | + | Consommation | 737 460 833 | 807 896 162 | 733 975 578 | 817 990 668 |
-| Titre 7. Dépenses d’opérations financières |  | 2 516 | 3 163 192 791 | 2 515 | 3 163 192 787 |
+| Titre 7. Dépenses d’opérations financières | Consommation | 2 516 | 3 163 192 791 | 2 515 | 3 163 192 787 |
 <!-- /tableau -->
 
 <!-- p. 20 -->

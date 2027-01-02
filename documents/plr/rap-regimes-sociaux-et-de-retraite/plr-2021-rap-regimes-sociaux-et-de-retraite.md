@@ -743,10 +743,10 @@ En 2021, la baisse du taux tient à la majoration des indus de près de 30% par 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 290 378 055 | 3 290 378 055 |  | 3 290 378 055 | 3 290 378 055 |
-| SNCF |  |  | 3 271 656 858 | 3 271 656 858 |  | 3 272 508 858 | 3 272 508 858 |
-| 04 – Régime de retraite du personnel de la |  |  | 737 000 000 | 737 000 000 |  | 737 000 000 | 737 000 000 |
-| › RATP |  |  | 737 000 000 | 737 000 000 |  | 737 000 000 | 737 000 000 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 290 378 055 | 3 290 378 055 |  | 3 290 378 055 | 3 290 378 055 |
+| + | Consommation |  | 3 271 656 858 | 3 271 656 858 |  | 3 272 508 858 | 3 272 508 858 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 737 000 000 | 737 000 000 |  | 737 000 000 | 737 000 000 |
+| + | Consommation |  | 737 000 000 | 737 000 000 |  | 737 000 000 | 737 000 000 |
 | 05 – Autres régimes | Prévision LFI |  | 167 638 088 | 167 638 088 |  | 167 638 088 | 167 638 088 |
 | + | Consommation |  | 159 459 642 | 159 459 642 |  | 159 459 642 | 159 459 642 |
 | Total des crédits prévus en LFI * |  | 0 | 4 195 016 143 | 4 195 016 143 | 0 | 4 195 016 143 | 4 195 016 143 |
@@ -1853,14 +1853,18 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité 1 062 671 605 sociale dans les mines 1 056 165 042 |  |  | 1 062 671 605 | 1 062 671 605 1 056 165 042 |
-| 02 – Régime de retraite de la SEITA 139 238 024 141 980 383 |  |  | 139 238 024 | 139 238 024 141 980 383 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer 1 343 337 1 283 799 |  |  | 1 343 337 | 1 343 337 1 283 799 |
-| 07 – Versements liés à la liquidation de l'ORTF 120 000 100 000 |  |  | 120 000 | 120 000 100 000 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2020 | 1 062 671 605 | 1 062 671 605 | 1 062 671 605 |
+| + | Consommation 2020 | 1 056 165 042 |  | 1 056 165 042 |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2020 | 139 238 024 | 139 238 024 | 139 238 024 |
+| + | Consommation 2020 | 141 980 383 |  | 141 980 383 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2020 | 1 343 337 | 1 343 337 | 1 343 337 |
+| + | Consommation 2020 | 1 283 799 |  | 1 283 799 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2020 | 120 000 | 120 000 | 120 000 |
+| + | Consommation 2020 | 100 000 |  | 100 000 |
 | 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des AE prévues en LFI 1 203 372 966 |  |  | 1 203 372 966 | 1 203 372 966 |
-| Total des AE consommées 1 199 529 224 |  |  |  | 1 199 529 224 |
+| Total des AE prévues en LFI |  | 1 203 372 966 | 1 203 372 966 | 1 203 372 966 |
+| Total des AE consommées |  | 1 199 529 224 |  | 1 199 529 224 |
 <!-- /tableau -->
 
 <!-- tableau id=p060-t423 pages=60 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -1868,14 +1872,18 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2020 s�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité 1 062 671 605 sociale dans les mines 1 056 165 042 |  |  | 1 062 671 605 | 1 062 671 605 1 056 165 042 |
-| 02 – Régime de retraite de la SEITA 139 238 024 141 980 383 |  |  | 139 238 024 | 139 238 024 141 980 383 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer 1 343 337 1 283 799 |  |  | 1 343 337 | 1 343 337 1 283 799 |
-| 07 – Versements liés à la liquidation de l'ORTF 120 000 100 000 |  |  | 120 000 | 120 000 100 000 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2020 | 1 062 671 605 | 1 062 671 605 | 1 062 671 605 |
+| + | Consommation 2020 | 1 056 165 042 |  | 1 056 165 042 |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2020 | 139 238 024 | 139 238 024 | 139 238 024 |
+| + | Consommation 2020 | 141 980 383 |  | 141 980 383 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2020 | 1 343 337 | 1 343 337 | 1 343 337 |
+| + | Consommation 2020 | 1 283 799 |  | 1 283 799 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2020 | 120 000 | 120 000 | 120 000 |
+| + | Consommation 2020 | 100 000 |  | 100 000 |
 | 11 – Régime de retraite complémentaire des exploitants agricoles (RCO) | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des CP prévus en LFI 1 203 372 966 |  |  | 1 203 372 966 | 1 203 372 966 |
-| Total des CP consommés 1 199 529 224 |  |  |  | 1 199 529 224 |
+| Total des CP prévus en LFI |  | 1 203 372 966 | 1 203 372 966 | 1 203 372 966 |
+| Total des CP consommés |  | 1 199 529 224 |  | 1 199 529 224 |
 <!-- /tableau -->
 
 <!-- p. 61 -->

@@ -12388,17 +12388,22 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques 60 821 896 34 538 031 technologiques et des pollutions 67 200 516 7 283 842 15 763 980 2 000 000 |  |  |  |  |  |  | 95 359 927 | 99 359 927 92 248 338 |
-| 09 – Contrôle de la sûreté 48 121 569 10 607 756 350 000 1 690 000 nucléaire et de la radioprotection 40 069 563 17 719 926 154 415 1 344 577 |  |  |  |  |  |  | 60 769 325 | 61 269 325 59 288 481 |
-| 10 – Prévention des risques 22 192 842 4 020 000 11 030 000 naturels et hydrauliques 25 286 038 4 325 098 5 733 352 |  |  |  |  |  |  | 37 242 842 | 42 036 298 35 344 487 |
-| 11 – Gestion de l'après-mine et 36 411 096 866 034 1 500 000 travaux de mise en sécurité, 36 828 433 165 550 indemnisations et expropriations sur les sites |  |  |  |  |  |  | 38 777 130 | 38 777 130 36 993 982 |
-| 12 – Agence de l'environnement et 588 833 800 de la maîtrise de l'énergie 571 813 167 (ADEME) |  |  |  |  |  |  | 588 833 800 | 588 833 800 571 813 167 |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2020 |  | 60 821 896 |  | 34 538 031 |  | 95 359 927 | 99 359 927 |
+| + | Consommation 2020 |  | 67 200 516 | 7 283 842 | 15 763 980 | 2 000 000 |  | 92 248 338 |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2020 | 48 121 569 | 10 607 756 | 350 000 | 1 690 000 |  | 60 769 325 | 61 269 325 |
+| + | Consommation 2020 | 40 069 563 | 17 719 926 | 154 415 | 1 344 577 |  |  | 59 288 481 |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2020 |  | 22 192 842 | 4 020 000 | 11 030 000 |  | 37 242 842 | 42 036 298 |
+| + | Consommation 2020 |  | 25 286 038 | 4 325 098 | 5 733 352 |  |  | 35 344 487 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2020 |  | 36 411 096 | 866 034 | 1 500 000 |  | 38 777 130 | 38 777 130 |
+| + | Consommation 2020 |  | 36 828 433 |  | 165 550 |  |  | 36 993 982 |
+| 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2020 |  | 588 833 800 |  |  |  | 588 833 800 | 588 833 800 |
+| + | Consommation 2020 |  | 571 813 167 |  |  |  |  | 571 813 167 |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  |  | 0 |
 | 14 – Fonds de prévention des risques naturels majeurs | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 48 121 569 718 867 390 5 236 034 48 758 031 0 |  |  |  |  |  |  | 820 983 024 | 830 276 480 |
-| Total des AE consommées 40 069 563 718 848 080 11 763 355 23 007 459 2 000 000 |  |  |  |  |  |  |  | 795 688 456 |
+| Total des AE prévues en LFI |  | 48 121 569 | 718 867 390 | 5 236 034 | 48 758 031 | 0 | 820 983 024 | 830 276 480 |
+| Total des AE consommées |  | 40 069 563 | 718 848 080 | 11 763 355 | 23 007 459 | 2 000 000 |  | 795 688 456 |
 <!-- /tableau -->
 
 <!-- p. 327 -->
@@ -12408,16 +12413,21 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques 60 821 896 29 716 534 technologiques et des pollutions 65 357 180 4 349 935 27 275 484 2 000 000 |  |  |  |  |  |  | 90 538 430 | 94 538 430 98 982 599 |
-| 09 – Contrôle de la sûreté 48 121 569 15 607 756 350 000 1 690 000 nucléaire et de la radioprotection 40 069 563 18 002 652 131 297 1 407 570 |  |  |  |  |  |  | 65 769 325 | 66 269 325 59 611 082 |
-| 10 – Prévention des risques 22 192 843 4 020 000 11 030 000 naturels et hydrauliques 25 947 243 2 137 319 10 952 435 |  |  |  |  |  |  | 37 242 843 | 41 852 963 39 036 996 |
-| 11 – Gestion de l'après-mine et 36 411 096 866 034 1 500 000 travaux de mise en sécurité, 35 216 588 275 696 indemnisations et expropriations sur les sites |  |  |  |  |  |  | 38 777 130 | 38 777 130 35 492 283 |
-| 12 – Agence de l'environnement et 588 833 800 de la maîtrise de l'énergie 571 535 834 (ADEME) |  |  |  |  |  |  | 588 833 800 | 588 833 800 571 535 834 |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2020 |  | 60 821 896 |  | 29 716 534 |  | 90 538 430 | 94 538 430 |
+| + | Consommation 2020 |  | 65 357 180 | 4 349 935 | 27 275 484 | 2 000 000 |  | 98 982 599 |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2020 | 48 121 569 | 15 607 756 | 350 000 | 1 690 000 |  | 65 769 325 | 66 269 325 |
+| + | Consommation 2020 | 40 069 563 | 18 002 652 | 131 297 | 1 407 570 |  |  | 59 611 082 |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2020 |  | 22 192 843 | 4 020 000 | 11 030 000 |  | 37 242 843 | 41 852 963 |
+| + | Consommation 2020 |  | 25 947 243 | 2 137 319 | 10 952 435 |  |  | 39 036 996 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2020 |  | 36 411 096 | 866 034 | 1 500 000 |  | 38 777 130 | 38 777 130 |
+| + | Consommation 2020 |  | 35 216 588 |  | 275 696 |  |  | 35 492 283 |
+| 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2020 |  | 588 833 800 |  |  |  | 588 833 800 | 588 833 800 |
+| + | Consommation 2020 |  | 571 535 834 |  |  |  |  | 571 535 834 |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  |  | 0 |
 | 14 – Fonds de prévention des risques naturels majeurs | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 48 121 569 723 867 391 5 236 034 43 936 534 0 |  |  |  |  |  |  | 821 161 528 | 830 271 648 |
+| Total des CP prévus en LFI |  | 48 121 569 | 723 867 391 | 5 236 034 | 43 936 534 | 0 | 821 161 528 | 830 271 648 |
 | Total des CP consommés 40 069 563 716 059 496 6 618 550 39 911 184 2 000 000 |  |  |  |  |  |  |  | 804 658 794 |
 <!-- /tableau -->
 
@@ -17448,16 +17458,26 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2020 |  | 0 |
 | › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | Prévision LFI 2020 | 0 | 0 |
 | + | Consommation 2020 |  | 0 |
-| 13 – Soutien aux effacements de consommation |  |  | 0 0 0 |
-| › 13.01 – Soutien aux effacements |  |  | 0 0 0 |
-| 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique |  |  | 0 0 0 |
-| › 14.01 – Compensation des versements au fond de solidarité logement |  |  | 0 0 0 |
-| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie |  |  | 0 0 0 |
-| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique |  |  | 0 0 0 |
-| 15 – Frais divers |  |  | 0 0 0 |
-| › 15.01 – Frais financiers et de gestion des contrats |  |  | 0 0 0 |
-| › 15.02 – Frais d'intermédiation |  |  | 0 0 0 |
-| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 0 0 |
+| 13 – Soutien aux effacements de consommation | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 13.01 – Soutien aux effacements | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 14.01 – Compensation des versements au fond de solidarité logement | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 14.02 – Dispositif d'affichage déporté de la consommation d'énergie | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 14.03 – Autres dispositifs de lutte contre la précarité énergétique | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| 15 – Frais divers | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 15.01 – Frais financiers et de gestion des contrats | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 15.02 – Frais d'intermédiation | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
 | Total des AE prévues en LFI |  |  | 0 0 |
 | Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
@@ -17469,19 +17489,32 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
-| 09 – Soutien aux énergies renouvelables électriques en métropole continentale |  |  | 0 0 0 |
-| › 09.01 – Eolien terrestre |  |  | 0 0 0 |
-| › 09.02 – Eolien en mer |  |  | 0 0 0 |
-| › 09.03 – Solaire photovoltaïque |  |  | 0 0 0 |
-| › 09.04 – Bio-énergies |  |  | 0 0 0 |
-| › 09.05 – Autres énergies |  |  | 0 0 0 |
-| 10 – Soutien à l'injection de biométhane |  |  | 0 0 0 |
-| › 10.01 – Soutien à l'injection de biométhane |  |  | 0 0 0 |
-| 11 – Soutien dans les zones non interconnectées au réseau métropolitain |  |  | 0 0 0 |
-| › 11.01 – Soutien à la transition énergétique dans les ZNI |  |  | 0 0 0 |
-| › 11.02 – Mécanismes de solidarité avec les ZNI |  |  | 0 0 0 |
-| 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  |  | 0 0 0 |
-| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  |  | 0 0 0 |
+| 09 – Soutien aux énergies renouvelables électriques en métropole continentale | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 09.01 – Eolien terrestre | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 09.02 – Eolien en mer | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 09.03 – Solaire photovoltaïque | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 09.04 – Bio-énergies | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 09.05 – Autres énergies | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| 10 – Soutien à l'injection de biométhane | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 10.01 – Soutien à l'injection de biométhane | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| 11 – Soutien dans les zones non interconnectées au réseau métropolitain | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 11.01 – Soutien à la transition énergétique dans les ZNI | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 11.02 – Mécanismes de solidarité avec les ZNI | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
+| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques | Prévision LFI 2020 | 0 | 0 |
+| + | Consommation 2020 |  | 0 |
 | › 13 – Soutien aux effacements de consommation | Prévision LFI 2020 | 0 | 0 |
 | + | Consommation 2020 |  | 0 |
 | ›› 13.01 – Soutien aux effacements | Prévision LFI 2020 | 0 | 0 |

@@ -249,7 +249,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 26 289 259 | 19 730 253 | 23 601 622 | 22 603 113 |
 | › 04 Gestion du trafic et information des usagers | Prévision LFI y.c. FDC et ADP | 62 525 000 | 32 420 000 | 62 725 000 | 48 890 000 |
 | + | Consommation | 49 008 389 | 35 653 512 | 58 550 596 | 40 364 801 |
-| › 05 Contrôle automatisé (ancien) |  | 339 981 |  | 88 903 |  |
+| › 05 Contrôle automatisé (ancien) | Consommation | 339 981 |  | 88 903 |  |
 | 226 Transports terrestres et maritimes | Prévision LFI y.c. FDC et ADP | 3 024 085 707 | 2 880 428 103 | 3 079 329 707 | 2 894 772 170 |
 | + | Consommation | 2 808 635 660 | 2 509 083 494 | 2 551 002 522 | 2 514 581 323 |
 | › 01 Infrastructures de transports collectifs et ferroviaires | Prévision LFI y.c. FDC et ADP | 2 620 404 707 | 2 515 364 525 | 2 622 394 707 | 2 510 877 132 |
@@ -330,13 +330,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 802 396 495 | 810 681 419 | 802 396 495 | 810 681 419 |
 | 14 Personnels oeuvrant pour les politiques du programme "recherche dans les domaines des transports, de l’équipement et de l’habitat" | Prévision LFI y.c. FDC et ADP | 2 539 000 | 2 450 466 | 2 539 000 | 2 450 466 |
 | + | Consommation |  | 2 894 694 |  | 2 894 694 |
-| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  | 129 472 630 | 148 382 069 | 129 472 630 | 148 382 069 |
-| 16 Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" |  | 85 706 142 | 86 339 303 | 85 706 142 | 86 339 303 |
-| 17 Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" |  | 765 726 | 936 922 | 765 726 | 936 922 |
-| 18 Personnels relevant du programme "patrimoines" de la mission "culture" |  | 8 161 961 | 7 680 700 | 8 161 961 | 7 680 700 |
-| 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" |  | 9 910 855 | 9 506 693 | 9 910 855 | 9 506 693 |
-| 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  | 2 469 645 | 2 506 433 | 2 469 645 | 2 506 433 |
-| 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  | 1 378 233 | 1 233 469 | 1 378 233 | 1 233 469 |
+| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 129 472 630 | 148 382 069 | 129 472 630 | 148 382 069 |
+| 16 Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable" | Consommation | 85 706 142 | 86 339 303 | 85 706 142 | 86 339 303 |
+| 17 Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation | 765 726 | 936 922 | 765 726 | 936 922 |
+| 18 Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation | 8 161 961 | 7 680 700 | 8 161 961 | 7 680 700 |
+| 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation | 9 910 855 | 9 506 693 | 9 910 855 | 9 506 693 |
+| 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation | 2 469 645 | 2 506 433 | 2 469 645 | 2 506 433 |
+| 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | Consommation | 1 378 233 | 1 233 469 | 1 378 233 | 1 233 469 |
 | 22 Personnels des services transférés aux collectivités territoriales (nouveau) | Prévision LFI y.c. FDC et ADP |  | 1 132 237 084 |  | 1 132 237 084 |
 | + | Consommation |  | 950 581 059 |  | 950 581 059 |
 <!-- /tableau -->
@@ -3256,7 +3256,7 @@ Les écarts négatifs enregistrés par rapport aux prévisions portent sur les t
 | + |  | Consommation |  | 151 867 162 | 151 867 162 |  | 191 089 216 | 191 089 216 |
 | 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes | Prévision LFI |  | 10 806 536 | 10 806 536 |  | 9 768 706 | 9 768 706 |
 | + |  | Consommation |  | 5 768 578 | 5 768 578 |  | 8 936 152 | 8 936 152 |
-| 05 | Inspection du travail des transports |  |  | 65 760 | 65 760 |  | 11 092 | 11 092 |
+| 05 | Inspection du travail des transports | Consommation |  | 65 760 | 65 760 |  | 11 092 | 11 092 |
 | 06 | Soutien au programme | Prévision LFI | 26 613 994 | 9 838 445 | 39 112 439 | 26 613 994 | 9 088 641 | 38 362 635 |
 | + |  | Consommation | 24 243 853 | 7 698 581 | 31 942 434 | 24 243 853 | 7 483 309 | 31 727 162 |
 | Totaux des crédits prévus en LFI |  |  | 26 613 994 | 2 347 024 109 | 2 880 428 103 | 26 613 994 | 2 349 589 176 | 2 894 772 170 |

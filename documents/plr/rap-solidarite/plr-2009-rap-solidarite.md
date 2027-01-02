@@ -4776,7 +4776,7 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 | › 04-02 | Gestion du programme "Veille et sécurité sanitaires" |  |  |  |  |  |  |  |  |
 | › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2008 | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
 | + |  | Consommation 2008 | 108 759 891 |  |  |  |  |  | 108 759 891 |
-| › 04-04 | Gestion du programme "Drogue et toxicomanie" |  | 0 |  |  |  |  |  | 0 |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Consommation 2008 | 0 |  |  |  |  |  | 0 |
 | › 04-05 | Gestion du programme "Protection maladie" | Prévision LFI 2008 | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
 | + |  | Consommation 2008 | 3 391 070 |  |  |  |  |  | 3 391 070 |
 | 05 | Pilotage de la sécurité sociale | Prévision LFI 2008 | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |
@@ -4820,7 +4820,7 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 | › 04-02 | Gestion du programme "Veille et sécurité sanitaires" |  |  |  |  |  |  |  |  |
 | › 04-03 | Gestion du programme "Offre de soins et qualité du système de soins" | Prévision LFI 2008 | 113 745 857 |  |  |  |  | 113 745 857 | 113 745 857 |
 | + |  | Consommation 2008 | 108 759 891 |  |  |  |  |  | 108 759 891 |
-| › 04-04 | Gestion du programme "Drogue et toxicomanie" |  | 0 |  |  |  |  |  | 0 |
+| › 04-04 | Gestion du programme "Drogue et toxicomanie" | Consommation 2008 | 0 |  |  |  |  |  | 0 |
 | › 04-05 | Gestion du programme "Protection maladie" | Prévision LFI 2008 | 2 555 613 |  |  |  |  | 2 555 613 | 2 555 613 |
 | + |  | Consommation 2008 | 3 391 070 |  |  |  |  |  | 3 391 070 |
 | 05 | Pilotage de la sécurité sociale | Prévision LFI 2008 | 37 876 277 | 1 400 000 |  |  |  | 39 276 277 | 39 276 277 |

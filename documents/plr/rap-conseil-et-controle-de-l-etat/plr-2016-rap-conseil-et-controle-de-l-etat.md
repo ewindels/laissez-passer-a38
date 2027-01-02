@@ -316,7 +316,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 20 486 697 | 22 198 124 | 20 486 697 | 22 198 124 |
 | 126 – Conseil économique, social et environnemental | Prévision LFI y.c. FDC et ADP | 39 992 080 | 41 039 079 | 39 997 080 | 39 789 079 |
 | + | Consommation | 39 704 312 | 40 507 079 | 39 704 312 | 40 507 079 |
-| › 01 – Représentation des activités économiques et sociales |  | 26 073 633 | 26 180 745 | 26 073 633 | 26 180 745 |
+| › 01 – Représentation des activités économiques et sociales | Prévision LFI y.c. FDC et ADP | 26 073 633 | 26 180 745 | 26 073 633 | 26 180 745 |
 | › 02 – Fonctionnement de l'institution | Prévision LFI y.c. FDC et ADP | 11 305 691 | 13 584 019 | 11 310 691 | 12 334 019 |
 | + | Consommation | 5 637 082 | 5 197 096 | 5 637 082 | 5 197 096 |
 | › 03 – Communication et international | Prévision LFI y.c. FDC et ADP | 2 612 756 | 1 274 315 | 2 612 756 | 1 274 315 |
@@ -1105,8 +1105,8 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 | + | Consommation | 25 683 969 | 0 | 25 683 969 | 25 683 969 | 0 | 25 683 969 |
 | 02 – Fonction juridictionnelle : Cours administratives d'appel | Prévision LFI | 50 205 494 | 0 | 50 205 494 | 50 205 494 | 0 | 50 205 494 |
 | + | Consommation | 50 846 097 | 0 | 50 846 097 | 50 846 097 | 0 | 50 846 097 |
-| 03 – Fonction juridictionnelle : |  | 156 786 883 | 0 | 156 786 883 | 156 786 883 | 0 | 156 786 883 |
-| Tribunaux administratifs |  | 155 915 873 | 25 238 | 155 941 111 | 155 915 873 | 24 833 | 155 940 706 |
+| 03 – Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI | 156 786 883 | 0 | 156 786 883 | 156 786 883 | 0 | 156 786 883 |
+| + | Consommation | 155 915 873 | 25 238 | 155 941 111 | 155 915 873 | 24 833 | 155 940 706 |
 | 04 – Fonction consultative | Prévision LFI | 11 251 331 | 0 | 11 251 331 | 11 251 331 | 0 | 11 251 331 |
 | + | Consommation | 14 019 794 | 0 | 14 019 794 | 14 019 794 | 0 | 14 019 794 |
 | 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 16 206 027 | 0 | 16 206 027 | 16 206 027 | 0 | 16 206 027 |
@@ -1920,7 +1920,7 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 24 581 581 | 1 599 164 |  | 26 180 745 | 26 180 745 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2016 | 24 581 581 | 1 599 164 |  | 26 180 745 | 26 180 745 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2016 | 7 199 101 | 2 584 918 | 2 100 000 | 11 884 019 | 13 584 019 |
 | + | Consommation 2016 |  | 5 197 096 |  | 5 197 096 |  |
 | 03 – Communication et international | Prévision LFI 2016 | 814 315 | 460 000 |  | 1 274 315 | 1 274 315 |
@@ -1937,7 +1937,7 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 24 581 581 | 1 599 164 |  | 26 180 745 | 26 180 745 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2016 | 24 581 581 | 1 599 164 |  | 26 180 745 | 26 180 745 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2016 | 7 199 101 | 2 584 918 | 850 000 | 10 634 019 | 12 334 019 |
 | + | Consommation 2016 |  | 5 197 096 |  | 5 197 096 |  |
 | 03 – Communication et international | Prévision LFI 2016 | 814 315 | 460 000 |  | 1 274 315 | 1 274 315 |
@@ -1958,7 +1958,7 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 24 451 551 | 1 572 082 |  | 50 000 | 26 073 633 | 26 073 633 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2015 | 24 451 551 | 1 572 082 |  | 50 000 | 26 073 633 | 26 073 633 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2015 | 5 990 691 | 2 770 000 | 845 000 |  | 9 605 691 | 11 305 691 |
 | + | Consommation 2015 |  | 5 637 082 |  |  |  | 5 637 082 |
 | 03 – Communication et international | Prévision LFI 2015 | 2 152 756 | 460 000 |  |  | 2 612 756 | 2 612 756 |
@@ -1972,7 +1972,7 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 24 451 551 | 1 572 082 |  | 50 000 | 26 073 633 | 26 073 633 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2015 | 24 451 551 | 1 572 082 |  | 50 000 | 26 073 633 | 26 073 633 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2015 | 5 990 691 | 2 770 000 | 850 000 |  | 9 610 691 | 11 310 691 |
 | + | Consommation 2015 |  | 5 637 082 |  |  |  | 5 637 082 |
 | 03 – Communication et international | Prévision LFI 2015 | 2 152 756 | 460 000 |  |  | 2 612 756 | 2 612 756 |
@@ -2075,7 +2075,7 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 24 581 581 | 1 599 164 | 26 180 745 | 24 581 581 | 1 599 164 | 26 180 745 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI | 24 581 581 | 1 599 164 | 26 180 745 | 24 581 581 | 1 599 164 | 26 180 745 |
 | 02 – Fonctionnement de l'institution | Prévision LFI | 7 199 101 | 4 684 918 | 13 584 019 | 7 199 101 | 3 434 918 | 12 334 019 |
 | + | Consommation |  | 5 197 096 | 5 197 096 |  | 5 197 096 | 5 197 096 |
 | 03 – Communication et international | Prévision LFI | 814 315 | 460 000 | 1 274 315 | 814 315 | 460 000 | 1 274 315 |

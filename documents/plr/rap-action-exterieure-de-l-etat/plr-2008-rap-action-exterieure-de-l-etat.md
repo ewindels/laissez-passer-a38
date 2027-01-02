@@ -155,7 +155,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 286 582 862 | 298 922 169 | 283 746 511 | 300 386 087 |
 | › 01 Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI y.c. FDC et ADP | 224 357 560 | 192 902 671 | 224 357 560 | 192 902 671 |
 | + | Consommation | 177 221 668 | 253 345 715 | 176 427 757 | 255 255 555 |
-| › 02 Accès des élèves français au réseau AEFE (nouveau) |  | 51 960 000 | 67 067 500 | 51 960 000 | 67 067 500 |
+| › 02 Accès des élèves français au réseau AEFE (nouveau) | Prévision LFI y.c. FDC et ADP |  | 67 067 500 |  | 67 067 500 |
+| + | Consommation | 51 960 000 |  | 51 960 000 |  |
 | › 03 Instruction des demandes de visa | Prévision LFI y.c. FDC et ADP | 58 551 763 | 50 962 443 | 58 551 763 | 50 962 443 |
 | + | Consommation | 57 401 194 | 45 576 454 | 55 358 754 | 45 130 532 |
 | › 04 Garantie de l’exercice du droit d’asile (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
@@ -4444,7 +4445,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2008 | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 192 902 671 |
 | + |  | Consommation 2008 | 148 619 428 | 17 762 460 | -1 463 303 | 88 427 130 | 253 345 715 |  |
-| 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  |  |  | 67 067 500 | 67 067 500 | 67 067 500 |
+| 02 | Accès des élèves français au réseau AEFE (nouveau) | Prévision LFI 2008 |  |  |  | 67 067 500 | 67 067 500 | 67 067 500 |
 | 03 | Instruction des demandes de visa | Prévision LFI 2008 | 34 115 679 | 12 846 764 | 4 000 000 |  | 50 962 443 | 50 962 443 |
 | + |  | Consommation 2008 | 38 116 194 | 4 530 284 | 2 929 976 |  | 45 576 454 |  |
 | Total des AE prévues en LFI |  |  | 190 658 350 | 27 072 764 | 4 000 000 | 89 051 500 | 310 782 614 | 310 932 614 |
@@ -4461,7 +4462,7 @@ Le programme 151 était constitué en 2008 de trois actions retraçant les carac
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2008 | 156 542 671 | 14 226 000 |  | 21 984 000 | 192 752 671 | 192 902 671 |
 | + |  | Consommation 2008 | 148 619 428 | 17 719 874 | 612 874 | 88 303 379 | 255 255 555 |  |
-| 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  |  |  | 67 067 500 | 67 067 500 | 67 067 500 |
+| 02 | Accès des élèves français au réseau AEFE (nouveau) | Prévision LFI 2008 |  |  |  | 67 067 500 | 67 067 500 | 67 067 500 |
 | 03 | Instruction des demandes de visa | Prévision LFI 2008 | 34 115 679 | 12 846 764 | 4 000 000 |  | 50 962 443 | 50 962 443 |
 | + |  | Consommation 2008 | 38 116 194 | 4 528 018 | 2 486 320 |  | 45 130 532 |  |
 | Total des CP prévus en LFI |  |  | 190 658 350 | 27 072 764 | 4 000 000 | 89 051 500 | 310 782 614 | 310 932 614 |
@@ -4789,7 +4790,7 @@ Le nombre de recours engagés contre les décisions de refus de visas continue d
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 156 542 671 | 36 210 000 | 192 902 671 | 156 542 671 | 36 210 000 | 192 902 671 |
 | + |  | Consommation | 148 619 428 | 104 726 287 | 253 345 715 | 148 619 428 | 106 636 127 | 255 255 555 |
-| 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  | 67 067 500 | 67 067 500 |  | 67 067 500 | 67 067 500 |
+| 02 | Accès des élèves français au réseau AEFE (nouveau) | Prévision LFI |  | 67 067 500 | 67 067 500 |  | 67 067 500 | 67 067 500 |
 | 03 | Instruction des demandes de visa | Prévision LFI | 34 115 679 | 16 846 764 | 50 962 443 | 34 115 679 | 16 846 764 | 50 962 443 |
 | + |  | Consommation | 38 116 194 | 7 460 260 | 45 576 454 | 38 116 194 | 7 014 338 | 45 130 532 |
 | Total des crédits prévus en LFI |  |  | 190 658 350 | 120 124 264 | 310 932 614 | 190 658 350 | 120 124 264 | 310 932 614 |

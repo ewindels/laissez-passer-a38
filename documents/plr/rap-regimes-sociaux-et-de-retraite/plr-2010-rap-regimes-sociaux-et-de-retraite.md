@@ -158,7 +158,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 739 999 228 | 767 418 247 | 739 999 228 | 767 418 247 |
 | › 01 Pensions de retraite des marins | Prévision LFI y.c. FDC et ADP | 738 587 000 | 782 999 000 | 738 587 000 | 782 999 000 |
 | + | Consommation | 739 999 228 | 767 418 247 | 739 999 228 | 767 418 247 |
-| › 03 Action sanitaire et sociale des marins |  | 8 813 000 | 9 501 000 | 8 813 000 | 9 501 000 |
+| › 03 Action sanitaire et sociale des marins | Prévision LFI y.c. FDC et ADP | 8 813 000 | 9 501 000 | 8 813 000 | 9 501 000 |
 | 195 Régime de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 736 370 000 | 1 110 050 000 | 736 370 000 | 1 110 050 000 |
 | + | Consommation | 714 363 963 | 1 151 226 087 | 714 363 963 | 1 151 174 087 |
 | › 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 587 500 000 | 971 600 000 | 587 500 000 | 971 600 000 |
@@ -171,7 +171,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 4 564 000 | 4 391 454 | 4 564 000 | 4 391 454 |
 | › 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 800 000 | 800 000 | 800 000 | 800 000 |
 | + | Consommation | 603 240 | 612 100 | 603 240 | 560 100 |
-| › 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  | 21 800 000 |  | 21 800 000 |  |
+| › 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP | 21 800 000 |  | 21 800 000 |  |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -878,7 +878,7 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2010 | 10 307 000 | 772 692 000 | 782 999 000 | 782 999 000 |
 | + |  | Consommation 2010 |  | 767 418 247 | 767 418 247 |  |
-| 03 | Action sanitaire et sociale des marins |  | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2010 | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
 | Total des AE prévues en LFI |  |  | 10 620 000 | 781 880 000 | 792 500 000 | 792 500 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -25 080 000 |  | -25 080 000 |  |
@@ -893,7 +893,7 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2010 | 10 307 000 | 772 692 000 | 782 999 000 | 782 999 000 |
 | + |  | Consommation 2010 |  | 767 418 247 | 767 418 247 |  |
-| 03 | Action sanitaire et sociale des marins |  | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2010 | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
 | Total des CP prévus en LFI |  |  | 10 620 000 | 781 880 000 | 792 500 000 | 792 500 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -25 080 000 |  | -25 080 000 |  |
@@ -912,7 +912,7 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2009 | 738 587 000 |  | 738 587 000 | 738 587 000 |
 | + |  | Consommation 2009 |  | 739 999 228 |  | 739 999 228 |
-| 03 | Action sanitaire et sociale des marins |  | 8 813 000 |  | 8 813 000 | 8 813 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2009 | 8 813 000 |  | 8 813 000 | 8 813 000 |
 | Total des AE prévues en LFI |  |  | 747 400 000 |  | 747 400 000 | 747 400 000 |
 | Total des AE consommées |  |  |  | 739 999 228 |  | 739 999 228 |
 <!-- /tableau -->
@@ -924,7 +924,7 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2009 | 738 587 000 |  | 738 587 000 | 738 587 000 |
 | + |  | Consommation 2009 |  | 739 999 228 |  | 739 999 228 |
-| 03 | Action sanitaire et sociale des marins |  | 8 813 000 |  | 8 813 000 | 8 813 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2009 | 8 813 000 |  | 8 813 000 | 8 813 000 |
 | Total des CP prévus en LFI |  |  | 747 400 000 |  | 747 400 000 | 747 400 000 |
 | Total des CP consommés |  |  |  | 739 999 228 |  | 739 999 228 |
 <!-- /tableau -->
@@ -1193,7 +1193,7 @@ En matière de recouvrement l’ENIM a mis en place un certain nombre de mesures
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI |  | 782 999 000 | 782 999 000 |  | 782 999 000 | 782 999 000 |
 | + |  | Consommation |  | 767 418 247 | 767 418 247 |  | 767 418 247 | 767 418 247 |
-| 03 | Action sanitaire et sociale des marins |  |  | 9 501 000 | 9 501 000 |  | 9 501 000 | 9 501 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI |  | 9 501 000 | 9 501 000 |  | 9 501 000 | 9 501 000 |
 | Total des crédits prévus en LFI |  |  |  | 792 500 000 | 792 500 000 |  | 792 500 000 | 792 500 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -25 080 000 | -25 080 000 | 0 | -25 080 000 | -25 080 000 |
 | Total des crédits ouverts |  |  | 0 | 767 420 000 | 767 420 000 | 0 | 767 420 000 | 767 420 000 |

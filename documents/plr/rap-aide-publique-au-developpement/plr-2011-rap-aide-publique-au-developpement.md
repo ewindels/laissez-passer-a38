@@ -259,10 +259,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 83 718 239 | 345 517 743 | 174 700 832 | 85 682 563 |
 | 209 Solidarité à l’égard des pays en développement | Prévision LFI y.c. FDC et ADP | 2 175 818 807 | 2 053 160 305 | 2 120 091 735 | 2 134 031 102 |
 | + | Consommation | 2 404 854 052 | 2 724 002 846 | 2 357 368 897 | 2 087 003 380 |
-| › 01 Animation du réseau et coordination de l’aide au développement (ancien) |  | 158 085 786 |  | 111 006 236 |  |
+| › 01 Animation du réseau et coordination de l’aide au développement (ancien) | Consommation | 158 085 786 |  | 111 006 236 |  |
 | › 02 Coopération bilatérale (libellé modifié) | Prévision LFI y.c. FDC et ADP | 547 524 448 | 614 951 289 | 589 867 376 | 673 943 420 |
 | + | Consommation | 125 016 365 | 1 391 674 668 | 133 145 483 | 754 749 332 |
-| › 03 Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA (ancien) |  | 717 594 412 |  | 709 332 224 |  |
+| › 03 Politiques et stratégies sectorielles bilatérales dans les pays de la ZSP et les PMA (ancien) | Consommation | 717 594 412 |  | 709 332 224 |  |
 | › 05 Coopération multilatérale | Prévision LFI y.c. FDC et ADP | 527 969 000 | 412 831 814 | 429 899 000 | 434 710 480 |
 | + | Consommation | 1 353 148 384 | 430 177 631 | 1 353 632 927 | 430 103 501 |
 | › 06 Aide humanitaire et alimentaire (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
@@ -4878,7 +4878,7 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de développement solidaire |  |  | 2 000 000 | 2 000 000 | 2 000 000 |
+| 01 | Aides multilatérales de développement solidaire | Prévision LFI 2011 |  | 2 000 000 | 2 000 000 | 2 000 000 |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2011 |  | 2 500 000 | 2 500 000 | 2 500 000 |
 | + |  | Consommation 2011 | 25 918 | 2 600 000 | 2 625 918 |  |
 | 03 | Autres actions bilatérales de développement solidaire | Prévision LFI 2011 |  | 25 473 541 | 25 473 541 | 25 473 541 |
@@ -5152,7 +5152,7 @@ La signature des accords de gestion concertée des flux migratoires a enregistr�
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de développement solidaire |  |  |  |  |  | 2 000 000 | 2 000 000 |
+| 01 | Aides multilatérales de développement solidaire | Prévision LFI |  |  |  |  | 2 000 000 | 2 000 000 |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |
 | + |  | Consommation |  | 3 425 918 | 3 425 918 |  | 2 625 918 | 2 625 918 |
 | 03 | Autres actions bilatérales de développement solidaire | Prévision LFI |  | 27 475 773 | 27 475 773 |  | 25 473 541 | 25 473 541 |

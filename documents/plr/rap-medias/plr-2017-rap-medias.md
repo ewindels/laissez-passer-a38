@@ -253,8 +253,8 @@ Enfin, concernant les bibliothèques publiques, l’augmentation de la fréquent
 | + | Consommation | 1 650 000 |  | 1 650 000 |  |
 | 313 – Contribution à l'audiovisuel et à la diversité radiophonique (ancien) | Prévision LFI y.c. FDC et ADP | 237 139 |  | 237 139 |  |
 | + | Consommation | 29 197 224 |  | 29 119 224 |  |
-| 01 – France Télévisions(ancien) |  | 237 139 |  | 237 139 |  |
-| 10 – Soutien à l'expression radiophonique locale(ancien) |  | 29 197 224 |  | 29 119 224 |  |
+| 01 – France Télévisions(ancien) | Prévision LFI y.c. FDC et ADP | 237 139 |  | 237 139 |  |
+| 10 – Soutien à l'expression radiophonique locale(ancien) | Consommation | 29 197 224 |  | 29 119 224 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -856,7 +856,7 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | + | Consommation 2016 | 21 655 380 | 107 420 859 |  |  | 129 076 239 |
 | 02 – Aides à la presse | Prévision LFI 2016 |  | 127 839 207 |  | 127 839 207 | 127 839 207 |
 | + | Consommation 2016 | 243 167 | 96 111 070 | 387 292 |  | 96 741 529 |
-| 06 – Soutien à l'expression radiophonique locale |  | 116 000 | 28 895 500 |  | 29 011 500 | 29 011 500 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2016 | 116 000 | 28 895 500 |  | 29 011 500 | 29 011 500 |
 | Total des AE prévues en LFI |  | 21 771 380 | 262 555 566 |  | 284 326 946 | 284 326 946 |
 | Total des AE consommées |  | 21 898 547 | 203 531 929 | 387 292 |  | 225 817 768 |
 <!-- /tableau -->
@@ -870,7 +870,7 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | + | Consommation 2016 | 21 655 380 | 107 420 859 |  |  | 129 076 239 |
 | 02 – Aides à la presse | Prévision LFI 2016 |  | 127 839 207 |  | 127 839 207 | 127 839 207 |
 | + | Consommation 2016 | 150 198 | 101 378 160 | 428 204 |  | 101 956 562 |
-| 06 – Soutien à l'expression radiophonique locale |  | 116 000 | 28 895 500 |  | 29 011 500 | 29 011 500 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2016 | 116 000 | 28 895 500 |  | 29 011 500 | 29 011 500 |
 | Total des CP prévus en LFI |  | 21 771 380 | 262 555 566 |  | 284 326 946 | 284 326 946 |
 | Total des CP consommés |  | 21 805 578 | 208 799 019 | 428 204 |  | 231 032 801 |
 <!-- /tableau -->

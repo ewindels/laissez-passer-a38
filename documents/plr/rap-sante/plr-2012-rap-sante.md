@@ -208,12 +208,12 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 | + | Consommation | 125 510 714 | 136 042 014 | 125 672 859 | 134 160 058 |
 | 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 638 009 500 | 638 003 000 | 638 009 500 | 638 003 000 |
 | + | Consommation | 677 133 761 | 634 490 435 | 678 689 138 | 634 490 507 |
-| 01 Accès à la protection maladie complémentaire |  | 39 | 191 | 39 | 191 |
+| 01 Accès à la protection maladie complémentaire | Consommation | 39 | 191 | 39 | 191 |
 | 02 Aide médicale de l’Etat | Prévision LFI y.c. FDC et ADP | 588 000 000 | 588 000 000 | 588 000 000 | 588 000 000 |
 | + | Consommation | 624 625 222 | 587 487 626 | 626 180 599 | 587 487 698 |
 | 03 Fonds d’indemnisation des victimes de l’amiante | Prévision LFI y.c. FDC et ADP | 50 009 500 | 50 003 000 | 50 009 500 | 50 003 000 |
 | + | Consommation | 47 508 500 | 47 002 618 | 47 508 500 | 47 002 618 |
-| 04 Indemnisation des victimes du benfluorex (ancien) |  | 5 000 000 |  | 5 000 000 |  |
+| 04 Indemnisation des victimes du benfluorex (ancien) | Consommation | 5 000 000 |  | 5 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -3732,7 +3732,7 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  | 191 |  | 191 |  |
+| 01 | Accès à la protection maladie complémentaire | Consommation 2012 | 191 |  | 191 |  |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + |  | Consommation 2012 | 527 469 | 586 960 157 | 587 487 626 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
@@ -3749,7 +3749,7 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  | 191 |  | 191 |  |
+| 01 | Accès à la protection maladie complémentaire | Consommation 2012 | 191 |  | 191 |  |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2012 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + |  | Consommation 2012 | 527 541 | 586 960 157 | 587 487 698 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2012 |  | 50 003 000 | 50 003 000 | 50 003 000 |
@@ -3914,7 +3914,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 191 | 191 |  | 191 | 191 |
+| 01 | Accès à la protection maladie complémentaire | Consommation |  | 191 | 191 |  | 191 | 191 |
 | 02 | Aide médicale de l’Etat | Prévision LFI |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
 | + |  | Consommation |  | 587 487 626 | 587 487 626 |  | 587 487 698 | 587 487 698 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI |  | 50 003 000 | 50 003 000 |  | 50 003 000 | 50 003 000 |

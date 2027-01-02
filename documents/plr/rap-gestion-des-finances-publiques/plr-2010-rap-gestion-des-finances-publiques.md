@@ -339,7 +339,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 311 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 16 800 636 | 16 611 621 | 16 800 636 | 16 646 779 |
 | + | Consommation | 15 988 047 | 25 810 652 | 15 892 472 | 25 405 503 |
 | › 01 Fiscalité des grandes entreprises |  |  |  |  |  |
-| › 02 Fiscalité des PME |  | 500 000 | 400 000 | 500 000 | 400 000 |
+| › 02 Fiscalité des PME | Prévision LFI y.c. FDC et ADP | 500 000 | 400 000 | 500 000 | 400 000 |
 | › 03 Fiscalité des particuliers et fiscalité directe locale | Prévision LFI y.c. FDC et ADP | 2 400 000 | 2 267 316 | 2 400 000 | 2 267 316 |
 | + | Consommation | 3 027 166 | 1 285 528 | 3 027 166 | 1 285 528 |
 | › 05 Gestion financière de l’État hors fiscalité | Prévision LFI y.c. FDC et ADP |  | 59 211 |  | 59 211 |
@@ -348,7 +348,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 152 847 | 203 866 | 152 847 | 203 866 |
 | › 07 Gestion financière du secteur public local hors fiscalité | Prévision LFI y.c. FDC et ADP | 400 000 | 316 053 | 400 000 | 316 053 |
 | + | Consommation | 198 407 | 59 264 | 198 152 | 59 519 |
-| › 08 Gestion des fonds déposés |  |  | 485 274 |  | 485 274 |
+| › 08 Gestion des fonds déposés | Consommation |  | 485 274 |  | 485 274 |
 | › 09 Soutien | Prévision LFI y.c. FDC et ADP | 13 300 636 | 13 380 041 | 13 300 636 | 13 415 199 |
 | + | Consommation | 12 578 637 | 23 605 990 | 12 482 741 | 23 199 169 |
 | 221 Stratégie des finances publiques et modernisation de l’État | Prévision LFI y.c. FDC et ADP | 223 975 264 | 184 235 789 | 289 954 112 | 309 574 014 |
@@ -377,7 +377,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 18 069 798 | 16 706 299 | 19 481 063 | 18 185 619 |
 | › 05 Prestations d’appui et support | Prévision LFI y.c. FDC et ADP | 519 313 209 | 501 677 005 | 405 706 459 | 417 762 758 |
 | + | Consommation | 467 405 926 | 480 167 302 | 417 177 213 | 416 558 653 |
-| › 06 Présidence française du G8/G20 (nouveau) |  |  | 3 232 733 |  | 1 032 736 |
+| › 06 Présidence française du G8/G20 (nouveau) | Consommation |  | 3 232 733 |  | 1 032 736 |
 | 318 Conduite et pilotage des politiques économique et financière (hors Chorus) | Prévision LFI y.c. FDC et ADP | 83 827 661 | 84 868 962 | 83 812 279 | 84 971 140 |
 | + | Consommation | 82 692 245 | 80 549 208 | 81 416 958 | 81 399 436 |
 | › 01 Politiques transversales (nouveau) | Prévision LFI y.c. FDC et ADP | 48 453 000 | 51 440 777 | 48 453 000 | 51 542 453 |
@@ -463,8 +463,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 23 096 618 | 20 471 204 | 12 716 121 | 20 493 858 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 163 826 | 10 000 | 162 377 | 10 000 |
 | + | Consommation | 8 700 | 318 597 | 8 700 | 8 500 |
-| 318 / Conduite et pilotage des politiques économique et financière (hors |  | 83 827 661 | 84 868 962 | 83 812 279 | 84 971 140 |
-| Chorus) |  | 82 692 245 | 80 549 208 | 81 416 958 | 81 399 436 |
+| 318 / Conduite et pilotage des politiques économique et financière (hors Chorus) | Prévision LFI y.c. FDC et ADP | 83 827 661 | 84 868 962 | 83 812 279 | 84 971 140 |
+| + | Consommation | 82 692 245 | 80 549 208 | 81 416 958 | 81 399 436 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 27 853 197 | 29 385 646 | 27 853 197 | 29 385 646 |
 | + | Consommation | 27 798 979 | 29 196 020 | 27 798 979 | 29 196 020 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 55 974 464 | 55 483 316 | 55 959 082 | 55 585 494 |
@@ -487,7 +487,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 36 512 648 | 34 544 669 | 31 872 758 | 31 031 685 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 338 199 358 | 325 209 482 | 338 186 921 | 325 897 769 |
 | + | Consommation | 313 385 232 | 294 026 780 | 321 676 859 | 298 728 224 |
-| Titre 7. Dépenses d’opérations financières |  | 400 |  | 400 |  |
+| Titre 7. Dépenses d’opérations financières | Consommation | 400 |  | 400 |  |
 | 148 / Fonction publique | Prévision LFI y.c. FDC et ADP | 455 176 551 | 245 534 876 | 221 243 609 | 222 924 585 |
 | + | Consommation | 249 785 426 | 222 982 759 | 205 357 591 | 199 780 850 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 500 000 | 350 000 | 500 000 | 350 000 |
@@ -504,8 +504,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 233 719 434 | 204 235 678 | 109 252 300 | 239 558 055 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 76 985 437 | 168 688 605 | 76 985 437 | 169 001 525 |
 | + | Consommation | 188 968 508 | 120 280 239 | 46 511 033 | 139 261 566 |
-| Titre 5. Dépenses d’investissement |  | 37 743 839 | 83 880 081 | 57 452 956 | 95 921 151 |
-| Titre 6. Dépenses d’intervention |  | 7 007 087 | 75 358 | 5 288 311 | 4 375 338 |
+| Titre 5. Dépenses d’investissement | Consommation | 37 743 839 | 83 880 081 | 57 452 956 | 95 921 151 |
+| Titre 6. Dépenses d’intervention | Consommation | 7 007 087 | 75 358 | 5 288 311 | 4 375 338 |
 | Total des crédits prévus |  | 11 608 939 761 | 11 567 779 961 | 11 339 435 667 | 11 579 512 731 |
 | Total des crédits consommés |  | 11 582 960 747 | 11 567 732 419 | 11 373 191 883 | 11 691 195 329 |
 | Dont : |  |  |  |  |  |
@@ -3495,7 +3495,7 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |  |
-| 02 | Fiscalité des PME |  | 400 000 |  | 400 000 | 400 000 |
+| 02 | Fiscalité des PME | Prévision LFI 2010 | 400 000 |  | 400 000 | 400 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2010 | 2 267 316 |  | 2 267 316 | 2 267 316 |
 | + |  | Consommation 2010 | 1 285 528 |  | 1 285 528 |  |
 | 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2010 | 59 211 |  | 59 211 | 59 211 |
@@ -3504,7 +3504,7 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 | + |  | Consommation 2010 | 203 866 |  | 203 866 |  |
 | 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2010 | 316 053 |  | 316 053 | 316 053 |
 | + |  | Consommation 2010 | 59 264 |  | 59 264 |  |
-| 08 | Gestion des fonds déposés |  | 485 274 |  | 485 274 |  |
+| 08 | Gestion des fonds déposés | Consommation 2010 | 485 274 |  | 485 274 |  |
 | 09 | Soutien | Prévision LFI 2010 | 12 582 245 | 797 796 | 13 380 041 | 13 380 041 |
 | + |  | Consommation 2010 | 23 399 260 | 206 730 | 23 605 990 |  |
 | Total des AE prévues en LFI |  |  | 15 813 825 | 797 796 | 16 611 621 | 16 611 621 |
@@ -3522,7 +3522,7 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |  |
-| 02 | Fiscalité des PME |  | 400 000 |  | 400 000 | 400 000 |
+| 02 | Fiscalité des PME | Prévision LFI 2010 | 400 000 |  | 400 000 | 400 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2010 | 2 267 316 |  | 2 267 316 | 2 267 316 |
 | + |  | Consommation 2010 | 1 285 528 |  | 1 285 528 |  |
 | 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2010 | 59 211 |  | 59 211 | 59 211 |
@@ -3531,7 +3531,7 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 | + |  | Consommation 2010 | 203 866 |  | 203 866 |  |
 | 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2010 | 316 053 |  | 316 053 | 316 053 |
 | + |  | Consommation 2010 | 59 519 |  | 59 519 |  |
-| 08 | Gestion des fonds déposés |  | 485 274 |  | 485 274 |  |
+| 08 | Gestion des fonds déposés | Consommation 2010 | 485 274 |  | 485 274 |  |
 | 09 | Soutien | Prévision LFI 2010 | 12 617 403 | 797 796 | 13 415 199 | 13 415 199 |
 | + |  | Consommation 2010 | 22 992 291 | 206 878 | 23 199 169 |  |
 | Total des CP prévus en LFI |  |  | 15 848 983 | 797 796 | 16 646 779 | 16 646 779 |
@@ -3550,10 +3550,10 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Fiscalité des PME |  | 500 000 |  | 500 000 | 500 000 |
+| 02 | Fiscalité des PME | Prévision LFI 2009 | 500 000 |  | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2009 | 2 400 000 |  | 2 400 000 | 2 400 000 |
 | + |  | Consommation 2009 | 3 027 166 |  |  | 3 027 166 |
-| 05 | Gestion financière de l’État hors fiscalité |  | 30 990 |  |  | 30 990 |
+| 05 | Gestion financière de l’État hors fiscalité | Consommation 2009 | 30 990 |  |  | 30 990 |
 | 06 | Gestion des pensions | Prévision LFI 2009 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation 2009 | 152 847 |  |  | 152 847 |
 | 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2009 | 400 000 |  | 400 000 | 400 000 |
@@ -3569,10 +3569,10 @@ Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilit�
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Fiscalité des PME |  | 500 000 |  | 500 000 | 500 000 |
+| 02 | Fiscalité des PME | Prévision LFI 2009 | 500 000 |  | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2009 | 2 400 000 |  | 2 400 000 | 2 400 000 |
 | + |  | Consommation 2009 | 3 027 166 |  |  | 3 027 166 |
-| 05 | Gestion financière de l’État hors fiscalité |  | 31 566 |  |  | 31 566 |
+| 05 | Gestion financière de l’État hors fiscalité | Consommation 2009 | 31 566 |  |  | 31 566 |
 | 06 | Gestion des pensions | Prévision LFI 2009 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation 2009 | 152 847 |  |  | 152 847 |
 | 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI 2009 | 400 000 |  | 400 000 | 400 000 |
@@ -3735,7 +3735,7 @@ ACTION n° 09 : Soutien
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises |  |  |  |  |  |  |  |
-| 02 | Fiscalité des PME |  |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
+| 02 | Fiscalité des PME | Prévision LFI |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI |  | 2 267 316 | 2 267 316 |  | 2 267 316 | 2 267 316 |
 | + |  | Consommation |  | 1 285 528 | 1 285 528 |  | 1 285 528 | 1 285 528 |
 | 05 | Gestion financière de l’État hors fiscalité | Prévision LFI |  | 59 211 | 59 211 |  | 59 211 | 59 211 |
@@ -3744,7 +3744,7 @@ ACTION n° 09 : Soutien
 | + |  | Consommation |  | 203 866 | 203 866 |  | 203 866 | 203 866 |
 | 07 | Gestion financière du secteur public local hors fiscalité | Prévision LFI |  | 316 053 | 316 053 |  | 316 053 | 316 053 |
 | + |  | Consommation |  | 59 264 | 59 264 |  | 59 519 | 59 519 |
-| 08 | Gestion des fonds déposés |  |  | 485 274 | 485 274 |  | 485 274 | 485 274 |
+| 08 | Gestion des fonds déposés | Consommation |  | 485 274 | 485 274 |  | 485 274 | 485 274 |
 | 09 | Soutien | Prévision LFI |  | 13 380 041 | 13 380 041 |  | 13 415 199 | 13 415 199 |
 | + |  | Consommation |  | 23 605 990 | 23 605 990 |  | 23 199 169 | 23 199 169 |
 | Total des crédits prévus en LFI |  |  |  | 16 611 621 | 16 611 621 |  | 16 646 779 | 16 646 779 |
@@ -6047,7 +6047,7 @@ En outre, la DAJ a signé quatre nouvelles conventions de service avec ses clien
 | + |  | Consommation 2010 | 14 944 421 | 1 761 878 |  |  |  | 16 706 299 |  |
 | 05 | Prestations d’appui et support | Prévision LFI 2010 | 129 443 914 | 337 182 170 | 11 140 000 | 22 920 921 |  | 500 687 005 | 501 677 005 |
 | + |  | Consommation 2010 | 137 359 122 | 339 915 628 | 970 511 | 1 759 381 | 162 660 | 480 167 302 |  |
-| 06 | Présidence française du G8/G20 (nouveau) |  |  | 3 147 733 |  | 85 000 |  | 3 232 733 |  |
+| 06 | Présidence française du G8/G20 (nouveau) | Consommation 2010 |  | 3 147 733 |  | 85 000 |  | 3 232 733 |  |
 | Total des AE prévues en LFI |  |  | 367 675 628 | 474 771 742 | 17 865 907 | 22 920 921 | 10 000 | 883 244 198 | 884 478 198 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 934 240 |  |  |  | \+2 934 240 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+14 137 790 | \+107 418 637 |  |  |  | \+121 556 427 |  |
@@ -6070,7 +6070,7 @@ En outre, la DAJ a signé quatre nouvelles conventions de service avec ses clien
 | + |  | Consommation 2010 | 14 944 421 | 3 241 198 |  |  |  | 18 185 619 |  |
 | 05 | Prestations d’appui et support | Prévision LFI 2010 | 129 443 914 | 264 420 691 | 8 900 000 | 14 008 153 |  | 416 772 758 | 417 762 758 |
 | + |  | Consommation 2010 | 137 359 122 | 274 240 474 | 2 689 110 | 2 269 947 | 0 | 416 558 653 |  |
-| 06 | Présidence française du G8/G20 (nouveau) |  |  | 947 736 |  | 85 000 |  | 1 032 736 |  |
+| 06 | Présidence française du G8/G20 (nouveau) | Consommation 2010 |  | 947 736 |  | 85 000 |  | 1 032 736 |  |
 | Total des CP prévus en LFI |  |  | 367 675 628 | 403 918 644 | 13 706 396 | 14 008 153 | 10 000 | 799 318 821 | 800 552 821 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 934 240 |  |  |  | \+2 934 240 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+14 137 790 | \+4 666 872 |  |  |  | \+18 804 662 |  |
@@ -6776,7 +6776,7 @@ Le ratio SUB / SHON est peu évolutif car lié à la qualité intrinsèque des b
 | + |  | Consommation | 14 944 421 | 1 761 878 | 16 706 299 | 14 944 421 | 3 241 198 | 18 185 619 |
 | 05 | Prestations d’appui et support | Prévision LFI | 129 443 914 | 371 243 091 | 501 677 005 | 129 443 914 | 287 328 844 | 417 762 758 |
 | + |  | Consommation | 137 359 122 | 342 808 180 | 480 167 302 | 137 359 122 | 279 199 531 | 416 558 653 |
-| 06 | Présidence française du G8/G20 (nouveau) |  |  | 3 232 733 | 3 232 733 |  | 1 032 736 | 1 032 736 |
+| 06 | Présidence française du G8/G20 (nouveau) | Consommation |  | 3 232 733 | 3 232 733 |  | 1 032 736 | 1 032 736 |
 | Total des crédits prévus en LFI |  |  | 367 675 628 | 515 568 570 | 884 478 198 | 367 675 628 | 431 643 193 | 800 552 821 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+14 137 790 | \+110 352 877 | \+124 490 667 | \+14 137 790 | \+7 601 112 | \+21 738 902 |
 | Total des crédits ouverts |  |  | 381 813 418 | 625 921 447 | 1 007 734 865 | 381 813 418 | 439 244 305 | 821 057 723 |

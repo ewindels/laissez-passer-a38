@@ -11943,10 +11943,11 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 | + | Consommation 2024 | 788 503 530 |  |  |  | 788 503 530 |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2024 | 32 066 117 |  |  | 32 066 117 | 32 066 117 |
 | + | Consommation 2024 | 32 627 848 |  |  |  | 32 627 848 |
-| 14 – Fonds de prévention des risques naturels majeurs 19 900 000 10 950 000 189 150 000 37 101 626 12 495 283 186 989 180 |  |  |  |  | 220 000 000 | 220 000 000 236 586 089 |
+| 14 – Fonds de prévention des risques naturels majeurs | Prévision LFI 2024 | 19 900 000 | 10 950 000 | 189 150 000 | 220 000 000 | 220 000 000 |
+| + | Consommation 2024 | 37 101 626 | 12 495 283 | 186 989 180 |  | 236 586 089 |
 | 15 – Retrait Gonflement des Argiles | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 033 815 104 15 836 034 233 742 507 |  |  |  |  | 1 283 393 645 | 1 288 843 245 |
+| Total des CP prévus en LFI |  | 1 033 815 104 | 15 836 034 | 233 742 507 | 1 283 393 645 | 1 288 843 245 |
 | Total des CP consommés 980 363 657 23 440 590 209 790 333 |  |  |  |  |  | 1 213 594 579 |
 <!-- /tableau -->
 

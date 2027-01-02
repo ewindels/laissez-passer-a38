@@ -885,7 +885,7 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | + | Consommation 2018 | 35 814 |  |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2018 | 1 300 000 | 1 300 000 |
 | + | Consommation 2018 | -712 660 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | -11 977 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation 2018 | -11 977 |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  |  |  |
 | Total des AE prévues en LFI |  | 7 200 000 | 7 200 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
@@ -905,7 +905,7 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | + | Consommation 2018 | 25 840 |  |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2018 | 1 300 000 | 1 300 000 |
 | + | Consommation 2018 | 117 970 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation 2018 | 0 |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  |  |  |
 | Total des CP prévus en LFI |  | 7 200 000 | 7 200 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
@@ -1008,7 +1008,7 @@ Programme n° 794 JUSTIFICATION AU PREMIER EURO
 | + | Consommation |  | 35 814 | 35 814 |  | 25 840 | 25 840 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI |  | 1 300 000 | 1 300 000 |  | 1 300 000 | 1 300 000 |
 | + | Consommation |  | -712 660 | -712 660 |  | 117 970 | 117 970 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  |  | -11 977 | -11 977 |  | 0 | 0 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation |  | -11 977 | -11 977 |  | 0 | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 7 200 000 | 7 200 000 |  | 7 200 000 | 7 200 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+8 528 652 | \+8 528 652 | 0 | \+8 794 063 | \+8 794 063 |

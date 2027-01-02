@@ -294,7 +294,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 213 Conduite et pilotage de la politique de la justice (libellé modifié) | Prévision LFI y.c. FDC et ADP | 0 | 11 341 298 | 0 | 11 341 298 |
 | + | Consommation |  | 9 298 777 |  | 8 981 991 |
 | › 01 État major (ancien) |  |  |  |  |  |
-| › 02 Activité normative |  | 0 | 190 000 | 0 | 190 000 |
+| › 02 Activité normative | Prévision LFI y.c. FDC et ADP | 0 | 190 000 | 0 | 190 000 |
 | › 03 Évaluation, contrôle, études et recherche | Prévision LFI y.c. FDC et ADP | 0 | 1 604 692 | 0 | 1 604 692 |
 | + | Consommation |  | 1 627 415 |  | 1 627 415 |
 | › 04 Gestion de l’administration centrale | Prévision LFI y.c. FDC et ADP | 0 | 9 546 606 | 0 | 9 546 606 |
@@ -354,11 +354,11 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 445 025 394 | 398 129 536 | 325 587 401 | 318 908 009 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 3 068 730 | 2 285 000 | 3 068 730 | 2 285 000 |
 | + | Consommation | 2 282 177 | 489 475 | 100 304 | 145 614 |
-| › Titre 5. Dépenses d’investissement |  | 0 | 0 | 20 017 | 2 902 |
+| › Titre 5. Dépenses d’investissement | Consommation | 0 | 0 | 20 017 | 2 902 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 364 319 876 | 383 044 520 | 331 254 786 | 315 584 520 |
 | + | Consommation | 442 743 217 | 397 640 061 | 325 467 080 | 318 759 493 |
-| 310 / Conduite et pilotage de la politique de la justice : expérimentations |  | 260 114 979 | 236 720 774 | 248 130 792 | 236 920 774 |
-| Chorus |  | 240 826 394 | 213 302 298 | 238 129 962 | 241 165 988 |
+| 310 / Conduite et pilotage de la politique de la justice : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 260 114 979 | 236 720 774 | 248 130 792 | 236 920 774 |
+| + | Consommation | 240 826 394 | 213 302 298 | 238 129 962 | 241 165 988 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 95 593 704 | 97 402 080 | 95 593 704 | 97 402 080 |
 | + | Consommation | 94 461 591 | 96 632 556 | 94 461 591 | 96 632 556 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 164 521 275 | 139 318 694 | 152 537 088 | 139 518 694 |
@@ -377,7 +377,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation |  | 6 348 577 |  | 6 031 791 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 0 | 8 383 545 | 0 | 8 383 545 |
 | + | Consommation |  | 6 350 177 |  | 6 011 928 |
-| › Titre 5. Dépenses d’investissement |  | 0 | -1 600 | 0 | 19 863 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| + | Consommation |  | -1 600 |  | 19 863 |
 | Total des crédits prévus |  | 7 274 003 670 | 8 301 031 457 | 6 487 678 632 | 6 633 944 872 |
 | Total des crédits consommés |  | 7 034 335 629 | 8 626 149 805 | 6 364 701 774 | 6 701 545 479 |
 | Dont : |  |  |  |  |  |
@@ -9353,7 +9354,7 @@ Pour des raisons techniques liées à la mise en œuvre du système d’informat
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2009 | 190 000 |  |  |  | 190 000 | 190 000 |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 1 604 692 |  |  |  | 1 604 692 | 1 604 692 |
 | + |  | Consommation 2009 | 1 627 415 |  |  |  | 1 627 415 |  |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 1 153 061 | 8 383 545 |  | 10 000 | 9 546 606 | 9 546 606 |
@@ -9370,7 +9371,7 @@ Pour des raisons techniques liées à la mise en œuvre du système d’informat
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2009 | 190 000 |  |  |  | 190 000 | 190 000 |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 1 604 692 |  |  |  | 1 604 692 | 1 604 692 |
 | + |  | Consommation 2009 | 1 627 415 |  |  |  | 1 627 415 |  |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 1 153 061 | 8 383 545 |  | 10 000 | 9 546 606 | 9 546 606 |
@@ -9578,7 +9579,7 @@ ACTION n° 04 : Gestion de l’administration centrale
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
+| 02 | Activité normative | Prévision LFI | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI | 1 604 692 | 0 | 1 604 692 | 1 604 692 | 0 | 1 604 692 |
 | + |  | Consommation | 1 627 415 | 0 | 1 627 415 | 1 627 415 | 0 | 1 627 415 |
 | 04 | Gestion de l’administration centrale | Prévision LFI | 1 153 061 | 8 393 545 | 9 546 606 | 1 153 061 | 8 393 545 | 9 546 606 |

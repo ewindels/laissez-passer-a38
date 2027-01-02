@@ -750,7 +750,7 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) | Prévision LFI 2008 |  | 12 000 000 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2008 |  | 9 705 353 |  | 9 705 353 |
-| 02 | Fonction support |  | 100 000 |  | 100 000 | 100 000 |
+| 02 | Fonction support | Prévision LFI 2008 | 100 000 |  | 100 000 | 100 000 |
 | Total des AE prévues en LFI |  |  | 100 000 | 12 000 000 | 12 100 000 | 12 100 000 |
 | Total des AE consommées |  |  |  | 9 705 353 |  | 9 705 353 |
 <!-- /tableau -->
@@ -762,7 +762,7 @@ L’objectif est d’entreprendre des actions de recherche encourageant la prise
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) | Prévision LFI 2008 |  | 12 000 000 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2008 |  | 8 177 638 |  | 8 177 638 |
-| 02 | Fonction support |  | 100 000 |  | 100 000 | 100 000 |
+| 02 | Fonction support | Prévision LFI 2008 | 100 000 |  | 100 000 | 100 000 |
 | Total des CP prévus en LFI |  |  | 100 000 | 12 000 000 | 12 100 000 | 12 100 000 |
 | Total des CP consommés |  |  |  | 8 177 638 |  | 8 177 638 |
 <!-- /tableau -->

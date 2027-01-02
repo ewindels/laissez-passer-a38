@@ -910,7 +910,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 | + |  | Consommation 2013 | 39 968 436 | 122 286 803 | 6 298 453 | 471 311 |  | 169 025 003 |  |
 | 03 | Coordination de la politique européenne | Prévision LFI 2013 | 11 053 124 | 4 733 237 |  |  |  | 15 786 361 | 16 231 361 |
 | + |  | Consommation 2013 | 10 473 897 | 5 218 923 |  |  |  | 15 692 820 |  |
-| 05 | Emplois déconcentrés des services du Premier ministre |  | 19 391 |  |  |  |  | 19 391 |  |
+| 05 | Emplois déconcentrés des services du Premier ministre | Consommation 2013 | 19 391 |  |  |  |  | 19 391 |  |
 | 10 | Soutien | Prévision LFI 2013 | 34 513 833 | 42 103 656 | 3 969 860 |  |  | 80 587 349 | 80 737 349 |
 | + |  | Consommation 2013 | 35 078 076 | 413 311 871 | 2 911 848 | 1 137 000 |  | 452 438 795 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2013 | 12 999 211 | 8 002 965 |  | 6 098 903 |  | 27 101 079 | 27 201 079 |
@@ -941,7 +941,7 @@ En 2013, 87 % des directives sont transposées avec moins de six mois de retard,
 | + |  | Consommation 2013 | 39 968 436 | 132 119 342 | 6 633 653 | 1 071 311 |  | 179 792 742 |  |
 | 03 | Coordination de la politique européenne | Prévision LFI 2013 | 11 053 124 | 4 733 237 |  |  |  | 15 786 361 | 16 231 361 |
 | + |  | Consommation 2013 | 10 473 897 | 5 219 662 |  |  |  | 15 693 559 |  |
-| 05 | Emplois déconcentrés des services du Premier ministre |  | 19 391 |  |  |  |  | 19 391 |  |
+| 05 | Emplois déconcentrés des services du Premier ministre | Consommation 2013 | 19 391 |  |  |  |  | 19 391 |  |
 | 10 | Soutien | Prévision LFI 2013 | 34 513 833 | 39 968 557 | 4 100 781 |  |  | 78 583 171 | 78 733 171 |
 | + |  | Consommation 2013 | 35 078 076 | 44 218 174 | 4 130 419 | 1 262 000 |  | 84 688 669 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2013 | 12 999 211 | 8 002 965 |  | 6 098 903 |  | 27 101 079 | 27 201 079 |
@@ -1235,7 +1235,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + |  | Consommation | 39 968 436 | 129 056 567 | 169 025 003 | 39 968 436 | 139 824 306 | 179 792 742 |
 | 03 | Coordination de la politique européenne | Prévision LFI | 11 053 124 | 4 733 237 | 16 231 361 | 11 053 124 | 4 733 237 | 16 231 361 |
 | + |  | Consommation | 10 473 897 | 5 218 923 | 15 692 820 | 10 473 897 | 5 219 662 | 15 693 559 |
-| 05 | Emplois déconcentrés des services du Premier ministre |  | 19 391 | 0 | 19 391 | 19 391 | 0 | 19 391 |
+| 05 | Emplois déconcentrés des services du Premier ministre | Consommation | 19 391 | 0 | 19 391 | 19 391 | 0 | 19 391 |
 | 10 | Soutien | Prévision LFI | 34 513 833 | 46 073 516 | 80 737 349 | 34 513 833 | 44 069 338 | 78 733 171 |
 | + |  | Consommation | 35 078 076 | 417 360 719 | 452 438 795 | 35 078 076 | 49 610 593 | 84 688 669 |
 | 11 | Stratégie et prospective | Prévision LFI | 12 999 211 | 14 101 868 | 27 201 079 | 12 999 211 | 14 101 868 | 27 201 079 |

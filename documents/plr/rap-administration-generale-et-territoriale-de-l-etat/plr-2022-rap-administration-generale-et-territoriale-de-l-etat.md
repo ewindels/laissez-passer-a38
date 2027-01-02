@@ -4564,18 +4564,26 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux 584 689 096 51 901 308 592 404 699 45 479 628 3 363 018 554 559 |  |  |  |  |  | 636 590 404 | 638 602 404 641 801 905 |
-| 03 – Numérique 235 068 365 54 082 579 -807 290 442 288 54 494 727 |  |  |  |  |  | 289 150 944 | 316 316 510 344 936 208 |
-| 04 – Action sociale et formation 43 600 429 16 385 37 354 882 415 578 1 517 905 |  |  |  |  |  | 43 600 429 | 45 663 559 39 304 751 |
-| 05 – Affaires immobilières 74 647 685 17 807 070 60 144 703 289 430 882 |  |  |  |  |  | 92 454 755 | 92 469 134 349 575 585 |
-| 06 – Affaires juridiques et contentieuses 88 500 000 984 95 362 073 |  |  |  |  |  | 88 500 000 | 88 500 000 95 363 057 |
+| 01 – État-major et services centraux | Prévision LFI 2021 | 584 689 096 | 51 901 308 |  |  | 636 590 404 | 638 602 404 |
+| + | Consommation 2021 | 592 404 699 | 45 479 628 | 3 363 018 | 554 559 |  | 641 801 905 |
+| 03 – Numérique | Prévision LFI 2021 |  | 235 068 365 | 54 082 579 |  | 289 150 944 | 316 316 510 |
+| + | Consommation 2021 | -807 | 290 442 288 | 54 494 727 |  |  | 344 936 208 |
+| 04 – Action sociale et formation | Prévision LFI 2021 |  | 43 600 429 |  |  | 43 600 429 | 45 663 559 |
+| + | Consommation 2021 | 16 385 | 37 354 882 | 415 578 | 1 517 905 |  | 39 304 751 |
+| 05 – Affaires immobilières | Prévision LFI 2021 |  | 74 647 685 | 17 807 070 |  | 92 454 755 | 92 469 134 |
+| + | Consommation 2021 |  | 60 144 703 | 289 430 882 |  |  | 349 575 585 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2021 |  | 88 500 000 |  |  | 88 500 000 | 88 500 000 |
+| + | Consommation 2021 | 984 | 95 362 073 |  |  |  | 95 363 057 |
 | 07 – Cultes et laïcité | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |
-| 08 – Immigration, asile et intégration 40 597 056 38 109 183 |  |  |  |  |  | 40 597 056 | 40 597 056 38 109 183 |
-| 09 – Sécurité et éducation routières 127 846 946 127 152 337 |  |  |  |  |  | 127 846 946 | 127 846 946 127 152 337 |
-| 10 – Fonds interministériel de prévention 270 000 65 393 869 de la délinquance 1 298 383 69 954 995 |  |  |  |  |  | 65 663 869 | 65 663 869 71 253 379 |
-| Total des AE prévues en LFI 753 133 098 493 987 787 71 889 649 65 393 869 |  |  |  |  |  | 1 384 404 403 | 1 415 659 478 |
-| Total des AE consommées 757 682 782 530 081 957 347 704 205 72 027 460 |  |  |  |  |  |  | 1 707 496 404 |
+| 08 – Immigration, asile et intégration | Prévision LFI 2021 | 40 597 056 |  |  |  | 40 597 056 | 40 597 056 |
+| + | Consommation 2021 | 38 109 183 |  |  |  |  | 38 109 183 |
+| 09 – Sécurité et éducation routières | Prévision LFI 2021 | 127 846 946 |  |  |  | 127 846 946 | 127 846 946 |
+| + | Consommation 2021 | 127 152 337 |  |  |  |  | 127 152 337 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2021 |  | 270 000 |  | 65 393 869 | 65 663 869 | 65 663 869 |
+| + | Consommation 2021 |  | 1 298 383 |  | 69 954 995 |  | 71 253 379 |
+| Total des AE prévues en LFI |  | 753 133 098 | 493 987 787 | 71 889 649 | 65 393 869 | 1 384 404 403 | 1 415 659 478 |
+| Total des AE consommées |  | 757 682 782 | 530 081 957 | 347 704 205 | 72 027 460 |  | 1 707 496 404 |
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -4585,17 +4593,25 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux 584 689 096 49 857 915 592 404 699 44 127 463 2 491 371 554 559 |  |  |  |  |  | 634 547 011 | 636 559 011 639 578 093 |
-| 03 – Numérique 210 951 595 56 456 715 -807 279 162 053 58 086 501 |  |  |  |  |  | 267 408 310 | 294 573 876 337 247 748 |
-| 04 – Action sociale et formation 43 600 429 16 385 36 206 771 908 337 1 517 905 |  |  |  |  |  | 43 600 429 | 45 663 559 38 649 399 |
-| 05 – Affaires immobilières 102 653 761 34 520 891 132 293 886 35 819 410 |  |  |  |  |  | 137 174 652 | 137 189 031 168 113 295 |
-| 06 – Affaires juridiques et contentieuses 88 500 000 984 94 836 473 |  |  |  |  |  | 88 500 000 | 88 500 000 94 837 456 |
+| 01 – État-major et services centraux | Prévision LFI 2021 | 584 689 096 | 49 857 915 |  |  | 634 547 011 | 636 559 011 |
+| + | Consommation 2021 | 592 404 699 | 44 127 463 | 2 491 371 | 554 559 |  | 639 578 093 |
+| 03 – Numérique | Prévision LFI 2021 |  | 210 951 595 | 56 456 715 |  | 267 408 310 | 294 573 876 |
+| + | Consommation 2021 | -807 | 279 162 053 | 58 086 501 |  |  | 337 247 748 |
+| 04 – Action sociale et formation | Prévision LFI 2021 |  | 43 600 429 |  |  | 43 600 429 | 45 663 559 |
+| + | Consommation 2021 | 16 385 | 36 206 771 | 908 337 | 1 517 905 |  | 38 649 399 |
+| 05 – Affaires immobilières | Prévision LFI 2021 |  | 102 653 761 | 34 520 891 |  | 137 174 652 | 137 189 031 |
+| + | Consommation 2021 |  | 132 293 886 | 35 819 410 |  |  | 168 113 295 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI 2021 |  | 88 500 000 |  |  | 88 500 000 | 88 500 000 |
+| + | Consommation 2021 | 984 | 94 836 473 |  |  |  | 94 837 456 |
 | 07 – Cultes et laïcité | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |
-| 08 – Immigration, asile et intégration 40 597 056 38 109 183 |  |  |  |  |  | 40 597 056 | 40 597 056 38 109 183 |
-| 09 – Sécurité et éducation routières 127 846 946 127 152 337 |  |  |  |  |  | 127 846 946 | 127 846 946 127 152 337 |
-| 10 – Fonds interministériel de prévention 270 000 65 155 513 de la délinquance 1 086 972 69 229 016 |  |  |  |  |  | 65 425 513 | 65 425 513 70 315 989 |
-| Total des CP prévus en LFI 753 133 098 495 833 700 90 977 606 65 155 513 |  |  |  |  |  | 1 405 099 917 | 1 436 354 992 |
+| 08 – Immigration, asile et intégration | Prévision LFI 2021 | 40 597 056 |  |  |  | 40 597 056 | 40 597 056 |
+| + | Consommation 2021 | 38 109 183 |  |  |  |  | 38 109 183 |
+| 09 – Sécurité et éducation routières | Prévision LFI 2021 | 127 846 946 |  |  |  | 127 846 946 | 127 846 946 |
+| + | Consommation 2021 | 127 152 337 |  |  |  |  | 127 152 337 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2021 |  | 270 000 |  | 65 155 513 | 65 425 513 | 65 425 513 |
+| + | Consommation 2021 |  | 1 086 972 |  | 69 229 016 |  | 70 315 989 |
+| Total des CP prévus en LFI |  | 753 133 098 | 495 833 700 | 90 977 606 | 65 155 513 | 1 405 099 917 | 1 436 354 992 |
 | Total des CP consommés 757 682 782 587 713 617 97 305 620 71 301 481 |  |  |  |  |  |  | 1 514 003 500 |
 <!-- /tableau -->
 

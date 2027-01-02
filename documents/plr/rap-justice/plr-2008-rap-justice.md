@@ -220,8 +220,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 9 621 102 | 10 792 578 | 9 488 366 | 10 670 517 |
 | › 06 Haut Conseil au commissariat aux comptes | Prévision LFI y.c. FDC et ADP | 980 487 | 1 002 203 | 980 487 | 1 002 203 |
 | + | Consommation | 1 271 661 | 1 329 803 | 1 251 303 | 1 317 715 |
-| › 07 Ordre de la Légion d’honneur (ancien) |  | 24 290 341 |  | 24 290 341 |  |
-| › 08 Ordre de la Libération (ancien) |  | 802 858 |  | 802 858 |  |
+| › 07 Ordre de la Légion d’honneur (ancien) | Consommation | 24 290 341 |  | 24 290 341 |  |
+| › 08 Ordre de la Libération (ancien) | Consommation | 802 858 |  | 802 858 |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->

@@ -5012,7 +5012,7 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de développement solidaire (libellé modifié) |  | 50 000 |  |
+| 01 | Aides multilatérales de développement solidaire (libellé modifié) | Consommation 2009 | 50 000 |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2009 | 3 500 000 | 3 750 000 |
 | + |  | Consommation 2009 | 1 615 298 |  |
 | 03 | Autres actions bilatérales de développement solidaire (libellé modifié) | Prévision LFI 2009 | 22 836 120 | 22 836 120 |

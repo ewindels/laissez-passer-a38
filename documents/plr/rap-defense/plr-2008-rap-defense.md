@@ -3328,7 +3328,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2008 | 18 343 917 | 4 049 824 | 4 061 272 |  |  | 26 455 013 |  |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2008 | 484 613 732 | 205 178 029 | 78 858 100 |  |  | 768 649 861 | 771 532 861 |
 | + |  | Consommation 2008 | 579 167 747 | 267 220 068 | 100 968 863 | 3 000 | 2 750 000 | 950 109 678 |  |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -570 642 |  |  |  |  | -570 642 |  |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2008 | -570 642 |  |  |  |  | -570 642 |  |
 | 04 | Préparation des forces aériennes | Prévision LFI 2008 | 3 230 244 307 | 1 674 436 674 | 57 596 303 |  |  | 4 962 277 284 | 4 980 277 286 |
 | + |  | Consommation 2008 | 3 208 512 037 | 1 833 981 196 | 198 330 017 |  |  | 5 240 823 250 |  |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2008 | 90 009 329 | 46 421 476 |  |  |  | 136 430 805 | 136 430 805 |
@@ -3449,7 +3449,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2008 | 18 343 917 | 10 698 867 | 0 |  |  | 29 042 784 |  |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2008 | 484 613 732 | 212 276 334 | 69 143 000 |  |  | 766 033 066 | 768 916 066 |
 | + |  | Consommation 2008 | 579 167 747 | 409 147 468 | 56 374 689 | 3 000 | 2 750 000 | 1 047 442 904 |  |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -570 642 |  |  |  |  | -570 642 |  |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2008 | -570 642 |  |  |  |  | -570 642 |  |
 | 04 | Préparation des forces aériennes | Prévision LFI 2008 | 3 230 244 307 | 1 769 830 280 | 88 953 331 |  |  | 5 089 027 918 | 5 107 027 920 |
 | + |  | Consommation 2008 | 3 208 512 037 | 2 067 955 310 | 83 233 239 |  |  | 5 359 700 586 |  |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2008 | 90 009 329 | 45 421 476 |  |  |  | 135 430 805 | 135 430 805 |
@@ -3572,7 +3572,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2007 | 19 132 819 | 305 388 | 41 902 |  |  |  | 19 480 109 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2007 | 210 181 895 | 197 560 726 | 37 360 000 |  |  | 445 102 621 | 469 862 621 |
 | + |  | Consommation 2007 | 575 573 035 | 309 801 979 | 91 249 419 | 2 600 |  |  | 976 627 033 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -924 658 |  |  |  |  |  | -924 658 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2007 | -924 658 |  |  |  |  |  | -924 658 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2007 | 3 204 511 357 | 1 737 858 953 | 74 310 000 |  |  | 5 016 680 310 | 5 034 680 310 |
 | + |  | Consommation 2007 | 3 239 652 300 | 997 149 154 | 951 591 319 |  |  |  | 5 188 392 773 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2007 | 134 689 247 | 55 210 754 |  |  |  | 189 900 001 | 190 150 001 |
@@ -3597,7 +3597,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2007 | 323 470 493 | 72 967 287 | 59 872 996 |  |  |  | 456 310 776 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2007 | 854 379 120 | 184 576 189 | 1 530 000 |  |  | 1 040 485 309 | 1 043 610 309 |
 | + |  | Consommation 2007 | 902 799 400 | 197 972 256 | 5 028 860 |  |  |  | 1 105 800 516 |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 16 043 602 |  |  |  |  |  | 16 043 602 |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2007 | 16 043 602 |  |  |  |  |  | 16 043 602 |
 | 05 | Logistique interarmées | Prévision LFI 2007 | 847 794 766 | 241 556 905 | 51 299 114 |  |  | 1 140 650 785 | 1 590 842 785 |
 | + |  | Consommation 2007 | 1 150 611 255 | 365 647 202 | 86 898 623 |  |  |  | 1 603 157 080 |
 | › 05-80 | Fonction santé | Prévision LFI 2007 | 616 427 493 | 188 264 279 | 30 599 514 |  |  | 835 291 286 | 1 285 291 286 |
@@ -3689,7 +3689,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2007 | 19 132 819 | 19 165 447 |  |  |  |  | 38 298 266 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2007 | 210 181 895 | 226 488 795 | 79 034 303 |  |  | 515 704 993 | 540 464 993 |
 | + |  | Consommation 2007 | 575 573 035 | 433 607 431 | 50 956 958 | 2 600 |  |  | 1 060 140 024 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -924 658 |  |  |  |  |  | -924 658 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2007 | -924 658 |  |  |  |  |  | -924 658 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2007 | 3 204 511 357 | 1 831 901 030 | 77 820 000 |  |  | 5 114 232 387 | 5 132 232 387 |
 | + |  | Consommation 2007 | 3 239 652 300 | 2 295 622 107 | 70 989 127 |  |  |  | 5 606 263 534 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2007 | 134 689 247 | 51 467 552 |  |  |  | 186 156 799 | 186 406 799 |
@@ -3714,7 +3714,7 @@ traduira notamment par la montée en puissance du soutien interarmées (structur
 | + |  | Consommation 2007 | 323 470 493 | 85 123 105 | 40 141 466 |  |  |  | 448 735 064 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2007 | 854 379 120 | 180 604 321 | 3 480 000 |  |  | 1 038 463 441 | 1 041 588 441 |
 | + |  | Consommation 2007 | 902 799 400 | 186 930 445 | 8 001 946 |  |  |  | 1 097 731 791 |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 16 043 602 |  |  |  |  |  | 16 043 602 |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2007 | 16 043 602 |  |  |  |  |  | 16 043 602 |
 | 05 | Logistique interarmées | Prévision LFI 2007 | 847 794 766 | 217 299 965 | 56 889 114 |  |  | 1 121 983 845 | 1 572 175 845 |
 | + |  | Consommation 2007 | 1 150 611 255 | 332 853 137 | 91 248 255 |  |  |  | 1 574 712 647 |
 | › 05-80 | Fonction santé | Prévision LFI 2007 | 616 427 493 | 167 429 279 | 36 029 114 |  |  | 819 885 886 | 1 269 885 886 |
@@ -12581,11 +12581,11 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 0 | 104 192 680 |  |  | 104 192 680 |  |
 | › 07-26 | Commander et conduire - Système d’information du 21ème siècle (SIC 21) (nouveau) | Prévision LFI 2008 |  |  | 521 752 |  |  | 521 752 | 521 752 |
 | + |  | Consommation 2008 |  | 184 | 12 432 487 |  |  | 12 432 671 |  |
-| › 07-27 | Commander et conduire - Données numériques géographiques et 3D (DNG 3D) (nouveau) |  |  | 169 593 | 19 087 377 |  |  | 19 256 970 |  |
+| › 07-27 | Commander et conduire - Données numériques géographiques et 3D (DNG 3D) (nouveau) | Consommation 2008 |  | 169 593 | 19 087 377 |  |  | 19 256 970 |  |
 | › 07-28 | Commander et conduire - Autres opérations (nouveau) | Prévision LFI 2008 |  | 3 435 743 | 65 858 700 |  |  | 69 294 443 | 69 328 443 |
 | + |  | Consommation 2008 |  | 14 036 945 | 105 930 921 |  |  | 119 967 866 |  |
-| › 07-31 | Communiquer - SOCRATE (nouveau) |  |  | -94 027 | -1 187 429 |  |  | -1 281 456 |  |
-| › 07-32 | Communiquer - SYRACUSE III (nouveau) |  |  | -38 562 731 | 92 417 545 |  |  | 53 854 814 |  |
+| › 07-31 | Communiquer - SOCRATE (nouveau) | Consommation 2008 |  | -94 027 | -1 187 429 |  |  | -1 281 456 |  |
+| › 07-32 | Communiquer - SYRACUSE III (nouveau) | Consommation 2008 |  | -38 562 731 | 92 417 545 |  |  | 53 854 814 |  |
 | › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) (nouveau) | Prévision LFI 2008 |  |  | 11 200 000 |  |  | 11 200 000 | 11 200 000 |
 | + |  | Consommation 2008 |  | 0 | 66 261 360 |  |  | 66 261 360 |  |
 | › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) (nouveau) | Prévision LFI 2008 |  | 5 500 000 |  |  |  | 5 500 000 | 5 500 000 |
@@ -12600,7 +12600,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | -851 353 760 | 2 052 121 126 | 200 000 |  | 1 200 967 366 |  |
 | › 08-42 | Projeter les forces - Avion de transport futur (A400M) (nouveau) | Prévision LFI 2008 |  |  | 3 000 000 |  |  | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2008 |  | 0 | 463 463 003 | 0 |  | 463 463 003 |  |
-| › 08-43 | Projeter les forces - Autres opérations (nouveau) |  |  | 1 206 200 | 293 658 365 |  |  | 294 864 565 |  |
+| › 08-43 | Projeter les forces - Autres opérations (nouveau) | Consommation 2008 |  | 1 206 200 | 293 658 365 |  |  | 294 864 565 |  |
 | › 08-46 | Assurer la mobilité - Rénovation Cougar (nouveau) | Prévision LFI 2008 |  |  | 19 880 000 |  |  | 19 880 000 | 19 880 000 |
 | + |  | Consommation 2008 |  | -2 226 614 | 25 423 287 |  |  | 23 196 673 |  |
 | › 08-47 | Assurer la mobilité - Hélicoptère NH 90 (nouveau) | Prévision LFI 2008 |  |  | 616 700 000 |  |  | 616 700 000 | 616 700 000 |
@@ -12621,7 +12621,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | -18 518 321 | 5 946 779 |  |  | -12 571 542 |  |
 | › 09-59 | Frapper à distance - RAFALE (nouveau) | Prévision LFI 2008 |  |  | 845 558 625 |  |  | 845 558 625 | 845 558 625 |
 | + |  | Consommation 2008 |  | 21 803 811 | 1 120 711 403 |  |  | 1 142 515 214 |  |
-| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) (nouveau) |  |  | 1 203 | 583 648 |  |  | 584 851 |  |
+| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) (nouveau) | Consommation 2008 |  | 1 203 | 583 648 |  |  | 584 851 |  |
 | › 09-61 | Frapper à distance - Autres opérations (nouveau) | Prévision LFI 2008 |  | 1 900 000 | 160 956 310 |  |  | 162 856 310 | 177 456 310 |
 | + |  | Consommation 2008 |  | 60 427 224 | 197 582 005 | 25 493 775 |  | 283 503 004 |  |
 | › 09-65 | Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) (nouveau) | Prévision LFI 2008 |  |  | 47 620 000 |  |  | 47 620 000 | 47 620 000 |
@@ -12638,7 +12638,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 |  | 1 155 969 | 3 400 099 |  |  | 4 556 068 |  |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet (nouveau) | Prévision LFI 2008 |  |  | 21 000 000 |  |  | 21 000 000 | 21 000 000 |
 | + |  | Consommation 2008 |  | 0 | 61 570 900 |  |  | 61 570 900 |  |
-| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) (nouveau) |  |  |  | 357 000 |  |  | 357 000 |  |
+| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) (nouveau) | Consommation 2008 |  |  | 357 000 |  |  | 357 000 |  |
 | › 09-73 | Opérer en milieu hostile - Frégates multi-missions (FREMM) (nouveau) | Prévision LFI 2008 |  |  | 53 040 000 |  |  | 53 040 000 | 53 040 000 |
 | + |  | Consommation 2008 |  | -5 498 829 | 34 220 046 | 11 587 629 |  | 40 308 846 |  |
 | › 09-74 | Opérer en milieu hostile - SNA Barracuda (nouveau) | Prévision LFI 2008 |  |  | 253 556 000 |  |  | 253 556 000 | 253 556 000 |
@@ -12677,8 +12677,9 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 | 55 615 085 | -5 366 |  |  |  | 55 609 719 |  |
 | 12 | Parts étrangères et programmes civils (nouveau) | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
 | + |  | Consommation 2008 |  | 27 249 426 | 52 914 912 |  |  | 80 164 338 |  |
-| › 12-96 | Parts étrangères (nouveau) |  |  | 27 249 426 | 1 017 471 |  |  | 28 266 897 | 1 575 000 |
-| › 12-97 | Programmes civils (nouveau) |  |  | 0 | 51 897 441 |  |  | 51 897 441 |  |
+| › 12-96 | Parts étrangères (nouveau) | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
+| + |  | Consommation 2008 |  | 27 249 426 | 1 017 471 |  |  | 28 266 897 |  |
+| › 12-97 | Programmes civils (nouveau) | Consommation 2008 |  | 0 | 51 897 441 |  |  | 51 897 441 |  |
 | Total des AE prévues en LFI |  |  | 892 358 182 | 510 015 977 | 8 451 464 837 | 1 500 000 |  | 9 855 338 996 | 9 987 139 996 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+90 935 988 |  |  |  | \+90 935 988 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | 0 | \+1 224 368 665 |  |  |  | \+1 224 368 665 |  |
@@ -12825,8 +12826,9 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2008 | 55 615 085 | 56 691 |  |  |  | 55 671 776 |  |
 | 12 | Parts étrangères et programmes civils (nouveau) | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
 | + |  | Consommation 2008 |  | 4 188 924 | 12 429 680 |  |  | 16 618 604 |  |
-| › 12-96 | Parts étrangères (nouveau) |  |  | 829 653 | 2 240 564 |  |  | 3 070 217 | 1 575 000 |
-| › 12-97 | Programmes civils (nouveau) |  |  | 3 359 271 | 10 189 116 |  |  | 13 548 387 |  |
+| › 12-96 | Parts étrangères (nouveau) | Prévision LFI 2008 |  |  |  |  |  |  | 1 575 000 |
+| + |  | Consommation 2008 |  | 829 653 | 2 240 564 |  |  | 3 070 217 |  |
+| › 12-97 | Programmes civils (nouveau) | Consommation 2008 |  | 3 359 271 | 10 189 116 |  |  | 13 548 387 |  |
 | Total des CP prévus en LFI |  |  | 892 358 182 | 744 525 017 | 8 783 249 045 | 1 500 000 |  | 10 421 632 244 | 10 553 433 244 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+90 935 988 |  |  |  | \+90 935 988 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | 0 | \+802 869 366 |  |  |  | \+802 869 366 |  |
@@ -13012,11 +13014,11 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2007 |  |  | 38 311 724 |  |  |  | 38 311 724 |
 | › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE (nouveau) | Prévision LFI 2007 |  |  | 90 712 000 |  |  | 90 712 000 | 90 712 000 |
 | + |  | Consommation 2007 |  | -53 896 025 | 137 313 156 | 2 469 025 |  |  | 85 886 156 |
-| › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) (nouveau) |  |  |  | 15 000 000 |  |  | 15 000 000 | 15 000 000 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 (nouveau) |  |  |  | 90 000 |  |  |  | 90 000 |
+| › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) (nouveau) | Prévision LFI 2007 |  |  | 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 (nouveau) | Consommation 2007 |  |  | 90 000 |  |  |  | 90 000 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet (nouveau) | Prévision LFI 2007 |  |  | 6 299 200 |  |  | 6 299 200 | 6 299 200 |
 | + |  | Consommation 2007 |  |  | 6 199 944 |  |  |  | 6 199 944 |
-| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) (nouveau) |  |  |  | 53 000 000 |  |  | 53 000 000 | 53 000 000 |
+| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) (nouveau) | Prévision LFI 2007 |  |  | 53 000 000 |  |  | 53 000 000 | 53 000 000 |
 | › 09-73 | Opérer en milieu hostile - Frégates multi-missions (FREMM) (nouveau) | Prévision LFI 2007 |  |  | 292 404 800 |  |  | 292 404 800 | 292 404 800 |
 | + |  | Consommation 2007 |  | -225 720 482 | 483 923 190 | 26 835 345 |  |  | 285 038 053 |
 | › 09-74 | Opérer en milieu hostile - SNA Barracuda (nouveau) | Prévision LFI 2007 |  |  | 220 000 000 |  |  | 220 000 000 | 220 000 000 |
@@ -13057,7 +13059,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2007 |  | 22 929 495 | 1 784 254 |  |  |  | 24 713 749 |
 | › 12-96 | Parts étrangères (nouveau) | Prévision LFI 2007 |  |  |  |  |  |  | 6 254 325 |
 | + |  | Consommation 2007 |  | 22 929 495 | -569 234 |  |  |  | 22 360 261 |
-| › 12-97 | Programmes civils (nouveau) |  |  |  | 2 353 488 |  |  |  | 2 353 488 |
+| › 12-97 | Programmes civils (nouveau) | Consommation 2007 |  |  | 2 353 488 |  |  |  | 2 353 488 |
 | Total des AE prévues en LFI |  |  | 877 070 224 | 1 620 174 993 | 7 676 926 701 |  |  | 10 174 171 918 | 10 274 722 137 |
 | Total des AE consommées |  |  | 890 355 021 | 249 777 715 | 7 996 769 286 | 54 020 303 | 430 000 |  | 9 191 352 325 |
 <!-- /tableau -->
@@ -13208,7 +13210,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2007 |  | 13 156 | 367 819 775 | 1 557 260 |  |  | 369 390 191 |
 | › 08-43 | Projeter les forces - Autres opérations (nouveau) | Prévision LFI 2007 |  | 25 980 000 | 18 270 000 |  |  | 44 250 000 | 44 250 000 |
 | + |  | Consommation 2007 |  | 2 989 235 | 38 478 346 |  |  |  | 41 467 581 |
-| › 08-46 | Assurer la mobilité - Rénovation Cougar (nouveau) |  |  |  | 3 960 000 |  |  | 3 960 000 | 3 960 000 |
+| › 08-46 | Assurer la mobilité - Rénovation Cougar (nouveau) | Prévision LFI 2007 |  |  | 3 960 000 |  |  | 3 960 000 | 3 960 000 |
 | › 08-47 | Assurer la mobilité - Hélicoptère NH 90 (nouveau) | Prévision LFI 2007 |  |  | 119 950 000 |  |  | 119 950 000 | 119 950 000 |
 | + |  | Consommation 2007 |  | 1 029 982 | 47 511 366 | 2 392 899 |  |  | 50 934 247 |
 | › 08-48 | Assurer la mobilité - Autres opérations (nouveau) | Prévision LFI 2007 |  |  | 131 540 000 |  |  | 131 540 000 | 132 540 000 |
@@ -13281,7 +13283,7 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | Consommation 2007 |  | 68 476 551 | 533 263 |  |  |  | 69 009 814 |
 | › 12-96 | Parts étrangères (nouveau) | Prévision LFI 2007 |  |  |  |  |  |  | 6 254 325 |
 | + |  | Consommation 2007 |  | 11 216 699 | 533 263 |  |  |  | 11 749 962 |
-| › 12-97 | Programmes civils (nouveau) |  |  | 57 259 852 |  |  |  |  | 57 259 852 |
+| › 12-97 | Programmes civils (nouveau) | Consommation 2007 |  | 57 259 852 |  |  |  |  | 57 259 852 |
 | Total des CP prévus en LFI |  |  | 877 070 224 | 787 220 743 | 8 740 875 188 |  |  | 10 405 166 155 | 10 505 716 374 |
 | Total des CP consommés |  |  | 890 355 021 | 1 777 123 127 | 7 515 717 711 | 12 143 521 | 430 000 |  | 10 195 769 380 |
 <!-- /tableau -->
@@ -13849,7 +13851,7 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 | + |  | Consommation |  | 80 164 338 | 80 164 338 |  | 16 618 604 | 16 618 604 |
 | › 12-96 | Parts étrangères (nouveau) | Prévision LFI |  |  | 1 575 000 |  |  | 1 575 000 |
 | + |  | Consommation |  | 28 266 897 | 28 266 897 |  | 3 070 217 | 3 070 217 |
-| › 12-97 | Programmes civils (nouveau) |  |  | 51 897 441 | 51 897 441 |  | 13 548 387 | 13 548 387 |
+| › 12-97 | Programmes civils (nouveau) | Consommation |  | 51 897 441 | 51 897 441 |  | 13 548 387 | 13 548 387 |
 <!-- /tableau -->
 
 <!-- p. 350 -->

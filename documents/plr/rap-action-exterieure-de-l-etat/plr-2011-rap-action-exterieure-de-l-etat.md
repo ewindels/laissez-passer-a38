@@ -371,7 +371,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 244 007 773 | 245 725 265 | 251 434 966 | 262 715 281 |
 | › 07 Réseau diplomatique | Prévision LFI y.c. FDC et ADP | 486 408 486 | 500 564 771 | 486 693 612 | 499 992 274 |
 | + | Consommation | 555 679 871 | 515 991 846 | 555 509 471 | 521 446 953 |
-| › 40 Présidence française du G8/G20 (ancien) |  | 1 400 915 |  | 68 339 |  |
+| › 40 Présidence française du G8/G20 (ancien) | Consommation | 1 400 915 |  | 68 339 |  |
 | 185 Diplomatie culturelle et d’influence (libellé modifié) | Prévision LFI y.c. FDC et ADP | 770 120 607 | 759 525 839 | 770 921 113 | 759 476 019 |
 | + | Consommation | 595 133 116 | 730 885 768 | 594 521 802 | 736 377 944 |
 | › 01 Animation du réseau | Prévision LFI y.c. FDC et ADP | 47 236 118 | 49 761 395 | 47 236 118 | 49 711 575 |

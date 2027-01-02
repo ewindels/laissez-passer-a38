@@ -219,10 +219,10 @@ Le programme 204 n’a pas subi de changement majeur lié à la mise en œuvre d
 | + | Consommation | 165 734 267 | 194 166 982 | 167 204 995 | 194 612 943 |
 | 183 – Protection maladie | Prévision LFI y.c. FDC et ADP | 588 000 000 | 604 900 000 | 588 000 000 | 604 900 000 |
 | + | Consommation | 743 980 405 | 759 902 939 | 743 980 405 | 759 902 939 |
-| › 01 – Accès à la protection maladie complémentaire(ancien) |  | 46 |  | 46 |  |
+| › 01 – Accès à la protection maladie complémentaire(ancien) | Consommation | 46 |  | 46 |  |
 | › 02 – Aide médicale de l'Etat | Prévision LFI y.c. FDC et ADP | 588 000 000 | 604 900 000 | 588 000 000 | 604 900 000 |
 | + | Consommation | 743 980 359 | 759 902 939 | 743 980 359 | 759 902 939 |
-| › 03 – Fonds d'indemnisation des victimes de l'amiante |  | 0 | 0 | 0 | 0 |
+| › 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -3626,7 +3626,7 @@ L’année 2014 est marquée par une progression significative de la part des of
 | --- | --- | --- | --- | --- | --- |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | + | Consommation 2014 | 299 851 | 759 603 088 | 759 902 939 |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2014 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+155 100 000 |  | \+155 100 000 |  |
@@ -3641,7 +3641,7 @@ L’année 2014 est marquée par une progression significative de la part des of
 | --- | --- | --- | --- | --- | --- |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | + | Consommation 2014 | 299 851 | 759 603 088 | 759 902 939 |  |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2014 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+155 100 000 |  | \+155 100 000 |  |
@@ -3658,10 +3658,10 @@ L’année 2014 est marquée par une progression significative de la part des of
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Accès à la protection maladie complémentaire |  | 46 |  |  | 46 |
+| 01 – Accès à la protection maladie complémentaire | Consommation 2013 | 46 |  |  | 46 |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2013 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + | Consommation 2013 | 164 833 | 743 815 526 |  | 743 980 359 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2013 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | Total des AE consommées |  | 164 879 | 743 815 526 |  | 743 980 405 |
 <!-- /tableau -->
@@ -3671,10 +3671,10 @@ L’année 2014 est marquée par une progression significative de la part des of
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Accès à la protection maladie complémentaire |  | 46 |  |  | 46 |
+| 01 – Accès à la protection maladie complémentaire | Consommation 2013 | 46 |  |  | 46 |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2013 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + | Consommation 2013 | 164 833 | 743 815 526 |  | 743 980 359 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2013 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | Total des CP consommés |  | 164 879 | 743 815 526 |  | 743 980 405 |
 <!-- /tableau -->
@@ -3757,7 +3757,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Aide médicale de l'Etat | Prévision LFI |  | 604 900 000 | 604 900 000 |  | 604 900 000 | 604 900 000 |
 | + | Consommation |  | 759 902 939 | 759 902 939 |  | 759 902 939 | 759 902 939 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 |  | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 604 900 000 | 604 900 000 |  | 604 900 000 | 604 900 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+155 100 000 | \+155 100 000 |  | \+155 100 000 | \+155 100 000 |
 | Total des crédits ouverts |  |  | 760 000 000 | 760 000 000 |  | 760 000 000 | 760 000 000 |

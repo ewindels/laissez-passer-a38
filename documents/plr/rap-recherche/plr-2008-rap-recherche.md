@@ -17232,7 +17232,7 @@ La création du Ministère de l’écologie, de l’énergie, du développement 
 | + |  | Consommation 2008 | 1 976 821 |  | 560 791 |  | 2 537 612 |  |
 | › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2008 | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
 | + |  | Consommation 2008 | 23 078 983 |  |  |  | 23 078 983 |  |
-| › 04-03 | Programme PREVILLE (nouveau) |  |  |  | 850 000 |  | 850 000 | 850 000 |
+| › 04-03 | Programme PREVILLE (nouveau) | Prévision LFI 2008 |  |  | 850 000 |  | 850 000 | 850 000 |
 | Total des AE prévues en LFI |  |  | 115 879 413 |  | 111 080 000 | 186 398 000 | 413 357 413 | 413 500 413 |
 | Ouvertures par voie de FDC et ADP |  |  | \+482 246 |  |  |  | \+482 246 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -13 585 073 |  |  |  | -13 585 073 |  |
@@ -17273,7 +17273,7 @@ La création du Ministère de l’écologie, de l’énergie, du développement 
 | + |  | Consommation 2008 | 2 912 663 |  | 1 085 769 |  | 3 998 432 |  |
 | › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI 2008 | 22 891 981 |  |  |  | 22 891 981 | 22 891 981 |
 | + |  | Consommation 2008 | 23 078 983 |  |  |  | 23 078 983 |  |
-| › 04-03 | Programme PREVILLE (nouveau) |  |  |  | 400 000 |  | 400 000 | 400 000 |
+| › 04-03 | Programme PREVILLE (nouveau) | Prévision LFI 2008 |  |  | 400 000 |  | 400 000 | 400 000 |
 | Total des CP prévus en LFI |  |  | 115 859 413 |  | 85 317 000 | 174 942 000 | 376 118 413 | 376 261 413 |
 | Ouvertures par voie de FDC et ADP |  |  | \+482 246 |  |  |  | \+482 246 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -28 350 394 |  |  |  | -28 350 394 |  |
@@ -17666,7 +17666,7 @@ L’indicateur « taux de remboursement » se situe en léger retrait par rappor
 | + |  | Consommation |  | 2 537 612 | 2 537 612 |  | 3 998 432 | 3 998 432 |
 | › 04-02 | Centre scientifique et technique du bâtiment | Prévision LFI |  | 22 891 981 | 22 891 981 |  | 22 891 981 | 22 891 981 |
 | + |  | Consommation |  | 23 078 983 | 23 078 983 |  | 23 078 983 | 23 078 983 |
-| › 04-03 | Programme PREVILLE (nouveau) |  |  | 850 000 | 850 000 |  | 400 000 | 400 000 |
+| › 04-03 | Programme PREVILLE (nouveau) | Prévision LFI |  | 850 000 | 850 000 |  | 400 000 | 400 000 |
 | Total des crédits prévus en LFI |  |  |  | 413 357 413 | 413 500 413 |  | 376 118 413 | 376 261 413 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -13 102 827 | -13 102 827 | 0 | -27 868 148 | -27 868 148 |
 | Total des crédits ouverts |  |  | 0 | 400 254 586 | 400 254 586 | 0 | 348 250 265 | 348 250 265 |
@@ -18612,12 +18612,12 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Recherche duale en sciences du vivant |  | 19 800 000 | 19 800 000 |
+| 01 | Recherche duale en sciences du vivant | Prévision LFI 2007 | 19 800 000 | 19 800 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | Prévision LFI 2007 | 4 950 000 | 4 950 000 |
 | + |  | Consommation 2007 | 33 968 278 | 33 968 278 |
 | 03 | Recherche duale dans le domaine aérospatial | Prévision LFI 2007 | 163 350 000 | 163 350 000 |
 | + |  | Consommation 2007 | 162 216 343 | 162 216 343 |
-| 04 | Autres recherches et développements technologiques duaux |  | 9 900 000 | 9 900 000 |
+| 04 | Autres recherches et développements technologiques duaux | Prévision LFI 2007 | 9 900 000 | 9 900 000 |
 | Total des AE prévues en LFI |  |  | 198 000 000 | 198 000 000 |
 | Total des AE consommées |  |  | 196 184 621 | 196 184 621 |
 <!-- /tableau -->
@@ -18627,12 +18627,12 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Recherche duale en sciences du vivant |  | 19 800 000 | 19 800 000 |
+| 01 | Recherche duale en sciences du vivant | Prévision LFI 2007 | 19 800 000 | 19 800 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | Prévision LFI 2007 | 4 950 000 | 4 950 000 |
 | + |  | Consommation 2007 | 33 968 278 | 33 968 278 |
 | 03 | Recherche duale dans le domaine aérospatial | Prévision LFI 2007 | 163 350 000 | 163 350 000 |
 | + |  | Consommation 2007 | 162 216 343 | 162 216 343 |
-| 04 | Autres recherches et développements technologiques duaux |  | 9 900 000 | 9 900 000 |
+| 04 | Autres recherches et développements technologiques duaux | Prévision LFI 2007 | 9 900 000 | 9 900 000 |
 | Total des CP prévus en LFI |  |  | 198 000 000 | 198 000 000 |
 | Total des CP consommés |  |  | 196 184 621 | 196 184 621 |
 <!-- /tableau -->

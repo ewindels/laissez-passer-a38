@@ -94,7 +94,7 @@ Récapitulation des crédits 8
 | + | Consommation | 4 745 974 |  | 4 745 974 |  |
 | 531 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 12 460 000 | 11 633 400 | 12 460 000 | 11 633 400 |
 | + | Consommation | 12 460 000 | 11 633 400 | 12 460 000 | 11 633 400 |
-| 532 Haute Cour |  | 0 | 0 | 0 | 0 |
+| 532 Haute Cour | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 845 080 | 941 595 | 845 080 | 941 595 |
 | + | Consommation | 770 080 | 814 295 | 731 583 | 763 037 |
 <!-- /tableau -->

@@ -17606,36 +17606,56 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 176 913 454 173 509 375 |  |  |  |  | 176 913 454 | 176 913 454 173 509 375 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 267 828 |  |  |  |  | 6 373 110 | 6 373 110 6 267 828 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 540 344 (IRSN) 167 241 547 |  |  |  |  | 170 540 344 | 170 540 344 167 241 547 |
-| 12 – Recherche dans le domaine des transports, de la 86 913 432 16 223 403 construction et de l'aménagement 85 795 403 15 574 467 |  |  |  |  | 103 136 835 | 103 136 835 101 369 870 |
-| › 12.01 – Université Gustave Eiffel 86 913 432 85 795 403 |  |  |  |  | 86 913 432 | 86 913 432 85 795 403 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 16 223 403 15 574 467 |  |  |  |  | 16 223 403 | 16 223 403 15 574 467 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 l'aménagement durable 1 505 760 -486 741 |  |  |  |  | 1 551 198 | 1 551 198 1 019 018 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire 1 551 198 de l'alimentation, de l'environnement et du travail 1 526 279 (ANSES) |  |  |  |  | 1 551 198 | 1 551 198 1 526 279 |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2021 | 176 913 454 |  |  | 176 913 454 | 176 913 454 |
+| + | Consommation 2021 | 173 509 375 |  |  |  | 173 509 375 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2021 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2021 | 6 267 828 |  |  |  | 6 267 828 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2021 | 170 540 344 |  |  | 170 540 344 | 170 540 344 |
+| + | Consommation 2021 | 167 241 547 |  |  |  | 167 241 547 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2021 | 86 913 432 |  | 16 223 403 | 103 136 835 | 103 136 835 |
+| + | Consommation 2021 | 85 795 403 |  | 15 574 467 |  | 101 369 870 |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2021 | 86 913 432 |  |  | 86 913 432 | 86 913 432 |
+| + | Consommation 2021 | 85 795 403 |  |  |  | 85 795 403 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2021 |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
+| + | Consommation 2021 |  |  | 15 574 467 |  | 15 574 467 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2021 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2021 | 1 505 760 | -486 741 |  |  | 1 019 018 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2021 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2021 | 1 526 279 |  |  |  | 1 526 279 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 13.04 – Recherche en matière de transport (PREDIT) -14 626 -48 655 |  |  |  |  | 0 | 0 -63 281 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 | -14 626 | -48 655 |  |  | -63 281 |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) -5 023 -46 760 |  |  |  |  | 0 | 0 -51 783 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) -789 -188 216 |  |  |  |  | 0 | 0 -189 005 |
-| › 13.08 – Risque, santé, environnement -56 906 |  |  |  |  | 0 | 0 -56 906 |
-| › 13.09 – Biodiversité -81 -92 749 |  |  |  |  | 0 | 0 -92 830 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable -53 455 |  |  |  |  | 0 | 0 -53 455 |
-| 14 – Recherche et développement dans le domaine de 240 000 000 30 000 000 l'aéronautique civile 1 031 770 187 16 932 246 |  |  |  |  | 270 000 000 | 270 000 000 1 048 702 433 |
-| › 14.01 – Recherches en amont 240 000 000 1 031 642 187 |  |  |  |  | 240 000 000 | 240 000 000 1 031 642 187 |
-| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
-| › 14.03 – Equipementier 30 000 000 16 932 246 |  |  |  |  | 30 000 000 | 30 000 000 16 932 246 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 | -5 023 | -46 760 |  |  | -51 783 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 | -789 | -188 216 |  |  | -189 005 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | -56 906 |  |  | -56 906 |
+| › 13.09 – Biodiversité | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 | -81 | -92 749 |  |  | -92 830 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | -53 455 |  |  | -53 455 |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2021 |  | 240 000 000 | 30 000 000 | 270 000 000 | 270 000 000 |
+| + | Consommation 2021 |  | 1 031 770 187 | 16 932 246 |  | 1 048 702 433 |
+| › 14.01 – Recherches en amont | Prévision LFI 2021 |  | 240 000 000 |  | 240 000 000 | 240 000 000 |
+| + | Consommation 2021 |  | 1 031 642 187 |  |  | 1 031 642 187 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 128 000 |  |  | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI 2021 |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
+| + | Consommation 2021 |  |  | 16 932 246 |  | 16 932 246 |
 | › 14.04 – Avions | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 14.05 – Moteurs | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 14.06 – Hélicoptères | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du 740 000 000 CEA 740 000 000 |  |  |  |  | 740 000 000 | 740 000 000 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire 449 185 791 440 139 806 |  |  |  |  | 449 185 791 | 449 185 791 440 139 806 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2021 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + | Consommation 2021 | 740 000 000 |  |  |  | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2021 | 449 185 791 |  |  | 449 185 791 | 449 185 791 |
+| + | Consommation 2021 | 440 139 806 |  |  |  | 440 139 806 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2021 | 449 185 791 |  |  | 449 185 791 | 449 185 791 |
 | + | Consommation 2021 | 440 139 806 |  |  |  | 440 139 806 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2021 | 173 335 096 |  |  | 173 335 096 | 173 335 096 |
@@ -17644,8 +17664,8 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 | + | Consommation 2021 | 51 000 000 |  |  |  | 51 000 000 |
 | › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2021 | 122 335 096 |  |  | 122 335 096 | 122 335 096 |
 | + | Consommation 2021 | 120 152 902 |  |  |  | 120 152 902 |
-| Total des AE prévues en LFI 1 627 898 971 240 000 000 46 223 403 |  |  |  |  | 1 914 122 374 | 1 914 122 374 |
-| Total des AE consommées 1 612 103 246 1 031 283 446 32 506 713 |  |  |  |  |  | 2 675 893 404 |
+| Total des AE prévues en LFI |  | 1 627 898 971 | 240 000 000 | 46 223 403 | 1 914 122 374 | 1 914 122 374 |
+| Total des AE consommées |  | 1 612 103 246 | 1 031 283 446 | 32 506 713 |  | 2 675 893 404 |
 <!-- /tableau -->
 
 <!-- p. 439 -->
@@ -17655,44 +17675,65 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 176 913 454 173 509 375 |  |  |  |  | 176 913 454 | 176 913 454 173 509 375 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 267 828 |  |  |  |  | 6 373 110 | 6 373 110 6 267 828 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 540 344 (IRSN) 167 241 547 |  |  |  |  | 170 540 344 | 170 540 344 167 241 547 |
-| 12 – Recherche dans le domaine des transports, de la 86 913 432 16 223 403 construction et de l'aménagement 85 795 403 15 574 467 |  |  |  |  | 103 136 835 | 103 136 835 101 369 870 |
-| › 12.01 – Université Gustave Eiffel 86 913 432 85 795 403 |  |  |  |  | 86 913 432 | 86 913 432 85 795 403 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 16 223 403 15 574 467 |  |  |  |  | 16 223 403 | 16 223 403 15 574 467 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 l'aménagement durable 1 526 279 49 941 |  |  |  |  | 1 551 198 | 1 551 198 1 576 220 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire 1 551 198 de l'alimentation, de l'environnement et du travail 1 526 279 (ANSES) |  |  |  |  | 1 551 198 | 1 551 198 1 526 279 |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2021 | 176 913 454 |  |  | 176 913 454 | 176 913 454 |
+| + | Consommation 2021 | 173 509 375 |  |  |  | 173 509 375 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2021 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2021 | 6 267 828 |  |  |  | 6 267 828 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2021 | 170 540 344 |  |  | 170 540 344 | 170 540 344 |
+| + | Consommation 2021 | 167 241 547 |  |  |  | 167 241 547 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2021 | 86 913 432 |  | 16 223 403 | 103 136 835 | 103 136 835 |
+| + | Consommation 2021 | 85 795 403 |  | 15 574 467 |  | 101 369 870 |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2021 | 86 913 432 |  |  | 86 913 432 | 86 913 432 |
+| + | Consommation 2021 | 85 795 403 |  |  |  | 85 795 403 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2021 |  |  | 16 223 403 | 16 223 403 | 16 223 403 |
+| + | Consommation 2021 |  |  | 15 574 467 |  | 15 574 467 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2021 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2021 | 1 526 279 | 49 941 |  |  | 1 576 220 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2021 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2021 | 1 526 279 |  |  |  | 1 526 279 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) 50 044 |  |  |  |  | 0 | 0 50 044 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 50 044 |  |  | 50 044 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 13.08 – Risque, santé, environnement -103 |  |  |  |  | 0 | 0 -103 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | -103 |  |  | -103 |
 | › 13.09 – Biodiversité | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| 14 – Recherche et développement dans le domaine de 96 771 660 14 526 917 l'aéronautique civile 373 195 887 12 610 429 |  |  |  |  | 111 298 577 | 111 298 577 385 806 315 |
-| › 14.01 – Recherches en amont 96 771 660 373 067 887 |  |  |  |  | 96 771 660 | 96 771 660 373 067 887 |
-| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
-| › 14.03 – Equipementier 14 526 917 10 845 488 |  |  |  |  | 14 526 917 | 14 526 917 10 845 488 |
-| › 14.04 – Avions 1 764 941 |  |  |  |  | 0 | 0 1 764 941 |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2021 |  | 96 771 660 | 14 526 917 | 111 298 577 | 111 298 577 |
+| + | Consommation 2021 |  | 373 195 887 | 12 610 429 |  | 385 806 315 |
+| › 14.01 – Recherches en amont | Prévision LFI 2021 |  | 96 771 660 |  | 96 771 660 | 96 771 660 |
+| + | Consommation 2021 |  | 373 067 887 |  |  | 373 067 887 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 128 000 |  |  | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI 2021 |  |  | 14 526 917 | 14 526 917 | 14 526 917 |
+| + | Consommation 2021 |  |  | 10 845 488 |  | 10 845 488 |
+| › 14.04 – Avions | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 1 764 941 |  | 1 764 941 |
 | › 14.05 – Moteurs | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | › 14.06 – Hélicoptères | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du 740 000 000 CEA 740 000 000 |  |  |  |  | 740 000 000 | 740 000 000 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire 449 185 791 440 139 806 |  |  |  |  | 449 185 791 | 449 185 791 440 139 806 |
-| › 16.01 – Soutien aux activités nucléaires du CEA 449 185 791 440 139 806 |  |  |  |  | 449 185 791 | 449 185 791 440 139 806 |
-| 17 – Recherche dans le domaine des nouvelles 173 335 096 technologies de l'énergie 171 152 902 |  |  |  |  | 173 335 096 | 173 335 096 171 152 902 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie 51 000 000 (CEA) 51 000 000 |  |  |  |  | 51 000 000 | 51 000 000 51 000 000 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie 122 335 096 (IFPEN) 120 152 902 |  |  |  |  | 122 335 096 | 122 335 096 120 152 902 |
-| Total des CP prévus en LFI 1 627 898 971 96 771 660 30 750 320 |  |  |  |  | 1 755 420 951 | 1 755 420 951 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2021 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + | Consommation 2021 | 740 000 000 |  |  |  | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2021 | 449 185 791 |  |  | 449 185 791 | 449 185 791 |
+| + | Consommation 2021 | 440 139 806 |  |  |  | 440 139 806 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2021 | 449 185 791 |  |  | 449 185 791 | 449 185 791 |
+| + | Consommation 2021 | 440 139 806 |  |  |  | 440 139 806 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2021 | 173 335 096 |  |  | 173 335 096 | 173 335 096 |
+| + | Consommation 2021 | 171 152 902 |  |  |  | 171 152 902 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2021 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| + | Consommation 2021 | 51 000 000 |  |  |  | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2021 | 122 335 096 |  |  | 122 335 096 | 122 335 096 |
+| + | Consommation 2021 | 120 152 902 |  |  |  | 120 152 902 |
+| Total des CP prévus en LFI |  | 1 627 898 971 | 96 771 660 | 30 750 320 | 1 755 420 951 | 1 755 420 951 |
 | Total des CP consommés 1 612 123 765 373 245 828 28 184 896 |  |  |  |  |  | 2 013 554 488 |
 <!-- /tableau -->
 

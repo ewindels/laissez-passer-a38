@@ -361,7 +361,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 114 219 502 | 113 595 008 | 115 223 282 | 113 417 911 |
 | › 18 – Sécurité du consommateur | Prévision LFI y.c. FDC et ADP | 42 712 905 | 45 223 685 | 42 712 905 | 45 222 210 |
 | + | Consommation | 40 191 700 | 41 746 201 | 40 140 661 | 41 778 641 |
-| › 19 – Moyens de la politique de l'emploi et de la formation professionnelle |  | 0 |  | 0 |  |
+| › 19 – Moyens de la politique de l'emploi et de la formation professionnelle | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | › 20 – Financement des entreprises et attractivité du territoire | Prévision LFI y.c. FDC et ADP | 19 667 000 | 43 250 863 | 19 667 000 | 43 250 863 |
 | + | Consommation | 168 056 498 | 52 884 336 | 168 056 498 | 52 884 336 |
 | › 21 – Développement du tourisme | Prévision LFI y.c. FDC et ADP | 44 595 264 | 34 948 717 | 38 714 793 | 37 032 710 |
@@ -1018,7 +1018,7 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 100 371 457 | 3 371 200 | 382 519 | 10 094 326 |  |  | 114 219 502 |
 | 18 – Sécurité du consommateur | Prévision LFI 2013 | 40 980 647 | 1 731 258 |  | 1 000 |  | 42 712 905 | 42 712 905 |
 | + | Consommation 2013 | 39 400 653 | 790 332 |  | 715 |  |  | 40 191 700 |
-| 19 – Moyens de la politique de l'emploi et de la formation professionnelle |  |  |  |  | 0 |  | 0 | 0 |
+| 19 – Moyens de la politique de l'emploi et de la formation professionnelle | Prévision LFI 2013 |  |  |  | 0 |  | 0 | 0 |
 | 20 – Financement des entreprises et attractivité du territoire | Prévision LFI 2013 |  | 14 147 000 |  | 5 520 000 |  | 19 667 000 | 19 667 000 |
 | + | Consommation 2013 |  | 13 645 617 |  | 154 410 881 |  |  | 168 056 498 |
 | 21 – Développement du tourisme | Prévision LFI 2013 | 0 | 36 252 203 |  | 8 343 061 |  | 44 595 264 | 44 595 264 |
@@ -1056,7 +1056,7 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 | + | Consommation 2013 | 100 371 457 | 3 471 223 | 512 135 | 10 868 467 |  |  | 115 223 282 |
 | 18 – Sécurité du consommateur | Prévision LFI 2013 | 40 980 647 | 1 731 258 |  | 1 000 |  | 42 712 905 | 42 712 905 |
 | + | Consommation 2013 | 39 400 653 | 739 306 |  | 702 |  |  | 40 140 661 |
-| 19 – Moyens de la politique de l'emploi et de la formation professionnelle |  |  |  |  | 0 |  | 0 | 0 |
+| 19 – Moyens de la politique de l'emploi et de la formation professionnelle | Prévision LFI 2013 |  |  |  | 0 |  | 0 | 0 |
 | 20 – Financement des entreprises et attractivité du territoire | Prévision LFI 2013 |  | 14 147 000 |  | 5 520 000 |  | 19 667 000 | 19 667 000 |
 | + | Consommation 2013 |  | 13 645 617 |  | 154 410 881 |  |  | 168 056 498 |
 | 21 – Développement du tourisme | Prévision LFI 2013 | 0 | 33 590 796 |  | 5 123 997 |  | 38 714 793 | 38 714 793 |

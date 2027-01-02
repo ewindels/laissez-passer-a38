@@ -185,7 +185,7 @@ entreprise à statut (SNCF, RATP, etc.) ou dans une profession (marins, disposit
 | + | Consommation | 532 000 | 482 000 | 521 000 | 482 000 |
 | 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
 | + | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
-| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 13 675 054 | 14 570 000 | 13 675 054 | 14 570 000 |
+| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation | 13 675 054 | 14 570 000 | 13 675 054 | 14 570 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -955,7 +955,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 | + |  | Consommation 2011 | 11 188 672 | 806 811 319 |  | 817 999 991 |
-| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2011 | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
 | Total des AE prévues en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
 | Total des AE consommées |  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
 <!-- /tableau -->
@@ -967,7 +967,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 | + |  | Consommation 2011 | 11 188 672 | 806 811 319 |  | 817 999 991 |
-| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2011 | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
 | Total des CP prévus en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
 | Total des CP consommés |  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
 <!-- /tableau -->
@@ -1814,14 +1814,14 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + |  | Consommation |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
 | + |  | Consommation |  | 57 360 000 | 57 360 000 |  | 57 360 000 | 57 360 000 |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
+| 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
 | 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
 | + |  | Consommation |  | 3 567 055 | 3 567 055 |  | 3 567 055 | 3 567 055 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 600 000 | 600 000 |  | 600 000 | 600 000 |
 | + |  | Consommation |  | 482 000 | 482 000 |  | 482 000 | 482 000 |
 | 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
 | + |  | Consommation | 376 353 133 | 0 | 376 353 133 | 376 353 133 | 0 | 376 353 133 |
-| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  | 14 570 000 | 14 570 000 |  | 14 570 000 | 14 570 000 |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation |  | 14 570 000 | 14 570 000 |  | 14 570 000 | 14 570 000 |
 | Total des crédits prévus en LFI |  |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 250 000 000 | 1 432 050 000 | 1 682 050 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+126 353 133 | \+15 659 055 | \+142 012 188 | \+126 353 133 | \+15 659 055 | \+142 012 188 |
 | Total des crédits ouverts |  |  | 376 353 133 | 1 447 709 055 | 1 824 062 188 | 376 353 133 | 1 447 709 055 | 1 824 062 188 |

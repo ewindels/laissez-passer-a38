@@ -438,7 +438,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 | + |  | Consommation 2008 | 26 639 610 | 81 051 709 | 4 515 433 | 540 000 |  | 112 746 752 |
 | 03 | Coordination de la politique européenne | Prévision LFI 2008 | 10 790 000 | 2 501 377 |  |  | 13 291 377 | 13 891 377 |
 | + |  | Consommation 2008 | 9 434 153 | 2 392 681 | 14 924 |  |  | 11 841 758 |
-| 04 | Coordination sectorielle |  | 6 501 000 |  |  | 2 968 260 | 9 469 260 | 9 469 260 |
+| 04 | Coordination sectorielle | Prévision LFI 2008 | 6 501 000 |  |  | 2 968 260 | 9 469 260 | 9 469 260 |
 | 06 | Instances indépendantes |  |  |  |  |  |  |  |
 | 07 | Médiateur de la République |  |  |  |  |  |  |  |
 | 08 | Défense et protection des libertés |  |  |  |  |  |  |  |
@@ -471,7 +471,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 | + |  | Consommation 2008 | 26 639 610 | 81 599 913 | 7 295 999 | 290 000 |  | 115 825 522 |
 | 03 | Coordination de la politique européenne | Prévision LFI 2008 | 10 790 000 | 2 441 377 |  |  | 13 231 377 | 13 831 377 |
 | + |  | Consommation 2008 | 9 434 153 | 2 359 528 | 14 924 |  |  | 11 808 605 |
-| 04 | Coordination sectorielle |  | 6 501 000 |  |  | 2 968 260 | 9 469 260 | 9 469 260 |
+| 04 | Coordination sectorielle | Prévision LFI 2008 | 6 501 000 |  |  | 2 968 260 | 9 469 260 | 9 469 260 |
 | 06 | Instances indépendantes |  |  |  |  |  |  |  |
 | 07 | Médiateur de la République |  |  |  |  |  |  |  |
 | 08 | Défense et protection des libertés |  |  |  |  |  |  |  |

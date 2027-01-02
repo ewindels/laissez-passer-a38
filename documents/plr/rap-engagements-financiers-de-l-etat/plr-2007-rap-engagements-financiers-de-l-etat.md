@@ -136,10 +136,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 38 936 580 280 | 39 546 820 017 | 38 936 580 280 | 39 546 820 017 |
 | › 02 Dette non négociable | Prévision LFI y.c. FDC et ADP | 30 000 000 | 6 000 000 | 30 000 000 | 6 000 000 |
 | + | Consommation | 9 235 925 | 3 578 805 | 9 235 925 | 3 578 805 |
-| › 03 Trésorerie de l’Etat |  | 21 000 000 | 0 | 21 000 000 | 0 |
+| › 03 Trésorerie de l’Etat | Prévision LFI y.c. FDC et ADP | 21 000 000 | 0 | 21 000 000 | 0 |
 | 114 Appels en garantie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 283 900 000 | 292 600 000 | 283 900 000 | 292 600 000 |
 | + | Consommation | 265 862 859 | 282 541 548 | 265 862 859 | 282 539 728 |
-| › 01 Agriculture et environnement |  | 600 000 | 5 500 000 | 600 000 | 5 500 000 |
+| › 01 Agriculture et environnement | Prévision LFI y.c. FDC et ADP | 600 000 | 5 500 000 | 600 000 | 5 500 000 |
 | › 02 Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 5 300 000 | 24 000 000 | 5 300 000 | 24 000 000 |
 | + | Consommation | 1 168 200 | 21 975 978 | 1 168 200 | 21 974 158 |
 | › 03 Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 64 000 000 | 32 000 000 | 64 000 000 | 32 000 000 |
@@ -158,8 +158,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 233 297 509 | 226 587 679 | 233 297 509 | 226 587 679 |
 | › 01 Participation de l’État aux majorations de rentes viagères | Prévision LFI y.c. FDC et ADP | 237 000 000 | 230 000 000 | 237 000 000 | 230 000 000 |
 | + | Consommation | 233 297 509 | 226 587 679 | 233 297 509 | 226 587 679 |
-| 229 Versement à la Caisse nationale d’allocations familiales (ancien) |  | 0 |  | 0 |  |
-| › 01 Prestations et versements obligatoires relatifs au personnel en activité (ancien) |  | 0 |  | 0 |  |
+| 229 Versement à la Caisse nationale d’allocations familiales (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| › 01 Prestations et versements obligatoires relatifs au personnel en activité (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -179,18 +179,18 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 265 862 859 | 282 541 548 | 265 862 859 | 282 539 728 |
 | 145 / Épargne | Prévision LFI y.c. FDC et ADP | 1 200 000 000 | 1 149 000 000 | 1 200 000 000 | 1 149 000 000 |
 | + | Consommation | 1 420 000 001 | 1 369 000 000 | 1 420 000 001 | 1 369 000 000 |
-| Titre 3. Dépenses de fonctionnement |  | 857 274 | 891 553 | 857 274 | 891 553 |
+| Titre 3. Dépenses de fonctionnement | Consommation | 857 274 | 891 553 | 857 274 | 891 553 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 200 000 000 | 1 149 000 000 | 1 200 000 000 | 1 149 000 000 |
 | + | Consommation | 1 419 142 727 | 1 368 108 447 | 1 419 142 727 | 1 368 108 447 |
 | 168 / Majoration de rentes | Prévision LFI y.c. FDC et ADP | 237 000 000 | 230 000 000 | 237 000 000 | 230 000 000 |
 | + | Consommation | 233 297 509 | 226 587 679 | 233 297 509 | 226 587 679 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 237 000 000 | 230 000 000 | 237 000 000 | 230 000 000 |
 | + | Consommation | 233 297 509 | 226 587 679 | 233 297 509 | 226 587 679 |
-| 229 / Versement à la Caisse nationale d’allocations familiales (ancien) |  | 0 |  | 0 |  |
+| 229 / Versement à la Caisse nationale d’allocations familiales (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | Totaux des crédits prévus |  | 40 749 500 000 | 40 862 600 000 | 40 749 500 000 | 40 862 600 000 |
 | Totaux des crédits consommés |  | 40 864 976 574 | 41 428 528 049 | 40 864 976 574 | 41 428 526 229 |
 | Dont : |  |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement |  | 857 274 | 891 553 | 857 274 | 891 553 |
+| Titre 3. Dépenses de fonctionnement | Consommation | 857 274 | 891 553 | 857 274 | 891 553 |
 | Titre 4. Charges de la dette de l’Etat | Prévision LFI y.c. FDC et ADP | 39 028 600 000 | 39 191 000 000 | 39 028 600 000 | 39 191 000 000 |
 | + | Consommation | 38 945 816 205 | 39 550 398 822 | 38 945 816 205 | 39 550 398 822 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 720 900 000 | 1 671 600 000 | 1 720 900 000 | 1 671 600 000 |
@@ -309,7 +309,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2007 | 39 546 820 017 |  |
 | 02 | Dette non négociable | Prévision LFI 2007 | 6 000 000 | 6 000 000 |
 | + |  | Consommation 2007 | 3 578 805 |  |
-| 03 | Trésorerie de l’Etat |  | 0 | 0 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2007 | 0 | 0 |
 | Totaux des AE prévues en LFI |  |  | 39 191 000 000 | 39 191 000 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des AE ouvertes |  |  | 39 191 000 000 |  |
@@ -325,7 +325,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2007 | 39 546 820 017 |  |
 | 02 | Dette non négociable | Prévision LFI 2007 | 6 000 000 | 6 000 000 |
 | + |  | Consommation 2007 | 3 578 805 |  |
-| 03 | Trésorerie de l’Etat |  | 0 | 0 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2007 | 0 | 0 |
 | Totaux des CP prévus en LFI |  |  | 39 191 000 000 | 39 191 000 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des CP ouverts |  |  | 39 191 000 000 |  |
@@ -345,7 +345,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2006 | 38 936 580 280 | 38 936 580 280 |
 | 02 | Dette non négociable | Prévision LFI 2006 | 30 000 000 | 30 000 000 |
 | + |  | Consommation 2006 | 9 235 925 | 9 235 925 |
-| 03 | Trésorerie de l’Etat |  | 21 000 000 | 21 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2006 | 21 000 000 | 21 000 000 |
 | Totaux des AE prévues en LFI |  |  | 39 028 600 000 | 39 028 600 000 |
 | Totaux des AE consommées |  |  | 38 945 816 205 | 38 945 816 205 |
 <!-- /tableau -->
@@ -359,7 +359,7 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | + |  | Consommation 2006 | 38 936 580 280 | 38 936 580 280 |
 | 02 | Dette non négociable | Prévision LFI 2006 | 30 000 000 | 30 000 000 |
 | + |  | Consommation 2006 | 9 235 925 | 9 235 925 |
-| 03 | Trésorerie de l’Etat |  | 21 000 000 | 21 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2006 | 21 000 000 | 21 000 000 |
 | Totaux des CP prévus en LFI |  |  | 39 028 600 000 | 39 028 600 000 |
 | Totaux des CP consommés |  |  | 38 945 816 205 | 38 945 816 205 |
 <!-- /tableau -->
@@ -692,7 +692,7 @@ En ce qui concerne l’indicateur 8.1, les auditeurs externes ont confirmé les 
 | + |  | Consommation |  | 39 546 820 017 | 39 546 820 017 |  | 39 546 820 017 | 39 546 820 017 |
 | 02 | Dette non négociable | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | + |  | Consommation |  | 3 578 805 | 3 578 805 |  | 3 578 805 | 3 578 805 |
-| 03 | Trésorerie de l’Etat |  |  | 0 | 0 |  | 0 | 0 |
+| 03 | Trésorerie de l’Etat | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Totaux des crédits prévus en LFI |  |  |  | 39 191 000 000 | 39 191 000 000 |  | 39 191 000 000 | 39 191 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Totaux des crédits ouverts |  |  |  | 39 191 000 000 | 39 191 000 000 |  | 39 191 000 000 | 39 191 000 000 |
@@ -1282,7 +1282,7 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 5 500 000 | 5 500 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2007 | 5 500 000 | 5 500 000 |
 | › 02 | Soutien au domaine social, logement, santé | Prévision LFI 2007 | 24 000 000 | 24 000 000 |
 | + |  | Consommation 2007 | 21 975 978 |  |
 | › 03 | Financement des entreprises et industrie | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
@@ -1311,7 +1311,7 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 5 500 000 | 5 500 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2007 | 5 500 000 | 5 500 000 |
 | › 02 | Soutien au domaine social, logement, santé | Prévision LFI 2007 | 24 000 000 | 24 000 000 |
 | + |  | Consommation 2007 | 21 974 158 |  |
 | › 03 | Financement des entreprises et industrie | Prévision LFI 2007 | 32 000 000 | 32 000 000 |
@@ -1342,7 +1342,7 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 600 000 | 600 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2006 | 600 000 | 600 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2006 | 5 300 000 | 5 300 000 |
 | + |  | Consommation 2006 | 1 168 200 | 1 168 200 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2006 | 64 000 000 | 64 000 000 |
@@ -1350,9 +1350,9 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 | 04 | Développement international de l’économie française | Prévision LFI 2006 | 51 000 000 | 51 000 000 |
 | + |  | Consommation 2006 | 247 955 | 247 955 |
 | 04-01 | Assurance-crédit |  |  |  |
-| 04-02 | Assurance-prospection |  | 31 000 000 | 31 000 000 |
-| 04-03 | Garantie de change |  | 247 955 | 247 955 |
-| 04-04 | Garantie du risque économique |  | 20 000 000 | 20 000 000 |
+| 04-02 | Assurance-prospection | Prévision LFI 2006 | 31 000 000 | 31 000 000 |
+| 04-03 | Garantie de change | Consommation 2006 | 247 955 | 247 955 |
+| 04-04 | Garantie du risque économique | Prévision LFI 2006 | 20 000 000 | 20 000 000 |
 | 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | 05 | Autres garanties | Prévision LFI 2006 | 163 000 000 | 163 000 000 |
 | + |  | Consommation 2006 | 210 446 704 | 210 446 704 |
@@ -1367,7 +1367,7 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 600 000 | 600 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2006 | 600 000 | 600 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2006 | 5 300 000 | 5 300 000 |
 | + |  | Consommation 2006 | 1 168 200 | 1 168 200 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2006 | 64 000 000 | 64 000 000 |
@@ -1375,9 +1375,9 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 | 04 | Développement international de l’économie française | Prévision LFI 2006 | 51 000 000 | 51 000 000 |
 | + |  | Consommation 2006 | 247 955 | 247 955 |
 | 04-01 | Assurance-crédit |  |  |  |
-| 04-02 | Assurance-prospection |  | 31 000 000 | 31 000 000 |
-| 04-03 | Garantie de change |  | 247 955 | 247 955 |
-| 04-04 | Garantie du risque économique |  | 20 000 000 | 20 000 000 |
+| 04-02 | Assurance-prospection | Prévision LFI 2006 | 31 000 000 | 31 000 000 |
+| 04-03 | Garantie de change | Consommation 2006 | 247 955 | 247 955 |
+| 04-04 | Garantie du risque économique | Prévision LFI 2006 | 20 000 000 | 20 000 000 |
 | 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  |  |
 | 05 | Autres garanties | Prévision LFI 2006 | 163 000 000 | 163 000 000 |
 | + |  | Consommation 2006 | 210 446 704 | 210 446 704 |
@@ -1581,7 +1581,7 @@ L’assurance prospection donne lieu à l’ouverture annuelle de crédits éval
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  |  | 5 500 000 | 5 500 000 |  | 5 500 000 | 5 500 000 |
+| 01 | Agriculture et environnement | Prévision LFI |  | 5 500 000 | 5 500 000 |  | 5 500 000 | 5 500 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
 | + |  | Consommation |  | 21 975 978 | 21 975 978 |  | 21 974 158 | 21 974 158 |
 | 03 | Financement des entreprises et industrie | Prévision LFI |  | 32 000 000 | 32 000 000 |  | 32 000 000 | 32 000 000 |

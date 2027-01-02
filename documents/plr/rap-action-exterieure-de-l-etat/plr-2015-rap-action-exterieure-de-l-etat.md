@@ -3934,8 +3934,8 @@ Depuis la fusion SCAC-EAF, achevée en 2013, les charges de personnel et une par
 | + | Consommation 2015 |  | 402 080 997 | 593 206 |  | 402 674 203 |  |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
 | + | Consommation 2015 | 76 513 658 |  |  |  | 76 513 658 |  |
-| 07 – Développement international – |  |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
-| Tourisme (nouveau) |  |  | 33 231 570 |  |  | 33 231 570 |  |
+| 07 – Développement international – Tourisme (nouveau) | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
+| + | Consommation 2015 |  | 33 231 570 |  |  | 33 231 570 |  |
 | Total des AE prévues en LFI |  | 80 579 050 | 524 151 315 | 143 188 959 |  | 747 919 324 | 747 919 324 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 515 861 |  |  | \+2 515 861 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+235 698 | -14 771 864 |  |  | -14 536 166 |  |
@@ -3962,8 +3962,8 @@ Depuis la fusion SCAC-EAF, achevée en 2013, les charges de personnel et une par
 | + | Consommation 2015 |  | 402 080 997 | 598 892 |  | 402 679 889 |  |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
 | + | Consommation 2015 | 76 513 658 |  |  |  | 76 513 658 |  |
-| 07 – Développement international – |  |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
-| Tourisme (nouveau) |  |  | 33 231 570 |  |  | 33 231 570 |  |
+| 07 – Développement international – Tourisme (nouveau) | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
+| + | Consommation 2015 |  | 33 231 570 |  |  | 33 231 570 |  |
 | Total des CP prévus en LFI |  | 80 579 050 | 524 151 315 | 143 188 959 |  | 747 919 324 | 747 919 324 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 515 861 |  |  | \+2 515 861 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+235 698 | -14 600 665 |  |  | -14 364 967 |  |
@@ -4158,8 +4158,8 @@ Depuis la fusion SCAC-EAF, achevée en 2013, les charges de personnel et une par
 | + | Consommation |  | 402 674 203 | 402 674 203 |  | 402 679 889 | 402 679 889 |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 80 579 050 | 0 | 80 579 050 | 80 579 050 | 0 | 80 579 050 |
 | + | Consommation | 76 513 658 | 0 | 76 513 658 | 76 513 658 | 0 | 76 513 658 |
-| 07 – Développement international – |  |  | 30 380 000 | 30 380 000 |  | 30 380 000 | 30 380 000 |
-| Tourisme(nouveau) |  |  | 33 231 570 | 33 231 570 |  | 33 231 570 | 33 231 570 |
+| 07 – Développement international – Tourisme (nouveau) | Prévision LFI |  | 30 380 000 | 30 380 000 |  | 30 380 000 | 30 380 000 |
+| + | Consommation |  | 33 231 570 | 33 231 570 |  | 33 231 570 | 33 231 570 |
 | Total des crédits prévus en LFI |  | 80 579 050 | 667 340 274 | 747 919 324 | 80 579 050 | 667 340 274 | 747 919 324 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+235 698 | -12 256 003 | -12 020 305 | \+235 698 | -12 084 804 | -11 849 106 |
 | Total des crédits ouverts |  | 80 814 748 | 655 084 271 | 735 899 019 | 80 814 748 | 655 255 470 | 736 070 218 |
@@ -6183,8 +6183,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2015 | 170 180 705 | 11 685 000 |  | 18 806 080 | 200 671 785 | 200 686 785 |
 | + | Consommation 2015 | 175 597 629 | 11 150 953 |  | 16 576 967 | 203 325 549 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
-| AEFE |  |  |  |  | 89 460 000 | 89 460 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2015 |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
+| + | Consommation 2015 |  |  |  | 89 460 000 | 89 460 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2015 | 48 056 543 |  |  |  | 48 056 543 | 48 556 543 |
 | + | Consommation 2015 | 51 948 864 | 226 282 | 31 330 |  | 52 206 476 |  |
 | Total des AE prévues en LFI |  | 218 237 248 | 11 685 000 |  | 144 346 080 | 374 268 328 | 374 783 328 |
@@ -6201,8 +6201,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2015 | 170 180 705 | 11 685 000 |  | 18 806 080 | 200 671 785 | 200 686 785 |
 | + | Consommation 2015 | 175 597 629 | 10 438 746 |  | 16 528 610 | 202 564 985 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
-| AEFE |  |  |  |  | 89 460 000 | 89 460 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2015 |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
+| + | Consommation 2015 |  |  |  | 89 460 000 | 89 460 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2015 | 48 056 543 |  |  |  | 48 056 543 | 48 556 543 |
 | + | Consommation 2015 | 51 948 864 | 224 062 | 34 173 |  | 52 207 099 |  |
 | Total des CP prévus en LFI |  | 218 237 248 | 11 685 000 |  | 144 346 080 | 374 268 328 | 374 783 328 |
@@ -6223,8 +6223,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2014 | 172 928 869 | 17 935 000 |  | 20 392 100 | 211 255 969 | 211 294 969 |
 | + | Consommation 2014 | 166 985 308 | 15 250 896 |  | 16 959 662 |  | 199 195 866 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
-| AEFE |  |  | 3 280 |  | 106 540 613 |  | 106 543 893 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2014 |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
+| + | Consommation 2014 |  | 3 280 |  | 106 540 613 |  | 106 543 893 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2014 | 45 944 594 |  |  |  | 45 944 594 | 46 944 594 |
 | + | Consommation 2014 | 48 280 321 | 332 694 | 619 660 | 543 |  | 49 233 218 |
 | Total des AE prévues en LFI |  | 218 873 463 | 17 935 000 |  | 139 204 100 | 376 012 563 | 377 051 563 |
@@ -6238,8 +6238,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2014 | 172 928 869 | 17 935 000 |  | 20 392 100 | 211 255 969 | 211 294 969 |
 | + | Consommation 2014 | 166 985 308 | 15 371 739 |  | 16 975 382 |  | 199 332 429 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
-| AEFE |  |  | 3 280 |  | 106 540 613 |  | 106 543 893 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2014 |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
+| + | Consommation 2014 |  | 3 280 |  | 106 540 613 |  | 106 543 893 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2014 | 45 944 594 |  |  |  | 45 944 594 | 46 944 594 |
 | + | Consommation 2014 | 48 280 321 | 332 009 | 933 724 | 543 |  | 49 546 597 |
 | Total des CP prévus en LFI |  | 218 873 463 | 17 935 000 |  | 139 204 100 | 376 012 563 | 377 051 563 |
@@ -7248,8 +7248,8 @@ Malgré ces risques de dérapage, le budget alloué en LFI a été respecté gr�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Préparation et suivi de la |  | 20 500 000 | 100 000 | 20 600 000 | 20 600 000 |
-| COP21(nouveau) |  | 8 031 076 | 833 965 | 8 865 041 |  |
+| 01 – Préparation et suivi de la COP21 (nouveau) | Prévision LFI 2015 | 20 500 000 | 100 000 | 20 600 000 | 20 600 000 |
+| + | Consommation 2015 | 8 031 076 | 833 965 | 8 865 041 |  |
 | 02 – Organisation de la COP21(nouveau) | Prévision LFI 2015 | 151 000 000 | 17 000 | 151 017 000 | 151 017 000 |
 | + | Consommation 2015 | 160 877 774 |  | 160 877 774 |  |
 | 03 – Accueil des délégations étrangères(nouveau) | Prévision LFI 2015 | 7 500 000 |  | 7 500 000 | 7 500 000 |
@@ -7266,8 +7266,8 @@ Malgré ces risques de dérapage, le budget alloué en LFI a été respecté gr�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Préparation et suivi de la |  | 19 000 000 | 100 000 | 19 100 000 | 19 100 000 |
-| COP21(nouveau) |  | 4 743 547 | 517 000 | 5 260 547 |  |
+| 01 – Préparation et suivi de la COP21 (nouveau) | Prévision LFI 2015 | 19 000 000 | 100 000 | 19 100 000 | 19 100 000 |
+| + | Consommation 2015 | 4 743 547 | 517 000 | 5 260 547 |  |
 | 02 – Organisation de la COP21(nouveau) | Prévision LFI 2015 | 16 900 000 | 17 000 | 16 917 000 | 16 917 000 |
 | + | Consommation 2015 | 16 595 034 |  | 16 595 034 |  |
 | 03 – Accueil des délégations étrangères(nouveau) | Prévision LFI 2015 | 7 500 000 |  | 7 500 000 | 7 500 000 |
@@ -7373,8 +7373,8 @@ Malgré ces risques de dérapage, le budget alloué en LFI a été respecté gr�
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Préparation et suivi de la |  |  | 20 600 000 | 20 600 000 |  | 19 100 000 | 19 100 000 |
-| COP21(nouveau) |  |  | 8 865 041 | 8 865 041 |  | 5 260 547 | 5 260 547 |
+| 01 – Préparation et suivi de la COP21 (nouveau) | Prévision LFI |  | 20 600 000 | 20 600 000 |  | 19 100 000 | 19 100 000 |
+| + | Consommation |  | 8 865 041 | 8 865 041 |  | 5 260 547 | 5 260 547 |
 | 02 – Organisation de la COP21(nouveau) | Prévision LFI |  | 151 017 000 | 151 017 000 |  | 16 917 000 | 16 917 000 |
 | + | Consommation |  | 160 877 774 | 160 877 774 |  | 16 595 034 | 16 595 034 |
 | 03 – Accueil des délégations étrangères(nouveau) | Prévision LFI |  | 7 500 000 | 7 500 000 |  | 7 500 000 | 7 500 000 |

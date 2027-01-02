@@ -1470,7 +1470,7 @@ Les données communiquées sont actualisées en fonction de la structure du coû
 | + | Consommation 2016 |  | 250 533 831 |  | 250 533 831 |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2016 |  | 673 000 |  | 673 000 | 673 000 |
 | + | Consommation 2016 |  | 676 120 |  | 676 120 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2016 |  | 110 000 |  | 110 000 | 110 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2016 |  | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | + | Consommation 2016 |  | 25 400 000 |  | 25 400 000 |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2016 | 57 149 214 |  |  | 57 149 214 | 57 149 214 |
@@ -1514,7 +1514,7 @@ Les données communiquées sont actualisées en fonction de la structure du coû
 | + | Consommation 2016 |  | 250 533 831 |  | 250 533 831 |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2016 |  | 673 000 |  | 673 000 | 673 000 |
 | + | Consommation 2016 |  | 671 920 |  | 671 920 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2016 |  | 110 000 |  | 110 000 | 110 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2016 |  | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | + | Consommation 2016 |  | 25 400 000 |  | 25 400 000 |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2016 | 57 149 214 |  |  | 57 149 214 | 57 149 214 |
@@ -1767,7 +1767,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 250 533 831 | 250 533 831 |  | 250 533 831 | 250 533 831 |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI |  | 673 000 | 673 000 |  | 673 000 | 673 000 |
 | + | Consommation |  | 676 120 | 676 120 |  | 671 920 | 671 920 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI |  | 25 400 000 | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | + | Consommation |  | 25 400 000 | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 57 149 214 | 57 149 214 |  | 57 149 214 | 57 149 214 |

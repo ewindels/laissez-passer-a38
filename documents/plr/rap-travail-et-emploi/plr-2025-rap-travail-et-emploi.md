@@ -6361,8 +6361,8 @@ France Compétences établit ses comptes annuels selon une comptabilité d’eng
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| France compétences BI |  | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
-| 2024 |  | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
+| France compétences BI 2024 | Budget initial | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
+| + | Compte financier * | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
 | Total | Budget initial | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
 | + | Compte financier * | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
 

@@ -284,7 +284,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2007 | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
 | + |  | Consommation 2007 | 69 644 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -301,7 +301,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2007 | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
 | + |  | Consommation 2007 | 74 047 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -329,7 +329,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
 | + |  | Consommation 2006 |  |  | 501 100 |  | 501 100 |
-| 05 | Prêts pour le développement économique et social |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 05 | Prêts pour le développement économique et social | Prévision LFI 2006 |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Totaux des AE prévues en LFI |  |  |  |  | 10 950 000 | 10 950 000 | 10 950 000 |
 | Totaux des AE consommées |  |  | 2 668 | 1 067 | 645 710 |  | 649 445 |
 <!-- /tableau -->
@@ -348,7 +348,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
 | + |  | Consommation 2006 |  |  | 501 100 |  | 501 100 |
-| 05 | Prêts pour le développement économique et social |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 05 | Prêts pour le développement économique et social | Prévision LFI 2006 |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Totaux des CP prévus en LFI |  |  |  |  | 10 950 000 | 10 950 000 | 10 950 000 |
 | Totaux des CP consommés |  |  |  |  | 636 806 |  | 636 806 |
 <!-- /tableau -->
@@ -460,7 +460,7 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
 | + |  | Consommation |  | 69 644 | 69 644 |  | 74 047 | 74 047 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |  |

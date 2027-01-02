@@ -6813,7 +6813,7 @@ Avertissement
 | + | Consommation | 2 562 | 791 |  | 39 | 3 392 |
 | 111 - Recherche universitaire en sciences de l’homme et de la société | Prévision | 12 528 | 6 685 |  | 181 | 19 394 |
 | + | Consommation | 11 011 | 5 687 |  | 463 | 17 161 |
-| 113 - Diffusion des savoirs et musées |  | 564 | 318 |  | 5 | 887 |
+| 113 - Diffusion des savoirs et musées | Consommation | 564 | 318 |  | 5 | 887 |
 | 114 - Immobilier | Prévision | 891 | 2 032 |  | 2 512 | 5 435 |
 | + | Consommation | 761 | 1 841 |  | 1 661 | 4 263 |
 | 115 - Pilotage et animation du programme de l’établissement | Prévision | 5 095 | 1 032 |  | 219 | 6 346 |
@@ -7059,7 +7059,7 @@ Avertissement
 | + | Consommation | 6 021 | 1 314 |  | 286 | 7 621 |
 | 108 - Recherche universitaire en physique, chimie et sciences pour l’ingénieur | Prévision | 14 091 | 5 888 |  | 5 063 | 25 042 |
 | + | Consommation | 14 367 | 3 829 |  | 5 466 | 23 662 |
-| 109 - Recherche universitaire en physiquenucléaireet hautes énergies |  | 66 |  |  |  | 66 |
+| 109 - Recherche universitaire en physiquenucléaireet hautes énergies | Consommation | 66 |  |  |  | 66 |
 | 110 - Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | Prévision | 2 475 | 1 116 |  | 333 | 3 924 |
 | + | Consommation | 2 349 | 612 |  | 288 | 3 249 |
 | 111 - Recherche universitaire en sciences de l’homme et de la société | Prévision | 13 778 | 2 825 |  | 207 | 16 810 |
@@ -17447,7 +17447,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2013 |  | 528 000 |  | 528 000 |  |
 | › 14-03 | Equipementier | Prévision LFI 2013 |  |  | 25 500 000 | 25 500 000 | 25 500 000 |
 | + |  | Consommation 2013 |  | 4 000 000 | 9 477 312 | 13 477 312 |  |
-| › 14-04 | Avions |  |  |  | 205 442 323 | 205 442 323 | 200 000 000 |
+| › 14-04 | Avions | Prévision LFI 2013 |  |  |  |  | 200 000 000 |
+| + |  | Consommation 2013 |  |  | 205 442 323 | 205 442 323 |  |
 | › 14-05 | Moteurs |  |  |  |  |  |  |
 | › 14-06 | Hélicoptères |  |  |  |  |  |  |
 | 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2013 | 249 000 000 |  |  | 249 000 000 | 249 000 000 |
@@ -17516,7 +17517,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2012 |  | 68 826 248 | 258 937 271 |  | 327 763 519 |
 | › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 59 943 198 |  | 59 943 198 | 59 943 198 |
 | + |  | Consommation 2012 |  | 59 489 801 |  |  | 59 489 801 |
-| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  |  | 428 000 |
+| › 14-02 | Subventions à des organismes de recherche | Consommation 2012 |  | 428 000 |  |  | 428 000 |
 | › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 31 875 398 | 31 875 398 | 31 875 398 |
 | + |  | Consommation 2012 |  | 8 908 447 | 5 385 800 |  | 14 294 247 |
 | › 14-04 | Avions | Prévision LFI 2012 |  |  | 100 000 000 | 100 000 000 | 250 000 000 |
@@ -17582,7 +17583,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2012 |  | 85 535 067 | 175 196 475 |  | 260 731 542 |
 | › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 69 898 081 |  | 69 898 081 | 69 898 081 |
 | + |  | Consommation 2012 |  | 82 507 067 |  |  | 82 507 067 |
-| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  |  | 428 000 |
+| › 14-02 | Subventions à des organismes de recherche | Consommation 2012 |  | 428 000 |  |  | 428 000 |
 | › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 46 933 064 | 46 933 064 | 46 933 064 |
 | + |  | Consommation 2012 |  | 2 600 000 | 14 536 438 |  | 17 136 438 |
 | › 14-04 | Avions | Prévision LFI 2012 |  |  | 0 | 0 | 150 000 000 |

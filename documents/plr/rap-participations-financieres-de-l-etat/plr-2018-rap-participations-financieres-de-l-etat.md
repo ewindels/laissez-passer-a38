@@ -649,7 +649,7 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 | + | Consommation 2017 |  | 900 000 |  | 900 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2017 | 25 471 681 |  |  | 25 471 681 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  | 100 000 000 | 6 400 000 000 | 6 500 000 000 | 6 500 000 000 |
 | Total des AE consommées |  | 25 471 681 | 8 537 410 199 |  | 8 562 881 880 |
 <!-- /tableau -->
@@ -667,7 +667,7 @@ Concernant l’indicateur 2.2 : Les cessions prises en compte sont les suivantes
 | + | Consommation 2017 |  | 900 000 |  | 900 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2017 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2017 | 25 471 681 |  |  | 25 471 681 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  | 100 000 000 | 6 400 000 000 | 6 500 000 000 | 6 500 000 000 |
 | Total des CP consommés |  | 25 471 681 | 8 537 410 199 |  | 8 562 881 880 |
 <!-- /tableau -->

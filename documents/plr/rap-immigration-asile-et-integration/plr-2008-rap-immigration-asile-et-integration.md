@@ -1670,10 +1670,10 @@ La refonte des ressources de l'ANAEM a été votée par le Parlement dans le cad
 | 02 | Prise en charge sociale des demandeurs d’asile |  |  |  |  |  |  |
 | 03 | Intégration |  |  |  |  |  |  |
 | 05 | Haute autorité de lutte contre les discriminations et pour l’égalité |  |  |  |  |  |  |
-| 11 | Accueil des étrangers primo-arrivants (nouveau) |  |  | 46 608 685 |  | 46 608 685 | 46 608 685 |
-| 12 | Intégration et lutte contre les discriminations (nouveau) |  |  | 114 842 499 | 22 666 515 | 137 509 014 | 138 133 014 |
-| 13 | Aide au retour et à la réinsertion (nouveau) |  |  |  |  |  | 904 286 |
-| 14 | Naturalisation et accès à la nationalité (nouveau) |  |  | 1 468 000 |  | 1 468 000 | 1 468 000 |
+| 11 | Accueil des étrangers primo-arrivants (nouveau) | Prévision LFI 2007 |  | 46 608 685 |  | 46 608 685 | 46 608 685 |
+| 12 | Intégration et lutte contre les discriminations (nouveau) | Prévision LFI 2007 |  | 114 842 499 | 22 666 515 | 137 509 014 | 138 133 014 |
+| 13 | Aide au retour et à la réinsertion (nouveau) | Prévision LFI 2007 |  |  |  |  | 904 286 |
+| 14 | Naturalisation et accès à la nationalité (nouveau) | Prévision LFI 2007 |  | 1 468 000 |  | 1 468 000 | 1 468 000 |
 | 15 | Soutien du programme "intégration et accès à la nationalité" (nouveau) | Prévision LFI 2007 | 12 844 334 | 229 115 |  | 13 073 449 | 13 073 449 |
 | + |  | Consommation 2007 | 0 |  |  |  | 0 |
 | Total des AE prévues en LFI |  |  | 12 844 334 | 163 148 299 | 22 666 515 | 198 659 148 | 200 187 434 |

@@ -1592,7 +1592,7 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
 | + |  | Consommation 2011 | 1 772 589 589 |  |  | 1 772 589 589 |
-| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2011 | 0 |  | 0 | 0 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
 | + |  | Consommation 2011 | 1 252 181 | 16 397 |  | 1 268 578 |
 | 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |
@@ -1610,7 +1610,7 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
 | + |  | Consommation 2011 | 1 772 589 589 |  |  | 1 772 589 589 |
-| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2011 | 0 |  | 0 | 0 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
 | + |  | Consommation 2011 | 1 252 181 | 16 397 |  | 1 268 578 |
 | 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |

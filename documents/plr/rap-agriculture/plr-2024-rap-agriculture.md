@@ -5204,13 +5204,13 @@ Les travaux sur les formats de données et les dysfonctionnements techniques ont
 | + | Consommation 2024 | 358 214 381 | 1 133 254 |  | 150 530 |  | 359 498 165 |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2024 |  | 1 072 200 |  | 4 838 300 |  | 5 910 500 | 5 910 500 |
 | + | Consommation 2024 |  | 1 208 569 |  | 8 383 346 |  | 9 591 916 |  |
-| 09 – Planification écologique - |  |  |  |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| Stratégie de réduction de l’utilisation des produits phytosanitaires |  |  | 802 698 |  | 202 935 008 |  | 203 737 706 |  |
-| Total des AE prévues en LFI 390 422 289 190 941 647 13 600 000 440 952 760 200 000 |  |  |  |  |  |  | 1 036 116 696 | 1 044 359 884 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | Prévision LFI 2024 |  |  |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + | Consommation 2024 |  | 802 698 |  | 202 935 008 |  | 203 737 706 |  |
+| Total des AE prévues en LFI |  | 390 422 289 | 190 941 647 | 13 600 000 | 440 952 760 | 200 000 | 1 036 116 696 | 1 044 359 884 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+35 225 529 (hors titre 2) |  |  | \+35 225 529 |  |
-| Ouvertures / annulations -29 938 400 +109 694 905 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+79 756 505 |  |
-| Total des AE ouvertes 360 483 889 790 614 841 (hors titre 2) |  |  |  |  |  |  | 1 151 098 730 |  |
-| Total des AE consommées 358 214 381 352 187 052 3 472 375 349 130 667 0 |  |  |  |  |  |  | 1 063 004 475 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 938 400 | \+109 694 905 (hors titre 2) |  |  |  | \+79 756 505 |  |
+| Total des AE ouvertes |  | 360 483 889 | 790 614 841 (hors titre 2) |  |  |  | 1 151 098 730 |  |
+| Total des AE consommées |  | 358 214 381 | 352 187 052 | 3 472 375 | 349 130 667 | 0 | 1 063 004 475 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p144-t630 pages=144-145 lignes="Prévision LFI 2024|Consommation 2024" -->
@@ -5232,12 +5232,12 @@ Les travaux sur les formats de données et les dysfonctionnements techniques ont
 | + | Consommation 2024 | 358 214 381 | 915 662 |  | 68 030 |  | 359 198 074 |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2024 |  | 1 297 200 |  | 4 613 300 |  | 5 910 500 | 5 910 500 |
 | + | Consommation 2024 |  | 877 002 |  | 5 831 223 |  | 6 708 225 |  |
-| 09 – Planification écologique - |  |  |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| Stratégie de réduction de l’utilisation des produits phytosanitaires |  |  | 62 775 |  | 62 182 472 |  | 62 245 247 |  |
-| Total des CP prévus en LFI 390 422 289 189 471 865 13 200 000 311 479 557 1 130 000 |  |  |  |  |  |  | 905 703 711 | 913 946 899 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | Prévision LFI 2024 |  |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | Consommation 2024 |  | 62 775 |  | 62 182 472 |  | 62 245 247 |  |
+| Total des CP prévus en LFI |  | 390 422 289 | 189 471 865 | 13 200 000 | 311 479 557 | 1 130 000 | 905 703 711 | 913 946 899 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+35 225 529 (hors titre 2) |  |  | \+35 225 529 |  |
-| Ouvertures / annulations -29 938 400 +88 653 245 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+58 714 845 |  |
-| Total des CP ouverts 360 483 889 639 160 196 (hors titre 2) |  |  |  |  |  |  | 999 644 085 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 938 400 | \+88 653 245 (hors titre 2) |  |  |  | \+58 714 845 |  |
+| Total des CP ouverts |  | 360 483 889 | 639 160 196 (hors titre 2) |  |  |  | 999 644 085 |  |
 | Total des CP consommés 358 214 381 322 589 022 2 471 567 186 571 925 0 |  |  |  |  |  |  | 869 846 895 |  |
 <!-- /tableau -->
 

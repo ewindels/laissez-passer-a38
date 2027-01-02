@@ -6601,8 +6601,8 @@ Conformément à l’arrêté pris le 18 mars 2025 fixant la liste des zones gé
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI |  | 39 627 100 | 39 627 100 |  | 40 030 800 | 40 030 800 |
 | + | Consommation |  | 34 503 295 | 34 503 295 |  | 35 120 420 | 35 120 420 |
-| 02 – Accès des élèves français au réseau |  |  | 111 500 000 | 111 500 000 |  | 111 500 000 | 111 500 000 |
-| AEFE et à la langue française |  |  | 102 887 500 | 102 887 500 |  | 102 887 500 | 102 887 500 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI |  | 111 500 000 | 111 500 000 |  | 111 500 000 | 111 500 000 |
+| + | Consommation |  | 102 887 500 | 102 887 500 |  | 102 887 500 | 102 887 500 |
 | 03 – Instruction des demandes de visa | Prévision LFI |  | 3 780 000 | 3 780 000 |  | 3 780 000 | 3 780 000 |
 | + | Consommation |  | 1 495 906 | 1 495 906 |  | 1 495 392 | 1 495 392 |
 | Total des crédits prévus en LFI * |  | 0 | 154 907 100 | 154 907 100 | 0 | 155 310 800 | 155 310 800 |

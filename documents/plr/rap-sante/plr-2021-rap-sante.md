@@ -815,17 +815,24 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 018 926 33 822 164 |  |  |  |  |  | 63 721 687 | 63 721 687 46 841 090 |
-| 12 – Santé des populations 1 010 000 157 563 1 032 900 |  |  |  |  |  | 1 010 000 | 1 010 000 1 190 463 |
-| 14 – Prévention des maladies chroniques 42 013 644 9 611 000 et qualité de vie des malades 40 267 211 10 035 237 |  |  |  |  |  | 51 624 644 | 51 624 644 50 302 448 |
-| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 303 015 2 319 790 |  |  |  |  |  | 25 485 038 | 25 485 038 25 622 805 |
-| 16 – Veille et sécurité sanitaire 1 210 000 400 000 514 401 568 2 011 200 133 217 722 |  |  |  |  |  | 1 610 000 | 1 610 000 649 630 490 |
-| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins -11 326 4 179 000 |  |  |  |  |  | 4 179 000 | 4 179 000 4 167 675 |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI 2020 |  | 13 538 397 |  | 50 183 290 | 63 721 687 | 63 721 687 |
+| + | Consommation 2020 |  | 13 018 926 |  | 33 822 164 |  | 46 841 090 |
+| 12 – Santé des populations | Prévision LFI 2020 |  |  |  | 1 010 000 | 1 010 000 | 1 010 000 |
+| + | Consommation 2020 |  | 157 563 |  | 1 032 900 |  | 1 190 463 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2020 |  | 42 013 644 |  | 9 611 000 | 51 624 644 | 51 624 644 |
+| + | Consommation 2020 |  | 40 267 211 |  | 10 035 237 |  | 50 302 448 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2020 |  | 24 060 038 |  | 1 425 000 | 25 485 038 | 25 485 038 |
+| + | Consommation 2020 |  | 23 303 015 |  | 2 319 790 |  | 25 622 805 |
+| 16 – Veille et sécurité sanitaire | Prévision LFI 2020 |  | 1 210 000 |  | 400 000 | 1 610 000 | 1 610 000 |
+| + | Consommation 2020 |  | 514 401 568 | 2 011 200 | 133 217 722 |  | 649 630 490 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2020 |  |  |  | 4 179 000 | 4 179 000 | 4 179 000 |
+| + | Consommation 2020 |  | -11 326 |  | 4 179 000 |  | 4 167 675 |
 | 18 – Projets régionaux de santé | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 43 000 000 451 518 2 897 245 48 845 798 |  |  |  |  |  | 49 993 804 | 49 993 804 52 194 562 |
-| Total des AE prévues en LFI 1 442 239 86 373 644 0 109 808 290 |  |  |  |  |  | 197 624 173 | 197 624 173 |
-| Total des AE consommées 451 518 594 034 203 2 011 200 233 452 611 |  |  |  |  |  |  | 829 949 532 |
+| 19 – Modernisation de l'offre de soins | Prévision LFI 2020 | 1 442 239 | 5 551 565 |  | 43 000 000 | 49 993 804 | 49 993 804 |
+| + | Consommation 2020 | 451 518 | 2 897 245 |  | 48 845 798 |  | 52 194 562 |
+| Total des AE prévues en LFI |  | 1 442 239 | 86 373 644 | 0 | 109 808 290 | 197 624 173 | 197 624 173 |
+| Total des AE consommées |  | 451 518 | 594 034 203 | 2 011 200 | 233 452 611 |  | 829 949 532 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -835,16 +842,23 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 270 781 25 821 618 |  |  |  |  |  | 63 721 687 | 63 721 687 39 092 399 |
-| 12 – Santé des populations 1 010 000 190 000 1 032 900 |  |  |  |  |  | 1 010 000 | 1 010 000 1 222 900 |
-| 14 – Prévention des maladies chroniques 42 013 644 11 611 000 et qualité de vie des malades 40 281 461 12 099 818 |  |  |  |  |  | 53 624 644 | 53 624 644 52 381 279 |
-| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 404 865 2 113 690 |  |  |  |  |  | 25 485 038 | 25 485 038 25 518 555 |
-| 16 – Veille et sécurité sanitaire 1 210 000 400 000 480 001 298 133 217 722 |  |  |  |  |  | 1 610 000 | 1 610 000 613 219 020 |
-| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins 4 149 000 |  |  |  |  |  | 4 179 000 | 4 179 000 4 149 000 |
+| 11 – Pilotage de la politique de santé publique | Prévision LFI 2020 |  | 13 538 397 |  | 50 183 290 | 63 721 687 | 63 721 687 |
+| + | Consommation 2020 |  | 13 270 781 |  | 25 821 618 |  | 39 092 399 |
+| 12 – Santé des populations | Prévision LFI 2020 |  |  |  | 1 010 000 | 1 010 000 | 1 010 000 |
+| + | Consommation 2020 |  | 190 000 |  | 1 032 900 |  | 1 222 900 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2020 |  | 42 013 644 |  | 11 611 000 | 53 624 644 | 53 624 644 |
+| + | Consommation 2020 |  | 40 281 461 |  | 12 099 818 |  | 52 381 279 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2020 |  | 24 060 038 |  | 1 425 000 | 25 485 038 | 25 485 038 |
+| + | Consommation 2020 |  | 23 404 865 |  | 2 113 690 |  | 25 518 555 |
+| 16 – Veille et sécurité sanitaire | Prévision LFI 2020 |  | 1 210 000 |  | 400 000 | 1 610 000 | 1 610 000 |
+| + | Consommation 2020 |  | 480 001 298 |  | 133 217 722 |  | 613 219 020 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2020 |  |  |  | 4 179 000 | 4 179 000 | 4 179 000 |
+| + | Consommation 2020 |  |  |  | 4 149 000 |  | 4 149 000 |
 | 18 – Projets régionaux de santé | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 44 300 000 451 518 1 921 457 50 029 071 |  |  |  |  |  | 51 293 804 | 51 293 804 52 402 046 |
-| Total des CP prévus en LFI 1 442 239 86 373 644 0 113 108 290 |  |  |  |  |  | 200 924 173 | 200 924 173 |
+| 19 – Modernisation de l'offre de soins | Prévision LFI 2020 | 1 442 239 | 5 551 565 |  | 44 300 000 | 51 293 804 | 51 293 804 |
+| + | Consommation 2020 | 451 518 | 1 921 457 |  | 50 029 071 |  | 52 402 046 |
+| Total des CP prévus en LFI |  | 1 442 239 | 86 373 644 | 0 | 113 108 290 | 200 924 173 | 200 924 173 |
 | Total des CP consommés 451 518 559 069 862 0 228 463 819 |  |  |  |  |  |  | 787 985 199 |
 <!-- /tableau -->
 

@@ -4734,7 +4734,7 @@ Avertissement
 | 102 Formation initiale et continue de niveau master |  |  |  |  |  |  |
 | 105 Bibliothèques et documentation | Prévision | 3 500 | 62 097 |  | 36 936 | 102 533 |
 | + | Consommation | 3 129 | 40 630 |  | 18 794 | 62 553 |
-| 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur |  |  | 722 |  |  | 722 |
+| 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Consommation |  | 722 |  |  | 722 |
 | 112 Recherche universitaire interdisciplinaire et transversale | Prévision | 4 030 | 22 849 |  | 13 583 | 40 462 |
 | + | Consommation | 4 347 | 22 964 |  | 6 499 | 33 810 |
 | 113 Diffusion des savoirs et musées | Prévision | 100 | 85 |  | 25 | 210 |
@@ -15472,16 +15472,14 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | + | Consommation 2014 | 6 529 606 |  |  | 6 529 606 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2014 | 185 775 706 |  |  | 185 775 706 | 185 775 706 |
 | + | Consommation 2014 | 176 380 376 |  |  | 176 380 376 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 | 105 923 775 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  | 85 824 428 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 | 20 099 347 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 28 706 415 | 2 979 906 |  | 31 686 321 | 31 686 321 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2014 | 28 706 415 | 2 979 906 |  | 31 686 321 | 31 686 321 |
 | + | Consommation 2014 | -158 330 528 | 1 949 533 |  | -156 380 995 |  |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  | 1 526 839 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
@@ -15509,9 +15507,10 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | + | Consommation 2014 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2014 |  |  | 23 088 336 | 23 088 336 | 23 088 336 |
 | + | Consommation 2014 |  | 0 | 13 017 000 | 13 017 000 |  |
-| › 14.04 – Avions |  |  |  | 251 063 738 | 251 063 738 | 250 000 000 |
+| › 14.04 – Avions | Prévision LFI 2014 |  |  |  |  | 250 000 000 |
+| + | Consommation 2014 |  |  | 251 063 738 | 251 063 738 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
-| › 14.06 – Hélicoptères |  |  |  | 0 | 0 |  |
+| › 14.06 – Hélicoptères | Consommation 2014 |  |  | 0 | 0 |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2014 | 309 000 000 |  |  | 309 000 000 | 309 000 000 |
 | + | Consommation 2014 | 309 000 000 |  |  | 309 000 000 |  |
 | Total des AE prévues en LFI |  | 1 272 287 639 | 85 343 191 | 23 088 336 | 1 380 719 166 | 1 630 719 166 |
@@ -15544,16 +15543,14 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | + | Consommation 2014 | 6 529 606 |  |  | 6 529 606 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2014 | 185 775 706 |  |  | 185 775 706 | 185 775 706 |
 | + | Consommation 2014 | 176 380 376 |  |  | 176 380 376 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2014 | 87 784 416 | 21 866 634 |  | 109 651 050 | 109 651 050 |
 | + | Consommation 2014 | 85 810 428 | 15 256 213 | 4 857 134 | 105 923 775 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2014 | 87 784 416 | 14 000 |  | 87 798 416 | 87 798 416 |
 | + | Consommation 2014 | 85 810 428 | 14 000 |  | 85 824 428 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2014 |  | 21 852 634 |  | 21 852 634 | 21 852 634 |
 | + | Consommation 2014 |  | 15 242 213 | 4 857 134 | 20 099 347 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2014 | 29 206 415 | 8 479 906 |  | 37 686 321 | 37 686 321 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2014 | 29 206 415 | 8 479 906 |  | 37 686 321 | 37 686 321 |
 | + | Consommation 2014 | -156 974 830 | 6 593 306 |  | -150 381 524 |  |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2014 | 1 589 283 |  |  | 1 589 283 | 1 589 283 |
 | + | Consommation 2014 | 1 526 839 |  |  | 1 526 839 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2014 | 26 123 831 |  |  | 26 123 831 | 26 123 831 |
@@ -15581,9 +15578,10 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | + | Consommation 2014 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2014 |  |  | 23 088 336 | 23 088 336 | 23 088 336 |
 | + | Consommation 2014 |  | 4 000 000 | 12 671 438 | 16 671 438 |  |
-| › 14.04 – Avions |  |  |  | 252 811 591 | 252 811 591 | 250 000 000 |
+| › 14.04 – Avions | Prévision LFI 2014 |  |  |  |  | 250 000 000 |
+| + | Consommation 2014 |  |  | 252 811 591 | 252 811 591 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
-| › 14.06 – Hélicoptères |  |  |  | 500 000 | 500 000 |  |
+| › 14.06 – Hélicoptères | Consommation 2014 |  |  | 500 000 | 500 000 |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2014 | 309 000 000 |  |  | 309 000 000 | 309 000 000 |
 | + | Consommation 2014 | 309 000 000 |  |  | 309 000 000 |  |
 | Total des CP prévus en LFI |  | 1 272 787 639 | 94 843 191 | 23 088 336 | 1 390 719 166 | 1 640 719 166 |
@@ -15853,9 +15851,8 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | + | Consommation |  | 6 529 606 | 6 529 606 |  | 6 529 606 | 6 529 606 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 185 775 706 | 185 775 706 |  | 185 775 706 | 185 775 706 |
 | + | Consommation |  | 176 380 376 | 176 380 376 |  | 176 380 376 | 176 380 376 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 109 651 050 | 109 651 050 |  | 109 651 050 | 109 651 050 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI |  | 109 651 050 | 109 651 050 |  | 109 651 050 | 109 651 050 |
 | + | Consommation |  | 105 923 775 | 105 923 775 |  | 105 923 775 | 105 923 775 |
-| l'aménagement |  |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 87 798 416 | 87 798 416 |  | 87 798 416 | 87 798 416 |
 | + | Consommation |  | 85 824 428 | 85 824 428 |  | 85 824 428 | 85 824 428 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 21 852 634 | 21 852 634 |  | 21 852 634 | 21 852 634 |
@@ -15892,7 +15889,7 @@ L’évolution de cet indicateur s’explique pour l’essentiel par un nombre d
 | › 14.04 – Avions | Prévision LFI |  |  | 250 000 000 |  |  | 250 000 000 |
 | + | Consommation |  | 251 063 738 | 251 063 738 |  | 252 811 591 | 252 811 591 |
 | › 14.05 – Moteurs |  |  |  |  |  |  |  |
-| › 14.06 – Hélicoptères |  |  | 0 | 0 |  | 500 000 | 500 000 |
+| › 14.06 – Hélicoptères | Consommation |  | 0 | 0 |  | 500 000 | 500 000 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 309 000 000 | 309 000 000 |  | 309 000 000 | 309 000 000 |
 | + | Consommation |  | 309 000 000 | 309 000 000 |  | 309 000 000 | 309 000 000 |
 | Total des crédits prévus en LFI |  |  | 1 380 719 166 | 1 630 719 166 |  | 1 390 719 166 | 1 640 719 166 |

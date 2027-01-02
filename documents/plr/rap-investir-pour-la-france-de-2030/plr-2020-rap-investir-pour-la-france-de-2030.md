@@ -630,7 +630,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 | + | Consommation 2019 |  |  |  | 0 |
 | 02 – Programmes prioritaires de recherche | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| 03 – Équipements structurants de recherche -10 000 000 |  |  |  | 0 | 0 -10 000 000 |
+| 03 – Équipements structurants de recherche | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -10 000 000 |  | -10 000 000 |
 | 04 – Soutien des grandes universités de recherche | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI 2019 |  |  | 0 | 0 |
@@ -639,8 +640,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 | + | Consommation 2019 |  |  |  | 0 |
 | 07 – Territoires d'innovation pédagogique | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des AE prévues en LFI 0 0 |  |  |  | 0 | 0 |
-| Total des AE consommées 0 -10 000 000 |  |  |  |  | -10 000 000 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 |
+| Total des AE consommées |  | 0 | -10 000 000 |  | -10 000 000 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -1353,12 +1354,14 @@ La prévision actualisée pour 2020 du PAP 2021 intègre un changement de périm
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 03 – Démonstrateurs et territoires d'innovation de grande ambition 174 300 000 -39 000 000 |  |  |  |  | 0 | 0 135 300 000 |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 174 300 000 | -39 000 000 |  | 135 300 000 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 05 – Accélération du développement des écosystèmes d'innovation performants -7 000 000 -8 000 000 |  |  |  |  | 0 | 0 -15 000 000 |
-| Total des AE prévues en LFI 0 0 0 |  |  |  |  | 0 | 0 |
-| Total des AE consommées 0 167 300 000 -47 000 000 |  |  |  |  |  | 120 300 000 |
+| 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -7 000 000 | -8 000 000 |  | -15 000 000 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 | 0 |
+| Total des AE consommées |  | 0 | 167 300 000 | -47 000 000 |  | 120 300 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p047-t497 pages=47 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -1366,14 +1369,18 @@ La prévision actualisée pour 2020 du PAP 2021 intègre un changement de périm
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Intégration des SATT, incubateurs et accélérateurs 10 000 000 7 000 000 |  |  |  |  | 10 000 000 | 10 000 000 7 000 000 |
+| 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI 2019 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + | Consommation 2019 |  | 7 000 000 |  |  | 7 000 000 |
 | 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 03 – Démonstrateurs et territoires d'innovation de grande 100 000 000 210 000 000 20 000 000 ambition 100 000 000 341 300 000 20 000 000 |  |  |  |  | 330 000 000 | 330 000 000 461 300 000 |
-| 04 – Nouveaux écosystèmes d'innovation 15 000 000 18 000 000 |  |  |  |  | 15 000 000 | 15 000 000 18 000 000 |
-| 05 – Accélération du développement des écosystèmes 74 000 000 4 000 000 d'innovation performants 78 000 000 4 000 000 |  |  |  |  | 78 000 000 | 78 000 000 82 000 000 |
-| Total des CP prévus en LFI 100 000 000 309 000 000 24 000 000 |  |  |  |  | 433 000 000 | 433 000 000 |
-| Total des CP consommés 100 000 000 444 300 000 24 000 000 |  |  |  |  |  | 568 300 000 |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2019 | 100 000 000 | 210 000 000 | 20 000 000 | 330 000 000 | 330 000 000 |
+| + | Consommation 2019 | 100 000 000 | 341 300 000 | 20 000 000 |  | 461 300 000 |
+| 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2019 |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation 2019 |  | 18 000 000 |  |  | 18 000 000 |
+| 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2019 |  | 74 000 000 | 4 000 000 | 78 000 000 | 78 000 000 |
+| + | Consommation 2019 |  | 78 000 000 | 4 000 000 |  | 82 000 000 |
+| Total des CP prévus en LFI |  | 100 000 000 | 309 000 000 | 24 000 000 | 433 000 000 | 433 000 000 |
+| Total des CP consommés |  | 100 000 000 | 444 300 000 | 24 000 000 |  | 568 300 000 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1993,18 +2000,24 @@ La réalisation 2020 atteste d'une croissance + 25 % des partenaires privés par
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien à l'innovation collaborative | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 02 – Accompagnement et transformation des filières -200 000 000 310 000 000 -126 200 000 |  |  |  |  | 0 | 0 -16 200 000 |
-| 03 – Industrie du futur -75 000 000 -75 000 000 |  |  |  |  | 0 | 0 -150 000 000 |
-| 04 – Adaptation et qualification de la main d'œuvre -348 600 000 |  |  |  |  | 0 | 0 -348 600 000 |
-| 05 – Concours d'innovation 113 300 000 61 200 000 |  |  |  |  | 0 | 0 174 500 000 |
+| 02 – Accompagnement et transformation des filières | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | -200 000 000 | 310 000 000 | -126 200 000 |  | -16 200 000 |
+| 03 – Industrie du futur | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -75 000 000 | -75 000 000 |  | -150 000 000 |
+| 04 – Adaptation et qualification de la main d'œuvre | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -348 600 000 |  |  | -348 600 000 |
+| 05 – Concours d'innovation | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 113 300 000 | 61 200 000 |  | 174 500 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 07 – Fonds à l'internationalisation des PME | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 08 – Fonds de fonds "Multicap Croissance" n° 2 200 000 000 |  |  |  |  | 0 | 0 200 000 000 |
-| 09 – Grands défis 500 000 000 |  |  |  |  | 0 | 0 500 000 000 |
-| Total des AE prévues en LFI 0 0 0 |  |  |  |  | 0 | 0 |
-| Total des AE consommées 500 000 000 -300 000 -140 000 000 |  |  |  |  |  | 359 700 000 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | 200 000 000 |  |  |  | 200 000 000 |
+| 09 – Grands défis | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | 500 000 000 |  |  |  | 500 000 000 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 | 0 |
+| Total des AE consommées |  | 500 000 000 | -300 000 | -140 000 000 |  | 359 700 000 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2014,20 +2027,25 @@ La réalisation 2020 atteste d'une croissance + 25 % des partenaires privés par
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à l'innovation collaborative 42 000 000 42 000 000 32 000 000 32 000 000 |  |  |  |  | 84 000 000 | 84 000 000 64 000 000 |
-| 02 – Accompagnement et transformation des filières 200 000 000 20 000 000 20 000 000 199 300 000 10 700 000 |  |  |  |  | 240 000 000 | 240 000 000 210 000 000 |
+| 01 – Soutien à l'innovation collaborative | Prévision LFI 2019 |  | 42 000 000 | 42 000 000 | 84 000 000 | 84 000 000 |
+| + | Consommation 2019 |  | 32 000 000 | 32 000 000 |  | 64 000 000 |
+| 02 – Accompagnement et transformation des filières | Prévision LFI 2019 | 200 000 000 | 20 000 000 | 20 000 000 | 240 000 000 | 240 000 000 |
+| + | Consommation 2019 |  | 199 300 000 | 10 700 000 |  | 210 000 000 |
 | 03 – Industrie du futur | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 04 – Adaptation et qualification de la main d'œuvre 25 000 000 -310 300 000 |  |  |  |  | 25 000 000 | 25 000 000 -310 300 000 |
-| 05 – Concours d'innovation 36 000 000 19 000 000 36 700 000 38 300 000 |  |  |  |  | 55 000 000 | 55 000 000 75 000 000 |
+| 04 – Adaptation et qualification de la main d'œuvre | Prévision LFI 2019 |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
+| + | Consommation 2019 |  | -310 300 000 |  |  | -310 300 000 |
+| 05 – Concours d'innovation | Prévision LFI 2019 |  | 36 000 000 | 19 000 000 | 55 000 000 | 55 000 000 |
+| + | Consommation 2019 |  | 36 700 000 | 38 300 000 |  | 75 000 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 07 – Fonds à l'internationalisation des PME | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 08 – Fonds de fonds "Multicap Croissance" n° 2 200 000 000 |  |  |  |  | 0 | 0 200 000 000 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | 200 000 000 |  |  |  | 200 000 000 |
 | 09 – Grands défis | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 200 000 000 123 000 000 81 000 000 |  |  |  |  | 404 000 000 | 404 000 000 |
+| Total des CP prévus en LFI |  | 200 000 000 | 123 000 000 | 81 000 000 | 404 000 000 | 404 000 000 |
 | Total des CP consommés 200 000 000 -42 300 000 81 000 000 |  |  |  |  |  | 238 700 000 |
 <!-- /tableau -->
 

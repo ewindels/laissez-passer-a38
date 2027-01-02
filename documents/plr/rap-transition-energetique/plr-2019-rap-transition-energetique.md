@@ -416,7 +416,7 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 | + | Consommation 2019 | 395 829 | 60 250 000 | 60 645 829 |  |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2019 |  | 132 090 003 | 132 090 003 | 132 090 003 |
 | + | Consommation 2019 |  | 94 033 857 | 94 033 857 |  |
-| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| 04 – Fonds d'interconnexion | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
 | Total des AE prévues en LFI |  |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -571 446 240 |  | -571 446 240 |  |
@@ -435,7 +435,7 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 | + | Consommation 2019 | 307 008 | 60 250 000 | 60 557 008 |  |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2019 |  | 132 090 003 | 132 090 003 | 132 090 003 |
 | + | Consommation 2019 |  | 94 033 857 | 94 033 857 |  |
-| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| 04 – Fonds d'interconnexion | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
 | Total des CP prévus en LFI |  |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -571 446 240 |  | -571 446 240 |  |
@@ -545,7 +545,7 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 | + | Consommation |  | 60 645 829 | 60 645 829 |  | 60 557 008 | 60 557 008 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI |  | 132 090 003 | 132 090 003 |  | 132 090 003 | 132 090 003 |
 | + | Consommation |  | 94 033 857 | 94 033 857 |  | 94 033 857 | 94 033 857 |
-| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| 04 – Fonds d'interconnexion | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | Total des crédits prévus en LFI * |  |  | 5 440 400 000 | 5 440 400 000 |  | 5 440 400 000 | 5 440 400 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -571 446 240 | -571 446 240 |  | -571 446 240 | -571 446 240 |
 | Total des crédits ouverts |  |  | 4 868 953 760 | 4 868 953 760 |  | 4 868 953 760 | 4 868 953 760 |

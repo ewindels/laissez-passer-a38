@@ -347,7 +347,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | + | Consommation 2018 |  | 16 408 337 | 16 408 337 |  |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2018 |  | 99 470 167 | 99 470 167 | 99 470 167 |
 | + | Consommation 2018 |  | 82 038 729 | 82 038 729 |  |
-| 04 – Fonds d'interconnexion(nouveau) |  |  | 0 | 0 | 0 |
+| 04 – Fonds d'interconnexion(nouveau) | Prévision LFI 2018 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -594 512 406 |  | -594 512 406 |  |
@@ -366,7 +366,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | + | Consommation 2018 |  | 16 408 337 | 16 408 337 |  |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2018 |  | 99 470 167 | 99 470 167 | 99 470 167 |
 | + | Consommation 2018 |  | 82 038 729 | 82 038 729 |  |
-| 04 – Fonds d'interconnexion(nouveau) |  |  | 0 | 0 | 0 |
+| 04 – Fonds d'interconnexion(nouveau) | Prévision LFI 2018 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -593 706 167 |  | -593 706 167 |  |
@@ -385,7 +385,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2017 |  | 5 630 300 000 | 5 630 300 000 | 5 630 300 000 |
 | + | Consommation 2017 | 866 238 | 4 992 696 318 |  | 4 993 562 556 |
-| 02 – Soutien à l'effacement de consommation électrique |  |  | 0 | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2017 |  | 49 900 000 | 49 900 000 | 49 900 000 |
 | + | Consommation 2017 |  | 52 337 058 |  | 52 337 058 |
 | Total des AE prévues en LFI |  |  | 5 680 200 000 | 5 680 200 000 | 5 680 200 000 |
@@ -399,7 +399,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2017 |  | 5 630 300 000 | 5 630 300 000 | 5 630 300 000 |
 | + | Consommation 2017 | 60 000 | 4 992 696 318 |  | 4 992 756 318 |
-| 02 – Soutien à l'effacement de consommation électrique |  |  | 0 | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2017 |  | 49 900 000 | 49 900 000 | 49 900 000 |
 | + | Consommation 2017 |  | 52 337 058 |  | 52 337 058 |
 | Total des CP prévus en LFI |  |  | 5 680 200 000 | 5 680 200 000 | 5 680 200 000 |
@@ -467,7 +467,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | + | Consommation |  | 16 408 337 | 16 408 337 |  | 16 408 337 | 16 408 337 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI |  | 99 470 167 | 99 470 167 |  | 99 470 167 | 99 470 167 |
 | + | Consommation |  | 82 038 729 | 82 038 729 |  | 82 038 729 | 82 038 729 |
-| 04 – Fonds d'interconnexion(nouveau) |  |  | 0 | 0 |  | 0 | 0 |
+| 04 – Fonds d'interconnexion(nouveau) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 5 542 317 223 | 5 542 317 223 |  | 5 542 317 223 | 5 542 317 223 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -594 512 406 | -594 512 406 | 0 | -593 706 167 | -593 706 167 |
 | Total des crédits ouverts |  | 0 | 4 947 804 817 | 4 947 804 817 | 0 | 4 948 611 056 | 4 948 611 056 |
@@ -751,7 +751,7 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2018 | 1 622 000 000 | 1 622 000 000 |
 | + | Consommation 2018 | 1 622 000 000 |  |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2018 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2018 | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 | 5 992 004 |  |
 | Total des AE prévues en LFI |  | 1 642 000 000 | 1 642 000 000 |
@@ -768,7 +768,7 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2018 | 1 622 000 000 | 1 622 000 000 |
 | + | Consommation 2018 | 1 622 000 000 |  |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2018 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2018 | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 | 5 992 004 |  |
 | Total des CP prévus en LFI |  | 1 642 000 000 | 1 642 000 000 |
@@ -789,7 +789,7 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
 | + | Consommation 2017 | 1 228 513 919 | 1 228 513 919 |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2017 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
 | + | Consommation 2017 | 114 980 963 | 114 980 963 |
 | Total des AE prévues en LFI |  | 1 303 000 000 | 1 303 000 000 |
@@ -803,7 +803,7 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
 | + | Consommation 2017 | 1 228 513 919 | 1 228 513 919 |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2017 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
 | + | Consommation 2017 | 114 980 963 | 114 980 963 |
 | Total des CP prévus en LFI |  | 1 303 000 000 | 1 303 000 000 |
@@ -857,7 +857,7 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI |  | 1 622 000 000 | 1 622 000 000 |  | 1 622 000 000 | 1 622 000 000 |
 | + | Consommation |  | 1 622 000 000 | 1 622 000 000 |  | 1 622 000 000 | 1 622 000 000 |
-| 02 – Remboursement et dégrèvements de CSPE |  |  | 0 | 0 |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation |  | 5 992 004 | 5 992 004 |  | 5 992 004 | 5 992 004 |
 | Total des crédits prévus en LFI |  |  | 1 642 000 000 | 1 642 000 000 |  | 1 642 000 000 | 1 642 000 000 |

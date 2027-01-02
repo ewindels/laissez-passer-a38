@@ -202,7 +202,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 214 715 487 | 174 207 927 | 214 730 828 | 174 268 599 |
 | › 03 Solidarité | Prévision LFI y.c. FDC et ADP | 334 585 126 | 346 251 379 | 334 585 126 | 346 251 379 |
 | + | Consommation | 343 846 230 | 338 911 273 | 343 862 877 | 338 911 077 |
-| › 04 Entretien des lieux de mémoire (ancien) |  | 3 312 206 |  | 3 312 182 |  |
+| › 04 Entretien des lieux de mémoire (ancien) | Consommation | 3 312 206 |  | 3 312 182 |  |
 | › 05 Soutien | Prévision LFI y.c. FDC et ADP | 33 040 542 | 13 019 911 | 33 040 542 | 13 019 911 |
 | + | Consommation | 34 371 388 | 13 812 329 | 34 455 453 | 13 735 975 |
 | › 06 Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI y.c. FDC et ADP | 10 000 000 | 10 000 000 | 10 000 000 | 10 000 000 |
@@ -1822,7 +1822,7 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 | + |  | Consommation 2010 |  |  |  | 813 500 000 |  | 813 500 000 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2010 |  | 2 125 319 |  | 211 605 000 | 213 730 319 | 213 930 319 |
 | + |  | Consommation 2010 |  | 20 965 388 | 211 692 | 193 538 407 |  | 214 715 487 |
-| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  | 20 819 746 |  | 51 792 689 |  | 72 612 435 |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Consommation 2010 |  | 20 819 746 |  | 51 792 689 |  | 72 612 435 |
 | › 02-21 | Soins médicaux gratuits et appareillage des mutilés (libellé modifié) | Prévision LFI 2010 |  | 2 125 319 |  | 77 305 000 | 79 430 319 | 79 630 319 |
 | + |  | Consommation 2010 |  | 145 642 | 211 692 | 7 447 146 |  | 7 804 480 |
 | › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2010 |  |  |  | 5 000 000 | 5 000 000 | 5 000 000 |
@@ -1845,10 +1845,10 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 | + |  | Consommation 2010 |  | 53 829 073 |  |  |  | 53 829 073 |
 | › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2010 |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
 | + |  | Consommation 2010 |  | 14 446 458 |  |  |  | 14 446 458 |
-| 04 | Entretien des lieux de mémoire |  | 995 474 | 2 307 512 |  | 9 220 |  | 3 312 206 |
+| 04 | Entretien des lieux de mémoire | Consommation 2010 | 995 474 | 2 307 512 |  | 9 220 |  | 3 312 206 |
 | 05 | Soutien | Prévision LFI 2010 | 30 305 248 | 2 726 794 |  |  | 33 032 042 | 33 040 542 |
 | + |  | Consommation 2010 | 30 257 893 | 4 243 775 | -130 280 |  |  | 34 371 388 |
-| 06 | Réparation des conséquences sanitaires des essais nucléaires français |  |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 06 | Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI 2010 |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des AE prévues en LFI |  |  | 30 305 248 | 72 149 439 |  | 3 075 865 398 | 3 178 320 085 | 3 178 528 585 |
 | Total des AE consommées |  |  | 31 253 367 | 95 792 206 | 80 595 | 3 048 519 143 |  | 3 175 645 311 |
 <!-- /tableau -->
@@ -1868,7 +1868,7 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 | + |  | Consommation 2010 |  |  |  | 813 500 000 |  | 813 500 000 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI 2010 |  | 2 125 319 |  | 211 605 000 | 213 730 319 | 213 930 319 |
 | + |  | Consommation 2010 |  | 3 470 454 | 211 692 | 211 048 682 |  | 214 730 828 |
-| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  | 3 319 746 |  | 69 259 664 |  | 72 579 410 |
+| › 02-20 | Soins médicaux gratuits et suivi sanitaire des anciens militaires | Consommation 2010 |  | 3 319 746 |  | 69 259 664 |  | 72 579 410 |
 | › 02-21 | Soins médicaux gratuits et appareillage des mutilés (libellé modifié) | Prévision LFI 2010 |  | 2 125 319 |  | 77 305 000 | 79 430 319 | 79 630 319 |
 | + |  | Consommation 2010 |  | 150 708 | 211 692 | 7 490 446 |  | 7 852 846 |
 | › 02-22 | Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2010 |  |  |  | 5 000 000 | 5 000 000 | 5 000 000 |
@@ -1891,10 +1891,10 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 | + |  | Consommation 2010 |  | 53 829 073 |  |  |  | 53 829 073 |
 | › 03-36 | Institution nationale des invalides : subventions | Prévision LFI 2010 |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
 | + |  | Consommation 2010 |  | 14 446 458 |  |  |  | 14 446 458 |
-| 04 | Entretien des lieux de mémoire |  | 995 474 | 2 307 488 |  | 9 220 |  | 3 312 182 |
+| 04 | Entretien des lieux de mémoire | Consommation 2010 | 995 474 | 2 307 488 |  | 9 220 |  | 3 312 182 |
 | 05 | Soutien | Prévision LFI 2010 | 30 305 248 | 2 726 794 |  |  | 33 032 042 | 33 040 542 |
 | + |  | Consommation 2010 | 30 257 893 | 4 197 560 | 0 |  |  | 34 455 453 |
-| 06 | Réparation des conséquences sanitaires des essais nucléaires français |  |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 06 | Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI 2010 |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des CP prévus en LFI |  |  | 30 305 248 | 72 149 439 |  | 3 075 865 398 | 3 178 320 085 | 3 178 528 585 |
 | Total des CP consommés |  |  | 31 253 367 | 78 251 033 | 211 692 | 3 066 045 248 |  | 3 175 761 340 |
 <!-- /tableau -->

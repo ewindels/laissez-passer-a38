@@ -2384,11 +2384,12 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 7 700 000 55 248 9 594 947 |  |  |  | 9 200 000 | 13 200 000 9 650 196 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2020 | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
+| + | Consommation 2020 | 55 248 | 9 594 947 |  | 9 650 196 |
 | 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des AE prévues en LFI 1 500 000 7 700 000 |  |  |  | 9 200 000 | 13 200 000 |
-| Total des AE consommées 55 248 9 594 947 |  |  |  |  | 9 650 196 |
+| Total des AE prévues en LFI |  | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
+| Total des AE consommées |  | 55 248 | 9 594 947 |  | 9 650 196 |
 <!-- /tableau -->
 
 <!-- tableau id=p079-t358 pages=79 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -2396,10 +2397,11 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 9 700 000 55 248 6 163 506 |  |  |  | 11 200 000 | 15 200 000 6 218 754 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2020 | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
+| + | Consommation 2020 | 55 248 | 6 163 506 |  | 6 218 754 |
 | 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des CP prévus en LFI 1 500 000 9 700 000 |  |  |  | 11 200 000 | 15 200 000 |
+| Total des CP prévus en LFI |  | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
 | Total des CP consommés 55 248 6 163 506 |  |  |  |  | 6 218 754 |
 <!-- /tableau -->
 

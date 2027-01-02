@@ -6878,8 +6878,8 @@ Au regard des engagements passés et nouveaux de France compétences et du dynam
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| France compétences BI |  | 9 706 | 63 120 | 15 103 948 | 3 975 | 15 180 750 |
-| 2024 |  | 8 870 | 15 296 | 14 197 000 | 4 255 | 14 225 420 |
+| France compétences BI 2024 | Budget initial | 9 706 | 63 120 | 15 103 948 | 3 975 | 15 180 750 |
+| + | Compte financier * | 8 870 | 15 296 | 14 197 000 | 4 255 | 14 225 420 |
 | Total | Budget initial | 9 706 | 63 120 | 15 103 948 | 3 975 | 15 180 750 |
 | + | Compte financier * | 8 870 | 15 296 | 14 197 000 | 4 255 | 14 225 420 |
 

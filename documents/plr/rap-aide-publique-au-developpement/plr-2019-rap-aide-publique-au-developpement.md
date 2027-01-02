@@ -514,7 +514,7 @@ En 2019, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 | + | Consommation 2019 | 2 098 000 | -150 066 010 |  | -147 968 010 |  |
 | 02 – Aide économique et financière bilatérale | Prévision LFI 2019 | 8 180 000 | 1 226 070 394 |  | 1 234 250 394 | 1 234 250 394 |
 | + | Consommation 2019 | 5 420 832 | 962 681 907 |  | 968 102 740 |  |
-| 03 – Traitement de la dette des pays pauvres |  |  | 1 |  | 1 |  |
+| 03 – Traitement de la dette des pays pauvres | Consommation 2019 |  | 1 |  | 1 |  |
 | Total des AE prévues en LFI |  | 8 180 000 | 1 297 585 394 |  | 1 305 765 394 | 1 305 765 394 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -197 940 394 |  | -197 940 394 |  |
@@ -2173,7 +2173,7 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2019 |  |  | 842 408 360 | 842 408 360 |  |
 | 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
 | + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
-| 09 – Actions de co-développement |  | 31 108 |  | 1 436 610 | 1 467 719 |  |
+| 09 – Actions de co-développement | Consommation 2019 | 31 108 |  | 1 436 610 | 1 467 719 |  |
 | Total des AE prévues en LFI |  | 153 150 588 | 853 872 | 3 040 349 060 | 3 194 353 520 | 3 194 353 520 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+5 807 744 |  | \+5 807 744 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+6 047 882 | -50 627 515 |  | -44 579 633 |  |
@@ -2194,7 +2194,7 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation 2019 |  |  | 842 408 360 | 842 408 360 |  |
 | 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
 | + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 | 156 045 460 |  |
-| 09 – Actions de co-développement |  | 31 108 |  | 1 415 680 | 1 446 788 |  |
+| 09 – Actions de co-développement | Consommation 2019 | 31 108 |  | 1 415 680 | 1 446 788 |  |
 | Total des CP prévus en LFI |  | 153 150 588 | 6 567 133 | 1 844 026 048 | 2 003 743 769 | 2 003 743 769 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+5 807 744 |  | \+5 807 744 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+6 047 882 | -8 977 066 |  | -2 929 184 |  |
@@ -2375,7 +2375,7 @@ Commentaires :  Les frais de gestion du FED demeurent relativement stables sur l
 | + | Consommation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
 | 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 153 150 588 |  | 153 150 588 | 153 150 588 |  | 153 150 588 |
 | + | Consommation | 155 853 113 | 192 347 | 156 045 460 | 155 853 113 | 192 347 | 156 045 460 |
-| 09 – Actions de co-développement |  | 31 108 | 1 436 610 | 1 467 719 | 31 108 | 1 415 680 | 1 446 788 |
+| 09 – Actions de co-développement | Consommation | 31 108 | 1 436 610 | 1 467 719 | 31 108 | 1 415 680 | 1 446 788 |
 | Total des crédits prévus en LFI * |  | 153 150 588 | 3 041 202 932 | 3 194 353 520 | 153 150 588 | 1 850 593 181 | 2 003 743 769 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+6 047 882 | -44 819 771 | -38 771 889 | \+6 047 882 | -3 169 322 | \+2 878 560 |
 | Total des crédits ouverts |  | 159 198 470 | 2 996 383 161 | 3 155 581 631 | 159 198 470 | 1 847 423 859 | 2 006 622 329 |

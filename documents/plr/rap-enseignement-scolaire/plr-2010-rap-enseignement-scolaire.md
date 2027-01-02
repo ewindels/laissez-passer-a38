@@ -418,9 +418,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 4 778 526 | 4 368 823 | 4 778 027 | 4 330 170 |
 | › 05 Moyens communs à l’enseignement technique agricole, public et privé | Prévision LFI y.c. FDC et ADP | 4 450 000 | 5 877 000 | 4 450 000 | 5 877 000 |
 | + | Consommation | 4 955 326 | 5 089 032 | 5 036 081 | 5 017 229 |
-| 324 Internats d’excellence et égalité des chances (nouveau) |  |  | 498 901 147 |  | 494 416 245 |
-| › 01 Création, extension et revitalisation d’internats d’excellence (nouveau) |  |  | 298 901 147 |  | 294 416 245 |
-| › 02 Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) |  |  | 200 000 000 |  | 200 000 000 |
+| 324 Internats d’excellence et égalité des chances (nouveau) | Consommation |  | 498 901 147 |  | 494 416 245 |
+| › 01 Création, extension et revitalisation d’internats d’excellence (nouveau) | Consommation |  | 298 901 147 |  | 294 416 245 |
+| › 02 Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) | Consommation |  | 200 000 000 |  | 200 000 000 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -440,7 +440,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 70 189 540 | 68 100 870 | 69 741 961 | 68 545 014 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 59 287 888 | 51 137 937 | 59 287 888 | 51 220 637 |
 | + | Consommation | 54 042 327 | 45 384 790 | 52 595 097 | 46 031 528 |
-| Titre 5. Dépenses d’investissement |  | 65 676 | 103 376 | 528 187 | 146 982 |
+| Titre 5. Dépenses d’investissement | Consommation | 65 676 | 103 376 | 528 187 | 146 982 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 128 269 | 1 204 569 | 1 128 269 | 1 204 569 |
 | + | Consommation | 16 081 537 | 22 612 704 | 16 618 677 | 22 366 504 |
 | 141 / Enseignement scolaire public du second degré | Prévision LFI y.c. FDC et ADP | 28 623 776 400 | 29 043 901 480 | 28 623 776 400 | 29 044 147 647 |
@@ -451,7 +451,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 171 383 521 | 147 880 041 | 171 090 138 | 148 602 570 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 38 245 797 | 38 499 545 | 38 245 797 | 38 745 712 |
 | + | Consommation | 40 691 055 | 40 453 551 | 36 436 648 | 40 969 673 |
-| Titre 5. Dépenses d’investissement |  | 554 390 | 614 895 | 1 077 483 | 691 939 |
+| Titre 5. Dépenses d’investissement | Consommation | 554 390 | 614 895 | 1 077 483 | 691 939 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 129 365 697 | 117 119 364 | 129 365 697 | 117 119 364 |
 | + | Consommation | 130 138 076 | 106 811 595 | 133 576 007 | 106 940 958 |
 | 230 / Vie de l’élève | Prévision LFI y.c. FDC et ADP | 3 767 049 838 | 3 754 542 212 | 3 767 049 838 | 3 757 781 433 |
@@ -462,7 +462,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 2 053 309 624 | 2 032 989 505 | 2 048 738 034 | 2 032 847 051 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 48 943 961 | 47 859 029 | 48 943 961 | 47 859 029 |
 | + | Consommation | 68 141 851 | 37 800 894 | 52 286 900 | 38 158 140 |
-| Titre 5. Dépenses d’investissement |  | 700 579 | 279 297 | 1 341 714 | 308 147 |
+| Titre 5. Dépenses d’investissement | Consommation | 700 579 | 279 297 | 1 341 714 | 308 147 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 024 050 281 | 1 997 074 199 | 2 024 050 281 | 2 000 313 420 |
 | + | Consommation | 1 984 467 194 | 1 994 909 314 | 1 995 109 420 | 1 994 380 764 |
 | 139 / Enseignement privé du premier et du second degrés | Prévision LFI y.c. FDC et ADP | 6 941 951 267 | 7 040 570 863 | 6 941 951 267 | 7 041 764 532 |
@@ -481,15 +481,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 304 598 246 | 1 313 310 143 | 1 304 598 246 | 1 313 310 143 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 754 065 904 | 825 553 329 | 749 851 121 | 787 941 484 |
 | + | Consommation | 823 134 153 | 799 011 998 | 819 987 863 | 807 829 131 |
-| Titre 1. Dotations des pouvoirs publics |  |  | -101 953 |  | 0 |
+| Titre 1. Dotations des pouvoirs publics | Consommation |  | -101 953 |  | 0 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 623 880 268 | 647 179 041 | 619 560 268 | 641 373 355 |
 | + | Consommation | 615 344 442 | 623 149 830 | 610 620 210 | 630 965 789 |
-| Titre 4. Charges de la dette de l’État |  |  | -52 231 |  | 1 278 |
+| Titre 4. Charges de la dette de l’État | Consommation |  | -52 231 |  | 1 278 |
 | Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 48 563 836 | 71 368 188 | 43 770 053 | 35 689 639 |
 | + | Consommation | 52 356 185 | 64 805 557 | 63 474 261 | 50 349 049 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 81 621 800 | 107 006 100 | 86 520 800 | 110 878 490 |
 | + | Consommation | 155 433 526 | 111 192 203 | 145 893 392 | 126 494 423 |
-| Titre 7. Dépenses d’opérations financières |  |  | 18 592 |  | 18 592 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 18 592 |  | 18 592 |
 | 143 / Enseignement technique agricole | Prévision LFI y.c. FDC et ADP | 1 298 923 757 | 1 274 119 754 | 1 285 523 757 | 1 259 619 754 |
 | + | Consommation | 1 237 417 853 | 1 256 524 378 | 1 278 727 805 | 1 270 601 840 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 809 528 615 | 802 543 695 | 809 528 615 | 802 543 695 |
@@ -498,13 +498,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 451 784 785 | 469 240 402 | 493 094 737 | 483 317 864 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 6 177 000 | 7 307 000 | 6 177 000 | 7 307 000 |
 | + | Consommation | 46 100 324 | 22 385 076 | 12 042 117 | 7 180 475 |
-| Titre 5. Dépenses d’investissement |  |  | -7 197 |  | 0 |
+| Titre 5. Dépenses d’investissement | Consommation |  | -7 197 |  | 0 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 483 218 142 | 464 269 059 | 469 818 142 | 449 769 059 |
 | + | Consommation | 405 684 461 | 446 862 523 | 481 052 620 | 476 137 389 |
-| 324 / Internats d’excellence et égalité des chances (nouveau) |  |  | 498 901 147 |  | 494 416 245 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 520 860 |  | 518 954 |
-| › Titre 5. Dépenses d’investissement |  |  | 38 875 014 |  | 35 674 898 |
-| › Titre 6. Dépenses d’intervention |  |  | 459 505 273 |  | 458 222 393 |
+| 324 / Internats d’excellence et égalité des chances (nouveau) | Consommation |  | 498 901 147 |  | 494 416 245 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 520 860 |  | 518 954 |
+| › Titre 5. Dépenses d’investissement | Consommation |  | 38 875 014 |  | 35 674 898 |
+| › Titre 6. Dépenses d’intervention | Consommation |  | 459 505 273 |  | 458 222 393 |
 | Total des crédits prévus |  | 59 933 868 635 | 60 875 169 529 | 59 916 253 852 | 60 827 819 441 |
 | Total des crédits consommés |  | 59 940 364 387 | 61 584 040 914 | 59 973 625 490 | 61 605 804 144 |
 | Dont : |  |  |  |  |  |
@@ -512,15 +512,15 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 55 633 623 570 | 56 821 713 753 | 55 633 623 570 | 56 821 713 753 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 4 280 272 509 | 4 303 648 532 | 4 262 657 726 | 4 256 298 444 |
 | + | Consommation | 4 306 740 817 | 4 762 327 161 | 4 340 001 920 | 4 784 090 391 |
-| Titre 1. Dotations des pouvoirs publics |  |  | -101 953 |  | 0 |
+| Titre 1. Dotations des pouvoirs publics | Consommation |  | -101 953 |  | 0 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 781 294 543 | 796 661 991 | 776 974 543 | 791 185 172 |
 | + | Consommation | 830 340 065 | 773 748 191 | 768 406 474 | 768 146 611 |
-| Titre 4. Charges de la dette de l’État |  |  | -52 231 |  | 1 278 |
+| Titre 4. Charges de la dette de l’État | Consommation |  | -52 231 |  | 1 278 |
 | Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 48 563 836 | 71 368 188 | 43 770 053 | 35 689 639 |
 | + | Consommation | 53 676 830 | 104 670 942 | 66 421 645 | 87 171 015 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 3 450 414 130 | 3 435 618 353 | 3 441 913 130 | 3 429 423 633 |
 | + | Consommation | 3 422 723 922 | 3 884 043 620 | 3 505 173 801 | 3 928 752 895 |
-| Titre 7. Dépenses d’opérations financières |  |  | 18 592 |  | 18 592 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 18 592 |  | 18 592 |
 <!-- /tableau -->
 
 <!-- p. 21 -->

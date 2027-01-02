@@ -761,11 +761,12 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 75 000 000 405 671 500 |  |  | 75 000 000 | 75 000 000 405 671 500 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2020 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2020 | 405 671 500 |  | 405 671 500 |
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
-| Total des AE consommées 405 671 500 |  |  |  | 405 671 500 |
+| Total des AE prévues en LFI |  | 75 000 000 | 75 000 000 | 75 000 000 |
+| Total des AE consommées |  | 405 671 500 |  | 405 671 500 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t428 pages=31 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -773,10 +774,11 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 75 000 000 313 371 500 |  |  | 75 000 000 | 75 000 000 313 371 500 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2020 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2020 | 313 371 500 |  | 313 371 500 |
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des CP prévus en LFI |  | 75 000 000 | 75 000 000 | 75 000 000 |
 | Total des CP consommés 313 371 500 |  |  |  | 313 371 500 |
 <!-- /tableau -->
 

@@ -210,10 +210,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 631 960 232 |  | 1 635 605 780 |  |
 | 01 Coordination de la sécurité des personnes et des biens (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 216 417 099 |  | 216 321 640 |  |
-| 02 Garantie de l’identité et de la nationalité, délivrance de titres (ancien) |  | 604 693 845 |  | 623 441 394 |  |
-| 03 Contrôle de légalité et conseil aux collectivités territoriales (ancien) |  | 191 028 851 |  | 191 198 574 |  |
-| 04 Pilotage territorial des politiques gouvernementales (ancien) |  | 462 908 489 |  | 461 479 939 |  |
-| 05 Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’outre-mer (ancien) |  | 156 911 948 |  | 143 164 233 |  |
+| 02 Garantie de l’identité et de la nationalité, délivrance de titres (ancien) | Consommation | 604 693 845 |  | 623 441 394 |  |
+| 03 Contrôle de légalité et conseil aux collectivités territoriales (ancien) | Consommation | 191 028 851 |  | 191 198 574 |  |
+| 04 Pilotage territorial des politiques gouvernementales (ancien) | Consommation | 462 908 489 |  | 461 479 939 |  |
+| 05 Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’outre-mer (ancien) | Consommation | 156 911 948 |  | 143 164 233 |  |
 | 307 Administration territoriale (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 829 178 883 | 1 788 124 254 | 1 829 178 883 | 1 788 592 409 |
 | + | Consommation | 1 737 109 855 | 1 741 175 067 | 1 741 871 695 | 1 759 331 184 |
 | › 01 Coordination de la sécurité des personnes et des biens | Prévision LFI y.c. FDC et ADP | 249 804 955 | 256 500 799 | 249 804 955 | 256 566 899 |

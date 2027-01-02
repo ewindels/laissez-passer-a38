@@ -192,13 +192,13 @@ Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidat
 | + | Consommation | 1 328 482 400 | 1 385 838 598 | 1 328 482 400 | 1 385 838 598 |
 | › 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 165 510 000 | 168 017 175 | 165 510 000 | 168 017 175 |
 | + | Consommation | 165 510 000 | 167 663 634 | 165 510 000 | 167 663 634 |
-| › 03 – Caisse des retraites de l'Imprimerie nationale |  | 70 000 | 26 000 | 70 000 | 26 000 |
+| › 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI y.c. FDC et ADP | 70 000 | 26 000 | 70 000 | 26 000 |
 | › 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI y.c. FDC et ADP | 3 900 000 | 3 400 000 | 3 900 000 | 3 400 000 |
 | + | Consommation | 3 300 000 | 2 900 000 | 3 300 000 | 2 900 000 |
 | › 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FDC et ADP | 520 000 | 460 000 | 520 000 | 460 000 |
 | + | Consommation | 343 600 | 350 000 | 406 600 | 350 000 |
 | › 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |  |  |
-| › 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | -8 022 069 |  | -8 022 069 |  |
+| › 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation | -8 022 069 |  | -8 022 069 |  |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -1625,7 +1625,7 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + | Consommation 2014 | 1 385 838 598 |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2014 | 168 017 175 | 168 017 175 |
 | + | Consommation 2014 | 167 663 634 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 26 000 | 26 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2014 | 26 000 | 26 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2014 | 3 400 000 | 3 400 000 |
 | + | Consommation 2014 | 2 900 000 |  |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2014 | 460 000 | 460 000 |
@@ -1649,7 +1649,7 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + | Consommation 2014 | 1 385 838 598 |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2014 | 168 017 175 | 168 017 175 |
 | + | Consommation 2014 | 167 663 634 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 26 000 | 26 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2014 | 26 000 | 26 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2014 | 3 400 000 | 3 400 000 |
 | + | Consommation 2014 | 2 900 000 |  |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2014 | 460 000 | 460 000 |
@@ -1675,12 +1675,12 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + | Consommation 2013 | 1 328 482 400 | 1 328 482 400 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2013 | 165 510 000 | 165 510 000 |
 | + | Consommation 2013 | 165 510 000 | 165 510 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 70 000 | 70 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2013 | 70 000 | 70 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2013 | 3 900 000 | 3 900 000 |
 | + | Consommation 2013 | 3 300 000 | 3 300 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2013 | 520 000 | 520 000 |
 | + | Consommation 2013 | 343 600 | 343 600 |
-| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | -8 022 069 | -8 022 069 |
+| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation 2013 | -8 022 069 | -8 022 069 |
 | Total des AE prévues en LFI |  | 1 518 927 830 | 1 518 927 830 |
 | Total des AE consommées |  | 1 489 613 931 | 1 489 613 931 |
 <!-- /tableau -->
@@ -1694,12 +1694,12 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + | Consommation 2013 | 1 328 482 400 | 1 328 482 400 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2013 | 165 510 000 | 165 510 000 |
 | + | Consommation 2013 | 165 510 000 | 165 510 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 70 000 | 70 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2013 | 70 000 | 70 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2013 | 3 900 000 | 3 900 000 |
 | + | Consommation 2013 | 3 300 000 | 3 300 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2013 | 520 000 | 520 000 |
 | + | Consommation 2013 | 406 600 | 406 600 |
-| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | -8 022 069 | -8 022 069 |
+| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) | Consommation 2013 | -8 022 069 | -8 022 069 |
 | Total des CP prévus en LFI |  | 1 518 927 830 | 1 518 927 830 |
 | Total des CP consommés |  | 1 489 676 931 | 1 489 676 931 |
 <!-- /tableau -->
@@ -1735,7 +1735,7 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | + | Consommation |  | 1 385 838 598 | 1 385 838 598 |  | 1 385 838 598 | 1 385 838 598 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 168 017 175 | 168 017 175 |  | 168 017 175 | 168 017 175 |
 | + | Consommation |  | 167 663 634 | 167 663 634 |  | 167 663 634 | 167 663 634 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  |  | 26 000 | 26 000 |  | 26 000 | 26 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI |  | 26 000 | 26 000 |  | 26 000 | 26 000 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
 | + | Consommation |  | 2 900 000 | 2 900 000 |  | 2 900 000 | 2 900 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI |  | 460 000 | 460 000 |  | 460 000 | 460 000 |

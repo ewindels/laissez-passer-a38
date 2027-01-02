@@ -665,7 +665,7 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 653 272 | 535 000 | 1 188 272 |  |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 582 887 | 3 791 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 761 459 | 3 879 677 | 126 641 136 |  |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 34 668 000 | 35 326 804 | 53 326 804 |
 | + | Consommation 2017 | 957 828 | 58 387 511 | 59 345 339 |  |
 | Total des AE prévues en LFI |  | 356 315 255 | 85 104 370 | 441 419 625 | 459 419 625 |
@@ -694,7 +694,7 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 681 558 | 435 000 | 1 116 558 |  |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 682 887 | 3 691 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 749 566 | 3 929 677 | 126 679 243 |  |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 35 968 000 | 36 626 804 | 54 626 804 |
 | + | Consommation 2017 | 935 581 | 59 741 959 | 60 677 540 |  |
 | Total des CP prévus en LFI |  | 356 415 255 | 86 304 370 | 442 719 625 | 460 719 625 |
@@ -908,7 +908,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 1 188 272 | 1 188 272 |  | 1 116 558 | 1 116 558 |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI |  | 130 373 889 | 130 373 889 |  | 130 373 889 | 130 373 889 |
 | + | Consommation |  | 126 641 136 | 126 641 136 |  | 126 679 243 | 126 679 243 |
-| 18 – Projets régionaux de santé |  |  | 35 000 | 35 000 |  | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI |  | 35 000 | 35 000 |  | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI |  | 35 326 804 | 53 326 804 |  | 36 626 804 | 54 626 804 |
 | + | Consommation |  | 59 345 339 | 59 345 339 |  | 60 677 540 | 60 677 540 |
 | Total des crédits prévus en LFI |  |  | 441 419 625 | 459 419 625 |  | 442 719 625 | 460 719 625 |

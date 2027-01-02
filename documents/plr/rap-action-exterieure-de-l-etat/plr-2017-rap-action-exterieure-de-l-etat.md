@@ -6289,8 +6289,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2017 | 179 139 298 | 26 549 878 | 18 429 010 | 224 118 186 | 224 368 186 |
 | + | Consommation 2017 | 181 314 075 | 21 573 546 | 15 581 685 | 218 469 306 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
-| AEFE |  |  |  | 99 200 000 | 99 200 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2017 |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
+| + | Consommation 2017 |  |  | 99 200 000 | 99 200 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2017 | 53 129 716 |  |  | 53 129 716 | 53 329 716 |
 | + | Consommation 2017 | 53 663 628 | 191 197 |  | 53 854 825 |  |
 | Total des AE prévues en LFI |  | 232 269 014 | 26 549 878 | 128 459 510 | 387 278 402 | 387 728 402 |
@@ -6307,8 +6307,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2017 | 179 139 298 | 26 549 878 | 18 429 010 | 224 118 186 | 224 368 186 |
 | + | Consommation 2017 | 181 314 075 | 21 672 896 | 15 570 206 | 218 557 177 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
-| AEFE |  |  |  | 99 200 000 | 99 200 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2017 |  |  | 110 030 500 | 110 030 500 | 110 030 500 |
+| + | Consommation 2017 |  |  | 99 200 000 | 99 200 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2017 | 53 129 716 |  |  | 53 129 716 | 53 329 716 |
 | + | Consommation 2017 | 53 663 628 | 194 540 |  | 53 858 168 |  |
 | Total des CP prévus en LFI |  | 232 269 014 | 26 549 878 | 128 459 510 | 387 278 402 | 387 728 402 |
@@ -6329,8 +6329,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2016 | 172 439 814 | 14 380 852 | 18 666 686 | 205 487 352 | 205 487 352 |
 | + | Consommation 2016 | 177 431 030 | 13 941 990 | 15 669 859 |  | 207 042 879 |
-| 02 – Accès des élèves français au réseau |  |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
-| AEFE |  |  |  | 87 260 000 |  | 87 260 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2016 |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
+| + | Consommation 2016 |  |  | 87 260 000 |  | 87 260 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2016 | 49 564 498 |  |  | 49 564 498 | 50 164 498 |
 | + | Consommation 2016 | 52 600 508 | 164 834 |  |  | 52 765 342 |
 | Total des AE prévues en LFI |  | 222 004 312 | 14 380 852 | 134 196 686 | 370 581 850 | 371 181 850 |
@@ -6344,8 +6344,8 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2016 | 172 439 814 | 14 380 852 | 18 666 686 | 205 487 352 | 205 487 352 |
 | + | Consommation 2016 | 177 431 030 | 12 774 892 | 15 716 326 |  | 205 922 248 |
-| 02 – Accès des élèves français au réseau |  |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
-| AEFE |  |  |  | 87 260 000 |  | 87 260 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2016 |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
+| + | Consommation 2016 |  |  | 87 260 000 |  | 87 260 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2016 | 49 564 498 |  |  | 49 564 498 | 50 164 498 |
 | + | Consommation 2016 | 52 600 508 | 164 396 |  |  | 52 764 904 |
 | Total des CP prévus en LFI |  | 222 004 312 | 14 380 852 | 134 196 686 | 370 581 850 | 371 181 850 |

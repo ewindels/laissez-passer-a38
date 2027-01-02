@@ -1366,15 +1366,15 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 | + | Consommation 2023 |  | 63 707 552 | 28 074 676 | 18 406 468 | -4 695 756 | 105 492 940 |  |
 | 02 – Accompagnement du changement de l'action publique | Prévision LFI 2023 |  | 14 640 000 | 2 000 000 | 410 000 |  | 17 050 000 | 17 050 000 |
 | + | Consommation 2023 |  | 16 649 728 | 4 462 113 | 810 649 |  | 21 922 490 |  |
-| 03 – Conseillers numériques |  |  |  |  | 44 000 000 |  | 44 000 000 | 44 000 000 |
-| France Services |  |  | 6 262 623 |  | 35 097 377 |  | 41 360 000 |  |
+| 03 – Conseillers numériques France Services | Prévision LFI 2023 |  |  |  | 44 000 000 |  | 44 000 000 | 44 000 000 |
+| + | Consommation 2023 |  | 6 262 623 |  | 35 097 377 |  | 41 360 000 |  |
 | 04 – Renouveau démocratique | Prévision LFI 2023 |  | 100 000 |  |  |  | 100 000 | 100 000 |
 | + | Consommation 2023 |  | 1 203 079 |  | 182 060 |  | 1 385 139 |  |
-| Total des AE prévues en LFI 4 600 000 140 686 250 73 970 000 83 393 750 0 |  |  |  |  |  |  | 302 650 000 | 302 650 000 |
+| Total des AE prévues en LFI |  | 4 600 000 | 140 686 250 | 73 970 000 | 83 393 750 | 0 | 302 650 000 | 302 650 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
-| Ouvertures / annulations -474 491 -29 250 394 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -29 724 885 |  |
-| Total des AE ouvertes 4 125 509 268 799 606 (hors titre 2) |  |  |  |  |  |  | 272 925 115 |  |
-| Total des AE consommées 0 87 822 982 32 536 789 54 496 554 -4 695 756 |  |  |  |  |  |  | 170 160 569 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -474 491 | -29 250 394 (hors titre 2) |  |  |  | -29 724 885 |  |
+| Total des AE ouvertes |  | 4 125 509 | 268 799 606 (hors titre 2) |  |  |  | 272 925 115 |  |
+| Total des AE consommées |  | 0 | 87 822 982 | 32 536 789 | 54 496 554 | -4 695 756 | 170 160 569 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p048-t511 pages=48 lignes="Prévision LFI 2023|Consommation 2023" -->
@@ -1386,15 +1386,15 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 | + | Consommation 2023 |  | 65 707 264 | 45 251 165 | 35 082 851 | 9 581 864 | 155 623 144 |  |
 | 02 – Accompagnement du changement de l'action publique | Prévision LFI 2023 |  | 14 640 000 | 2 000 000 | 410 000 |  | 17 050 000 | 17 050 000 |
 | + | Consommation 2023 |  | 14 761 644 | 4 167 398 | 753 579 |  | 19 682 622 |  |
-| 03 – Conseillers numériques |  |  |  |  | 44 000 000 |  | 44 000 000 | 44 000 000 |
-| France Services |  |  | 6 262 623 |  | 35 097 377 |  | 41 360 000 |  |
+| 03 – Conseillers numériques France Services | Prévision LFI 2023 |  |  |  | 44 000 000 |  | 44 000 000 | 44 000 000 |
+| + | Consommation 2023 |  | 6 262 623 |  | 35 097 377 |  | 41 360 000 |  |
 | 04 – Renouveau démocratique | Prévision LFI 2023 |  | 100 000 |  |  |  | 100 000 | 100 000 |
 | + | Consommation 2023 |  | 684 427 |  | 182 060 |  | 866 487 |  |
-| Total des CP prévus en LFI 4 600 000 124 960 000 47 288 000 74 602 000 0 |  |  |  |  |  |  | 251 450 000 | 251 450 000 |
+| Total des CP prévus en LFI |  | 4 600 000 | 124 960 000 | 47 288 000 | 74 602 000 | 0 | 251 450 000 | 251 450 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
-| Ouvertures / annulations -474 491 +995 146 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+520 655 |  |
-| Total des CP ouverts 4 125 509 247 845 146 (hors titre 2) |  |  |  |  |  |  | 251 970 655 |  |
-| Total des CP consommés 0 87 415 958 49 418 563 71 115 867 9 581 864 |  |  |  |  |  |  | 217 532 253 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -474 491 | \+995 146 (hors titre 2) |  |  |  | \+520 655 |  |
+| Total des CP ouverts |  | 4 125 509 | 247 845 146 (hors titre 2) |  |  |  | 251 970 655 |  |
+| Total des CP consommés |  | 0 | 87 415 958 | 49 418 563 | 71 115 867 | 9 581 864 | 217 532 253 |  |
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -1529,8 +1529,8 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 | + | Consommation |  | 105 492 940 | 105 492 940 |  | 155 623 144 | 155 623 144 |
 | 02 – Accompagnement du changement de l'action publique | Prévision LFI |  | 17 050 000 | 17 050 000 |  | 17 050 000 | 17 050 000 |
 | + | Consommation |  | 21 922 490 | 21 922 490 |  | 19 682 622 | 19 682 622 |
-| 03 – Conseillers numériques France |  |  | 44 000 000 | 44 000 000 |  | 44 000 000 | 44 000 000 |
-| Services |  |  | 41 360 000 | 41 360 000 |  | 41 360 000 | 41 360 000 |
+| 03 – Conseillers numériques France Services | Prévision LFI |  | 44 000 000 | 44 000 000 |  | 44 000 000 | 44 000 000 |
+| + | Consommation |  | 41 360 000 | 41 360 000 |  | 41 360 000 | 41 360 000 |
 | 04 – Renouveau démocratique | Prévision LFI |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
 | + | Consommation |  | 1 385 139 | 1 385 139 |  | 866 487 | 866 487 |
 | Total des crédits prévus en LFI * |  | 4 600 000 | 298 050 000 | 302 650 000 | 4 600 000 | 246 850 000 | 251 450 000 |

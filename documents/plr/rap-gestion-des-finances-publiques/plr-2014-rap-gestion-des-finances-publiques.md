@@ -402,7 +402,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 178 416 113 | 176 933 160 | 201 385 921 | 178 483 616 |
 | › 02 – Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI y.c. FDC et ADP | 36 937 074 | 36 374 656 | 36 937 074 | 36 374 656 |
 | + | Consommation | 34 613 148 | 34 445 026 | 34 870 083 | 34 578 821 |
-| › 04 – Modernisation de l'Etat(ancien) |  | 0 |  | 0 |  |
+| › 04 – Modernisation de l'Etat(ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | › 05 – Information financière de l'Etat | Prévision LFI y.c. FDC et ADP | 84 814 152 | 93 731 744 | 81 103 801 | 89 206 744 |
 | + | Consommation | 75 874 753 | 87 577 740 | 89 178 871 | 78 950 612 |
 | › 06 – Systèmes d'information et production de la paye | Prévision LFI y.c. FDC et ADP | 62 716 908 | 73 701 892 | 67 956 671 | 77 277 965 |
@@ -3556,7 +3556,7 @@ L’indicateur est abandonné et n’a pas été repris dans le programme 218.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + | Consommation 2013 | 33 416 126 | 1 197 022 | 0 |  |  | 34 613 148 |
-| 04 – Modernisation de l'Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Modernisation de l'Etat | Prévision LFI 2013 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 – Information financière de l'Etat | Prévision LFI 2013 | 14 706 062 | 42 411 049 | 27 697 041 |  | 84 814 152 | 84 814 152 |
 | + | Consommation 2013 | 14 305 964 | 42 854 340 | 18 714 449 |  |  | 75 874 753 |
 | 06 – Systèmes d'information et production de la paye | Prévision LFI 2013 | 16 392 819 | 840 358 | 45 483 731 |  | 62 716 908 | 62 716 908 |
@@ -3576,7 +3576,7 @@ L’indicateur est abandonné et n’a pas été repris dans le programme 218.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + | Consommation 2013 | 33 416 126 | 1 334 357 | 119 600 |  |  | 34 870 083 |
-| 04 – Modernisation de l'Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Modernisation de l'Etat | Prévision LFI 2013 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 – Information financière de l'Etat | Prévision LFI 2013 | 14 706 062 | 45 411 049 | 20 986 690 |  | 81 103 801 | 81 103 801 |
 | + | Consommation 2013 | 14 305 964 | 53 384 822 | 21 488 085 |  |  | 89 178 871 |
 | 06 – Systèmes d'information et production de la paye | Prévision LFI 2013 | 16 392 819 | 739 966 | 50 823 886 |  | 67 956 671 | 67 956 671 |

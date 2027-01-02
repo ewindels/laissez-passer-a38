@@ -160,7 +160,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 264 011 462 | 46 550 000 | 94 042 001 | 90 699 635 |
 | › 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI y.c. FDC et ADP | 255 185 045 | 259 247 392 | 255 185 045 | 256 832 570 |
 | + | Consommation | 248 650 551 | 251 748 191 | 248 508 975 | 251 491 096 |
-| › 07 Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  | 70 000 |  | 70 000 |  |
+| › 07 Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable | Consommation | 70 000 |  | 70 000 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->

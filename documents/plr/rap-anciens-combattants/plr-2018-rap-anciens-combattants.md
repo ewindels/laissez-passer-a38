@@ -1257,14 +1257,14 @@ Cette diminution est liée notamment aux facteurs suivants :
 | + | Consommation 2018 |  | 237 024 674 |  | 237 024 674 |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2018 |  | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation 2018 | 1 634 634 | 1 698 758 |  | 3 333 392 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 |  | 50 000 | 50 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2018 |  | 50 000 |  | 50 000 | 50 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2018 |  | 26 400 000 |  | 26 400 000 |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2018 | 58 027 168 |  |  | 58 027 168 | 58 027 168 |
 | + | Consommation 2018 | 57 423 643 |  |  | 57 423 643 |  |
 | › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2018 | 12 089 143 |  |  | 12 089 143 | 12 089 143 |
 | + | Consommation 2018 | 12 089 144 |  | 0 | 12 089 144 |  |
-| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) | Prévision LFI 2018 | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2018 |  | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation 2018 |  | 19 400 000 |  | 19 400 000 |  |
 | Total des AE prévues en LFI |  | 77 550 945 | 2 239 323 717 |  | 2 316 874 662 | 2 317 104 662 |
@@ -1302,14 +1302,14 @@ Cette diminution est liée notamment aux facteurs suivants :
 | + | Consommation 2018 |  | 237 024 674 |  | 237 024 674 |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2018 |  | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation 2018 | 1 634 634 | 1 768 358 |  | 3 402 992 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 |  | 50 000 | 50 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2018 |  | 50 000 |  | 50 000 | 50 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2018 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation 2018 |  | 26 400 000 |  | 26 400 000 |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2018 | 58 027 168 |  |  | 58 027 168 | 58 027 168 |
 | + | Consommation 2018 | 57 423 643 |  |  | 57 423 643 |  |
 | › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2018 | 12 089 143 |  | 800 000 | 12 889 143 | 12 889 143 |
 | + | Consommation 2018 | 12 089 143 |  | 800 000 | 12 889 143 |  |
-| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) | Prévision LFI 2018 | 1 334 634 |  |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI 2018 |  | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation 2018 |  | 19 400 000 |  | 19 400 000 |  |
 | Total des CP prévus en LFI |  | 77 550 945 | 2 239 323 717 | 800 000 | 2 317 674 662 | 2 317 904 662 |
@@ -1538,14 +1538,14 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 237 024 674 | 237 024 674 |  | 237 024 674 | 237 024 674 |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
 | + | Consommation |  | 3 333 392 | 3 333 392 |  | 3 402 992 | 3 402 992 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI |  | 26 400 000 | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | + | Consommation |  | 26 400 000 | 26 400 000 |  | 26 400 000 | 26 400 000 |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 58 027 168 | 58 027 168 |  | 58 027 168 | 58 027 168 |
 | + | Consommation |  | 57 423 643 | 57 423 643 |  | 57 423 643 | 57 423 643 |
 | › 03.36 – Institution nationale des invalides : subventions | Prévision LFI |  | 12 089 143 | 12 089 143 |  | 12 889 143 | 12 889 143 |
 | + | Consommation |  | 12 089 144 | 12 089 144 |  | 12 889 143 | 12 889 143 |
-| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) |  |  | 1 334 634 | 1 334 634 |  | 1 334 634 | 1 334 634 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions(nouveau) | Prévision LFI |  | 1 334 634 | 1 334 634 |  | 1 334 634 | 1 334 634 |
 | 07 – Actions en faveur des rapatriés | Prévision LFI |  | 17 570 000 | 17 570 000 |  | 17 570 000 | 17 570 000 |
 | + | Consommation |  | 19 400 000 | 19 400 000 |  | 19 400 000 | 19 400 000 |
 | Total des crédits prévus en LFI |  |  | 2 316 874 662 | 2 317 104 662 |  | 2 317 674 662 | 2 317 904 662 |

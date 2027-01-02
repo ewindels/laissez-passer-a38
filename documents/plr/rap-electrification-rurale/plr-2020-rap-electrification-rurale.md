@@ -1040,15 +1040,18 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 101 063 |  |  | 1 000 000 | 1 000 000 101 063 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 641 624 |  |  | 3 000 000 | 3 000 000 641 624 |
-| 04 – Maîtrise de la demande d'énergie 800 000 391 687 |  |  | 800 000 | 800 000 391 687 |
+| 02 – Sites isolés | Prévision LFI 2019 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 | 101 063 |  | 101 063 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2019 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2019 | 641 624 |  | 641 624 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2019 | 800 000 | 800 000 | 800 000 |
+| + | Consommation 2019 | 391 687 |  | 391 687 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des AE prévues en LFI 4 800 000 |  |  | 4 800 000 | 4 800 000 |
-| Total des AE consommées 1 134 374 |  |  |  | 1 134 374 |
+| Total des AE prévues en LFI |  | 4 800 000 | 4 800 000 | 4 800 000 |
+| Total des AE consommées |  | 1 134 374 |  | 1 134 374 |
 <!-- /tableau -->
 
 <!-- tableau id=p038-t497 pages=38 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -1056,15 +1059,18 @@ Au cours de l’exercice 2020, il a connu un niveau de sous-exécution élevé (
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 607 975 |  |  | 1 000 000 | 1 000 000 607 975 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 324 880 |  |  | 3 000 000 | 3 000 000 324 880 |
-| 04 – Maîtrise de la demande d'énergie 800 000 623 112 |  |  | 800 000 | 800 000 623 112 |
+| 02 – Sites isolés | Prévision LFI 2019 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 | 607 975 |  | 607 975 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2019 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2019 | 324 880 |  | 324 880 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2019 | 800 000 | 800 000 | 800 000 |
+| + | Consommation 2019 | 623 112 |  | 623 112 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des CP prévus en LFI 4 800 000 |  |  | 4 800 000 | 4 800 000 |
-| Total des CP consommés 1 555 968 |  |  |  | 1 555 968 |
+| Total des CP prévus en LFI |  | 4 800 000 | 4 800 000 | 4 800 000 |
+| Total des CP consommés |  | 1 555 968 |  | 1 555 968 |
 <!-- /tableau -->
 
 <!-- p. 39 -->

@@ -281,7 +281,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 79 516 110 | 82 369 873 | 80 185 242 | 82 612 929 |
 | › 03 Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation (libellé modifié) | Prévision LFI y.c. FDC et ADP | 53 832 780 | 48 867 140 | 53 938 780 | 48 867 140 |
 | + | Consommation | 49 462 950 | 46 071 954 | 49 331 063 | 46 165 986 |
-| › 05 Promotion de l’animation et de l’encadrement associatif (ancien) |  | 0 |  | 0 |  |
+| › 05 Promotion de l’animation et de l’encadrement associatif (ancien) | Consommation | 0 |  | 0 |  |
 | 210 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 484 311 915 | 420 827 442 | 445 843 475 | 428 811 832 |
 | + | Consommation | 464 140 573 | 378 716 852 | 433 925 877 | 380 438 830 |
 | › 01 Personnels du programme "Sport" | Prévision LFI y.c. FDC et ADP | 236 248 691 | 220 119 488 | 236 248 691 | 220 119 488 |

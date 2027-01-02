@@ -218,10 +218,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 213 564 914 | 208 722 718 | 213 564 914 | 208 722 718 |
 | › 09 Actions de co-développement | Prévision LFI y.c. FDC et ADP | 25 000 000 | 11 024 000 | 25 000 000 | 18 524 000 |
 | + | Consommation |  | 22 874 739 |  | 15 858 091 |
-| 301 Développement et migrations (ancien) (libellé modifié) |  | 4 365 975 |  | 17 780 031 |  |
+| 301 Développement et migrations (ancien) (libellé modifié) | Consommation | 4 365 975 |  | 17 780 031 |  |
 | › 01 Aides multilatérales de développement solidaire (ancien) |  |  |  |  |  |
-| › 02 Aides à la réinstallation des migrants dans leur pays d’origine (ancien) |  | -1 946 375 |  | 1 553 625 |  |
-| › 03 Autres actions bilatérales de développement solidaire (ancien) |  | 6 312 350 |  | 16 226 406 |  |
+| › 02 Aides à la réinstallation des migrants dans leur pays d’origine (ancien) | Consommation | -1 946 375 |  | 1 553 625 |  |
+| › 03 Autres actions bilatérales de développement solidaire (ancien) | Consommation | 6 312 350 |  | 16 226 406 |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -247,12 +247,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 630 230 176 | 1 643 230 211 | 1 654 317 905 | 1 663 792 984 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 36 989 335 | 32 177 450 | 41 389 335 | 37 577 450 |
 | + | Consommation | 8 095 740 | 16 953 628 | 15 948 433 | 22 806 599 |
-| Titre 5. Dépenses d’investissement |  |  | -129 087 |  | 0 |
+| Titre 5. Dépenses d’investissement | Consommation |  | -129 087 |  | 0 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 849 118 928 | 1 692 240 573 | 1 867 562 675 | 1 711 608 078 |
 | + | Consommation | 1 622 134 436 | 1 626 405 670 | 1 638 369 472 | 1 640 986 385 |
-| 301 / Développement et migrations (ancien) (libellé modifié) |  | 4 365 975 |  | 17 780 031 |  |
-| › Titre 3. Dépenses de fonctionnement |  | -585 540 |  | 22 518 |  |
-| › Titre 6. Dépenses d’intervention |  | 4 951 515 |  | 17 757 513 |  |
+| 301 / Développement et migrations (ancien) (libellé modifié) | Consommation | 4 365 975 |  | 17 780 031 |  |
+| › Titre 3. Dépenses de fonctionnement | Consommation | -585 540 |  | 22 518 |  |
+| › Titre 6. Dépenses d’intervention | Consommation | 4 951 515 |  | 17 757 513 |  |
 | Total des crédits prévus |  | 2 757 969 909 | 2 429 510 939 | 3 323 256 246 | 3 120 219 565 |
 | Total des crédits consommés |  | 2 526 860 438 | 2 235 668 597 | 3 041 982 694 | 2 966 795 716 |
 | Dont : |  |  |  |  |  |
@@ -262,7 +262,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 2 313 630 312 | 2 026 777 452 | 2 828 752 568 | 2 757 904 571 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 46 754 835 | 40 483 850 | 51 154 835 | 44 983 850 |
 | + | Consommation | 11 787 460 | 23 784 018 | 20 411 192 | 28 673 602 |
-| Titre 5. Dépenses d’investissement |  |  | -129 087 |  | 0 |
+| Titre 5. Dépenses d’investissement | Consommation |  | -129 087 |  | 0 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 290 494 795 | 2 143 941 486 | 2 445 971 609 | 2 245 202 217 |
 | + | Consommation | 2 084 917 465 | 1 968 122 521 | 2 203 990 593 | 2 109 283 074 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 198 319 996 | 35 000 000 | 603 729 519 | 619 947 895 |
@@ -2107,7 +2107,7 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 | + |  | Consommation 2012 |  | 126 056 | 576 472 875 |  | 576 598 931 |
 | 08 | Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement" | Prévision LFI 2012 | 222 400 283 |  | 5 000 | 222 405 283 | 222 405 283 |
 | + |  | Consommation 2012 | 213 189 914 |  | 375 000 |  | 213 564 914 |
-| 09 | Actions de co-développement |  |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| 09 | Actions de co-développement | Prévision LFI 2012 |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
 | Total des AE prévues en LFI |  |  | 222 400 283 | 36 989 335 | 1 849 118 928 | 2 108 508 546 | 2 108 508 546 |
 | Total des AE consommées |  |  | 213 230 126 | 8 095 740 | 1 622 134 436 |  | 1 843 460 302 |
 <!-- /tableau -->
@@ -2125,7 +2125,7 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 | + |  | Consommation 2012 |  | 126 056 | 576 472 875 |  | 576 598 931 |
 | 08 | Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement" | Prévision LFI 2012 | 222 400 283 |  | 5 000 | 222 405 283 | 222 405 283 |
 | + |  | Consommation 2012 | 213 189 914 |  | 375 000 |  | 213 564 914 |
-| 09 | Actions de co-développement |  |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| 09 | Actions de co-développement | Prévision LFI 2012 |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
 | Total des CP prévus en LFI |  |  | 222 400 283 | 41 389 335 | 1 867 562 675 | 2 131 352 293 | 2 131 352 293 |
 | Total des CP consommés |  |  | 213 230 126 | 15 948 433 | 1 638 369 472 |  | 1 867 548 031 |
 <!-- /tableau -->

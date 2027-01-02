@@ -3878,13 +3878,16 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative 259 260 45 185 142 286 221 40 300 103 |  |  |  | 45 444 402 | 45 444 402 40 586 323 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 220 953 71 378 315 |  |  |  | 71 610 327 | 71 610 327 74 599 269 |
-| 04 – Développement du service civique 495 204 729 513 501 572 1 084 477 |  |  |  | 495 204 729 | 495 204 729 514 586 048 |
+| 01 – Développement de la vie associative | Prévision LFI 2019 | 259 260 | 45 185 142 | 45 444 402 | 45 444 402 |
+| + | Consommation 2019 | 286 221 | 40 300 103 |  | 40 586 323 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2019 | 1 813 661 | 69 796 666 | 71 610 327 | 71 610 327 |
+| + | Consommation 2019 | 3 220 953 | 71 378 315 |  | 74 599 269 |
+| 04 – Développement du service civique | Prévision LFI 2019 | 495 204 729 |  | 495 204 729 | 495 204 729 |
+| + | Consommation 2019 | 513 501 572 | 1 084 477 |  | 514 586 048 |
 | 06 – Service National Universel | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des AE prévues en LFI 497 277 650 114 981 808 |  |  |  | 612 259 458 | 612 259 458 |
-| Total des AE consommées 517 008 745 112 762 894 |  |  |  |  | 629 771 640 |
+| Total des AE prévues en LFI |  | 497 277 650 | 114 981 808 | 612 259 458 | 612 259 458 |
+| Total des AE consommées |  | 517 008 745 | 112 762 894 |  | 629 771 640 |
 <!-- /tableau -->
 
 <!-- tableau id=p109-t475 pages=109 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -3892,13 +3895,16 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative 259 260 45 185 142 417 040 40 853 357 |  |  |  | 45 444 402 | 45 444 402 41 270 396 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 293 815 71 401 446 |  |  |  | 71 610 327 | 71 610 327 74 695 261 |
-| 04 – Développement du service civique 495 204 729 513 989 179 1 084 477 |  |  |  | 495 204 729 | 495 204 729 515 073 655 |
+| 01 – Développement de la vie associative | Prévision LFI 2019 | 259 260 | 45 185 142 | 45 444 402 | 45 444 402 |
+| + | Consommation 2019 | 417 040 | 40 853 357 |  | 41 270 396 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2019 | 1 813 661 | 69 796 666 | 71 610 327 | 71 610 327 |
+| + | Consommation 2019 | 3 293 815 | 71 401 446 |  | 74 695 261 |
+| 04 – Développement du service civique | Prévision LFI 2019 | 495 204 729 |  | 495 204 729 | 495 204 729 |
+| + | Consommation 2019 | 513 989 179 | 1 084 477 |  | 515 073 655 |
 | 06 – Service National Universel | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des CP prévus en LFI 497 277 650 114 981 808 |  |  |  | 612 259 458 | 612 259 458 |
-| Total des CP consommés 517 700 033 113 339 279 |  |  |  |  | 631 039 313 |
+| Total des CP prévus en LFI |  | 497 277 650 | 114 981 808 | 612 259 458 | 612 259 458 |
+| Total des CP consommés |  | 517 700 033 | 113 339 279 |  | 631 039 313 |
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -5068,15 +5074,16 @@ Si pour chaque indicateur les cibles avaient été fixées de manière volontari
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et 8 000 000 230 000 000 paralympiques 7 863 359 26 000 000 203 176 641 |  |  |  |  | 238 000 000 | 238 000 000 237 040 000 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2019 | 8 000 000 |  | 230 000 000 | 238 000 000 | 238 000 000 |
+| + | Consommation 2019 | 7 863 359 | 26 000 000 | 203 176 641 |  | 237 040 000 |
 | 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 03 – Haute performance des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 8 000 000 0 230 000 000 |  |  |  |  | 238 000 000 | 238 000 000 |
-| Total des AE consommées 7 863 359 26 000 000 203 176 641 |  |  |  |  |  | 237 040 000 |
+| Total des AE prévues en LFI |  | 8 000 000 | 0 | 230 000 000 | 238 000 000 | 238 000 000 |
+| Total des AE consommées |  | 7 863 359 | 26 000 000 | 203 176 641 |  | 237 040 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p145-t476 pages=145 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -5084,15 +5091,16 @@ Si pour chaque indicateur les cibles avaient été fixées de manière volontari
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et 8 000 000 57 250 000 paralympiques 7 863 359 2 500 000 54 886 641 |  |  |  |  | 65 250 000 | 65 250 000 65 250 000 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2019 | 8 000 000 |  | 57 250 000 | 65 250 000 | 65 250 000 |
+| + | Consommation 2019 | 7 863 359 | 2 500 000 | 54 886 641 |  | 65 250 000 |
 | 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 03 – Haute performance des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 8 000 000 0 57 250 000 |  |  |  |  | 65 250 000 | 65 250 000 |
-| Total des CP consommés 7 863 359 2 500 000 54 886 641 |  |  |  |  |  | 65 250 000 |
+| Total des CP prévus en LFI |  | 8 000 000 | 0 | 57 250 000 | 65 250 000 | 65 250 000 |
+| Total des CP consommés |  | 7 863 359 | 2 500 000 | 54 886 641 |  | 65 250 000 |
 <!-- /tableau -->
 
 <!-- p. 146 -->

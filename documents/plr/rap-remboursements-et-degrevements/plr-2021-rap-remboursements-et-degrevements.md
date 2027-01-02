@@ -605,31 +605,52 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt 80 911 649 080 85 077 533 229 |  |  |  | 80 911 649 080 | 80 911 649 080 85 077 533 229 |
-| › 11.01 – Impôts sur les sociétés 12 355 425 469 13 400 930 175 |  |  |  | 12 355 425 469 | 12 355 425 469 13 400 930 175 |
-| › 11.02 – Taxe sur la valeur ajoutée 58 615 223 611 59 960 497 548 |  |  |  | 58 615 223 611 | 58 615 223 611 59 960 497 548 |
-| › 11.03 – Plafonnement des impositions directes 5 000 000 1 500 629 |  |  |  | 5 000 000 | 5 000 000 1 500 629 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de 221 000 000 l'impôt 198 012 106 |  |  |  | 221 000 000 | 221 000 000 198 012 106 |
-| › 11.05 – Impôt sur le revenu 9 715 000 000 11 516 592 771 |  |  |  | 9 715 000 000 | 9 715 000 000 11 516 592 771 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques 22 604 201 679 31 390 23 499 026 771 |  |  |  | 22 604 201 679 | 22 604 201 679 23 499 058 161 |
-| › 12.01 – Prime pour l'emploi 38 027 |  |  |  | 0 | 0 38 027 |
-| › 12.02 – Impôt sur le revenu 1 936 000 000 2 082 645 963 |  |  |  | 1 936 000 000 | 1 936 000 000 2 082 645 963 |
-| › 12.03 – Impôt sur les sociétés 11 976 201 679 12 860 447 319 |  |  |  | 11 976 201 679 | 11 976 201 679 12 860 447 319 |
-| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques 1 998 000 000 2 190 569 533 |  |  |  | 1 998 000 000 | 1 998 000 000 2 190 569 533 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel 2 000 000 3 940 868 |  |  |  | 2 000 000 | 2 000 000 3 940 868 |
-| › 12.06 – Contribution pour l'audiovisuel public 542 000 000 0 653 495 698 |  |  |  | 542 000 000 | 542 000 000 653 495 698 |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | Prévision LFI 2020 |  | 80 911 649 080 | 80 911 649 080 | 80 911 649 080 |
+| + | Consommation 2020 |  | 85 077 533 229 |  | 85 077 533 229 |
+| › 11.01 – Impôts sur les sociétés | Prévision LFI 2020 |  | 12 355 425 469 | 12 355 425 469 | 12 355 425 469 |
+| + | Consommation 2020 |  | 13 400 930 175 |  | 13 400 930 175 |
+| › 11.02 – Taxe sur la valeur ajoutée | Prévision LFI 2020 |  | 58 615 223 611 | 58 615 223 611 | 58 615 223 611 |
+| + | Consommation 2020 |  | 59 960 497 548 |  | 59 960 497 548 |
+| › 11.03 – Plafonnement des impositions directes | Prévision LFI 2020 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2020 |  | 1 500 629 |  | 1 500 629 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2020 |  | 221 000 000 | 221 000 000 | 221 000 000 |
+| + | Consommation 2020 |  | 198 012 106 |  | 198 012 106 |
+| › 11.05 – Impôt sur le revenu | Prévision LFI 2020 |  | 9 715 000 000 | 9 715 000 000 | 9 715 000 000 |
+| + | Consommation 2020 |  | 11 516 592 771 |  | 11 516 592 771 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2020 |  | 22 604 201 679 | 22 604 201 679 | 22 604 201 679 |
+| + | Consommation 2020 | 31 390 | 23 499 026 771 |  | 23 499 058 161 |
+| › 12.01 – Prime pour l'emploi | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 38 027 |  | 38 027 |
+| › 12.02 – Impôt sur le revenu | Prévision LFI 2020 |  | 1 936 000 000 | 1 936 000 000 | 1 936 000 000 |
+| + | Consommation 2020 |  | 2 082 645 963 |  | 2 082 645 963 |
+| › 12.03 – Impôt sur les sociétés | Prévision LFI 2020 |  | 11 976 201 679 | 11 976 201 679 | 11 976 201 679 |
+| + | Consommation 2020 |  | 12 860 447 319 |  | 12 860 447 319 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2020 |  | 1 998 000 000 | 1 998 000 000 | 1 998 000 000 |
+| + | Consommation 2020 |  | 2 190 569 533 |  | 2 190 569 533 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2020 |  | 2 000 000 | 2 000 000 | 2 000 000 |
+| + | Consommation 2020 |  | 3 940 868 |  | 3 940 868 |
+| › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2020 |  | 542 000 000 | 542 000 000 | 542 000 000 |
+| + | Consommation 2020 | 0 | 653 495 698 |  | 653 495 698 |
 | › 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu 5 700 000 000 31 390 5 520 621 965 |  |  |  | 5 700 000 000 | 5 700 000 000 5 520 653 355 |
-| › 12.09 – Taxe intérieure sur la consommation finale d'électricité 450 000 000 187 267 397 |  |  |  | 450 000 000 | 450 000 000 187 267 397 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2020 |  | 5 700 000 000 | 5 700 000 000 | 5 700 000 000 |
+| + | Consommation 2020 | 31 390 | 5 520 621 965 |  | 5 520 653 355 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2020 |  | 450 000 000 | 450 000 000 | 450 000 000 |
+| + | Consommation 2020 |  | 187 267 397 |  | 187 267 397 |
 | › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat 4 517 000 000 9 635 474 617 4 144 540 622 15 366 353 716 |  |  |  | 14 152 474 617 | 14 152 474 617 19 510 894 338 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes 1 500 000 000 indûment perçues 4 386 865 401 |  |  |  | 1 500 000 000 | 1 500 000 000 4 386 865 401 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes 1 919 239 359 indûment perçues 3 030 620 029 |  |  |  | 1 919 239 359 | 1 919 239 359 3 030 620 029 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et 2 720 000 000 restitution de sommes indûment perçues 3 443 3 818 519 975 |  |  |  | 2 720 000 000 | 2 720 000 000 3 818 523 417 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes 2 496 235 258 indûment perçues 2 840 222 259 |  |  |  | 2 496 235 258 | 2 496 235 258 2 840 222 259 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - 800 000 000 Dégrèvements et restitution de sommes indûment perçues 739 425 034 |  |  |  | 800 000 000 | 800 000 000 739 425 034 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2020 | 4 517 000 000 | 9 635 474 617 | 14 152 474 617 | 14 152 474 617 |
+| + | Consommation 2020 | 4 144 540 622 | 15 366 353 716 |  | 19 510 894 338 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 1 500 000 000 | 1 500 000 000 | 1 500 000 000 |
+| + | Consommation 2020 |  | 4 386 865 401 |  | 4 386 865 401 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 1 919 239 359 | 1 919 239 359 | 1 919 239 359 |
+| + | Consommation 2020 |  | 3 030 620 029 |  | 3 030 620 029 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 720 000 000 | 2 720 000 000 | 2 720 000 000 |
+| + | Consommation 2020 | 3 443 | 3 818 519 975 |  | 3 818 523 417 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 496 235 258 | 2 496 235 258 | 2 496 235 258 |
+| + | Consommation 2020 |  | 2 840 222 259 |  | 2 840 222 259 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| + | Consommation 2020 |  | 739 425 034 |  | 739 425 034 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2020 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + | Consommation 2020 | 465 857 943 | 280 621 769 |  | 746 479 712 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2020 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
@@ -638,8 +659,8 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 | + | Consommation 2020 | 2 004 205 379 | 8 912 661 |  | 2 013 118 040 |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2020 |  | 200 000 000 | 200 000 000 | 200 000 000 |
 | + | Consommation 2020 |  | 261 166 588 |  | 261 166 588 |
-| Total des AE prévues en LFI 4 517 000 000 113 151 325 376 |  |  |  | 117 668 325 376 | 117 668 325 376 |
-| Total des AE consommées 4 144 572 012 123 942 913 716 |  |  |  |  | 128 087 485 728 |
+| Total des AE prévues en LFI |  | 4 517 000 000 | 113 151 325 376 | 117 668 325 376 | 117 668 325 376 |
+| Total des AE consommées |  | 4 144 572 012 | 123 942 913 716 |  | 128 087 485 728 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -649,35 +670,52 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt 80 911 649 080 85 077 508 208 |  |  |  | 80 911 649 080 | 80 911 649 080 85 077 508 208 |
-| › 11.01 – Impôts sur les sociétés 12 355 425 469 13 400 937 605 |  |  |  | 12 355 425 469 | 12 355 425 469 13 400 937 605 |
-| › 11.02 – Taxe sur la valeur ajoutée 58 615 223 611 59 960 465 097 |  |  |  | 58 615 223 611 | 58 615 223 611 59 960 465 097 |
-| › 11.03 – Plafonnement des impositions directes 5 000 000 1 500 629 |  |  |  | 5 000 000 | 5 000 000 1 500 629 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de 221 000 000 l'impôt 198 012 106 |  |  |  | 221 000 000 | 221 000 000 198 012 106 |
-| › 11.05 – Impôt sur le revenu 9 715 000 000 11 516 592 771 |  |  |  | 9 715 000 000 | 9 715 000 000 11 516 592 771 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques 22 604 201 679 31 390 23 498 648 002 |  |  |  | 22 604 201 679 | 22 604 201 679 23 498 679 392 |
-| › 12.01 – Prime pour l'emploi 38 027 |  |  |  | 0 | 0 38 027 |
-| › 12.02 – Impôt sur le revenu 1 936 000 000 2 082 645 963 |  |  |  | 1 936 000 000 | 1 936 000 000 2 082 645 963 |
-| › 12.03 – Impôt sur les sociétés 11 976 201 679 12 860 447 319 |  |  |  | 11 976 201 679 | 11 976 201 679 12 860 447 319 |
-| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques 1 998 000 000 2 190 251 268 |  |  |  | 1 998 000 000 | 1 998 000 000 2 190 251 268 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel 2 000 000 3 921 925 |  |  |  | 2 000 000 | 2 000 000 3 921 925 |
-| › 12.06 – Contribution pour l'audiovisuel public 542 000 000 0 653 494 980 |  |  |  | 542 000 000 | 542 000 000 653 494 980 |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | Prévision LFI 2020 |  | 80 911 649 080 | 80 911 649 080 | 80 911 649 080 |
+| + | Consommation 2020 |  | 85 077 508 208 |  | 85 077 508 208 |
+| › 11.01 – Impôts sur les sociétés | Prévision LFI 2020 |  | 12 355 425 469 | 12 355 425 469 | 12 355 425 469 |
+| + | Consommation 2020 |  | 13 400 937 605 |  | 13 400 937 605 |
+| › 11.02 – Taxe sur la valeur ajoutée | Prévision LFI 2020 |  | 58 615 223 611 | 58 615 223 611 | 58 615 223 611 |
+| + | Consommation 2020 |  | 59 960 465 097 |  | 59 960 465 097 |
+| › 11.03 – Plafonnement des impositions directes | Prévision LFI 2020 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2020 |  | 1 500 629 |  | 1 500 629 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2020 |  | 221 000 000 | 221 000 000 | 221 000 000 |
+| + | Consommation 2020 |  | 198 012 106 |  | 198 012 106 |
+| › 11.05 – Impôt sur le revenu | Prévision LFI 2020 |  | 9 715 000 000 | 9 715 000 000 | 9 715 000 000 |
+| + | Consommation 2020 |  | 11 516 592 771 |  | 11 516 592 771 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2020 |  | 22 604 201 679 | 22 604 201 679 | 22 604 201 679 |
+| + | Consommation 2020 | 31 390 | 23 498 648 002 |  | 23 498 679 392 |
+| › 12.01 – Prime pour l'emploi | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 38 027 |  | 38 027 |
+| › 12.02 – Impôt sur le revenu | Prévision LFI 2020 |  | 1 936 000 000 | 1 936 000 000 | 1 936 000 000 |
+| + | Consommation 2020 |  | 2 082 645 963 |  | 2 082 645 963 |
+| › 12.03 – Impôt sur les sociétés | Prévision LFI 2020 |  | 11 976 201 679 | 11 976 201 679 | 11 976 201 679 |
+| + | Consommation 2020 |  | 12 860 447 319 |  | 12 860 447 319 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2020 |  | 1 998 000 000 | 1 998 000 000 | 1 998 000 000 |
+| + | Consommation 2020 |  | 2 190 251 268 |  | 2 190 251 268 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2020 |  | 2 000 000 | 2 000 000 | 2 000 000 |
+| + | Consommation 2020 |  | 3 921 925 |  | 3 921 925 |
+| › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2020 |  | 542 000 000 | 542 000 000 | 542 000 000 |
+| + | Consommation 2020 | 0 | 653 494 980 |  | 653 494 980 |
 | › 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu 5 700 000 000 31 390 5 520 581 123 |  |  |  | 5 700 000 000 | 5 700 000 000 5 520 612 513 |
-| › 12.09 – Taxe intérieure sur la consommation finale d'électricité 450 000 000 187 267 397 |  |  |  | 450 000 000 | 450 000 000 187 267 397 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2020 |  | 5 700 000 000 | 5 700 000 000 | 5 700 000 000 |
+| + | Consommation 2020 | 31 390 | 5 520 581 123 |  | 5 520 612 513 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2020 |  | 450 000 000 | 450 000 000 | 450 000 000 |
+| + | Consommation 2020 |  | 187 267 397 |  | 187 267 397 |
 | › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat 4 517 000 000 9 635 474 617 4 150 252 105 15 366 072 285 |  |  |  | 14 152 474 617 | 14 152 474 617 19 516 324 391 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes 1 500 000 000 indûment perçues 4 387 040 372 |  |  |  | 1 500 000 000 | 1 500 000 000 4 387 040 372 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2020 | 4 517 000 000 | 9 635 474 617 | 14 152 474 617 | 14 152 474 617 |
+| + | Consommation 2020 | 4 150 252 105 | 15 366 072 285 |  | 19 516 324 391 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 1 500 000 000 | 1 500 000 000 | 1 500 000 000 |
+| + | Consommation 2020 |  | 4 387 040 372 |  | 4 387 040 372 |
 | › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 1 919 239 359 | 1 919 239 359 | 1 919 239 359 |
 | + | Consommation 2020 |  | 3 030 620 029 |  | 3 030 620 029 |
 | › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 720 000 000 | 2 720 000 000 | 2 720 000 000 |
 | + | Consommation 2020 | 3 443 | 3 818 445 432 |  | 3 818 448 874 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 496 235 258 | 2 496 235 258 | 2 496 235 258 |
 | + | Consommation 2020 |  | 2 840 222 259 |  | 2 840 222 259 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - |  |  | 800 000 000 | 800 000 000 | 800 000 000 |
-| › Dégrèvements et restitution de sommes indûment perçues |  |  | 739 032 414 |  | 739 032 414 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| + | Consommation 2020 |  | 739 032 414 |  | 739 032 414 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2020 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + | Consommation 2020 | 467 039 774 | 280 635 578 |  | 747 675 352 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2020 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
@@ -686,7 +724,7 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 | + | Consommation 2020 | 2 008 735 031 | 8 912 661 |  | 2 017 647 692 |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2020 |  | 200 000 000 | 200 000 000 | 200 000 000 |
 | + | Consommation 2020 |  | 261 163 540 |  | 261 163 540 |
-| Total des CP prévus en LFI 4 517 000 000 113 151 325 376 |  |  |  | 117 668 325 376 | 117 668 325 376 |
+| Total des CP prévus en LFI |  | 4 517 000 000 | 113 151 325 376 | 117 668 325 376 | 117 668 325 376 |
 | Total des CP consommés 4 150 283 495 123 942 228 496 |  |  |  |  | 128 092 511 991 |
 <!-- /tableau -->
 

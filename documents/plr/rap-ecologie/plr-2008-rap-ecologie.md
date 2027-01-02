@@ -327,7 +327,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | › 02 Appui technique de proximité aux collectivités territoriales et tiers | Prévision LFI y.c. FDC et ADP |  | 10 000 |  | 10 000 |
 | › 03 Appui technique au ministère chargé de l’écologie (ancien) |  |  |  |  |  |
 | › 04 Appui technique aux autres ministères |  |  |  |  |  |
-| › 05 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" (ancien) |  | 0 |  | 0 |  |
+| › 05 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" (ancien) | Consommation | 0 |  | 0 |  |
 | › 06 Soutien au programme | Prévision LFI y.c. FDC et ADP | 26 180 000 | 25 314 433 | 24 735 200 | 24 821 826 |
 | + | Consommation | 18 354 905 | 19 232 019 | 20 492 571 | 19 427 640 |
 | 159 Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 75 067 713 | 68 465 312 | 75 067 713 | 68 465 312 |

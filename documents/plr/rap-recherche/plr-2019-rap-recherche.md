@@ -16562,18 +16562,18 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2019 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2019 | 1 531 661 |  |  | 1 531 661 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | -1 253 521 | -334 810 |  | -1 588 331 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | -39 923 |  | -39 923 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -5 994 | -49 339 |  | -55 333 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2019 | -1 253 521 | -334 810 |  | -1 588 331 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Consommation 2019 |  | -39 923 |  | -39 923 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2019 | -5 994 | -49 339 |  | -55 333 |  |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  |  |  |  |  |
-| › 13.08 – Risque, santé, environnement |  | -21 801 | -20 450 |  | -42 251 |  |
-| › 13.09 – Biodiversité |  |  | -46 207 |  | -46 207 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -35 105 | -50 562 |  | -85 667 |  |
+| › 13.08 – Risque, santé, environnement | Consommation 2019 | -21 801 | -20 450 |  | -42 251 |  |
+| › 13.09 – Biodiversité | Consommation 2019 |  | -46 207 |  | -46 207 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2019 | -35 105 | -50 562 |  | -85 667 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2019 |  | 120 000 000 | 15 000 000 | 135 000 000 | 135 000 000 |
 | + | Consommation 2019 |  | 119 325 427 | 14 975 442 | 134 300 869 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2019 |  | 120 000 000 |  | 120 000 000 | 120 000 000 |
 | + | Consommation 2019 |  | 119 197 427 |  | 119 197 427 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 |  |
+| › 14.02 – Subventions à des organismes de recherche | Consommation 2019 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2019 |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
 | + | Consommation 2019 |  |  | 14 975 442 | 14 975 442 |  |
 | › 14.04 – Avions |  |  |  |  |  |  |
@@ -16636,12 +16636,12 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2019 | 58 149 | 536 190 |  | 594 339 |  |
 | › 13.09 – Biodiversité | Prévision LFI 2019 |  | 232 949 |  | 232 949 | 232 949 |
 | + | Consommation 2019 |  | 90 222 |  | 90 222 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  |  | 138 256 |  | 138 256 | 138 256 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2019 |  | 138 256 |  | 138 256 | 138 256 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2019 |  | 74 035 059 | 18 628 625 | 92 663 684 | 92 663 684 |
 | + | Consommation 2019 |  | 83 056 734 | 9 606 352 | 92 663 086 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2019 |  | 74 035 059 |  | 74 035 059 | 74 035 059 |
 | + | Consommation 2019 |  | 82 928 734 |  | 82 928 734 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 |  |
+| › 14.02 – Subventions à des organismes de recherche | Consommation 2019 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2019 |  |  | 18 628 625 | 18 628 625 | 18 628 625 |
 | + | Consommation 2019 |  |  | 9 606 352 | 9 606 352 |  |
 | › 14.04 – Avions |  |  |  |  |  |  |
@@ -16696,13 +16696,13 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 531 676 |  |  |  | 1 531 676 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | -229 | -6 448 |  |  | -6 677 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2018 | -229 | -6 448 |  |  | -6 677 |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  |  |  |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -28 | -15 786 |  |  | -15 814 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  | -633 | -3 016 |  |  | -3 649 |
-| › 13.08 – Risque, santé, environnement |  | -8 817 | -437 |  |  | -9 254 |
-| › 13.09 – Biodiversité |  |  | -16 063 |  |  | -16 063 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -60 | -136 196 |  |  | -136 256 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2018 | -28 | -15 786 |  |  | -15 814 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2018 | -633 | -3 016 |  |  | -3 649 |
+| › 13.08 – Risque, santé, environnement | Consommation 2018 | -8 817 | -437 |  |  | -9 254 |
+| › 13.09 – Biodiversité | Consommation 2018 |  | -16 063 |  |  | -16 063 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2018 | -60 | -136 196 |  |  | -136 256 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2018 |  | 100 000 000 | 35 000 000 | 135 000 000 | 135 000 000 |
 | + | Consommation 2018 |  | 115 578 988 | 16 048 431 |  | 131 627 419 |
 | › 14.01 – Recherches en amont | Prévision LFI 2018 |  | 99 872 000 |  | 99 872 000 | 99 872 000 |
@@ -16753,7 +16753,7 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2018 |  | 804 780 |  | 804 780 | 804 780 |
 | + | Consommation 2018 | 21 000 | 102 410 |  |  | 123 410 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 230 082 |  | 230 082 | 230 082 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2018 |  | 230 082 |  | 230 082 | 230 082 |
 | › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2018 |  | 933 445 |  | 933 445 | 933 445 |
 | + | Consommation 2018 | 82 311 | 221 331 |  |  | 303 642 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2018 |  | 628 059 |  | 628 059 | 628 059 |
@@ -16772,7 +16772,7 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2018 |  | 128 000 |  |  | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI 2018 |  |  | 13 865 342 | 13 865 342 | 13 865 342 |
 | + | Consommation 2018 |  | 4 235 000 | 20 279 205 |  | 24 514 205 |
-| › 14.04 – Avions |  |  |  | 3 793 052 |  | 3 793 052 |
+| › 14.04 – Avions | Consommation 2018 |  |  | 3 793 052 |  | 3 793 052 |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2018 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
@@ -16866,9 +16866,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation |  | 6 287 679 | 6 287 679 |  | 6 287 679 | 6 287 679 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 170 775 024 | 170 775 024 |  | 170 775 024 | 170 775 024 |
 | + | Consommation |  | 168 109 004 | 168 109 004 |  | 168 109 004 | 168 109 004 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 101 840 785 | 101 840 785 |  | 101 840 785 | 101 840 785 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI |  | 101 840 785 | 101 840 785 |  | 101 840 785 | 101 840 785 |
 | + | Consommation |  | 99 515 568 | 99 515 568 |  | 99 515 568 | 99 515 568 |
-| l'aménagement |  |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 87 424 350 | 87 424 350 |  | 87 424 350 | 87 424 350 |
 | + | Consommation |  | 85 531 624 | 85 531 624 |  | 85 531 624 | 85 531 624 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 14 416 435 | 14 416 435 |  | 14 416 435 | 14 416 435 |
@@ -16896,7 +16895,7 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation |  | 134 300 869 | 134 300 869 |  | 92 663 086 | 92 663 086 |
 | › 14.01 – Recherches en amont | Prévision LFI |  | 120 000 000 | 120 000 000 |  | 74 035 059 | 74 035 059 |
 | + | Consommation |  | 119 197 427 | 119 197 427 |  | 82 928 734 | 82 928 734 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Consommation |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 18 628 625 | 18 628 625 |
 | + | Consommation |  | 14 975 442 | 14 975 442 |  | 9 606 352 | 9 606 352 |
 | › 14.04 – Avions |  |  |  |  |  |  |  |

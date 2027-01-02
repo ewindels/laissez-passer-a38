@@ -933,7 +933,7 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 | + | Consommation 2015 | 1 048 800 | 1 048 800 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2015 | 1 400 000 | 1 400 000 |
 | + | Consommation 2015 | 767 098 | 767 098 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 0 | 0 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation 2015 | 0 | 0 |
 | Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
 | Total des AE consommées |  | 3 020 071 | 3 020 071 |
 <!-- /tableau -->
@@ -949,7 +949,7 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 | + | Consommation 2015 | 355 821 | 355 821 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2015 | 1 400 000 | 1 400 000 |
 | + | Consommation 2015 | 7 425 135 | 7 425 135 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | 531 947 | 531 947 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation 2015 | 531 947 | 531 947 |
 | Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
 | Total des CP consommés |  | 8 707 234 | 8 707 234 |
 <!-- /tableau -->

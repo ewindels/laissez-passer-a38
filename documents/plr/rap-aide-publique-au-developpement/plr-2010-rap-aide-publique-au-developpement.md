@@ -5457,7 +5457,7 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides multilatérales de développement solidaire |  |  | 100 000 | 100 000 |  |
+| 01 | Aides multilatérales de développement solidaire | Consommation 2010 |  | 100 000 | 100 000 |  |
 | 02 | Aides à la réinstallation des migrants dans leur pays d’origine | Prévision LFI 2010 |  | 2 500 000 | 2 500 000 | 3 131 038 |
 | + |  | Consommation 2010 |  | 4 769 459 | 4 769 459 |  |
 | 03 | Autres actions bilatérales de développement solidaire | Prévision LFI 2010 |  | 23 808 412 | 23 808 412 | 23 808 412 |

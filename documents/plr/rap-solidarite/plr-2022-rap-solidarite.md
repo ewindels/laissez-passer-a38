@@ -1023,19 +1023,27 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 11 098 281 582 11 196 523 358 |  |  |  |  | 11 098 281 582 | 11 098 281 582 11 196 523 358 |
-| 13 – Ingénierie, outils de la gouvernance et 1 700 848 4 000 000 expérimentations 2 483 017 5 844 411 |  |  |  |  | 5 700 848 | 5 700 848 8 327 427 |
-| 14 – Aide alimentaire 2 700 000 61 820 359 6 100 042 72 689 267 |  |  |  |  | 64 520 359 | 64 520 359 78 789 309 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 698 787 2 317 087 999 074 |  |  |  |  | 5 659 277 | 5 659 277 5 014 948 |
-| 16 – Protection juridique des majeurs 714 070 070 638 522 727 166 906 |  |  |  |  | 714 070 070 | 714 070 070 727 805 428 |
-| 17 – Protection et accompagnement des enfants, des 2 295 477 243 954 980 jeunes et des familles vulnérables 16 542 025 136 891 433 |  |  |  |  | 246 250 457 | 246 250 457 153 433 458 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants 1 732 621 dans leur pays d'origine (AVFS) 1 000 000 |  |  |  |  | 1 732 621 | 1 732 621 1 000 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 250 600 000 contre la Pauvreté des Enfants et des Jeunes 1 719 430 255 783 919 |  |  |  |  | 252 600 000 | 252 600 000 257 503 348 |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2021 |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
+| + | Consommation 2021 |  |  | 11 196 523 358 |  | 11 196 523 358 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2021 |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
+| + | Consommation 2021 |  | 2 483 017 | 5 844 411 |  | 8 327 427 |
+| 14 – Aide alimentaire | Prévision LFI 2021 |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
+| + | Consommation 2021 |  | 6 100 042 | 72 689 267 |  | 78 789 309 |
+| 15 – Qualification en travail social | Prévision LFI 2021 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2021 | 1 698 787 | 2 317 087 | 999 074 |  | 5 014 948 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2021 |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
+| + | Consommation 2021 |  | 638 522 | 727 166 906 |  | 727 805 428 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2021 |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
+| + | Consommation 2021 |  | 16 542 025 | 136 891 433 |  | 153 433 458 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
+| + | Consommation 2021 |  |  | 1 000 000 |  | 1 000 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
+| + | Consommation 2021 |  | 1 719 430 | 255 783 919 |  | 257 503 348 |
 | 21 – Allocations et dépenses d'aide sociale | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 1 947 603 11 049 749 12 375 817 862 |  |  |  |  | 12 388 815 214 | 12 388 815 214 |
+| Total des AE prévues en LFI |  | 1 947 603 | 11 049 749 | 12 375 817 862 | 12 388 815 214 | 12 388 815 214 |
 | Total des AE consommées 1 698 787 29 800 122 12 396 898 367 |  |  |  |  |  | 12 428 397 277 |
 <!-- /tableau -->
 
@@ -1044,20 +1052,28 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 11 098 281 582 11 196 523 358 |  |  |  |  | 11 098 281 582 | 11 098 281 582 11 196 523 358 |
-| 13 – Ingénierie, outils de la gouvernance et 1 700 848 4 000 000 expérimentations 2 104 870 5 829 411 |  |  |  |  | 5 700 848 | 5 700 848 7 934 281 |
-| 14 – Aide alimentaire 2 700 000 61 820 359 6 679 605 72 728 602 |  |  |  |  | 64 520 359 | 64 520 359 79 408 207 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 698 787 2 058 984 954 074 |  |  |  |  | 5 659 277 | 5 659 277 4 711 845 |
-| 16 – Protection juridique des majeurs 714 070 070 638 522 727 124 933 |  |  |  |  | 714 070 070 | 714 070 070 727 763 454 |
-| 17 – Protection et accompagnement des enfants, des 2 295 477 243 954 980 jeunes et des familles vulnérables 16 060 770 135 425 750 |  |  |  |  | 246 250 457 | 246 250 457 151 486 520 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants 1 732 621 dans leur pays d'origine (AVFS) 1 000 000 |  |  |  |  | 1 732 621 | 1 732 621 1 000 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 250 600 000 contre la Pauvreté des Enfants et des Jeunes 1 394 111 255 599 324 |  |  |  |  | 252 600 000 | 252 600 000 256 993 435 |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2021 |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
+| + | Consommation 2021 |  |  | 11 196 523 358 |  | 11 196 523 358 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2021 |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
+| + | Consommation 2021 |  | 2 104 870 | 5 829 411 |  | 7 934 281 |
+| 14 – Aide alimentaire | Prévision LFI 2021 |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
+| + | Consommation 2021 |  | 6 679 605 | 72 728 602 |  | 79 408 207 |
+| 15 – Qualification en travail social | Prévision LFI 2021 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2021 | 1 698 787 | 2 058 984 | 954 074 |  | 4 711 845 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2021 |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
+| + | Consommation 2021 |  | 638 522 | 727 124 933 |  | 727 763 454 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2021 |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
+| + | Consommation 2021 |  | 16 060 770 | 135 425 750 |  | 151 486 520 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
+| + | Consommation 2021 |  |  | 1 000 000 |  | 1 000 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
+| + | Consommation 2021 |  | 1 394 111 | 255 599 324 |  | 256 993 435 |
 | 21 – Allocations et dépenses d'aide sociale | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 947 603 11 049 749 12 375 817 862 |  |  |  |  | 12 388 815 214 | 12 388 815 214 |
-| Total des CP consommés 1 698 787 28 936 861 12 395 185 452 |  |  |  |  |  | 12 425 821 101 |
+| Total des CP prévus en LFI |  | 1 947 603 | 11 049 749 | 12 375 817 862 | 12 388 815 214 | 12 388 815 214 |
+| Total des CP consommés |  | 1 698 787 | 28 936 861 | 12 395 185 452 |  | 12 425 821 101 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -5086,17 +5102,25 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 | + | Consommation 2021 |  | 45 182 328 | 1 114 486 |  |  | 46 296 814 |
 | 14 – Communication | Prévision LFI 2021 |  | 7 640 564 |  |  | 7 640 564 | 7 640 564 |
 | + | Consommation 2021 |  | 12 937 799 |  | 7 125 |  | 12 944 924 |
-| 15 – Affaires européennes et 482 159 3 407 797 internationales 185 957 2 762 066 |  |  |  |  |  | 3 889 956 | 3 889 956 2 948 023 |
-| 16 – Statistiques, études et recherche 9 368 946 1 200 000 12 283 497 1 587 699 |  |  |  |  |  | 10 568 946 | 11 373 946 13 871 196 |
-| 17 – Financement des agences 594 181 339 régionales de santé 592 735 312 |  |  |  |  |  | 594 181 339 | 594 181 339 592 735 312 |
-| 18 – Personnels mettant en oeuvre les 240 305 954 politiques sociales et de la santé 248 346 200 |  |  |  |  |  | 240 305 954 | 240 305 954 248 346 200 |
-| 20 – Personnels mettant en oeuvre les 13 789 153 politiques pour les droits des femmes 13 901 000 |  |  |  |  |  | 13 789 153 | 13 789 153 13 901 000 |
-| 21 – Personnels mettant en œuvre les 53 068 575 politiques de la ville, du logement et de 47 122 662 l'hébergement |  |  |  |  |  | 53 068 575 | 53 068 575 47 122 662 |
-| 22 – Personnels transversaux et de 81 758 300 soutien 89 167 994 |  |  |  |  |  | 81 758 300 | 81 758 300 89 167 994 |
-| 23 – Politique des ressources humaines 25 385 344 15 283 21 396 652 33 185 |  |  |  |  |  | 25 385 344 | 25 385 344 21 445 120 |
+| 15 – Affaires européennes et internationales | Prévision LFI 2021 |  | 482 159 |  | 3 407 797 | 3 889 956 | 3 889 956 |
+| + | Consommation 2021 |  | 185 957 |  | 2 762 066 |  | 2 948 023 |
+| 16 – Statistiques, études et recherche | Prévision LFI 2021 |  | 9 368 946 |  | 1 200 000 | 10 568 946 | 11 373 946 |
+| + | Consommation 2021 |  | 12 283 497 |  | 1 587 699 |  | 13 871 196 |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2021 |  | 594 181 339 |  |  | 594 181 339 | 594 181 339 |
+| + | Consommation 2021 |  | 592 735 312 |  |  |  | 592 735 312 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2021 | 240 305 954 |  |  |  | 240 305 954 | 240 305 954 |
+| + | Consommation 2021 | 248 346 200 |  |  |  |  | 248 346 200 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2021 | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
+| + | Consommation 2021 | 13 901 000 |  |  |  |  | 13 901 000 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
+| + | Consommation 2021 | 47 122 662 |  |  |  |  | 47 122 662 |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2021 | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
+| + | Consommation 2021 | 89 167 994 |  |  |  |  | 89 167 994 |
+| 23 – Politique des ressources humaines | Prévision LFI 2021 |  | 25 385 344 |  |  | 25 385 344 | 25 385 344 |
+| + | Consommation 2021 | 15 283 | 21 396 652 |  | 33 185 |  | 21 445 120 |
 | 26 – Formations à des métiers de la santé et du soin | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 388 921 982 764 331 375 0 5 969 797 |  |  |  |  |  | 1 159 223 154 | 1 160 028 154 |
+| Total des CP prévus en LFI |  | 388 921 982 | 764 331 375 | 0 | 5 969 797 | 1 159 223 154 | 1 160 028 154 |
 | Total des CP consommés 398 553 139 770 148 788 1 795 912 5 963 603 |  |  |  |  |  |  | 1 176 461 443 |
 <!-- /tableau -->
 

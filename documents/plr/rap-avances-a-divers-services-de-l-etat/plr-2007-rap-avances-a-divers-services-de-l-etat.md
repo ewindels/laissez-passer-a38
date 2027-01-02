@@ -310,7 +310,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune (libellé modifié) | Prévision LFI 2006 | 13 500 000 000 | 13 500 000 000 |
 | + |  | Consommation 2006 | 11 518 108 375 | 11 518 108 375 |
-| 02 | Avances à d’autres services de l’État ou organismes gérant des services publics |  | 100 000 000 | 100 000 000 |
+| 02 | Avances à d’autres services de l’État ou organismes gérant des services publics | Prévision LFI 2006 | 100 000 000 | 100 000 000 |
 | Totaux des AE prévues en LFI |  |  | 13 600 000 000 | 13 600 000 000 |
 | Totaux des AE consommées |  |  | 11 518 108 375 | 11 518 108 375 |
 <!-- /tableau -->
@@ -322,7 +322,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune (libellé modifié) | Prévision LFI 2006 | 13 500 000 000 | 13 500 000 000 |
 | + |  | Consommation 2006 | 11 518 108 375 | 11 518 108 375 |
-| 02 | Avances à d’autres services de l’État ou organismes gérant des services publics |  | 100 000 000 | 100 000 000 |
+| 02 | Avances à d’autres services de l’État ou organismes gérant des services publics | Prévision LFI 2006 | 100 000 000 | 100 000 000 |
 | Totaux des CP prévus en LFI |  |  | 13 600 000 000 | 13 600 000 000 |
 | Totaux des CP consommés |  |  | 11 518 108 375 | 11 518 108 375 |
 <!-- /tableau -->

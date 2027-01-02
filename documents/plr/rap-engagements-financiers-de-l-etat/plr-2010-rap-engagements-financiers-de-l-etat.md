@@ -187,10 +187,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 37 623 066 885 | 40 502 089 493 | 37 623 066 885 | 40 502 089 493 |
 | › 02 Dette non négociable | Prévision LFI y.c. FDC et ADP | 6 000 000 | 3 000 000 | 6 000 000 | 3 000 000 |
 | + | Consommation | 1 955 371 | 1 162 416 | 1 955 371 | 1 162 416 |
-| › 03 Trésorerie de l’Etat |  | 56 000 000 | 123 000 000 | 56 000 000 | 123 000 000 |
+| › 03 Trésorerie de l’Etat | Prévision LFI y.c. FDC et ADP | 56 000 000 | 123 000 000 | 56 000 000 | 123 000 000 |
 | 114 Appels en garantie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 278 800 000 | 247 800 000 | 278 800 000 | 247 800 000 |
 | + | Consommation | 189 830 801 | 111 076 571 | 189 830 801 | 111 076 571 |
-| › 01 Agriculture et environnement |  | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
+| › 01 Agriculture et environnement | Prévision LFI y.c. FDC et ADP | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
 | › 02 Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 25 200 000 | 26 200 000 | 25 200 000 | 26 200 000 |
 | + | Consommation | 22 986 033 | 25 295 429 | 22 986 033 | 25 295 429 |
 | › 03 Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
@@ -345,7 +345,7 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 | + |  | Consommation 2010 | 40 502 089 493 |  |
 | 02 | Dette non négociable | Prévision LFI 2010 | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2010 | 1 162 416 |  |
-| 03 | Trésorerie de l’Etat |  | 123 000 000 | 123 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2010 | 123 000 000 | 123 000 000 |
 | Total des AE prévues en LFI |  |  | 42 450 000 000 | 42 450 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 700 000 000 |  |
@@ -362,7 +362,7 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 | + |  | Consommation 2010 | 40 502 089 493 |  |
 | 02 | Dette non négociable | Prévision LFI 2010 | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2010 | 1 162 416 |  |
-| 03 | Trésorerie de l’Etat |  | 123 000 000 | 123 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2010 | 123 000 000 | 123 000 000 |
 | Total des CP prévus en LFI |  |  | 42 450 000 000 | 42 450 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 700 000 000 |  |
@@ -383,7 +383,7 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 | + |  | Consommation 2009 | 37 623 066 885 | 37 623 066 885 |
 | 02 | Dette non négociable | Prévision LFI 2009 | 6 000 000 | 6 000 000 |
 | + |  | Consommation 2009 | 1 955 371 | 1 955 371 |
-| 03 | Trésorerie de l’Etat |  | 56 000 000 | 56 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2009 | 56 000 000 | 56 000 000 |
 | Total des AE prévues en LFI |  |  | 42 979 000 000 | 42 979 000 000 |
 | Total des AE consommées |  |  | 37 625 022 256 | 37 625 022 256 |
 <!-- /tableau -->
@@ -397,7 +397,7 @@ L’AFT a continué, en 2010, à améliorer son dispositif de contrôle interne,
 | + |  | Consommation 2009 | 37 623 066 885 | 37 623 066 885 |
 | 02 | Dette non négociable | Prévision LFI 2009 | 6 000 000 | 6 000 000 |
 | + |  | Consommation 2009 | 1 955 371 | 1 955 371 |
-| 03 | Trésorerie de l’Etat |  | 56 000 000 | 56 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2009 | 56 000 000 | 56 000 000 |
 | Total des CP prévus en LFI |  |  | 42 979 000 000 | 42 979 000 000 |
 | Total des CP consommés |  |  | 37 625 022 256 | 37 625 022 256 |
 <!-- /tableau -->
@@ -825,7 +825,7 @@ Sont ici répertoriés les incidents liés aux systèmes impliqués dans les op�
 | + |  | Consommation |  | 40 502 089 493 | 40 502 089 493 |  | 40 502 089 493 | 40 502 089 493 |
 | 02 | Dette non négociable | Prévision LFI |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
 | + |  | Consommation |  | 1 162 416 | 1 162 416 |  | 1 162 416 | 1 162 416 |
-| 03 | Trésorerie de l’Etat |  |  | 123 000 000 | 123 000 000 |  | 123 000 000 | 123 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI |  | 123 000 000 | 123 000 000 |  | 123 000 000 | 123 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 42 450 000 000 | 42 450 000 000 |  | 42 450 000 000 | 42 450 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -1 700 000 000 | -1 700 000 000 |  | -1 700 000 000 | -1 700 000 000 |
 | Total des crédits ouverts |  |  |  | 40 750 000 000 | 40 750 000 000 |  | 40 750 000 000 | 40 750 000 000 |
@@ -1585,20 +1585,20 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2010 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2010 | 26 200 000 | 26 200 000 |
 | + |  | Consommation 2010 | 25 295 429 |  |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2010 | 0 | 0 |
 | + |  | Consommation 2010 | 2 808 444 |  |
 | 04 | Développement international de l’économie française | Prévision LFI 2010 | 86 100 000 | 86 100 000 |
 | + |  | Consommation 2010 | 82 500 000 |  |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2010 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2010 | 63 000 000 | 63 000 000 |
 | + |  | Consommation 2010 | 71 700 000 |  |
-| › 04-03 | Garantie de change |  | 6 000 000 | 6 000 000 |
+| › 04-03 | Garantie de change | Prévision LFI 2010 | 6 000 000 | 6 000 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2010 | 8 600 000 | 8 600 000 |
 | + |  | Consommation 2010 | 4 400 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2010 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2010 | 8 500 000 | 8 500 000 |
 | + |  | Consommation 2010 | 6 400 000 |  |
 | 05 | Autres garanties | Prévision LFI 2010 | 134 400 000 | 134 400 000 |
@@ -1616,20 +1616,20 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2010 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2010 | 26 200 000 | 26 200 000 |
 | + |  | Consommation 2010 | 25 295 429 |  |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2010 | 0 | 0 |
 | + |  | Consommation 2010 | 2 808 444 |  |
 | 04 | Développement international de l’économie française | Prévision LFI 2010 | 86 100 000 | 86 100 000 |
 | + |  | Consommation 2010 | 82 500 000 |  |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2010 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2010 | 63 000 000 | 63 000 000 |
 | + |  | Consommation 2010 | 71 700 000 |  |
-| › 04-03 | Garantie de change |  | 6 000 000 | 6 000 000 |
+| › 04-03 | Garantie de change | Prévision LFI 2010 | 6 000 000 | 6 000 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2010 | 8 600 000 | 8 600 000 |
 | + |  | Consommation 2010 | 4 400 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2010 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2010 | 8 500 000 | 8 500 000 |
 | + |  | Consommation 2010 | 6 400 000 |  |
 | 05 | Autres garanties | Prévision LFI 2010 | 134 400 000 | 134 400 000 |
@@ -1649,20 +1649,20 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2009 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2009 | 25 200 000 | 25 200 000 |
 | + |  | Consommation 2009 | 22 986 033 | 22 986 033 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2009 | 0 | 0 |
 | + |  | Consommation 2009 | 15 905 046 | 15 905 046 |
 | 04 | Développement international de l’économie française | Prévision LFI 2009 | 68 000 000 | 68 000 000 |
 | + |  | Consommation 2009 | 67 800 000 | 67 800 000 |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2009 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2009 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2009 | 53 500 000 | 53 500 000 |
-| › 04-03 | Garantie de change |  | 0 | 0 |
+| › 04-03 | Garantie de change | Prévision LFI 2009 | 0 | 0 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2009 | 14 000 000 | 14 000 000 |
 | + |  | Consommation 2009 | 7 500 000 | 7 500 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2009 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2009 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2009 | 6 800 000 | 6 800 000 |
 | 05 | Autres garanties | Prévision LFI 2009 | 184 500 000 | 184 500 000 |
@@ -1678,20 +1678,20 @@ Assurance-crédit : en 2010, le volume de prises en garantie sur contrats conclu
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2009 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2009 | 25 200 000 | 25 200 000 |
 | + |  | Consommation 2009 | 22 986 033 | 22 986 033 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2009 | 0 | 0 |
 | + |  | Consommation 2009 | 15 905 046 | 15 905 046 |
 | 04 | Développement international de l’économie française | Prévision LFI 2009 | 68 000 000 | 68 000 000 |
 | + |  | Consommation 2009 | 67 800 000 | 67 800 000 |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2009 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2009 | 52 000 000 | 52 000 000 |
 | + |  | Consommation 2009 | 53 500 000 | 53 500 000 |
-| › 04-03 | Garantie de change |  | 0 | 0 |
+| › 04-03 | Garantie de change | Prévision LFI 2009 | 0 | 0 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2009 | 14 000 000 | 14 000 000 |
 | + |  | Consommation 2009 | 7 500 000 | 7 500 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2009 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2009 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2009 | 6 800 000 | 6 800 000 |
 | 05 | Autres garanties | Prévision LFI 2009 | 184 500 000 | 184 500 000 |
@@ -1971,20 +1971,20 @@ En flux, le nombre de dossiers pris en garantie a diminué de 7% mais le nombre 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 26 200 000 | 26 200 000 |  | 26 200 000 | 26 200 000 |
 | + |  | Consommation |  | 25 295 429 | 25 295 429 |  | 25 295 429 | 25 295 429 |
 | 03 | Financement des entreprises et industrie | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | + |  | Consommation |  | 2 808 444 | 2 808 444 |  | 2 808 444 | 2 808 444 |
 | 04 | Développement international de l’économie française | Prévision LFI |  | 86 100 000 | 86 100 000 |  | 86 100 000 | 86 100 000 |
 | + |  | Consommation |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
-| › 04-01 | Assurance-crédit |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI |  | 63 000 000 | 63 000 000 |  | 63 000 000 | 63 000 000 |
 | + |  | Consommation |  | 71 700 000 | 71 700 000 |  | 71 700 000 | 71 700 000 |
-| › 04-03 | Garantie de change |  |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| › 04-03 | Garantie de change | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI |  | 8 600 000 | 8 600 000 |  | 8 600 000 | 8 600 000 |
 | + |  | Consommation |  | 4 400 000 | 4 400 000 |  | 4 400 000 | 4 400 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI |  | 8 500 000 | 8 500 000 |  | 8 500 000 | 8 500 000 |
 | + |  | Consommation |  | 6 400 000 | 6 400 000 |  | 6 400 000 | 6 400 000 |
 | 05 | Autres garanties | Prévision LFI |  | 134 400 000 | 134 400 000 |  | 134 400 000 | 134 400 000 |

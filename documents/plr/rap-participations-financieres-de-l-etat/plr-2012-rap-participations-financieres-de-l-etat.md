@@ -585,7 +585,7 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 | + |  | Consommation |  | 3 490 033 | 3 490 033 |  | 3 490 033 | 3 490 033 |
 | 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + |  | Consommation |  | 428 230 | 428 230 |  | 428 230 | 428 230 |
-| 06 | Versements au profit du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 | 6 523 488 000 |  | 6 523 488 000 | 6 523 488 000 |
+| 06 | Versements au profit du Mécanisme européen de stabilité (nouveau) | Consommation |  | 6 523 488 000 | 6 523 488 000 |  | 6 523 488 000 | 6 523 488 000 |
 | Total des crédits prévus en LFI |  |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+12 169 561 994 | \+12 169 561 994 | 0 | \+12 169 561 994 | \+12 169 561 994 |
 | Total des crédits ouverts |  |  | 0 | 13 169 561 994 | 13 169 561 994 | 0 | 13 169 561 994 | 13 169 561 994 |

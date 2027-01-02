@@ -7558,8 +7558,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 181 251 436 | 30 467 000 | 211 718 436 | 181 251 436 | 30 768 000 | 212 019 436 |
 | + | Consommation | 167 344 217 | 45 993 680 | 213 337 897 | 167 344 217 | 44 131 998 | 211 476 214 |
-| 02 – Accès des élèves français au réseau |  |  | 104 754 393 | 104 754 393 |  | 104 754 393 | 104 754 393 |
-| AEFE |  |  | 80 462 530 | 80 462 530 |  | 80 462 530 | 80 462 530 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI |  | 104 754 393 | 104 754 393 |  | 104 754 393 | 104 754 393 |
+| + | Consommation |  | 80 462 530 | 80 462 530 |  | 80 462 530 | 80 462 530 |
 | 03 – Instruction des demandes de visa | Prévision LFI | 55 535 035 |  | 55 928 931 | 55 535 035 |  | 55 928 931 |
 | + | Consommation | 56 072 400 | 142 333 | 56 214 733 | 56 072 400 | 173 024 | 56 245 424 |
 | Total des crédits prévus en LFI * |  | 236 786 471 | 135 221 393 | 372 007 864 | 236 786 471 | 135 522 393 | 372 308 864 |

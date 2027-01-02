@@ -513,18 +513,26 @@ S'agissant du second indicateur, une erreur dans la déclaration d’une des AOD
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux 164 200 000 162 499 478 |  |  |  | 164 200 000 | 164 200 000 162 499 478 |
-| 04 – Extension des réseaux 41 600 000 32 366 389 |  |  |  | 41 600 000 | 41 600 000 32 366 389 |
-| 05 – Enfouissement et pose en façade 42 500 000 39 563 416 |  |  |  | 42 500 000 | 42 500 000 39 563 416 |
-| 06 – Sécurisation des fils nus (hors faible section) 48 700 000 46 258 716 |  |  |  | 48 700 000 | 48 700 000 46 258 716 |
-| 07 – Sécurisation des fils nus de faible section 52 500 000 49 806 773 |  |  |  | 52 500 000 | 52 500 000 49 806 773 |
-| 08 – Fonctionnement 200 000 304 156 |  |  |  | 200 000 | 200 000 304 156 |
-| 09 – Déclaration d'utilité publique (Très haute tension) 500 000 |  |  |  | 500 000 | 500 000 0 |
-| 10 – Intempéries 5 000 000 19 637 629 |  |  |  | 5 000 000 | 5 000 000 19 637 629 |
+| 03 – Renforcement des réseaux | Prévision LFI 2020 |  | 164 200 000 | 164 200 000 | 164 200 000 |
+| + | Consommation 2020 |  | 162 499 478 |  | 162 499 478 |
+| 04 – Extension des réseaux | Prévision LFI 2020 |  | 41 600 000 | 41 600 000 | 41 600 000 |
+| + | Consommation 2020 |  | 32 366 389 |  | 32 366 389 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2020 |  | 42 500 000 | 42 500 000 | 42 500 000 |
+| + | Consommation 2020 |  | 39 563 416 |  | 39 563 416 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2020 |  | 48 700 000 | 48 700 000 | 48 700 000 |
+| + | Consommation 2020 |  | 46 258 716 |  | 46 258 716 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2020 |  | 52 500 000 | 52 500 000 | 52 500 000 |
+| + | Consommation 2020 |  | 49 806 773 |  | 49 806 773 |
+| 08 – Fonctionnement | Prévision LFI 2020 | 200 000 |  | 200 000 | 200 000 |
+| + | Consommation 2020 | 304 156 |  |  | 304 156 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2020 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2020 |  |  |  | 0 |
+| 10 – Intempéries | Prévision LFI 2020 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2020 |  | 19 637 629 |  | 19 637 629 |
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des AE prévues en LFI 200 000 355 000 000 |  |  |  | 355 200 000 | 355 200 000 |
-| Total des AE consommées 304 156 350 132 400 |  |  |  |  | 350 436 557 |
+| Total des AE prévues en LFI |  | 200 000 | 355 000 000 | 355 200 000 | 355 200 000 |
+| Total des AE consommées |  | 304 156 | 350 132 400 |  | 350 436 557 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -534,17 +542,25 @@ S'agissant du second indicateur, une erreur dans la déclaration d’une des AOD
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux 164 200 000 137 882 071 |  |  |  | 164 200 000 | 164 200 000 137 882 071 |
-| 04 – Extension des réseaux 41 600 000 29 014 698 |  |  |  | 41 600 000 | 41 600 000 29 014 698 |
-| 05 – Enfouissement et pose en façade 42 500 000 39 891 551 |  |  |  | 42 500 000 | 42 500 000 39 891 551 |
-| 06 – Sécurisation des fils nus (hors faible section) 48 700 000 37 666 946 |  |  |  | 48 700 000 | 48 700 000 37 666 946 |
-| 07 – Sécurisation des fils nus de faible section 52 500 000 41 618 767 |  |  |  | 52 500 000 | 52 500 000 41 618 767 |
-| 08 – Fonctionnement 200 000 313 588 |  |  |  | 200 000 | 200 000 313 588 |
-| 09 – Déclaration d'utilité publique (Très haute tension) 500 000 91 321 |  |  |  | 500 000 | 500 000 91 321 |
-| 10 – Intempéries 5 000 000 9 565 234 |  |  |  | 5 000 000 | 5 000 000 9 565 234 |
+| 03 – Renforcement des réseaux | Prévision LFI 2020 |  | 164 200 000 | 164 200 000 | 164 200 000 |
+| + | Consommation 2020 |  | 137 882 071 |  | 137 882 071 |
+| 04 – Extension des réseaux | Prévision LFI 2020 |  | 41 600 000 | 41 600 000 | 41 600 000 |
+| + | Consommation 2020 |  | 29 014 698 |  | 29 014 698 |
+| 05 – Enfouissement et pose en façade | Prévision LFI 2020 |  | 42 500 000 | 42 500 000 | 42 500 000 |
+| + | Consommation 2020 |  | 39 891 551 |  | 39 891 551 |
+| 06 – Sécurisation des fils nus (hors faible section) | Prévision LFI 2020 |  | 48 700 000 | 48 700 000 | 48 700 000 |
+| + | Consommation 2020 |  | 37 666 946 |  | 37 666 946 |
+| 07 – Sécurisation des fils nus de faible section | Prévision LFI 2020 |  | 52 500 000 | 52 500 000 | 52 500 000 |
+| + | Consommation 2020 |  | 41 618 767 |  | 41 618 767 |
+| 08 – Fonctionnement | Prévision LFI 2020 | 200 000 |  | 200 000 | 200 000 |
+| + | Consommation 2020 | 313 588 |  |  | 313 588 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2020 |  | 500 000 | 500 000 | 500 000 |
+| + | Consommation 2020 |  | 91 321 |  | 91 321 |
+| 10 – Intempéries | Prévision LFI 2020 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2020 |  | 9 565 234 |  | 9 565 234 |
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des CP prévus en LFI 200 000 355 000 000 |  |  |  | 355 200 000 | 355 200 000 |
+| Total des CP prévus en LFI |  | 200 000 | 355 000 000 | 355 200 000 | 355 200 000 |
 | Total des CP consommés 313 588 295 730 587 |  |  |  |  | 296 044 175 |
 <!-- /tableau -->
 
@@ -1039,9 +1055,12 @@ Au cours de l’exercice 2021, le programme spécial a connu un niveau de sous-e
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 -308 881 |  |  | 1 000 000 | 1 000 000 -308 881 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 3 554 050 |  |  | 3 000 000 | 3 000 000 3 554 050 |
-| 04 – Maîtrise de la demande d'énergie 800 000 -405 055 |  |  | 800 000 | 800 000 -405 055 |
+| 02 – Sites isolés | Prévision LFI 2020 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2020 | -308 881 |  | -308 881 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2020 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2020 | 3 554 050 |  | 3 554 050 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2020 | 800 000 | 800 000 | 800 000 |
+| + | Consommation 2020 | -405 055 |  | -405 055 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2020 |  | 0 | 0 |
@@ -1050,8 +1069,8 @@ Au cours de l’exercice 2021, le programme spécial a connu un niveau de sous-e
 | + | Consommation 2020 |  |  | 0 |
 | 08 – Appel à projets innovants | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des AE prévues en LFI 4 800 000 |  |  | 4 800 000 | 4 800 000 |
-| Total des AE consommées 2 840 114 |  |  |  | 2 840 114 |
+| Total des AE prévues en LFI |  | 4 800 000 | 4 800 000 | 4 800 000 |
+| Total des AE consommées |  | 2 840 114 |  | 2 840 114 |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t536 pages=41 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -1059,9 +1078,12 @@ Au cours de l’exercice 2021, le programme spécial a connu un niveau de sous-e
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 02 – Sites isolés 1 000 000 192 173 |  |  | 1 000 000 | 1 000 000 192 173 |
-| 03 – Installations de proximité en zone non interconnectée 3 000 000 372 725 |  |  | 3 000 000 | 3 000 000 372 725 |
-| 04 – Maîtrise de la demande d'énergie 800 000 99 084 |  |  | 800 000 | 800 000 99 084 |
+| 02 – Sites isolés | Prévision LFI 2020 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2020 | 192 173 |  | 192 173 |
+| 03 – Installations de proximité en zone non interconnectée | Prévision LFI 2020 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2020 | 372 725 |  | 372 725 |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI 2020 | 800 000 | 800 000 | 800 000 |
+| + | Consommation 2020 | 99 084 |  | 99 084 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) | Prévision LFI 2020 |  | 0 | 0 |
@@ -1070,8 +1092,8 @@ Au cours de l’exercice 2021, le programme spécial a connu un niveau de sous-e
 | + | Consommation 2020 |  |  | 0 |
 | 08 – Appel à projets innovants | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des CP prévus en LFI 4 800 000 |  |  | 4 800 000 | 4 800 000 |
-| Total des CP consommés 663 982 |  |  |  | 663 982 |
+| Total des CP prévus en LFI |  | 4 800 000 | 4 800 000 | 4 800 000 |
+| Total des CP consommés |  | 663 982 |  | 663 982 |
 <!-- /tableau -->
 
 <!-- p. 42 -->

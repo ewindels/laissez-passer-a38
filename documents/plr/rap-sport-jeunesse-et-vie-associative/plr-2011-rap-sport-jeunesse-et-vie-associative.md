@@ -216,12 +216,12 @@ A l’instar de l’INSEP en 2010, les écoles nationales (école nationale de v
 | + | Consommation | 46 071 954 |  | 46 165 986 |  |
 | › 04 Actions particulières en direction de la jeunesse (nouveau) | Prévision LFI y.c. FDC et ADP | 84 750 000 | 122 242 472 | 84 950 000 | 122 226 668 |
 | + | Consommation |  | 123 961 789 |  | 122 524 384 |
-| 210 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative (supprimé) (ancien) |  | 378 716 852 |  | 380 438 830 |  |
-| › 01 Personnels du programme "Sport" (ancien) |  | 213 682 603 |  | 213 682 603 |  |
-| › 02 Personnels du programme "Jeunesse et vie associative" (ancien) |  | 36 980 825 |  | 36 980 825 |  |
-| › 03 Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" (ancien) |  | 121 077 307 |  | 121 077 307 |  |
-| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (ancien) |  | 243 889 |  | 243 841 |  |
-| › 05 Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés (ancien) |  | 6 732 228 |  | 8 454 254 |  |
+| 210 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative (supprimé) (ancien) | Consommation | 378 716 852 |  | 380 438 830 |  |
+| › 01 Personnels du programme "Sport" (ancien) | Consommation | 213 682 603 |  | 213 682 603 |  |
+| › 02 Personnels du programme "Jeunesse et vie associative" (ancien) | Consommation | 36 980 825 |  | 36 980 825 |  |
+| › 03 Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" (ancien) | Consommation | 121 077 307 |  | 121 077 307 |  |
+| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (ancien) | Consommation | 243 889 |  | 243 841 |  |
+| › 05 Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés (ancien) | Consommation | 6 732 228 |  | 8 454 254 |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -243,18 +243,18 @@ A l’instar de l’INSEP en 2010, les écoles nationales (école nationale de v
 | + | Consommation | 175 633 338 | 214 406 556 | 176 267 621 | 213 371 215 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 34 191 053 | 80 580 040 | 34 191 053 | 80 580 040 |
 | + | Consommation | 30 373 833 | 76 401 296 | 30 688 311 | 75 088 809 |
-| › Titre 5. Dépenses d’investissement |  | 0 | -80 | 14 096 | 0 |
+| › Titre 5. Dépenses d’investissement | Consommation | 0 | -80 | 14 096 | 0 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 158 441 753 | 133 275 032 | 158 944 068 | 133 259 228 |
 | + | Consommation | 145 259 505 | 138 005 340 | 145 565 214 | 138 282 406 |
-| 210 / Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative (supprimé) (ancien) |  | 378 716 852 |  | 380 438 830 |  |
-| Titre 2. Dépenses de personnel |  | 371 834 471 |  | 371 834 471 |  |
-| Autres dépenses : |  | 6 882 381 |  | 8 604 359 |  |
-| Titre 3. Dépenses de fonctionnement |  | 6 304 957 |  | 7 268 213 |  |
-| Titre 5. Dépenses d’investissement |  | 577 424 |  | 1 336 146 |  |
+| 210 / Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative (supprimé) (ancien) | Consommation | 378 716 852 |  | 380 438 830 |  |
+| Titre 2. Dépenses de personnel | Consommation | 371 834 471 |  | 371 834 471 |  |
+| Autres dépenses : | Consommation | 6 882 381 |  | 8 604 359 |  |
+| Titre 3. Dépenses de fonctionnement | Consommation | 6 304 957 |  | 7 268 213 |  |
+| Titre 5. Dépenses d’investissement | Consommation | 577 424 |  | 1 336 146 |  |
 | Total des crédits prévus |  | 442 800 311 | 438 628 637 | 456 659 940 | 448 654 386 |
 | Total des crédits consommés |  | 793 840 606 | 436 957 626 | 800 255 012 | 448 268 974 |
 | Dont : |  |  |  |  |  |
-| Titre 2. Dépenses de personnel |  | 371 834 471 |  | 371 834 471 |  |
+| Titre 2. Dépenses de personnel | Consommation | 371 834 471 |  | 371 834 471 |  |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 442 800 311 | 438 628 637 | 456 659 940 | 448 654 386 |
 | + | Consommation | 422 006 135 | 436 957 626 | 428 420 541 | 448 268 974 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 93 162 007 | 141 237 614 | 93 866 007 | 141 580 314 |

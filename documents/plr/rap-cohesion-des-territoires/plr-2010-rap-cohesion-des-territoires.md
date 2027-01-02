@@ -239,7 +239,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 54 609 115 | 39 863 906 | 54 349 207 | 39 468 865 |
 | › 04 Rénovation urbaine et amélioration du cadre de vie | Prévision LFI y.c. FDC et ADP | 14 033 500 | 32 847 518 | 14 033 500 | 15 556 016 |
 | + | Consommation | 13 487 305 | 32 876 208 | 17 081 959 | 16 695 092 |
-| 331 Rénovation thermique des logements (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
+| 331 Rénovation thermique des logements (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
 | › 01 Rénovation thermique des logements privés (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
 <!-- /tableau -->
 
@@ -264,7 +264,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 769 351 478 | -378 148 197 | 648 699 937 | 656 108 857 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 23 604 719 | 22 655 300 | 23 606 448 | 22 655 300 |
 | + | Consommation | 27 722 521 | 36 217 844 | 19 761 839 | 32 439 045 |
-| Titre 5. Dépenses d’investissement |  | -28 959 | 54 875 | 52 110 | 75 348 |
+| Titre 5. Dépenses d’investissement | Consommation | -28 959 | 54 875 | 52 110 | 75 348 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 584 108 702 | 488 290 953 | 590 986 973 | 607 109 720 |
 | + | Consommation | 741 657 916 | -414 420 916 | 628 885 988 | 623 594 464 |
 | 147 / Politique de la ville | Prévision LFI y.c. FDC et ADP | 769 572 570 | 716 640 397 | 794 572 570 | 704 848 895 |
@@ -275,8 +275,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 75 445 | -109 056 | 81 342 | 18 964 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 709 732 570 | 667 269 337 | 734 732 570 | 655 477 835 |
 | + | Consommation | 708 969 051 | 596 894 812 | 731 245 855 | 588 226 462 |
-| 331 / Rénovation thermique des logements (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
-| › Titre 6. Dépenses d’intervention |  |  | 500 000 000 |  | 500 000 000 |
+| 331 / Rénovation thermique des logements (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
+| › Titre 6. Dépenses d’intervention | Consommation |  | 500 000 000 |  | 500 000 000 |
 | Total des crédits prévus |  | 7 441 442 469 | 7 699 119 700 | 7 473 322 469 | 7 806 146 965 |
 | Total des crédits consommés |  | 8 334 883 967 | 7 609 311 816 | 8 236 389 345 | 8 634 374 999 |
 | Dont : |  |  |  |  |  |

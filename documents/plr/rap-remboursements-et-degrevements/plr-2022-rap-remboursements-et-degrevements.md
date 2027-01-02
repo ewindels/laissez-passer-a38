@@ -571,32 +571,52 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 | + | Consommation 2021 |  | 455 329 |  |  | 455 329 |
 | › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 211 689 274 |  | 211 689 274 | 211 689 274 |
 | + | Consommation 2021 |  | 228 477 354 |  |  | 228 477 354 |
-| › 11.05 – Impôt sur le revenu 10 687 546 317 10 780 309 694 |  |  |  |  | 10 687 546 317 | 10 687 546 317 10 780 309 694 |
-| 12 – Remboursements et dégrèvements liées à des 23 303 993 486 politiques publiques 1 143 21 933 962 784 |  |  |  |  | 23 303 993 486 | 23 303 993 486 21 933 963 927 |
+| › 11.05 – Impôt sur le revenu | Prévision LFI 2021 |  | 10 687 546 317 |  | 10 687 546 317 | 10 687 546 317 |
+| + | Consommation 2021 |  | 10 780 309 694 |  |  | 10 780 309 694 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2021 |  | 23 303 993 486 |  | 23 303 993 486 | 23 303 993 486 |
+| + | Consommation 2021 | 1 143 | 21 933 962 784 |  |  | 21 933 963 927 |
 | › 12.01 – Prime pour l'emploi | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 12.02 – Impôt sur le revenu 1 616 000 000 1 714 750 738 |  |  |  |  | 1 616 000 000 | 1 616 000 000 1 714 750 738 |
-| › 12.03 – Impôt sur les sociétés 13 227 709 729 12 088 361 465 |  |  |  |  | 13 227 709 729 | 13 227 709 729 12 088 361 465 |
-| › 12.04 – Taxe intérieure de consommation sur les produits 2 118 183 757 énergétiques 1 900 849 145 |  |  |  |  | 2 118 183 757 | 2 118 183 757 1 900 849 145 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel 2 000 000 5 710 817 |  |  |  |  | 2 000 000 | 2 000 000 5 710 817 |
-| › 12.06 – Contribution pour l'audiovisuel public 542 100 000 1 143 530 566 550 |  |  |  |  | 542 100 000 | 542 100 000 530 567 693 |
+| › 12.02 – Impôt sur le revenu | Prévision LFI 2021 |  | 1 616 000 000 |  | 1 616 000 000 | 1 616 000 000 |
+| + | Consommation 2021 |  | 1 714 750 738 |  |  | 1 714 750 738 |
+| › 12.03 – Impôt sur les sociétés | Prévision LFI 2021 |  | 13 227 709 729 |  | 13 227 709 729 | 13 227 709 729 |
+| + | Consommation 2021 |  | 12 088 361 465 |  |  | 12 088 361 465 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2021 |  | 2 118 183 757 |  | 2 118 183 757 | 2 118 183 757 |
+| + | Consommation 2021 |  | 1 900 849 145 |  |  | 1 900 849 145 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2021 |  | 2 000 000 |  | 2 000 000 | 2 000 000 |
+| + | Consommation 2021 |  | 5 710 817 |  |  | 5 710 817 |
+| › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2021 |  | 542 100 000 |  | 542 100 000 | 542 100 000 |
+| + | Consommation 2021 | 1 143 | 530 566 550 |  |  | 530 567 693 |
 | › 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le 5 518 000 000 revenu 5 472 071 808 |  |  |  |  | 5 518 000 000 | 5 518 000 000 5 472 071 808 |
-| › 12.09 – Taxe intérieure sur la consommation finale 280 000 000 d'électricité 217 879 615 |  |  |  |  | 280 000 000 | 280 000 000 217 879 615 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers 3 772 645 |  |  |  |  | 0 | 0 3 772 645 |
-| 13 – Remboursements et dégrèvements liés à la gestion 3 726 323 434 10 519 130 570 des produits de l'État 3 315 663 895 10 678 456 932 -81 522 |  |  |  |  | 14 245 454 004 | 14 245 454 004 13 994 039 306 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution 1 499 600 000 de sommes indûment perçues 3 094 957 492 |  |  |  |  | 1 499 600 000 | 1 499 600 000 3 094 957 492 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et 2 413 985 966 restitution de sommes indûment perçues 1 376 519 820 |  |  |  |  | 2 413 985 966 | 2 413 985 966 1 376 519 820 |
-| › 13.03 – Autres impôts directs et taxes assimilées - 3 408 000 000 Dégrèvements et restitution de sommes indûment 2 652 693 2 589 168 239 perçues |  |  |  |  | 3 408 000 000 | 3 408 000 000 2 591 820 932 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et 2 389 493 595 restitution de sommes indûment perçues 2 391 407 998 |  |  |  |  | 2 389 493 595 | 2 389 493 595 2 391 407 998 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes 548 651 009 indirectes - Dégrèvements et restitution de sommes 619 901 076 indûment perçues |  |  |  |  | 548 651 009 | 548 651 009 619 901 076 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la 673 879 717 gestion des produits de l'État 518 031 377 434 935 363 -81 522 |  |  |  |  | 673 879 717 | 673 879 717 952 885 218 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la 1 796 443 717 gestion des produits de l'État - Admissions en non valeur 2 076 337 128 - Créances liées aux impôts |  |  |  |  | 1 796 443 717 | 1 796 443 717 2 076 337 128 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la 1 256 000 000 gestion des produits de l'État - Dations en paiement, 718 642 697 109 657 940 intérêts moratoires, remises de débets |  |  |  |  | 1 256 000 000 | 1 256 000 000 828 300 637 |
-| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et 259 400 000 restitutions 61 909 005 |  |  |  |  | 259 400 000 | 259 400 000 61 909 005 |
-| Total des AE prévues en LFI 3 726 323 434 118 716 581 882 0 |  |  |  |  | 122 442 905 316 | 122 442 905 316 |
-| Total des AE consommées 3 315 665 038 118 966 312 203 -81 522 |  |  |  |  |  | 122 281 895 720 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2021 |  | 5 518 000 000 |  | 5 518 000 000 | 5 518 000 000 |
+| + | Consommation 2021 |  | 5 472 071 808 |  |  | 5 472 071 808 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2021 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + | Consommation 2021 |  | 217 879 615 |  |  | 217 879 615 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 3 772 645 |  |  | 3 772 645 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2021 | 3 726 323 434 | 10 519 130 570 |  | 14 245 454 004 | 14 245 454 004 |
+| + | Consommation 2021 | 3 315 663 895 | 10 678 456 932 | -81 522 |  | 13 994 039 306 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 1 499 600 000 |  | 1 499 600 000 | 1 499 600 000 |
+| + | Consommation 2021 |  | 3 094 957 492 |  |  | 3 094 957 492 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 2 413 985 966 |  | 2 413 985 966 | 2 413 985 966 |
+| + | Consommation 2021 |  | 1 376 519 820 |  |  | 1 376 519 820 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 3 408 000 000 |  | 3 408 000 000 | 3 408 000 000 |
+| + | Consommation 2021 | 2 652 693 | 2 589 168 239 |  |  | 2 591 820 932 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 2 389 493 595 |  | 2 389 493 595 | 2 389 493 595 |
+| + | Consommation 2021 |  | 2 391 407 998 |  |  | 2 391 407 998 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 548 651 009 |  | 548 651 009 | 548 651 009 |
+| + | Consommation 2021 |  | 619 901 076 |  |  | 619 901 076 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2021 | 673 879 717 |  |  | 673 879 717 | 673 879 717 |
+| + | Consommation 2021 | 518 031 377 | 434 935 363 | -81 522 |  | 952 885 218 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2021 | 1 796 443 717 |  |  | 1 796 443 717 | 1 796 443 717 |
+| + | Consommation 2021 | 2 076 337 128 |  |  |  | 2 076 337 128 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI 2021 | 1 256 000 000 |  |  | 1 256 000 000 | 1 256 000 000 |
+| + | Consommation 2021 | 718 642 697 | 109 657 940 |  |  | 828 300 637 |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2021 |  | 259 400 000 |  | 259 400 000 | 259 400 000 |
+| + | Consommation 2021 |  | 61 909 005 |  |  | 61 909 005 |
+| Total des AE prévues en LFI |  | 3 726 323 434 | 118 716 581 882 | 0 | 122 442 905 316 | 122 442 905 316 |
+| Total des AE consommées |  | 3 315 665 038 | 118 966 312 203 | -81 522 |  | 122 281 895 720 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -608,38 +628,61 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de 84 893 457 826 l'impôt 86 358 959 377 |  |  |  |  | 84 893 457 826 | 84 893 457 826 86 358 959 377 |
-| › 11.01 – Impôts sur les sociétés 16 377 451 934 14 699 249 889 |  |  |  |  | 16 377 451 934 | 16 377 451 934 14 699 249 889 |
-| › 11.02 – Taxe sur la valeur ajoutée 57 611 770 301 60 650 467 349 |  |  |  |  | 57 611 770 301 | 57 611 770 301 60 650 467 349 |
-| › 11.03 – Plafonnement des impositions directes 5 000 000 455 329 |  |  |  |  | 5 000 000 | 5 000 000 455 329 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la 211 689 274 mécanique de l'impôt 228 477 116 |  |  |  |  | 211 689 274 | 211 689 274 228 477 116 |
-| › 11.05 – Impôt sur le revenu 10 687 546 317 10 780 309 694 |  |  |  |  | 10 687 546 317 | 10 687 546 317 10 780 309 694 |
-| 12 – Remboursements et dégrèvements liées à des 23 303 993 486 politiques publiques 1 143 21 934 518 951 |  |  |  |  | 23 303 993 486 | 23 303 993 486 21 934 520 094 |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 84 893 457 826 |  | 84 893 457 826 | 84 893 457 826 |
+| + | Consommation 2021 |  | 86 358 959 377 |  |  | 86 358 959 377 |
+| › 11.01 – Impôts sur les sociétés | Prévision LFI 2021 |  | 16 377 451 934 |  | 16 377 451 934 | 16 377 451 934 |
+| + | Consommation 2021 |  | 14 699 249 889 |  |  | 14 699 249 889 |
+| › 11.02 – Taxe sur la valeur ajoutée | Prévision LFI 2021 |  | 57 611 770 301 |  | 57 611 770 301 | 57 611 770 301 |
+| + | Consommation 2021 |  | 60 650 467 349 |  |  | 60 650 467 349 |
+| › 11.03 – Plafonnement des impositions directes | Prévision LFI 2021 |  | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + | Consommation 2021 |  | 455 329 |  |  | 455 329 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI 2021 |  | 211 689 274 |  | 211 689 274 | 211 689 274 |
+| + | Consommation 2021 |  | 228 477 116 |  |  | 228 477 116 |
+| › 11.05 – Impôt sur le revenu | Prévision LFI 2021 |  | 10 687 546 317 |  | 10 687 546 317 | 10 687 546 317 |
+| + | Consommation 2021 |  | 10 780 309 694 |  |  | 10 780 309 694 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI 2021 |  | 23 303 993 486 |  | 23 303 993 486 | 23 303 993 486 |
+| + | Consommation 2021 | 1 143 | 21 934 518 951 |  |  | 21 934 520 094 |
 | › 12.01 – Prime pour l'emploi | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 12.02 – Impôt sur le revenu 1 616 000 000 1 714 750 738 |  |  |  |  | 1 616 000 000 | 1 616 000 000 1 714 750 738 |
-| › 12.03 – Impôt sur les sociétés 13 227 709 729 12 088 405 980 |  |  |  |  | 13 227 709 729 | 13 227 709 729 12 088 405 980 |
-| › 12.04 – Taxe intérieure de consommation sur les produits 2 118 183 757 énergétiques 1 901 350 383 |  |  |  |  | 2 118 183 757 | 2 118 183 757 1 901 350 383 |
-| › 12.05 – Taxe intérieure de consommation sur le gaz naturel 2 000 000 5 730 067 |  |  |  |  | 2 000 000 | 2 000 000 5 730 067 |
-| › 12.06 – Contribution pour l'audiovisuel public 542 100 000 1 143 530 566 550 |  |  |  |  | 542 100 000 | 542 100 000 530 567 693 |
+| › 12.02 – Impôt sur le revenu | Prévision LFI 2021 |  | 1 616 000 000 |  | 1 616 000 000 | 1 616 000 000 |
+| + | Consommation 2021 |  | 1 714 750 738 |  |  | 1 714 750 738 |
+| › 12.03 – Impôt sur les sociétés | Prévision LFI 2021 |  | 13 227 709 729 |  | 13 227 709 729 | 13 227 709 729 |
+| + | Consommation 2021 |  | 12 088 405 980 |  |  | 12 088 405 980 |
+| › 12.04 – Taxe intérieure de consommation sur les produits énergétiques | Prévision LFI 2021 |  | 2 118 183 757 |  | 2 118 183 757 | 2 118 183 757 |
+| + | Consommation 2021 |  | 1 901 350 383 |  |  | 1 901 350 383 |
+| › 12.05 – Taxe intérieure de consommation sur le gaz naturel | Prévision LFI 2021 |  | 2 000 000 |  | 2 000 000 | 2 000 000 |
+| + | Consommation 2021 |  | 5 730 067 |  |  | 5 730 067 |
+| › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2021 |  | 542 100 000 |  | 542 100 000 | 542 100 000 |
+| + | Consommation 2021 | 1 143 | 530 566 550 |  |  | 530 567 693 |
 | › 12.07 – Prélèvement sur le produit des jeux | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le 5 518 000 000 revenu 5 472 062 972 |  |  |  |  | 5 518 000 000 | 5 518 000 000 5 472 062 972 |
-| › 12.09 – Taxe intérieure sur la consommation finale 280 000 000 d'électricité 217 879 615 |  |  |  |  | 280 000 000 | 280 000 000 217 879 615 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers 3 772 645 |  |  |  |  | 0 | 0 3 772 645 |
-| 13 – Remboursements et dégrèvements liés à la gestion 3 726 323 434 10 519 130 570 des produits de l'État 3 316 262 037 10 677 548 401 |  |  |  |  | 14 245 454 004 | 14 245 454 004 13 993 810 438 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution 1 499 600 000 de sommes indûment perçues 3 094 944 728 |  |  |  |  | 1 499 600 000 | 1 499 600 000 3 094 944 728 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et 2 413 985 966 restitution de sommes indûment perçues 1 376 519 820 |  |  |  |  | 2 413 985 966 | 2 413 985 966 1 376 519 820 |
-| › 13.03 – Autres impôts directs et taxes assimilées - 3 408 000 000 Dégrèvements et restitution de sommes indûment 2 652 693 2 589 325 696 perçues |  |  |  |  | 3 408 000 000 | 3 408 000 000 2 591 978 389 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et 2 389 493 595 restitution de sommes indûment perçues 2 391 365 455 |  |  |  |  | 2 389 493 595 | 2 389 493 595 2 391 365 455 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes 548 651 009 indirectes - Dégrèvements et restitution de sommes 619 898 801 indûment perçues |  |  |  |  | 548 651 009 | 548 651 009 619 898 801 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la 673 879 717 gestion des produits de l'État 518 596 272 433 926 956 |  |  |  |  | 673 879 717 | 673 879 717 952 523 228 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la 1 796 443 717 gestion des produits de l'État - Admissions en non valeur 2 076 337 128 - Créances liées aux impôts |  |  |  |  | 1 796 443 717 | 1 796 443 717 2 076 337 128 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | Prévision LFI 2021 |  | 5 518 000 000 |  | 5 518 000 000 | 5 518 000 000 |
+| + | Consommation 2021 |  | 5 472 062 972 |  |  | 5 472 062 972 |
+| › 12.09 – Taxe intérieure sur la consommation finale d'électricité | Prévision LFI 2021 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + | Consommation 2021 |  | 217 879 615 |  |  | 217 879 615 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 3 772 645 |  |  | 3 772 645 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2021 | 3 726 323 434 | 10 519 130 570 |  | 14 245 454 004 | 14 245 454 004 |
+| + | Consommation 2021 | 3 316 262 037 | 10 677 548 401 |  |  | 13 993 810 438 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 1 499 600 000 |  | 1 499 600 000 | 1 499 600 000 |
+| + | Consommation 2021 |  | 3 094 944 728 |  |  | 3 094 944 728 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 2 413 985 966 |  | 2 413 985 966 | 2 413 985 966 |
+| + | Consommation 2021 |  | 1 376 519 820 |  |  | 1 376 519 820 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 3 408 000 000 |  | 3 408 000 000 | 3 408 000 000 |
+| + | Consommation 2021 | 2 652 693 | 2 589 325 696 |  |  | 2 591 978 389 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 2 389 493 595 |  | 2 389 493 595 | 2 389 493 595 |
+| + | Consommation 2021 |  | 2 391 365 455 |  |  | 2 391 365 455 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2021 |  | 548 651 009 |  | 548 651 009 | 548 651 009 |
+| + | Consommation 2021 |  | 619 898 801 |  |  | 619 898 801 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2021 | 673 879 717 |  |  | 673 879 717 | 673 879 717 |
+| + | Consommation 2021 | 518 596 272 | 433 926 956 |  |  | 952 523 228 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2021 | 1 796 443 717 |  |  | 1 796 443 717 | 1 796 443 717 |
+| + | Consommation 2021 | 2 076 337 128 |  |  |  | 2 076 337 128 |
 | › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI 2021 | 1 256 000 000 |  |  | 1 256 000 000 | 1 256 000 000 |
 | + | Consommation 2021 | 718 675 944 | 109 657 940 |  |  | 828 333 884 |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2021 |  | 259 400 000 |  | 259 400 000 | 259 400 000 |
 | + | Consommation 2021 |  | 61 909 005 |  |  | 61 909 005 |
-| Total des CP prévus en LFI 3 726 323 434 118 716 581 882 0 |  |  |  |  | 122 442 905 316 | 122 442 905 316 |
+| Total des CP prévus en LFI |  | 3 726 323 434 | 118 716 581 882 | 0 | 122 442 905 316 | 122 442 905 316 |
 | Total des CP consommés 3 316 263 180 118 971 026 729 0 |  |  |  |  |  | 122 287 289 909 |
 <!-- /tableau -->
 

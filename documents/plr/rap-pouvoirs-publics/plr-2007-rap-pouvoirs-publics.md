@@ -108,8 +108,8 @@ Avertissement
 | + | Consommation | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
 | › 01 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 5 732 000 | 7 242 000 | 5 732 000 | 7 242 000 |
 | + | Consommation | 6 309 473 | 7 242 000 | 6 309 473 | 7 242 000 |
-| 532 Haute Cour de justice |  | 0 | 0 | 0 | 0 |
-| › 01 Haute Cour de Justice |  | 0 | 0 | 0 | 0 |
+| 532 Haute Cour de justice | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
+| › 01 Haute Cour de Justice | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 945 900 | 886 680 | 945 900 | 886 680 |
 | + | Consommation | 945 900 | 746 680 | 677 363 | 694 004 |
 | › 01 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 945 900 | 886 680 | 945 900 | 886 680 |

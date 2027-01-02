@@ -152,7 +152,7 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 | + | Consommation | 767 418 247 | 817 999 991 | 767 418 247 | 817 999 991 |
 | › 01 Pensions de retraite des marins | Prévision LFI y.c. FDC et ADP | 782 999 000 | 789 328 279 | 782 999 000 | 789 328 279 |
 | + | Consommation | 767 418 247 | 817 999 991 | 767 418 247 | 817 999 991 |
-| › 03 Action sanitaire et sociale des marins |  | 9 501 000 | 7 950 000 | 9 501 000 | 7 950 000 |
+| › 03 Action sanitaire et sociale des marins | Prévision LFI y.c. FDC et ADP | 9 501 000 | 7 950 000 | 9 501 000 | 7 950 000 |
 | 195 Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 110 050 000 | 1 353 490 000 | 1 110 050 000 | 1 353 490 000 |
 | + | Consommation | 1 151 226 087 | 1 607 035 956 | 1 151 174 087 | 1 607 024 956 |
 | › 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 971 600 000 | 1 209 000 000 | 971 600 000 | 1 209 000 000 |
@@ -165,8 +165,8 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite et de co
 | + | Consommation | 4 391 454 | 3 934 797 | 4 391 454 | 3 934 797 |
 | › 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 800 000 | 600 000 | 800 000 | 600 000 |
 | + | Consommation | 612 100 | 532 000 | 560 100 | 521 000 |
-| › 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  |  | 225 744 000 |  | 225 744 000 |
-| › 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) (nouveau) |  |  | 13 675 054 |  | 13 675 054 |
+| › 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Consommation |  | 225 744 000 |  | 225 744 000 |
+| › 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) (nouveau) | Consommation |  | 13 675 054 |  | 13 675 054 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -912,7 +912,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 | + |  | Consommation 2011 | 11 188 672 | 806 811 319 | 817 999 991 |  |
-| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2011 | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
 | Total des AE prévues en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+20 721 721 |  | \+20 721 721 |  |
@@ -927,7 +927,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
 | + |  | Consommation 2011 | 11 188 672 | 806 811 319 | 817 999 991 |  |
-| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2011 | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
 | Total des CP prévus en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+20 721 721 |  | \+20 721 721 |  |
@@ -946,7 +946,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2010 | 10 307 000 | 772 692 000 | 782 999 000 | 782 999 000 |
 | + |  | Consommation 2010 |  | 767 418 247 |  | 767 418 247 |
-| 03 | Action sanitaire et sociale des marins |  | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2010 | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
 | Total des AE prévues en LFI |  |  | 10 620 000 | 781 880 000 | 792 500 000 | 792 500 000 |
 | Total des AE consommées |  |  |  | 767 418 247 |  | 767 418 247 |
 <!-- /tableau -->
@@ -958,7 +958,7 @@ Afin de restituer plus clairement les performances du régime dans ces domaines,
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2010 | 10 307 000 | 772 692 000 | 782 999 000 | 782 999 000 |
 | + |  | Consommation 2010 |  | 767 418 247 |  | 767 418 247 |
-| 03 | Action sanitaire et sociale des marins |  | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2010 | 313 000 | 9 188 000 | 9 501 000 | 9 501 000 |
 | Total des CP prévus en LFI |  |  | 10 620 000 | 781 880 000 | 792 500 000 | 792 500 000 |
 | Total des CP consommés |  |  |  | 767 418 247 |  | 767 418 247 |
 <!-- /tableau -->
@@ -1130,7 +1130,7 @@ L’objectif visant à optimiser les coûts de gestion du service est entièreme
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI |  | 789 328 279 | 789 328 279 |  | 789 328 279 | 789 328 279 |
 | + |  | Consommation |  | 817 999 991 | 817 999 991 |  | 817 999 991 | 817 999 991 |
-| 03 | Action sanitaire et sociale des marins |  |  | 7 950 000 | 7 950 000 |  | 7 950 000 | 7 950 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI |  | 7 950 000 | 7 950 000 |  | 7 950 000 | 7 950 000 |
 | Total des crédits prévus en LFI |  |  |  | 797 278 279 | 797 278 279 |  | 797 278 279 | 797 278 279 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+20 721 721 | \+20 721 721 |  | \+20 721 721 | \+20 721 721 |
 | Total des crédits ouverts |  |  |  | 818 000 000 | 818 000 000 |  | 818 000 000 | 818 000 000 |
@@ -1885,8 +1885,8 @@ Pour le régime de retraite des Mines, les trop-versés correspondent le plus so
 | + |  | Consommation |  | 3 934 797 | 3 934 797 |  | 3 934 797 | 3 934 797 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 600 000 | 600 000 |  | 600 000 | 600 000 |
 | + |  | Consommation |  | 532 000 | 532 000 |  | 521 000 | 521 000 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  | 225 744 000 | 0 | 225 744 000 | 225 744 000 | 0 | 225 744 000 |
-| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) (nouveau) |  |  | 13 675 054 | 13 675 054 |  | 13 675 054 | 13 675 054 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Consommation | 225 744 000 | 0 | 225 744 000 | 225 744 000 | 0 | 225 744 000 |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) (nouveau) | Consommation |  | 13 675 054 | 13 675 054 |  | 13 675 054 | 13 675 054 |
 | Total des crédits prévus en LFI |  |  |  | 1 353 490 000 | 1 353 490 000 |  | 1 353 490 000 | 1 353 490 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+225 744 000 | \+27 802 955 | \+253 546 955 | \+225 744 000 | \+27 808 956 | \+253 552 956 |
 | Total des crédits ouverts |  |  | 225 744 000 | 1 381 292 955 | 1 607 036 955 | 225 744 000 | 1 381 298 956 | 1 607 042 956 |

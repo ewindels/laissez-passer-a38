@@ -190,8 +190,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 27 376 508 |  | 26 580 426 |  |
 | 01 Coordination interministérielle des volets préventif, sanitaire et répressif (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 25 043 066 |  | 23 989 023 |  |
-| 02 Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi (ancien) |  | 1 469 271 |  | 1 469 289 |  |
-| 03 Coopération internationale (ancien) |  | 864 171 |  | 1 122 114 |  |
+| 02 Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi (ancien) | Consommation | 1 469 271 |  | 1 469 289 |  |
+| 03 Coopération internationale (ancien) | Consommation | 864 171 |  | 1 122 114 |  |
 | 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 513 000 000 | 540 000 000 | 513 000 000 | 540 000 000 |
 | + | Consommation | 607 085 507 | 917 301 271 | 607 080 693 | 918 513 554 |
 | 01 Accès à la protection maladie complémentaire | Prévision LFI y.c. FDC et ADP | 50 000 000 | 0 | 50 000 000 | 0 |
@@ -4275,7 +4275,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2009 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2009 |  | 490 000 000 | 490 000 000 | 490 000 000 |
 | + |  | Consommation 2009 | 407 776 | 869 393 495 | 869 801 271 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2009 |  | 50 000 000 | 50 000 000 | 50 000 000 |
@@ -4292,7 +4292,7 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2009 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2009 |  | 490 000 000 | 490 000 000 | 490 000 000 |
 | + |  | Consommation 2009 | 492 840 | 870 520 714 | 871 013 554 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2009 |  | 50 000 000 | 50 000 000 | 50 000 000 |
@@ -4699,7 +4699,7 @@ Il apparaît que les deux volets de cet indicateur ne permettent pas de rendre p
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 |  | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI |  | 490 000 000 | 490 000 000 |  | 490 000 000 | 490 000 000 |
 | + |  | Consommation |  | 869 801 271 | 869 801 271 |  | 871 013 554 | 871 013 554 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |

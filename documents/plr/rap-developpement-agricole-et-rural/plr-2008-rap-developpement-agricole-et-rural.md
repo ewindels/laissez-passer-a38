@@ -674,7 +674,7 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat | Prévision LFI 2008 |  | 12 000 000 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2008 |  | 9 705 353 | 9 705 353 |  |
-| 02 | Fonction support |  | 100 000 |  | 100 000 | 100 000 |
+| 02 | Fonction support | Prévision LFI 2008 | 100 000 |  | 100 000 | 100 000 |
 | Total des AE prévues en LFI |  |  | 100 000 | 12 000 000 | 12 100 000 | 12 100 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+8 406 208 |  | \+8 406 208 |  |
@@ -689,7 +689,7 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat | Prévision LFI 2008 |  | 12 000 000 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2008 |  | 8 177 638 | 8 177 638 |  |
-| 02 | Fonction support |  | 100 000 |  | 100 000 | 100 000 |
+| 02 | Fonction support | Prévision LFI 2008 | 100 000 |  | 100 000 | 100 000 |
 | Total des CP prévus en LFI |  |  | 100 000 | 12 000 000 | 12 100 000 | 12 100 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+13 143 509 |  | \+13 143 509 |  |
@@ -861,7 +861,7 @@ Pour 2009, l’exigence en ce qui concerne le lien entre le projet et l’UMT ou
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Innovation et partenariat | Prévision LFI |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
 | + |  | Consommation |  | 9 705 353 | 9 705 353 |  | 8 177 638 | 8 177 638 |
-| 02 | Fonction support |  |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
+| 02 | Fonction support | Prévision LFI |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
 | Total des crédits prévus en LFI |  |  |  | 12 100 000 | 12 100 000 |  | 12 100 000 | 12 100 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+8 406 208 | \+8 406 208 | 0 | \+13 143 509 | \+13 143 509 |
 | Total des crédits ouverts |  |  | 0 | 20 506 208 | 20 506 208 | 0 | 25 243 509 | 25 243 509 |

@@ -323,7 +323,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 165 271 127 | 241 774 008 | 314 473 109 | 261 216 029 |
 | › 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI y.c. FDC et ADP | 194 556 321 | 172 524 266 | 194 556 321 | 172 524 266 |
 | + | Consommation | 142 142 280 | 177 730 016 | 142 173 820 | 177 751 859 |
-| › 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés(ancien) |  | 103 |  | 103 |  |
+| › 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés(ancien) | Consommation | 103 |  | 103 |  |
 | › 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI y.c. FDC et ADP | 97 110 000 | 108 770 209 | 97 110 000 | 108 770 209 |
 | + | Consommation | 93 629 309 | 105 992 767 | 92 933 059 | 106 281 437 |
 | › 08 – Expertise, conseil et inspection | Prévision LFI y.c. FDC et ADP | 18 630 865 | 18 930 127 | 18 630 865 | 18 930 127 |
@@ -1073,7 +1073,7 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2014 | 94 409 526 | 16 457 907 |  | 683 754 014 | -629 350 320 |  | 165 271 127 |
 | 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 266 472 |  |  | 142 142 280 |
-| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés |  |  | 103 |  |  |  |  | 103 |
+| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés | Consommation 2014 |  | 103 |  |  |  |  | 103 |
 | 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 2 088 250 |  |  | 93 629 309 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |
@@ -1111,7 +1111,7 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2014 | 94 409 526 | 17 333 811 |  | 832 080 092 | -629 350 320 |  | 314 473 109 |
 | 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 298 012 |  |  | 142 173 820 |
-| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés |  |  | 103 |  |  |  |  | 103 |
+| 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés | Consommation 2014 |  | 103 |  |  |  |  | 103 |
 | 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 1 392 000 |  |  | 92 933 059 |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |

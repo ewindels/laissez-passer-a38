@@ -1191,7 +1191,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  | 1 721 968 413 |  |
-| 02 | Cessations anticipées d’activité |  | 31 280 000 |  | 31 280 000 | 31 280 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2009 | 31 280 000 |  | 31 280 000 | 31 280 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2009 | 800 000 | 30 000 | 830 000 | 830 000 |
 | + |  | Consommation 2009 | 968 397 | 13 785 | 982 182 |  |
 | 04 | Gestion du régime | Prévision LFI 2009 |  | 8 017 000 | 8 017 000 | 8 017 000 |
@@ -1212,7 +1212,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2009 | 1 697 649 000 |  | 1 697 649 000 | 1 697 649 000 |
 | + |  | Consommation 2009 | 1 721 968 413 |  | 1 721 968 413 |  |
-| 02 | Cessations anticipées d’activité |  | 31 280 000 |  | 31 280 000 | 31 280 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2009 | 31 280 000 |  | 31 280 000 | 31 280 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2009 | 800 000 | 30 000 | 830 000 | 830 000 |
 | + |  | Consommation 2009 | 968 397 | 13 785 | 982 182 |  |
 | 04 | Gestion du régime | Prévision LFI 2009 |  | 8 017 000 | 8 017 000 | 8 017 000 |
@@ -1237,7 +1237,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2008 | 1 617 058 445 |  | 1 617 058 445 | 1 617 058 445 |
 | + |  | Consommation 2008 | 1 697 437 729 |  |  | 1 697 437 729 |
-| 02 | Cessations anticipées d’activité |  | 75 387 071 |  | 75 387 071 | 75 387 071 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2008 | 75 387 071 |  | 75 387 071 | 75 387 071 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2008 | 1 580 812 | 82 466 | 1 663 278 | 1 663 278 |
 | + |  | Consommation 2008 | 2 048 311 | 22 407 |  | 2 070 718 |
 | 04 | Gestion du régime | Prévision LFI 2008 |  | 8 656 210 | 8 656 210 | 8 656 210 |
@@ -1255,7 +1255,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2008 | 1 617 058 445 |  | 1 617 058 445 | 1 617 058 445 |
 | + |  | Consommation 2008 | 1 697 437 729 |  |  | 1 697 437 729 |
-| 02 | Cessations anticipées d’activité |  | 75 387 071 |  | 75 387 071 | 75 387 071 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2008 | 75 387 071 |  | 75 387 071 | 75 387 071 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2008 | 1 580 812 | 82 466 | 1 663 278 | 1 663 278 |
 | + |  | Consommation 2008 | 2 048 311 | 22 407 |  | 2 070 718 |
 | 04 | Gestion du régime | Prévision LFI 2008 |  | 8 656 210 | 8 656 210 | 8 656 210 |
@@ -1484,7 +1484,7 @@ Malgré une amélioration du taux de récupération des indus et trop versés en
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 697 649 000 | 0 | 1 697 649 000 | 1 697 649 000 | 0 | 1 697 649 000 |
 | + |  | Consommation | 1 721 968 413 | 0 | 1 721 968 413 | 1 721 968 413 | 0 | 1 721 968 413 |
-| 02 | Cessations anticipées d’activité |  | 31 280 000 | 0 | 31 280 000 | 31 280 000 | 0 | 31 280 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI | 31 280 000 | 0 | 31 280 000 | 31 280 000 | 0 | 31 280 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI | 800 000 | 30 000 | 830 000 | 800 000 | 30 000 | 830 000 |
 | + |  | Consommation | 968 397 | 13 785 | 982 182 | 968 397 | 13 785 | 982 182 |
 | 04 | Gestion du régime | Prévision LFI |  | 8 017 000 | 8 017 000 |  | 8 017 000 | 8 017 000 |

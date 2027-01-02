@@ -7938,8 +7938,8 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 179 455 072 | 44 760 155 | 224 215 227 | 179 455 072 | 44 885 155 | 224 340 227 |
 | + | Consommation | 179 785 498 | 51 428 971 | 231 214 469 | 179 785 498 | 52 724 421 | 232 509 919 |
-| 02 – Accès des élèves français au réseau |  |  | 95 520 225 | 95 520 225 |  | 95 520 225 | 95 520 225 |
-| AEFE |  |  | 83 783 334 | 83 783 334 |  | 83 783 334 | 83 783 334 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI |  | 95 520 225 | 95 520 225 |  | 95 520 225 | 95 520 225 |
+| + | Consommation |  | 83 783 334 | 83 783 334 |  | 83 783 334 | 83 783 334 |
 | 03 – Instruction des demandes de visa | Prévision LFI | 52 586 986 | 1 597 855 | 54 184 841 | 52 586 986 | 1 597 855 | 54 184 841 |
 | + | Consommation | 60 241 128 | 1 925 838 | 62 166 966 | 60 241 128 | 1 925 838 | 62 166 966 |
 | Total des crédits prévus en LFI * |  | 232 042 058 | 141 878 235 | 373 920 293 | 232 042 058 | 142 003 235 | 374 045 293 |

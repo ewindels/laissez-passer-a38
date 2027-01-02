@@ -2383,8 +2383,8 @@ En Guadeloupe, le taux de non conformité constaté en 2016 dans le cadre du pla
 | + | Consommation 2016 | 1 247 022 | 8 564 323 | 9 811 345 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2016 |  | 13 416 050 | 13 416 050 | 38 416 050 |
 | + | Consommation 2016 |  | 23 591 062 | 23 591 062 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 1 441 551 | 1 441 551 | 1 441 551 |
-| Poitevin - Poitou Charentes |  |  | 3 416 227 | 3 416 227 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2016 |  | 1 441 551 | 1 441 551 | 1 441 551 |
+| + | Consommation 2016 |  | 3 416 227 | 3 416 227 |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2016 | 1 592 371 | 483 873 | 2 076 244 | 2 076 244 |
 | + | Consommation 2016 | 1 051 036 | 766 247 | 1 817 283 |  |
 | Total des AE prévues en LFI |  | 2 274 191 | 19 806 633 | 22 080 824 | 47 080 824 |
@@ -2403,8 +2403,8 @@ En Guadeloupe, le taux de non conformité constaté en 2016 dans le cadre du pla
 | + | Consommation 2016 | 1 268 519 | 7 714 543 | 8 983 062 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2016 |  | 17 045 968 | 17 045 968 | 37 045 968 |
 | + | Consommation 2016 |  | 23 499 463 | 23 499 463 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 1 823 939 | 1 823 939 | 1 823 939 |
-| Poitevin - Poitou Charentes |  |  | 1 678 024 | 1 678 024 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2016 |  | 1 823 939 | 1 823 939 | 1 823 939 |
+| + | Consommation 2016 |  | 1 678 024 | 1 678 024 |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2016 | 1 591 639 | 484 350 | 2 075 989 | 2 075 989 |
 | + | Consommation 2016 | 1 118 653 | 1 065 711 | 2 184 364 |  |
 | Total des CP prévus en LFI |  | 2 273 459 | 23 633 229 | 25 906 688 | 45 906 688 |
@@ -2557,8 +2557,8 @@ En Guadeloupe, le taux de non conformité constaté en 2016 dans le cadre du pla
 | + | Consommation |  | 9 811 345 | 9 811 345 |  | 8 983 062 | 8 983 062 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 13 416 050 | 38 416 050 |  | 17 045 968 | 37 045 968 |
 | + | Consommation |  | 23 591 062 | 23 591 062 |  | 23 499 463 | 23 499 463 |
-| 06 – Plan gouvernemental sur le Marais |  |  | 1 441 551 | 1 441 551 |  | 1 823 939 | 1 823 939 |
-| Poitevin - Poitou Charentes |  |  | 3 416 227 | 3 416 227 |  | 1 678 024 | 1 678 024 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 1 441 551 | 1 441 551 |  | 1 823 939 | 1 823 939 |
+| + | Consommation |  | 3 416 227 | 3 416 227 |  | 1 678 024 | 1 678 024 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 076 244 | 2 076 244 |  | 2 075 989 | 2 075 989 |
 | + | Consommation |  | 1 817 283 | 1 817 283 |  | 2 184 364 | 2 184 364 |
 | Total des crédits prévus en LFI |  |  | 22 080 824 | 47 080 824 |  | 25 906 688 | 45 906 688 |
@@ -3625,8 +3625,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 338 672 750 | 338 672 750 |  | 338 672 750 | 338 672 750 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 301 249 019 | 301 249 019 |  | 301 543 906 | 301 543 906 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 338 672 750 | 338 672 750 |  | 338 672 750 | 338 672 750 |
+| + | Consommation |  | 301 249 019 | 301 249 019 |  | 301 543 906 | 301 543 906 |
 | 02 – Revitalisation économique et emploi | Prévision LFI |  | 57 638 123 | 57 638 123 |  | 57 638 123 | 57 638 123 |
 | + | Consommation |  | 64 771 306 | 64 771 306 |  | 67 061 306 | 67 061 306 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI | 20 830 219 | 11 529 691 | 32 359 910 | 20 830 219 | 11 529 691 | 32 359 910 |

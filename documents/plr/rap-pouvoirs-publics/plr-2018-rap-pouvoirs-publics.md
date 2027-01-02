@@ -98,10 +98,10 @@ Mission RÉCAPITULATION DES CRÉDITS
 | + | Consommation | 323 584 600 | 323 584 600 | 323 584 600 | 323 584 600 |
 | 541 – La Chaîne parlementaire | Prévision LFI y.c. FDC et ADP | 34 887 162 | 34 687 162 | 34 887 162 | 34 687 162 |
 | + | Consommation | 34 887 162 | 34 687 162 | 34 887 162 | 34 687 162 |
-| 542 – Indemnités des représentants français au Parlement européen |  | 0 | 0 | 0 | 0 |
+| 542 – Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 531 – Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 13 696 974 | 11 719 229 | 13 696 974 | 11 719 229 |
 | + | Consommation | 13 696 974 | 11 719 229 | 13 696 974 | 11 719 229 |
-| 532 – Haute Cour |  | 0 | 0 | 0 | 0 |
+| 532 – Haute Cour | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 533 – Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 861 500 | 861 500 | 861 500 | 861 500 |
 | + | Consommation | 861 500 | 861 500 | 861 500 | 861 500 |
 <!-- /tableau -->

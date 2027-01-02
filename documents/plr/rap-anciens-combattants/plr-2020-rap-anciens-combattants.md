@@ -1547,27 +1547,42 @@ Dès lors, la diminution du nombre de journées effectivement réalisées au cen
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère 1 673 800 000 1 676 122 108 |  |  |  |  | 1 673 800 000 | 1 673 800 000 1 676 122 108 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre 965 300 000 et allocations rattachées 974 947 108 |  |  |  |  | 965 300 000 | 965 300 000 974 947 108 |
-| › 01.11 – Retraite du combattant 708 500 000 701 175 000 |  |  |  |  | 708 500 000 | 708 500 000 701 175 000 |
-| 02 – Gestion des droits liés aux pensions militaires 4 700 000 124 900 000 d'invalidité 5 218 793 123 554 477 |  |  |  |  | 129 600 000 | 129 830 000 128 773 269 |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés 4 700 000 45 800 000 5 218 793 40 724 234 |  |  |  |  | 50 500 000 | 50 730 000 45 943 027 |
-| › 02.22 – Remboursement des réductions de transport 2 200 000 accordées aux invalides 1 780 109 |  |  |  |  | 2 200 000 | 2 200 000 1 780 109 |
-| › 02.23 – Remboursement des prestations de sécurité sociale 76 900 000 aux invalides 81 050 134 |  |  |  |  | 76 900 000 | 76 900 000 81 050 134 |
-| 03 – Solidarité 71 426 311 261 410 000 35 000 000 65 150 240 259 216 391 35 000 000 |  |  |  |  | 367 836 311 | 367 836 311 359 366 631 |
+| 01 – Administration de la dette viagère | Prévision LFI 2019 |  | 1 673 800 000 |  | 1 673 800 000 | 1 673 800 000 |
+| + | Consommation 2019 |  | 1 676 122 108 |  |  | 1 676 122 108 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2019 |  | 965 300 000 |  | 965 300 000 | 965 300 000 |
+| + | Consommation 2019 |  | 974 947 108 |  |  | 974 947 108 |
+| › 01.11 – Retraite du combattant | Prévision LFI 2019 |  | 708 500 000 |  | 708 500 000 | 708 500 000 |
+| + | Consommation 2019 |  | 701 175 000 |  |  | 701 175 000 |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2019 | 4 700 000 | 124 900 000 |  | 129 600 000 | 129 830 000 |
+| + | Consommation 2019 | 5 218 793 | 123 554 477 |  |  | 128 773 269 |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2019 | 4 700 000 | 45 800 000 |  | 50 500 000 | 50 730 000 |
+| + | Consommation 2019 | 5 218 793 | 40 724 234 |  |  | 45 943 027 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2019 |  | 2 200 000 |  | 2 200 000 | 2 200 000 |
+| + | Consommation 2019 |  | 1 780 109 |  |  | 1 780 109 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2019 |  | 76 900 000 |  | 76 900 000 | 76 900 000 |
+| + | Consommation 2019 |  | 81 050 134 |  |  | 81 050 134 |
+| 03 – Solidarité | Prévision LFI 2019 | 71 426 311 | 261 410 000 | 35 000 000 | 367 836 311 | 367 836 311 |
+| + | Consommation 2019 | 65 150 240 | 259 216 391 | 35 000 000 |  | 359 366 631 |
 | › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 03.31 – Majoration des rentes mutualistes des anciens 234 700 000 combattants et victimes de guerre 232 567 483 |  |  |  |  | 234 700 000 | 234 700 000 232 567 483 |
-| › 03.32 – Subventions aux associations et œuvres diverses 310 000 248 908 |  |  |  |  | 310 000 | 310 000 248 908 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2019 |  | 234 700 000 |  | 234 700 000 | 234 700 000 |
+| + | Consommation 2019 |  | 232 567 483 |  |  | 232 567 483 |
+| › 03.32 – Subventions aux associations et œuvres diverses | Prévision LFI 2019 |  | 310 000 |  | 310 000 | 310 000 |
+| + | Consommation 2019 |  | 248 908 |  |  | 248 908 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : 26 400 000 Office national des anciens combattants (ONAC) 26 400 000 |  |  |  |  | 26 400 000 | 26 400 000 26 400 000 |
-| › 03.35 – Office national des anciens combattants (ONAC) : 57 627 168 subventions 51 382 820 |  |  |  |  | 57 627 168 | 57 627 168 51 382 820 |
-| › 03.36 – Institution nationale des invalides : subventions 12 089 143 35 000 000 12 089 142 35 000 000 |  |  |  |  | 47 089 143 | 47 089 143 47 089 142 |
-| › 03.37 – Conseil national des communes compagnons de la 1 710 000 libération - Subventions 1 678 278 |  |  |  |  | 1 710 000 | 1 710 000 1 678 278 |
-| 07 – Actions en faveur des rapatriés 23 331 015 29 256 618 |  |  |  |  | 23 331 015 | 23 331 015 29 256 618 |
-| Total des AE prévues en LFI 76 126 311 2 083 441 015 35 000 000 |  |  |  |  | 2 194 567 326 | 2 194 797 326 |
-| Total des AE consommées 70 369 033 2 088 149 593 35 000 000 |  |  |  |  |  | 2 193 518 626 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2019 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| + | Consommation 2019 |  | 26 400 000 |  |  | 26 400 000 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2019 | 57 627 168 |  |  | 57 627 168 | 57 627 168 |
+| + | Consommation 2019 | 51 382 820 |  |  |  | 51 382 820 |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2019 | 12 089 143 |  | 35 000 000 | 47 089 143 | 47 089 143 |
+| + | Consommation 2019 | 12 089 142 |  | 35 000 000 |  | 47 089 142 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2019 | 1 710 000 |  |  | 1 710 000 | 1 710 000 |
+| + | Consommation 2019 | 1 678 278 |  |  |  | 1 678 278 |
+| 07 – Actions en faveur des rapatriés | Prévision LFI 2019 |  | 23 331 015 |  | 23 331 015 | 23 331 015 |
+| + | Consommation 2019 |  | 29 256 618 |  |  | 29 256 618 |
+| Total des AE prévues en LFI |  | 76 126 311 | 2 083 441 015 | 35 000 000 | 2 194 567 326 | 2 194 797 326 |
+| Total des AE consommées |  | 70 369 033 | 2 088 149 593 | 35 000 000 |  | 2 193 518 626 |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1577,27 +1592,42 @@ Dès lors, la diminution du nombre de journées effectivement réalisées au cen
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère 1 673 800 000 1 676 122 108 |  |  |  |  | 1 673 800 000 | 1 673 800 000 1 676 122 108 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre 965 300 000 et allocations rattachées 974 947 108 |  |  |  |  | 965 300 000 | 965 300 000 974 947 108 |
-| › 01.11 – Retraite du combattant 708 500 000 701 175 000 |  |  |  |  | 708 500 000 | 708 500 000 701 175 000 |
-| 02 – Gestion des droits liés aux pensions militaires 4 700 000 124 900 000 d'invalidité 5 218 793 123 554 477 |  |  |  |  | 129 600 000 | 129 830 000 128 773 269 |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés 4 700 000 45 800 000 5 218 793 40 724 234 |  |  |  |  | 50 500 000 | 50 730 000 45 943 027 |
-| › 02.22 – Remboursement des réductions de transport 2 200 000 accordées aux invalides 1 780 109 |  |  |  |  | 2 200 000 | 2 200 000 1 780 109 |
-| › 02.23 – Remboursement des prestations de sécurité sociale 76 900 000 aux invalides 81 050 134 |  |  |  |  | 76 900 000 | 76 900 000 81 050 134 |
-| 03 – Solidarité 71 426 311 261 410 000 2 700 000 65 150 241 259 216 391 2 700 000 |  |  |  |  | 335 536 311 | 335 536 311 327 066 632 |
+| 01 – Administration de la dette viagère | Prévision LFI 2019 |  | 1 673 800 000 |  | 1 673 800 000 | 1 673 800 000 |
+| + | Consommation 2019 |  | 1 676 122 108 |  |  | 1 676 122 108 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | Prévision LFI 2019 |  | 965 300 000 |  | 965 300 000 | 965 300 000 |
+| + | Consommation 2019 |  | 974 947 108 |  |  | 974 947 108 |
+| › 01.11 – Retraite du combattant | Prévision LFI 2019 |  | 708 500 000 |  | 708 500 000 | 708 500 000 |
+| + | Consommation 2019 |  | 701 175 000 |  |  | 701 175 000 |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2019 | 4 700 000 | 124 900 000 |  | 129 600 000 | 129 830 000 |
+| + | Consommation 2019 | 5 218 793 | 123 554 477 |  |  | 128 773 269 |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2019 | 4 700 000 | 45 800 000 |  | 50 500 000 | 50 730 000 |
+| + | Consommation 2019 | 5 218 793 | 40 724 234 |  |  | 45 943 027 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2019 |  | 2 200 000 |  | 2 200 000 | 2 200 000 |
+| + | Consommation 2019 |  | 1 780 109 |  |  | 1 780 109 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2019 |  | 76 900 000 |  | 76 900 000 | 76 900 000 |
+| + | Consommation 2019 |  | 81 050 134 |  |  | 81 050 134 |
+| 03 – Solidarité | Prévision LFI 2019 | 71 426 311 | 261 410 000 | 2 700 000 | 335 536 311 | 335 536 311 |
+| + | Consommation 2019 | 65 150 241 | 259 216 391 | 2 700 000 |  | 327 066 632 |
 | › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 03.31 – Majoration des rentes mutualistes des anciens 234 700 000 combattants et victimes de guerre 232 567 483 |  |  |  |  | 234 700 000 | 234 700 000 232 567 483 |
-| › 03.32 – Subventions aux associations et oeuvres diverses 310 000 248 908 |  |  |  |  | 310 000 | 310 000 248 908 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2019 |  | 234 700 000 |  | 234 700 000 | 234 700 000 |
+| + | Consommation 2019 |  | 232 567 483 |  |  | 232 567 483 |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2019 |  | 310 000 |  | 310 000 | 310 000 |
+| + | Consommation 2019 |  | 248 908 |  |  | 248 908 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : 26 400 000 Office national des anciens combattants (ONAC) 26 400 000 |  |  |  |  | 26 400 000 | 26 400 000 26 400 000 |
-| › 03.35 – Office national des anciens combattants (ONAC) : 57 627 168 subventions 51 382 820 |  |  |  |  | 57 627 168 | 57 627 168 51 382 820 |
-| › 03.36 – Institution nationale des invalides : subventions 12 089 143 2 700 000 12 089 143 2 700 000 |  |  |  |  | 14 789 143 | 14 789 143 14 789 143 |
-| › 03.37 – Conseil national des communes compagnons de la 1 710 000 libération - Subventions 1 678 278 |  |  |  |  | 1 710 000 | 1 710 000 1 678 278 |
-| 07 – Actions en faveur des rapatriés 23 331 015 29 256 618 |  |  |  |  | 23 331 015 | 23 331 015 29 256 618 |
-| Total des CP prévus en LFI 76 126 311 2 083 441 015 2 700 000 |  |  |  |  | 2 162 267 326 | 2 162 497 326 |
-| Total des CP consommés 70 369 034 2 088 149 593 2 700 000 |  |  |  |  |  | 2 161 218 627 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2019 |  | 26 400 000 |  | 26 400 000 | 26 400 000 |
+| + | Consommation 2019 |  | 26 400 000 |  |  | 26 400 000 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2019 | 57 627 168 |  |  | 57 627 168 | 57 627 168 |
+| + | Consommation 2019 | 51 382 820 |  |  |  | 51 382 820 |
+| › 03.36 – Institution nationale des invalides : subventions | Prévision LFI 2019 | 12 089 143 |  | 2 700 000 | 14 789 143 | 14 789 143 |
+| + | Consommation 2019 | 12 089 143 |  | 2 700 000 |  | 14 789 143 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2019 | 1 710 000 |  |  | 1 710 000 | 1 710 000 |
+| + | Consommation 2019 | 1 678 278 |  |  |  | 1 678 278 |
+| 07 – Actions en faveur des rapatriés | Prévision LFI 2019 |  | 23 331 015 |  | 23 331 015 | 23 331 015 |
+| + | Consommation 2019 |  | 29 256 618 |  |  | 29 256 618 |
+| Total des CP prévus en LFI |  | 76 126 311 | 2 083 441 015 | 2 700 000 | 2 162 267 326 | 2 162 497 326 |
+| Total des CP consommés |  | 70 369 034 | 2 088 149 593 | 2 700 000 |  | 2 161 218 627 |
 <!-- /tableau -->
 
 <!-- p. 51 -->

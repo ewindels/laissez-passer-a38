@@ -332,7 +332,7 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 | 08 | Fonctionnement (nouveau) | Prévision LFI 2013 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + |  | Consommation 2013 | 1 705 628 |  | 1 705 628 |  |
 | 09 | Déclaration d’utilité publique (Très haute tension) (nouveau) |  |  |  |  |  |
-| 10 | Intempéries (nouveau) |  |  | 152 200 | 152 200 |  |
+| 10 | Intempéries (nouveau) | Consommation 2013 |  | 152 200 | 152 200 |  |
 | Total des AE prévues en LFI |  |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+66 471 452 |  | \+66 471 452 |  |
@@ -360,7 +360,7 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 | 08 | Fonctionnement (nouveau) | Prévision LFI 2013 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + |  | Consommation 2013 | 80 460 |  | 80 460 |  |
 | 09 | Déclaration d’utilité publique (Très haute tension) (nouveau) |  |  |  |  |  |
-| 10 | Intempéries (nouveau) |  |  | 0 | 0 |  |
+| 10 | Intempéries (nouveau) | Consommation 2013 |  | 0 | 0 |  |
 | Total des CP prévus en LFI |  |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+123 438 900 |  | \+123 438 900 |  |
@@ -461,7 +461,7 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 | 08 | Fonctionnement (nouveau) | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + |  | Consommation |  | 1 705 628 | 1 705 628 |  | 80 460 | 80 460 |
 | 09 | Déclaration d’utilité publique (Très haute tension) (nouveau) |  |  |  |  |  |  |  |
-| 10 | Intempéries (nouveau) |  |  | 152 200 | 152 200 |  | 0 | 0 |
+| 10 | Intempéries (nouveau) | Consommation |  | 152 200 | 152 200 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  |  | 369 600 000 | 369 600 000 |  | 369 600 000 | 369 600 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+66 471 452 | \+66 471 452 | 0 | \+123 438 900 | \+123 438 900 |
 | Total des crédits ouverts |  |  | 0 | 436 071 452 | 436 071 452 | 0 | 493 038 900 | 493 038 900 |
@@ -929,12 +929,12 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Sites isolés (nouveau) | Prévision LFI |  | 4 920 000 | 4 920 000 |  | 4 920 000 | 4 920 000 |
 | + |  | Consommation |  | 971 800 | 971 800 |  | 0 | 0 |
-| 03 | Installations de proximité en zone non interconnectée (nouveau) |  |  | 945 100 | 945 100 |  | 0 | 0 |
+| 03 | Installations de proximité en zone non interconnectée (nouveau) | Consommation |  | 945 100 | 945 100 |  | 0 | 0 |
 | 04 | Maîtrise de la demande d’énergie (nouveau) | Prévision LFI |  | 1 480 000 | 1 480 000 |  | 1 480 000 | 1 480 000 |
 | + |  | Consommation |  | 198 780 | 198 780 |  | 795 655 | 795 655 |
 | 05 | Déclaration d’utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation |  | 0 | 0 |  | 597 141 | 597 141 |
-| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) (nouveau) |  |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| 06 | Intempéries (Engagements antérieurs au 1er janvier 2013) (nouveau) | Prévision LFI |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
 | Total des crédits prévus en LFI |  |  |  | 7 400 000 | 7 400 000 |  | 7 400 000 | 7 400 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | 0 | 0 | 0 | \+1 000 000 | \+1 000 000 |
 | Total des crédits ouverts |  |  | 0 | 7 400 000 | 7 400 000 | 0 | 8 400 000 | 8 400 000 |

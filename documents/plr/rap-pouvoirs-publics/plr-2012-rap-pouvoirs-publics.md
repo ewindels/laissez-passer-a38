@@ -90,10 +90,10 @@ Récapitulation des crédits 8
 | + | Consommation | 322 282 151 | 323 584 600 | 327 694 000 | 323 584 600 |
 | 541 La chaîne parlementaire | Prévision LFI y.c. FDC et ADP | 32 125 000 | 35 037 514 | 32 125 000 | 35 037 514 |
 | + | Consommation | 32 125 000 | 35 037 514 | 32 125 000 | 35 037 514 |
-| 542 Indemnités des représentants français au Parlement européen |  | 0 | 0 | 0 | 0 |
+| 542 Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 531 Conseil constitutionnel | Prévision LFI y.c. FDC et ADP | 11 070 000 | 10 998 000 | 11 070 000 | 10 998 000 |
 | + | Consommation | 11 070 000 | 10 998 000 | 11 070 000 | 10 998 000 |
-| 532 Haute Cour |  | 0 | 0 | 0 | 0 |
+| 532 Haute Cour | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 533 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 817 450 | 817 450 | 817 450 | 817 450 |
 | + | Consommation | 330 567 | 817 450 | 817 450 | 817 450 |
 <!-- /tableau -->

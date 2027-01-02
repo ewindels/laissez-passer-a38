@@ -201,7 +201,7 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 | + | Consommation | 1 263 710 000 | 1 212 718 133 | 1 263 710 000 | 1 212 718 133 |
 | › 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 160 620 000 | 157 537 690 | 160 620 000 | 157 537 690 |
 | + | Consommation | 163 000 000 | 156 500 000 | 163 000 000 | 156 500 000 |
-| › 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 |  | 0 |  |
+| › 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | › 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI y.c. FDC et ADP | 2 422 230 | 2 242 216 | 2 422 230 | 2 242 216 |
 | + | Consommation | 2 450 000 | 2 126 108 | 2 450 000 | 2 126 108 |
 | › 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FDC et ADP | 280 000 | 250 000 | 280 000 | 250 000 |
@@ -1782,7 +1782,7 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | + | Consommation 2016 | 1 263 710 000 | 1 263 710 000 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 | 163 000 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2016 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
 | + | Consommation 2016 | 2 450 000 | 2 450 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |
@@ -1800,7 +1800,7 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | + | Consommation 2016 | 1 263 710 000 | 1 263 710 000 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 | 163 000 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2016 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
 | + | Consommation 2016 | 2 450 000 | 2 450 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |

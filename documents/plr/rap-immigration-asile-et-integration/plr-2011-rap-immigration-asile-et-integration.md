@@ -244,7 +244,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 23 847 337 | 18 309 199 | 23 847 337 | 18 309 199 |
 | › 12 Actions d’intégration des étrangers en situation régulière (libellé modifié) | Prévision LFI y.c. FDC et ADP | 52 145 742 | 44 937 145 | 52 271 375 | 44 931 722 |
 | + | Consommation | 61 624 868 | 40 237 965 | 61 418 128 | 39 643 304 |
-| › 13 Aide au retour et à la réinsertion (ancien) |  | 0 |  | 0 |  |
+| › 13 Aide au retour et à la réinsertion (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | › 14 Naturalisation et accès à la nationalité | Prévision LFI y.c. FDC et ADP | 2 000 000 | 1 900 000 | 2 000 000 | 1 900 000 |
 | + | Consommation | 1 906 573 | 1 788 972 | 1 905 963 | 1 753 581 |
 | › 15 Actions d’intégration des réfugiés (nouveau) | Prévision LFI y.c. FDC et ADP | 19 763 170 | 17 493 108 | 19 763 170 | 17 493 108 |
@@ -2224,7 +2224,7 @@ En 2011, 87 937 personnes ont acquis la nationalité française par décret et a
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 |  | 23 847 337 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 45 175 742 | 48 175 742 | 52 145 742 |
 | + |  | Consommation 2010 | 3 180 457 |  | 58 444 411 |  | 61 624 868 |
-| 13 | Aide au retour et à la réinsertion |  |  |  | 0 | 0 | 0 |
+| 13 | Aide au retour et à la réinsertion | Prévision LFI 2010 |  |  | 0 | 0 | 0 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2010 | 1 851 033 | 55 540 |  |  | 1 906 573 |
 | Total des AE prévues en LFI |  |  | 20 000 000 |  | 59 275 742 | 79 275 742 | 94 268 912 |
@@ -2240,7 +2240,7 @@ En 2011, 87 937 personnes ont acquis la nationalité française par décret et a
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 |  | 23 847 337 |
 | 12 | Actions d’intégration des étrangers en situation régulière (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 45 301 375 | 48 301 375 | 52 271 375 |
 | + |  | Consommation 2010 | 3 148 091 |  | 58 270 037 |  | 61 418 128 |
-| 13 | Aide au retour et à la réinsertion |  |  |  | 0 | 0 | 0 |
+| 13 | Aide au retour et à la réinsertion | Prévision LFI 2010 |  |  | 0 | 0 | 0 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2010 | 1 855 185 | 50 778 |  |  | 1 905 963 |
 | Total des CP prévus en LFI |  |  | 20 000 000 |  | 59 401 375 | 79 401 375 | 94 394 545 |

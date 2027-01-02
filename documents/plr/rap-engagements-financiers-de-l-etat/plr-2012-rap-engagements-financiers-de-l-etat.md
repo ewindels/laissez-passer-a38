@@ -209,10 +209,10 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | Consommation | 46 254 428 052 | 46 301 707 519 | 46 254 428 052 | 46 301 707 519 |
 | › 02 Dette non négociable | Prévision LFI y.c. FDC et ADP | 3 000 000 | 1 000 000 | 3 000 000 | 1 000 000 |
 | + | Consommation | 1 157 917 | 1 010 320 | 1 157 917 | 1 010 320 |
-| › 03 Trésorerie de l’Etat |  | 661 000 000 | 855 000 000 | 661 000 000 | 855 000 000 |
+| › 03 Trésorerie de l’Etat | Prévision LFI y.c. FDC et ADP | 661 000 000 | 855 000 000 | 661 000 000 | 855 000 000 |
 | 114 Appels en garantie de l’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 227 300 000 | 189 400 000 | 227 300 000 | 189 400 000 |
 | + | Consommation | 598 642 430 | 121 784 296 | 598 642 430 | 121 784 296 |
-| › 01 Agriculture et environnement |  | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
+| › 01 Agriculture et environnement | Prévision LFI y.c. FDC et ADP | 1 100 000 | 1 100 000 | 1 100 000 | 1 100 000 |
 | › 02 Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 28 800 000 | 6 900 000 | 28 800 000 | 6 900 000 |
 | + | Consommation | 27 292 221 | 5 100 000 | 27 292 221 | 5 100 000 |
 | › 03 Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 0 | 10 000 000 | 0 | 10 000 000 |
@@ -231,10 +231,10 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
 | › 01 Participation de l’État aux majorations de rentes viagères | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
 | + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| 336 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
-| › 01 Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
-| 339 Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
-| › 01 Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
+| 336 Dotation en capital du Mécanisme européen de stabilité (nouveau) | Consommation |  | 6 523 488 000 |  | 6 523 488 000 |
+| › 01 Dotation en capital du Mécanisme européen de stabilité (nouveau) | Consommation |  | 6 523 488 000 |  | 6 523 488 000 |
+| 339 Recapitalisation de Dexia (nouveau) | Consommation |  | 2 585 000 000 |  | 2 585 000 000 |
+| › 01 Recapitalisation de Dexia (nouveau) | Consommation |  | 2 585 000 000 |  | 2 585 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -262,10 +262,10 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 195 094 301 | 185 000 000 | 195 010 848 | 185 000 000 |
 | + | Consommation | 194 722 957 | 183 284 829 | 194 722 957 | 183 284 829 |
-| 336 / Dotation en capital du Mécanisme européen de stabilité (nouveau) |  |  | 6 523 488 000 |  | 6 523 488 000 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 6 523 488 000 |  | 6 523 488 000 |
-| 339 / Recapitalisation de Dexia (nouveau) |  |  | 2 585 000 000 |  | 2 585 000 000 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 2 585 000 000 |  | 2 585 000 000 |
+| 336 / Dotation en capital du Mécanisme européen de stabilité (nouveau) | Consommation |  | 6 523 488 000 |  | 6 523 488 000 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 6 523 488 000 |  | 6 523 488 000 |
+| 339 / Recapitalisation de Dexia (nouveau) | Consommation |  | 2 585 000 000 |  | 2 585 000 000 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 2 585 000 000 |  | 2 585 000 000 |
 | Total des crédits prévus |  | 46 925 908 084 | 49 921 176 591 | 46 925 824 631 | 49 921 176 591 |
 | Total des crédits consommés |  | 47 745 919 745 | 56 370 051 556 | 47 745 919 745 | 56 370 051 556 |
 | Dont : |  |  |  |  |  |
@@ -701,7 +701,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 | + |  | Consommation 2012 | 46 301 707 519 |  |
 | 02 | Dette non négociable | Prévision LFI 2012 | 1 000 000 | 1 000 000 |
 | + |  | Consommation 2012 | 1 010 320 |  |
-| 03 | Trésorerie de l’Etat |  | 855 000 000 | 855 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2012 | 855 000 000 | 855 000 000 |
 | Total des AE prévues en LFI |  |  | 48 773 000 000 | 48 773 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -2 414 000 000 |  |
@@ -718,7 +718,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 | + |  | Consommation 2012 | 46 301 707 519 |  |
 | 02 | Dette non négociable | Prévision LFI 2012 | 1 000 000 | 1 000 000 |
 | + |  | Consommation 2012 | 1 010 320 |  |
-| 03 | Trésorerie de l’Etat |  | 855 000 000 | 855 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2012 | 855 000 000 | 855 000 000 |
 | Total des CP prévus en LFI |  |  | 48 773 000 000 | 48 773 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -2 414 000 000 |  |
@@ -739,7 +739,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 | + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
 | 02 | Dette non négociable | Prévision LFI 2011 | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2011 | 1 157 917 | 1 157 917 |
-| 03 | Trésorerie de l’Etat |  | 661 000 000 | 661 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2011 | 661 000 000 | 661 000 000 |
 | Total des AE prévues en LFI |  |  | 45 382 000 000 | 45 382 000 000 |
 | Total des AE consommées |  |  | 46 255 585 969 | 46 255 585 969 |
 <!-- /tableau -->
@@ -753,7 +753,7 @@ Le nombre d’incidents d’exécution est resté stable d’une année à l’a
 | + |  | Consommation 2011 | 46 254 428 052 | 46 254 428 052 |
 | 02 | Dette non négociable | Prévision LFI 2011 | 3 000 000 | 3 000 000 |
 | + |  | Consommation 2011 | 1 157 917 | 1 157 917 |
-| 03 | Trésorerie de l’Etat |  | 661 000 000 | 661 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI 2011 | 661 000 000 | 661 000 000 |
 | Total des CP prévus en LFI |  |  | 45 382 000 000 | 45 382 000 000 |
 | Total des CP consommés |  |  | 46 255 585 969 | 46 255 585 969 |
 <!-- /tableau -->
@@ -830,7 +830,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 | + |  | Consommation |  | 46 301 707 519 | 46 301 707 519 |  | 46 301 707 519 | 46 301 707 519 |
 | 02 | Dette non négociable | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | + |  | Consommation |  | 1 010 320 | 1 010 320 |  | 1 010 320 | 1 010 320 |
-| 03 | Trésorerie de l’Etat |  |  | 855 000 000 | 855 000 000 |  | 855 000 000 | 855 000 000 |
+| 03 | Trésorerie de l’Etat | Prévision LFI |  | 855 000 000 | 855 000 000 |  | 855 000 000 | 855 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 48 773 000 000 | 48 773 000 000 |  | 48 773 000 000 | 48 773 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -2 414 000 000 | -2 414 000 000 |  | -2 414 000 000 | -2 414 000 000 |
 | Total des crédits ouverts |  |  |  | 46 359 000 000 | 46 359 000 000 |  | 46 359 000 000 | 46 359 000 000 |
@@ -1810,20 +1810,20 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2012 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
 | + |  | Consommation 2012 | 5 100 000 |  |
-| 03 | Financement des entreprises et industrie |  | 10 000 000 | 10 000 000 |
+| 03 | Financement des entreprises et industrie | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI 2012 | 130 500 000 | 130 500 000 |
 | + |  | Consommation 2012 | 116 400 000 |  |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2012 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2012 | 107 200 000 | 107 200 000 |
 | + |  | Consommation 2012 | 101 300 000 |  |
 | › 04-03 | Garantie de change | Prévision LFI 2012 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2012 | 3 400 000 |  |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2012 | 7 000 000 | 7 000 000 |
 | + |  | Consommation 2012 | 1 700 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2012 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2012 | 14 300 000 | 14 300 000 |
 | + |  | Consommation 2012 | 10 000 000 |  |
 | 05 | Autres garanties | Prévision LFI 2012 | 40 900 000 | 40 900 000 |
@@ -1841,20 +1841,20 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2012 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2012 | 6 900 000 | 6 900 000 |
 | + |  | Consommation 2012 | 5 100 000 |  |
-| 03 | Financement des entreprises et industrie |  | 10 000 000 | 10 000 000 |
+| 03 | Financement des entreprises et industrie | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI 2012 | 130 500 000 | 130 500 000 |
 | + |  | Consommation 2012 | 116 400 000 |  |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2012 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2012 | 107 200 000 | 107 200 000 |
 | + |  | Consommation 2012 | 101 300 000 |  |
 | › 04-03 | Garantie de change | Prévision LFI 2012 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2012 | 3 400 000 |  |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2012 | 7 000 000 | 7 000 000 |
 | + |  | Consommation 2012 | 1 700 000 |  |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2012 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2012 | 14 300 000 | 14 300 000 |
 | + |  | Consommation 2012 | 10 000 000 |  |
 | 05 | Autres garanties | Prévision LFI 2012 | 40 900 000 | 40 900 000 |
@@ -1874,21 +1874,21 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2011 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2011 | 28 800 000 | 28 800 000 |
 | + |  | Consommation 2011 | 27 292 221 | 27 292 221 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2011 | 0 | 0 |
 | + |  | Consommation 2011 | 10 000 000 | 10 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI 2011 | 122 500 000 | 122 500 000 |
 | + |  | Consommation 2011 | 99 600 000 | 99 600 000 |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2011 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2011 | 95 300 000 | 95 300 000 |
 | + |  | Consommation 2011 | 92 100 000 | 92 100 000 |
 | › 04-03 | Garantie de change | Prévision LFI 2011 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2011 | 5 800 000 | 5 800 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2011 | 5 600 000 | 5 600 000 |
 | + |  | Consommation 2011 | 1 300 000 | 1 300 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2011 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2011 | 19 600 000 | 19 600 000 |
 | + |  | Consommation 2011 | 400 000 | 400 000 |
 | 05 | Autres garanties | Prévision LFI 2011 | 74 900 000 | 74 900 000 |
@@ -1904,21 +1904,21 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI 2011 | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI 2011 | 28 800 000 | 28 800 000 |
 | + |  | Consommation 2011 | 27 292 221 | 27 292 221 |
 | 03 | Financement des entreprises et industrie | Prévision LFI 2011 | 0 | 0 |
 | + |  | Consommation 2011 | 10 000 000 | 10 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI 2011 | 122 500 000 | 122 500 000 |
 | + |  | Consommation 2011 | 99 600 000 | 99 600 000 |
-| › 04-01 | Assurance-crédit |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI 2011 | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI 2011 | 95 300 000 | 95 300 000 |
 | + |  | Consommation 2011 | 92 100 000 | 92 100 000 |
 | › 04-03 | Garantie de change | Prévision LFI 2011 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2011 | 5 800 000 | 5 800 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI 2011 | 5 600 000 | 5 600 000 |
 | + |  | Consommation 2011 | 1 300 000 | 1 300 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI 2011 | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI 2011 | 19 600 000 | 19 600 000 |
 | + |  | Consommation 2011 | 400 000 | 400 000 |
 | 05 | Autres garanties | Prévision LFI 2011 | 74 900 000 | 74 900 000 |
@@ -1972,20 +1972,20 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Agriculture et environnement |  |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
+| 01 | Agriculture et environnement | Prévision LFI |  | 1 100 000 | 1 100 000 |  | 1 100 000 | 1 100 000 |
 | 02 | Soutien au domaine social, logement, santé | Prévision LFI |  | 6 900 000 | 6 900 000 |  | 6 900 000 | 6 900 000 |
 | + |  | Consommation |  | 5 100 000 | 5 100 000 |  | 5 100 000 | 5 100 000 |
-| 03 | Financement des entreprises et industrie |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 03 | Financement des entreprises et industrie | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 04 | Développement international de l’économie française | Prévision LFI |  | 130 500 000 | 130 500 000 |  | 130 500 000 | 130 500 000 |
 | + |  | Consommation |  | 116 400 000 | 116 400 000 |  | 116 400 000 | 116 400 000 |
-| › 04-01 | Assurance-crédit |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-01 | Assurance-crédit | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04-02 | Assurance-prospection | Prévision LFI |  | 107 200 000 | 107 200 000 |  | 107 200 000 | 107 200 000 |
 | + |  | Consommation |  | 101 300 000 | 101 300 000 |  | 101 300 000 | 101 300 000 |
 | › 04-03 | Garantie de change | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation |  | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
 | › 04-04 | Garantie du risque économique | Prévision LFI |  | 7 000 000 | 7 000 000 |  | 7 000 000 | 7 000 000 |
 | + |  | Consommation |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
-| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires |  |  | 0 | 0 |  | 0 | 0 |
+| › 04-05 | Garanties de taux d’intérêt Natexis Banques Populaires | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04-06 | Garantie du risque exportateur | Prévision LFI |  | 14 300 000 | 14 300 000 |  | 14 300 000 | 14 300 000 |
 | + |  | Consommation |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 05 | Autres garanties | Prévision LFI |  | 40 900 000 | 40 900 000 |  | 40 900 000 | 40 900 000 |

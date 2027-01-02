@@ -375,7 +375,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 692 113 168 | 362 783 348 | 659 256 924 | 449 006 791 |
 | › 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI y.c. FDC et ADP | 165 297 678 | 187 187 780 | 163 276 912 | 193 087 780 |
 | + | Consommation | 134 623 110 | 188 146 630 | 155 747 851 | 188 750 957 |
-| › 08 – Accompagnement du changement de l’action publique(nouveau) |  |  | 18 330 381 |  | 14 513 716 |
+| › 08 – Accompagnement du changement de l’action publique(nouveau) | Consommation |  | 18 330 381 |  | 14 513 716 |
 | 302 – Facilitation et sécurisation des échanges | Prévision LFI y.c. FDC et ADP | 1 548 091 258 | 1 567 096 994 | 1 534 134 493 | 1 572 016 075 |
 | + | Consommation | 1 510 634 576 | 1 535 883 262 | 1 515 401 720 | 1 530 785 036 |
 | › 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI y.c. FDC et ADP | 520 892 448 | 531 068 927 | 516 936 187 | 529 944 549 |
@@ -3704,7 +3704,7 @@ Le ratio SUN / poste de travail s’élève à 12,4 m² de surface utile nette (
 | + | Consommation 2018 | 199 642 104 | 159 971 379 | 2 767 040 | 402 825 |  | 362 783 348 |  |
 | 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2018 | 82 935 991 | 61 373 627 | 42 578 162 |  |  | 186 887 780 | 187 187 780 |
 | + | Consommation 2018 | 81 912 114 | 86 799 225 | 19 432 291 | 3 000 |  | 188 146 630 |  |
-| 08 – Accompagnement du changement de l’action publique(nouveau) |  | 6 624 558 | 11 610 823 |  | 95 000 |  | 18 330 381 |  |
+| 08 – Accompagnement du changement de l’action publique(nouveau) | Consommation 2018 | 6 624 558 | 11 610 823 |  | 95 000 |  | 18 330 381 |  |
 | Total des AE prévues en LFI |  | 500 143 682 | 422 026 979 | 61 524 080 | 298 998 | 298 998 | 984 292 737 | 987 632 737 |
 | Ouvertures par voie de FDC et ADP |  | \+1 943 522 | \+6 790 213 |  |  |  | \+8 733 735 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+5 835 738 | \+9 667 887 |  |  |  | \+15 503 625 |  |
@@ -3725,7 +3725,7 @@ Le ratio SUN / poste de travail s’élève à 12,4 m² de surface utile nette (
 | + | Consommation 2018 | 199 642 104 | 244 047 843 | 4 902 019 | 414 825 |  | 449 006 791 |  |
 | 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI 2018 | 82 935 991 | 65 745 895 | 44 105 894 |  |  | 192 787 780 | 193 087 780 |
 | + | Consommation 2018 | 81 912 114 | 81 805 716 | 25 030 127 | 3 000 |  | 188 750 957 |  |
-| 08 – Accompagnement du changement de l’action publique(nouveau) |  | 6 624 558 | 7 839 158 |  | 50 000 |  | 14 513 716 |  |
+| 08 – Accompagnement du changement de l’action publique(nouveau) | Consommation 2018 | 6 624 558 | 7 839 158 |  | 50 000 |  | 14 513 716 |  |
 | Total des CP prévus en LFI |  | 500 143 682 | 446 388 009 | 55 765 812 | 298 998 | 298 998 | 1 002 895 499 | 1 006 235 499 |
 | Ouvertures par voie de FDC et ADP |  | \+1 943 522 | \+6 790 213 |  |  |  | \+8 733 735 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+5 835 738 | \+9 822 155 |  |  |  | \+15 657 893 |  |
@@ -3931,7 +3931,7 @@ Le ratio SUN / poste de travail s’élève à 12,4 m² de surface utile nette (
 | + | Consommation | 199 642 104 | 163 141 244 | 362 783 348 | 199 642 104 | 249 364 687 | 449 006 791 |
 | 07 – Pilotage des finances publiques et projets interministériels | Prévision LFI | 82 935 991 | 103 951 789 | 187 187 780 | 82 935 991 | 109 851 789 | 193 087 780 |
 | + | Consommation | 81 912 114 | 106 234 516 | 188 146 630 | 81 912 114 | 106 838 843 | 188 750 957 |
-| 08 – Accompagnement du changement de l’action publique(nouveau) |  | 6 624 558 | 11 705 823 | 18 330 381 | 6 624 558 | 7 889 158 | 14 513 716 |
+| 08 – Accompagnement du changement de l’action publique(nouveau) | Consommation | 6 624 558 | 11 705 823 | 18 330 381 | 6 624 558 | 7 889 158 | 14 513 716 |
 | Total des crédits prévus en LFI |  | 500 143 682 | 484 149 055 | 987 632 737 | 500 143 682 | 502 751 817 | 1 006 235 499 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+7 779 260 | \+16 458 100 | \+24 237 360 | \+7 779 260 | \+16 612 368 | \+24 391 628 |
 | Total des crédits ouverts |  | 507 922 942 | 500 607 155 | 1 008 530 097 | 507 922 942 | 519 364 185 | 1 027 287 127 |
@@ -7020,7 +7020,7 @@ Le coût moyen de réservation d’une place en crèche en 2018 s’est établi 
 | + | Consommation 2017 | 225 525 | 75 938 003 | 65 949 | 5 495 922 |  | 81 725 399 |
 | 02 – Action sociale interministérielle | Prévision LFI 2017 | 0 | 113 815 387 | 8 194 498 | 2 216 573 | 124 226 458 | 127 054 458 |
 | + | Consommation 2017 |  | 83 194 666 | 2 441 287 | 1 449 743 |  | 87 085 696 |
-| 03 – Appui ressources humaines et apprentissage(libellé modifié) |  | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
+| 03 – Appui ressources humaines et apprentissage(libellé modifié) | Prévision LFI 2017 | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
 | Total des AE prévues en LFI |  | 32 986 573 | 190 466 904 | 8 194 498 | 8 495 056 | 240 143 031 | 242 971 031 |
 | Total des AE consommées |  | 225 525 | 159 132 669 | 2 507 236 | 6 945 665 |  | 168 811 095 |
 <!-- /tableau -->
@@ -7034,7 +7034,7 @@ Le coût moyen de réservation d’une place en crèche en 2018 s’est établi 
 | + | Consommation 2017 | 225 525 | 75 115 739 | 77 915 | 5 218 922 |  | 80 638 101 |
 | 02 – Action sociale interministérielle | Prévision LFI 2017 | 0 | 114 543 836 | 7 466 049 | 2 216 573 | 124 226 458 | 127 054 458 |
 | + | Consommation 2017 |  | 107 603 728 | 3 995 982 | 1 778 377 |  | 113 378 087 |
-| 03 – Appui ressources humaines et apprentissage(libellé modifié) |  | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
+| 03 – Appui ressources humaines et apprentissage(libellé modifié) | Prévision LFI 2017 | 32 786 573 |  |  |  | 32 786 573 | 32 786 573 |
 | Total des CP prévus en LFI |  | 32 986 573 | 191 195 353 | 7 466 049 | 8 495 056 | 240 143 031 | 242 971 031 |
 | Total des CP consommés |  | 225 525 | 182 719 467 | 4 073 897 | 6 997 299 |  | 194 016 188 |
 <!-- /tableau -->

@@ -357,7 +357,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI |  | 149 000 000 | 149 000 000 |  | 149 000 000 | 149 000 000 |
 | + |  | Consommation |  | 555 600 000 | 555 600 000 |  | 149 000 000 | 149 000 000 |
-| 02 | Versement de la France à la Grèce au titre de la restitution à cet Etat des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP (nouveau) |  |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 450 000 000 |
+| 02 | Versement de la France à la Grèce au titre de la restitution à cet Etat des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP (nouveau) | Consommation |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 450 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 149 000 000 | 149 000 000 |  | 149 000 000 | 149 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+856 600 000 | \+856 600 000 |  | \+450 000 000 | \+450 000 000 |
 | Total des crédits ouverts |  |  |  | 1 005 600 000 | 1 005 600 000 |  | 599 000 000 | 599 000 000 |

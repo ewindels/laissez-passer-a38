@@ -4837,10 +4837,11 @@ Il y a une amélioration de l’atteinte de cet objectif en 2023 par rapport à 
 | + | Consommation 2022 | 8 944 237 | 2 601 980 | 16 093 394 |  |  | 27 639 612 |
 | 05 – Soutien et systèmes d'information | Prévision LFI 2022 | 6 897 129 | 1 488 099 |  |  | 8 385 228 | 8 565 228 |
 | + | Consommation 2022 | 8 055 144 | 611 145 | 961 908 |  |  | 9 628 197 |
-| 07 – Pêche et aquaculture 10 820 686 36 754 788 331 283 12 391 550 89 478 976 16 300 |  |  |  |  |  | 47 906 757 | 47 906 757 101 886 827 |
+| 07 – Pêche et aquaculture | Prévision LFI 2022 | 10 820 686 |  | 36 754 788 | 331 283 | 47 906 757 | 47 906 757 |
+| + | Consommation 2022 | 12 391 550 |  | 89 478 976 | 16 300 |  | 101 886 827 |
 | 08 – Planification et économie bleue | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 78 087 216 18 054 238 144 087 770 331 283 |  |  |  |  |  | 240 560 507 | 245 652 341 |
+| Total des CP prévus en LFI |  | 78 087 216 | 18 054 238 | 144 087 770 | 331 283 | 240 560 507 | 245 652 341 |
 | Total des CP consommés 76 809 149 11 121 233 253 980 779 16 300 |  |  |  |  |  |  | 341 927 460 |
 <!-- /tableau -->
 

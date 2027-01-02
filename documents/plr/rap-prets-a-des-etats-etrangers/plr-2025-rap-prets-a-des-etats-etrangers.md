@@ -360,13 +360,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p016-t239 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
 | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 762 002 804 | 758 302 551 |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 762 002 804 | 758 302 551 |
 | + | Consommation | 413 829 472 | 512 869 864 | 379 369 835 | 445 246 560 |
-| extérieur de la France |  |  |  |  |  |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 000 000 000 | 762 002 804 | 758 302 551 |
 | + | Consommation | 413 829 472 | 512 869 864 | 379 369 835 | 445 246 560 |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la |  | 287 122 390 | 64 884 785 | 287 122 390 | 64 884 785 |
-| France |  | 95 816 220 | 288 932 043 | 95 816 220 | 288 932 043 |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI y.c. FdC et AdP | 287 122 390 | 64 884 785 | 287 122 390 | 64 884 785 |
+| + | Consommation | 95 816 220 | 288 932 043 | 95 816 220 | 288 932 043 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 287 122 390 | 64 884 785 | 287 122 390 | 64 884 785 |
 | + | Consommation | 95 816 220 | 288 932 043 | 95 816 220 | 288 932 043 |
 | 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 150 000 000 | 145 000 000 |

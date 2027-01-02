@@ -5223,12 +5223,12 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 | + | Consommation 2021 | 5 215 307 | 2 321 989 |  | 262 | 7 537 558 |  |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2021 | 2 506 559 | 364 587 |  |  | 2 871 146 | 2 871 146 |
 | + | Consommation 2021 | 2 181 212 | 266 849 |  |  | 2 448 061 |  |
-| 13 – Commission du secret de la |  | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
-| Défense nationale |  | 378 951 | 49 543 |  |  | 428 494 |  |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2021 | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
+| + | Consommation 2021 | 378 951 | 49 543 |  |  | 428 494 |  |
 | Total des AE prévues en LFI |  | 50 779 259 | 15 464 543 | 225 240 | 37 495 829 | 103 964 871 | 103 964 871 |
-| Ouvertures / annulations par FdC et AdP +3 750 (hors titre 2) |  |  |  |  |  | \+3 750 |  |
-| Ouvertures / annulations -130 147 +934 455 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+804 308 |  |
-| Total des AE ouvertes 50 649 112 54 123 817 (hors titre 2) |  |  |  |  |  | 104 772 929 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+3 750 (hors titre 2) |  |  | \+3 750 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -130 147 | \+934 455 (hors titre 2) |  |  | \+804 308 |  |
+| Total des AE ouvertes |  | 50 649 112 | 54 123 817 (hors titre 2) |  |  | 104 772 929 |  |
 | Total des AE consommées |  | 48 157 304 | 16 132 889 | 138 434 | 37 488 222 | 101 916 849 |  |
 <!-- /tableau -->
 
@@ -5251,12 +5251,12 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 | + | Consommation 2021 | 5 215 307 | 2 137 583 |  | 262 | 7 353 152 |  |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2021 | 2 506 559 | 364 587 |  |  | 2 871 146 | 2 871 146 |
 | + | Consommation 2021 | 2 181 212 | 265 698 |  |  | 2 446 910 |  |
-| 13 – Commission du secret de la |  | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
-| Défense nationale |  | 378 951 | 49 543 |  |  | 428 494 |  |
-| Total des CP prévus en LFI 50 779 259 14 591 414 225 240 37 495 829 |  |  |  |  |  | 103 091 742 | 103 091 742 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2021 | 598 532 | 71 694 |  |  | 670 226 | 670 226 |
+| + | Consommation 2021 | 378 951 | 49 543 |  |  | 428 494 |  |
+| Total des CP prévus en LFI |  | 50 779 259 | 14 591 414 | 225 240 | 37 495 829 | 103 091 742 | 103 091 742 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+3 750 (hors titre 2) |  |  | \+3 750 |  |
-| Ouvertures / annulations -130 147 +917 322 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+787 175 |  |
-| Total des CP ouverts 50 649 112 53 233 555 (hors titre 2) |  |  |  |  |  | 103 882 667 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -130 147 | \+917 322 (hors titre 2) |  |  | \+787 175 |  |
+| Total des CP ouverts |  | 50 649 112 | 53 233 555 (hors titre 2) |  |  | 103 882 667 |  |
 | Total des CP consommés 48 157 304 15 091 663 46 145 37 488 222 |  |  |  |  |  | 100 783 333 |  |
 <!-- /tableau -->
 

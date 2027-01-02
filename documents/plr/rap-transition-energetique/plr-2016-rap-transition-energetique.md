@@ -613,7 +613,7 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
 | + | Consommation 2016 | 199 653 492 |  |
-| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  | 0 | 0 |
+| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) | Prévision LFI 2016 | 0 | 0 |
 | 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
 | + | Consommation 2016 | 157 573 139 |  |
 | Total des AE prévues en LFI |  | 724 000 000 | 724 000 000 |
@@ -630,7 +630,7 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
 | + | Consommation 2016 | 199 653 492 |  |
-| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  | 0 | 0 |
+| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) | Prévision LFI 2016 | 0 | 0 |
 | 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
 | + | Consommation 2016 | 157 573 139 |  |
 | Total des CP prévus en LFI |  | 724 000 000 | 724 000 000 |
@@ -688,7 +688,7 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité(nouveau) | Prévision LFI |  | 194 000 000 | 194 000 000 |  | 194 000 000 | 194 000 000 |
 | + | Consommation |  | 199 653 492 | 199 653 492 |  | 199 653 492 | 199 653 492 |
-| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) |  |  | 0 | 0 |  | 0 | 0 |
+| 02 – Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE(nouveau) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 03 – Versements au profit de la CDC correspondant à des remboursements partiels de CSPE(nouveau) | Prévision LFI |  | 530 000 000 | 530 000 000 |  | 530 000 000 | 530 000 000 |
 | + | Consommation |  | 157 573 139 | 157 573 139 |  | 157 573 139 | 157 573 139 |
 | Total des crédits prévus en LFI |  |  | 724 000 000 | 724 000 000 |  | 724 000 000 | 724 000 000 |

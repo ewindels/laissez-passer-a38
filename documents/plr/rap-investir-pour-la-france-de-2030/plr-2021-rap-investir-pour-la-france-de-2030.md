@@ -718,7 +718,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la po
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à l'université 30 000 000 |  |  |  | 0 | 0 30 000 000 |
+| 01 – Nouveaux cursus à l'université | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 30 000 000 |  | 30 000 000 |
 | 02 – Programmes prioritaires de recherche | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
 | 03 – Équipements structurants de recherche | Prévision LFI 2020 |  |  | 0 | 0 |
@@ -727,10 +728,12 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la po
 | + | Consommation 2020 |  |  |  | 0 |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| 06 – Créations expérimentales de sociétés universitaires et scientifiques -150 000 000 |  |  |  | 0 | 0 -150 000 000 |
-| 07 – Territoires d'innovation pédagogique 187 000 000 |  |  |  | 0 | 0 187 000 000 |
-| Total des AE prévues en LFI 0 0 |  |  |  | 0 | 0 |
-| Total des AE consommées -150 000 000 217 000 000 |  |  |  |  | 67 000 000 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 | -150 000 000 |  |  | -150 000 000 |
+| 07 – Territoires d'innovation pédagogique | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 187 000 000 |  | 187 000 000 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 |
+| Total des AE consommées |  | -150 000 000 | 217 000 000 |  | 67 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p025-t650 pages=25-26 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -2089,9 +2092,11 @@ Au regard de la prolongation de l'édition 2020 de l'AAP générique ainsi que d
 | + | Consommation 2021 |  |  |  | 0 |  |
 | 07 – Fonds à l'internationalisation des PME | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |  |
-| 08 – Fonds de fonds "Multicap Croissance" n° 2 100 000 000 100 000 000 |  |  |  |  | 100 000 000 100 000 000 | 100 000 000 |
-| 09 – Grands défis 100 000 000 100 000 000 |  |  |  |  | 100 000 000 100 000 000 | 100 000 000 |
-| Total des CP prévus en LFI 330 000 000 420 000 000 124 000 000 |  |  |  |  | 874 000 000 | 874 000 000 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2021 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2021 | 100 000 000 |  |  | 100 000 000 |  |
+| 09 – Grands défis | Prévision LFI 2021 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2021 | 100 000 000 |  |  | 100 000 000 |  |
+| Total des CP prévus en LFI |  | 330 000 000 | 420 000 000 | 124 000 000 | 874 000 000 | 874 000 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+92 000 000 (hors titre 2) |  |  | \+92 000 000 |  |
 | Total des CP ouverts |  | 966 000 000 (hors titre 2) |  |  | 966 000 000 |  |
@@ -2109,19 +2114,24 @@ Au regard de la prolongation de l'édition 2020 de l'AAP générique ainsi que d
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien à l'innovation collaborative | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| 02 – Accompagnement et transformation des filières 100 000 000 115 840 000 |  |  |  |  | 0 | 0 215 840 000 |
+| 02 – Accompagnement et transformation des filières | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | 100 000 000 | 115 840 000 |  |  | 215 840 000 |
 | 03 – Industrie du futur | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| 04 – Adaptation et qualification de la main d'œuvre -10 840 000 |  |  |  |  | 0 | 0 -10 840 000 |
-| 05 – Concours d'innovation -79 800 000 -40 200 000 |  |  |  |  | 0 | 0 -120 000 000 |
+| 04 – Adaptation et qualification de la main d'œuvre | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -10 840 000 |  |  | -10 840 000 |
+| 05 – Concours d'innovation | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | -79 800 000 | -40 200 000 |  | -120 000 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| 07 – Fonds à l'internationalisation des PME -100 000 000 |  |  |  |  | 0 | 0 -100 000 000 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | -100 000 000 |  |  |  | -100 000 000 |
 | 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| 09 – Grands défis 150 000 000 |  |  |  |  | 0 | 0 150 000 000 |
-| Total des AE prévues en LFI 0 0 0 |  |  |  |  | 0 | 0 |
-| Total des AE consommées 150 000 000 25 200 000 -40 200 000 |  |  |  |  |  | 135 000 000 |
+| 09 – Grands défis | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | 150 000 000 |  |  |  | 150 000 000 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 | 0 |
+| Total des AE consommées |  | 150 000 000 | 25 200 000 | -40 200 000 |  | 135 000 000 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -2226,10 +2236,10 @@ Au regard de la prolongation de l'édition 2020 de l'AAP générique ainsi que d
 | + | Consommation |  | 50 000 000 | 50 000 000 |  | 104 500 000 | 104 500 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07 – Fonds à l'internationalisation des |  |  |  | 0 |  |  | 0 |
-| › PME |  |  |  | 0 |  |  | 0 |
-| 08 – Fonds de fonds "Multicap |  |  |  | 0 |  | 100 000 000 | 100 000 000 |
-| › Croissance" n° 2 |  |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
 | 09 – Grands défis | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
 | + | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
 | Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 874 000 000 | 874 000 000 |

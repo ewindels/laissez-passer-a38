@@ -296,7 +296,7 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | Prévision LFI 2006 | 50 000 000 | 70 000 000 |  | 120 000 000 | 120 000 000 |
 | + |  | Consommation 2006 | 72 366 386 | 56 506 919 | -32 785 |  | 128 840 520 |
-| 02 | Aide au financement du permis de conduire des jeunes |  |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
+| 02 | Aide au financement du permis de conduire des jeunes | Prévision LFI 2006 |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
 | Totaux des AE prévues en LFI |  |  | 50 000 000 | 70 000 000 | 11 000 000 | 131 000 000 | 131 000 000 |
 | Totaux des AE consommées |  |  | 72 366 386 | 56 506 919 | -32 785 |  | 128 840 520 |
 <!-- /tableau -->
@@ -308,7 +308,7 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | Prévision LFI 2006 | 50 000 000 | 70 000 000 |  | 120 000 000 | 120 000 000 |
 | + |  | Consommation 2006 | 50 312 632 | 29 475 308 |  |  | 79 787 940 |
-| 02 | Aide au financement du permis de conduire des jeunes |  |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
+| 02 | Aide au financement du permis de conduire des jeunes | Prévision LFI 2006 |  |  | 11 000 000 | 11 000 000 | 11 000 000 |
 | Totaux des CP prévus en LFI |  |  | 50 000 000 | 70 000 000 | 11 000 000 | 131 000 000 | 131 000 000 |
 | Totaux des CP consommés |  |  | 50 312 632 | 29 475 308 |  |  | 79 787 940 |
 <!-- /tableau -->

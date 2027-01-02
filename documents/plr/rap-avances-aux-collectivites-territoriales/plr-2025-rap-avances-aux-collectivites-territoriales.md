@@ -265,17 +265,16 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p013-t239 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
 | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle- |  | 6 000 000 | 206 000 000 | 6 000 000 | 206 000 000 |
-| › Calédonie et aux collectivités régies par l’article 74 de la Constitution |  | 154 000 000 | 0 | 154 000 000 | 0 |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | Prévision LFI y.c. FdC et AdP | 6 000 000 | 206 000 000 | 6 000 000 | 206 000 000 |
+| + | Consommation | 154 000 000 | 0 | 154 000 000 | 0 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 6 000 000 | 206 000 000 | 6 000 000 | 206 000 000 |
 | + | Consommation | 154 000 000 | 0 | 154 000 000 | 0 |
 | 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI y.c. FdC et AdP | 132 894 352 566 | 134 087 586 081 | 132 894 352 566 | 134 087 586 081 |
 | + | Consommation | 127 958 964 293 | 129 938 149 244 | 127 958 964 293 | 129 938 149 244 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 132 894 352 566 | 134 087 586 081 | 132 894 352 566 | 134 087 586 081 |
 | + | Consommation | 127 958 964 293 | 129 938 149 244 | 127 958 964 293 | 129 938 149 244 |
-| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | -1 364 147 | -103 288 | -1 364 147 | -103 288 |
-| par les conséquences économiques de l'épidémie de covid-19 |  |  |  |  |  |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | -1 364 147 | -103 288 | -1 364 147 | -103 288 |
 | Total | Prévision LFI y.c. FdC et AdP | 132 900 352 566 | 134 293 586 081 | 132 900 352 566 | 134 293 586 081 |

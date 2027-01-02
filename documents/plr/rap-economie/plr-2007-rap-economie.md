@@ -181,7 +181,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 239 287 158 | 234 104 514 | 240 794 570 | 211 109 175 |
 | 127 Contrôle et prévention des risques technologiques et développement industriel | Prévision LFI y.c. FDC et ADP | 274 435 151 | 264 450 108 | 263 287 501 | 260 430 108 |
 | + | Consommation | 339 424 460 | 340 548 754 | 325 946 502 | 329 893 043 |
-| 01 Prévention des nuisances et des risques industriels |  | 77 369 370 | 80 272 003 | 76 646 618 | 80 272 003 |
+| 01 Prévention des nuisances et des risques industriels | Consommation | 77 369 370 | 80 272 003 | 76 646 618 | 80 272 003 |
 | 02 Contrôles techniques de sécurité et de métrologie | Prévision LFI y.c. FDC et ADP | 51 709 835 | 50 873 167 | 51 709 835 | 50 873 167 |
 | + | Consommation | 47 715 767 | 48 816 906 | 47 636 265 | 48 751 955 |
 | 03 Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI y.c. FDC et ADP | 34 374 826 | 37 429 272 | 34 374 826 | 37 569 272 |
@@ -3724,7 +3724,7 @@ DRIRE.
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des nuisances et des risques industriels |  | 80 272 003 |  |  |  | 80 272 003 |  |
+| 01 | Prévention des nuisances et des risques industriels | Consommation 2007 | 80 272 003 |  |  |  | 80 272 003 |  |
 | 02 | Contrôles techniques de sécurité et de métrologie | Prévision LFI 2007 | 47 689 197 | 3 035 000 | 148 970 |  | 50 873 167 | 50 873 167 |
 | + |  | Consommation 2007 | 45 666 984 | 3 149 930 | -8 |  | 48 816 906 |  |
 | 03 | Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2007 | 32 414 328 | 3 780 000 | 853 944 | 151 000 | 37 199 272 | 37 429 272 |
@@ -3745,7 +3745,7 @@ DRIRE.
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des nuisances et des risques industriels |  | 80 272 003 |  |  |  | 80 272 003 |  |
+| 01 | Prévention des nuisances et des risques industriels | Consommation 2007 | 80 272 003 |  |  |  | 80 272 003 |  |
 | 02 | Contrôles techniques de sécurité et de métrologie | Prévision LFI 2007 | 47 689 197 | 3 035 000 | 148 970 |  | 50 873 167 | 50 873 167 |
 | + |  | Consommation 2007 | 45 666 984 | 3 084 971 |  |  | 48 751 955 |  |
 | 03 | Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2007 | 32 414 328 | 3 920 000 | 853 944 | 151 000 | 37 339 272 | 37 569 272 |
@@ -4257,7 +4257,7 @@ Le résultat obtenu à l’issue de l’exercice 2007 s’inscrit dans la contin
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des nuisances et des risques industriels |  | 80 272 003 | 0 | 80 272 003 | 80 272 003 | 0 | 80 272 003 |
+| 01 | Prévention des nuisances et des risques industriels | Consommation | 80 272 003 | 0 | 80 272 003 | 80 272 003 | 0 | 80 272 003 |
 | 02 | Contrôles techniques de sécurité et de métrologie | Prévision LFI | 47 689 197 | 3 183 970 | 50 873 167 | 47 689 197 | 3 183 970 | 50 873 167 |
 | + |  | Consommation | 45 666 984 | 3 149 922 | 48 816 906 | 45 666 984 | 3 084 971 | 48 751 955 |
 | 03 | Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI | 32 414 328 | 4 784 944 | 37 429 272 | 32 414 328 | 4 924 944 | 37 569 272 |

@@ -148,8 +148,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- |
 | 198 Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FDC et ADP | 3 476 730 000 | 3 722 360 000 | 3 476 730 000 | 3 722 360 000 |
 | + | Consommation | 3 581 935 949 | 3 633 215 542 | 3 581 998 019 | 3 633 215 542 |
-| › 01 Régimes sociaux des transports terrestres (ancien) |  | 109 249 262 |  | 109 311 332 |  |
-| › 02 Régimes de retraite des transports terrestres (ancien) |  | 3 472 686 687 |  | 3 472 686 687 |  |
+| › 01 Régimes sociaux des transports terrestres (ancien) | Consommation | 109 249 262 |  | 109 311 332 |  |
+| › 02 Régimes de retraite des transports terrestres (ancien) | Consommation | 3 472 686 687 |  | 3 472 686 687 |  |
 | › 03 Régime de retraite du personnel de la SNCF (nouveau) | Prévision LFI y.c. FDC et ADP | 2 923 000 000 | 3 045 100 000 | 2 923 000 000 | 3 045 100 000 |
 | + | Consommation |  | 2 969 379 211 |  | 2 969 379 211 |
 | › 04 Régime de retraite du personnel de la RATP (nouveau) | Prévision LFI y.c. FDC et ADP | 390 000 000 | 501 100 000 | 390 000 000 | 501 100 000 |
@@ -161,7 +161,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | › 01 Pensions de retraite des marins | Prévision LFI y.c. FDC et ADP | 711 300 000 | 738 587 000 | 711 300 000 | 738 587 000 |
 | + | Consommation | 756 200 000 | 739 999 228 | 756 200 000 | 739 999 228 |
 | › 02 Prévoyance des marins (ancien) |  |  |  |  |  |
-| › 03 Action sanitaire et sociale des marins |  | 7 700 000 | 8 813 000 | 7 700 000 | 8 813 000 |
+| › 03 Action sanitaire et sociale des marins | Prévision LFI y.c. FDC et ADP | 7 700 000 | 8 813 000 | 7 700 000 | 8 813 000 |
 | 195 Régime de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 073 550 000 | 736 370 000 | 1 073 550 000 | 736 370 000 |
 | + | Consommation | 1 069 587 733 | 714 363 963 | 1 069 591 630 | 714 363 963 |
 | › 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 800 000 000 | 587 500 000 | 800 000 000 | 587 500 000 |
@@ -903,7 +903,7 @@ En ce qui concerne les délais de traitement des feuilles de soins papier, la ci
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2009 | 738 587 000 |  | 738 587 000 | 738 587 000 |
 | + |  | Consommation 2009 |  | 739 999 228 | 739 999 228 |  |
-| 03 | Action sanitaire et sociale des marins |  | 8 813 000 |  | 8 813 000 | 8 813 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2009 | 8 813 000 |  | 8 813 000 | 8 813 000 |
 | Total des AE prévues en LFI |  |  | 747 400 000 |  | 747 400 000 | 747 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 400 000 |  | -7 400 000 |  |
@@ -918,7 +918,7 @@ En ce qui concerne les délais de traitement des feuilles de soins papier, la ci
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2009 | 738 587 000 |  | 738 587 000 | 738 587 000 |
 | + |  | Consommation 2009 |  | 739 999 228 | 739 999 228 |  |
-| 03 | Action sanitaire et sociale des marins |  | 8 813 000 |  | 8 813 000 | 8 813 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2009 | 8 813 000 |  | 8 813 000 | 8 813 000 |
 | Total des CP prévus en LFI |  |  | 747 400 000 |  | 747 400 000 | 747 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 400 000 |  | -7 400 000 |  |
@@ -938,7 +938,7 @@ En ce qui concerne les délais de traitement des feuilles de soins papier, la ci
 | 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | + |  | Consommation 2008 | -225 288 000 | 981 488 000 |  | 756 200 000 |
 | 02 | Prévoyance des marins |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2008 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | Total des AE prévues en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
 | Total des AE consommées |  |  | -225 288 000 | 981 488 000 |  | 756 200 000 |
 <!-- /tableau -->
@@ -951,7 +951,7 @@ En ce qui concerne les délais de traitement des feuilles de soins papier, la ci
 | 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | + |  | Consommation 2008 | 0 | 756 200 000 |  | 756 200 000 |
 | 02 | Prévoyance des marins |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2008 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | Total des CP prévus en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
 | Total des CP consommés |  |  | 0 | 756 200 000 |  | 756 200 000 |
 <!-- /tableau -->
@@ -1230,7 +1230,7 @@ Ces deux indicateurs, basés sur les dépenses de fonctionnement, sont particuli
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI |  | 738 587 000 | 738 587 000 |  | 738 587 000 | 738 587 000 |
 | + |  | Consommation |  | 739 999 228 | 739 999 228 |  | 739 999 228 | 739 999 228 |
-| 03 | Action sanitaire et sociale des marins |  |  | 8 813 000 | 8 813 000 |  | 8 813 000 | 8 813 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI |  | 8 813 000 | 8 813 000 |  | 8 813 000 | 8 813 000 |
 | Total des crédits prévus en LFI |  |  |  | 747 400 000 | 747 400 000 |  | 747 400 000 | 747 400 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -7 400 000 | -7 400 000 | 0 | -7 400 000 | -7 400 000 |
 | Total des crédits ouverts |  |  | 0 | 740 000 000 | 740 000 000 | 0 | 740 000 000 | 740 000 000 |
@@ -2078,7 +2078,7 @@ Pour ce qui concerne l’indicateur de coût unitaire d’une primo-liquidation,
 | + |  | Consommation |  | 4 564 000 | 4 564 000 |  | 4 564 000 | 4 564 000 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
 | + |  | Consommation |  | 603 240 | 603 240 |  | 603 240 | 603 240 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" |  | 21 800 000 | 0 | 21 800 000 | 21 800 000 | 0 | 21 800 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI | 21 800 000 | 0 | 21 800 000 | 21 800 000 | 0 | 21 800 000 |
 | Total des crédits prévus en LFI |  |  | 21 800 000 | 714 570 000 | 736 370 000 | 21 800 000 | 714 570 000 | 736 370 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -109 000 | \+1 400 000 | \+1 291 000 | -109 000 | \+1 400 000 | \+1 291 000 |
 | Total des crédits ouverts |  |  | 21 691 000 | 715 970 000 | 737 661 000 | 21 691 000 | 715 970 000 | 737 661 000 |

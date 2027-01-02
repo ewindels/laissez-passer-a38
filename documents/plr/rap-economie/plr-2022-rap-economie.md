@@ -3658,11 +3658,12 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique 250 000 |  |  | 250 000 | 250 000 0 |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2021 | 250 000 | 250 000 | 250 000 |
+| + | Consommation 2021 |  |  | 0 |
 | 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des AE prévues en LFI 250 000 |  |  | 250 000 | 250 000 |
-| Total des AE consommées 0 |  |  |  | 0 |
+| Total des AE prévues en LFI |  | 250 000 | 250 000 | 250 000 |
+| Total des AE consommées |  | 0 |  | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p106-t358 pages=106 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -3670,10 +3671,11 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique 609 334 823 435 500 000 |  |  | 609 334 823 | 609 334 823 435 500 000 |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2021 | 609 334 823 | 609 334 823 | 609 334 823 |
+| + | Consommation 2021 | 435 500 000 |  | 435 500 000 |
 | 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des CP prévus en LFI 609 334 823 |  |  | 609 334 823 | 609 334 823 |
+| Total des CP prévus en LFI |  | 609 334 823 | 609 334 823 | 609 334 823 |
 | Total des CP consommés 435 500 000 |  |  |  | 435 500 000 |
 <!-- /tableau -->
 

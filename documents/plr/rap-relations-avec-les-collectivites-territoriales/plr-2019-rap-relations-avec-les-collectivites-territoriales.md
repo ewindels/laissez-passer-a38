@@ -571,7 +571,7 @@ La fiabilité de cet indicateur doit cependant faire l’objet d’amélioration
 | + | Consommation 2018 |  | 913 794 364 |  | 913 794 364 |
 | 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2018 |  | 236 077 587 | 236 077 587 | 236 077 587 |
 | + | Consommation 2018 |  | 235 858 916 |  | 235 858 916 |
-| 07 – Soutien à l'investissement - Part métropoles |  |  | 714 951 |  | 714 951 |
+| 07 – Soutien à l'investissement - Part métropoles | Consommation 2018 |  | 714 951 |  | 714 951 |
 | Total des AE prévues en LFI |  |  | 3 607 912 667 | 3 607 912 667 | 3 607 912 667 |
 | Total des AE consommées |  |  | 3 495 818 065 |  | 3 495 818 065 |
 <!-- /tableau -->
@@ -593,7 +593,7 @@ La fiabilité de cet indicateur doit cependant faire l’objet d’amélioration
 | + | Consommation 2018 |  | 913 794 364 |  | 913 794 364 |
 | 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2018 |  | 228 077 587 | 228 077 587 | 228 077 587 |
 | + | Consommation 2018 |  | 236 454 313 |  | 236 454 313 |
-| 07 – Soutien à l'investissement - Part métropoles |  |  | 251 961 |  | 251 961 |
+| 07 – Soutien à l'investissement - Part métropoles | Consommation 2018 |  | 251 961 |  | 251 961 |
 | Total des CP prévus en LFI |  |  | 3 412 359 830 | 3 412 359 830 | 3 412 359 830 |
 | Total des CP consommés |  | 4 436 | 3 304 828 937 |  | 3 304 833 373 |
 <!-- /tableau -->

@@ -785,12 +785,14 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale 139 100 000 80 000 000 104 330 055 85 599 659 |  |  |  |  | 219 100 000 | 219 100 000 189 929 714 |
-| 02 – Aide économique et financière bilatérale 14 350 000 1 148 320 000 5 741 623 1 021 864 200 |  |  |  |  | 1 162 670 000 | 1 162 670 000 1 027 605 822 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2021 |  | 139 100 000 | 80 000 000 | 219 100 000 | 219 100 000 |
+| + | Consommation 2021 |  | 104 330 055 | 85 599 659 |  | 189 929 714 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2021 | 14 350 000 | 1 148 320 000 |  | 1 162 670 000 | 1 162 670 000 |
+| + | Consommation 2021 | 5 741 623 | 1 021 864 200 |  |  | 1 027 605 822 |
 | 03 – Traitement de la dette des pays pauvres | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 14 350 000 1 287 420 000 80 000 000 |  |  |  |  | 1 381 770 000 | 1 381 770 000 |
-| Total des AE consommées 5 741 623 1 126 194 255 85 599 659 |  |  |  |  |  | 1 217 535 537 |
+| Total des AE prévues en LFI |  | 14 350 000 | 1 287 420 000 | 80 000 000 | 1 381 770 000 | 1 381 770 000 |
+| Total des AE consommées |  | 5 741 623 | 1 126 194 255 | 85 599 659 |  | 1 217 535 537 |
 <!-- /tableau -->
 
 <!-- tableau id=p029-t380 pages=29 lignes="Prévision LFI 2021|Consommation 2021" -->
