@@ -335,8 +335,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 200 601 820 | 196 390 041 | 200 601 820 | 196 390 041 |
 | › 09 – Actions de co-développement | Prévision LFI y.c. FDC et ADP | 170 000 | 97 500 | 170 000 | 97 500 |
 | + | Consommation | 793 527 | 722 891 | 1 447 995 | 2 131 605 |
-| 346 – Renforcement des fonds propres de l’Agence française de développement (nouveau) |  |  | 2 407 998 856 |  | 2 407 998 856 |
-| › 01 – Renforcement des fonds propres de l’Agence française de développement(nouveau) |  |  | 2 407 998 856 |  | 2 407 998 856 |
+| 346 – Renforcement des fonds propres de l’Agence française de développement (nouveau) | Consommation |  | 2 407 998 856 |  | 2 407 998 856 |
+| › 01 – Renforcement des fonds propres de l’Agence française de développement(nouveau) | Consommation |  | 2 407 998 856 |  | 2 407 998 856 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -362,11 +362,11 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 462 153 988 | 1 384 839 365 | 1 465 359 573 | 1 358 518 122 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 30 890 249 | 27 317 133 | 36 392 136 | 32 819 020 |
 | + | Consommation | 33 274 953 | 4 997 358 | 38 935 593 | 10 503 986 |
-| Titre 5. Dépenses d’investissement |  | 19 950 |  | 19 950 |  |
+| Titre 5. Dépenses d’investissement | Consommation | 19 950 |  | 19 950 |  |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 560 763 644 | 1 374 219 509 | 1 533 588 304 | 1 344 044 169 |
 | + | Consommation | 1 428 859 085 | 1 379 842 007 | 1 426 404 030 | 1 348 014 136 |
-| 346 / Renforcement des fonds propres de l’Agence française de développement (nouveau) |  |  | 2 407 998 856 |  | 2 407 998 856 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 2 407 998 856 |  | 2 407 998 856 |
+| 346 / Renforcement des fonds propres de l’Agence française de développement (nouveau) | Consommation |  | 2 407 998 856 |  | 2 407 998 856 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 2 407 998 856 |  | 2 407 998 856 |
 | Total des crédits prévus |  | 2 480 490 135 | 1 986 233 341 | 2 798 352 141 | 2 510 363 857 |
 | Total des crédits consommés dont : |  | 2 452 426 104 | 4 293 048 331 | 2 655 171 783 | 4 853 957 339 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 201 792 732 | 195 521 699 | 201 792 732 | 195 521 699 |
@@ -375,7 +375,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 2 251 610 269 | 4 096 592 735 | 2 454 355 948 | 4 657 501 743 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 38 050 249 | 31 467 133 | 43 552 136 | 36 969 020 |
 | + | Consommation | 39 286 176 | 2 419 825 075 | 45 253 633 | 2 424 123 091 |
-| Titre 5. Dépenses d’investissement |  | 19 950 |  | 19 950 |  |
+| Titre 5. Dépenses d’investissement | Consommation | 19 950 |  | 19 950 |  |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 205 647 154 | 1 713 244 509 | 1 982 202 341 | 1 707 597 791 |
 | + | Consommation | 2 177 304 143 | 1 630 767 660 | 1 838 237 881 | 1 663 003 306 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 35 000 000 | 46 000 000 | 570 804 932 | 570 275 347 |

@@ -3562,7 +3562,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2007 | 19 132 819 | 305 388 | 41 902 |  |  | 19 480 109 |  |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2007 | 210 181 895 | 197 560 726 | 37 360 000 |  |  | 445 102 621 | 469 862 621 |
 | + |  | Consommation 2007 | 575 573 035 | 309 801 979 | 91 249 419 | 2 600 |  | 976 627 033 |  |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -924 658 |  |  |  |  | -924 658 |  |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2007 | -924 658 |  |  |  |  | -924 658 |  |
 | 04 | Préparation des forces aériennes | Prévision LFI 2007 | 3 204 511 357 | 1 737 858 953 | 74 310 000 |  |  | 5 016 680 310 | 5 034 680 310 |
 | + |  | Consommation 2007 | 3 239 652 300 | 997 149 154 | 951 591 319 |  |  | 5 188 392 773 |  |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2007 | 134 689 247 | 55 210 754 |  |  |  | 189 900 001 | 190 150 001 |
@@ -3587,7 +3587,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2007 | 323 470 493 | 72 967 287 | 59 872 996 |  |  | 456 310 776 |  |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2007 | 854 379 120 | 184 576 189 | 1 530 000 |  |  | 1 040 485 309 | 1 043 610 309 |
 | + |  | Consommation 2007 | 902 799 400 | 197 972 256 | 5 028 860 |  |  | 1 105 800 516 |  |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 16 043 602 |  |  |  |  | 16 043 602 |  |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2007 | 16 043 602 |  |  |  |  | 16 043 602 |  |
 | 05 | Logistique interarmées | Prévision LFI 2007 | 847 794 766 | 241 556 905 | 51 299 114 |  |  | 1 140 650 785 | 1 590 842 785 |
 | + |  | Consommation 2007 | 1 150 611 255 | 365 647 202 | 86 898 623 |  |  | 1 603 157 080 |  |
 | › 05-80 | Fonction santé | Prévision LFI 2007 | 616 427 493 | 188 264 279 | 30 599 514 |  |  | 835 291 286 | 1 285 291 286 |
@@ -3682,7 +3682,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2007 | 19 132 819 | 19 165 447 |  |  |  | 38 298 266 |  |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2007 | 210 181 895 | 226 488 795 | 79 034 303 |  |  | 515 704 993 | 540 464 993 |
 | + |  | Consommation 2007 | 575 573 035 | 433 607 431 | 50 956 958 | 2 600 |  | 1 060 140 024 |  |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -924 658 |  |  |  |  | -924 658 |  |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2007 | -924 658 |  |  |  |  | -924 658 |  |
 | 04 | Préparation des forces aériennes | Prévision LFI 2007 | 3 204 511 357 | 1 831 901 030 | 77 820 000 |  |  | 5 114 232 387 | 5 132 232 387 |
 | + |  | Consommation 2007 | 3 239 652 300 | 2 295 622 107 | 70 989 127 |  |  | 5 606 263 534 |  |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2007 | 134 689 247 | 51 467 552 |  |  |  | 186 156 799 | 186 406 799 |
@@ -3707,7 +3707,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2007 | 323 470 493 | 85 123 105 | 40 141 466 |  |  | 448 735 064 |  |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2007 | 854 379 120 | 180 604 321 | 3 480 000 |  |  | 1 038 463 441 | 1 041 588 441 |
 | + |  | Consommation 2007 | 902 799 400 | 186 930 445 | 8 001 946 |  |  | 1 097 731 791 |  |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 16 043 602 |  |  |  |  | 16 043 602 |  |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2007 | 16 043 602 |  |  |  |  | 16 043 602 |  |
 | 05 | Logistique interarmées | Prévision LFI 2007 | 847 794 766 | 217 299 965 | 56 889 114 |  |  | 1 121 983 845 | 1 572 175 845 |
 | + |  | Consommation 2007 | 1 150 611 255 | 332 853 137 | 91 248 255 |  |  | 1 574 712 647 |  |
 | › 05-80 | Fonction santé | Prévision LFI 2007 | 616 427 493 | 167 429 279 | 36 029 114 |  |  | 819 885 886 | 1 269 885 886 |
@@ -3804,7 +3804,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2006 | 12 383 470 | 1 174 789 | 22 400 597 |  |  | 35 958 856 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2006 | 216 306 919 | 274 972 714 | 83 189 320 |  | 574 468 953 | 588 722 453 |
 | + |  | Consommation 2006 | 618 461 882 | 275 842 164 | 109 142 971 |  |  | 1 003 447 017 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | 1 151 769 |  |  |  |  | 1 151 769 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2006 | 1 151 769 |  |  |  |  | 1 151 769 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2006 | 3 219 880 323 | 1 477 032 861 | 77 976 000 |  | 4 774 889 184 | 4 809 117 684 |
 | + |  | Consommation 2006 | 3 276 128 651 | 1 042 589 731 | 1 420 321 356 |  |  | 5 739 039 738 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2006 | 135 335 336 | 33 283 960 |  |  | 168 619 296 | 168 619 296 |
@@ -3829,7 +3829,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2006 | 309 423 689 | 53 784 639 | 88 081 667 |  |  | 451 289 995 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2006 | 858 411 100 | 185 789 624 | 6 090 000 |  | 1 050 290 724 | 1 054 645 724 |
 | + |  | Consommation 2006 | 930 870 158 | 210 119 556 | 11 072 567 |  |  | 1 152 062 281 |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 17 048 320 |  |  |  |  | 17 048 320 |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2006 | 17 048 320 |  |  |  |  | 17 048 320 |
 | 05 | Logistique interarmées | Prévision LFI 2006 | 981 205 745 | 110 195 728 | 60 748 114 |  | 1 152 149 587 | 1 591 195 737 |
 | + |  | Consommation 2006 | 1 186 513 451 | 324 220 335 | 130 853 687 |  |  | 1 641 587 473 |
 | › 05-80 | Fonction santé | Prévision LFI 2006 | 733 174 342 | 53 797 189 | 36 868 114 |  | 823 839 645 | 1 262 576 645 |
@@ -3921,7 +3921,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2006 | 12 383 470 | 26 507 394 | 380 124 |  |  | 39 270 988 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2006 | 216 306 919 | 232 279 484 | 80 776 200 |  | 529 362 603 | 543 616 103 |
 | + |  | Consommation 2006 | 618 461 882 | 591 369 767 | 70 778 333 |  |  | 1 280 609 982 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | 1 151 769 |  |  |  |  | 1 151 769 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2006 | 1 151 769 |  |  |  |  | 1 151 769 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2006 | 3 219 880 323 | 1 611 588 915 | 76 994 000 |  | 4 908 463 238 | 4 942 691 738 |
 | + |  | Consommation 2006 | 3 276 128 651 | 2 176 313 051 | 56 751 252 |  |  | 5 509 192 954 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2006 | 135 335 336 | 31 931 762 |  |  | 167 267 098 | 167 267 098 |
@@ -3946,7 +3946,7 @@ OPEX et MISSINT)
 | + |  | Consommation 2006 | 309 423 689 | 84 808 088 | 41 785 657 |  |  | 436 017 434 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2006 | 858 411 100 | 178 241 702 | 7 054 000 |  | 1 043 706 802 | 1 048 061 802 |
 | + |  | Consommation 2006 | 930 870 158 | 214 585 130 | 6 615 906 |  |  | 1 152 071 194 |
-| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels |  | 17 048 320 |  |  |  |  | 17 048 320 |
+| › 04-75 | Service de la maintenance aéronautique : rémunération des personnels | Consommation 2006 | 17 048 320 |  |  |  |  | 17 048 320 |
 | 05 | Logistique interarmées | Prévision LFI 2006 | 981 205 745 | 91 685 526 | 71 999 114 |  | 1 144 890 385 | 1 583 936 535 |
 | + |  | Consommation 2006 | 1 186 513 451 | 283 802 098 | 68 813 358 |  |  | 1 539 128 907 |
 | › 05-80 | Fonction santé | Prévision LFI 2006 | 733 174 342 | 37 316 946 | 45 060 114 |  | 815 551 402 | 1 254 288 402 |
@@ -13172,7 +13172,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2007 |  | 15 415 444 | 142 348 418 |  | 430 000 | 158 193 862 |  |
 | › 02-37 | Renseignement forces terrestres | Prévision LFI 2007 |  |  | 49 987 200 |  |  | 49 987 200 | 49 987 200 |
 | + |  | Consommation 2007 |  |  | 4 542 909 |  |  | 4 542 909 |  |
-| › 02-38 | Mobilité logistique |  |  |  | 14 813 280 |  |  | 14 813 280 | 14 813 280 |
+| › 02-38 | Mobilité logistique | Prévision LFI 2007 |  |  | 14 813 280 |  |  | 14 813 280 | 14 813 280 |
 | › 02-39 | Agencement de l’espace terrestre | Prévision LFI 2007 |  |  | 46 781 680 |  |  | 46 781 680 | 47 781 680 |
 | + |  | Consommation 2007 |  |  | 56 901 786 |  |  | 56 901 786 |  |
 | › 02-40 | Autres opérations d’armement des forces terrestres | Prévision LFI 2007 |  |  | 24 446 720 |  |  | 24 446 720 | 24 446 720 |
@@ -13191,14 +13191,14 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2007 |  |  | 52 259 066 |  |  | 52 259 066 |  |
 | › 03-46 | Action contre la terre depuis la mer - RAFALE | Prévision LFI 2007 |  |  | 12 054 640 |  |  | 12 054 640 | 12 054 640 |
 | + |  | Consommation 2007 |  | -369 997 | 143 315 891 |  |  | 142 945 894 |  |
-| › 03-47 | Action contre la terre depuis la mer - SCALP EG |  |  |  | 243 840 |  |  | 243 840 | 243 840 |
+| › 03-47 | Action contre la terre depuis la mer - SCALP EG | Prévision LFI 2007 |  |  | 243 840 |  |  | 243 840 | 243 840 |
 | › 03-48 | Action contre la terre depuis la mer - AASM | Prévision LFI 2007 |  |  | 1 625 600 |  |  | 1 625 600 | 1 625 600 |
 | + |  | Consommation 2007 |  |  | 1 841 079 |  |  | 1 841 079 |  |
 | › 03-49 | Action contre la terre depuis la mer | Prévision LFI 2007 |  |  | 74 698 800 |  |  | 74 698 800 | 74 698 800 |
 | + |  | Consommation 2007 |  | 811 960 | 34 920 530 |  |  | 35 732 490 |  |
 | › 03-50 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - NH 90 | Prévision LFI 2007 |  |  | 37 134 800 |  |  | 37 134 800 | 37 134 800 |
 | + |  | Consommation 2007 |  | -3 796 658 | 19 512 649 | 4 796 658 |  | 20 512 649 |  |
-| › 03-51 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - TORPILLE MU 90 |  |  |  | 90 000 |  |  | 90 000 |  |
+| › 03-51 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - TORPILLE MU 90 | Consommation 2007 |  |  | 90 000 |  |  | 90 000 |  |
 | › 03-52 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - MICA | Prévision LFI 2007 |  |  | 9 682 480 |  |  | 9 682 480 | 9 682 480 |
 | + |  | Consommation 2007 |  |  | 13 575 000 |  |  | 13 575 000 |  |
 | › 03-53 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - BARRACUDA | Prévision LFI 2007 |  |  | 220 000 000 |  |  | 220 000 000 | 220 000 000 |
@@ -13214,7 +13214,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | › 03-58 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines | Prévision LFI 2007 |  |  | 190 213 220 |  |  | 190 213 220 | 194 253 440 |
 | + |  | Consommation 2007 |  | 3 326 948 | 143 112 577 |  |  | 146 439 525 |  |
 | › 03-59 | Lutte contre les mines |  |  |  |  |  |  |  |  |
-| › 03-60 | Mobilité et déploiement - BPC |  |  | 1 654 | 122 997 |  |  | 124 651 |  |
+| › 03-60 | Mobilité et déploiement - BPC | Consommation 2007 |  | 1 654 | 122 997 |  |  | 124 651 |  |
 | › 03-61 | Mobilité et déploiement |  |  |  |  |  |  |  |  |
 | › 03-62 | C4ISR des forces navales | Prévision LFI 2007 |  |  | 145 836 720 |  |  | 145 836 720 | 145 836 720 |
 | + |  | Consommation 2007 |  |  | 37 363 781 |  |  | 37 363 781 |  |
@@ -13226,22 +13226,22 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2007 | 55 437 871 | 267 691 296 | 882 265 380 | 10 061 130 |  | 1 215 455 677 |  |
 | › 04-65 | Dissuasion - forces aériennes | Prévision LFI 2007 |  | 2 743 200 | 157 632 400 |  |  | 160 375 600 | 160 375 600 |
 | + |  | Consommation 2007 |  | 9 916 987 | 78 105 202 |  |  | 88 022 189 |  |
-| › 04-66 | Projection de forces - TLRA |  |  |  | 25 700 |  |  | 25 700 |  |
+| › 04-66 | Projection de forces - TLRA | Consommation 2007 |  |  | 25 700 |  |  | 25 700 |  |
 | › 04-67 | Projection de forces - A400M | Prévision LFI 2007 |  |  | 110 000 000 |  |  | 110 000 000 | 110 000 000 |
 | + |  | Consommation 2007 |  |  | -6 642 208 | 10 000 000 |  | 3 357 792 |  |
 | › 04-68 | Projection de forces | Prévision LFI 2007 |  |  | 48 026 320 |  |  | 48 026 320 | 48 026 320 |
 | + |  | Consommation 2007 |  |  | 47 603 443 |  |  | 47 603 443 |  |
 | › 04-69 | Frappe dans la profondeur - RAFALE | Prévision LFI 2007 |  |  | 221 162 800 |  |  | 221 162 800 | 221 162 800 |
 | + |  | Consommation 2007 |  | 2 850 305 | 408 552 181 |  |  | 411 402 486 |  |
-| › 04-70 | Frappe dans la profondeur - MIRAGE 2000 D |  |  |  | 470 351 |  |  | 470 351 |  |
+| › 04-70 | Frappe dans la profondeur - MIRAGE 2000 D | Consommation 2007 |  |  | 470 351 |  |  | 470 351 |  |
 | › 04-71 | Frappe dans la profondeur - AASM | Prévision LFI 2007 |  |  | 4 572 000 |  |  | 4 572 000 | 4 572 000 |
 | + |  | Consommation 2007 |  |  | 3 924 223 |  |  | 3 924 223 |  |
-| › 04-72 | Frappe dans la profondeur - APACHE |  |  |  | -593 691 |  |  | -593 691 |  |
+| › 04-72 | Frappe dans la profondeur - APACHE | Consommation 2007 |  |  | -593 691 |  |  | -593 691 |  |
 | › 04-73 | Frappe dans la profondeur - SCALP EG | Prévision LFI 2007 |  |  | 7 518 400 |  |  | 7 518 400 | 13 132 240 |
 | + |  | Consommation 2007 |  |  | 5 248 377 |  |  | 5 248 377 |  |
 | › 04-74 | Frappe dans la profondeur | Prévision LFI 2007 |  | 16 002 000 | 22 656 800 |  |  | 38 658 800 | 38 658 800 |
 | + |  | Consommation 2007 |  | -179 362 | 15 472 076 |  |  | 15 292 714 |  |
-| › 04-75 | Resco |  |  |  | 1 468 704 |  |  | 1 468 704 |  |
+| › 04-75 | Resco | Consommation 2007 |  |  | 1 468 704 |  |  | 1 468 704 |  |
 | › 04-76 | Sûreté du domaine aérien et spatial - MIRAGE 2000-5 | Prévision LFI 2007 |  |  | 11 389 360 |  |  | 11 389 360 | 11 389 360 |
 | + |  | Consommation 2007 |  |  | 279 894 |  |  | 279 894 |  |
 | › 04-77 | Sûreté du domaine aérien et spatial - SCCOA | Prévision LFI 2007 |  |  | 96 803 200 |  |  | 96 803 200 | 96 803 200 |
@@ -13310,7 +13310,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2007 |  | 36 555 200 | 128 832 136 |  |  | 165 387 336 |  |
 | › 01-19 | Autres opérations d’armement interarmées | Prévision LFI 2007 |  | 430 000 | 79 870 000 |  |  | 80 300 000 | 80 300 000 |
 | + |  | Consommation 2007 |  | 11 399 190 | 52 410 227 |  |  | 63 809 417 |  |
-| › 01-20 | Soutien interarmées |  |  | 0 |  |  |  | 0 | 0 |
+| › 01-20 | Soutien interarmées | Prévision LFI 2007 |  | 0 |  |  |  | 0 | 0 |
 | 02 | Équipement des forces terrestres | Prévision LFI 2007 | 49 654 920 | 60 257 735 | 1 753 130 000 |  |  | 1 863 042 655 | 1 879 511 826 |
 | + |  | Consommation 2007 | 46 639 504 | 231 481 465 | 1 404 633 519 | 7 117 653 | 430 000 | 1 690 302 141 |  |
 | › 02-21 | Aéromobilité - NH 90 | Prévision LFI 2007 |  |  | 14 280 000 |  |  | 14 280 000 | 14 524 080 |
@@ -13391,7 +13391,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2007 |  | 25 873 138 |  | 199 436 |  | 26 072 574 |  |
 | › 03-58 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines | Prévision LFI 2007 |  |  | 165 490 256 |  |  | 165 490 256 | 169 530 476 |
 | + |  | Consommation 2007 |  | 34 157 490 | 86 106 947 |  |  | 120 264 437 |  |
-| › 03-59 | Lutte contre les mines |  |  | 3 824 | 1 644 389 |  |  | 1 648 213 |  |
+| › 03-59 | Lutte contre les mines | Consommation 2007 |  | 3 824 | 1 644 389 |  |  | 1 648 213 |  |
 | › 03-60 | Mobilité et déploiement - BPC | Prévision LFI 2007 |  |  | 4 690 000 |  |  | 4 690 000 | 4 690 000 |
 | + |  | Consommation 2007 |  | 35 639 | 4 941 098 |  |  | 4 976 737 |  |
 | › 03-61 | Mobilité et déploiement |  |  |  |  |  |  |  |  |
@@ -13563,7 +13563,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2006 |  | 719 618 454 | 178 429 250 | 482 077 |  | 898 529 781 |
 | › 03-51 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - TORPILLE MU 90 | Prévision LFI 2006 |  |  | 6 314 000 |  | 6 314 000 | 6 314 000 |
 | + |  | Consommation 2006 |  |  | 1 317 491 |  |  | 1 317 491 |
-| › 03-52 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - MICA |  |  |  | 6 200 096 |  |  | 6 200 096 |
+| › 03-52 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - MICA | Consommation 2006 |  |  | 6 200 096 |  |  | 6 200 096 |
 | › 03-53 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - BARRACUDA | Prévision LFI 2006 |  |  | 188 499 000 |  | 188 499 000 | 188 499 000 |
 | + |  | Consommation 2006 |  |  | 1 074 600 000 |  |  | 1 074 600 000 |
 | › 03-54 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines - FREMM | Prévision LFI 2006 |  |  | 23 329 000 |  | 23 329 000 | 23 329 000 |
@@ -13580,7 +13580,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2006 |  |  | 1 158 531 |  |  | 1 158 531 |
 | › 03-60 | Mobilité et déploiement - BPC | Prévision LFI 2006 |  |  | 0 |  | 0 | 0 |
 | + |  | Consommation 2006 |  |  | 5 298 533 |  |  | 5 298 533 |
-| › 03-61 | Mobilité et déploiement |  |  |  | 0 |  | 0 | 0 |
+| › 03-61 | Mobilité et déploiement | Prévision LFI 2006 |  |  | 0 |  | 0 | 0 |
 | › 03-62 | C4ISR des forces navales | Prévision LFI 2006 |  |  | 95 118 000 |  | 95 118 000 | 95 118 000 |
 | + |  | Consommation 2006 |  | -5 984 102 | 87 857 052 |  |  | 81 872 950 |
 | › 03-63 | Autres opérations d’armement des forces navales | Prévision LFI 2006 |  | 6 031 000 | 10 173 000 |  | 16 204 000 | 16 204 000 |
@@ -13762,7 +13762,7 @@ Les travaux du Livre blanc sur la défense et la sécurité nationale aboutiront
 | + |  | Consommation 2006 |  | 28 509 | 9 532 726 |  |  | 9 561 235 |
 | › 03-60 | Mobilité et déploiement - BPC | Prévision LFI 2006 |  |  | 36 207 000 |  | 36 207 000 | 36 207 000 |
 | + |  | Consommation 2006 |  | 78 664 | 20 716 929 |  |  | 20 795 593 |
-| › 03-61 | Mobilité et déploiement |  |  |  | 0 |  | 0 | 0 |
+| › 03-61 | Mobilité et déploiement | Prévision LFI 2006 |  |  | 0 |  | 0 | 0 |
 | › 03-62 | C4ISR des forces navales | Prévision LFI 2006 |  |  | 123 565 000 |  | 123 565 000 | 123 565 000 |
 | + |  | Consommation 2006 |  | 3 486 074 | 84 231 258 |  |  | 87 717 332 |
 | › 03-63 | Autres opérations d’armement des forces navales | Prévision LFI 2006 |  | 12 950 000 | 7 616 000 |  | 20 566 000 | 20 566 000 |
@@ -14264,7 +14264,7 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  | Consommation |  | 147 279 747 | 147 279 747 |  | 165 387 336 | 165 387 336 |
 | › 01-19 | Autres opérations d’armement interarmées | Prévision LFI |  | 138 459 960 | 138 459 960 |  | 80 300 000 | 80 300 000 |
 | + |  | Consommation |  | 86 943 284 | 86 943 284 |  | 63 809 417 | 63 809 417 |
-| › 01-20 | Soutien interarmées |  |  |  |  |  | 0 | 0 |
+| › 01-20 | Soutien interarmées | Prévision LFI |  |  |  |  | 0 | 0 |
 | 02 | Équipement des forces terrestres | Prévision LFI | 49 654 920 | 2 199 156 295 | 2 265 280 386 | 49 654 920 | 1 813 387 735 | 1 879 511 826 |
 | + |  | Consommation | 46 639 504 | 1 635 868 735 | 1 682 508 239 | 46 639 504 | 1 643 662 637 | 1 690 302 141 |
 | › 02-21 | Aéromobilité - NH 90 | Prévision LFI |  | 438 312 800 | 438 556 880 |  | 14 280 000 | 14 524 080 |
@@ -14345,7 +14345,7 @@ L'écart constaté résulte à la fois d'engagements inférieurs aux crédits in
 | + |  | Consommation |  | 10 908 044 | 10 908 044 |  | 26 072 574 | 26 072 574 |
 | › 03-58 | Lutte sur mer contre menaces aériennes, maritimes et sous-marines | Prévision LFI |  | 190 213 220 | 194 253 440 |  | 165 490 256 | 169 530 476 |
 | + |  | Consommation |  | 146 439 525 | 146 439 525 |  | 120 264 437 | 120 264 437 |
-| › 03-59 | Lutte contre les mines |  |  |  |  |  | 1 648 213 | 1 648 213 |
+| › 03-59 | Lutte contre les mines | Consommation |  |  |  |  | 1 648 213 | 1 648 213 |
 | › 03-60 | Mobilité et déploiement - BPC | Prévision LFI |  |  |  |  | 4 690 000 | 4 690 000 |
 | + |  | Consommation |  | 124 651 | 124 651 |  | 4 976 737 | 4 976 737 |
 | › 03-61 | Mobilité et déploiement |  |  |  |  |  |  |  |

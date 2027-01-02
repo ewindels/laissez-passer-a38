@@ -659,7 +659,7 @@ Pour les indicateurs 2.1 et 2.2, les opérations qui rentrent dans la constructi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI |  | 880 000 000 | 880 000 000 |  | 880 000 000 | 880 000 000 |
 | + |  | Consommation |  | 1 683 034 714 | 1 683 034 714 |  | 1 683 034 714 | 1 683 034 714 |
-| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | 110 628 934 | 110 628 934 |  | 110 628 934 | 110 628 934 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Consommation |  | 110 628 934 | 110 628 934 |  | 110 628 934 | 110 628 934 |
 | 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + |  | Consommation |  | 3 198 259 | 3 198 259 |  | 3 198 259 | 3 198 259 |
 | 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |

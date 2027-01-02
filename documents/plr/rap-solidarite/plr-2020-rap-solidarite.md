@@ -972,14 +972,14 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2020 |  | 7 496 337 | 187 374 743 | 1 389 | 194 872 469 |  |
 | 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine (ARFS) | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
 | + | Consommation 2020 |  | 8 738 | 291 262 |  | 300 000 |  |
-| 19 – Stratégie interministérielle de |  |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes |  |  | 1 551 174 | 204 372 502 |  | 205 923 676 |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + | Consommation 2020 |  | 1 551 174 | 204 372 502 |  | 205 923 676 |  |
 | 20 – Aide exceptionnelle de solidarité | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 2 017 691 459 |  | 2 017 691 459 |  |
 | Total des AE prévues en LFI |  | 1 947 603 | 9 165 134 | 12 399 633 800 | 0 | 12 410 746 537 | 12 410 746 537 |
-| Ouvertures / annulations par FdC et AdP +556 360 (hors titre 2) |  |  |  |  |  | \+556 360 |  |
-| Ouvertures / annulations hors FdC et AdP -9 738 +2 201 549 630 (hors titre 2) |  |  |  |  |  | \+2 201 539 892 |  |
-| Total des AE ouvertes 1 937 865 14 610 904 924 (hors titre 2) |  |  |  |  |  | 14 612 842 789 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+556 360 (hors titre 2) |  |  | \+556 360 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -9 738 | \+2 201 549 630 (hors titre 2) |  |  | \+2 201 539 892 |  |
+| Total des AE ouvertes |  | 1 937 865 | 14 610 904 924 (hors titre 2) |  |  | 14 612 842 789 |  |
 | Total des AE consommées |  | 1 091 724 | 20 529 579 | 14 573 965 039 | 1 389 | 14 595 587 731 |  |
 <!-- /tableau -->
 
@@ -1002,14 +1002,14 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2020 |  | 7 405 251 | 187 061 392 | 1 389 | 194 468 032 |  |
 | 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine (ARFS) | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
 | + | Consommation 2020 |  | 8 738 | 291 262 |  | 300 000 |  |
-| 19 – Stratégie interministérielle de |  |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes |  |  | 1 072 218 | 201 134 742 |  | 202 206 960 |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + | Consommation 2020 |  | 1 072 218 | 201 134 742 |  | 202 206 960 |  |
 | 20 – Aide exceptionnelle de solidarité | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 2 017 691 459 |  | 2 017 691 459 |  |
 | Total des CP prévus en LFI |  | 1 947 603 | 9 165 134 | 12 399 633 800 | 0 | 12 410 746 537 | 12 410 746 537 |
-| Ouvertures / annulations par FdC et AdP +556 360 (hors titre 2) |  |  |  |  |  | \+556 360 |  |
-| Ouvertures / annulations hors FdC et AdP -9 738 +2 204 656 173 (hors titre 2) |  |  |  |  |  | \+2 204 646 435 |  |
-| Total des CP ouverts 1 937 865 14 614 011 467 (hors titre 2) |  |  |  |  |  | 14 615 949 332 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+556 360 (hors titre 2) |  |  | \+556 360 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -9 738 | \+2 204 656 173 (hors titre 2) |  |  | \+2 204 646 435 |  |
+| Total des CP ouverts |  | 1 937 865 | 14 614 011 467 (hors titre 2) |  |  | 14 615 949 332 |  |
 | Total des CP consommés |  | 1 091 724 | 18 559 397 | 14 571 134 209 | 1 389 | 14 590 786 719 |  |
 <!-- /tableau -->
 
@@ -1022,18 +1022,26 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 622 054 531 740 |  |  |  |  | 676 511 | 676 511 1 153 794 |
-| 14 – Aide alimentaire 2 167 288 49 391 278 5 667 253 53 397 525 |  |  |  |  | 51 558 566 | 51 558 566 59 064 778 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
-| 16 – Protection juridique des majeurs 666 794 716 280 219 667 009 420 |  |  |  |  | 666 794 716 | 666 794 716 667 289 639 |
-| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 680 988 138 677 154 |  |  |  |  | 156 101 955 | 156 101 955 141 358 142 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  |  | 200 000 | 200 000 135 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 829 743 143 024 808 |  |  |  |  | 151 000 000 | 151 000 000 143 854 550 |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2019 |  |  | 9 435 152 823 | 9 435 152 823 | 9 435 152 823 |
+| + | Consommation 2019 |  |  | 10 223 538 087 |  | 10 223 538 087 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2019 |  |  | 676 511 | 676 511 | 676 511 |
+| + | Consommation 2019 |  | 622 054 | 531 740 |  | 1 153 794 |
+| 14 – Aide alimentaire | Prévision LFI 2019 |  | 2 167 288 | 49 391 278 | 51 558 566 | 51 558 566 |
+| + | Consommation 2019 |  | 5 667 253 | 53 397 525 |  | 59 064 778 |
+| 15 – Qualification en travail social | Prévision LFI 2019 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2019 | 1 937 865 | 2 320 070 | 1 114 360 |  | 5 372 294 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2019 |  |  | 666 794 716 | 666 794 716 | 666 794 716 |
+| + | Consommation 2019 |  | 280 219 | 667 009 420 |  | 667 289 639 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2019 |  | 2 312 877 | 153 789 078 | 156 101 955 | 156 101 955 |
+| + | Consommation 2019 |  | 2 680 988 | 138 677 154 |  | 141 358 142 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine (ARFS) | Prévision LFI 2019 |  |  | 200 000 | 200 000 | 200 000 |
+| + | Consommation 2019 |  | 3 932 | 131 068 |  | 135 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2019 |  | 2 000 000 | 149 000 000 | 151 000 000 | 151 000 000 |
+| + | Consommation 2019 |  | 829 743 | 143 024 808 |  | 143 854 550 |
 | 20 – Aide exceptionnelle de solidarité | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  |  | 10 467 143 848 | 10 467 143 848 |
-| Total des AE consommées 1 937 865 12 404 260 11 227 424 160 |  |  |  |  |  | 11 241 766 285 |
+| Total des AE prévues en LFI |  | 1 947 603 | 8 833 589 | 10 456 362 656 | 10 467 143 848 | 10 467 143 848 |
+| Total des AE consommées |  | 1 937 865 | 12 404 260 | 11 227 424 160 |  | 11 241 766 285 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1043,18 +1051,26 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 424 666 531 740 |  |  |  |  | 676 511 | 676 511 956 406 |
-| 14 – Aide alimentaire 2 167 288 49 391 278 6 251 646 52 423 389 |  |  |  |  | 51 558 566 | 51 558 566 58 675 034 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
-| 16 – Protection juridique des majeurs 666 794 716 280 219 666 286 235 |  |  |  |  | 666 794 716 | 666 794 716 666 566 454 |
-| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 208 902 138 677 154 |  |  |  |  | 156 101 955 | 156 101 955 140 886 056 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  |  | 200 000 | 200 000 135 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 408 338 142 683 668 |  |  |  |  | 151 000 000 | 151 000 000 143 092 006 |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2019 |  |  | 9 435 152 823 | 9 435 152 823 | 9 435 152 823 |
+| + | Consommation 2019 |  |  | 10 223 538 087 |  | 10 223 538 087 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2019 |  |  | 676 511 | 676 511 | 676 511 |
+| + | Consommation 2019 |  | 424 666 | 531 740 |  | 956 406 |
+| 14 – Aide alimentaire | Prévision LFI 2019 |  | 2 167 288 | 49 391 278 | 51 558 566 | 51 558 566 |
+| + | Consommation 2019 |  | 6 251 646 | 52 423 389 |  | 58 675 034 |
+| 15 – Qualification en travail social | Prévision LFI 2019 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2019 | 1 937 865 | 2 320 070 | 1 114 360 |  | 5 372 294 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2019 |  |  | 666 794 716 | 666 794 716 | 666 794 716 |
+| + | Consommation 2019 |  | 280 219 | 666 286 235 |  | 666 566 454 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2019 |  | 2 312 877 | 153 789 078 | 156 101 955 | 156 101 955 |
+| + | Consommation 2019 |  | 2 208 902 | 138 677 154 |  | 140 886 056 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine (ARFS) | Prévision LFI 2019 |  |  | 200 000 | 200 000 | 200 000 |
+| + | Consommation 2019 |  | 3 932 | 131 068 |  | 135 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2019 |  | 2 000 000 | 149 000 000 | 151 000 000 | 151 000 000 |
+| + | Consommation 2019 |  | 408 338 | 142 683 668 |  | 143 092 006 |
 | 20 – Aide exceptionnelle de solidarité | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  |  | 10 467 143 848 | 10 467 143 848 |
-| Total des CP consommés 1 937 865 11 897 773 11 225 385 699 |  |  |  |  |  | 11 239 221 338 |
+| Total des CP prévus en LFI |  | 1 947 603 | 8 833 589 | 10 456 362 656 | 10 467 143 848 | 10 467 143 848 |
+| Total des CP consommés |  | 1 937 865 | 11 897 773 | 11 225 385 699 |  | 11 239 221 338 |
 <!-- /tableau -->
 
 <!-- tableau id=p032-t518 pages=32 -->

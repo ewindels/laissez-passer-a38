@@ -1421,7 +1421,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  |  | 900 000 | 900 000 | 900 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2019 |  | 900 000 | 900 000 | 900 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2019 |  | 53 000 000 | 53 000 000 | 53 000 000 |
 | + | Consommation 2019 |  | 47 000 000 | 47 000 000 |  |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
@@ -1431,12 +1431,12 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.01 – Assurance-crédit |  |  |  |  |  |
 | › 04.02 – Assurance-prospection | Prévision LFI 2019 |  | 43 500 000 | 43 500 000 | 43 500 000 |
 | + | Consommation 2019 | 26 467 986 |  | 26 467 986 |  |
-| › 04.03 – Garantie de change |  |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2019 |  | 1 000 000 | 1 000 000 | 1 000 000 |
 | › 04.04 – Garantie du risque économique |  |  |  |  |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis |  |  |  |  |  |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI 2019 |  | 25 000 000 | 25 000 000 | 25 000 000 |
 | + | Consommation 2019 | 1 905 769 |  | 1 905 769 |  |
-| 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
+| 05 – Autres garanties | Prévision LFI 2019 |  | 500 000 | 500 000 | 500 000 |
 | Total des AE prévues en LFI |  |  | 125 300 000 | 125 300 000 | 125 300 000 |
 | Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des AE ouvertes |  | 125 300 000 |  | 125 300 000 |  |
@@ -1450,7 +1450,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  |  | 900 000 | 900 000 | 900 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2019 |  | 900 000 | 900 000 | 900 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2019 |  | 53 000 000 | 53 000 000 | 53 000 000 |
 | + | Consommation 2019 |  | 47 000 000 | 47 000 000 |  |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2019 |  | 1 400 000 | 1 400 000 | 1 400 000 |
@@ -1460,12 +1460,12 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.01 – Assurance-crédit |  |  |  |  |  |
 | › 04.02 – Assurance-prospection | Prévision LFI 2019 |  | 43 500 000 | 43 500 000 | 43 500 000 |
 | + | Consommation 2019 | 26 467 986 |  | 26 467 986 |  |
-| › 04.03 – Garantie de change |  |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2019 |  | 1 000 000 | 1 000 000 | 1 000 000 |
 | › 04.04 – Garantie du risque économique |  |  |  |  |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis |  |  |  |  |  |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI 2019 |  | 25 000 000 | 25 000 000 | 25 000 000 |
 | + | Consommation 2019 | 1 905 769 |  | 1 905 769 |  |
-| 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
+| 05 – Autres garanties | Prévision LFI 2019 |  | 500 000 | 500 000 | 500 000 |
 | Total des CP prévus en LFI |  |  | 125 300 000 | 125 300 000 | 125 300 000 |
 | Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des CP ouverts |  | 125 300 000 |  | 125 300 000 |  |
@@ -1492,11 +1492,11 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.01 – Assurance-crédit |  |  |  |  |  |
 | › 04.02 – Assurance-prospection | Prévision LFI 2018 |  | 32 000 000 | 32 000 000 | 32 000 000 |
 | + | Consommation 2018 | 18 154 957 |  |  | 18 154 957 |
-| › 04.03 – Garantie de change |  |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2018 |  | 1 000 000 | 1 000 000 | 1 000 000 |
 | › 04.04 – Garantie du risque économique |  |  |  |  |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis |  |  |  |  |  |
-| › 04.06 – Garantie du risque exportateur |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
-| 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2018 |  | 30 000 000 | 30 000 000 | 30 000 000 |
+| 05 – Autres garanties | Prévision LFI 2018 |  | 500 000 | 500 000 | 500 000 |
 | Total des AE prévues en LFI |  |  | 104 090 000 | 104 090 000 | 104 090 000 |
 | Total des AE consommées |  | 18 154 957 | 26 476 444 |  | 44 631 401 |
 <!-- /tableau -->
@@ -1519,11 +1519,11 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.01 – Assurance-crédit |  |  |  |  |  |
 | › 04.02 – Assurance-prospection | Prévision LFI 2018 |  | 32 000 000 | 32 000 000 | 32 000 000 |
 | + | Consommation 2018 | 18 154 957 |  |  | 18 154 957 |
-| › 04.03 – Garantie de change |  |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| › 04.03 – Garantie de change | Prévision LFI 2018 |  | 1 000 000 | 1 000 000 | 1 000 000 |
 | › 04.04 – Garantie du risque économique |  |  |  |  |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis |  |  |  |  |  |
-| › 04.06 – Garantie du risque exportateur |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
-| 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2018 |  | 30 000 000 | 30 000 000 | 30 000 000 |
+| 05 – Autres garanties | Prévision LFI 2018 |  | 500 000 | 500 000 | 500 000 |
 | Total des CP prévus en LFI |  |  | 104 090 000 | 104 090 000 | 104 090 000 |
 | Total des CP consommés |  | 18 154 957 | 26 476 444 |  | 44 631 401 |
 <!-- /tableau -->
@@ -1554,7 +1554,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  |  | 900 000 | 900 000 |  | 900 000 | 900 000 |
+| 01 – Agriculture et environnement | Prévision LFI |  | 900 000 | 900 000 |  | 900 000 | 900 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI |  | 53 000 000 | 53 000 000 |  | 53 000 000 | 53 000 000 |
 | + | Consommation |  | 47 000 000 | 47 000 000 |  | 47 000 000 | 47 000 000 |
 | 03 – Financement des entreprises et industrie | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
@@ -1564,12 +1564,12 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.01 – Assurance-crédit |  |  |  |  |  |  |  |
 | › 04.02 – Assurance-prospection | Prévision LFI |  | 43 500 000 | 43 500 000 |  | 43 500 000 | 43 500 000 |
 | + | Consommation |  | 26 467 986 | 26 467 986 |  | 26 467 986 | 26 467 986 |
-| › 04.03 – Garantie de change |  |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| › 04.03 – Garantie de change | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | › 04.04 – Garantie du risque économique |  |  |  |  |  |  |  |
 | › 04.05 – Garanties de taux d'intérêt Natixis |  |  |  |  |  |  |  |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI |  | 25 000 000 | 25 000 000 |  | 25 000 000 | 25 000 000 |
 | + | Consommation |  | 1 905 769 | 1 905 769 |  | 1 905 769 | 1 905 769 |
-| 05 – Autres garanties |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 05 – Autres garanties | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | Total des crédits prévus en LFI * |  |  | 125 300 000 | 125 300 000 |  | 125 300 000 | 125 300 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 125 300 000 | 125 300 000 |  | 125 300 000 | 125 300 000 |

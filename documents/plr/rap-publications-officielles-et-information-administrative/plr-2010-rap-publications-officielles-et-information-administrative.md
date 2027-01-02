@@ -444,14 +444,14 @@ Par ailleurs le tendanciel sur 2011-2013 intègre une politique volontariste por
 | + | Consommation | 95 099 422 | 74 273 042 | 92 960 544 | 68 732 846 |
 | › 02 Promotion et distribution des publications (nouveau) | Prévision LFI y.c. FDC et ADP | 29 022 377 | 17 316 686 | 28 570 877 | 17 386 686 |
 | + | Consommation | 16 303 432 | 15 712 814 | 16 364 817 | 14 573 888 |
-| 621 Accès au droit, publications officielles et annonces légales (supprimé) (ancien) |  | 144 553 462 |  | 135 257 898 |  |
-| › 01 Intégration et édition des données (ancien) |  | 54 839 086 |  | 53 704 520 |  |
-| › 02 Diffusion des données (ancien) |  | 49 801 409 |  | 43 171 121 |  |
-| › 03 Soutien technique, administratif et commercial (ancien) |  | 39 912 967 |  | 38 382 257 |  |
-| 622 Édition publique et information administrative (supprimé) (ancien) |  | 33 085 305 |  | 34 026 364 |  |
-| › 01 Edition, diffusion, documentation (ancien) |  | 22 333 151 |  | 21 863 951 |  |
-| › 02 Renseignement administratif (ancien) |  | 6 210 064 |  | 7 500 804 |  |
-| › 03 Soutien (ancien) |  | 4 542 090 |  | 4 661 609 |  |
+| 621 Accès au droit, publications officielles et annonces légales (supprimé) (ancien) | Consommation | 144 553 462 |  | 135 257 898 |  |
+| › 01 Intégration et édition des données (ancien) | Consommation | 54 839 086 |  | 53 704 520 |  |
+| › 02 Diffusion des données (ancien) | Consommation | 49 801 409 |  | 43 171 121 |  |
+| › 03 Soutien technique, administratif et commercial (ancien) | Consommation | 39 912 967 |  | 38 382 257 |  |
+| 622 Édition publique et information administrative (supprimé) (ancien) | Consommation | 33 085 305 |  | 34 026 364 |  |
+| › 01 Edition, diffusion, documentation (ancien) | Consommation | 22 333 151 |  | 21 863 951 |  |
+| › 02 Renseignement administratif (ancien) | Consommation | 6 210 064 |  | 7 500 804 |  |
+| › 03 Soutien (ancien) | Consommation | 4 542 090 |  | 4 661 609 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

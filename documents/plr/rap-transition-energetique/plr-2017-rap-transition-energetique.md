@@ -335,7 +335,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2017 |  | 5 630 300 000 | 5 630 300 000 | 5 630 300 000 |
 | + | Consommation 2017 | 866 238 | 4 992 696 318 | 4 993 562 556 |  |
-| 02 – Soutien à l'effacement de consommation électrique |  |  | 0 | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2017 |  | 49 900 000 | 49 900 000 | 49 900 000 |
 | + | Consommation 2017 |  | 52 337 058 | 52 337 058 |  |
 | Total des AE prévues en LFI |  |  | 5 680 200 000 | 5 680 200 000 | 5 680 200 000 |
@@ -352,7 +352,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2017 |  | 5 630 300 000 | 5 630 300 000 | 5 630 300 000 |
 | + | Consommation 2017 | 60 000 | 4 992 696 318 | 4 992 756 318 |  |
-| 02 – Soutien à l'effacement de consommation électrique |  |  | 0 | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2017 |  | 0 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2017 |  | 49 900 000 | 49 900 000 | 49 900 000 |
 | + | Consommation 2017 |  | 52 337 058 | 52 337 058 |  |
 | Total des CP prévus en LFI |  |  | 5 680 200 000 | 5 680 200 000 | 5 680 200 000 |
@@ -373,7 +373,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
 | + | Consommation 2016 | 3 557 961 748 | 3 557 961 748 |
-| 02 – Soutien à l'effacement de consommation électrique |  | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2016 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
 | + | Consommation 2016 | 21 143 351 | 21 143 351 |
 | Total des AE prévues en LFI |  | 3 650 000 000 | 3 650 000 000 |
@@ -387,7 +387,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2016 | 3 633 000 000 | 3 633 000 000 |
 | + | Consommation 2016 | 3 557 961 748 | 3 557 961 748 |
-| 02 – Soutien à l'effacement de consommation électrique |  | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2016 | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2016 | 17 000 000 | 17 000 000 |
 | + | Consommation 2016 | 21 143 351 | 21 143 351 |
 | Total des CP prévus en LFI |  | 3 650 000 000 | 3 650 000 000 |
@@ -451,7 +451,7 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux énergies renouvelables électriques | Prévision LFI |  | 5 630 300 000 | 5 630 300 000 |  | 5 630 300 000 | 5 630 300 000 |
 | + | Consommation |  | 4 993 562 556 | 4 993 562 556 |  | 4 992 756 318 | 4 992 756 318 |
-| 02 – Soutien à l'effacement de consommation électrique |  |  | 0 | 0 |  | 0 | 0 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 03 – Soutien à l'injection de bio-méthane | Prévision LFI |  | 49 900 000 | 49 900 000 |  | 49 900 000 | 49 900 000 |
 | + | Consommation |  | 52 337 058 | 52 337 058 |  | 52 337 058 | 52 337 058 |
 | Total des crédits prévus en LFI |  |  | 5 680 200 000 | 5 680 200 000 |  | 5 680 200 000 | 5 680 200 000 |
@@ -755,7 +755,7 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
 | + | Consommation 2017 | 1 228 513 919 |  |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2017 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
 | + | Consommation 2017 | 114 980 963 |  |
 | Total des AE prévues en LFI |  | 1 303 000 000 | 1 303 000 000 |
@@ -772,7 +772,7 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
 | + | Consommation 2017 | 1 228 513 919 |  |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2017 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
 | + | Consommation 2017 | 114 980 963 |  |
 | Total des CP prévus en LFI |  | 1 303 000 000 | 1 303 000 000 |
@@ -793,7 +793,7 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
 | + | Consommation 2016 | 199 653 492 | 199 653 492 |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2016 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
 | + | Consommation 2016 | 157 573 139 | 157 573 139 |
 | Total des AE prévues en LFI |  | 724 000 000 | 724 000 000 |
@@ -807,7 +807,7 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
 | + | Consommation 2016 | 199 653 492 | 199 653 492 |
-| 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI 2016 | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
 | + | Consommation 2016 | 157 573 139 | 157 573 139 |
 | Total des CP prévus en LFI |  | 724 000 000 | 724 000 000 |
@@ -867,7 +867,7 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI |  | 1 228 000 000 | 1 228 000 000 |  | 1 228 000 000 | 1 228 000 000 |
 | + | Consommation |  | 1 228 513 919 | 1 228 513 919 |  | 1 228 513 919 | 1 228 513 919 |
-| 02 – Remboursement et dégrèvements de CSPE |  |  | 0 | 0 |  | 0 | 0 |
+| 02 – Remboursement et dégrèvements de CSPE | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
 | + | Consommation |  | 114 980 963 | 114 980 963 |  | 114 980 963 | 114 980 963 |
 | Total des crédits prévus en LFI |  |  | 1 303 000 000 | 1 303 000 000 |  | 1 303 000 000 | 1 303 000 000 |

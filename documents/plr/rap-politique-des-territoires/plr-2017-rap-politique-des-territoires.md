@@ -2308,10 +2308,10 @@ En Guadeloupe, le taux de non conformité constaté en 2017 dans le cadre du pla
 | + | Consommation 2017 | 1 228 547 | 51 289 | 3 228 545 | 4 508 381 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2017 |  |  | 18 772 200 | 18 772 200 | 41 572 200 |
 | + | Consommation 2017 |  |  | 34 053 665 | 34 053 665 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 1 354 700 | 1 354 700 | 1 354 700 |
-| Poitevin - Poitou Charentes |  |  |  | 1 240 232 | 1 240 232 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 798 565 |  | 1 233 435 | 2 032 000 | 2 032 000 |
-| Guadeloupe |  | 994 725 | 53 652 | 2 485 558 | 3 533 935 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2017 |  |  | 1 354 700 | 1 354 700 | 1 354 700 |
+| + | Consommation 2017 |  |  | 1 240 232 | 1 240 232 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2017 | 798 565 |  | 1 233 435 | 2 032 000 | 2 032 000 |
+| + | Consommation 2017 | 994 725 | 53 652 | 2 485 558 | 3 533 935 |  |
 | Total des AE prévues en LFI |  | 1 753 565 |  | 28 147 435 | 29 901 000 | 52 701 000 |
 | Ouvertures par voie de FDC et ADP |  | 0 |  |  | 0 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+17 863 668 |  |  | \+17 863 668 |  |
@@ -2328,10 +2328,10 @@ En Guadeloupe, le taux de non conformité constaté en 2017 dans le cadre du pla
 | + | Consommation 2017 | 1 092 294 | 0 | 3 028 975 | 4 121 269 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2017 |  |  | 18 759 700 | 18 759 700 | 38 759 700 |
 | + | Consommation 2017 |  |  | 37 593 744 | 37 593 744 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 1 740 600 | 1 740 600 | 1 740 600 |
-| Poitevin - Poitou Charentes |  |  |  | 1 601 352 | 1 601 352 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 797 265 |  | 1 233 435 | 2 030 700 | 2 030 700 |
-| Guadeloupe |  | 1 130 175 | 53 652 | 2 623 217 | 3 807 044 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2017 |  |  | 1 740 600 | 1 740 600 | 1 740 600 |
+| + | Consommation 2017 |  |  | 1 601 352 | 1 601 352 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2017 | 797 265 |  | 1 233 435 | 2 030 700 | 2 030 700 |
+| + | Consommation 2017 | 1 130 175 | 53 652 | 2 623 217 | 3 807 044 |  |
 | Total des CP prévus en LFI |  | 1 752 265 |  | 27 548 735 | 29 301 000 | 49 301 000 |
 | Ouvertures par voie de FDC et ADP |  | \+20 000 000 |  |  | \+20 000 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+17 946 131 |  |  | \+17 946 131 |  |
@@ -2482,8 +2482,8 @@ En Guadeloupe, le taux de non conformité constaté en 2017 dans le cadre du pla
 | + | Consommation |  | 4 508 381 | 4 508 381 |  | 4 121 269 | 4 121 269 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 18 772 200 | 41 572 200 |  | 18 759 700 | 38 759 700 |
 | + | Consommation |  | 34 053 665 | 34 053 665 |  | 37 593 744 | 37 593 744 |
-| 06 – Plan gouvernemental sur le Marais |  |  | 1 354 700 | 1 354 700 |  | 1 740 600 | 1 740 600 |
-| Poitevin - Poitou Charentes |  |  | 1 240 232 | 1 240 232 |  | 1 601 352 | 1 601 352 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 1 354 700 | 1 354 700 |  | 1 740 600 | 1 740 600 |
+| + | Consommation |  | 1 240 232 | 1 240 232 |  | 1 601 352 | 1 601 352 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 032 000 | 2 032 000 |  | 2 030 700 | 2 030 700 |
 | + | Consommation |  | 3 533 935 | 3 533 935 |  | 3 807 044 | 3 807 044 |
 | Total des crédits prévus en LFI |  |  | 29 901 000 | 52 701 000 |  | 29 301 000 | 49 301 000 |
@@ -3392,13 +3392,13 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 450 226 |  | 286 115 479 |  | 286 565 705 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
+| + | Consommation 2017 |  | 450 226 |  | 286 115 479 |  | 286 565 705 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2017 |  | 28 850 000 |  | 19 672 000 |  | 48 522 000 | 48 522 000 |
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 | 54 507 000 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
 | + | Consommation 2017 | 2 040 479 | 5 384 719 | 652 320 | 17 246 402 |  | 25 323 920 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  |  |  | 100 036 000 |  | 100 036 000 | 100 036 000 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2017 |  |  |  | 100 036 000 |  | 100 036 000 | 100 036 000 |
 | Total des AE prévues en LFI |  | 20 430 219 | 39 367 281 | 200 000 | 454 362 160 |  | 514 359 660 | 514 709 660 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+350 000 |  |  |  | \+350 000 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -16 021 397 | -128 773 089 |  |  |  | -144 794 486 |  |
@@ -3411,13 +3411,13 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 784 659 |  | 286 122 310 |  | 286 906 969 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
+| + | Consommation 2017 |  | 784 659 |  | 286 122 310 |  | 286 906 969 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2017 |  | 28 850 000 |  | 19 672 000 |  | 48 522 000 | 48 522 000 |
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 | 54 507 000 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
 | + | Consommation 2017 | 2 040 479 | 8 476 289 | 37 074 | 16 638 437 |  | 27 192 279 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  |  |  | 15 036 000 |  | 15 036 000 | 15 036 000 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2017 |  |  |  | 15 036 000 |  | 15 036 000 | 15 036 000 |
 | Total des CP prévus en LFI |  | 20 430 219 | 39 367 281 | 200 000 | 369 362 160 |  | 429 359 660 | 429 709 660 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+350 000 |  |  |  | \+350 000 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | -16 021 397 | -43 774 355 |  |  |  | -59 795 752 |  |
@@ -3618,13 +3618,13 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 335 888 150 | 336 238 150 |  | 335 888 150 | 336 238 150 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 286 565 705 | 286 565 705 |  | 286 906 969 | 286 906 969 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 335 888 150 | 336 238 150 |  | 335 888 150 | 336 238 150 |
+| + | Consommation |  | 286 565 705 | 286 565 705 |  | 286 906 969 | 286 906 969 |
 | 02 – Revitalisation économique et emploi | Prévision LFI |  | 48 522 000 | 48 522 000 |  | 48 522 000 | 48 522 000 |
 | + | Consommation |  | 54 507 000 | 54 507 000 |  | 54 507 000 | 54 507 000 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI | 20 430 219 | 9 483 291 | 29 913 510 | 20 430 219 | 9 483 291 | 29 913 510 |
 | + | Consommation | 2 040 479 | 23 283 441 | 25 323 920 | 2 040 479 | 25 151 800 | 27 192 279 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 100 036 000 | 100 036 000 |  | 15 036 000 | 15 036 000 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI |  | 100 036 000 | 100 036 000 |  | 15 036 000 | 15 036 000 |
 | Total des crédits prévus en LFI |  | 20 430 219 | 493 929 441 | 514 709 660 | 20 430 219 | 408 929 441 | 429 709 660 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -16 021 397 | -128 423 089 | -144 444 486 | -16 021 397 | -43 424 355 | -59 445 752 |
 | Total des crédits ouverts |  | 4 408 822 | 365 506 352 | 369 915 174 | 4 408 822 | 365 505 086 | 369 913 908 |

@@ -698,7 +698,7 @@ Source des données : contrats d’études préalables aux placements et contrat
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI |  | 660 000 000 | 660 000 000 |  | 660 000 000 | 660 000 000 |
 | + |  | Consommation |  | 1 614 600 079 | 1 614 600 079 |  | 1 614 600 079 | 1 614 600 079 |
-| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | 1 541 596 | 1 541 596 |  | 1 541 596 | 1 541 596 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Consommation |  | 1 541 596 | 1 541 596 |  | 1 541 596 | 1 541 596 |
 | 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
 | + |  | Consommation |  | 6 500 000 | 6 500 000 |  | 6 500 000 | 6 500 000 |
 | 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |

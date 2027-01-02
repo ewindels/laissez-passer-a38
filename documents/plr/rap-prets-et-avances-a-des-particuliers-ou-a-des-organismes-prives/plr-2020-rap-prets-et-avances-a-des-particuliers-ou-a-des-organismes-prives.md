@@ -401,8 +401,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 200 000 000 | 0 | 100 000 000 |
 | + | Consommation | 0 | 200 000 000 | 0 | 100 000 000 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre |  | 0 | 0 | 275 000 000 | 450 000 000 |
-| › Paris et l'aéroport Paris-Charles de Gaulle |  | 0 | 0 | 251 225 160 | 326 231 410 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
+| + | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 275 000 000 | 450 000 000 |
 | + | Consommation | 0 | 0 | 251 225 160 | 326 231 410 |
 | 877 – Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -764,11 +764,12 @@ Pour 2020, la réalisation est de 0 %, dans la mesure où un seul prêt de 0,13 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 50 000 000 41 000 000 |  |  | 50 000 000 | 50 000 000 41 000 000 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2019 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 | 41 000 000 |  | 41 000 000 |
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des AE prévues en LFI 50 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des AE consommées 41 000 000 |  |  |  | 41 000 000 |
+| Total des AE prévues en LFI |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| Total des AE consommées |  | 41 000 000 |  | 41 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t433 pages=31 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -776,11 +777,12 @@ Pour 2020, la réalisation est de 0 %, dans la mesure où un seul prêt de 0,13 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 50 000 000 61 000 000 |  |  | 50 000 000 | 50 000 000 61 000 000 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2019 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 | 61 000 000 |  | 61 000 000 |
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des CP prévus en LFI 50 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des CP consommés 61 000 000 |  |  |  | 61 000 000 |
+| Total des CP prévus en LFI |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| Total des CP consommés |  | 61 000 000 |  | 61 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t664 pages=31 -->

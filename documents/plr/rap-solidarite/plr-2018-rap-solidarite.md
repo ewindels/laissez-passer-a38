@@ -295,7 +295,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 14 743 778 | 19 389 941 | 15 134 807 | 19 352 242 |
 | › 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 1 023 781 | 1 560 107 | 1 023 781 | 1 560 107 |
 | + | Consommation | 659 441 | 894 304 | 703 857 | 964 755 |
-| › 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 20 500 |  | 20 500 |  |
+| › 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 20 500 |  | 20 500 |  |
 | › 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI y.c. FDC et ADP | 6 827 945 | 5 020 878 | 6 827 945 | 5 020 878 |
 | + | Consommation | 2 523 796 | 3 561 975 | 2 746 796 | 3 562 475 |
 | 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 1 487 914 017 | 1 514 114 224 | 1 507 807 694 | 1 521 228 640 |
@@ -816,7 +816,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2017 | 227 037 | 649 216 626 |  | 649 443 663 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
 | + | Consommation 2017 | 2 850 205 | 32 246 652 |  | 35 096 857 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des AE prévues en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
 | Total des AE consommées |  | 20 593 007 | 6 525 443 077 |  | 6 546 036 084 |
 <!-- /tableau -->
@@ -840,7 +840,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2017 | 227 037 | 649 247 199 |  | 649 474 236 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
 | + | Consommation 2017 | 2 733 939 | 32 231 765 |  | 34 965 704 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des CP prévus en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
 | Total des CP consommés |  | 20 633 807 | 6 525 719 005 |  | 6 546 352 812 |
 <!-- /tableau -->
@@ -2954,7 +2954,7 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 | + | Consommation 2017 | 526 975 | 14 216 803 |  | 14 743 778 |
 | 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
 | + | Consommation 2017 | 601 078 | 58 363 |  | 659 441 |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI 2017 |  | 20 500 | 20 500 | 20 500 |
 | 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
 | + | Consommation 2017 | 500 | 2 523 296 |  | 2 523 796 |
 | Total des AE prévues en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
@@ -2972,7 +2972,7 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 | + | Consommation 2017 | 636 642 | 14 498 165 |  | 15 134 807 |
 | 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
 | + | Consommation 2017 | 643 757 | 60 100 |  | 703 857 |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI 2017 |  | 20 500 | 20 500 | 20 500 |
 | 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
 | + | Consommation 2017 | 0 | 2 746 796 |  | 2 746 796 |
 | Total des CP prévus en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |

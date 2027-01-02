@@ -1270,14 +1270,15 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 | + | Consommation 2021 | 73 800 000 | 530 470 696 | 3 026 811 | 607 297 507 |  |
 | › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2021 | 61 840 923 | 1 995 030 529 |  | 2 056 871 452 | 2 056 871 452 |
 | + | Consommation 2021 | 66 812 449 | 1 965 303 496 | 645 451 | 2 032 761 396 |  |
-| › 03 – Plan d'investissement des compétences 785 315 861 810 583 886 |  |  |  |  | 785 315 861 810 583 886 | 825 181 579 |
+| › 03 – Plan d'investissement des compétences | Prévision LFI 2021 |  | 785 315 861 |  | 785 315 861 | 825 181 579 |
+| + | Consommation 2021 |  | 810 583 886 |  | 810 583 886 |  |
 | › 04 – Aide exceptionnelle contrat pro | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |  |
-| Total des CP prévus en LFI 1 266 615 641 5 465 097 039 3 152 928 |  |  |  |  | 6 734 865 608 | 6 774 731 326 |
+| Total des CP prévus en LFI |  | 1 266 615 641 | 5 465 097 039 | 3 152 928 | 6 734 865 608 | 6 774 731 326 |
 | Ouvertures / annulations par FdC et AdP |  | \+93 094 018 (hors titre 2) |  |  | \+93 094 018 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+270 064 227 (hors titre 2) |  |  | \+270 064 227 |  |
 | Total des CP ouverts |  | 7 098 023 853 (hors titre 2) |  |  | 7 098 023 853 |  |
-| Total des CP consommés 1 269 774 313 5 605 224 577 3 672 262 |  |  |  |  | 6 878 671 152 |  |
+| Total des CP consommés |  | 1 269 774 313 | 5 605 224 577 | 3 672 262 | 6 878 671 152 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -4027,21 +4028,32 @@ Commentaire identique à celui de l'indicateur 5.1.
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences 404 864 918 des mutations économiques sur l'emploi 112 585 -1 425 614 597 |  |  |  |  | 404 864 918 | 404 864 918 -1 425 502 011 |
-| › 01.01 – Développement de l'emploi en TPE-PME 281 206 420 1 392 576 -1 320 294 650 |  |  |  |  | 281 206 420 | 281 206 420 -1 318 902 074 |
-| › 01.02 – Implication des branches et des entreprises dans la 123 658 498 prévention du licenciement et le reclassement des -1 279 991 -105 319 946 salariés |  |  |  |  | 123 658 498 | 123 658 498 -106 599 937 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation 114 103 650 1 532 423 213 des qualifications et la reconnaissance des compétences 327 099 064 1 102 552 119 |  |  |  |  | 1 646 526 863 | 1 646 526 863 1 429 651 183 |
-| › 02.03 – Reconnaissance des compétences acquises par les 1 000 000 personnes 41 695 221 709 |  |  |  |  | 1 000 000 | 1 000 000 263 404 |
-| › 02.04 – Amélioration de l'accès à la qualification par le 114 103 650 1 531 423 213 développement de l'alternance et de la certification 327 057 369 1 102 330 410 |  |  |  |  | 1 645 526 863 | 1 645 526 863 1 429 387 779 |
-| 03 – Développement de l'emploi 3 732 163 611 1 221 999 3 819 603 024 |  |  |  |  | 3 732 163 611 | 3 732 163 611 3 820 825 023 |
-| › 03.01 – Baisse du coût du travail pour faciliter le 2 943 820 242 développement de territoires et de secteurs à forts 2 842 700 055 potentiels d'emploi |  |  |  |  | 2 943 820 242 | 2 943 820 242 2 842 700 055 |
-| › 03.02 – Promotion de l'activité 788 343 369 1 221 999 798 895 060 |  |  |  |  | 788 343 369 | 788 343 369 800 117 059 |
-| › 03.03 – Aide à l'embauche 178 007 909 |  |  |  |  | 0 | 0 178 007 909 |
-| 04 – Plan d'investissement des compétences 864 898 479 314 122 177 1 736 922 345 3 000 000 |  |  |  |  | 864 898 479 | 2 446 074 997 2 054 044 521 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2020 |  | 404 864 918 |  | 404 864 918 | 404 864 918 |
+| + | Consommation 2020 | 112 585 | -1 425 614 597 |  |  | -1 425 502 011 |
+| › 01.01 – Développement de l'emploi en TPE-PME | Prévision LFI 2020 |  | 281 206 420 |  | 281 206 420 | 281 206 420 |
+| + | Consommation 2020 | 1 392 576 | -1 320 294 650 |  |  | -1 318 902 074 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2020 |  | 123 658 498 |  | 123 658 498 | 123 658 498 |
+| + | Consommation 2020 | -1 279 991 | -105 319 946 |  |  | -106 599 937 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2020 | 114 103 650 | 1 532 423 213 |  | 1 646 526 863 | 1 646 526 863 |
+| + | Consommation 2020 | 327 099 064 | 1 102 552 119 |  |  | 1 429 651 183 |
+| › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2020 |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2020 | 41 695 | 221 709 |  |  | 263 404 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2020 | 114 103 650 | 1 531 423 213 |  | 1 645 526 863 | 1 645 526 863 |
+| + | Consommation 2020 | 327 057 369 | 1 102 330 410 |  |  | 1 429 387 779 |
+| 03 – Développement de l'emploi | Prévision LFI 2020 |  | 3 732 163 611 |  | 3 732 163 611 | 3 732 163 611 |
+| + | Consommation 2020 | 1 221 999 | 3 819 603 024 |  |  | 3 820 825 023 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2020 |  | 2 943 820 242 |  | 2 943 820 242 | 2 943 820 242 |
+| + | Consommation 2020 |  | 2 842 700 055 |  |  | 2 842 700 055 |
+| › 03.02 – Promotion de l'activité | Prévision LFI 2020 |  | 788 343 369 |  | 788 343 369 | 788 343 369 |
+| + | Consommation 2020 | 1 221 999 | 798 895 060 |  |  | 800 117 059 |
+| › 03.03 – Aide à l'embauche | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 178 007 909 |  |  | 178 007 909 |
+| 04 – Plan d'investissement des compétences | Prévision LFI 2020 |  | 864 898 479 |  | 864 898 479 | 2 446 074 997 |
+| + | Consommation 2020 | 314 122 177 | 1 736 922 345 | 3 000 000 |  | 2 054 044 521 |
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 114 103 650 6 534 350 221 0 |  |  |  |  | 6 648 453 871 | 8 229 630 389 |
-| Total des AE consommées 642 555 825 5 233 462 891 3 000 000 |  |  |  |  |  | 5 879 018 716 |
+| Total des AE prévues en LFI |  | 114 103 650 | 6 534 350 221 | 0 | 6 648 453 871 | 8 229 630 389 |
+| Total des AE consommées |  | 642 555 825 | 5 233 462 891 | 3 000 000 |  | 5 879 018 716 |
 <!-- /tableau -->
 
 <!-- tableau id=p111-t684 pages=111-112 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -4055,18 +4067,26 @@ Commentaire identique à celui de l'indicateur 5.1.
 | + | Consommation 2020 | 1 879 454 | 394 044 649 |  |  | 395 924 103 |
 | › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2020 |  | 129 750 526 |  | 129 750 526 | 129 750 526 |
 | + | Consommation 2020 | 20 079 | 121 334 869 |  |  | 121 354 947 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation 114 103 650 1 282 567 681 des qualifications et la reconnaissance des compétences 325 751 933 1 625 255 752 |  |  |  |  | 1 396 671 331 | 1 396 671 331 1 951 007 685 |
-| › 02.03 – Reconnaissance des compétences acquises par les 1 000 000 personnes 17 986 321 129 |  |  |  |  | 1 000 000 | 1 000 000 339 115 |
-| › 02.04 – Amélioration de l'accès à la qualification par le 114 103 650 1 281 567 681 développement de l'alternance et de la certification 325 733 947 1 624 934 623 |  |  |  |  | 1 395 671 331 | 1 395 671 331 1 950 668 570 |
-| 03 – Développement de l'emploi 3 728 445 111 808 650 3 810 363 395 |  |  |  |  | 3 728 445 111 | 3 728 445 111 3 811 172 045 |
-| › 03.01 – Baisse du coût du travail pour faciliter le 2 943 820 242 développement de territoires et de secteurs à forts 2 842 700 055 potentiels d'emploi |  |  |  |  | 2 943 820 242 | 2 943 820 242 2 842 700 055 |
-| › 03.02 – Promotion de l'activité 784 624 869 808 650 792 655 431 |  |  |  |  | 784 624 869 | 784 624 869 793 464 080 |
-| › 03.03 – Aide à l'embauche 175 007 909 |  |  |  |  | 0 | 0 175 007 909 |
-| 04 – Plan d'investissement des compétences 495 715 212 176 143 045 1 206 363 954 900 000 |  |  |  |  | 495 715 212 | 2 076 891 730 1 383 406 999 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2020 | 114 103 650 | 1 282 567 681 |  | 1 396 671 331 | 1 396 671 331 |
+| + | Consommation 2020 | 325 751 933 | 1 625 255 752 |  |  | 1 951 007 685 |
+| › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2020 |  | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2020 | 17 986 | 321 129 |  |  | 339 115 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2020 | 114 103 650 | 1 281 567 681 |  | 1 395 671 331 | 1 395 671 331 |
+| + | Consommation 2020 | 325 733 947 | 1 624 934 623 |  |  | 1 950 668 570 |
+| 03 – Développement de l'emploi | Prévision LFI 2020 |  | 3 728 445 111 |  | 3 728 445 111 | 3 728 445 111 |
+| + | Consommation 2020 | 808 650 | 3 810 363 395 |  |  | 3 811 172 045 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2020 |  | 2 943 820 242 |  | 2 943 820 242 | 2 943 820 242 |
+| + | Consommation 2020 |  | 2 842 700 055 |  |  | 2 842 700 055 |
+| › 03.02 – Promotion de l'activité | Prévision LFI 2020 |  | 784 624 869 |  | 784 624 869 | 784 624 869 |
+| + | Consommation 2020 | 808 650 | 792 655 431 |  |  | 793 464 080 |
+| › 03.03 – Aide à l'embauche | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 175 007 909 |  |  | 175 007 909 |
+| 04 – Plan d'investissement des compétences | Prévision LFI 2020 |  | 495 715 212 |  | 495 715 212 | 2 076 891 730 |
+| + | Consommation 2020 | 176 143 045 | 1 206 363 954 | 900 000 |  | 1 383 406 999 |
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 114 103 650 5 790 884 947 0 |  |  |  |  | 5 904 988 597 | 7 486 165 115 |
-| Total des CP consommés 504 603 161 7 157 362 618 900 000 |  |  |  |  |  | 7 662 865 779 |
+| Total des CP prévus en LFI |  | 114 103 650 | 5 790 884 947 | 0 | 5 904 988 597 | 7 486 165 115 |
+| Total des CP consommés |  | 504 603 161 | 7 157 362 618 | 900 000 |  | 7 662 865 779 |
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -6634,13 +6654,16 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 235 000 6 350 000 18 659 451 5 639 755 |  |  |  | 24 585 000 | 24 585 000 24 299 206 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 465 463 10 615 375 |  |  |  | 17 083 132 | 17 083 132 11 080 838 |
-| 03 – Dialogue social et démocratie sociale 23 507 009 4 279 350 13 920 067 5 118 263 |  |  |  | 27 786 359 | 27 786 359 19 038 330 |
+| 01 – Santé et sécurité au travail | Prévision LFI 2020 | 18 235 000 | 6 350 000 | 24 585 000 | 24 585 000 |
+| + | Consommation 2020 | 18 659 451 | 5 639 755 |  | 24 299 206 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2020 | 1 794 879 | 15 288 253 | 17 083 132 | 17 083 132 |
+| + | Consommation 2020 | 465 463 | 10 615 375 |  | 11 080 838 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2020 | 23 507 009 | 4 279 350 | 27 786 359 | 27 786 359 |
+| + | Consommation 2020 | 13 920 067 | 5 118 263 |  | 19 038 330 |
 | 04 – Lutte contre le travail illégal | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des AE prévues en LFI 43 536 888 25 917 603 |  |  |  | 69 454 491 | 69 454 491 |
-| Total des AE consommées 33 044 981 21 373 393 |  |  |  |  | 54 418 374 |
+| Total des AE prévues en LFI |  | 43 536 888 | 25 917 603 | 69 454 491 | 69 454 491 |
+| Total des AE consommées |  | 33 044 981 | 21 373 393 |  | 54 418 374 |
 <!-- /tableau -->
 
 <!-- tableau id=p187-t471 pages=187 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -6648,13 +6671,16 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 235 000 6 050 000 18 704 512 5 206 660 |  |  |  | 24 285 000 | 24 285 000 23 911 172 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 274 122 8 170 771 |  |  |  | 17 083 132 | 17 083 132 8 444 893 |
-| 03 – Dialogue social et démocratie sociale 19 441 780 38 279 350 13 349 949 37 051 551 |  |  |  | 57 721 130 | 57 721 130 50 401 500 |
+| 01 – Santé et sécurité au travail | Prévision LFI 2020 | 18 235 000 | 6 050 000 | 24 285 000 | 24 285 000 |
+| + | Consommation 2020 | 18 704 512 | 5 206 660 |  | 23 911 172 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2020 | 1 794 879 | 15 288 253 | 17 083 132 | 17 083 132 |
+| + | Consommation 2020 | 274 122 | 8 170 771 |  | 8 444 893 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2020 | 19 441 780 | 38 279 350 | 57 721 130 | 57 721 130 |
+| + | Consommation 2020 | 13 349 949 | 37 051 551 |  | 50 401 500 |
 | 04 – Lutte contre le travail illégal | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des CP prévus en LFI 39 471 659 59 617 603 |  |  |  | 99 089 262 | 99 089 262 |
-| Total des CP consommés 32 328 583 50 428 983 |  |  |  |  | 82 757 565 |
+| Total des CP prévus en LFI |  | 39 471 659 | 59 617 603 | 99 089 262 | 99 089 262 |
+| Total des CP consommés |  | 32 328 583 | 50 428 983 |  | 82 757 565 |
 <!-- /tableau -->
 
 <!-- p. 188 -->
@@ -7954,12 +7980,18 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| 07 – Fonds social européen - Assistance technique 2 377 371 7 953 860 22 554 |  |  |  |  |  | 0 | 10 300 000 10 353 785 |
-| 08 – Fonctionnement des services 2 862 209 194 389 14 183 675 150 150 |  |  |  |  |  | 3 056 598 | 3 056 598 14 333 825 |
-| 09 – Systèmes d'information 15 360 852 7 337 18 490 879 82 576 |  |  |  |  |  | 15 360 852 | 15 360 852 18 580 793 |
-| 11 – Communication 7 489 743 2 649 328 |  |  |  |  |  | 7 489 743 | 7 489 743 2 649 328 |
-| 12 – Etudes, statistiques évaluation et 14 217 856 recherche 4 041 484 500 898 |  |  |  |  |  | 14 217 856 | 14 217 856 4 542 382 |
-| 13 – Politique des ressources humaines 28 932 219 1 253 25 178 252 745 025 |  |  |  |  |  | 28 932 219 | 28 932 219 25 924 530 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2020 |  |  |  |  | 0 | 10 300 000 |
+| + | Consommation 2020 | 2 377 371 | 7 953 860 | 22 554 |  |  | 10 353 785 |
+| 08 – Fonctionnement des services | Prévision LFI 2020 |  | 2 862 209 |  | 194 389 | 3 056 598 | 3 056 598 |
+| + | Consommation 2020 |  | 14 183 675 |  | 150 150 |  | 14 333 825 |
+| 09 – Systèmes d'information | Prévision LFI 2020 |  | 15 360 852 |  |  | 15 360 852 | 15 360 852 |
+| + | Consommation 2020 | 7 337 | 18 490 879 | 82 576 |  |  | 18 580 793 |
+| 11 – Communication | Prévision LFI 2020 |  | 7 489 743 |  |  | 7 489 743 | 7 489 743 |
+| + | Consommation 2020 |  | 2 649 328 |  |  |  | 2 649 328 |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI 2020 |  | 14 217 856 |  |  | 14 217 856 | 14 217 856 |
+| + | Consommation 2020 |  | 4 041 484 |  | 500 898 |  | 4 542 382 |
+| 13 – Politique des ressources humaines | Prévision LFI 2020 |  | 28 932 219 |  |  | 28 932 219 | 28 932 219 |
+| + | Consommation 2020 | 1 253 | 25 178 252 |  | 745 025 |  | 25 924 530 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2020 | 67 871 502 |  |  |  | 67 871 502 | 67 871 502 |
 | + | Consommation 2020 | 71 199 218 |  |  |  |  | 71 199 218 |
 | 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2020 | 83 443 172 |  |  |  | 83 443 172 | 83 443 172 |
@@ -7970,8 +8002,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 | + | Consommation 2020 | 15 793 817 |  |  |  |  | 15 793 817 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2020 | 93 220 607 |  |  |  | 93 220 607 | 93 220 607 |
 | + | Consommation 2020 | 99 237 653 |  |  |  |  | 99 237 653 |
-| Total des CP prévus en LFI 598 854 182 68 862 879 0 194 389 |  |  |  |  |  | 667 911 450 | 678 211 450 |
-| Total des CP consommés 602 878 043 72 497 478 105 131 1 396 073 |  |  |  |  |  |  | 676 876 725 |
+| Total des CP prévus en LFI |  | 598 854 182 | 68 862 879 | 0 | 194 389 | 667 911 450 | 678 211 450 |
+| Total des CP consommés |  | 602 878 043 | 72 497 478 | 105 131 | 1 396 073 |  | 676 876 725 |
 <!-- /tableau -->
 
 <!-- p. 225 -->

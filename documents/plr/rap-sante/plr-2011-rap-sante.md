@@ -215,12 +215,13 @@ Une profonde rénovation du système de sécurité sanitaire du médicament et d
 | + | Consommation | 118 685 175 | 125 510 714 | 119 898 205 | 125 672 859 |
 | 183 Protection maladie | Prévision LFI y.c. FDC et ADP | 585 005 000 | 638 009 500 | 585 005 000 | 638 009 500 |
 | + | Consommation | 682 940 252 | 677 133 761 | 681 384 802 | 678 689 138 |
-| › 01 Accès à la protection maladie complémentaire |  | 0 | 39 | 0 | 39 |
+| › 01 Accès à la protection maladie complémentaire | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| + | Consommation |  | 39 |  | 39 |
 | › 02 Aide médicale de l’Etat | Prévision LFI y.c. FDC et ADP | 535 000 000 | 588 000 000 | 535 000 000 | 588 000 000 |
 | + | Consommation | 635 435 252 | 624 625 222 | 633 879 802 | 626 180 599 |
 | › 03 Fonds d’indemnisation des victimes de l’amiante | Prévision LFI y.c. FDC et ADP | 50 005 000 | 50 009 500 | 50 005 000 | 50 009 500 |
 | + | Consommation | 47 505 000 | 47 508 500 | 47 505 000 | 47 508 500 |
-| › 04 Indemnisation des victimes du benfluorex (nouveau) |  |  | 5 000 000 |  | 5 000 000 |
+| › 04 Indemnisation des victimes du benfluorex (nouveau) | Consommation |  | 5 000 000 |  | 5 000 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -3513,12 +3514,12 @@ Ainsi, le poids des trois dispositifs du programme 183 est très différent s’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 39 | 39 |  |
+| 01 | Accès à la protection maladie complémentaire | Consommation 2011 |  | 39 | 39 |  |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2011 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + |  | Consommation 2011 | 80 295 | 624 544 927 | 624 625 222 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2011 |  | 50 009 500 | 50 009 500 | 50 009 500 |
 | + |  | Consommation 2011 |  | 47 508 500 | 47 508 500 |  |
-| 04 | Indemnisation des victimes du benfluorex (nouveau) |  |  | 5 000 000 | 5 000 000 |  |
+| 04 | Indemnisation des victimes du benfluorex (nouveau) | Consommation 2011 |  | 5 000 000 | 5 000 000 |  |
 | Total des AE prévues en LFI |  |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+40 000 000 |  | \+40 000 000 |  |
@@ -3531,12 +3532,12 @@ Ainsi, le poids des trois dispositifs du programme 183 est très différent s’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 39 | 39 |  |
+| 01 | Accès à la protection maladie complémentaire | Consommation 2011 |  | 39 | 39 |  |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2011 |  | 588 000 000 | 588 000 000 | 588 000 000 |
 | + |  | Consommation 2011 | 87 939 | 626 092 660 | 626 180 599 |  |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2011 |  | 50 009 500 | 50 009 500 | 50 009 500 |
 | + |  | Consommation 2011 |  | 47 508 500 | 47 508 500 |  |
-| 04 | Indemnisation des victimes du benfluorex (nouveau) |  |  | 5 000 000 | 5 000 000 |  |
+| 04 | Indemnisation des victimes du benfluorex (nouveau) | Consommation 2011 |  | 5 000 000 | 5 000 000 |  |
 | Total des CP prévus en LFI |  |  |  | 638 009 500 | 638 009 500 | 638 009 500 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+41 555 416 |  | \+41 555 416 |  |
@@ -3553,7 +3554,7 @@ Ainsi, le poids des trois dispositifs du programme 183 est très différent s’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2010 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2010 |  | 535 000 000 | 535 000 000 | 535 000 000 |
 | + |  | Consommation 2010 | 212 619 | 635 222 633 |  | 635 435 252 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2010 |  | 50 005 000 | 50 005 000 | 50 005 000 |
@@ -3567,7 +3568,7 @@ Ainsi, le poids des trois dispositifs du programme 183 est très différent s’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 0 | 0 | 0 |
+| 01 | Accès à la protection maladie complémentaire | Prévision LFI 2010 |  | 0 | 0 | 0 |
 | 02 | Aide médicale de l’Etat | Prévision LFI 2010 |  | 535 000 000 | 535 000 000 | 535 000 000 |
 | + |  | Consommation 2010 | 249 154 | 633 630 648 |  | 633 879 802 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI 2010 |  | 50 005 000 | 50 005 000 | 50 005 000 |
@@ -3897,12 +3898,12 @@ Indicateur 3.2 La nette amélioration des délais de paiement constatée au dern
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  |  | 39 | 39 |  | 39 | 39 |
+| 01 | Accès à la protection maladie complémentaire | Consommation |  | 39 | 39 |  | 39 | 39 |
 | 02 | Aide médicale de l’Etat | Prévision LFI |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
 | + |  | Consommation |  | 624 625 222 | 624 625 222 |  | 626 180 599 | 626 180 599 |
 | 03 | Fonds d’indemnisation des victimes de l’amiante | Prévision LFI |  | 50 009 500 | 50 009 500 |  | 50 009 500 | 50 009 500 |
 | + |  | Consommation |  | 47 508 500 | 47 508 500 |  | 47 508 500 | 47 508 500 |
-| 04 | Indemnisation des victimes du benfluorex (nouveau) |  |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| 04 | Indemnisation des victimes du benfluorex (nouveau) | Consommation |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 638 009 500 | 638 009 500 |  | 638 009 500 | 638 009 500 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+40 000 000 | \+40 000 000 | 0 | \+41 555 416 | \+41 555 416 |
 | Total des crédits ouverts |  |  | 0 | 678 009 500 | 678 009 500 | 0 | 679 564 916 | 679 564 916 |

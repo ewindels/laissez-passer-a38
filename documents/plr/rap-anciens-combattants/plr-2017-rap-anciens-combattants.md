@@ -1574,7 +1574,7 @@ Par ailleurs, un second levier d'action consiste à améliorer la comptabilité 
 | + | Consommation 2016 |  | 250 533 831 |  |  | 250 533 831 |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2016 |  | 673 000 |  | 673 000 | 673 000 |
 | + | Consommation 2016 |  | 676 120 |  |  | 676 120 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2016 |  | 110 000 |  | 110 000 | 110 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2016 |  | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | + | Consommation 2016 |  | 25 400 000 |  |  | 25 400 000 |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2016 | 57 149 214 |  |  | 57 149 214 | 57 149 214 |
@@ -1614,7 +1614,7 @@ Par ailleurs, un second levier d'action consiste à améliorer la comptabilité 
 | + | Consommation 2016 |  | 250 533 831 |  |  | 250 533 831 |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2016 |  | 673 000 |  | 673 000 | 673 000 |
 | + | Consommation 2016 |  | 671 920 |  |  | 671 920 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2016 |  | 110 000 |  | 110 000 | 110 000 |
 | › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2016 |  | 25 400 000 |  | 25 400 000 | 25 400 000 |
 | + | Consommation 2016 |  | 25 400 000 |  |  | 25 400 000 |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2016 | 57 149 214 |  |  | 57 149 214 | 57 149 214 |

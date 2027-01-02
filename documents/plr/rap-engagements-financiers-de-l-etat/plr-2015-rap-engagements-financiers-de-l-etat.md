@@ -233,17 +233,17 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 | + | Consommation | 43 158 881 832 | 42 136 369 662 | 43 158 881 832 | 42 136 369 662 |
 | › 01 – Dette | Prévision LFI y.c. FDC et ADP | 45 740 000 000 | 43 401 000 000 | 45 740 000 000 | 43 401 000 000 |
 | + | Consommation | 43 158 881 832 | 42 136 369 662 | 43 158 881 832 | 42 136 369 662 |
-| › 03 – Trésorerie |  | 914 000 000 | 936 000 000 | 914 000 000 | 936 000 000 |
+| › 03 – Trésorerie | Prévision LFI y.c. FDC et ADP | 914 000 000 | 936 000 000 | 914 000 000 | 936 000 000 |
 | 114 – Appels en garantie de l'État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 208 400 000 | 187 966 523 | 208 400 000 | 187 966 523 |
 | + | Consommation | 120 392 257 | 145 500 572 | 120 392 257 | 145 500 572 |
-| › 01 – Agriculture et environnement |  | 1 500 000 | 1 000 000 | 1 500 000 | 1 000 000 |
+| › 01 – Agriculture et environnement | Prévision LFI y.c. FDC et ADP | 1 500 000 | 1 000 000 | 1 500 000 | 1 000 000 |
 | › 02 – Soutien au domaine social, logement, santé | Prévision LFI y.c. FDC et ADP | 8 500 000 | 10 000 000 | 8 500 000 | 10 000 000 |
 | + | Consommation | 9 140 000 | 15 500 000 | 9 140 000 | 15 500 000 |
 | › 03 – Financement des entreprises et industrie | Prévision LFI y.c. FDC et ADP | 10 000 000 | 10 000 000 | 10 000 000 | 10 000 000 |
 | + | Consommation | 1 652 257 | 4 700 572 | 1 652 257 | 4 700 572 |
 | › 04 – Développement international de l'économie française | Prévision LFI y.c. FDC et ADP | 138 200 000 | 149 300 000 | 138 200 000 | 149 300 000 |
 | + | Consommation | 109 600 000 | 125 300 000 | 109 600 000 | 125 300 000 |
-| › 05 – Autres garanties |  | 50 200 000 | 17 666 523 | 50 200 000 | 17 666 523 |
+| › 05 – Autres garanties | Prévision LFI y.c. FDC et ADP | 50 200 000 | 17 666 523 | 50 200 000 | 17 666 523 |
 | 145 – Épargne | Prévision LFI y.c. FDC et ADP | 568 918 720 | 476 700 000 | 569 051 720 | 476 700 000 |
 | + | Consommation | 385 403 210 | 253 503 350 | 385 403 210 | 253 503 350 |
 | › 01 – Épargne logement | Prévision LFI y.c. FDC et ADP | 565 818 720 | 474 342 650 | 565 951 720 | 474 342 650 |
@@ -258,8 +258,8 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 | + | Consommation | 0 |  | 3 261 744 000 |  |
 | › 01 – Dotation en capital du Mécanisme européen de stabilité | Prévision LFI y.c. FDC et ADP |  | 0 | 3 261 744 000 | 0 |
 | + | Consommation | 0 |  | 3 261 744 000 |  |
-| 338 – Augmentation de capital de la Banque européenne d'investissement |  | 0 | 0 | 0 | 0 |
-| › 01 – Augmentation de capital de la Banque européenne d'investissement |  | 0 | 0 | 0 | 0 |
+| 338 – Augmentation de capital de la Banque européenne d'investissement | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
+| › 01 – Augmentation de capital de la Banque européenne d'investissement | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 50 000 000 | 1 438 500 000 | 50 000 000 | 61 500 000 |
 | + | Consommation |  | 2 999 281 360 |  | 29 853 000 |
 | › 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 50 000 000 | 1 438 500 000 | 50 000 000 | 61 500 000 |
@@ -295,7 +295,7 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 | + | Consommation | 0 |  | 3 261 744 000 |  |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 0 | 3 261 744 000 | 0 |
 | + | Consommation | 0 |  | 3 261 744 000 |  |
-| 338 / Augmentation de capital de la Banque européenne d'investissement |  | 0 | 0 | 0 | 0 |
+| 338 / Augmentation de capital de la Banque européenne d'investissement | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | 344 / Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | Prévision LFI y.c. FDC et ADP | 50 000 000 | 1 438 500 000 | 50 000 000 | 61 500 000 |
 | + | Consommation |  | 2 999 281 360 |  | 29 853 000 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 500 000 |  | 500 000 |
@@ -745,7 +745,7 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 | --- | --- | --- | --- |
 | 01 – Dette | Prévision LFI 2015 | 43 401 000 000 | 43 401 000 000 |
 | + | Consommation 2015 | 42 136 369 662 |  |
-| 03 – Trésorerie |  | 936 000 000 | 936 000 000 |
+| 03 – Trésorerie | Prévision LFI 2015 | 936 000 000 | 936 000 000 |
 | Total des AE prévues en LFI |  | 44 337 000 000 | 44 337 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -2 045 000 000 |  |
@@ -760,7 +760,7 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 | --- | --- | --- | --- |
 | 01 – Dette | Prévision LFI 2015 | 43 401 000 000 | 43 401 000 000 |
 | + | Consommation 2015 | 42 136 369 662 |  |
-| 03 – Trésorerie |  | 936 000 000 | 936 000 000 |
+| 03 – Trésorerie | Prévision LFI 2015 | 936 000 000 | 936 000 000 |
 | Total des CP prévus en LFI |  | 44 337 000 000 | 44 337 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -2 045 000 000 |  |
@@ -779,7 +779,7 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 | --- | --- | --- | --- |
 | 01 – Dette | Prévision LFI 2014 | 45 740 000 000 | 45 740 000 000 |
 | + | Consommation 2014 | 43 158 881 832 | 43 158 881 832 |
-| 03 – Trésorerie |  | 914 000 000 | 914 000 000 |
+| 03 – Trésorerie | Prévision LFI 2014 | 914 000 000 | 914 000 000 |
 | Total des AE prévues en LFI |  | 46 654 000 000 | 46 654 000 000 |
 | Total des AE consommées |  | 43 158 881 832 | 43 158 881 832 |
 <!-- /tableau -->
@@ -791,7 +791,7 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 | --- | --- | --- | --- |
 | 01 – Dette | Prévision LFI 2014 | 45 740 000 000 | 45 740 000 000 |
 | + | Consommation 2014 | 43 158 881 832 | 43 158 881 832 |
-| 03 – Trésorerie |  | 914 000 000 | 914 000 000 |
+| 03 – Trésorerie | Prévision LFI 2014 | 914 000 000 | 914 000 000 |
 | Total des CP prévus en LFI |  | 46 654 000 000 | 46 654 000 000 |
 | Total des CP consommés |  | 43 158 881 832 | 43 158 881 832 |
 <!-- /tableau -->
@@ -845,7 +845,7 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Dette | Prévision LFI |  | 43 401 000 000 | 43 401 000 000 |  | 43 401 000 000 | 43 401 000 000 |
 | + | Consommation |  | 42 136 369 662 | 42 136 369 662 |  | 42 136 369 662 | 42 136 369 662 |
-| 03 – Trésorerie |  |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
+| 03 – Trésorerie | Prévision LFI |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
 | Total des crédits prévus en LFI |  |  | 44 337 000 000 | 44 337 000 000 |  | 44 337 000 000 | 44 337 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -2 045 000 000 | -2 045 000 000 |  | -2 045 000 000 | -2 045 000 000 |
 | Total des crédits ouverts |  |  | 42 292 000 000 | 42 292 000 000 |  | 42 292 000 000 | 42 292 000 000 |
@@ -1620,24 +1620,24 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2015 | 1 000 000 | 1 000 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
 | + | Consommation 2015 | 15 500 000 |  |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
 | + | Consommation 2015 | 4 700 572 |  |
 | 04 – Développement international de l'économie française | Prévision LFI 2015 | 149 300 000 | 149 300 000 |
 | + | Consommation 2015 | 125 300 000 |  |
-| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI 2015 | 0 | 0 |
 | › 04.02 – Assurance-prospection | Prévision LFI 2015 | 111 500 000 | 111 500 000 |
 | + | Consommation 2015 | 111 200 000 |  |
 | › 04.03 – Garantie de change | Prévision LFI 2015 | 4 000 000 | 4 000 000 |
 | + | Consommation 2015 | 4 300 000 |  |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2015 | 3 800 000 | 3 800 000 |
 | + | Consommation 2015 | 4 800 000 |  |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2015 | 0 | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI 2015 | 30 000 000 | 30 000 000 |
 | + | Consommation 2015 | 5 000 000 |  |
-| 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
+| 05 – Autres garanties | Prévision LFI 2015 | 17 666 523 | 17 666 523 |
 | Total des AE prévues en LFI |  | 187 966 523 | 187 966 523 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des AE ouvertes |  | 187 966 523 |  |
@@ -1651,24 +1651,24 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2015 | 1 000 000 | 1 000 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
 | + | Consommation 2015 | 15 500 000 |  |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2015 | 10 000 000 | 10 000 000 |
 | + | Consommation 2015 | 4 700 572 |  |
 | 04 – Développement international de l'économie française | Prévision LFI 2015 | 149 300 000 | 149 300 000 |
 | + | Consommation 2015 | 125 300 000 |  |
-| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI 2015 | 0 | 0 |
 | › 04.02 – Assurance-prospection | Prévision LFI 2015 | 111 500 000 | 111 500 000 |
 | + | Consommation 2015 | 111 200 000 |  |
 | › 04.03 – Garantie de change | Prévision LFI 2015 | 4 000 000 | 4 000 000 |
 | + | Consommation 2015 | 4 300 000 |  |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2015 | 3 800 000 | 3 800 000 |
 | + | Consommation 2015 | 4 800 000 |  |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2015 | 0 | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI 2015 | 30 000 000 | 30 000 000 |
 | + | Consommation 2015 | 5 000 000 |  |
-| 05 – Autres garanties |  | 17 666 523 | 17 666 523 |
+| 05 – Autres garanties | Prévision LFI 2015 | 17 666 523 | 17 666 523 |
 | Total des CP prévus en LFI |  | 187 966 523 | 187 966 523 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des CP ouverts |  | 187 966 523 |  |
@@ -1684,23 +1684,23 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 1 500 000 | 1 500 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2014 | 1 500 000 | 1 500 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2014 | 8 500 000 | 8 500 000 |
 | + | Consommation 2014 | 9 140 000 | 9 140 000 |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2014 | 10 000 000 | 10 000 000 |
 | + | Consommation 2014 | 1 652 257 | 1 652 257 |
 | 04 – Développement international de l'économie française | Prévision LFI 2014 | 138 200 000 | 138 200 000 |
 | + | Consommation 2014 | 109 600 000 | 109 600 000 |
-| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI 2014 | 0 | 0 |
 | › 04.02 – Assurance-prospection | Prévision LFI 2014 | 110 000 000 | 110 000 000 |
 | + | Consommation 2014 | 106 100 000 | 106 100 000 |
 | › 04.03 – Garantie de change | Prévision LFI 2014 | 4 000 000 | 4 000 000 |
 | + | Consommation 2014 | 2 600 000 | 2 600 000 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2014 | 4 200 000 | 4 200 000 |
 | + | Consommation 2014 | 900 000 | 900 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur |  | 20 000 000 | 20 000 000 |
-| 05 – Autres garanties |  | 50 200 000 | 50 200 000 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2014 | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2014 | 20 000 000 | 20 000 000 |
+| 05 – Autres garanties | Prévision LFI 2014 | 50 200 000 | 50 200 000 |
 | Total des AE prévues en LFI |  | 208 400 000 | 208 400 000 |
 | Total des AE consommées |  | 120 392 257 | 120 392 257 |
 <!-- /tableau -->
@@ -1712,23 +1712,23 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 1 500 000 | 1 500 000 |
+| 01 – Agriculture et environnement | Prévision LFI 2014 | 1 500 000 | 1 500 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI 2014 | 8 500 000 | 8 500 000 |
 | + | Consommation 2014 | 9 140 000 | 9 140 000 |
 | 03 – Financement des entreprises et industrie | Prévision LFI 2014 | 10 000 000 | 10 000 000 |
 | + | Consommation 2014 | 1 652 257 | 1 652 257 |
 | 04 – Développement international de l'économie française | Prévision LFI 2014 | 138 200 000 | 138 200 000 |
 | + | Consommation 2014 | 109 600 000 | 109 600 000 |
-| › 04.01 – Assurance-crédit |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI 2014 | 0 | 0 |
 | › 04.02 – Assurance-prospection | Prévision LFI 2014 | 110 000 000 | 110 000 000 |
 | + | Consommation 2014 | 106 100 000 | 106 100 000 |
 | › 04.03 – Garantie de change | Prévision LFI 2014 | 4 000 000 | 4 000 000 |
 | + | Consommation 2014 | 2 600 000 | 2 600 000 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2014 | 4 200 000 | 4 200 000 |
 | + | Consommation 2014 | 900 000 | 900 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  | 0 | 0 |
-| › 04.06 – Garantie du risque exportateur |  | 20 000 000 | 20 000 000 |
-| 05 – Autres garanties |  | 50 200 000 | 50 200 000 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2014 | 0 | 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2014 | 20 000 000 | 20 000 000 |
+| 05 – Autres garanties | Prévision LFI 2014 | 50 200 000 | 50 200 000 |
 | Total des CP prévus en LFI |  | 208 400 000 | 208 400 000 |
 | Total des CP consommés |  | 120 392 257 | 120 392 257 |
 <!-- /tableau -->
@@ -1759,24 +1759,24 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| 01 – Agriculture et environnement | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | 02 – Soutien au domaine social, logement, santé | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation |  | 15 500 000 | 15 500 000 |  | 15 500 000 | 15 500 000 |
 | 03 – Financement des entreprises et industrie | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation |  | 4 700 572 | 4 700 572 |  | 4 700 572 | 4 700 572 |
 | 04 – Développement international de l'économie française | Prévision LFI |  | 149 300 000 | 149 300 000 |  | 149 300 000 | 149 300 000 |
 | + | Consommation |  | 125 300 000 | 125 300 000 |  | 125 300 000 | 125 300 000 |
-| › 04.01 – Assurance-crédit |  |  | 0 | 0 |  | 0 | 0 |
+| › 04.01 – Assurance-crédit | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04.02 – Assurance-prospection | Prévision LFI |  | 111 500 000 | 111 500 000 |  | 111 500 000 | 111 500 000 |
 | + | Consommation |  | 111 200 000 | 111 200 000 |  | 111 200 000 | 111 200 000 |
 | › 04.03 – Garantie de change | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
 | + | Consommation |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
 | › 04.04 – Garantie du risque économique | Prévision LFI |  | 3 800 000 | 3 800 000 |  | 3 800 000 | 3 800 000 |
 | + | Consommation |  | 4 800 000 | 4 800 000 |  | 4 800 000 | 4 800 000 |
-| › 04.05 – Garanties de taux d'intérêt Natixis |  |  | 0 | 0 |  | 0 | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
 | + | Consommation |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| 05 – Autres garanties |  |  | 17 666 523 | 17 666 523 |  | 17 666 523 | 17 666 523 |
+| 05 – Autres garanties | Prévision LFI |  | 17 666 523 | 17 666 523 |  | 17 666 523 | 17 666 523 |
 | Total des crédits prévus en LFI |  |  | 187 966 523 | 187 966 523 |  | 187 966 523 | 187 966 523 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 187 966 523 | 187 966 523 |  | 187 966 523 | 187 966 523 |

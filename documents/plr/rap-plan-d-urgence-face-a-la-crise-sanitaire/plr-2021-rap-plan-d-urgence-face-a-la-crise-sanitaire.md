@@ -514,13 +514,14 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  |  | 0 | 0 17 806 210 861 |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 17 806 210 861 |  | 17 806 210 861 |
 | 02 – Indemnisation des congés payés | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
 | 03 – Prime exceptionnelle permittents | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des AE prévues en LFI 0 |  |  | 0 | 0 |
-| Total des AE consommées 17 806 210 861 |  |  |  | 17 806 210 861 |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Total des AE consommées |  | 17 806 210 861 |  | 17 806 210 861 |
 <!-- /tableau -->
 
 <!-- tableau id=p019-t380 pages=19 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -528,13 +529,14 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements 17 806 210 861 |  |  | 0 | 0 17 806 210 861 |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 17 806 210 861 |  | 17 806 210 861 |
 | 02 – Indemnisation des congés payés | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
 | 03 – Prime exceptionnelle permittents | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
-| Total des CP prévus en LFI 0 |  |  | 0 | 0 |
-| Total des CP consommés 17 806 210 861 |  |  |  | 17 806 210 861 |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Total des CP consommés |  | 17 806 210 861 |  | 17 806 210 861 |
 <!-- /tableau -->
 
 <!-- p. 20 -->

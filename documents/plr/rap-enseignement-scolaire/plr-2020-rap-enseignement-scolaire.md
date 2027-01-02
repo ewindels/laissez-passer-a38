@@ -1449,12 +1449,12 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 | + | Consommation 2019 | 681 297 490 | 12 039 169 | 1 217 046 |  | 694 553 705 |
 | 05 – Remplacement | Prévision LFI 2019 | 1 898 186 061 |  |  | 1 898 186 061 | 1 898 186 061 |
 | + | Consommation 2019 | 1 807 620 176 |  |  |  | 1 807 620 176 |
-| 06 – Pilotage et encadrement pédagogique 1 310 799 215 7 734 536 |  |  |  |  | 1 318 533 751 | 1 318 703 751 |
-| 1 241 296 427 6 976 928 17 909 |  |  |  |  |  | 1 248 291 264 |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI 2019 | 1 310 799 215 | 7 734 536 |  | 1 318 533 751 | 1 318 703 751 |
+| + | Consommation 2019 | 1 241 296 427 | 6 976 928 | 17 909 |  | 1 248 291 264 |
 | 07 – Personnels en situations diverses | Prévision LFI 2019 | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
 | + | Consommation 2019 | 95 506 618 |  |  |  | 95 506 618 |
-| Total des CP prévus en LFI 22 501 332 725 33 876 767 7 433 160 |  |  |  |  | 22 542 642 652 | 22 542 812 652 |
-| Total des CP consommés 22 499 002 024 30 023 875 20 325 931 |  |  |  |  |  | 22 549 351 830 |
+| Total des CP prévus en LFI |  | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
+| Total des CP consommés |  | 22 499 002 024 | 30 023 875 | 20 325 931 |  | 22 549 351 830 |
 <!-- /tableau -->
 
 <!-- p. 48 -->

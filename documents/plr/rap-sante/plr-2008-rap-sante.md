@@ -137,7 +137,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 101 929 561 | 110 451 926 | 102 927 109 | 110 316 981 |
 | › 01 Niveau et qualité de l’offre de soins | Prévision LFI y.c. FDC et ADP | 66 580 970 | 72 004 058 | 66 580 970 | 71 990 429 |
 | + | Consommation | 71 140 468 | 77 881 988 | 70 304 543 | 78 817 734 |
-| › 02 Accessibilité de l’offre de soins (ancien) |  | 1 640 616 |  | 1 640 616 |  |
+| › 02 Accessibilité de l’offre de soins (ancien) | Prévision LFI y.c. FDC et ADP | 1 640 616 |  | 1 640 616 |  |
 | › 03 Modernisation du système de soins | Prévision LFI y.c. FDC et ADP | 32 060 719 | 42 091 920 | 35 660 719 | 40 270 549 |
 | + | Consommation | 30 789 093 | 32 569 938 | 32 622 566 | 31 499 247 |
 | 136 Drogue et toxicomanie | Prévision LFI y.c. FDC et ADP | 37 766 247 | 28 289 131 | 37 766 247 | 28 289 131 |
@@ -2041,7 +2041,7 @@ INDICATEUR 4.1 Taux de satisfaction, mesuré à un an et à cinq ans après la f
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | Prévision LFI 2007 | 3 370 144 |  | 63 210 826 | 66 580 970 | 66 580 970 |
 | + |  | Consommation 2007 | 3 846 188 | 42 849 | 67 251 431 |  | 71 140 468 |
-| 02 | Accessibilité de l’offre de soins |  |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
+| 02 | Accessibilité de l’offre de soins | Prévision LFI 2007 |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
 | 03 | Modernisation du système de soins | Prévision LFI 2007 | 30 944 048 |  | 1 116 671 | 32 060 719 | 32 060 719 |
 | + |  | Consommation 2007 | 28 059 093 | 115 000 | 2 615 000 |  | 30 789 093 |
 | Total des AE prévues en LFI |  |  | 34 314 192 |  | 65 968 113 | 100 282 305 | 100 282 305 |
@@ -2055,7 +2055,7 @@ INDICATEUR 4.1 Taux de satisfaction, mesuré à un an et à cinq ans après la f
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | Prévision LFI 2007 | 3 370 144 |  | 63 210 826 | 66 580 970 | 66 580 970 |
 | + |  | Consommation 2007 | 3 058 984 |  | 67 245 559 |  | 70 304 543 |
-| 02 | Accessibilité de l’offre de soins |  |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
+| 02 | Accessibilité de l’offre de soins | Prévision LFI 2007 |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
 | 03 | Modernisation du système de soins | Prévision LFI 2007 | 30 944 048 |  | 4 716 671 | 35 660 719 | 35 660 719 |
 | + |  | Consommation 2007 | 28 059 093 |  | 4 563 473 |  | 32 622 566 |
 | Total des CP prévus en LFI |  |  | 34 314 192 |  | 69 568 113 | 103 882 305 | 103 882 305 |

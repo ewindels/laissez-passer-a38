@@ -643,10 +643,10 @@ Le taux de recouvrement des indus à 24 mois a fortement progressé en 2024 pour
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 464 399 821 | 3 464 399 821 |  | 3 464 399 821 | 3 464 399 821 |
-| SNCF |  |  | 3 316 564 362 | 3 316 564 362 |  | 3 316 564 362 | 3 316 564 362 |
-| 04 – Régime de retraite du personnel de la |  |  | 886 500 000 | 886 500 000 |  | 886 500 000 | 886 500 000 |
-| RATP |  |  | 874 750 000 | 874 750 000 |  | 874 750 000 | 874 750 000 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 464 399 821 | 3 464 399 821 |  | 3 464 399 821 | 3 464 399 821 |
+| + | Consommation |  | 3 316 564 362 | 3 316 564 362 |  | 3 316 564 362 | 3 316 564 362 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 886 500 000 | 886 500 000 |  | 886 500 000 | 886 500 000 |
+| + | Consommation |  | 874 750 000 | 874 750 000 |  | 874 750 000 | 874 750 000 |
 | 05 – Autres régimes | Prévision LFI |  | 14 795 997 | 14 795 997 |  | 14 795 997 | 14 795 997 |
 | + | Consommation |  | 14 819 152 | 14 819 152 |  | 14 819 152 | 14 819 152 |
 | Total des crédits prévus en LFI * |  | 0 | 4 365 695 818 | 4 365 695 818 | 0 | 4 365 695 818 | 4 365 695 818 |

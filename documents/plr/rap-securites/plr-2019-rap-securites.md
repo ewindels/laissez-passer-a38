@@ -1055,12 +1055,12 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | + | Consommation 2019 | 1 345 884 188 |  |  |  |  | 1 345 884 188 |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2019 | 3 135 752 564 |  |  |  |  | 3 135 752 564 | 3 135 752 564 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  | 3 077 187 482 |  |
-| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets |  | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  | 3 077 187 482 |  |
 | 03 – Sécurité routière | Prévision LFI 2019 | 474 358 104 |  |  |  |  | 474 358 104 | 474 358 104 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  | 432 121 380 |  |
-| › 03.01 – Sécurité routière - Administration centrale et cabinet |  | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  | 432 121 380 |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2019 | 914 995 698 |  |  |  |  | 914 995 698 | 914 995 698 |
@@ -1113,12 +1113,12 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 | + | Consommation 2019 | 1 345 884 188 |  |  |  |  | 1 345 884 188 |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2019 | 3 135 752 564 |  |  |  |  | 3 135 752 564 | 3 135 752 564 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  | 3 077 187 482 |  |
-| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets |  | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  | 3 077 187 482 |  |
 | 03 – Sécurité routière | Prévision LFI 2019 | 474 358 104 |  |  |  |  | 474 358 104 | 474 358 104 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  | 432 121 380 |  |
-| › 03.01 – Sécurité routière - Administration centrale et cabinet |  | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  | 432 121 380 |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2019 | 914 995 698 |  |  |  |  | 914 995 698 | 914 995 698 |
@@ -1470,12 +1470,12 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 | + | Consommation | 1 345 884 188 |  | 1 345 884 188 | 1 345 884 188 |  | 1 345 884 188 |
 | 02 – Sécurité et paix publiques | Prévision LFI | 3 135 752 564 |  | 3 135 752 564 | 3 135 752 564 |  | 3 135 752 564 |
 | + | Consommation | 3 077 187 482 |  | 3 077 187 482 | 3 077 187 482 |  | 3 077 187 482 |
-| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets |  | 146 285 479 |  | 146 285 479 | 146 285 479 |  | 146 285 479 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI | 146 285 479 |  | 146 285 479 | 146 285 479 |  | 146 285 479 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI | 2 989 467 085 |  | 2 989 467 085 | 2 989 467 085 |  | 2 989 467 085 |
 | + | Consommation | 3 077 187 482 |  | 3 077 187 482 | 3 077 187 482 |  | 3 077 187 482 |
 | 03 – Sécurité routière | Prévision LFI | 474 358 104 |  | 474 358 104 | 474 358 104 |  | 474 358 104 |
 | + | Consommation | 432 121 380 |  | 432 121 380 | 432 121 380 |  | 432 121 380 |
-| › 03.01 – Sécurité routière - Administration centrale et cabinet |  | 22 105 051 |  | 22 105 051 | 22 105 051 |  | 22 105 051 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI | 22 105 051 |  | 22 105 051 | 22 105 051 |  | 22 105 051 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI | 452 253 053 |  | 452 253 053 | 452 253 053 |  | 452 253 053 |
 | + | Consommation | 432 121 380 |  | 432 121 380 | 432 121 380 |  | 432 121 380 |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI | 914 995 698 |  | 914 995 698 | 914 995 698 |  | 914 995 698 |

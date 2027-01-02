@@ -328,7 +328,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | › 07 Fonds social européen - Assistance technique | Prévision LFI y.c. FDC et ADP | 25 200 000 | 17 000 000 | 25 200 000 | 17 000 000 |
 | + | Consommation | 11 304 755 | 9 155 583 | 7 375 023 | 9 640 547 |
 | 330 Investissements dans la formation en alternance (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
-| › 01 Modernisation de l’appareil de formation en alternance (nouveau) |  |  | 250 000 000 |  | 250 000 000 |
+| › 01 Modernisation de l’appareil de formation en alternance (nouveau) | Consommation |  | 250 000 000 |  | 250 000 000 |
 | › 02 Création ou consolidation de solutions d’hébergement (nouveau) | Consommation |  | 250 000 000 |  | 250 000 000 |
 <!-- /tableau -->
 

@@ -647,8 +647,8 @@ Source des données : contrats d’études préalables aux placements et contrat
 | + | Consommation |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation |  | 1 876 333 | 1 876 333 |  | 1 876 333 | 1 876 333 |
-| 06 – Versements au profit du |  |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
-| › Mécanisme européen de stabilité |  |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
+| + | Consommation |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
 | Total des crédits prévus en LFI |  |  | 8 511 744 000 | 8 511 744 000 |  | 8 511 744 000 | 8 511 744 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 786 918 083 | \+2 786 918 083 | 0 | \+2 786 918 083 | \+2 786 918 083 |
 | Total des crédits ouverts |  | 0 | 11 298 662 083 | 11 298 662 083 | 0 | 11 298 662 083 | 11 298 662 083 |

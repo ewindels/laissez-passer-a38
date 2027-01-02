@@ -843,18 +843,23 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 | + | Consommation 2021 |  | 134 198 120 |  | 5 424 056 |  | 139 622 176 |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2021 | 17 681 221 | 89 409 |  |  |  | 17 770 630 | 17 770 630 |
 | + | Consommation 2021 | 15 723 372 |  |  |  |  | 15 723 372 |  |
-| 13 – Régulation des 16 263 621 7 004 927 80 000 12 000 communications électroniques et 15 730 149 5 466 575 71 400 -5 937 des postes (ARCEP) |  |  |  |  |  |  | 23 360 548 21 262 187 | 23 360 548 |
-| 15 – Mise en œuvre du droit de la 18 446 829 5 200 000 200 000 concurrence (Autorité de la 17 070 396 4 676 680 461 284 concurrence) |  |  |  |  |  |  | 23 846 829 22 208 360 | 23 846 829 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2021 | 16 263 621 | 7 004 927 | 80 000 |  | 12 000 | 23 360 548 | 23 360 548 |
+| + | Consommation 2021 | 15 730 149 | 5 466 575 | 71 400 |  | -5 937 | 21 262 187 |  |
+| 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2021 | 18 446 829 | 5 200 000 | 200 000 |  |  | 23 846 829 | 23 846 829 |
+| + | Consommation 2021 | 17 070 396 | 4 676 680 | 461 284 |  |  | 22 208 360 |  |
 | 22 – Contrats à impact social | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |  |
-| 23 – Industrie et services 116 522 902 5 982 546 436 091 293 108 022 404 5 958 854 426 690 116 |  |  |  |  |  |  | 558 596 741 540 671 375 | 558 596 741 |
-| 24 – Régulation concurrentielle des 220 247 472 9 920 528 5 285 369 marchés, protection économique 215 055 930 6 687 802 614 927 5 550 618 et sécurité du consommateur |  |  |  |  |  |  | 235 453 369 227 909 276 | 235 453 369 |
-| 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire 2 880 25 398 042 |  |  |  |  |  |  | 0 25 400 922 | 0 |
-| Total des CP prévus en LFI 389 162 045 212 632 523 280 000 636 755 254 3 912 000 |  |  |  |  |  |  | 1 242 741 822 | 1 242 741 822 |
+| 23 – Industrie et services | Prévision LFI 2021 | 116 522 902 | 5 982 546 |  | 436 091 293 |  | 558 596 741 | 558 596 741 |
+| + | Consommation 2021 | 108 022 404 | 5 958 854 |  | 426 690 116 |  | 540 671 375 |  |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI 2021 | 220 247 472 | 9 920 528 |  | 5 285 369 |  | 235 453 369 | 235 453 369 |
+| + | Consommation 2021 | 215 055 930 | 6 687 802 | 614 927 | 5 550 618 |  | 227 909 276 |  |
+| 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  | 2 880 |  | 25 398 042 |  | 25 400 922 |  |
+| Total des CP prévus en LFI |  | 389 162 045 | 212 632 523 | 280 000 | 636 755 254 | 3 912 000 | 1 242 741 822 | 1 242 741 822 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+84 698 (hors titre 2) |  |  | \+84 698 |  |
-| Ouvertures / annulations -8 493 751 +126 683 718 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+118 189 967 |  |
-| Total des CP ouverts 380 668 294 980 348 193 (hors titre 2) |  |  |  |  |  |  | 1 361 016 487 |  |
-| Total des CP consommés 371 602 251 200 043 961 1 147 611 631 784 213 3 726 376 |  |  |  |  |  |  | 1 208 304 412 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -8 493 751 | \+126 683 718 (hors titre 2) |  |  |  | \+118 189 967 |  |
+| Total des CP ouverts |  | 380 668 294 | 980 348 193 (hors titre 2) |  |  |  | 1 361 016 487 |  |
+| Total des CP consommés |  | 371 602 251 | 200 043 961 | 1 147 611 | 631 784 213 | 3 726 376 | 1 208 304 412 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -5270,12 +5275,14 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 1 100 000 et financière de la France dans le cadre national, 84 517 228 239 482 377 2 165 742 international et européen |  |  |  |  | 315 481 243 | 316 981 243 326 165 347 |
-| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 4 823 331 277 |  |  |  |  | 67 693 976 | 67 693 976 67 105 415 |
+| 01 – Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2020 | 67 722 559 | 246 658 684 | 1 100 000 | 315 481 243 | 316 981 243 |
+| + | Consommation 2020 | 84 517 228 | 239 482 377 | 2 165 742 |  | 326 165 347 |
+| 02 – Développement international de l'économie française | Prévision LFI 2020 | 62 126 976 | 5 567 000 |  | 67 693 976 | 67 693 976 |
+| + | Consommation 2020 | 62 281 808 | 4 823 331 | 277 |  | 67 105 415 |
 | 04 – Économie sociale, solidaire et responsable | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 129 849 535 252 225 684 1 100 000 |  |  |  |  | 383 175 219 | 384 675 219 |
-| Total des AE consommées 146 799 036 244 305 708 2 166 019 |  |  |  |  |  | 393 270 762 |
+| Total des AE prévues en LFI |  | 129 849 535 | 252 225 684 | 1 100 000 | 383 175 219 | 384 675 219 |
+| Total des AE consommées |  | 146 799 036 | 244 305 708 | 2 166 019 |  | 393 270 762 |
 <!-- /tableau -->
 
 <!-- tableau id=p153-t388 pages=153 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -5283,12 +5290,14 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 3 500 000 et financière de la France dans le cadre national, 84 517 228 242 379 419 2 565 742 international et européen |  |  |  |  | 317 881 243 | 319 381 243 329 462 389 |
-| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 5 202 515 277 |  |  |  |  | 67 693 976 | 67 693 976 67 484 599 |
+| 01 – Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2020 | 67 722 559 | 246 658 684 | 3 500 000 | 317 881 243 | 319 381 243 |
+| + | Consommation 2020 | 84 517 228 | 242 379 419 | 2 565 742 |  | 329 462 389 |
+| 02 – Développement international de l'économie française | Prévision LFI 2020 | 62 126 976 | 5 567 000 |  | 67 693 976 | 67 693 976 |
+| + | Consommation 2020 | 62 281 808 | 5 202 515 | 277 |  | 67 484 599 |
 | 04 – Économie sociale, solidaire et responsable | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 129 849 535 252 225 684 3 500 000 |  |  |  |  | 385 575 219 | 387 075 219 |
-| Total des CP consommés 146 799 036 247 581 934 2 566 019 |  |  |  |  |  | 396 946 988 |
+| Total des CP prévus en LFI |  | 129 849 535 | 252 225 684 | 3 500 000 | 385 575 219 | 387 075 219 |
+| Total des CP consommés |  | 146 799 036 | 247 581 934 | 2 566 019 |  | 396 946 988 |
 <!-- /tableau -->
 
 <!-- tableau id=p153-t658 pages=153-154 -->

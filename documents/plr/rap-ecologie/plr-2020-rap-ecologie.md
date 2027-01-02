@@ -1533,13 +1533,16 @@ Les services sont également incités à mener des campagnes de contrôles coord
 | + | Consommation 2019 | -174 945 |  | -32 313 578 |  | -32 488 522 |
 | 47 – Fonctions support | Prévision LFI 2019 | 18 297 176 |  |  | 18 297 176 | 20 147 176 |
 | + | Consommation 2019 | 14 834 783 | 801 522 | 5 725 254 |  | 21 361 559 |
-| 50 – Transport routier 1 300 000 2 375 722 1 966 109 2 923 309 1 032 082 1 856 589 |  |  |  |  | 5 641 831 | 5 641 831 5 811 979 |
-| 51 – Sécurité ferroviaire 254 884 12 282 980 27 919 344 |  |  |  |  | 0 | 32 000 000 40 457 208 |
-| 52 – Transport aérien 3 700 000 8 600 000 42 390 000 7 919 678 2 847 309 39 034 447 |  |  |  |  | 54 690 000 | 54 690 000 49 801 434 |
+| 50 – Transport routier | Prévision LFI 2019 | 1 300 000 | 2 375 722 | 1 966 109 | 5 641 831 | 5 641 831 |
+| + | Consommation 2019 | 2 923 309 | 1 032 082 | 1 856 589 |  | 5 811 979 |
+| 51 – Sécurité ferroviaire | Prévision LFI 2019 |  |  |  | 0 | 32 000 000 |
+| + | Consommation 2019 | 254 884 | 12 282 980 | 27 919 344 |  | 40 457 208 |
+| 52 – Transport aérien | Prévision LFI 2019 | 3 700 000 | 8 600 000 | 42 390 000 | 54 690 000 | 54 690 000 |
+| + | Consommation 2019 | 7 919 678 | 2 847 309 | 39 034 447 |  | 49 801 434 |
 | 53 – Dotation exceptionnelle à l'AFITF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 488 511 763 130 375 722 2 746 713 174 |  |  |  |  | 3 365 600 659 | 5 417 998 659 |
-| Total des AE consommées 683 800 550 1 128 602 952 3 602 792 182 |  |  |  |  |  | 5 415 195 684 |
+| Total des AE prévues en LFI |  | 488 511 763 | 130 375 722 | 2 746 713 174 | 3 365 600 659 | 5 417 998 659 |
+| Total des AE consommées |  | 683 800 550 | 1 128 602 952 | 3 602 792 182 |  | 5 415 195 684 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1549,21 +1552,32 @@ Les services sont également incités à mener des campagnes de contrôles coord
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement 54 476 965 463 204 186 41 953 272 |  |  |  |  | 0 | 589 033 865 559 634 424 |
-| 04 – Routes - Entretien 189 809 700 124 800 000 3 200 000 316 898 444 515 635 171 6 117 733 |  |  |  |  | 317 809 700 | 833 857 700 838 651 348 |
-| 41 – Ferroviaire 2 421 195 588 913 310 443 3 094 421 268 |  |  |  |  | 2 421 195 588 | 3 034 616 394 3 095 335 022 |
-| 42 – Voies navigables 251 466 098 248 799 706 973 629 850 732 |  |  |  |  | 251 466 098 | 252 866 098 250 624 067 |
-| 43 – Ports 400 000 99 374 836 1 883 714 4 006 869 138 120 204 |  |  |  |  | 99 774 836 | 131 395 483 144 010 786 |
-| 44 – Transports collectifs 12 437 602 1 643 865 214 768 344 |  |  |  |  | 12 437 602 | 292 658 656 216 412 209 |
-| 45 – Transports combinés 32 109 039 124 494 33 078 804 |  |  |  |  | 32 109 039 | 38 359 039 33 203 297 |
-| 47 – Fonctions support 18 297 176 13 946 617 856 239 5 520 193 |  |  |  |  | 18 297 176 | 20 147 176 20 323 050 |
-| 50 – Transport routier 1 300 000 2 375 722 1 966 109 2 217 702 1 010 036 1 903 607 |  |  |  |  | 5 641 831 | 5 641 831 5 131 345 |
-| 51 – Sécurité ferroviaire 284 960 9 643 658 22 161 024 |  |  |  |  | 0 | 32 000 000 32 089 641 |
-| 52 – Transport aérien 4 700 000 6 100 000 24 107 000 6 063 131 2 281 879 18 019 025 |  |  |  |  | 34 907 000 | 34 907 000 26 364 035 |
+| 01 – Routes - Développement | Prévision LFI 2019 |  |  |  | 0 | 589 033 865 |
+| + | Consommation 2019 | 54 476 965 | 463 204 186 | 41 953 272 |  | 559 634 424 |
+| 04 – Routes - Entretien | Prévision LFI 2019 | 189 809 700 | 124 800 000 | 3 200 000 | 317 809 700 | 833 857 700 |
+| + | Consommation 2019 | 316 898 444 | 515 635 171 | 6 117 733 |  | 838 651 348 |
+| 41 – Ferroviaire | Prévision LFI 2019 |  |  | 2 421 195 588 | 2 421 195 588 | 3 034 616 394 |
+| + | Consommation 2019 | 913 310 | 443 | 3 094 421 268 |  | 3 095 335 022 |
+| 42 – Voies navigables | Prévision LFI 2019 | 251 466 098 |  |  | 251 466 098 | 252 866 098 |
+| + | Consommation 2019 | 248 799 706 | 973 629 | 850 732 |  | 250 624 067 |
+| 43 – Ports | Prévision LFI 2019 | 400 000 |  | 99 374 836 | 99 774 836 | 131 395 483 |
+| + | Consommation 2019 | 1 883 714 | 4 006 869 | 138 120 204 |  | 144 010 786 |
+| 44 – Transports collectifs | Prévision LFI 2019 |  |  | 12 437 602 | 12 437 602 | 292 658 656 |
+| + | Consommation 2019 | 1 643 865 |  | 214 768 344 |  | 216 412 209 |
+| 45 – Transports combinés | Prévision LFI 2019 |  |  | 32 109 039 | 32 109 039 | 38 359 039 |
+| + | Consommation 2019 | 124 494 |  | 33 078 804 |  | 33 203 297 |
+| 47 – Fonctions support | Prévision LFI 2019 | 18 297 176 |  |  | 18 297 176 | 20 147 176 |
+| + | Consommation 2019 | 13 946 617 | 856 239 | 5 520 193 |  | 20 323 050 |
+| 50 – Transport routier | Prévision LFI 2019 | 1 300 000 | 2 375 722 | 1 966 109 | 5 641 831 | 5 641 831 |
+| + | Consommation 2019 | 2 217 702 | 1 010 036 | 1 903 607 |  | 5 131 345 |
+| 51 – Sécurité ferroviaire | Prévision LFI 2019 |  |  |  | 0 | 32 000 000 |
+| + | Consommation 2019 | 284 960 | 9 643 658 | 22 161 024 |  | 32 089 641 |
+| 52 – Transport aérien | Prévision LFI 2019 | 4 700 000 | 6 100 000 | 24 107 000 | 34 907 000 | 34 907 000 |
+| + | Consommation 2019 | 6 063 131 | 2 281 879 | 18 019 025 |  | 26 364 035 |
 | 53 – Dotation exceptionnelle à l'AFITF | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 465 972 974 133 275 722 2 594 390 174 |  |  |  |  | 3 193 638 870 | 5 265 483 242 |
-| Total des CP consommés 647 252 908 997 612 111 3 576 914 204 |  |  |  |  |  | 5 221 779 223 |
+| Total des CP prévus en LFI |  | 465 972 974 | 133 275 722 | 2 594 390 174 | 3 193 638 870 | 5 265 483 242 |
+| Total des CP consommés |  | 647 252 908 | 997 612 111 | 3 576 914 204 |  | 5 221 779 223 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -14613,16 +14627,20 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie 4 604 037 477 500 5 559 660 442 038 |  |  |  |  | 5 081 537 | 5 157 567 6 001 698 |
+| 01 – Politique de l'énergie | Prévision LFI 2019 | 4 604 037 | 477 500 |  | 5 081 537 | 5 157 567 |
+| + | Consommation 2019 | 5 559 660 | 442 038 |  |  | 6 001 698 |
 | 02 – Accompagnement transition énergétique | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 03 – Aides à l'acquisition de véhicules propres | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 04 – Gestion économique et sociale de l'après-mines 13 061 300 346 376 000 13 229 082 300 382 486 |  |  |  |  | 359 437 300 | 359 437 300 313 611 568 |
-| 05 – Lutte contre le changement climatique et pour la qualité 10 970 000 22 815 000 de l'air 5 626 660 22 719 101 89 960 |  |  |  |  | 33 785 000 | 33 785 000 28 435 721 |
-| 06 – Soutien 1 826 409 2 953 710 |  |  |  |  | 1 826 409 | 1 826 409 2 953 710 |
-| Total des AE prévues en LFI 30 461 746 369 668 500 0 |  |  |  |  | 400 130 246 | 400 206 276 |
-| Total des AE consommées 27 369 112 323 543 624 89 960 |  |  |  |  |  | 351 002 697 |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2019 | 13 061 300 | 346 376 000 |  | 359 437 300 | 359 437 300 |
+| + | Consommation 2019 | 13 229 082 | 300 382 486 |  |  | 313 611 568 |
+| 05 – Lutte contre le changement climatique et pour la qualité de l'air | Prévision LFI 2019 | 10 970 000 | 22 815 000 |  | 33 785 000 | 33 785 000 |
+| + | Consommation 2019 | 5 626 660 | 22 719 101 | 89 960 |  | 28 435 721 |
+| 06 – Soutien | Prévision LFI 2019 | 1 826 409 |  |  | 1 826 409 | 1 826 409 |
+| + | Consommation 2019 | 2 953 710 |  |  |  | 2 953 710 |
+| Total des AE prévues en LFI |  | 30 461 746 | 369 668 500 | 0 | 400 130 246 | 400 206 276 |
+| Total des AE consommées |  | 27 369 112 | 323 543 624 | 89 960 |  | 351 002 697 |
 <!-- /tableau -->
 
 <!-- tableau id=p397-t518 pages=397 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -14630,16 +14648,20 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie 4 604 037 477 500 5 194 071 442 038 |  |  |  |  | 5 081 537 | 5 157 567 5 636 108 |
+| 01 – Politique de l'énergie | Prévision LFI 2019 | 4 604 037 | 477 500 |  | 5 081 537 | 5 157 567 |
+| + | Consommation 2019 | 5 194 071 | 442 038 |  |  | 5 636 108 |
 | 02 – Accompagnement transition énergétique | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | 03 – Aides à l'acquisition de véhicules propres | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 04 – Gestion économique et sociale de l'après-mines 13 061 300 346 376 000 13 177 546 300 382 486 |  |  |  |  | 359 437 300 | 359 437 300 313 560 032 |
-| 05 – Lutte contre le changement climatique et pour la qualité 10 970 000 22 815 000 de l'air 58 870 990 22 718 729 89 960 |  |  |  |  | 33 785 000 | 33 785 000 81 679 679 |
-| 06 – Soutien 1 826 409 2 725 660 |  |  |  |  | 1 826 409 | 1 826 409 2 725 660 |
-| Total des CP prévus en LFI 30 461 746 369 668 500 0 |  |  |  |  | 400 130 246 | 400 206 276 |
-| Total des CP consommés 79 968 266 323 543 253 89 960 |  |  |  |  |  | 403 601 479 |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2019 | 13 061 300 | 346 376 000 |  | 359 437 300 | 359 437 300 |
+| + | Consommation 2019 | 13 177 546 | 300 382 486 |  |  | 313 560 032 |
+| 05 – Lutte contre le changement climatique et pour la qualité de l'air | Prévision LFI 2019 | 10 970 000 | 22 815 000 |  | 33 785 000 | 33 785 000 |
+| + | Consommation 2019 | 58 870 990 | 22 718 729 | 89 960 |  | 81 679 679 |
+| 06 – Soutien | Prévision LFI 2019 | 1 826 409 |  |  | 1 826 409 | 1 826 409 |
+| + | Consommation 2019 | 2 725 660 |  |  |  | 2 725 660 |
+| Total des CP prévus en LFI |  | 30 461 746 | 369 668 500 | 0 | 400 130 246 | 400 206 276 |
+| Total des CP consommés |  | 79 968 266 | 323 543 253 | 89 960 |  | 403 601 479 |
 <!-- /tableau -->
 
 <!-- p. 398 -->
@@ -16563,16 +16585,22 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau métropolitain 1 594 851 079 1 703 823 756 |  |  |  | 1 594 851 079 | 1 594 851 079 1 703 823 756 |
-| 02 – Protection des consommateurs en situation de précarité énergétique 14 381 597 894 786 010 23 388 026 887 422 112 |  |  |  | 909 167 607 | 909 167 607 910 810 138 |
-| 03 – Soutien à la cogénération 725 871 151 725 871 151 |  |  |  | 725 871 151 | 725 871 151 725 871 151 |
-| 05 – Frais de support 62 613 832 62 613 832 |  |  |  | 62 613 832 | 62 613 832 62 613 832 |
-| 06 – Médiateur de l'énergie 5 000 000 4 850 000 |  |  |  | 5 000 000 | 5 000 000 4 850 000 |
-| 07 – Fermeture de la centrale de Fessenheim 407 000 000 |  |  |  | 0 | 0 407 000 000 |
+| 01 – Solidarité avec les zones non interconnectées au réseau métropolitain | Prévision LFI 2019 |  | 1 594 851 079 | 1 594 851 079 | 1 594 851 079 |
+| + | Consommation 2019 |  | 1 703 823 756 |  | 1 703 823 756 |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI 2019 | 14 381 597 | 894 786 010 | 909 167 607 | 909 167 607 |
+| + | Consommation 2019 | 23 388 026 | 887 422 112 |  | 910 810 138 |
+| 03 – Soutien à la cogénération | Prévision LFI 2019 |  | 725 871 151 | 725 871 151 | 725 871 151 |
+| + | Consommation 2019 |  | 725 871 151 |  | 725 871 151 |
+| 05 – Frais de support | Prévision LFI 2019 |  | 62 613 832 | 62 613 832 | 62 613 832 |
+| + | Consommation 2019 |  | 62 613 832 |  | 62 613 832 |
+| 06 – Médiateur de l'énergie | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2019 |  | 4 850 000 |  | 4 850 000 |
+| 07 – Fermeture de la centrale de Fessenheim | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 | 407 000 000 |  |  | 407 000 000 |
 | 08 – Contentieux | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des AE prévues en LFI 14 381 597 3 283 122 072 |  |  |  | 3 297 503 669 | 3 297 503 669 |
-| Total des AE consommées 430 388 026 3 384 580 851 |  |  |  |  | 3 814 968 877 |
+| Total des AE prévues en LFI |  | 14 381 597 | 3 283 122 072 | 3 297 503 669 | 3 297 503 669 |
+| Total des AE consommées |  | 430 388 026 | 3 384 580 851 |  | 3 814 968 877 |
 <!-- /tableau -->
 
 <!-- tableau id=p452-t638 pages=452-453 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -16590,11 +16618,12 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 | + | Consommation 2019 |  | 62 613 832 |  | 62 613 832 |
 | 06 – Médiateur de l'énergie | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
 | + | Consommation 2019 |  | 4 850 000 |  | 4 850 000 |
-| 07 – Fermeture de la centrale de Fessenheim 91 000 000 |  |  |  | 91 000 000 | 91 000 000 0 |
+| 07 – Fermeture de la centrale de Fessenheim | Prévision LFI 2019 | 91 000 000 |  | 91 000 000 | 91 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
 | 08 – Contentieux | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des CP prévus en LFI 105 381 597 3 213 978 941 |  |  |  | 3 319 360 538 | 3 319 360 538 |
-| Total des CP consommés 19 356 764 3 229 258 051 |  |  |  |  | 3 248 614 814 |
+| Total des CP prévus en LFI |  | 105 381 597 | 3 213 978 941 | 3 319 360 538 | 3 319 360 538 |
+| Total des CP consommés |  | 19 356 764 | 3 229 258 051 |  | 3 248 614 814 |
 <!-- /tableau -->
 
 <!-- p. 453 -->

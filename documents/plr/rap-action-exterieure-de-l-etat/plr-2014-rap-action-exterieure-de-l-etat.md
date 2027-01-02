@@ -6144,8 +6144,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2014 | 172 928 869 | 17 935 000 |  | 20 392 100 | 211 255 969 | 211 294 969 |
 | + | Consommation 2014 | 166 985 308 | 15 250 896 |  | 16 959 662 | 199 195 866 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
-| AEFE |  |  | 3 280 |  | 106 540 613 | 106 543 893 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2014 |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
+| + | Consommation 2014 |  | 3 280 |  | 106 540 613 | 106 543 893 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2014 | 45 944 594 |  |  |  | 45 944 594 | 46 944 594 |
 | + | Consommation 2014 | 48 280 321 | 332 694 | 619 660 | 543 | 49 233 218 |  |
 | Total des AE prévues en LFI |  | 218 873 463 | 17 935 000 |  | 139 204 100 | 376 012 563 | 377 051 563 |
@@ -6162,8 +6162,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2014 | 172 928 869 | 17 935 000 |  | 20 392 100 | 211 255 969 | 211 294 969 |
 | + | Consommation 2014 | 166 985 308 | 15 371 739 |  | 16 975 382 | 199 332 429 |  |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
-| AEFE |  |  | 3 280 |  | 106 540 613 | 106 543 893 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2014 |  |  |  | 118 812 000 | 118 812 000 | 118 812 000 |
+| + | Consommation 2014 |  | 3 280 |  | 106 540 613 | 106 543 893 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2014 | 45 944 594 |  |  |  | 45 944 594 | 46 944 594 |
 | + | Consommation 2014 | 48 280 321 | 332 009 | 933 724 | 543 | 49 546 597 |  |
 | Total des CP prévus en LFI |  | 218 873 463 | 17 935 000 |  | 139 204 100 | 376 012 563 | 377 051 563 |
@@ -6184,8 +6184,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2013 | 167 115 109 | 14 361 800 |  | 20 039 430 | 201 516 339 | 201 550 239 |
 | + | Consommation 2013 | 160 533 934 | 13 315 172 | -23 929 | 17 129 553 |  | 190 954 730 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 110 300 000 | 110 300 000 | 110 300 000 |
-| AEFE |  |  | 738 |  | 103 519 666 |  | 103 520 404 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2013 |  |  |  | 110 300 000 | 110 300 000 | 110 300 000 |
+| + | Consommation 2013 |  | 738 |  | 103 519 666 |  | 103 520 404 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2013 | 45 379 858 |  |  | 0 | 45 379 858 | 46 115 858 |
 | + | Consommation 2013 | 54 020 275 | 177 782 | 561 998 |  |  | 54 760 055 |
 | Total des AE prévues en LFI |  | 212 494 967 | 14 361 800 |  | 130 339 430 | 357 196 197 | 357 966 097 |
@@ -6199,8 +6199,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2013 | 167 115 109 | 14 361 800 |  | 20 039 430 | 201 516 339 | 201 550 239 |
 | + | Consommation 2013 | 160 533 934 | 13 768 205 | 0 | 17 116 240 |  | 191 418 379 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 110 300 000 | 110 300 000 | 110 300 000 |
-| AEFE |  |  | 738 |  | 103 519 666 |  | 103 520 404 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2013 |  |  |  | 110 300 000 | 110 300 000 | 110 300 000 |
+| + | Consommation 2013 |  | 738 |  | 103 519 666 |  | 103 520 404 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2013 | 45 379 858 |  |  | 0 | 45 379 858 | 46 115 858 |
 | + | Consommation 2013 | 54 020 275 | 177 782 | 253 241 |  |  | 54 451 298 |
 | Total des CP prévus en LFI |  | 212 494 967 | 14 361 800 |  | 130 339 430 | 357 196 197 | 357 966 097 |

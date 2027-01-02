@@ -302,7 +302,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 343 423 |  | 343 423 |  |
 | 03 Fiscalité des particuliers et fiscalité directe locale (nouveau) | Prévision LFI y.c. FDC et ADP | 2 400 000 | 2 400 000 | 2 400 000 | 2 400 000 |
 | + | Consommation | 2 133 026 | 3 027 166 | 2 133 026 | 3 027 166 |
-| 05 Gestion financière de l’État hors fiscalité (nouveau) |  | 22 797 | 30 990 | 22 797 | 31 566 |
+| 05 Gestion financière de l’État hors fiscalité (nouveau) | Consommation | 22 797 | 30 990 | 22 797 | 31 566 |
 | 06 Gestion des pensions (nouveau) | Prévision LFI y.c. FDC et ADP | 200 000 | 200 000 | 200 000 | 200 000 |
 | + | Consommation | 181 990 | 152 847 | 181 990 | 152 847 |
 | 07 Gestion financière du secteur public local hors fiscalité (nouveau) | Prévision LFI y.c. FDC et ADP | 400 000 | 400 000 | 400 000 | 400 000 |
@@ -3233,10 +3233,10 @@ L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déc
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises (nouveau) |  |  |  |  |  |
-| 02 | Fiscalité des PME (nouveau) |  | 500 000 |  | 500 000 | 500 000 |
+| 02 | Fiscalité des PME (nouveau) | Prévision LFI 2009 | 500 000 |  | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale (nouveau) | Prévision LFI 2009 | 2 400 000 |  | 2 400 000 | 2 400 000 |
 | + |  | Consommation 2009 | 3 027 166 |  | 3 027 166 |  |
-| 05 | Gestion financière de l’État hors fiscalité (nouveau) |  | 30 990 |  | 30 990 |  |
+| 05 | Gestion financière de l’État hors fiscalité (nouveau) | Consommation 2009 | 30 990 |  | 30 990 |  |
 | 06 | Gestion des pensions (nouveau) | Prévision LFI 2009 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation 2009 | 152 847 |  | 152 847 |  |
 | 07 | Gestion financière du secteur public local hors fiscalité (nouveau) | Prévision LFI 2009 | 400 000 |  | 400 000 | 400 000 |
@@ -3259,10 +3259,10 @@ L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déc
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises (nouveau) |  |  |  |  |  |
-| 02 | Fiscalité des PME (nouveau) |  | 500 000 |  | 500 000 | 500 000 |
+| 02 | Fiscalité des PME (nouveau) | Prévision LFI 2009 | 500 000 |  | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale (nouveau) | Prévision LFI 2009 | 2 400 000 |  | 2 400 000 | 2 400 000 |
 | + |  | Consommation 2009 | 3 027 166 |  | 3 027 166 |  |
-| 05 | Gestion financière de l’État hors fiscalité (nouveau) |  | 31 566 |  | 31 566 |  |
+| 05 | Gestion financière de l’État hors fiscalité (nouveau) | Consommation 2009 | 31 566 |  | 31 566 |  |
 | 06 | Gestion des pensions (nouveau) | Prévision LFI 2009 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation 2009 | 152 847 |  | 152 847 |  |
 | 07 | Gestion financière du secteur public local hors fiscalité (nouveau) | Prévision LFI 2009 | 400 000 |  | 400 000 | 400 000 |
@@ -3474,10 +3474,10 @@ ACTION n° 09 : Soutien
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises (nouveau) |  |  |  |  |  |  |  |
-| 02 | Fiscalité des PME (nouveau) |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 02 | Fiscalité des PME (nouveau) | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale (nouveau) | Prévision LFI |  | 2 400 000 | 2 400 000 |  | 2 400 000 | 2 400 000 |
 | + |  | Consommation |  | 3 027 166 | 3 027 166 |  | 3 027 166 | 3 027 166 |
-| 05 | Gestion financière de l’État hors fiscalité (nouveau) |  |  | 30 990 | 30 990 |  | 31 566 | 31 566 |
+| 05 | Gestion financière de l’État hors fiscalité (nouveau) | Consommation |  | 30 990 | 30 990 |  | 31 566 | 31 566 |
 | 06 | Gestion des pensions (nouveau) | Prévision LFI |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
 | + |  | Consommation |  | 152 847 | 152 847 |  | 152 847 | 152 847 |
 | 07 | Gestion financière du secteur public local hors fiscalité (nouveau) | Prévision LFI |  | 400 000 | 400 000 |  | 400 000 | 400 000 |

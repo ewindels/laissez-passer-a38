@@ -6532,11 +6532,10 @@ Consommations sur le titre 1 : 262
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sites, paysages, publicité (libellé modifié) | Prévision LFI 2012 | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
 | + |  | Consommation 2012 | 26 079 505 | 128 259 | 38 310 142 | 567 000 |  | 65 084 906 |
-| 02 | logistique, formation et contentieux (libellé modifié) |  | 0 |  |  |  |  | 0 |
+| 02 | logistique, formation et contentieux (libellé modifié) | Consommation 2012 | 0 |  |  |  |  | 0 |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI 2012 | 179 027 211 | 1 345 000 | 88 429 930 |  | 268 802 141 | 272 802 141 |
 | + |  | Consommation 2012 | 163 377 957 | 1 091 825 | 88 064 472 | 2 358 200 |  | 254 892 716 |
-| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique |  |  |  |  |  |  |  |
-| + |  | Consommation 2012 | 582 000 |  | 5 748 418 | 0 |  | 6 330 418 |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique | Consommation 2012 | 582 000 |  | 5 748 418 | 0 |  | 6 330 418 |
 | Total des CP prévus en LFI |  |  | 184 377 211 | 1 345 000 | 94 230 705 |  | 279 952 916 | 283 952 916 |
 | Total des CP consommés |  |  | 190 039 462 | 1 220 084 | 132 123 032 | 2 925 200 |  | 326 308 040 |
 <!-- /tableau -->

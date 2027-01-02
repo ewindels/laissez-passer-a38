@@ -2258,10 +2258,10 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 | + | Consommation 2015 | 1 355 649 | 19 779 | -10 532 767 | -9 157 339 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2015 |  |  | 16 039 563 | 16 039 563 | 36 039 563 |
 | + | Consommation 2015 | 0 |  | 17 585 973 | 17 585 973 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 3 935 174 | 3 935 174 | 3 935 174 |
-| Poitevin - Poitou Charentes |  | 0 |  | 25 689 | 25 689 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 1 827 660 |  | 749 889 | 2 577 549 | 2 577 549 |
-| Guadeloupe |  | 1 272 327 |  | 3 539 175 | 4 811 502 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2015 |  |  | 3 935 174 | 3 935 174 | 3 935 174 |
+| + | Consommation 2015 | 0 |  | 25 689 | 25 689 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2015 | 1 827 660 |  | 749 889 | 2 577 549 | 2 577 549 |
+| + | Consommation 2015 | 1 272 327 |  | 3 539 175 | 4 811 502 |  |
 | Total des AE prévues en LFI |  | 2 534 225 |  | 27 056 065 | 29 590 290 | 49 590 290 |
 | Ouvertures par voie de FDC et ADP |  | \+25 000 000 |  |  | \+25 000 000 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+810 951 |  |  | \+810 951 |  |
@@ -2278,10 +2278,10 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 | + | Consommation 2015 | 1 162 750 | 19 779 | -1 723 144 | -540 615 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2015 |  |  | 18 785 666 | 18 785 666 | 28 785 666 |
 | + | Consommation 2015 | 15 635 |  | 33 254 410 | 33 270 045 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 3 622 133 | 3 622 133 | 3 622 133 |
-| Poitevin - Poitou Charentes |  | 33 787 |  | 3 169 114 | 3 202 901 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 1 828 057 |  | 754 594 | 2 582 651 | 2 582 651 |
-| Guadeloupe |  | 972 303 |  | 3 133 614 | 4 105 917 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2015 |  |  | 3 622 133 | 3 622 133 | 3 622 133 |
+| + | Consommation 2015 | 33 787 |  | 3 169 114 | 3 202 901 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2015 | 1 828 057 |  | 754 594 | 2 582 651 | 2 582 651 |
+| + | Consommation 2015 | 972 303 |  | 3 133 614 | 4 105 917 |  |
 | Total des CP prévus en LFI |  | 2 536 020 |  | 30 557 846 | 33 093 866 | 43 093 866 |
 | Ouvertures par voie de FDC et ADP |  | \+17 569 306 |  |  | \+17 569 306 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+14 796 921 |  |  | \+14 796 921 |  |
@@ -2442,8 +2442,8 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 | + | Consommation |  | -9 157 339 | -9 157 339 |  | -540 615 | -540 615 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 16 039 563 | 36 039 563 |  | 18 785 666 | 28 785 666 |
 | + | Consommation |  | 17 585 973 | 17 585 973 |  | 33 270 045 | 33 270 045 |
-| 06 – Plan gouvernemental sur le Marais |  |  | 3 935 174 | 3 935 174 |  | 3 622 133 | 3 622 133 |
-| Poitevin - Poitou Charentes |  |  | 25 689 | 25 689 |  | 3 202 901 | 3 202 901 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 3 935 174 | 3 935 174 |  | 3 622 133 | 3 622 133 |
+| + | Consommation |  | 25 689 | 25 689 |  | 3 202 901 | 3 202 901 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 577 549 | 2 577 549 |  | 2 582 651 | 2 582 651 |
 | + | Consommation |  | 4 811 502 | 4 811 502 |  | 4 105 917 | 4 105 917 |
 | Total des crédits prévus en LFI |  |  | 29 590 290 | 49 590 290 |  | 33 093 866 | 43 093 866 |
@@ -3638,8 +3638,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 331 819 031 | 331 819 031 |  | 331 819 031 | 331 819 031 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 303 210 136 | 303 210 136 |  | 303 046 756 | 303 046 756 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 331 819 031 | 331 819 031 |  | 331 819 031 | 331 819 031 |
+| + | Consommation |  | 303 210 136 | 303 210 136 |  | 303 046 756 | 303 046 756 |
 | 02 – Revitalisation économique et emploi | Prévision LFI |  | 83 348 996 | 83 348 996 |  | 83 348 996 | 83 348 996 |
 | + | Consommation |  | 92 802 754 | 92 802 754 |  | 92 802 754 | 92 802 754 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI | 21 188 680 | 12 568 298 | 33 756 978 | 21 188 680 | 12 852 028 | 34 040 708 |

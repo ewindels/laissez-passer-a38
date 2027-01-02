@@ -713,10 +713,10 @@ Une attention particulière sera apportée au suivi de cet indicateur en 2024 af
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 450 066 342 | 3 450 066 342 |  | 3 450 066 342 | 3 450 066 342 |
-| SNCF |  |  | 3 245 828 237 | 3 245 828 237 |  | 3 245 828 237 | 3 245 828 237 |
-| 04 – Régime de retraite du personnel de la |  |  | 810 663 500 | 810 663 500 |  | 810 663 500 | 810 663 500 |
-| RATP |  |  | 809 755 292 | 809 755 292 |  | 809 755 292 | 809 755 292 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 450 066 342 | 3 450 066 342 |  | 3 450 066 342 | 3 450 066 342 |
+| + | Consommation |  | 3 245 828 237 | 3 245 828 237 |  | 3 245 828 237 | 3 245 828 237 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 810 663 500 | 810 663 500 |  | 810 663 500 | 810 663 500 |
+| + | Consommation |  | 809 755 292 | 809 755 292 |  | 809 755 292 | 809 755 292 |
 | 05 – Autres régimes | Prévision LFI |  | 17 876 035 | 17 876 035 |  | 17 876 035 | 17 876 035 |
 | + | Consommation |  | 16 274 233 | 16 274 233 |  | 16 274 233 | 16 274 233 |
 | Total des crédits prévus en LFI * |  | 0 | 4 278 605 877 | 4 278 605 877 | 0 | 4 278 605 877 | 4 278 605 877 |

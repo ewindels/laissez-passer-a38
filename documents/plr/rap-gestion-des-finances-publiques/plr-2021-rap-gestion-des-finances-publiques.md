@@ -1467,18 +1467,26 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises 109 245 336 6 350 000 114 163 747 4 135 057 25 874 |  |  |  |  |  | 115 595 336 | 115 595 336 118 324 678 |
-| 02 – Fiscalité des PME 1 503 036 401 44 780 000 13 300 000 1 350 923 097 47 778 130 6 551 635 |  |  |  |  |  | 1 561 116 401 | 1 561 266 401 1 405 252 861 |
-| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 97 580 000 5 680 000 directe locale 2 028 347 821 85 142 811 10 418 867 |  |  |  |  |  | 2 145 988 480 | 2 146 638 480 2 123 909 500 |
-| 05 – Gestion financière de l'État hors 682 758 045 18 699 500 40 000 fiscalité 722 512 196 22 658 786 3 076 124 |  |  |  |  |  | 701 497 545 | 706 857 545 748 247 106 |
-| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 597 270 262 260 28 000 |  |  |  |  |  | 72 153 813 | 72 633 813 79 218 755 |
-| 07 – Gestion financière du secteur public 1 303 774 151 29 831 000 950 000 local hors fiscalité 1 279 176 065 28 337 494 1 426 734 |  |  |  |  |  | 1 334 555 151 | 1 335 855 151 1 308 940 293 |
-| 08 – Gestion des fonds déposés 57 550 565 330 000 51 982 576 746 447 552 227 |  |  |  |  |  | 57 880 565 | 66 160 565 53 281 250 |
-| 09 – Soutien 1 038 791 842 689 687 800 55 410 000 320 000 1 103 288 083 667 130 305 47 632 924 444 759 |  |  |  |  |  | 1 784 209 642 | 1 784 989 642 1 818 496 071 |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2020 | 109 245 336 | 6 350 000 |  |  | 115 595 336 | 115 595 336 |
+| + | Consommation 2020 | 114 163 747 | 4 135 057 | 25 874 |  |  | 118 324 678 |
+| 02 – Fiscalité des PME | Prévision LFI 2020 | 1 503 036 401 | 44 780 000 | 13 300 000 |  | 1 561 116 401 | 1 561 266 401 |
+| + | Consommation 2020 | 1 350 923 097 | 47 778 130 | 6 551 635 |  |  | 1 405 252 861 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2020 | 2 042 728 480 | 97 580 000 | 5 680 000 |  | 2 145 988 480 | 2 146 638 480 |
+| + | Consommation 2020 | 2 028 347 821 | 85 142 811 | 10 418 867 |  |  | 2 123 909 500 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2020 | 682 758 045 | 18 699 500 | 40 000 |  | 701 497 545 | 706 857 545 |
+| + | Consommation 2020 | 722 512 196 | 22 658 786 | 3 076 124 |  |  | 748 247 106 |
+| 06 – Gestion des pensions | Prévision LFI 2020 | 64 103 813 | 8 050 000 |  |  | 72 153 813 | 72 633 813 |
+| + | Consommation 2020 | 69 331 226 | 9 597 270 | 262 260 | 28 000 |  | 79 218 755 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2020 | 1 303 774 151 | 29 831 000 | 950 000 |  | 1 334 555 151 | 1 335 855 151 |
+| + | Consommation 2020 | 1 279 176 065 | 28 337 494 | 1 426 734 |  |  | 1 308 940 293 |
+| 08 – Gestion des fonds déposés | Prévision LFI 2020 | 57 550 565 | 330 000 |  |  | 57 880 565 | 66 160 565 |
+| + | Consommation 2020 | 51 982 576 | 746 447 | 552 227 |  |  | 53 281 250 |
+| 09 – Soutien | Prévision LFI 2020 | 1 038 791 842 | 689 687 800 | 55 410 000 | 320 000 | 1 784 209 642 | 1 784 989 642 |
+| + | Consommation 2020 | 1 103 288 083 | 667 130 305 | 47 632 924 | 444 759 |  | 1 818 496 071 |
 | 10 – Élaboration de la législation fiscale | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 6 801 988 633 895 308 300 75 380 000 320 000 |  |  |  |  |  | 7 772 996 933 | 7 789 996 933 |
-| Total des AE consommées 6 719 724 809 865 526 300 69 946 646 472 759 |  |  |  |  |  |  | 7 655 670 514 |
+| Total des AE prévues en LFI |  | 6 801 988 633 | 895 308 300 | 75 380 000 | 320 000 | 7 772 996 933 | 7 789 996 933 |
+| Total des AE consommées |  | 6 719 724 809 | 865 526 300 | 69 946 646 | 472 759 |  | 7 655 670 514 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1488,18 +1496,26 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises 109 245 336 10 710 000 114 163 747 8 052 860 25 874 |  |  |  |  |  | 119 955 336 | 119 955 336 122 242 481 |
-| 02 – Fiscalité des PME 1 503 036 401 51 944 000 12 480 000 1 350 923 097 50 141 365 5 760 193 |  |  |  |  |  | 1 567 460 401 | 1 567 610 401 1 406 824 654 |
-| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 92 990 000 4 160 000 directe locale 2 028 347 821 83 533 993 8 537 744 |  |  |  |  |  | 2 139 878 480 | 2 140 528 480 2 120 419 558 |
-| 05 – Gestion financière de l'État hors 682 758 045 14 063 500 4 482 000 fiscalité 722 512 196 11 645 045 3 312 867 |  |  |  |  |  | 701 303 545 | 706 663 545 737 470 108 |
-| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 010 080 263 732 28 000 |  |  |  |  |  | 72 153 813 | 72 633 813 78 633 038 |
-| 07 – Gestion financière du secteur public 1 303 774 151 30 241 000 263 000 local hors fiscalité 1 279 176 065 27 478 780 819 031 |  |  |  |  |  | 1 334 278 151 | 1 335 578 151 1 307 473 876 |
-| 08 – Gestion des fonds déposés 57 550 565 380 000 4 340 000 51 982 576 738 045 561 109 |  |  |  |  |  | 62 270 565 | 70 550 565 53 281 730 |
-| 09 – Soutien 1 038 791 842 622 924 723 38 300 000 320 000 1 103 288 083 609 149 693 37 413 885 520 473 |  |  |  |  |  | 1 700 336 565 | 1 701 116 565 1 750 372 134 |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI 2020 | 109 245 336 | 10 710 000 |  |  | 119 955 336 | 119 955 336 |
+| + | Consommation 2020 | 114 163 747 | 8 052 860 | 25 874 |  |  | 122 242 481 |
+| 02 – Fiscalité des PME | Prévision LFI 2020 | 1 503 036 401 | 51 944 000 | 12 480 000 |  | 1 567 460 401 | 1 567 610 401 |
+| + | Consommation 2020 | 1 350 923 097 | 50 141 365 | 5 760 193 |  |  | 1 406 824 654 |
+| 03 – Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2020 | 2 042 728 480 | 92 990 000 | 4 160 000 |  | 2 139 878 480 | 2 140 528 480 |
+| + | Consommation 2020 | 2 028 347 821 | 83 533 993 | 8 537 744 |  |  | 2 120 419 558 |
+| 05 – Gestion financière de l'État hors fiscalité | Prévision LFI 2020 | 682 758 045 | 14 063 500 | 4 482 000 |  | 701 303 545 | 706 663 545 |
+| + | Consommation 2020 | 722 512 196 | 11 645 045 | 3 312 867 |  |  | 737 470 108 |
+| 06 – Gestion des pensions | Prévision LFI 2020 | 64 103 813 | 8 050 000 |  |  | 72 153 813 | 72 633 813 |
+| + | Consommation 2020 | 69 331 226 | 9 010 080 | 263 732 | 28 000 |  | 78 633 038 |
+| 07 – Gestion financière du secteur public local hors fiscalité | Prévision LFI 2020 | 1 303 774 151 | 30 241 000 | 263 000 |  | 1 334 278 151 | 1 335 578 151 |
+| + | Consommation 2020 | 1 279 176 065 | 27 478 780 | 819 031 |  |  | 1 307 473 876 |
+| 08 – Gestion des fonds déposés | Prévision LFI 2020 | 57 550 565 | 380 000 | 4 340 000 |  | 62 270 565 | 70 550 565 |
+| + | Consommation 2020 | 51 982 576 | 738 045 | 561 109 |  |  | 53 281 730 |
+| 09 – Soutien | Prévision LFI 2020 | 1 038 791 842 | 622 924 723 | 38 300 000 | 320 000 | 1 700 336 565 | 1 701 116 565 |
+| + | Consommation 2020 | 1 103 288 083 | 609 149 693 | 37 413 885 | 520 473 |  | 1 750 372 134 |
 | 10 – Élaboration de la législation fiscale | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 6 801 988 633 831 303 223 64 025 000 320 000 |  |  |  |  |  | 7 697 636 856 | 7 714 636 856 |
-| Total des CP consommés 6 719 724 809 799 749 862 56 694 435 548 473 |  |  |  |  |  |  | 7 576 717 579 |
+| Total des CP prévus en LFI |  | 6 801 988 633 | 831 303 223 | 64 025 000 | 320 000 | 7 697 636 856 | 7 714 636 856 |
+| Total des CP consommés |  | 6 719 724 809 | 799 749 862 | 56 694 435 | 548 473 |  | 7 576 717 579 |
 <!-- /tableau -->
 
 <!-- tableau id=p045-t541 pages=45 -->

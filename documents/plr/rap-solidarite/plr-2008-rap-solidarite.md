@@ -197,7 +197,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 28 922 063 | 29 879 199 | 28 715 299 | 30 126 595 |
 | › 04 Rapatriés | Prévision LFI y.c. FDC et ADP | 171 005 500 | 51 013 000 | 168 005 500 | 51 013 000 |
 | + | Consommation | 170 569 870 | 87 832 570 | 167 644 668 | 90 545 511 |
-| › 05 Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale (ancien) |  | 0 |  | 0 |  |
+| › 05 Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale (ancien) | Consommation | 0 |  | 0 |  |
 | 304 Lutte contre la pauvreté : expérimentations | Prévision LFI y.c. FDC et ADP | 11 052 500 | 45 080 000 | 11 052 500 | 45 080 000 |
 | + | Consommation | 11 131 382 | 36 757 605 | 9 306 141 | 37 456 985 |
 | › 01 Expérimentation du revenu de solidarité active (nouveau) | Prévision LFI y.c. FDC et ADP |  | 30 000 000 |  | 30 000 000 |
@@ -7384,7 +7384,7 @@ Au niveau départemental, le préfet pourra mettre en place une direction dépar
 | + |  | Consommation 2007 | 116 437 263 | 605 798 |  | 6 001 075 |  |  | 123 044 136 |
 | › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2007 | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
 | + |  | Consommation 2007 | 3 346 518 |  |  |  |  |  | 3 346 518 |
-| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) |  | 712 000 |  |  |  |  |  | 712 000 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | Consommation 2007 | 712 000 |  |  |  |  |  | 712 000 |
 | 04 | Gestion des politiques sanitaires | Prévision LFI 2007 | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
 | + |  | Consommation 2007 | 303 606 079 |  |  |  | 14 024 |  | 303 620 103 |
 | › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2007 | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |
@@ -7428,7 +7428,7 @@ Au niveau départemental, le préfet pourra mettre en place une direction dépar
 | + |  | Consommation 2007 | 116 437 263 | 67 565 |  | 7 105 300 |  |  | 123 610 128 |
 | › 03-06 | Gestion du programme "Protection maladie" | Prévision LFI 2007 | 2 987 210 |  |  |  |  | 2 987 210 | 2 987 210 |
 | + |  | Consommation 2007 | 3 346 518 |  |  |  |  |  | 3 346 518 |
-| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) |  | 712 000 |  |  |  |  |  | 712 000 |
+| › 03-07 | Gestion du programme "Expérimentation en matière de lutte contre la pauvreté" (nouveau) | Consommation 2007 | 712 000 |  |  |  |  |  | 712 000 |
 | 04 | Gestion des politiques sanitaires | Prévision LFI 2007 | 302 238 953 |  |  |  |  | 302 238 953 | 302 808 953 |
 | + |  | Consommation 2007 | 303 606 079 |  |  |  |  |  | 303 606 079 |
 | › 04-01 | Gestion du programme "Santé publique et prévention" | Prévision LFI 2007 | 60 450 090 |  |  |  |  | 60 450 090 | 60 450 090 |

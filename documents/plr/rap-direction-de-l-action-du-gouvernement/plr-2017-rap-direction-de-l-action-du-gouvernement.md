@@ -1469,7 +1469,7 @@ Suite à la réorganisation de l’ex SGMAP le service n’est plus en mesure de
 | + | Consommation 2017 | 14 060 842 | 6 207 210 |  | 4 681 324 |  | 24 949 376 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 | 26 430 046 |  |
-| 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
+| 14 – Ordre de la Libération | Prévision LFI 2017 |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 14 098 988 | 3 890 987 | 11 852 117 |  | 31 881 946 |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 39 117 533 |  | 245 000 |  | 59 347 782 | 63 847 782 |
@@ -1500,7 +1500,7 @@ Suite à la réorganisation de l’ex SGMAP le service n’est plus en mesure de
 | + | Consommation 2017 | 14 060 842 | 5 696 415 |  | 4 568 148 |  | 24 325 405 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2017 |  | 24 534 122 |  |  | 2 567 214 | 27 101 336 | 27 101 336 |
 | + | Consommation 2017 |  | 24 061 909 |  | 6 300 | 2 361 837 | 26 430 046 |  |
-| 14 – Ordre de la Libération |  |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
+| 14 – Ordre de la Libération | Prévision LFI 2017 |  | 1 332 499 |  |  |  | 1 332 499 | 1 332 499 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2017 | 2 338 375 | 3 574 273 |  | 11 764 954 |  | 17 677 602 | 28 677 602 |
 | + | Consommation 2017 | 2 039 854 | 12 907 224 | 3 668 590 | 12 401 154 |  | 31 016 822 |  |
 | 16 – Modernisation de l'action publique | Prévision LFI 2017 | 19 985 249 | 37 285 590 |  | 185 000 |  | 57 455 839 | 61 955 839 |
@@ -1779,7 +1779,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation | 14 060 842 | 10 888 534 | 24 949 376 | 14 060 842 | 10 264 563 | 24 325 405 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI |  | 27 101 336 | 27 101 336 |  | 27 101 336 | 27 101 336 |
 | + | Consommation |  | 26 430 046 | 26 430 046 |  | 26 430 046 | 26 430 046 |
-| 14 – Ordre de la Libération |  |  | 1 332 499 | 1 332 499 |  | 1 332 499 | 1 332 499 |
+| 14 – Ordre de la Libération | Prévision LFI |  | 1 332 499 | 1 332 499 |  | 1 332 499 | 1 332 499 |
 | 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI | 2 338 375 | 15 339 227 | 28 677 602 | 2 338 375 | 15 339 227 | 28 677 602 |
 | + | Consommation | 2 039 854 | 29 842 092 | 31 881 946 | 2 039 854 | 28 976 968 | 31 016 822 |
 | 16 – Modernisation de l'action publique | Prévision LFI | 19 985 249 | 39 362 533 | 63 847 782 | 19 985 249 | 37 470 590 | 61 955 839 |

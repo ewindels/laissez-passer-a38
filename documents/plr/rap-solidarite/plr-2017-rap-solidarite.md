@@ -275,7 +275,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 637 686 489 | 649 443 663 | 637 633 142 | 649 474 236 |
 | › 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI y.c. FDC et ADP | 29 984 392 | 31 915 800 | 29 984 392 | 31 915 800 |
 | + | Consommation | 31 520 523 | 35 096 857 | 31 532 572 | 34 965 704 |
-| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 60 002 000 | 10 000 000 | 60 002 000 | 10 000 000 |
+| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI y.c. FDC et ADP | 60 002 000 | 10 000 000 | 60 002 000 | 10 000 000 |
 | 157 – Handicap et dépendance | Prévision LFI y.c. FDC et ADP | 11 699 547 816 | 10 606 027 430 | 11 699 547 816 | 10 606 027 430 |
 | + | Consommation | 12 117 135 139 | 10 978 160 395 | 12 115 877 720 | 10 980 270 002 |
 | › 01 – Évaluation et orientation personnalisée des personnes handicapées(ancien) | Prévision LFI y.c. FDC et ADP | 67 967 269 |  | 67 967 269 |  |
@@ -945,7 +945,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2017 | 227 037 | 649 216 626 | 649 443 663 |  |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
 | + | Consommation 2017 | 2 850 205 | 32 246 652 | 35 096 857 |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des AE prévues en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
 | Ouvertures par voie de FDC et ADP |  | \+518 907 |  | \+518 907 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+846 078 446 |  | \+846 078 446 |  |
@@ -974,7 +974,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2017 | 227 037 | 649 247 199 | 649 474 236 |  |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
 | + | Consommation 2017 | 2 733 939 | 32 231 765 | 34 965 704 |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2017 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des CP prévus en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
 | Ouvertures par voie de FDC et ADP |  | \+518 907 |  | \+518 907 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+846 104 650 |  | \+846 104 650 |  |
@@ -993,7 +993,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | --- | --- | --- | --- | --- | --- |
 | 11 – Prime d'activité et autres dispositifs | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
 | + | Consommation 2016 |  | 4 744 023 040 |  | 4 744 023 040 |
-| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 12 – Economie sociale et solidaire | Prévision LFI 2016 |  | 245 000 | 245 000 | 245 000 |
 | 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
 | + | Consommation 2016 | 116 778 | 371 396 |  | 488 174 |
 | 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
@@ -1004,7 +1004,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2016 | 5 861 169 | 631 825 320 |  | 637 686 489 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
 | + | Consommation 2016 | 2 966 896 | 28 553 627 |  | 31 520 523 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2016 |  | 60 002 000 | 60 002 000 | 60 002 000 |
 | Total des AE prévues en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
 | Total des AE consommées |  | 11 126 950 | 5 449 611 073 |  | 5 460 738 023 |
 <!-- /tableau -->
@@ -1016,7 +1016,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | --- | --- | --- | --- | --- | --- |
 | 11 – Prime d'activité et autres dispositifs | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
 | + | Consommation 2016 |  | 4 744 023 040 |  | 4 744 023 040 |
-| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 12 – Economie sociale et solidaire | Prévision LFI 2016 |  | 245 000 | 245 000 | 245 000 |
 | 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
 | + | Consommation 2016 | 196 614 | 276 396 |  | 473 010 |
 | 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
@@ -1027,7 +1027,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2016 | 5 861 810 | 631 771 332 |  | 637 633 142 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
 | + | Consommation 2016 | 2 957 945 | 28 574 627 |  | 31 532 572 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI 2016 |  | 60 002 000 | 60 002 000 | 60 002 000 |
 | Total des CP prévus en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
 | Total des CP consommés |  | 11 153 065 | 5 448 954 202 |  | 5 460 107 267 |
 <!-- /tableau -->
@@ -1187,7 +1187,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 649 443 663 | 649 443 663 |  | 649 474 236 | 649 474 236 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI |  | 31 915 800 | 31 915 800 |  | 31 915 800 | 31 915 800 |
 | + | Consommation |  | 35 096 857 | 35 096 857 |  | 34 965 704 | 34 965 704 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | Total des crédits prévus en LFI |  |  | 5 701 716 503 | 5 701 716 503 |  | 5 701 716 503 | 5 701 716 503 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+846 597 353 | \+846 597 353 | 0 | \+846 623 557 | \+846 623 557 |
 | Total des crédits ouverts |  | 0 | 6 548 313 856 | 6 548 313 856 | 0 | 6 548 340 060 | 6 548 340 060 |
@@ -3310,7 +3310,7 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 | + | Consommation 2017 | 526 975 | 14 216 803 | 14 743 778 |  |
 | 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
 | + | Consommation 2017 | 601 078 | 58 363 | 659 441 |  |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI 2017 |  | 20 500 | 20 500 | 20 500 |
 | 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
 | + | Consommation 2017 | 500 | 2 523 296 | 2 523 796 |  |
 | Total des AE prévues en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
@@ -3331,7 +3331,7 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 | + | Consommation 2017 | 636 642 | 14 498 165 | 15 134 807 |  |
 | 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
 | + | Consommation 2017 | 643 757 | 60 100 | 703 857 |  |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI 2017 |  | 20 500 | 20 500 | 20 500 |
 | 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
 | + | Consommation 2017 | 0 | 2 746 796 | 2 746 796 |  |
 | Total des CP prévus en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
@@ -3504,7 +3504,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 14 743 778 | 14 743 778 |  | 15 134 807 | 15 134 807 |
 | 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI |  | 1 023 781 | 1 023 781 |  | 1 023 781 | 1 023 781 |
 | + | Consommation |  | 659 441 | 659 441 |  | 703 857 | 703 857 |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 |  | 20 500 | 20 500 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI |  | 20 500 | 20 500 |  | 20 500 | 20 500 |
 | 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI |  | 6 827 945 | 6 827 945 |  | 6 827 945 | 6 827 945 |
 | + | Consommation |  | 2 523 796 | 2 523 796 |  | 2 746 796 | 2 746 796 |
 | Total des crédits prévus en LFI |  |  | 29 772 326 | 29 772 326 |  | 29 772 326 | 29 772 326 |

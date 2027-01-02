@@ -3658,8 +3658,8 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale | Prévision LFI 2010 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| 02 | Accélération de la rénovation urbaine |  |  | 0 |  | 0 |  |
-| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé |  |  | 0 |  | 0 |  |
+| 02 | Accélération de la rénovation urbaine | Consommation 2010 |  | 0 |  | 0 |  |
+| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé | Consommation 2010 |  | 0 |  | 0 |  |
 | 04 | Hébergement et structures d’accueil | Consommation 2010 |  | 8 000 000 | 0 | 8 000 000 |  |
 | 05 | Prime de solidarité active | Consommation 2010 |  | -303 781 |  | -303 781 |  |
 | 06 | Prime aux familles modestes ayant des enfants scolarisés | Consommation 2010 |  | 19 777 |  | 19 777 |  |

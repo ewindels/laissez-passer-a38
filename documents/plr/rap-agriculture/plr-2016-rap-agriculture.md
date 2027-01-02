@@ -3013,16 +3013,16 @@ Avertissement
 | + | Compte de résultat 2016 (1) | 0 | 415 | 388 | 0 | 0 | 0 | 0 | 415 | 388 |
 | 02 - FORMATION | Budget initial 2016 | 0 | 858 | 858 | 0 | 0 | 0 | 0 | 858 | 858 |
 | + | Compte de résultat 2016 (1) | 0 | 843 | 806 | 0 | 0 | 41 | 41 | 884 | 847 |
-| 03 - RECHERCHE DEVELOPPEMENT |  | 0 | 1 650 | 1 896 | 0 | 0 | 0 | 0 | 1 650 | 1 896 |
-| TRANSFERT DE CONNAISSANCES |  | 0 | 1 298 | 1 406 | 0 | 0 | 12 | 12 | 1 310 | 1 418 |
+| 03 - RECHERCHE DEVELOPPEMENT TRANSFERT DE CONNAISSANCES | Budget initial 2016 | 0 | 1 650 | 1 896 | 0 | 0 | 0 | 0 | 1 650 | 1 896 |
+| + | Compte de résultat 2016 (1) | 0 | 1 298 | 1 406 | 0 | 0 | 12 | 12 | 1 310 | 1 418 |
 | 04 - SPORT ET HAUT NIVEAU | Budget initial 2016 | 0 | 635 | 635 | 0 | 0 | 0 | 0 | 635 | 635 |
 | + | Compte de résultat 2016 (1) | 0 | 674 | 660 | 0 | 0 | 21 | 21 | 695 | 681 |
 | 05 - TRACABILITE ET IDENTIFICATION | Budget initial 2016 | 0 | 3 680 | 3 680 | 0 | 0 | 0 | 0 | 3 680 | 3 680 |
 | + | Compte de résultat 2016 (1) | 0 | 3 596 | 3 678 | 0 | 0 | 0 | 0 | 3 596 | 3 678 |
-| 06 - VALORISATION DU PATRIMOINE |  | 0 | 864 | 910 | 0 | 0 | 0 | 0 | 864 | 910 |
-| MATERIEL ET IMMATERIEL |  | 0 | 859 | 923 | 0 | 0 | 557 | 575 | 1 416 | 1 498 |
-| 07 - ACHAT ET ENTRETIEN DES |  | 0 | 1 148 | 1 152 | 0 | 0 | 300 | 180 | 1 448 | 1 332 |
-| CHEVAUX |  | 0 | 1 110 | 1 089 | 0 | 0 | 350 | 350 | 1 460 | 1 439 |
+| 06 - VALORISATION DU PATRIMOINE MATERIEL ET IMMATERIEL | Budget initial 2016 | 0 | 864 | 910 | 0 | 0 | 0 | 0 | 864 | 910 |
+| + | Compte de résultat 2016 (1) | 0 | 859 | 923 | 0 | 0 | 557 | 575 | 1 416 | 1 498 |
+| 07 - ACHAT ET ENTRETIEN DES CHEVAUX | Budget initial 2016 | 0 | 1 148 | 1 152 | 0 | 0 | 300 | 180 | 1 448 | 1 332 |
+| + | Compte de résultat 2016 (1) | 0 | 1 110 | 1 089 | 0 | 0 | 350 | 350 | 1 460 | 1 439 |
 | 08 - IMMOBILIER | Budget initial 2016 | 0 | 1 663 | 2 012 | 0 | 0 | 1 973 | 1 820 | 3 636 | 3 832 |
 | + | Compte de résultat 2016 (1) | 0 | 2 405 | 2 362 | 0 | 0 | 417 | 427 | 2 822 | 2 789 |
 | 09 - RESSOURCES HUMAINES | Budget initial 2016 | 48 161 | 2 450 | 2 450 | 0 | 0 | 0 | 0 | 50 611 | 50 611 |

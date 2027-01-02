@@ -286,7 +286,7 @@ Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs
 | + | Consommation | 200 000 000 | 0 | 0 | 100 000 000 |
 | › 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI y.c. FDC et ADP | 400 000 000 | 0 | 0 | 200 000 000 |
 | + | Consommation |  | 400 000 000 |  | 200 000 000 |
-| › 09 – Grands défis |  | 700 000 000 | 0 | 0 | 0 |
+| › 09 – Grands défis | Prévision LFI y.c. FDC et ADP | 700 000 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -566,7 +566,7 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 | + | Consommation 2018 |  | 12 500 000 |  | 12 500 000 |  |
 | 02 – Programmes prioritaires de recherche | Prévision LFI 2018 |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 |  | 20 000 000 |  | 20 000 000 |  |
-| 03 – Équipements structurants de recherche |  |  | 0 | 0 | 0 |  |
+| 03 – Équipements structurants de recherche | Consommation 2018 |  | 0 | 0 | 0 |  |
 | 04 – Soutien des grandes universités de recherche | Prévision LFI 2018 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation 2018 |  | 10 000 000 | 0 | 10 000 000 |  |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI 2018 |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
@@ -601,8 +601,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 | + | Consommation 2017 |  |  | 700 000 000 |  | 700 000 000 |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI 2017 |  | 300 000 000 |  | 300 000 000 | 300 000 000 |
 | + | Consommation 2017 |  | 300 000 000 |  |  | 300 000 000 |
-| 06 – Créations expérimentales de sociétés universitaires et scientifiques |  | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
-| 07 – Territoires d'innovation pédagogique |  |  | 500 000 000 |  | 500 000 000 | 500 000 000 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI 2017 | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
+| 07 – Territoires d'innovation pédagogique | Prévision LFI 2017 |  | 500 000 000 |  | 500 000 000 | 500 000 000 |
 | Total des AE prévues en LFI |  | 400 000 000 | 2 500 000 000 |  | 2 900 000 000 | 2 900 000 000 |
 | Total des AE consommées |  |  | 1 150 000 000 | 850 000 000 |  | 2 000 000 000 |
 <!-- /tableau -->
@@ -622,8 +622,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 | + | Consommation 2017 |  |  | 0 |  | 0 |
 | 05 – Constitution d'écoles universitaires de recherche | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
 | + | Consommation 2017 |  | 0 |  |  | 0 |
-| 06 – Créations expérimentales de sociétés universitaires et scientifiques |  | 0 |  |  | 0 | 0 |
-| 07 – Territoires d'innovation pédagogique |  |  | 0 |  | 0 | 0 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
+| 07 – Territoires d'innovation pédagogique | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des CP consommés |  |  | 0 | 0 |  | 0 |
 <!-- /tableau -->
@@ -1247,8 +1247,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Intégration des SATT, incubateurs et accélérateurs |  | 100 000 000 | 50 000 000 |  | 150 000 000 | 150 000 000 |
-| 02 – Fonds national post-maturation "Frontier venture" |  | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
+| 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI 2017 | 100 000 000 | 50 000 000 |  | 150 000 000 | 150 000 000 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2017 | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2017 | 700 000 000 | 600 000 000 | 200 000 000 | 1 500 000 000 | 1 500 000 000 |
 | + | Consommation 2017 |  | 200 000 000 | 300 000 000 |  | 500 000 000 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2017 |  | 230 000 000 |  | 230 000 000 | 230 000 000 |
@@ -1264,8 +1264,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Intégration des SATT, incubateurs et accélérateurs |  | 0 | 0 |  | 0 | 0 |
-| 02 – Fonds national post-maturation "Frontier venture" |  | 0 |  |  | 0 | 0 |
+| 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI 2017 | 0 | 0 |  | 0 | 0 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI 2017 | 0 | 0 | 0 | 0 | 0 |
 | + | Consommation 2017 |  | 0 | 0 |  | 0 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
@@ -1861,7 +1861,7 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2018 |  | 25 000 000 | 25 000 000 | 50 000 000 |  |
 | 02 – Accompagnement et transformation des filières | Prévision LFI 2018 | 0 | 0 | 0 | 0 | 0 |
 | + | Consommation 2018 |  | -75 000 000 | -25 000 000 | -100 000 000 |  |
-| 03 – Industrie du futur |  |  | 0 | 0 | 0 | 0 |
+| 03 – Industrie du futur | Prévision LFI 2018 |  | 0 | 0 | 0 | 0 |
 | 04 – Adaptation et qualification de la main d'oeuvre | Prévision LFI 2018 |  | 0 |  | 0 | 0 |
 | + | Consommation 2018 |  | 100 000 000 |  | 100 000 000 |  |
 | 05 – Concours d'innovation | Prévision LFI 2018 |  | 0 | 0 | 0 | 0 |
@@ -1872,7 +1872,7 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2018 | 200 000 000 |  | -200 000 000 | 0 |  |
 | 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
 | + | Consommation 2018 | 400 000 000 |  |  | 400 000 000 |  |
-| 09 – Grands défis |  | 0 |  |  | 0 | 0 |
+| 09 – Grands défis | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
 | Total des AE prévues en LFI |  | 0 | 0 | 0 | 0 | 0 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+1 683 500 000 |  |  | \+1 683 500 000 |  |
@@ -1891,7 +1891,7 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2018 |  | 30 000 000 | 30 000 000 | 60 000 000 |  |
 | 02 – Accompagnement et transformation des filières | Prévision LFI 2018 | 0 | 15 000 000 | 10 000 000 | 25 000 000 | 25 000 000 |
 | + | Consommation 2018 |  | 15 000 000 | 10 000 000 | 25 000 000 |  |
-| 03 – Industrie du futur |  |  | 0 | 0 | 0 | 0 |
+| 03 – Industrie du futur | Prévision LFI 2018 |  | 0 | 0 | 0 | 0 |
 | 04 – Adaptation et qualification de la main d'oeuvre | Prévision LFI 2018 |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
 | + | Consommation 2018 |  | 25 000 000 |  | 25 000 000 |  |
 | 05 – Concours d'innovation | Prévision LFI 2018 |  | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
@@ -1902,7 +1902,7 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2018 | 100 000 000 |  | 0 | 100 000 000 |  |
 | 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2018 | 200 000 000 |  |  | 200 000 000 | 200 000 000 |
 | + | Consommation 2018 | 200 000 000 |  |  | 200 000 000 |  |
-| 09 – Grands défis |  | 0 |  |  | 0 | 0 |
+| 09 – Grands défis | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 550 000 000 | 110 000 000 | 50 000 000 | 710 000 000 | 710 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+33 500 000 |  |  | \+33 500 000 |  |
@@ -1925,14 +1925,14 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2017 | 500 000 000 | 250 000 000 | 250 000 000 |  | 1 000 000 000 |
 | 03 – Industrie du futur | Prévision LFI 2017 |  | 275 000 000 | 75 000 000 | 350 000 000 | 350 000 000 |
 | + | Consommation 2017 |  | 75 000 000 | 75 000 000 |  | 150 000 000 |
-| 04 – Adaptation et qualification de la main d'oeuvre |  |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| 04 – Adaptation et qualification de la main d'oeuvre | Prévision LFI 2017 |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | 05 – Concours d'innovation | Prévision LFI 2017 |  | 200 000 000 | 100 000 000 | 300 000 000 | 300 000 000 |
 | + | Consommation 2017 |  | 200 000 000 | 100 000 000 |  | 300 000 000 |
-| 06 – Fonds national d'amorçage n° 2 |  | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
-| 07 – Fonds à l'internationalisation des |  | 200 000 000 |  |  | 200 000 000 | 200 000 000 |
-| PME |  |  |  | 200 000 000 |  | 200 000 000 |
-| 08 – Fonds de fonds "Multicap Croissance" n° 2 |  | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
-| 09 – Grands défis |  | 700 000 000 |  |  | 700 000 000 | 700 000 000 |
+| 06 – Fonds national d'amorçage n° 2 | Prévision LFI 2017 | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI 2017 | 200 000 000 |  |  | 200 000 000 | 200 000 000 |
+| + | Consommation 2017 |  |  | 200 000 000 |  | 200 000 000 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2017 | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
+| 09 – Grands défis | Prévision LFI 2017 | 700 000 000 |  |  | 700 000 000 | 700 000 000 |
 | Total des AE prévues en LFI |  | 2 300 000 000 | 1 100 000 000 | 700 000 000 | 4 100 000 000 | 4 100 000 000 |
 | Total des AE consommées |  | 500 000 000 | 800 000 000 | 900 000 000 |  | 2 200 000 000 |
 <!-- /tableau -->
@@ -1950,14 +1950,14 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation 2017 | 0 | 0 | 0 |  | 0 |
 | 03 – Industrie du futur | Prévision LFI 2017 |  | 0 | 0 | 0 | 0 |
 | + | Consommation 2017 |  | 0 | 0 |  | 0 |
-| 04 – Adaptation et qualification de la main d'oeuvre |  |  | 0 |  | 0 | 0 |
+| 04 – Adaptation et qualification de la main d'oeuvre | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
 | 05 – Concours d'innovation | Prévision LFI 2017 |  | 0 | 0 | 0 | 0 |
 | + | Consommation 2017 |  | 0 | 0 |  | 0 |
-| 06 – Fonds national d'amorçage n° 2 |  | 0 |  |  | 0 | 0 |
-| 07 – Fonds à l'internationalisation des |  | 0 |  |  | 0 | 0 |
-| › PME |  |  |  | 0 |  | 0 |
-| 08 – Fonds de fonds "Multicap Croissance" n° 2 |  | 0 |  |  | 0 | 0 |
-| 09 – Grands défis |  | 0 |  |  | 0 | 0 |
+| 06 – Fonds national d'amorçage n° 2 | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
+| + | Consommation 2017 |  |  | 0 |  | 0 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
+| 09 – Grands défis | Prévision LFI 2017 | 0 |  |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 | 0 | 0 | 0 |
 | Total des CP consommés |  | 0 | 0 | 0 |  | 0 |
 <!-- /tableau -->
@@ -2027,18 +2027,18 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 | + | Consommation |  | 50 000 000 | 50 000 000 |  | 60 000 000 | 60 000 000 |
 | 02 – Accompagnement et transformation des filières | Prévision LFI |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
 | + | Consommation |  | -100 000 000 | -100 000 000 |  | 25 000 000 | 25 000 000 |
-| 03 – Industrie du futur |  |  | 0 | 0 |  | 0 | 0 |
+| 03 – Industrie du futur | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 04 – Adaptation et qualification de la main d'oeuvre | Prévision LFI |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
 | + | Consommation |  | 100 000 000 | 100 000 000 |  | 25 000 000 | 25 000 000 |
 | 05 – Concours d'innovation | Prévision LFI |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
 | + | Consommation |  | 33 500 000 | 33 500 000 |  | 83 500 000 | 83 500 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI |  | 0 | 0 |  | 250 000 000 | 250 000 000 |
 | + | Consommation |  | 500 000 000 | 500 000 000 |  | 250 000 000 | 250 000 000 |
-| 07 – Fonds à l'internationalisation des |  |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
-| › PME |  |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
-| 08 – Fonds de fonds "Multicap |  |  | 0 | 0 |  | 200 000 000 | 200 000 000 |
-| › Croissance" n° 2 |  |  | 400 000 000 | 400 000 000 |  | 200 000 000 | 200 000 000 |
-| 09 – Grands défis |  |  | 0 | 0 |  | 0 | 0 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 0 | 0 |  | 100 000 000 | 100 000 000 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI |  | 0 | 0 |  | 200 000 000 | 200 000 000 |
+| + | Consommation |  | 400 000 000 | 400 000 000 |  | 200 000 000 | 200 000 000 |
+| 09 – Grands défis | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 0 | 0 |  | 710 000 000 | 710 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 683 500 000 | \+1 683 500 000 | 0 | \+33 500 000 | \+33 500 000 |
 | Total des crédits ouverts |  | 0 | 1 683 500 000 | 1 683 500 000 | 0 | 743 500 000 | 743 500 000 |

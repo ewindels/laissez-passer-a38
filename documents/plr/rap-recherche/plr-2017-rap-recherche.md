@@ -5113,7 +5113,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 13 396 | 3 627 | 3 177 |  |  | 347 | 312 | 17 370 | 16 885 |
 | 108 Recherche universitaire en physique, chimie et sciences de l'ingénieur | Budget initial 2017 | 25 715 | 5 618 | 5 486 |  |  | 4 252 | 4 252 | 35 585 | 35 453 |
 | + | Compte de résultat 2017 (1) | 24 822 | 5 417 | 4 721 |  |  | 2 666 | 2 399 | 32 905 | 31 942 |
-| 09 Recherche universitaire en physique nuclaire et des hautes énergies |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 109 Recherche universitaire en physique nuclaire et des hautes énergies | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2017 | 14 346 | 10 795 | 10 767 |  |  | 5 206 | 5 179 | 30 347 | 30 292 |
 | + | Compte de résultat 2017 (1) | 13 848 | 10 407 | 9 266 |  |  | 3 264 | 2 922 | 27 519 | 26 036 |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2017 | 108 798 | 25 884 | 27 457 |  |  | 1 569 | 1 283 | 136 251 | 137 538 |
@@ -5132,7 +5132,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 13 613 | 4 439 | 3 963 |  |  | 4 891 | 1 665 | 22 943 | 19 241 |
 | 203 Santé des étudiants | Budget initial 2017 | 1 453 | 1 190 | 1 181 |  |  | 231 | 247 | 2 874 | 2 881 |
 | + | Compte de résultat 2017 (1) | 1 402 | 1 147 | 1 017 |  |  | 145 | 139 | 2 694 | 2 558 |
-| Destinations autres programmes |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Destinations autres programmes | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Budget initial 2017 |  | 776 662 | 360 247 | 335 144 | 0 | 0 | 128 588 | 172 166 | 1 265 497 | 1 283 972 |
 | Compte financier 2017 (1) |  | 749 707 | 347 303 | 288 424 |  |  | 80 610 | 97 143 | 1 177 620 | 1 135 274 |
 <!-- /tableau -->
@@ -5352,8 +5352,8 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 452 |  |  |  |  |  |  | 452 | 452 |
 | 105 Bibliothèques et documentation | Budget initial 2017 | 3 608 | 23 594 | 54 903 |  |  | 13 254 | 16 102 | 40 456 | 74 613 |
 | + | Compte de résultat 2017 (1) | 3 254 | 24 115 | 49 661 |  |  | 11 632 | 10 829 | 39 001 | 63 744 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 112 Recherche universitaire interdisciplinaire et transversale |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 113 Diffusion des savoirs et musées | Budget initial 2017 | 113 | 74 | 74 |  |  | 10 | 10 | 197 | 197 |
 | + | Compte de résultat 2017 (1) | 102 | 76 | 67 |  |  | 9 | 7 | 187 | 176 |
 | 114 Immobilier | Budget initial 2017 | 1 024 | 59 189 | 96 031 |  |  | 22 443 | 19 079 | 82 656 | 116 134 |
@@ -5743,7 +5743,7 @@ Avertissement
 | + | Compte de résultat 2017 (1) | 795 | 0 | 348 |  |  |  |  | 795 | 1 143 |
 | 108 Recherche universitaire en physique, chimie et sciences pour l'ingénieur | Budget initial 2017 | 2 148 | 1 566 | 1 566 |  |  | 1 194 | 1 194 | 4 908 | 4 908 |
 | + | Compte de résultat 2017 (1) | 1 981 | 1 112 | 814 |  |  | 779 | 944 | 3 872 | 3 739 |
-| 109 Recherche universitaire en physique nucléaire et des hautes énergies |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 109 Recherche universitaire en physique nucléaire et des hautes énergies | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 110 Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | Budget initial 2017 | 1 026 | 2 299 | 1 449 |  |  | 20 | 20 | 3 345 | 2 495 |
 | + | Compte de résultat 2017 (1) | 946 | 1 632 | 753 |  |  | 13 | 16 | 2 591 | 1 715 |
 | 111 Recherche universitaire en sciences de l'homme et de la société | Budget initial 2017 | 4 205 | 1 150 | 1 112 |  |  | 8 | 8 | 5 363 | 5 325 |
@@ -14888,9 +14888,8 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2017 | 6 188 080 |  |  | 6 188 080 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2017 | 170 964 999 |  |  | 170 964 999 | 170 964 999 |
 | + | Consommation 2017 | 157 946 793 |  |  | 157 946 793 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 42 525 | 13 445 560 | 96 354 462 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 42 525 |  | 82 908 902 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
@@ -14900,21 +14899,21 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  | 1 507 135 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | 5 | -37 053 |  | -37 048 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 0 | -3 896 |  | -3 896 |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -8 400 | -58 696 |  | -67 096 |  |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -137 224 |  | -137 224 |  |
-| › 13.08 – Risque, santé, environnement |  | 0 | 0 |  | 0 |  |
-| › 13.09 – Biodiversité |  | 0 | 0 |  | 0 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -36 750 | -44 382 |  | -81 132 |  |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2017 | 5 | -37 053 |  | -37 048 |  |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Consommation 2017 | 0 | -3 896 |  | -3 896 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2017 | -8 400 | -58 696 |  | -67 096 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2017 |  | -137 224 |  | -137 224 |  |
+| › 13.08 – Risque, santé, environnement | Consommation 2017 | 0 | 0 |  | 0 |  |
+| › 13.09 – Biodiversité | Consommation 2017 | 0 | 0 |  | 0 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2017 | -36 750 | -44 382 |  | -81 132 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2017 |  | 59 793 448 | 8 495 704 | 68 289 152 | 68 289 152 |
 | + | Consommation 2017 |  | -11 127 552 | 11 119 650 | -7 902 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation 2017 |  | -7 902 |  | -7 902 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2017 |  | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI 2017 |  |  | 8 495 704 | 8 495 704 | 8 495 704 |
 | + | Consommation 2017 |  | -11 119 650 | 11 119 650 | 0 |  |
-| › 14.04 – Avions |  |  |  | 0 | 0 |  |
+| › 14.04 – Avions | Consommation 2017 |  |  | 0 | 0 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2017 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
@@ -14949,16 +14948,14 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2017 | 6 188 080 |  |  | 6 188 080 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2017 | 170 964 999 |  |  | 170 964 999 | 170 964 999 |
 | + | Consommation 2017 | 157 946 793 |  |  | 157 946 793 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 11 000 | 13 445 560 | 96 322 937 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 11 000 |  | 82 877 377 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
 | + | Consommation 2017 |  |  | 13 445 560 | 13 445 560 |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2017 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2017 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
 | + | Consommation 2017 | 1 953 571 | 5 090 319 |  | 7 043 890 |  |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  | 1 507 135 |  |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |
@@ -14980,10 +14977,10 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2017 |  | 45 929 347 | 280 017 955 | 325 947 302 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation 2017 |  | 45 929 347 |  | 45 929 347 |  |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2017 |  | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI 2017 |  |  | 8 495 704 | 8 495 704 | 8 495 704 |
 | + | Consommation 2017 |  | 0 | 6 792 485 | 6 792 485 |  |
-| › 14.04 – Avions |  |  |  | 273 225 470 | 273 225 470 |  |
+| › 14.04 – Avions | Consommation 2017 |  |  | 273 225 470 | 273 225 470 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2017 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
@@ -15020,9 +15017,8 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2016 | 6 086 716 |  |  |  | 6 086 716 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2016 | 172 729 240 |  |  | 172 729 240 | 172 729 240 |
 | + | Consommation 2016 | 163 912 139 |  |  |  | 163 912 139 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2016 | 86 184 495 | 20 500 | 15 046 382 | 101 251 377 | 101 251 377 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2016 | 86 184 495 | 20 500 | 15 046 382 | 101 251 377 | 101 251 377 |
 | + | Consommation 2016 | 83 506 321 | 10 500 | 13 176 850 |  | 96 693 671 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2016 | 86 184 495 | 20 500 |  | 86 204 995 | 86 204 995 |
 | + | Consommation 2016 | 83 506 321 | 10 500 |  |  | 83 516 821 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2016 |  |  | 15 046 382 | 15 046 382 | 15 046 382 |
@@ -15031,14 +15027,14 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2016 | 1 356 656 | -231 022 |  |  | 1 125 634 |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2016 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2016 | 1 483 198 |  |  |  | 1 483 198 |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | -108 060 |  |  |  | -108 060 |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | -2 110 | 1 173 |  |  | -937 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 0 |  |  | 0 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | 320 | -99 414 |  |  | -99 094 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -6 531 |  |  | -6 531 |
-| › 13.08 – Risque, santé, environnement |  | 152 | -4 946 |  |  | -4 794 |
-| › 13.09 – Biodiversité |  | -16 844 | -102 119 |  |  | -118 963 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | 0 | -19 185 |  |  | -19 185 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Consommation 2016 | -108 060 |  |  |  | -108 060 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2016 | -2 110 | 1 173 |  |  | -937 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Consommation 2016 |  | 0 |  |  | 0 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2016 | 320 | -99 414 |  |  | -99 094 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2016 |  | -6 531 |  |  | -6 531 |
+| › 13.08 – Risque, santé, environnement | Consommation 2016 | 152 | -4 946 |  |  | -4 794 |
+| › 13.09 – Biodiversité | Consommation 2016 | -16 844 | -102 119 |  |  | -118 963 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2016 | 0 | -19 185 |  |  | -19 185 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2016 |  | 59 793 448 | 12 981 920 | 72 775 368 | 102 775 368 |
 | + | Consommation 2016 |  | 63 732 913 | 30 000 000 |  | 93 732 913 |
 | › 14.01 – Recherches en amont | Prévision LFI 2016 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
@@ -15078,19 +15074,17 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation 2016 | 6 086 716 |  |  |  | 6 086 716 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2016 | 172 729 240 |  |  | 172 729 240 | 172 729 240 |
 | + | Consommation 2016 | 163 912 139 |  |  |  | 163 912 139 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2016 | 86 184 495 | 20 500 | 15 046 382 | 101 251 377 | 101 251 377 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2016 | 86 184 495 | 20 500 | 15 046 382 | 101 251 377 | 101 251 377 |
 | + | Consommation 2016 | 83 506 321 | 10 500 | 13 176 850 |  | 96 693 671 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2016 | 86 184 495 | 20 500 |  | 86 204 995 | 86 204 995 |
 | + | Consommation 2016 | 83 506 321 | 10 500 |  |  | 83 516 821 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2016 |  |  | 15 046 382 | 15 046 382 | 15 046 382 |
 | + | Consommation 2016 |  |  | 13 176 850 |  | 13 176 850 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2016 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2016 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
 | + | Consommation 2016 | 2 319 722 | 5 670 088 |  |  | 7 989 810 |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2016 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2016 | 1 483 198 |  |  |  | 1 483 198 |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | 0 |  |  |  | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Consommation 2016 | 0 |  |  |  | 0 |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2016 | 144 606 | 821 129 |  | 965 735 | 965 735 |
 | + | Consommation 2016 | 138 684 | 1 151 275 |  |  | 1 289 959 |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2016 | 41 342 | 234 757 |  | 276 099 | 276 099 |
@@ -15237,16 +15231,14 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation |  | 6 188 080 | 6 188 080 |  | 6 188 080 | 6 188 080 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 170 964 999 | 170 964 999 |  | 170 964 999 | 170 964 999 |
 | + | Consommation |  | 157 946 793 | 157 946 793 |  | 157 946 793 | 157 946 793 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 100 490 644 | 100 490 644 |  | 100 490 644 | 100 490 644 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI |  | 100 490 644 | 100 490 644 |  | 100 490 644 | 100 490 644 |
 | + | Consommation |  | 96 354 462 | 96 354 462 |  | 96 322 937 | 96 322 937 |
-| l'aménagement |  |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 85 797 612 | 85 797 612 |  | 85 797 612 | 85 797 612 |
 | + | Consommation |  | 82 908 902 | 82 908 902 |  | 82 877 377 | 82 877 377 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 14 693 032 | 14 693 032 |  | 14 693 032 | 14 693 032 |
 | + | Consommation |  | 13 445 560 | 13 445 560 |  | 13 445 560 | 13 445 560 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 7 551 198 | 7 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 7 551 198 | 7 551 198 |
 | + | Consommation |  | 1 180 739 | 1 180 739 |  | 7 043 890 | 7 043 890 |
-| durable |  |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
 | + | Consommation |  | 1 507 135 | 1 507 135 |  | 1 507 135 | 1 507 135 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  |  |  |  |  |  |
@@ -15268,10 +15260,10 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les données de l�
 | + | Consommation |  | -7 902 | -7 902 |  | 325 947 302 | 325 947 302 |
 | › 14.01 – Recherches en amont | Prévision LFI |  | 59 665 448 | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation |  | -7 902 | -7 902 |  | 45 929 347 | 45 929 347 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI |  | 8 495 704 | 8 495 704 |  | 8 495 704 | 8 495 704 |
 | + | Consommation |  | 0 | 0 |  | 6 792 485 | 6 792 485 |
-| › 14.04 – Avions |  |  | 0 | 0 |  | 273 225 470 | 273 225 470 |
+| › 14.04 – Avions | Consommation |  | 0 | 0 |  | 273 225 470 | 273 225 470 |
 | › 14.05 – Moteurs |  |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |

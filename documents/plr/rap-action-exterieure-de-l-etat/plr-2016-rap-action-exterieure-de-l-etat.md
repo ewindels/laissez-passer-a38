@@ -3640,8 +3640,8 @@ En 2017, Atout France se fixe comme objectif d’augmenter son chiffre d’affai
 | + | Consommation 2016 |  | 387 334 467 | 607 900 |  | 387 942 367 |  |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
 | + | Consommation 2016 | 75 296 814 |  |  |  | 75 296 814 |  |
-| 07 – Développement international – |  |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
-| Tourisme |  |  | 31 528 996 | 13 519 347 |  | 45 048 343 |  |
+| 07 – Développement international – Tourisme | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
+| + | Consommation 2016 |  | 31 528 996 | 13 519 347 |  | 45 048 343 |  |
 | Total des AE prévues en LFI |  | 73 984 259 | 511 378 634 | 136 032 386 |  | 721 395 279 | 721 395 279 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 910 520 |  |  | \+2 910 520 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+3 485 483 | -3 884 983 |  |  | -399 500 |  |
@@ -3668,8 +3668,8 @@ En 2017, Atout France se fixe comme objectif d’augmenter son chiffre d’affai
 | + | Consommation 2016 |  | 387 334 467 | 607 900 |  | 387 942 367 |  |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
 | + | Consommation 2016 | 75 296 814 |  |  |  | 75 296 814 |  |
-| 07 – Développement international – |  |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
-| Tourisme |  |  | 31 528 996 | 8 519 347 |  | 40 048 343 |  |
+| 07 – Développement international – Tourisme | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
+| + | Consommation 2016 |  | 31 528 996 | 8 519 347 |  | 40 048 343 |  |
 | Total des CP prévus en LFI |  | 73 984 259 | 511 378 634 | 136 032 386 |  | 721 395 279 | 721 395 279 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 910 520 |  |  | \+2 910 520 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+3 485 483 | -3 291 336 |  |  | \+194 147 |  |
@@ -3882,8 +3882,8 @@ En 2017, Atout France se fixe comme objectif d’augmenter son chiffre d’affai
 | + | Consommation |  | 387 942 367 | 387 942 367 |  | 387 942 367 | 387 942 367 |
 | 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 73 984 259 | 0 | 73 984 259 | 73 984 259 | 0 | 73 984 259 |
 | + | Consommation | 75 296 814 | 0 | 75 296 814 | 75 296 814 | 0 | 75 296 814 |
-| 07 – Développement international – |  |  | 33 349 000 | 33 349 000 |  | 33 349 000 | 33 349 000 |
-| Tourisme |  |  | 45 048 343 | 45 048 343 |  | 40 048 343 | 40 048 343 |
+| 07 – Développement international – Tourisme | Prévision LFI |  | 33 349 000 | 33 349 000 |  | 33 349 000 | 33 349 000 |
+| + | Consommation |  | 45 048 343 | 45 048 343 |  | 40 048 343 | 40 048 343 |
 | Total des crédits prévus en LFI |  | 73 984 259 | 647 411 020 | 721 395 279 | 73 984 259 | 647 411 020 | 721 395 279 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+3 485 483 | -974 463 | \+2 511 020 | \+3 485 483 | -380 816 | \+3 104 667 |
 | Total des crédits ouverts |  | 77 469 742 | 646 436 557 | 723 906 299 | 77 469 742 | 647 030 204 | 724 499 946 |
@@ -6164,8 +6164,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2016 | 172 439 814 | 14 380 852 | 18 666 686 | 205 487 352 | 205 487 352 |
 | + | Consommation 2016 | 177 431 030 | 13 941 990 | 15 669 859 | 207 042 879 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
-| AEFE |  |  |  | 87 260 000 | 87 260 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2016 |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
+| + | Consommation 2016 |  |  | 87 260 000 | 87 260 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2016 | 49 564 498 |  |  | 49 564 498 | 50 164 498 |
 | + | Consommation 2016 | 52 600 508 | 164 834 |  | 52 765 342 |  |
 | Total des AE prévues en LFI |  | 222 004 312 | 14 380 852 | 134 196 686 | 370 581 850 | 371 181 850 |
@@ -6182,8 +6182,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2016 | 172 439 814 | 14 380 852 | 18 666 686 | 205 487 352 | 205 487 352 |
 | + | Consommation 2016 | 177 431 030 | 12 774 892 | 15 716 326 | 205 922 248 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
-| AEFE |  |  |  | 87 260 000 | 87 260 000 |  |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2016 |  |  | 115 530 000 | 115 530 000 | 115 530 000 |
+| + | Consommation 2016 |  |  | 87 260 000 | 87 260 000 |  |
 | 03 – Instruction des demandes de visa | Prévision LFI 2016 | 49 564 498 |  |  | 49 564 498 | 50 164 498 |
 | + | Consommation 2016 | 52 600 508 | 164 396 |  | 52 764 904 |  |
 | Total des CP prévus en LFI |  | 222 004 312 | 14 380 852 | 134 196 686 | 370 581 850 | 371 181 850 |
@@ -6204,8 +6204,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2015 | 170 180 705 | 11 685 000 |  | 18 806 080 | 200 671 785 | 200 686 785 |
 | + | Consommation 2015 | 175 597 629 | 11 150 953 |  | 16 576 967 |  | 203 325 549 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
-| AEFE |  |  |  |  | 89 460 000 |  | 89 460 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2015 |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
+| + | Consommation 2015 |  |  |  | 89 460 000 |  | 89 460 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2015 | 48 056 543 |  |  |  | 48 056 543 | 48 556 543 |
 | + | Consommation 2015 | 51 948 864 | 226 282 | 31 330 |  |  | 52 206 476 |
 | Total des AE prévues en LFI |  | 218 237 248 | 11 685 000 |  | 144 346 080 | 374 268 328 | 374 783 328 |
@@ -6219,8 +6219,8 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2015 | 170 180 705 | 11 685 000 |  | 18 806 080 | 200 671 785 | 200 686 785 |
 | + | Consommation 2015 | 175 597 629 | 10 438 746 |  | 16 528 610 |  | 202 564 985 |
-| 02 – Accès des élèves français au réseau |  |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
-| AEFE |  |  |  |  | 89 460 000 |  | 89 460 000 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2015 |  |  |  | 125 540 000 | 125 540 000 | 125 540 000 |
+| + | Consommation 2015 |  |  |  | 89 460 000 |  | 89 460 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2015 | 48 056 543 |  |  |  | 48 056 543 | 48 556 543 |
 | + | Consommation 2015 | 51 948 864 | 224 062 | 34 173 |  |  | 52 207 099 |
 | Total des CP prévus en LFI |  | 218 237 248 | 11 685 000 |  | 144 346 080 | 374 268 328 | 374 783 328 |

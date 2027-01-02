@@ -6783,10 +6783,10 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
-| Français à l'étranger |  | 179 060 298 | 11 284 316 | 16 507 159 | 1 620 |  | 206 853 393 |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  |  | 102 300 000 |  |  | 102 300 000 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2018 | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
+| + | Consommation 2018 | 179 060 298 | 11 284 316 | 16 507 159 | 1 620 |  | 206 853 393 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2018 |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| + | Consommation 2018 |  |  | 102 300 000 |  |  | 102 300 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
 | + | Consommation 2018 | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
 | Total des AE prévues en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
@@ -6798,10 +6798,10 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
-| Français à l'étranger |  | 179 060 298 | 11 879 642 | 16 506 188 | 1 620 |  | 207 447 748 |
-| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  |  | 102 300 000 |  |  | 102 300 000 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2018 | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
+| + | Consommation 2018 | 179 060 298 | 11 879 642 | 16 506 188 | 1 620 |  | 207 447 748 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI 2018 |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| + | Consommation 2018 |  |  | 102 300 000 |  |  | 102 300 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
 | + | Consommation 2018 | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
 | Total des CP prévus en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
@@ -6933,10 +6933,10 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux |  | 183 523 916 | 30 646 128 | 214 170 044 | 183 523 916 | 30 646 128 | 214 170 044 |
-| Français à l'étranger |  | 173 162 179 | 29 755 080 | 202 917 259 | 173 162 179 | 29 694 394 | 202 856 573 |
-| 02 – Accès des élèves français au réseau |  |  | 105 300 000 | 105 300 000 |  | 105 300 000 | 105 300 000 |
-| AEFE |  |  | 101 634 093 | 101 634 093 |  | 101 634 093 | 101 634 093 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 183 523 916 | 30 646 128 | 214 170 044 | 183 523 916 | 30 646 128 | 214 170 044 |
+| + | Consommation | 173 162 179 | 29 755 080 | 202 917 259 | 173 162 179 | 29 694 394 | 202 856 573 |
+| 02 – Accès des élèves français au réseau AEFE | Prévision LFI |  | 105 300 000 | 105 300 000 |  | 105 300 000 | 105 300 000 |
+| + | Consommation |  | 101 634 093 | 101 634 093 |  | 101 634 093 | 101 634 093 |
 | 03 – Instruction des demandes de visa | Prévision LFI | 54 770 324 |  | 55 240 324 | 54 770 324 |  | 55 240 324 |
 | + | Consommation | 58 021 838 | 356 085 | 58 377 923 | 58 021 838 | 352 883 | 58 374 721 |
 | Total des crédits prévus en LFI * |  | 238 294 240 | 135 946 128 | 374 240 368 | 238 294 240 | 135 946 128 | 374 240 368 |
@@ -8043,7 +8043,7 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 | --- | --- | --- | --- | --- |
 | 01 – Préparation et organisation du Sommet du G7 | Prévision LFI 2018 | 9 430 000 | 9 430 000 | 9 430 000 |
 | + | Consommation 2018 | 75 069 |  | 75 069 |
-| 03 – Fonctionnement du Secrétariat général et communication |  | 220 000 | 220 000 | 220 000 |
+| 03 – Fonctionnement du Secrétariat général et communication | Prévision LFI 2018 | 220 000 | 220 000 | 220 000 |
 | Total des CP prévus en LFI |  | 9 650 000 | 9 650 000 | 9 650 000 |
 | Total des CP consommés |  | 75 069 |  | 75 069 |
 <!-- /tableau -->

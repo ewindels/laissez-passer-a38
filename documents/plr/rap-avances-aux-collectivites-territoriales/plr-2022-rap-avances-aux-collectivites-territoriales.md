@@ -255,17 +255,16 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p013-t250 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, et à la |  | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
-| › Nouvelle-Calédonie |  | 0 | 0 | 0 | 0 |
+| 832 – Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 6 000 000 | 6 000 000 | 6 000 000 | 6 000 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI y.c. FdC et AdP | 111 513 358 752 | 114 871 485 112 | 111 513 358 752 | 114 871 485 112 |
 | + | Consommation | 108 121 533 656 | 114 298 024 330 | 108 121 533 736 | 114 298 024 330 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 111 513 358 752 | 114 871 485 112 | 111 513 358 752 | 114 871 485 112 |
 | + | Consommation | 108 121 533 656 | 114 298 024 330 | 108 121 533 736 | 114 298 024 330 |
-| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés | Prévision LFI y.c. FdC et AdP | 700 000 000 | 0 | 700 000 000 | 0 |
+| 834 – Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | Prévision LFI y.c. FdC et AdP | 700 000 000 | 0 | 700 000 000 | 0 |
 | + | Consommation | -296 944 182 | -28 989 133 | -296 944 182 | -28 989 133 |
-| par les conséquences économiques de l'épidémie de covid-19 |  |  |  |  |  |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 700 000 000 | 0 | 700 000 000 | 0 |
 | + | Consommation | -296 944 182 | -28 989 133 | -296 944 182 | -28 989 133 |
 | Total | Prévision LFI y.c. FdC et AdP | 112 219 358 752 | 114 877 485 112 | 112 219 358 752 | 114 877 485 112 |
@@ -353,15 +352,16 @@ Le programme 832 n’a pas été sollicité en 2022.
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales 6 000 000 |  |  | 6 000 000 | 6 000 000 0 |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | Prévision LFI 2021 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation 2021 |  |  | 0 |
 | 02 – Avances de l'article L. 2337-2 du code général des collectivités territoriales | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des AE prévues en LFI 6 000 000 |  |  | 6 000 000 | 6 000 000 |
-| Total des AE consommées 0 |  |  |  | 0 |
+| Total des AE prévues en LFI |  | 6 000 000 | 6 000 000 | 6 000 000 |
+| Total des AE consommées |  | 0 |  | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p018-t471 pages=18 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -369,15 +369,16 @@ Le programme 832 n’a pas été sollicité en 2022.
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales 6 000 000 |  |  | 6 000 000 | 6 000 000 0 |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | Prévision LFI 2021 | 6 000 000 | 6 000 000 | 6 000 000 |
+| + | Consommation 2021 |  |  | 0 |
 | 02 – Avances de l'article L. 2337-2 du code général des collectivités territoriales | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
-| Total des CP prévus en LFI 6 000 000 |  |  | 6 000 000 | 6 000 000 |
-| Total des CP consommés 0 |  |  |  | 0 |
+| Total des CP prévus en LFI |  | 6 000 000 | 6 000 000 | 6 000 000 |
+| Total des CP consommés |  | 0 |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -410,8 +411,8 @@ Le programme 832 n’a pas été sollicité en 2022.
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 02 – Avances de l'article L. 2337-2 du code général des collectivités territoriales | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 03 – Avances de l'article 34 de la loi n° 53- |  |  |  | 0 |  |  | 0 |
-| › 1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  |  | 0 |  |  | 0 |
+| 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 6 000 000 | 6 000 000 | 0 | 6 000 000 | 6 000 000 |

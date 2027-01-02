@@ -218,10 +218,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | --- | --- | --- | --- | --- | --- |
 | 795 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs | Prévision LFI y.c. FdC et AdP | 118 000 000 | 480 560 000 | 125 700 000 | 263 710 000 |
 | + | Consommation | 231 210 000 | 480 560 000 | 211 910 000 | 157 790 000 |
-| 01 – Versement de la France à la Grèce au titre de la restitution à cet |  | 0 | 0 | 7 700 000 | 0 |
-| État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre |  | 49 300 000 | 0 | 30 000 000 | 11 000 000 |
-| 02 – Versement de la France à la Grèce au titre de la restitution à cet |  | 118 000 000 | 480 560 000 | 118 000 000 | 263 710 000 |
-| État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP |  | 181 910 000 | 480 560 000 | 181 910 000 | 146 790 000 |
+| 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | Prévision LFI y.c. FdC et AdP | 0 | 0 | 7 700 000 | 0 |
+| + | Consommation | 49 300 000 | 0 | 30 000 000 | 11 000 000 |
+| 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP | Prévision LFI y.c. FdC et AdP | 118 000 000 | 480 560 000 | 118 000 000 | 263 710 000 |
+| + | Consommation | 181 910 000 | 480 560 000 | 181 910 000 | 146 790 000 |
 | 796 – Rétrocessions de trop-perçus à la Banque de France | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 <!-- /tableau -->

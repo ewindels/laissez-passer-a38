@@ -2088,7 +2088,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
 | 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 57 775 742 | 60 775 742 | 70 408 914 |
 | + |  | Consommation 2010 | 3 180 457 |  | 58 444 411 | 61 624 868 |  |
-| 13 | Aide au retour et à la réinsertion |  |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
+| 13 | Aide au retour et à la réinsertion | Prévision LFI 2010 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2010 | 1 851 033 | 55 540 |  | 1 906 573 |  |
 | Total des AE prévues en LFI |  |  | 20 000 000 |  | 59 275 742 | 79 275 742 | 94 268 914 |
@@ -2107,7 +2107,7 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 | + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
 | 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 57 901 375 | 60 901 375 | 70 534 547 |
 | + |  | Consommation 2010 | 3 148 091 |  | 58 270 037 | 61 418 128 |  |
-| 13 | Aide au retour et à la réinsertion |  |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
+| 13 | Aide au retour et à la réinsertion | Prévision LFI 2010 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2010 | 1 855 185 | 50 778 |  | 1 905 963 |  |
 | Total des CP prévus en LFI |  |  | 20 000 000 |  | 59 401 375 | 79 401 375 | 94 394 547 |
@@ -2445,7 +2445,7 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 | + |  | Consommation |  | 23 847 337 | 23 847 337 |  | 23 847 337 | 23 847 337 |
 | 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI |  | 60 775 742 | 70 408 914 |  | 60 901 375 | 70 534 547 |
 | + |  | Consommation |  | 61 624 868 | 61 624 868 |  | 61 418 128 | 61 418 128 |
-| 13 | Aide au retour et à la réinsertion |  |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| 13 | Aide au retour et à la réinsertion | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
 | + |  | Consommation |  | 1 906 573 | 1 906 573 |  | 1 905 963 | 1 905 963 |
 | Total des crédits prévus en LFI |  |  |  | 79 275 742 | 94 268 914 |  | 79 401 375 | 94 394 547 |

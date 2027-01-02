@@ -2196,19 +2196,19 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 | + | Consommation 2020 |  |  |  | 81 749 750 |  | 81 749 750 |  |
 | 05 – Bibliothèques et documentation | Prévision LFI 2020 | 28 166 078 | 421 828 330 |  | 2 149 602 |  | 452 144 010 | 452 144 010 |
 | + | Consommation 2020 | 38 714 815 | 438 769 231 |  | 2 050 422 |  | 479 534 468 |  |
-| 13 – Diffusion des savoirs et musées 29 339 674 104 256 609 509 980 262 200 | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
-| + | Consommation 2020 |  |  |  |  |  | 134 368 463 |  |
+| 13 – Diffusion des savoirs et musées | Prévision LFI 2020 | 22 989 704 | 103 309 557 |  | 499 622 | 300 000 | 127 098 883 | 127 098 883 |
+| + | Consommation 2020 | 29 339 674 | 104 256 609 |  | 509 980 | 262 200 | 134 368 463 |  |
 | 14 – Immobilier | Prévision LFI 2020 | 45 707 169 | 901 958 148 | 60 518 700 |  | 227 422 826 | 1 235 606 843 | 1 258 976 593 |
 | + | Consommation 2020 | 29 200 380 | 928 376 822 | 27 195 208 | 11 063 445 | 149 019 633 | 1 144 855 488 |  |
 | 15 – Pilotage et support du programme | Prévision LFI 2020 | 117 434 464 | 1 432 820 329 |  | 21 325 739 |  | 1 571 580 532 | 1 571 580 532 |
 | + | Consommation 2020 | 173 474 591 | 1 439 001 064 | 790 952 | 25 744 158 | 794 250 | 1 639 805 015 |  |
 | 17 – Recherche | Prévision LFI 2020 | 137 244 557 | 3 817 092 786 |  | 521 128 |  | 3 954 858 471 | 3 954 858 471 |
 | + | Consommation 2020 | 74 540 343 | 3 800 041 614 |  | 529 593 |  | 3 875 111 550 |  |
-| Total des CP prévus en LFI 526 779 083 12 836 951 607 60 518 700 116 963 610 227 722 826 |  |  |  |  |  |  | 13 768 935 826 | 13 792 305 576 |
+| Total des CP prévus en LFI |  | 526 779 083 | 12 836 951 607 | 60 518 700 | 116 963 610 | 227 722 826 | 13 768 935 826 | 13 792 305 576 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+17 898 905 (hors titre 2) |  |  | \+17 898 905 |  |
-| Ouvertures / annulations -10 187 567 -4 324 710 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -14 512 277 |  |
-| Total des CP ouverts 516 591 516 13 255 730 938 (hors titre 2) |  |  |  |  |  |  | 13 772 322 454 |  |
-| Total des CP consommés 505 007 977 12 863 174 891 28 212 052 129 740 695 150 076 083 |  |  |  |  |  |  | 13 676 211 699 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -10 187 567 | -4 324 710 (hors titre 2) |  |  |  | -14 512 277 |  |
+| Total des CP ouverts |  | 516 591 516 | 13 255 730 938 (hors titre 2) |  |  |  | 13 772 322 454 |  |
+| Total des CP consommés |  | 505 007 977 | 12 863 174 891 | 28 212 052 | 129 740 695 | 150 076 083 | 13 676 211 699 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -16495,7 +16495,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2020 |  |  | 22 034 000 | 22 034 000 |  |
 | › 14.05 – Moteurs | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |  |
-| › 14.06 – Hélicoptères |  |  |  |  | 0 0 | 0 |
+| › 14.06 – Hélicoptères | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |  |
 | › 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2020 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
 | + | Consommation 2020 | 740 000 000 |  |  | 740 000 000 |  |
 | › 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2020 | 456 925 242 |  |  | 456 925 242 | 456 925 242 |
@@ -16510,8 +16511,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2020 | 120 541 040 |  |  | 120 541 040 |  |
 | Total des AE prévues en LFI |  | 1 635 097 323 | 120 000 000 | 31 223 403 | 1 786 320 726 | 1 786 320 726 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +145 646 114 (hors titre 2) |  |  |  |  | \+145 646 114 |  |
-| Total des AE ouvertes 1 931 966 840 (hors titre 2) |  |  |  |  | 1 931 966 840 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+145 646 114 (hors titre 2) |  |  | \+145 646 114 |  |
+| Total des AE ouvertes |  | 1 931 966 840 (hors titre 2) |  |  | 1 931 966 840 |  |
 | Total des AE consommées |  | 1 616 204 032 | 277 456 070 | 37 608 467 | 1 931 268 569 |  |
 <!-- /tableau -->
 
@@ -16598,35 +16599,54 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
-| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
-| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 l'aménagement durable 215 240 -541 292 |  |  |  |  | 1 551 198 | 1 551 198 -326 052 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2019 | 177 148 134 |  |  | 177 148 134 | 177 148 134 |
+| + | Consommation 2019 | 174 396 683 |  |  |  | 174 396 683 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2019 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2019 | 6 287 679 |  |  |  | 6 287 679 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2019 | 170 775 024 |  |  | 170 775 024 | 170 775 024 |
+| + | Consommation 2019 | 168 109 004 |  |  |  | 168 109 004 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2019 | 87 424 350 |  | 14 416 435 | 101 840 785 | 101 840 785 |
+| + | Consommation 2019 | 85 531 624 |  | 13 983 944 |  | 99 515 568 |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2019 | 87 424 350 |  |  | 87 424 350 | 87 424 350 |
+| + | Consommation 2019 | 85 531 624 |  |  |  | 85 531 624 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2019 |  |  | 14 416 435 | 14 416 435 | 14 416 435 |
+| + | Consommation 2019 |  |  | 13 983 944 |  | 13 983 944 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2019 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2019 | 215 240 | -541 292 |  |  | -326 052 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2019 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2019 | 1 531 661 |  |  |  | 1 531 661 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 13.04 – Recherche en matière de transport (PREDIT) -1 253 521 -334 810 |  |  |  |  | 0 | 0 -1 588 331 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) -39 923 |  |  |  |  | 0 | 0 -39 923 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) -5 994 -49 339 |  |  |  |  | 0 | 0 -55 333 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | -1 253 521 | -334 810 |  |  | -1 588 331 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -39 923 |  |  | -39 923 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | -5 994 | -49 339 |  |  | -55 333 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 13.08 – Risque, santé, environnement -21 801 -20 450 |  |  |  |  | 0 | 0 -42 251 |
-| › 13.09 – Biodiversité -46 207 |  |  |  |  | 0 | 0 -46 207 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable -35 105 -50 562 |  |  |  |  | 0 | 0 -85 667 |
-| 14 – Recherche et développement dans le domaine de 120 000 000 15 000 000 l'aéronautique civile 119 325 427 14 975 442 |  |  |  |  | 135 000 000 | 135 000 000 134 300 869 |
-| › 14.01 – Recherches en amont 120 000 000 119 197 427 |  |  |  |  | 120 000 000 | 120 000 000 119 197 427 |
-| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
-| › 14.03 – Equipementier 15 000 000 14 975 442 |  |  |  |  | 15 000 000 | 15 000 000 14 975 442 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | -21 801 | -20 450 |  |  | -42 251 |
+| › 13.09 – Biodiversité | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | -46 207 |  |  | -46 207 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | -35 105 | -50 562 |  |  | -85 667 |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2019 |  | 120 000 000 | 15 000 000 | 135 000 000 | 135 000 000 |
+| + | Consommation 2019 |  | 119 325 427 | 14 975 442 |  | 134 300 869 |
+| › 14.01 – Recherches en amont | Prévision LFI 2019 |  | 120 000 000 |  | 120 000 000 | 120 000 000 |
+| + | Consommation 2019 |  | 119 197 427 |  |  | 119 197 427 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 128 000 |  |  | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI 2019 |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2019 |  |  | 14 975 442 |  | 14 975 442 |
 | › 14.04 – Avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | › 14.05 – Moteurs | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 14.06 – Hélicoptères |  |  |  |  | 0 | 0 0 |
-| 15 – Charges nucléaires de long terme des installations du |  | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
-| › CEA |  | 740 000 000 |  |  |  | 740 000 000 |
+| › 14.06 – Hélicoptères | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2019 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + | Consommation 2019 | 740 000 000 |  |  |  | 740 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
 | + | Consommation 2019 | 422 709 517 |  |  |  | 422 709 517 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
@@ -16637,8 +16657,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | + | Consommation 2019 | 51 000 000 |  |  |  | 51 000 000 |
 | › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2019 | 125 289 936 |  |  | 125 289 936 | 125 289 936 |
 | + | Consommation 2019 | 124 514 718 |  |  |  | 124 514 718 |
-| Total des AE prévues en LFI 1 613 347 323 120 000 000 29 416 435 |  |  |  |  | 1 762 763 758 | 1 762 763 758 |
-| Total des AE consommées 1 598 367 782 118 784 135 28 959 386 |  |  |  |  |  | 1 746 111 303 |
+| Total des AE prévues en LFI |  | 1 613 347 323 | 120 000 000 | 29 416 435 | 1 762 763 758 | 1 762 763 758 |
+| Total des AE consommées |  | 1 598 367 782 | 118 784 135 | 28 959 386 |  | 1 746 111 303 |
 <!-- /tableau -->
 
 <!-- p. 428 -->
@@ -16648,41 +16668,66 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques 177 148 134 174 396 683 |  |  |  |  | 177 148 134 | 177 148 134 174 396 683 |
-| › 11.01 – Institut national de l'environnement industriel et des 6 373 110 risques (INERIS) 6 287 679 |  |  |  |  | 6 373 110 | 6 373 110 6 287 679 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire 170 775 024 (IRSN) 168 109 004 |  |  |  |  | 170 775 024 | 170 775 024 168 109 004 |
-| 12 – Recherche dans le domaine des transports, de la 87 424 350 14 416 435 construction et de l'aménagement 85 531 624 13 983 944 |  |  |  |  | 101 840 785 | 101 840 785 99 515 568 |
-| › 12.01 – Université Gustave Eiffel 87 424 350 85 531 624 |  |  |  |  | 87 424 350 | 87 424 350 85 531 624 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) 14 416 435 13 983 944 |  |  |  |  | 14 416 435 | 14 416 435 13 983 944 |
-| 13 – Recherche partenariale dans le développement et 1 551 198 2 000 000 l'aménagement durable 1 589 810 1 121 750 |  |  |  |  | 3 551 198 | 3 551 198 2 711 560 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de 1 551 198 l'alimentation, de l'environnement et du travail (ANSES) 1 531 661 |  |  |  |  | 1 551 198 | 1 551 198 1 531 661 |
+| 11 – Recherche dans le domaine des risques | Prévision LFI 2019 | 177 148 134 |  |  | 177 148 134 | 177 148 134 |
+| + | Consommation 2019 | 174 396 683 |  |  |  | 174 396 683 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | Prévision LFI 2019 | 6 373 110 |  |  | 6 373 110 | 6 373 110 |
+| + | Consommation 2019 | 6 287 679 |  |  |  | 6 287 679 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2019 | 170 775 024 |  |  | 170 775 024 | 170 775 024 |
+| + | Consommation 2019 | 168 109 004 |  |  |  | 168 109 004 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2019 | 87 424 350 |  | 14 416 435 | 101 840 785 | 101 840 785 |
+| + | Consommation 2019 | 85 531 624 |  | 13 983 944 |  | 99 515 568 |
+| › 12.01 – Université Gustave Eiffel | Prévision LFI 2019 | 87 424 350 |  |  | 87 424 350 | 87 424 350 |
+| + | Consommation 2019 | 85 531 624 |  |  |  | 85 531 624 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2019 |  |  | 14 416 435 | 14 416 435 | 14 416 435 |
+| + | Consommation 2019 |  |  | 13 983 944 |  | 13 983 944 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2019 | 1 551 198 | 2 000 000 |  | 3 551 198 | 3 551 198 |
+| + | Consommation 2019 | 1 589 810 | 1 121 750 |  |  | 2 711 560 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2019 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
+| + | Consommation 2019 | 1 531 661 |  |  |  | 1 531 661 |
 | › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| › 13.04 – Recherche en matière de transport (PREDIT) 321 912 323 821 |  |  |  |  | 321 912 | 321 912 323 821 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) 92 033 64 993 |  |  |  |  | 92 033 | 92 033 64 993 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) 373 378 46 506 |  |  |  |  | 373 378 | 373 378 46 506 |
-| › 13.07 – Changement global (GMES, adaptation au 251 224 changement climatique) 60 017 |  |  |  |  | 251 224 | 251 224 60 017 |
-| › 13.08 – Risque, santé, environnement 590 248 58 149 536 190 |  |  |  |  | 590 248 | 590 248 594 339 |
-| › 13.09 – Biodiversité 232 949 90 222 |  |  |  |  | 232 949 | 232 949 90 222 |
-| › 13.10 – Innovation et prospective dans le domaine du 138 256 développement et de l'aménagement durable |  |  |  |  | 138 256 | 138 256 0 |
-| 14 – Recherche et développement dans le domaine de 74 035 059 18 628 625 l'aéronautique civile 83 056 734 9 606 352 |  |  |  |  | 92 663 684 | 92 663 684 92 663 086 |
-| › 14.01 – Recherches en amont 74 035 059 82 928 734 |  |  |  |  | 74 035 059 | 74 035 059 82 928 734 |
-| › 14.02 – Subventions à des organismes de recherche 128 000 |  |  |  |  | 0 | 0 128 000 |
-| › 14.03 – Equipementier 18 628 625 9 606 352 |  |  |  |  | 18 628 625 | 18 628 625 9 606 352 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2019 |  | 321 912 |  | 321 912 | 321 912 |
+| + | Consommation 2019 |  | 323 821 |  |  | 323 821 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2019 |  | 92 033 |  | 92 033 | 92 033 |
+| + | Consommation 2019 |  | 64 993 |  |  | 64 993 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2019 |  | 373 378 |  | 373 378 | 373 378 |
+| + | Consommation 2019 |  | 46 506 |  |  | 46 506 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2019 |  | 251 224 |  | 251 224 | 251 224 |
+| + | Consommation 2019 |  | 60 017 |  |  | 60 017 |
+| › 13.08 – Risque, santé, environnement | Prévision LFI 2019 |  | 590 248 |  | 590 248 | 590 248 |
+| + | Consommation 2019 | 58 149 | 536 190 |  |  | 594 339 |
+| › 13.09 – Biodiversité | Prévision LFI 2019 |  | 232 949 |  | 232 949 | 232 949 |
+| + | Consommation 2019 |  | 90 222 |  |  | 90 222 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Prévision LFI 2019 |  | 138 256 |  | 138 256 | 138 256 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2019 |  | 74 035 059 | 18 628 625 | 92 663 684 | 92 663 684 |
+| + | Consommation 2019 |  | 83 056 734 | 9 606 352 |  | 92 663 086 |
+| › 14.01 – Recherches en amont | Prévision LFI 2019 |  | 74 035 059 |  | 74 035 059 | 74 035 059 |
+| + | Consommation 2019 |  | 82 928 734 |  |  | 82 928 734 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 128 000 |  |  | 128 000 |
+| › 14.03 – Equipementier | Prévision LFI 2019 |  |  | 18 628 625 | 18 628 625 | 18 628 625 |
+| + | Consommation 2019 |  |  | 9 606 352 |  | 9 606 352 |
 | › 14.04 – Avions | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | › 14.05 – Moteurs | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | › 14.06 – Hélicoptères | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du 740 000 000 CEA 740 000 000 |  |  |  |  | 740 000 000 | 740 000 000 740 000 000 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire 430 933 705 422 709 517 |  |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
-| › 16.01 – Soutien aux activités nucléaires du CEA 430 933 705 422 709 517 |  |  |  |  | 430 933 705 | 430 933 705 422 709 517 |
-| 17 – Recherche dans le domaine des nouvelles technologies 176 289 936 de l'énergie 175 514 718 |  |  |  |  | 176 289 936 | 176 289 936 175 514 718 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie 51 000 000 (CEA) 51 000 000 |  |  |  |  | 51 000 000 | 51 000 000 51 000 000 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie 125 289 936 (IFPEN) 124 514 718 |  |  |  |  | 125 289 936 | 125 289 936 124 514 718 |
-| Total des CP prévus en LFI 1 613 347 323 76 035 059 33 045 060 |  |  |  |  | 1 722 427 442 | 1 722 427 442 |
-| Total des CP consommés 1 599 742 352 84 178 484 23 590 296 |  |  |  |  |  | 1 707 511 131 |
+| 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2019 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
+| + | Consommation 2019 | 740 000 000 |  |  |  | 740 000 000 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
+| + | Consommation 2019 | 422 709 517 |  |  |  | 422 709 517 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | Prévision LFI 2019 | 430 933 705 |  |  | 430 933 705 | 430 933 705 |
+| + | Consommation 2019 | 422 709 517 |  |  |  | 422 709 517 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | Prévision LFI 2019 | 176 289 936 |  |  | 176 289 936 | 176 289 936 |
+| + | Consommation 2019 | 175 514 718 |  |  |  | 175 514 718 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | Prévision LFI 2019 | 51 000 000 |  |  | 51 000 000 | 51 000 000 |
+| + | Consommation 2019 | 51 000 000 |  |  |  | 51 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2019 | 125 289 936 |  |  | 125 289 936 | 125 289 936 |
+| + | Consommation 2019 | 124 514 718 |  |  |  | 124 514 718 |
+| Total des CP prévus en LFI |  | 1 613 347 323 | 76 035 059 | 33 045 060 | 1 722 427 442 | 1 722 427 442 |
+| Total des CP consommés |  | 1 599 742 352 | 84 178 484 | 23 590 296 |  | 1 707 511 131 |
 <!-- /tableau -->
 
 <!-- p. 429 -->

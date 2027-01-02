@@ -4,6 +4,10 @@
 {"controle": "chevron-seul", "tableau": "p328-t468"}
 {"controle": "chevron-seul", "tableau": "p331-t322"}
 {"controle": "chevron-seul", "tableau": "p374-t214"}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p015-t249", "plf-2020-pap-ecologie#p364-t263", "plr-2020-rap-ecologie#p397-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p015-t249", "plf-2020-pap-ecologie#p364-t446", "plr-2020-rap-ecologie#p397-t518"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p364-t263", "plr-2020-rap-ecologie#p397-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p364-t446", "plr-2020-rap-ecologie#p397-t518"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p251-t490"}
 {"controle": "en-tete-repete", "tableau": "p270-t646"}

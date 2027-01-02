@@ -573,7 +573,7 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 | + | Consommation 2016 |  | 2 319 281 |  | 2 319 281 |
 | › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2016 |  | 513 800 000 | 513 800 000 | 513 800 000 |
 | + | Consommation 2016 | 161 | 617 096 175 |  | 617 096 336 |
-| › 12.07 – Prélèvement sur le produit des jeux |  |  | 315 |  | 315 |
+| › 12.07 – Prélèvement sur le produit des jeux | Consommation 2016 |  | 315 |  | 315 |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2016 | 3 598 000 000 | 8 530 842 000 | 12 128 842 000 | 12 128 842 000 |
 | + | Consommation 2016 | 3 047 126 851 | 7 659 619 074 |  | 10 706 745 925 |
 | › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2016 |  | 2 207 000 000 | 2 207 000 000 | 2 207 000 000 |
@@ -629,7 +629,7 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 | + | Consommation 2016 |  | 2 319 281 |  | 2 319 281 |
 | › 12.06 – Contribution pour l'audiovisuel public | Prévision LFI 2016 |  | 513 800 000 | 513 800 000 | 513 800 000 |
 | + | Consommation 2016 | 161 | 617 096 175 |  | 617 096 336 |
-| › 12.07 – Prélèvement sur le produit des jeux |  |  | 315 |  | 315 |
+| › 12.07 – Prélèvement sur le produit des jeux | Consommation 2016 |  | 315 |  | 315 |
 | 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | Prévision LFI 2016 | 3 598 000 000 | 8 530 842 000 | 12 128 842 000 | 12 128 842 000 |
 | + | Consommation 2016 | 3 047 106 374 | 7 659 848 193 |  | 10 706 954 567 |
 | › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2016 |  | 2 207 000 000 | 2 207 000 000 | 2 207 000 000 |

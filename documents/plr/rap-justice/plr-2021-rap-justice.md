@@ -8924,14 +8924,18 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 50 000 484 291 865 10 690 419 321 439 |  |  |  | 484 341 865 | 484 341 865 419 332 129 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 27 350 8 615 000 148 256 8 069 447 |  |  |  | 8 642 350 | 8 642 350 8 217 703 |
-| 03 – Aide aux victimes 1 875 000 26 900 000 3 406 679 26 597 853 |  |  |  | 28 775 000 | 28 800 000 30 004 532 |
-| 04 – Médiation familiale et espaces de rencontre 8 753 682 8 593 676 |  |  |  | 8 753 682 | 8 753 682 8 593 676 |
+| 01 – Aide juridictionnelle | Prévision LFI 2020 | 50 000 | 484 291 865 | 484 341 865 | 484 341 865 |
+| + | Consommation 2020 | 10 690 | 419 321 439 |  | 419 332 129 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2020 | 27 350 | 8 615 000 | 8 642 350 | 8 642 350 |
+| + | Consommation 2020 | 148 256 | 8 069 447 |  | 8 217 703 |
+| 03 – Aide aux victimes | Prévision LFI 2020 | 1 875 000 | 26 900 000 | 28 775 000 | 28 800 000 |
+| + | Consommation 2020 | 3 406 679 | 26 597 853 |  | 30 004 532 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2020 |  | 8 753 682 | 8 753 682 | 8 753 682 |
+| + | Consommation 2020 |  | 8 593 676 |  | 8 593 676 |
 | 05 – Indemnisation des avoués | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des AE prévues en LFI 1 952 350 528 560 547 |  |  |  | 530 512 897 | 530 537 897 |
-| Total des AE consommées 3 565 625 462 582 415 |  |  |  |  | 466 148 040 |
+| Total des AE prévues en LFI |  | 1 952 350 | 528 560 547 | 530 512 897 | 530 537 897 |
+| Total des AE consommées |  | 3 565 625 | 462 582 415 |  | 466 148 040 |
 <!-- /tableau -->
 
 <!-- tableau id=p246-t423 pages=246 lignes="Prévision LFI 2020|Consommation 2020" -->
@@ -8939,14 +8943,18 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 50 000 484 291 865 10 690 419 359 167 |  |  |  | 484 341 865 | 484 341 865 419 369 857 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 27 350 8 615 000 134 202 8 186 282 |  |  |  | 8 642 350 | 8 642 350 8 320 483 |
-| 03 – Aide aux victimes 1 875 000 26 900 000 2 350 531 26 597 853 |  |  |  | 28 775 000 | 28 800 000 28 948 383 |
-| 04 – Médiation familiale et espaces de rencontre 8 753 682 8 593 676 |  |  |  | 8 753 682 | 8 753 682 8 593 676 |
+| 01 – Aide juridictionnelle | Prévision LFI 2020 | 50 000 | 484 291 865 | 484 341 865 | 484 341 865 |
+| + | Consommation 2020 | 10 690 | 419 359 167 |  | 419 369 857 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2020 | 27 350 | 8 615 000 | 8 642 350 | 8 642 350 |
+| + | Consommation 2020 | 134 202 | 8 186 282 |  | 8 320 483 |
+| 03 – Aide aux victimes | Prévision LFI 2020 | 1 875 000 | 26 900 000 | 28 775 000 | 28 800 000 |
+| + | Consommation 2020 | 2 350 531 | 26 597 853 |  | 28 948 383 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2020 |  | 8 753 682 | 8 753 682 | 8 753 682 |
+| + | Consommation 2020 |  | 8 593 676 |  | 8 593 676 |
 | 05 – Indemnisation des avoués | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
-| Total des CP prévus en LFI 1 952 350 528 560 547 |  |  |  | 530 512 897 | 530 537 897 |
-| Total des CP consommés 2 495 423 462 736 977 |  |  |  |  | 465 232 399 |
+| Total des CP prévus en LFI |  | 1 952 350 | 528 560 547 | 530 512 897 | 530 537 897 |
+| Total des CP consommés |  | 2 495 423 | 462 736 977 |  | 465 232 399 |
 <!-- /tableau -->
 
 <!-- p. 247 -->

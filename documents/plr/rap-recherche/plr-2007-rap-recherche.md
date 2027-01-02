@@ -342,17 +342,17 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 74 571 953 | 105 689 757 | 74 692 694 | 105 721 942 |
 | 04 Pilotage et animation du programme | Prévision LFI y.c. FDC et ADP | 59 130 453 | 64 609 066 | 59 130 453 | 64 609 066 |
 | + | Consommation | 72 144 528 | 68 696 751 | 72 144 528 | 68 696 751 |
-| 194 Recherches scientifiques et technologiques pluridisciplinaires (ancien) |  | 3 601 649 274 |  | 3 601 649 274 |  |
-| 01 Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé (ancien) |  | 1 051 649 137 |  | 1 051 649 137 |  |
-| 02 Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies (ancien) |  | 455 857 100 |  | 455 857 100 |  |
-| 03 Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur (ancien) |  | 490 835 516 |  | 490 835 516 |  |
-| 04 Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies (ancien) |  | 296 401 642 |  | 296 401 642 |  |
-| 05 Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement (ancien) |  | 264 774 904 |  | 264 774 904 |  |
-| 06 Recherches scientifiques en sciences de l’homme et de la société (ancien) |  | 277 508 521 |  | 277 508 521 |  |
-| 07 Recherches interdisciplinaires et transversales (ancien) |  | 52 803 739 |  | 52 803 739 |  |
-| 08 Diffusion, valorisation et transfert des connaissances et des technologies (ancien) (libellé modifié) |  | 48 828 391 |  | 48 828 391 |  |
-| 09 Grandes infrastructures de recherche (ancien) (libellé modifié) |  | 200 107 000 |  | 200 107 000 |  |
-| 10 Moyens généraux et d’appui à la recherche (ancien) |  | 462 883 324 |  | 462 883 324 |  |
+| 194 Recherches scientifiques et technologiques pluridisciplinaires (ancien) | Prévision LFI y.c. FDC et ADP | 3 601 649 274 |  | 3 601 649 274 |  |
+| 01 Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé (ancien) | Prévision LFI y.c. FDC et ADP | 1 051 649 137 |  | 1 051 649 137 |  |
+| 02 Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies (ancien) | Prévision LFI y.c. FDC et ADP | 455 857 100 |  | 455 857 100 |  |
+| 03 Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur (ancien) | Prévision LFI y.c. FDC et ADP | 490 835 516 |  | 490 835 516 |  |
+| 04 Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies (ancien) | Prévision LFI y.c. FDC et ADP | 296 401 642 |  | 296 401 642 |  |
+| 05 Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement (ancien) | Prévision LFI y.c. FDC et ADP | 264 774 904 |  | 264 774 904 |  |
+| 06 Recherches scientifiques en sciences de l’homme et de la société (ancien) | Prévision LFI y.c. FDC et ADP | 277 508 521 |  | 277 508 521 |  |
+| 07 Recherches interdisciplinaires et transversales (ancien) | Prévision LFI y.c. FDC et ADP | 52 803 739 |  | 52 803 739 |  |
+| 08 Diffusion, valorisation et transfert des connaissances et des technologies (ancien) (libellé modifié) | Prévision LFI y.c. FDC et ADP | 48 828 391 |  | 48 828 391 |  |
+| 09 Grandes infrastructures de recherche (ancien) (libellé modifié) | Prévision LFI y.c. FDC et ADP | 200 107 000 |  | 200 107 000 |  |
+| 10 Moyens généraux et d’appui à la recherche (ancien) | Prévision LFI y.c. FDC et ADP | 462 883 324 |  | 462 883 324 |  |
 | 172 Recherches scientifiques et technologiques pluridisciplinaires (libellé modifié) | Prévision LFI y.c. FDC et ADP | 376 983 793 | 3 846 981 484 | 377 166 293 | 3 846 981 484 |
 | + | Consommation | 3 479 527 606 | 3 787 057 380 | 3 965 316 039 | 3 638 168 175 |
 | 01 Pilotage et animation du programme et de la mission | Prévision LFI y.c. FDC et ADP | 14 726 000 | 14 986 770 | 14 726 000 | 14 986 770 |
@@ -518,7 +518,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 327 223 142 | 1 399 364 604 | 1 436 516 339 | 1 428 628 727 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 13 048 980 | 12 048 980 | 13 048 980 | 12 048 980 |
 | + | Consommation | 2 265 195 | 1 513 624 | 3 597 605 | 2 290 158 |
-| 194 / Recherches scientifiques et technologiques pluridisciplinaires (ancien) |  | 3 601 649 274 |  | 3 601 649 274 |  |
+| 194 / Recherches scientifiques et technologiques pluridisciplinaires (ancien) | Prévision LFI y.c. FDC et ADP | 3 601 649 274 |  | 3 601 649 274 |  |
 | 172 / Recherches scientifiques et technologiques pluridisciplinaires (libellé modifié) | Prévision LFI y.c. FDC et ADP | 376 983 793 | 3 846 981 484 | 377 166 293 | 3 846 981 484 |
 | + | Consommation | 3 479 527 606 | 3 787 057 380 | 3 965 316 039 | 3 638 168 175 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 274 254 825 | 300 000 | 274 254 825 | 300 000 |
@@ -527,7 +527,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 3 202 334 572 | 3 787 057 380 | 3 688 123 005 | 3 638 168 175 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 32 014 586 | 3 526 878 422 | 32 014 586 | 3 526 878 422 |
 | + | Consommation | 2 872 019 972 | 3 496 694 677 | 3 365 624 980 | 3 346 791 371 |
-| Titre 5. Dépenses d’investissement |  | 419 023 |  |  |  |
+| Titre 5. Dépenses d’investissement | Consommation | 419 023 |  |  |  |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 70 714 382 | 319 803 062 | 70 896 882 | 319 803 062 |
 | + | Consommation | 329 895 577 | 290 362 703 | 322 498 025 | 291 376 804 |
 | 187 / Recherche dans le domaine de la gestion des milieux et des ressources | Prévision LFI y.c. FDC et ADP | 1 136 785 577 | 1 163 116 925 | 1 136 785 577 | 1 163 116 925 |
@@ -552,19 +552,19 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 785 018 135 | 599 016 225 | 1 785 823 624 | 599 016 225 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 8 256 025 | 8 201 965 | 8 256 025 | 8 202 058 |
 | + | Consommation | 10 000 |  | 10 000 |  |
-| Titre 7. Dépenses d’opérations financières |  | 31 123 | 19 485 936 | 31 123 | 19 485 936 |
+| Titre 7. Dépenses d’opérations financières | Consommation | 31 123 | 19 485 936 | 31 123 | 19 485 936 |
 | 192 / Recherche industrielle | Prévision LFI y.c. FDC et ADP | 575 065 942 | 644 320 182 | 524 765 942 | 576 470 182 |
 | + | Consommation | 328 098 543 | 1 105 439 561 | 524 955 515 | 863 214 084 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 129 469 096 | 140 568 950 | 129 469 096 | 140 568 950 |
 | + | Consommation | 83 021 844 | 116 018 412 | 119 865 169 | 134 696 065 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 445 596 846 | 503 751 232 | 395 296 846 | 435 901 232 |
 | + | Consommation | 236 799 090 | 987 335 871 | 396 812 737 | 726 432 741 |
-| Titre 7. Dépenses d’opérations financières |  | 8 277 609 | 2 085 278 | 8 277 609 | 2 085 278 |
+| Titre 7. Dépenses d’opérations financières | Consommation | 8 277 609 | 2 085 278 | 8 277 609 | 2 085 278 |
 | 190 / Recherche dans le domaine des transports, de l’équipement et de l’habitat | Prévision LFI y.c. FDC et ADP | 401 064 858 | 400 432 284 | 390 993 858 | 378 177 473 |
 | + | Consommation | 360 974 762 | 388 681 326 | 381 412 519 | 363 431 470 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 105 150 516 | 108 471 392 | 105 135 908 | 108 468 050 |
 | + | Consommation | 109 545 834 | 112 393 333 | 111 194 167 | 114 230 649 |
-| Titre 5. Dépenses d’investissement |  | 20 366 502 | 10 273 475 |  |  |
+| Titre 5. Dépenses d’investissement | Consommation | 20 366 502 | 10 273 475 |  |  |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 73 794 998 | 67 704 228 | 67 666 634 | 61 564 759 |
 | + | Consommation | 44 862 426 | 104 341 758 | 62 571 890 | 80 501 520 |
 | Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 222 119 344 | 224 256 664 | 218 191 316 | 208 144 664 |
@@ -16848,12 +16848,12 @@ Seuls les indicateurs de performance mesurant la part des projets ayant des reto
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Recherche duale en sciences du vivant |  | 19 800 000 | 19 800 000 |
+| 01 | Recherche duale en sciences du vivant | Prévision LFI 2007 | 19 800 000 | 19 800 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | Prévision LFI 2007 | 4 950 000 | 4 950 000 |
 | + |  | Consommation 2007 | 33 968 278 |  |
 | 03 | Recherche duale dans le domaine aérospatial | Prévision LFI 2007 | 163 350 000 | 163 350 000 |
 | + |  | Consommation 2007 | 162 216 343 |  |
-| 04 | Autres recherches et développements technologiques duaux |  | 9 900 000 | 9 900 000 |
+| 04 | Autres recherches et développements technologiques duaux | Prévision LFI 2007 | 9 900 000 | 9 900 000 |
 | Totaux des AE prévues en LFI |  |  | 198 000 000 | 198 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 815 378 |  |
@@ -16866,12 +16866,12 @@ Seuls les indicateurs de performance mesurant la part des projets ayant des reto
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Recherche duale en sciences du vivant |  | 19 800 000 | 19 800 000 |
+| 01 | Recherche duale en sciences du vivant | Prévision LFI 2007 | 19 800 000 | 19 800 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | Prévision LFI 2007 | 4 950 000 | 4 950 000 |
 | + |  | Consommation 2007 | 33 968 278 |  |
 | 03 | Recherche duale dans le domaine aérospatial | Prévision LFI 2007 | 163 350 000 | 163 350 000 |
 | + |  | Consommation 2007 | 162 216 343 |  |
-| 04 | Autres recherches et développements technologiques duaux |  | 9 900 000 | 9 900 000 |
+| 04 | Autres recherches et développements technologiques duaux | Prévision LFI 2007 | 9 900 000 | 9 900 000 |
 | Totaux des CP prévus en LFI |  |  | 198 000 000 | 198 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 517 742 |  |
@@ -17143,12 +17143,12 @@ Un chantier en cours à la DGA sur l’accession des PME à la commande publique
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche duale en sciences du vivant |  |  | 19 800 000 | 19 800 000 |  | 19 800 000 | 19 800 000 |
+| 01 | Recherche duale en sciences du vivant | Prévision LFI |  | 19 800 000 | 19 800 000 |  | 19 800 000 | 19 800 000 |
 | 02 | Recherche duale en sciences et techniques de l’information et de la communication | Prévision LFI |  | 4 950 000 | 4 950 000 |  | 4 950 000 | 4 950 000 |
 | + |  | Consommation |  | 33 968 278 | 33 968 278 |  | 33 968 278 | 33 968 278 |
 | 03 | Recherche duale dans le domaine aérospatial | Prévision LFI |  | 163 350 000 | 163 350 000 |  | 163 350 000 | 163 350 000 |
 | + |  | Consommation |  | 162 216 343 | 162 216 343 |  | 162 216 343 | 162 216 343 |
-| 04 | Autres recherches et développements technologiques duaux |  |  | 9 900 000 | 9 900 000 |  | 9 900 000 | 9 900 000 |
+| 04 | Autres recherches et développements technologiques duaux | Prévision LFI |  | 9 900 000 | 9 900 000 |  | 9 900 000 | 9 900 000 |
 | Totaux des crédits prévus en LFI |  |  |  | 198 000 000 | 198 000 000 |  | 198 000 000 | 198 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -1 815 378 | -1 815 378 |  | -1 517 742 | -1 517 742 |
 | Totaux des crédits ouverts |  |  |  | 196 184 622 | 196 184 622 |  | 196 482 258 | 196 482 258 |

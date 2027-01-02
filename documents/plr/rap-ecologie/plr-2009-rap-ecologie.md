@@ -364,8 +364,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 796 432 356 | 765 805 001 | 837 816 908 | 838 919 733 |
 | 01 Politique de l’énergie (libellé modifié) | Prévision LFI y.c. FDC et ADP | 52 655 786 | 17 094 000 | 48 590 758 | 23 744 000 |
 | + | Consommation | 1 959 356 | -21 771 778 | 19 948 022 | 39 705 173 |
-| 02 Gestion de l’après-mines (ancien) |  | 0 |  | 0 |  |
-| 03 Travaux de sécurité dans les mines, indemnisation et expropriations sur les sites miniers (ancien) |  | 0 |  | 0 |  |
+| 02 Gestion de l’après-mines (ancien) | Consommation | 0 |  | 0 |  |
+| 03 Travaux de sécurité dans les mines, indemnisation et expropriations sur les sites miniers (ancien) | Consommation | 0 |  | 0 |  |
 | 04 Gestion économique et sociale de l’après-mines (libellé modifié) | Prévision LFI y.c. FDC et ADP | 808 330 294 | 790 242 593 | 810 330 294 | 793 742 593 |
 | + | Consommation | 799 065 741 | 765 706 273 | 798 819 967 | 779 076 166 |
 | 05 Lutte contre le changement climatique (nouveau) | Prévision LFI y.c. FDC et ADP | 19 598 918 | 21 905 918 | 19 598 918 | 21 205 918 |
@@ -390,7 +390,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 771 496 925 | 788 888 005 | 771 496 925 | 788 888 005 |
 | 09 Personnels oeuvrant pour les politiques du programme "sécurité et circulation routière" (libellé modifié) | Prévision LFI y.c. FDC et ADP | 116 812 570 | 121 901 611 | 116 812 570 | 121 901 611 |
 | + | Consommation | 117 442 103 | 131 218 099 | 117 442 103 | 131 218 099 |
-| 10 Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" (ancien) |  | 0 |  | 0 |  |
+| 10 Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" (ancien) | Consommation | 0 |  | 0 |  |
 | 11 Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | Prévision LFI y.c. FDC et ADP | 168 750 000 | 174 777 340 | 168 750 000 | 174 777 340 |
 | + | Consommation | 160 239 126 | 186 937 966 | 160 239 126 | 186 937 966 |
 | 13 Personnels oeuvrant pour les politiques du programme "Urbanisme, paysages, eau et biodiversité" (libellé modifié) | Prévision LFI y.c. FDC et ADP | 810 950 000 | 815 035 846 | 810 950 000 | 815 035 846 |

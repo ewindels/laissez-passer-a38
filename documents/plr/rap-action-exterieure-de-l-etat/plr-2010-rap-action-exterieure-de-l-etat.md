@@ -303,7 +303,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 330 859 767 | 244 007 773 | 237 133 174 | 251 434 966 |
 | › 07 Réseau diplomatique | Prévision LFI y.c. FDC et ADP | 438 622 536 | 486 408 486 | 438 622 536 | 486 693 612 |
 | + | Consommation | 456 637 062 | 555 679 871 | 457 580 773 | 555 509 471 |
-| › 40 Présidence française du G8/G20 (nouveau) |  |  | 1 400 915 |  | 68 339 |
+| › 40 Présidence française du G8/G20 (nouveau) | Consommation |  | 1 400 915 |  | 68 339 |
 | 185 Rayonnement culturel et scientifique | Prévision LFI y.c. FDC et ADP | 593 571 996 | 596 177 909 | 593 571 996 | 596 978 415 |
 | + | Consommation | 593 933 073 | 595 133 116 | 592 596 548 | 594 521 802 |
 | › 01 Animation du réseau | Prévision LFI y.c. FDC et ADP | 65 872 320 | 60 658 033 | 65 872 320 | 60 658 033 |
@@ -493,7 +493,7 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 | + |  | Consommation 2010 | 98 940 446 | 196 309 587 | -51 242 260 |  |  | 244 007 773 |  |
 | 07 | Réseau diplomatique | Prévision LFI 2010 | 309 095 444 | 172 202 483 | 2 933 559 |  |  | 484 231 486 | 486 408 486 |
 | + |  | Consommation 2010 | 332 126 403 | 211 204 400 | 11 362 182 | 933 000 | 53 886 | 555 679 871 |  |
-| 40 | Présidence française du G8/G20 (nouveau) |  |  | 1 400 915 |  |  |  | 1 400 915 |  |
+| 40 | Présidence française du G8/G20 (nouveau) | Consommation 2010 |  | 1 400 915 |  |  |  | 1 400 915 |  |
 | Total des AE prévues en LFI |  |  | 532 851 524 | 368 162 639 | 13 581 820 | 817 663 894 |  | 1 732 259 877 | 1 740 269 877 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 956 198 |  |  |  | \+2 956 198 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+25 561 273 | \+228 677 748 |  |  |  | \+254 239 021 |  |
@@ -520,7 +520,7 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 | + |  | Consommation 2010 | 98 940 446 | 136 746 149 | 15 748 371 |  |  | 251 434 966 |  |
 | 07 | Réseau diplomatique | Prévision LFI 2010 | 309 095 444 | 172 482 833 | 2 938 335 |  |  | 484 516 612 | 486 693 612 |
 | + |  | Consommation 2010 | 332 126 403 | 210 879 570 | 11 586 270 | 863 342 | 53 886 | 555 509 471 |  |
-| 40 | Présidence française du G8/G20 (nouveau) |  |  | 68 339 |  |  |  | 68 339 |  |
+| 40 | Présidence française du G8/G20 (nouveau) | Consommation 2010 |  | 68 339 |  |  |  | 68 339 |  |
 | Total des CP prévus en LFI |  |  | 532 851 524 | 336 880 746 | 22 400 029 | 809 934 559 |  | 1 702 066 858 | 1 710 076 858 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+2 956 198 |  |  |  | \+2 956 198 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  |  | \+25 561 273 | \+120 035 962 |  |  |  | \+145 597 235 |  |
@@ -1597,7 +1597,7 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 | + |  | Consommation | 98 940 446 | 145 067 327 | 244 007 773 | 98 940 446 | 152 494 520 | 251 434 966 |
 | 07 | Réseau diplomatique | Prévision LFI | 309 095 444 | 175 136 042 | 486 408 486 | 309 095 444 | 175 421 168 | 486 693 612 |
 | + |  | Consommation | 332 126 403 | 223 553 468 | 555 679 871 | 332 126 403 | 223 383 068 | 555 509 471 |
-| 40 | Présidence française du G8/G20 (nouveau) |  |  | 1 400 915 | 1 400 915 |  | 68 339 | 68 339 |
+| 40 | Présidence française du G8/G20 (nouveau) | Consommation |  | 1 400 915 | 1 400 915 |  | 68 339 | 68 339 |
 | Total des crédits prévus en LFI |  |  | 532 851 524 | 1 199 408 353 | 1 740 269 877 | 532 851 524 | 1 169 215 334 | 1 710 076 858 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+25 561 273 | \+231 633 946 | \+257 195 219 | \+25 561 273 | \+122 992 160 | \+148 553 433 |
 | Total des crédits ouverts |  |  | 558 412 797 | 1 431 042 299 | 1 989 455 096 | 558 412 797 | 1 292 207 494 | 1 850 620 291 |

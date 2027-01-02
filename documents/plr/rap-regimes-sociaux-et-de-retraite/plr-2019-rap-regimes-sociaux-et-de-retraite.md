@@ -698,10 +698,10 @@ Par ailleurs, la caisse ne fait pas de prévisions sur le montant des indus.
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 303 048 089 | 3 303 048 089 |  | 3 303 048 089 | 3 303 048 089 |
-| SNCF |  |  | 3 249 589 662 | 3 249 589 662 |  | 3 249 589 662 | 3 249 589 662 |
-| 04 – Régime de retraite du personnel de la |  |  | 736 202 666 | 736 202 666 |  | 736 202 666 | 736 202 666 |
-| RATP |  |  | 679 900 000 | 679 900 000 |  | 679 900 000 | 679 900 000 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 303 048 089 | 3 303 048 089 |  | 3 303 048 089 | 3 303 048 089 |
+| + | Consommation |  | 3 249 589 662 | 3 249 589 662 |  | 3 249 589 662 | 3 249 589 662 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 736 202 666 | 736 202 666 |  | 736 202 666 | 736 202 666 |
+| + | Consommation |  | 679 900 000 | 679 900 000 |  | 679 900 000 | 679 900 000 |
 | 05 – Autres régimes | Prévision LFI |  | 124 242 045 | 124 242 045 |  | 124 242 045 | 124 242 045 |
 | + | Consommation |  | 125 918 892 | 125 918 892 |  | 125 918 892 | 125 918 892 |
 | Total des crédits prévus en LFI * |  |  | 4 163 492 800 | 4 163 492 800 |  | 4 163 492 800 | 4 163 492 800 |

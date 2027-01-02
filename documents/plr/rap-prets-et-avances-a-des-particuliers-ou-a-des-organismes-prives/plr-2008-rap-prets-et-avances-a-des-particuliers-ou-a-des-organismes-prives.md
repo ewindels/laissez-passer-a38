@@ -277,7 +277,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 50 000 | 50 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2008 | 50 000 | 50 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2008 | 150 000 | 150 000 |
 | + |  | Consommation 2008 | 76 236 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -294,7 +294,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 50 000 | 50 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2008 | 50 000 | 50 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2008 | 150 000 | 150 000 |
 | + |  | Consommation 2008 | 74 218 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -315,7 +315,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2007 | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
 | + |  | Consommation 2007 | 69 644 | 69 644 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -330,7 +330,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2007 | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
 | + |  | Consommation 2007 | 74 047 | 74 047 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -428,7 +428,7 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 150 000 | 150 000 |  | 150 000 | 150 000 |
 | + |  | Consommation |  | 76 236 | 76 236 |  | 74 218 | 74 218 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |  |

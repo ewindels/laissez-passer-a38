@@ -532,7 +532,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | Prévision LFI 2006 | 139 000 000 |  | 139 000 000 | 139 000 000 |
 | + |  | Consommation 2006 | 68 376 856 | 136 997 |  | 68 513 853 |
-| 02 | Dépenses immobilières |  |  | 340 000 000 | 340 000 000 | 340 000 000 |
+| 02 | Dépenses immobilières | Prévision LFI 2006 |  | 340 000 000 | 340 000 000 | 340 000 000 |
 | Totaux des AE prévues en LFI |  |  | 139 000 000 | 340 000 000 | 479 000 000 | 479 000 000 |
 | Totaux des AE consommées |  |  | 68 376 856 | 136 997 |  | 68 513 853 |
 <!-- /tableau -->
@@ -544,7 +544,7 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contribution au désendettement de l’État | Prévision LFI 2006 | 139 000 000 |  | 139 000 000 | 139 000 000 |
 | + |  | Consommation 2006 | 68 376 856 |  |  | 68 376 856 |
-| 02 | Dépenses immobilières |  |  | 340 000 000 | 340 000 000 | 340 000 000 |
+| 02 | Dépenses immobilières | Prévision LFI 2006 |  | 340 000 000 | 340 000 000 | 340 000 000 |
 | Totaux des CP prévus en LFI |  |  | 139 000 000 | 340 000 000 | 479 000 000 | 479 000 000 |
 | Totaux des CP consommés |  |  | 68 376 856 |  |  | 68 376 856 |
 <!-- /tableau -->

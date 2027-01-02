@@ -289,7 +289,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2009 | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
 | + |  | Consommation 2009 | 47 341 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -306,7 +306,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2009 | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
 | + |  | Consommation 2009 | 48 243 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -327,7 +327,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 50 000 | 50 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2008 | 50 000 | 50 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2008 | 150 000 | 150 000 |
 | + |  | Consommation 2008 | 76 236 | 76 236 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -342,7 +342,7 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 50 000 | 50 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2008 | 50 000 | 50 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2008 | 150 000 | 150 000 |
 | + |  | Consommation 2008 | 74 218 | 74 218 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
@@ -450,7 +450,7 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 25 000 | 25 000 |  | 25 000 | 25 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI |  | 25 000 | 25 000 |  | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 75 000 | 75 000 |  | 75 000 | 75 000 |
 | + |  | Consommation |  | 47 341 | 47 341 |  | 48 243 | 48 243 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |  |

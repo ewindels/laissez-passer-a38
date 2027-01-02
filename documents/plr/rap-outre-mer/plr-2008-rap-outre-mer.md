@@ -137,10 +137,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 386 748 991 | 341 348 984 | 386 864 109 | 303 377 608 |
 | › 07 Insertion économique et coopération régionales (nouveau) | Prévision LFI y.c. FDC et ADP | 2 980 284 | 3 000 000 | 2 980 284 | 3 000 000 |
 | + | Consommation | 2 701 906 | 2 787 185 | 2 539 168 | 2 492 965 |
-| 160 Intégration et valorisation de l’outre-mer (programme supprimé) (ancien) |  | 476 915 312 |  | 476 018 441 |  |
-| › 01 Collectivités territoriales (ancien) |  | 386 250 357 |  | 386 365 475 |  |
-| › 02 Coopération régionale (ancien) |  | 2 701 906 |  | 2 539 168 |  |
-| › 03 Soutien et état-major (ancien) |  | 87 963 049 |  | 87 113 798 |  |
+| 160 Intégration et valorisation de l’outre-mer (programme supprimé) (ancien) | Consommation | 476 915 312 |  | 476 018 441 |  |
+| › 01 Collectivités territoriales (ancien) | Consommation | 386 250 357 |  | 386 365 475 |  |
+| › 02 Coopération régionale (ancien) | Consommation | 2 701 906 |  | 2 539 168 |  |
+| › 03 Soutien et état-major (ancien) | Consommation | 87 963 049 |  | 87 113 798 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -170,12 +170,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 4 988 345 | 1 057 817 | 7 120 678 | 7 128 930 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 756 323 303 | 762 087 435 | 704 253 303 | 721 537 435 |
 | + | Consommation | 840 276 778 | 791 071 579 | 789 028 342 | 732 898 270 |
-| 160 / Intégration et valorisation de l’outre-mer (programme supprimé) (ancien) |  | 476 915 312 |  | 476 018 441 |  |
-| Titre 2. Dépenses de personnel |  | 59 660 556 |  | 59 660 556 |  |
-| Autres dépenses : |  | 417 254 756 |  | 416 357 885 |  |
-| Titre 3. Dépenses de fonctionnement |  | 24 092 546 |  | 23 777 353 |  |
-| Titre 5. Dépenses d’investissement |  | 4 589 744 |  | 5 465 547 |  |
-| Titre 6. Dépenses d’intervention |  | 388 572 466 |  | 387 114 985 |  |
+| 160 / Intégration et valorisation de l’outre-mer (programme supprimé) (ancien) | Consommation | 476 915 312 |  | 476 018 441 |  |
+| Titre 2. Dépenses de personnel | Consommation | 59 660 556 |  | 59 660 556 |  |
+| Autres dépenses : | Consommation | 417 254 756 |  | 416 357 885 |  |
+| Titre 3. Dépenses de fonctionnement | Consommation | 24 092 546 |  | 23 777 353 |  |
+| Titre 5. Dépenses d’investissement | Consommation | 4 589 744 |  | 5 465 547 |  |
+| Titre 6. Dépenses d’intervention | Consommation | 388 572 466 |  | 387 114 985 |  |
 | Total des crédits prévus |  | 1 917 356 625 | 1 763 051 712 | 1 861 116 625 | 1 729 461 712 |
 | Total des crédits consommés |  | 2 559 015 389 | 2 018 910 750 | 2 383 860 866 | 1 977 434 702 |
 | Dont : |  |  |  |  |  |

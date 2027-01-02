@@ -740,10 +740,10 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 302 435 475 | 3 302 435 475 |  | 3 302 435 475 | 3 302 435 475 |
-| SNCF |  |  | 3 342 852 000 | 3 342 852 000 |  | 3 342 000 000 | 3 342 000 000 |
-| 04 – Régime de retraite du personnel de la |  |  | 746 370 000 | 746 370 000 |  | 746 370 000 | 746 370 000 |
-| RATP |  |  | 732 050 000 | 732 050 000 |  | 732 050 000 | 732 050 000 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 302 435 475 | 3 302 435 475 |  | 3 302 435 475 | 3 302 435 475 |
+| + | Consommation |  | 3 342 852 000 | 3 342 852 000 |  | 3 342 000 000 | 3 342 000 000 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 746 370 000 | 746 370 000 |  | 746 370 000 | 746 370 000 |
+| + | Consommation |  | 732 050 000 | 732 050 000 |  | 732 050 000 | 732 050 000 |
 | 05 – Autres régimes | Prévision LFI |  | 152 161 128 | 152 161 128 |  | 152 161 128 | 152 161 128 |
 | + | Consommation |  | 147 577 512 | 147 577 512 |  | 147 577 512 | 147 577 512 |
 | Total des crédits prévus en LFI * |  | 0 | 4 200 966 603 | 4 200 966 603 | 0 | 4 200 966 603 | 4 200 966 603 |

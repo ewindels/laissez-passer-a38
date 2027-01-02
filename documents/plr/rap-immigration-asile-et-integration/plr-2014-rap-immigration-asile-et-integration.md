@@ -1971,7 +1971,7 @@ L’inversion de la proportion de propositions favorables résulte des nouvelles
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2014 | 10 985 300 |  | 10 985 300 | 12 435 300 |
 | 12 – Actions d'intégration des étrangers en situation régulière | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
 | + | Consommation 2014 | 2 385 586 | 30 720 330 | 33 105 916 |  |
 | 14 – Naturalisation et accès à la nationalité | Prévision LFI 2014 | 1 256 500 |  | 1 256 500 | 1 256 500 |
@@ -1990,7 +1990,7 @@ L’inversion de la proportion de propositions favorables résulte des nouvelles
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2014 | 10 985 300 |  | 10 985 300 | 12 435 300 |
 | 12 – Actions d'intégration des étrangers en situation régulière | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
 | + | Consommation 2014 | 2 435 586 | 30 715 330 | 33 150 916 |  |
 | 14 – Naturalisation et accès à la nationalité | Prévision LFI 2014 | 1 820 000 |  | 1 820 000 | 1 820 000 |
@@ -2158,7 +2158,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique |  |  | 10 985 300 | 12 435 300 |  | 10 985 300 | 12 435 300 |
+| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI |  | 10 985 300 | 12 435 300 |  | 10 985 300 | 12 435 300 |
 | 12 – Actions d'intégration des étrangers en situation régulière | Prévision LFI |  | 34 378 334 | 37 478 334 |  | 34 378 334 | 37 478 334 |
 | + | Consommation |  | 33 105 916 | 33 105 916 |  | 33 150 916 | 33 150 916 |
 | 14 – Naturalisation et accès à la nationalité | Prévision LFI |  | 1 256 500 | 1 256 500 |  | 1 820 000 | 1 820 000 |

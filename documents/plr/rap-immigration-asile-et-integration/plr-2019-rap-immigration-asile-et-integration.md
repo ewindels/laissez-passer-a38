@@ -639,7 +639,7 @@ Les dispositifs de retours aidés sont des outils qui s’inscrivent pleinement 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas |  | 520 000 |  |  |  | 520 000 | 520 000 |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2019 | 520 000 |  |  |  | 520 000 | 520 000 |
 | 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2019 | 74 666 494 |  | 1 183 848 174 |  | 1 258 514 668 | 1 272 343 180 |
 | + | Consommation 2019 | 78 026 655 |  | 1 363 653 471 |  | 1 441 680 126 |  |
 | 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2019 | 66 550 000 | 56 300 000 | 30 316 617 |  | 153 166 617 | 168 595 097 |
@@ -658,7 +658,7 @@ Les dispositifs de retours aidés sont des outils qui s’inscrivent pleinement 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas |  | 520 000 |  |  |  | 520 000 | 520 000 |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2019 | 520 000 |  |  |  | 520 000 | 520 000 |
 | 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2019 | 74 666 494 |  | 1 038 392 426 |  | 1 113 058 920 | 1 126 887 432 |
 | + | Consommation 2019 | 112 051 898 |  | 1 187 832 381 |  | 1 299 884 279 |  |
 | 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2019 | 66 550 000 | 39 200 000 | 30 316 617 |  | 136 066 617 | 151 495 097 |
@@ -851,7 +851,7 @@ Les dispositifs de retours aidés sont des outils qui s’inscrivent pleinement 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas |  |  | 520 000 | 520 000 |  | 520 000 | 520 000 |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI |  | 520 000 | 520 000 |  | 520 000 | 520 000 |
 | 02 – Garantie de l'exercice du droit d'asile | Prévision LFI |  | 1 258 514 668 | 1 272 343 180 |  | 1 113 058 920 | 1 126 887 432 |
 | + | Consommation |  | 1 441 680 126 | 1 441 680 126 |  | 1 299 884 279 | 1 299 884 279 |
 | 03 – Lutte contre l'immigration irrégulière | Prévision LFI |  | 153 166 617 | 168 595 097 |  | 136 066 617 | 151 495 097 |

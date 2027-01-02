@@ -661,10 +661,10 @@ Depuis sa dernière COG signée en 2022, la caisse est passée à un délai de r
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  |  | 3 229 388 925 | 3 229 388 925 |  | 3 229 388 925 | 3 229 388 925 |
-| SNCF |  |  | 3 281 287 599 | 3 281 287 599 |  | 3 281 287 599 | 3 281 287 599 |
-| 04 – Régime de retraite du personnel de la |  |  | 890 713 735 | 890 713 735 |  | 890 713 735 | 890 713 735 |
-| RATP |  |  | 886 260 165 | 886 260 165 |  | 886 260 165 | 886 260 165 |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 229 388 925 | 3 229 388 925 |  | 3 229 388 925 | 3 229 388 925 |
+| + | Consommation |  | 3 281 287 599 | 3 281 287 599 |  | 3 281 287 599 | 3 281 287 599 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 890 713 735 | 890 713 735 |  | 890 713 735 | 890 713 735 |
+| + | Consommation |  | 886 260 165 | 886 260 165 |  | 886 260 165 | 886 260 165 |
 | 05 – Autres régimes | Prévision LFI |  | 12 726 253 | 12 726 253 |  | 12 726 253 | 12 726 253 |
 | + | Consommation |  | 12 780 415 | 12 780 415 |  | 12 780 415 | 12 780 415 |
 | Total des crédits prévus en LFI * |  | 0 | 4 132 828 913 | 4 132 828 913 | 0 | 4 132 828 913 | 4 132 828 913 |

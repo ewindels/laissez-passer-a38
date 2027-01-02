@@ -288,8 +288,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 100 000 000 | 0 | 100 000 000 | 0 |
 | + | Consommation | 0 | 0 | 0 | 0 |
-| 869 – Prêts à la société concessionnaire de la liaison express entre |  | 1 700 000 000 | 0 | 0 | 275 000 000 |
-| › Paris et l'aéroport Paris-Charles de Gaulle |  | 1 700 000 000 | 0 | 0 | 251 225 160 |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI y.c. FdC et AdP | 1 700 000 000 | 0 | 0 | 275 000 000 |
+| + | Consommation | 1 700 000 000 | 0 | 0 | 251 225 160 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 700 000 000 | 0 | 0 | 275 000 000 |
 | + | Consommation | 1 700 000 000 | 0 | 0 | 251 225 160 |
 | Total | Prévision LFI y.c. FdC et AdP | 1 900 250 000 | 50 050 000 | 200 250 000 | 325 050 000 |

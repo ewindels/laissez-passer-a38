@@ -1575,24 +1575,32 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement 1 100 000 |  |  |  | 1 100 000 | 1 100 000 0 |
-| 02 – Soutien au domaine social, logement, santé 57 000 000 31 000 000 |  |  |  | 57 000 000 | 57 000 000 31 000 000 |
-| 03 – Financement des entreprises et industrie 1 602 200 000 191 937 941 |  |  |  | 1 602 200 000 | 1 602 200 000 191 937 941 |
-| 04 – Développement international de l'économie française 113 000 000 74 191 312 |  |  |  | 113 000 000 | 113 000 000 74 191 312 |
+| 01 – Agriculture et environnement | Prévision LFI 2021 |  | 1 100 000 | 1 100 000 | 1 100 000 |
+| + | Consommation 2021 |  |  |  | 0 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2021 |  | 57 000 000 | 57 000 000 | 57 000 000 |
+| + | Consommation 2021 |  | 31 000 000 |  | 31 000 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2021 |  | 1 602 200 000 | 1 602 200 000 | 1 602 200 000 |
+| + | Consommation 2021 |  | 191 937 941 |  | 191 937 941 |
+| 04 – Développement international de l'économie française | Prévision LFI 2021 |  | 113 000 000 | 113 000 000 | 113 000 000 |
+| + | Consommation 2021 | 74 191 312 |  |  | 74 191 312 |
 | › 04.01 – Assurance-crédit | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| › 04.02 – Assurance-prospection 107 000 000 74 191 312 |  |  |  | 107 000 000 | 107 000 000 74 191 312 |
-| › 04.03 – Garantie de change 1 000 000 |  |  |  | 1 000 000 | 1 000 000 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2021 |  | 107 000 000 | 107 000 000 | 107 000 000 |
+| + | Consommation 2021 | 74 191 312 |  |  | 74 191 312 |
+| › 04.03 – Garantie de change | Prévision LFI 2021 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  |  | 0 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| › 04.06 – Garantie du risque exportateur 5 000 000 |  |  |  | 5 000 000 | 5 000 000 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2021 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2021 |  |  |  | 0 |
 | › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 05 – Autres garanties 731 500 000 519 391 |  |  |  | 731 500 000 | 731 500 000 519 391 |
-| Total des AE prévues en LFI 0 2 504 800 000 |  |  |  | 2 504 800 000 | 2 504 800 000 |
-| Total des AE consommées 74 191 312 223 457 332 |  |  |  |  | 297 648 644 |
+| 05 – Autres garanties | Prévision LFI 2021 |  | 731 500 000 | 731 500 000 | 731 500 000 |
+| + | Consommation 2021 |  | 519 391 |  | 519 391 |
+| Total des AE prévues en LFI |  | 0 | 2 504 800 000 | 2 504 800 000 | 2 504 800 000 |
+| Total des AE consommées |  | 74 191 312 | 223 457 332 |  | 297 648 644 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1602,24 +1610,32 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement 1 100 000 |  |  |  | 1 100 000 | 1 100 000 0 |
-| 02 – Soutien au domaine social, logement, santé 57 000 000 31 000 000 |  |  |  | 57 000 000 | 57 000 000 31 000 000 |
-| 03 – Financement des entreprises et industrie 1 602 200 000 191 937 941 |  |  |  | 1 602 200 000 | 1 602 200 000 191 937 941 |
-| 04 – Développement international de l'économie française 113 000 000 74 191 312 |  |  |  | 113 000 000 | 113 000 000 74 191 312 |
+| 01 – Agriculture et environnement | Prévision LFI 2021 |  | 1 100 000 | 1 100 000 | 1 100 000 |
+| + | Consommation 2021 |  |  |  | 0 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2021 |  | 57 000 000 | 57 000 000 | 57 000 000 |
+| + | Consommation 2021 |  | 31 000 000 |  | 31 000 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2021 |  | 1 602 200 000 | 1 602 200 000 | 1 602 200 000 |
+| + | Consommation 2021 |  | 191 937 941 |  | 191 937 941 |
+| 04 – Développement international de l'économie française | Prévision LFI 2021 |  | 113 000 000 | 113 000 000 | 113 000 000 |
+| + | Consommation 2021 | 74 191 312 |  |  | 74 191 312 |
 | › 04.01 – Assurance-crédit | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| › 04.02 – Assurance-prospection 107 000 000 74 191 312 |  |  |  | 107 000 000 | 107 000 000 74 191 312 |
-| › 04.03 – Garantie de change 1 000 000 |  |  |  | 1 000 000 | 1 000 000 0 |
+| › 04.02 – Assurance-prospection | Prévision LFI 2021 |  | 107 000 000 | 107 000 000 | 107 000 000 |
+| + | Consommation 2021 | 74 191 312 |  |  | 74 191 312 |
+| › 04.03 – Garantie de change | Prévision LFI 2021 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  |  | 0 |
 | › 04.04 – Garantie du risque économique | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| › 04.06 – Garantie du risque exportateur 5 000 000 |  |  |  | 5 000 000 | 5 000 000 0 |
+| › 04.06 – Garantie du risque exportateur | Prévision LFI 2021 |  | 5 000 000 | 5 000 000 | 5 000 000 |
+| + | Consommation 2021 |  |  |  | 0 |
 | › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| 05 – Autres garanties 731 500 000 519 391 |  |  |  | 731 500 000 | 731 500 000 519 391 |
-| Total des CP prévus en LFI 0 2 504 800 000 |  |  |  | 2 504 800 000 | 2 504 800 000 |
-| Total des CP consommés 74 191 312 223 457 332 |  |  |  |  | 297 648 644 |
+| 05 – Autres garanties | Prévision LFI 2021 |  | 731 500 000 | 731 500 000 | 731 500 000 |
+| + | Consommation 2021 |  | 519 391 |  | 519 391 |
+| Total des CP prévus en LFI |  | 0 | 2 504 800 000 | 2 504 800 000 | 2 504 800 000 |
+| Total des CP consommés |  | 74 191 312 | 223 457 332 |  | 297 648 644 |
 <!-- /tableau -->
 
 <!-- p. 54 -->

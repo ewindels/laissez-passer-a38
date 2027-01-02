@@ -215,7 +215,7 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 | › 11 – Etudes(nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 000 000 |  | 20 000 000 |
 | + | Consommation |  | 5 310 995 |  | 1 844 468 |
 | › 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |  |
-| › 13 – Acquisitions, construction(nouveau) |  |  | 309 963 |  | 0 |
+| › 13 – Acquisitions, construction(nouveau) | Consommation |  | 309 963 |  | 0 |
 | 349 – Fonds pour la transformation de l'action publique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 200 000 000 |  | 0 |
 | + | Consommation |  | 20 145 996 |  | 0 |
 | › 01 – Fonds pour la transformation de l’action publique(nouveau) | Prévision LFI y.c. FDC et ADP |  | 200 000 000 |  | 0 |
@@ -381,7 +381,7 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 | 11 – Etudes(nouveau) | Prévision LFI 2018 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 | 2 592 709 | 2 718 286 | 5 310 995 |  |
 | 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |  |
-| 13 – Acquisitions, construction(nouveau) |  | 143 733 | 166 230 | 309 963 |  |
+| 13 – Acquisitions, construction(nouveau) | Consommation 2018 | 143 733 | 166 230 | 309 963 |  |
 | Total des AE prévues en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
 | Total des AE ouvertes |  | 20 000 000 |  | 20 000 000 |  |
@@ -396,7 +396,7 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 | 11 – Etudes(nouveau) | Prévision LFI 2018 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 | 1 079 896 | 764 572 | 1 844 468 |  |
 | 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |  |
-| 13 – Acquisitions, construction(nouveau) |  | 0 | 0 | 0 |  |
+| 13 – Acquisitions, construction(nouveau) | Consommation 2018 | 0 | 0 | 0 |  |
 | Total des CP prévus en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
 | Total des CP ouverts |  | 20 000 000 |  | 20 000 000 |  |
@@ -434,7 +434,7 @@ Ainsi, au 31 août 2018, le niveau d’engagement des crédits s’établissait 
 | 11 – Etudes(nouveau) | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation |  | 5 310 995 | 5 310 995 |  | 1 844 468 | 1 844 468 |
 | 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |  |  |  |
-| 13 – Acquisitions, construction(nouveau) |  |  | 309 963 | 309 963 |  | 0 | 0 |
+| 13 – Acquisitions, construction(nouveau) | Consommation |  | 309 963 | 309 963 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |

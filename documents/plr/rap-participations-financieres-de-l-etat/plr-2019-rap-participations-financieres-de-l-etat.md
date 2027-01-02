@@ -731,7 +731,7 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
 | + | Consommation 2019 |  | 704 672 178 | 704 672 178 |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Consommation 2019 |  | 192 499 295 | 192 499 295 |  |
 | 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + | Consommation 2019 |  | 210 000 000 | 210 000 000 |  |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
@@ -751,7 +751,7 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
 | + | Consommation 2019 |  | 704 672 178 | 704 672 178 |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Consommation 2019 |  | 192 499 295 | 192 499 295 |  |
 | 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + | Consommation 2019 |  | 210 000 000 | 210 000 000 |  |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
@@ -775,8 +775,8 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2018 |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
 | + | Consommation 2018 |  | 2 760 853 129 |  | 2 760 853 129 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 467 625 119 |  | 467 625 119 |
-| 04 – Autres investissements financiers de nature patrimoniale |  |  | 660 100 000 |  | 660 100 000 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Consommation 2018 |  | 467 625 119 |  | 467 625 119 |
+| 04 – Autres investissements financiers de nature patrimoniale | Consommation 2018 |  | 660 100 000 |  | 660 100 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2018 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2018 | 3 386 195 |  |  | 3 386 195 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
@@ -791,8 +791,8 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2018 |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
 | + | Consommation 2018 |  | 2 760 853 129 |  | 2 760 853 129 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 467 625 119 |  | 467 625 119 |
-| 04 – Autres investissements financiers de nature patrimoniale |  |  | 660 100 000 |  | 660 100 000 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Consommation 2018 |  | 467 625 119 |  | 467 625 119 |
+| 04 – Autres investissements financiers de nature patrimoniale | Consommation 2018 |  | 660 100 000 |  | 660 100 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2018 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2018 | 3 386 195 |  |  | 3 386 195 |
 | 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
@@ -852,7 +852,7 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI |  | 7 790 000 000 | 7 790 000 000 |  | 7 790 000 000 | 7 790 000 000 |
 | + | Consommation |  | 704 672 178 | 704 672 178 |  | 704 672 178 | 704 672 178 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  | 192 499 295 | 192 499 295 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Consommation |  | 192 499 295 | 192 499 295 |  | 192 499 295 | 192 499 295 |
 | 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + | Consommation |  | 210 000 000 | 210 000 000 |  | 210 000 000 | 210 000 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |

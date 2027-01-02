@@ -903,11 +903,12 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 | + | Consommation 2019 |  |  |  | -260 000 |  |  | -260 000 |
 | 23 – Industrie et services | Prévision LFI 2019 | 122 037 278 | 14 811 041 |  | 141 902 306 |  | 278 750 625 | 286 750 625 |
 | + | Consommation 2019 | 118 170 712 | 17 938 334 | 1 117 447 | 135 592 182 |  |  | 272 818 676 |
-| 24 – Régulation concurrentielle des 215 785 934 8 961 459 7 446 895 marchés, protection économique 218 651 950 8 264 718 319 361 7 089 884 et sécurité du consommateur |  |  |  |  |  |  | 232 194 288 | 232 194 288 234 325 913 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI 2019 | 215 785 934 | 8 961 459 |  | 7 446 895 |  | 232 194 288 | 232 194 288 |
+| + | Consommation 2019 | 218 651 950 | 8 264 718 | 319 361 | 7 089 884 |  |  | 234 325 913 |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI 2019 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 389 435 907 220 609 691 500 000 287 688 497 0 |  |  |  |  |  |  | 898 234 095 | 906 234 095 |
-| Total des AE consommées 385 869 575 198 830 938 1 691 951 286 288 587 10 488 |  |  |  |  |  |  |  | 872 691 538 |
+| Total des AE prévues en LFI |  | 389 435 907 | 220 609 691 | 500 000 | 287 688 497 | 0 | 898 234 095 | 906 234 095 |
+| Total des AE consommées |  | 385 869 575 | 198 830 938 | 1 691 951 | 286 288 587 | 10 488 |  | 872 691 538 |
 <!-- /tableau -->
 
 <!-- p. 31 -->

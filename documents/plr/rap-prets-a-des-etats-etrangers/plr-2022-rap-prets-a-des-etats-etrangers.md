@@ -327,13 +327,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 500 000 000 | 461 558 150 | 311 302 572 |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 500 000 000 | 461 558 150 | 311 302 572 |
 | + | Consommation | 756 904 276 | 1 173 873 163 | 205 045 395 | 298 993 610 |
-| extérieur de la France |  |  |  |  |  |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 1 500 000 000 | 461 558 150 | 311 302 572 |
 | + | Consommation | 756 904 276 | 1 173 873 163 | 205 045 395 | 298 993 610 |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la |  | 554 744 526 | 224 028 997 | 554 744 526 | 224 028 997 |
-| › France |  | 0 | 10 931 903 | 0 | 10 931 903 |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI y.c. FdC et AdP | 554 744 526 | 224 028 997 | 554 744 526 | 224 028 997 |
+| + | Consommation | 0 | 10 931 903 | 0 | 10 931 903 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 554 744 526 | 224 028 997 | 554 744 526 | 224 028 997 |
 | + | Consommation | 0 | 10 931 903 | 0 | 10 931 903 |
 | 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI y.c. FdC et AdP | 0 | 0 | 258 000 000 | 190 000 000 |

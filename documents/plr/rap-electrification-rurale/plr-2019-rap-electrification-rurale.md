@@ -467,7 +467,7 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 | + | Consommation 2019 |  | 49 736 834 | 49 736 834 |  |
 | 08 – Fonctionnement | Prévision LFI 2019 | 200 000 |  | 200 000 | 200 000 |
 | + | Consommation 2019 | 384 761 |  | 384 761 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  |  | 500 000 | 500 000 | 500 000 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2019 |  | 500 000 | 500 000 | 500 000 |
 | 10 – Intempéries | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
 | + | Consommation 2019 |  | 9 175 890 | 9 175 890 |  |
 | Total des AE prévues en LFI |  | 200 000 | 355 000 000 | 355 200 000 | 355 200 000 |
@@ -528,7 +528,7 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 | + | Consommation 2018 |  | 57 666 469 |  | 57 666 469 |
 | 08 – Fonctionnement | Prévision LFI 2018 | 1 200 000 |  | 1 200 000 | 1 200 000 |
 | + | Consommation 2018 | 302 392 |  |  | 302 392 |
-| 09 – Déclaration d'utilité publique (Très haute tension) |  |  | 500 000 | 500 000 | 500 000 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | Prévision LFI 2018 |  | 500 000 | 500 000 | 500 000 |
 | 10 – Intempéries | Prévision LFI 2018 |  | 2 400 000 | 2 400 000 | 2 400 000 |
 | + | Consommation 2018 |  | 20 000 000 |  | 20 000 000 |
 | Total des AE prévues en LFI |  | 1 200 000 | 351 600 000 | 352 800 000 | 352 800 000 |
@@ -1084,7 +1084,7 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 | + | Consommation 2018 | 35 814 |  | 35 814 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2018 | 1 300 000 | 1 300 000 | 1 300 000 |
 | + | Consommation 2018 | -712 660 |  | -712 660 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) |  | -11 977 |  | -11 977 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013) | Consommation 2018 | -11 977 |  | -11 977 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013) |  |  |  |  |
 | Total des AE prévues en LFI |  | 7 200 000 | 7 200 000 | 7 200 000 |
 | Total des AE consommées |  | -200 758 |  | -200 758 |

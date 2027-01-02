@@ -1196,14 +1196,14 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 | › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2022 | 135 540 923 | 3 014 133 192 |  | 3 149 674 115 | 3 149 674 115 |
 | + | Consommation 2022 | 88 995 450 | 2 977 482 780 |  | 3 066 478 230 |  |
 | 03 – Plan d'investissement des compétences | Prévision LFI 2022 |  | 679 069 261 |  | 679 069 261 | 679 069 261 |
-| 215 703 540 |  |  |  |  | 215 703 540 |  |
+| + | Consommation 2022 |  | 215 703 540 |  | 215 703 540 |  |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2022 |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |  |
-| Total des CP prévus en LFI 1 259 287 771 6 536 362 640 14 000 000 |  |  |  |  | 7 809 650 411 | 7 809 650 411 |
+| Total des CP prévus en LFI |  | 1 259 287 771 | 6 536 362 640 | 14 000 000 | 7 809 650 411 | 7 809 650 411 |
 | Ouvertures / annulations par FdC et AdP |  | \+25 000 000 (hors titre 2) |  |  | \+25 000 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -492 061 160 (hors titre 2) |  |  | -492 061 160 |  |
 | Total des CP ouverts |  | 7 342 589 251 (hors titre 2) |  |  | 7 342 589 251 |  |
-| Total des CP consommés 1 240 338 279 5 985 540 840 13 440 000 |  |  |  |  | 7 239 319 119 |  |
+| Total des CP consommés |  | 1 240 338 279 | 5 985 540 840 | 13 440 000 | 7 239 319 119 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1215,17 +1215,24 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l'efficacité du service public de l'emploi 1 149 874 718 2 312 084 686 1 129 161 864 2 298 868 316 |  |  |  |  | 3 461 959 404 | 3 461 959 404 3 428 030 180 |
-| › 01.01 – Indemnisation des demandeurs d'emploi 2 307 084 686 2 294 114 076 |  |  |  |  | 2 307 084 686 | 2 307 084 686 2 294 114 076 |
-| › 01.02 – Coordination du service public de l'emploi 1 149 874 718 5 000 000 1 129 161 864 4 754 240 |  |  |  |  | 1 154 874 718 | 1 154 874 718 1 133 916 104 |
-| 02 – Amélioration des dispositifs en faveur de l'emploi des 116 740 923 2 425 664 853 3 152 928 personnes les plus éloignées du marché du travail 142 815 634 2 505 555 086 3 672 262 |  |  |  |  | 2 545 558 704 | 2 545 558 704 2 652 042 981 |
-| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés 54 900 000 430 634 324 3 152 928 73 800 000 373 824 302 3 026 811 |  |  |  |  | 488 687 252 | 488 687 252 450 651 113 |
-| › 02.02 – Accompagnement des publics les plus en difficultés 61 840 923 1 995 030 529 69 015 634 2 131 730 784 645 451 |  |  |  |  | 2 056 871 452 | 2 056 871 452 2 201 391 869 |
-| 03 – Plan d'investissement des compétences 811 747 500 887 098 885 |  |  |  |  | 811 747 500 | 851 613 218 887 098 885 |
+| 01 – Amélioration de l'efficacité du service public de l'emploi | Prévision LFI 2021 | 1 149 874 718 | 2 312 084 686 |  | 3 461 959 404 | 3 461 959 404 |
+| + | Consommation 2021 | 1 129 161 864 | 2 298 868 316 |  |  | 3 428 030 180 |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2021 |  | 2 307 084 686 |  | 2 307 084 686 | 2 307 084 686 |
+| + | Consommation 2021 |  | 2 294 114 076 |  |  | 2 294 114 076 |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2021 | 1 149 874 718 | 5 000 000 |  | 1 154 874 718 | 1 154 874 718 |
+| + | Consommation 2021 | 1 129 161 864 | 4 754 240 |  |  | 1 133 916 104 |
+| 02 – Amélioration des dispositifs en faveur de l'emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2021 | 116 740 923 | 2 425 664 853 | 3 152 928 | 2 545 558 704 | 2 545 558 704 |
+| + | Consommation 2021 | 142 815 634 | 2 505 555 086 | 3 672 262 |  | 2 652 042 981 |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2021 | 54 900 000 | 430 634 324 | 3 152 928 | 488 687 252 | 488 687 252 |
+| + | Consommation 2021 | 73 800 000 | 373 824 302 | 3 026 811 |  | 450 651 113 |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2021 | 61 840 923 | 1 995 030 529 |  | 2 056 871 452 | 2 056 871 452 |
+| + | Consommation 2021 | 69 015 634 | 2 131 730 784 | 645 451 |  | 2 201 391 869 |
+| 03 – Plan d'investissement des compétences | Prévision LFI 2021 |  | 811 747 500 |  | 811 747 500 | 851 613 218 |
+| + | Consommation 2021 |  | 887 098 885 |  |  | 887 098 885 |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 1 266 615 641 5 549 497 039 3 152 928 |  |  |  |  | 6 819 265 608 | 6 859 131 326 |
-| Total des AE consommées 1 271 977 498 5 691 522 286 3 672 262 |  |  |  |  |  | 6 967 172 046 |
+| Total des AE prévues en LFI |  | 1 266 615 641 | 5 549 497 039 | 3 152 928 | 6 819 265 608 | 6 859 131 326 |
+| Total des AE consommées |  | 1 271 977 498 | 5 691 522 286 | 3 672 262 |  | 6 967 172 046 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1235,17 +1242,24 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l'efficacité du service public de l'emploi 1 149 874 718 2 312 084 686 1 129 161 864 2 298 866 498 |  |  |  |  | 3 461 959 404 | 3 461 959 404 3 428 028 362 |
-| › 01.01 – Indemnisation des demandeurs d'emploi 2 307 084 686 2 294 112 630 |  |  |  |  | 2 307 084 686 | 2 307 084 686 2 294 112 630 |
-| › 01.02 – Coordination du service public de l'emploi 1 149 874 718 5 000 000 1 129 161 864 4 753 869 |  |  |  |  | 1 154 874 718 | 1 154 874 718 1 133 915 733 |
-| 02 – Amélioration des dispositifs en faveur de l'emploi des 116 740 923 2 367 696 492 3 152 928 personnes les plus éloignées du marché du travail 140 612 449 2 495 774 193 3 672 262 |  |  |  |  | 2 487 590 343 | 2 487 590 343 2 640 058 903 |
-| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés 54 900 000 372 665 963 3 152 928 73 800 000 530 470 696 3 026 811 |  |  |  |  | 430 718 891 | 430 718 891 607 297 507 |
-| › 02.02 – Accompagnement des publics les plus en difficultés 61 840 923 1 995 030 529 66 812 449 1 965 303 496 645 451 |  |  |  |  | 2 056 871 452 | 2 056 871 452 2 032 761 396 |
-| 03 – Plan d'investissement des compétences 785 315 861 810 583 886 |  |  |  |  | 785 315 861 | 825 181 579 810 583 886 |
+| 01 – Amélioration de l'efficacité du service public de l'emploi | Prévision LFI 2021 | 1 149 874 718 | 2 312 084 686 |  | 3 461 959 404 | 3 461 959 404 |
+| + | Consommation 2021 | 1 129 161 864 | 2 298 866 498 |  |  | 3 428 028 362 |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2021 |  | 2 307 084 686 |  | 2 307 084 686 | 2 307 084 686 |
+| + | Consommation 2021 |  | 2 294 112 630 |  |  | 2 294 112 630 |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2021 | 1 149 874 718 | 5 000 000 |  | 1 154 874 718 | 1 154 874 718 |
+| + | Consommation 2021 | 1 129 161 864 | 4 753 869 |  |  | 1 133 915 733 |
+| 02 – Amélioration des dispositifs en faveur de l'emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2021 | 116 740 923 | 2 367 696 492 | 3 152 928 | 2 487 590 343 | 2 487 590 343 |
+| + | Consommation 2021 | 140 612 449 | 2 495 774 193 | 3 672 262 |  | 2 640 058 903 |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2021 | 54 900 000 | 372 665 963 | 3 152 928 | 430 718 891 | 430 718 891 |
+| + | Consommation 2021 | 73 800 000 | 530 470 696 | 3 026 811 |  | 607 297 507 |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2021 | 61 840 923 | 1 995 030 529 |  | 2 056 871 452 | 2 056 871 452 |
+| + | Consommation 2021 | 66 812 449 | 1 965 303 496 | 645 451 |  | 2 032 761 396 |
+| 03 – Plan d'investissement des compétences | Prévision LFI 2021 |  | 785 315 861 |  | 785 315 861 | 825 181 579 |
+| + | Consommation 2021 |  | 810 583 886 |  |  | 810 583 886 |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 266 615 641 5 465 097 039 3 152 928 |  |  |  |  | 6 734 865 608 | 6 774 731 326 |
-| Total des CP consommés 1 269 774 313 5 605 224 577 3 672 262 |  |  |  |  |  | 6 878 671 152 |
+| Total des CP prévus en LFI |  | 1 266 615 641 | 5 465 097 039 | 3 152 928 | 6 734 865 608 | 6 774 731 326 |
+| Total des CP consommés |  | 1 269 774 313 | 5 605 224 577 | 3 672 262 |  | 6 878 671 152 |
 <!-- /tableau -->
 
 <!-- tableau id=p035-t514 pages=35 -->
@@ -3884,22 +3898,32 @@ La loi de finance pour 2023 prévoit une cible de 25 000 emplois francs.
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences 389 472 874 des mutations économiques sur l'emploi 1 428 222 1 390 176 857 |  |  |  |  | 389 472 874 | 389 472 874 1 391 605 080 |
-| › 01.01 – Développement de l'emploi en TPE-PME 365 601 355 1 428 212 551 354 981 |  |  |  |  | 365 601 355 | 365 601 355 552 783 194 |
-| › 01.02 – Implication des branches et des entreprises dans la 23 871 519 prévention du licenciement et le reclassement des 10 838 821 876 salariés |  |  |  |  | 23 871 519 | 23 871 519 838 821 886 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation 113 898 468 1 632 525 299 des qualifications et la reconnaissance des compétences 2 217 381 044 1 490 478 485 |  |  |  |  | 1 746 423 767 | 1 746 423 767 3 707 859 528 |
-| › 02.03 – Reconnaissance des compétences acquises par les 960 000 personnes -11 667 546 430 |  |  |  |  | 960 000 | 960 000 534 764 |
-| › 02.04 – Amélioration de l'accès à la qualification par le 113 898 468 1 631 565 299 développement de l'alternance et de la certification 2 217 392 710 1 489 932 054 |  |  |  |  | 1 745 463 767 | 1 745 463 767 3 707 324 764 |
-| 03 – Développement de l'emploi 3 652 383 252 6 384 163 3 643 726 358 |  |  |  |  | 3 652 383 252 | 3 652 383 252 3 650 110 521 |
-| › 03.01 – Baisse du coût du travail pour faciliter le 3 218 711 073 développement de territoires et de secteurs à forts 3 079 074 598 potentiels d'emploi |  |  |  |  | 3 218 711 073 | 3 218 711 073 3 079 074 598 |
-| › 03.02 – Promotion de l'activité 433 672 179 6 384 163 564 651 760 |  |  |  |  | 433 672 179 | 433 672 179 571 035 923 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2021 |  | 389 472 874 |  | 389 472 874 | 389 472 874 |
+| + | Consommation 2021 | 1 428 222 | 1 390 176 857 |  |  | 1 391 605 080 |
+| › 01.01 – Développement de l'emploi en TPE-PME | Prévision LFI 2021 |  | 365 601 355 |  | 365 601 355 | 365 601 355 |
+| + | Consommation 2021 | 1 428 212 | 551 354 981 |  |  | 552 783 194 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2021 |  | 23 871 519 |  | 23 871 519 | 23 871 519 |
+| + | Consommation 2021 | 10 | 838 821 876 |  |  | 838 821 886 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences | Prévision LFI 2021 | 113 898 468 | 1 632 525 299 |  | 1 746 423 767 | 1 746 423 767 |
+| + | Consommation 2021 | 2 217 381 044 | 1 490 478 485 |  |  | 3 707 859 528 |
+| › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2021 |  | 960 000 |  | 960 000 | 960 000 |
+| + | Consommation 2021 | -11 667 | 546 430 |  |  | 534 764 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2021 | 113 898 468 | 1 631 565 299 |  | 1 745 463 767 | 1 745 463 767 |
+| + | Consommation 2021 | 2 217 392 710 | 1 489 932 054 |  |  | 3 707 324 764 |
+| 03 – Développement de l'emploi | Prévision LFI 2021 |  | 3 652 383 252 |  | 3 652 383 252 | 3 652 383 252 |
+| + | Consommation 2021 | 6 384 163 | 3 643 726 358 |  |  | 3 650 110 521 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2021 |  | 3 218 711 073 |  | 3 218 711 073 | 3 218 711 073 |
+| + | Consommation 2021 |  | 3 079 074 598 |  |  | 3 079 074 598 |
+| › 03.02 – Promotion de l'activité | Prévision LFI 2021 |  | 433 672 179 |  | 433 672 179 | 433 672 179 |
+| + | Consommation 2021 | 6 384 163 | 564 651 760 |  |  | 571 035 923 |
 | › 03.03 – Aide à l'embauche | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| 04 – Plan d'investissement des compétences 911 167 863 45 292 633 3 612 223 936 3 619 600 |  |  |  |  | 911 167 863 | 2 542 942 031 3 661 136 169 |
+| 04 – Plan d'investissement des compétences | Prévision LFI 2021 |  | 911 167 863 |  | 911 167 863 | 2 542 942 031 |
+| + | Consommation 2021 | 45 292 633 | 3 612 223 936 | 3 619 600 |  | 3 661 136 169 |
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 113 898 468 6 585 549 288 0 |  |  |  |  | 6 699 447 756 | 8 331 221 924 |
-| Total des AE consommées 2 270 486 062 10 136 605 635 3 619 600 |  |  |  |  |  | 12 410 711 297 |
+| Total des AE prévues en LFI |  | 113 898 468 | 6 585 549 288 | 0 | 6 699 447 756 | 8 331 221 924 |
+| Total des AE consommées |  | 2 270 486 062 | 10 136 605 635 | 3 619 600 |  | 12 410 711 297 |
 <!-- /tableau -->
 
 <!-- tableau id=p105-t600 pages=105-106 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -3919,17 +3943,20 @@ La loi de finance pour 2023 prévoit une cible de 25 000 emplois francs.
 | + | Consommation 2021 | 23 416 | 480 475 |  |  | 503 891 |
 | › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2021 | 113 898 468 | 1 431 908 721 |  | 1 545 807 189 | 1 545 807 189 |
 | + | Consommation 2021 | 2 218 098 425 | 1 196 618 168 |  |  | 3 414 716 593 |
-| 03 – Développement de l'emploi 3 650 863 719 |  |  |  |  | 3 650 863 719 | 3 650 863 719 |
-| › 2 799 153 3 654 427 751 |  |  |  |  |  | 3 657 226 904 |
-| › 03.01 – Baisse du coût du travail pour faciliter le 3 218 711 073 développement de territoires et de secteurs à forts 3 053 143 351 potentiels d'emploi |  |  |  |  | 3 218 711 073 | 3 218 711 073 3 053 143 351 |
-| › 03.02 – Promotion de l'activité 432 152 646 2 799 153 601 284 400 |  |  |  |  | 432 152 646 | 432 152 646 604 083 553 |
+| 03 – Développement de l'emploi | Prévision LFI 2021 |  | 3 650 863 719 |  | 3 650 863 719 | 3 650 863 719 |
+| + | Consommation 2021 | 2 799 153 | 3 654 427 751 |  |  | 3 657 226 904 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2021 |  | 3 218 711 073 |  | 3 218 711 073 | 3 218 711 073 |
+| + | Consommation 2021 |  | 3 053 143 351 |  |  | 3 053 143 351 |
+| › 03.02 – Promotion de l'activité | Prévision LFI 2021 |  | 432 152 646 |  | 432 152 646 | 432 152 646 |
+| + | Consommation 2021 | 2 799 153 | 601 284 400 |  |  | 604 083 553 |
 | › 03.03 – Aide à l'embauche | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| 04 – Plan d'investissement des compétences 706 124 092 89 572 164 2 162 723 164 3 639 670 |  |  |  |  | 706 124 092 | 2 337 898 260 2 255 934 999 |
+| 04 – Plan d'investissement des compétences | Prévision LFI 2021 |  | 706 124 092 |  | 706 124 092 | 2 337 898 260 |
+| + | Consommation 2021 | 89 572 164 | 2 162 723 164 | 3 639 670 |  | 2 255 934 999 |
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 113 898 468 5 976 421 214 0 |  |  |  |  | 6 090 319 682 | 7 722 093 850 |
-| Total des CP consommés 2 312 263 063 7 742 636 635 3 639 670 |  |  |  |  |  | 10 058 539 369 |
+| Total des CP prévus en LFI |  | 113 898 468 | 5 976 421 214 | 0 | 6 090 319 682 | 7 722 093 850 |
+| Total des CP consommés |  | 2 312 263 063 | 7 742 636 635 | 3 639 670 |  | 10 058 539 369 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -6389,15 +6416,18 @@ S’agissant du 2e sous indicateur, (part des interventions ayant donné lieu �
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 105 000 5 750 000 19 064 944 5 169 236 |  |  |  | 23 855 000 | 23 855 000 24 234 179 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 790 142 454 476 8 900 725 |  |  |  | 17 585 021 | 17 585 021 9 355 201 |
-| 03 – Dialogue social et démocratie sociale 3 113 994 104 598 800 17 449 974 99 192 070 |  |  |  | 107 712 794 | 107 712 794 116 642 044 |
+| 01 – Santé et sécurité au travail | Prévision LFI 2021 | 18 105 000 | 5 750 000 | 23 855 000 | 23 855 000 |
+| + | Consommation 2021 | 19 064 944 | 5 169 236 |  | 24 234 179 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2021 | 1 794 879 | 15 790 142 | 17 585 021 | 17 585 021 |
+| + | Consommation 2021 | 454 476 | 8 900 725 |  | 9 355 201 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2021 | 3 113 994 | 104 598 800 | 107 712 794 | 107 712 794 |
+| + | Consommation 2021 | 17 449 974 | 99 192 070 |  | 116 642 044 |
 | 04 – Lutte contre le travail illégal | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| Total des AE prévues en LFI 23 013 873 126 138 942 |  |  |  | 149 152 815 | 149 152 815 |
-| Total des AE consommées 36 969 393 113 262 030 |  |  |  |  | 150 231 424 |
+| Total des AE prévues en LFI |  | 23 013 873 | 126 138 942 | 149 152 815 | 149 152 815 |
+| Total des AE consommées |  | 36 969 393 | 113 262 030 |  | 150 231 424 |
 <!-- /tableau -->
 
 <!-- tableau id=p176-t423 pages=176 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -6405,15 +6435,18 @@ S’agissant du 2e sous indicateur, (part des interventions ayant donné lieu �
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 105 000 6 050 000 18 844 272 5 324 144 |  |  |  | 24 155 000 | 24 155 000 24 168 416 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 790 142 282 319 4 651 520 |  |  |  | 17 585 021 | 17 585 021 4 933 840 |
-| 03 – Dialogue social et démocratie sociale 10 371 728 36 598 800 20 603 602 34 123 718 |  |  |  | 46 970 528 | 46 970 528 54 727 320 |
+| 01 – Santé et sécurité au travail | Prévision LFI 2021 | 18 105 000 | 6 050 000 | 24 155 000 | 24 155 000 |
+| + | Consommation 2021 | 18 844 272 | 5 324 144 |  | 24 168 416 |
+| 02 – Qualité et effectivité du droit | Prévision LFI 2021 | 1 794 879 | 15 790 142 | 17 585 021 | 17 585 021 |
+| + | Consommation 2021 | 282 319 | 4 651 520 |  | 4 933 840 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI 2021 | 10 371 728 | 36 598 800 | 46 970 528 | 46 970 528 |
+| + | Consommation 2021 | 20 603 602 | 34 123 718 |  | 54 727 320 |
 | 04 – Lutte contre le travail illégal | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| Total des CP prévus en LFI 30 271 607 58 438 942 |  |  |  | 88 710 549 | 88 710 549 |
-| Total des CP consommés 39 730 194 44 099 382 |  |  |  |  | 83 829 576 |
+| Total des CP prévus en LFI |  | 30 271 607 | 58 438 942 | 88 710 549 | 88 710 549 |
+| Total des CP consommés |  | 39 730 194 | 44 099 382 |  | 83 829 576 |
 <!-- /tableau -->
 
 <!-- tableau id=p176-t704 pages=176-177 -->

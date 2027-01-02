@@ -1092,7 +1092,7 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2007 | 1 515 630 000 |  | 1 515 630 000 | 1 515 630 000 |
 | + |  | Consommation 2007 | 1 673 429 002 |  | 1 673 429 002 |  |
-| 02 | Cessations anticipées d’activité |  | 122 470 000 |  | 122 470 000 | 122 470 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2007 | 122 470 000 |  | 122 470 000 | 122 470 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2007 | 1 800 000 | 60 000 | 1 860 000 | 1 860 000 |
 | + |  | Consommation 2007 | 682 491 | 23 937 | 706 428 |  |
 | 04 | Gestion du régime | Prévision LFI 2007 |  | 8 600 000 | 8 600 000 | 8 600 000 |
@@ -1113,7 +1113,7 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2007 | 1 515 630 000 |  | 1 515 630 000 | 1 515 630 000 |
 | + |  | Consommation 2007 | 1 673 429 002 |  | 1 673 429 002 |  |
-| 02 | Cessations anticipées d’activité |  | 122 470 000 |  | 122 470 000 | 122 470 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2007 | 122 470 000 |  | 122 470 000 | 122 470 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2007 | 1 800 000 | 60 000 | 1 860 000 | 1 860 000 |
 | + |  | Consommation 2007 | 682 491 | 23 937 | 706 428 |  |
 | 04 | Gestion du régime | Prévision LFI 2007 |  | 8 600 000 | 8 600 000 | 8 600 000 |
@@ -1138,7 +1138,7 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2006 | 1 508 300 000 |  |  | 1 508 300 000 | 1 508 300 000 |
 | + |  | Consommation 2006 | 1 638 173 116 |  |  |  | 1 638 173 116 |
-| 02 | Cessations anticipées d’activité |  | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2006 | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2006 | 1 000 000 |  | 1 000 000 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2006 | 1 361 650 | 33 425 |  |  | 1 395 075 |
 | 04 | Gestion du régime | Prévision LFI 2006 |  | 8 200 000 |  | 8 200 000 | 8 200 000 |
@@ -1156,7 +1156,7 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2006 | 1 508 300 000 |  |  | 1 508 300 000 | 1 508 300 000 |
 | + |  | Consommation 2006 | 1 638 173 116 |  |  |  | 1 638 173 116 |
-| 02 | Cessations anticipées d’activité |  | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI 2006 | 127 900 000 |  |  | 127 900 000 | 127 900 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI 2006 | 1 000 000 |  | 1 000 000 | 2 000 000 | 2 000 000 |
 | + |  | Consommation 2006 | 1 361 650 | 33 425 |  |  | 1 395 075 |
 | 04 | Gestion du régime | Prévision LFI 2006 |  | 8 200 000 |  | 8 200 000 | 8 200 000 |
@@ -1373,7 +1373,7 @@ L’année 2007 marque un taux de récupération des indus et trop versés en am
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 515 630 000 | 0 | 1 515 630 000 | 1 515 630 000 | 0 | 1 515 630 000 |
 | + |  | Consommation | 1 673 429 002 | 0 | 1 673 429 002 | 1 673 429 002 | 0 | 1 673 429 002 |
-| 02 | Cessations anticipées d’activité |  | 122 470 000 | 0 | 122 470 000 | 122 470 000 | 0 | 122 470 000 |
+| 02 | Cessations anticipées d’activité | Prévision LFI | 122 470 000 | 0 | 122 470 000 | 122 470 000 | 0 | 122 470 000 |
 | 03 | Autres dépenses spécifiques | Prévision LFI | 1 800 000 | 60 000 | 1 860 000 | 1 800 000 | 60 000 | 1 860 000 |
 | + |  | Consommation | 682 491 | 23 937 | 706 428 | 682 491 | 23 937 | 706 428 |
 | 04 | Gestion du régime | Prévision LFI |  | 8 600 000 | 8 600 000 |  | 8 600 000 | 8 600 000 |

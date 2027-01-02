@@ -291,8 +291,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 196 390 041 | 177 674 217 | 196 390 041 | 177 624 217 |
 | › 09 – Actions de co-développement | Prévision LFI y.c. FDC et ADP | 97 500 | 215 700 | 97 500 | 215 700 |
 | + | Consommation | 722 891 | 1 624 324 | 2 131 605 | 2 911 568 |
-| 346 – Renforcement des fonds propres de l’Agence française de développement (ancien) |  | 2 407 998 856 |  | 2 407 998 856 |  |
-| › 01 – Renforcement des fonds propres de l’Agence française de développement(ancien) |  | 2 407 998 856 |  | 2 407 998 856 |  |
+| 346 – Renforcement des fonds propres de l’Agence française de développement (ancien) | Consommation | 2 407 998 856 |  | 2 407 998 856 |  |
+| › 01 – Renforcement des fonds propres de l’Agence française de développement(ancien) | Consommation | 2 407 998 856 |  | 2 407 998 856 |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -320,8 +320,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 4 997 358 | 27 814 621 | 10 503 986 | 32 782 627 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 374 219 509 | 1 442 599 534 | 1 344 044 169 | 1 412 424 194 |
 | + | Consommation | 1 379 842 007 | 1 323 975 935 | 1 348 014 136 | 1 350 124 168 |
-| 346 – Renforcement des fonds propres de l’Agence française de développement (ancien) |  | 2 407 998 856 |  | 2 407 998 856 |  |
-| › Titre 3. Dépenses de fonctionnement |  | 2 407 998 856 |  | 2 407 998 856 |  |
+| 346 – Renforcement des fonds propres de l’Agence française de développement (ancien) | Consommation | 2 407 998 856 |  | 2 407 998 856 |  |
+| › Titre 3. Dépenses de fonctionnement | Consommation | 2 407 998 856 |  | 2 407 998 856 |  |
 | Total des crédits prévus |  | 1 986 233 341 | 3 805 976 648 | 2 510 363 857 | 2 604 961 214 |
 | Total des crédits consommés dont : |  | 4 293 048 331 | 3 683 138 849 | 4 853 957 339 | 2 492 161 701 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 195 521 699 | 184 499 624 | 195 521 699 | 184 499 624 |

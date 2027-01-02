@@ -223,7 +223,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 169 025 003 | 177 233 535 | 179 792 742 | 181 167 222 |
 | › 03 – Coordination de la politique européenne | Prévision LFI y.c. FDC et ADP | 16 231 361 | 16 192 625 | 16 231 361 | 16 192 625 |
 | + | Consommation | 15 692 820 | 16 442 627 | 15 693 559 | 16 442 664 |
-| › 05 – Emplois déconcentrés des services du Premier ministre(ancien) |  | 19 391 |  | 19 391 |  |
+| › 05 – Emplois déconcentrés des services du Premier ministre(ancien) | Consommation | 19 391 |  | 19 391 |  |
 | › 10 – Soutien | Prévision LFI y.c. FDC et ADP | 80 737 349 | 74 769 439 | 78 733 171 | 78 430 176 |
 | + | Consommation | 452 438 795 | 83 829 314 | 84 688 669 | 83 425 988 |
 | › 11 – Stratégie et prospective | Prévision LFI y.c. FDC et ADP | 27 201 079 | 26 593 323 | 27 201 079 | 26 593 323 |
@@ -1028,7 +1028,7 @@ Pour 2015, l’objectif est de ne pas dépasser 1 % de directives en retard de t
 | + | Consommation 2013 | 39 968 436 | 122 286 803 | 6 298 453 | 471 311 |  |  | 169 025 003 |
 | 03 – Coordination de la politique européenne | Prévision LFI 2013 | 11 053 124 | 4 733 237 |  |  |  | 15 786 361 | 16 231 361 |
 | + | Consommation 2013 | 10 473 897 | 5 218 923 |  |  |  |  | 15 692 820 |
-| 05 – Emplois déconcentrés des services du Premier ministre |  | 19 391 |  |  |  |  |  | 19 391 |
+| 05 – Emplois déconcentrés des services du Premier ministre | Consommation 2013 | 19 391 |  |  |  |  |  | 19 391 |
 | 10 – Soutien | Prévision LFI 2013 | 34 513 833 | 42 103 656 | 3 969 860 |  |  | 80 587 349 | 80 737 349 |
 | + | Consommation 2013 | 35 078 076 | 413 311 871 | 2 911 848 | 1 137 000 |  |  | 452 438 795 |
 | 11 – Stratégie et prospective | Prévision LFI 2013 | 12 999 211 | 8 002 965 |  | 6 098 903 |  | 27 101 079 | 27 201 079 |
@@ -1056,7 +1056,7 @@ Pour 2015, l’objectif est de ne pas dépasser 1 % de directives en retard de t
 | + | Consommation 2013 | 39 968 436 | 132 119 342 | 6 633 653 | 1 071 311 |  |  | 179 792 742 |
 | 03 – Coordination de la politique européenne | Prévision LFI 2013 | 11 053 124 | 4 733 237 |  |  |  | 15 786 361 | 16 231 361 |
 | + | Consommation 2013 | 10 473 897 | 5 219 662 |  |  |  |  | 15 693 559 |
-| 05 – Emplois déconcentrés des services du Premier ministre |  | 19 391 |  |  |  |  |  | 19 391 |
+| 05 – Emplois déconcentrés des services du Premier ministre | Consommation 2013 | 19 391 |  |  |  |  |  | 19 391 |
 | 10 – Soutien | Prévision LFI 2013 | 34 513 833 | 39 968 557 | 4 100 781 |  |  | 78 583 171 | 78 733 171 |
 | + | Consommation 2013 | 35 078 076 | 44 218 174 | 4 130 419 | 1 262 000 |  |  | 84 688 669 |
 | 11 – Stratégie et prospective | Prévision LFI 2013 | 12 999 211 | 8 002 965 |  | 6 098 903 |  | 27 101 079 | 27 201 079 |

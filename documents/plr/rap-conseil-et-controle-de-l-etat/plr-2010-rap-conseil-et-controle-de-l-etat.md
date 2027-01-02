@@ -1950,7 +1950,7 @@ La loi organique de juin 2010 et les décrets de juin et de décembre 2010 modif
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  | 36 596 025 |  |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2010 | 5 534 161 | 3 229 143 | 1 000 000 |  | 9 763 304 | 9 763 304 |
 | + |  | Consommation 2010 |  |  | 1 000 000 |  | 1 000 000 |  |
-| 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
+| 03 | Communication et international | Prévision LFI 2010 | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des AE prévues en LFI |  |  | 30 656 882 | 5 889 143 | 1 000 000 | 50 000 | 37 596 025 | 37 596 025 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  | 30 656 882 | 6 939 143 |  |  | 37 596 025 |  |
@@ -1966,7 +1966,7 @@ La loi organique de juin 2010 et les décrets de juin et de décembre 2010 modif
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  | 36 596 025 |  |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2010 | 5 534 161 | 3 240 000 | 1 000 000 |  | 9 774 161 | 9 774 161 |
 | + |  | Consommation 2010 |  |  | 1 000 000 |  | 1 000 000 |  |
-| 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
+| 03 | Communication et international | Prévision LFI 2010 | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des CP prévus en LFI |  |  | 30 656 882 | 5 900 000 | 1 000 000 | 50 000 | 37 606 882 | 37 606 882 |
 | Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
 | Total des CP ouverts |  |  | 30 656 882 | 6 950 000 |  |  | 37 606 882 |  |
@@ -2274,7 +2274,7 @@ En 2010, la fin de la mandature explique le nombre restreint de délégations re
 | + |  | Consommation | 30 656 882 | 5 939 143 | 36 596 025 | 30 656 882 | 5 939 143 | 36 596 025 |
 | 02 | Fonctionnement de l’institution | Prévision LFI | 5 534 161 | 4 229 143 | 9 763 304 | 5 534 161 | 4 240 000 | 9 774 161 |
 | + |  | Consommation |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| 03 | Communication et international |  | 1 570 721 | 504 000 | 2 074 721 | 1 570 721 | 504 000 | 2 074 721 |
+| 03 | Communication et international | Prévision LFI | 1 570 721 | 504 000 | 2 074 721 | 1 570 721 | 504 000 | 2 074 721 |
 | Total des crédits prévus en LFI |  |  | 30 656 882 | 6 939 143 | 37 596 025 | 30 656 882 | 6 950 000 | 37 606 882 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 30 656 882 | 6 939 143 | 37 596 025 | 30 656 882 | 6 950 000 | 37 606 882 |

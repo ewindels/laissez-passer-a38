@@ -3576,17 +3576,16 @@ Elle est alimentée à hauteur de 254,8 M€ par des crédits gérés en compte 
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 333 | 313 | 333 | 313 |
 | 12- Adaptation des filières 149-21 | Budget initial | 0 | 0 | 0 | 29 207 | 20 631 | 0 | 0 | 29 207 | 20 631 |
 | + | Compte financier * | 0 | 0 | 0 | 24 120 | 21 357 | 0 | 0 | 24 120 | 21 357 |
-| 13- Gestion de crise |  | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
-| 149-22 |  | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
+| 13- Gestion de crise 149-22 | Budget initial | 0 | 0 | 0 | 3 000 | 43 000 | 0 | 0 | 3 000 | 43 000 |
+| + | Compte financier * | 0 | 0 | 0 | 3 087 | 41 639 | 0 | 0 | 3 087 | 41 639 |
 | 14- Appui au renouvellement et à la modernisation 149-23 | Budget initial | 0 | 33 | 33 | 0 | 0 | 0 | 0 | 33 | 33 |
 | + | Compte financier * | 0 | 32 | 28 | 0 | 0 | 0 | 0 | 32 | 28 |
 | 15- Gestion durable des pêches et aquaculture 205-07 | Budget initial | 0 | 100 | 150 | 15 453 | 15 186 | 0 | 0 | 15 553 | 15 336 |
 | + | Compte financier * | 0 | 320 | 162 | 25 328 | 24 752 | 0 | 0 | 25 649 | 24 914 |
 | 16- FEAMPA | Budget initial | 0 | 653 | 680 | 222 550 | 40 000 | 0 | 0 | 223 203 | 40 680 |
 | + | Compte financier * | 0 | 136 | 108 | 29 622 | 9 577 | 0 | 0 | 29 758 | 9 685 |
-| 17- Développement et transfert en agriculture - | Budget initial | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
+| 17- Développement et transfert en agriculture - 775 | Budget initial | 0 | 0 | 0 | 0 | 419 | 0 | 0 | 0 | 419 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 241 | 0 | 0 | 0 | 241 |
-| 775 |  |  |  |  |  |  |  |  |  |  |
 | › 18- Recherche appliquée et innovation en agriculture - 776 | Budget initial | 0 | 0 | 0 | 22 500 | 26 875 | 0 | 0 | 22 500 | 26 875 |
 | + | Compte financier * | 0 | 0 | 0 | 35 141 | 14 459 | 0 | 0 | 35 141 | 14 459 |
 | › 20- FSE+ (inclusion sociale et protection des personnes - 304) | Budget initial | 0 | 0 | 0 | 106 664 | 118 563 | 0 | 0 | 106 664 | 118 563 |
@@ -5204,13 +5203,13 @@ Les travaux sur les formats de données et les dysfonctionnements techniques ont
 | + | Consommation 2024 | 358 214 381 | 1 133 254 |  | 150 530 |  | 359 498 165 |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2024 |  | 1 072 200 |  | 4 838 300 |  | 5 910 500 | 5 910 500 |
 | + | Consommation 2024 |  | 1 208 569 |  | 8 383 346 |  | 9 591 916 |  |
-| 09 – Planification écologique - |  |  |  |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| Stratégie de réduction de l’utilisation des produits phytosanitaires |  |  | 802 698 |  | 202 935 008 |  | 203 737 706 |  |
-| Total des AE prévues en LFI 390 422 289 190 941 647 13 600 000 440 952 760 200 000 |  |  |  |  |  |  | 1 036 116 696 | 1 044 359 884 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | Prévision LFI 2024 |  |  |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + | Consommation 2024 |  | 802 698 |  | 202 935 008 |  | 203 737 706 |  |
+| Total des AE prévues en LFI |  | 390 422 289 | 190 941 647 | 13 600 000 | 440 952 760 | 200 000 | 1 036 116 696 | 1 044 359 884 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+35 225 529 (hors titre 2) |  |  | \+35 225 529 |  |
-| Ouvertures / annulations -29 938 400 +109 694 905 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+79 756 505 |  |
-| Total des AE ouvertes 360 483 889 790 614 841 (hors titre 2) |  |  |  |  |  |  | 1 151 098 730 |  |
-| Total des AE consommées 358 214 381 352 187 052 3 472 375 349 130 667 0 |  |  |  |  |  |  | 1 063 004 475 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 938 400 | \+109 694 905 (hors titre 2) |  |  |  | \+79 756 505 |  |
+| Total des AE ouvertes |  | 360 483 889 | 790 614 841 (hors titre 2) |  |  |  | 1 151 098 730 |  |
+| Total des AE consommées |  | 358 214 381 | 352 187 052 | 3 472 375 | 349 130 667 | 0 | 1 063 004 475 |  |
 <!-- /tableau -->
 
 <!-- tableau id=p144-t630 pages=144-145 lignes="Prévision LFI 2024|Consommation 2024" -->
@@ -5232,13 +5231,13 @@ Les travaux sur les formats de données et les dysfonctionnements techniques ont
 | + | Consommation 2024 | 358 214 381 | 915 662 |  | 68 030 |  | 359 198 074 |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2024 |  | 1 297 200 |  | 4 613 300 |  | 5 910 500 | 5 910 500 |
 | + | Consommation 2024 |  | 877 002 |  | 5 831 223 |  | 6 708 225 |  |
-| 09 – Planification écologique - |  |  |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| Stratégie de réduction de l’utilisation des produits phytosanitaires |  |  | 62 775 |  | 62 182 472 |  | 62 245 247 |  |
-| Total des CP prévus en LFI 390 422 289 189 471 865 13 200 000 311 479 557 1 130 000 |  |  |  |  |  |  | 905 703 711 | 913 946 899 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | Prévision LFI 2024 |  |  |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | Consommation 2024 |  | 62 775 |  | 62 182 472 |  | 62 245 247 |  |
+| Total des CP prévus en LFI |  | 390 422 289 | 189 471 865 | 13 200 000 | 311 479 557 | 1 130 000 | 905 703 711 | 913 946 899 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+35 225 529 (hors titre 2) |  |  | \+35 225 529 |  |
-| Ouvertures / annulations -29 938 400 +88 653 245 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+58 714 845 |  |
-| Total des CP ouverts 360 483 889 639 160 196 (hors titre 2) |  |  |  |  |  |  | 999 644 085 |  |
-| Total des CP consommés 358 214 381 322 589 022 2 471 567 186 571 925 0 |  |  |  |  |  |  | 869 846 895 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 938 400 | \+88 653 245 (hors titre 2) |  |  |  | \+58 714 845 |  |
+| Total des CP ouverts |  | 360 483 889 | 639 160 196 (hors titre 2) |  |  |  | 999 644 085 |  |
+| Total des CP consommés |  | 358 214 381 | 322 589 022 | 2 471 567 | 186 571 925 | 0 | 869 846 895 |  |
 <!-- /tableau -->
 
 <!-- p. 145 -->

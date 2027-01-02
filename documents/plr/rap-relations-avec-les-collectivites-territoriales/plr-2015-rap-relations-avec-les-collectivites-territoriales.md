@@ -247,7 +247,7 @@ En 2015, la majorité des dispositifs de péréquation ont atteint leur cible ou
 | + | Consommation | 124 828 361 | 147 836 253 | 145 424 747 | 145 913 714 |
 | ›› 02 – Administration des relations avec les collectivités territoriales | Prévision LFI y.c. FDC et ADP | 2 452 500 | 2 745 375 | 2 452 500 | 2 876 375 |
 | + | Consommation | 2 706 304 | -330 381 | 2 949 895 | -265 638 |
-| ›› 03 – Dotation générale de décentralisation(ancien) |  | 223 665 569 |  | 223 671 440 |  |
+| ›› 03 – Dotation générale de décentralisation(ancien) | Consommation | 223 665 569 |  | 223 671 440 |  |
 | ›› 04 – Dotations Outre-Mer | Prévision LFI y.c. FDC et ADP | 149 618 184 | 150 331 256 | 149 618 184 | 150 331 256 |
 | + | Consommation | 145 212 864 | 150 343 635 | 145 212 864 | 150 343 635 |
 <!-- /tableau -->
@@ -550,7 +550,7 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 | + | Consommation 2014 |  | 270 919 513 |  | 270 919 513 |
 | 05 – Dotation générale de décentralisation des régions | Prévision LFI 2014 |  | 921 814 722 | 921 814 722 | 921 814 722 |
 | + | Consommation 2014 |  | 983 459 660 |  | 983 459 660 |
-| 06 – Dotation générale de décentralisation concours particuliers |  |  | 221 904 567 | 221 904 567 | 221 904 567 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2014 |  | 221 904 567 | 221 904 567 | 221 904 567 |
 | Total des AE prévues en LFI |  |  | 2 494 032 093 | 2 494 032 093 | 2 494 032 093 |
 | Total des AE consommées |  | 982 | 2 279 463 977 |  | 2 279 464 959 |
 <!-- /tableau -->
@@ -570,7 +570,7 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 | + | Consommation 2014 |  | 270 919 513 |  | 270 919 513 |
 | 05 – Dotation générale de décentralisation des régions | Prévision LFI 2014 |  | 921 814 722 | 921 814 722 | 921 814 722 |
 | + | Consommation 2014 |  | 983 459 660 |  | 983 459 660 |
-| 06 – Dotation générale de décentralisation concours particuliers |  |  | 221 904 567 | 221 904 567 | 221 904 567 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2014 |  | 221 904 567 | 221 904 567 | 221 904 567 |
 | Total des CP prévus en LFI |  |  | 2 433 342 836 | 2 433 342 836 | 2 433 342 836 |
 | Total des CP consommés |  | 982 | 2 220 717 404 |  | 2 220 718 386 |
 <!-- /tableau -->
@@ -1360,7 +1360,7 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 | + | Consommation 2014 | 24 998 |  | 124 803 363 |  | 124 828 361 |
 | 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2014 | 762 500 | 1 600 000 |  | 2 362 500 | 2 452 500 |
 | + | Consommation 2014 | 1 401 120 | 825 184 | 480 000 |  | 2 706 304 |
-| 03 – Dotation générale de décentralisation |  | 7 |  | 223 665 562 |  | 223 665 569 |
+| 03 – Dotation générale de décentralisation | Consommation 2014 | 7 |  | 223 665 562 |  | 223 665 569 |
 | 04 – Dotations Outre-Mer | Prévision LFI 2014 |  |  | 149 618 184 | 149 618 184 | 149 618 184 |
 | + | Consommation 2014 |  |  | 145 212 864 |  | 145 212 864 |
 | Total des AE prévues en LFI |  | 762 500 | 1 600 000 | 263 481 174 | 265 843 674 | 265 933 674 |
@@ -1376,7 +1376,7 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 | + | Consommation 2014 | 24 998 |  | 145 399 749 |  | 145 424 747 |
 | 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2014 | 762 500 | 1 600 000 |  | 2 362 500 | 2 452 500 |
 | + | Consommation 2014 | 1 353 040 | 1 116 855 | 480 000 |  | 2 949 895 |
-| 03 – Dotation générale de décentralisation |  | 7 |  | 223 671 433 |  | 223 671 440 |
+| 03 – Dotation générale de décentralisation | Consommation 2014 | 7 |  | 223 671 433 |  | 223 671 440 |
 | 04 – Dotations Outre-Mer | Prévision LFI 2014 |  |  | 149 618 184 | 149 618 184 | 149 618 184 |
 | + | Consommation 2014 |  |  | 145 212 864 |  | 145 212 864 |
 | Total des CP prévus en LFI |  | 762 500 | 1 600 000 | 275 486 999 | 277 849 499 | 277 939 499 |

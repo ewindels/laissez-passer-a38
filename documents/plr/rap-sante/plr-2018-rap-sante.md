@@ -228,7 +228,7 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 | + | Consommation | 1 188 272 | 1 368 406 | 1 116 558 | 1 525 595 |
 | › 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI y.c. FDC et ADP | 130 373 889 | 121 743 155 | 130 373 889 | 121 743 155 |
 | + | Consommation | 126 641 136 | 120 521 092 | 126 679 243 | 120 557 445 |
-| › 18 – Projets régionaux de santé |  | 35 000 |  | 35 000 |  |
+| › 18 – Projets régionaux de santé | Prévision LFI y.c. FDC et ADP | 35 000 |  | 35 000 |  |
 | › 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FDC et ADP | 53 326 804 | 38 193 804 | 54 626 804 | 39 493 804 |
 | + | Consommation | 59 345 339 | 45 268 581 | 60 677 540 | 46 642 136 |
 | 183 – Protection maladie | Prévision LFI y.c. FDC et ADP | 823 213 193 | 889 719 241 | 823 213 193 | 889 719 241 |
@@ -643,7 +643,7 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 | + | Consommation 2017 | 653 272 | 535 000 |  | 1 188 272 |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2017 | 126 582 887 | 3 791 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 761 459 | 3 879 677 |  | 126 641 136 |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 34 668 000 | 35 326 804 | 53 326 804 |
 | + | Consommation 2017 | 957 828 | 58 387 511 |  | 59 345 339 |
 | Total des AE prévues en LFI |  | 356 315 255 | 85 104 370 | 441 419 625 | 459 419 625 |
@@ -669,7 +669,7 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 | + | Consommation 2017 | 681 558 | 435 000 |  | 1 116 558 |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2017 | 126 682 887 | 3 691 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 749 566 | 3 929 677 |  | 126 679 243 |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 35 968 000 | 36 626 804 | 54 626 804 |
 | + | Consommation 2017 | 935 581 | 59 741 959 |  | 60 677 540 |
 | Total des CP prévus en LFI |  | 356 415 255 | 86 304 370 | 442 719 625 | 460 719 625 |

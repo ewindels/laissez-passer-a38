@@ -204,7 +204,7 @@ Source des données : Caisses de retraite Mode de calcul : cet indicateur corres
 | + | Consommation | 1 342 949 004 | 1 263 710 000 | 1 342 949 004 | 1 263 710 000 |
 | › 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 165 334 790 | 160 620 000 | 165 334 790 | 160 620 000 |
 | + | Consommation | 163 754 277 | 163 000 000 | 163 754 277 | 163 000 000 |
-| › 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 | 0 | 0 |
+| › 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI y.c. FDC et ADP | 0 | 0 | 0 | 0 |
 | › 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI y.c. FDC et ADP | 2 700 000 | 2 422 230 | 2 700 000 | 2 422 230 |
 | + | Consommation | 2 770 000 | 2 450 000 | 2 770 000 | 2 450 000 |
 | › 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FDC et ADP | 320 000 | 280 000 | 320 000 | 280 000 |
@@ -1624,7 +1624,7 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 | + | Consommation 2016 | 1 263 710 000 |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2016 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
 | + | Consommation 2016 | 2 450 000 |  |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |
@@ -1649,7 +1649,7 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 | + | Consommation 2016 | 1 263 710 000 |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
 | + | Consommation 2016 | 163 000 000 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2016 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
 | + | Consommation 2016 | 2 450 000 |  |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |
@@ -1676,7 +1676,7 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 | + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
 | + | Consommation 2015 | 163 754 277 | 163 754 277 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2015 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2015 | 2 700 000 | 2 700 000 |
 | + | Consommation 2015 | 2 770 000 | 2 770 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2015 | 320 000 | 320 000 |
@@ -1694,7 +1694,7 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 | + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
 | + | Consommation 2015 | 163 754 277 | 163 754 277 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI 2015 | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2015 | 2 700 000 | 2 700 000 |
 | + | Consommation 2015 | 2 770 000 | 2 770 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2015 | 320 000 | 320 000 |
@@ -1754,7 +1754,7 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 | + | Consommation |  | 1 263 710 000 | 1 263 710 000 |  | 1 263 710 000 | 1 263 710 000 |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 160 620 000 | 160 620 000 |  | 160 620 000 | 160 620 000 |
 | + | Consommation |  | 163 000 000 | 163 000 000 |  | 163 000 000 | 163 000 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  |  | 0 | 0 |  | 0 | 0 |
+| 03 – Caisse des retraites de l'Imprimerie nationale | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 2 422 230 | 2 422 230 |  | 2 422 230 | 2 422 230 |
 | + | Consommation |  | 2 450 000 | 2 450 000 |  | 2 450 000 | 2 450 000 |
 | 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI |  | 280 000 | 280 000 |  | 280 000 | 280 000 |

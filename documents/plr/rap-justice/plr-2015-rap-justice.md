@@ -340,7 +340,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 12 897 649 | 15 551 163 | 12 901 248 | 15 329 310 |
 | › 04 – Médiation familiale et espaces de rencontre | Prévision LFI y.c. FDC et ADP | 3 249 000 | 3 263 500 | 3 249 000 | 3 263 500 |
 | + | Consommation | 3 356 190 | 4 165 171 | 3 356 190 | 4 165 171 |
-| › 05 – Indemnisation des avoués(nouveau) |  |  | 0 |  | 0 |
+| › 05 – Indemnisation des avoués(nouveau) | Prévision LFI y.c. FDC et ADP |  | 0 |  | 0 |
 | 310 – Conduite et pilotage de la politique de la justice | Prévision LFI y.c. FDC et ADP | 407 375 724 | 357 598 747 | 314 262 914 | 318 938 747 |
 | + | Consommation | 308 826 045 | 308 912 364 | 293 364 820 | 320 450 069 |
 | › 01 – État major | Prévision LFI y.c. FDC et ADP | 9 664 299 | 9 773 736 | 9 664 299 | 9 773 736 |
@@ -7533,7 +7533,7 @@ Comme indiqué dans les deux derniers rapports annuels de performance, les résu
 | + | Consommation 2015 | 15 055 | 15 536 108 | 15 551 163 |  |
 | 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2015 | 0 | 3 263 500 | 3 263 500 | 3 263 500 |
 | + | Consommation 2015 |  | 4 165 171 | 4 165 171 |  |
-| 05 – Indemnisation des avoués(nouveau) |  |  | 0 | 0 | 0 |
+| 05 – Indemnisation des avoués(nouveau) | Prévision LFI 2015 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  | 2 831 735 | 356 314 536 | 359 146 271 | 359 146 271 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -18 997 895 |  | -18 997 895 |  |
@@ -7554,7 +7554,7 @@ Comme indiqué dans les deux derniers rapports annuels de performance, les résu
 | + | Consommation 2015 | 15 702 | 15 313 608 | 15 329 310 |  |
 | 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2015 | 0 | 3 263 500 | 3 263 500 | 3 263 500 |
 | + | Consommation 2015 |  | 4 165 171 | 4 165 171 |  |
-| 05 – Indemnisation des avoués(nouveau) |  |  | 0 | 0 | 0 |
+| 05 – Indemnisation des avoués(nouveau) | Prévision LFI 2015 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  | 1 418 000 | 356 314 536 | 357 732 536 | 357 732 536 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -18 997 895 |  | -18 997 895 |  |
@@ -7707,7 +7707,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 15 551 163 | 15 551 163 |  | 15 329 310 | 15 329 310 |
 | 04 – Médiation familiale et espaces de rencontre | Prévision LFI |  | 3 263 500 | 3 263 500 |  | 3 263 500 | 3 263 500 |
 | + | Consommation |  | 4 165 171 | 4 165 171 |  | 4 165 171 | 4 165 171 |
-| 05 – Indemnisation des avoués(nouveau) |  |  | 0 | 0 |  | 0 | 0 |
+| 05 – Indemnisation des avoués(nouveau) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 359 146 271 | 359 146 271 |  | 357 732 536 | 357 732 536 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -18 997 895 | -18 997 895 | 0 | -18 997 895 | -18 997 895 |
 | Total des crédits ouverts |  | 0 | 340 148 376 | 340 148 376 | 0 | 338 734 641 | 338 734 641 |

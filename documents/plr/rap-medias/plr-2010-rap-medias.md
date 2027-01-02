@@ -1875,7 +1875,7 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 | --- | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | Prévision LFI 2009 | 473 000 000 | 473 000 000 |
 | + |  | Consommation 2009 | 458 000 000 | 458 000 000 |
-| 02 | Passage à la télévision tout numérique (nouveau) |  | 15 000 000 | 15 000 000 |
+| 02 | Passage à la télévision tout numérique (nouveau) | Prévision LFI 2009 | 15 000 000 | 15 000 000 |
 | Total des AE prévues en LFI |  |  | 488 000 000 | 488 000 000 |
 | Total des AE consommées |  |  | 458 000 000 | 458 000 000 |
 <!-- /tableau -->
@@ -1887,7 +1887,7 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 | --- | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | Prévision LFI 2009 | 473 000 000 | 473 000 000 |
 | + |  | Consommation 2009 | 458 000 000 | 458 000 000 |
-| 02 | Passage à la télévision tout numérique (nouveau) |  | 15 000 000 | 15 000 000 |
+| 02 | Passage à la télévision tout numérique (nouveau) | Prévision LFI 2009 | 15 000 000 | 15 000 000 |
 | Total des CP prévus en LFI |  |  | 488 000 000 | 488 000 000 |
 | Total des CP consommés |  |  | 458 000 000 | 458 000 000 |
 <!-- /tableau -->

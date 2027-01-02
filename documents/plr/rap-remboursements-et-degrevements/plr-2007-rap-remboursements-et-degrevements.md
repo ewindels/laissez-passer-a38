@@ -247,22 +247,22 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 | + |  | Consommation 2007 |  | 123 732 193 | 123 732 193 |  |
 | › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI 2007 |  | 39 000 000 | 39 000 000 | 39 000 000 |
 | + |  | Consommation 2007 |  | 44 657 001 | 44 657 001 |  |
-| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 352 939 | 1 352 939 |  |
-| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 91 419 197 | 91 419 197 |  |
-| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 17 881 | 17 881 |  |
-| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 5 038 | 5 038 |  |
-| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 515 312 | 515 312 |  |
-| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 529 567 | 2 529 567 |  |
-| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 38 | 38 |  |
-| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 1 660 982 | 1 660 982 |  |
-| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 982 130 | 982 130 |  |
-| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 633 051 | 633 051 |  |
-| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 566 970 | 20 566 970 |  |
-| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 215 237 312 | 215 237 312 |  |
-| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 83 708 839 | 83 708 839 |  |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence | Consommation 2007 |  | 1 352 939 | 1 352 939 |  |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole | Consommation 2007 |  | 91 419 197 | 91 419 197 |  |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL | Consommation 2007 |  | 17 881 | 17 881 |  |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV | Consommation 2007 |  | 5 038 | 5 038 |  |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence | Consommation 2007 |  | 515 312 | 515 312 |  |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole | Consommation 2007 |  | 2 529 567 | 2 529 567 |  |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL | Consommation 2007 |  | 38 | 38 |  |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV | Consommation 2007 |  | 1 660 982 | 1 660 982 |  |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL | Consommation 2007 |  | 982 130 | 982 130 |  |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV | Consommation 2007 |  | 633 051 | 633 051 |  |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole | Consommation 2007 |  | 20 566 970 | 20 566 970 |  |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole | Consommation 2007 |  | 215 237 312 | 215 237 312 |  |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul | Consommation 2007 |  | 83 708 839 | 83 708 839 |  |
 | › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  |  |  |  |  |
-| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 982 553 | 982 553 |  |
-| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  |  | 55 219 120 | 55 219 120 |  |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles | Consommation 2007 |  | 982 553 | 982 553 |  |
+| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties | Consommation 2007 |  | 55 219 120 | 55 219 120 |  |
 | › 05-22 | Droits divers - Direction générale des douanes et droits indirects | Prévision LFI 2007 |  | 960 000 000 | 960 000 000 | 960 000 000 |
 | + |  | Consommation 2007 |  | 460 234 910 | 460 234 910 |  |
 | › 05-25 | Remises et annulations | Prévision LFI 2007 |  | 650 000 000 | 650 000 000 | 650 000 000 |
@@ -345,22 +345,22 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 | + |  | Consommation 2006 |  | 145 071 779 |  | 145 071 779 |
 | › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI 2006 |  | 40 000 000 | 40 000 000 | 40 000 000 |
 | + |  | Consommation 2006 |  | 38 987 279 |  | 38 987 279 |
-| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 488 682 |  | 1 488 682 |
-| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 80 457 082 |  | 80 457 082 |
-| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 15 321 |  | 15 321 |
-| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 203 491 |  | 203 491 |
-| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 661 424 |  | 661 424 |
-| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 730 644 |  | 2 730 644 |
-| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 218 |  | 218 |
-| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 3 905 |  | 3 905 |
-| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 800 751 |  | 800 751 |
-| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 1 328 269 |  | 1 328 269 |
-| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 643 515 |  | 20 643 515 |
-| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 194 783 065 |  | 194 783 065 |
-| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 140 602 423 |  | 140 602 423 |
-| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul |  |  | 12 601 |  | 12 601 |
-| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 1 536 735 |  | 1 536 735 |
-| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  |  | 3 527 108 |  | 3 527 108 |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence | Consommation 2006 |  | 1 488 682 |  | 1 488 682 |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole | Consommation 2006 |  | 80 457 082 |  | 80 457 082 |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL | Consommation 2006 |  | 15 321 |  | 15 321 |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV | Consommation 2006 |  | 203 491 |  | 203 491 |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence | Consommation 2006 |  | 661 424 |  | 661 424 |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole | Consommation 2006 |  | 2 730 644 |  | 2 730 644 |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL | Consommation 2006 |  | 218 |  | 218 |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV | Consommation 2006 |  | 3 905 |  | 3 905 |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL | Consommation 2006 |  | 800 751 |  | 800 751 |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV | Consommation 2006 |  | 1 328 269 |  | 1 328 269 |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole | Consommation 2006 |  | 20 643 515 |  | 20 643 515 |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole | Consommation 2006 |  | 194 783 065 |  | 194 783 065 |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul | Consommation 2006 |  | 140 602 423 |  | 140 602 423 |
+| › 05-19 | Remboursement de la taxe intérieure sur les produits pétroliers aux entreprises de transport fluvial - fioul | Consommation 2006 |  | 12 601 |  | 12 601 |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles | Consommation 2006 |  | 1 536 735 |  | 1 536 735 |
+| › 05-21 | Contributions indirectes, impositions assimilées et droits de garanties | Consommation 2006 |  | 3 527 108 |  | 3 527 108 |
 | › 05-22 | Droits divers - Direction générale des douanes et droits indirects | Prévision LFI 2006 |  | 509 750 000 | 509 750 000 | 509 750 000 |
 | + |  | Consommation 2006 |  | 285 945 733 |  | 285 945 733 |
 | › 05-25 | Remises et annulations | Prévision LFI 2006 |  | 770 000 000 | 770 000 000 | 770 000 000 |
@@ -557,20 +557,20 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 | + |  | Consommation |  | 123 732 193 | 123 732 193 |  | 123 732 193 | 123 732 193 |
 | › 05-05 | Remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA | Prévision LFI |  | 39 000 000 | 39 000 000 |  | 39 000 000 | 39 000 000 |
 | + |  | Consommation |  | 44 657 001 | 44 657 001 |  | 44 657 001 | 44 657 001 |
-| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence |  |  | 1 352 939 | 1 352 939 |  | 1 352 939 | 1 352 939 |
-| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole |  |  | 91 419 197 | 91 419 197 |  | 91 419 197 | 91 419 197 |
-| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL |  |  | 17 881 | 17 881 |  | 17 881 | 17 881 |
-| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV |  |  | 5 038 | 5 038 |  | 5 038 | 5 038 |
-| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence |  |  | 515 312 | 515 312 |  | 515 312 | 515 312 |
-| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole |  |  | 2 529 567 | 2 529 567 |  | 2 529 567 | 2 529 567 |
-| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL |  |  | 38 | 38 |  | 38 | 38 |
-| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV |  |  | 1 660 982 | 1 660 982 |  | 1 660 982 | 1 660 982 |
-| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL |  |  | 982 130 | 982 130 |  | 982 130 | 982 130 |
-| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV |  |  | 633 051 | 633 051 |  | 633 051 | 633 051 |
-| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole |  |  | 20 566 970 | 20 566 970 |  | 20 566 970 | 20 566 970 |
-| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole |  |  | 215 237 312 | 215 237 312 |  | 215 237 312 | 215 237 312 |
-| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  |  | 83 708 839 | 83 708 839 |  | 83 708 839 | 83 708 839 |
-| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  |  | 982 553 | 982 553 |  | 982 553 | 982 553 |
+| › 05-06 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - essence | Consommation |  | 1 352 939 | 1 352 939 |  | 1 352 939 | 1 352 939 |
+| › 05-07 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - gazole | Consommation |  | 91 419 197 | 91 419 197 |  | 91 419 197 | 91 419 197 |
+| › 05-08 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GPL | Consommation |  | 17 881 | 17 881 |  | 17 881 | 17 881 |
+| › 05-09 | Remboursement de la taxe intérieure sur les produits pétroliers aux artisans taxis - GNV | Consommation |  | 5 038 | 5 038 |  | 5 038 | 5 038 |
+| › 05-10 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - Essence | Consommation |  | 515 312 | 515 312 |  | 515 312 | 515 312 |
+| › 05-11 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - gazole | Consommation |  | 2 529 567 | 2 529 567 |  | 2 529 567 | 2 529 567 |
+| › 05-12 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GPL | Consommation |  | 38 | 38 |  | 38 | 38 |
+| › 05-13 | Remboursement de la taxe intérieure sur les produits pétroliers aux commerçants - GNV | Consommation |  | 1 660 982 | 1 660 982 |  | 1 660 982 | 1 660 982 |
+| › 05-14 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GPCL | Consommation |  | 982 130 | 982 130 |  | 982 130 | 982 130 |
+| › 05-15 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun et aux exploitants de bennes de ramassage de déchets ménagers - GNV | Consommation |  | 633 051 | 633 051 |  | 633 051 | 633 051 |
+| › 05-16 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants de réseaux de transports publics routiers en commun de voyageurs - gazole | Consommation |  | 20 566 970 | 20 566 970 |  | 20 566 970 | 20 566 970 |
+| › 05-17 | Remboursement de la taxe intérieure sur les produits pétroliers consommée par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises - gazole | Consommation |  | 215 237 312 | 215 237 312 |  | 215 237 312 | 215 237 312 |
+| › 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul | Consommation |  | 83 708 839 | 83 708 839 |  | 83 708 839 | 83 708 839 |
+| › 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles | Consommation |  | 982 553 | 982 553 |  | 982 553 | 982 553 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -580,7 +580,7 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 <!-- tableau id=p027-t113 pages=27 lignes="Prévision LFI|Consommation" -->
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 05-21 Contributions indirectes, impositions assimilées et droits de garanties |  |  | 55 219 120 | 55 219 120 |  | 55 219 120 | 55 219 120 |
+| 05-21 Contributions indirectes, impositions assimilées et droits de garanties | Consommation |  | 55 219 120 | 55 219 120 |  | 55 219 120 | 55 219 120 |
 | 05-22 Droits divers - Direction générale des douanes et droits indirects | Prévision LFI |  | 960 000 000 | 960 000 000 |  | 960 000 000 | 960 000 000 |
 | + | Consommation |  | 460 234 910 | 460 234 910 |  | 460 234 910 | 460 234 910 |
 | 05-25 Remises et annulations | Prévision LFI |  | 650 000 000 | 650 000 000 |  | 650 000 000 | 650 000 000 |
@@ -591,14 +591,14 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 | + | Consommation |  | 1 423 793 742 | 1 423 793 742 |  | 1 423 793 742 | 1 423 793 742 |
 | 05-28 Enregistrement, domaine, timbre et contributions indirectes | Prévision LFI |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
 | + | Consommation |  | 229 752 381 | 229 752 381 |  | 229 752 381 | 229 752 381 |
-| 05-29 Produits et remboursements divers |  |  | 140 000 000 | 140 000 000 |  | 140 000 000 | 140 000 000 |
-| (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) |  |  | 277 086 408 | 277 086 408 |  | 277 086 408 | 277 086 408 |
+| 05-29 Produits et remboursements divers (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) | Prévision LFI |  | 140 000 000 | 140 000 000 |  | 140 000 000 | 140 000 000 |
+| + | Consommation |  | 277 086 408 | 277 086 408 |  | 277 086 408 | 277 086 408 |
 | 05-30 Application de la loi sur les violences routières | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
 | + | Consommation |  | 4 538 727 | 4 538 727 |  | 4 538 727 | 4 538 727 |
-| 05-31 Redevance audiovisuelle - |  |  | 494 000 000 | 494 000 000 |  | 494 000 000 | 494 000 000 |
-| Dégrèvements et restitutions de sommes indûment perçues |  |  | 445 846 282 | 445 846 282 |  | 445 846 282 | 445 846 282 |
-| 05-32 Redevance audiovisuelle - |  |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Admissions en non valeur |  |  | 576 489 | 576 489 |  | 576 489 | 576 489 |
+| 05-31 Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues | Prévision LFI |  | 494 000 000 | 494 000 000 |  | 494 000 000 | 494 000 000 |
+| + | Consommation |  | 445 846 282 | 445 846 282 |  | 445 846 282 | 445 846 282 |
+| 05-32 Redevance audiovisuelle - Admissions en non valeur | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation |  | 576 489 | 576 489 |  | 576 489 | 576 489 |
 | 05-33 Intérêts moratoires | Prévision LFI |  | 175 000 000 | 175 000 000 |  | 175 000 000 | 175 000 000 |
 | + | Consommation |  | 186 755 502 | 186 755 502 |  | 186 755 502 | 186 755 502 |
 | 05-34 Remises de débets | Prévision LFI |  | 70 000 000 | 70 000 000 |  | 70 000 000 | 70 000 000 |

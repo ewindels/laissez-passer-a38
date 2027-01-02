@@ -44,6 +44,7 @@ p012-t230	35:*			action:p135-04 etape:lfi fonds-de-concours:inclus
 p012-t230	36:*			action:p135-04 etape:execution
 p012-t230	37:*			action:p135-05 etape:lfi fonds-de-concours:inclus
 p012-t230	38:*			action:p135-05 etape:execution
+p012-t230	39:*			action:p135-07 etape:lfi fonds-de-concours:inclus programme:p135
 p012-t230	40:*			etape:lfi fonds-de-concours:inclus programme:p147
 p012-t230	41:*			etape:execution programme:p147
 p012-t230	42:*			action:p147-01 etape:lfi fonds-de-concours:inclus
@@ -174,6 +175,8 @@ p012-t230	38:2	19443624
 p012-t230	38:3	18595414		
 p012-t230	38:4	18401292		
 p012-t230	38:5	21676384		
+p012-t230	39:3	0		
+p012-t230	39:5	0		
 p012-t230	40:2	714250097		
 p012-t230	40:3	624260883		
 p012-t230	40:4	702458595		

@@ -537,16 +537,16 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 283 907 321 |  | 295 392 693 |  |
 | 01 Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 10 603 409 |  | 14 679 879 |  |
-| 02 Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux (ancien) |  | 1 537 813 |  | 1 537 813 |  |
-| 03 Evaluation et prévention des risques nucléaires (ancien) |  | 237 419 940 |  | 237 419 940 |  |
-| 04 Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie (ancien) |  | 24 921 070 |  | 35 062 905 |  |
-| 05 Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable (ancien) |  | 9 425 089 |  | 6 692 156 |  |
+| 02 Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux (ancien) | Consommation | 1 537 813 |  | 1 537 813 |  |
+| 03 Evaluation et prévention des risques nucléaires (ancien) | Consommation | 237 419 940 |  | 237 419 940 |  |
+| 04 Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie (ancien) | Consommation | 24 921 070 |  | 35 062 905 |  |
+| 05 Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable (ancien) | Consommation | 9 425 089 |  | 6 692 156 |  |
 | 188 Recherche dans le domaine de l’énergie (supprimé) (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 658 666 799 |  | 656 052 632 |  |
 | 01 Compétitivité, sécurité et développement de l’énergie nucléaire (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 427 671 460 |  | 427 671 460 |  |
-| 02 Nouvelles technologies de l’énergie (ancien) |  | 117 375 116 |  | 117 375 116 |  |
-| 03 Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves (ancien) |  | 113 620 223 |  | 111 006 056 |  |
+| 02 Nouvelles technologies de l’énergie (ancien) | Consommation | 117 375 116 |  | 117 375 116 |  |
+| 03 Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves (ancien) | Consommation | 113 620 223 |  | 111 006 056 |  |
 | 192 Recherche et enseignement supérieur en matière économique et industrielle | Prévision LFI y.c. FDC et ADP | 1 001 265 126 | 1 035 302 462 | 870 665 126 | 938 743 115 |
 | + | Consommation | 983 494 624 | 982 037 829 | 832 496 143 | 986 342 464 |
 | › 01 Organismes de formation supérieure et de recherche | Prévision LFI y.c. FDC et ADP | 335 836 967 | 341 461 321 | 290 836 967 | 302 461 321 |
@@ -581,26 +581,26 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 248 073 356 | 257 407 652 | 251 407 609 | 261 559 648 |
 | 02 Recherche, développement et transfert de technologie | Prévision LFI y.c. FDC et ADP | 43 573 043 | 42 667 389 | 43 573 043 | 42 851 545 |
 | + | Consommation | 40 809 440 | 40 933 178 | 40 888 976 | 40 853 869 |
-| 325 Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 01 Instituts d’excellence (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 326 Projets thématiques d’excellence (nouveau) |  |  | 3 050 000 000 |  | 3 050 000 000 |
-| 01 Équipements d’excellence (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 02 Santé et biotechnologies (nouveau) |  |  | 1 550 000 000 |  | 1 550 000 000 |
-| 03 Espace (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
-| 327 Pôles d’excellence (nouveau) |  |  | 15 350 000 000 |  | 15 350 000 000 |
-| 01 Campus d’excellence (nouveau) |  |  | 7 700 000 000 |  | 7 700 000 000 |
-| 02 Opération Campus (nouveau) |  |  | 1 300 000 000 |  | 1 300 000 000 |
-| 03 Opération du plateau de Saclay (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 04 Valorisation (nouveau) |  |  | 3 500 000 000 |  | 3 500 000 000 |
-| 05 Laboratoires d’excellence (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 06 Instituts hospitalo-universitaires (nouveau) |  |  | 850 000 000 |  | 850 000 000 |
-| 328 Recherche dans le domaine de l’aéronautique (nouveau) |  |  | 1 500 000 000 |  | 1 500 000 000 |
-| 01 Démonstrateurs technologiques aéronautiques (nouveau) |  |  | 900 000 000 |  | 900 000 000 |
-| 02 Aéronefs du futur (nouveau) |  |  | 600 000 000 |  | 600 000 000 |
-| 329 Nucléaire de demain (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| › 01 Réacteur de 4ème génération (nouveau) |  |  | 651 600 000 |  | 651 600 000 |
-| › 02 Réacteur Jules Horowitz (nouveau) |  |  | 248 400 000 |  | 248 400 000 |
-| › 03 Recherche en matière de traitement et de stockage des déchets (nouveau) |  |  | 100 000 000 |  | 100 000 000 |
+| 325 Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 01 Instituts d’excellence (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 326 Projets thématiques d’excellence (nouveau) | Consommation |  | 3 050 000 000 |  | 3 050 000 000 |
+| 01 Équipements d’excellence (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 02 Santé et biotechnologies (nouveau) | Consommation |  | 1 550 000 000 |  | 1 550 000 000 |
+| 03 Espace (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
+| 327 Pôles d’excellence (nouveau) | Consommation |  | 15 350 000 000 |  | 15 350 000 000 |
+| 01 Campus d’excellence (nouveau) | Consommation |  | 7 700 000 000 |  | 7 700 000 000 |
+| 02 Opération Campus (nouveau) | Consommation |  | 1 300 000 000 |  | 1 300 000 000 |
+| 03 Opération du plateau de Saclay (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 04 Valorisation (nouveau) | Consommation |  | 3 500 000 000 |  | 3 500 000 000 |
+| 05 Laboratoires d’excellence (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 06 Instituts hospitalo-universitaires (nouveau) | Consommation |  | 850 000 000 |  | 850 000 000 |
+| 328 Recherche dans le domaine de l’aéronautique (nouveau) | Consommation |  | 1 500 000 000 |  | 1 500 000 000 |
+| 01 Démonstrateurs technologiques aéronautiques (nouveau) | Consommation |  | 900 000 000 |  | 900 000 000 |
+| 02 Aéronefs du futur (nouveau) | Consommation |  | 600 000 000 |  | 600 000 000 |
+| 329 Nucléaire de demain (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| › 01 Réacteur de 4ème génération (nouveau) | Consommation |  | 651 600 000 |  | 651 600 000 |
+| › 02 Réacteur Jules Horowitz (nouveau) | Consommation |  | 248 400 000 |  | 248 400 000 |
+| › 03 Recherche en matière de traitement et de stockage des déchets (nouveau) | Consommation |  | 100 000 000 |  | 100 000 000 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -618,7 +618,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 6 652 120 946 | 3 320 110 790 | 6 652 120 946 | 3 320 110 790 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 5 140 765 601 | 9 200 768 149 | 4 988 350 176 | 8 845 661 032 |
 | + | Consommation | 5 636 478 588 | 8 967 887 787 | 5 333 908 617 | 8 939 722 951 |
-| Titre 1. Dotations des pouvoirs publics |  |  | -39 773 |  | 0 |
+| Titre 1. Dotations des pouvoirs publics | Consommation |  | -39 773 |  | 0 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 4 456 994 208 | 8 266 185 171 | 4 444 894 208 | 8 266 185 171 |
 | + | Consommation | 4 620 654 922 | 8 469 816 879 | 4 642 630 557 | 8 405 097 513 |
 | Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 210 503 925 | 211 199 925 | 213 662 500 | 222 902 500 |
@@ -645,7 +645,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 5 049 821 651 | 5 124 270 744 | 4 994 169 839 | 5 130 482 788 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 4 619 708 562 | 4 699 319 020 | 4 587 708 562 | 4 670 319 021 |
 | + | Consommation | 3 562 472 586 | 3 910 893 059 | 3 710 010 367 | 3 935 790 626 |
-| Titre 5. Dépenses d’investissement |  | 75 552 | -3 421 780 | 77 716 | 15 131 |
+| Titre 5. Dépenses d’investissement | Consommation | 75 552 | -3 421 780 | 77 716 | 15 131 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 462 623 200 | 499 229 434 | 462 623 200 | 499 229 434 |
 | + | Consommation | 1 487 273 513 | 1 216 799 465 | 1 284 081 756 | 1 194 677 031 |
 | 187 / Recherche dans le domaine de la gestion des milieux et des ressources | Prévision LFI y.c. FDC et ADP | 1 218 754 584 | 1 238 606 460 | 1 218 754 584 | 1 238 606 460 |
@@ -662,10 +662,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 712 210 000 | 718 210 000 | 712 210 000 | 718 210 000 |
 | 190 / Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 365 262 841 | 1 409 677 471 | 1 287 762 841 | 1 296 319 227 |
 | + | Consommation | 1 324 731 253 | 1 360 764 749 | 1 260 286 721 | 1 264 246 757 |
-| › Titre 1. Dotations des pouvoirs publics |  |  | -7 592 |  | 0 |
+| › Titre 1. Dotations des pouvoirs publics | Consommation |  | -7 592 |  | 0 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 057 618 434 | 1 045 469 801 | 1 057 460 392 | 1 047 126 780 |
 | + | Consommation | 1 043 621 163 | 1 036 450 261 | 1 059 309 461 | 1 035 136 660 |
-| › Titre 5. Dépenses d’investissement |  |  | -13 394 110 |  | 59 946 |
+| › Titre 5. Dépenses d’investissement | Consommation |  | -13 394 110 |  | 59 946 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 143 223 894 | 171 116 845 | 91 733 895 | 129 945 761 |
 | + | Consommation | 142 035 582 | 166 269 120 | 89 159 235 | 142 166 871 |
 | › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 164 420 513 | 193 090 825 | 138 568 554 | 119 246 686 |
@@ -674,13 +674,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 283 907 321 |  | 295 392 693 |  |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 274 987 152 |  | 288 818 613 |  |
-| Titre 6. Dépenses d’intervention |  | 8 920 169 |  | 6 574 080 |  |
+| Titre 6. Dépenses d’intervention | Consommation | 8 920 169 |  | 6 574 080 |  |
 | 188 / Recherche dans le domaine de l’énergie (supprimé) (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 658 666 799 |  | 656 052 632 |  |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 653 302 565 |  | 653 302 565 |  |
-| Titre 6. Dépenses d’intervention |  | 487 726 |  | 487 726 |  |
-| Titre 7. Dépenses d’opérations financières |  | 4 876 508 |  | 2 262 341 |  |
+| Titre 6. Dépenses d’intervention | Consommation | 487 726 |  | 487 726 |  |
+| Titre 7. Dépenses d’opérations financières | Consommation | 4 876 508 |  | 2 262 341 |  |
 | 192 / Recherche et enseignement supérieur en matière économique et industrielle | Prévision LFI y.c. FDC et ADP | 1 001 265 126 | 1 035 302 462 | 870 665 126 | 938 743 115 |
 | + | Consommation | 983 494 624 | 982 037 829 | 832 496 143 | 986 342 464 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 95 320 966 | 98 363 363 | 95 320 966 | 98 363 363 |
@@ -721,20 +721,20 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 83 285 817 | 79 108 528 | 81 865 555 | 83 480 495 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 49 854 000 | 49 950 772 | 49 854 000 | 50 134 928 |
 | + | Consommation | 40 433 966 | 45 302 314 | 45 268 017 | 45 003 034 |
-| 325 / Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| Titre 7. Dépenses d’opérations financières |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 326 / Projets thématiques d’excellence (nouveau) |  |  | 3 050 000 000 |  | 3 050 000 000 |
-| Titre 6. Dépenses d’intervention |  |  | 1 350 000 000 |  | 1 350 000 000 |
-| Titre 7. Dépenses d’opérations financières |  |  | 1 700 000 000 |  | 1 700 000 000 |
-| 327 / Pôles d’excellence (nouveau) |  |  | 15 350 000 000 |  | 15 350 000 000 |
-| Titre 3. Dépenses de fonctionnement |  |  | 50 975 000 |  | 50 975 000 |
-| Titre 6. Dépenses d’intervention |  |  | 1 364 952 500 |  | 1 364 952 500 |
-| Titre 7. Dépenses d’opérations financières |  |  | 13 934 072 500 |  | 13 934 072 500 |
-| 328 / Recherche dans le domaine de l’aéronautique (nouveau) |  |  | 1 500 000 000 |  | 1 500 000 000 |
-| Titre 6. Dépenses d’intervention |  |  | 500 000 000 |  | 500 000 000 |
-| Titre 7. Dépenses d’opérations financières |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| 329 / Nucléaire de demain (nouveau) |  |  | 1 000 000 000 |  | 1 000 000 000 |
-| Titre 7. Dépenses d’opérations financières |  |  | 1 000 000 000 |  | 1 000 000 000 |
+| 325 / Instituts thématiques d’excellence en matière d’énergies décarbonées (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 326 / Projets thématiques d’excellence (nouveau) | Consommation |  | 3 050 000 000 |  | 3 050 000 000 |
+| Titre 6. Dépenses d’intervention | Consommation |  | 1 350 000 000 |  | 1 350 000 000 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 1 700 000 000 |  | 1 700 000 000 |
+| 327 / Pôles d’excellence (nouveau) | Consommation |  | 15 350 000 000 |  | 15 350 000 000 |
+| Titre 3. Dépenses de fonctionnement | Consommation |  | 50 975 000 |  | 50 975 000 |
+| Titre 6. Dépenses d’intervention | Consommation |  | 1 364 952 500 |  | 1 364 952 500 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 13 934 072 500 |  | 13 934 072 500 |
+| 328 / Recherche dans le domaine de l’aéronautique (nouveau) | Consommation |  | 1 500 000 000 |  | 1 500 000 000 |
+| Titre 6. Dépenses d’intervention | Consommation |  | 500 000 000 |  | 500 000 000 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| 329 / Nucléaire de demain (nouveau) | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
+| Titre 7. Dépenses d’opérations financières | Consommation |  | 1 000 000 000 |  | 1 000 000 000 |
 | Total des crédits prévus |  | 24 559 677 154 | 25 422 410 221 | 24 157 051 730 | 24 828 774 271 |
 | Total des crédits consommés |  | 25 835 708 344 | 46 977 575 722 | 25 258 042 750 | 46 862 282 238 |
 | Dont : |  |  |  |  |  |
@@ -742,7 +742,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 7 006 128 976 | 3 622 170 072 | 7 006 128 976 | 3 622 170 072 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 17 447 553 513 | 21 760 519 975 | 17 044 928 089 | 21 166 884 025 |
 | + | Consommation | 18 829 579 368 | 43 355 405 650 | 18 251 913 774 | 43 240 112 166 |
-| Titre 1. Dotations des pouvoirs publics |  |  | -47 365 |  | 0 |
+| Titre 1. Dotations des pouvoirs publics | Consommation |  | -47 365 |  | 0 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 12 993 899 225 | 16 905 570 092 | 12 950 531 184 | 16 879 431 673 |
 | + | Consommation | 12 942 277 549 | 16 310 275 395 | 13 219 531 813 | 16 274 280 603 |
 | Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 284 227 982 | 241 684 992 | 231 386 557 | 252 387 567 |
@@ -7675,7 +7675,7 @@ Subventions Etat Subventions autres Autres ressources
 | + | Consommation | 7 021 | 13 834 |  | 9 678 | 30 533 |
 | 115 - Pilotage et animation du programme de l’établissement | Prévision | 72 380 | 8 491 |  | 2 146 | 83 017 |
 | + | Consommation | 71 952 | 9 747 |  | 1 008 | 82 707 |
-| 201 - Aides directes |  |  | 10 |  |  | 10 |
+| 201 - Aides directes | Prévision |  | 10 |  |  | 10 |
 | 202 - Aides indirectes | Prévision |  | 100 |  |  | 100 |
 | + | Consommation | 96 | 1 |  |  | 97 |
 | 203 - Santé des étudiants et activités associatives, culturelles et sportives Destinations autres programmes | Prévision | 1 355 | 1 228 |  | 18 | 2 601 |
@@ -8151,7 +8151,7 @@ Subventions Etat Subventions autres Autres ressources
 | + | Consommation | 20 139 | 7 543 |  | 1 917 | 29 599 |
 | 201 - Aides directes | Prévision | 699 | 7 975 |  | 9 | 8 683 |
 | + | Consommation | 747 | 8 877 |  | 1 | 9 625 |
-| 202 - Aides indirectes |  |  | 6 |  |  | 6 |
+| 202 - Aides indirectes | Consommation |  | 6 |  |  | 6 |
 | 203 - Santé des étudiants et activités associatives, culturelles et sportives Destinations autres programmes | Prévision | 318 | 325 |  | 100 | 743 |
 | + | Consommation | 374 | 336 |  | 134 | 844 |
 | Total des crédits prévus |  | 88 909 | 58 735 |  | 12 370 | 160 014 |

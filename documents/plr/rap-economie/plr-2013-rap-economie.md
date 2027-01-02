@@ -815,7 +815,7 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 | + |  | Consommation 2013 | 100 371 457 | 3 371 200 | 382 519 | 10 094 326 |  | 114 219 502 |  |
 | 18 | Sécurité du consommateur | Prévision LFI 2013 | 40 980 647 | 1 731 258 |  | 1 000 |  | 42 712 905 | 42 712 905 |
 | + |  | Consommation 2013 | 39 400 653 | 790 332 |  | 715 |  | 40 191 700 |  |
-| 19 | Moyens de la politique de l’emploi et de la formation professionnelle |  |  |  |  | 0 |  | 0 | 0 |
+| 19 | Moyens de la politique de l’emploi et de la formation professionnelle | Prévision LFI 2013 |  |  |  | 0 |  | 0 | 0 |
 | 20 | Financement des entreprises et attractivité du territoire (nouveau) | Prévision LFI 2013 |  | 14 147 000 |  | 5 520 000 |  | 19 667 000 | 19 667 000 |
 | + |  | Consommation 2013 |  | 13 645 617 |  | 154 410 881 |  | 168 056 498 |  |
 | 21 | Développement du tourisme | Prévision LFI 2013 | 0 | 36 252 203 |  | 8 343 061 |  | 44 595 264 | 44 595 264 |
@@ -856,7 +856,7 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 | + |  | Consommation 2013 | 100 371 457 | 3 471 223 | 512 135 | 10 868 467 |  | 115 223 282 |  |
 | 18 | Sécurité du consommateur | Prévision LFI 2013 | 40 980 647 | 1 731 258 |  | 1 000 |  | 42 712 905 | 42 712 905 |
 | + |  | Consommation 2013 | 39 400 653 | 739 306 |  | 702 |  | 40 140 661 |  |
-| 19 | Moyens de la politique de l’emploi et de la formation professionnelle |  |  |  |  | 0 |  | 0 | 0 |
+| 19 | Moyens de la politique de l’emploi et de la formation professionnelle | Prévision LFI 2013 |  |  |  | 0 |  | 0 | 0 |
 | 20 | Financement des entreprises et attractivité du territoire (nouveau) | Prévision LFI 2013 |  | 14 147 000 |  | 5 520 000 |  | 19 667 000 | 19 667 000 |
 | + |  | Consommation 2013 |  | 13 645 617 |  | 154 410 881 |  | 168 056 498 |  |
 | 21 | Développement du tourisme | Prévision LFI 2013 | 0 | 33 590 796 |  | 5 123 997 |  | 38 714 793 | 38 714 793 |
@@ -1554,7 +1554,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + |  | Consommation | 100 371 457 | 13 848 045 | 114 219 502 | 100 371 457 | 14 851 825 | 115 223 282 |
 | 18 | Sécurité du consommateur | Prévision LFI | 40 980 647 | 1 732 258 | 42 712 905 | 40 980 647 | 1 732 258 | 42 712 905 |
 | + |  | Consommation | 39 400 653 | 791 047 | 40 191 700 | 39 400 653 | 740 008 | 40 140 661 |
-| 19 | Moyens de la politique de l’emploi et de la formation professionnelle |  |  | 0 | 0 |  | 0 | 0 |
+| 19 | Moyens de la politique de l’emploi et de la formation professionnelle | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | 20 | Financement des entreprises et attractivité du territoire (nouveau) | Prévision LFI |  | 19 667 000 | 19 667 000 |  | 19 667 000 | 19 667 000 |
 | + |  | Consommation |  | 168 056 498 | 168 056 498 |  | 168 056 498 | 168 056 498 |
 | 21 | Développement du tourisme | Prévision LFI | 0 | 44 595 264 | 44 595 264 | 0 | 38 714 793 | 38 714 793 |

@@ -814,29 +814,80 @@ p144-t515	12:3	24416457
 p144-t515	12:4	201192410		
 p144-t515	12:5	235608867		
 p145-t189	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t189	*:2			titre:t3
+p145-t189	*:3			titre:t5
+p145-t189	*:4			titre:t6
 p145-t189	*:5			etape:lfi
-p145-t189	1:*			action:p350-02
-p145-t189	4:*			action:p350-05
-p145-t189	1:5	0		
-p145-t189	1:6	0		etape:lfi fonds-de-concours:inclus
-p145-t189	2:6	0		action:p350-02 etape:execution
-p145-t189	4:5	0		
-p145-t189	4:6	0		etape:lfi fonds-de-concours:inclus
-p145-t189	5:6	0		action:p350-05 etape:execution
+p145-t189	0:*			action:p350-01
+p145-t189	1:*			action:p350-01 etape:execution
+p145-t189	2:*			action:p350-02
+p145-t189	4:*			action:p350-04
+p145-t189	6:*			action:p350-05
+p145-t189	9:*			etape:execution
+p145-t189	0:2	8000000		etape:lfi
+p145-t189	0:4	312000000		etape:lfi
+p145-t189	0:5	320000000		
+p145-t189	0:6	320000000		etape:lfi fonds-de-concours:inclus
+p145-t189	1:2	8000000		
+p145-t189	1:3	-10168866		
+p145-t189	1:4	-51890001		
+p145-t189	1:6	-54058867		
+p145-t189	2:5	0		
+p145-t189	2:6	0		etape:lfi fonds-de-concours:inclus
+p145-t189	3:6	0		action:p350-02 etape:execution
+p145-t189	4:4	1700000		etape:lfi
+p145-t189	4:5	1700000		
+p145-t189	4:6	1700000		etape:lfi fonds-de-concours:inclus
+p145-t189	5:6	0		action:p350-04 etape:execution
+p145-t189	6:5	0		
+p145-t189	6:6	0		etape:lfi fonds-de-concours:inclus
+p145-t189	7:6	0		action:p350-05 etape:execution
+p145-t189	8:2	8000000		etape:lfi
+p145-t189	8:3	0		etape:lfi
+p145-t189	8:4	313700000		etape:lfi
+p145-t189	8:5	321700000		
+p145-t189	8:6	321700000		etape:lfi fonds-de-concours:inclus
+p145-t189	9:2	8000000		
+p145-t189	9:3	-10168866		
+p145-t189	9:4	-51890001		
+p145-t189	9:6	-54058867		
 p145-t401	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t401	*:2			titre:t3
+p145-t401	*:3			titre:t5
+p145-t401	*:4			titre:t6
 p145-t401	*:5			etape:lfi
-p145-t401	1:*			action:p350-02
-p145-t401	3:*			action:p350-04
-p145-t401	5:*			action:p350-05
-p145-t401	1:5	0		
-p145-t401	1:6	0		etape:lfi fonds-de-concours:inclus
-p145-t401	2:6	0		action:p350-02 etape:execution
-p145-t401	3:5	0		
-p145-t401	3:6	0		etape:lfi fonds-de-concours:inclus
-p145-t401	4:6	0		action:p350-04 etape:execution
-p145-t401	5:5	0		
-p145-t401	5:6	0		etape:lfi fonds-de-concours:inclus
-p145-t401	6:6	0		action:p350-05 etape:execution
+p145-t401	0:*			action:p350-01
+p145-t401	1:*			action:p350-01 etape:execution
+p145-t401	2:*			action:p350-02
+p145-t401	4:*			action:p350-04
+p145-t401	6:*			action:p350-05
+p145-t401	9:*			etape:execution
+p145-t401	0:2	8000000		etape:lfi
+p145-t401	0:4	121250000		etape:lfi
+p145-t401	0:5	129250000		
+p145-t401	0:6	129250000		etape:lfi fonds-de-concours:inclus
+p145-t401	1:2	8000000		
+p145-t401	1:3	13331134		
+p145-t401	1:4	106399999		
+p145-t401	1:6	127731133		
+p145-t401	2:5	0		
+p145-t401	2:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	3:6	0		action:p350-02 etape:execution
+p145-t401	4:5	0		
+p145-t401	4:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	5:6	0		action:p350-04 etape:execution
+p145-t401	6:5	0		
+p145-t401	6:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	7:6	0		action:p350-05 etape:execution
+p145-t401	8:2	8000000		etape:lfi
+p145-t401	8:3	0		etape:lfi
+p145-t401	8:4	121250000		etape:lfi
+p145-t401	8:5	129250000		
+p145-t401	8:6	129250000		etape:lfi fonds-de-concours:inclus
+p145-t401	9:2	8000000		
+p145-t401	9:3	13331134		
+p145-t401	9:4	106399999		
+p145-t401	9:6	127731133		
 p147-t258	*			budget:budget-general exercice:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
 p147-t258	*:2			grandeur:ae titre:t2
 p147-t258	*:3			grandeur:ae titre:hors-t2

@@ -6300,8 +6300,8 @@ Subventions Etat
 | + | Consommation | 1 333 | 1 010 |  | 162 | 2 505 |
 | 108 - Recherche universitaire en physique, chimie et sciences pour l’ingénieur | Prévision | 1 076 | 1 196 |  | 1 107 | 3 379 |
 | + | Consommation | 1 884 | 1 047 |  | 749 | 3 680 |
-| 109 - Recherche Universitaire en physique nucléaire et hautes énergies |  | 40 |  |  |  | 40 |
-| 110 - Recherche universitaire en sciences de la terre, de l’univers et de l’environnement |  | 97 | 32 |  | 8 | 137 |
+| 109 - Recherche Universitaire en physique nucléaire et hautes énergies | Consommation | 40 |  |  |  | 40 |
+| 110 - Recherche universitaire en sciences de la terre, de l’univers et de l’environnement | Consommation | 97 | 32 |  | 8 | 137 |
 | 111 - Recherche universitaire en sciences de l’homme et de la société | Prévision | 10 158 | 10 006 |  | 306 | 20 470 |
 | + | Consommation | 24 800 | 7 850 |  | 318 | 32 968 |
 | 112 - Recherche universitaire interdisciplinaire et transversale | Prévision | 1 315 | 4 579 |  | 4 960 | 10 854 |
@@ -7410,7 +7410,10 @@ Subventions Etat
 | + | Consommation | 1 432 | 1 265 |  | 28 | 2 725 |
 | 114 - Immobilier | Prévision | 2 022 | 3 257 |  | 16 149 | 21 428 |
 | + | Consommation | 2 496 | 3 372 |  | 10 487 | 16 355 |
-| 115 - Pilotage et animation du programme de l’établissement Total des crédits prévus Total des crédits consommés |  | 2 168 3 051 21 540 23 028 | 1 426 1 629 8 467 8 666 |  | 128 294 17 034 11 264 | 3 722 4 974 47 041 42 958 |
+| 115 - Pilotage et animation du programme de l’établissement | Prévision | 2 168 | 1 426 |  | 128 | 3 722 |
+| + | Consommation | 3 051 | 1 629 |  | 294 | 4 974 |
+| Total des crédits prévus |  | 21 540 | 8 467 |  | 17 034 | 47 041 |
+| Total des crédits consommés |  | 23 028 | 8 666 |  | 11 264 | 42 958 |
 <!-- /tableau -->
 
 <!-- p. 162 -->
@@ -8086,7 +8089,7 @@ Subventions Etat
 | + | Consommation | 2 615 | 673 |  | 77 | 3 365 |
 | 111 - Recherche universitaire en sciences de l’homme et de la société | Prévision | 11 634 | 5 804 |  | 175 | 17 613 |
 | + | Consommation | 10 450 | 4 074 |  | 84 | 14 608 |
-| 113 - Diffusion des savoirs et musées |  | 685 | 222 |  | 11 | 918 |
+| 113 - Diffusion des savoirs et musées | Consommation | 685 | 222 |  | 11 | 918 |
 | 114 - Immobilier | Prévision | 1 030 | 1 822 |  | 2 428 | 5 280 |
 | + | Consommation | 794 | 1 456 |  | 1 160 | 3 410 |
 | 115 - Pilotage et animation du programme de l’établissement | Prévision | 5 225 | 1 497 |  | 290 | 7 012 |
@@ -19391,7 +19394,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2012 |  | 68 826 248 | 258 937 271 | 327 763 519 |  |
 | › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 59 943 198 |  | 59 943 198 | 59 943 198 |
 | + |  | Consommation 2012 |  | 59 489 801 |  | 59 489 801 |  |
-| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  | 428 000 |  |
+| › 14-02 | Subventions à des organismes de recherche | Consommation 2012 |  | 428 000 |  | 428 000 |  |
 | › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 31 875 398 | 31 875 398 | 31 875 398 |
 | + |  | Consommation 2012 |  | 8 908 447 | 5 385 800 | 14 294 247 |  |
 | › 14-04 | Avions | Prévision LFI 2012 |  |  | 100 000 000 | 100 000 000 | 250 000 000 |
@@ -19462,7 +19465,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2012 |  | 85 535 067 | 175 196 475 | 260 731 542 |  |
 | › 14-01 | Recherches en amont | Prévision LFI 2012 |  | 69 898 081 |  | 69 898 081 | 69 898 081 |
 | + |  | Consommation 2012 |  | 82 507 067 |  | 82 507 067 |  |
-| › 14-02 | Subventions à des organismes de recherche |  |  | 428 000 |  | 428 000 |  |
+| › 14-02 | Subventions à des organismes de recherche | Consommation 2012 |  | 428 000 |  | 428 000 |  |
 | › 14-03 | Equipementier | Prévision LFI 2012 |  |  | 46 933 064 | 46 933 064 | 46 933 064 |
 | + |  | Consommation 2012 |  | 2 600 000 | 14 536 438 | 17 136 438 |  |
 | › 14-04 | Avions | Prévision LFI 2012 |  |  | 0 | 0 | 150 000 000 |
@@ -19505,7 +19508,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2011 | 210 790 037 |  |  |  | 210 790 037 |
 | 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2011 | 89 795 157 | 22 980 845 |  | 112 776 002 | 112 776 002 |
 | + |  | Consommation 2011 | 89 830 559 | 21 704 829 |  |  | 111 535 388 |
-| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) (libellé modifié) |  | 45 761 857 |  |  | 45 761 857 | 45 761 857 |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) (libellé modifié) | Prévision LFI 2011 | 45 761 857 |  |  | 45 761 857 | 45 761 857 |
 | › 12-02 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2011 | 44 033 300 |  |  | 44 033 300 | 44 033 300 |
 | + |  | Consommation 2011 | 88 919 619 |  |  |  | 88 919 619 |
 | › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2011 |  | 22 980 845 |  | 22 980 845 | 22 980 845 |
@@ -19540,7 +19543,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2011 |  | 428 000 |  |  | 428 000 |
 | › 14-03 | Equipementier | Prévision LFI 2011 |  | 0 | 49 955 721 | 49 955 721 | 49 955 721 |
 | + |  | Consommation 2011 |  | 5 719 867 | 23 774 516 |  | 29 494 383 |
-| › 14-04 | Avions |  |  |  | 115 233 400 |  | 115 233 400 |
+| › 14-04 | Avions | Consommation 2011 |  |  | 115 233 400 |  | 115 233 400 |
 | › 14-06 | Hélicoptères | Prévision LFI 2011 |  |  | 4 995 832 | 4 995 832 | 4 995 832 |
 | + |  | Consommation 2011 |  |  | 5 000 000 |  | 5 000 000 |
 | 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2011 | 169 000 000 |  |  | 169 000 000 | 169 000 000 |
@@ -19574,7 +19577,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2011 | 210 790 037 |  |  |  | 210 790 037 |
 | 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement | Prévision LFI 2011 | 89 788 470 | 22 979 134 |  | 112 767 604 | 112 767 604 |
 | + |  | Consommation 2011 | 89 830 559 | 21 704 829 |  |  | 111 535 388 |
-| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) (libellé modifié) |  | 45 758 449 |  |  | 45 758 449 | 45 758 449 |
+| › 12-01 | Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) (libellé modifié) | Prévision LFI 2011 | 45 758 449 |  |  | 45 758 449 | 45 758 449 |
 | › 12-02 | Institut national de recherche sur les transports et leur sécurité (INRETS) | Prévision LFI 2011 | 44 030 021 |  |  | 44 030 021 | 44 030 021 |
 | + |  | Consommation 2011 | 88 919 619 |  |  |  | 88 919 619 |
 | › 12-03 | Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2011 |  | 22 979 134 |  | 22 979 134 | 22 979 134 |
@@ -19609,7 +19612,7 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 | + |  | Consommation 2011 |  | 428 000 |  |  | 428 000 |
 | › 14-03 | Equipementier | Prévision LFI 2011 |  | 0 | 52 150 120 | 52 150 120 | 52 150 120 |
 | + |  | Consommation 2011 |  | 10 700 000 | 11 201 199 |  | 21 901 199 |
-| › 14-04 | Avions |  |  |  | 119 643 622 |  | 119 643 622 |
+| › 14-04 | Avions | Consommation 2011 |  |  | 119 643 622 |  | 119 643 622 |
 | › 14-06 | Hélicoptères | Prévision LFI 2011 |  |  | 4 995 464 | 4 995 464 | 4 995 464 |
 | + |  | Consommation 2011 |  |  | 4 500 000 |  | 4 500 000 |
 | 15 | Charges nucléaires de long terme des installations du CEA | Prévision LFI 2011 | 169 000 000 |  |  | 169 000 000 | 169 000 000 |

@@ -337,7 +337,8 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 | + |  | Consommation 2008 | 1 438 818 | 343 027 | 26 494 |  |  | 1 808 339 |  |
 | 09 | Conseil supérieur de l’audiovisuel | Prévision LFI 2008 | 18 662 896 | 15 702 097 | 29 682 |  |  | 34 394 675 | 34 484 675 |
 | + |  | Consommation 2008 | 18 394 235 | 14 445 954 | 589 633 |  |  | 33 429 822 |  |
-| 10 | Soutien |  | 32 157 778 31 416 408 | 38 403 987 40 633 866 | 7 170 899 4 058 262 |  |  | 77 732 664 76 108 536 | 77 772 664 |
+| 10 | Soutien | Prévision LFI 2008 | 32 157 778 | 38 403 987 | 7 170 899 |  |  | 77 732 664 | 77 772 664 |
+| + |  | Consommation 2008 | 31 416 408 | 40 633 866 | 4 058 262 |  |  | 76 108 536 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2008 | 14 150 000 | 10 194 150 |  | 5 590 222 |  | 29 934 372 | 30 034 372 |
 | + |  | Consommation 2008 | 13 667 533 | 5 938 078 | 74 598 | 5 259 459 |  | 24 939 668 |  |
 | 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI 2008 | 5 200 000 | 6 332 288 |  |  |  | 11 532 288 | 11 532 288 |

@@ -129,8 +129,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 652 670 000 | 756 200 000 | 652 670 000 | 756 200 000 |
 | › 01 Pensions de retraite des marins | Prévision LFI y.c. FDC et ADP | 710 900 000 | 711 300 000 | 710 900 000 | 711 300 000 |
 | + | Consommation | 652 670 000 | 756 200 000 | 652 670 000 | 756 200 000 |
-| › 02 Prévoyance des marins |  | 0 |  | 0 |  |
-| › 03 Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 | 7 700 000 | 7 700 000 |
+| › 02 Prévoyance des marins | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| › 03 Action sanitaire et sociale des marins | Prévision LFI y.c. FDC et ADP | 7 700 000 | 7 700 000 | 7 700 000 | 7 700 000 |
 | 195 Régime de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 972 540 000 | 1 073 550 000 | 972 540 000 | 1 073 550 000 |
 | + | Consommation | 960 432 500 | 1 069 587 733 | 960 445 600 | 1 069 591 630 |
 | › 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 845 400 000 | 800 000 000 | 845 400 000 | 800 000 000 |
@@ -732,7 +732,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 | 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | + |  | Consommation 2008 | -225 288 000 | 981 488 000 | 756 200 000 |  |
 | 02 | Prévoyance des marins |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2008 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | Total des AE prévues en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+37 200 000 |  | \+37 200 000 |  |
@@ -748,7 +748,7 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 | 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | + |  | Consommation 2008 | 0 | 756 200 000 | 756 200 000 |  |
 | 02 | Prévoyance des marins |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2008 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | Total des CP prévus en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+37 200 000 |  | \+37 200 000 |  |
@@ -767,8 +767,8 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
 | + |  | Consommation 2007 | 652 670 000 | 652 670 000 |
-| 02 | Prévoyance des marins |  | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| 02 | Prévoyance des marins | Prévision LFI 2007 | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2007 | 7 700 000 | 7 700 000 |
 | Total des AE prévues en LFI |  |  | 718 600 000 | 718 600 000 |
 | Total des AE consommées |  |  | 652 670 000 | 652 670 000 |
 <!-- /tableau -->
@@ -780,8 +780,8 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 | --- | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
 | + |  | Consommation 2007 | 652 670 000 | 652 670 000 |
-| 02 | Prévoyance des marins |  | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| 02 | Prévoyance des marins | Prévision LFI 2007 | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2007 | 7 700 000 | 7 700 000 |
 | Total des CP prévus en LFI |  |  | 718 600 000 | 718 600 000 |
 | Total des CP consommés |  |  | 652 670 000 | 652 670 000 |
 <!-- /tableau -->
@@ -1032,7 +1032,7 @@ Le résultat de l’indicateur « dépenses de gestion pour un euro de dépenses
 | 01 | Pensions de retraite des marins | Prévision LFI |  | 711 300 000 | 711 300 000 |  | 711 300 000 | 711 300 000 |
 | + |  | Consommation |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
 | 02 | Prévoyance des marins |  |  |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | Total des crédits prévus en LFI |  |  |  | 719 000 000 | 719 000 000 |  | 719 000 000 | 719 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+37 200 000 | \+37 200 000 | 0 | \+37 200 000 | \+37 200 000 |
 | Total des crédits ouverts |  |  | 0 | 756 200 000 | 756 200 000 | 0 | 756 200 000 | 756 200 000 |

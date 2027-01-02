@@ -3361,7 +3361,7 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + |  | Consommation 2013 | 33 416 126 | 1 197 022 | 0 |  | 34 613 148 |  |
-| 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 | Modernisation de l’Etat | Prévision LFI 2013 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI 2013 | 14 706 062 | 42 411 049 | 27 697 041 |  | 84 814 152 | 84 814 152 |
 | + |  | Consommation 2013 | 14 305 964 | 42 854 340 | 18 714 449 |  | 75 874 753 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2013 | 16 392 819 | 840 358 | 45 483 731 |  | 62 716 908 | 62 716 908 |
@@ -3384,7 +3384,7 @@ En 2013, l’ARJEL a été saisie de 15 demandes d’avis portant sur les contra
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2013 | 34 863 049 | 2 074 025 |  |  | 36 937 074 | 36 937 074 |
 | + |  | Consommation 2013 | 33 416 126 | 1 334 357 | 119 600 |  | 34 870 083 |  |
-| 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 | Modernisation de l’Etat | Prévision LFI 2013 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI 2013 | 14 706 062 | 45 411 049 | 20 986 690 |  | 81 103 801 | 81 103 801 |
 | + |  | Consommation 2013 | 14 305 964 | 53 384 822 | 21 488 085 |  | 89 178 871 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2013 | 16 392 819 | 739 966 | 50 823 886 |  | 67 956 671 | 67 956 671 |
@@ -3542,7 +3542,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI | 34 863 049 | 2 074 025 | 36 937 074 | 34 863 049 | 2 074 025 | 36 937 074 |
 | + |  | Consommation | 33 416 126 | 1 197 022 | 34 613 148 | 33 416 126 | 1 453 957 | 34 870 083 |
-| 04 | Modernisation de l’Etat |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 | Modernisation de l’Etat | Prévision LFI | 0 | 0 | 0 | 0 | 0 | 0 |
 | 05 | Information financière de l’Etat | Prévision LFI | 14 706 062 | 70 108 090 | 84 814 152 | 14 706 062 | 66 397 739 | 81 103 801 |
 | + |  | Consommation | 14 305 964 | 61 568 789 | 75 874 753 | 14 305 964 | 74 872 907 | 89 178 871 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI | 16 392 819 | 46 324 089 | 62 716 908 | 16 392 819 | 51 563 852 | 67 956 671 |

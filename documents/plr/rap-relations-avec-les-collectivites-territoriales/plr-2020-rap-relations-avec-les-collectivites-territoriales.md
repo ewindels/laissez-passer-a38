@@ -607,18 +607,24 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes 1 815 279 990 1 718 944 786 |  |  | 1 815 279 990 | 1 815 279 990 1 718 944 786 |
-| 02 – Dotation générale de décentralisation des communes 130 308 258 130 005 732 |  |  | 130 308 258 | 130 308 258 130 005 732 |
-| 03 – Soutien aux projets des départements et des régions 295 855 969 384 101 996 |  |  | 295 855 969 | 295 855 969 384 101 996 |
-| 04 – Dotation générale de décentralisation des départements 265 660 774 261 907 085 |  |  | 265 660 774 | 265 660 774 261 907 085 |
-| 05 – Dotation générale de décentralisation des régions 913 730 621 917 779 932 |  |  | 913 730 621 | 913 730 621 917 779 932 |
-| 06 – Dotation générale de décentralisation concours particuliers 236 367 024 236 536 986 |  |  | 236 367 024 | 236 367 024 236 536 986 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2019 | 1 815 279 990 | 1 815 279 990 | 1 815 279 990 |
+| + | Consommation 2019 | 1 718 944 786 |  | 1 718 944 786 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2019 | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2019 | 130 005 732 |  | 130 005 732 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2019 | 295 855 969 | 295 855 969 | 295 855 969 |
+| + | Consommation 2019 | 384 101 996 |  | 384 101 996 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2019 | 265 660 774 | 265 660 774 | 265 660 774 |
+| + | Consommation 2019 | 261 907 085 |  | 261 907 085 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2019 | 913 730 621 | 913 730 621 | 913 730 621 |
+| + | Consommation 2019 | 917 779 932 |  | 917 779 932 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2019 | 236 367 024 | 236 367 024 | 236 367 024 |
+| + | Consommation 2019 | 236 536 986 |  | 236 536 986 |
 | 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des AE prévues en LFI 3 657 202 636 |  |  | 3 657 202 636 | 3 657 202 636 |
-| Total des AE consommées 3 649 276 517 |  |  |  | 3 649 276 517 |
+| Total des AE prévues en LFI |  | 3 657 202 636 | 3 657 202 636 | 3 657 202 636 |
+| Total des AE consommées |  | 3 649 276 517 |  | 3 649 276 517 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -628,18 +634,24 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes 1 470 798 687 1 423 588 786 |  |  | 1 470 798 687 | 1 470 798 687 1 423 588 786 |
-| 02 – Dotation générale de décentralisation des communes 130 308 258 129 972 214 |  |  | 130 308 258 | 130 308 258 129 972 214 |
-| 03 – Soutien aux projets des départements et des régions 149 177 834 236 120 854 |  |  | 149 177 834 | 149 177 834 236 120 854 |
-| 04 – Dotation générale de décentralisation des départements 265 660 774 261 819 961 |  |  | 265 660 774 | 265 660 774 261 819 961 |
-| 05 – Dotation générale de décentralisation des régions 913 730 621 917 779 932 |  |  | 913 730 621 | 913 730 621 917 779 932 |
-| 06 – Dotation générale de décentralisation concours particuliers 236 367 024 236 536 986 |  |  | 236 367 024 | 236 367 024 236 536 986 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2019 | 1 470 798 687 | 1 470 798 687 | 1 470 798 687 |
+| + | Consommation 2019 | 1 423 588 786 |  | 1 423 588 786 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2019 | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2019 | 129 972 214 |  | 129 972 214 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2019 | 149 177 834 | 149 177 834 | 149 177 834 |
+| + | Consommation 2019 | 236 120 854 |  | 236 120 854 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2019 | 265 660 774 | 265 660 774 | 265 660 774 |
+| + | Consommation 2019 | 261 819 961 |  | 261 819 961 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2019 | 913 730 621 | 913 730 621 | 913 730 621 |
+| + | Consommation 2019 | 917 779 932 |  | 917 779 932 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2019 | 236 367 024 | 236 367 024 | 236 367 024 |
+| + | Consommation 2019 | 236 536 986 |  | 236 536 986 |
 | 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
-| Total des CP prévus en LFI 3 166 043 198 |  |  | 3 166 043 198 | 3 166 043 198 |
-| Total des CP consommés 3 205 818 733 |  |  |  | 3 205 818 733 |
+| Total des CP prévus en LFI |  | 3 166 043 198 | 3 166 043 198 | 3 166 043 198 |
+| Total des CP consommés |  | 3 205 818 733 |  | 3 205 818 733 |
 <!-- /tableau -->
 
 <!-- tableau id=p023-t549 pages=23 -->

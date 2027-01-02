@@ -265,7 +265,7 @@ Il a prévu notamment la mise en œuvre des mesures suivantes :
 | + | Consommation | 13 251 026 | 16 860 545 | 14 147 117 | 16 443 001 |
 | › 05 Soutien | Prévision LFI y.c. FDC et ADP | 13 040 000 | 15 009 016 | 13 040 000 | 15 009 016 |
 | + | Consommation | 19 443 624 | 18 595 414 | 18 401 292 | 21 676 384 |
-| › 07 A SUPPRIMER Garantie des risques locatifs |  |  | 0 |  | 0 |
+| › 07 A SUPPRIMER Garantie des risques locatifs | Prévision LFI y.c. FDC et ADP |  | 0 |  | 0 |
 | 147 Politique de la ville et Grand Paris (libellé modifié) | Prévision LFI y.c. FDC et ADP | 714 250 097 | 624 260 883 | 702 458 595 | 624 314 789 |
 | + | Consommation | 641 096 398 | 559 153 930 | 632 136 343 | 570 517 072 |
 | › 01 Actions territorialisées et Dispositifs spécifiques de la politique de la ville (libellé modifié) | Prévision LFI y.c. FDC et ADP | 366 082 800 | 366 379 400 | 371 696 800 | 365 879 400 |

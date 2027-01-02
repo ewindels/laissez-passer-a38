@@ -4801,8 +4801,8 @@ Avertissement
 | + | Compte de résultat 2018 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 105 Bibliothèques et documentation | Budget initial 2018 | 3 575 | 22 691 | 56 390 | 0 | 0 | 818 | 1 038 | 27 084 | 61 003 |
 | + | Compte de résultat 2018 (1) | 3 497 | 25 826 | 58 907 | 0 | 0 | 4 562 | 5 442 | 33 885 | 67 846 |
-| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 112 Recherche universitaire interdisciplinaire et transversale |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 106 Recherche universitaire en sciences de la vie, biotechnologies et santé | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 112 Recherche universitaire interdisciplinaire et transversale | Budget initial 2018 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 113 Diffusion des savoirs et musées | Budget initial 2018 | 118 | 72 | 72 | 0 | 0 | 10 | 10 | 200 | 200 |
 | + | Compte de résultat 2018 (1) | 104 | 82 | 82 | 0 | 0 | 11 | 11 | 197 | 197 |
 | 114 Immobilier | Budget initial 2018 | 980 | 51 917 | 103 864 | 0 | 0 | 10 675 | 13 722 | 63 572 | 118 566 |
@@ -13674,9 +13674,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 | 6 288 387 |  |  | 6 288 387 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2018 | 170 483 190 |  |  | 170 483 190 | 170 483 190 |
 | + | Consommation 2018 | 167 755 347 |  |  | 167 755 347 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
 | + | Consommation 2018 | 85 930 848 | 47 477 | 14 160 962 | 100 139 287 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
 | + | Consommation 2018 | 85 930 848 | 47 477 |  | 85 978 325 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2018 | 0 |  | 14 598 930 | 14 598 930 | 14 598 930 |
@@ -13685,14 +13684,14 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 | 1 521 909 | -177 946 |  | 1 343 963 |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 531 676 |  |  | 1 531 676 |  |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | 0 |  |  | 0 | 0 |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | -229 | -6 448 |  | -6 677 |  |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2018 | -229 | -6 448 |  | -6 677 |  |
 | › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  |  |  |  |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -28 | -15 786 |  | -15 814 |  |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  | -633 | -3 016 |  | -3 649 |  |
-| › 13.08 – Risque, santé, environnement |  | -8 817 | -437 |  | -9 254 |  |
-| › 13.09 – Biodiversité |  |  | -16 063 |  | -16 063 |  |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -60 | -136 196 |  | -136 256 |  |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2018 | -28 | -15 786 |  | -15 814 |  |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2018 | -633 | -3 016 |  | -3 649 |  |
+| › 13.08 – Risque, santé, environnement | Consommation 2018 | -8 817 | -437 |  | -9 254 |  |
+| › 13.09 – Biodiversité | Consommation 2018 |  | -16 063 |  | -16 063 |  |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2018 | -60 | -136 196 |  | -136 256 |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2018 |  | 100 000 000 | 35 000 000 | 135 000 000 | 135 000 000 |
 | + | Consommation 2018 |  | 115 578 988 | 16 048 431 | 131 627 419 |  |
 | › 14.01 – Recherches en amont | Prévision LFI 2018 |  | 99 872 000 |  | 99 872 000 | 99 872 000 |
@@ -13701,7 +13700,7 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2018 |  |  | 35 000 000 | 35 000 000 | 35 000 000 |
 | + | Consommation 2018 |  | 0 | 16 048 431 | 16 048 431 |  |
-| › 14.04 – Avions |  |  |  | 0 | 0 |  |
+| › 14.04 – Avions | Consommation 2018 |  |  | 0 | 0 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2018 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
@@ -13736,9 +13735,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 | 6 288 387 |  |  | 6 288 387 |  |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2018 | 170 483 190 |  |  | 170 483 190 | 170 483 190 |
 | + | Consommation 2018 | 167 755 347 |  |  | 167 755 347 |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2018 | 86 806 673 |  | 14 598 930 | 101 405 603 | 101 405 603 |
 | + | Consommation 2018 | 85 930 848 | 79 002 | 14 160 962 | 100 170 812 |  |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2018 | 86 806 673 |  |  | 86 806 673 | 86 806 673 |
 | + | Consommation 2018 | 85 930 848 | 79 002 |  | 86 009 850 |  |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2018 | 0 |  | 14 598 930 | 14 598 930 | 14 598 930 |
@@ -13747,10 +13745,10 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 | 1 634 987 | 2 218 868 |  | 3 853 855 |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2018 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2018 | 1 531 676 |  |  | 1 531 676 |  |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  | 0 |  |  | 0 | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI 2018 | 0 |  |  | 0 | 0 |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2018 |  | 804 780 |  | 804 780 | 804 780 |
 | + | Consommation 2018 | 21 000 | 102 410 |  | 123 410 |  |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  | 230 082 |  | 230 082 | 230 082 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI 2018 |  | 230 082 |  | 230 082 | 230 082 |
 | › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI 2018 |  | 933 445 |  | 933 445 | 933 445 |
 | + | Consommation 2018 | 82 311 | 221 331 |  | 303 642 |  |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI 2018 |  | 628 059 |  | 628 059 | 628 059 |
@@ -13769,7 +13767,7 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2018 |  | 128 000 |  | 128 000 |  |
 | › 14.03 – Equipementier | Prévision LFI 2018 |  |  | 13 865 342 | 13 865 342 | 13 865 342 |
 | + | Consommation 2018 |  | 4 235 000 | 20 279 205 | 24 514 205 |  |
-| › 14.04 – Avions |  |  |  | 3 793 052 | 3 793 052 |  |
+| › 14.04 – Avions | Consommation 2018 |  |  | 3 793 052 | 3 793 052 |  |
 | › 14.05 – Moteurs |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2018 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
@@ -13806,9 +13804,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2017 | 6 188 080 |  |  |  | 6 188 080 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2017 | 170 964 999 |  |  | 170 964 999 | 170 964 999 |
 | + | Consommation 2017 | 157 946 793 |  |  |  | 157 946 793 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 42 525 | 13 445 560 |  | 96 354 462 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 42 525 |  |  | 82 908 902 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
@@ -13817,21 +13814,21 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2017 | 1 461 990 | -281 251 |  |  | 1 180 739 |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  |  | 1 507 135 |
-| › 13.04 – Recherche en matière de transport (PREDIT) |  | 5 | -37 053 |  |  | -37 048 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  | 0 | -3 896 |  |  | -3 896 |
-| › 13.06 – Urbanisme et territoire (PUCA, MUTS) |  | -8 400 | -58 696 |  |  | -67 096 |
-| › 13.07 – Changement global (GMES, adaptation au changement climatique) |  |  | -137 224 |  |  | -137 224 |
-| › 13.08 – Risque, santé, environnement |  | 0 | 0 |  |  | 0 |
-| › 13.09 – Biodiversité |  | 0 | 0 |  |  | 0 |
-| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable |  | -36 750 | -44 382 |  |  | -81 132 |
+| › 13.04 – Recherche en matière de transport (PREDIT) | Consommation 2017 | 5 | -37 053 |  |  | -37 048 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Consommation 2017 | 0 | -3 896 |  |  | -3 896 |
+| › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Consommation 2017 | -8 400 | -58 696 |  |  | -67 096 |
+| › 13.07 – Changement global (GMES, adaptation au changement climatique) | Consommation 2017 |  | -137 224 |  |  | -137 224 |
+| › 13.08 – Risque, santé, environnement | Consommation 2017 | 0 | 0 |  |  | 0 |
+| › 13.09 – Biodiversité | Consommation 2017 | 0 | 0 |  |  | 0 |
+| › 13.10 – Innovation et prospective dans le domaine du développement et de l'aménagement durable | Consommation 2017 | -36 750 | -44 382 |  |  | -81 132 |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | Prévision LFI 2017 |  | 59 793 448 | 8 495 704 | 68 289 152 | 68 289 152 |
 | + | Consommation 2017 |  | -11 127 552 | 11 119 650 |  | -7 902 |
 | › 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation 2017 |  | -7 902 |  |  | -7 902 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2017 |  | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI 2017 |  |  | 8 495 704 | 8 495 704 | 8 495 704 |
 | + | Consommation 2017 |  | -11 119 650 | 11 119 650 |  | 0 |
-| › 14.04 – Avions |  |  |  | 0 |  | 0 |
+| › 14.04 – Avions | Consommation 2017 |  |  | 0 |  | 0 |
 | › 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2017 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
 | + | Consommation 2017 | 740 000 000 |  |  |  | 740 000 000 |
 | Total des AE prévues en LFI |  | 1 623 530 902 | 60 261 229 | 23 188 736 | 1 706 980 867 | 1 706 980 867 |
@@ -13861,16 +13858,14 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2017 | 6 188 080 |  |  |  | 6 188 080 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI 2017 | 170 964 999 |  |  | 170 964 999 | 170 964 999 |
 | + | Consommation 2017 | 157 946 793 |  |  |  | 157 946 793 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI 2017 | 85 797 612 |  | 14 693 032 | 100 490 644 | 100 490 644 |
 | + | Consommation 2017 | 82 866 377 | 11 000 | 13 445 560 |  | 96 322 937 |
-| l'aménagement |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI 2017 | 85 797 612 |  |  | 85 797 612 | 85 797 612 |
 | + | Consommation 2017 | 82 866 377 | 11 000 |  |  | 82 877 377 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI 2017 |  |  | 14 693 032 | 14 693 032 | 14 693 032 |
 | + | Consommation 2017 |  |  | 13 445 560 |  | 13 445 560 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI 2017 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI 2017 | 2 449 618 | 5 101 580 |  | 7 551 198 | 7 551 198 |
 | + | Consommation 2017 | 1 953 571 | 5 090 319 |  |  | 7 043 890 |
-| durable |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI 2017 | 1 551 198 |  |  | 1 551 198 | 1 551 198 |
 | + | Consommation 2017 | 1 507 135 |  |  |  | 1 507 135 |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI 2017 | 144 606 | 821 129 |  | 965 735 | 965 735 |
@@ -13891,10 +13886,10 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation 2017 |  | 45 929 347 | 280 017 955 |  | 325 947 302 |
 | › 14.01 – Recherches en amont | Prévision LFI 2017 |  | 59 665 448 |  | 59 665 448 | 59 665 448 |
 | + | Consommation 2017 |  | 45 929 347 |  |  | 45 929 347 |
-| › 14.02 – Subventions à des organismes de recherche |  |  | 128 000 |  | 128 000 | 128 000 |
+| › 14.02 – Subventions à des organismes de recherche | Prévision LFI 2017 |  | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI 2017 |  |  | 8 495 704 | 8 495 704 | 8 495 704 |
 | + | Consommation 2017 |  | 0 | 6 792 485 |  | 6 792 485 |
-| › 14.04 – Avions |  |  |  | 273 225 470 |  | 273 225 470 |
+| › 14.04 – Avions | Consommation 2017 |  |  | 273 225 470 |  | 273 225 470 |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI 2017 | 740 000 000 |  |  | 740 000 000 | 740 000 000 |
 | + | Consommation 2017 | 740 000 000 |  |  |  | 740 000 000 |
 | Total des CP prévus en LFI |  | 1 624 429 322 | 65 362 809 | 23 188 736 | 1 712 980 867 | 1 712 980 867 |
@@ -13996,22 +13991,20 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation |  | 6 288 387 | 6 288 387 |  | 6 288 387 | 6 288 387 |
 | › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | Prévision LFI |  | 170 483 190 | 170 483 190 |  | 170 483 190 | 170 483 190 |
 | + | Consommation |  | 167 755 347 | 167 755 347 |  | 167 755 347 | 167 755 347 |
-| 12 – Recherche dans le domaine des transports, de la construction et de | Prévision LFI |  | 101 405 603 | 101 405 603 |  | 101 405 603 | 101 405 603 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | Prévision LFI |  | 101 405 603 | 101 405 603 |  | 101 405 603 | 101 405 603 |
 | + | Consommation |  | 100 139 287 | 100 139 287 |  | 100 170 812 | 100 170 812 |
-| l'aménagement |  |  |  |  |  |  |  |
 | › 12.01 – Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) | Prévision LFI |  | 86 806 673 | 86 806 673 |  | 86 806 673 | 86 806 673 |
 | + | Consommation |  | 85 978 325 | 85 978 325 |  | 86 009 850 | 86 009 850 |
 | › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | Prévision LFI |  | 14 598 930 | 14 598 930 |  | 14 598 930 | 14 598 930 |
 | + | Consommation |  | 14 160 962 | 14 160 962 |  | 14 160 962 | 14 160 962 |
-| 13 – Recherche partenariale dans le développement et l'aménagement | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 6 551 198 | 6 551 198 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 6 551 198 | 6 551 198 |
 | + | Consommation |  | 1 343 963 | 1 343 963 |  | 3 853 855 | 3 853 855 |
-| durable |  |  |  |  |  |  |  |
 | › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | Prévision LFI |  | 1 551 198 | 1 551 198 |  | 1 551 198 | 1 551 198 |
 | + | Consommation |  | 1 531 676 | 1 531 676 |  | 1 531 676 | 1 531 676 |
-| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) |  |  | 0 | 0 |  | 0 | 0 |
+| › 13.02 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | › 13.04 – Recherche en matière de transport (PREDIT) | Prévision LFI |  |  |  |  | 804 780 | 804 780 |
 | + | Consommation |  | -6 677 | -6 677 |  | 123 410 | 123 410 |
-| › 13.05 – Construction (PREBAT, C2D2, RGCU) |  |  |  |  |  | 230 082 | 230 082 |
+| › 13.05 – Construction (PREBAT, C2D2, RGCU) | Prévision LFI |  |  |  |  | 230 082 | 230 082 |
 | › 13.06 – Urbanisme et territoire (PUCA, MUTS) | Prévision LFI |  |  |  |  | 933 445 | 933 445 |
 | + | Consommation |  | -15 814 | -15 814 |  | 303 642 | 303 642 |
 | › 13.07 – Changement global (GMES, adaptation au changement climatique) | Prévision LFI |  |  |  |  | 628 059 | 628 059 |
@@ -14030,7 +14023,7 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 | + | Consommation |  | 128 000 | 128 000 |  | 128 000 | 128 000 |
 | › 14.03 – Equipementier | Prévision LFI |  | 35 000 000 | 35 000 000 |  | 13 865 342 | 13 865 342 |
 | + | Consommation |  | 16 048 431 | 16 048 431 |  | 24 514 205 | 24 514 205 |
-| › 14.04 – Avions |  |  | 0 | 0 |  | 3 793 052 | 3 793 052 |
+| › 14.04 – Avions | Consommation |  | 0 | 0 |  | 3 793 052 | 3 793 052 |
 | › 14.05 – Moteurs |  |  |  |  |  |  |  |
 | › 14.06 – Hélicoptères |  |  |  |  |  |  |  |
 | 15 – Charges nucléaires de long terme des installations du CEA | Prévision LFI |  | 740 000 000 | 740 000 000 |  | 740 000 000 | 740 000 000 |

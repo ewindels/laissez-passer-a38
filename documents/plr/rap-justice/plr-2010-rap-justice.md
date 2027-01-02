@@ -357,7 +357,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 27 305 814 | 28 835 633 | 27 304 268 | 29 583 250 |
 | 213 Conduite et pilotage de la politique de la justice (hors Chorus) (libellé modifié) | Prévision LFI y.c. FDC et ADP | 11 341 298 | 5 321 881 | 11 341 298 | 5 330 155 |
 | + | Consommation | 9 298 777 | 5 097 918 | 8 981 991 | 5 061 044 |
-| 02 Activité normative |  | 190 000 | 190 000 | 190 000 | 190 000 |
+| 02 Activité normative | Prévision LFI y.c. FDC et ADP | 190 000 | 190 000 | 190 000 | 190 000 |
 | 03 Évaluation, contrôle, études et recherche (ancien) | Prévision LFI y.c. FDC et ADP | 1 604 692 |  | 1 604 692 |  |
 | + | Consommation | 1 627 415 |  | 1 627 415 |  |
 | 04 Gestion de l’administration centrale | Prévision LFI y.c. FDC et ADP | 9 546 606 | 5 131 881 | 9 546 606 | 5 140 155 |
@@ -10166,7 +10166,7 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2010 | 190 000 |  |  | 190 000 | 190 000 |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2010 | 555 000 | 4 576 881 |  | 5 131 881 | 5 131 881 |
 | + |  | Consommation 2010 | 704 951 | 4 392 967 | 0 | 5 097 918 |  |
 | Total des AE prévues en LFI |  |  | 745 000 | 4 576 881 |  | 5 321 881 | 5 321 881 |
@@ -10181,7 +10181,7 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2010 | 190 000 |  |  | 190 000 | 190 000 |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2010 | 555 000 | 4 585 155 |  | 5 140 155 | 5 140 155 |
 | + |  | Consommation 2010 | 704 951 | 4 342 629 | 13 464 | 5 061 044 |  |
 | Total des CP prévus en LFI |  |  | 745 000 | 4 585 155 |  | 5 330 155 | 5 330 155 |
@@ -10200,7 +10200,7 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2009 | 190 000 |  |  |  | 190 000 | 190 000 |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 1 604 692 |  |  |  | 1 604 692 | 1 604 692 |
 | + |  | Consommation 2009 | 1 627 415 |  |  |  |  | 1 627 415 |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 1 153 061 | 8 383 545 |  | 10 000 | 9 546 606 | 9 546 606 |
@@ -10214,7 +10214,7 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 |  |  |  | 190 000 | 190 000 |
+| 02 | Activité normative | Prévision LFI 2009 | 190 000 |  |  |  | 190 000 | 190 000 |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 1 604 692 |  |  |  | 1 604 692 | 1 604 692 |
 | + |  | Consommation 2009 | 1 627 415 |  |  |  |  | 1 627 415 |
 | 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 1 153 061 | 8 383 545 |  | 10 000 | 9 546 606 | 9 546 606 |
@@ -10364,7 +10364,7 @@ ACTION n° 04 : Gestion de l’administration centrale
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative |  | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
+| 02 | Activité normative | Prévision LFI | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
 | 04 | Gestion de l’administration centrale | Prévision LFI | 555 000 | 4 576 881 | 5 131 881 | 555 000 | 4 585 155 | 5 140 155 |
 | + |  | Consommation | 704 951 | 4 392 967 | 5 097 918 | 704 951 | 4 356 093 | 5 061 044 |
 | Total des crédits prévus en LFI |  |  | 745 000 | 4 576 881 | 5 321 881 | 745 000 | 4 585 155 | 5 330 155 |

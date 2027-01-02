@@ -5371,7 +5371,7 @@ La mobilisation au sein d’opérations engagées conjointement avec d’autres 
 | + | Consommation 2013 | 1 071 585 |  | 7 659 165 |  | 8 730 750 |
 | 03 – Dialogue social et démocratie sociale | Prévision LFI 2013 | 4 416 757 |  | 2 530 000 | 6 946 757 | 6 946 757 |
 | + | Consommation 2013 | 278 059 | 179 894 | 2 818 961 |  | 3 276 914 |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  |  | 0 |  | 0 |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation 2013 |  |  | 0 |  | 0 |
 | Total des AE prévues en LFI |  | 61 135 757 |  | 17 433 900 | 78 569 657 | 78 569 657 |
 | Total des AE consommées |  | 21 575 327 | 179 894 | 15 815 708 |  | 37 570 929 |
 <!-- /tableau -->

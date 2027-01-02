@@ -7331,8 +7331,8 @@ Il convient de souligner enfin que ce bilan financier n’a pas été obtenu en 
 | + |  | Consommation |  | 133 485 | 133 485 |  | 309 366 | 309 366 |
 | 02 | Organisation du sommet du G20 | Prévision LFI |  |  |  |  | 15 000 000 | 15 000 000 |
 | + |  | Consommation |  | 1 100 869 | 1 100 869 |  | 13 088 380 | 13 088 380 |
-| 03 | Activités diplomatiques préparatoires aux sommets du G20 et du G8 |  |  | 1 847 718 | 1 847 718 |  | 2 318 748 | 2 318 748 |
-| 04 | Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes |  |  | 23 932 | 23 932 |  | 192 291 | 192 291 |
+| 03 | Activités diplomatiques préparatoires aux sommets du G20 et du G8 | Consommation |  | 1 847 718 | 1 847 718 |  | 2 318 748 | 2 318 748 |
+| 04 | Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes | Consommation |  | 23 932 | 23 932 |  | 192 291 | 192 291 |
 | 05 | Organisation de réunions relevant de la compétence du ministère de l’économie, de l’industrie et de l’emploi | Prévision LFI |  |  |  |  | 1 000 000 | 1 000 000 |
 | + |  | Consommation |  | -11 714 | -11 714 |  | 71 965 | 71 965 |
 | 06 | Activités interministérielles | Prévision LFI |  |  |  |  | 1 000 000 | 1 000 000 |

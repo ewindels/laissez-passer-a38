@@ -244,15 +244,11 @@ Ce compte de concours financiers est composé de deux sections :
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2013 | 6 000 000 | 6 000 000 |
-| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2013 | 41 900 001 |  |
-|  | 1 du code général des collectivités territoriales |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° |  | 0 | 0 |
-| › | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  | 0 | 0 |
-| › | 53-1336 du 31 décembre 1953 |  |  |  |
-| + | (avances spéciales sur recettes budgétaires) |  |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  | 0 | 0 |
+| 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | Prévision LFI 2013 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2013 | 41 900 001 |  |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | Prévision LFI 2013 | 0 | 0 |
+| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI 2013 | 0 | 0 |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI 2013 | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 6 000 000 | 6 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+41 900 001 |  |
@@ -265,15 +261,11 @@ Ce compte de concours financiers est composé de deux sections :
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2013 | 6 000 000 | 6 000 000 |
-| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2013 | 41 900 001 |  |
-|  | 1 du code général des collectivités territoriales |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° |  | 0 | 0 |
-| › | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  | 0 | 0 |
-| › | 53-1336 du 31 décembre 1953 |  |  |  |
-| + | (avances spéciales sur recettes budgétaires) |  |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  | 0 | 0 |
+| 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | Prévision LFI 2013 | 6 000 000 | 6 000 000 |
+| + |  | Consommation 2013 | 41 900 001 |  |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | Prévision LFI 2013 | 0 | 0 |
+| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI 2013 | 0 | 0 |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI 2013 | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 6 000 000 | 6 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+41 900 001 |  |
@@ -371,12 +363,11 @@ Ce compte de concours financiers est composé de deux sections :
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-| + | du 31 mars 1932 et de l’article L. | Consommation |  | 41 900 001 | 41 900 001 |  | 41 900 001 | 41 900 001 |
-|  | 2336-1 du code général des collectivités territoriales |  |  |  |  |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  | 0 | 0 |  | 0 | 0 |
-| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  | 0 | 0 |  | 0 | 0 |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  | 0 | 0 |  | 0 | 0 |
+| 01 | Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + |  | Consommation |  | 41 900 001 | 41 900 001 |  | 41 900 001 | 41 900 001 |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+41 900 001 | \+41 900 001 |  | \+41 900 001 | \+41 900 001 |
 | Total des crédits ouverts |  |  |  | 47 900 001 | 47 900 001 |  | 47 900 001 | 47 900 001 |

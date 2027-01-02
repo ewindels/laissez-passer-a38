@@ -2117,7 +2117,7 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI 2014 | 10 985 300 |  | 10 985 300 | 12 435 300 |
 | 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
 | + | Consommation 2014 | 2 385 586 | 30 720 330 |  | 33 105 916 |
 | 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2014 | 1 256 500 |  | 1 256 500 | 1 256 500 |
@@ -2133,7 +2133,7 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI 2014 | 10 985 300 |  | 10 985 300 | 12 435 300 |
 | 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
 | + | Consommation 2014 | 2 435 586 | 30 715 330 |  | 33 150 916 |
 | 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI 2014 | 1 820 000 |  | 1 820 000 | 1 820 000 |

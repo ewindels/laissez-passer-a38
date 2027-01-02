@@ -355,7 +355,7 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2010 | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
 | + |  | Consommation 2010 | 38 393 | 38 393 |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2010 | 700 000 | 700 000 |
@@ -369,7 +369,7 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2010 | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
 | + |  | Consommation 2010 | 40 857 | 40 857 |
 | 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2010 | 700 000 | 700 000 |
@@ -984,7 +984,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Prêts aux constructeurs automobiles |  | 0 | 0 |
+| 01 | Prêts aux constructeurs automobiles | Prévision LFI 2010 | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2010 | 100 000 000 | 100 000 000 |
 | + |  | Consommation 2010 | 161 000 000 | 161 000 000 |
 | Total des AE prévues en LFI |  |  | 100 000 000 | 100 000 000 |
@@ -996,7 +996,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Prêts aux constructeurs automobiles |  | 0 | 0 |
+| 01 | Prêts aux constructeurs automobiles | Prévision LFI 2010 | 0 | 0 |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2010 | 100 000 000 | 100 000 000 |
 | + |  | Consommation 2010 | 3 000 000 | 3 000 000 |
 | Total des CP prévus en LFI |  |  | 100 000 000 | 100 000 000 |

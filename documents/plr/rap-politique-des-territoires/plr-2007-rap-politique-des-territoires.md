@@ -175,14 +175,14 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p009-t226 pages=9-10 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
-| 222 Stratégie en matière d’équipement (ancien) |  | 100 404 266 |  | 100 414 266 |  |
-| › 01 Stratégie, observation, évaluation, prospective et soutien au programme (ancien) |  | 62 628 865 |  | 62 638 865 |  |
-| › 02 Ecoles, pilotage des services et de l’encadrement (ancien) |  | 31 523 578 |  | 31 523 578 |  |
-| › 03 Action européenne et internationale (ancien) |  | 1 675 373 |  | 1 675 373 |  |
-| › 04 Pilotage du réseau scientifique et technique (ancien) |  | 1 940 785 |  | 1 940 785 |  |
-| › 05 Inspection des services, conseil et expertise (ancien) |  | 337 454 |  | 337 454 |  |
-| › 06 Sûreté, sécurité et défense (ancien) |  | 268 563 |  | 268 563 |  |
-| › 07 Information et communication (ancien) |  | 2 029 648 |  | 2 029 648 |  |
+| 222 Stratégie en matière d’équipement (ancien) | Prévision LFI y.c. FDC et ADP | 100 404 266 |  | 100 414 266 |  |
+| › 01 Stratégie, observation, évaluation, prospective et soutien au programme (ancien) | Prévision LFI y.c. FDC et ADP | 62 628 865 |  | 62 638 865 |  |
+| › 02 Ecoles, pilotage des services et de l’encadrement (ancien) | Prévision LFI y.c. FDC et ADP | 31 523 578 |  | 31 523 578 |  |
+| › 03 Action européenne et internationale (ancien) | Prévision LFI y.c. FDC et ADP | 1 675 373 |  | 1 675 373 |  |
+| › 04 Pilotage du réseau scientifique et technique (ancien) | Prévision LFI y.c. FDC et ADP | 1 940 785 |  | 1 940 785 |  |
+| › 05 Inspection des services, conseil et expertise (ancien) | Prévision LFI y.c. FDC et ADP | 337 454 |  | 337 454 |  |
+| › 06 Sûreté, sécurité et défense (ancien) | Prévision LFI y.c. FDC et ADP | 268 563 |  | 268 563 |  |
+| › 07 Information et communication (ancien) | Prévision LFI y.c. FDC et ADP | 2 029 648 |  | 2 029 648 |  |
 | 113 Aménagement, urbanisme et ingénierie publique | Prévision LFI y.c. FDC et ADP | 102 299 286 | 90 136 437 | 116 438 500 | 95 470 112 |
 | + | Consommation | 124 920 442 | 113 822 832 | 111 807 250 | 109 337 402 |
 | 01 Urbanisme, planification et aménagement | Prévision LFI y.c. FDC et ADP | 55 377 286 | 46 828 700 | 73 016 500 | 53 607 175 |
@@ -190,7 +190,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 02 Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |
 | 03 Appui technique au ministère chargé de l’écologie |  |  |  |  |  |
 | 04 Appui technique aux autres ministères |  |  |  |  |  |
-| 05 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  | 22 748 067 | 24 715 196 | 22 748 067 | 24 715 196 |
+| 05 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 22 748 067 | 24 715 196 | 22 748 067 | 24 715 196 |
 | 06 Soutien au programme | Prévision LFI y.c. FDC et ADP | 46 922 000 | 43 307 737 | 43 422 000 | 41 862 937 |
 | + | Consommation | 35 255 840 | 34 500 986 | 30 483 261 | 36 638 652 |
 | 159 Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 74 662 300 | 75 067 713 | 74 662 300 | 75 067 713 |
@@ -248,7 +248,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p011-t226 pages=11-12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
-| 222 / Stratégie en matière d’équipement (ancien) |  | 100 404 266 |  | 100 414 266 |  |
+| 222 / Stratégie en matière d’équipement (ancien) | Prévision LFI y.c. FDC et ADP | 100 404 266 |  | 100 414 266 |  |
 | 113 / Aménagement, urbanisme et ingénierie publique | Prévision LFI y.c. FDC et ADP | 102 299 286 | 90 136 437 | 116 438 500 | 95 470 112 |
 | + | Consommation | 124 920 442 | 113 822 832 | 111 807 250 | 109 337 402 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 17 357 000 | 17 127 737 | 17 357 000 | 17 127 737 |
@@ -968,7 +968,7 @@ La valeur mesurée en 2007 reste proche de la cible. Elle est tout à fait cohé
 | 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |  |
 | 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |  |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
-| 05 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  | 24 715 196 | 0 | 24 715 196 | 24 715 196 | 0 | 24 715 196 |
+| 05 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 24 715 196 | 0 | 24 715 196 | 24 715 196 | 0 | 24 715 196 |
 | 06 | Soutien au programme | Prévision LFI | 17 127 737 | 26 000 000 | 43 307 737 | 17 127 737 | 24 555 200 | 41 862 937 |
 | + |  | Consommation | 16 146 081 | 18 354 905 | 34 500 986 | 16 146 081 | 20 492 571 | 36 638 652 |
 | Totaux des crédits prévus en LFI |  |  | 17 127 737 | 67 555 200 | 90 136 437 | 17 127 737 | 67 555 200 | 95 470 112 |

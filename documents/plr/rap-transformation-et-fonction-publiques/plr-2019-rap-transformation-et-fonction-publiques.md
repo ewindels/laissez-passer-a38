@@ -588,7 +588,7 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 | 11 – Etudes | Prévision LFI 2018 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + | Consommation 2018 | 2 592 709 | 2 718 286 |  | 5 310 995 |
 | 12 – Travaux et gros entretien à la charge du propriétaire |  |  |  |  |  |
-| 13 – Acquisitions, construction |  | 143 733 | 166 230 |  | 309 963 |
+| 13 – Acquisitions, construction | Consommation 2018 | 143 733 | 166 230 |  | 309 963 |
 | Total des AE prévues en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | Total des AE consommées |  | 2 736 442 | 2 884 516 |  | 5 620 958 |
 <!-- /tableau -->

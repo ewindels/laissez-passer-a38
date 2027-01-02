@@ -3180,7 +3180,7 @@ Gains relatifs aux actions achats La mobilisation accrue des services dans le ca
 | + |  | Consommation 2012 | 19 606 968 | 95 320 255 | 1 936 508 | 209 699 |  | 117 073 430 |
 | 06 | Affaires juridiques et contentieuses (libellé modifié) | Prévision LFI 2012 |  | 82 000 000 |  |  | 82 000 000 | 82 000 000 |
 | + |  | Consommation 2012 |  | 94 034 211 |  | 8 763 875 |  | 102 798 086 |
-| 08 | Immigration, asile et intégration |  | 38 268 823 |  |  |  | 38 268 823 | 38 384 823 |
+| 08 | Immigration, asile et intégration | Prévision LFI 2012 | 38 268 823 |  |  |  | 38 268 823 | 38 384 823 |
 | Total des AE prévues en LFI |  |  | 373 696 854 | 274 662 483 | 18 450 000 |  | 666 809 337 | 670 798 081 |
 | Total des AE consommées |  |  | 342 665 030 | 296 170 808 | 8 737 376 | 8 988 396 |  | 656 561 610 |
 <!-- /tableau -->
@@ -3200,7 +3200,7 @@ Gains relatifs aux actions achats La mobilisation accrue des services dans le ca
 | + |  | Consommation 2012 | 19 606 968 | 106 603 400 | 4 430 430 | 206 699 |  | 130 847 497 |
 | 06 | Affaires juridiques et contentieuses (libellé modifié) | Prévision LFI 2012 |  | 82 000 000 |  |  | 82 000 000 | 82 000 000 |
 | + |  | Consommation 2012 |  | 93 743 415 |  | 8 748 222 |  | 102 491 637 |
-| 08 | Immigration, asile et intégration |  | 38 268 823 |  |  |  | 38 268 823 | 38 384 823 |
+| 08 | Immigration, asile et intégration | Prévision LFI 2012 | 38 268 823 |  |  |  | 38 268 823 | 38 384 823 |
 | Total des CP prévus en LFI |  |  | 373 696 854 | 294 776 184 | 18 462 000 |  | 686 935 038 | 690 923 782 |
 | Total des CP consommés |  |  | 342 665 030 | 299 841 839 | 13 758 411 | 14 489 743 |  | 670 755 023 |
 <!-- /tableau -->

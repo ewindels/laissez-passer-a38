@@ -252,7 +252,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 20 128 760 | 18 053 366 | 21 155 712 | 18 053 366 |
 | 126 Conseil économique, social et environnemental | Prévision LFI y.c. FDC et ADP | 37 502 421 | 38 573 575 | 37 502 421 | 38 573 575 |
 | + | Consommation | 37 948 659 | 38 988 603 | 37 948 659 | 38 988 603 |
-| › 01 Représentation des activités économiques et sociales |  | 25 701 530 | 25 632 643 | 25 701 530 | 25 632 643 |
+| › 01 Représentation des activités économiques et sociales | Prévision LFI y.c. FDC et ADP | 25 701 530 | 25 632 643 | 25 701 530 | 25 632 643 |
 | › 02 Fonctionnement de l’institution | Prévision LFI y.c. FDC et ADP | 9 755 161 | 10 409 913 | 9 755 161 | 10 409 913 |
 | + | Consommation | 6 705 000 | 6 462 375 | 6 705 000 | 6 462 375 |
 | › 03 Communication et international | Prévision LFI y.c. FDC et ADP | 2 045 730 | 2 531 019 | 2 045 730 | 2 531 019 |
@@ -2241,7 +2241,7 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2011 | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
 | + |  | Consommation 2011 |  | 6 705 000 |  |  |  | 6 705 000 |
 | 03 | Communication et international | Prévision LFI 2011 | 1 595 730 | 450 000 |  |  | 2 045 730 | 2 045 730 |
@@ -2255,7 +2255,7 @@ S’agissant de l’assiduité aux réunions (indicateur 2.2), les conseillers o
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2011 | 23 601 530 | 2 050 000 |  | 50 000 | 25 701 530 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2011 | 5 600 161 | 3 105 000 | 1 050 000 |  | 9 755 161 | 9 755 161 |
 | + |  | Consommation 2011 |  | 6 705 000 |  |  |  | 6 705 000 |
 | 03 | Communication et international | Prévision LFI 2011 | 1 595 730 | 450 000 |  |  | 2 045 730 | 2 045 730 |
@@ -2334,7 +2334,7 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 640 268 | 1 992 375 | 25 632 643 | 23 640 268 | 1 992 375 | 25 632 643 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI | 23 640 268 | 1 992 375 | 25 632 643 | 23 640 268 | 1 992 375 | 25 632 643 |
 | 02 | Fonctionnement de l’institution | Prévision LFI | 5 759 913 | 4 050 000 | 10 409 913 | 5 759 913 | 4 050 000 | 10 409 913 |
 | + |  | Consommation |  | 6 462 375 | 6 462 375 |  | 6 462 375 | 6 462 375 |
 | 03 | Communication et international | Prévision LFI | 1 611 019 | 420 000 | 2 531 019 | 1 611 019 | 420 000 | 2 531 019 |

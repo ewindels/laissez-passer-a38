@@ -3080,12 +3080,12 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 | + | Consommation 2022 |  | 130 463 194 | 4 017 298 | 9 133 308 | 143 613 801 |  |
 | 03 – Appui et innovation des ressources humaines | Prévision LFI 2022 |  | 26 808 184 | 800 947 |  | 27 609 131 | 27 609 131 |
 | + | Consommation 2022 |  | 27 077 601 | 1 791 147 | 163 423 | 29 032 171 |  |
-| 04 – Accompagnement interministériel |  | 12 000 000 | 8 000 000 |  |  | 20 000 000 | 20 000 000 |
-| Ressources humaines |  |  |  |  |  | 0 |  |
+| 04 – Accompagnement interministériel Ressources humaines | Prévision LFI 2022 | 12 000 000 | 8 000 000 |  |  | 20 000 000 | 20 000 000 |
+| + | Consommation 2022 |  |  |  |  | 0 |  |
 | Total des AE prévues en LFI |  | 12 290 000 | 234 621 792 | 30 632 098 | 25 707 968 | 303 251 858 | 309 286 858 |
-| Ouvertures / annulations par FdC et AdP +7 155 034 (hors titre 2) |  |  |  |  |  | \+7 155 034 |  |
-| Ouvertures / annulations -11 171 450 -1 599 154 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -12 770 604 |  |
-| Total des AE ouvertes 1 118 550 296 517 738 (hors titre 2) |  |  |  |  |  | 297 636 288 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+7 155 034 (hors titre 2) |  |  | \+7 155 034 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -11 171 450 | -1 599 154 (hors titre 2) |  |  | -12 770 604 |  |
+| Total des AE ouvertes |  | 1 118 550 | 296 517 738 (hors titre 2) |  |  | 297 636 288 |  |
 | Total des AE consommées |  | 75 421 | 238 844 281 | 5 808 445 | 39 539 438 | 284 267 585 |  |
 <!-- /tableau -->
 
@@ -3100,12 +3100,12 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 | + | Consommation 2022 |  | 122 585 441 | 2 286 501 | 5 060 209 | 129 932 151 |  |
 | 03 – Appui et innovation des ressources humaines | Prévision LFI 2022 |  | 26 921 166 | 909 406 |  | 27 830 572 | 27 830 572 |
 | + | Consommation 2022 |  | 20 837 719 | 990 663 | 207 243 | 22 035 625 |  |
-| 04 – Accompagnement interministériel |  | 12 000 000 | 8 000 000 |  |  | 20 000 000 | 20 000 000 |
-| Ressources humaines |  |  |  |  |  | 0 |  |
+| 04 – Accompagnement interministériel Ressources humaines | Prévision LFI 2022 | 12 000 000 | 8 000 000 |  |  | 20 000 000 | 20 000 000 |
+| + | Consommation 2022 |  |  |  |  | 0 |  |
 | Total des CP prévus en LFI |  | 12 290 000 | 234 500 418 | 24 279 004 | 22 933 185 | 294 002 607 | 300 037 607 |
-| Ouvertures / annulations par FdC et AdP +7 155 034 (hors titre 2) |  |  |  |  |  | \+7 155 034 |  |
-| Ouvertures / annulations -11 171 450 +1 068 113 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -10 103 337 |  |
-| Total des CP ouverts 1 118 550 289 935 754 (hors titre 2) |  |  |  |  |  | 291 054 304 |  |
+| Ouvertures / annulations par FdC et AdP |  |  | \+7 155 034 (hors titre 2) |  |  | \+7 155 034 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -11 171 450 | \+1 068 113 (hors titre 2) |  |  | -10 103 337 |  |
+| Total des CP ouverts |  | 1 118 550 | 289 935 754 (hors titre 2) |  |  | 291 054 304 |  |
 | Total des CP consommés |  | 75 421 | 224 825 525 | 3 277 164 | 28 226 259 | 256 404 368 |  |
 <!-- /tableau -->
 
@@ -3300,8 +3300,8 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 | + | Consommation |  | 143 613 801 | 143 613 801 |  | 129 932 151 | 129 932 151 |
 | 03 – Appui et innovation des ressources humaines | Prévision LFI |  | 27 609 131 | 27 609 131 |  | 27 830 572 | 27 830 572 |
 | + | Consommation |  | 29 032 171 | 29 032 171 |  | 22 035 625 | 22 035 625 |
-| 04 – Accompagnement interministériel |  | 12 000 000 | 8 000 000 | 20 000 000 | 12 000 000 | 8 000 000 | 20 000 000 |
-| Ressources humaines |  |  |  | 0 |  |  | 0 |
+| 04 – Accompagnement interministériel Ressources humaines | Prévision LFI | 12 000 000 | 8 000 000 | 20 000 000 | 12 000 000 | 8 000 000 | 20 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 12 290 000 | 290 961 858 | 303 251 858 | 12 290 000 | 281 712 607 | 294 002 607 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -11 171 450 | \+5 555 880 | -5 615 570 | -11 171 450 | \+8 223 147 | -2 948 303 |
 | Total des crédits ouverts |  | 1 118 550 | 296 517 738 | 297 636 288 | 1 118 550 | 289 935 754 | 291 054 304 |

@@ -452,7 +452,7 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | Prévision LFI 2006 | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
 | + |  | Consommation 2006 | 10 280 927 | 581 506 498 |  | 591 787 425 |
-| › 01-01 | Allégements généraux |  |  | 0 |  | 0 |
+| › 01-01 | Allégements généraux | Consommation 2006 |  | 0 |  | 0 |
 | › 01-02 | Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) | Prévision LFI 2006 | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
 | + |  | Consommation 2006 | 10 280 927 | 581 506 498 |  | 591 787 425 |
 | 02 | Promotion de l’activité (libellé modifié) | Prévision LFI 2006 | 20 300 000 | 279 593 324 | 299 893 324 | 299 893 324 |

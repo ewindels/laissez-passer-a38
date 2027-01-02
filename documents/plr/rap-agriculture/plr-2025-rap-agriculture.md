@@ -1114,11 +1114,12 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 | + | Consommation 2024 | 612 017 |  | 42 409 653 |  |  | 43 021 670 |
 | › 29.10 – Forêt en Outre mer | Prévision LFI 2024 |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
 | + | Consommation 2024 | 5 904 |  | 7 883 211 |  |  | 7 889 115 |
-| › 29.11 – Marché d'intérim -mesures planification écologique 84 835 |  |  |  |  |  | 0 | 0 84 835 |
+| › 29.11 – Marché d'intérim -mesures planification écologique | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
+| + | Consommation 2024 | 84 835 |  |  |  |  | 84 835 |
 | › 29.12 – Soutien à l'agriculture biologique | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 631 046 106 60 499 861 2 044 308 622 0 |  |  |  |  |  | 2 735 854 589 | 2 735 854 589 |
-| Total des CP consommés 645 476 298 56 239 173 1 684 929 732 186 731 255 |  |  |  |  |  |  | 2 573 376 458 |
+| Total des CP prévus en LFI |  | 631 046 106 | 60 499 861 | 2 044 308 622 | 0 | 2 735 854 589 | 2 735 854 589 |
+| Total des CP consommés |  | 645 476 298 | 56 239 173 | 1 684 929 732 | 186 731 255 |  | 2 573 376 458 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -3631,15 +3632,14 @@ Au terme de l’exercice 2025, la trésorerie s’élève à 498,06 M€, dont 1
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 136 | 210 | 136 | 210 |
 | 12- Adaptation des filières 149-21 | Budget initial | 0 | 0 | 0 | 22 883 | 20 239 | 0 | 0 | 22 883 | 20 239 |
 | + | Compte financier * | 0 | 0 | 0 | 23 749 | 16 919 | 0 | 0 | 23 749 | 16 919 |
-| 13- Gestion de crise |  | 0 | 0 | 0 | 100 | 100 | 0 | 0 | 100 | 100 |
-| 149-22 |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 13- Gestion de crise 149-22 | Budget initial | 0 | 0 | 0 | 100 | 100 | 0 | 0 | 100 | 100 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 15- Gestion durable des pêches et aquaculture 205-07 | Budget initial | 0 | 450 | 450 | 23 818 | 22 900 | 0 | 0 | 24 268 | 23 350 |
 | + | Compte financier * | 0 | 350 | 334 | 21 515 | 21 523 | 0 | 0 | 21 865 | 21 857 |
 | 16- FEAMPA | Budget initial | 0 | 533 | 564 | 254 997 | 34 425 | 0 | 0 | 255 530 | 34 989 |
 | + | Compte financier * | 0 | 875 | 581 | 56 022 | 49 365 | 0 | 0 | 56 897 | 49 946 |
-| 17- Développement et transfert en agriculture - | Budget initial | 0 | 0 | 0 | 0 | 393 | 0 | 0 | 0 | 393 |
+| 17- Développement et transfert en agriculture - 775 | Budget initial | 0 | 0 | 0 | 0 | 393 | 0 | 0 | 0 | 393 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 775 |  |  |  |  |  |  |  |  |  |  |
 | › 18- Recherche appliquée et innovation en agriculture - 776 | Budget initial | 0 | 0 | 0 | 22 500 | 27 544 | 0 | 0 | 22 500 | 27 544 |
 | + | Compte financier * | 0 | 0 | 0 | 18 831 | 15 980 | 0 | 0 | 18 831 | 15 980 |
 | › 20- FSE+ (inclusion sociale et protection des personnes - 304) | Budget initial | 0 | 0 | 0 | 110 490 | 133 140 | 0 | 0 | 110 490 | 133 140 |

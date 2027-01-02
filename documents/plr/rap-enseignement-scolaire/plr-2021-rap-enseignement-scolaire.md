@@ -5331,16 +5331,22 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité 1 084 190 572 20 680 000 1 442 163 285 997 187 292 18 569 589 1 417 136 264 |  |  |  |  | 2 547 033 857 | 2 548 533 857 2 432 893 145 |
-| 02 – Santé scolaire 511 039 536 2 400 000 2 790 296 569 148 479 1 645 033 2 623 508 |  |  |  |  | 516 229 832 | 516 229 832 573 417 020 |
-| 03 – Inclusion scolaire des élèves en situation de handicap 935 439 858 22 041 117 815 447 728 950 828 796 18 760 121 876 668 370 |  |  |  |  | 1 772 928 703 | 1 772 928 703 1 846 257 287 |
-| 04 – Action sociale 181 493 683 1 650 000 732 648 762 201 788 047 1 869 912 745 478 911 |  |  |  |  | 915 792 445 | 915 792 445 949 136 870 |
-| 05 – Politique de l'internat et établissements à la charge de 59 483 792 19 339 792 l'État 45 477 164 7 166 681 20 308 471 |  |  |  |  | 78 823 584 | 78 823 584 72 952 316 |
-| 06 – Actions éducatives complémentaires aux 135 677 916 enseignements 880 148 166 789 104 |  |  |  |  | 135 677 916 | 135 677 916 167 669 252 |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2020 | 1 084 190 572 | 20 680 000 | 1 442 163 285 | 2 547 033 857 | 2 548 533 857 |
+| + | Consommation 2020 | 997 187 292 | 18 569 589 | 1 417 136 264 |  | 2 432 893 145 |
+| 02 – Santé scolaire | Prévision LFI 2020 | 511 039 536 | 2 400 000 | 2 790 296 | 516 229 832 | 516 229 832 |
+| + | Consommation 2020 | 569 148 479 | 1 645 033 | 2 623 508 |  | 573 417 020 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2020 | 935 439 858 | 22 041 117 | 815 447 728 | 1 772 928 703 | 1 772 928 703 |
+| + | Consommation 2020 | 950 828 796 | 18 760 121 | 876 668 370 |  | 1 846 257 287 |
+| 04 – Action sociale | Prévision LFI 2020 | 181 493 683 | 1 650 000 | 732 648 762 | 915 792 445 | 915 792 445 |
+| + | Consommation 2020 | 201 788 047 | 1 869 912 | 745 478 911 |  | 949 136 870 |
+| 05 – Politique de l'internat et établissements à la charge de l'État | Prévision LFI 2020 | 59 483 792 |  | 19 339 792 | 78 823 584 | 78 823 584 |
+| + | Consommation 2020 | 45 477 164 | 7 166 681 | 20 308 471 |  | 72 952 316 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2020 |  |  | 135 677 916 | 135 677 916 | 135 677 916 |
+| + | Consommation 2020 |  | 880 148 | 166 789 104 |  | 167 669 252 |
 | 07 – Scolarisation à 3 ans | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des AE prévues en LFI 2 771 647 441 46 771 117 3 148 067 779 |  |  |  |  | 5 966 486 337 | 5 967 986 337 |
-| Total des AE consommées 2 764 429 778 48 891 484 3 229 004 628 |  |  |  |  |  | 6 042 325 890 |
+| Total des AE prévues en LFI |  | 2 771 647 441 | 46 771 117 | 3 148 067 779 | 5 966 486 337 | 5 967 986 337 |
+| Total des AE consommées |  | 2 764 429 778 | 48 891 484 | 3 229 004 628 |  | 6 042 325 890 |
 <!-- /tableau -->
 
 <!-- p. 156 -->
@@ -5350,16 +5356,22 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité 1 084 190 572 20 680 000 1 442 163 285 997 187 292 18 348 276 1 417 187 414 |  |  |  |  | 2 547 033 857 | 2 548 533 857 2 432 722 982 |
-| 02 – Santé scolaire 511 039 536 2 400 000 2 790 296 569 148 479 1 616 753 2 623 508 |  |  |  |  | 516 229 832 | 516 229 832 573 388 741 |
-| 03 – Inclusion scolaire des élèves en situation de handicap 935 439 858 22 041 117 815 447 728 950 828 796 18 209 777 876 667 125 |  |  |  |  | 1 772 928 703 | 1 772 928 703 1 845 705 698 |
-| 04 – Action sociale 181 493 683 1 650 000 732 648 762 201 788 047 1 890 645 745 642 276 |  |  |  |  | 915 792 445 | 915 792 445 949 320 968 |
-| 05 – Politique de l'internat et établissements à la charge de 59 483 792 19 339 792 l'État 45 477 164 7 153 024 20 308 471 |  |  |  |  | 78 823 584 | 78 823 584 72 938 658 |
-| 06 – Actions éducatives complémentaires aux 135 677 916 enseignements 868 036 166 270 170 |  |  |  |  | 135 677 916 | 135 677 916 167 138 206 |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2020 | 1 084 190 572 | 20 680 000 | 1 442 163 285 | 2 547 033 857 | 2 548 533 857 |
+| + | Consommation 2020 | 997 187 292 | 18 348 276 | 1 417 187 414 |  | 2 432 722 982 |
+| 02 – Santé scolaire | Prévision LFI 2020 | 511 039 536 | 2 400 000 | 2 790 296 | 516 229 832 | 516 229 832 |
+| + | Consommation 2020 | 569 148 479 | 1 616 753 | 2 623 508 |  | 573 388 741 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2020 | 935 439 858 | 22 041 117 | 815 447 728 | 1 772 928 703 | 1 772 928 703 |
+| + | Consommation 2020 | 950 828 796 | 18 209 777 | 876 667 125 |  | 1 845 705 698 |
+| 04 – Action sociale | Prévision LFI 2020 | 181 493 683 | 1 650 000 | 732 648 762 | 915 792 445 | 915 792 445 |
+| + | Consommation 2020 | 201 788 047 | 1 890 645 | 745 642 276 |  | 949 320 968 |
+| 05 – Politique de l'internat et établissements à la charge de l'État | Prévision LFI 2020 | 59 483 792 |  | 19 339 792 | 78 823 584 | 78 823 584 |
+| + | Consommation 2020 | 45 477 164 | 7 153 024 | 20 308 471 |  | 72 938 658 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2020 |  |  | 135 677 916 | 135 677 916 | 135 677 916 |
+| + | Consommation 2020 |  | 868 036 | 166 270 170 |  | 167 138 206 |
 | 07 – Scolarisation à 3 ans | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
-| Total des CP prévus en LFI 2 771 647 441 46 771 117 3 148 067 779 |  |  |  |  | 5 966 486 337 | 5 967 986 337 |
-| Total des CP consommés 2 764 429 778 48 086 512 3 228 698 964 |  |  |  |  |  | 6 041 215 253 |
+| Total des CP prévus en LFI |  | 2 771 647 441 | 46 771 117 | 3 148 067 779 | 5 966 486 337 | 5 967 986 337 |
+| Total des CP consommés |  | 2 764 429 778 | 48 086 512 | 3 228 698 964 |  | 6 041 215 253 |
 <!-- /tableau -->
 
 <!-- tableau id=p156-t512 pages=156 -->
@@ -9609,15 +9621,20 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 | + | Consommation 2020 | 17 619 624 | 7 533 561 |  |  |  | 25 153 185 |
 | 05 – Action internationale | Prévision LFI 2020 | 5 109 775 | 245 298 |  | 2 203 543 | 7 558 616 | 7 558 616 |
 | + | Consommation 2020 | 6 318 013 | 577 342 |  | 1 232 588 |  | 8 127 943 |
-| 06 – Politique des ressources humaines 616 289 250 90 813 415 507 742 836 69 293 843 873 323 |  |  |  |  |  | 707 102 665 | 714 092 665 577 910 002 |
-| 07 – Établissements d'appui de la 152 578 457 politique éducative 150 704 275 |  |  |  |  |  | 152 578 457 | 152 578 457 150 704 275 |
-| 08 – Logistique, système d'information, 275 677 708 261 976 427 62 860 280 2 500 000 immobilier 287 195 031 279 185 097 112 983 302 20 217 827 |  |  |  |  |  | 603 014 415 | 604 394 415 699 581 258 |
-| 09 – Certification 173 855 866 31 612 560 92 950 305 10 956 037 664 887 |  |  |  |  |  | 205 468 426 | 205 468 426 104 571 228 |
-| 10 – Transports scolaires 3 322 845 147 687 3 051 043 |  |  |  |  |  | 3 322 845 | 3 322 845 3 198 731 |
+| 06 – Politique des ressources humaines | Prévision LFI 2020 | 616 289 250 | 90 813 415 |  |  | 707 102 665 | 714 092 665 |
+| + | Consommation 2020 | 507 742 836 | 69 293 843 |  | 873 323 |  | 577 910 002 |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI 2020 |  | 152 578 457 |  |  | 152 578 457 | 152 578 457 |
+| + | Consommation 2020 |  | 150 704 275 |  |  |  | 150 704 275 |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI 2020 | 275 677 708 | 261 976 427 | 62 860 280 | 2 500 000 | 603 014 415 | 604 394 415 |
+| + | Consommation 2020 | 287 195 031 | 279 185 097 | 112 983 302 | 20 217 827 |  | 699 581 258 |
+| 09 – Certification | Prévision LFI 2020 | 173 855 866 | 31 612 560 |  |  | 205 468 426 | 205 468 426 |
+| + | Consommation 2020 | 92 950 305 | 10 956 037 |  | 664 887 |  | 104 571 228 |
+| 10 – Transports scolaires | Prévision LFI 2020 |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
+| + | Consommation 2020 |  | 147 687 |  | 3 051 043 |  | 3 198 731 |
 | 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 604 959 793 553 693 617 62 860 280 8 026 388 |  |  |  |  |  | 2 229 540 078 | 2 238 040 078 |
-| Total des CP consommés 1 517 084 279 530 992 680 113 017 852 26 951 851 |  |  |  |  |  |  | 2 188 046 662 |
+| Total des CP prévus en LFI |  | 1 604 959 793 | 553 693 617 | 62 860 280 | 8 026 388 | 2 229 540 078 | 2 238 040 078 |
+| Total des CP consommés |  | 1 517 084 279 | 530 992 680 | 113 017 852 | 26 951 851 |  | 2 188 046 662 |
 <!-- /tableau -->
 
 <!-- p. 264 -->

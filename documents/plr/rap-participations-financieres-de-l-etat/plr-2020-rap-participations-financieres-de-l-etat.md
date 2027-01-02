@@ -858,14 +858,18 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances 7 790 000 000 d'actionnaire et prêts assimilés 704 672 178 |  |  |  | 7 790 000 000 | 7 790 000 000 704 672 178 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 192 499 295 |  |  |  | 0 | 0 192 499 295 |
-| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 210 000 000 |  |  |  | 10 000 000 | 10 000 000 210 000 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 14 949 921 |  |  |  | 200 000 000 | 200 000 000 14 949 921 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
+| + | Consommation 2019 |  | 704 672 178 |  | 704 672 178 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 192 499 295 |  | 192 499 295 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2019 |  | 210 000 000 |  | 210 000 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation 2019 | 14 949 921 |  |  | 14 949 921 |
 | 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des AE prévues en LFI 200 000 000 7 800 000 000 |  |  |  | 8 000 000 000 | 8 000 000 000 |
-| Total des AE consommées 14 949 921 1 107 171 473 |  |  |  |  | 1 122 121 394 |
+| Total des AE prévues en LFI |  | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
+| Total des AE consommées |  | 14 949 921 | 1 107 171 473 |  | 1 122 121 394 |
 <!-- /tableau -->
 
 <!-- tableau id=p029-t498 pages=29 lignes="Prévision LFI 2019|Consommation 2019" -->
@@ -873,14 +877,18 @@ Au titre de 2020, aucune opération de cession n’est retenue dans le calcul de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances 7 790 000 000 d'actionnaire et prêts assimilés 704 672 178 |  |  |  | 7 790 000 000 | 7 790 000 000 704 672 178 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 192 499 295 |  |  |  | 0 | 0 192 499 295 |
-| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 210 000 000 |  |  |  | 10 000 000 | 10 000 000 210 000 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 14 949 921 |  |  |  | 200 000 000 | 200 000 000 14 949 921 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
+| + | Consommation 2019 |  | 704 672 178 |  | 704 672 178 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 192 499 295 |  | 192 499 295 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2019 |  | 210 000 000 |  | 210 000 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation 2019 | 14 949 921 |  |  | 14 949 921 |
 | 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
-| Total des CP prévus en LFI 200 000 000 7 800 000 000 |  |  |  | 8 000 000 000 | 8 000 000 000 |
-| Total des CP consommés 14 949 921 1 107 171 473 |  |  |  |  | 1 122 121 394 |
+| Total des CP prévus en LFI |  | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
+| Total des CP consommés |  | 14 949 921 | 1 107 171 473 |  | 1 122 121 394 |
 <!-- /tableau -->
 
 <!-- p. 30 -->

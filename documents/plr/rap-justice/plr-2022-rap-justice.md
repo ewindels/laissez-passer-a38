@@ -8867,14 +8867,18 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 45 000 533 957 043 367 568 552 697 206 |  |  |  | 534 002 043 | 534 002 043 553 064 775 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 71 903 9 390 480 162 264 8 611 020 |  |  |  | 9 462 383 | 9 462 383 8 773 284 |
-| 03 – Aide aux victimes 2 965 500 29 084 500 1 973 640 27 920 204 |  |  |  | 32 050 000 | 32 075 000 29 893 845 |
-| 04 – Médiation familiale et espaces de rencontre 9 660 051 9 580 999 |  |  |  | 9 660 051 | 9 660 051 9 580 999 |
+| 01 – Aide juridictionnelle | Prévision LFI 2021 | 45 000 | 533 957 043 | 534 002 043 | 534 002 043 |
+| + | Consommation 2021 | 367 568 | 552 697 206 |  | 553 064 775 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2021 | 71 903 | 9 390 480 | 9 462 383 | 9 462 383 |
+| + | Consommation 2021 | 162 264 | 8 611 020 |  | 8 773 284 |
+| 03 – Aide aux victimes | Prévision LFI 2021 | 2 965 500 | 29 084 500 | 32 050 000 | 32 075 000 |
+| + | Consommation 2021 | 1 973 640 | 27 920 204 |  | 29 893 845 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2021 |  | 9 660 051 | 9 660 051 | 9 660 051 |
+| + | Consommation 2021 |  | 9 580 999 |  | 9 580 999 |
 | 05 – Indemnisation des avoués | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| Total des AE prévues en LFI 3 082 403 582 092 074 |  |  |  | 585 174 477 | 585 199 477 |
-| Total des AE consommées 2 503 473 598 809 429 |  |  |  |  | 601 312 902 |
+| Total des AE prévues en LFI |  | 3 082 403 | 582 092 074 | 585 174 477 | 585 199 477 |
+| Total des AE consommées |  | 2 503 473 | 598 809 429 |  | 601 312 902 |
 <!-- /tableau -->
 
 <!-- tableau id=p237-t423 pages=237 lignes="Prévision LFI 2021|Consommation 2021" -->
@@ -8882,14 +8886,18 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 45 000 533 957 043 128 552 674 044 |  |  |  | 534 002 043 | 534 002 043 552 674 172 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 71 903 9 390 480 173 518 8 581 020 |  |  |  | 9 462 383 | 9 462 383 8 754 538 |
-| 03 – Aide aux victimes 2 965 500 29 084 500 2 863 463 27 920 204 |  |  |  | 32 050 000 | 32 075 000 30 783 667 |
-| 04 – Médiation familiale et espaces de rencontre 9 660 051 9 580 999 |  |  |  | 9 660 051 | 9 660 051 9 580 999 |
+| 01 – Aide juridictionnelle | Prévision LFI 2021 | 45 000 | 533 957 043 | 534 002 043 | 534 002 043 |
+| + | Consommation 2021 | 128 | 552 674 044 |  | 552 674 172 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI 2021 | 71 903 | 9 390 480 | 9 462 383 | 9 462 383 |
+| + | Consommation 2021 | 173 518 | 8 581 020 |  | 8 754 538 |
+| 03 – Aide aux victimes | Prévision LFI 2021 | 2 965 500 | 29 084 500 | 32 050 000 | 32 075 000 |
+| + | Consommation 2021 | 2 863 463 | 27 920 204 |  | 30 783 667 |
+| 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2021 |  | 9 660 051 | 9 660 051 | 9 660 051 |
+| + | Consommation 2021 |  | 9 580 999 |  | 9 580 999 |
 | 05 – Indemnisation des avoués | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| Total des CP prévus en LFI 3 082 403 582 092 074 |  |  |  | 585 174 477 | 585 199 477 |
-| Total des CP consommés 3 037 110 598 756 266 |  |  |  |  | 601 793 376 |
+| Total des CP prévus en LFI |  | 3 082 403 | 582 092 074 | 585 174 477 | 585 199 477 |
+| Total des CP consommés |  | 3 037 110 | 598 756 266 |  | 601 793 376 |
 <!-- /tableau -->
 
 <!-- p. 238 -->

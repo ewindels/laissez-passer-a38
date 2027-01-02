@@ -3630,7 +3630,7 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 | --- | --- | --- | --- | --- | --- |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | + | Consommation 2014 | 299 851 | 759 603 088 |  | 759 902 939 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2014 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | Total des AE consommées |  | 299 851 | 759 603 088 |  | 759 902 939 |
 <!-- /tableau -->
@@ -3642,7 +3642,7 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 | --- | --- | --- | --- | --- | --- |
 | 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | + | Consommation 2014 | 299 851 | 759 603 088 |  | 759 902 939 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2014 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
 | Total des CP consommés |  | 299 851 | 759 603 088 |  | 759 902 939 |
 <!-- /tableau -->

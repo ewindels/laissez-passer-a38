@@ -280,7 +280,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 18 053 366 | 18 603 209 | 18 053 366 | 18 603 209 |
 | 126 Conseil économique, social et environnemental | Prévision LFI y.c. FDC et ADP | 38 573 575 | 38 705 217 | 38 573 575 | 38 705 217 |
 | + | Consommation | 38 988 603 | 40 272 745 | 38 988 603 | 40 272 745 |
-| › 01 Représentation des activités économiques et sociales |  | 25 632 643 | 27 053 322 | 25 632 643 | 27 053 322 |
+| › 01 Représentation des activités économiques et sociales | Prévision LFI y.c. FDC et ADP | 25 632 643 | 27 053 322 | 25 632 643 | 27 053 322 |
 | › 02 Fonctionnement de l’institution | Prévision LFI y.c. FDC et ADP | 10 409 913 | 10 426 534 | 10 409 913 | 10 426 534 |
 | + | Consommation | 6 462 375 | 5 755 000 | 6 462 375 | 5 755 000 |
 | › 03 Communication et international | Prévision LFI y.c. FDC et ADP | 2 531 019 | 1 225 361 | 2 531 019 | 1 225 361 |
@@ -309,8 +309,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 4 303 472 |  | 4 303 472 |
 | › 27 Pilotage et soutien des juridictions financières (nouveau) | Prévision LFI y.c. FDC et ADP |  | 60 776 929 |  | 60 131 425 |
 | + | Consommation |  | 55 967 472 |  | 57 054 145 |
-| › 340 Haut Conseil des finances publiques (nouveau) |  |  | 358 811 |  | 354 735 |
-| › 01 Haut Conseil des finances publiques (nouveau) |  |  | 358 811 |  | 354 735 |
+| › 340 Haut Conseil des finances publiques (nouveau) | Consommation |  | 358 811 |  | 354 735 |
+| › 01 Haut Conseil des finances publiques (nouveau) | Consommation |  | 358 811 |  | 354 735 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -352,9 +352,9 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 899 901 | 2 192 305 | 1 509 009 | 2 063 942 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 340 000 | 50 000 | 340 000 | 50 000 |
 | + | Consommation | 39 232 | 43 232 | 39 232 | 43 232 |
-| 340 / Haut Conseil des finances publiques (nouveau) |  |  | 358 811 |  | 354 735 |
-| › Titre 2. Dépenses de personnel |  |  | 196 439 |  | 196 439 |
-| › Titre 3. Dépenses de fonctionnement |  |  | 162 372 |  | 158 296 |
+| 340 / Haut Conseil des finances publiques (nouveau) | Consommation |  | 358 811 |  | 354 735 |
+| › Titre 2. Dépenses de personnel | Consommation |  | 196 439 |  | 196 439 |
+| › Titre 3. Dépenses de fonctionnement | Consommation |  | 162 372 |  | 158 296 |
 | Total des crédits prévus |  | 597 120 908 | 656 214 647 | 602 008 257 | 628 369 143 |
 | Total des crédits consommés |  | 592 936 400 | 630 708 523 | 607 913 244 | 610 495 740 |
 | Dont : |  |  |  |  |  |
@@ -1907,7 +1907,7 @@ Les consommations énergétiques (électricité-gaz) baissent sensiblement ; il 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 25 703 322 | 1 300 000 |  | 50 000 | 27 053 322 | 27 053 322 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2013 | 25 703 322 | 1 300 000 |  | 50 000 | 27 053 322 | 27 053 322 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2013 | 6 311 534 | 2 565 000 | 1 550 000 |  | 10 426 534 | 10 426 534 |
 | + |  | Consommation 2013 |  | 5 755 000 |  |  | 5 755 000 |  |
 | 03 | Communication et international | Prévision LFI 2013 | 725 361 | 500 000 |  |  | 1 225 361 | 1 225 361 |
@@ -1924,7 +1924,7 @@ Les consommations énergétiques (électricité-gaz) baissent sensiblement ; il 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 25 703 322 | 1 300 000 |  | 50 000 | 27 053 322 | 27 053 322 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2013 | 25 703 322 | 1 300 000 |  | 50 000 | 27 053 322 | 27 053 322 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2013 | 6 311 534 | 2 565 000 | 1 550 000 |  | 10 426 534 | 10 426 534 |
 | + |  | Consommation 2013 |  | 5 755 000 |  |  | 5 755 000 |  |
 | 03 | Communication et international | Prévision LFI 2013 | 725 361 | 500 000 |  |  | 1 225 361 | 1 225 361 |
@@ -1945,7 +1945,7 @@ Les consommations énergétiques (électricité-gaz) baissent sensiblement ; il 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2012 | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2012 | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
 | + |  | Consommation 2012 |  | 6 462 375 |  |  |  | 6 462 375 |
 | 03 | Communication et international | Prévision LFI 2012 | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
@@ -1959,7 +1959,7 @@ Les consommations énergétiques (électricité-gaz) baissent sensiblement ; il 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI 2012 | 23 640 268 | 1 944 875 |  | 47 500 | 25 632 643 | 25 632 643 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2012 | 5 759 913 | 3 000 000 | 1 050 000 |  | 9 809 913 | 10 409 913 |
 | + |  | Consommation 2012 |  | 6 462 375 |  |  |  | 6 462 375 |
 | 03 | Communication et international | Prévision LFI 2012 | 1 611 019 | 420 000 |  |  | 2 031 019 | 2 531 019 |
@@ -2070,7 +2070,7 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 25 703 322 | 1 350 000 | 27 053 322 | 25 703 322 | 1 350 000 | 27 053 322 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI | 25 703 322 | 1 350 000 | 27 053 322 | 25 703 322 | 1 350 000 | 27 053 322 |
 | 02 | Fonctionnement de l’institution | Prévision LFI | 6 311 534 | 4 115 000 | 10 426 534 | 6 311 534 | 4 115 000 | 10 426 534 |
 | + |  | Consommation |  | 5 755 000 | 5 755 000 |  | 5 755 000 | 5 755 000 |
 | 03 | Communication et international | Prévision LFI | 725 361 | 500 000 | 1 225 361 | 725 361 | 500 000 | 1 225 361 |

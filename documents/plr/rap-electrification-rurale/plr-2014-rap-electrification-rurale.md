@@ -337,8 +337,8 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 | + | Consommation 2014 |  | 35 283 327 | 35 283 327 |  |
 | 08 – Fonctionnement | Prévision LFI 2014 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + | Consommation 2014 | 393 935 |  | 393 935 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) | Prévision LFI 2014 |  | 500 000 | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) | Prévision LFI 2014 |  | 500 000 | 500 000 | 500 000 |
 | Total des AE prévues en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+34 286 378 |  | \+34 286 378 |  |
@@ -365,8 +365,8 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 | + | Consommation 2014 |  | 27 194 497 | 27 194 497 |  |
 | 08 – Fonctionnement | Prévision LFI 2014 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + | Consommation 2014 | 1 598 964 |  | 1 598 964 |  |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 | 500 000 |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) | Prévision LFI 2014 |  | 500 000 | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) | Prévision LFI 2014 |  | 500 000 | 500 000 | 500 000 |
 | Total des CP prévus en LFI |  | 1 400 000 | 368 200 000 | 369 600 000 | 369 600 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+146 686 766 |  | \+146 686 766 |  |
@@ -482,8 +482,8 @@ Le regroupement est en phase de finalisation sur le département de la Manche (5
 | + | Consommation |  | 35 283 327 | 35 283 327 |  | 27 194 497 | 27 194 497 |
 | 08 – Fonctionnement | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + | Consommation |  | 393 935 | 393 935 |  | 1 598 964 | 1 598 964 |
-| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| 10 – Intempéries(nouveau) |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 09 – Déclaration d'utilité publique (Très haute tension)(nouveau) | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| 10 – Intempéries(nouveau) | Prévision LFI |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | Total des crédits prévus en LFI |  |  | 369 600 000 | 369 600 000 |  | 369 600 000 | 369 600 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+34 286 378 | \+34 286 378 | 0 | \+146 686 766 | \+146 686 766 |
 | Total des crédits ouverts |  | 0 | 403 886 378 | 403 886 378 | 0 | 516 286 766 | 516 286 766 |
@@ -842,7 +842,7 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 | + | Consommation 2014 | 0 |  |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2014 | 1 400 000 | 1 400 000 |
 | + | Consommation 2014 | 78 200 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 0 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Consommation 2014 | 0 |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
 | Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
@@ -862,7 +862,7 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 | + | Consommation 2014 | 86 720 |  |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2014 | 1 400 000 | 1 400 000 |
 | + | Consommation 2014 | 980 646 |  |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 443 949 |  |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Consommation 2014 | 443 949 |  |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |
 | Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
@@ -884,12 +884,12 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | --- | --- | --- | --- |
 | 02 – Sites isolés | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
 | + | Consommation 2013 | 971 800 | 971 800 |
-| 03 – Installations de proximité en zone non interconnectée |  | 945 100 | 945 100 |
+| 03 – Installations de proximité en zone non interconnectée | Consommation 2013 | 945 100 | 945 100 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
 | + | Consommation 2013 | 198 780 | 198 780 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 200 000 | 200 000 |
 | + | Consommation 2013 | 0 | 0 |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 800 000 | 800 000 |
 | Total des AE prévues en LFI |  | 7 400 000 | 7 400 000 |
 | Total des AE consommées |  | 2 115 680 | 2 115 680 |
 <!-- /tableau -->
@@ -901,12 +901,12 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 | --- | --- | --- | --- |
 | 02 – Sites isolés | Prévision LFI 2013 | 4 920 000 | 4 920 000 |
 | + | Consommation 2013 | 0 | 0 |
-| 03 – Installations de proximité en zone non interconnectée |  | 0 | 0 |
+| 03 – Installations de proximité en zone non interconnectée | Consommation 2013 | 0 | 0 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI 2013 | 1 480 000 | 1 480 000 |
 | + | Consommation 2013 | 795 655 | 795 655 |
 | 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 200 000 | 200 000 |
 | + | Consommation 2013 | 597 141 | 597 141 |
-| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  | 800 000 | 800 000 |
+| 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Prévision LFI 2013 | 800 000 | 800 000 |
 | Total des CP prévus en LFI |  | 7 400 000 | 7 400 000 |
 | Total des CP consommés |  | 1 392 796 | 1 392 796 |
 <!-- /tableau -->
@@ -969,7 +969,7 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 | + | Consommation |  | 0 | 0 |  | 86 720 | 86 720 |
 | 04 – Maîtrise de la demande d'énergie | Prévision LFI |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
 | + | Consommation |  | 78 200 | 78 200 |  | 980 646 | 980 646 |
-| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  | 0 | 0 |  | 443 949 | 443 949 |
+| 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) | Consommation |  | 0 | 0 |  | 443 949 | 443 949 |
 | 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)(libellé modifié) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 7 400 000 | 7 400 000 |  | 7 400 000 | 7 400 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 603 046 | \+2 603 046 | 0 | \+5 999 596 | \+5 999 596 |

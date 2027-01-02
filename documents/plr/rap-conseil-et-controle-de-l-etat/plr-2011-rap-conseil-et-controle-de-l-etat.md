@@ -2053,7 +2053,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  |  | 36 596 025 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2010 | 5 534 161 | 3 229 143 | 1 000 000 |  | 9 763 304 | 9 763 304 |
 | + |  | Consommation 2010 |  |  | 1 000 000 |  |  | 1 000 000 |
-| 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
+| 03 | Communication et international | Prévision LFI 2010 | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des AE prévues en LFI |  |  | 30 656 882 | 5 889 143 | 1 000 000 | 50 000 | 37 596 025 | 37 596 025 |
 | Total des AE consommées |  |  | 30 656 882 | 5 939 143 | 1 000 000 |  |  | 37 596 025 |
 <!-- /tableau -->
@@ -2067,7 +2067,7 @@ Depuis la réforme de 2008, le Conseil n’a pas encore été saisi par une pét
 | + |  | Consommation 2010 | 30 656 882 | 5 939 143 |  |  |  | 36 596 025 |
 | 02 | Fonctionnement de l’institution | Prévision LFI 2010 | 5 534 161 | 3 240 000 | 1 000 000 |  | 9 774 161 | 9 774 161 |
 | + |  | Consommation 2010 |  |  | 1 000 000 |  |  | 1 000 000 |
-| 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
+| 03 | Communication et international | Prévision LFI 2010 | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des CP prévus en LFI |  |  | 30 656 882 | 5 900 000 | 1 000 000 | 50 000 | 37 606 882 | 37 606 882 |
 | Total des CP consommés |  |  | 30 656 882 | 5 939 143 | 1 000 000 |  |  | 37 596 025 |
 <!-- /tableau -->
@@ -2347,7 +2347,7 @@ Sources des données : CESE
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Représentation des activités économiques et sociales |  | 23 601 530 | 2 100 000 | 25 701 530 | 23 601 530 | 2 100 000 | 25 701 530 |
+| 01 | Représentation des activités économiques et sociales | Prévision LFI | 23 601 530 | 2 100 000 | 25 701 530 | 23 601 530 | 2 100 000 | 25 701 530 |
 | 02 | Fonctionnement de l’institution | Prévision LFI | 5 600 161 | 4 155 000 | 9 755 161 | 5 600 161 | 4 155 000 | 9 755 161 |
 | + |  | Consommation |  | 6 705 000 | 6 705 000 |  | 6 705 000 | 6 705 000 |
 | 03 | Communication et international | Prévision LFI | 1 595 730 | 450 000 | 2 045 730 | 1 595 730 | 450 000 | 2 045 730 |

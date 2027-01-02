@@ -23,6 +23,8 @@ p014-t242	6:*			action:p177-03 etape:lfi fonds-de-concours:inclus
 p014-t242	7:*			action:p177-03 etape:execution
 p014-t242	8:*			action:p177-04 etape:lfi fonds-de-concours:inclus
 p014-t242	9:*			action:p177-04 etape:execution
+p014-t242	10:*			etape:lfi fonds-de-concours:inclus programme:p202
+p014-t242	11:*			action:p202-03 etape:lfi fonds-de-concours:inclus programme:p202
 p014-t242	13:*			etape:lfi fonds-de-concours:inclus programme:p147
 p014-t242	14:*			etape:execution programme:p147
 p014-t242	15:*			action:p147-01 etape:lfi fonds-de-concours:inclus
@@ -92,6 +94,10 @@ p014-t242	9:2	87832570
 p014-t242	9:3	60730416		
 p014-t242	9:4	90545511		
 p014-t242	9:5	60267770		
+p014-t242	10:2	0		
+p014-t242	10:4	0		
+p014-t242	11:2	0		
+p014-t242	11:4	0		
 p014-t242	13:2	1141019317		
 p014-t242	13:3	769572570		
 p014-t242	13:4	1020019317		

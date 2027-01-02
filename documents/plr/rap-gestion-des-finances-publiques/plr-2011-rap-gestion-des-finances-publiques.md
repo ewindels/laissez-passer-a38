@@ -361,7 +361,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 2 051 301 052 | 2 024 241 104 | 2 044 363 379 | 2 026 974 462 |
 | › 03 Fiscalité des particuliers et fiscalité directe locale | Prévision LFI y.c. FDC et ADP | 1 775 467 316 | 2 004 892 570 | 1 775 867 316 | 2 006 682 570 |
 | + | Consommation | 1 951 581 832 | 1 917 130 131 | 1 945 297 401 | 1 923 576 809 |
-| › 04 Fiscalité des marchandises et des moyens de transport (ancien) |  | 50 226 880 |  | 50 226 880 |  |
+| › 04 Fiscalité des marchandises et des moyens de transport (ancien) | Consommation | 50 226 880 |  | 50 226 880 |  |
 | › 05 Gestion financière de l’État hors fiscalité | Prévision LFI y.c. FDC et ADP | 525 850 711 | 565 633 888 | 525 950 711 | 566 523 888 |
 | + | Consommation | 559 971 081 | 632 012 879 | 555 678 208 | 615 656 101 |
 | › 06 Gestion des pensions | Prévision LFI y.c. FDC et ADP | 74 093 441 | 74 688 229 | 73 413 441 | 74 088 229 |
@@ -398,12 +398,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 16 706 299 | 21 199 265 | 18 185 619 | 22 474 826 |
 | 05 Prestations d’appui et support | Prévision LFI y.c. FDC et ADP | 535 105 190 | 466 744 490 | 451 191 445 | 449 245 255 |
 | + | Consommation | 513 435 990 | 479 961 040 | 450 057 153 | 457 801 139 |
-| 06 Présidence française du G8/G20 (ancien) |  | 3 232 733 |  | 1 032 736 |  |
+| 06 Présidence française du G8/G20 (ancien) | Consommation | 3 232 733 |  | 1 032 736 |  |
 | 302 Facilitation et sécurisation des échanges | Prévision LFI y.c. FDC et ADP | 1 601 338 065 | 1 609 749 702 | 1 598 093 259 | 1 611 486 163 |
 | + | Consommation | 1 536 485 117 | 1 597 378 793 | 1 536 294 326 | 1 599 556 551 |
 | 01 Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | Prévision LFI y.c. FDC et ADP | 428 795 889 | 439 068 742 | 429 194 755 | 439 903 020 |
 | + | Consommation | 266 743 466 | 424 420 983 | 265 998 177 | 425 793 828 |
-| 02 Lutte contre la grande fraude douanière (ancien) |  | 138 308 569 |  | 138 306 525 |  |
+| 02 Lutte contre la grande fraude douanière (ancien) | Consommation | 138 308 569 |  | 138 306 525 |  |
 | 03 Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI y.c. FDC et ADP | 174 254 959 | 170 272 097 | 166 262 070 | 173 903 457 |
 | + | Consommation | 136 366 344 | 173 621 680 | 145 270 630 | 159 596 258 |
 | 04 Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI y.c. FDC et ADP | 243 705 119 | 244 593 993 | 246 437 166 | 245 591 321 |
@@ -754,7 +754,7 @@ Consommations sur le titre 4 : 29
 | + |  | Consommation 2010 | 1 979 351 976 | 66 593 853 | 5 355 223 |  |  | 2 051 301 052 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2010 | 1 669 332 000 | 95 542 316 | 9 800 000 |  | 1 774 674 316 | 1 775 467 316 |
 | + |  | Consommation 2010 | 1 859 749 884 | 89 329 125 | 2 502 823 |  |  | 1 951 581 832 |
-| 04 | Fiscalité des marchandises et des moyens de transport |  | 50 226 880 |  |  |  |  | 50 226 880 |
+| 04 | Fiscalité des marchandises et des moyens de transport | Consommation 2010 | 50 226 880 |  |  |  |  | 50 226 880 |
 | 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2010 | 498 287 000 | 23 063 211 | 3 200 000 |  | 524 550 211 | 525 850 711 |
 | + |  | Consommation 2010 | 536 689 906 | 23 081 813 | 199 362 |  |  | 559 971 081 |
 | 06 | Gestion des pensions | Prévision LFI 2010 | 62 004 874 | 11 478 567 | 210 000 | 400 000 | 74 093 441 | 74 093 441 |
@@ -786,7 +786,7 @@ Consommations sur le titre 4 : 29
 | + |  | Consommation 2010 | 1 979 351 976 | 64 063 913 | 947 490 |  |  | 2 044 363 379 |
 | 03 | Fiscalité des particuliers et fiscalité directe locale | Prévision LFI 2010 | 1 669 332 000 | 95 842 316 | 9 900 000 |  | 1 775 074 316 | 1 775 867 316 |
 | + |  | Consommation 2010 | 1 859 749 884 | 83 783 482 | 1 764 035 |  |  | 1 945 297 401 |
-| 04 | Fiscalité des marchandises et des moyens de transport |  | 50 226 880 |  |  |  |  | 50 226 880 |
+| 04 | Fiscalité des marchandises et des moyens de transport | Consommation 2010 | 50 226 880 |  |  |  |  | 50 226 880 |
 | 05 | Gestion financière de l’État hors fiscalité | Prévision LFI 2010 | 498 287 000 | 23 163 211 | 3 200 000 |  | 524 650 211 | 525 950 711 |
 | + |  | Consommation 2010 | 536 689 906 | 18 973 476 | 14 826 |  |  | 555 678 208 |
 | 06 | Gestion des pensions | Prévision LFI 2010 | 62 004 874 | 10 798 567 | 210 000 | 400 000 | 73 413 441 | 73 413 441 |

@@ -292,7 +292,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 239 382 918 | 637 686 489 | 239 377 505 | 637 633 142 |
 | › 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI y.c. FDC et ADP | 15 761 288 | 29 984 392 | 15 761 288 | 29 984 392 |
 | + | Consommation | 25 018 070 | 31 520 523 | 25 268 262 | 31 532 572 |
-| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) |  |  | 60 002 000 |  | 60 002 000 |
+| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) | Prévision LFI y.c. FDC et ADP |  | 60 002 000 |  | 60 002 000 |
 | 157 – Handicap et dépendance | Prévision LFI y.c. FDC et ADP | 11 601 250 992 | 11 699 547 816 | 11 601 250 992 | 11 699 547 816 |
 | + | Consommation | 11 909 965 336 | 12 117 135 139 | 11 911 627 460 | 12 115 877 720 |
 | › 01 – Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI y.c. FDC et ADP | 66 809 003 | 67 967 269 | 66 809 003 | 67 967 269 |
@@ -327,7 +327,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 45 988 987 | 45 993 084 | 52 641 070 | 43 796 519 |
 | › 12 – Affaires immobilières | Prévision LFI y.c. FDC et ADP | 77 783 815 | 62 908 134 | 73 682 128 | 73 246 553 |
 | + | Consommation | 75 897 844 | 48 742 328 | 81 323 907 | 79 216 242 |
-| › 13 – Certification des formations(ancien) |  | 1 891 297 |  | 1 917 892 |  |
+| › 13 – Certification des formations(ancien) | Consommation | 1 891 297 |  | 1 917 892 |  |
 | › 14 – Communication | Prévision LFI y.c. FDC et ADP | 5 759 644 | 5 751 644 | 5 759 644 | 5 751 644 |
 | + | Consommation | 5 245 301 | 4 965 739 | 5 047 308 | 5 034 397 |
 | › 15 – Affaires européennes et internationales | Prévision LFI y.c. FDC et ADP | 6 431 876 | 5 953 048 | 6 431 876 | 5 953 048 |
@@ -915,7 +915,7 @@ Le financement sous forme de dotation globale a donc permis, grâce à la mise e
 | --- | --- | --- | --- | --- | --- |
 | 11 – Prime d'activité et autres dispositifs(libellé modifié) | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
 | + | Consommation 2016 |  | 4 744 023 040 | 4 744 023 040 |  |
-| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 12 – Economie sociale et solidaire | Prévision LFI 2016 |  | 245 000 | 245 000 | 245 000 |
 | 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
 | + | Consommation 2016 | 116 778 | 371 396 | 488 174 |  |
 | 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
@@ -926,7 +926,7 @@ Le financement sous forme de dotation globale a donc permis, grâce à la mise e
 | + | Consommation 2016 | 5 861 169 | 631 825 320 | 637 686 489 |  |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
 | + | Consommation 2016 | 2 966 896 | 28 553 627 | 31 520 523 |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) | Prévision LFI 2016 |  | 60 002 000 | 60 002 000 | 60 002 000 |
 | Total des AE prévues en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+323 070 357 |  | \+323 070 357 |  |
@@ -943,7 +943,7 @@ Le financement sous forme de dotation globale a donc permis, grâce à la mise e
 | --- | --- | --- | --- | --- | --- |
 | 11 – Prime d'activité et autres dispositifs(libellé modifié) | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
 | + | Consommation 2016 |  | 4 744 023 040 | 4 744 023 040 |  |
-| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 12 – Economie sociale et solidaire | Prévision LFI 2016 |  | 245 000 | 245 000 | 245 000 |
 | 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
 | + | Consommation 2016 | 196 614 | 276 396 | 473 010 |  |
 | 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
@@ -954,7 +954,7 @@ Le financement sous forme de dotation globale a donc permis, grâce à la mise e
 | + | Consommation 2016 | 5 861 810 | 631 771 332 | 637 633 142 |  |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
 | + | Consommation 2016 | 2 957 945 | 28 574 627 | 31 532 572 |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) | Prévision LFI 2016 |  | 60 002 000 | 60 002 000 | 60 002 000 |
 | Total des CP prévus en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+323 523 032 |  | \+323 523 032 |  |
@@ -1157,7 +1157,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prime d'activité et autres dispositifs(libellé modifié) | Prévision LFI |  | 4 364 007 000 | 4 364 007 000 |  | 4 364 007 000 | 4 364 007 000 |
 | + | Consommation |  | 4 744 023 040 | 4 744 023 040 |  | 4 744 023 040 | 4 744 023 040 |
-| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 |  | 245 000 | 245 000 |
+| 12 – Economie sociale et solidaire | Prévision LFI |  | 245 000 | 245 000 |  | 245 000 | 245 000 |
 | 13 – Autres expérimentations | Prévision LFI |  | 845 639 | 845 639 |  | 845 639 | 845 639 |
 | + | Consommation |  | 488 174 | 488 174 |  | 473 010 | 473 010 |
 | 14 – Aide alimentaire | Prévision LFI |  | 44 211 902 | 44 211 902 |  | 44 211 902 | 44 211 902 |
@@ -1168,7 +1168,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 637 686 489 | 637 686 489 |  | 637 633 142 | 637 633 142 |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI |  | 29 984 392 | 29 984 392 |  | 29 984 392 | 29 984 392 |
 | + | Consommation |  | 31 520 523 | 31 520 523 |  | 31 532 572 | 31 532 572 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) |  |  | 60 002 000 | 60 002 000 |  | 60 002 000 | 60 002 000 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)(nouveau) | Prévision LFI |  | 60 002 000 | 60 002 000 |  | 60 002 000 | 60 002 000 |
 | Total des crédits prévus en LFI |  |  | 5 143 182 243 | 5 143 182 243 |  | 5 143 182 243 | 5 143 182 243 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+323 070 357 | \+323 070 357 | 0 | \+323 523 032 | \+323 523 032 |
 | Total des crédits ouverts |  | 0 | 5 466 252 600 | 5 466 252 600 | 0 | 5 466 705 275 | 5 466 705 275 |
@@ -4576,7 +4576,7 @@ On peut souligner l’exemple de la mise en ligne des données administratives s
 | + | Consommation 2015 |  | 45 242 574 | 746 413 |  |  | 45 988 987 |
 | 12 – Affaires immobilières | Prévision LFI 2015 |  | 77 783 815 |  |  | 77 783 815 | 77 783 815 |
 | + | Consommation 2015 |  | 75 917 352 | -19 508 |  |  | 75 897 844 |
-| 13 – Certification des formations |  |  | 1 783 710 |  | 107 587 |  | 1 891 297 |
+| 13 – Certification des formations | Consommation 2015 |  | 1 783 710 |  | 107 587 |  | 1 891 297 |
 | 14 – Communication | Prévision LFI 2015 |  | 5 741 644 |  | 18 000 | 5 759 644 | 5 759 644 |
 | + | Consommation 2015 |  | 5 225 301 |  | 20 000 |  | 5 245 301 |
 | 15 – Affaires européennes et internationales | Prévision LFI 2015 |  | 3 546 876 |  | 2 885 000 | 6 431 876 | 6 431 876 |
@@ -4614,7 +4614,7 @@ On peut souligner l’exemple de la mise en ligne des données administratives s
 | + | Consommation 2015 |  | 51 944 699 | 696 371 |  |  | 52 641 070 |
 | 12 – Affaires immobilières | Prévision LFI 2015 |  | 73 682 128 |  |  | 73 682 128 | 73 682 128 |
 | + | Consommation 2015 |  | 81 323 907 | 0 |  |  | 81 323 907 |
-| 13 – Certification des formations |  |  | 1 810 305 |  | 107 587 |  | 1 917 892 |
+| 13 – Certification des formations | Consommation 2015 |  | 1 810 305 |  | 107 587 |  | 1 917 892 |
 | 14 – Communication | Prévision LFI 2015 |  | 5 741 644 |  | 18 000 | 5 759 644 | 5 759 644 |
 | + | Consommation 2015 |  | 5 027 308 |  | 20 000 |  | 5 047 308 |
 | 15 – Affaires européennes et internationales | Prévision LFI 2015 |  | 3 546 876 |  | 2 885 000 | 6 431 876 | 6 431 876 |

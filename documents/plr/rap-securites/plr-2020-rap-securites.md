@@ -2633,8 +2633,8 @@ Cette répartition indicative des effectifs est issue des données restituées p
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03 – Sécurité routière | Prévision LFI y.c. FdC et AdP | 449 708 805 |  | 449 708 805 | 449 708 805 |  | 449 708 805 |
 | + | Réalisation | 440 999 052 |  | 440 999 052 | 440 999 052 |  | 440 999 052 |
-| › 03.01 – Sécurité routière - |  | 21 136 314 |  | 21 136 314 | 21 136 314 |  | 21 136 314 |
-| › Administration centrale et cabinet |  |  |  | 0 |  |  | 0 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 21 136 314 |  | 21 136 314 | 21 136 314 |  | 21 136 314 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 | › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 428 572 491 |  | 428 572 491 | 428 572 491 |  | 428 572 491 |
 | + | Réalisation | 440 999 052 |  | 440 999 052 | 440 999 052 |  | 440 999 052 |
 <!-- /tableau -->

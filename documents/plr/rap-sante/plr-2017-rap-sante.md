@@ -665,7 +665,7 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 653 272 | 535 000 | 1 188 272 |  |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 582 887 | 3 791 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 761 459 | 3 879 677 | 126 641 136 |  |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 34 668 000 | 35 326 804 | 53 326 804 |
 | + | Consommation 2017 | 957 828 | 58 387 511 | 59 345 339 |  |
 | Total des AE prévues en LFI |  | 356 315 255 | 85 104 370 | 441 419 625 | 459 419 625 |
@@ -694,7 +694,7 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 681 558 | 435 000 | 1 116 558 |  |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 682 887 | 3 691 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 749 566 | 3 929 677 | 126 679 243 |  |
-| 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2017 | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 35 968 000 | 36 626 804 | 54 626 804 |
 | + | Consommation 2017 | 935 581 | 59 741 959 | 60 677 540 |  |
 | Total des CP prévus en LFI |  | 356 415 255 | 86 304 370 | 442 719 625 | 460 719 625 |
@@ -908,7 +908,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + | Consommation |  | 1 188 272 | 1 188 272 |  | 1 116 558 | 1 116 558 |
 | 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI |  | 130 373 889 | 130 373 889 |  | 130 373 889 | 130 373 889 |
 | + | Consommation |  | 126 641 136 | 126 641 136 |  | 126 679 243 | 126 679 243 |
-| 18 – Projets régionaux de santé |  |  | 35 000 | 35 000 |  | 35 000 | 35 000 |
+| 18 – Projets régionaux de santé | Prévision LFI |  | 35 000 | 35 000 |  | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI |  | 35 326 804 | 53 326 804 |  | 36 626 804 | 54 626 804 |
 | + | Consommation |  | 59 345 339 | 59 345 339 |  | 60 677 540 | 60 677 540 |
 | Total des crédits prévus en LFI |  |  | 441 419 625 | 459 419 625 |  | 442 719 625 | 460 719 625 |
@@ -2650,19 +2650,19 @@ Avertissement
 | 102 - Formation initiale et continue de niveau master | Budget initial 2017 | 28 808 | 3 577 | 3 577 |  |  | 155 | 287 | 32 540 | 32 672 |
 | + | Compte de résultat 2017 (1) | 31 924 | 4 143 | 3 826 |  |  |  |  | 36 067 | 35 750 |
 | 103 - Formation initiale et continue de niveau doctorat |  |  |  |  |  |  |  |  |  |  |
-| 105 - Bibliothèque et documentation |  | 4 | 283 | 291 | 0 |  | 60 | 59 | 347 | 354 |
-| 106 - Recherche sciences de la vie, biotechnologie et santé |  | 3 | 324 | 279 |  |  | 73 | 97 | 400 | 379 |
-| 111 - Recherche science de l'homme |  | 25 | 137 | 106 |  |  |  |  | 162 | 131 |
+| 105 - Bibliothèque et documentation | Compte de résultat 2017 (1) | 4 | 283 | 291 | 0 |  | 60 | 59 | 347 | 354 |
+| 106 - Recherche sciences de la vie, biotechnologie et santé | Compte de résultat 2017 (1) | 3 | 324 | 279 |  |  | 73 | 97 | 400 | 379 |
+| 111 - Recherche science de l'homme | Compte de résultat 2017 (1) | 25 | 137 | 106 |  |  |  |  | 162 | 131 |
 | 112 - Recherche transversale | Budget initial 2017 | 7 623 | 2 968 | 2 968 |  |  | 289 | 289 | 10 880 | 10 880 |
 | + | Compte de résultat 2017 (1) | 4 758 | 1 171 | 985 |  |  | 8 | 9 | 5 937 | 5 752 |
-| 113 - Diffusion des savoirs et musées : |  | 1 539 |  |  |  |  |  |  | 1 539 | 1 539 |
-| Expertise et valorisation |  | 717 | 993 | 780 |  |  | 271 | 267 | 1 981 | 1 764 |
+| 113 - Diffusion des savoirs et musées : Expertise et valorisation | Budget initial 2017 | 1 539 |  |  |  |  |  |  | 1 539 | 1 539 |
+| + | Compte de résultat 2017 (1) | 717 | 993 | 780 |  |  | 271 | 267 | 1 981 | 1 764 |
 | 114 - Immobilier dont activité hôtellerie et restauration | Budget initial 2017 | 1 230 | 2 496 | 2 496 |  |  | 1 296 | 519 | 5 022 | 4 245 |
 | + | Compte de résultat 2017 (1) | 1 166 | 1 415 | 1 345 |  |  | 424 | 339 | 3 005 | 2 850 |
 | 115 - Pilotage et support yc programmes à l'international et partenariats | Budget initial 2017 | 6 938 | 3 776 | 3 776 |  |  | 873 | 904 | 11 587 | 11 618 |
 | + | Compte de résultat 2017 (1) | 7 007 | 4 311 | 3 944 |  |  | 161 | 150 | 11 479 | 11 101 |
-| 201 - Aides directes aux étudiants |  |  | 176 | 176 |  |  |  |  | 176 | 176 |
-| 202 - Aides indirectes aux étudiants |  | 10 | 56 | 36 |  |  |  |  | 66 | 46 |
+| 201 - Aides directes aux étudiants | Compte de résultat 2017 (1) |  | 176 | 176 |  |  |  |  | 176 | 176 |
+| 202 - Aides indirectes aux étudiants | Compte de résultat 2017 (1) | 10 | 56 | 36 |  |  |  |  | 66 | 46 |
 | 203 - Santé des étudiants, associations sportives et culturelles |  |  |  |  |  |  |  |  |  |  |
 | Budget initial 2017 |  | 46 138 | 12 817 | 12 817 |  |  | 2 613 | 1 999 | 61 568 | 60 954 |
 | Compte financier 2017 (1) |  | 45 614 | 13 009 | 11 768 | 0 |  | 997 | 921 | 59 620 | 58 303 |

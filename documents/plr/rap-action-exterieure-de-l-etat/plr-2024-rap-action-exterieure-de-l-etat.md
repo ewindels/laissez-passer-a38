@@ -7361,8 +7361,8 @@ Ce succès a été confirmé durant l’année 2024 au cours de laquelle le taux
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 207 374 042 | 42 546 747 | 249 920 789 | 207 374 042 | 42 146 747 | 249 520 789 |
 | + | Consommation | 195 812 819 | 44 129 007 | 239 941 826 | 195 812 819 | 42 808 079 | 238 620 898 |
-| 02 – Accès des élèves français au réseau |  |  | 120 500 000 | 120 500 000 |  | 120 500 000 | 120 500 000 |
-| AEFE et à la langue française |  |  | 107 610 000 | 107 610 000 |  | 107 610 000 | 107 610 000 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI |  | 120 500 000 | 120 500 000 |  | 120 500 000 | 120 500 000 |
+| + | Consommation |  | 107 610 000 | 107 610 000 |  | 107 610 000 | 107 610 000 |
 | 03 – Instruction des demandes de visa | Prévision LFI | 64 280 913 | 2 580 000 | 66 860 913 | 64 280 913 | 2 580 000 | 66 860 913 |
 | + | Consommation | 65 270 940 | 2 424 656 | 67 695 595 | 65 270 940 | 2 426 885 | 67 697 825 |
 | Total des crédits prévus en LFI * |  | 271 654 955 | 165 626 747 | 437 281 702 | 271 654 955 | 165 226 747 | 436 881 702 |

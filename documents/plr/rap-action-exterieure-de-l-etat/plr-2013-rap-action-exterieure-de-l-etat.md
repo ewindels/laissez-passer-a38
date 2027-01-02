@@ -304,8 +304,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 133 485 |  | 309 366 |  |
 | 02 Organisation du sommet du G20 (ancien) | Prévision LFI y.c. FDC et ADP |  |  | 15 000 000 |  |
 | + | Consommation | 1 100 869 |  | 13 088 380 |  |
-| 03 Activités diplomatiques préparatoires aux sommets du G20 et du G8 (ancien) |  | 1 847 718 |  | 2 318 748 |  |
-| 04 Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes (ancien) |  | 23 932 |  | 192 291 |  |
+| 03 Activités diplomatiques préparatoires aux sommets du G20 et du G8 (ancien) | Consommation | 1 847 718 |  | 2 318 748 |  |
+| 04 Organisation de réunions relevant de la compétence du ministère des affaires étrangères et européennes (ancien) | Consommation | 23 932 |  | 192 291 |  |
 | 05 Organisation de réunions relevant de la compétence du ministère de l’économie, de l’industrie et de l’emploi (ancien) | Prévision LFI y.c. FDC et ADP |  |  | 1 000 000 |  |
 | + | Consommation | -11 714 |  | 71 965 |  |
 | 06 Activités interministérielles (ancien) | Prévision LFI y.c. FDC et ADP |  |  | 1 000 000 |  |

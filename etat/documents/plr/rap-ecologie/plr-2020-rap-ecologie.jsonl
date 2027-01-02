@@ -3,6 +3,10 @@
 {"controle": "contradiction", "tableaux": ["cour-des-comptes-2020-neb-ecologie#p057", "plr-2020-rap-ecologie#p417"]}
 {"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-neb-ecologie#p051-t340", "cour-des-comptes-2026-filiere-automobile#p109-t394", "plr-2020-rap-ecologie#p417", "plr-2021-rap-ecologie#p424", "senat-2026-r504-filiere-automobile#p199-t394"]}
 {"controle": "contradiction", "tableaux": ["cour-des-comptes-2022-cheque-energie#p047-t496", "plr-2020-rap-ecologie#p415"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p015-t249", "plf-2020-pap-ecologie#p364-t263", "plr-2020-rap-ecologie#p397-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p015-t249", "plf-2020-pap-ecologie#p364-t446", "plr-2020-rap-ecologie#p397-t518"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p364-t263", "plr-2020-rap-ecologie#p397-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-ecologie#p364-t446", "plr-2020-rap-ecologie#p397-t518"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p090-t205"}
 {"controle": "en-tete-repete", "tableau": "p090-t499"}
@@ -49,19 +53,13 @@
 {"controle": "en-tete-repete", "tableau": "p524-t600"}
 {"controle": "en-tete-repete", "tableau": "p529-t214"}
 {"controle": "en-tete-repete", "tableau": "p529-t508"}
-{"controle": "montant-en-double", "tableau": "p452-t361"}
 {"controle": "plusieurs-montants", "tableau": "p040-t688"}
-{"controle": "plusieurs-montants", "tableau": "p041-t584"}
-{"controle": "plusieurs-montants", "tableau": "p042-t327"}
 {"controle": "plusieurs-montants", "tableau": "p160-t263"}
 {"controle": "plusieurs-montants", "tableau": "p160-t454"}
 {"controle": "plusieurs-montants", "tableau": "p325-t262"}
 {"controle": "plusieurs-montants", "tableau": "p325-t594"}
 {"controle": "plusieurs-montants", "tableau": "p326-t390"}
 {"controle": "plusieurs-montants", "tableau": "p326-t649"}
-{"controle": "plusieurs-montants", "tableau": "p397-t262"}
-{"controle": "plusieurs-montants", "tableau": "p397-t518"}
-{"controle": "plusieurs-montants", "tableau": "p452-t361"}
 {"controle": "plusieurs-montants", "tableau": "p474-t262"}
 {"controle": "plusieurs-montants", "tableau": "p475-t348"}
 {"controle": "plusieurs-montants", "tableau": "p476-t551"}

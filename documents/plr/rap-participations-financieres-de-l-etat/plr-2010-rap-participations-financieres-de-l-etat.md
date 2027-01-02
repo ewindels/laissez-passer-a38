@@ -825,7 +825,7 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI |  | 890 000 000 | 890 000 000 |  | 890 000 000 | 890 000 000 |
 | + |  | Consommation |  | 6 242 792 234 | 6 242 792 234 |  | 6 242 792 234 | 6 242 792 234 |
-| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | 60 265 332 | 60 265 332 |  | 60 265 332 | 60 265 332 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société | Consommation |  | 60 265 332 | 60 265 332 |  | 60 265 332 | 60 265 332 |
 | 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + |  | Consommation |  | 407 300 000 | 407 300 000 |  | 407 300 000 | 407 300 000 |
 | 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |

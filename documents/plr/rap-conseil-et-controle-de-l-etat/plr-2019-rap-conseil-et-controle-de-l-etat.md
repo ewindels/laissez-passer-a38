@@ -2017,7 +2017,7 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 25 402 690 | 1 699 164 | 27 101 854 | 27 101 854 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2019 | 25 402 690 | 1 699 164 | 27 101 854 | 27 101 854 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2019 | 8 781 187 | 2 899 480 | 11 680 667 | 13 680 667 |
 | + | Consommation 2019 |  | 7 449 294 | 7 449 294 |  |
 | 03 – Communication et international | Prévision LFI 2019 | 749 442 | 707 000 | 1 456 442 | 1 456 442 |
@@ -2034,7 +2034,7 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 25 402 690 | 1 699 164 | 27 101 854 | 27 101 854 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2019 | 25 402 690 | 1 699 164 | 27 101 854 | 27 101 854 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2019 | 8 781 187 | 2 899 480 | 11 680 667 | 13 680 667 |
 | + | Consommation 2019 |  | 7 449 294 | 7 449 294 |  |
 | 03 – Communication et international | Prévision LFI 2019 | 749 442 | 707 000 | 1 456 442 | 1 456 442 |
@@ -2055,7 +2055,7 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 25 046 884 | 1 699 164 | 26 746 048 | 26 746 048 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2018 | 25 046 884 | 1 699 164 | 26 746 048 | 26 746 048 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2018 | 8 751 459 | 2 893 836 | 11 645 295 | 13 745 295 |
 | + | Consommation 2018 |  | 6 183 946 |  | 6 183 946 |
 | 03 – Communication et international | Prévision LFI 2018 | 949 165 | 707 000 | 1 656 165 | 1 656 165 |
@@ -2069,7 +2069,7 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 25 046 884 | 1 699 164 | 26 746 048 | 26 746 048 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI 2018 | 25 046 884 | 1 699 164 | 26 746 048 | 26 746 048 |
 | 02 – Fonctionnement de l'institution | Prévision LFI 2018 | 8 751 459 | 2 893 836 | 11 645 295 | 13 745 295 |
 | + | Consommation 2018 |  | 6 183 946 |  | 6 183 946 |
 | 03 – Communication et international | Prévision LFI 2018 | 949 165 | 707 000 | 1 656 165 | 1 656 165 |
@@ -2151,7 +2151,7 @@ La consommation d’électricité a baissé légèrement en 2019, en raison de n
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Représentation des activités économiques et sociales |  | 25 402 690 | 1 699 164 | 27 101 854 | 25 402 690 | 1 699 164 | 27 101 854 |
+| 01 – Représentation des activités économiques et sociales | Prévision LFI | 25 402 690 | 1 699 164 | 27 101 854 | 25 402 690 | 1 699 164 | 27 101 854 |
 | 02 – Fonctionnement de l'institution | Prévision LFI | 8 781 187 | 2 899 480 | 13 680 667 | 8 781 187 | 2 899 480 | 13 680 667 |
 | + | Consommation |  | 7 449 294 | 7 449 294 |  | 7 449 294 | 7 449 294 |
 | 03 – Communication et international | Prévision LFI | 749 442 | 707 000 | 1 456 442 | 749 442 | 707 000 | 1 456 442 |

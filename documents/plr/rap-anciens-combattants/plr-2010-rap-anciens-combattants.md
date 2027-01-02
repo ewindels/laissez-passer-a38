@@ -215,7 +215,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 11 653 983 | 3 312 206 | 11 653 190 | 3 312 182 |
 | › 05 Soutien | Prévision LFI y.c. FDC et ADP | 50 509 307 | 31 787 948 | 50 509 307 | 31 787 948 |
 | + | Consommation | 51 173 866 | 34 371 388 | 51 162 551 | 34 455 453 |
-| › 06 Réparation des conséquences sanitaires des essais nucléaires français (nouveau) |  |  | 10 000 000 |  | 10 000 000 |
+| › 06 Réparation des conséquences sanitaires des essais nucléaires français (nouveau) | Prévision LFI y.c. FDC et ADP |  | 10 000 000 |  | 10 000 000 |
 | 158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 105 997 830 | 96 512 091 | 105 397 830 | 96 960 109 |
 | + | Consommation | 125 629 349 | 108 758 879 | 125 201 465 | 109 053 022 |
 | › 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI y.c. FDC et ADP | 58 279 782 | 51 794 237 | 57 679 782 | 52 242 255 |
@@ -1744,7 +1744,7 @@ A mesure des fermetures, l’activité « pensions militaires d’invalidité »
 | + |  | Consommation 2010 | 995 474 | 2 307 512 |  | 9 220 | 3 312 206 |  |
 | 05 | Soutien | Prévision LFI 2010 | 29 052 654 | 2 726 794 |  |  | 31 779 448 | 31 787 948 |
 | + |  | Consommation 2010 | 30 257 893 | 4 243 775 | -130 280 |  | 34 371 388 |  |
-| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) |  |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) | Prévision LFI 2010 |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des AE prévues en LFI |  |  | 31 112 966 | 74 107 033 |  | 3 075 874 398 | 3 181 094 397 | 3 181 337 397 |
 <!-- /tableau -->
 
@@ -1804,7 +1804,7 @@ A mesure des fermetures, l’activité « pensions militaires d’invalidité »
 | + |  | Consommation 2010 | 995 474 | 2 307 488 |  | 9 220 | 3 312 182 |  |
 | 05 | Soutien | Prévision LFI 2010 | 29 052 654 | 2 726 794 |  |  | 31 779 448 | 31 787 948 |
 | + |  | Consommation 2010 | 30 257 893 | 4 197 560 | 0 |  | 34 455 453 |  |
-| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) |  |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) | Prévision LFI 2010 |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Total des CP prévus en LFI |  |  | 31 112 966 | 74 107 033 |  | 3 075 874 398 | 3 181 094 397 | 3 181 337 397 |
 <!-- /tableau -->
 
@@ -2416,7 +2416,7 @@ D’autre part, l’institution s’inscrit comme établissement d’aval des h�
 | + |  | Consommation | 995 474 | 2 316 732 | 3 312 206 | 995 474 | 2 316 708 | 3 312 182 |
 | 05 | Soutien | Prévision LFI | 29 052 654 | 2 726 794 | 31 787 948 | 29 052 654 | 2 726 794 | 31 787 948 |
 | + |  | Consommation | 30 257 893 | 4 113 495 | 34 371 388 | 30 257 893 | 4 197 560 | 34 455 453 |
-| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 06 | Réparation des conséquences sanitaires des essais nucléaires français (nouveau) | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
 <!-- p. 80 -->

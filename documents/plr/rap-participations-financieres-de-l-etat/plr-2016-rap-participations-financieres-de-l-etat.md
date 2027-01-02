@@ -506,7 +506,7 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 | + | Consommation 2016 |  | 150 000 000 | 150 000 000 |  |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2016 | 2 499 239 |  | 2 499 239 |  |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  | 0 |  | 0 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2016 | 0 |  | 0 | 0 |
 | Total des AE prévues en LFI |  | 100 000 000 | 2 579 000 000 | 2 679 000 000 | 2 679 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+5 445 382 443 |  | \+5 445 382 443 |  |
@@ -527,7 +527,7 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 | + | Consommation 2016 |  | 150 000 000 | 150 000 000 |  |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2016 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2016 | 2 499 239 |  | 2 499 239 |  |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  | 0 |  | 0 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2016 | 0 |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 100 000 000 | 2 579 000 000 | 2 679 000 000 | 2 679 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+5 445 342 172 |  | \+5 445 342 172 |  |
@@ -648,7 +648,7 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 | + | Consommation |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
 | 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | + | Consommation |  | 2 499 239 | 2 499 239 |  | 2 499 239 | 2 499 239 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 |  | 0 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 2 679 000 000 | 2 679 000 000 |  | 2 679 000 000 | 2 679 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+5 445 382 443 | \+5 445 382 443 | 0 | \+5 445 342 172 | \+5 445 342 172 |
 | Total des crédits ouverts |  | 0 | 8 124 382 443 | 8 124 382 443 | 0 | 8 124 342 172 | 8 124 342 172 |

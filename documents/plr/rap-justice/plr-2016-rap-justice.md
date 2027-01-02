@@ -364,7 +364,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 15 551 163 | 21 858 279 | 15 329 310 | 21 967 029 |
 | › 04 – Médiation familiale et espaces de rencontre | Prévision LFI y.c. FDC et ADP | 3 263 500 | 3 552 500 | 3 263 500 | 3 552 500 |
 | + | Consommation | 4 165 171 | 4 686 805 | 4 165 171 | 4 686 805 |
-| › 05 – Indemnisation des avoués |  | 0 |  | 0 |  |
+| › 05 – Indemnisation des avoués | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | 310 – Conduite et pilotage de la politique de la justice | Prévision LFI y.c. FDC et ADP | 357 598 747 | 414 367 486 | 318 938 747 | 346 637 822 |
 | + | Consommation | 308 912 364 | 345 164 031 | 320 450 069 | 334 915 416 |
 | › 01 – État major | Prévision LFI y.c. FDC et ADP | 9 773 736 | 10 261 172 | 9 773 736 | 10 261 172 |
@@ -7785,7 +7785,7 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 | + | Consommation 2015 | 15 055 | 15 536 108 |  | 15 551 163 |
 | 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2015 | 0 | 3 263 500 | 3 263 500 | 3 263 500 |
 | + | Consommation 2015 |  | 4 165 171 |  | 4 165 171 |
-| 05 – Indemnisation des avoués |  |  | 0 | 0 | 0 |
+| 05 – Indemnisation des avoués | Prévision LFI 2015 |  | 0 | 0 | 0 |
 | Total des AE prévues en LFI |  | 2 831 735 | 356 314 536 | 359 146 271 | 359 146 271 |
 | Total des AE consommées |  | 160 390 | 338 684 694 |  | 338 845 084 |
 <!-- /tableau -->
@@ -7803,7 +7803,7 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 | + | Consommation 2015 | 15 702 | 15 313 608 |  | 15 329 310 |
 | 04 – Médiation familiale et espaces de rencontre | Prévision LFI 2015 | 0 | 3 263 500 | 3 263 500 | 3 263 500 |
 | + | Consommation 2015 |  | 4 165 171 |  | 4 165 171 |
-| 05 – Indemnisation des avoués |  |  | 0 | 0 | 0 |
+| 05 – Indemnisation des avoués | Prévision LFI 2015 |  | 0 | 0 | 0 |
 | Total des CP prévus en LFI |  | 1 418 000 | 356 314 536 | 357 732 536 | 357 732 536 |
 | Total des CP consommés |  | 160 198 | 338 565 820 |  | 338 726 018 |
 <!-- /tableau -->
