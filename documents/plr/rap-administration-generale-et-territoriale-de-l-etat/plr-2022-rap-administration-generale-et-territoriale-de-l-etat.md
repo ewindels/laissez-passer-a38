@@ -4612,7 +4612,7 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 | 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2021 |  | 270 000 |  | 65 155 513 | 65 425 513 | 65 425 513 |
 | + | Consommation 2021 |  | 1 086 972 |  | 69 229 016 |  | 70 315 989 |
 | Total des CP prévus en LFI |  | 753 133 098 | 495 833 700 | 90 977 606 | 65 155 513 | 1 405 099 917 | 1 436 354 992 |
-| Total des CP consommés 757 682 782 587 713 617 97 305 620 71 301 481 |  |  |  |  |  |  | 1 514 003 500 |
+| Total des CP consommés |  | 757 682 782 | 587 713 617 | 97 305 620 | 71 301 481 |  | 1 514 003 500 |
 <!-- /tableau -->
 
 <!-- tableau id=p123-t569 pages=123-124 -->

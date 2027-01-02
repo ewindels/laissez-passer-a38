@@ -651,7 +651,7 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 | 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | Total des CP prévus en LFI |  | 3 166 043 198 | 3 166 043 198 | 3 166 043 198 |
-| Total des CP consommés 3 205 818 733 |  |  |  | 3 205 818 733 |
+| Total des CP consommés |  | 3 205 818 733 |  | 3 205 818 733 |
 <!-- /tableau -->
 
 <!-- tableau id=p023-t549 pages=23 -->

@@ -17734,7 +17734,7 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 | › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2021 | 122 335 096 |  |  | 122 335 096 | 122 335 096 |
 | + | Consommation 2021 | 120 152 902 |  |  |  | 120 152 902 |
 | Total des CP prévus en LFI |  | 1 627 898 971 | 96 771 660 | 30 750 320 | 1 755 420 951 | 1 755 420 951 |
-| Total des CP consommés 1 612 123 765 373 245 828 28 184 896 |  |  |  |  |  | 2 013 554 488 |
+| Total des CP consommés |  | 1 612 123 765 | 373 245 828 | 28 184 896 |  | 2 013 554 488 |
 <!-- /tableau -->
 
 <!-- p. 440 -->

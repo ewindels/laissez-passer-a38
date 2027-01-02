@@ -11949,7 +11949,7 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 | 15 – Retrait Gonflement des Argiles | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 033 815 104 | 15 836 034 | 233 742 507 | 1 283 393 645 | 1 288 843 245 |
-| Total des CP consommés 980 363 657 23 440 590 209 790 333 |  |  |  |  |  | 1 213 594 579 |
+| Total des CP consommés |  | 980 363 657 | 23 440 590 | 209 790 333 |  | 1 213 594 579 |
 <!-- /tableau -->
 
 <!-- p. 327 -->

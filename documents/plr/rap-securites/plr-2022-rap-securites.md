@@ -1421,7 +1421,7 @@ En 2022, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 | › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2021 | 40 259 546 |  |  |  |  | 40 259 546 | 40 259 546 |
 | + | Consommation 2021 | 666 710 334 | 7 408 |  |  |  |  | 666 717 743 |
 | Total des CP prévus en LFI |  | 10 155 025 784 | 764 189 211 | 195 084 147 | 33 618 273 | 5 586 000 | 11 153 503 415 | 11 171 498 919 |
-| Total des CP consommés 9 932 491 249 892 242 595 185 252 260 38 261 444 1 630 000 |  |  |  |  |  |  |  | 11 049 877 548 |
+| Total des CP consommés |  | 9 932 491 249 | 892 242 595 | 185 252 260 | 38 261 444 | 1 630 000 |  | 11 049 877 548 |
 <!-- /tableau -->
 
 <!-- p. 42 -->

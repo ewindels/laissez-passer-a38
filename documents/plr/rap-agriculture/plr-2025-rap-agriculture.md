@@ -1119,7 +1119,7 @@ Pour l’ensemble des dispositifs, l’objectif est de garantir la stabilité r�
 | › 29.12 – Soutien à l'agriculture biologique | Prévision LFI 2024 |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 631 046 106 | 60 499 861 | 2 044 308 622 | 0 | 2 735 854 589 | 2 735 854 589 |
-| Total des CP consommés 645 476 298 56 239 173 1 684 929 732 186 731 255 |  |  |  |  |  |  | 2 573 376 458 |
+| Total des CP consommés |  | 645 476 298 | 56 239 173 | 1 684 929 732 | 186 731 255 |  | 2 573 376 458 |
 <!-- /tableau -->
 
 <!-- p. 37 -->

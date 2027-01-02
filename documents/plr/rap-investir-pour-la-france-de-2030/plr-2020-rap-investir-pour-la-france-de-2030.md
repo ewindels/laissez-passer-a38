@@ -2046,7 +2046,7 @@ La réalisation 2020 atteste d'une croissance + 25 % des partenaires privés par
 | 09 – Grands défis | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 200 000 000 | 123 000 000 | 81 000 000 | 404 000 000 | 404 000 000 |
-| Total des CP consommés 200 000 000 -42 300 000 81 000 000 |  |  |  |  |  | 238 700 000 |
+| Total des CP consommés |  | 200 000 000 | -42 300 000 | 81 000 000 |  | 238 700 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p068-t570 pages=68 -->

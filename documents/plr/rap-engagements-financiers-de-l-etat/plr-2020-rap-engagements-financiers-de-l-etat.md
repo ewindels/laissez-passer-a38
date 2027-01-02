@@ -1602,7 +1602,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+22 163 000 (hors titre 2) |  | \+22 163 000 |  |
 | Total des CP ouverts |  | 116 263 000 (hors titre 2) |  | 116 263 000 |  |
-| Total des CP consommés 45 476 470 47 192 598 |  |  |  | 92 669 068 |  |
+| Total des CP consommés |  | 45 476 470 | 47 192 598 | 92 669 068 |  |
 <!-- /tableau -->
 
 <!-- p. 50 -->

@@ -1091,7 +1091,7 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 | 08 – Appel à projets innovants | Prévision LFI 2021 | 1 000 000 | 1 000 000 | 1 000 000 |
 | + | Consommation 2021 |  |  | 0 |
 | Total des CP prévus en LFI |  | 6 500 000 | 6 500 000 | 6 500 000 |
-| Total des CP consommés 2 546 262 |  |  |  | 2 546 262 |
+| Total des CP consommés |  | 2 546 262 |  | 2 546 262 |
 <!-- /tableau -->
 
 <!-- tableau id=p041-t512 pages=41 -->

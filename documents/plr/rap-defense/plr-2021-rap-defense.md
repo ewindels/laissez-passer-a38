@@ -905,7 +905,7 @@ La performance de traitement des demandes d'exportation de matériels de guerre 
 | Ouvertures / annulations par FdC et AdP |  |  | \+1 399 481 (hors titre 2) |  |  | \+1 399 481 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+49 959 200 (hors titre 2) |  |  | \+49 959 200 |  |
 | Total des CP ouverts |  |  | 1 736 165 368 (hors titre 2) |  |  | 1 736 165 368 |  |
-| Total des CP consommés 1 372 450 738 223 989 510 134 624 415 5 100 000 |  |  |  |  |  | 1 736 164 662 |  |
+| Total des CP consommés |  | 1 372 450 738 | 223 989 510 | 134 624 415 | 5 100 000 | 1 736 164 662 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -11013,7 +11013,7 @@ Le taux de bénéficiaires de l’obligation d’emploi (BOE) pour 2021, est de 
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI 2020 | 2 316 091 |  |  |  |  | 2 316 091 | 2 316 091 |
 | + | Consommation 2020 | 2 518 354 |  |  |  |  |  | 2 518 354 |
 | Total des CP prévus en LFI |  | 20 659 130 456 | 736 415 180 | 496 371 922 | 18 779 727 | 26 407 721 | 21 937 105 006 | 22 212 739 140 |
-| Total des CP consommés 20 786 435 372 854 918 565 287 774 373 15 436 069 26 257 721 |  |  |  |  |  |  |  | 21 970 822 100 |
+| Total des CP consommés |  | 20 786 435 372 | 854 918 565 | 287 774 373 | 15 436 069 | 26 257 721 |  | 21 970 822 100 |
 <!-- /tableau -->
 
 <!-- p. 267 -->
@@ -16693,7 +16693,7 @@ L’annuité 2021 marque la poursuite de l’amélioration continue de la valeur
 | ›› 12.97 – Programmes civils | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 4 188 438 | 1 536 003 |  |  |  | 5 724 442 |
 | Total des CP prévus en LFI |  | 2 299 902 903 | 10 260 741 547 | 27 164 390 | 0 | 12 587 808 840 | 12 654 556 738 |
-| Total des CP consommés 3 079 017 470 9 489 311 200 35 030 649 20 000 000 |  |  |  |  |  |  | 12 623 359 319 |
+| Total des CP consommés |  | 3 079 017 470 | 9 489 311 200 | 35 030 649 | 20 000 000 |  | 12 623 359 319 |
 <!-- /tableau -->
 
 <!-- p. 395 -->

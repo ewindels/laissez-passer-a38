@@ -16623,7 +16623,7 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 | 08 – Contentieux | Prévision LFI 2019 |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 105 381 597 | 3 213 978 941 | 3 319 360 538 | 3 319 360 538 |
-| Total des CP consommés 19 356 764 3 229 258 051 |  |  |  |  | 3 248 614 814 |
+| Total des CP consommés |  | 19 356 764 | 3 229 258 051 |  | 3 248 614 814 |
 <!-- /tableau -->
 
 <!-- p. 453 -->

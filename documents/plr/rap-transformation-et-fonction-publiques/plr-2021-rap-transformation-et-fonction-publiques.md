@@ -2402,7 +2402,7 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 | 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
-| Total des CP consommés 55 248 6 163 506 |  |  |  |  | 6 218 754 |
+| Total des CP consommés |  | 55 248 | 6 163 506 |  | 6 218 754 |
 <!-- /tableau -->
 
 <!-- tableau id=p079-t568 pages=79 -->

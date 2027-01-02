@@ -1515,7 +1515,7 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 | 10 – Élaboration de la législation fiscale | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 6 801 988 633 | 831 303 223 | 64 025 000 | 320 000 | 7 697 636 856 | 7 714 636 856 |
-| Total des CP consommés 6 719 724 809 799 749 862 56 694 435 548 473 |  |  |  |  |  |  | 7 576 717 579 |
+| Total des CP consommés |  | 6 719 724 809 | 799 749 862 | 56 694 435 | 548 473 |  | 7 576 717 579 |
 <!-- /tableau -->
 
 <!-- tableau id=p045-t541 pages=45 -->

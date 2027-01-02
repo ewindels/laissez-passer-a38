@@ -725,7 +725,7 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2020 |  | 200 000 000 | 200 000 000 | 200 000 000 |
 | + | Consommation 2020 |  | 261 163 540 |  | 261 163 540 |
 | Total des CP prévus en LFI |  | 4 517 000 000 | 113 151 325 376 | 117 668 325 376 | 117 668 325 376 |
-| Total des CP consommés 4 150 283 495 123 942 228 496 |  |  |  |  | 128 092 511 991 |
+| Total des CP consommés |  | 4 150 283 495 | 123 942 228 496 |  | 128 092 511 991 |
 <!-- /tableau -->
 
 <!-- p. 25 -->

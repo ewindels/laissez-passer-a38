@@ -5121,7 +5121,7 @@ Cependant, certains livrables accusent un retard ; celui-ci n’excède toutefo
 | 26 – Formations à des métiers de la santé et du soin | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 388 921 982 | 764 331 375 | 0 | 5 969 797 | 1 159 223 154 | 1 160 028 154 |
-| Total des CP consommés 398 553 139 770 148 788 1 795 912 5 963 603 |  |  |  |  |  |  | 1 176 461 443 |
+| Total des CP consommés |  | 398 553 139 | 770 148 788 | 1 795 912 | 5 963 603 |  | 1 176 461 443 |
 <!-- /tableau -->
 
 <!-- p. 155 -->

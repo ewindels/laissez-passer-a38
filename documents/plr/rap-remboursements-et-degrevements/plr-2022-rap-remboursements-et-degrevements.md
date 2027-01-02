@@ -683,7 +683,7 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI 2021 |  | 259 400 000 |  | 259 400 000 | 259 400 000 |
 | + | Consommation 2021 |  | 61 909 005 |  |  | 61 909 005 |
 | Total des CP prévus en LFI |  | 3 726 323 434 | 118 716 581 882 | 0 | 122 442 905 316 | 122 442 905 316 |
-| Total des CP consommés 3 316 263 180 118 971 026 729 0 |  |  |  |  |  | 122 287 289 909 |
+| Total des CP consommés |  | 3 316 263 180 | 118 971 026 729 | 0 |  | 122 287 289 909 |
 <!-- /tableau -->
 
 <!-- p. 24 -->

@@ -1203,7 +1203,7 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 | Ouvertures / annulations par FdC et AdP |  | \+25 000 000 (hors titre 2) |  |  | \+25 000 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -492 061 160 (hors titre 2) |  |  | -492 061 160 |  |
 | Total des CP ouverts |  | 7 342 589 251 (hors titre 2) |  |  | 7 342 589 251 |  |
-| Total des CP consommés 1 240 338 279 5 985 540 840 13 440 000 |  |  |  |  | 7 239 319 119 |  |
+| Total des CP consommés |  | 1 240 338 279 | 5 985 540 840 | 13 440 000 | 7 239 319 119 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1259,7 +1259,7 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 266 615 641 | 5 465 097 039 | 3 152 928 | 6 734 865 608 | 6 774 731 326 |
-| Total des CP consommés 1 269 774 313 5 605 224 577 3 672 262 |  |  |  |  |  | 6 878 671 152 |
+| Total des CP consommés |  | 1 269 774 313 | 5 605 224 577 | 3 672 262 |  | 6 878 671 152 |
 <!-- /tableau -->
 
 <!-- tableau id=p035-t514 pages=35 -->
@@ -3956,7 +3956,7 @@ La loi de finance pour 2023 prévoit une cible de 25 000 emplois francs.
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2021 |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 113 898 468 | 5 976 421 214 | 0 | 6 090 319 682 | 7 722 093 850 |
-| Total des CP consommés 2 312 263 063 7 742 636 635 3 639 670 |  |  |  |  |  | 10 058 539 369 |
+| Total des CP consommés |  | 2 312 263 063 | 7 742 636 635 | 3 639 670 |  | 10 058 539 369 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -6446,7 +6446,7 @@ S’agissant du 2e sous indicateur, (part des interventions ayant donné lieu �
 | 06 – Renforcement de la prévention en santé au travail | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 30 271 607 | 58 438 942 | 88 710 549 | 88 710 549 |
-| Total des CP consommés 39 730 194 44 099 382 |  |  |  |  | 83 829 576 |
+| Total des CP consommés |  | 39 730 194 | 44 099 382 |  | 83 829 576 |
 <!-- /tableau -->
 
 <!-- tableau id=p176-t704 pages=176-177 -->

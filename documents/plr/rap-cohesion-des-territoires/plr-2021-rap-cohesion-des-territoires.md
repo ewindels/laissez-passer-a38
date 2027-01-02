@@ -8333,7 +8333,7 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 5 417 312 | 0 | 31 689 559 | 37 106 871 | 57 106 871 |
-| Total des CP consommés 2 817 910 534 933 50 678 587 |  |  |  |  |  | 54 031 430 |
+| Total des CP consommés |  | 2 817 910 | 534 933 | 50 678 587 |  | 54 031 430 |
 <!-- /tableau -->
 
 <!-- tableau id=p259-t512 pages=259 -->

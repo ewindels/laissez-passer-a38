@@ -2100,7 +2100,7 @@ Au regard de la prolongation de l'édition 2020 de l'AAP générique ainsi que d
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+92 000 000 (hors titre 2) |  |  | \+92 000 000 |  |
 | Total des CP ouverts |  | 966 000 000 (hors titre 2) |  |  | 966 000 000 |  |
-| Total des CP consommés 400 000 000 323 900 000 242 100 000 |  |  |  |  | 966 000 000 |  |
+| Total des CP consommés |  | 400 000 000 | 323 900 000 | 242 100 000 | 966 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 74 -->

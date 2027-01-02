@@ -913,7 +913,7 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 | Ouvertures / annulations par FdC et AdP |  |  | \+20 355 981 (hors titre 2) |  |  | \+20 355 981 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+42 155 927 (hors titre 2) |  |  | \+42 155 927 |  |
 | Total des CP ouverts |  |  | 1 840 947 545 (hors titre 2) |  |  | 1 840 947 545 |  |
-| Total des CP consommés 1 472 815 930 233 095 447 127 619 462 6 416 707 |  |  |  |  |  | 1 839 947 545 |  |
+| Total des CP consommés |  | 1 472 815 930 | 233 095 447 | 127 619 462 | 6 416 707 | 1 839 947 545 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -16334,7 +16334,7 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 | Ouvertures / annulations par FdC et AdP |  | \+353 126 780 (hors titre 2) |  |  | \+353 126 780 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -63 992 216 (hors titre 2) |  |  | -63 992 216 |  |
 | Total des CP ouverts |  | 14 792 693 428 (hors titre 2) |  |  | 14 792 693 428 |  |
-| Total des CP consommés 3 605 304 379 10 938 596 763 36 243 559 |  |  |  |  | 14 580 144 701 |  |
+| Total des CP consommés |  | 3 605 304 379 | 10 938 596 763 | 36 243 559 | 14 580 144 701 |  |
 <!-- /tableau -->
 
 <!-- p. 391 -->

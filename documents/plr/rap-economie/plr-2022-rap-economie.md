@@ -3676,7 +3676,7 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 | 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | Total des CP prévus en LFI |  | 609 334 823 | 609 334 823 | 609 334 823 |
-| Total des CP consommés 435 500 000 |  |  |  | 435 500 000 |
+| Total des CP consommés |  | 435 500 000 |  | 435 500 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p106-t599 pages=106 -->

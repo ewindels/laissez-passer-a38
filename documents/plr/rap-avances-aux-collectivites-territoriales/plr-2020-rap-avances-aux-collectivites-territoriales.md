@@ -400,7 +400,7 @@ Le programme 832 n’a pas été sollicité en 2020.
 | 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | Total des CP prévus en LFI |  | 6 000 000 | 6 000 000 | 6 000 000 |
-| Total des CP consommés 0 |  |  |  | 0 |
+| Total des CP consommés |  | 0 |  | 0 |
 <!-- /tableau -->
 
 <!-- tableau id=p018-t657 pages=18 -->

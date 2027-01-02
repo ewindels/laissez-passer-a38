@@ -779,7 +779,7 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
 | + | Consommation 2020 |  |  | 0 |
 | Total des CP prévus en LFI |  | 75 000 000 | 75 000 000 | 75 000 000 |
-| Total des CP consommés 313 371 500 |  |  |  | 313 371 500 |
+| Total des CP consommés |  | 313 371 500 |  | 313 371 500 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t659 pages=31 -->

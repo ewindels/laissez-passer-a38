@@ -1289,7 +1289,7 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 | Ouvertures / annulations par FdC et AdP |  | \+67 748 262 (hors titre 2) |  |  | \+67 748 262 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+160 956 991 (hors titre 2) |  |  | \+160 956 991 |  |
 | Total des CP ouverts |  | 6 541 215 686 (hors titre 2) |  |  | 6 541 215 686 |  |
-| Total des CP consommés 1 337 872 181 4 966 387 700 9 261 222 |  |  |  |  | 6 313 521 103 |  |
+| Total des CP consommés |  | 1 337 872 181 | 4 966 387 700 | 9 261 222 | 6 313 521 103 |  |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1345,7 +1345,7 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 472 199 351 | 4 964 955 167 | 3 000 000 | 6 440 154 518 | 6 440 154 518 |
-| Total des CP consommés 1 459 177 401 4 946 502 424 3 210 000 |  |  |  |  |  | 6 408 889 825 |
+| Total des CP consommés |  | 1 459 177 401 | 4 946 502 424 | 3 210 000 |  | 6 408 889 825 |
 <!-- /tableau -->
 
 <!-- tableau id=p042-t515 pages=42 -->

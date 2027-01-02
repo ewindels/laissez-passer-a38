@@ -4974,7 +4974,7 @@ Le réalisé est légèrement inférieur à l’objectif prévisionnel en raison
 | 07 – Surcoûts liés aux opérations intérieures | Prévision LFI 2019 |  |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 8 011 176 019 | 575 520 948 | 205 194 759 | 701 000 | 8 792 592 726 | 9 119 924 036 |
-| Total des CP consommés 8 811 172 133 408 959 026 203 913 260 3 153 340 |  |  |  |  |  |  | 9 427 197 760 |
+| Total des CP consommés |  | 8 811 172 133 | 408 959 026 | 203 913 260 | 3 153 340 |  | 9 427 197 760 |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -16370,7 +16370,7 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2020 une au
 | › 12.97 – Programmes civils | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 2 494 127 | 1 329 052 |  |  | 3 823 179 |
 | Total des CP prévus en LFI |  | 1 964 089 513 | 7 939 752 124 | 19 349 022 | 9 923 190 659 | 9 988 981 913 |
-| Total des CP consommés 2 425 242 423 7 497 198 153 32 470 309 |  |  |  |  |  | 9 954 910 885 |
+| Total des CP consommés |  | 2 425 242 423 | 7 497 198 153 | 32 470 309 |  | 9 954 910 885 |
 <!-- /tableau -->
 
 <!-- p. 390 -->

@@ -4842,7 +4842,7 @@ Il y a une amélioration de l’atteinte de cet objectif en 2023 par rapport à 
 | 08 – Planification et économie bleue | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 78 087 216 | 18 054 238 | 144 087 770 | 331 283 | 240 560 507 | 245 652 341 |
-| Total des CP consommés 76 809 149 11 121 233 253 980 779 16 300 |  |  |  |  |  |  | 341 927 460 |
+| Total des CP consommés |  | 76 809 149 | 11 121 233 | 253 980 779 | 16 300 |  | 341 927 460 |
 <!-- /tableau -->
 
 <!-- p. 129 -->

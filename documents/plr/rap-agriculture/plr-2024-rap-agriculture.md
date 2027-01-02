@@ -5237,7 +5237,7 @@ Les travaux sur les formats de données et les dysfonctionnements techniques ont
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+35 225 529 (hors titre 2) |  |  | \+35 225 529 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -29 938 400 | \+88 653 245 (hors titre 2) |  |  |  | \+58 714 845 |  |
 | Total des CP ouverts |  | 360 483 889 | 639 160 196 (hors titre 2) |  |  |  | 999 644 085 |  |
-| Total des CP consommés 358 214 381 322 589 022 2 471 567 186 571 925 0 |  |  |  |  |  |  | 869 846 895 |  |
+| Total des CP consommés |  | 358 214 381 | 322 589 022 | 2 471 567 | 186 571 925 | 0 | 869 846 895 |  |
 <!-- /tableau -->
 
 <!-- p. 145 -->

@@ -18289,7 +18289,7 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+3 690 000 000 (hors titre 2) |  | \+3 690 000 000 |  |
 | Total des CP ouverts |  | 12 139 312 976 (hors titre 2) |  | 12 139 312 976 |  |
-| Total des CP consommés 349 327 12 138 403 740 |  |  |  | 12 138 753 067 |  |
+| Total des CP consommés |  | 349 327 | 12 138 403 740 | 12 138 753 067 |  |
 <!-- /tableau -->
 
 <!-- p. 492 -->

@@ -1454,7 +1454,7 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 | 07 – Personnels en situations diverses | Prévision LFI 2019 | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
 | + | Consommation 2019 | 95 506 618 |  |  |  | 95 506 618 |
 | Total des CP prévus en LFI |  | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
-| Total des CP consommés 22 499 002 024 30 023 875 20 325 931 |  |  |  |  |  | 22 549 351 830 |
+| Total des CP consommés |  | 22 499 002 024 | 30 023 875 | 20 325 931 |  | 22 549 351 830 |
 <!-- /tableau -->
 
 <!-- p. 48 -->

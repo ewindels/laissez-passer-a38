@@ -561,7 +561,7 @@ S'agissant du second indicateur, une erreur dans la déclaration d’une des AOD
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | Prévision LFI 2020 |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 200 000 | 355 000 000 | 355 200 000 | 355 200 000 |
-| Total des CP consommés 313 588 295 730 587 |  |  |  |  | 296 044 175 |
+| Total des CP consommés |  | 313 588 | 295 730 587 |  | 296 044 175 |
 <!-- /tableau -->
 
 <!-- tableau id=p024-t555 pages=24 -->

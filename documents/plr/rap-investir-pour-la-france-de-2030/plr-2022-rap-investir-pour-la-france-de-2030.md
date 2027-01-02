@@ -734,7 +734,7 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 | Total des CP prévus en LFI |  | 245 000 000 | 245 000 000 | 245 000 000 |
 | Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des CP ouverts |  | 245 000 000 | 245 000 000 |  |
-| Total des CP consommés 245 000 000 |  |  | 245 000 000 |  |
+| Total des CP consommés |  | 245 000 000 | 245 000 000 |  |
 <!-- /tableau -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
@@ -784,7 +784,7 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 | 07 – Territoires d'innovation pédagogique | Prévision LFI 2021 |  | 90 000 000 | 90 000 000 | 90 000 000 |
 | + | Consommation 2021 |  | 68 000 000 |  | 68 000 000 |
 | Total des CP prévus en LFI |  | 0 | 380 000 000 | 380 000 000 | 380 000 000 |
-| Total des CP consommés 0 182 000 000 |  |  |  |  | 182 000 000 |
+| Total des CP consommés |  | 0 | 182 000 000 |  | 182 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p025-t474 pages=25 -->
@@ -1978,7 +1978,7 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+50 000 000 (hors titre 2) |  |  | \+50 000 000 |  |
 | Total des CP ouverts |  | 468 500 000 (hors titre 2) |  |  | 468 500 000 |  |
-| Total des CP consommés 270 000 000 133 000 000 65 500 000 |  |  |  |  | 468 500 000 |  |
+| Total des CP consommés |  | 270 000 000 | 133 000 000 | 65 500 000 | 468 500 000 |  |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2038,7 +2038,7 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 | 09 – Grands défis | Prévision LFI 2021 | 100 000 000 |  |  | 100 000 000 | 100 000 000 |
 | + | Consommation 2021 | 100 000 000 |  |  |  | 100 000 000 |
 | Total des CP prévus en LFI |  | 330 000 000 | 420 000 000 | 124 000 000 | 874 000 000 | 874 000 000 |
-| Total des CP consommés 400 000 000 323 900 000 242 100 000 |  |  |  |  |  | 966 000 000 |
+| Total des CP consommés |  | 400 000 000 | 323 900 000 | 242 100 000 |  | 966 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p069-t527 pages=69 -->
@@ -3361,7 +3361,7 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 | 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI 2021 |  | 0 | 0 |
 | + | Consommation 2021 |  |  | 0 |
 | Total des CP prévus en LFI |  | 562 500 000 | 562 500 000 | 562 500 000 |
-| Total des CP consommés 564 757 421 |  |  |  | 564 757 421 |
+| Total des CP consommés |  | 564 757 421 |  | 564 757 421 |
 <!-- /tableau -->
 
 <!-- tableau id=p117-t614 pages=117 -->

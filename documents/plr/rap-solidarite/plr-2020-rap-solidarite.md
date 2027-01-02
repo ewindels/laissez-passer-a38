@@ -1070,7 +1070,7 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | 20 – Aide exceptionnelle de solidarité | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 947 603 | 8 833 589 | 10 456 362 656 | 10 467 143 848 | 10 467 143 848 |
-| Total des CP consommés 1 937 865 11 897 773 11 225 385 699 |  |  |  |  |  | 11 239 221 338 |
+| Total des CP consommés |  | 1 937 865 | 11 897 773 | 11 225 385 699 |  | 11 239 221 338 |
 <!-- /tableau -->
 
 <!-- tableau id=p032-t518 pages=32 -->

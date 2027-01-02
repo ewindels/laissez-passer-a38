@@ -5257,7 +5257,7 @@ La CNIL, qui a porté le total des bénéficiaires de ce dispositif à 10 agents
 | Ouvertures / annulations par FdC et AdP |  |  | \+3 750 (hors titre 2) |  |  | \+3 750 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -130 147 | \+917 322 (hors titre 2) |  |  | \+787 175 |  |
 | Total des CP ouverts |  | 50 649 112 | 53 233 555 (hors titre 2) |  |  | 103 882 667 |  |
-| Total des CP consommés 48 157 304 15 091 663 46 145 37 488 222 |  |  |  |  |  | 100 783 333 |  |
+| Total des CP consommés |  | 48 157 304 | 15 091 663 | 46 145 | 37 488 222 | 100 783 333 |  |
 <!-- /tableau -->
 
 <!-- p. 140 -->

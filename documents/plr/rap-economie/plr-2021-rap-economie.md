@@ -859,7 +859,7 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+84 698 (hors titre 2) |  |  | \+84 698 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -8 493 751 | \+126 683 718 (hors titre 2) |  |  |  | \+118 189 967 |  |
 | Total des CP ouverts |  | 380 668 294 | 980 348 193 (hors titre 2) |  |  |  | 1 361 016 487 |  |
-| Total des CP consommés 371 602 251 200 043 961 1 147 611 631 784 213 3 726 376 |  |  |  |  |  |  | 1 208 304 412 |  |
+| Total des CP consommés |  | 371 602 251 | 200 043 961 | 1 147 611 | 631 784 213 | 3 726 376 | 1 208 304 412 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -5297,7 +5297,7 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 | 04 – Économie sociale, solidaire et responsable | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 129 849 535 | 252 225 684 | 3 500 000 | 385 575 219 | 387 075 219 |
-| Total des CP consommés 146 799 036 247 581 934 2 566 019 |  |  |  |  |  | 396 946 988 |
+| Total des CP consommés |  | 146 799 036 | 247 581 934 | 2 566 019 |  | 396 946 988 |
 <!-- /tableau -->
 
 <!-- tableau id=p153-t658 pages=153-154 -->

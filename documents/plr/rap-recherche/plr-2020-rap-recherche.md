@@ -2208,7 +2208,7 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+17 898 905 (hors titre 2) |  |  | \+17 898 905 |  |
 | Ouvertures / annulations hors FdC et AdP |  | -10 187 567 | -4 324 710 (hors titre 2) |  |  |  | -14 512 277 |  |
 | Total des CP ouverts |  | 516 591 516 | 13 255 730 938 (hors titre 2) |  |  |  | 13 772 322 454 |  |
-| Total des CP consommés 505 007 977 12 863 174 891 28 212 052 129 740 695 150 076 083 |  |  |  |  |  |  | 13 676 211 699 |  |
+| Total des CP consommés |  | 505 007 977 | 12 863 174 891 | 28 212 052 | 129 740 695 | 150 076 083 | 13 676 211 699 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -16727,7 +16727,7 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 | › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | Prévision LFI 2019 | 125 289 936 |  |  | 125 289 936 | 125 289 936 |
 | + | Consommation 2019 | 124 514 718 |  |  |  | 124 514 718 |
 | Total des CP prévus en LFI |  | 1 613 347 323 | 76 035 059 | 33 045 060 | 1 722 427 442 | 1 722 427 442 |
-| Total des CP consommés 1 599 742 352 84 178 484 23 590 296 |  |  |  |  |  | 1 707 511 131 |
+| Total des CP consommés |  | 1 599 742 352 | 84 178 484 | 23 590 296 |  | 1 707 511 131 |
 <!-- /tableau -->
 
 <!-- p. 429 -->

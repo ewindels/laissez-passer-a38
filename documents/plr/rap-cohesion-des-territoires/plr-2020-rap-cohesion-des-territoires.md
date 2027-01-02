@@ -6897,7 +6897,7 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 | › 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 2 260 097 | 0 | 23 409 348 | 25 669 445 | 45 669 445 |
-| Total des CP consommés 4 062 615 15 315 43 339 286 |  |  |  |  |  | 47 417 215 |
+| Total des CP consommés |  | 4 062 615 | 15 315 | 43 339 286 |  | 47 417 215 |
 <!-- /tableau -->
 
 <!-- p. 215 -->

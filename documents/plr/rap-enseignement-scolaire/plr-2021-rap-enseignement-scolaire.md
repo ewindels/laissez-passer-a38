@@ -5371,7 +5371,7 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 | 07 – Scolarisation à 3 ans | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 2 771 647 441 | 46 771 117 | 3 148 067 779 | 5 966 486 337 | 5 967 986 337 |
-| Total des CP consommés 2 764 429 778 48 086 512 3 228 698 964 |  |  |  |  |  | 6 041 215 253 |
+| Total des CP consommés |  | 2 764 429 778 | 48 086 512 | 3 228 698 964 |  | 6 041 215 253 |
 <!-- /tableau -->
 
 <!-- tableau id=p156-t512 pages=156 -->
@@ -9634,7 +9634,7 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 | 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 1 604 959 793 | 553 693 617 | 62 860 280 | 8 026 388 | 2 229 540 078 | 2 238 040 078 |
-| Total des CP consommés 1 517 084 279 530 992 680 113 017 852 26 951 851 |  |  |  |  |  |  | 2 188 046 662 |
+| Total des CP consommés |  | 1 517 084 279 | 530 992 680 | 113 017 852 | 26 951 851 |  | 2 188 046 662 |
 <!-- /tableau -->
 
 <!-- p. 264 -->

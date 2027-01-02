@@ -782,7 +782,7 @@ Pour 2020, la réalisation est de 0 %, dans la mesure où un seul prêt de 0,13 
 | 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2019 |  | 0 | 0 |
 | + | Consommation 2019 |  |  | 0 |
 | Total des CP prévus en LFI |  | 50 000 000 | 50 000 000 | 50 000 000 |
-| Total des CP consommés 61 000 000 |  |  |  | 61 000 000 |
+| Total des CP consommés |  | 61 000 000 |  | 61 000 000 |
 <!-- /tableau -->
 
 <!-- tableau id=p031-t664 pages=31 -->

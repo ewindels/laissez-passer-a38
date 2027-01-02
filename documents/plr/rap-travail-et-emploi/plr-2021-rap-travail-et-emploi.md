@@ -1278,7 +1278,7 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 | Ouvertures / annulations par FdC et AdP |  | \+93 094 018 (hors titre 2) |  |  | \+93 094 018 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+270 064 227 (hors titre 2) |  |  | \+270 064 227 |  |
 | Total des CP ouverts |  | 7 098 023 853 (hors titre 2) |  |  | 7 098 023 853 |  |
-| Total des CP consommés 1 269 774 313 5 605 224 577 3 672 262 |  |  |  |  | 6 878 671 152 |  |
+| Total des CP consommés |  | 1 269 774 313 | 5 605 224 577 | 3 672 262 | 6 878 671 152 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -4086,7 +4086,7 @@ Commentaire identique à celui de l'indicateur 5.1.
 | 05 – Aide exceptionnelle apprentissage | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  |  |  |  | 0 |
 | Total des CP prévus en LFI |  | 114 103 650 | 5 790 884 947 | 0 | 5 904 988 597 | 7 486 165 115 |
-| Total des CP consommés 504 603 161 7 157 362 618 900 000 |  |  |  |  |  | 7 662 865 779 |
+| Total des CP consommés |  | 504 603 161 | 7 157 362 618 | 900 000 |  | 7 662 865 779 |
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -8003,7 +8003,7 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2020 | 93 220 607 |  |  |  | 93 220 607 | 93 220 607 |
 | + | Consommation 2020 | 99 237 653 |  |  |  |  | 99 237 653 |
 | Total des CP prévus en LFI |  | 598 854 182 | 68 862 879 | 0 | 194 389 | 667 911 450 | 678 211 450 |
-| Total des CP consommés 602 878 043 72 497 478 105 131 1 396 073 |  |  |  |  |  |  | 676 876 725 |
+| Total des CP consommés |  | 602 878 043 | 72 497 478 | 105 131 | 1 396 073 |  | 676 876 725 |
 <!-- /tableau -->
 
 <!-- p. 225 -->

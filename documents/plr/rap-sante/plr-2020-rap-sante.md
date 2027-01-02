@@ -850,7 +850,7 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2019 | 1 442 239 | 3 251 563 | 37 300 000 | 41 993 802 | 41 993 802 |
 | + | Consommation 2019 |  | 2 669 587 | 43 685 811 |  | 46 355 397 |
 | Total des CP prévus en LFI |  | 1 442 239 | 349 888 407 | 127 740 167 | 479 070 813 | 479 070 813 |
-| Total des CP consommés 0 337 076 030 70 537 126 |  |  |  |  |  | 407 613 156 |
+| Total des CP consommés |  | 0 | 337 076 030 | 70 537 126 |  | 407 613 156 |
 <!-- /tableau -->
 
 <!-- tableau id=p027-t507 pages=27 -->
