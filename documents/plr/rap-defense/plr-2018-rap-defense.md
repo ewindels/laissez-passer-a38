@@ -13805,9 +13805,9 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 | + | Consommation 2017 | 131 909 679 | 58 673 083 | 500 000 |  | 191 082 762 |
 | › 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | Prévision LFI 2017 | 5 997 486 | 296 523 205 |  | 302 520 691 | 303 773 205 |
 | + | Consommation 2017 | 13 229 972 | 39 954 648 |  |  | 53 184 620 |
-| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI 2017 | 25 299 768 | -34 969 669 | 500 000 |  | -9 169 901 |
-| + | Consommation 2017 | 72 721 110 | 32 328 972 |  | 105 050 082 | 105 050 082 |
-| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Consommation 2017 | 93 379 939 | 53 688 104 |  |  | 147 068 043 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Consommation 2017 | 25 299 768 | -34 969 669 | 500 000 |  | -9 169 901 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | Prévision LFI 2017 | 72 721 110 | 32 328 972 |  | 105 050 082 | 105 050 082 |
+| + | Consommation 2017 | 93 379 939 | 53 688 104 |  |  | 147 068 043 |
 | 11 – Préparation et conduite des opérations d'armement | Prévision LFI 2017 | 79 853 660 | 127 292 325 | 2 743 912 | 209 889 897 | 257 489 897 |
 | + | Consommation 2017 | 225 747 778 | 40 407 434 | 2 148 780 |  | 268 303 992 |
 | › 11.89 – Fonctionnement et soutien DGA | Prévision LFI 2017 | 79 853 660 |  | 2 574 412 | 82 428 072 | 130 028 072 |
