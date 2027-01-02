@@ -1,3 +1,5 @@
+{"controle": "contradiction", "tableaux": ["plf-2021-pap-cohesion-des-territoires#p018-t249", "plf-2021-pap-cohesion-des-territoires#p210-t497", "plr-2021-rap-cohesion-des-territoires#p259-t164"]}
+{"controle": "contradiction", "tableaux": ["plf-2021-pap-cohesion-des-territoires#p210-t497", "plr-2021-rap-cohesion-des-territoires#p259-t164"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p141-t476"}
 {"controle": "en-tete-repete", "tableau": "p142-t141"}
@@ -11,8 +13,6 @@
 {"controle": "en-tete-repete", "tableau": "p206-t447"}
 {"controle": "en-tete-repete", "tableau": "p207-t141"}
 {"controle": "montant-en-double", "tableau": "p233-t576"}
-{"controle": "plusieurs-montants", "tableau": "p097-t259"}
-{"controle": "plusieurs-montants", "tableau": "p097-t558"}
 {"controle": "plusieurs-montants", "tableau": "p169-t259"}
 {"controle": "plusieurs-montants", "tableau": "p169-t471"}
 {"controle": "plusieurs-montants", "tableau": "p220-t263"}
